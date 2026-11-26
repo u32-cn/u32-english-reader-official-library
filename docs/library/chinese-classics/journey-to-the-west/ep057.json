@@ -1,0 +1,3836 @@
+{
+ "title": "第五十七章 猜谜比赛",
+ "sentences": [
+  {
+   "en": "\"Don't make any rain yet,\" Wukong repeated.",
+   "zh": "\"不要再下雨了。\"悟空重复道。",
+   "words": {
+    "don't": {
+     "zh": "不要、别（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "make": {
+     "zh": "弄出、降下（make rain 即降雨）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "any": {
+     "zh": "任何、一点（否定句中表数量）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "yet": {
+     "zh": "还、仍旧（此时尚未）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "repeated": {
+     "zh": "重复、重申（repeat 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪd/"
+    }
+   }
+  },
+  {
+   "en": "\"But we must,\" said the Old Woman of the Wind.",
+   "zh": "\"我们必须得下雨。\"风婆婆说，",
+   "words": {
+    "but": {
+     "zh": "可是、但是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得（表必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指风婆婆）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "old": {
+     "zh": "老的、年长的（风婆婆）",
+     "pos": "adj.",
+     "ipa": "/oʊld/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（老年女性）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "of": {
+     "zh": "的（woman of wind 即风婆）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "wind": {
+     "zh": "风（风婆婆司掌风）",
+     "pos": "n.",
+     "ipa": "/wɪnd/"
+    }
+   }
+  },
+  {
+   "en": "\"Someone on Earth just prayed for it.\"",
+   "zh": "\"下界有人在求雨。\"",
+   "words": {
+    "someone": {
+     "zh": "有人、某人（下界不明者）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "on": {
+     "zh": "在（on earth 即在人间）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "earth": {
+     "zh": "下界、人间（凡人所居之地）",
+     "pos": "n.",
+     "ipa": "/ɜːrθ/"
+    },
+    "just": {
+     "zh": "正在、刚刚（方才之时）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "prayed": {
+     "zh": "祈求、祷告（pray 的过去式）",
+     "pos": "v.",
+     "ipa": "/preɪd/"
+    },
+    "for": {
+     "zh": "求、为了（求雨目的）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "it": {
+     "zh": "它（指雨水，宾格代词）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   }
+  },
+  {
+   "en": "\"And the Jade Emperor heard the prayers,\" added the Dragon King of the Eastern Sea.",
+   "zh": "\"玉帝听到了祈求。\"东海龙王补充说。",
+   "words": {
+    "and": {
+     "zh": "而且、再说（补充一句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "the": {
+     "zh": "那位（特指玉皇大帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号用字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "皇帝、玉帝（天庭之主）",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "heard": {
+     "zh": "听到、听见（hear 的过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "prayers": {
+     "zh": "祈求、祷告（prayer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈprerərz/"
+    },
+    "added": {
+     "zh": "补充说、接着说（add 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "of": {
+     "zh": "的（king of 即……之王）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "eastern": {
+     "zh": "东方的、东边的（东海方位）",
+     "pos": "adj.",
+     "ipa": "/ˈiːstərn/"
+    },
+    "sea": {
+     "zh": "海、海洋（龙王所居之水）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    }
+   }
+  },
+  {
+   "en": "\"The person who recited the prayers is bad,\" said Wukong.",
+   "zh": "\"求雨的那个人不是好人。\"悟空说，",
+   "words": {
+    "the": {
+     "zh": "那个（特指求雨之人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "person": {
+     "zh": "人、来人（所求雨者）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːrsn/"
+    },
+    "who": {
+     "zh": "那（关系代词，指来人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "recited": {
+     "zh": "念诵、背诵（recite 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈsaɪtɪd/"
+    },
+    "prayers": {
+     "zh": "祈求、祷告（prayer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈprerərz/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "bad": {
+     "zh": "坏的、不好的（品行恶劣）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"He's the Tiger Immortal, and he plans to make the Tang Monk a slave.\"",
+   "zh": "\"他是虎力大仙，他让唐僧做他的奴隶。\"",
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写）",
+     "pos": "v.",
+     "ipa": "/hiːz/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "and": {
+     "zh": "而且、并且（并列两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "plans": {
+     "zh": "打算、谋划（plan 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/plænz/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "make": {
+     "zh": "使、让（make sb 即使谁成为）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指奴隶）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "slave": {
+     "zh": "奴隶、仆从（受奴役之人）",
+     "pos": "n.",
+     "ipa": "/sleɪv/"
+    }
+   }
+  },
+  {
+   "en": "The Dragon King looked concerned.",
+   "zh": "龙王看上去有些担心。\"太可恶了。",
+   "words": {
+    "the": {
+     "zh": "那位（特指东海龙王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "looked": {
+     "zh": "显得、看来（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "concerned": {
+     "zh": "担心、忧虑的（心里挂记）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɜːrnd/"
+    }
+   }
+  },
+  {
+   "en": "\"That's terrible. We all want the Tang Monk to reach the Western Paradise.\"",
+   "zh": "龙王看上去有些担心。\"太可恶了。",
+   "words": {
+    "that's": {
+     "zh": "那真是（that is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ðæts/"
+    },
+    "terrible": {
+     "zh": "可恶的、可怕的（令人愤慨）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "all": {
+     "zh": "都、全部（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "want": {
+     "zh": "希望、盼着（心里祝愿）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "reach": {
+     "zh": "抵达、到达（走到目的地）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "western": {
+     "zh": "西方的、西天的（西天极乐处）",
+     "pos": "adj.",
+     "ipa": "/ˈwestərn/"
+    },
+    "paradise": {
+     "zh": "极乐世界、西天（佛祖所在处）",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    }
+   }
+  },
+  {
+   "en": "\"That's terrible. We all want the Tang Monk to reach the Western Paradise.\"",
+   "zh": "我们都希望唐僧能顺利到达西方。\"",
+   "words": {
+    "that's": {
+     "zh": "那真是（that is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ðæts/"
+    },
+    "terrible": {
+     "zh": "可恶的、可怕的（令人愤慨）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "all": {
+     "zh": "都、全部（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "want": {
+     "zh": "希望、盼着（心里祝愿）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "reach": {
+     "zh": "抵达、到达（走到目的地）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "western": {
+     "zh": "西方的、西天的（西天极乐处）",
+     "pos": "adj.",
+     "ipa": "/ˈwestərn/"
+    },
+    "paradise": {
+     "zh": "极乐世界、西天（佛祖所在处）",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    }
+   }
+  },
+  {
+   "en": "\"But we must obey the Jade Emperor's orders,\" said the woman.",
+   "zh": "\"但我们必须服从玉帝的命令。\"风婆婆说。",
+   "words": {
+    "but": {
+     "zh": "但是、可是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得（表必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "obey": {
+     "zh": "服从、遵从（听命行事）",
+     "pos": "v.",
+     "ipa": "/əˈbeɪ/"
+    },
+    "the": {
+     "zh": "那位（特指玉皇大帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号用字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor's": {
+     "zh": "玉帝的（所有格，指玉帝的）",
+     "pos": "n.",
+     "ipa": "/ˈempərərz/"
+    },
+    "orders": {
+     "zh": "命令、旨意（order 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɔːrdərz/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（风婆婆）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    }
+   }
+  },
+  {
+   "en": "\"Just wait a moment,\" said the monkey.",
+   "zh": "\"你们先等一会儿。\"悟空说，",
+   "words": {
+    "just": {
+     "zh": "先、暂且（暂且等候）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "wait": {
+     "zh": "等候、等待（原地等着）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "a": {
+     "zh": "一会儿（a moment 片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "\"I'll go back down to the ground now.",
+   "zh": "\"我现在回下界。",
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "go": {
+     "zh": "回去、前往（go back 即返回）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "back": {
+     "zh": "回、往回（折返原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "down": {
+     "zh": "下去、往下（从天界下界）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "to": {
+     "zh": "到、往（抵达之地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那片（特指地面）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "ground": {
+     "zh": "地面、地上（脚下之地）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "When I raise my iron bar, you can make it rain.\"",
+   "zh": "当我举起金箍棒的时候，你们就下雨。\"",
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "i": {
+     "zh": "我（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "raise": {
+     "zh": "举起、扬起（raise 的原形）",
+     "pos": "v.",
+     "ipa": "/reɪz/"
+    },
+    "my": {
+     "zh": "我的（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "iron": {
+     "zh": "铁的（金箍棒为铁铸）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棍棒（此指金箍棒）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    },
+    "you": {
+     "zh": "你们（风婆龙王）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "make": {
+     "zh": "弄出、降下（make rain 即降雨）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "it": {
+     "zh": "它（指雨水，宾格代词）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "rain": {
+     "zh": "下雨、落雨（天降雨水）",
+     "pos": "v.",
+     "ipa": "/reɪn/"
+    }
+   }
+  },
+  {
+   "en": "The woman and the Dragon King agreed to wait a moment.",
+   "zh": "风婆婆和龙王都点头同意。",
+   "words": {
+    "the": {
+     "zh": "那位（特指风婆婆）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（风婆婆）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "and": {
+     "zh": "和、与（并列两者）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "agreed": {
+     "zh": "同意、点头应下（agree 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈɡriːd/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "wait": {
+     "zh": "等候、等待（原地等着）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "a": {
+     "zh": "一会儿（a moment 片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    }
+   }
+  },
+  {
+   "en": "Wukong returned to his body.",
+   "zh": "悟空回到了自己的身体里。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "returned": {
+     "zh": "回到、返回（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːrnd/"
+    },
+    "to": {
+     "zh": "到、进（回到肉身之中）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "body": {
+     "zh": "身体、躯壳（肉身所在）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːdi/"
+    }
+   }
+  },
+  {
+   "en": "The sky cleared, and the Tiger Immortal shook with anger.",
+   "zh": "天晴了，虎力大仙气得全身发抖。",
+   "words": {
+    "the": {
+     "zh": "那片（特指天空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sky": {
+     "zh": "天空、天穹（头顶上方）",
+     "pos": "n.",
+     "ipa": "/skaɪ/"
+    },
+    "cleared": {
+     "zh": "放晴、转亮（clear 的过去式）",
+     "pos": "v.",
+     "ipa": "/klɪrd/"
+    },
+    "and": {
+     "zh": "并且、还（连接两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "shook": {
+     "zh": "发抖、哆嗦（shake 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "with": {
+     "zh": "因、带着（shake with anger 气抖）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "anger": {
+     "zh": "怒气、怒火（心头火气）",
+     "pos": "n.",
+     "ipa": "/ˈæŋɡər/"
+    }
+   }
+  },
+  {
+   "en": "\"Why didn't my spell work?\" he cried.",
+   "zh": "\"为什么我的咒语没用了？\"他大叫。",
+   "words": {
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "didn't": {
+     "zh": "没有、未能（did not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "my": {
+     "zh": "我的（大仙自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "spell": {
+     "zh": "咒语、口诀（作法的咒文）",
+     "pos": "n.",
+     "ipa": "/spel/"
+    },
+    "work": {
+     "zh": "奏效、灵验（work 的原形）",
+     "pos": "v.",
+     "ipa": "/wɜːrk/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "cried": {
+     "zh": "大叫、哭喊（cry 的过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    }
+   }
+  },
+  {
+   "en": "Bajie laughed at him. \"Some rain! You couldn't even summon one drop!\"",
+   "zh": "八戒嘲笑他。",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪八戒，二徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːdʒieɪ/"
+    },
+    "laughed": {
+     "zh": "嘲笑、讥笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "at": {
+     "zh": "对、朝（laugh at 即讥笑）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "him": {
+     "zh": "他（指虎力大仙，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "some": {
+     "zh": "所谓的、像样的（反讽没下成）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "couldn't": {
+     "zh": "不能、没能（could not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈkʊdnt/"
+    },
+    "even": {
+     "zh": "甚至、连（连一滴都没成）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "one": {
+     "zh": "一滴（one drop 即一滴）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "drop": {
+     "zh": "一滴（雨水的量词）",
+     "pos": "n.",
+     "ipa": "/drɑːp/"
+    }
+   }
+  },
+  {
+   "en": "Bajie laughed at him. \"Some rain! You couldn't even summon one drop!\"",
+   "zh": "\"雨呢？你连一滴雨都没求来！\"",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪八戒，二徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːdʒieɪ/"
+    },
+    "laughed": {
+     "zh": "嘲笑、讥笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "at": {
+     "zh": "对、朝（laugh at 即讥笑）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "him": {
+     "zh": "他（指虎力大仙，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "some": {
+     "zh": "所谓的、像样的（反讽没下成）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "couldn't": {
+     "zh": "不能、没能（could not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈkʊdnt/"
+    },
+    "even": {
+     "zh": "甚至、连（连一滴都没成）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "one": {
+     "zh": "一滴（one drop 即一滴）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "drop": {
+     "zh": "一滴（雨水的量词）",
+     "pos": "n.",
+     "ipa": "/drɑːp/"
+    }
+   }
+  },
+  {
+   "en": "\"I'll try again,\" said the Tiger Immortal.",
+   "zh": "\"我再试试。\"虎力大仙说。",
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "try": {
+     "zh": "试、再试（再行作法）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "again": {
+     "zh": "又、再次（再试一回）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   }
+  },
+  {
+   "en": "\"No, you won't,\" said Wukong.",
+   "zh": "\"不行！\"悟空说，\"已经给你机会求雨了，",
+   "words": {
+    "no": {
+     "zh": "不行、不准（断然拒绝）",
+     "pos": "int.",
+     "ipa": "/noʊ/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "won't": {
+     "zh": "不能、不可（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"You had a chance to summon rain, and you obviously can't.",
+   "zh": "\"不行！\"悟空说，\"已经给你机会求雨了，",
+   "words": {
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "had": {
+     "zh": "有过、得到过（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "a": {
+     "zh": "一次（不定冠词，指机会）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "chance": {
+     "zh": "机会、机缘（比试的时机）",
+     "pos": "n.",
+     "ipa": "/tʃæns/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "and": {
+     "zh": "可是、但是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "obviously": {
+     "zh": "显然、明摆着（一眼可见）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːbviəsli/"
+    },
+    "can't": {
+     "zh": "不能、办不到（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    }
+   }
+  },
+  {
+   "en": "\"You had a chance to summon rain, and you obviously can't.",
+   "zh": "但是你失败了。现在轮到我了。\"",
+   "words": {
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "had": {
+     "zh": "有过、得到过（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "a": {
+     "zh": "一次（不定冠词，指机会）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "chance": {
+     "zh": "机会、机缘（比试的时机）",
+     "pos": "n.",
+     "ipa": "/tʃæns/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "and": {
+     "zh": "可是、但是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "obviously": {
+     "zh": "显然、明摆着（一眼可见）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːbviəsli/"
+    },
+    "can't": {
+     "zh": "不能、办不到（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    }
+   }
+  },
+  {
+   "en": "Now it's my turn.\"",
+   "zh": "但是你失败了。现在轮到我了。\"",
+   "words": {
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "it's": {
+     "zh": "轮到（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "my": {
+     "zh": "我的（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "turn": {
+     "zh": "轮到、次序（one's turn 即轮到谁）",
+     "pos": "n.",
+     "ipa": "/tɜːrn/"
+    }
+   }
+  },
+  {
+   "en": "The monkey raised his iron bar into the air.",
+   "zh": "悟空举起金箍棒。",
+   "words": {
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "raised": {
+     "zh": "举起、扬起（raise 的过去式）",
+     "pos": "v.",
+     "ipa": "/reɪzd/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "iron": {
+     "zh": "铁的（金箍棒为铁铸）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棍棒（此指金箍棒）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    },
+    "into": {
+     "zh": "到、进（举向空中）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "air": {
+     "zh": "空中、天空（头顶上方）",
+     "pos": "n.",
+     "ipa": "/er/"
+    }
+   }
+  },
+  {
+   "en": "Instantly clouds moved back in, and thunder boomed.",
+   "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。",
+   "words": {
+    "instantly": {
+     "zh": "立刻、霎时（转眼间）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    },
+    "clouds": {
+     "zh": "乌云、云层（cloud 的复数）",
+     "pos": "n.",
+     "ipa": "/klaʊdz/"
+    },
+    "moved": {
+     "zh": "涌来、移动（move 的过去式）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "back": {
+     "zh": "回（move back 即重新聚拢）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "in": {
+     "zh": "进来（move in 即聚拢过来）",
+     "pos": "adv.",
+     "ipa": "/ɪn/"
+    },
+    "and": {
+     "zh": "并且、还（连接两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "thunder": {
+     "zh": "雷声、惊雷（天上轰鸣）",
+     "pos": "n.",
+     "ipa": "/ˈθʌndər/"
+    },
+    "boomed": {
+     "zh": "轰鸣、轰隆作响（boom 的过去式）",
+     "pos": "v.",
+     "ipa": "/buːmd/"
+    }
+   }
+  },
+  {
+   "en": "Rain began to pour down. The crowd cheered.",
+   "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。",
+   "words": {
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "began": {
+     "zh": "开始、着手（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "pour": {
+     "zh": "倾盆、倾泻（pour down 即大雨滂沱）",
+     "pos": "v.",
+     "ipa": "/pɔːr/"
+    },
+    "down": {
+     "zh": "落下、往下（pour down 即倾泻而下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "the": {
+     "zh": "那群（指围观百姓）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "crowd": {
+     "zh": "人群、众人（聚集的百姓）",
+     "pos": "n.",
+     "ipa": "/kraʊd/"
+    },
+    "cheered": {
+     "zh": "欢呼、喝彩（cheer 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʃɪrd/"
+    }
+   }
+  },
+  {
+   "en": "Rain began to pour down. The crowd cheered.",
+   "zh": "围观的人们开始欢呼。",
+   "words": {
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "began": {
+     "zh": "开始、着手（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "pour": {
+     "zh": "倾盆、倾泻（pour down 即大雨滂沱）",
+     "pos": "v.",
+     "ipa": "/pɔːr/"
+    },
+    "down": {
+     "zh": "落下、往下（pour down 即倾泻而下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "the": {
+     "zh": "那群（指围观百姓）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "crowd": {
+     "zh": "人群、众人（聚集的百姓）",
+     "pos": "n.",
+     "ipa": "/kraʊd/"
+    },
+    "cheered": {
+     "zh": "欢呼、喝彩（cheer 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʃɪrd/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk sighed. \"Wonderful! Now all the Buddhist monks will be free.",
+   "zh": "唐僧松了口气。\"太好了！",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sighed": {
+     "zh": "松口气、叹气（sigh 的过去式）",
+     "pos": "v.",
+     "ipa": "/saɪd/"
+    },
+    "wonderful": {
+     "zh": "太好了、好极了（满心宽慰）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndərfl/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "all": {
+     "zh": "全部、所有（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "buddhist": {
+     "zh": "佛门的、佛教的（出家僧人）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monks": {
+     "zh": "和尚们（monk 的复数，僧人）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "will": {
+     "zh": "将会、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "处于（be free 即获自由）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "free": {
+     "zh": "自由、脱身（不再受奴役）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk sighed. \"Wonderful! Now all the Buddhist monks will be free.",
+   "zh": "现在所有的和尚都自由了。",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sighed": {
+     "zh": "松口气、叹气（sigh 的过去式）",
+     "pos": "v.",
+     "ipa": "/saɪd/"
+    },
+    "wonderful": {
+     "zh": "太好了、好极了（满心宽慰）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndərfl/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "all": {
+     "zh": "全部、所有（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "buddhist": {
+     "zh": "佛门的、佛教的（出家僧人）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monks": {
+     "zh": "和尚们（monk 的复数，僧人）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "will": {
+     "zh": "将会、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "处于（be free 即获自由）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "free": {
+     "zh": "自由、脱身（不再受奴役）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    }
+   }
+  },
+  {
+   "en": "And we can continue our journey.\"",
+   "zh": "我们也可以继续去西天取经了。\"",
+   "words": {
+    "and": {
+     "zh": "而且、此外（递进一层）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "continue": {
+     "zh": "继续、接着（continue 行程）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuː/"
+    },
+    "our": {
+     "zh": "我们的（师徒的）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊər/"
+    },
+    "journey": {
+     "zh": "旅程、取经路（西行路程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːrni/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal stomped over to Wukong. \"I want another contest!\"",
+   "zh": "虎力大仙走向悟空。\"我要再比一次！\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "stomped": {
+     "zh": "跺脚大步走（stomp 的过去式）",
+     "pos": "v.",
+     "ipa": "/stɑːmpt/"
+    },
+    "over": {
+     "zh": "过来、上前（over to 即走到跟前）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "to": {
+     "zh": "到、朝（走到何人面前）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要、存心（心里巴不得）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   }
+  },
+  {
+   "en": "Wukong laughed. \"Why would you want another contest?",
+   "zh": "悟空大笑。\"为什么要再比一次？",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "大笑、发笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "would": {
+     "zh": "会、能（would you 即你怎会）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、存心（心里巴不得）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   }
+  },
+  {
+   "en": "You'll only lose again.\"",
+   "zh": "你还是会输的。\"",
+   "words": {
+    "you'll": {
+     "zh": "你会、你将（you will 的缩写）",
+     "pos": "v.",
+     "ipa": "/juːl/"
+    },
+    "only": {
+     "zh": "只会、终究（终归如此）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊnli/"
+    },
+    "lose": {
+     "zh": "输、落败（比试失利）",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "again": {
+     "zh": "又、再次（再输一回）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal ignored the monkey's question.",
+   "zh": "虎力大仙无视悟空的问题。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "ignored": {
+     "zh": "不理会、不顾（ignore 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːrd/"
+    },
+    "monkey's": {
+     "zh": "猴子的（所有格，指悟空的）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "question": {
+     "zh": "问题、问话（悟空的发问）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/"
+    }
+   }
+  },
+  {
+   "en": "\"I challenge the Tang Monk to a guessing game.\"",
+   "zh": "虎力大仙无视悟空的问题。",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "challenge": {
+     "zh": "挑战、约比（challenge sb 即邀比试）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "向、对（challenge to 即约比）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "a": {
+     "zh": "一场（不定冠词，指游戏）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "guessing": {
+     "zh": "猜谜、猜测（猜字谜题）",
+     "pos": "v.",
+     "ipa": "/ˈɡesɪŋ/"
+    },
+    "game": {
+     "zh": "游戏、比试（猜谜游戏）",
+     "pos": "n.",
+     "ipa": "/ɡeɪm/"
+    }
+   }
+  },
+  {
+   "en": "\"I challenge the Tang Monk to a guessing game.\"",
+   "zh": "\"我要和唐僧比猜谜。\"",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "challenge": {
+     "zh": "挑战、约比（challenge sb 即邀比试）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "向、对（challenge to 即约比）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "a": {
+     "zh": "一场（不定冠词，指游戏）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "guessing": {
+     "zh": "猜谜、猜测（猜字谜题）",
+     "pos": "v.",
+     "ipa": "/ˈɡesɪŋ/"
+    },
+    "game": {
+     "zh": "游戏、比试（猜谜游戏）",
+     "pos": "n.",
+     "ipa": "/ɡeɪm/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk's mouth fell open. \"But—\"",
+   "zh": "唐僧张大了嘴巴。\"但是……\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk's": {
+     "zh": "和尚的（所有格，指唐僧的）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "mouth": {
+     "zh": "嘴、口（说话的部位）",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "fell": {
+     "zh": "张开（fall open 即张嘴发愣）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "open": {
+     "zh": "张开、大开（嘴张着）",
+     "pos": "adj.",
+     "ipa": "/ˈoʊpən/"
+    },
+    "but": {
+     "zh": "可是、但是（话未说完）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   }
+  },
+  {
+   "en": "\"We accept your challenge,\" said the monkey with a smile.",
+   "zh": "\"我们接受比赛。\"悟空微笑着说。",
+   "words": {
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "accept": {
+     "zh": "接受、应下（接住比试）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
+    },
+    "your": {
+     "zh": "你的（指大仙的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "challenge": {
+     "zh": "挑战、比试（交锋的约请）",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "with": {
+     "zh": "带着、面带（with a smile 即含笑）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "a": {
+     "zh": "一丝（不定冠词，指笑意）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "smile": {
+     "zh": "微笑、笑意（面带笑容）",
+     "pos": "n.",
+     "ipa": "/smaɪl/"
+    }
+   }
+  },
+  {
+   "en": "\"Good,\" said the Tiger Immortal.",
+   "zh": "\"好！\"虎力大仙说，",
+   "words": {
+    "good": {
+     "zh": "好、行（点头应允）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   }
+  },
+  {
+   "en": "\"I will be right back.\" He walked away.",
+   "zh": "\"我马上就回来。\"他走开了。",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "will": {
+     "zh": "将要、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "会、处于（be back 即回来）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "right": {
+     "zh": "立刻、马上（right back 即速回）",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    },
+    "back": {
+     "zh": "回来、返回（回到此处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "walked": {
+     "zh": "走、走开（walk 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "away": {
+     "zh": "走开、离开（walk away 即走开）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   }
+  },
+  {
+   "en": "\"Wukong, why did you agree to this contest?\" asked the Tang Monk.",
+   "zh": "\"悟空，你为什么同意比赛？\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "did": {
+     "zh": "究竟（疑问助动，do 过去式）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "agree": {
+     "zh": "同意、应下（agree to 即答应）",
+     "pos": "v.",
+     "ipa": "/əˈɡriː/"
+    },
+    "to": {
+     "zh": "对、应下（agree to 即应允）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "this": {
+     "zh": "这场（指眼前比试）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    },
+    "asked": {
+     "zh": "问道、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "\"I won't win.\"",
+   "zh": "唐僧问，\"我会输的。\"",
+   "words": {
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会、不能（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "win": {
+     "zh": "赢、获胜（比试得胜）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    }
+   }
+  },
+  {
+   "en": "\"Don't worry, Master,\" said the monkey. \"I'll help you.\"",
+   "zh": "\"别担心，师父。\"悟空说，\"我会帮你。\"",
+   "words": {
+    "don't": {
+     "zh": "不要、别（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "worry": {
+     "zh": "担心、发愁（心里不安）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːri/"
+    },
+    "master": {
+     "zh": "师父（对唐僧的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmæstər/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "help": {
+     "zh": "帮助、相助（出手解围）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你（指唐僧）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal soon came back with a small box.",
+   "zh": "虎力大仙很快就回来了。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "soon": {
+     "zh": "很快、不久（没过多久）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "came": {
+     "zh": "回来、前来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "back": {
+     "zh": "回、往回（折返原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "with": {
+     "zh": "带着、拿着（随身之物）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指箱子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "small": {
+     "zh": "小的、不大的（体积小巧）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal soon came back with a small box.",
+   "zh": "他手里拿着一个小箱子。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "soon": {
+     "zh": "很快、不久（没过多久）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "came": {
+     "zh": "回来、前来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "back": {
+     "zh": "回、往回（折返原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "with": {
+     "zh": "带着、拿着（随身之物）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指箱子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "small": {
+     "zh": "小的、不大的（体积小巧）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   }
+  },
+  {
+   "en": "\"If you can guess what's in this box, I will let you all go free.\"",
+   "zh": "\"如果你可以猜出这个箱子里有什么，",
+   "words": {
+    "if": {
+     "zh": "如果、假如（条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "you": {
+     "zh": "你们（师徒一行）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "guess": {
+     "zh": "猜出、猜中（猜谜答对）",
+     "pos": "v.",
+     "ipa": "/ɡes/"
+    },
+    "what's": {
+     "zh": "是什么（what is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/wʌts/"
+    },
+    "in": {
+     "zh": "在……里面（箱中之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "this": {
+     "zh": "这个（指眼前这只箱子）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "will": {
+     "zh": "将会、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "let": {
+     "zh": "准许、放（放人离去）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "all": {
+     "zh": "全部、所有（一行人一同）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "go": {
+     "zh": "走、离开（脱身离去）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "free": {
+     "zh": "自由、放走（go free 即获自由）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    }
+   }
+  },
+  {
+   "en": "As the Tang Monk stared at the box, Wukong plucked a hair.",
+   "zh": "唐僧看着箱子。",
+   "words": {
+    "as": {
+     "zh": "当……的时候（引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "stared": {
+     "zh": "盯着、凝视（stare 的过去式）",
+     "pos": "v.",
+     "ipa": "/sterd/"
+    },
+    "at": {
+     "zh": "朝向、对着（视线方向）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "plucked": {
+     "zh": "拔下、扯下（pluck 的过去式）",
+     "pos": "v.",
+     "ipa": "/plʌkt/"
+    },
+    "a": {
+     "zh": "一根（不定冠词，指毫毛）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "hair": {
+     "zh": "毫毛、毛发（悟空身上汗毛）",
+     "pos": "n.",
+     "ipa": "/her/"
+    }
+   }
+  },
+  {
+   "en": "As the Tang Monk stared at the box, Wukong plucked a hair.",
+   "zh": "悟空拔了一根毫毛。",
+   "words": {
+    "as": {
+     "zh": "当……的时候（引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "stared": {
+     "zh": "盯着、凝视（stare 的过去式）",
+     "pos": "v.",
+     "ipa": "/sterd/"
+    },
+    "at": {
+     "zh": "朝向、对着（视线方向）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "plucked": {
+     "zh": "拔下、扯下（pluck 的过去式）",
+     "pos": "v.",
+     "ipa": "/plʌkt/"
+    },
+    "a": {
+     "zh": "一根（不定冠词，指毫毛）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "hair": {
+     "zh": "毫毛、毛发（悟空身上汗毛）",
+     "pos": "n.",
+     "ipa": "/her/"
+    }
+   }
+  },
+  {
+   "en": "Using his magic, he made the hair look like himself.",
+   "zh": "他施了个法术，把毫毛变成自己，",
+   "words": {
+    "using": {
+     "zh": "用、凭借（use 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈjuːzɪŋ/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "magic": {
+     "zh": "法术、神通（妖怪的本事）",
+     "pos": "n.",
+     "ipa": "/ˈmædʒɪk/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "made": {
+     "zh": "使、变成（make 的过去式）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "the": {
+     "zh": "那根（指拔下的毫毛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "hair": {
+     "zh": "毫毛、毛发（悟空身上汗毛）",
+     "pos": "n.",
+     "ipa": "/her/"
+    },
+    "look": {
+     "zh": "看起来、显出模样",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "like": {
+     "zh": "像、如同（look like 即看上去像）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "himself": {
+     "zh": "他自己（悟空本人模样）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    }
+   }
+  },
+  {
+   "en": "Then he made himself tiny and squeezed through a crack in the box.",
+   "zh": "然后他身体变小，从箱子上的裂缝里挤了进去。",
+   "words": {
+    "then": {
+     "zh": "然后、接着（紧接着发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "made": {
+     "zh": "使、变得（make 的过去式）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "himself": {
+     "zh": "他自己（悟空自身）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "tiny": {
+     "zh": "微小的、缩成一点的",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "squeezed": {
+     "zh": "挤入、挤过（squeeze 的过去式）",
+     "pos": "v.",
+     "ipa": "/skwiːzd/"
+    },
+    "through": {
+     "zh": "穿过、通过（从缝隙中）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "a": {
+     "zh": "一道（不定冠词，指裂缝）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "crack": {
+     "zh": "裂缝、缝隙（箱子上的裂口）",
+     "pos": "n.",
+     "ipa": "/kræk/"
+    },
+    "in": {
+     "zh": "在（in the box 即在箱上）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   }
+  },
+  {
+   "en": "Inside the box was a ripe peach.",
+   "zh": "那箱子里有个桃子。",
+   "words": {
+    "inside": {
+     "zh": "里面、箱内（箱子之中）",
+     "pos": "adv.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "was": {
+     "zh": "有、是（there was 存在句）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "ripe": {
+     "zh": "成熟的、熟透的（果子饱满）",
+     "pos": "adj.",
+     "ipa": "/raɪp/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    }
+   }
+  },
+  {
+   "en": "Quickly he ate the peach, leaving only the pit.",
+   "zh": "悟空吃了那桃子，只留下一个桃核。",
+   "words": {
+    "quickly": {
+     "zh": "很快地、迅速地（动作利落）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "ate": {
+     "zh": "吃（eat 的过去式，吞食）",
+     "pos": "v.",
+     "ipa": "/et/"
+    },
+    "the": {
+     "zh": "那个（指箱中桃子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "leaving": {
+     "zh": "留下、剩下（leave 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈliːvɪŋ/"
+    },
+    "only": {
+     "zh": "只、仅仅（余下无几）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊnli/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   }
+  },
+  {
+   "en": "A moment later he was standing next to the Tang Monk again.",
+   "zh": "过了一会儿，他又站回了唐僧身边。",
+   "words": {
+    "a": {
+     "zh": "片刻（a moment 一会儿）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "later": {
+     "zh": "过后、随后（过了一会儿）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtər/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "正在（构成过去进行时助动）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "standing": {
+     "zh": "站立、站着（stand 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "next": {
+     "zh": "挨着（next to 即紧靠）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "to": {
+     "zh": "挨着、靠近（next to 搭配）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "again": {
+     "zh": "又、再次（回到原处）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   }
+  },
+  {
+   "en": "Wukong leaned toward the monk and whispered, \"It's a peach pit.\"",
+   "zh": "悟空靠近唐僧低声说：\"里面是个桃核。\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "leaned": {
+     "zh": "凑近、探身（lean 的过去式）",
+     "pos": "v.",
+     "ipa": "/liːnd/"
+    },
+    "toward": {
+     "zh": "朝向、对着（凑近何人）",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "whispered": {
+     "zh": "低声说、耳语（whisper 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "it's": {
+     "zh": "里面是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   }
+  },
+  {
+   "en": "\"Are you sure?\" whispered the monk. \"How do you know?\"",
+   "zh": "\"你确定吗？\"唐僧低声说，\"你怎么知道？\"",
+   "words": {
+    "are": {
+     "zh": "是（be 第二人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "sure": {
+     "zh": "确定的、有把握的（心里笃定）",
+     "pos": "adj.",
+     "ipa": "/ʃʊr/"
+    },
+    "whispered": {
+     "zh": "低声说、耳语（whisper 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "how": {
+     "zh": "怎么、怎样（疑问方式）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "do": {
+     "zh": "怎么（疑问助动）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "know": {
+     "zh": "知道、晓得（心里清楚）",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    }
+   }
+  },
+  {
+   "en": "\"Stop talking to each other!\" said the Tiger Immortal.",
+   "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
+   "words": {
+    "stop": {
+     "zh": "停止、住口（stop doing 即别再）",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    },
+    "talking": {
+     "zh": "说话、交谈（talk 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "to": {
+     "zh": "跟、对（对彼此说话）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "each": {
+     "zh": "互相（each other 即彼此）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "other": {
+     "zh": "彼此、对方（each other 搭配）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   }
+  },
+  {
+   "en": "\"What's in the box?\"",
+   "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/wʌts/"
+    },
+    "in": {
+     "zh": "在……里面（箱中之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   }
+  },
+  {
+   "en": "\"I think it's a peach pit,\" said the monk nervously.",
+   "zh": "\"我猜是个桃核。\"唐僧紧张地说。",
+   "words": {
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "think": {
+     "zh": "想、以为（心里揣测）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "it's": {
+     "zh": "是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "nervously": {
+     "zh": "紧张地、惴惴不安地",
+     "pos": "adv.",
+     "ipa": "/ˈnɜːrvəsli/"
+    }
+   }
+  },
+  {
+   "en": "\"Ha!\" said the Tiger Immortal. \"You're wrong, Monk.",
+   "zh": "\"哈！\"虎力大仙说，\"你错了，和尚。",
+   "words": {
+    "ha": {
+     "zh": "哈（得意或嗤笑的喊声）",
+     "pos": "int.",
+     "ipa": "/hɑː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写）",
+     "pos": "v.",
+     "ipa": "/jʊr/"
+    },
+    "wrong": {
+     "zh": "错的、不对的（判断有误）",
+     "pos": "adj.",
+     "ipa": "/rɔːŋ/"
+    },
+    "monk": {
+     "zh": "和尚（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "It's not just a peach pit. It's a whole peach. I'll show you.\"",
+   "zh": "里面不是桃核，是一个完整的桃子。我给你看。\"",
+   "words": {
+    "it's": {
+     "zh": "是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "not": {
+     "zh": "不、并非（否定判断）",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "just": {
+     "zh": "只、仅仅（不过是）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    },
+    "whole": {
+     "zh": "整个的、完整的（未被咬过）",
+     "pos": "adj.",
+     "ipa": "/hoʊl/"
+    },
+    "i'll": {
+     "zh": "我将、我来（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "show": {
+     "zh": "给……看、展示",
+     "pos": "v.",
+     "ipa": "/ʃoʊ/"
+    },
+    "you": {
+     "zh": "你（指唐僧一行）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal opened the box and showed it to everyone. \"See?\"",
+   "zh": "虎力大仙打开了箱子给大家看。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "opened": {
+     "zh": "打开、掀开（open 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈoʊpənd/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "showed": {
+     "zh": "给人看、展示（show 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃoʊd/"
+    },
+    "it": {
+     "zh": "它（指箱中桃子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "to": {
+     "zh": "给、向（show sth to 即展示给）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "everyone": {
+     "zh": "大家、众人（在场所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "see": {
+     "zh": "看见、看到（问句：瞧见没）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal opened the box and showed it to everyone. \"See?\"",
+   "zh": "\"看到了吗？\"唐僧笑了起来。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "opened": {
+     "zh": "打开、掀开（open 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈoʊpənd/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "showed": {
+     "zh": "给人看、展示（show 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃoʊd/"
+    },
+    "it": {
+     "zh": "它（指箱中桃子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "to": {
+     "zh": "给、向（show sth to 即展示给）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "everyone": {
+     "zh": "大家、众人（在场所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "see": {
+     "zh": "看见、看到（问句：瞧见没）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk smiled. \"I was right! It is a peach pit.\"",
+   "zh": "\"看到了吗？\"唐僧笑了起来。",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "smiled": {
+     "zh": "笑了、露出笑意（smile 的过去式）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "was": {
+     "zh": "是（be 过去式，I was right）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "right": {
+     "zh": "对的、正确的（判断无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "it": {
+     "zh": "它（指箱中东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 第三人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk smiled. \"I was right! It is a peach pit.\"",
+   "zh": "\"我说对了。就是个桃核。\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "smiled": {
+     "zh": "笑了、露出笑意（smile 的过去式）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "was": {
+     "zh": "是（be 过去式，I was right）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "right": {
+     "zh": "对的、正确的（判断无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "it": {
+     "zh": "它（指箱中东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 第三人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   }
+  },
+  {
+   "en": "\"What?\" cried the Tiger Immortal.",
+   "zh": "\"什么？\"虎力大仙大叫。",
+   "words": {
+    "what": {
+     "zh": "什么、怎么（惊问内容）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "cried": {
+     "zh": "大叫、呼喊（cry 的过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   }
+  },
+  {
+   "en": "He looked in the box and gasped. \"Who ate the peach?\"",
+   "zh": "他看了一下箱子，大吃一惊。",
+   "words": {
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "looked": {
+     "zh": "看、查看（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "in": {
+     "zh": "在……里面（往箱中瞧）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "gasped": {
+     "zh": "倒吸气、惊叹（gasp 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡæspt/"
+    },
+    "who": {
+     "zh": "谁（疑问何人所为）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "ate": {
+     "zh": "吃了（eat 的过去式，吞食）",
+     "pos": "v.",
+     "ipa": "/et/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    }
+   }
+  },
+  {
+   "en": "He looked in the box and gasped. \"Who ate the peach?\"",
+   "zh": "\"谁吃了桃子？\"",
+   "words": {
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "looked": {
+     "zh": "看、查看（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "in": {
+     "zh": "在……里面（往箱中瞧）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "gasped": {
+     "zh": "倒吸气、惊叹（gasp 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡæspt/"
+    },
+    "who": {
+     "zh": "谁（疑问何人所为）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "ate": {
+     "zh": "吃了（eat 的过去式，吞食）",
+     "pos": "v.",
+     "ipa": "/et/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    }
+   }
+  },
+  {
+   "en": "Wukong laughed. \"The Tang Monk guessed correctly!\"",
+   "zh": "悟空大笑。\"唐僧猜对了！\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "大笑、发笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "guessed": {
+     "zh": "猜中、猜对（guess 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡest/"
+    },
+    "correctly": {
+     "zh": "正确地、猜得没错",
+     "pos": "adv.",
+     "ipa": "/kəˈrektli/"
+    }
+   }
+  },
+  {
+   "en": "\"I guess we can leave now,\" said Wujing.",
+   "zh": "\"我想我们现在可以走了。\"悟净说。",
+   "words": {
+    "i": {
+     "zh": "我（悟净自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "guess": {
+     "zh": "想、估计（guess 此处作揣测）",
+     "pos": "v.",
+     "ipa": "/ɡes/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can": {
+     "zh": "可以、能够（表许可）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "leave": {
+     "zh": "离开、动身（动身赶路）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚，三徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːdʒɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"Yes, but we should eat some dinner first,\" said Bajie.",
+   "zh": "\"对，但我们应该先吃点儿晚饭。\"八戒说，",
+   "words": {
+    "yes": {
+     "zh": "对、是（附和赞同）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "but": {
+     "zh": "但是、不过（转折一层）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "should": {
+     "zh": "应该、理当（情理上该做）",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "eat": {
+     "zh": "吃、进食（吃晚饭）",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "some": {
+     "zh": "一些、一点（少量饭菜）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "dinner": {
+     "zh": "晚饭、晚餐（当天傍晚一餐）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnər/"
+    },
+    "first": {
+     "zh": "先、首先（动身之前）",
+     "pos": "adv.",
+     "ipa": "/fɜːrst/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "bajie": {
+     "zh": "八戒（猪八戒，二徒弟）",
+     "pos": "n.",
+     "ipa": "/ˌbɑːˈdʒjeɪ/"
+    }
+   }
+  },
+  {
+   "en": "\"All this talk about peaches has made me hungry.\"",
+   "zh": "\"一直都在说桃子，我都饿了。\"",
+   "words": {
+    "all": {
+     "zh": "一直、所有（整段交谈）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "this": {
+     "zh": "这些、这段（指眼下谈的）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "talk": {
+     "zh": "谈论、话语（talk about 即说起）",
+     "pos": "n.",
+     "ipa": "/tɔːk/"
+    },
+    "about": {
+     "zh": "关于、说到（话题内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "peaches": {
+     "zh": "桃子们（peach 的复数，果品）",
+     "pos": "n.",
+     "ipa": "/ˈpiːtʃɪz/"
+    },
+    "has": {
+     "zh": "已经（助动，构成完成时）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "made": {
+     "zh": "使、弄得（make 的过去分词）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "me": {
+     "zh": "我（八戒自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "hungry": {
+     "zh": "饿的、肚子空的（想吃东西）",
+     "pos": "adj.",
+     "ipa": "/ˈhʌŋɡri/"
+    }
+   }
+  },
+  {
+   "en": "Wukong looked at the Tiger Immortal.",
+   "zh": "悟空看着虎力大仙说：",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "looked": {
+     "zh": "看、望向（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝向、对着（视线方向）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   }
+  },
+  {
+   "en": "\"You will set the Buddhist monks free now, right?\"",
+   "zh": "\"现在你可以放了那些和尚了吧？\"",
+   "words": {
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "will": {
+     "zh": "将会、会（表承诺或义务）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "set": {
+     "zh": "释放、放开（set free 即放走）",
+     "pos": "v.",
+     "ipa": "/set/"
+    },
+    "the": {
+     "zh": "那些（指被掳的僧人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "buddhist": {
+     "zh": "佛门的、佛教的（出家僧人）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monks": {
+     "zh": "和尚们（monk 的复数，僧人）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "free": {
+     "zh": "自由、脱身（set free 即释放）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "right": {
+     "zh": "对吧、是吧（反问确认）",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    }
+   }
+  },
+  {
+   "en": "The Tiger Immortal glared at the monkey.",
+   "zh": "虎力大仙瞪着悟空。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "glared": {
+     "zh": "瞪视、怒目而视（glare 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡlerd/"
+    },
+    "at": {
+     "zh": "对着、朝（怒视何人）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "\"I challenge you to another contest!\"",
+   "zh": "\"我要和你再比一次。\"",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "challenge": {
+     "zh": "挑战、约比（challenge sb 即邀比试）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "to": {
+     "zh": "向、对（challenge to 即约比）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   }
+  }
+ ]
+}

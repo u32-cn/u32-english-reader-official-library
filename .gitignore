@@ -1,0 +1,16 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# AI 工具目录/文件
+.zcode/
+.claude/
+.codebuddy/
+.cursor/
+.windsurf/
+.codeium/
+.aider*
+.copilot*
+CLAUDE.md.local
+.workbuddy/
+.playwright-cli/

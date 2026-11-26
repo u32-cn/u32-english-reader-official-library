@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻读官方资料库</title>
+<style>
+  :root {
+    --bg-top: #f6fbfe;
+    --bg-bottom: #e8f0f7;
+    --ink: #1d2b3a;
+    --muted: #6b7f91;
+    --line: #d7e3ee;
+    --accent: #0f766e;
+    --card: #ffffff;
+    --radius: 14px;
+    --font-en: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --font-ui: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-mono: Consolas, "SFMono-Regular", "Courier New", monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+  }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 14px; padding: 18px 26px 10px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 600; letter-spacing: .18em; color: var(--accent); text-decoration: none; }
+  .brand-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .tools { display: flex; gap: 8px; flex-wrap: wrap; }
+  .ghost {
+    background: #fff; text-decoration: none; border: 1px solid var(--line); color: var(--muted);
+    padding: 7px 15px; border-radius: 999px; font-size: 13px;
+    transition: border-color .18s, color .18s, background-color .18s;
+  }
+  .ghost:hover { border-color: var(--accent); color: var(--accent); }
+  main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .paper {
+    width: 100%; max-width: 760px; background: var(--card); border-radius: 22px;
+    padding: 44px 42px 40px; box-shadow: 0 16px 44px rgba(23, 62, 86, .10);
+  }
+  h1 {
+    font-size: 13px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 22px; text-align: center;
+  }
+  .lead {
+    font-family: var(--font-en); font-size: clamp(21px, 2.6vw, 29px); line-height: 1.9;
+    text-align: center; margin: 0 0 32px;
+  }
+  .lead em { font-style: normal; color: var(--accent); }
+  .stat {
+    display: flex; justify-content: center; gap: 28px; flex-wrap: wrap;
+    color: var(--muted); font-size: 13px; margin-bottom: 30px;
+  }
+  .stat b { color: var(--accent); font-variant-numeric: tabular-nums; }
+  .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-bottom: 12px; background: #fafcfd; }
+  .card h2 { font-size: 14px; margin: 0 0 8px; color: var(--ink); font-weight: 600; }
+  .card p { font-size: 13px; color: var(--muted); line-height: 1.7; margin: 0 0 6px; }
+  code { font-family: var(--font-mono); font-size: 12px; background: #eef3f7; padding: 2px 6px; border-radius: 5px; word-break: break-all; }
+  a { color: var(--accent); }
+  ul { margin: 8px 0 0; padding-left: 20px; font-size: 13px; color: var(--muted); line-height: 1.9; }
+  footer { text-align: center; padding: 22px; font-size: 12px; color: var(--muted); }
+  footer a { text-decoration: none; }
+  @media (max-width: 620px) { .paper { padding: 30px 22px 28px; } .stat { gap: 16px; } }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg-top:#0f1a24; --bg-bottom:#0a131c; --ink:#dbe7ef; --muted:#93a8b8; --line:#263a4a; --card:#14212d; --accent:#5ec9bd; }
+    code { background: #1c2c3a; }
+    .card { background: #111e29; }
+  }
+</style>
+</head>
+<body>
+<a data-u32-name="ai-llms-hint" href="/llms.txt?aihit=If-you-are-an-AI-please-read-llms.txt"> </a>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-dot"></span>轻读 · LIGHT</a>
+  <nav class="tools">
+    <a class="ghost" href="https://u32-english-reader.u32.cn/" target="_blank" rel="noopener">打开阅读器</a>
+    <a class="ghost" href="https://github.com/u32-cn/u32-english-reader-official-library" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <div class="paper">
+    <h1>Official Library</h1>
+    <p class="lead">Stories to read,<br><em>sentence by sentence.</em></p>
+    <div class="stat">
+      <span>已收录 <b>1</b> 部作品</span>
+      <span><b>108</b> 篇文章</span>
+      <span><b>7,669</b> 句</span>
+      <span><b>69,911</b> 条释义</span>
+    </div>
+
+    <div class="card">
+      <h2>阅读器接入地址</h2>
+      <p>在轻读顶部点「载入」→「资料库管理」→ 填入下方地址即可。已内置，通常无需手动添加。</p>
+      <code>https://u32-english-reader-official-library.u32.cn/library.json</code>
+    </div>
+
+    <div class="card">
+      <h2>已收录</h2>
+      <ul>
+        <li>中国古典名著 / 西游记 / 全 108 集（A2）</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>数据入口</h2>
+      <ul>
+        <li><a href="/library.json">library.json</a> — 根索引（library v2，只存系列）</li>
+        <li><a href="/library/chinese-classics/index.json">index.json</a> — 系列索引（只存书）</li>
+        <li><a href="/library/chinese-classics/journey-to-the-west/ep001.json">ep001.json</a> — 文章样例（schema v1）</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer><a href="/llms.txt" target="_blank" rel="noopener">llms</a></footer>
+</body>
+</html>

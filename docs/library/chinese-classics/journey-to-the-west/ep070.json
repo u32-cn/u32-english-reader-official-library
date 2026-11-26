@@ -1,0 +1,4561 @@
+{
+ "title": "第七十章 星官",
+ "sentences": [
+  {
+   "en": "\"You cannot go back to that cave,\" said Guanyin.",
+   "zh": "“你们不能再去了。”观音菩萨说。",
+   "words": {
+    "you": {
+     "zh": "你们（指师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "cannot": {
+     "zh": "不能、不许前去",
+     "pos": "v.",
+     "ipa": "/ˈkænɑːt/"
+    },
+    "go": {
+     "zh": "去、再闯妖洞",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "back": {
+     "zh": "回去、折返原处",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "to": {
+     "zh": "到、往何处去",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "that": {
+     "zh": "那（座妖洞）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "cave": {
+     "zh": "洞穴、女妖的洞府",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "said": {
+     "zh": "说、劝阻道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    }
+   }
+  },
+  {
+   "en": "\"But we must go back!\" said Wukong. \"That woman kidnapped the Tang Monk.\"",
+   "zh": "“我们必须去！”悟空说，",
+   "words": {
+    "but": {
+     "zh": "可是、偏要前去",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、一定要回去",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "go": {
+     "zh": "去、搭救师父",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "back": {
+     "zh": "回去、折返妖洞",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "said": {
+     "zh": "说、坚持道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "that": {
+     "zh": "那个（女妖）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "kidnapped": {
+     "zh": "掳走、拐进洞府",
+     "pos": "v.",
+     "ipa": "/ˈkɪdnæpt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "\"But we must go back!\" said Wukong. \"That woman kidnapped the Tang Monk.\"",
+   "zh": "“那个女人抓走了唐僧。”",
+   "words": {
+    "but": {
+     "zh": "可是、偏要前去",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、一定要回去",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "go": {
+     "zh": "去、搭救师父",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "back": {
+     "zh": "回去、折返妖洞",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "said": {
+     "zh": "说、坚持道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "that": {
+     "zh": "那个（女妖）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "kidnapped": {
+     "zh": "掳走、拐进洞府",
+     "pos": "v.",
+     "ipa": "/ˈkɪdnæpt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "Guanyin shook her head.",
+   "zh": "“那个女人是个蝎子精。她很危险。”",
+   "words": {
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "shook": {
+     "zh": "摇头、表示不赞同",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "her": {
+     "zh": "她的（观音自己的）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "head": {
+     "zh": "头、脑袋部位",
+     "pos": "n.",
+     "ipa": "/hed/"
+    }
+   }
+  },
+  {
+   "en": "\"That woman is a scorpion spirit. She is very dangerous.\"",
+   "zh": "“那个女人是个蝎子精。她很危险。”",
+   "words": {
+    "that": {
+     "zh": "那个（女妖）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一只（不定冠词，妖精）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "spirit": {
+     "zh": "妖精、修成的妖怪",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    },
+    "she": {
+     "zh": "她（指那女妖）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "very": {
+     "zh": "非常、十分凶险",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "dangerous": {
+     "zh": "危险的、招惹不得的",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    }
+   }
+  },
+  {
+   "en": "\"She sure is!\" cried Bajie. \"What did she stab us with anyway?\"",
+   "zh": "“她确实很危险！”八戒大叫，",
+   "words": {
+    "she": {
+     "zh": "她（指那女妖）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "sure": {
+     "zh": "的确、确实如此",
+     "pos": "adv.",
+     "ipa": "/ʃʊr/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "cried": {
+     "zh": "大叫、应声附和",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "what": {
+     "zh": "什么（兵器毒虫）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "did": {
+     "zh": "助动词（过去式疑问）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "stab": {
+     "zh": "扎、蜇刺在身上",
+     "pos": "v.",
+     "ipa": "/stæb/"
+    },
+    "us": {
+     "zh": "我们（第一人称复数宾格）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "with": {
+     "zh": "用、凭哪样东西",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "anyway": {
+     "zh": "到底、究竟是何物",
+     "pos": "adv.",
+     "ipa": "/ˈeniweɪ/"
+    }
+   }
+  },
+  {
+   "en": "\"She sure is!\" cried Bajie. \"What did she stab us with anyway?\"",
+   "zh": "“她到底用什么扎的我们？”",
+   "words": {
+    "she": {
+     "zh": "她（指那女妖）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "sure": {
+     "zh": "的确、确实如此",
+     "pos": "adv.",
+     "ipa": "/ʃʊr/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "cried": {
+     "zh": "大叫、应声附和",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "what": {
+     "zh": "什么（兵器毒虫）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "did": {
+     "zh": "助动词（过去式疑问）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "stab": {
+     "zh": "扎、蜇刺在身上",
+     "pos": "v.",
+     "ipa": "/stæb/"
+    },
+    "us": {
+     "zh": "我们（第一人称复数宾格）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "with": {
+     "zh": "用、凭哪样东西",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "anyway": {
+     "zh": "到底、究竟是何物",
+     "pos": "adv.",
+     "ipa": "/ˈeniweɪ/"
+    }
+   }
+  },
+  {
+   "en": "\"It was her stinger that stabbed you,\" said Guanyin.",
+   "zh": "“是她尾巴上的毒钩。”观音菩萨说。",
+   "words": {
+    "it": {
+     "zh": "那东西、伤人的部位",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 过去式，强调句）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "her": {
+     "zh": "她的（女妖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "stinger": {
+     "zh": "毒钩、尾巴上的蜇刺",
+     "pos": "n.",
+     "ipa": "/ˈstɪŋər/"
+    },
+    "that": {
+     "zh": "那（强调句关系代词）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "stabbed": {
+     "zh": "扎、刺中你们",
+     "pos": "v.",
+     "ipa": "/stæbd/"
+    },
+    "you": {
+     "zh": "你们（指师徒众人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "said": {
+     "zh": "说、点明道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    }
+   }
+  },
+  {
+   "en": "Wukong shuddered, thinking about the pain he'd felt.",
+   "zh": "悟空又想起了那疼痛的感觉，浑身打冷颤。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "shuddered": {
+     "zh": "打冷颤、浑身战栗",
+     "pos": "v.",
+     "ipa": "/ˈʃʌdərd/"
+    },
+    "thinking": {
+     "zh": "回想、心里想着",
+     "pos": "v.",
+     "ipa": "/ˈθɪŋkɪŋ/"
+    },
+    "about": {
+     "zh": "关于、想起那桩事",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指剧痛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pain": {
+     "zh": "疼痛、被蜇的剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    },
+    "he'd": {
+     "zh": "他曾（he had 的缩写）",
+     "pos": "pron.",
+     "ipa": "/hiːd/"
+    },
+    "felt": {
+     "zh": "感到、亲身受过的",
+     "pos": "v.",
+     "ipa": "/felt/"
+    }
+   }
+  },
+  {
+   "en": "\"I won't go near her,\" said Guanyin. \"Even Buddha is afraid of her.",
+   "zh": "“我不会靠近她的。”观音菩萨说，",
+   "words": {
+    "i": {
+     "zh": "我（观音菩萨自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "go": {
+     "zh": "前去、靠近招惹",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "near": {
+     "zh": "靠近、挨到她身边",
+     "pos": "prep.",
+     "ipa": "/nɪr/"
+    },
+    "her": {
+     "zh": "她（宾格，指女妖）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "said": {
+     "zh": "说、坦言道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "even": {
+     "zh": "就连、甚至是佛祖",
+     "pos": "adv.",
+     "ipa": "/ˈiːvən/"
+    },
+    "buddha": {
+     "zh": "佛祖、如来世尊",
+     "pos": "n.",
+     "ipa": "/ˈbʊdə/"
+    },
+    "is": {
+     "zh": "感到（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "afraid": {
+     "zh": "害怕的、心存忌惮的",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "of": {
+     "zh": "对、对谁惧怕",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    }
+   }
+  },
+  {
+   "en": "\"I won't go near her,\" said Guanyin. \"Even Buddha is afraid of her.",
+   "zh": "“就连佛祖都怕她。",
+   "words": {
+    "i": {
+     "zh": "我（观音菩萨自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "go": {
+     "zh": "前去、靠近招惹",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "near": {
+     "zh": "靠近、挨到她身边",
+     "pos": "prep.",
+     "ipa": "/nɪr/"
+    },
+    "her": {
+     "zh": "她（宾格，指女妖）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "said": {
+     "zh": "说、坦言道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "even": {
+     "zh": "就连、甚至是佛祖",
+     "pos": "adv.",
+     "ipa": "/ˈiːvən/"
+    },
+    "buddha": {
+     "zh": "佛祖、如来世尊",
+     "pos": "n.",
+     "ipa": "/ˈbʊdə/"
+    },
+    "is": {
+     "zh": "感到（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "afraid": {
+     "zh": "害怕的、心存忌惮的",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "of": {
+     "zh": "对、对谁惧怕",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    }
+   }
+  },
+  {
+   "en": "He was teaching his students one day and saw that scorpion creeping toward him.",
+   "zh": "那一天，佛祖正在教导他的弟子。",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "teaching": {
+     "zh": "讲法、教导门下",
+     "pos": "v.",
+     "ipa": "/ˈtiːtʃɪŋ/"
+    },
+    "his": {
+     "zh": "他的（佛祖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "students": {
+     "zh": "弟子、听法的门人",
+     "pos": "n.",
+     "ipa": "/ˈstuːdənts/"
+    },
+    "one": {
+     "zh": "一（某一天不特定）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "day": {
+     "zh": "某一天、当日时分",
+     "pos": "n.",
+     "ipa": "/deɪ/"
+    },
+    "and": {
+     "zh": "然后、随即看见",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "saw": {
+     "zh": "看见、瞧见毒虫（see 过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "that": {
+     "zh": "那只（蝎子）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "creeping": {
+     "zh": "爬行、悄悄爬近过来",
+     "pos": "v.",
+     "ipa": "/ˈkriːpɪŋ/"
+    },
+    "toward": {
+     "zh": "朝、向着谁爬去",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "him": {
+     "zh": "他（宾格，指佛祖）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   }
+  },
+  {
+   "en": "He was teaching his students one day and saw that scorpion creeping toward him.",
+   "zh": "那蝎子爬了过来。",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "teaching": {
+     "zh": "讲法、教导门下",
+     "pos": "v.",
+     "ipa": "/ˈtiːtʃɪŋ/"
+    },
+    "his": {
+     "zh": "他的（佛祖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "students": {
+     "zh": "弟子、听法的门人",
+     "pos": "n.",
+     "ipa": "/ˈstuːdənts/"
+    },
+    "one": {
+     "zh": "一（某一天不特定）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "day": {
+     "zh": "某一天、当日时分",
+     "pos": "n.",
+     "ipa": "/deɪ/"
+    },
+    "and": {
+     "zh": "然后、随即看见",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "saw": {
+     "zh": "看见、瞧见毒虫（see 过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "that": {
+     "zh": "那只（蝎子）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "creeping": {
+     "zh": "爬行、悄悄爬近过来",
+     "pos": "v.",
+     "ipa": "/ˈkriːpɪŋ/"
+    },
+    "toward": {
+     "zh": "朝、向着谁爬去",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "him": {
+     "zh": "他（宾格，指佛祖）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   }
+  },
+  {
+   "en": "He tried to move it away, but it stung him. The pain was horrible!",
+   "zh": "他想把蝎子赶走，却被它扎了一下。",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "tried": {
+     "zh": "设法、试图拨开",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "move": {
+     "zh": "挪开、拨到一旁",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "it": {
+     "zh": "它（指那只蝎子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "away": {
+     "zh": "开、移走赶走",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    },
+    "but": {
+     "zh": "可是、反倒被蜇",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "stung": {
+     "zh": "蜇、毒钩刺了一下",
+     "pos": "v.",
+     "ipa": "/stʌŋ/"
+    },
+    "him": {
+     "zh": "他（宾格，指佛祖）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指疼痛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pain": {
+     "zh": "疼痛、被蜇的剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    },
+    "was": {
+     "zh": "是（be 过去式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "horrible": {
+     "zh": "可怕的、难忍难熬的",
+     "pos": "adj.",
+     "ipa": "/ˈhɔːrəbəl/"
+    }
+   }
+  },
+  {
+   "en": "He tried to move it away, but it stung him. The pain was horrible!",
+   "zh": "真的是非常痛！",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "tried": {
+     "zh": "设法、试图拨开",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "move": {
+     "zh": "挪开、拨到一旁",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "it": {
+     "zh": "它（指那只蝎子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "away": {
+     "zh": "开、移走赶走",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    },
+    "but": {
+     "zh": "可是、反倒被蜇",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "stung": {
+     "zh": "蜇、毒钩刺了一下",
+     "pos": "v.",
+     "ipa": "/stʌŋ/"
+    },
+    "him": {
+     "zh": "他（宾格，指佛祖）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指疼痛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pain": {
+     "zh": "疼痛、被蜇的剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    },
+    "was": {
+     "zh": "是（be 过去式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "horrible": {
+     "zh": "可怕的、难忍难熬的",
+     "pos": "adj.",
+     "ipa": "/ˈhɔːrəbəl/"
+    }
+   }
+  },
+  {
+   "en": "He told his guards to capture the scorpion. But it escaped to Earth.\"",
+   "zh": "于是，佛祖让侍卫抓住那蝎子，",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "told": {
+     "zh": "吩咐、命令手下",
+     "pos": "v.",
+     "ipa": "/toʊld/"
+    },
+    "his": {
+     "zh": "他的（佛祖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "guards": {
+     "zh": "护卫、天庭侍卫",
+     "pos": "n.",
+     "ipa": "/ɡɑːrdz/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "capture": {
+     "zh": "捉拿、擒住毒虫",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃər/"
+    },
+    "the": {
+     "zh": "那（定冠词，指蝎子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "but": {
+     "zh": "谁知、不料它却",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "it": {
+     "zh": "它（指那只蝎子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "escaped": {
+     "zh": "逃脱、溜出天庭",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪpt/"
+    },
+    "earth": {
+     "zh": "凡间、下方尘世人间",
+     "pos": "n.",
+     "ipa": "/ɜːrθ/"
+    }
+   }
+  },
+  {
+   "en": "He told his guards to capture the scorpion. But it escaped to Earth.\"",
+   "zh": "但它却逃到了凡间。”",
+   "words": {
+    "he": {
+     "zh": "他（指如来佛祖）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "told": {
+     "zh": "吩咐、命令手下",
+     "pos": "v.",
+     "ipa": "/toʊld/"
+    },
+    "his": {
+     "zh": "他的（佛祖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "guards": {
+     "zh": "护卫、天庭侍卫",
+     "pos": "n.",
+     "ipa": "/ɡɑːrdz/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "capture": {
+     "zh": "捉拿、擒住毒虫",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃər/"
+    },
+    "the": {
+     "zh": "那（定冠词，指蝎子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "but": {
+     "zh": "谁知、不料它却",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "it": {
+     "zh": "它（指那只蝎子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "escaped": {
+     "zh": "逃脱、溜出天庭",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪpt/"
+    },
+    "earth": {
+     "zh": "凡间、下方尘世人间",
+     "pos": "n.",
+     "ipa": "/ɜːrθ/"
+    }
+   }
+  },
+  {
+   "en": "Wukong started pacing.",
+   "zh": "悟空开始踱步。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "started": {
+     "zh": "开始、发愁走动起来",
+     "pos": "v.",
+     "ipa": "/ˈstɑːrtɪd/"
+    },
+    "pacing": {
+     "zh": "踱步、来回走动寻思",
+     "pos": "v.",
+     "ipa": "/ˈpeɪsɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"What are we going to do then? We must save the Tang Monk.\"",
+   "zh": "“那我们要怎么办？",
+   "words": {
+    "what": {
+     "zh": "什么、该当怎么办",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "are": {
+     "zh": "要、打算（be going to）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "we": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "going": {
+     "zh": "打算、将要行事",
+     "pos": "v.",
+     "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "do": {
+     "zh": "做、拿出办法",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "then": {
+     "zh": "那、接下来这一步",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "must": {
+     "zh": "必须、一定要救出",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "save": {
+     "zh": "解救、救出水洞",
+     "pos": "v.",
+     "ipa": "/seɪv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "\"What are we going to do then? We must save the Tang Monk.\"",
+   "zh": "我们必须把师父救回来。”",
+   "words": {
+    "what": {
+     "zh": "什么、该当怎么办",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "are": {
+     "zh": "要、打算（be going to）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "we": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "going": {
+     "zh": "打算、将要行事",
+     "pos": "v.",
+     "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "do": {
+     "zh": "做、拿出办法",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "then": {
+     "zh": "那、接下来这一步",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "must": {
+     "zh": "必须、一定要救出",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "save": {
+     "zh": "解救、救出水洞",
+     "pos": "v.",
+     "ipa": "/seɪv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "\"Go to Heaven and ask the Star Lord for help,\" said Guanyin.",
+   "zh": "“去天庭找星官来帮忙吧。”观音菩萨说。",
+   "words": {
+    "go": {
+     "zh": "去、上天庭一趟",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "to": {
+     "zh": "到、往何处去",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙住处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    },
+    "and": {
+     "zh": "然后、前去求见",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "ask": {
+     "zh": "请求、登门求告",
+     "pos": "v.",
+     "ipa": "/æsk/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "for": {
+     "zh": "求、为了什么事",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "help": {
+     "zh": "帮助、降妖之力",
+     "pos": "n.",
+     "ipa": "/help/"
+    },
+    "said": {
+     "zh": "说、指点道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    }
+   }
+  },
+  {
+   "en": "The bodhisattva then disappeared in a flash of light.",
+   "zh": "一道光闪过，观音菩萨消失了。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指观音）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bodhisattva": {
+     "zh": "菩萨、观音的尊称",
+     "pos": "n.",
+     "ipa": "/ˌbɑːdɪˈsʌtvə/"
+    },
+    "then": {
+     "zh": "随即、讲完之后",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "disappeared": {
+     "zh": "消失、隐身不见",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪrd/"
+    },
+    "in": {
+     "zh": "借着、在光芒之中",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "a": {
+     "zh": "一道（不定冠词，闪光）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "flash": {
+     "zh": "闪光、一闪而过",
+     "pos": "n.",
+     "ipa": "/flæʃ/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "light": {
+     "zh": "光芒、周身霞光",
+     "pos": "n.",
+     "ipa": "/laɪt/"
+    }
+   }
+  },
+  {
+   "en": "A little while later, Wukong stood at the southern gate of Heaven.",
+   "zh": "过了一会儿，悟空到了南天门。",
+   "words": {
+    "a": {
+     "zh": "一（不定冠词，片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "little": {
+     "zh": "一点儿、不多的",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtəl/"
+    },
+    "while": {
+     "zh": "一会儿、短暂工夫",
+     "pos": "n.",
+     "ipa": "/waɪl/"
+    },
+    "later": {
+     "zh": "过后、不多时之后",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtər/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "stood": {
+     "zh": "站、来到天门之前",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "at": {
+     "zh": "在、于哪座门前",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指南天门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "southern": {
+     "zh": "南面的、正南方向的",
+     "pos": "adj.",
+     "ipa": "/ˈsʌðərn/"
+    },
+    "gate": {
+     "zh": "天门、天庭大门",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    }
+   }
+  },
+  {
+   "en": "\"Greetings, Wukong,\" said the guard.",
+   "zh": "“你好，悟空。”门将说。",
+   "words": {
+    "greetings": {
+     "zh": "你好、见面招呼语",
+     "pos": "int.",
+     "ipa": "/ˈɡriːtɪŋz/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "said": {
+     "zh": "说、开口招呼（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指门将）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "guard": {
+     "zh": "门将、守门的天将",
+     "pos": "n.",
+     "ipa": "/ɡɑːrd/"
+    }
+   }
+  },
+  {
+   "en": "\"I must speak with the Star Lord,\" said the monkey.",
+   "zh": "“我是来找星官的。”悟空说。",
+   "words": {
+    "i": {
+     "zh": "我（孙悟空自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "must": {
+     "zh": "必须、要求见一面",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "speak": {
+     "zh": "求见、说话通禀",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "with": {
+     "zh": "与、跟哪位仙官",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "said": {
+     "zh": "说、表明来意（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "monkey": {
+     "zh": "猴子（孙悟空的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "The guard told Wukong the way to the Star Lord's palace.",
+   "zh": "门将告诉了悟空去星官宫殿的路。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指门将）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "guard": {
+     "zh": "门将、守门的天将",
+     "pos": "n.",
+     "ipa": "/ɡɑːrd/"
+    },
+    "told": {
+     "zh": "告知、指点路径（tell 过去式）",
+     "pos": "v.",
+     "ipa": "/toʊld/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "way": {
+     "zh": "路径、前往的路线",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "to": {
+     "zh": "到、往何处去",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord's": {
+     "zh": "星君的（palace 所属）",
+     "pos": "n.",
+     "ipa": "/lɔːrdz/"
+    },
+    "palace": {
+     "zh": "宫殿、仙官府邸",
+     "pos": "n.",
+     "ipa": "/ˈpæləs/"
+    }
+   }
+  },
+  {
+   "en": "A few minutes later, the monkey knocked on the palace door.",
+   "zh": "不一会儿，悟空就到了宫殿。",
+   "words": {
+    "a": {
+     "zh": "几（不定冠词，分钟）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "few": {
+     "zh": "少数（a few 片刻）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "minutes": {
+     "zh": "分钟、一小会儿",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "later": {
+     "zh": "过后、不多时之后",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtər/"
+    },
+    "the": {
+     "zh": "这（定冠词，指孙悟空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（孙悟空的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "knocked": {
+     "zh": "敲、叩打殿门",
+     "pos": "v.",
+     "ipa": "/nɑːkt/"
+    },
+    "on": {
+     "zh": "在…门板之上",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "palace": {
+     "zh": "宫殿、仙官府邸",
+     "pos": "n.",
+     "ipa": "/ˈpæləs/"
+    },
+    "door": {
+     "zh": "大门、殿门入口",
+     "pos": "n.",
+     "ipa": "/dɔːr/"
+    }
+   }
+  },
+  {
+   "en": "A few minutes later, the monkey knocked on the palace door.",
+   "zh": "他敲了宫殿的大门。",
+   "words": {
+    "a": {
+     "zh": "几（不定冠词，分钟）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "few": {
+     "zh": "少数（a few 片刻）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "minutes": {
+     "zh": "分钟、一小会儿",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "later": {
+     "zh": "过后、不多时之后",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtər/"
+    },
+    "the": {
+     "zh": "这（定冠词，指孙悟空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（孙悟空的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "knocked": {
+     "zh": "敲、叩打殿门",
+     "pos": "v.",
+     "ipa": "/nɑːkt/"
+    },
+    "on": {
+     "zh": "在…门板之上",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "palace": {
+     "zh": "宫殿、仙官府邸",
+     "pos": "n.",
+     "ipa": "/ˈpæləs/"
+    },
+    "door": {
+     "zh": "大门、殿门入口",
+     "pos": "n.",
+     "ipa": "/dɔːr/"
+    }
+   }
+  },
+  {
+   "en": "\"Wukong,\" said the Star Lord. \"What can I do for you?\"",
+   "zh": "“悟空。”星官说，“找我有事吗？”",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "said": {
+     "zh": "说、开口招呼（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "what": {
+     "zh": "什么、有何事情",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "can": {
+     "zh": "能够、可以出力",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "做、为你效力",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "for": {
+     "zh": "为、替哪一方",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   }
+  },
+  {
+   "en": "\"I need your help,\" said Wukong.",
+   "zh": "“我需要你的帮助。”悟空说，",
+   "words": {
+    "i": {
+     "zh": "我（孙悟空自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "need": {
+     "zh": "需要、登门求助",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "your": {
+     "zh": "你的（星官的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "help": {
+     "zh": "帮助、降妖之力",
+     "pos": "n.",
+     "ipa": "/help/"
+    },
+    "said": {
+     "zh": "说、恳求道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"I'm traveling to the Western Paradise with the Tang Monk.",
+   "zh": "“我在护送唐僧去西天取经，",
+   "words": {
+    "i'm": {
+     "zh": "我正在（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "traveling": {
+     "zh": "赶路、护送取经路上",
+     "pos": "v.",
+     "ipa": "/ˈtrævlɪŋ/"
+    },
+    "to": {
+     "zh": "去、去往何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指西天）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "western": {
+     "zh": "西方的、佛国所在",
+     "pos": "adj.",
+     "ipa": "/ˈwestərn/"
+    },
+    "paradise": {
+     "zh": "净土、西天极乐之地",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    },
+    "with": {
+     "zh": "随同、护送着谁",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  },
+  {
+   "en": "But he was captured by a demon. Guanyin said you can help me.\"",
+   "zh": "但他被一个妖怪抓走了。",
+   "words": {
+    "but": {
+     "zh": "可是、不料师父却",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "he": {
+     "zh": "他（指唐僧）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "被（被动语态助动词）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "captured": {
+     "zh": "擒住、掳进妖洞",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃərd/"
+    },
+    "by": {
+     "zh": "被、为谁所害",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，妖怪）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "demon": {
+     "zh": "妖怪、成精的毒虫",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "said": {
+     "zh": "说、转告你（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "you": {
+     "zh": "你（指星官）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以出手",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "help": {
+     "zh": "帮助、搭救脱险",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   }
+  },
+  {
+   "en": "But he was captured by a demon. Guanyin said you can help me.\"",
+   "zh": "观音菩萨说你可以帮助我。”",
+   "words": {
+    "but": {
+     "zh": "可是、不料师父却",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "he": {
+     "zh": "他（指唐僧）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "被（被动语态助动词）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "captured": {
+     "zh": "擒住、掳进妖洞",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃərd/"
+    },
+    "by": {
+     "zh": "被、为谁所害",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，妖怪）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "demon": {
+     "zh": "妖怪、成精的毒虫",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "said": {
+     "zh": "说、转告你（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "you": {
+     "zh": "你（指星官）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以出手",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "help": {
+     "zh": "帮助、搭救脱险",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   }
+  },
+  {
+   "en": "The Star Lord looked confused. \"I don't know why you need my help.",
+   "zh": "星官看上去有点儿疑惑。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "looked": {
+     "zh": "看起来、面露神色",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "confused": {
+     "zh": "困惑的、摸不着头脑",
+     "pos": "adj.",
+     "ipa": "/kənˈfjuːzd/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "know": {
+     "zh": "知道、弄不明白",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "why": {
+     "zh": "为什么、是何缘故",
+     "pos": "conj.",
+     "ipa": "/waɪ/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "need": {
+     "zh": "需要、上门求什么",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "my": {
+     "zh": "我的（星官自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "help": {
+     "zh": "帮助、降妖之力",
+     "pos": "n.",
+     "ipa": "/help/"
+    }
+   }
+  },
+  {
+   "en": "The Star Lord looked confused. \"I don't know why you need my help.",
+   "zh": "“我不知道你为什么需要我的帮助。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "looked": {
+     "zh": "看起来、面露神色",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "confused": {
+     "zh": "困惑的、摸不着头脑",
+     "pos": "adj.",
+     "ipa": "/kənˈfjuːzd/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "know": {
+     "zh": "知道、弄不明白",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "why": {
+     "zh": "为什么、是何缘故",
+     "pos": "conj.",
+     "ipa": "/waɪ/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "need": {
+     "zh": "需要、上门求什么",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "my": {
+     "zh": "我的（星官自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "help": {
+     "zh": "帮助、降妖之力",
+     "pos": "n.",
+     "ipa": "/help/"
+    }
+   }
+  },
+  {
+   "en": "I've heard you're quite strong. What kind of demon is it?\"",
+   "zh": "我听说你很厉害的。",
+   "words": {
+    "i've": {
+     "zh": "我已经（i have 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪv/"
+    },
+    "heard": {
+     "zh": "听说、早有耳闻",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写）",
+     "pos": "pron.",
+     "ipa": "/jʊr/"
+    },
+    "quite": {
+     "zh": "相当、十分了得",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "strong": {
+     "zh": "厉害的、本事高强的",
+     "pos": "adj.",
+     "ipa": "/strɔːŋ/"
+    },
+    "what": {
+     "zh": "什么样的、哪一类",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "kind": {
+     "zh": "种类、何名目妖精",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "demon": {
+     "zh": "妖怪、成精的毒虫",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "it": {
+     "zh": "它（指那妖怪）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   }
+  },
+  {
+   "en": "I've heard you're quite strong. What kind of demon is it?\"",
+   "zh": "那是个什么样的妖怪？”",
+   "words": {
+    "i've": {
+     "zh": "我已经（i have 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪv/"
+    },
+    "heard": {
+     "zh": "听说、早有耳闻",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写）",
+     "pos": "pron.",
+     "ipa": "/jʊr/"
+    },
+    "quite": {
+     "zh": "相当、十分了得",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "strong": {
+     "zh": "厉害的、本事高强的",
+     "pos": "adj.",
+     "ipa": "/strɔːŋ/"
+    },
+    "what": {
+     "zh": "什么样的、哪一类",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "kind": {
+     "zh": "种类、何名目妖精",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "demon": {
+     "zh": "妖怪、成精的毒虫",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "it": {
+     "zh": "它（指那妖怪）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   }
+  },
+  {
+   "en": "\"It's a scorpion spirit,\" said the monkey.",
+   "zh": "“是个蝎子精。”悟空说。",
+   "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，妖精）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "spirit": {
+     "zh": "妖精、修成的妖怪",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    },
+    "said": {
+     "zh": "说、回禀道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "这（定冠词，指孙悟空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（孙悟空的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "\"Oh,\" said the Star Lord, nodding. \"I understand now.",
+   "zh": "“哦。”星官点点头说，",
+   "words": {
+    "oh": {
+     "zh": "哦、恍然大悟一声",
+     "pos": "int.",
+     "ipa": "/oʊ/"
+    },
+    "said": {
+     "zh": "说、应声道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "nodding": {
+     "zh": "点头、会意颔首",
+     "pos": "v.",
+     "ipa": "/ˈnɑːdɪŋ/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "understand": {
+     "zh": "明白、弄清楚缘由",
+     "pos": "v.",
+     "ipa": "/ˌʌndərˈstænd/"
+    },
+    "now": {
+     "zh": "现在、此刻才算懂",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "\"Oh,\" said the Star Lord, nodding. \"I understand now.",
+   "zh": "“我明白了。带路吧。",
+   "words": {
+    "oh": {
+     "zh": "哦、恍然大悟一声",
+     "pos": "int.",
+     "ipa": "/oʊ/"
+    },
+    "said": {
+     "zh": "说、应声道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "nodding": {
+     "zh": "点头、会意颔首",
+     "pos": "v.",
+     "ipa": "/ˈnɑːdɪŋ/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "understand": {
+     "zh": "明白、弄清楚缘由",
+     "pos": "v.",
+     "ipa": "/ˌʌndərˈstænd/"
+    },
+    "now": {
+     "zh": "现在、此刻才算懂",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "Lead the way. We must hurry!\"",
+   "zh": "“我明白了。带路吧。",
+   "words": {
+    "lead": {
+     "zh": "带路、在前头指引",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "the": {
+     "zh": "这（定冠词，指路途）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "way": {
+     "zh": "路、前往妖洞的方向",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "we": {
+     "zh": "我们（星官与悟空）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得赶紧动身",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "hurry": {
+     "zh": "赶快、加紧赶路",
+     "pos": "v.",
+     "ipa": "/ˈhɜːri/"
+    }
+   }
+  },
+  {
+   "en": "Lead the way. We must hurry!\"",
+   "zh": "我们必须快一点儿了！”",
+   "words": {
+    "lead": {
+     "zh": "带路、在前头指引",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "the": {
+     "zh": "这（定冠词，指路途）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "way": {
+     "zh": "路、前往妖洞的方向",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "we": {
+     "zh": "我们（星官与悟空）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得赶紧动身",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "hurry": {
+     "zh": "赶快、加紧赶路",
+     "pos": "v.",
+     "ipa": "/ˈhɜːri/"
+    }
+   }
+  },
+  {
+   "en": "Wukong led the Star Lord out of Heaven and down to Earth.",
+   "zh": "悟空带着星官来到了凡间。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "led": {
+     "zh": "带领、引路同行",
+     "pos": "v.",
+     "ipa": "/led/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "out": {
+     "zh": "出、离开天庭",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自何处出来",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    },
+    "and": {
+     "zh": "然后、一路下行",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "down": {
+     "zh": "下到、往低处去",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "to": {
+     "zh": "到、往何处去",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "earth": {
+     "zh": "凡间、下方尘世人间",
+     "pos": "n.",
+     "ipa": "/ɜːrθ/"
+    }
+   }
+  },
+  {
+   "en": "They landed on the mountain, where Bajie was still rubbing his nose.",
+   "zh": "他们来到那座山上。",
+   "words": {
+    "they": {
+     "zh": "他们（悟空与星官）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "landed": {
+     "zh": "落下、降临山头",
+     "pos": "v.",
+     "ipa": "/ˈlændɪd/"
+    },
+    "on": {
+     "zh": "在、落在哪处",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "the": {
+     "zh": "那（定冠词，指此山）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "mountain": {
+     "zh": "山头、妖怪洞府所在",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    },
+    "where": {
+     "zh": "在那里、当时所在处",
+     "pos": "conj.",
+     "ipa": "/wer/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "was": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "still": {
+     "zh": "还、仍旧在揉鼻子",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "rubbing": {
+     "zh": "揉、搓按伤处",
+     "pos": "v.",
+     "ipa": "/ˈrʌbɪŋ/"
+    },
+    "his": {
+     "zh": "他的（八戒自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    }
+   }
+  },
+  {
+   "en": "They landed on the mountain, where Bajie was still rubbing his nose.",
+   "zh": "八戒还在揉自己的鼻子。",
+   "words": {
+    "they": {
+     "zh": "他们（悟空与星官）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "landed": {
+     "zh": "落下、降临山头",
+     "pos": "v.",
+     "ipa": "/ˈlændɪd/"
+    },
+    "on": {
+     "zh": "在、落在哪处",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "the": {
+     "zh": "那（定冠词，指此山）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "mountain": {
+     "zh": "山头、妖怪洞府所在",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    },
+    "where": {
+     "zh": "在那里、当时所在处",
+     "pos": "conj.",
+     "ipa": "/wer/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "was": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "still": {
+     "zh": "还、仍旧在揉鼻子",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "rubbing": {
+     "zh": "揉、搓按伤处",
+     "pos": "v.",
+     "ipa": "/ˈrʌbɪŋ/"
+    },
+    "his": {
+     "zh": "他的（八戒自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    }
+   }
+  },
+  {
+   "en": "\"The Star Lord is here to help us,\" said Wukong.",
+   "zh": "“星官是来帮我们的。”悟空说。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "here": {
+     "zh": "这里、已到山前",
+     "pos": "adv.",
+     "ipa": "/hɪr/"
+    },
+    "to": {
+     "zh": "来、为做何事",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "help": {
+     "zh": "帮助、降妖解围",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "us": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "said": {
+     "zh": "说、引荐道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "The Star Lord looked at Bajie's nose. \"I can heal that for you.\"",
+   "zh": "星官看着八戒的鼻子。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "looked": {
+     "zh": "看、打量伤处",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着何处",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "bajie's": {
+     "zh": "八戒的（鼻子所属）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "能够、可以出手",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "heal": {
+     "zh": "治好、敷愈伤势",
+     "pos": "v.",
+     "ipa": "/hiːl/"
+    },
+    "that": {
+     "zh": "那处伤、被蜇部位",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "for": {
+     "zh": "给、替谁医治",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "you": {
+     "zh": "你（指八戒）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   }
+  },
+  {
+   "en": "The Star Lord looked at Bajie's nose. \"I can heal that for you.\"",
+   "zh": "“我可以治好你的鼻子。”",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "looked": {
+     "zh": "看、打量伤处",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着何处",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "bajie's": {
+     "zh": "八戒的（鼻子所属）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    },
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "能够、可以出手",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "heal": {
+     "zh": "治好、敷愈伤势",
+     "pos": "v.",
+     "ipa": "/hiːl/"
+    },
+    "that": {
+     "zh": "那处伤、被蜇部位",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "for": {
+     "zh": "给、替谁医治",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "you": {
+     "zh": "你（指八戒）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   }
+  },
+  {
+   "en": "Bajie walked over to the Star Lord, who then blew on the pig's nose.",
+   "zh": "八戒走到了星官面前。",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "walked": {
+     "zh": "走、移步上前",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "over": {
+     "zh": "过来、凑到跟前",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "to": {
+     "zh": "到、来到谁面前",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "who": {
+     "zh": "他（关系代词，指星官）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "then": {
+     "zh": "随即、接着动手",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "blew": {
+     "zh": "吹、吹气疗伤",
+     "pos": "v.",
+     "ipa": "/bluː/"
+    },
+    "on": {
+     "zh": "朝、对着伤处",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "pig's": {
+     "zh": "猪的（八戒鼻子所属）",
+     "pos": "n.",
+     "ipa": "/pɪɡz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    }
+   }
+  },
+  {
+   "en": "Bajie walked over to the Star Lord, who then blew on the pig's nose.",
+   "zh": "星官朝着八戒的鼻子吹了口气。",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "walked": {
+     "zh": "走、移步上前",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "over": {
+     "zh": "过来、凑到跟前",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "to": {
+     "zh": "到、来到谁面前",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "who": {
+     "zh": "他（关系代词，指星官）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "then": {
+     "zh": "随即、接着动手",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "blew": {
+     "zh": "吹、吹气疗伤",
+     "pos": "v.",
+     "ipa": "/bluː/"
+    },
+    "on": {
+     "zh": "朝、对着伤处",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "pig's": {
+     "zh": "猪的（八戒鼻子所属）",
+     "pos": "n.",
+     "ipa": "/pɪɡz/"
+    },
+    "nose": {
+     "zh": "鼻子、被蜇的部位",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    }
+   }
+  },
+  {
+   "en": "The injury healed instantly.",
+   "zh": "那伤口立刻就好了。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指伤势）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "injury": {
+     "zh": "伤口、被蜇的伤势",
+     "pos": "n.",
+     "ipa": "/ˈɪndʒəri/"
+    },
+    "healed": {
+     "zh": "痊愈、伤口长好",
+     "pos": "v.",
+     "ipa": "/hiːld/"
+    },
+    "instantly": {
+     "zh": "立刻、霎时便好",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    }
+   }
+  },
+  {
+   "en": "\"Thank you,\" said the pig, smiling.",
+   "zh": "“谢谢。”八戒微笑着说。",
+   "words": {
+    "thank": {
+     "zh": "感谢、道谢致意",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（指星官）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "said": {
+     "zh": "说、道谢道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "这（定冠词，指八戒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pig": {
+     "zh": "猪（猪八戒的戏称）",
+     "pos": "n.",
+     "ipa": "/pɪɡ/"
+    },
+    "smiling": {
+     "zh": "微笑、面露喜色",
+     "pos": "v.",
+     "ipa": "/ˈsmaɪlɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"I was stabbed too,\" said Wukong.",
+   "zh": "“我也被扎了。”悟空说，",
+   "words": {
+    "i": {
+     "zh": "我（孙悟空自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "was": {
+     "zh": "被（被动语态助动词）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "stabbed": {
+     "zh": "扎、被毒钩刺中",
+     "pos": "v.",
+     "ipa": "/stæbd/"
+    },
+    "too": {
+     "zh": "也、同样挨了一下",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "said": {
+     "zh": "说、跟着插话（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"But the stinger didn't leave a mark on me.\"",
+   "zh": "“但那毒钩并没有在我脑袋上留下伤口。”",
+   "words": {
+    "but": {
+     "zh": "可是、话锋一转",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指毒钩）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "stinger": {
+     "zh": "毒钩、尾巴上的蜇刺",
+     "pos": "n.",
+     "ipa": "/ˈstɪŋər/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdənt/"
+    },
+    "leave": {
+     "zh": "留下、在身上留下",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "a": {
+     "zh": "一道（不定冠词，伤痕）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "mark": {
+     "zh": "伤痕、印记痕迹",
+     "pos": "n.",
+     "ipa": "/mɑːrk/"
+    },
+    "on": {
+     "zh": "在…皮肉之上",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   }
+  },
+  {
+   "en": "He grinned at Bajie. \"I'm much more powerful than the pig.\"",
+   "zh": "他朝着八戒咧嘴笑。",
+   "words": {
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "grinned": {
+     "zh": "咧嘴笑、得意一笑",
+     "pos": "v.",
+     "ipa": "/ɡrɪnd/"
+    },
+    "at": {
+     "zh": "朝、对着谁发笑",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "much": {
+     "zh": "更加、高出不少",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
+    },
+    "more": {
+     "zh": "更（比较级加强）",
+     "pos": "adv.",
+     "ipa": "/mɔːr/"
+    },
+    "powerful": {
+     "zh": "厉害的、本领高强的",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfəl/"
+    },
+    "than": {
+     "zh": "比、相较谁而言",
+     "pos": "prep.",
+     "ipa": "/ðæn/"
+    },
+    "the": {
+     "zh": "这（定冠词，指八戒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pig": {
+     "zh": "猪（猪八戒的戏称）",
+     "pos": "n.",
+     "ipa": "/pɪɡ/"
+    }
+   }
+  },
+  {
+   "en": "He grinned at Bajie. \"I'm much more powerful than the pig.\"",
+   "zh": "“我比这猪厉害多了。”",
+   "words": {
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "grinned": {
+     "zh": "咧嘴笑、得意一笑",
+     "pos": "v.",
+     "ipa": "/ɡrɪnd/"
+    },
+    "at": {
+     "zh": "朝、对着谁发笑",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "much": {
+     "zh": "更加、高出不少",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
+    },
+    "more": {
+     "zh": "更（比较级加强）",
+     "pos": "adv.",
+     "ipa": "/mɔːr/"
+    },
+    "powerful": {
+     "zh": "厉害的、本领高强的",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfəl/"
+    },
+    "than": {
+     "zh": "比、相较谁而言",
+     "pos": "prep.",
+     "ipa": "/ðæn/"
+    },
+    "the": {
+     "zh": "这（定冠词，指八戒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pig": {
+     "zh": "猪（猪八戒的戏称）",
+     "pos": "n.",
+     "ipa": "/pɪɡ/"
+    }
+   }
+  },
+  {
+   "en": "Bajie frowned.",
+   "zh": "八戒皱了皱眉毛。",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "frowned": {
+     "zh": "皱眉、面露不快神色",
+     "pos": "v.",
+     "ipa": "/fraʊnd/"
+    }
+   }
+  },
+  {
+   "en": "\"I have special magic that I'll use to defeat the scorpion,\" said the Star Lord.",
+   "zh": "“我的特殊法术可以打败那蝎子精。”星官说，",
+   "words": {
+    "i": {
+     "zh": "我（星官自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "有、身怀的手段",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "special": {
+     "zh": "特殊的、专治此妖的",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃəl/"
+    },
+    "magic": {
+     "zh": "法术、仙家降妖本事",
+     "pos": "n.",
+     "ipa": "/ˈmædʒɪk/"
+    },
+    "that": {
+     "zh": "那（关系代词，指法术）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "i'll": {
+     "zh": "我将（i will 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪl/"
+    },
+    "use": {
+     "zh": "动用、施展出手段",
+     "pos": "v.",
+     "ipa": "/juːz/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "defeat": {
+     "zh": "打败、降伏那女妖",
+     "pos": "v.",
+     "ipa": "/dɪˈfiːt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指蝎子精）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "scorpion": {
+     "zh": "蝎子、毒虫成精",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    },
+    "said": {
+     "zh": "说、坦言道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    }
+   }
+  },
+  {
+   "en": "\"You just need to get her to come outside.\"",
+   "zh": "“你们只要把她引出来就行了。”",
+   "words": {
+    "you": {
+     "zh": "你们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "just": {
+     "zh": "只、只需做一件事",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "need": {
+     "zh": "需要、该当如何",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "get": {
+     "zh": "使、引得她离洞",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "her": {
+     "zh": "她（宾格，指女妖）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "come": {
+     "zh": "出来、走出洞府",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "outside": {
+     "zh": "洞外、露天山地之上",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    }
+   }
+  },
+  {
+   "en": "Everyone went up to the cave. Bajie and Wujing hid behind some rocks.",
+   "zh": "大家走到了洞穴前。",
+   "words": {
+    "everyone": {
+     "zh": "众人、师徒一行人",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "went": {
+     "zh": "走、上前到洞口",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "up": {
+     "zh": "上前、凑近洞府",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "to": {
+     "zh": "到、来到何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "and": {
+     "zh": "与、连同谁一起",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚）",
+     "pos": "n.",
+     "ipa": "/ˈwuːdʒɪŋ/"
+    },
+    "hid": {
+     "zh": "躲藏、埋伏在一旁",
+     "pos": "v.",
+     "ipa": "/hɪd/"
+    },
+    "behind": {
+     "zh": "在…后头、藏身之处",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "some": {
+     "zh": "几处、若干块",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "rocks": {
+     "zh": "岩石、洞前石块",
+     "pos": "n.",
+     "ipa": "/rɑːks/"
+    }
+   }
+  },
+  {
+   "en": "Everyone went up to the cave. Bajie and Wujing hid behind some rocks.",
+   "zh": "八戒和悟净躲在了岩石后面。",
+   "words": {
+    "everyone": {
+     "zh": "众人、师徒一行人",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "went": {
+     "zh": "走、上前到洞口",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "up": {
+     "zh": "上前、凑近洞府",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "to": {
+     "zh": "到、来到何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能）",
+     "pos": "n.",
+     "ipa": "/bəˈdʒeɪ/"
+    },
+    "and": {
+     "zh": "与、连同谁一起",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚）",
+     "pos": "n.",
+     "ipa": "/ˈwuːdʒɪŋ/"
+    },
+    "hid": {
+     "zh": "躲藏、埋伏在一旁",
+     "pos": "v.",
+     "ipa": "/hɪd/"
+    },
+    "behind": {
+     "zh": "在…后头、藏身之处",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "some": {
+     "zh": "几处、若干块",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "rocks": {
+     "zh": "岩石、洞前石块",
+     "pos": "n.",
+     "ipa": "/rɑːks/"
+    }
+   }
+  },
+  {
+   "en": "Wukong stood in front of the cave entrance and shouted, \"Release our master right now!\"",
+   "zh": "悟空站在洞门前大叫道：“立刻放了我师父！”",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "stood": {
+     "zh": "站、挺立在门前",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "in": {
+     "zh": "在、处于哪个位置",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "front": {
+     "zh": "前面、洞口正前方",
+     "pos": "n.",
+     "ipa": "/frʌnt/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "entrance": {
+     "zh": "入口、洞门所在处",
+     "pos": "n.",
+     "ipa": "/ˈentrəns/"
+    },
+    "and": {
+     "zh": "然后、随即喝骂",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "shouted": {
+     "zh": "大叫、高声喝骂",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    },
+    "release": {
+     "zh": "放、释放出师父",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/"
+    },
+    "our": {
+     "zh": "我们的（师徒众人的）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊər/"
+    },
+    "master": {
+     "zh": "师父、取经的唐僧",
+     "pos": "n.",
+     "ipa": "/ˈmæstər/"
+    },
+    "right": {
+     "zh": "立刻、当即不得拖延",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    },
+    "now": {
+     "zh": "现在、此刻就放人",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "Then he ran as fast as he could away from the cave.",
+   "zh": "然后，他用最快的速度跑了。",
+   "words": {
+    "then": {
+     "zh": "然后、骂完之后",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "ran": {
+     "zh": "跑、抽身躲开引妖",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "as": {
+     "zh": "如同、照什么速度",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "fast": {
+     "zh": "快、跑得快如飞",
+     "pos": "adj.",
+     "ipa": "/fæst/"
+    },
+    "could": {
+     "zh": "能够、力所能及地",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "away": {
+     "zh": "离开、跑开躲开",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    },
+    "from": {
+     "zh": "从、自何处脱身",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    }
+   }
+  },
+  {
+   "en": "The woman rushed out of the cave, spinning wildly.",
+   "zh": "那女人冲出了洞穴，疯狂地旋转着。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指女妖）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "rushed": {
+     "zh": "冲出、急奔出洞外",
+     "pos": "v.",
+     "ipa": "/rʌʃt/"
+    },
+    "out": {
+     "zh": "出、离洞扑出来",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自何处出来",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "spinning": {
+     "zh": "打转、身子团团转动",
+     "pos": "v.",
+     "ipa": "/ˈspɪnɪŋ/"
+    },
+    "wildly": {
+     "zh": "疯狂地、失控地转着",
+     "pos": "adv.",
+     "ipa": "/ˈwaɪldli/"
+    }
+   }
+  },
+  {
+   "en": "Suddenly the Star Lord turned into an enormous rooster.",
+   "zh": "突然，星官变成了一只大公鸡。",
+   "words": {
+    "suddenly": {
+     "zh": "突然、就在危急一刻",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "the": {
+     "zh": "那（定冠词，指星官）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "star": {
+     "zh": "星宿、执掌的星官",
+     "pos": "n.",
+     "ipa": "/stɑːr/"
+    },
+    "lord": {
+     "zh": "星君、尊长仙官",
+     "pos": "n.",
+     "ipa": "/lɔːrd/"
+    },
+    "turned": {
+     "zh": "变成、摇身化作",
+     "pos": "v.",
+     "ipa": "/tɜːrnd/"
+    },
+    "into": {
+     "zh": "成为、化作何物",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "an": {
+     "zh": "一只（不定冠词，元音前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "enormous": {
+     "zh": "巨大的、个头威武的",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːrməs/"
+    },
+    "rooster": {
+     "zh": "公鸡、专克毒虫的鸡",
+     "pos": "n.",
+     "ipa": "/ˈruːstər/"
+    }
+   }
+  },
+  {
+   "en": "The rooster crowed, and the sound echoed through the mountains.",
+   "zh": "公鸡开始鸣叫，声音在山间回响。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指大公鸡）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "rooster": {
+     "zh": "公鸡、专克毒虫的鸡",
+     "pos": "n.",
+     "ipa": "/ˈruːstər/"
+    },
+    "crowed": {
+     "zh": "打鸣、高声啼叫起来",
+     "pos": "v.",
+     "ipa": "/kroʊd/"
+    },
+    "and": {
+     "zh": "于是、叫声传开去",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "sound": {
+     "zh": "叫声、公鸡啼鸣声",
+     "pos": "n.",
+     "ipa": "/saʊnd/"
+    },
+    "echoed": {
+     "zh": "回响、在山谷间震荡",
+     "pos": "v.",
+     "ipa": "/ˈekoʊd/"
+    },
+    "through": {
+     "zh": "穿过、响彻何处",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "mountains": {
+     "zh": "山间、群峰沟壑之中",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntənz/"
+    }
+   }
+  },
+  {
+   "en": "The woman screamed and held her hands over her ears.",
+   "zh": "那女人尖叫着用双手捂住了耳朵。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指女妖）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "screamed": {
+     "zh": "尖叫、被鸣声刺得喊",
+     "pos": "v.",
+     "ipa": "/skriːmd/"
+    },
+    "and": {
+     "zh": "并、同时做出动作",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "held": {
+     "zh": "捂住、两手按在耳上",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "her": {
+     "zh": "她的（女妖自己的）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "hands": {
+     "zh": "双手、两只手掌",
+     "pos": "n.",
+     "ipa": "/hændz/"
+    },
+    "over": {
+     "zh": "盖在、遮压在何处",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "ears": {
+     "zh": "耳朵、听鸣响的部位",
+     "pos": "n.",
+     "ipa": "/ɪrz/"
+    }
+   }
+  },
+  {
+   "en": "The rooster crowed again, and the woman disappeared in a puff of smoke.",
+   "zh": "公鸡又叫了一声，女人消失在了一阵烟雾里。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指大公鸡）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "rooster": {
+     "zh": "公鸡、专克毒虫的鸡",
+     "pos": "n.",
+     "ipa": "/ˈruːstər/"
+    },
+    "crowed": {
+     "zh": "啼叫、再次高声鸣啼",
+     "pos": "v.",
+     "ipa": "/kroʊd/"
+    },
+    "again": {
+     "zh": "又一次、接着再叫",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "and": {
+     "zh": "于是、随即现了形",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "disappeared": {
+     "zh": "消失、当场不见踪影",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪrd/"
+    },
+    "in": {
+     "zh": "在、化作何物之中",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "a": {
+     "zh": "一阵（不定冠词，烟雾）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "puff": {
+     "zh": "一团、一小股烟尘",
+     "pos": "n.",
+     "ipa": "/pʌf/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "smoke": {
+     "zh": "烟雾、散去的青烟",
+     "pos": "n.",
+     "ipa": "/smoʊk/"
+    }
+   }
+  },
+  {
+   "en": "In her place was a dead scorpion.",
+   "zh": "原地出现了一只死蝎子。",
+   "words": {
+    "in": {
+     "zh": "在、身处哪个位置",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "her": {
+     "zh": "她的（女妖原站立处）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "place": {
+     "zh": "原处、站立的位置",
+     "pos": "n.",
+     "ipa": "/pleɪs/"
+    },
+    "was": {
+     "zh": "是（be 过去式，存现句）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "a": {
+     "zh": "一只（不定冠词，蝎子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "dead": {
+     "zh": "死的、已经断气的",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "scorpion": {
+     "zh": "蝎子、现了原形的妖",
+     "pos": "n.",
+     "ipa": "/ˈskɔːrpiən/"
+    }
+   }
+  },
+  {
+   "en": "Wukong ran into the cave. He found the Tang Monk sitting at a table.",
+   "zh": "悟空跑进了洞里。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "ran": {
+     "zh": "跑、冲进妖洞寻人",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "into": {
+     "zh": "进入、钻到洞中去",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "found": {
+     "zh": "发现、寻到师父下落",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sitting": {
+     "zh": "坐着、被拘在洞内",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "at": {
+     "zh": "在、坐于何处",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "a": {
+     "zh": "一张（不定冠词，桌子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "table": {
+     "zh": "桌子、洞内摆放的桌案",
+     "pos": "n.",
+     "ipa": "/ˈteɪbəl/"
+    }
+   }
+  },
+  {
+   "en": "Wukong ran into the cave. He found the Tang Monk sitting at a table.",
+   "zh": "他找到了坐在桌边的唐僧。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "ran": {
+     "zh": "跑、冲进妖洞寻人",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "into": {
+     "zh": "进入、钻到洞中去",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖洞）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cave": {
+     "zh": "洞府、女妖的妖洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "found": {
+     "zh": "发现、寻到师父下落",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sitting": {
+     "zh": "坐着、被拘在洞内",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "at": {
+     "zh": "在、坐于何处",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "a": {
+     "zh": "一张（不定冠词，桌子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "table": {
+     "zh": "桌子、洞内摆放的桌案",
+     "pos": "n.",
+     "ipa": "/ˈteɪbəl/"
+    }
+   }
+  },
+  {
+   "en": "The monk's eyes lit up. \"Wukong! Thank you for saving me!\"",
+   "zh": "悟空微笑了一下。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk's": {
+     "zh": "唐僧的（眼睛所属）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "eyes": {
+     "zh": "眼睛、抬眼看来",
+     "pos": "n.",
+     "ipa": "/aɪz/"
+    },
+    "lit": {
+     "zh": "亮、闪出喜色光芒",
+     "pos": "v.",
+     "ipa": "/lɪt/"
+    },
+    "up": {
+     "zh": "起来、亮堂起来",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "thank": {
+     "zh": "感谢、道谢致意",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "for": {
+     "zh": "为、因何事情",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "saving": {
+     "zh": "搭救、从洞中救出",
+     "pos": "v.",
+     "ipa": "/ˈseɪvɪŋ/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   }
+  },
+  {
+   "en": "The monkey smiled.",
+   "zh": "悟空微笑了一下。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指孙悟空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（孙悟空的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "smiled": {
+     "zh": "微笑、脸上露出笑意",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    }
+   }
+  },
+  {
+   "en": "The monk's eyes lit up. \"Wukong! Thank you for saving me!\"",
+   "zh": "“只要有我在，就不会让妖怪伤害你。”",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk's": {
+     "zh": "唐僧的（眼睛所属）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "eyes": {
+     "zh": "眼睛、抬眼看来",
+     "pos": "n.",
+     "ipa": "/aɪz/"
+    },
+    "lit": {
+     "zh": "亮、闪出喜色光芒",
+     "pos": "v.",
+     "ipa": "/lɪt/"
+    },
+    "up": {
+     "zh": "起来、亮堂起来",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "thank": {
+     "zh": "感谢、道谢致意",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "for": {
+     "zh": "为、因何事情",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "saving": {
+     "zh": "搭救、从洞中救出",
+     "pos": "v.",
+     "ipa": "/ˈseɪvɪŋ/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   }
+  },
+  {
+   "en": "\"As long as I'm protecting you, no demon will ever harm you.\"",
+   "zh": "“只要有我在，就不会让妖怪伤害你。”",
+   "words": {
+    "as": {
+     "zh": "像（as long as 只要）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "long": {
+     "zh": "长久、持续存在",
+     "pos": "adj.",
+     "ipa": "/lɔːŋ/"
+    },
+    "i'm": {
+     "zh": "我在（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "protecting": {
+     "zh": "保护、护送在身旁",
+     "pos": "v.",
+     "ipa": "/prəˈtektɪŋ/"
+    },
+    "you": {
+     "zh": "你（指唐僧）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "no": {
+     "zh": "没有、一概不允许",
+     "pos": "adj.",
+     "ipa": "/noʊ/"
+    },
+    "demon": {
+     "zh": "妖怪、成精的毒虫",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "will": {
+     "zh": "会、将要做出何事",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "ever": {
+     "zh": "永远、丝毫也不",
+     "pos": "adv.",
+     "ipa": "/ˈevər/"
+    },
+    "harm": {
+     "zh": "伤害、加害于人身",
+     "pos": "v.",
+     "ipa": "/hɑːrm/"
+    }
+   }
+  },
+  {
+   "en": "The Tang Monk shook his head.",
+   "zh": "唐僧摇摇头。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧称号前缀）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "shook": {
+     "zh": "摇头、表示不认同",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "his": {
+     "zh": "他的（唐僧自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "head": {
+     "zh": "头、脑袋部位",
+     "pos": "n.",
+     "ipa": "/hed/"
+    }
+   }
+  },
+  {
+   "en": "\"That woman didn't want to harm me—she wanted to marry me!\"",
+   "zh": "“那个女人并不想伤害我。",
+   "words": {
+    "that": {
+     "zh": "那个（女妖）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "didn't": {
+     "zh": "不（did not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdənt/"
+    },
+    "want": {
+     "zh": "想要、存心做何事",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "harm": {
+     "zh": "伤害、加害于人身",
+     "pos": "v.",
+     "ipa": "/hɑːrm/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "she": {
+     "zh": "她（指那女妖）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "wanted": {
+     "zh": "想、有意提要求",
+     "pos": "v.",
+     "ipa": "/ˈwɑːntɪd/"
+    },
+    "marry": {
+     "zh": "成亲、婚配嫁娶之事",
+     "pos": "v.",
+     "ipa": "/ˈmæri/"
+    }
+   }
+  },
+  {
+   "en": "\"That woman didn't want to harm me—she wanted to marry me!\"",
+   "zh": "她是想和我结婚！”唐僧叹了口气，",
+   "words": {
+    "that": {
+     "zh": "那个（女妖）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、女妖蝎子精",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "didn't": {
+     "zh": "不（did not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdənt/"
+    },
+    "want": {
+     "zh": "想要、存心做何事",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "harm": {
+     "zh": "伤害、加害于人身",
+     "pos": "v.",
+     "ipa": "/hɑːrm/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "she": {
+     "zh": "她（指那女妖）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "wanted": {
+     "zh": "想、有意提要求",
+     "pos": "v.",
+     "ipa": "/ˈwɑːntɪd/"
+    },
+    "marry": {
+     "zh": "成亲、婚配嫁娶之事",
+     "pos": "v.",
+     "ipa": "/ˈmæri/"
+    }
+   }
+  },
+  {
+   "en": "The monk sighed.",
+   "zh": "她是想和我结婚！”唐僧叹了口气，",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "僧人、法师（唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sighed": {
+     "zh": "叹气、长吁一口气",
+     "pos": "v.",
+     "ipa": "/saɪd/"
+    }
+   }
+  },
+  {
+   "en": "\"But I told her that I'm a Buddhist monk and I will never marry.",
+   "zh": "“我告诉她我是个和尚，永远不会结婚的。",
+   "words": {
+    "but": {
+     "zh": "可是、话锋一转",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "told": {
+     "zh": "告诉、当面回禀（tell 过去式）",
+     "pos": "v.",
+     "ipa": "/toʊld/"
+    },
+    "her": {
+     "zh": "她（宾格，指女妖）",
+     "pos": "pron.",
+     "ipa": "/hɜːr/"
+    },
+    "that": {
+     "zh": "那（引导从句的连接词）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，僧人）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "buddhist": {
+     "zh": "佛门的、出家修行的",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monk": {
+     "zh": "僧人、出家的和尚",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "and": {
+     "zh": "而且、另有一句",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "will": {
+     "zh": "会、将要做出何事",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "never": {
+     "zh": "绝不、永不可能",
+     "pos": "adv.",
+     "ipa": "/ˈnevər/"
+    },
+    "marry": {
+     "zh": "成亲、婚配嫁娶之事",
+     "pos": "v.",
+     "ipa": "/ˈmæri/"
+    }
+   }
+  },
+  {
+   "en": "My only goal is to reach the Western Paradise.\"",
+   "zh": "我唯一的目标就是去西天取经。”",
+   "words": {
+    "my": {
+     "zh": "我的（唐僧自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "only": {
+     "zh": "唯一的、别无他求",
+     "pos": "adj.",
+     "ipa": "/ˈoʊnli/"
+    },
+    "goal": {
+     "zh": "目标、此行的心愿",
+     "pos": "n.",
+     "ipa": "/ɡoʊl/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "reach": {
+     "zh": "到达、求取真经之地",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "the": {
+     "zh": "那（定冠词，指西天）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "western": {
+     "zh": "西方的、佛国所在",
+     "pos": "adj.",
+     "ipa": "/ˈwestərn/"
+    },
+    "paradise": {
+     "zh": "净土、西天极乐之地",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    }
+   }
+  }
+ ]
+}

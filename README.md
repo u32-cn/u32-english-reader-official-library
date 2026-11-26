@@ -1,0 +1,68 @@
+# 轻读官方资料库
+
+给 [轻读英语阅读器](https://u32-english-reader.u32.cn/) 用的官方资料库。目前收录《西游记》英文版 108 集逐句中英对照（7,669 句、69,911 条词释义），后续可持续加入其他作品。
+
+站点首页：<https://u32-english-reader-official-library.u32.cn/>
+
+<a href="docs/screenshot-home.jpg" target="_blank" rel="noopener"><img src="docs/screenshot-home.jpg" width="640" alt="资料库首页"></a>
+
+<a href="docs/screenshot.jpg" target="_blank" rel="noopener"><img src="docs/screenshot.jpg" width="640" alt="阅读器载入本资料库后的界面"></a>
+
+一行接入：在阅读器顶部点「载入」→「资料库管理」→ 添加 `https://u32-english-reader-official-library.u32.cn/library.json`。
+
+## 数据
+
+- 索引：`docs/library.json`（library v2 分层索引：根只存系列，系列/书各自存 `index.json`）
+- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`）
+- 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
+
+## 新增系列 / 书
+
+1. 在 `docs/library/` 下按 `<系列>/<书>/` 建子目录放文章 JSON（如 `docs/library/chinese-classics/new-book/ep001.json`）
+2. 新书：在该系列的 `index.json` 的 `books` 数组追加，并新建该书的 `index.json`；新系列：在 `docs/library.json` 的 `series` 追加并新建系列 `index.json`
+3. 文章的 `file` 写相对**所在书 `index.json`** 的路径（如 `ep001.json`）；随后运行 `python tools/validate_index.py --write` 回填数量并校验
+
+## 接入方式
+
+### 在线（推荐）
+
+阅读器默认库列表已内置本库地址，打开 `https://u32-english-reader.u32.cn/` 点「载入」即可见「轻读官方资料库」。若你之前移除过，可在「资料库管理」里重新添加上面的 URL。
+
+### 本地
+
+因浏览器禁止 `file://` fetch 本地 JSON，本地使用需起静态服务：
+
+```bash
+cd <本仓库>/docs && python -m http.server 8000
+```
+
+然后在阅读器「资料库管理」添加 `http://localhost:8000/library.json`。
+
+## 目录
+
+```
+docs/
+├── library.json                              根索引（library v2：只存系列）
+├── library/
+│   └── chinese-classics/
+│       ├── index.json                        系列索引（只存书）
+│       └── journey-to-the-west/
+│           ├── index.json                    书索引（只存文章）
+│           └── ep001.json … ep108.json       文章正文
+├── index.html                                站点首页
+├── llms.txt                                  AI 入口
+├── screenshot-home.jpg                       首页截图
+└── screenshot.jpg                            阅读器载入效果截图
+tools/
+└── validate_index.py                         索引校验 / 数量回填脚本
+```
+
+## 发布
+
+- 源站：GitHub Pages，`main` 分支 `/docs` 目录
+- 国内入口：`https://u32-english-reader-official-library.u32.cn/`（EdgeOne 回源 Pages，子域 = 仓库名）
+- 更新文章后 `git push` 即生效；如页面缓存未刷，提交 EdgeOne 缓存刷新任务
+
+## License
+
+MIT

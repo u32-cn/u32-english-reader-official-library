@@ -1,0 +1,4451 @@
+{
+ "title": "第九十三章 狮怪的问题",
+ "sentences": [
+  {
+   "en": "The elephant and the raptor stared at the lion.",
+   "zh": "象怪和大鹏怪盯着狮怪。",
+   "words": {
+    "the": {
+     "zh": "那个（指在场的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    },
+    "and": {
+     "zh": "和、以及（连接两名同伴）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    },
+    "stared": {
+     "zh": "盯着、瞪视（stare 的过去式）",
+     "pos": "v.",
+     "ipa": "/sterd/"
+    },
+    "at": {
+     "zh": "对着、朝（stare at 即盯着）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "\"Sun Wukong is alive inside you,\" said the raptor. \"Aren't you worried?\"",
+   "zh": "\"孙悟空在你肚子里活着呢。\"",
+   "words": {
+    "sun": {
+     "zh": "孙（悟空的姓，孙行者）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "还在（be 动词，表存活状态）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "alive": {
+     "zh": "活着的、没死在腹中的",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "inside": {
+     "zh": "在……里面（inside you 即腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指发问的大鹏怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    },
+    "aren't": {
+     "zh": "难道不（are not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/ɑːrnt/"
+    },
+    "worried": {
+     "zh": "担心的、心里发愁的",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːrid/"
+    }
+   }
+  },
+  {
+   "en": "\"Sun Wukong is alive inside you,\" said the raptor. \"Aren't you worried?\"",
+   "zh": "大鹏怪说，\"你不担心吗？\"",
+   "words": {
+    "sun": {
+     "zh": "孙（悟空的姓，孙行者）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "还在（be 动词，表存活状态）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "alive": {
+     "zh": "活着的、没死在腹中的",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "inside": {
+     "zh": "在……里面（inside you 即腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指发问的大鹏怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    },
+    "aren't": {
+     "zh": "难道不（are not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/ɑːrnt/"
+    },
+    "worried": {
+     "zh": "担心的、心里发愁的",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːrid/"
+    }
+   }
+  },
+  {
+   "en": "The lion sat down on his throne. \"Worried about what?\"",
+   "zh": "狮怪坐在自己的王座上。",
+   "words": {
+    "the": {
+     "zh": "那个（指落座的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "sat": {
+     "zh": "坐下、落座（sit 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "down": {
+     "zh": "下来（sit down 即坐下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "on": {
+     "zh": "在、坐上（on throne 王座上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "throne": {
+     "zh": "王座、妖怪的宝座",
+     "pos": "n.",
+     "ipa": "/θroʊn/"
+    },
+    "worried": {
+     "zh": "担心、发愁（be worried about 操心）",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːrid/"
+    },
+    "about": {
+     "zh": "为、对（worried about 即担心……）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "what": {
+     "zh": "什么、何事（疑问代词）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    }
+   }
+  },
+  {
+   "en": "The lion sat down on his throne. \"Worried about what?\"",
+   "zh": "\"担什么心？\"",
+   "words": {
+    "the": {
+     "zh": "那个（指落座的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "sat": {
+     "zh": "坐下、落座（sit 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "down": {
+     "zh": "下来（sit down 即坐下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "on": {
+     "zh": "在、坐上（on throne 王座上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "throne": {
+     "zh": "王座、妖怪的宝座",
+     "pos": "n.",
+     "ipa": "/θroʊn/"
+    },
+    "worried": {
+     "zh": "担心、发愁（be worried about 操心）",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːrid/"
+    },
+    "about": {
+     "zh": "为、对（worried about 即担心……）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "what": {
+     "zh": "什么、何事（疑问代词）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    }
+   }
+  },
+  {
+   "en": "\"Well,\" said the raptor.",
+   "zh": "\"怎么说呢。\"大鹏怪说，",
+   "words": {
+    "well": {
+     "zh": "这个、怎么说呢（开口铺垫的语气词）",
+     "pos": "int.",
+     "ipa": "/wel/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指接话的大鹏怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    }
+   }
+  },
+  {
+   "en": "\"The monkey is talking inside you. Doesn't that bother you?\"",
+   "zh": "\"孙悟空在你肚子里说话。",
+   "words": {
+    "the": {
+     "zh": "那只（指腹中说话的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "is": {
+     "zh": "正在（be 动词，后接进行式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "talking": {
+     "zh": "说话、念叨（talk 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "inside": {
+     "zh": "在……里面（inside you 即腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doesn't": {
+     "zh": "难道不（does not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "that": {
+     "zh": "那、那件事（指猴子说话）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "bother": {
+     "zh": "烦扰、搅得心里难受",
+     "pos": "v.",
+     "ipa": "/ˈbɑːðər/"
+    }
+   }
+  },
+  {
+   "en": "\"The monkey is talking inside you. Doesn't that bother you?\"",
+   "zh": "你不觉得难受吗？\"",
+   "words": {
+    "the": {
+     "zh": "那只（指腹中说话的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "is": {
+     "zh": "正在（be 动词，后接进行式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "talking": {
+     "zh": "说话、念叨（talk 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "inside": {
+     "zh": "在……里面（inside you 即腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doesn't": {
+     "zh": "难道不（does not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "that": {
+     "zh": "那、那件事（指猴子说话）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "bother": {
+     "zh": "烦扰、搅得心里难受",
+     "pos": "v.",
+     "ipa": "/ˈbɑːðər/"
+    }
+   }
+  },
+  {
+   "en": "\"Let him talk,\" said the lion defiantly. \"It doesn't bother me at all.\"",
+   "zh": "\"叫他说吧。\"狮怪不在乎地说，",
+   "words": {
+    "let": {
+     "zh": "任由、随（let him talk 随他说去）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "him": {
+     "zh": "他（指腹中的悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "talk": {
+     "zh": "说话、念叨个不停",
+     "pos": "v.",
+     "ipa": "/tɔːk/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指不服气的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "defiantly": {
+     "zh": "不服气地、满不在乎地",
+     "pos": "adv.",
+     "ipa": "/dɪˈfaɪəntli/"
+    },
+    "it": {
+     "zh": "它（指猴子说话这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "doesn't": {
+     "zh": "并不、一点不（does not 缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "bother": {
+     "zh": "烦扰、搅得心里难受",
+     "pos": "v.",
+     "ipa": "/ˈbɑːðər/"
+    },
+    "me": {
+     "zh": "我（狮怪自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "at": {
+     "zh": "（at all 固定搭配，根本）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "all": {
+     "zh": "全然、根本（at all 即压根）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    }
+   }
+  },
+  {
+   "en": "\"Let him talk,\" said the lion defiantly. \"It doesn't bother me at all.\"",
+   "zh": "\"我一点都不觉得难受。\"",
+   "words": {
+    "let": {
+     "zh": "任由、随（let him talk 随他说去）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "him": {
+     "zh": "他（指腹中的悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "talk": {
+     "zh": "说话、念叨个不停",
+     "pos": "v.",
+     "ipa": "/tɔːk/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指不服气的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "defiantly": {
+     "zh": "不服气地、满不在乎地",
+     "pos": "adv.",
+     "ipa": "/dɪˈfaɪəntli/"
+    },
+    "it": {
+     "zh": "它（指猴子说话这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "doesn't": {
+     "zh": "并不、一点不（does not 缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "bother": {
+     "zh": "烦扰、搅得心里难受",
+     "pos": "v.",
+     "ipa": "/ˈbɑːðər/"
+    },
+    "me": {
+     "zh": "我（狮怪自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "at": {
+     "zh": "（at all 固定搭配，根本）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "all": {
+     "zh": "全然、根本（at all 即压根）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    }
+   }
+  },
+  {
+   "en": "\"What shall I talk about?\" Wukong called. \"Who wants to hear a story?\"",
+   "zh": "\"说什么呢？\"悟空大喊，",
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，指话题）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "shall": {
+     "zh": "要、该（shall I 我该不该）",
+     "pos": "v.",
+     "ipa": "/ʃæl/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "talk": {
+     "zh": "说、讲（talk about 谈论）",
+     "pos": "v.",
+     "ipa": "/tɔːk/"
+    },
+    "about": {
+     "zh": "关于（talk about 即谈论）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "called": {
+     "zh": "大声喊道（call 的过去式）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "who": {
+     "zh": "谁（疑问代词，指想听的人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "wants": {
+     "zh": "想要、想听（want 三单现在式）",
+     "pos": "v.",
+     "ipa": "/wɑːnts/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "hear": {
+     "zh": "听、听上一段",
+     "pos": "v.",
+     "ipa": "/hɪr/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指那则故事）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "story": {
+     "zh": "故事、说一段段子",
+     "pos": "n.",
+     "ipa": "/ˈstɔːri/"
+    }
+   }
+  },
+  {
+   "en": "\"What shall I talk about?\" Wukong called. \"Who wants to hear a story?\"",
+   "zh": "\"有人想听故事吗？\"",
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，指话题）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "shall": {
+     "zh": "要、该（shall I 我该不该）",
+     "pos": "v.",
+     "ipa": "/ʃæl/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "talk": {
+     "zh": "说、讲（talk about 谈论）",
+     "pos": "v.",
+     "ipa": "/tɔːk/"
+    },
+    "about": {
+     "zh": "关于（talk about 即谈论）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "called": {
+     "zh": "大声喊道（call 的过去式）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "who": {
+     "zh": "谁（疑问代词，指想听的人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "wants": {
+     "zh": "想要、想听（want 三单现在式）",
+     "pos": "v.",
+     "ipa": "/wɑːnts/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "hear": {
+     "zh": "听、听上一段",
+     "pos": "v.",
+     "ipa": "/hɪr/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指那则故事）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "story": {
+     "zh": "故事、说一段段子",
+     "pos": "n.",
+     "ipa": "/ˈstɔːri/"
+    }
+   }
+  },
+  {
+   "en": "The elephant shook his head slowly.",
+   "zh": "象怪慢慢地摇了摇头。",
+   "words": {
+    "the": {
+     "zh": "那个（指摇头的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    },
+    "shook": {
+     "zh": "摇动、摇了摇（shake 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "his": {
+     "zh": "他的（指象怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "head": {
+     "zh": "头、脑袋（人的头部）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "slowly": {
+     "zh": "慢慢地、缓缓地摇头",
+     "pos": "adv.",
+     "ipa": "/ˈsloʊli/"
+    }
+   }
+  },
+  {
+   "en": "\"What if the monkey never stops talking? You'll never get any sleep.\"",
+   "zh": "\"孙悟空要是一直不停地说，怎么办？",
+   "words": {
+    "what": {
+     "zh": "怎么办（what if 万一……怎么办）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "if": {
+     "zh": "假如、要是（引出假设）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "the": {
+     "zh": "那只（指腹中念叨的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "never": {
+     "zh": "永不、总也不停下",
+     "pos": "adv.",
+     "ipa": "/ˈnevər/"
+    },
+    "stops": {
+     "zh": "停止、停下（stop 三单现在式）",
+     "pos": "v.",
+     "ipa": "/stɑːps/"
+    },
+    "talking": {
+     "zh": "说话、念叨个没完",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "you'll": {
+     "zh": "你将（you will 的缩写）",
+     "pos": "v.",
+     "ipa": "/juːl/"
+    },
+    "get": {
+     "zh": "得到、享到（get sleep 睡成觉）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "any": {
+     "zh": "一点、任何（any sleep 一点觉）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "sleep": {
+     "zh": "睡眠、夜里的歇息",
+     "pos": "n.",
+     "ipa": "/sliːp/"
+    }
+   }
+  },
+  {
+   "en": "\"What if the monkey never stops talking? You'll never get any sleep.\"",
+   "zh": "你会连觉都睡不好的。\"",
+   "words": {
+    "what": {
+     "zh": "怎么办（what if 万一……怎么办）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "if": {
+     "zh": "假如、要是（引出假设）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "the": {
+     "zh": "那只（指腹中念叨的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "never": {
+     "zh": "永不、总也不停下",
+     "pos": "adv.",
+     "ipa": "/ˈnevər/"
+    },
+    "stops": {
+     "zh": "停止、停下（stop 三单现在式）",
+     "pos": "v.",
+     "ipa": "/stɑːps/"
+    },
+    "talking": {
+     "zh": "说话、念叨个没完",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "you'll": {
+     "zh": "你将（you will 的缩写）",
+     "pos": "v.",
+     "ipa": "/juːl/"
+    },
+    "get": {
+     "zh": "得到、享到（get sleep 睡成觉）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "any": {
+     "zh": "一点、任何（any sleep 一点觉）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "sleep": {
+     "zh": "睡眠、夜里的歇息",
+     "pos": "n.",
+     "ipa": "/sliːp/"
+    }
+   }
+  },
+  {
+   "en": "\"Hmm,\" said the lion. \"That would be bad.\" He thought for a moment.",
+   "zh": "\"嗯。\"狮怪说，\"那可不好。\"",
+   "words": {
+    "hmm": {
+     "zh": "嗯（沉吟思索的鼻音）",
+     "pos": "int.",
+     "ipa": "/hʌm/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指沉吟的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "that": {
+     "zh": "那、那件事（指睡不成觉）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "would": {
+     "zh": "将会、恐怕会（would 表推测）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be": {
+     "zh": "是、成为（be bad 即不妙）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "bad": {
+     "zh": "糟糕的、不妙的处境",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "he": {
+     "zh": "他（指暗自盘算的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "thought": {
+     "zh": "思索、琢磨（think 的过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "for": {
+     "zh": "（for a moment 片刻之间）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "a": {
+     "zh": "一小（不定冠词，指那片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一小会儿工夫",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    }
+   }
+  },
+  {
+   "en": "\"Hmm,\" said the lion. \"That would be bad.\" He thought for a moment.",
+   "zh": "他想了一会儿。",
+   "words": {
+    "hmm": {
+     "zh": "嗯（沉吟思索的鼻音）",
+     "pos": "int.",
+     "ipa": "/hʌm/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指沉吟的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "that": {
+     "zh": "那、那件事（指睡不成觉）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "would": {
+     "zh": "将会、恐怕会（would 表推测）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be": {
+     "zh": "是、成为（be bad 即不妙）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "bad": {
+     "zh": "糟糕的、不妙的处境",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "he": {
+     "zh": "他（指暗自盘算的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "thought": {
+     "zh": "思索、琢磨（think 的过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "for": {
+     "zh": "（for a moment 片刻之间）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "a": {
+     "zh": "一小（不定冠词，指那片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一小会儿工夫",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    }
+   }
+  },
+  {
+   "en": "\"I know what to do. I'll stop eating.\"",
+   "zh": "\"我知道该怎么办了，我不吃饭了。\"",
+   "words": {
+    "i": {
+     "zh": "我（狮怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "know": {
+     "zh": "知道、想出（知道该怎么办）",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "what": {
+     "zh": "什么（what to do 即怎么办）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "do": {
+     "zh": "做、办理（应对的办法）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "i'll": {
+     "zh": "我就（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "stop": {
+     "zh": "停止、不再（stop eating 不吃）",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    },
+    "eating": {
+     "zh": "进食、张口吃饭（eat 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈiːtɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"What will that do?\" asked the elephant.",
+   "zh": "\"那能怎么样？\"象怪问。",
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，指用处）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "will": {
+     "zh": "将要、会（助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "that": {
+     "zh": "那、那样做（指代不吃饭）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "do": {
+     "zh": "起作用、管用（do 即见效）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "asked": {
+     "zh": "问道、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "the": {
+     "zh": "那个（指发问的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    }
+   }
+  },
+  {
+   "en": "\"Yes,\" said Wukong. \"What will that do?\"",
+   "zh": "\"对啊。\"悟空说，\"那能怎么样？\"",
+   "words": {
+    "yes": {
+     "zh": "对啊、正是如此（附和发问）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "what": {
+     "zh": "什么（疑问代词，指用处）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "will": {
+     "zh": "将要、会（助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "that": {
+     "zh": "那、那样做（指代不吃饭）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "do": {
+     "zh": "起作用、管用（do 即见效）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    }
+   }
+  },
+  {
+   "en": "\"If I don't eat, Wukong doesn't eat,\" said the lion. \"I'll make him starve.\"",
+   "zh": "\"我不吃饭的话，孙悟空也没有饭吃。\"",
+   "words": {
+    "if": {
+     "zh": "假如、要是（引出假设）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "i": {
+     "zh": "我（狮怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不、没有（do not 缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "eat": {
+     "zh": "进食、张口吃饭",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "doesn't": {
+     "zh": "也不（does not 缩写，同样不吃）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指出主意的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "i'll": {
+     "zh": "我要（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "make": {
+     "zh": "使得、弄得（make him 即使他）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "him": {
+     "zh": "他（指腹中悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "starve": {
+     "zh": "挨饿、活活饿死",
+     "pos": "v.",
+     "ipa": "/stɑːrv/"
+    }
+   }
+  },
+  {
+   "en": "\"If I don't eat, Wukong doesn't eat,\" said the lion. \"I'll make him starve.\"",
+   "zh": "狮怪说，\"我要饿死他。\"",
+   "words": {
+    "if": {
+     "zh": "假如、要是（引出假设）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "i": {
+     "zh": "我（狮怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不、没有（do not 缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "eat": {
+     "zh": "进食、张口吃饭",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "doesn't": {
+     "zh": "也不（does not 缩写，同样不吃）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指出主意的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "i'll": {
+     "zh": "我要（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "make": {
+     "zh": "使得、弄得（make him 即使他）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "him": {
+     "zh": "他（指腹中悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "starve": {
+     "zh": "挨饿、活活饿死",
+     "pos": "v.",
+     "ipa": "/stɑːrv/"
+    }
+   }
+  },
+  {
+   "en": "Wukong laughed. \"Nice try, lion!",
+   "zh": "悟空笑了。\"好办法，狮怪！",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "大笑、发笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "nice": {
+     "zh": "不错的、想得妙的（此处反讽）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "try": {
+     "zh": "尝试、计策（nice try 想得美）",
+     "pos": "n.",
+     "ipa": "/traɪ/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "But I'll just turn one of my hairs into a stove.",
+   "zh": "可是，我用我的一根毛就能变出火炉。",
+   "words": {
+    "but": {
+     "zh": "可是、不过（语意转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "i'll": {
+     "zh": "我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "just": {
+     "zh": "只、单单（just 即仅仅）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "turn": {
+     "zh": "变、化（turn into 变成）",
+     "pos": "v.",
+     "ipa": "/tɜːrn/"
+    },
+    "one": {
+     "zh": "一根（one of 其中一根）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "……当中（one of hairs 一根毛）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "my": {
+     "zh": "我的（指悟空自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "hairs": {
+     "zh": "汗毛、身上的毫毛（hair 复数）",
+     "pos": "n.",
+     "ipa": "/herz/"
+    },
+    "into": {
+     "zh": "成为、化作（turn into 变成）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "a": {
+     "zh": "一座（不定冠词，指那火炉）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "stove": {
+     "zh": "火炉、生火的炉灶",
+     "pos": "n.",
+     "ipa": "/stoʊv/"
+    }
+   }
+  },
+  {
+   "en": "I'll cook a nice meal in here!\"",
+   "zh": "我要在这里面做好吃的！\"",
+   "words": {
+    "i'll": {
+     "zh": "我要（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "cook": {
+     "zh": "做、烹煮（做出饭菜）",
+     "pos": "v.",
+     "ipa": "/kʊk/"
+    },
+    "a": {
+     "zh": "一顿（不定冠词，指那饭食）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "nice": {
+     "zh": "可口的、像样的饭菜",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "meal": {
+     "zh": "饭菜、一顿吃食",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "in": {
+     "zh": "在、里面（in here 此处里面）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "here": {
+     "zh": "这儿、此处（狮怪腹中）",
+     "pos": "adv.",
+     "ipa": "/hɪr/"
+    }
+   }
+  },
+  {
+   "en": "\"Oh dear.\" The raptor shook his head.",
+   "zh": "\"哦，天啊。\"大鹏怪摇了摇头。",
+   "words": {
+    "oh": {
+     "zh": "哦（惊叹出声的语气词）",
+     "pos": "int.",
+     "ipa": "/oʊ/"
+    },
+    "dear": {
+     "zh": "天啊、糟糕（oh dear 哎呀）",
+     "pos": "int.",
+     "ipa": "/dɪr/"
+    },
+    "the": {
+     "zh": "那个（指摇头的大鹏怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    },
+    "shook": {
+     "zh": "摇动、摇了摇（shake 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "his": {
+     "zh": "他的（指大鹏怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "head": {
+     "zh": "头、脑袋（人的头部）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    }
+   }
+  },
+  {
+   "en": "\"If that monkey fires up a stove, it will make you very hot.",
+   "zh": "\"如果那猴子点着了火炉，你也会很热的。",
+   "words": {
+    "if": {
+     "zh": "假如、要是（引出假设）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "that": {
+     "zh": "那只（指腹中的猴子）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "fires": {
+     "zh": "点燃、生起（fire up 生火）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪərz/"
+    },
+    "up": {
+     "zh": "起来（fire up 即生火）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "a": {
+     "zh": "一座（不定冠词，指火炉）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "stove": {
+     "zh": "火炉、生火的炉灶",
+     "pos": "n.",
+     "ipa": "/stoʊv/"
+    },
+    "it": {
+     "zh": "它（指生火这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "will": {
+     "zh": "将会、会（助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "make": {
+     "zh": "弄得、使得（make you 使你）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "very": {
+     "zh": "非常、十分（热得程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "hot": {
+     "zh": "热的、燥热难耐的",
+     "pos": "adj.",
+     "ipa": "/hɑːt/"
+    }
+   }
+  },
+  {
+   "en": "Plus it will create lots of smoke.",
+   "zh": "而且会冒出很多烟。",
+   "words": {
+    "plus": {
+     "zh": "而且、再加（语意递进）",
+     "pos": "conj.",
+     "ipa": "/plʌs/"
+    },
+    "it": {
+     "zh": "它（指生火这一回事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "will": {
+     "zh": "将会、会（助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "create": {
+     "zh": "产生、冒出（造出烟来）",
+     "pos": "v.",
+     "ipa": "/kriˈeɪt/"
+    },
+    "lots": {
+     "zh": "许多、大量（lots of 很多）",
+     "pos": "n.",
+     "ipa": "/lɑːts/"
+    },
+    "of": {
+     "zh": "……的（lots of 即许多）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "smoke": {
+     "zh": "烟、弥漫的烟雾",
+     "pos": "n.",
+     "ipa": "/smoʊk/"
+    }
+   }
+  },
+  {
+   "en": "The smoke will fill your head, and you'll never stop sneezing!\"",
+   "zh": "烟充满你的脑袋，你会不停地打喷嚏！\"",
+   "words": {
+    "the": {
+     "zh": "那团（指灌进头里的烟）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "smoke": {
+     "zh": "烟、弥漫的烟雾",
+     "pos": "n.",
+     "ipa": "/smoʊk/"
+    },
+    "will": {
+     "zh": "将会、会（助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "fill": {
+     "zh": "弥漫、灌满整个脑袋",
+     "pos": "v.",
+     "ipa": "/fɪl/"
+    },
+    "your": {
+     "zh": "你的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "head": {
+     "zh": "头、脑袋（人的头部）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "and": {
+     "zh": "而且、接着（语意递进）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "you'll": {
+     "zh": "你会（you will 的缩写）",
+     "pos": "v.",
+     "ipa": "/juːl/"
+    },
+    "never": {
+     "zh": "总也、永不停下来",
+     "pos": "adv.",
+     "ipa": "/ˈnevər/"
+    },
+    "stop": {
+     "zh": "停止、停下打喷嚏",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    },
+    "sneezing": {
+     "zh": "打喷嚏、连打个不停（sneeze 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsniːzɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "At last the lion was starting to look nervous.",
+   "zh": "这时，狮怪看起来有些不安了。",
+   "words": {
+    "at": {
+     "zh": "（at last 终于、到头来）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "last": {
+     "zh": "最后、终于（at last 到底）",
+     "pos": "n.",
+     "ipa": "/læst/"
+    },
+    "the": {
+     "zh": "那个（指坐不住的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "was": {
+     "zh": "开始变得（be 过去式，后接进行式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "starting": {
+     "zh": "开始、渐渐显出（start 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈstɑːrtɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "look": {
+     "zh": "显得、看起来像",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "nervous": {
+     "zh": "不安的、心里发慌的",
+     "pos": "adj.",
+     "ipa": "/ˈnɜːrvəs/"
+    }
+   }
+  },
+  {
+   "en": "\"That would be terrible,\" he said. \"I'd better cough out Wukong.\"",
+   "zh": "\"那会很可怕的。\"他说，",
+   "words": {
+    "that": {
+     "zh": "那、那样的处境（指烟呛喷嚏）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "would": {
+     "zh": "将会、恐怕会（would 表推测）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be": {
+     "zh": "是、成为（be terrible 即糟糕）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "terrible": {
+     "zh": "可怕的、糟糕透顶的滋味",
+     "pos": "adj.",
+     "ipa": "/ˈterəbəl/"
+    },
+    "he": {
+     "zh": "他（指打算驱悟空的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "i'd": {
+     "zh": "我最好（I had 缩写，I'd better）",
+     "pos": "v.",
+     "ipa": "/aɪd/"
+    },
+    "better": {
+     "zh": "最好、还是（had better 劝诫）",
+     "pos": "adv.",
+     "ipa": "/ˈbetər/"
+    },
+    "cough": {
+     "zh": "咳出、把人咳出来",
+     "pos": "v.",
+     "ipa": "/kɔːf/"
+    },
+    "out": {
+     "zh": "出来（cough out 即咳出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"That would be terrible,\" he said. \"I'd better cough out Wukong.\"",
+   "zh": "\"我要把孙悟空咳出来。\"",
+   "words": {
+    "that": {
+     "zh": "那、那样的处境（指烟呛喷嚏）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "would": {
+     "zh": "将会、恐怕会（would 表推测）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be": {
+     "zh": "是、成为（be terrible 即糟糕）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "terrible": {
+     "zh": "可怕的、糟糕透顶的滋味",
+     "pos": "adj.",
+     "ipa": "/ˈterəbəl/"
+    },
+    "he": {
+     "zh": "他（指打算驱悟空的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "i'd": {
+     "zh": "我最好（I had 缩写，I'd better）",
+     "pos": "v.",
+     "ipa": "/aɪd/"
+    },
+    "better": {
+     "zh": "最好、还是（had better 劝诫）",
+     "pos": "adv.",
+     "ipa": "/ˈbetər/"
+    },
+    "cough": {
+     "zh": "咳出、把人咳出来",
+     "pos": "v.",
+     "ipa": "/kɔːf/"
+    },
+    "out": {
+     "zh": "出来（cough out 即咳出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "The lion went to the middle of the room.",
+   "zh": "狮怪朝屋子中间走去。",
+   "words": {
+    "the": {
+     "zh": "那个（指起身的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "went": {
+     "zh": "走去、前往（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、往（走到某处）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "middle": {
+     "zh": "中间、屋子的当中",
+     "pos": "n.",
+     "ipa": "/ˈmɪdəl/"
+    },
+    "of": {
+     "zh": "……的（middle of room 屋中）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "room": {
+     "zh": "屋子、妖怪的房间",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    }
+   }
+  },
+  {
+   "en": "He bent over and coughed. \"Ahugh! Ahugh!\"",
+   "zh": "他弯腰咳嗽。\"咳咳！咳咳！\"",
+   "words": {
+    "he": {
+     "zh": "他（指咳嗽的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "bent": {
+     "zh": "俯身、弯腰（bend 的过去式）",
+     "pos": "v.",
+     "ipa": "/bent/"
+    },
+    "over": {
+     "zh": "向前弯（bent over 即俯下身）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "and": {
+     "zh": "然后、接着（连接弯腰与咳嗽）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "coughed": {
+     "zh": "咳嗽、咳出声（cough 过去式）",
+     "pos": "v.",
+     "ipa": "/kɔːft/"
+    },
+    "ahugh": {
+     "zh": "咳（用力咳嗽的拟声）",
+     "pos": "int.",
+     "ipa": "/əˈhjuː/"
+    }
+   }
+  },
+  {
+   "en": "Wukong laughed. \"I'm still in here!\"",
+   "zh": "悟空笑了。\"我还在这里面呢！\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "发笑、大笑出声（laugh 过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "i'm": {
+     "zh": "我还在（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "still": {
+     "zh": "仍旧、依然待在里面",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "in": {
+     "zh": "在、里面（in here 即此处）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "here": {
+     "zh": "这儿、此处（狮怪腹中）",
+     "pos": "adv.",
+     "ipa": "/hɪr/"
+    }
+   }
+  },
+  {
+   "en": "\"Ahugh! Ahugh!\" The lion coughed again.",
+   "zh": "\"咳咳！咳咳！\"狮怪又咳嗽起来。",
+   "words": {
+    "ahugh": {
+     "zh": "咳（用力咳嗽的拟声）",
+     "pos": "int.",
+     "ipa": "/əˈhjuː/"
+    },
+    "the": {
+     "zh": "那个（指又咳起来的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "coughed": {
+     "zh": "咳嗽、咳出声（cough 过去式）",
+     "pos": "v.",
+     "ipa": "/kɔːft/"
+    },
+    "again": {
+     "zh": "又、再咳上一次",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   }
+  },
+  {
+   "en": "But still Wukong stayed inside him.",
+   "zh": "可是，悟空还是在狮怪的肚子里面。",
+   "words": {
+    "but": {
+     "zh": "可是、然而（语意转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "still": {
+     "zh": "仍旧、照样没被咳出",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "stayed": {
+     "zh": "留在、待在里面（stay 过去式）",
+     "pos": "v.",
+     "ipa": "/steɪd/"
+    },
+    "inside": {
+     "zh": "在……里面（指狮怪腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "him": {
+     "zh": "他（指狮怪，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   }
+  },
+  {
+   "en": "\"I'm going to practice my fighting skills,\" announced the monkey.",
+   "zh": "\"我要练功夫了。\"悟空大声说。",
+   "words": {
+    "i'm": {
+     "zh": "我要（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "going": {
+     "zh": "打算、准备（be going to 将要）",
+     "pos": "v.",
+     "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "practice": {
+     "zh": "练习、演练一番",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪs/"
+    },
+    "my": {
+     "zh": "我的（指悟空自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "fighting": {
+     "zh": "打斗的、拳脚的（fighting skills 武艺）",
+     "pos": "adj.",
+     "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "skills": {
+     "zh": "本领、身上的功夫（skill 复数）",
+     "pos": "n.",
+     "ipa": "/skɪlz/"
+    },
+    "announced": {
+     "zh": "高声宣告、宣称（announce 过去式）",
+     "pos": "v.",
+     "ipa": "/əˈnaʊnst/"
+    },
+    "the": {
+     "zh": "那只（指放话的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "Boomph! Pow! Boomph! Pow! Wukong punched and kicked inside the lion.",
+   "zh": "嘣！砰！嘣！砰！",
+   "words": {
+    "boomph": {
+     "zh": "嘣（拳脚击中的闷响拟声）",
+     "pos": "int.",
+     "ipa": "/buːmf/"
+    },
+    "pow": {
+     "zh": "砰（击打落下的拟声）",
+     "pos": "int.",
+     "ipa": "/paʊ/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "punched": {
+     "zh": "拳打、出拳挥击（punch 过去式）",
+     "pos": "v.",
+     "ipa": "/pʌntʃt/"
+    },
+    "and": {
+     "zh": "接着、又（连接拳打与脚踢）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "kicked": {
+     "zh": "脚踢、抬脚踹踢（kick 过去式）",
+     "pos": "v.",
+     "ipa": "/kɪkt/"
+    },
+    "inside": {
+     "zh": "在……里面（指狮怪腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "the": {
+     "zh": "那个（指挨打的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "Boomph! Pow! Boomph! Pow! Wukong punched and kicked inside the lion.",
+   "zh": "悟空在狮怪肚子里拳打脚踢。",
+   "words": {
+    "boomph": {
+     "zh": "嘣（拳脚击中的闷响拟声）",
+     "pos": "int.",
+     "ipa": "/buːmf/"
+    },
+    "pow": {
+     "zh": "砰（击打落下的拟声）",
+     "pos": "int.",
+     "ipa": "/paʊ/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "punched": {
+     "zh": "拳打、出拳挥击（punch 过去式）",
+     "pos": "v.",
+     "ipa": "/pʌntʃt/"
+    },
+    "and": {
+     "zh": "接着、又（连接拳打与脚踢）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "kicked": {
+     "zh": "脚踢、抬脚踹踢（kick 过去式）",
+     "pos": "v.",
+     "ipa": "/kɪkt/"
+    },
+    "inside": {
+     "zh": "在……里面（指狮怪腹中）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "the": {
+     "zh": "那个（指挨打的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "The lion fell to his knees.",
+   "zh": "狮怪跪下了。\"啊！\"他呻吟起来。",
+   "words": {
+    "the": {
+     "zh": "那个（指痛得跪倒的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "fell": {
+     "zh": "跪倒、栽倒在地（fall 过去式）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "to": {
+     "zh": "到、落至（to knees 跪到膝前）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "knees": {
+     "zh": "膝盖、双膝（knee 的复数）",
+     "pos": "n.",
+     "ipa": "/niːz/"
+    }
+   }
+  },
+  {
+   "en": "\"Ohh!\" he moaned. \"It hurts! It hurts! Wukong, please stop!\"",
+   "zh": "狮怪跪下了。\"啊！\"他呻吟起来。",
+   "words": {
+    "ohh": {
+     "zh": "啊（疼痛难忍的痛呼声）",
+     "pos": "int.",
+     "ipa": "/oʊ/"
+    },
+    "he": {
+     "zh": "他（指呻吟的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "moaned": {
+     "zh": "呻吟、哀哼出声（moan 过去式）",
+     "pos": "v.",
+     "ipa": "/moʊnd/"
+    },
+    "it": {
+     "zh": "它（指身上传来的痛感）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "hurts": {
+     "zh": "疼、难受（hurt 三单现在式）",
+     "pos": "v.",
+     "ipa": "/hɜːrts/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "please": {
+     "zh": "求你、拜托（please 恳求）",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "stop": {
+     "zh": "住手、快些停下",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    }
+   }
+  },
+  {
+   "en": "\"Ohh!\" he moaned. \"It hurts! It hurts! Wukong, please stop!\"",
+   "zh": "\"好疼！好疼！孙悟空，别打了！\"",
+   "words": {
+    "ohh": {
+     "zh": "啊（疼痛难忍的痛呼声）",
+     "pos": "int.",
+     "ipa": "/oʊ/"
+    },
+    "he": {
+     "zh": "他（指呻吟的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "moaned": {
+     "zh": "呻吟、哀哼出声（moan 过去式）",
+     "pos": "v.",
+     "ipa": "/moʊnd/"
+    },
+    "it": {
+     "zh": "它（指身上传来的痛感）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "hurts": {
+     "zh": "疼、难受（hurt 三单现在式）",
+     "pos": "v.",
+     "ipa": "/hɜːrts/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "please": {
+     "zh": "求你、拜托（please 恳求）",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "stop": {
+     "zh": "住手、快些停下",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    }
+   }
+  },
+  {
+   "en": "\"Let's make a deal,\" said Wukong.",
+   "zh": "\"我们做个交易吧。\"悟空说。",
+   "words": {
+    "let's": {
+     "zh": "让我们（let us 缩写，提议讲条件）",
+     "pos": "v.",
+     "ipa": "/lets/"
+    },
+    "make": {
+     "zh": "谈成、定下（make a deal 达成交易）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "a": {
+     "zh": "一桩（不定冠词，指那笔交易）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "deal": {
+     "zh": "协议、双方成交的条件",
+     "pos": "n.",
+     "ipa": "/diːl/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"I'll come out if you promise to let us cross the mountain safely.\"",
+   "zh": "\"你如果答应让我们平安地过山，我就出去。\"",
+   "words": {
+    "i'll": {
+     "zh": "我就（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "come": {
+     "zh": "出来、脱身（come out 出来）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "if": {
+     "zh": "如果、假如（引出条件）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "you": {
+     "zh": "你（指答话的狮怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "promise": {
+     "zh": "答应、许下这个承诺",
+     "pos": "v.",
+     "ipa": "/ˈprɑːmɪs/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "let": {
+     "zh": "让、准许（let us 放行）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "us": {
+     "zh": "我们（师徒一行人，宾格）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "cross": {
+     "zh": "翻过、越过（cross mountain 过山）",
+     "pos": "v.",
+     "ipa": "/krɔːs/"
+    },
+    "the": {
+     "zh": "那座（特指眼前的大山）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "mountain": {
+     "zh": "山、妖怪盘踞的山头",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    },
+    "safely": {
+     "zh": "平安地、顺当无险地通过",
+     "pos": "adv.",
+     "ipa": "/ˈseɪfli/"
+    }
+   }
+  },
+  {
+   "en": "The lion looked up at the raptor and the elephant. They both nodded.",
+   "zh": "狮怪抬头看大鹏怪和象怪。",
+   "words": {
+    "the": {
+     "zh": "那个（指环顾同伴的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "looked": {
+     "zh": "抬头望去（look up 抬头看）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "up": {
+     "zh": "向上、抬头（look up 即仰望）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "at": {
+     "zh": "对着、朝（看向两名同伴）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    },
+    "and": {
+     "zh": "和、以及（连接两名同伴）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    },
+    "they": {
+     "zh": "他们（两名同伴，主格）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "both": {
+     "zh": "两人都、双方一起",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "nodded": {
+     "zh": "点头、点头应允（nod 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈnɑːdɪd/"
+    }
+   }
+  },
+  {
+   "en": "\"We promise.\" The lion moaned again.",
+   "zh": "\"我答应你。\"狮怪又呻吟起来。",
+   "words": {
+    "we": {
+     "zh": "我们（妖怪一方开口自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "promise": {
+     "zh": "答应、保证照此办理",
+     "pos": "v.",
+     "ipa": "/ˈprɑːmɪs/"
+    },
+    "the": {
+     "zh": "那个（指应声的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "moaned": {
+     "zh": "呻吟、哀哼出声（moan 过去式）",
+     "pos": "v.",
+     "ipa": "/moʊnd/"
+    },
+    "again": {
+     "zh": "又、再次呻吟起来",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   }
+  },
+  {
+   "en": "\"Okay then,\" said Wukong. \"I'm coming out.\"",
+   "zh": "\"那好吧。\"悟空说，\"我出去了。\"",
+   "words": {
+    "okay": {
+     "zh": "好吧、行吧（应允的语气）",
+     "pos": "int.",
+     "ipa": "/ˌoʊˈkeɪ/"
+    },
+    "then": {
+     "zh": "那么、既然如此",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "i'm": {
+     "zh": "我这就（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "出来、往外走（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    }
+   }
+  },
+  {
+   "en": "Wukong started the climb up the lion's throat.",
+   "zh": "悟空开始沿着狮怪的嗓子往上爬。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "started": {
+     "zh": "开始、动身攀爬（start 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈstɑːrtɪd/"
+    },
+    "the": {
+     "zh": "那趟（特指往上的攀爬）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "climb": {
+     "zh": "攀登、一路往上爬",
+     "pos": "n.",
+     "ipa": "/klaɪm/"
+    },
+    "up": {
+     "zh": "向上、顺着（up throat 往上）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "lion's": {
+     "zh": "狮怪的（名词所有格，狮怪的）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪənz/"
+    },
+    "throat": {
+     "zh": "喉咙、嗓子这条通道",
+     "pos": "n.",
+     "ipa": "/θroʊt/"
+    }
+   }
+  },
+  {
+   "en": "Just as he reached the lion's mouth, Wukong heard whispering.",
+   "zh": "当他快要爬到嘴巴里时，",
+   "words": {
+    "just": {
+     "zh": "正、刚（just as 正当其时）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "as": {
+     "zh": "正当、这时（as 表两事同时）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "he": {
+     "zh": "他（指往外爬的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "reached": {
+     "zh": "爬到、抵达（reach 过去式）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "the": {
+     "zh": "那张（指狮怪的嘴巴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion's": {
+     "zh": "狮怪的（名词所有格，狮怪的）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪənz/"
+    },
+    "mouth": {
+     "zh": "嘴巴、口腔的开口处",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "whispering": {
+     "zh": "低语、耳边的窃窃私语",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "Just as he reached the lion's mouth, Wukong heard whispering.",
+   "zh": "他听到了妖怪们的对话。",
+   "words": {
+    "just": {
+     "zh": "正、刚（just as 正当其时）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "as": {
+     "zh": "正当、这时（as 表两事同时）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "he": {
+     "zh": "他（指往外爬的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "reached": {
+     "zh": "爬到、抵达（reach 过去式）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "the": {
+     "zh": "那张（指狮怪的嘴巴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion's": {
+     "zh": "狮怪的（名词所有格，狮怪的）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪənz/"
+    },
+    "mouth": {
+     "zh": "嘴巴、口腔的开口处",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "whispering": {
+     "zh": "低语、耳边的窃窃私语",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"Lion, I have a plan,\" whispered the elephant.",
+   "zh": "\"我有个计划。\"象怪小声说，",
+   "words": {
+    "lion": {
+     "zh": "狮怪（被唤作同伴的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "i": {
+     "zh": "我（象怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "有、想出（have a plan 有主意）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一条（不定冠词，指那计策）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "plan": {
+     "zh": "计策、暗地里的盘算",
+     "pos": "n.",
+     "ipa": "/plæn/"
+    },
+    "whispered": {
+     "zh": "低声说、凑耳耳语（whisper 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "the": {
+     "zh": "那个（指出主意的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    }
+   }
+  },
+  {
+   "en": "\"When Wukong tries to come out of your mouth, bite him.\"",
+   "zh": "\"孙悟空到你嘴里时，你就咬他。\"",
+   "words": {
+    "when": {
+     "zh": "当……之时（悟空出来的时候）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "tries": {
+     "zh": "试图、设法（try 三单现在式）",
+     "pos": "v.",
+     "ipa": "/traɪz/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "come": {
+     "zh": "出来、脱身（come out 出来）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of mouth 从嘴里）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "your": {
+     "zh": "你的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "mouth": {
+     "zh": "嘴巴、口腔的开口处",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "bite": {
+     "zh": "咬、下口咬住来人",
+     "pos": "v.",
+     "ipa": "/baɪt/"
+    },
+    "him": {
+     "zh": "他（指腹中悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   }
+  },
+  {
+   "en": "\"I don't know . . . ,\" whispered the lion.",
+   "zh": "\"我不知道……\"狮怪小声说，",
+   "words": {
+    "i": {
+     "zh": "我（狮怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不、拿不准（do not 缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "know": {
+     "zh": "知道、心里拿得准",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "whispered": {
+     "zh": "低声说、凑耳耳语（whisper 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "the": {
+     "zh": "那个（指犹豫的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "\"Wukong is very strong. My belly still hurts.\"",
+   "zh": "\"孙悟空太厉害了，我的肚子还疼呢。\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "实在是（be 动词，表评价）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "very": {
+     "zh": "非常、十分（厉害的程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "strong": {
+     "zh": "厉害的、难以对付的对手",
+     "pos": "adj.",
+     "ipa": "/strɔːŋ/"
+    },
+    "my": {
+     "zh": "我的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "belly": {
+     "zh": "肚子、被踢打的腹中",
+     "pos": "n.",
+     "ipa": "/ˈbeli/"
+    },
+    "still": {
+     "zh": "仍旧、还在隐隐作痛",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "hurts": {
+     "zh": "疼、难受（hurt 三单现在式）",
+     "pos": "v.",
+     "ipa": "/hɜːrts/"
+    }
+   }
+  },
+  {
+   "en": "\"Chomp him quickly, before he can fight back,\" whispered the elephant.",
+   "zh": "\"他反击前，你快速嚼了他。\"象怪小声说。",
+   "words": {
+    "chomp": {
+     "zh": "大口嚼、狠狠咬碎来人",
+     "pos": "v.",
+     "ipa": "/tʃɑːmp/"
+    },
+    "him": {
+     "zh": "他（指腹中悟空，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "quickly": {
+     "zh": "迅速地、赶紧下口",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "before": {
+     "zh": "在……之前（趁尚未还手）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔːr/"
+    },
+    "he": {
+     "zh": "他（指腹中的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "can": {
+     "zh": "能够、来得及（还手之前）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "fight": {
+     "zh": "还手、打斗反击回去",
+     "pos": "v.",
+     "ipa": "/faɪt/"
+    },
+    "back": {
+     "zh": "回去（fight back 即反击）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "whispered": {
+     "zh": "低声说、凑耳耳语（whisper 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "the": {
+     "zh": "那个（指出主意的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    }
+   }
+  },
+  {
+   "en": "\"Okay,\" said the lion.",
+   "zh": "\"知道了。\"狮怪说。",
+   "words": {
+    "okay": {
+     "zh": "好吧、知道了（应声答应）",
+     "pos": "int.",
+     "ipa": "/ˌoʊˈkeɪ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指应声的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    }
+   }
+  },
+  {
+   "en": "\"Those dumb demons,\" thought Wukong.",
+   "zh": "\"这些妖怪真蠢。\"悟空想，",
+   "words": {
+    "those": {
+     "zh": "那些（指腹中议论的几名妖怪）",
+     "pos": "pron.",
+     "ipa": "/ðoʊz/"
+    },
+    "dumb": {
+     "zh": "蠢笨的、没脑子的家伙",
+     "pos": "adj.",
+     "ipa": "/dʌm/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    },
+    "thought": {
+     "zh": "心想、暗自思忖（think 过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"Don't they realize I can hear them?\" He pulled out his iron bar.",
+   "zh": "\"难道他们不知道我听得见他们说话吗？\"",
+   "words": {
+    "don't": {
+     "zh": "难道不（do not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "they": {
+     "zh": "他们（指腹中议论的妖怪）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "realize": {
+     "zh": "意识到、想明白（知道实情）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "能够、可以（听得见）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "hear": {
+     "zh": "听见、听到他们说话",
+     "pos": "v.",
+     "ipa": "/hɪr/"
+    },
+    "them": {
+     "zh": "他们（几名妖怪，宾格）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "he": {
+     "zh": "他（指准备动手的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "pulled": {
+     "zh": "抽出、掏出（pull out 拔出）",
+     "pos": "v.",
+     "ipa": "/pʊld/"
+    },
+    "out": {
+     "zh": "出来（pull out 即抽出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "his": {
+     "zh": "他的（指悟空自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "iron": {
+     "zh": "铁的、铁制的（iron bar 金箍棒）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棒、棍（悟空的金箍棒兵器）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   }
+  },
+  {
+   "en": "\"Don't they realize I can hear them?\" He pulled out his iron bar.",
+   "zh": "他抽出了金箍棒。",
+   "words": {
+    "don't": {
+     "zh": "难道不（do not 缩写，反问）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "they": {
+     "zh": "他们（指腹中议论的妖怪）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "realize": {
+     "zh": "意识到、想明白（知道实情）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "能够、可以（听得见）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "hear": {
+     "zh": "听见、听到他们说话",
+     "pos": "v.",
+     "ipa": "/hɪr/"
+    },
+    "them": {
+     "zh": "他们（几名妖怪，宾格）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "he": {
+     "zh": "他（指准备动手的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "pulled": {
+     "zh": "抽出、掏出（pull out 拔出）",
+     "pos": "v.",
+     "ipa": "/pʊld/"
+    },
+    "out": {
+     "zh": "出来（pull out 即抽出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "his": {
+     "zh": "他的（指悟空自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "iron": {
+     "zh": "铁的、铁制的（iron bar 金箍棒）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棒、棍（悟空的金箍棒兵器）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   }
+  },
+  {
+   "en": "\"Shall I come out now?\" asked the monkey.",
+   "zh": "\"我现在可以出去吗？\"悟空问。",
+   "words": {
+    "shall": {
+     "zh": "可以、该不该（shall I 征询）",
+     "pos": "v.",
+     "ipa": "/ʃæl/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "come": {
+     "zh": "出来、脱身离开腹中",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "now": {
+     "zh": "现在、眼下这个时候",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "asked": {
+     "zh": "问道、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "the": {
+     "zh": "那只（指发问的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   }
+  },
+  {
+   "en": "\"Um, yes,\" said the lion. Wukong heard the three demons snickering.",
+   "zh": "\"嗯，好。\"狮怪说。",
+   "words": {
+    "um": {
+     "zh": "嗯（迟疑含糊的鼻音）",
+     "pos": "int.",
+     "ipa": "/ʌm/"
+    },
+    "yes": {
+     "zh": "好、好吧（应声应允）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指应声的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "three": {
+     "zh": "三个、三名（数词妖怪）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    },
+    "snickering": {
+     "zh": "窃笑、捂着嘴偷笑（snicker 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsnɪkərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"Um, yes,\" said the lion. Wukong heard the three demons snickering.",
+   "zh": "悟空听见三个妖怪咯咯笑的声音。",
+   "words": {
+    "um": {
+     "zh": "嗯（迟疑含糊的鼻音）",
+     "pos": "int.",
+     "ipa": "/ʌm/"
+    },
+    "yes": {
+     "zh": "好、好吧（应声应允）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指应声的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "three": {
+     "zh": "三个、三名（数词妖怪）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    },
+    "snickering": {
+     "zh": "窃笑、捂着嘴偷笑（snicker 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsnɪkərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"Okay,\" said Wukong. \"I'm coming out.\" He held out the iron bar.",
+   "zh": "\"知道了。\"悟空说，\"我出去了。\"",
+   "words": {
+    "okay": {
+     "zh": "知道了、行吧（下定了决心）",
+     "pos": "int.",
+     "ipa": "/ˌoʊˈkeɪ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "i'm": {
+     "zh": "我这就（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "出来、往外走（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "he": {
+     "zh": "他（指准备出手的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "held": {
+     "zh": "伸出、递出（hold out 伸出）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "the": {
+     "zh": "那根（指金箍棒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "iron": {
+     "zh": "铁的、铁制的（iron bar 金箍棒）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棒、棍（悟空的金箍棒兵器）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   }
+  },
+  {
+   "en": "\"Okay,\" said Wukong. \"I'm coming out.\" He held out the iron bar.",
+   "zh": "他伸出金箍棒。",
+   "words": {
+    "okay": {
+     "zh": "知道了、行吧（下定了决心）",
+     "pos": "int.",
+     "ipa": "/ˌoʊˈkeɪ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "i'm": {
+     "zh": "我这就（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "出来、往外走（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "he": {
+     "zh": "他（指准备出手的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "held": {
+     "zh": "伸出、递出（hold out 伸出）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "the": {
+     "zh": "那根（指金箍棒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "iron": {
+     "zh": "铁的、铁制的（iron bar 金箍棒）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棒、棍（悟空的金箍棒兵器）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   }
+  },
+  {
+   "en": "The lion bit down hard on the bar.",
+   "zh": "狮怪用力咬了一口金箍棒。",
+   "words": {
+    "the": {
+     "zh": "那个（指下口咬棒的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "bit": {
+     "zh": "咬、下口啃住（bite 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪt/"
+    },
+    "down": {
+     "zh": "下去（bit down 狠狠咬下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "hard": {
+     "zh": "用力地、狠劲地咬下去",
+     "pos": "adv.",
+     "ipa": "/hɑːrd/"
+    },
+    "on": {
+     "zh": "对着、在（on bar 即棒上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "bar": {
+     "zh": "棒、棍（悟空的金箍棒兵器）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   }
+  },
+  {
+   "en": "Crack! A tooth shattered into tiny pieces.",
+   "zh": "咔！一颗牙碎了。",
+   "words": {
+    "crack": {
+     "zh": "咔（牙齿崩裂的脆响拟声）",
+     "pos": "int.",
+     "ipa": "/kræk/"
+    },
+    "a": {
+     "zh": "一颗（不定冠词，指那颗牙）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "tooth": {
+     "zh": "牙齿、嘴里的牙",
+     "pos": "n.",
+     "ipa": "/tuːθ/"
+    },
+    "shattered": {
+     "zh": "崩碎、碎裂成渣（shatter 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈʃætərd/"
+    },
+    "into": {
+     "zh": "成、化作（into pieces 成碎片）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "tiny": {
+     "zh": "细小的、细碎的碎块",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "pieces": {
+     "zh": "碎片、崩落的碎渣（piece 复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːsɪz/"
+    }
+   }
+  },
+  {
+   "en": "\"Ow! Ow! Ow!\" the lion howled in pain. Tears streamed down his face.",
+   "zh": "\"哎呀！哎呀！哎呀！\"狮怪疼得大叫。",
+   "words": {
+    "ow": {
+     "zh": "哎哟（牙齿疼痛的呼叫声）",
+     "pos": "int.",
+     "ipa": "/aʊ/"
+    },
+    "the": {
+     "zh": "那个（指痛嚎的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "howled": {
+     "zh": "嚎叫、痛嚎出声（howl 过去式）",
+     "pos": "v.",
+     "ipa": "/haʊld/"
+    },
+    "in": {
+     "zh": "因、在（in pain 即忍痛）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "pain": {
+     "zh": "疼痛、一阵剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    },
+    "tears": {
+     "zh": "眼泪、眼角的泪珠（tear 复数）",
+     "pos": "n.",
+     "ipa": "/tɪrz/"
+    },
+    "streamed": {
+     "zh": "流淌、成串地落下（stream 过去式）",
+     "pos": "v.",
+     "ipa": "/striːmd/"
+    },
+    "down": {
+     "zh": "往下、顺着脸颊淌下",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "face": {
+     "zh": "脸、脸面（人的面部）",
+     "pos": "n.",
+     "ipa": "/feɪs/"
+    }
+   }
+  },
+  {
+   "en": "\"Ow! Ow! Ow!\" the lion howled in pain. Tears streamed down his face.",
+   "zh": "泪水从他的脸上流下来。",
+   "words": {
+    "ow": {
+     "zh": "哎哟（牙齿疼痛的呼叫声）",
+     "pos": "int.",
+     "ipa": "/aʊ/"
+    },
+    "the": {
+     "zh": "那个（指痛嚎的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "howled": {
+     "zh": "嚎叫、痛嚎出声（howl 过去式）",
+     "pos": "v.",
+     "ipa": "/haʊld/"
+    },
+    "in": {
+     "zh": "因、在（in pain 即忍痛）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "pain": {
+     "zh": "疼痛、一阵剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    },
+    "tears": {
+     "zh": "眼泪、眼角的泪珠（tear 复数）",
+     "pos": "n.",
+     "ipa": "/tɪrz/"
+    },
+    "streamed": {
+     "zh": "流淌、成串地落下（stream 过去式）",
+     "pos": "v.",
+     "ipa": "/striːmd/"
+    },
+    "down": {
+     "zh": "往下、顺着脸颊淌下",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "face": {
+     "zh": "脸、脸面（人的面部）",
+     "pos": "n.",
+     "ipa": "/feɪs/"
+    }
+   }
+  },
+  {
+   "en": "He rolled around on the floor, holding his paws over his mouth.",
+   "zh": "他用两只爪子捂着嘴，在地上打滚。",
+   "words": {
+    "he": {
+     "zh": "他（指满地打滚的狮怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "rolled": {
+     "zh": "翻滚、疼得打滚（roll 过去式）",
+     "pos": "v.",
+     "ipa": "/roʊld/"
+    },
+    "around": {
+     "zh": "翻滚转圈（roll around 打滚）",
+     "pos": "adv.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "on": {
+     "zh": "在、到（on floor 即地上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "the": {
+     "zh": "那块（指洞中的地面）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "floor": {
+     "zh": "地面、脚下的地板",
+     "pos": "n.",
+     "ipa": "/flɔːr/"
+    },
+    "holding": {
+     "zh": "捂着、按住（hold 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈhoʊldɪŋ/"
+    },
+    "his": {
+     "zh": "他的（指狮怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "paws": {
+     "zh": "爪子、兽类的脚爪（paw 复数）",
+     "pos": "n.",
+     "ipa": "/pɔːz/"
+    },
+    "over": {
+     "zh": "盖住、罩在（over mouth 捂住嘴）",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "mouth": {
+     "zh": "嘴巴、受伤的口腔",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    }
+   }
+  },
+  {
+   "en": "\"You villains!\" Wukong shouted. \"I heard you whispering!\"",
+   "zh": "\"你们这些妖怪！\"悟空大喊，",
+   "words": {
+    "you": {
+     "zh": "你们（指在场的三名妖怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "villains": {
+     "zh": "坏蛋、作恶的恶徒（villain 复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlənz/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "shouted": {
+     "zh": "大声呵斥、怒声喊叫（shout 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "whispering": {
+     "zh": "窃窃私语、背后嘀咕的话",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"You villains!\" Wukong shouted. \"I heard you whispering!\"",
+   "zh": "\"你们说的，我都听到了！\"",
+   "words": {
+    "you": {
+     "zh": "你们（指在场的三名妖怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "villains": {
+     "zh": "坏蛋、作恶的恶徒（villain 复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlənz/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "shouted": {
+     "zh": "大声呵斥、怒声喊叫（shout 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    },
+    "i": {
+     "zh": "我（悟空开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "whispering": {
+     "zh": "窃窃私语、背后嘀咕的话",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"I'm sorry.\" The lion was still crying.",
+   "zh": "\"对不起。\"狮怪还在哭。",
+   "words": {
+    "i'm": {
+     "zh": "我很（I am 的缩写，表歉意）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉的、低头赔不是的",
+     "pos": "adj.",
+     "ipa": "/ˈsɑːri/"
+    },
+    "the": {
+     "zh": "那个（指哭嚎的狮怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion": {
+     "zh": "狮怪（被盯着的狮子妖）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪən/"
+    },
+    "was": {
+     "zh": "还在（be 动词过去式，后接进行式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "still": {
+     "zh": "仍旧、依然哭个不停",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "crying": {
+     "zh": "哭、淌泪哀嚎（cry 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkraɪɪŋ/"
+    }
+   }
+  },
+  {
+   "en": "\"I won't try to bite you again. Please don't hurt me anymore.\"",
+   "zh": "\"我再也不咬你了。",
+   "words": {
+    "i": {
+     "zh": "我（求饶的狮怪自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会、再也不（will not 缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "try": {
+     "zh": "试图、打算再下手",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "bite": {
+     "zh": "咬、下口咬来人",
+     "pos": "v.",
+     "ipa": "/baɪt/"
+    },
+    "you": {
+     "zh": "你（指腹中的悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "again": {
+     "zh": "再、又来这么一回",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "please": {
+     "zh": "求你、拜托（please 恳求）",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "don't": {
+     "zh": "别、不要（do not 缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "hurt": {
+     "zh": "伤害、再下手惩治我",
+     "pos": "v.",
+     "ipa": "/hɜːrt/"
+    },
+    "me": {
+     "zh": "我（狮怪自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "anymore": {
+     "zh": "再、再也（not anymore 不再）",
+     "pos": "adv.",
+     "ipa": "/ˌeniˈmɔːr/"
+    }
+   }
+  },
+  {
+   "en": "\"I won't try to bite you again. Please don't hurt me anymore.\"",
+   "zh": "求你别再伤害我了。\"",
+   "words": {
+    "i": {
+     "zh": "我（求饶的狮怪自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会、再也不（will not 缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "try": {
+     "zh": "试图、打算再下手",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "to": {
+     "zh": "去、来（不定式的符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "bite": {
+     "zh": "咬、下口咬来人",
+     "pos": "v.",
+     "ipa": "/baɪt/"
+    },
+    "you": {
+     "zh": "你（指腹中的悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "again": {
+     "zh": "再、又来这么一回",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "please": {
+     "zh": "求你、拜托（please 恳求）",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "don't": {
+     "zh": "别、不要（do not 缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "hurt": {
+     "zh": "伤害、再下手惩治我",
+     "pos": "v.",
+     "ipa": "/hɜːrt/"
+    },
+    "me": {
+     "zh": "我（狮怪自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "anymore": {
+     "zh": "再、再也（not anymore 不再）",
+     "pos": "adv.",
+     "ipa": "/ˌeniˈmɔːr/"
+    }
+   }
+  },
+  {
+   "en": "Wukong hesitated. \"I'm coming out now.",
+   "zh": "悟空犹豫了一下。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "hesitated": {
+     "zh": "犹豫、迟疑了一下（hesitate 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈhezɪteɪtɪd/"
+    },
+    "i'm": {
+     "zh": "我这就（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "出来、往外走（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "now": {
+     "zh": "现在、眼下这个时候",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "Wukong hesitated. \"I'm coming out now.",
+   "zh": "\"我现在出去。你最好不要再骗我！\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "hesitated": {
+     "zh": "犹豫、迟疑了一下（hesitate 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈhezɪteɪtɪd/"
+    },
+    "i'm": {
+     "zh": "我这就（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "出来、往外走（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出来（come out 即脱身）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "now": {
+     "zh": "现在、眼下这个时候",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   }
+  },
+  {
+   "en": "You'd better not try any more tricks!\"",
+   "zh": "\"我现在出去。你最好不要再骗我！\"",
+   "words": {
+    "you'd": {
+     "zh": "你最好（you had 缩写，劝诫）",
+     "pos": "v.",
+     "ipa": "/juːd/"
+    },
+    "better": {
+     "zh": "最好、还是（had better 告诫）",
+     "pos": "adv.",
+     "ipa": "/ˈbetər/"
+    },
+    "not": {
+     "zh": "别、不要（否定副词）",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "try": {
+     "zh": "耍、玩（try tricks 耍花招）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "any": {
+     "zh": "任何、一点（any more 再）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "more": {
+     "zh": "再、另外的（any more 再）",
+     "pos": "adv.",
+     "ipa": "/mɔːr/"
+    },
+    "tricks": {
+     "zh": "花招、暗地里的诡计（trick 复数）",
+     "pos": "n.",
+     "ipa": "/trɪks/"
+    }
+   }
+  },
+  {
+   "en": "\"We won't,\" said the elephant.",
+   "zh": "\"不会的。\"象怪说。",
+   "words": {
+    "we": {
+     "zh": "我们（妖怪一方开口自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "won't": {
+     "zh": "不会、不敢再耍花样（will not 缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指应声的象怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    }
+   }
+  },
+  {
+   "en": "\"We promise,\" said the raptor.",
+   "zh": "\"我们保证。\"大鹏怪说。",
+   "words": {
+    "we": {
+     "zh": "我们（妖怪一方开口自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "promise": {
+     "zh": "答应、满口保证照办",
+     "pos": "v.",
+     "ipa": "/ˈprɑːmɪs/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（指应声的大鹏怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "raptor": {
+     "zh": "大鹏怪（狮怪同伴，大鹏妖）",
+     "pos": "n.",
+     "ipa": "/ˈræptər/"
+    }
+   }
+  },
+  {
+   "en": "Wukong popped out of the lion's nose.",
+   "zh": "悟空从狮怪的鼻子里跳了出来。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大师兄）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "popped": {
+     "zh": "蹦出、一跃而出（pop 过去式）",
+     "pos": "v.",
+     "ipa": "/pɑːpt/"
+    },
+    "out": {
+     "zh": "出来（pop out 即蹦出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of nose 从鼻孔）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "the": {
+     "zh": "那个（指狮怪的）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lion's": {
+     "zh": "狮怪的（名词所有格，狮怪的）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪənz/"
+    },
+    "nose": {
+     "zh": "鼻子、出气的鼻孔",
+     "pos": "n.",
+     "ipa": "/noʊz/"
+    }
+   }
+  },
+  {
+   "en": "He glared at the demons for a moment and then walked out of the cave.",
+   "zh": "他怒视了一会儿妖怪们，",
+   "words": {
+    "he": {
+     "zh": "他（指怒视众妖的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "glared": {
+     "zh": "怒视、狠狠瞪着（glare 过去式）",
+     "pos": "v.",
+     "ipa": "/ɡlerd/"
+    },
+    "at": {
+     "zh": "对着、朝（瞪着众妖）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那些（指在场的妖怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    },
+    "for": {
+     "zh": "（for a moment 片刻之间）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "a": {
+     "zh": "一小（不定冠词，指那片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一小会儿工夫",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "and": {
+     "zh": "然后、接着（连接怒视与出洞）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "then": {
+     "zh": "随后、接着（怒视之后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "walked": {
+     "zh": "走、迈步出洞（walk 过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "out": {
+     "zh": "出来（walk out 即走出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of cave 从洞中）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "cave": {
+     "zh": "洞穴、妖怪藏身的山洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    }
+   }
+  },
+  {
+   "en": "He glared at the demons for a moment and then walked out of the cave.",
+   "zh": "从洞里走了出去。",
+   "words": {
+    "he": {
+     "zh": "他（指怒视众妖的悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "glared": {
+     "zh": "怒视、狠狠瞪着（glare 过去式）",
+     "pos": "v.",
+     "ipa": "/ɡlerd/"
+    },
+    "at": {
+     "zh": "对着、朝（瞪着众妖）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那些（指在场的妖怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    },
+    "for": {
+     "zh": "（for a moment 片刻之间）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "a": {
+     "zh": "一小（不定冠词，指那片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一小会儿工夫",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "and": {
+     "zh": "然后、接着（连接怒视与出洞）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "then": {
+     "zh": "随后、接着（怒视之后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "walked": {
+     "zh": "走、迈步出洞（walk 过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "out": {
+     "zh": "出来（walk out 即走出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of cave 从洞中）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "cave": {
+     "zh": "洞穴、妖怪藏身的山洞",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    }
+   }
+  },
+  {
+   "en": "As soon as the monkey was gone, the elephant turned to the other two demons.",
+   "zh": "悟空一消失，",
+   "words": {
+    "as": {
+     "zh": "（as soon as 一……就）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "soon": {
+     "zh": "立刻、随即（as soon as 一……就）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "the": {
+     "zh": "那只（指出洞的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "was": {
+     "zh": "已经（be 动词，表离去状态）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "gone": {
+     "zh": "不见的、已经走远的",
+     "pos": "adj.",
+     "ipa": "/ɡɔːn/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    },
+    "turned": {
+     "zh": "转身、转过脸（turn 过去式）",
+     "pos": "v.",
+     "ipa": "/tɜːrnd/"
+    },
+    "to": {
+     "zh": "朝向、对着（对两名同伴）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "other": {
+     "zh": "其余的、另外的两名",
+     "pos": "adj.",
+     "ipa": "/ˈʌðər/"
+    },
+    "two": {
+     "zh": "两个、两名（数词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    }
+   }
+  },
+  {
+   "en": "As soon as the monkey was gone, the elephant turned to the other two demons.",
+   "zh": "象怪马上转身对另外两个妖怪说：",
+   "words": {
+    "as": {
+     "zh": "（as soon as 一……就）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "soon": {
+     "zh": "立刻、随即（as soon as 一……就）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "the": {
+     "zh": "那只（指出洞的猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "was": {
+     "zh": "已经（be 动词，表离去状态）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "gone": {
+     "zh": "不见的、已经走远的",
+     "pos": "adj.",
+     "ipa": "/ɡɔːn/"
+    },
+    "elephant": {
+     "zh": "象怪（狮怪同伴，象妖）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənt/"
+    },
+    "turned": {
+     "zh": "转身、转过脸（turn 过去式）",
+     "pos": "v.",
+     "ipa": "/tɜːrnd/"
+    },
+    "to": {
+     "zh": "朝向、对着（对两名同伴）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "other": {
+     "zh": "其余的、另外的两名",
+     "pos": "adj.",
+     "ipa": "/ˈʌðər/"
+    },
+    "two": {
+     "zh": "两个、两名（数词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "demons": {
+     "zh": "妖怪、一个个魔头（demon 复数）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmənz/"
+    }
+   }
+  },
+  {
+   "en": "\"I have a new plan for capturing the Tang Monk.\"",
+   "zh": "\"我有一个新计划，能抓到唐僧。\"",
+   "words": {
+    "i": {
+     "zh": "我（象怪开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "有、新想出一条计策",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一条（不定冠词，指那计划）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "new": {
+     "zh": "新的、另想出来的计策",
+     "pos": "adj.",
+     "ipa": "/nuː/"
+    },
+    "plan": {
+     "zh": "计策、暗地里的盘算",
+     "pos": "n.",
+     "ipa": "/plæn/"
+    },
+    "for": {
+     "zh": "为了、用来（for capturing 用来捉拿）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "capturing": {
+     "zh": "捉拿、擒获住唐僧（capture 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃərɪŋ/"
+    },
+    "the": {
+     "zh": "那位（指被算计的唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（大唐的唐，与 monk 合称唐僧）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此处指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   }
+  }
+ ]
+}

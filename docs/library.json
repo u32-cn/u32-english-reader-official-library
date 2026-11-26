@@ -1,0 +1,13 @@
+{
+ "name": "轻读官方资料库",
+ "description": "轻读英语阅读器的官方资料库，收录西游记英文版等逐句中英对照读物",
+ "version": 2,
+ "series": [
+  {
+   "name": "中国古典名著",
+   "index": "library/chinese-classics/index.json",
+   "bookCount": 1,
+   "articleCount": 108
+  }
+ ]
+}

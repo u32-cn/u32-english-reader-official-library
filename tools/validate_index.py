@@ -31,6 +31,7 @@ def validate(write=False):
     errors = []
     sentence_total = 0
     explanation_total = 0
+    shot_total = 0
     root_path = DOCS / "library.json"
     root = load_json(root_path)
     require(root.get("version") == 2, "root.version must be 2", errors)
@@ -87,6 +88,15 @@ def validate(write=False):
                                 require(isinstance(value, str) and bool(value.strip()),
                                         "%s sentence #%d explanation must be non-empty string" % (article_label, sn), errors)
                                 explanation_total += 1
+                            if "shot" in sentence:
+                                value = sentence.get("shot")
+                                require(isinstance(value, str) and bool(value.strip()),
+                                        "%s sentence #%d shot must be non-empty string" % (article_label, sn), errors)
+                                if isinstance(value, str) and value.strip():
+                                    shot_path = (article_path.parent / value).resolve()
+                                    require(shot_path.is_file() and shot_path.stat().st_size > 200,
+                                            "%s sentence #%d shot file not found: %s" % (article_label, sn, value), errors)
+                                shot_total += 1
                     except (ValueError, OSError) as exc:
                         errors.append(article_label + " unreadable: %s" % exc)
             actual = len(articles)
@@ -121,8 +131,8 @@ def validate(write=False):
 
     total = sum(s.get("articleCount", 0) for s in root["series"])
     books = sum(s.get("bookCount", 0) for s in root["series"])
-    print("OK: %d series / %d books / %d articles; explanation %d/%d sentences" % (
-        len(root["series"]), books, total, explanation_total, sentence_total))
+    print("OK: %d series / %d books / %d articles; explanation %d/%d sentences; shot %d/%d sentences" % (
+        len(root["series"]), books, total, explanation_total, sentence_total, shot_total, sentence_total))
 
 
 if __name__ == "__main__":

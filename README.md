@@ -13,7 +13,7 @@
 ## 数据
 
 - 索引：`docs/library.json`（library v2 分层索引：根只存系列，系列/书各自存 `index.json`）
-- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析）
+- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图）
 - 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
 
 ## 新增系列 / 书
@@ -48,7 +48,8 @@ docs/
 │       ├── index.json                        系列索引（只存书）
 │       └── journey-to-the-west/
 │           ├── index.json                    书索引（只存文章）
-│           └── ep001.json … ep108.json       文章正文
+│           ├── ep001.json … ep108.json       文章正文
+│           └── shots/epNNN/NNN.jpg            逐句视频截图（相对文章 JSON 路径）
 ├── index.html                                站点首页
 ├── llms.txt                                  AI 入口
 ├── screenshot-home.jpg                       首页截图

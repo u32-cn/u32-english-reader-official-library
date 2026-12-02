@@ -16,7 +16,35 @@
 - 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图）
 - 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
 
-## 新增系列 / 书
+## 截图（shot）规范
+
+`sentences[].shot` 是本句的视频截图，选填。本库西游记 7,669 句已全部配图。
+
+**尺寸与质量**
+
+| 项 | 规格 |
+|---|---|
+| 推荐宽度 | **320 px**（等比缩放，视频帧通常 320×150） |
+| 硬上限 | **宽度不超过 512 px** |
+| 格式 | JPEG，`-q:v 8` 左右（320 宽典型 4–11 KB/张） |
+| 显示 | 阅读器按**原始像素**显示，不放大；超过 512 px 才缩小 |
+
+要求高清时可以直接出 512 宽，但不要超过；小图不要靠放大凑尺寸，只会发虚、体积还变大。
+
+**内容要求**
+
+- 一句一帧，取该句时间轴的中点。
+- **必须裁掉烧录字幕条和黑边**。字幕与句子重复，看久了分不清是在读画面字幕还是读原文。
+- 画面要对得上句子内容；对不上宁可省略 `shot`，也不要挂错帧。
+
+**存放与引用**
+
+- 图片放文章 JSON 同级的 `shots/<集名>/<三位序号>.jpg`，序号与 `sentences` 下标一致（从 001 起）。
+- JSON 里写相对路径：`"shot": "shots/ep001/001.jpg"`。阅读器按文章 JSON 的地址解析，不要写成相对阅读器页面的路径。
+- `tools/validate_index.py` 会校验 `shot` 非空且对应文件存在。
+
+**体积参考**：320 宽 q8，108 集 7,669 句合计约 **57 MB**；512 宽约为 320 宽的 2.5 倍。
+
 
 1. 在 `docs/library/` 下按 `<系列>/<书>/` 建子目录放文章 JSON（如 `docs/library/chinese-classics/new-book/ep001.json`）
 2. 新书：在该系列的 `index.json` 的 `books` 数组追加，并新建该书的 `index.json`；新系列：在 `docs/library.json` 的 `series` 追加并新建系列 `index.json`
@@ -49,7 +77,7 @@ docs/
 │       └── journey-to-the-west/
 │           ├── index.json                    书索引（只存文章）
 │           ├── ep001.json … ep108.json       文章正文
-│           └── shots/epNNN/NNN.jpg            逐句视频截图（相对文章 JSON 路径）
+│           └── shots/epNNN/NNN.jpg            逐句视频截图（320×150，相对文章 JSON 路径）
 ├── index.html                                站点首页
 ├── llms.txt                                  AI 入口
 ├── screenshot-home.jpg                       首页截图

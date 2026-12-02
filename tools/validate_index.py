@@ -30,7 +30,7 @@ def require(cond, message, errors):
 def validate(write=False):
     errors = []
     sentence_total = 0
-    analysis_total = 0
+    explanation_total = 0
     root_path = DOCS / "library.json"
     root = load_json(root_path)
     require(root.get("version") == 2, "root.version must be 2", errors)
@@ -82,11 +82,11 @@ def validate(write=False):
                         require(bool(data.get("sentences")), article_label + " empty sentences", errors)
                         for sn, sentence in enumerate(data.get("sentences", []), 1):
                             sentence_total += 1
-                            if "analysis" in sentence:
-                                value = sentence.get("analysis")
+                            if "explanation" in sentence:
+                                value = sentence.get("explanation")
                                 require(isinstance(value, str) and bool(value.strip()),
-                                        "%s sentence #%d analysis must be non-empty string" % (article_label, sn), errors)
-                                analysis_total += 1
+                                        "%s sentence #%d explanation must be non-empty string" % (article_label, sn), errors)
+                                explanation_total += 1
                     except (ValueError, OSError) as exc:
                         errors.append(article_label + " unreadable: %s" % exc)
             actual = len(articles)
@@ -121,8 +121,8 @@ def validate(write=False):
 
     total = sum(s.get("articleCount", 0) for s in root["series"])
     books = sum(s.get("bookCount", 0) for s in root["series"])
-    print("OK: %d series / %d books / %d articles; analysis %d/%d sentences" % (
-        len(root["series"]), books, total, analysis_total, sentence_total))
+    print("OK: %d series / %d books / %d articles; explanation %d/%d sentences" % (
+        len(root["series"]), books, total, explanation_total, sentence_total))
 
 
 if __name__ == "__main__":

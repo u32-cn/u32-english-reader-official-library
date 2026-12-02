@@ -13,7 +13,7 @@
 ## 数据
 
 - 索引：`docs/library.json`（library v2 分层索引：根只存系列，系列/书各自存 `index.json`）
-- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `analysis` 逐句解析）
+- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析）
 - 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
 
 ## 新增系列 / 书

@@ -1,6 +1,6 @@
-# 轻读官方资料库
+# U32官方资料库
 
-给 [轻读英语阅读器](https://u32-english-reader.u32.cn/) 用的官方资料库。目前收录《西游记》英文版 108 集逐句中英对照（7,669 句、69,911 条词释义），后续可持续加入其他作品。
+给 [U32英语阅读器](https://u32-english-reader.u32.cn/) 用的官方资料库。目前收录《西游记》英文版 108 集逐句中英对照（7,669 句、69,911 条词释义），后续可持续加入其他作品。
 
 站点首页：<https://u32-english-reader-official-library.u32.cn/>
 
@@ -13,7 +13,7 @@
 ## 数据
 
 - 索引：`docs/library.json`（library v2 分层索引：根只存系列，系列/书各自存 `index.json`）
-- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`）
+- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `analysis` 逐句解析）
 - 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
 
 ## 新增系列 / 书
@@ -26,7 +26,7 @@
 
 ### 在线（推荐）
 
-阅读器默认库列表已内置本库地址，打开 `https://u32-english-reader.u32.cn/` 点「载入」即可见「轻读官方资料库」。若你之前移除过，可在「资料库管理」里重新添加上面的 URL。
+阅读器默认库列表已内置本库地址，打开 `https://u32-english-reader.u32.cn/` 点「载入」即可见「U32官方资料库」。若你之前移除过，可在「资料库管理」里重新添加上面的 URL。
 
 ### 本地
 

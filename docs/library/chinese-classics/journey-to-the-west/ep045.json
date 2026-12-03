@@ -1,4036 +1,3216 @@
 {
- "title": "第四十五章 井里的“宝藏”",
- "sentences": [
-  {
-   "en": "The Tang Monk introduced himself to the prince and then waved toward the others.",
-   "zh": "唐僧介绍了自己，然后指向其他人说：",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "introduced": {
-     "zh": "介绍、自报来处",
-     "pos": "v.",
-     "ipa": "/ˌɪntrəˈduːst/"
-    },
-    "himself": {
-     "zh": "他自己（唐僧本人）",
-     "pos": "pron.",
-     "ipa": "/hɪmˈself/"
-    },
-    "to": {
-     "zh": "给、向（王子引见）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "and": {
-     "zh": "然后、接着招呼",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "then": {
-     "zh": "接着、随即招手",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "waved": {
-     "zh": "招手、抬手指向",
-     "pos": "v.",
-     "ipa": "/weɪvd/"
-    },
-    "toward": {
-     "zh": "朝向、冲着众人",
-     "pos": "prep.",
-     "ipa": "/tɔːrd/"
-    },
-    "others": {
-     "zh": "其他人、随行众徒弟",
-     "pos": "pron.",
-     "ipa": "/ˈʌðərz/"
-    }
-   },
-   "explanation": "**重点单词**：introduced = 介绍；himself = 他自己；waved = 挥手；toward = 朝向。\n**短语**：introduce oneself = 自我介绍；wave toward = 朝……挥手。\n**语法**：and then 连接先后两件事：先自我介绍，再挥手；都是过去的事。\n**文化背景**：唐僧是取经的和尚，王子被白兔引到寺院，唐僧先礼貌地介绍自己。\n**整句意思**：唐僧向王子介绍了自己，然后朝其他人挥了挥手。",
-   "shot": "shots/ep045/001.jpg"
-  },
-  {
-   "en": "\"These are my companions.",
-   "zh": "\"他们是我的徒弟。我们要去西天取经。\"",
-   "words": {
-    "these": {
-     "zh": "这些（身边随行之人）",
-     "pos": "pron.",
-     "ipa": "/ðiːz/"
-    },
-    "are": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "my": {
-     "zh": "我的（唐僧自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "companions": {
-     "zh": "徒弟、同门随行伙伴",
-     "pos": "n.",
-     "ipa": "/kəmˈpænjənz/"
-    }
-   },
-   "explanation": "**重点单词**：these = 这些；companions = 同伴、伙伴。\n**短语**：这句没有特别短语。\n**语法**：These are 是\"这些是\"，用来介绍身边的人；these 是\"这些\"，后面接 are。\n**文化背景**：唐僧的同伴就是三个徒弟：悟空、八戒和沙僧，他们正站在旁边看着王子。\n**整句意思**：唐僧指着身后说：\"这些人都是我的同伴。\"",
-   "shot": "shots/ep045/002.jpg"
-  },
-  {
-   "en": "We're going to the Western Paradise to get scriptures from Buddha.\"",
-   "zh": "\"他们是我的徒弟。我们要去西天取经。\"",
-   "words": {
-    "we're": {
-     "zh": "我们要（we are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wɪr/"
-    },
-    "going": {
-     "zh": "前往、动身奔赴",
-     "pos": "v.",
-     "ipa": "/ˈɡoʊɪŋ/"
-    },
-    "to": {
-     "zh": "介词（go to 去往）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "the": {
-     "zh": "西方那处（净土）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "western": {
-     "zh": "西方的、西天的",
-     "pos": "adj.",
-     "ipa": "/ˈwestərn/"
-    },
-    "paradise": {
-     "zh": "极乐世界、西天净土",
-     "pos": "n.",
-     "ipa": "/ˈpærədaɪs/"
-    },
-    "get": {
-     "zh": "求取、取得回来",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "scriptures": {
-     "zh": "经文、西天求取真经",
-     "pos": "n.",
-     "ipa": "/ˈskrɪptʃərz/"
-    },
-    "from": {
-     "zh": "从、自（佛祖处）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "buddha": {
-     "zh": "佛祖、如来世尊",
-     "pos": "n.",
-     "ipa": "/ˈbʊdə/"
-    }
-   },
-   "explanation": "**重点单词**：Western Paradise = 西天；scriptures = 经书；Buddha = 佛祖。\n**短语**：go to = 去……；get scriptures = 取经。\n**语法**：We're going to 表示\"正要去\"；to get 表示去的目的。\n**文化背景**：唐僧师徒去西天取经，这是《西游记》整个故事的主线。\n**整句意思**：唐僧说：\"我们要去西天向佛祖取经。\"",
-   "shot": "shots/ep045/003.jpg"
-  },
-  {
-   "en": "\"What's going on?\" asked the prince. \"Why did the monkey lead me here?\"",
-   "zh": "\"有什么事吗？\"王子问，",
-   "words": {
-    "what's": {
-     "zh": "是什么（what is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wʌts/"
-    },
-    "going": {
-     "zh": "发生（going on 短语）",
-     "pos": "v.",
-     "ipa": "/ˈɡoʊɪŋ/"
-    },
-    "on": {
-     "zh": "进展、究竟何事（going on）",
-     "pos": "adv.",
-     "ipa": "/ɑːn/"
-    },
-    "asked": {
-     "zh": "问、开口探问",
-     "pos": "v.",
-     "ipa": "/æskt/"
-    },
-    "the": {
-     "zh": "那位（指乌鸡国王子）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "why": {
-     "zh": "为什么、究竟缘由",
-     "pos": "adv.",
-     "ipa": "/waɪ/"
-    },
-    "did": {
-     "zh": "助动词（构成疑问句）",
-     "pos": "v.",
-     "ipa": "/dɪd/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "lead": {
-     "zh": "领、引到此处来",
-     "pos": "v.",
-     "ipa": "/liːd/"
-    },
-    "me": {
-     "zh": "我（王子，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "here": {
-     "zh": "这里、这个地方",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    }
-   },
-   "explanation": "**重点单词**：going on = 发生；asked = 问；lead = 带领。\n**短语**：What's going on? = 怎么回事？\n**语法**：What's going on 问的是现在的事；Why did ... 是问过去的原因。\n**文化背景**：王子被白兔引到寺院，白兔又变成了猴子，他满脑子都是疑问。\n**整句意思**：王子问：\"这是怎么回事？那猴子为什么把我带到这里来？\"",
-   "shot": "shots/ep045/004.jpg"
-  },
-  {
-   "en": "\"What's going on?\" asked the prince. \"Why did the monkey lead me here?\"",
-   "zh": "\"为什么那猴子引我来这里？\"",
-   "words": {
-    "what's": {
-     "zh": "是什么（what is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wʌts/"
-    },
-    "going": {
-     "zh": "发生（going on 短语）",
-     "pos": "v.",
-     "ipa": "/ˈɡoʊɪŋ/"
-    },
-    "on": {
-     "zh": "进展、究竟何事（going on）",
-     "pos": "adv.",
-     "ipa": "/ɑːn/"
-    },
-    "asked": {
-     "zh": "问、开口探问",
-     "pos": "v.",
-     "ipa": "/æskt/"
-    },
-    "the": {
-     "zh": "那位（指乌鸡国王子）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "why": {
-     "zh": "为什么、究竟缘由",
-     "pos": "adv.",
-     "ipa": "/waɪ/"
-    },
-    "did": {
-     "zh": "助动词（构成疑问句）",
-     "pos": "v.",
-     "ipa": "/dɪd/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "lead": {
-     "zh": "领、引到此处来",
-     "pos": "v.",
-     "ipa": "/liːd/"
-    },
-    "me": {
-     "zh": "我（王子，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "here": {
-     "zh": "这里、这个地方",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    }
-   },
-   "explanation": "**重点单词**：lead = 带领；here = 这里；monkey = 猴子。\n**短语**：lead ... to ... = 把……带到……。\n**语法**：Why did the monkey lead 是问句，did 表示事情已经发生了。\n**文化背景**：悟空变成白兔把王子引到寺院，就是为了让他听唐僧说明真相。\n**整句意思**：王子问：\"为什么那猴子把我引到这里来？\"",
-   "shot": "shots/ep045/005.jpg"
-  },
-  {
-   "en": "\"The man ruling the Black Rooster Kingdom is not really the king,\" said the monk.",
-   "zh": "\"现在统治乌鸡国的人并不是真正的国王。\"唐僧说。",
-   "words": {
-    "the": {
-     "zh": "那个（执掌国政之人）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "man": {
-     "zh": "男子、当朝统治者",
-     "pos": "n.",
-     "ipa": "/mæn/"
-    },
-    "ruling": {
-     "zh": "统治、执掌一国大权",
-     "pos": "v.",
-     "ipa": "/ˈruːlɪŋ/"
-    },
-    "black": {
-     "zh": "黑（乌鸡国 Black Rooster）",
-     "pos": "adj.",
-     "ipa": "/blæk/"
-    },
-    "rooster": {
-     "zh": "公鸡（乌鸡国 Rooster）",
-     "pos": "n.",
-     "ipa": "/ˈruːstər/"
-    },
-    "kingdom": {
-     "zh": "王国、乌鸡一国疆域",
-     "pos": "n.",
-     "ipa": "/ˈkɪŋdəm/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "not": {
-     "zh": "不、并非如此",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "really": {
-     "zh": "真正地、原本身份",
-     "pos": "adv.",
-     "ipa": "/ˈriːəli/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "said": {
-     "zh": "说、如实告知",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：ruling = 统治；kingdom = 王国；really = 真正地。\n**短语**：Black Rooster Kingdom = 乌鸡国。\n**语法**：ruling the kingdom 是在说明是\"怎样的人\"——正在统治国家的那个人。\n**文化背景**：乌鸡国的真国王被妖怪推下井害死了，现在坐在王位上的是妖怪。\n**整句意思**：唐僧说：\"现在统治乌鸡国的那个人，并不是真正的国王。\"",
-   "shot": "shots/ep045/006.jpg"
-  },
-  {
-   "en": "He told the prince everything.",
-   "zh": "他把一切都告诉了王子。",
-   "words": {
-    "he": {
-     "zh": "他（指唐僧本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "told": {
-     "zh": "告诉、尽数讲出",
-     "pos": "v.",
-     "ipa": "/toʊld/"
-    },
-    "the": {
-     "zh": "那位（指乌鸡国王子）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "everything": {
-     "zh": "一切、前前后后来龙去脉",
-     "pos": "pron.",
-     "ipa": "/ˈevriθɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：told = 告诉；everything = 一切。\n**短语**：tell sb everything = 把一切都告诉某人。\n**语法**：这句话讲过去的事，told 用了过去式。\n**文化背景**：唐僧把国王鬼魂说的话原原本本讲给了王子听。\n**整句意思**：他把一切都告诉了王子。",
-   "shot": "shots/ep045/007.jpg"
-  },
-  {
-   "en": "When the Tang Monk's story was finished, the prince was furious.",
-   "zh": "唐僧说完的时候，王子非常生气。",
-   "words": {
-    "when": {
-     "zh": "当……时候（讲完之际）",
-     "pos": "conj.",
-     "ipa": "/wen/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk's": {
-     "zh": "唐僧的（所有格形式）",
-     "pos": "n."
-    },
-    "story": {
-     "zh": "讲述、所述那段往事",
-     "pos": "n.",
-     "ipa": "/ˈstɔːri/"
-    },
-    "was": {
-     "zh": "被（被动语态）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "finished": {
-     "zh": "讲完、话说到结尾",
-     "pos": "v.",
-     "ipa": "/ˈfɪnɪʃt/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "furious": {
-     "zh": "暴怒的、怒不可遏模样",
-     "pos": "adj.",
-     "ipa": "/ˈfjʊriəs/"
-    }
-   },
-   "explanation": "**重点单词**：story = 故事；finished = 结束；furious = 非常生气。\n**短语**：be finished = 结束。\n**语法**：When 表示\"当……的时候\"，唐僧一讲完，王子就生气了。\n**文化背景**：王子以为父王还活着，听到这种话，觉得唐僧在胡说八道。\n**整句意思**：唐僧讲完的时候，王子非常生气。",
-   "shot": "shots/ep045/008.jpg"
-  },
-  {
-   "en": "\"You're lying! I will have you arrested for making up such a story!\"",
-   "zh": "\"你在撒谎！我要拘捕你。",
-   "words": {
-    "you're": {
-     "zh": "你在（you are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "lying": {
-     "zh": "撒谎、说话不实",
-     "pos": "v.",
-     "ipa": "/ˈlaɪɪŋ/"
-    },
-    "i": {
-     "zh": "我（王子本人自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要、定要惩处",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "have": {
-     "zh": "使、令（have sb arrested）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "you": {
-     "zh": "你（指唐僧一行）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "arrested": {
-     "zh": "拘捕、捉拿归案",
-     "pos": "v.",
-     "ipa": "/əˈrestɪd/"
-    },
-    "for": {
-     "zh": "因为、由于（理由）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "making": {
-     "zh": "编造、凭空捏造（make up）",
-     "pos": "v.",
-     "ipa": "/ˈmeɪkɪŋ/"
-    },
-    "up": {
-     "zh": "虚构（make up 编造短语）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "such": {
-     "zh": "这样的、这般离谱",
-     "pos": "adj.",
-     "ipa": "/sʌtʃ/"
-    },
-    "a": {
-     "zh": "一段（不定冠词，指故事）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "story": {
-     "zh": "故事、一派说辞",
-     "pos": "n.",
-     "ipa": "/ˈstɔːri/"
-    }
-   },
-   "explanation": "**重点单词**：lying = 撒谎；arrested = 逮捕；making up = 编造；story = 故事。\n**短语**：have sb arrested = 叫人把某人抓起来；make up = 编造。\n**语法**：will 表示\"将要\"；have you arrested 表示\"叫人抓你\"。\n**文化背景**：王子是皇室的人，有权抓人，他以为唐僧在造谣。\n**整句意思**：王子说：\"你在撒谎！我要叫人把你抓起来！\"",
-   "shot": "shots/ep045/009.jpg"
-  },
-  {
-   "en": "\"You're lying! I will have you arrested for making up such a story!\"",
-   "zh": "你居然敢编造这样的故事！\"",
-   "words": {
-    "you're": {
-     "zh": "你在（you are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "lying": {
-     "zh": "撒谎、说话不实",
-     "pos": "v.",
-     "ipa": "/ˈlaɪɪŋ/"
-    },
-    "i": {
-     "zh": "我（王子本人自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要、定要惩处",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "have": {
-     "zh": "使、令（have sb arrested）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "you": {
-     "zh": "你（指唐僧一行）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "arrested": {
-     "zh": "拘捕、捉拿归案",
-     "pos": "v.",
-     "ipa": "/əˈrestɪd/"
-    },
-    "for": {
-     "zh": "因为、由于（理由）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "making": {
-     "zh": "编造、凭空捏造（make up）",
-     "pos": "v.",
-     "ipa": "/ˈmeɪkɪŋ/"
-    },
-    "up": {
-     "zh": "虚构（make up 编造短语）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "such": {
-     "zh": "这样的、这般离谱",
-     "pos": "adj.",
-     "ipa": "/sʌtʃ/"
-    },
-    "a": {
-     "zh": "一段（不定冠词，指故事）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "story": {
-     "zh": "故事、一派说辞",
-     "pos": "n.",
-     "ipa": "/ˈstɔːri/"
-    }
-   },
-   "explanation": "**重点单词**：making up = 编造；story = 故事；such = 这样的。\n**短语**：make up a story = 编故事。\n**语法**：for making up 表示\"因为编造\"，说明抓人的原因。\n**文化背景**：王子不敢相信父王已经死了，所以认定这是唐僧编出来的谎话。\n**整句意思**：王子说：\"你居然敢编出这样的故事！\"",
-   "shot": "shots/ep045/010.jpg"
-  },
-  {
-   "en": "The Tang Monk reached into his robe. He pulled out the jade coin.",
-   "zh": "唐僧把手伸进了袍子里。",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "reached": {
-     "zh": "伸手探入、探进怀中",
-     "pos": "v.",
-     "ipa": "/riːtʃt/"
-    },
-    "into": {
-     "zh": "进入、伸到里面",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "his": {
-     "zh": "他的（指唐僧的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "robe": {
-     "zh": "道袍、外罩衣裳里面",
-     "pos": "n.",
-     "ipa": "/roʊb/"
-    },
-    "he": {
-     "zh": "他（指唐僧本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "pulled": {
-     "zh": "拔出、取了出来",
-     "pos": "v.",
-     "ipa": "/pʊld/"
-    },
-    "out": {
-     "zh": "出来（pull out 取出短语）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "jade": {
-     "zh": "美玉、一块随身玉佩",
-     "pos": "n.",
-     "ipa": "/dʒeɪd/"
-    },
-    "coin": {
-     "zh": "玉币、传国信物钱币",
-     "pos": "n.",
-     "ipa": "/kɔɪn/"
-    }
-   },
-   "explanation": "**重点单词**：reached = 伸手去够；robe = 袍子；pulled out = 拿出；jade = 玉。\n**短语**：reach into = 把手伸进……；pull out = 拿出。\n**语法**：这两句都讲过去的事，reached 和 pulled 都用过去式。\n**文化背景**：国王的鬼魂给唐僧留了一块玉，这是让王子相信的信物。\n**整句意思**：唐僧把手伸进袍子里。",
-   "shot": "shots/ep045/011.jpg"
-  },
-  {
-   "en": "The Tang Monk reached into his robe. He pulled out the jade coin.",
-   "zh": "他拿出了那块玉。",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "reached": {
-     "zh": "伸手探入、探进怀中",
-     "pos": "v.",
-     "ipa": "/riːtʃt/"
-    },
-    "into": {
-     "zh": "进入、伸到里面",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "his": {
-     "zh": "他的（指唐僧的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "robe": {
-     "zh": "道袍、外罩衣裳里面",
-     "pos": "n.",
-     "ipa": "/roʊb/"
-    },
-    "he": {
-     "zh": "他（指唐僧本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "pulled": {
-     "zh": "拔出、取了出来",
-     "pos": "v.",
-     "ipa": "/pʊld/"
-    },
-    "out": {
-     "zh": "出来（pull out 取出短语）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "jade": {
-     "zh": "美玉、一块随身玉佩",
-     "pos": "n.",
-     "ipa": "/dʒeɪd/"
-    },
-    "coin": {
-     "zh": "玉币、传国信物钱币",
-     "pos": "n.",
-     "ipa": "/kɔɪn/"
-    }
-   },
-   "explanation": "**重点单词**：pulled out = 拿出；jade coin = 玉块。\n**短语**：pull out = 拿出。\n**语法**：pulled 用过去式，表示\"拿出来了\"；pulled out 是\"取出\"的意思。\n**文化背景**：这块玉是国王唯一的皇家珍宝，王子一眼就能认出来，它是国王鬼魂留下的信物。\n**整句意思**：他从袍子里拿出了那块玉。",
-   "shot": "shots/ep045/012.jpg"
-  },
-  {
-   "en": "\"Your father told me to show you this.\"",
-   "zh": "\"你的父亲让我把这块玉给你。\"",
-   "words": {
-    "your": {
-     "zh": "你的（指王子的）",
-     "pos": "pron.",
-     "ipa": "/jɔːr/"
-    },
-    "father": {
-     "zh": "父亲、乌鸡国父王",
-     "pos": "n.",
-     "ipa": "/ˈfɑːðər/"
-    },
-    "told": {
-     "zh": "托嘱、生前吩咐于我",
-     "pos": "v.",
-     "ipa": "/toʊld/"
-    },
-    "me": {
-     "zh": "我（唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "show": {
-     "zh": "出示、当面给人看",
-     "pos": "v.",
-     "ipa": "/ʃoʊ/"
-    },
-    "you": {
-     "zh": "你（指乌鸡国王子）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "this": {
-     "zh": "这件信物、这块玉佩",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    }
-   },
-   "explanation": "**重点单词**：father = 父亲；told = 告诉；show = 给……看。\n**短语**：tell sb to do = 叫某人做某事。\n**语法**：told 用过去式，to show 表示\"叫\"的内容。\n**文化背景**：国王的鬼魂嘱咐唐僧把玉给王子看，作为证据。\n**整句意思**：唐僧说：\"你的父亲让我把这个给你看。\"",
-   "shot": "shots/ep045/013.jpg"
-  },
-  {
-   "en": "The prince gasped. \"That coin belongs to my father!",
-   "zh": "王子大吃一惊。\"那是我父亲的玉！",
-   "words": {
-    "the": {
-     "zh": "那位（指乌鸡国王子）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "prince": {
-     "zh": "王子、乌鸡国储君",
-     "pos": "n.",
-     "ipa": "/prɪns/"
-    },
-    "gasped": {
-     "zh": "倒抽气、大吃一惊",
-     "pos": "v.",
-     "ipa": "/ɡæspt/"
-    },
-    "that": {
-     "zh": "那枚（指玉币信物）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "coin": {
-     "zh": "玉币、传国信物钱币",
-     "pos": "n.",
-     "ipa": "/kɔɪn/"
-    },
-    "belongs": {
-     "zh": "属于、本是谁家之物",
-     "pos": "v.",
-     "ipa": "/bɪˈlɔːŋz/"
-    },
-    "to": {
-     "zh": "属于（belong to 短语）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "my": {
-     "zh": "我的（王子自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "father": {
-     "zh": "父亲、乌鸡国先王",
-     "pos": "n.",
-     "ipa": "/ˈfɑːðər/"
-    }
-   },
-   "explanation": "**重点单词**：gasped = 倒吸一口气；belongs = 属于；father = 父亲。\n**短语**：belong to = 属于……。\n**语法**：belongs 加 s 是因为主语 that coin 是\"它\"。\n**文化背景**：王子认出了这块玉，知道唐僧说的可能是真的，吃了一惊。\n**整句意思**：王子倒吸一口气：\"那块玉是我父亲的！\"",
-   "shot": "shots/ep045/014.jpg"
-  },
-  {
-   "en": "It's a royal treasure.\" He began to cry. \"Your story must be true.",
-   "zh": "那是皇家珍宝。\"他哭了起来。",
-   "words": {
-    "it's": {
-     "zh": "这是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "a": {
-     "zh": "一件（不定冠词，指珍宝）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "royal": {
-     "zh": "皇家的、王室御用之物",
-     "pos": "adj.",
-     "ipa": "/ˈrɔɪəl/"
-    },
-    "treasure": {
-     "zh": "珍宝、贵重宝器一件",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "he": {
-     "zh": "他（指乌鸡国王子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "began": {
-     "zh": "开始、哭出声音来",
-     "pos": "v.",
-     "ipa": "/bɪˈɡæn/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "cry": {
-     "zh": "哭泣、落下泪来",
-     "pos": "v.",
-     "ipa": "/kraɪ/"
-    },
-    "your": {
-     "zh": "你的（指唐僧一行）",
-     "pos": "pron.",
-     "ipa": "/jɔːr/"
-    },
-    "story": {
-     "zh": "故事、所述那段往事",
-     "pos": "n.",
-     "ipa": "/ˈstɔːri/"
-    },
-    "must": {
-     "zh": "必定、想必如此",
-     "pos": "v.",
-     "ipa": "/mʌst/"
-    },
-    "be": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "true": {
-     "zh": "真实的、不假不虚",
-     "pos": "adj.",
-     "ipa": "/truː/"
-    }
-   },
-   "explanation": "**重点单词**：royal = 皇家的；treasure = 珍宝；began = 开始；cry = 哭；true = 真的。\n**短语**：royal treasure = 皇家珍宝；begin to = 开始做某事。\n**语法**：must be true 表示\"一定是真的\"，是王子肯定的推测。\n**文化背景**：王子想起父王被害，忍不住哭了，终于相信了唐僧的话。\n**整句意思**：王子说：\"那是皇家珍宝。\"他哭了起来：\"你们说的故事一定是真的。\"",
-   "shot": "shots/ep045/015.jpg"
-  },
-  {
-   "en": "It's a royal treasure.\" He began to cry. \"Your story must be true.",
-   "zh": "\"我相信你们说的是真的。",
-   "words": {
-    "it's": {
-     "zh": "这是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "a": {
-     "zh": "一件（不定冠词，指珍宝）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "royal": {
-     "zh": "皇家的、王室御用之物",
-     "pos": "adj.",
-     "ipa": "/ˈrɔɪəl/"
-    },
-    "treasure": {
-     "zh": "珍宝、贵重宝器一件",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "he": {
-     "zh": "他（指乌鸡国王子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "began": {
-     "zh": "开始、哭出声音来",
-     "pos": "v.",
-     "ipa": "/bɪˈɡæn/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "cry": {
-     "zh": "哭泣、落下泪来",
-     "pos": "v.",
-     "ipa": "/kraɪ/"
-    },
-    "your": {
-     "zh": "你的（指唐僧一行）",
-     "pos": "pron.",
-     "ipa": "/jɔːr/"
-    },
-    "story": {
-     "zh": "故事、所述那段往事",
-     "pos": "n.",
-     "ipa": "/ˈstɔːri/"
-    },
-    "must": {
-     "zh": "必定、想必如此",
-     "pos": "v.",
-     "ipa": "/mʌst/"
-    },
-    "be": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "true": {
-     "zh": "真实的、不假不虚",
-     "pos": "adj.",
-     "ipa": "/truː/"
-    }
-   },
-   "explanation": "**重点单词**：story = 故事；must = 一定；true = 真的。\n**短语**：must be true = 一定是真的。\n**语法**：must 在这里表示\"肯定\"，是很确定的猜测。\n**文化背景**：王子看到信物，终于从生气变成了相信，心里难过极了。\n**整句意思**：王子说：\"我相信你们说的是真的。\"",
-   "shot": "shots/ep045/016.jpg"
-  },
-  {
-   "en": "My poor father. All this time, people thought that evil Daoist was him.\"",
-   "zh": "我可怜的父亲。",
-   "words": {
-    "my": {
-     "zh": "我的（王子自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "poor": {
-     "zh": "可怜的、命运悲惨",
-     "pos": "adj.",
-     "ipa": "/pʊr/"
-    },
-    "father": {
-     "zh": "父亲、乌鸡国先王",
-     "pos": "n.",
-     "ipa": "/ˈfɑːðər/"
-    },
-    "all": {
-     "zh": "整整（all this time 短语）",
-     "pos": "adv.",
-     "ipa": "/ɔːl/"
-    },
-    "this": {
-     "zh": "这段（被蒙在鼓里）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "time": {
-     "zh": "时间、这些年光景",
-     "pos": "n.",
-     "ipa": "/taɪm/"
-    },
-    "people": {
-     "zh": "人们、朝野上下众人",
-     "pos": "n.",
-     "ipa": "/ˈpiːpəl/"
-    },
-    "thought": {
-     "zh": "以为、一直误信",
-     "pos": "v.",
-     "ipa": "/θɔːt/"
-    },
-    "that": {
-     "zh": "那个（邪恶道士）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "evil": {
-     "zh": "邪恶的、为非作歹",
-     "pos": "adj.",
-     "ipa": "/ˈiːvl/"
-    },
-    "daoist": {
-     "zh": "道士、闯宫的妖道",
-     "pos": "n.",
-     "ipa": "/ˈdaʊɪst/"
-    },
-    "was": {
-     "zh": "是（被误认作先王）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "him": {
-     "zh": "他（乌鸡先王，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：poor = 可怜的；thought = 认为（think 的过去式）；evil = 坏的；Daoist = 道士。\n**短语**：all this time = 这么久以来。\n**语法**：thought 用过去式，表示人们\"一直以为\"；was him 表示\"是他\"。\n**文化背景**：妖怪变成国王的样子统治了三年，全国上下没一个人发现。\n**整句意思**：王子说：\"我可怜的父亲，这么久以来，大家都以为那个坏道士就是他。\"",
-   "shot": "shots/ep045/017.jpg"
-  },
-  {
-   "en": "My poor father. All this time, people thought that evil Daoist was him.\"",
-   "zh": "这些年，人们一直都以为那坏道士是他。\"",
-   "words": {
-    "my": {
-     "zh": "我的（王子自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "poor": {
-     "zh": "可怜的、命运悲惨",
-     "pos": "adj.",
-     "ipa": "/pʊr/"
-    },
-    "father": {
-     "zh": "父亲、乌鸡国先王",
-     "pos": "n.",
-     "ipa": "/ˈfɑːðər/"
-    },
-    "all": {
-     "zh": "整整（all this time 短语）",
-     "pos": "adv.",
-     "ipa": "/ɔːl/"
-    },
-    "this": {
-     "zh": "这段（被蒙在鼓里）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "time": {
-     "zh": "时间、这些年光景",
-     "pos": "n.",
-     "ipa": "/taɪm/"
-    },
-    "people": {
-     "zh": "人们、朝野上下众人",
-     "pos": "n.",
-     "ipa": "/ˈpiːpəl/"
-    },
-    "thought": {
-     "zh": "以为、一直误信",
-     "pos": "v.",
-     "ipa": "/θɔːt/"
-    },
-    "that": {
-     "zh": "那个（邪恶道士）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "evil": {
-     "zh": "邪恶的、为非作歹",
-     "pos": "adj.",
-     "ipa": "/ˈiːvl/"
-    },
-    "daoist": {
-     "zh": "道士、闯宫的妖道",
-     "pos": "n.",
-     "ipa": "/ˈdaʊɪst/"
-    },
-    "was": {
-     "zh": "是（被误认作先王）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "him": {
-     "zh": "他（乌鸡先王，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：people = 人们；thought = 以为；evil = 邪恶的；Daoist = 道士。\n**短语**：all this time = 一直、这些年。\n**语法**：that evil Daoist was him 整体放在 thought 后面，是人们\"以为\"的内容。\n**文化背景**：王子心里又难过又生气，父王死了三年，自己却一直叫妖怪\"父王\"。\n**整句意思**：王子说：\"这些年，人们一直以为那个坏道士就是我父亲。\"",
-   "shot": "shots/ep045/018.jpg"
-  },
-  {
-   "en": "\"Don't worry,\" said Wukong. \"We'll get rid of that fake king.\"",
-   "zh": "\"不用担心。\"悟空说，",
-   "words": {
-    "don't": {
-     "zh": "不要（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "worry": {
-     "zh": "担心、心里忧虑不安",
-     "pos": "v.",
-     "ipa": "/ˈwɜːri/"
-    },
-    "said": {
-     "zh": "说、出言宽慰",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "we'll": {
-     "zh": "我们会（we will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wiːl/"
-    },
-    "get": {
-     "zh": "除去（get rid of 摆脱）",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "rid": {
-     "zh": "摆脱、清除掉（rid）",
-     "pos": "n.",
-     "ipa": "/rɪd/"
-    },
-    "of": {
-     "zh": "除去（get rid of 短语）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "that": {
-     "zh": "那个（篡位的假王）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "fake": {
-     "zh": "假的、冒充顶替的",
-     "pos": "adj.",
-     "ipa": "/feɪk/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：worry = 担心；said = 说。\n**短语**：don't worry = 别担心。\n**语法**：Don't 开头是劝别人\"别……\"；said 是 say 的过去式。\n**文化背景**：悟空是大师兄，降妖除魔的事他最拿手，所以安慰王子。\n**整句意思**：悟空说：\"不用担心。\"",
-   "shot": "shots/ep045/019.jpg"
-  },
-  {
-   "en": "\"Don't worry,\" said Wukong. \"We'll get rid of that fake king.\"",
-   "zh": "\"我们会收拾那个假国王的。\"",
-   "words": {
-    "don't": {
-     "zh": "不要（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "worry": {
-     "zh": "担心、心里忧虑不安",
-     "pos": "v.",
-     "ipa": "/ˈwɜːri/"
-    },
-    "said": {
-     "zh": "说、出言宽慰",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "we'll": {
-     "zh": "我们会（we will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wiːl/"
-    },
-    "get": {
-     "zh": "除去（get rid of 摆脱）",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "rid": {
-     "zh": "摆脱、清除掉（rid）",
-     "pos": "n.",
-     "ipa": "/rɪd/"
-    },
-    "of": {
-     "zh": "除去（get rid of 短语）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "that": {
-     "zh": "那个篡位的假王",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "fake": {
-     "zh": "假的、冒充顶替的",
-     "pos": "adj.",
-     "ipa": "/feɪk/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：get rid of = 除掉；fake = 假的；king = 国王。\n**短语**：get rid of = 除掉、收拾；fake king = 假国王。\n**语法**：We'll 是 we will，表示\"我们将会\"。\n**文化背景**：悟空说的\"假国王\"就是那个变成国王模样的道士妖怪。\n**整句意思**：悟空说：\"我们会收拾那个假国王的。\"",
-   "shot": "shots/ep045/020.jpg"
-  },
-  {
-   "en": "Late that night Wukong lay awake.",
-   "zh": "那天夜里，悟空躺在床上睡不着。",
-   "words": {
-    "late": {
-     "zh": "迟、深夜时分",
-     "pos": "adv.",
-     "ipa": "/leɪt/"
-    },
-    "that": {
-     "zh": "那（指当晚夜里）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "night": {
-     "zh": "夜晚、深更半夜",
-     "pos": "n.",
-     "ipa": "/naɪt/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "lay": {
-     "zh": "躺、躺在床上辗转",
-     "pos": "v.",
-     "ipa": "/leɪ/"
-    },
-    "awake": {
-     "zh": "醒着、翻来覆去未入睡",
-     "pos": "adj.",
-     "ipa": "/əˈweɪk/"
-    }
-   },
-   "explanation": "**重点单词**：late = 深夜；lay = 躺（lie 的过去式）；awake = 醒着的。\n**短语**：late that night = 那天深夜；lie awake = 躺着睡不着。\n**语法**：这句话讲过去的事，lay 用了过去式；awake 说明\"躺\"的状态。\n**文化背景**：悟空在想怎么对付妖怪，躺在床上翻来覆去睡不着。\n**整句意思**：那天深夜，悟空躺在床上睡不着。",
-   "shot": "shots/ep045/021.jpg"
-  },
-  {
-   "en": "\"The Daoist will deny everything,\" he thought.",
-   "zh": "\"那道士不会承认的。\"他想，",
-   "words": {
-    "the": {
-     "zh": "那个（篡位妖道）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "daoist": {
-     "zh": "道士、闯宫的妖道",
-     "pos": "n.",
-     "ipa": "/ˈdaʊɪst/"
-    },
-    "will": {
-     "zh": "将会、免不了抵赖",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "deny": {
-     "zh": "否认、拒不认账",
-     "pos": "v.",
-     "ipa": "/dɪˈnaɪ/"
-    },
-    "everything": {
-     "zh": "一切、所有指控之事",
-     "pos": "pron.",
-     "ipa": "/ˈevriθɪŋ/"
-    },
-    "he": {
-     "zh": "他（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "thought": {
-     "zh": "心想、暗自盘算",
-     "pos": "v.",
-     "ipa": "/θɔːt/"
-    }
-   },
-   "explanation": "**重点单词**：deny = 否认；everything = 一切；thought = 想。\n**短语**：deny everything = 什么都不承认。\n**语法**：will 表示\"将会\"，是悟空对之后的预测；thought 引出心里的话。\n**文化背景**：悟空知道妖怪肯定不会承认自己害死了国王。\n**整句意思**：悟空想：\"那道士会什么都不承认的。\"",
-   "shot": "shots/ep045/022.jpg"
-  },
-  {
-   "en": "\"We need proof that he killed the real king.\"",
-   "zh": "\"我们需要证据，证明他杀了真正的国王。\"",
-   "words": {
-    "we": {
-     "zh": "我们（被救众人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "need": {
-     "zh": "需要、非得拿到",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "proof": {
-     "zh": "证据、确凿凭证物证",
-     "pos": "n.",
-     "ipa": "/pruːf/"
-    },
-    "that": {
-     "zh": "（引导同位语从句，无实义）",
-     "pos": "conj.",
-     "ipa": "/ðæt/"
-    },
-    "he": {
-     "zh": "他（指篡位假王）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "killed": {
-     "zh": "杀害、活活害死先王",
-     "pos": "v.",
-     "ipa": "/kɪld/"
-    },
-    "the": {
-     "zh": "那位（乌鸡先王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "real": {
-     "zh": "真正的、原原本本",
-     "pos": "adj.",
-     "ipa": "/ˈriːəl/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：proof = 证据；killed = 杀死；real = 真的。\n**短语**：need proof = 需要证据。\n**语法**：that he killed the real king 是在说明是\"怎样的证据\"——证明他杀了真国王。\n**文化背景**：空口说妖怪害了国王没人信，得有证据才能让大家都相信。\n**整句意思**：悟空想：\"我们需要证据，证明他杀了真正的国王。\"",
-   "shot": "shots/ep045/023.jpg"
-  },
-  {
-   "en": "He poked Bajie, who was fast asleep. \"Bajie, wake up.\"",
-   "zh": "他捅了捅八戒。",
-   "words": {
-    "he": {
-     "zh": "他（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "poked": {
-     "zh": "捅了捅、轻轻碰醒",
-     "pos": "v.",
-     "ipa": "/poʊkt/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "who": {
-     "zh": "他（关系代词，指八戒）",
-     "pos": "pron.",
-     "ipa": "/huː/"
-    },
-    "was": {
-     "zh": "正（过去进行时）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "fast": {
-     "zh": "沉酣（fast asleep 熟睡）",
-     "pos": "adv.",
-     "ipa": "/fæst/"
-    },
-    "asleep": {
-     "zh": "睡着的、睡得正香",
-     "pos": "adj.",
-     "ipa": "/əˈsliːp/"
-    },
-    "wake": {
-     "zh": "醒来（wake up 醒来短语）",
-     "pos": "v.",
-     "ipa": "/weɪk/"
-    },
-    "up": {
-     "zh": "起来（wake up 醒来短语）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    }
-   },
-   "explanation": "**重点单词**：poked = 捅、戳；fast asleep = 睡得正香；wake up = 醒醒。\n**短语**：fast asleep = 熟睡；wake up = 醒来。\n**语法**：who was fast asleep 是在说明八戒——睡得正香的那个。\n**文化背景**：悟空想到一个主意，但要八戒帮忙，八戒却睡得像头死猪。\n**整句意思**：他捅了捅睡得正香的八戒。",
-   "shot": "shots/ep045/024.jpg"
-  },
-  {
-   "en": "He poked Bajie, who was fast asleep. \"Bajie, wake up.\"",
-   "zh": "八戒睡得正香。\"八戒，醒醒。\"",
-   "words": {
-    "he": {
-     "zh": "他（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "poked": {
-     "zh": "捅了捅、轻轻碰醒",
-     "pos": "v.",
-     "ipa": "/poʊkt/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "who": {
-     "zh": "他（关系代词，指八戒）",
-     "pos": "pron.",
-     "ipa": "/huː/"
-    },
-    "was": {
-     "zh": "正（过去进行时）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "fast": {
-     "zh": "沉酣（fast asleep 熟睡）",
-     "pos": "adv.",
-     "ipa": "/fæst/"
-    },
-    "asleep": {
-     "zh": "睡着的、睡得正香",
-     "pos": "adj.",
-     "ipa": "/əˈsliːp/"
-    },
-    "wake": {
-     "zh": "醒来（wake up 醒来短语）",
-     "pos": "v.",
-     "ipa": "/weɪk/"
-    },
-    "up": {
-     "zh": "起来（wake up 醒来短语）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    }
-   },
-   "explanation": "**重点单词**：fast asleep = 睡得正香；wake up = 醒醒。\n**短语**：wake up = 醒来。\n**语法**：Wake up 开头没有主语，是直接的叫唤。\n**文化背景**：八戒最爱睡觉，半夜被叫醒是最不情愿的事。\n**整句意思**：八戒睡得正香，悟空叫他：\"八戒，醒醒。\"",
-   "shot": "shots/ep045/025.jpg"
-  },
-  {
-   "en": "The pig rolled over. \"Leave me alone . . . sleeping.\"",
-   "zh": "八戒翻了个身。\"别动我，睡觉呢。\"",
-   "words": {
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "rolled": {
-     "zh": "翻身、侧过身子去",
-     "pos": "v.",
-     "ipa": "/roʊld/"
-    },
-    "over": {
-     "zh": "翻身（roll over 短语）",
-     "pos": "adv.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "leave": {
-     "zh": "别管、丢下我一人",
-     "pos": "v.",
-     "ipa": "/liːv/"
-    },
-    "me": {
-     "zh": "我（八戒，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "alone": {
-     "zh": "独自、别来打扰我",
-     "pos": "adj.",
-     "ipa": "/əˈloʊn/"
-    },
-    "sleeping": {
-     "zh": "睡觉中、正睡得香甜",
-     "pos": "v.",
-     "ipa": "/ˈsliːpɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：rolled over = 翻身；leave alone = 别打扰；sleeping = 睡觉。\n**短语**：roll over = 翻个身；leave me alone = 别管我。\n**语法**：Leave 开头没有主语，是直接的请求；sleeping 表示\"我正睡觉呢\"。\n**文化背景**：八戒又懒又贪睡，被吵醒了也不肯起来。\n**整句意思**：八戒翻了个身说：\"别烦我……睡觉呢。\"",
-   "shot": "shots/ep045/026.jpg"
-  },
-  {
-   "en": "\"We need to do something,\" said Wukong.",
-   "zh": "\"我们有事要做。\"悟空说。",
-   "words": {
-    "we": {
-     "zh": "我们（师兄弟二人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "need": {
-     "zh": "需要、得赶紧着手",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "do": {
-     "zh": "做、采取某项行动",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "something": {
-     "zh": "某件事、想个对策办法",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmθɪŋ/"
-    },
-    "said": {
-     "zh": "说、低声招呼",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：need = 需要；something = 某件事。\n**短语**：need to do = 需要做某事。\n**语法**：need to 表示\"需要\"，said 是 say 的过去式。\n**文化背景**：悟空要去找国王的尸体做证据，一个人搬不动，得拉八戒去。\n**整句意思**：悟空说：\"我们有事要做。\"",
-   "shot": "shots/ep045/027.jpg"
-  },
-  {
-   "en": "\"Not now,\" mumbled Bajie.",
-   "zh": "\"现在不行。\"八戒嘟囔着说。",
-   "words": {
-    "not": {
-     "zh": "不、现在抽不出身",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "now": {
-     "zh": "现在、这一时分",
-     "pos": "adv.",
-     "ipa": "/naʊ/"
-    },
-    "mumbled": {
-     "zh": "嘟囔、含糊不清咕哝",
-     "pos": "v.",
-     "ipa": "/ˈmʌmbəld/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：mumbled = 嘟囔；not now = 现在不行。\n**短语**：not now = 现在别。\n**语法**：Not now 是简短的拒绝，后面省略了\"不要打扰我\"；mumbled 是 mumble 的过去式。\n**文化背景**：八戒迷糊中嘟嘟囔囔，根本不想动，他最讨厌半夜被人叫醒。\n**整句意思**：八戒嘟嘟囔囔地说：\"现在不行，别吵我。\"",
-   "shot": "shots/ep045/028.jpg"
-  },
-  {
-   "en": "\"I know where there's treasure,\" the monkey lied.",
-   "zh": "\"我知道哪里有宝藏。\"悟空撒了个谎。",
-   "words": {
-    "i": {
-     "zh": "我（孙悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "know": {
-     "zh": "知道、心里清楚",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    },
-    "where": {
-     "zh": "哪里、在什么地方",
-     "pos": "adv.",
-     "ipa": "/wer/"
-    },
-    "there's": {
-     "zh": "有（there is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðerz/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "the": {
-     "zh": "这只（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "lied": {
-     "zh": "撒谎、随口编瞎话",
-     "pos": "v.",
-     "ipa": "/laɪd/"
-    }
-   },
-   "explanation": "**重点单词**：treasure = 宝藏；lied = 撒谎。\n**短语**：there is = 有……。\n**语法**：lied 说明这句话是骗人的；where there's treasure 是\"知道\"的内容。\n**文化背景**：悟空知道八戒贪财，一听说有宝藏肯定立马起来。\n**整句意思**：猴子撒谎说：\"我知道哪里有宝藏。\"",
-   "shot": "shots/ep045/029.jpg"
-  },
-  {
-   "en": "Bajie's eyes popped open. \"Where is the treasure?\"",
-   "zh": "八戒的眼睛突然睁开了。",
-   "words": {
-    "bajie's": {
-     "zh": "八戒的（所有格形式）",
-     "pos": "n."
-    },
-    "eyes": {
-     "zh": "眼睛、猛然睁大",
-     "pos": "n.",
-     "ipa": "/aɪz/"
-    },
-    "popped": {
-     "zh": "突然睁开、猛地撑开",
-     "pos": "v.",
-     "ipa": "/pɑːpt/"
-    },
-    "open": {
-     "zh": "睁开、张开一条缝",
-     "pos": "adj.",
-     "ipa": "/ˈoʊpən/"
-    },
-    "where": {
-     "zh": "哪里、在什么地方",
-     "pos": "adv.",
-     "ipa": "/wer/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "the": {
-     "zh": "那处（宝藏所在）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    }
-   },
-   "explanation": "**重点单词**：popped open = 猛地睁开；treasure = 宝藏。\n**短语**：pop open = 突然睁开。\n**语法**：这句话讲过去的事，popped 用了过去式。\n**文化背景**：八戒一听到\"宝藏\"两个字，睡意全没了，眼睛一下就睁开了。\n**整句意思**：八戒的眼睛突然睁开了。",
-   "shot": "shots/ep045/030.jpg"
-  },
-  {
-   "en": "Bajie's eyes popped open. \"Where is the treasure?\"",
-   "zh": "\"宝藏在哪儿？\"",
-   "words": {
-    "bajie's": {
-     "zh": "八戒的（所有格形式）",
-     "pos": "n."
-    },
-    "eyes": {
-     "zh": "眼睛、猛然睁大",
-     "pos": "n.",
-     "ipa": "/aɪz/"
-    },
-    "popped": {
-     "zh": "突然睁开、猛地撑开",
-     "pos": "v.",
-     "ipa": "/pɑːpt/"
-    },
-    "open": {
-     "zh": "睁开、张开一条缝",
-     "pos": "adj.",
-     "ipa": "/ˈoʊpən/"
-    },
-    "where": {
-     "zh": "哪里、在什么地方",
-     "pos": "adv.",
-     "ipa": "/wer/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "the": {
-     "zh": "那处（宝藏所在）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    }
-   },
-   "explanation": "**重点单词**：where = 哪里；treasure = 宝藏。\n**短语**：这句没有特别短语。\n**语法**：Where is 是问句，问\"在哪里\"；这是八戒睡醒后说的第一句话。\n**文化背景**：八戒贪财又贪吃，一听有宝贝就迫不及待，连睡觉都忘了。\n**整句意思**：八戒迫不及待地问：\"宝藏在哪儿？快带我去！\"",
-   "shot": "shots/ep045/031.jpg"
-  },
-  {
-   "en": "\"Follow me,\" said Wukong.",
-   "zh": "\"跟我来。\"悟空说。",
-   "words": {
-    "follow": {
-     "zh": "跟随、跟着我走",
-     "pos": "v.",
-     "ipa": "/ˈfɑːloʊ/"
-    },
-    "me": {
-     "zh": "我（悟空，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "said": {
-     "zh": "说、转身招呼",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：follow = 跟着；said = 说。\n**短语**：follow me = 跟我来。\n**语法**：Follow 开头没有主语，是直接的吩咐；said 是 say 的过去式。\n**文化背景**：悟空带八戒去的地方其实是那口井，哪里有什么宝藏，都是骗他的。\n**整句意思**：悟空说：\"跟我来，我带你去。\"",
-   "shot": "shots/ep045/032.jpg"
-  },
-  {
-   "en": "They went outside and flew to the palace.",
-   "zh": "他们走出了房间，向皇宫飞去。",
-   "words": {
-    "they": {
-     "zh": "他们（师兄弟二人）",
-     "pos": "pron.",
-     "ipa": "/ðeɪ/"
-    },
-    "went": {
-     "zh": "走、步出房间",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "outside": {
-     "zh": "外面、庭院空地",
-     "pos": "adv.",
-     "ipa": "/ˌaʊtˈsaɪd/"
-    },
-    "and": {
-     "zh": "然后、随即腾空",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "flew": {
-     "zh": "飞、腾空赶过去",
-     "pos": "v.",
-     "ipa": "/fluː/"
-    },
-    "to": {
-     "zh": "到、飞往（某处）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "the": {
-     "zh": "那座（皇家宫苑）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "palace": {
-     "zh": "皇宫、国王居住宫苑",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
-    }
-   },
-   "explanation": "**重点单词**：went = 去；outside = 外面；flew = 飞（fly 的过去式）；palace = 皇宫。\n**短语**：go outside = 出去；fly to = 飞到……。\n**语法**：and 连接先后两件事：先出去，再飞去皇宫。\n**文化背景**：悟空和八戒都会驾云飞行，很快就到了乌鸡国的皇宫。\n**整句意思**：他们走出房间，飞到了皇宫。",
-   "shot": "shots/ep045/033.jpg"
-  },
-  {
-   "en": "In a small courtyard, Wukong rushed toward a well.",
-   "zh": "在一个小庭院里，悟空快速朝着一口井跑去。",
-   "words": {
-    "in": {
-     "zh": "在（庭院之中）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，指院）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "small": {
-     "zh": "小巧的、僻静院落",
-     "pos": "adj.",
-     "ipa": "/smɔːl/"
-    },
-    "courtyard": {
-     "zh": "庭院、四方小院",
-     "pos": "n.",
-     "ipa": "/ˈkɔːrtjɑːrd/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "rushed": {
-     "zh": "疾跑、快步冲上前",
-     "pos": "v.",
-     "ipa": "/rʌʃt/"
-    },
-    "toward": {
-     "zh": "朝向、冲着井台",
-     "pos": "prep.",
-     "ipa": "/tɔːrd/"
-    },
-    "well": {
-     "zh": "水井、井下藏人之处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    }
-   },
-   "explanation": "**重点单词**：courtyard = 庭院；rushed = 冲；toward = 朝向；well = 井。\n**短语**：rush toward = 朝……冲过去。\n**语法**：句首的 In a small courtyard 说明地点，后面才是动作。\n**文化背景**：国王就是被妖怪推下这口井害死的，尸体还在井底。\n**整句意思**：在一个小院子里，悟空朝一口井冲了过去。",
-   "shot": "shots/ep045/034.jpg"
-  },
-  {
-   "en": "\"The treasure is in this well,\" said the monkey, pulling the lid off.",
-   "zh": "\"宝藏就在这井里。\"悟空说着搬开了井盖。",
-   "words": {
-    "the": {
-     "zh": "那处（所指宝藏）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "in": {
-     "zh": "在（这口井里）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "this": {
-     "zh": "这口（眼前水井）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "well": {
-     "zh": "水井、井下藏人之处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    },
-    "said": {
-     "zh": "说、一边说话一边动手",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "pulling": {
-     "zh": "掀开、搬拉到一边",
-     "pos": "v.",
-     "ipa": "/ˈpʊlɪŋ/"
-    },
-    "lid": {
-     "zh": "井盖、井口木板盖子",
-     "pos": "n.",
-     "ipa": "/lɪd/"
-    },
-    "off": {
-     "zh": "掀开（pull off 挪开短语）",
-     "pos": "adv.",
-     "ipa": "/ɔːf/"
-    }
-   },
-   "explanation": "**重点单词**：treasure = 宝藏；well = 井；lid = 盖子；pulling = 拉、搬。\n**短语**：pull off = 拉掉、搬开。\n**语法**：pulling the lid off 表示\"一边说一边搬井盖\"，两个动作同时进行。\n**文化背景**：悟空骗八戒说井里有宝藏，其实是要他下井去捞国王的尸体。\n**整句意思**：猴子搬开井盖说：\"宝藏就在这口井里。\"",
-   "shot": "shots/ep045/035.jpg"
-  },
-  {
-   "en": "Bajie peered down into the darkness.",
-   "zh": "八戒朝黑漆漆的井里看去。",
-   "words": {
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "peered": {
-     "zh": "张望、俯身朝里细看",
-     "pos": "v.",
-     "ipa": "/pɪrd/"
-    },
-    "down": {
-     "zh": "向下、朝井底望去",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    },
-    "into": {
-     "zh": "进入、望到里面",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "the": {
-     "zh": "一片（井下幽暗）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "darkness": {
-     "zh": "黑暗、黑漆漆一片",
-     "pos": "n.",
-     "ipa": "/ˈdɑːrknəs/"
-    }
-   },
-   "explanation": "**重点单词**：peered = 仔细看；darkness = 黑暗。\n**短语**：peer down = 往下看。\n**语法**：这句话讲过去的事，peered 用了过去式；peer 是\"眯着眼睛仔细看\"。\n**文化背景**：井又深又黑，八戒什么也看不见，但为了宝藏还是想下去。\n**整句意思**：八戒眯着眼睛朝黑漆漆的井里看去。",
-   "shot": "shots/ep045/036.jpg"
-  },
-  {
-   "en": "\"Is this the well the king was pushed into?\"",
-   "zh": "\"国王是在这口井边被推下去的吗？\"",
-   "words": {
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "this": {
-     "zh": "这口（眼前水井）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "the": {
-     "zh": "那口（推落先王之井）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "well": {
-     "zh": "水井、井下藏人之处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国先王",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "was": {
-     "zh": "被（被动语态）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "pushed": {
-     "zh": "推、推落下井去",
-     "pos": "v.",
-     "ipa": "/pʊʃt/"
-    },
-    "into": {
-     "zh": "进去（pushed into 短语）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    }
-   },
-   "explanation": "**重点单词**：well = 井；king = 国王；pushed = 推。\n**短语**：be pushed into = 被推进……。\n**语法**：the king was pushed into 是在说明是\"怎样的井\"——国王被推进去的那口。\n**文化背景**：八戒听到了国王的故事，有点怀疑这口井就是国王被害的那口。\n**整句意思**：八戒问：\"这就是国王被推下去的那口井吗？\"",
-   "shot": "shots/ep045/037.jpg"
-  },
-  {
-   "en": "\"Oh, I'm not sure,\" said Wukong, pretending to not know.",
-   "zh": "\"嗯……我不确定。\"悟空说。",
-   "words": {
-    "oh": {
-     "zh": "嗯、沉吟一时",
-     "pos": "int.",
-     "ipa": "/oʊ/"
-    },
-    "i'm": {
-     "zh": "我（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "not": {
-     "zh": "不、并不确定",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "sure": {
-     "zh": "确定、拿得准准",
-     "pos": "adj.",
-     "ipa": "/ʃʊr/"
-    },
-    "said": {
-     "zh": "说、故作不知模样",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "pretending": {
-     "zh": "假装、装作不知情",
-     "pos": "v.",
-     "ipa": "/prɪˈtendɪŋ/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "know": {
-     "zh": "知道、明白内情",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    }
-   },
-   "explanation": "**重点单词**：sure = 确定；pretending = 假装。\n**短语**：I'm not sure = 我不确定；pretend to = 假装……。\n**语法**：pretending 表示\"一边说一边假装\"，说明悟空其实很清楚。\n**文化背景**：悟空故意装不知道，怕八戒害怕不肯下去。\n**整句意思**：悟空说：\"嗯……我不确定。\"",
-   "shot": "shots/ep045/038.jpg"
-  },
-  {
-   "en": "\"Oh, I'm not sure,\" said Wukong, pretending to not know.",
-   "zh": "他装作什么都不知道的样子说：",
-   "words": {
-    "oh": {
-     "zh": "嗯、沉吟一时",
-     "pos": "int.",
-     "ipa": "/oʊ/"
-    },
-    "i'm": {
-     "zh": "我（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "not": {
-     "zh": "不、并不确定",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "sure": {
-     "zh": "确定、拿得准准",
-     "pos": "adj.",
-     "ipa": "/ʃʊr/"
-    },
-    "said": {
-     "zh": "说、故作不知模样",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "pretending": {
-     "zh": "假装、装作不知情",
-     "pos": "v.",
-     "ipa": "/prɪˈtendɪŋ/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "know": {
-     "zh": "知道、明白内情",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    }
-   },
-   "explanation": "**重点单词**：pretending = 假装；know = 知道。\n**短语**：pretend not to know = 假装不知道。\n**语法**：pretending to not know 表示\"假装不知道\"，是悟空在演戏。\n**文化背景**：悟空鬼点子多，为了让八戒下井，故意装傻。\n**整句意思**：悟空装作什么都不知道的样子说。",
-   "shot": "shots/ep045/039.jpg"
-  },
-  {
-   "en": "\"The treasure is definitely down there though.\"",
-   "zh": "\"那宝藏肯定在下面。\"",
-   "words": {
-    "the": {
-     "zh": "那处（所指宝藏）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "definitely": {
-     "zh": "肯定、必定在井下",
-     "pos": "adv.",
-     "ipa": "/ˈdefɪnətli/"
-    },
-    "down": {
-     "zh": "下面、井底之下",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    },
-    "there": {
-     "zh": "那里、井底深处",
-     "pos": "pron.",
-     "ipa": "/ðer/"
-    },
-    "though": {
-     "zh": "不过、话说回来",
-     "pos": "adv.",
-     "ipa": "/ðoʊ/"
-    }
-   },
-   "explanation": "**重点单词**：definitely = 肯定；down there = 在下面；though = 不过。\n**短语**：down there = 在那下面。\n**语法**：though 放在句末表示\"不过\"，话锋一转又强调有宝藏。\n**文化背景**：悟空怕八戒不下去，又用\"宝藏肯定在下面\"来诱惑他。\n**整句意思**：悟空说：\"不过宝藏肯定在下面。\"",
-   "shot": "shots/ep045/040.jpg"
-  },
-  {
-   "en": "\"How will we get it out?\" asked the pig.",
-   "zh": "\"我们怎么才能取出宝藏呢？\"八戒问。",
-   "words": {
-    "how": {
-     "zh": "怎样、用什么法子",
-     "pos": "adv.",
-     "ipa": "/haʊ/"
-    },
-    "will": {
-     "zh": "将会、究竟如何",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "we": {
-     "zh": "我们（师兄弟二人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "get": {
-     "zh": "取出、弄出井来",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "it": {
-     "zh": "它（指宝藏，宾格）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "out": {
-     "zh": "出来（get out 取出短语）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "asked": {
-     "zh": "问、开口追问道",
-     "pos": "v.",
-     "ipa": "/æskt/"
-    },
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    }
-   },
-   "explanation": "**重点单词**：get out = 取出来；asked = 问。\n**短语**：get ... out = 把……弄出来。\n**语法**：How will we 是问句，问\"我们将怎么\"。\n**文化背景**：八戒一心想着宝藏，已经在琢磨怎么把它弄上来了。\n**整句意思**：八戒问：\"我们怎么才能把宝藏弄出来？\"",
-   "shot": "shots/ep045/041.jpg"
-  },
-  {
-   "en": "Wukong pushed Bajie, and the pig splashed into the water.",
-   "zh": "悟空推了八戒一下。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "pushed": {
-     "zh": "推、伸手一搡",
-     "pos": "v.",
-     "ipa": "/pʊʃt/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "and": {
-     "zh": "然后、随即落水",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "splashed": {
-     "zh": "扑通一声溅落水中",
-     "pos": "v.",
-     "ipa": "/splæʃt/"
-    },
-    "into": {
-     "zh": "进入、跌进水里",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "water": {
-     "zh": "井水、井下之水",
-     "pos": "n.",
-     "ipa": "/ˈwɔːtər/"
-    }
-   },
-   "explanation": "**重点单词**：pushed = 推；splashed = 扑通落下；water = 水。\n**短语**：splash into = 扑通掉进……。\n**语法**：and 连接先后两件事：先推，再掉下去。\n**文化背景**：悟空懒得解释，直接把八戒推下井，让他去捞尸体。\n**整句意思**：悟空推了八戒一下。",
-   "shot": "shots/ep045/042.jpg"
-  },
-  {
-   "en": "Wukong pushed Bajie, and the pig splashed into the water.",
-   "zh": "八戒掉进了水里。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "pushed": {
-     "zh": "推、伸手一搡",
-     "pos": "v.",
-     "ipa": "/pʊʃt/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "and": {
-     "zh": "然后、随即落水",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "splashed": {
-     "zh": "扑通一声溅落水中",
-     "pos": "v.",
-     "ipa": "/splæʃt/"
-    },
-    "into": {
-     "zh": "进入、跌进水里",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "water": {
-     "zh": "井水、井下之水",
-     "pos": "n.",
-     "ipa": "/ˈwɔːtər/"
-    }
-   },
-   "explanation": "**重点单词**：splashed = 扑通；into = 进到……里；water = 水。\n**短语**：splash into the water = 扑通落水。\n**语法**：splashed 是拟声的动词，表示落水的样子。\n**文化背景**：井底有水，八戒\"扑通\"一声掉了下去，全身都湿透了。\n**整句意思**：八戒扑通一声掉进了水里。",
-   "shot": "shots/ep045/043.jpg"
-  },
-  {
-   "en": "\"You rotten monkey!\" shouted Bajie.",
-   "zh": "\"你个臭猴子！\"八戒大叫。",
-   "words": {
-    "you": {
-     "zh": "你（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "rotten": {
-     "zh": "坏透的、可恶可恨",
-     "pos": "adj.",
-     "ipa": "/ˈrɑːtən/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "shouted": {
-     "zh": "大叫、高声喝骂",
-     "pos": "v.",
-     "ipa": "/ˈʃaʊtɪd/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：rotten = 可恶的；shouted = 大喊。\n**短语**：rotten monkey = 臭猴子。\n**语法**：shouted 用过去式，表示\"大喊\"；rotten 本意是\"烂掉的\"，用来骂人就是\"可恶的\"。\n**文化背景**：八戒知道自己上当了，气得大骂悟空。\n**整句意思**：八戒在水里大叫：\"你个臭猴子！\"",
-   "shot": "shots/ep045/044.jpg"
-  },
-  {
-   "en": "The monkey laughed. \"Find the treasure, and I'll let you back up.\"",
-   "zh": "悟空笑了。\"找到那宝藏，我就让你上来。\"",
-   "words": {
-    "the": {
-     "zh": "这只（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "laughed": {
-     "zh": "发笑、一旁得意笑",
-     "pos": "v.",
-     "ipa": "/læft/"
-    },
-    "find": {
-     "zh": "找到、搜出那宝藏",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "and": {
-     "zh": "然后、方好放人",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "i'll": {
-     "zh": "我就（I will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪl/"
-    },
-    "let": {
-     "zh": "让、准许你上来",
-     "pos": "v.",
-     "ipa": "/let/"
-    },
-    "you": {
-     "zh": "你（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "back": {
-     "zh": "回去（let back 放回短语）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "up": {
-     "zh": "上来（back up 上到井面）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    }
-   },
-   "explanation": "**重点单词**：laughed = 大笑；find = 找到；let = 让；back up = 回上来。\n**短语**：let ... back up = 让……回来。\n**语法**：and 这里表示\"那样的话\"——找到了，我就让你上来。\n**文化背景**：悟空在井口笑着等，八戒不找到\"宝藏\"就上不来。\n**整句意思**：悟空笑了：\"找到宝藏，我就让你上来。\"",
-   "shot": "shots/ep045/045.jpg"
-  },
-  {
-   "en": "Angry, Bajie dived down, deeper and deeper, until he arrived at a palace.",
-   "zh": "八戒气呼呼地向水底游去。",
-   "words": {
-    "angry": {
-     "zh": "气恼的、憋了一肚子火",
-     "pos": "adj.",
-     "ipa": "/ˈæŋɡri/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "dived": {
-     "zh": "潜入、扎向水底游去",
-     "pos": "v.",
-     "ipa": "/daɪvd/"
-    },
-    "down": {
-     "zh": "向下、往井底潜去",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    },
-    "deeper": {
-     "zh": "更深（deeper 比较级）",
-     "pos": "adv.",
-     "ipa": "/ˈdiːpər/"
-    },
-    "and": {
-     "zh": "越来越（deeper and deeper）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "until": {
-     "zh": "直到……时候为止",
-     "pos": "conj.",
-     "ipa": "/ənˈtɪl/"
-    },
-    "he": {
-     "zh": "他（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "arrived": {
-     "zh": "抵达、游到门前",
-     "pos": "v.",
-     "ipa": "/əˈraɪvd/"
-    },
-    "at": {
-     "zh": "在（某座宫殿前）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，指殿）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "palace": {
-     "zh": "水底宫殿、龙王家苑",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
-    }
-   },
-   "explanation": "**重点单词**：angry = 生气的；dived = 潜水；deeper = 更深；until = 直到。\n**短语**：dive down = 潜下去；deeper and deeper = 越来越深。\n**语法**：deeper and deeper 表示\"越来越深\"；until 表示\"一直到\"。\n**文化背景**：井底居然有一座宫殿，住着井龙王，这在西游记里是很神奇的事。\n**整句意思**：八戒气呼呼地潜下去，越潜越深。",
-   "shot": "shots/ep045/046.jpg"
-  },
-  {
-   "en": "Angry, Bajie dived down, deeper and deeper, until he arrived at a palace.",
-   "zh": "他越游越深，最后到了一座宫殿里。",
-   "words": {
-    "angry": {
-     "zh": "气恼的、憋了一肚子火",
-     "pos": "adj.",
-     "ipa": "/ˈæŋɡri/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "dived": {
-     "zh": "潜入、扎向水底游去",
-     "pos": "v.",
-     "ipa": "/daɪvd/"
-    },
-    "down": {
-     "zh": "向下、往井底潜去",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    },
-    "deeper": {
-     "zh": "更深（deeper 比较级）",
-     "pos": "adv.",
-     "ipa": "/ˈdiːpər/"
-    },
-    "and": {
-     "zh": "越来越（deeper and deeper）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "until": {
-     "zh": "直到……时候为止",
-     "pos": "conj.",
-     "ipa": "/ənˈtɪl/"
-    },
-    "he": {
-     "zh": "他（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "arrived": {
-     "zh": "抵达、游到门前",
-     "pos": "v.",
-     "ipa": "/əˈraɪvd/"
-    },
-    "at": {
-     "zh": "在（某座宫殿前）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，指殿）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "palace": {
-     "zh": "水底宫殿、龙王家苑",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
-    }
-   },
-   "explanation": "**重点单词**：arrived = 到达；palace = 宫殿。\n**短语**：arrive at = 到达……。\n**语法**：until he arrived 表示\"一直到了……\"，说明潜水的终点。\n**文化背景**：井底有一座水晶宫一样的宫殿，井龙王就住在里面。\n**整句意思**：他越游越深，最后到了一座宫殿里。",
-   "shot": "shots/ep045/047.jpg"
-  },
-  {
-   "en": "\"Greetings,\" said a dragon. \"I'm the Well Dragon King.\"",
-   "zh": "\"你好！\"一条龙说，\"我是井底的龙王。\"",
-   "words": {
-    "greetings": {
-     "zh": "你好、拱手问候一声",
-     "pos": "int.",
-     "ipa": "/ˈɡriːtɪŋz/"
-    },
-    "said": {
-     "zh": "说、开口招呼",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "a": {
-     "zh": "一条（不定冠词，指龙）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "dragon": {
-     "zh": "龙、井底的龙王化身",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "i'm": {
-     "zh": "我是（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "the": {
-     "zh": "那口（水井所属）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "well": {
-     "zh": "水井、井下居处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    },
-    "king": {
-     "zh": "龙王、井中龙君",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：greetings = 你好；dragon = 龙；Well = 井。\n**短语**：the Well Dragon King = 井龙王。\n**语法**：I'm 是 I am，是自我介绍的说法。\n**文化背景**：西游记里到处都有龙王，海里有海龙王，井里也有井龙王。\n**整句意思**：一条龙说：\"你好，我是井龙王。\"",
-   "shot": "shots/ep045/048.jpg"
-  },
-  {
-   "en": "\"My name is Zhu Bajie,\" said the pig. \"I'm here for treasure.\"",
-   "zh": "\"我叫猪八戒。\"八戒说，",
-   "words": {
-    "my": {
-     "zh": "我的（八戒自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "name": {
-     "zh": "名字、自报名号",
-     "pos": "n.",
-     "ipa": "/neɪm/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "zhu": {
-     "zh": "朱（姓氏，猪八戒）",
-     "pos": "n.",
-     "ipa": "/dʒuː/"
-    },
-    "bajie": {
-     "zh": "八戒（猪八戒，二师兄）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "said": {
-     "zh": "说、自我介绍道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "i'm": {
-     "zh": "我来（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "here": {
-     "zh": "这里、到水府来",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    },
-    "for": {
-     "zh": "为、求取某物",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    }
-   },
-   "explanation": "**重点单词**：name = 名字；Zhu Bajie = 猪八戒；pig = 猪。\n**短语**：这句没有特别短语。\n**语法**：My name is 是自我介绍的常用说法；said 是 say 的过去式。\n**文化背景**：八戒全名猪八戒，原来是天蓬元帅，错投了猪胎，所以长着猪的样子。\n**整句意思**：八戒对龙王说：\"我的名字叫猪八戒。\"",
-   "shot": "shots/ep045/049.jpg"
-  },
-  {
-   "en": "\"My name is Zhu Bajie,\" said the pig. \"I'm here for treasure.\"",
-   "zh": "\"我是来找宝藏的。\"",
-   "words": {
-    "my": {
-     "zh": "我的（八戒自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "name": {
-     "zh": "名字、自报名号",
-     "pos": "n.",
-     "ipa": "/neɪm/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "zhu": {
-     "zh": "朱（姓氏，猪八戒）",
-     "pos": "n.",
-     "ipa": "/dʒuː/"
-    },
-    "bajie": {
-     "zh": "八戒（猪八戒，二师兄）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "said": {
-     "zh": "说、自我介绍道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "i'm": {
-     "zh": "我来（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "here": {
-     "zh": "这里、到水府来",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    },
-    "for": {
-     "zh": "为、求取某物",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    }
-   },
-   "explanation": "**重点单词**：here = 这里；treasure = 宝藏。\n**短语**：be here for = 来这里是为了……。\n**语法**：I'm here for treasure 表示\"我来这里是为了宝藏\"。\n**文化背景**：八戒还惦记着悟空说的宝藏，见了龙王就直说。\n**整句意思**：八戒说：\"我是来找宝藏的。\"",
-   "shot": "shots/ep045/050.jpg"
-  },
-  {
-   "en": "\"I don't have any treasure for you,\" said the dragon.",
-   "zh": "\"我没有什么宝藏可以给你。\"龙王说。",
-   "words": {
-    "i": {
-     "zh": "我（井龙王自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "don't": {
-     "zh": "不（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "have": {
-     "zh": "有、随身存有",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "any": {
-     "zh": "任何一点（宝藏给你）",
-     "pos": "adj.",
-     "ipa": "/ˈeni/"
-    },
-    "treasure": {
-     "zh": "宝藏、井下埋藏宝物",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "for": {
-     "zh": "给、为（给谁）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "you": {
-     "zh": "你（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "said": {
-     "zh": "说、婉言回绝",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那条（井底神龙）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙、井底的龙王化身",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    }
-   },
-   "explanation": "**重点单词**：treasure = 宝藏；dragon = 龙；any = 任何。\n**短语**：not ... any = 一点也没有……。\n**语法**：don't ... any 表示\"一点也没有\"。\n**文化背景**：井底其实没有宝藏，悟空是骗八戒的。\n**整句意思**：龙王说：\"我没有什么宝藏可以给你。\"",
-   "shot": "shots/ep045/051.jpg"
-  },
-  {
-   "en": "He looked up. \"You came from the well.",
-   "zh": "他向上看了看。\"你是从井里来的。",
-   "words": {
-    "he": {
-     "zh": "他（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "looked": {
-     "zh": "抬头、向上望去",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "up": {
-     "zh": "向上（look up 抬头）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "you": {
-     "zh": "你（指八戒来历）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "came": {
-     "zh": "来、出自何处",
-     "pos": "v.",
-     "ipa": "/keɪm/"
-    },
-    "from": {
-     "zh": "从、自（何处来）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "the": {
-     "zh": "那口（眼前水井）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "well": {
-     "zh": "水井、井下居处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    }
-   },
-   "explanation": "**重点单词**：looked up = 向上看；came = 来（come 的过去式）；well = 井。\n**短语**：look up = 往上看；come from = 从……来。\n**语法**：came 用过去式，因为\"来\"是之前发生的事。\n**文化背景**：龙王看到八戒从上面掉下来，就猜到他是从井口来的。\n**整句意思**：龙王向上看了看说：\"你是从井里来的。\"",
-   "shot": "shots/ep045/052.jpg"
-  },
-  {
-   "en": "Are you from the Black Rooster Kingdom?\"",
-   "zh": "你是从乌鸡国来的吗？\"",
-   "words": {
-    "are": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "you": {
-     "zh": "你（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "from": {
-     "zh": "来自、出自何地",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "the": {
-     "zh": "那个（乌鸡一国）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "black": {
-     "zh": "黑（乌鸡国 Black Rooster）",
-     "pos": "adj.",
-     "ipa": "/blæk/"
-    },
-    "rooster": {
-     "zh": "公鸡（乌鸡国 Rooster）",
-     "pos": "n.",
-     "ipa": "/ˈruːstər/"
-    },
-    "kingdom": {
-     "zh": "王国、乌鸡一国疆域",
-     "pos": "n.",
-     "ipa": "/ˈkɪŋdəm/"
-    }
-   },
-   "explanation": "**重点单词**：from = 来自；kingdom = 王国。\n**短语**：be from = 来自……。\n**语法**：Are you from 是问句，问\"你是不是从……来的\"。\n**文化背景**：井龙王知道乌鸡国国王的尸体就在自己这里，所以问八戒是不是那里的人。\n**整句意思**：龙王问：\"你是从乌鸡国来的吗？\"",
-   "shot": "shots/ep045/053.jpg"
-  },
-  {
-   "en": "\"Not exactly,\" said Bajie.",
-   "zh": "\"算是吧。\"八戒说，",
-   "words": {
-    "not": {
-     "zh": "不算、不完全如此",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "exactly": {
-     "zh": "完全、切确地说",
-     "pos": "adv.",
-     "ipa": "/ɪɡˈzæktli/"
-    },
-    "said": {
-     "zh": "说、含含糊糊应道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：exactly = 确切地；not = 不。\n**短语**：not exactly = 不完全是、算是吧。\n**语法**：Not exactly 是简短的回答，表示\"不完全是\"。\n**文化背景**：八戒不是乌鸡国人，但他确实是为了乌鸡国的事来的。\n**整句意思**：八戒说：\"算是吧。\"",
-   "shot": "shots/ep045/054.jpg"
-  },
-  {
-   "en": "\"My friends and I are helping the king of the Black Rooster Kingdom.\"",
-   "zh": "\"我和我的朋友正在帮助乌鸡国的国王。\"",
-   "words": {
-    "my": {
-     "zh": "我的（八戒自称）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "friends": {
-     "zh": "同门师兄弟、随行伙伴",
-     "pos": "n.",
-     "ipa": "/frendz/"
-    },
-    "and": {
-     "zh": "和、连同本人",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "i": {
-     "zh": "我（猪八戒本人）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "are": {
-     "zh": "正在（现在进行时）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "helping": {
-     "zh": "帮助、出手搭救",
-     "pos": "v.",
-     "ipa": "/ˈhelpɪŋ/"
-    },
-    "the": {
-     "zh": "那位（乌鸡一国君主）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "of": {
-     "zh": "的（王国所属）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "black": {
-     "zh": "黑（乌鸡国 Black Rooster）",
-     "pos": "adj.",
-     "ipa": "/blæk/"
-    },
-    "rooster": {
-     "zh": "公鸡（乌鸡国 Rooster）",
-     "pos": "n.",
-     "ipa": "/ˈruːstər/"
-    },
-    "kingdom": {
-     "zh": "王国、乌鸡一国疆域",
-     "pos": "n.",
-     "ipa": "/ˈkɪŋdəm/"
-    }
-   },
-   "explanation": "**重点单词**：helping = 帮助；king = 国王；kingdom = 王国。\n**短语**：help the king = 帮助国王。\n**语法**：are helping 表示\"正在帮助\"，说的是现在的事。\n**文化背景**：八戒他们要帮的就是那个被妖怪害死、尸体还在井底的真国王。\n**整句意思**：八戒说：\"我和我的朋友们正在帮助乌鸡国的国王。\"",
-   "shot": "shots/ep045/055.jpg"
-  },
-  {
-   "en": "\"Oh, really?\" The dragon raised his eyebrows.",
-   "zh": "\"哦，真的吗？\"龙王的眉毛扬起，",
-   "words": {
-    "oh": {
-     "zh": "哦、颇感意外一声",
-     "pos": "int.",
-     "ipa": "/oʊ/"
-    },
-    "really": {
-     "zh": "真的吗、果然如此吗",
-     "pos": "adv.",
-     "ipa": "/ˈriːəli/"
-    },
-    "the": {
-     "zh": "那条（井底神龙）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙、井底的龙王化身",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "raised": {
-     "zh": "扬起、挑起眉毛",
-     "pos": "v.",
-     "ipa": "/reɪzd/"
-    },
-    "his": {
-     "zh": "他的（指龙王的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "eyebrows": {
-     "zh": "眉毛、眉梢之上",
-     "pos": "n.",
-     "ipa": "/ˈaɪbraʊz/"
-    }
-   },
-   "explanation": "**重点单词**：really = 真的吗；raised = 举起；eyebrows = 眉毛。\n**短语**：raise one's eyebrows = 扬起眉毛。\n**语法**：really 表示惊讶；raised 用过去式，因为这是过去的事。\n**文化背景**：龙王一听八戒是来帮国王的，觉得有意思，眉毛一扬。\n**整句意思**：龙王扬起眉毛说：\"哦，真的吗？\"",
-   "shot": "shots/ep045/056.jpg"
-  },
-  {
-   "en": "\"I have something for you. Follow me.\"",
-   "zh": "\"我有东西要给你。跟我来。\"",
-   "words": {
-    "i": {
-     "zh": "我（井龙王自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "have": {
-     "zh": "有、备下某物",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "something": {
-     "zh": "某样东西、一件物件",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmθɪŋ/"
-    },
-    "for": {
-     "zh": "给、为（给谁）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "you": {
-     "zh": "你（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "follow": {
-     "zh": "跟随、跟我来此处",
-     "pos": "v.",
-     "ipa": "/ˈfɑːloʊ/"
-    },
-    "me": {
-     "zh": "我（龙王，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    }
-   },
-   "explanation": "**重点单词**：something = 某样东西；follow = 跟着。\n**短语**：follow me = 跟我来。\n**语法**：Follow 开头没有主语，是直接的吩咐。\n**文化背景**：龙王说的\"东西\"就是国王的尸体，他要交给八戒带回去。\n**整句意思**：龙王说：\"我有东西要给你，跟我来。\"",
-   "shot": "shots/ep045/057.jpg"
-  },
-  {
-   "en": "The Well Dragon King led Bajie into a room.",
-   "zh": "龙王领着八戒走进了一间房。",
-   "words": {
-    "the": {
-     "zh": "那位（指井龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "well": {
-     "zh": "水井、井下居处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    },
-    "dragon": {
-     "zh": "龙、井底的龙王化身",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "龙王、井中龙君",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "led": {
-     "zh": "领着、在前面带路",
-     "pos": "v.",
-     "ipa": "/led/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "into": {
-     "zh": "进入、领进里面",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "a": {
-     "zh": "一间（不定冠词，指屋）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "room": {
-     "zh": "房间、一间内室屋子",
-     "pos": "n.",
-     "ipa": "/ruːm/"
-    }
-   },
-   "explanation": "**重点单词**：led = 带领（lead 的过去式）；room = 房间。\n**短语**：lead ... into ... = 把……带进……。\n**语法**：这句话讲过去的事，led 用了过去式。\n**文化背景**：龙王把国王的尸体保存在井底宫殿里，三年都没坏。\n**整句意思**：井龙王带着八戒走进了一间房。",
-   "shot": "shots/ep045/058.jpg"
-  },
-  {
-   "en": "The pig gasped. The body of a man lay on a table.",
-   "zh": "八戒大吃一惊。桌上躺着一个男人。",
-   "words": {
-    "the": {
-     "zh": "那头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "gasped": {
-     "zh": "倒抽气、大吃一惊",
-     "pos": "v.",
-     "ipa": "/ɡæspt/"
-    },
-    "body": {
-     "zh": "尸体、躺下的遗体",
-     "pos": "n.",
-     "ipa": "/ˈbɑːdi/"
-    },
-    "of": {
-     "zh": "的（遗体所属）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，指人）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "man": {
-     "zh": "男子、遇害的国王",
-     "pos": "n.",
-     "ipa": "/mæn/"
-    },
-    "lay": {
-     "zh": "躺、横陈在桌上",
-     "pos": "v.",
-     "ipa": "/leɪ/"
-    },
-    "on": {
-     "zh": "在……案桌上面",
-     "pos": "prep.",
-     "ipa": "/ɑːn/"
-    },
-    "table": {
-     "zh": "木桌、摆尸的案几",
-     "pos": "n.",
-     "ipa": "/ˈteɪbl/"
-    }
-   },
-   "explanation": "**重点单词**：gasped = 倒吸一口气；body = 身体；lay = 躺（lie 的过去式）；table = 桌子。\n**短语**：the body of a man = 一个男人的身体。\n**语法**：lay 用过去式，表示尸体\"躺在\"桌子上。\n**文化背景**：八戒以为是宝藏，看到的却是一具尸体，吓了一跳。\n**整句意思**：八戒大吃一惊：桌上躺着一个男人。",
-   "shot": "shots/ep045/059.jpg"
-  },
-  {
-   "en": "\"This is the Black Rooster King's body,\" said the dragon.",
-   "zh": "\"这就是乌鸡国国王的身体。\"",
-   "words": {
-    "this": {
-     "zh": "这具（眼前遗体）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "the": {
-     "zh": "那位（乌鸡一国君主）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "black": {
-     "zh": "黑（乌鸡国 Black Rooster）",
-     "pos": "adj.",
-     "ipa": "/blæk/"
-    },
-    "rooster": {
-     "zh": "公鸡（乌鸡国 Rooster）",
-     "pos": "n.",
-     "ipa": "/ˈruːstər/"
-    },
-    "king's": {
-     "zh": "国王的（所有格形式）",
-     "pos": "n."
-    },
-    "body": {
-     "zh": "遗体、遇害者尸身",
-     "pos": "n.",
-     "ipa": "/ˈbɑːdi/"
-    },
-    "said": {
-     "zh": "说、如实告知八戒",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "dragon": {
-     "zh": "龙、井底的龙王化身",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    }
-   },
-   "explanation": "**重点单词**：body = 身体；king = 国王；dragon = 龙。\n**短语**：Black Rooster King = 乌鸡国国王。\n**语法**：This is 是在介绍东西的说法。\n**文化背景**：这就是被妖怪推下井的真国王，龙王用定颜珠保住了他的身体。\n**整句意思**：龙王说：\"这就是乌鸡国国王的身体。\"",
-   "shot": "shots/ep045/060.jpg"
-  },
-  {
-   "en": "\"Please take it back with you.\"",
-   "zh": "龙王说，\"请带他回去吧。\"",
-   "words": {
-    "please": {
-     "zh": "恳请、烦劳你带走",
-     "pos": "int.",
-     "ipa": "/pliːz/"
-    },
-    "take": {
-     "zh": "带走、随身捎回去",
-     "pos": "v.",
-     "ipa": "/teɪk/"
-    },
-    "it": {
-     "zh": "它（指遗体，宾格）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "back": {
-     "zh": "回去（take back 带回）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "with": {
-     "zh": "连同、随身带着",
-     "pos": "prep.",
-     "ipa": "/wɪð/"
-    },
-    "you": {
-     "zh": "你（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：take back = 带回去；please = 请。\n**短语**：take ... back = 把……带回去。\n**语法**：Please 开头是客气的请求；take 开头没有主语。\n**文化背景**：龙王一直保管着尸体，就等有人来把它带回人间。\n**整句意思**：龙王说：\"请带他回去吧。\"",
-   "shot": "shots/ep045/061.jpg"
-  },
-  {
-   "en": "Bajie was furious that Wukong had tricked him.",
-   "zh": "八戒很生气。因为悟空骗了他。",
-   "words": {
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "was": {
-     "zh": "极其（程度副词搭配）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "furious": {
-     "zh": "暴怒的、一肚子恼火",
-     "pos": "adj.",
-     "ipa": "/ˈfjʊriəs/"
-    },
-    "that": {
-     "zh": "（引出恼火缘由从句）",
-     "pos": "conj.",
-     "ipa": "/ðæt/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "had": {
-     "zh": "已经（过去完成时）",
-     "pos": "v.",
-     "ipa": "/hæd/"
-    },
-    "tricked": {
-     "zh": "欺骗、耍弄了八戒",
-     "pos": "v.",
-     "ipa": "/trɪkt/"
-    },
-    "him": {
-     "zh": "他（八戒，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：furious = 非常生气；tricked = 欺骗。\n**短语**：be furious = 大怒；trick sb = 骗某人。\n**语法**：had tricked 表示\"早就骗了\"，说明悟空骗八戒在先，八戒生气在后。\n**文化背景**：八戒在井底才知道根本没有宝藏，被猴子耍了，气得不行。\n**整句意思**：八戒非常生气，因为悟空骗了他。",
-   "shot": "shots/ep045/062.jpg"
-  },
-  {
-   "en": "He lifted the king's body and headed back to the well.",
-   "zh": "他抱起国王的身体往回走。",
-   "words": {
-    "he": {
-     "zh": "他（指猪八戒）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "lifted": {
-     "zh": "抱起、从桌上抬起",
-     "pos": "v.",
-     "ipa": "/ˈlɪftɪd/"
-    },
-    "the": {
-     "zh": "那具（遇害遗体）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "king's": {
-     "zh": "国王的（所有格形式）",
-     "pos": "n."
-    },
-    "body": {
-     "zh": "遗体、遇害者尸身",
-     "pos": "n.",
-     "ipa": "/ˈbɑːdi/"
-    },
-    "and": {
-     "zh": "然后、随即动身",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "headed": {
-     "zh": "往回赶、朝原路走",
-     "pos": "v.",
-     "ipa": "/ˈhedɪd/"
-    },
-    "back": {
-     "zh": "回去（headed back 折返）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到、回往（井口处）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "well": {
-     "zh": "水井、井下居处",
-     "pos": "n.",
-     "ipa": "/wel/"
-    }
-   },
-   "explanation": "**重点单词**：lifted = 抬起；body = 身体；headed = 朝……走。\n**短语**：head back to = 返回……。\n**语法**：and 连接先后两件事：先抬起尸体，再往回走。\n**文化背景**：八戒虽然生气，但还是把国王的尸体带回井口，让悟空拉上去。\n**整句意思**：他抬起国王的尸体，往井口走去。",
-   "shot": "shots/ep045/063.jpg"
-  },
-  {
-   "en": "\"I will get revenge later,\" he said to himself.",
-   "zh": "\"我会报仇的。\"他自言自语道。",
-   "words": {
-    "i": {
-     "zh": "我（猪八戒自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将会、早晚会讨还",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "get": {
-     "zh": "讨得（get revenge 报仇）",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "revenge": {
-     "zh": "报仇、报这一坑之仇",
-     "pos": "n.",
-     "ipa": "/rɪˈvendʒ/"
-    },
-    "later": {
-     "zh": "日后、将来有朝一日",
-     "pos": "adv.",
-     "ipa": "/ˈleɪtər/"
-    },
-    "he": {
-     "zh": "他（指猪八戒本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "said": {
-     "zh": "说、暗自在心里道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "to": {
-     "zh": "对（对自己自语）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "himself": {
-     "zh": "他自己（八戒本人）",
-     "pos": "pron.",
-     "ipa": "/hɪmˈself/"
-    }
-   },
-   "explanation": "**重点单词**：revenge = 报仇；later = 以后；himself = 他自己。\n**短语**：get revenge = 报仇；say to oneself = 自言自语。\n**语法**：will 表示\"将会\"；said to himself 表示\"心里想着\"。\n**文化背景**：八戒记仇，心里已经在盘算以后怎么整悟空了。\n**整句意思**：他自言自语说：\"我以后要报仇。\"",
-   "shot": "shots/ep045/064.jpg"
-  },
-  {
-   "en": "The next morning the Tang Monk looked at the king's body.",
-   "zh": "第二天一早，唐僧看着国王的身体。",
-   "words": {
-    "the": {
-     "zh": "第二天（next morning）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "next": {
-     "zh": "下一个（次日清晨）",
-     "pos": "adj.",
-     "ipa": "/nekst/"
-    },
-    "morning": {
-     "zh": "早晨、天刚亮时分",
-     "pos": "n.",
-     "ipa": "/ˈmɔːrnɪŋ/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "looked": {
-     "zh": "看着、目光落在遗体",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "对着、朝向遗体",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "king's": {
-     "zh": "国王的（所有格形式）",
-     "pos": "n."
-    },
-    "body": {
-     "zh": "遗体、遇害者尸身",
-     "pos": "n.",
-     "ipa": "/ˈbɑːdi/"
-    }
-   },
-   "explanation": "**重点单词**：morning = 早上；looked = 看；body = 身体。\n**短语**：the next morning = 第二天早上；look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式。\n**文化背景**：国王的尸体被带回寺院，唐僧师徒商量着怎么让他复活。\n**整句意思**：第二天一早，唐僧看着国王的尸体。",
-   "shot": "shots/ep045/065.jpg"
-  },
-  {
-   "en": "\"I wish we could bring him back to life.\"",
-   "zh": "\"要是他能活过来就好了。\"",
-   "words": {
-    "i": {
-     "zh": "我（唐僧本人自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "wish": {
-     "zh": "但愿、心中期盼",
-     "pos": "v.",
-     "ipa": "/wɪʃ/"
-    },
-    "we": {
-     "zh": "我们（取经师徒）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "could": {
-     "zh": "能够、使他活转",
-     "pos": "v.",
-     "ipa": "/kʊd/"
-    },
-    "bring": {
-     "zh": "使、带回阳间世间",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "him": {
-     "zh": "他（指遇害国王，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "back": {
-     "zh": "回来（bring back 起死回生）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到（to life 还魂）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "life": {
-     "zh": "生命、还阳活命",
-     "pos": "n.",
-     "ipa": "/laɪf/"
-    }
-   },
-   "explanation": "**重点单词**：wish = 希望；bring back = 带回；life = 生命。\n**短语**：bring back to life = 使复活；I wish = 我希望。\n**语法**：I wish we could 表示\"真希望我们能\"，可惜现在做不到。\n**文化背景**：国王死了三年，要让他复活可不容易，唐僧也只能叹口气。\n**整句意思**：唐僧说：\"要是我们能让他活过来就好了。\"",
-   "shot": "shots/ep045/066.jpg"
-  },
-  {
-   "en": "\"Wukong can bring him back to life,\" said Bajie suddenly.",
-   "zh": "\"悟空可以让他起死回生。\"八戒突然说。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "can": {
-     "zh": "能够、有此法力",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "bring": {
-     "zh": "使、带回阳间世间",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "him": {
-     "zh": "他（指遇害国王，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "back": {
-     "zh": "回来（bring back 起死回生）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到（to life 还魂）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "life": {
-     "zh": "生命、还阳活命",
-     "pos": "n.",
-     "ipa": "/laɪf/"
-    },
-    "said": {
-     "zh": "说、忽然开口道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "suddenly": {
-     "zh": "突然、冷不防出声",
-     "pos": "adv.",
-     "ipa": "/ˈsʌdənli/"
-    }
-   },
-   "explanation": "**重点单词**：bring back to life = 使复活；suddenly = 突然。\n**短语**：bring back to life = 让……起死回生。\n**语法**：can 表示\"能够\"，是八戒在说悟空的本事。\n**文化背景**：八戒想报仇，故意说悟空能救人，让师父给悟空派任务。\n**整句意思**：八戒突然说：\"悟空可以让他起死回生。\"",
-   "shot": "shots/ep045/067.jpg"
-  },
-  {
-   "en": "\"What!\" cried the monkey.",
-   "zh": "\"什么？\"悟空大叫。",
-   "words": {
-    "what": {
-     "zh": "什么（悟空惊呼）",
-     "pos": "pron.",
-     "ipa": "/wɑːt/"
-    },
-    "cried": {
-     "zh": "大叫、失声喊出来",
-     "pos": "v.",
-     "ipa": "/kraɪd/"
-    },
-    "the": {
-     "zh": "这只（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    }
-   },
-   "explanation": "**重点单词**：what = 什么；cried = 大叫。\n**短语**：这句没有特别短语。\n**语法**：What! 是惊讶的感叹；cried 是 cry 的过去式，表示大声叫出来。\n**文化背景**：悟空根本不会让人复活，听八戒这么一说，吓了一跳。\n**整句意思**：悟空吃惊地大叫起来：\"什么！你说什么？\"",
-   "shot": "shots/ep045/068.jpg"
-  },
-  {
-   "en": "The Tang Monk smiled.",
-   "zh": "唐僧笑了。\"那太好了，悟空。",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（唐玄奘，唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "smiled": {
-     "zh": "微笑、露出宽慰笑意",
-     "pos": "v.",
-     "ipa": "/smaɪld/"
-    }
-   },
-   "explanation": "**重点单词**：smiled = 微笑。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，smiled 用了过去式；整句很短，只有一个人和一个动作。\n**文化背景**：唐僧一听悟空能救活国王，高兴地笑了，却不知道八戒是在骗他，给他出了个天大的难题。\n**整句意思**：唐僧听了八戒的话，高兴地笑了。",
-   "shot": "shots/ep045/069.jpg"
-  },
-  {
-   "en": "\"That's wonderful, Wukong. Please bring him back to life right away.\"",
-   "zh": "唐僧笑了。\"那太好了，悟空。",
-   "words": {
-    "that's": {
-     "zh": "那是（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "wonderful": {
-     "zh": "太好了、好极了之事",
-     "pos": "adj.",
-     "ipa": "/ˈwʌndərfəl/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "please": {
-     "zh": "恳请、烦劳动手",
-     "pos": "int.",
-     "ipa": "/pliːz/"
-    },
-    "bring": {
-     "zh": "使、带回阳间世间",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "him": {
-     "zh": "他（指遇害国王，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "back": {
-     "zh": "回来（bring back 起死回生）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到（to life 还魂）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "life": {
-     "zh": "生命、还阳活命",
-     "pos": "n.",
-     "ipa": "/laɪf/"
-    },
-    "right": {
-     "zh": "立刻（right away 短语）",
-     "pos": "adv.",
-     "ipa": "/raɪt/"
-    },
-    "away": {
-     "zh": "马上、即刻动手",
-     "pos": "adv.",
-     "ipa": "/əˈweɪ/"
-    }
-   },
-   "explanation": "**重点单词**：wonderful = 太好了；bring back to life = 使复活；right away = 立刻。\n**短语**：bring back to life = 使复活；right away = 立刻。\n**语法**：Please 开头是客气的请求；bring 开头没有主语。\n**文化背景**：唐僧不知道八戒是在整悟空，还当真让悟空去救人。\n**整句意思**：唐僧说：\"那太好了，悟空，请立刻让他活过来吧。\"",
-   "shot": "shots/ep045/070.jpg"
-  },
-  {
-   "en": "Bajie giggled.",
-   "zh": "八戒一直咯咯地笑着。",
-   "words": {
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "giggled": {
-     "zh": "咯咯笑、捂着嘴偷笑",
-     "pos": "v.",
-     "ipa": "/ˈɡɪɡəld/"
-    }
-   },
-   "explanation": "**重点单词**：giggled = 咯咯笑。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，giggled 用了过去式；整句只有一个人和一个动作。\n**文化背景**：八戒的诡计得逞了，看着悟空为难的样子偷偷直乐，这就是他要的报仇。\n**整句意思**：八戒在一旁咯咯地笑个不停，心里可得意了。",
-   "shot": "shots/ep045/071.jpg"
-  },
-  {
-   "en": "\"I don't know how to do that!\" said the monkey.",
-   "zh": "\"我不知道怎么让人起死回生啊！\"悟空说。",
-   "words": {
-    "i": {
-     "zh": "我（孙悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "don't": {
-     "zh": "不（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "know": {
-     "zh": "知道、摸不清门道",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    },
-    "how": {
-     "zh": "怎样、用什么法子",
-     "pos": "adv.",
-     "ipa": "/haʊ/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "do": {
-     "zh": "做、施展还魂法术",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "that": {
-     "zh": "那件事、让人活转",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "said": {
-     "zh": "说、连忙推托道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "这只（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    }
-   },
-   "explanation": "**重点单词**：know = 知道；how = 怎么；do = 做。\n**短语**：how to do = 怎么做。\n**语法**：how to do that 整体放在 know 后面，是\"不知道\"的内容。\n**文化背景**：悟空再厉害，起死回生的事也得找神仙帮忙，他自己做不到。\n**整句意思**：悟空说：\"我不知道怎么做这个！\"",
-   "shot": "shots/ep045/072.jpg"
-  },
-  {
-   "en": "\"Don't believe him, Master,\" said Bajie.",
-   "zh": "\"别相信他，师父。\"八戒说，",
-   "words": {
-    "don't": {
-     "zh": "别、切莫相信",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "believe": {
-     "zh": "相信、听信他的话",
-     "pos": "v.",
-     "ipa": "/bɪˈliːv/"
-    },
-    "him": {
-     "zh": "他（指孙悟空，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "master": {
-     "zh": "师父、三藏法师",
-     "pos": "n.",
-     "ipa": "/ˈmæstər/"
-    },
-    "said": {
-     "zh": "说、煽风挑唆",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：believe = 相信；Master = 师父。\n**短语**：don't believe = 别相信。\n**语法**：Don't 开头是劝别人\"别……\"；him 指悟空。\n**文化背景**：八戒继续捣乱，让师父别信悟空的\"借口\"。\n**整句意思**：八戒说：\"师父，别相信他。\"",
-   "shot": "shots/ep045/073.jpg"
-  },
-  {
-   "en": "\"He can bring the king back to life. He just doesn't want to.\"",
-   "zh": "\"他可以让国王起死回生的。",
-   "words": {
-    "he": {
-     "zh": "他（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "can": {
-     "zh": "能够、有此法力",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "bring": {
-     "zh": "使、带回阳世间来",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "the": {
-     "zh": "那位（遇害国王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "back": {
-     "zh": "回来（bring back 还魂）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到（to life 还阳）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "life": {
-     "zh": "生命、还阳活命",
-     "pos": "n.",
-     "ipa": "/laɪf/"
-    },
-    "just": {
-     "zh": "只是、仅仅是",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "doesn't": {
-     "zh": "不（does not 的缩写）",
-     "pos": "v.",
-     "ipa": "/ˈdʌznt/"
-    },
-    "want": {
-     "zh": "愿意、肯出手救人",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    }
-   },
-   "explanation": "**重点单词**：bring back to life = 使复活；want = 想。\n**短语**：bring back to life = 使复活；want to = 想做。\n**语法**：doesn't want to 后面省略了 do it，表示\"不想做\"。\n**文化背景**：八戒故意说悟空偷懒，其实悟空是真的不会。\n**整句意思**：八戒说：\"他能救活国王，他只是不想做而已。\"",
-   "shot": "shots/ep045/074.jpg"
-  },
-  {
-   "en": "\"He can bring the king back to life. He just doesn't want to.\"",
-   "zh": "他就是不想这么做而已。\"",
-   "words": {
-    "he": {
-     "zh": "他（指孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "can": {
-     "zh": "能够、有此法力",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "bring": {
-     "zh": "使、带回阳世间来",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "the": {
-     "zh": "那位（遇害国王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "king": {
-     "zh": "国王、乌鸡国君主",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "back": {
-     "zh": "回来（bring back 还魂）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "to": {
-     "zh": "到（to life 还阳）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "life": {
-     "zh": "生命、还阳活命",
-     "pos": "n.",
-     "ipa": "/laɪf/"
-    },
-    "just": {
-     "zh": "只是、仅仅是",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "doesn't": {
-     "zh": "不（does not 的缩写）",
-     "pos": "v.",
-     "ipa": "/ˈdʌznt/"
-    },
-    "want": {
-     "zh": "愿意、肯出手救人",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    }
-   },
-   "explanation": "**重点单词**：just = 只是；want to = 想做；so = 这样。\n**短语**：not want to = 不想做。\n**语法**：He just doesn't want to 表示\"他只是不想\"，是八戒在冤枉悟空。\n**文化背景**：八戒就是这样，为了报复悟空，在师父面前说悟空的坏话。\n**整句意思**：八戒说：\"他可以让国王起死回生，他就是不想这么做而已。\"",
-   "shot": "shots/ep045/075.jpg"
-  },
-  {
-   "en": "\"That's not true!\" protested Wukong.",
-   "zh": "\"他说的不是真的！\"悟空解释道。",
-   "words": {
-    "that's": {
-     "zh": "那是（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "not": {
-     "zh": "不、并非如此",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "true": {
-     "zh": "真实的、站得住脚",
-     "pos": "adj.",
-     "ipa": "/truː/"
-    },
-    "protested": {
-     "zh": "抗辩、急忙开口辩解",
-     "pos": "v.",
-     "ipa": "/prəˈtestɪd/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：true = 真的；protested = 抗议、辩解。\n**短语**：not true = 不是真的。\n**语法**：That's 是 that is，是否认的说法。\n**文化背景**：悟空被冤枉了，当然要辩解，可是师父已经开始怀疑他了。\n**整句意思**：悟空辩解说：\"那不是真的！\"",
-   "shot": "shots/ep045/076.jpg"
-  },
-  {
-   "en": "\"He's lying, Master,\" said Bajie. \"Use the Tight Headband spell!\"",
-   "zh": "八戒说，\"念紧箍咒吧！\"",
-   "words": {
-    "he's": {
-     "zh": "他在（he is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/hiːz/"
-    },
-    "lying": {
-     "zh": "撒谎、说话不算数",
-     "pos": "v.",
-     "ipa": "/ˈlaɪɪŋ/"
-    },
-    "master": {
-     "zh": "师父、三藏法师",
-     "pos": "n.",
-     "ipa": "/ˈmæstər/"
-    },
-    "said": {
-     "zh": "说、在一旁挑唆",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "use": {
-     "zh": "用、念起那道咒语",
-     "pos": "v.",
-     "ipa": "/juːz/"
-    },
-    "the": {
-     "zh": "那个（紧箍法器）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tight": {
-     "zh": "紧的（tight headband 金箍）",
-     "pos": "adj.",
-     "ipa": "/taɪt/"
-    },
-    "headband": {
-     "zh": "金箍、头上头箍儿",
-     "pos": "n.",
-     "ipa": "/ˈhændbænd/"
-    },
-    "spell": {
-     "zh": "咒语、紧箍口诀经文",
-     "pos": "n.",
-     "ipa": "/spel/"
-    }
-   },
-   "explanation": "**重点单词**：lying = 撒谎；Master = 师父；Tight Headband = 紧箍；spell = 咒语。\n**短语**：the Tight Headband spell = 紧箍咒。\n**语法**：Use 开头没有主语，是直接给师父出主意。\n**文化背景**：紧箍咒是唐僧管悟空的法宝，一念悟空就头疼得满地打滚。\n**整句意思**：八戒说：\"师父，他在撒谎，念紧箍咒吧！\"",
-   "shot": "shots/ep045/077.jpg"
-  }
- ]
+  "title": "第四十五章 井里的“宝藏”",
+  "sentences": [
+    {
+      "en": "The Tang Monk introduced himself to the prince and then waved toward the others.",
+      "zh": "唐僧介绍了自己，然后指向其他人说：",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（唐玄奘，唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "introduced": {
+          "zh": "介绍、自报来处",
+          "pos": "v.",
+          "ipa": "/ˌɪntrəˈduːst/"
+        },
+        "himself": {
+          "zh": "他自己（唐僧本人）",
+          "pos": "pron.",
+          "ipa": "/hɪmˈself/"
+        },
+        "to": {
+          "zh": "给、向（王子引见）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "prince": {
+          "zh": "王子、乌鸡国储君",
+          "pos": "n.",
+          "ipa": "/prɪns/"
+        },
+        "and": {
+          "zh": "然后、接着招呼",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "then": {
+          "zh": "接着、随即招手",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "waved": {
+          "zh": "招手、抬手指向",
+          "pos": "v.",
+          "ipa": "/weɪvd/"
+        },
+        "toward": {
+          "zh": "朝向、冲着众人",
+          "pos": "prep.",
+          "ipa": "/tɔːrd/"
+        },
+        "others": {
+          "zh": "其他人、随行众徒弟",
+          "pos": "pron.",
+          "ipa": "/ˈʌðərz/"
+        }
+      },
+      "explanation": "**重点单词**：introduced = 介绍；himself = 他自己；waved = 挥手；toward = 朝向。\n**短语**：introduce oneself = 自我介绍；wave toward = 朝……挥手。\n**语法**：and then 连接先后两件事：先自我介绍，再挥手；都是过去的事。\n**文化背景**：唐僧是取经的和尚，王子被白兔引到寺院，唐僧先礼貌地介绍自己。\n**整句意思**：唐僧向王子介绍了自己，然后朝其他人挥了挥手。",
+      "shot": "shots/ep045/001.jpg"
+    },
+    {
+      "en": "\"These are my companions.",
+      "zh": "\"他们是我的徒弟。我们要去西天取经。\"",
+      "words": {
+        "these": {
+          "zh": "这些（身边随行之人）",
+          "pos": "pron.",
+          "ipa": "/ðiːz/"
+        },
+        "are": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "my": {
+          "zh": "我的（唐僧自称）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "companions": {
+          "zh": "徒弟、同门随行伙伴",
+          "pos": "n.",
+          "ipa": "/kəmˈpænjənz/"
+        }
+      },
+      "explanation": "**重点单词**：these = 这些；companions = 同伴、伙伴。\n**短语**：这句没有特别短语。\n**语法**：These are 是\"这些是\"，用来介绍身边的人；these 是\"这些\"，后面接 are。\n**文化背景**：唐僧的同伴就是三个徒弟：悟空、八戒和沙僧，他们正站在旁边看着王子。\n**整句意思**：唐僧指着身后说：\"这些人都是我的同伴。\"",
+      "shot": "shots/ep045/002.jpg"
+    },
+    {
+      "en": "We're going to the Western Paradise to get scriptures from Buddha.\"",
+      "zh": "\"他们是我的徒弟。我们要去西天取经。\"",
+      "words": {
+        "we're": {
+          "zh": "我们要（we are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wɪr/"
+        },
+        "going": {
+          "zh": "前往、动身奔赴",
+          "pos": "v.",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "to": {
+          "zh": "介词（go to 去往）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "the": {
+          "zh": "西方那处（净土）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "western": {
+          "zh": "西方的、西天的",
+          "pos": "adj.",
+          "ipa": "/ˈwestərn/"
+        },
+        "paradise": {
+          "zh": "极乐世界、西天净土",
+          "pos": "n.",
+          "ipa": "/ˈpærədaɪs/"
+        },
+        "get": {
+          "zh": "求取、取得回来",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "scriptures": {
+          "zh": "经文、西天求取真经",
+          "pos": "n.",
+          "ipa": "/ˈskrɪptʃərz/"
+        },
+        "from": {
+          "zh": "从、自（佛祖处）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "buddha": {
+          "zh": "佛祖、如来世尊",
+          "pos": "n.",
+          "ipa": "/ˈbʊdə/"
+        }
+      },
+      "explanation": "**重点单词**：Western Paradise = 西天；scriptures = 经书；Buddha = 佛祖。\n**短语**：go to = 去……；get scriptures = 取经。\n**语法**：We're going to 表示\"正要去\"；to get 表示去的目的。\n**文化背景**：唐僧师徒去西天取经，这是《西游记》整个故事的主线。\n**整句意思**：唐僧说：\"我们要去西天向佛祖取经。\"",
+      "shot": "shots/ep045/003.jpg"
+    },
+    {
+      "en": "\"What's going on?\" asked the prince. \"Why did the monkey lead me here?\"",
+      "zh": "\"有什么事吗？\"王子问\"为什么那猴子引我来这里？\"",
+      "words": {
+        "what's": {
+          "zh": "是什么（what is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wʌts/"
+        },
+        "going": {
+          "zh": "发生（going on 短语）",
+          "pos": "v.",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "on": {
+          "zh": "进展、究竟何事（going on）",
+          "pos": "adv.",
+          "ipa": "/ɑːn/"
+        },
+        "asked": {
+          "zh": "问、开口探问",
+          "pos": "v.",
+          "ipa": "/æskt/"
+        },
+        "the": {
+          "zh": "那位（指乌鸡国王子）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "prince": {
+          "zh": "王子、乌鸡国储君",
+          "pos": "n.",
+          "ipa": "/prɪns/"
+        },
+        "why": {
+          "zh": "为什么、究竟缘由",
+          "pos": "adv.",
+          "ipa": "/waɪ/"
+        },
+        "did": {
+          "zh": "助动词（构成疑问句）",
+          "pos": "v.",
+          "ipa": "/dɪd/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "lead": {
+          "zh": "领、引到此处来",
+          "pos": "v.",
+          "ipa": "/liːd/"
+        },
+        "me": {
+          "zh": "我（王子，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "here": {
+          "zh": "这里、这个地方",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        }
+      },
+      "explanation": "**重点单词**：going on = 发生；asked = 问；lead = 带领。\n**短语**：What's going on? = 怎么回事？\n**语法**：What's going on 问的是现在的事；Why did ... 是问过去的原因。\n**文化背景**：王子被白兔引到寺院，白兔又变成了猴子，他满脑子都是疑问。\n**整句意思**：王子问：\"这是怎么回事？那猴子为什么把我带到这里来？\"",
+      "shot": "shots/ep045/004.jpg"
+    },
+    {
+      "en": "\"The man ruling the Black Rooster Kingdom is not really the king,\" said the monk.",
+      "zh": "\"现在统治乌鸡国的人并不是真正的国王。\"唐僧说。",
+      "words": {
+        "the": {
+          "zh": "那个（执掌国政之人）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "man": {
+          "zh": "男子、当朝统治者",
+          "pos": "n.",
+          "ipa": "/mæn/"
+        },
+        "ruling": {
+          "zh": "统治、执掌一国大权",
+          "pos": "v.",
+          "ipa": "/ˈruːlɪŋ/"
+        },
+        "black": {
+          "zh": "黑（乌鸡国 Black Rooster）",
+          "pos": "adj.",
+          "ipa": "/blæk/"
+        },
+        "rooster": {
+          "zh": "公鸡（乌鸡国 Rooster）",
+          "pos": "n.",
+          "ipa": "/ˈruːstər/"
+        },
+        "kingdom": {
+          "zh": "王国、乌鸡一国疆域",
+          "pos": "n.",
+          "ipa": "/ˈkɪŋdəm/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "not": {
+          "zh": "不、并非如此",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "really": {
+          "zh": "真正地、原本身份",
+          "pos": "adv.",
+          "ipa": "/ˈriːəli/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国君主",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "said": {
+          "zh": "说、如实告知",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：ruling = 统治；kingdom = 王国；really = 真正地。\n**短语**：Black Rooster Kingdom = 乌鸡国。\n**语法**：ruling the kingdom 是在说明是\"怎样的人\"——正在统治国家的那个人。\n**文化背景**：乌鸡国的真国王被妖怪推下井害死了，现在坐在王位上的是妖怪。\n**整句意思**：唐僧说：\"现在统治乌鸡国的那个人，并不是真正的国王。\"",
+      "shot": "shots/ep045/005.jpg"
+    },
+    {
+      "en": "He told the prince everything.",
+      "zh": "他把一切都告诉了王子。",
+      "words": {
+        "he": {
+          "zh": "他（指唐僧本人）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "told": {
+          "zh": "告诉、尽数讲出",
+          "pos": "v.",
+          "ipa": "/toʊld/"
+        },
+        "the": {
+          "zh": "那位（指乌鸡国王子）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "prince": {
+          "zh": "王子、乌鸡国储君",
+          "pos": "n.",
+          "ipa": "/prɪns/"
+        },
+        "everything": {
+          "zh": "一切、前前后后来龙去脉",
+          "pos": "pron.",
+          "ipa": "/ˈevriθɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：told = 告诉；everything = 一切。\n**短语**：tell sb everything = 把一切都告诉某人。\n**语法**：这句话讲过去的事，told 用了过去式。\n**文化背景**：唐僧把国王鬼魂说的话原原本本讲给了王子听。\n**整句意思**：他把一切都告诉了王子。",
+      "shot": "shots/ep045/006.jpg"
+    },
+    {
+      "en": "When the Tang Monk's story was finished, the prince was furious.",
+      "zh": "唐僧说完的时候，王子非常生气。",
+      "words": {
+        "when": {
+          "zh": "当……时候（讲完之际）",
+          "pos": "conj.",
+          "ipa": "/wen/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（唐玄奘，唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk's": {
+          "zh": "唐僧的（所有格形式）",
+          "pos": "n."
+        },
+        "story": {
+          "zh": "讲述、所述那段往事",
+          "pos": "n.",
+          "ipa": "/ˈstɔːri/"
+        },
+        "was": {
+          "zh": "被（被动语态）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "finished": {
+          "zh": "讲完、话说到结尾",
+          "pos": "v.",
+          "ipa": "/ˈfɪnɪʃt/"
+        },
+        "prince": {
+          "zh": "王子、乌鸡国储君",
+          "pos": "n.",
+          "ipa": "/prɪns/"
+        },
+        "furious": {
+          "zh": "暴怒的、怒不可遏模样",
+          "pos": "adj.",
+          "ipa": "/ˈfjʊriəs/"
+        }
+      },
+      "explanation": "**重点单词**：story = 故事；finished = 结束；furious = 非常生气。\n**短语**：be finished = 结束。\n**语法**：When 表示\"当……的时候\"，唐僧一讲完，王子就生气了。\n**文化背景**：王子以为父王还活着，听到这种话，觉得唐僧在胡说八道。\n**整句意思**：唐僧讲完的时候，王子非常生气。",
+      "shot": "shots/ep045/007.jpg"
+    },
+    {
+      "en": "\"You're lying! I will have you arrested for making up such a story!\"",
+      "zh": "\"你在撒谎！我要拘捕你。你居然敢编造这样的故事！\"",
+      "words": {
+        "you're": {
+          "zh": "你在（you are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/jʊr/"
+        },
+        "lying": {
+          "zh": "撒谎、说话不实",
+          "pos": "v.",
+          "ipa": "/ˈlaɪɪŋ/"
+        },
+        "i": {
+          "zh": "我（王子本人自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将要、定要惩处",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "have": {
+          "zh": "使、令（have sb arrested）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "you": {
+          "zh": "你（指唐僧一行）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "arrested": {
+          "zh": "拘捕、捉拿归案",
+          "pos": "v.",
+          "ipa": "/əˈrestɪd/"
+        },
+        "for": {
+          "zh": "因为、由于（理由）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "making": {
+          "zh": "编造、凭空捏造（make up）",
+          "pos": "v.",
+          "ipa": "/ˈmeɪkɪŋ/"
+        },
+        "up": {
+          "zh": "虚构（make up 编造短语）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "such": {
+          "zh": "这样的、这般离谱",
+          "pos": "adj.",
+          "ipa": "/sʌtʃ/"
+        },
+        "a": {
+          "zh": "一段（不定冠词，指故事）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "story": {
+          "zh": "故事、一派说辞",
+          "pos": "n.",
+          "ipa": "/ˈstɔːri/"
+        }
+      },
+      "explanation": "**重点单词**：lying = 撒谎；arrested = 逮捕；making up = 编造；story = 故事。\n**短语**：have sb arrested = 叫人把某人抓起来；make up = 编造。\n**语法**：will 表示\"将要\"；have you arrested 表示\"叫人抓你\"。\n**文化背景**：王子是皇室的人，有权抓人，他以为唐僧在造谣。\n**整句意思**：王子说：\"你在撒谎！我要叫人把你抓起来！\"",
+      "shot": "shots/ep045/008.jpg"
+    },
+    {
+      "en": "The Tang Monk reached into his robe. He pulled out the jade coin.",
+      "zh": "唐僧把手伸进了袍子里。他拿出了那块玉。",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（唐玄奘，唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "reached": {
+          "zh": "伸手探入、探进怀中",
+          "pos": "v.",
+          "ipa": "/riːtʃt/"
+        },
+        "into": {
+          "zh": "进入、伸到里面",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "his": {
+          "zh": "他的（指唐僧的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "robe": {
+          "zh": "道袍、外罩衣裳里面",
+          "pos": "n.",
+          "ipa": "/roʊb/"
+        },
+        "he": {
+          "zh": "他（指唐僧本人）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "pulled": {
+          "zh": "拔出、取了出来",
+          "pos": "v.",
+          "ipa": "/pʊld/"
+        },
+        "out": {
+          "zh": "出来（pull out 取出短语）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "jade": {
+          "zh": "美玉、一块随身玉佩",
+          "pos": "n.",
+          "ipa": "/dʒeɪd/"
+        },
+        "coin": {
+          "zh": "玉币、传国信物钱币",
+          "pos": "n.",
+          "ipa": "/kɔɪn/"
+        }
+      },
+      "explanation": "**重点单词**：reached = 伸手去够；robe = 袍子；pulled out = 拿出；jade = 玉。\n**短语**：reach into = 把手伸进……；pull out = 拿出。\n**语法**：这两句都讲过去的事，reached 和 pulled 都用过去式。\n**文化背景**：国王的鬼魂给唐僧留了一块玉，这是让王子相信的信物。\n**整句意思**：唐僧把手伸进袍子里。",
+      "shot": "shots/ep045/009.jpg"
+    },
+    {
+      "en": "\"Your father told me to show you this.\"",
+      "zh": "\"你的父亲让我把这块玉给你。\"",
+      "words": {
+        "your": {
+          "zh": "你的（指王子的）",
+          "pos": "pron.",
+          "ipa": "/jɔːr/"
+        },
+        "father": {
+          "zh": "父亲、乌鸡国父王",
+          "pos": "n.",
+          "ipa": "/ˈfɑːðər/"
+        },
+        "told": {
+          "zh": "托嘱、生前吩咐于我",
+          "pos": "v.",
+          "ipa": "/toʊld/"
+        },
+        "me": {
+          "zh": "我（唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "show": {
+          "zh": "出示、当面给人看",
+          "pos": "v.",
+          "ipa": "/ʃoʊ/"
+        },
+        "you": {
+          "zh": "你（指乌鸡国王子）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "this": {
+          "zh": "这件信物、这块玉佩",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        }
+      },
+      "explanation": "**重点单词**：father = 父亲；told = 告诉；show = 给……看。\n**短语**：tell sb to do = 叫某人做某事。\n**语法**：told 用过去式，to show 表示\"叫\"的内容。\n**文化背景**：国王的鬼魂嘱咐唐僧把玉给王子看，作为证据。\n**整句意思**：唐僧说：\"你的父亲让我把这个给你看。\"",
+      "shot": "shots/ep045/010.jpg"
+    },
+    {
+      "en": "The prince gasped. \"That coin belongs to my father!",
+      "zh": "王子大吃一惊。\"那是我父亲的玉！",
+      "words": {
+        "the": {
+          "zh": "那位（指乌鸡国王子）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "prince": {
+          "zh": "王子、乌鸡国储君",
+          "pos": "n.",
+          "ipa": "/prɪns/"
+        },
+        "gasped": {
+          "zh": "倒抽气、大吃一惊",
+          "pos": "v.",
+          "ipa": "/ɡæspt/"
+        },
+        "that": {
+          "zh": "那枚（指玉币信物）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "coin": {
+          "zh": "玉币、传国信物钱币",
+          "pos": "n.",
+          "ipa": "/kɔɪn/"
+        },
+        "belongs": {
+          "zh": "属于、本是谁家之物",
+          "pos": "v.",
+          "ipa": "/bɪˈlɔːŋz/"
+        },
+        "to": {
+          "zh": "属于（belong to 短语）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "my": {
+          "zh": "我的（王子自称）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "father": {
+          "zh": "父亲、乌鸡国先王",
+          "pos": "n.",
+          "ipa": "/ˈfɑːðər/"
+        }
+      },
+      "explanation": "**重点单词**：gasped = 倒吸一口气；belongs = 属于；father = 父亲。\n**短语**：belong to = 属于……。\n**语法**：belongs 加 s 是因为主语 that coin 是\"它\"。\n**文化背景**：王子认出了这块玉，知道唐僧说的可能是真的，吃了一惊。\n**整句意思**：王子倒吸一口气：\"那块玉是我父亲的！\"",
+      "shot": "shots/ep045/011.jpg"
+    },
+    {
+      "en": "It's a royal treasure.\" He began to cry. \"Your story must be true.",
+      "zh": "那是皇家珍宝。\"他哭了起来。\"我相信你们说的是真的。",
+      "words": {
+        "it's": {
+          "zh": "这是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "a": {
+          "zh": "一件（不定冠词，指珍宝）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "royal": {
+          "zh": "皇家的、王室御用之物",
+          "pos": "adj.",
+          "ipa": "/ˈrɔɪəl/"
+        },
+        "treasure": {
+          "zh": "珍宝、贵重宝器一件",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "he": {
+          "zh": "他（指乌鸡国王子）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "began": {
+          "zh": "开始、哭出声音来",
+          "pos": "v.",
+          "ipa": "/bɪˈɡæn/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "cry": {
+          "zh": "哭泣、落下泪来",
+          "pos": "v.",
+          "ipa": "/kraɪ/"
+        },
+        "your": {
+          "zh": "你的（指唐僧一行）",
+          "pos": "pron.",
+          "ipa": "/jɔːr/"
+        },
+        "story": {
+          "zh": "故事、所述那段往事",
+          "pos": "n.",
+          "ipa": "/ˈstɔːri/"
+        },
+        "must": {
+          "zh": "必定、想必如此",
+          "pos": "v.",
+          "ipa": "/mʌst/"
+        },
+        "be": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/biː/"
+        },
+        "true": {
+          "zh": "真实的、不假不虚",
+          "pos": "adj.",
+          "ipa": "/truː/"
+        }
+      },
+      "explanation": "**重点单词**：royal = 皇家的；treasure = 珍宝；began = 开始；cry = 哭；true = 真的。\n**短语**：royal treasure = 皇家珍宝；begin to = 开始做某事。\n**语法**：must be true 表示\"一定是真的\"，是王子肯定的推测。\n**文化背景**：王子想起父王被害，忍不住哭了，终于相信了唐僧的话。\n**整句意思**：王子说：\"那是皇家珍宝。\"他哭了起来：\"你们说的故事一定是真的。\"",
+      "shot": "shots/ep045/012.jpg"
+    },
+    {
+      "en": "My poor father. All this time, people thought that evil Daoist was him.\"",
+      "zh": "我可怜的父亲。这些年，人们一直都以为那坏道士是他。\"",
+      "words": {
+        "my": {
+          "zh": "我的（王子自称）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "poor": {
+          "zh": "可怜的、命运悲惨",
+          "pos": "adj.",
+          "ipa": "/pʊr/"
+        },
+        "father": {
+          "zh": "父亲、乌鸡国先王",
+          "pos": "n.",
+          "ipa": "/ˈfɑːðər/"
+        },
+        "all": {
+          "zh": "整整（all this time 短语）",
+          "pos": "adv.",
+          "ipa": "/ɔːl/"
+        },
+        "this": {
+          "zh": "这段（被蒙在鼓里）",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        },
+        "time": {
+          "zh": "时间、这些年光景",
+          "pos": "n.",
+          "ipa": "/taɪm/"
+        },
+        "people": {
+          "zh": "人们、朝野上下众人",
+          "pos": "n.",
+          "ipa": "/ˈpiːpəl/"
+        },
+        "thought": {
+          "zh": "以为、一直误信",
+          "pos": "v.",
+          "ipa": "/θɔːt/"
+        },
+        "that": {
+          "zh": "那个（邪恶道士）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "evil": {
+          "zh": "邪恶的、为非作歹",
+          "pos": "adj.",
+          "ipa": "/ˈiːvl/"
+        },
+        "daoist": {
+          "zh": "道士、闯宫的妖道",
+          "pos": "n.",
+          "ipa": "/ˈdaʊɪst/"
+        },
+        "was": {
+          "zh": "是（被误认作先王）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "him": {
+          "zh": "他（乌鸡先王，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：poor = 可怜的；thought = 认为（think 的过去式）；evil = 坏的；Daoist = 道士。\n**短语**：all this time = 这么久以来。\n**语法**：thought 用过去式，表示人们\"一直以为\"；was him 表示\"是他\"。\n**文化背景**：妖怪变成国王的样子统治了三年，全国上下没一个人发现。\n**整句意思**：王子说：\"我可怜的父亲，这么久以来，大家都以为那个坏道士就是他。\"",
+      "shot": "shots/ep045/013.jpg"
+    },
+    {
+      "en": "\"Don't worry,\" said Wukong. \"We'll get rid of that fake king.\"",
+      "zh": "\"不用担心。\"悟空说\"我们会收拾那个假国王的。\"",
+      "words": {
+        "don't": {
+          "zh": "不要（do not 的缩写）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "worry": {
+          "zh": "担心、心里忧虑不安",
+          "pos": "v.",
+          "ipa": "/ˈwɜːri/"
+        },
+        "said": {
+          "zh": "说、出言宽慰",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "we'll": {
+          "zh": "我们会（we will 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wiːl/"
+        },
+        "get": {
+          "zh": "除去（get rid of 摆脱）",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "rid": {
+          "zh": "摆脱、清除掉（rid）",
+          "pos": "n.",
+          "ipa": "/rɪd/"
+        },
+        "of": {
+          "zh": "除去（get rid of 短语）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "that": {
+          "zh": "那个（篡位的假王）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "fake": {
+          "zh": "假的、冒充顶替的",
+          "pos": "adj.",
+          "ipa": "/feɪk/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国君主",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：worry = 担心；said = 说。\n**短语**：don't worry = 别担心。\n**语法**：Don't 开头是劝别人\"别……\"；said 是 say 的过去式。\n**文化背景**：悟空是大师兄，降妖除魔的事他最拿手，所以安慰王子。\n**整句意思**：悟空说：\"不用担心。\"",
+      "shot": "shots/ep045/014.jpg"
+    },
+    {
+      "en": "Late that night Wukong lay awake.",
+      "zh": "那天夜里，悟空躺在床上睡不着。",
+      "words": {
+        "late": {
+          "zh": "迟、深夜时分",
+          "pos": "adv.",
+          "ipa": "/leɪt/"
+        },
+        "that": {
+          "zh": "那（指当晚夜里）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "night": {
+          "zh": "夜晚、深更半夜",
+          "pos": "n.",
+          "ipa": "/naɪt/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "lay": {
+          "zh": "躺、躺在床上辗转",
+          "pos": "v.",
+          "ipa": "/leɪ/"
+        },
+        "awake": {
+          "zh": "醒着、翻来覆去未入睡",
+          "pos": "adj.",
+          "ipa": "/əˈweɪk/"
+        }
+      },
+      "explanation": "**重点单词**：late = 深夜；lay = 躺（lie 的过去式）；awake = 醒着的。\n**短语**：late that night = 那天深夜；lie awake = 躺着睡不着。\n**语法**：这句话讲过去的事，lay 用了过去式；awake 说明\"躺\"的状态。\n**文化背景**：悟空在想怎么对付妖怪，躺在床上翻来覆去睡不着。\n**整句意思**：那天深夜，悟空躺在床上睡不着。",
+      "shot": "shots/ep045/015.jpg"
+    },
+    {
+      "en": "\"The Daoist will deny everything,\" he thought.",
+      "zh": "\"那道士不会承认的。\"他想。",
+      "words": {
+        "the": {
+          "zh": "那个（篡位妖道）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "daoist": {
+          "zh": "道士、闯宫的妖道",
+          "pos": "n.",
+          "ipa": "/ˈdaʊɪst/"
+        },
+        "will": {
+          "zh": "将会、免不了抵赖",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "deny": {
+          "zh": "否认、拒不认账",
+          "pos": "v.",
+          "ipa": "/dɪˈnaɪ/"
+        },
+        "everything": {
+          "zh": "一切、所有指控之事",
+          "pos": "pron.",
+          "ipa": "/ˈevriθɪŋ/"
+        },
+        "he": {
+          "zh": "他（指孙悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "thought": {
+          "zh": "心想、暗自盘算",
+          "pos": "v.",
+          "ipa": "/θɔːt/"
+        }
+      },
+      "explanation": "**重点单词**：deny = 否认；everything = 一切；thought = 想。\n**短语**：deny everything = 什么都不承认。\n**语法**：will 表示\"将会\"，是悟空对之后的预测；thought 引出心里的话。\n**文化背景**：悟空知道妖怪肯定不会承认自己害死了国王。\n**整句意思**：悟空想：\"那道士会什么都不承认的。\"",
+      "shot": "shots/ep045/016.jpg"
+    },
+    {
+      "en": "\"We need proof that he killed the real king.\"",
+      "zh": "\"我们需要证据，证明他杀了真正的国王。\"",
+      "words": {
+        "we": {
+          "zh": "我们（被救众人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "need": {
+          "zh": "需要、非得拿到",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "proof": {
+          "zh": "证据、确凿凭证物证",
+          "pos": "n.",
+          "ipa": "/pruːf/"
+        },
+        "that": {
+          "zh": "（引导同位语从句，无实义）",
+          "pos": "conj.",
+          "ipa": "/ðæt/"
+        },
+        "he": {
+          "zh": "他（指篡位假王）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "killed": {
+          "zh": "杀害、活活害死先王",
+          "pos": "v.",
+          "ipa": "/kɪld/"
+        },
+        "the": {
+          "zh": "那位（乌鸡先王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "real": {
+          "zh": "真正的、原原本本",
+          "pos": "adj.",
+          "ipa": "/ˈriːəl/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国君主",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：proof = 证据；killed = 杀死；real = 真的。\n**短语**：need proof = 需要证据。\n**语法**：that he killed the real king 是在说明是\"怎样的证据\"——证明他杀了真国王。\n**文化背景**：空口说妖怪害了国王没人信，得有证据才能让大家都相信。\n**整句意思**：悟空想：\"我们需要证据，证明他杀了真正的国王。\"",
+      "shot": "shots/ep045/017.jpg"
+    },
+    {
+      "en": "He poked Bajie, who was fast asleep. \"Bajie, wake up.\"",
+      "zh": "他捅了捅八戒。八戒睡得正香。\"八戒，醒醒。\"",
+      "words": {
+        "he": {
+          "zh": "他（指孙悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "poked": {
+          "zh": "捅了捅、轻轻碰醒",
+          "pos": "v.",
+          "ipa": "/poʊkt/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "who": {
+          "zh": "他（关系代词，指八戒）",
+          "pos": "pron.",
+          "ipa": "/huː/"
+        },
+        "was": {
+          "zh": "正（过去进行时）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "fast": {
+          "zh": "沉酣（fast asleep 熟睡）",
+          "pos": "adv.",
+          "ipa": "/fæst/"
+        },
+        "asleep": {
+          "zh": "睡着的、睡得正香",
+          "pos": "adj.",
+          "ipa": "/əˈsliːp/"
+        },
+        "wake": {
+          "zh": "醒来（wake up 醒来短语）",
+          "pos": "v.",
+          "ipa": "/weɪk/"
+        },
+        "up": {
+          "zh": "起来（wake up 醒来短语）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        }
+      },
+      "explanation": "**重点单词**：poked = 捅、戳；fast asleep = 睡得正香；wake up = 醒醒。\n**短语**：fast asleep = 熟睡；wake up = 醒来。\n**语法**：who was fast asleep 是在说明八戒——睡得正香的那个。\n**文化背景**：悟空想到一个主意，但要八戒帮忙，八戒却睡得像头死猪。\n**整句意思**：他捅了捅睡得正香的八戒。",
+      "shot": "shots/ep045/018.jpg"
+    },
+    {
+      "en": "The pig rolled over. \"Leave me alone . . . sleeping.\"",
+      "zh": "八戒翻了个身。\"别动我，睡觉呢。\"",
+      "words": {
+        "the": {
+          "zh": "那头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        },
+        "rolled": {
+          "zh": "翻身、侧过身子去",
+          "pos": "v.",
+          "ipa": "/roʊld/"
+        },
+        "over": {
+          "zh": "翻身（roll over 短语）",
+          "pos": "adv.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "leave": {
+          "zh": "别管、丢下我一人",
+          "pos": "v.",
+          "ipa": "/liːv/"
+        },
+        "me": {
+          "zh": "我（八戒，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "alone": {
+          "zh": "独自、别来打扰我",
+          "pos": "adj.",
+          "ipa": "/əˈloʊn/"
+        },
+        "sleeping": {
+          "zh": "睡觉中、正睡得香甜",
+          "pos": "v.",
+          "ipa": "/ˈsliːpɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：rolled over = 翻身；leave alone = 别打扰；sleeping = 睡觉。\n**短语**：roll over = 翻个身；leave me alone = 别管我。\n**语法**：Leave 开头没有主语，是直接的请求；sleeping 表示\"我正睡觉呢\"。\n**文化背景**：八戒又懒又贪睡，被吵醒了也不肯起来。\n**整句意思**：八戒翻了个身说：\"别烦我……睡觉呢。\"",
+      "shot": "shots/ep045/019.jpg"
+    },
+    {
+      "en": "\"We need to do something,\" said Wukong.",
+      "zh": "\"我们有事要做。\"悟空说。",
+      "words": {
+        "we": {
+          "zh": "我们（师兄弟二人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "need": {
+          "zh": "需要、得赶紧着手",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "do": {
+          "zh": "做、采取某项行动",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "something": {
+          "zh": "某件事、想个对策办法",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "said": {
+          "zh": "说、低声招呼",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：need = 需要；something = 某件事。\n**短语**：need to do = 需要做某事。\n**语法**：need to 表示\"需要\"，said 是 say 的过去式。\n**文化背景**：悟空要去找国王的尸体做证据，一个人搬不动，得拉八戒去。\n**整句意思**：悟空说：\"我们有事要做。\"",
+      "shot": "shots/ep045/020.jpg"
+    },
+    {
+      "en": "\"Not now,\" mumbled Bajie.",
+      "zh": "\"现在不行。\"八戒嘟囔着说。",
+      "words": {
+        "not": {
+          "zh": "不、现在抽不出身",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "now": {
+          "zh": "现在、这一时分",
+          "pos": "adv.",
+          "ipa": "/naʊ/"
+        },
+        "mumbled": {
+          "zh": "嘟囔、含糊不清咕哝",
+          "pos": "v.",
+          "ipa": "/ˈmʌmbəld/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：mumbled = 嘟囔；not now = 现在不行。\n**短语**：not now = 现在别。\n**语法**：Not now 是简短的拒绝，后面省略了\"不要打扰我\"；mumbled 是 mumble 的过去式。\n**文化背景**：八戒迷糊中嘟嘟囔囔，根本不想动，他最讨厌半夜被人叫醒。\n**整句意思**：八戒嘟嘟囔囔地说：\"现在不行，别吵我。\"",
+      "shot": "shots/ep045/021.jpg"
+    },
+    {
+      "en": "\"I know where there's treasure,\" the monkey lied.",
+      "zh": "\"我知道哪里有宝藏。\"悟空撒了个谎。",
+      "words": {
+        "i": {
+          "zh": "我（孙悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "know": {
+          "zh": "知道、心里清楚",
+          "pos": "v.",
+          "ipa": "/noʊ/"
+        },
+        "where": {
+          "zh": "哪里、在什么地方",
+          "pos": "adv.",
+          "ipa": "/wer/"
+        },
+        "there's": {
+          "zh": "有（there is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðerz/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "the": {
+          "zh": "这只（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "lied": {
+          "zh": "撒谎、随口编瞎话",
+          "pos": "v.",
+          "ipa": "/laɪd/"
+        }
+      },
+      "explanation": "**重点单词**：treasure = 宝藏；lied = 撒谎。\n**短语**：there is = 有……。\n**语法**：lied 说明这句话是骗人的；where there's treasure 是\"知道\"的内容。\n**文化背景**：悟空知道八戒贪财，一听说有宝藏肯定立马起来。\n**整句意思**：猴子撒谎说：\"我知道哪里有宝藏。\"",
+      "shot": "shots/ep045/022.jpg"
+    },
+    {
+      "en": "Bajie's eyes popped open. \"Where is the treasure?\"",
+      "zh": "八戒的眼睛突然睁开了。\"宝藏在哪儿？\"",
+      "words": {
+        "bajie's": {
+          "zh": "八戒的（所有格形式）",
+          "pos": "n."
+        },
+        "eyes": {
+          "zh": "眼睛、猛然睁大",
+          "pos": "n.",
+          "ipa": "/aɪz/"
+        },
+        "popped": {
+          "zh": "突然睁开、猛地撑开",
+          "pos": "v.",
+          "ipa": "/pɑːpt/"
+        },
+        "open": {
+          "zh": "睁开、张开一条缝",
+          "pos": "adj.",
+          "ipa": "/ˈoʊpən/"
+        },
+        "where": {
+          "zh": "哪里、在什么地方",
+          "pos": "adv.",
+          "ipa": "/wer/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "the": {
+          "zh": "那处（宝藏所在）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        }
+      },
+      "explanation": "**重点单词**：popped open = 猛地睁开；treasure = 宝藏。\n**短语**：pop open = 突然睁开。\n**语法**：这句话讲过去的事，popped 用了过去式。\n**文化背景**：八戒一听到\"宝藏\"两个字，睡意全没了，眼睛一下就睁开了。\n**整句意思**：八戒的眼睛突然睁开了。",
+      "shot": "shots/ep045/023.jpg"
+    },
+    {
+      "en": "\"Follow me,\" said Wukong.",
+      "zh": "\"跟我来。\"悟空说。",
+      "words": {
+        "follow": {
+          "zh": "跟随、跟着我走",
+          "pos": "v.",
+          "ipa": "/ˈfɑːloʊ/"
+        },
+        "me": {
+          "zh": "我（悟空，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "said": {
+          "zh": "说、转身招呼",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：follow = 跟着；said = 说。\n**短语**：follow me = 跟我来。\n**语法**：Follow 开头没有主语，是直接的吩咐；said 是 say 的过去式。\n**文化背景**：悟空带八戒去的地方其实是那口井，哪里有什么宝藏，都是骗他的。\n**整句意思**：悟空说：\"跟我来，我带你去。\"",
+      "shot": "shots/ep045/024.jpg"
+    },
+    {
+      "en": "They went outside and flew to the palace.",
+      "zh": "他们走出了房间，向皇宫飞去。",
+      "words": {
+        "they": {
+          "zh": "他们（师兄弟二人）",
+          "pos": "pron.",
+          "ipa": "/ðeɪ/"
+        },
+        "went": {
+          "zh": "走、步出房间",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "outside": {
+          "zh": "外面、庭院空地",
+          "pos": "adv.",
+          "ipa": "/ˌaʊtˈsaɪd/"
+        },
+        "and": {
+          "zh": "然后、随即腾空",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "flew": {
+          "zh": "飞、腾空赶过去",
+          "pos": "v.",
+          "ipa": "/fluː/"
+        },
+        "to": {
+          "zh": "到、飞往（某处）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "the": {
+          "zh": "那座（皇家宫苑）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "palace": {
+          "zh": "皇宫、国王居住宫苑",
+          "pos": "n.",
+          "ipa": "/ˈpæləs/"
+        }
+      },
+      "explanation": "**重点单词**：went = 去；outside = 外面；flew = 飞（fly 的过去式）；palace = 皇宫。\n**短语**：go outside = 出去；fly to = 飞到……。\n**语法**：and 连接先后两件事：先出去，再飞去皇宫。\n**文化背景**：悟空和八戒都会驾云飞行，很快就到了乌鸡国的皇宫。\n**整句意思**：他们走出房间，飞到了皇宫。",
+      "shot": "shots/ep045/025.jpg"
+    },
+    {
+      "en": "In a small courtyard, Wukong rushed toward a well.",
+      "zh": "在一个小庭院里，悟空快速朝着一口井跑去。",
+      "words": {
+        "in": {
+          "zh": "在（庭院之中）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "a": {
+          "zh": "一座（不定冠词，指院）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "small": {
+          "zh": "小巧的、僻静院落",
+          "pos": "adj.",
+          "ipa": "/smɔːl/"
+        },
+        "courtyard": {
+          "zh": "庭院、四方小院",
+          "pos": "n.",
+          "ipa": "/ˈkɔːrtjɑːrd/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "rushed": {
+          "zh": "疾跑、快步冲上前",
+          "pos": "v.",
+          "ipa": "/rʌʃt/"
+        },
+        "toward": {
+          "zh": "朝向、冲着井台",
+          "pos": "prep.",
+          "ipa": "/tɔːrd/"
+        },
+        "well": {
+          "zh": "水井、井下藏人之处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        }
+      },
+      "explanation": "**重点单词**：courtyard = 庭院；rushed = 冲；toward = 朝向；well = 井。\n**短语**：rush toward = 朝……冲过去。\n**语法**：句首的 In a small courtyard 说明地点，后面才是动作。\n**文化背景**：国王就是被妖怪推下这口井害死的，尸体还在井底。\n**整句意思**：在一个小院子里，悟空朝一口井冲了过去。",
+      "shot": "shots/ep045/026.jpg"
+    },
+    {
+      "en": "\"The treasure is in this well,\" said the monkey, pulling the lid off.",
+      "zh": "\"宝藏就在这井里。\"悟空说着搬开了井盖。",
+      "words": {
+        "the": {
+          "zh": "那处（所指宝藏）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "in": {
+          "zh": "在（这口井里）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "this": {
+          "zh": "这口（眼前水井）",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        },
+        "well": {
+          "zh": "水井、井下藏人之处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        },
+        "said": {
+          "zh": "说、一边说话一边动手",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "pulling": {
+          "zh": "掀开、搬拉到一边",
+          "pos": "v.",
+          "ipa": "/ˈpʊlɪŋ/"
+        },
+        "lid": {
+          "zh": "井盖、井口木板盖子",
+          "pos": "n.",
+          "ipa": "/lɪd/"
+        },
+        "off": {
+          "zh": "掀开（pull off 挪开短语）",
+          "pos": "adv.",
+          "ipa": "/ɔːf/"
+        }
+      },
+      "explanation": "**重点单词**：treasure = 宝藏；well = 井；lid = 盖子；pulling = 拉、搬。\n**短语**：pull off = 拉掉、搬开。\n**语法**：pulling the lid off 表示\"一边说一边搬井盖\"，两个动作同时进行。\n**文化背景**：悟空骗八戒说井里有宝藏，其实是要他下井去捞国王的尸体。\n**整句意思**：猴子搬开井盖说：\"宝藏就在这口井里。\"",
+      "shot": "shots/ep045/027.jpg"
+    },
+    {
+      "en": "Bajie peered down into the darkness.",
+      "zh": "八戒朝黑漆漆的井里看去。",
+      "words": {
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "peered": {
+          "zh": "张望、俯身朝里细看",
+          "pos": "v.",
+          "ipa": "/pɪrd/"
+        },
+        "down": {
+          "zh": "向下、朝井底望去",
+          "pos": "adv.",
+          "ipa": "/daʊn/"
+        },
+        "into": {
+          "zh": "进入、望到里面",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "the": {
+          "zh": "一片（井下幽暗）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "darkness": {
+          "zh": "黑暗、黑漆漆一片",
+          "pos": "n.",
+          "ipa": "/ˈdɑːrknəs/"
+        }
+      },
+      "explanation": "**重点单词**：peered = 仔细看；darkness = 黑暗。\n**短语**：peer down = 往下看。\n**语法**：这句话讲过去的事，peered 用了过去式；peer 是\"眯着眼睛仔细看\"。\n**文化背景**：井又深又黑，八戒什么也看不见，但为了宝藏还是想下去。\n**整句意思**：八戒眯着眼睛朝黑漆漆的井里看去。",
+      "shot": "shots/ep045/028.jpg"
+    },
+    {
+      "en": "\"Is this the well the king was pushed into?\"",
+      "zh": "\"国王是在这口井边被推下去的吗？\"",
+      "words": {
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "this": {
+          "zh": "这口（眼前水井）",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        },
+        "the": {
+          "zh": "那口（推落先王之井）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "well": {
+          "zh": "水井、井下藏人之处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国先王",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "was": {
+          "zh": "被（被动语态）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "pushed": {
+          "zh": "推、推落下井去",
+          "pos": "v.",
+          "ipa": "/pʊʃt/"
+        },
+        "into": {
+          "zh": "进去（pushed into 短语）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        }
+      },
+      "explanation": "**重点单词**：well = 井；king = 国王；pushed = 推。\n**短语**：be pushed into = 被推进……。\n**语法**：the king was pushed into 是在说明是\"怎样的井\"——国王被推进去的那口。\n**文化背景**：八戒听到了国王的故事，有点怀疑这口井就是国王被害的那口。\n**整句意思**：八戒问：\"这就是国王被推下去的那口井吗？\"",
+      "shot": "shots/ep045/029.jpg"
+    },
+    {
+      "en": "\"Oh, I'm not sure,\" said Wukong, pretending to not know.",
+      "zh": "\"嗯……我不确定。\"悟空说。他装作什么都不知道的样子说：",
+      "words": {
+        "oh": {
+          "zh": "嗯、沉吟一时",
+          "pos": "int.",
+          "ipa": "/oʊ/"
+        },
+        "i'm": {
+          "zh": "我（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "not": {
+          "zh": "不、并不确定",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "sure": {
+          "zh": "确定、拿得准准",
+          "pos": "adj.",
+          "ipa": "/ʃʊr/"
+        },
+        "said": {
+          "zh": "说、故作不知模样",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "pretending": {
+          "zh": "假装、装作不知情",
+          "pos": "v.",
+          "ipa": "/prɪˈtendɪŋ/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "know": {
+          "zh": "知道、明白内情",
+          "pos": "v.",
+          "ipa": "/noʊ/"
+        }
+      },
+      "explanation": "**重点单词**：sure = 确定；pretending = 假装。\n**短语**：I'm not sure = 我不确定；pretend to = 假装……。\n**语法**：pretending 表示\"一边说一边假装\"，说明悟空其实很清楚。\n**文化背景**：悟空故意装不知道，怕八戒害怕不肯下去。\n**整句意思**：悟空说：\"嗯……我不确定。\"",
+      "shot": "shots/ep045/030.jpg"
+    },
+    {
+      "en": "\"The treasure is definitely down there though.\"",
+      "zh": "\"那宝藏肯定在下面。\"",
+      "words": {
+        "the": {
+          "zh": "那处（所指宝藏）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "definitely": {
+          "zh": "肯定、必定在井下",
+          "pos": "adv.",
+          "ipa": "/ˈdefɪnətli/"
+        },
+        "down": {
+          "zh": "下面、井底之下",
+          "pos": "adv.",
+          "ipa": "/daʊn/"
+        },
+        "there": {
+          "zh": "那里、井底深处",
+          "pos": "pron.",
+          "ipa": "/ðer/"
+        },
+        "though": {
+          "zh": "不过、话说回来",
+          "pos": "adv.",
+          "ipa": "/ðoʊ/"
+        }
+      },
+      "explanation": "**重点单词**：definitely = 肯定；down there = 在下面；though = 不过。\n**短语**：down there = 在那下面。\n**语法**：though 放在句末表示\"不过\"，话锋一转又强调有宝藏。\n**文化背景**：悟空怕八戒不下去，又用\"宝藏肯定在下面\"来诱惑他。\n**整句意思**：悟空说：\"不过宝藏肯定在下面。\"",
+      "shot": "shots/ep045/031.jpg"
+    },
+    {
+      "en": "\"How will we get it out?\" asked the pig.",
+      "zh": "\"我们怎么才能取出宝藏呢？\"八戒问。",
+      "words": {
+        "how": {
+          "zh": "怎样、用什么法子",
+          "pos": "adv.",
+          "ipa": "/haʊ/"
+        },
+        "will": {
+          "zh": "将会、究竟如何",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "we": {
+          "zh": "我们（师兄弟二人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "get": {
+          "zh": "取出、弄出井来",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "it": {
+          "zh": "它（指宝藏，宾格）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "out": {
+          "zh": "出来（get out 取出短语）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "asked": {
+          "zh": "问、开口追问道",
+          "pos": "v.",
+          "ipa": "/æskt/"
+        },
+        "the": {
+          "zh": "那头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        }
+      },
+      "explanation": "**重点单词**：get out = 取出来；asked = 问。\n**短语**：get ... out = 把……弄出来。\n**语法**：How will we 是问句，问\"我们将怎么\"。\n**文化背景**：八戒一心想着宝藏，已经在琢磨怎么把它弄上来了。\n**整句意思**：八戒问：\"我们怎么才能把宝藏弄出来？\"",
+      "shot": "shots/ep045/032.jpg"
+    },
+    {
+      "en": "Wukong pushed Bajie, and the pig splashed into the water.",
+      "zh": "悟空推了八戒一下。八戒掉进了水里。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "pushed": {
+          "zh": "推、伸手一搡",
+          "pos": "v.",
+          "ipa": "/pʊʃt/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "and": {
+          "zh": "然后、随即落水",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "the": {
+          "zh": "那头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        },
+        "splashed": {
+          "zh": "扑通一声溅落水中",
+          "pos": "v.",
+          "ipa": "/splæʃt/"
+        },
+        "into": {
+          "zh": "进入、跌进水里",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "water": {
+          "zh": "井水、井下之水",
+          "pos": "n.",
+          "ipa": "/ˈwɔːtər/"
+        }
+      },
+      "explanation": "**重点单词**：pushed = 推；splashed = 扑通落下；water = 水。\n**短语**：splash into = 扑通掉进……。\n**语法**：and 连接先后两件事：先推，再掉下去。\n**文化背景**：悟空懒得解释，直接把八戒推下井，让他去捞尸体。\n**整句意思**：悟空推了八戒一下。",
+      "shot": "shots/ep045/033.jpg"
+    },
+    {
+      "en": "\"You rotten monkey!\" shouted Bajie.",
+      "zh": "\"你个臭猴子！\"八戒大叫。",
+      "words": {
+        "you": {
+          "zh": "你（指孙悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "rotten": {
+          "zh": "坏透的、可恶可恨",
+          "pos": "adj.",
+          "ipa": "/ˈrɑːtən/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "shouted": {
+          "zh": "大叫、高声喝骂",
+          "pos": "v.",
+          "ipa": "/ˈʃaʊtɪd/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：rotten = 可恶的；shouted = 大喊。\n**短语**：rotten monkey = 臭猴子。\n**语法**：shouted 用过去式，表示\"大喊\"；rotten 本意是\"烂掉的\"，用来骂人就是\"可恶的\"。\n**文化背景**：八戒知道自己上当了，气得大骂悟空。\n**整句意思**：八戒在水里大叫：\"你个臭猴子！\"",
+      "shot": "shots/ep045/034.jpg"
+    },
+    {
+      "en": "The monkey laughed. \"Find the treasure, and I'll let you back up.\"",
+      "zh": "悟空笑了。\"找到那宝藏，我就让你上来。\"",
+      "words": {
+        "the": {
+          "zh": "这只（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "laughed": {
+          "zh": "发笑、一旁得意笑",
+          "pos": "v.",
+          "ipa": "/læft/"
+        },
+        "find": {
+          "zh": "找到、搜出那宝藏",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "and": {
+          "zh": "然后、方好放人",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "i'll": {
+          "zh": "我就（I will 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪl/"
+        },
+        "let": {
+          "zh": "让、准许你上来",
+          "pos": "v.",
+          "ipa": "/let/"
+        },
+        "you": {
+          "zh": "你（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "back": {
+          "zh": "回去（let back 放回短语）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "up": {
+          "zh": "上来（back up 上到井面）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        }
+      },
+      "explanation": "**重点单词**：laughed = 大笑；find = 找到；let = 让；back up = 回上来。\n**短语**：let ... back up = 让……回来。\n**语法**：and 这里表示\"那样的话\"——找到了，我就让你上来。\n**文化背景**：悟空在井口笑着等，八戒不找到\"宝藏\"就上不来。\n**整句意思**：悟空笑了：\"找到宝藏，我就让你上来。\"",
+      "shot": "shots/ep045/035.jpg"
+    },
+    {
+      "en": "Angry, Bajie dived down, deeper and deeper, until he arrived at a palace.",
+      "zh": "八戒气呼呼地向水底游去。他越游越深，最后到了一座宫殿里。",
+      "words": {
+        "angry": {
+          "zh": "气恼的、憋了一肚子火",
+          "pos": "adj.",
+          "ipa": "/ˈæŋɡri/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "dived": {
+          "zh": "潜入、扎向水底游去",
+          "pos": "v.",
+          "ipa": "/daɪvd/"
+        },
+        "down": {
+          "zh": "向下、往井底潜去",
+          "pos": "adv.",
+          "ipa": "/daʊn/"
+        },
+        "deeper": {
+          "zh": "更深（deeper 比较级）",
+          "pos": "adv.",
+          "ipa": "/ˈdiːpər/"
+        },
+        "and": {
+          "zh": "越来越（deeper and deeper）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "until": {
+          "zh": "直到……时候为止",
+          "pos": "conj.",
+          "ipa": "/ənˈtɪl/"
+        },
+        "he": {
+          "zh": "他（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "arrived": {
+          "zh": "抵达、游到门前",
+          "pos": "v.",
+          "ipa": "/əˈraɪvd/"
+        },
+        "at": {
+          "zh": "在（某座宫殿前）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "a": {
+          "zh": "一座（不定冠词，指殿）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "palace": {
+          "zh": "水底宫殿、龙王家苑",
+          "pos": "n.",
+          "ipa": "/ˈpæləs/"
+        }
+      },
+      "explanation": "**重点单词**：angry = 生气的；dived = 潜水；deeper = 更深；until = 直到。\n**短语**：dive down = 潜下去；deeper and deeper = 越来越深。\n**语法**：deeper and deeper 表示\"越来越深\"；until 表示\"一直到\"。\n**文化背景**：井底居然有一座宫殿，住着井龙王，这在西游记里是很神奇的事。\n**整句意思**：八戒气呼呼地潜下去，越潜越深。",
+      "shot": "shots/ep045/036.jpg"
+    },
+    {
+      "en": "\"Greetings,\" said a dragon. \"I'm the Well Dragon King.\"",
+      "zh": "\"你好！\"一条龙说，\"我是井底的龙王。\"",
+      "words": {
+        "greetings": {
+          "zh": "你好、拱手问候一声",
+          "pos": "int.",
+          "ipa": "/ˈɡriːtɪŋz/"
+        },
+        "said": {
+          "zh": "说、开口招呼",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "a": {
+          "zh": "一条（不定冠词，指龙）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "dragon": {
+          "zh": "龙、井底的龙王化身",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "i'm": {
+          "zh": "我是（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "the": {
+          "zh": "那口（水井所属）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "well": {
+          "zh": "水井、井下居处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        },
+        "king": {
+          "zh": "龙王、井中龙君",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：greetings = 你好；dragon = 龙；Well = 井。\n**短语**：the Well Dragon King = 井龙王。\n**语法**：I'm 是 I am，是自我介绍的说法。\n**文化背景**：西游记里到处都有龙王，海里有海龙王，井里也有井龙王。\n**整句意思**：一条龙说：\"你好，我是井龙王。\"",
+      "shot": "shots/ep045/037.jpg"
+    },
+    {
+      "en": "\"My name is Zhu Bajie,\" said the pig. \"I'm here for treasure.\"",
+      "zh": "\"我叫猪八戒。\"八戒说\"我是来找宝藏的。\"",
+      "words": {
+        "my": {
+          "zh": "我的（八戒自称）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "name": {
+          "zh": "名字、自报名号",
+          "pos": "n.",
+          "ipa": "/neɪm/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "zhu": {
+          "zh": "朱（姓氏，猪八戒）",
+          "pos": "n.",
+          "ipa": "/dʒuː/"
+        },
+        "bajie": {
+          "zh": "八戒（猪八戒，二师兄）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "said": {
+          "zh": "说、自我介绍道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        },
+        "i'm": {
+          "zh": "我来（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "here": {
+          "zh": "这里、到水府来",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        },
+        "for": {
+          "zh": "为、求取某物",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        }
+      },
+      "explanation": "**重点单词**：name = 名字；Zhu Bajie = 猪八戒；pig = 猪。\n**短语**：这句没有特别短语。\n**语法**：My name is 是自我介绍的常用说法；said 是 say 的过去式。\n**文化背景**：八戒全名猪八戒，原来是天蓬元帅，错投了猪胎，所以长着猪的样子。\n**整句意思**：八戒对龙王说：\"我的名字叫猪八戒。\"",
+      "shot": "shots/ep045/038.jpg"
+    },
+    {
+      "en": "\"I don't have any treasure for you,\" said the dragon.",
+      "zh": "\"我没有什么宝藏可以给你。\"龙王说。",
+      "words": {
+        "i": {
+          "zh": "我（井龙王自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "don't": {
+          "zh": "不（do not 的缩写）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "have": {
+          "zh": "有、随身存有",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "any": {
+          "zh": "任何一点（宝藏给你）",
+          "pos": "adj.",
+          "ipa": "/ˈeni/"
+        },
+        "treasure": {
+          "zh": "宝藏、井下埋藏宝物",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "for": {
+          "zh": "给、为（给谁）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "you": {
+          "zh": "你（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "said": {
+          "zh": "说、婉言回绝",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那条（井底神龙）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙、井底的龙王化身",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        }
+      },
+      "explanation": "**重点单词**：treasure = 宝藏；dragon = 龙；any = 任何。\n**短语**：not ... any = 一点也没有……。\n**语法**：don't ... any 表示\"一点也没有\"。\n**文化背景**：井底其实没有宝藏，悟空是骗八戒的。\n**整句意思**：龙王说：\"我没有什么宝藏可以给你。\"",
+      "shot": "shots/ep045/039.jpg"
+    },
+    {
+      "en": "He looked up. \"You came from the well.",
+      "zh": "他向上看了看。\"你是从井里来的。",
+      "words": {
+        "he": {
+          "zh": "他（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "looked": {
+          "zh": "抬头、向上望去",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "up": {
+          "zh": "向上（look up 抬头）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "you": {
+          "zh": "你（指八戒来历）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "came": {
+          "zh": "来、出自何处",
+          "pos": "v.",
+          "ipa": "/keɪm/"
+        },
+        "from": {
+          "zh": "从、自（何处来）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "the": {
+          "zh": "那口（眼前水井）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "well": {
+          "zh": "水井、井下居处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        }
+      },
+      "explanation": "**重点单词**：looked up = 向上看；came = 来（come 的过去式）；well = 井。\n**短语**：look up = 往上看；come from = 从……来。\n**语法**：came 用过去式，因为\"来\"是之前发生的事。\n**文化背景**：龙王看到八戒从上面掉下来，就猜到他是从井口来的。\n**整句意思**：龙王向上看了看说：\"你是从井里来的。\"",
+      "shot": "shots/ep045/040.jpg"
+    },
+    {
+      "en": "Are you from the Black Rooster Kingdom?\"",
+      "zh": "你是从乌鸡国来的吗？\"",
+      "words": {
+        "are": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "you": {
+          "zh": "你（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "from": {
+          "zh": "来自、出自何地",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "the": {
+          "zh": "那个（乌鸡一国）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "black": {
+          "zh": "黑（乌鸡国 Black Rooster）",
+          "pos": "adj.",
+          "ipa": "/blæk/"
+        },
+        "rooster": {
+          "zh": "公鸡（乌鸡国 Rooster）",
+          "pos": "n.",
+          "ipa": "/ˈruːstər/"
+        },
+        "kingdom": {
+          "zh": "王国、乌鸡一国疆域",
+          "pos": "n.",
+          "ipa": "/ˈkɪŋdəm/"
+        }
+      },
+      "explanation": "**重点单词**：from = 来自；kingdom = 王国。\n**短语**：be from = 来自……。\n**语法**：Are you from 是问句，问\"你是不是从……来的\"。\n**文化背景**：井龙王知道乌鸡国国王的尸体就在自己这里，所以问八戒是不是那里的人。\n**整句意思**：龙王问：\"你是从乌鸡国来的吗？\"",
+      "shot": "shots/ep045/041.jpg"
+    },
+    {
+      "en": "\"Not exactly,\" said Bajie.",
+      "zh": "\"算是吧。\"八戒说。",
+      "words": {
+        "not": {
+          "zh": "不算、不完全如此",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "exactly": {
+          "zh": "完全、切确地说",
+          "pos": "adv.",
+          "ipa": "/ɪɡˈzæktli/"
+        },
+        "said": {
+          "zh": "说、含含糊糊应道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：exactly = 确切地；not = 不。\n**短语**：not exactly = 不完全是、算是吧。\n**语法**：Not exactly 是简短的回答，表示\"不完全是\"。\n**文化背景**：八戒不是乌鸡国人，但他确实是为了乌鸡国的事来的。\n**整句意思**：八戒说：\"算是吧。\"",
+      "shot": "shots/ep045/042.jpg"
+    },
+    {
+      "en": "\"My friends and I are helping the king of the Black Rooster Kingdom.\"",
+      "zh": "\"我和我的朋友正在帮助乌鸡国的国王。\"",
+      "words": {
+        "my": {
+          "zh": "我的（八戒自称）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "friends": {
+          "zh": "同门师兄弟、随行伙伴",
+          "pos": "n.",
+          "ipa": "/frendz/"
+        },
+        "and": {
+          "zh": "和、连同本人",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "i": {
+          "zh": "我（猪八戒本人）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "are": {
+          "zh": "正在（现在进行时）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "helping": {
+          "zh": "帮助、出手搭救",
+          "pos": "v.",
+          "ipa": "/ˈhelpɪŋ/"
+        },
+        "the": {
+          "zh": "那位（乌鸡一国君主）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国君主",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "of": {
+          "zh": "的（王国所属）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "black": {
+          "zh": "黑（乌鸡国 Black Rooster）",
+          "pos": "adj.",
+          "ipa": "/blæk/"
+        },
+        "rooster": {
+          "zh": "公鸡（乌鸡国 Rooster）",
+          "pos": "n.",
+          "ipa": "/ˈruːstər/"
+        },
+        "kingdom": {
+          "zh": "王国、乌鸡一国疆域",
+          "pos": "n.",
+          "ipa": "/ˈkɪŋdəm/"
+        }
+      },
+      "explanation": "**重点单词**：helping = 帮助；king = 国王；kingdom = 王国。\n**短语**：help the king = 帮助国王。\n**语法**：are helping 表示\"正在帮助\"，说的是现在的事。\n**文化背景**：八戒他们要帮的就是那个被妖怪害死、尸体还在井底的真国王。\n**整句意思**：八戒说：\"我和我的朋友们正在帮助乌鸡国的国王。\"",
+      "shot": "shots/ep045/043.jpg"
+    },
+    {
+      "en": "\"Oh, really?\" The dragon raised his eyebrows.",
+      "zh": "“哦，真的吗？”龙王扬起了眉毛。",
+      "words": {
+        "oh": {
+          "zh": "哦、颇感意外一声",
+          "pos": "int.",
+          "ipa": "/oʊ/"
+        },
+        "really": {
+          "zh": "真的吗、果然如此吗",
+          "pos": "adv.",
+          "ipa": "/ˈriːəli/"
+        },
+        "the": {
+          "zh": "那条（井底神龙）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙、井底的龙王化身",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "raised": {
+          "zh": "扬起、挑起眉毛",
+          "pos": "v.",
+          "ipa": "/reɪzd/"
+        },
+        "his": {
+          "zh": "他的（指龙王的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "eyebrows": {
+          "zh": "眉毛、眉梢之上",
+          "pos": "n.",
+          "ipa": "/ˈaɪbraʊz/"
+        }
+      },
+      "explanation": "**重点单词**：really = 真的吗；raised = 举起；eyebrows = 眉毛。\n**短语**：raise one's eyebrows = 扬起眉毛。\n**语法**：really 表示惊讶；raised 用过去式，因为这是过去的事。\n**文化背景**：龙王一听八戒是来帮国王的，觉得有意思，眉毛一扬。\n**整句意思**：龙王扬起眉毛说：\"哦，真的吗？\"",
+      "shot": "shots/ep045/044.jpg"
+    },
+    {
+      "en": "\"I have something for you. Follow me.\"",
+      "zh": "\"我有东西要给你。跟我来。\"",
+      "words": {
+        "i": {
+          "zh": "我（井龙王自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "have": {
+          "zh": "有、备下某物",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "something": {
+          "zh": "某样东西、一件物件",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "for": {
+          "zh": "给、为（给谁）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "you": {
+          "zh": "你（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "follow": {
+          "zh": "跟随、跟我来此处",
+          "pos": "v.",
+          "ipa": "/ˈfɑːloʊ/"
+        },
+        "me": {
+          "zh": "我（龙王，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        }
+      },
+      "explanation": "**重点单词**：something = 某样东西；follow = 跟着。\n**短语**：follow me = 跟我来。\n**语法**：Follow 开头没有主语，是直接的吩咐。\n**文化背景**：龙王说的\"东西\"就是国王的尸体，他要交给八戒带回去。\n**整句意思**：龙王说：\"我有东西要给你，跟我来。\"",
+      "shot": "shots/ep045/045.jpg"
+    },
+    {
+      "en": "The Well Dragon King led Bajie into a room.",
+      "zh": "龙王领着八戒走进了一间房。",
+      "words": {
+        "the": {
+          "zh": "那位（指井龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "well": {
+          "zh": "水井、井下居处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        },
+        "dragon": {
+          "zh": "龙、井底的龙王化身",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "龙王、井中龙君",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "led": {
+          "zh": "领着、在前面带路",
+          "pos": "v.",
+          "ipa": "/led/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "into": {
+          "zh": "进入、领进里面",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "a": {
+          "zh": "一间（不定冠词，指屋）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "room": {
+          "zh": "房间、一间内室屋子",
+          "pos": "n.",
+          "ipa": "/ruːm/"
+        }
+      },
+      "explanation": "**重点单词**：led = 带领（lead 的过去式）；room = 房间。\n**短语**：lead ... into ... = 把……带进……。\n**语法**：这句话讲过去的事，led 用了过去式。\n**文化背景**：龙王把国王的尸体保存在井底宫殿里，三年都没坏。\n**整句意思**：井龙王带着八戒走进了一间房。",
+      "shot": "shots/ep045/046.jpg"
+    },
+    {
+      "en": "The pig gasped. The body of a man lay on a table.",
+      "zh": "八戒大吃一惊。桌上躺着一个男人。",
+      "words": {
+        "the": {
+          "zh": "那头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        },
+        "gasped": {
+          "zh": "倒抽气、大吃一惊",
+          "pos": "v.",
+          "ipa": "/ɡæspt/"
+        },
+        "body": {
+          "zh": "尸体、躺下的遗体",
+          "pos": "n.",
+          "ipa": "/ˈbɑːdi/"
+        },
+        "of": {
+          "zh": "的（遗体所属）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，指人）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "man": {
+          "zh": "男子、遇害的国王",
+          "pos": "n.",
+          "ipa": "/mæn/"
+        },
+        "lay": {
+          "zh": "躺、横陈在桌上",
+          "pos": "v.",
+          "ipa": "/leɪ/"
+        },
+        "on": {
+          "zh": "在……案桌上面",
+          "pos": "prep.",
+          "ipa": "/ɑːn/"
+        },
+        "table": {
+          "zh": "木桌、摆尸的案几",
+          "pos": "n.",
+          "ipa": "/ˈteɪbl/"
+        }
+      },
+      "explanation": "**重点单词**：gasped = 倒吸一口气；body = 身体；lay = 躺（lie 的过去式）；table = 桌子。\n**短语**：the body of a man = 一个男人的身体。\n**语法**：lay 用过去式，表示尸体\"躺在\"桌子上。\n**文化背景**：八戒以为是宝藏，看到的却是一具尸体，吓了一跳。\n**整句意思**：八戒大吃一惊：桌上躺着一个男人。",
+      "shot": "shots/ep045/047.jpg"
+    },
+    {
+      "en": "\"This is the Black Rooster King's body,\" said the dragon.",
+      "zh": "\"这就是乌鸡国国王的身体。\"",
+      "words": {
+        "this": {
+          "zh": "这具（眼前遗体）",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "the": {
+          "zh": "那位（乌鸡一国君主）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "black": {
+          "zh": "黑（乌鸡国 Black Rooster）",
+          "pos": "adj.",
+          "ipa": "/blæk/"
+        },
+        "rooster": {
+          "zh": "公鸡（乌鸡国 Rooster）",
+          "pos": "n.",
+          "ipa": "/ˈruːstər/"
+        },
+        "king's": {
+          "zh": "国王的（所有格形式）",
+          "pos": "n."
+        },
+        "body": {
+          "zh": "遗体、遇害者尸身",
+          "pos": "n.",
+          "ipa": "/ˈbɑːdi/"
+        },
+        "said": {
+          "zh": "说、如实告知八戒",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "dragon": {
+          "zh": "龙、井底的龙王化身",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        }
+      },
+      "explanation": "**重点单词**：body = 身体；king = 国王；dragon = 龙。\n**短语**：Black Rooster King = 乌鸡国国王。\n**语法**：This is 是在介绍东西的说法。\n**文化背景**：这就是被妖怪推下井的真国王，龙王用定颜珠保住了他的身体。\n**整句意思**：龙王说：\"这就是乌鸡国国王的身体。\"",
+      "shot": "shots/ep045/048.jpg"
+    },
+    {
+      "en": "\"Please take it back with you.\"",
+      "zh": "龙王说，\"请带他回去吧。\"",
+      "words": {
+        "please": {
+          "zh": "恳请、烦劳你带走",
+          "pos": "int.",
+          "ipa": "/pliːz/"
+        },
+        "take": {
+          "zh": "带走、随身捎回去",
+          "pos": "v.",
+          "ipa": "/teɪk/"
+        },
+        "it": {
+          "zh": "它（指遗体，宾格）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "back": {
+          "zh": "回去（take back 带回）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "with": {
+          "zh": "连同、随身带着",
+          "pos": "prep.",
+          "ipa": "/wɪð/"
+        },
+        "you": {
+          "zh": "你（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：take back = 带回去；please = 请。\n**短语**：take ... back = 把……带回去。\n**语法**：Please 开头是客气的请求；take 开头没有主语。\n**文化背景**：龙王一直保管着尸体，就等有人来把它带回人间。\n**整句意思**：龙王说：\"请带他回去吧。\"",
+      "shot": "shots/ep045/049.jpg"
+    },
+    {
+      "en": "Bajie was furious that Wukong had tricked him.",
+      "zh": "八戒很生气。因为悟空骗了他。",
+      "words": {
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "was": {
+          "zh": "极其（程度副词搭配）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "furious": {
+          "zh": "暴怒的、一肚子恼火",
+          "pos": "adj.",
+          "ipa": "/ˈfjʊriəs/"
+        },
+        "that": {
+          "zh": "（引出恼火缘由从句）",
+          "pos": "conj.",
+          "ipa": "/ðæt/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "had": {
+          "zh": "已经（过去完成时）",
+          "pos": "v.",
+          "ipa": "/hæd/"
+        },
+        "tricked": {
+          "zh": "欺骗、耍弄了八戒",
+          "pos": "v.",
+          "ipa": "/trɪkt/"
+        },
+        "him": {
+          "zh": "他（八戒，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：furious = 非常生气；tricked = 欺骗。\n**短语**：be furious = 大怒；trick sb = 骗某人。\n**语法**：had tricked 表示\"早就骗了\"，说明悟空骗八戒在先，八戒生气在后。\n**文化背景**：八戒在井底才知道根本没有宝藏，被猴子耍了，气得不行。\n**整句意思**：八戒非常生气，因为悟空骗了他。",
+      "shot": "shots/ep045/050.jpg"
+    },
+    {
+      "en": "He lifted the king's body and headed back to the well.",
+      "zh": "他抱起国王的身体往回走。",
+      "words": {
+        "he": {
+          "zh": "他（指猪八戒）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "lifted": {
+          "zh": "抱起、从桌上抬起",
+          "pos": "v.",
+          "ipa": "/ˈlɪftɪd/"
+        },
+        "the": {
+          "zh": "那具（遇害遗体）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "king's": {
+          "zh": "国王的（所有格形式）",
+          "pos": "n."
+        },
+        "body": {
+          "zh": "遗体、遇害者尸身",
+          "pos": "n.",
+          "ipa": "/ˈbɑːdi/"
+        },
+        "and": {
+          "zh": "然后、随即动身",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "headed": {
+          "zh": "往回赶、朝原路走",
+          "pos": "v.",
+          "ipa": "/ˈhedɪd/"
+        },
+        "back": {
+          "zh": "回去（headed back 折返）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "to": {
+          "zh": "到、回往（井口处）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "well": {
+          "zh": "水井、井下居处",
+          "pos": "n.",
+          "ipa": "/wel/"
+        }
+      },
+      "explanation": "**重点单词**：lifted = 抬起；body = 身体；headed = 朝……走。\n**短语**：head back to = 返回……。\n**语法**：and 连接先后两件事：先抬起尸体，再往回走。\n**文化背景**：八戒虽然生气，但还是把国王的尸体带回井口，让悟空拉上去。\n**整句意思**：他抬起国王的尸体，往井口走去。",
+      "shot": "shots/ep045/051.jpg"
+    },
+    {
+      "en": "\"I will get revenge later,\" he said to himself.",
+      "zh": "\"我会报仇的。\"他自言自语道。",
+      "words": {
+        "i": {
+          "zh": "我（猪八戒自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将会、早晚会讨还",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "get": {
+          "zh": "讨得（get revenge 报仇）",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "revenge": {
+          "zh": "报仇、报这一坑之仇",
+          "pos": "n.",
+          "ipa": "/rɪˈvendʒ/"
+        },
+        "later": {
+          "zh": "日后、将来有朝一日",
+          "pos": "adv.",
+          "ipa": "/ˈleɪtər/"
+        },
+        "he": {
+          "zh": "他（指猪八戒本人）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "said": {
+          "zh": "说、暗自在心里道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "to": {
+          "zh": "对（对自己自语）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "himself": {
+          "zh": "他自己（八戒本人）",
+          "pos": "pron.",
+          "ipa": "/hɪmˈself/"
+        }
+      },
+      "explanation": "**重点单词**：revenge = 报仇；later = 以后；himself = 他自己。\n**短语**：get revenge = 报仇；say to oneself = 自言自语。\n**语法**：will 表示\"将会\"；said to himself 表示\"心里想着\"。\n**文化背景**：八戒记仇，心里已经在盘算以后怎么整悟空了。\n**整句意思**：他自言自语说：\"我以后要报仇。\"",
+      "shot": "shots/ep045/052.jpg"
+    },
+    {
+      "en": "The next morning the Tang Monk looked at the king's body.",
+      "zh": "第二天一早，唐僧看着国王的身体。",
+      "words": {
+        "the": {
+          "zh": "第二天（next morning）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "next": {
+          "zh": "下一个（次日清晨）",
+          "pos": "adj.",
+          "ipa": "/nekst/"
+        },
+        "morning": {
+          "zh": "早晨、天刚亮时分",
+          "pos": "n.",
+          "ipa": "/ˈmɔːrnɪŋ/"
+        },
+        "tang": {
+          "zh": "唐（唐玄奘，唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "looked": {
+          "zh": "看着、目光落在遗体",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "对着、朝向遗体",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "king's": {
+          "zh": "国王的（所有格形式）",
+          "pos": "n."
+        },
+        "body": {
+          "zh": "遗体、遇害者尸身",
+          "pos": "n.",
+          "ipa": "/ˈbɑːdi/"
+        }
+      },
+      "explanation": "**重点单词**：morning = 早上；looked = 看；body = 身体。\n**短语**：the next morning = 第二天早上；look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式。\n**文化背景**：国王的尸体被带回寺院，唐僧师徒商量着怎么让他复活。\n**整句意思**：第二天一早，唐僧看着国王的尸体。",
+      "shot": "shots/ep045/053.jpg"
+    },
+    {
+      "en": "\"I wish we could bring him back to life.\"",
+      "zh": "\"要是他能活过来就好了。\"",
+      "words": {
+        "i": {
+          "zh": "我（唐僧本人自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "wish": {
+          "zh": "但愿、心中期盼",
+          "pos": "v.",
+          "ipa": "/wɪʃ/"
+        },
+        "we": {
+          "zh": "我们（取经师徒）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "could": {
+          "zh": "能够、使他活转",
+          "pos": "v.",
+          "ipa": "/kʊd/"
+        },
+        "bring": {
+          "zh": "使、带回阳间世间",
+          "pos": "v.",
+          "ipa": "/brɪŋ/"
+        },
+        "him": {
+          "zh": "他（指遇害国王，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "back": {
+          "zh": "回来（bring back 起死回生）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "to": {
+          "zh": "到（to life 还魂）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "life": {
+          "zh": "生命、还阳活命",
+          "pos": "n.",
+          "ipa": "/laɪf/"
+        }
+      },
+      "explanation": "**重点单词**：wish = 希望；bring back = 带回；life = 生命。\n**短语**：bring back to life = 使复活；I wish = 我希望。\n**语法**：I wish we could 表示\"真希望我们能\"，可惜现在做不到。\n**文化背景**：国王死了三年，要让他复活可不容易，唐僧也只能叹口气。\n**整句意思**：唐僧说：\"要是我们能让他活过来就好了。\"",
+      "shot": "shots/ep045/054.jpg"
+    },
+    {
+      "en": "\"Wukong can bring him back to life,\" said Bajie suddenly.",
+      "zh": "\"悟空可以让他起死回生。\"八戒突然说。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "can": {
+          "zh": "能够、有此法力",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "bring": {
+          "zh": "使、带回阳间世间",
+          "pos": "v.",
+          "ipa": "/brɪŋ/"
+        },
+        "him": {
+          "zh": "他（指遇害国王，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "back": {
+          "zh": "回来（bring back 起死回生）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "to": {
+          "zh": "到（to life 还魂）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "life": {
+          "zh": "生命、还阳活命",
+          "pos": "n.",
+          "ipa": "/laɪf/"
+        },
+        "said": {
+          "zh": "说、忽然开口道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "suddenly": {
+          "zh": "突然、冷不防出声",
+          "pos": "adv.",
+          "ipa": "/ˈsʌdənli/"
+        }
+      },
+      "explanation": "**重点单词**：bring back to life = 使复活；suddenly = 突然。\n**短语**：bring back to life = 让……起死回生。\n**语法**：can 表示\"能够\"，是八戒在说悟空的本事。\n**文化背景**：八戒想报仇，故意说悟空能救人，让师父给悟空派任务。\n**整句意思**：八戒突然说：\"悟空可以让他起死回生。\"",
+      "shot": "shots/ep045/055.jpg"
+    },
+    {
+      "en": "\"What!\" cried the monkey.",
+      "zh": "\"什么？\"悟空大叫。",
+      "words": {
+        "what": {
+          "zh": "什么（悟空惊呼）",
+          "pos": "pron.",
+          "ipa": "/wɑːt/"
+        },
+        "cried": {
+          "zh": "大叫、失声喊出来",
+          "pos": "v.",
+          "ipa": "/kraɪd/"
+        },
+        "the": {
+          "zh": "这只（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        }
+      },
+      "explanation": "**重点单词**：what = 什么；cried = 大叫。\n**短语**：这句没有特别短语。\n**语法**：What! 是惊讶的感叹；cried 是 cry 的过去式，表示大声叫出来。\n**文化背景**：悟空根本不会让人复活，听八戒这么一说，吓了一跳。\n**整句意思**：悟空吃惊地大叫起来：\"什么！你说什么？\"",
+      "shot": "shots/ep045/056.jpg"
+    },
+    {
+      "en": "The Tang Monk smiled.",
+      "zh": "唐僧笑了。\"那太好了，悟空。",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（唐玄奘，唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "smiled": {
+          "zh": "微笑、露出宽慰笑意",
+          "pos": "v.",
+          "ipa": "/smaɪld/"
+        }
+      },
+      "explanation": "**重点单词**：smiled = 微笑。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，smiled 用了过去式；整句很短，只有一个人和一个动作。\n**文化背景**：唐僧一听悟空能救活国王，高兴地笑了，却不知道八戒是在骗他，给他出了个天大的难题。\n**整句意思**：唐僧听了八戒的话，高兴地笑了。",
+      "shot": "shots/ep045/057.jpg"
+    },
+    {
+      "en": "\"That's wonderful, Wukong. Please bring him back to life right away.\"",
+      "zh": "唐僧笑了。\"那太好了，悟空。",
+      "words": {
+        "that's": {
+          "zh": "那是（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "wonderful": {
+          "zh": "太好了、好极了之事",
+          "pos": "adj.",
+          "ipa": "/ˈwʌndərfəl/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "please": {
+          "zh": "恳请、烦劳动手",
+          "pos": "int.",
+          "ipa": "/pliːz/"
+        },
+        "bring": {
+          "zh": "使、带回阳间世间",
+          "pos": "v.",
+          "ipa": "/brɪŋ/"
+        },
+        "him": {
+          "zh": "他（指遇害国王，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "back": {
+          "zh": "回来（bring back 起死回生）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "to": {
+          "zh": "到（to life 还魂）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "life": {
+          "zh": "生命、还阳活命",
+          "pos": "n.",
+          "ipa": "/laɪf/"
+        },
+        "right": {
+          "zh": "立刻（right away 短语）",
+          "pos": "adv.",
+          "ipa": "/raɪt/"
+        },
+        "away": {
+          "zh": "马上、即刻动手",
+          "pos": "adv.",
+          "ipa": "/əˈweɪ/"
+        }
+      },
+      "explanation": "**重点单词**：wonderful = 太好了；bring back to life = 使复活；right away = 立刻。\n**短语**：bring back to life = 使复活；right away = 立刻。\n**语法**：Please 开头是客气的请求；bring 开头没有主语。\n**文化背景**：唐僧不知道八戒是在整悟空，还当真让悟空去救人。\n**整句意思**：唐僧说：\"那太好了，悟空，请立刻让他活过来吧。\"",
+      "shot": "shots/ep045/058.jpg"
+    },
+    {
+      "en": "Bajie giggled.",
+      "zh": "八戒一直咯咯地笑着。",
+      "words": {
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "giggled": {
+          "zh": "咯咯笑、捂着嘴偷笑",
+          "pos": "v.",
+          "ipa": "/ˈɡɪɡəld/"
+        }
+      },
+      "explanation": "**重点单词**：giggled = 咯咯笑。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，giggled 用了过去式；整句只有一个人和一个动作。\n**文化背景**：八戒的诡计得逞了，看着悟空为难的样子偷偷直乐，这就是他要的报仇。\n**整句意思**：八戒在一旁咯咯地笑个不停，心里可得意了。",
+      "shot": "shots/ep045/059.jpg"
+    },
+    {
+      "en": "\"I don't know how to do that!\" said the monkey.",
+      "zh": "\"我不知道怎么让人起死回生啊！\"悟空说。",
+      "words": {
+        "i": {
+          "zh": "我（孙悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "don't": {
+          "zh": "不（do not 的缩写）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "know": {
+          "zh": "知道、摸不清门道",
+          "pos": "v.",
+          "ipa": "/noʊ/"
+        },
+        "how": {
+          "zh": "怎样、用什么法子",
+          "pos": "adv.",
+          "ipa": "/haʊ/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "do": {
+          "zh": "做、施展还魂法术",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "that": {
+          "zh": "那件事、让人活转",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "said": {
+          "zh": "说、连忙推托道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "这只（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        }
+      },
+      "explanation": "**重点单词**：know = 知道；how = 怎么；do = 做。\n**短语**：how to do = 怎么做。\n**语法**：how to do that 整体放在 know 后面，是\"不知道\"的内容。\n**文化背景**：悟空再厉害，起死回生的事也得找神仙帮忙，他自己做不到。\n**整句意思**：悟空说：\"我不知道怎么做这个！\"",
+      "shot": "shots/ep045/060.jpg"
+    },
+    {
+      "en": "\"Don't believe him, Master,\" said Bajie.",
+      "zh": "\"别相信他，师父。\"八戒说。",
+      "words": {
+        "don't": {
+          "zh": "别、切莫相信",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "believe": {
+          "zh": "相信、听信他的话",
+          "pos": "v.",
+          "ipa": "/bɪˈliːv/"
+        },
+        "him": {
+          "zh": "他（指孙悟空，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "master": {
+          "zh": "师父、三藏法师",
+          "pos": "n.",
+          "ipa": "/ˈmæstər/"
+        },
+        "said": {
+          "zh": "说、煽风挑唆",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：believe = 相信；Master = 师父。\n**短语**：don't believe = 别相信。\n**语法**：Don't 开头是劝别人\"别……\"；him 指悟空。\n**文化背景**：八戒继续捣乱，让师父别信悟空的\"借口\"。\n**整句意思**：八戒说：\"师父，别相信他。\"",
+      "shot": "shots/ep045/061.jpg"
+    },
+    {
+      "en": "\"He can bring the king back to life. He just doesn't want to.\"",
+      "zh": "\"他可以让国王起死回生的。他就是不想这么做而已。\"",
+      "words": {
+        "he": {
+          "zh": "他（指孙悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "can": {
+          "zh": "能够、有此法力",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "bring": {
+          "zh": "使、带回阳世间来",
+          "pos": "v.",
+          "ipa": "/brɪŋ/"
+        },
+        "the": {
+          "zh": "那位（遇害国王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "king": {
+          "zh": "国王、乌鸡国君主",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "back": {
+          "zh": "回来（bring back 还魂）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "to": {
+          "zh": "到（to life 还阳）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "life": {
+          "zh": "生命、还阳活命",
+          "pos": "n.",
+          "ipa": "/laɪf/"
+        },
+        "just": {
+          "zh": "只是、仅仅是",
+          "pos": "adv.",
+          "ipa": "/dʒʌst/"
+        },
+        "doesn't": {
+          "zh": "不（does not 的缩写）",
+          "pos": "v.",
+          "ipa": "/ˈdʌznt/"
+        },
+        "want": {
+          "zh": "愿意、肯出手救人",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        }
+      },
+      "explanation": "**重点单词**：bring back to life = 使复活；want = 想。\n**短语**：bring back to life = 使复活；want to = 想做。\n**语法**：doesn't want to 后面省略了 do it，表示\"不想做\"。\n**文化背景**：八戒故意说悟空偷懒，其实悟空是真的不会。\n**整句意思**：八戒说：\"他能救活国王，他只是不想做而已。\"",
+      "shot": "shots/ep045/062.jpg"
+    },
+    {
+      "en": "\"That's not true!\" protested Wukong.",
+      "zh": "\"他说的不是真的！\"悟空解释道。",
+      "words": {
+        "that's": {
+          "zh": "那是（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "not": {
+          "zh": "不、并非如此",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "true": {
+          "zh": "真实的、站得住脚",
+          "pos": "adj.",
+          "ipa": "/truː/"
+        },
+        "protested": {
+          "zh": "抗辩、急忙开口辩解",
+          "pos": "v.",
+          "ipa": "/prəˈtestɪd/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：true = 真的；protested = 抗议、辩解。\n**短语**：not true = 不是真的。\n**语法**：That's 是 that is，是否认的说法。\n**文化背景**：悟空被冤枉了，当然要辩解，可是师父已经开始怀疑他了。\n**整句意思**：悟空辩解说：\"那不是真的！\"",
+      "shot": "shots/ep045/063.jpg"
+    },
+    {
+      "en": "\"He's lying, Master,\" said Bajie. \"Use the Tight Headband spell!\"",
+      "zh": "八戒说，\"念紧箍咒吧！\"",
+      "words": {
+        "he's": {
+          "zh": "他在（he is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/hiːz/"
+        },
+        "lying": {
+          "zh": "撒谎、说话不算数",
+          "pos": "v.",
+          "ipa": "/ˈlaɪɪŋ/"
+        },
+        "master": {
+          "zh": "师父、三藏法师",
+          "pos": "n.",
+          "ipa": "/ˈmæstər/"
+        },
+        "said": {
+          "zh": "说、在一旁挑唆",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "use": {
+          "zh": "用、念起那道咒语",
+          "pos": "v.",
+          "ipa": "/juːz/"
+        },
+        "the": {
+          "zh": "那个（紧箍法器）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tight": {
+          "zh": "紧的（tight headband 金箍）",
+          "pos": "adj.",
+          "ipa": "/taɪt/"
+        },
+        "headband": {
+          "zh": "金箍、头上头箍儿",
+          "pos": "n.",
+          "ipa": "/ˈhændbænd/"
+        },
+        "spell": {
+          "zh": "咒语、紧箍口诀经文",
+          "pos": "n.",
+          "ipa": "/spel/"
+        }
+      },
+      "explanation": "**重点单词**：lying = 撒谎；Master = 师父；Tight Headband = 紧箍；spell = 咒语。\n**短语**：the Tight Headband spell = 紧箍咒。\n**语法**：Use 开头没有主语，是直接给师父出主意。\n**文化背景**：紧箍咒是唐僧管悟空的法宝，一念悟空就头疼得满地打滚。\n**整句意思**：八戒说：\"师父，他在撒谎，念紧箍咒吧！\"",
+      "shot": "shots/ep045/064.jpg"
+    }
+  ]
 }

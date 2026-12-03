@@ -1,3173 +1,3174 @@
 {
- "title": "第六章 东海龙王",
- "sentences": [
-  {
-   "en": "\"What's wrong with our swords and spears?\" asked the gibbon.",
-   "zh": "“我们的剑和矛有什么问题吗？”",
-   "words": {
-    "what's": {
-     "zh": "有什么（what is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wʌts/"
+  "title": "第六章 东海龙王",
+  "sentences": [
+    {
+      "en": "\"What's wrong with our swords and spears?\" asked the gibbon.",
+      "zh": "“我们的剑和矛有什么问题吗？”",
+      "words": {
+        "what's": {
+          "zh": "有什么（what is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wʌts/"
+        },
+        "wrong": {
+          "zh": "不对、有毛病（What's wrong with… 有什么问题）",
+          "pos": "adj.",
+          "ipa": "/rɔːŋ/"
+        },
+        "with": {
+          "zh": "对于、关于（what's wrong with 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/wɪð/"
+        },
+        "our": {
+          "zh": "我们的（指猴群的）",
+          "pos": "pron.",
+          "ipa": "/ˈaʊər/"
+        },
+        "swords": {
+          "zh": "剑（复数）",
+          "pos": "n.",
+          "ipa": "/sɔːrdz/"
+        },
+        "and": {
+          "zh": "和（连接剑与矛）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "spears": {
+          "zh": "矛、长枪（复数）",
+          "pos": "n.",
+          "ipa": "/spɪrz/"
+        },
+        "asked": {
+          "zh": "问道（长臂猿发问）",
+          "pos": "v.",
+          "ipa": "/æskt/"
+        },
+        "the": {
+          "zh": "那只（特指长臂猿）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "gibbon": {
+          "zh": "长臂猿（说话人）",
+          "pos": "n.",
+          "ipa": "/ˈɡɪbən/"
+        }
+      },
+      "explanation": "**重点单词**：wrong：有问题、不对劲；swords：剑；spears：矛。\n**短语**：What's wrong with ...? = ……有什么问题？\n**语法**：What's 是 what is 的简写。What's wrong with ... 是问“有什么毛病”的常用句。\n**文化背景**：悟空说现有兵器都用不了，长臂猿不明白，为什么猴群用的剑和矛不行。\n**整句意思**：“我们的剑和矛有什么问题吗？”长臂猿问。",
+      "shot": "shots/ep006/001.jpg"
     },
-    "wrong": {
-     "zh": "不对、有毛病（What's wrong with… 有什么问题）",
-     "pos": "adj.",
-     "ipa": "/rɔːŋ/"
+    {
+      "en": "\"They're fine for normal monkeys and apes,\" said Wukong.",
+      "zh": "“对于你们来说是好兵器，”悟空说。",
+      "words": {
+        "they're": {
+          "zh": "它们（they are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðer/"
+        },
+        "fine": {
+          "zh": "好的、不错的（表满意）",
+          "pos": "adj.",
+          "ipa": "/faɪn/"
+        },
+        "for": {
+          "zh": "对…来说（for normal monkeys）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "normal": {
+          "zh": "普通的、一般的",
+          "pos": "adj.",
+          "ipa": "/ˈnɔːrməl/"
+        },
+        "monkeys": {
+          "zh": "猴子（复数）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋkiz/"
+        },
+        "and": {
+          "zh": "和（连接猴子与猿）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "apes": {
+          "zh": "猿（复数）",
+          "pos": "n.",
+          "ipa": "/eɪps/"
+        },
+        "said": {
+          "zh": "说道（悟空回应）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：fine：好的、合适的；normal：普通的；monkeys and apes：猴子和猿。\n**短语**：be fine for = 对……来说合适。\n**语法**：They're 是 they are 的简写。for 表示“对……来说”。\n**文化背景**：悟空学了一身本领，力气大得和神仙一样，普通猴子用的兵器当然配不上他。\n**整句意思**：“对普通猴子和猿来说，它们挺好的。”悟空说。",
+      "shot": "shots/ep006/002.jpg"
     },
-    "with": {
-     "zh": "对于、关于（what's wrong with 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/wɪð/"
+    {
+      "en": "\"But I am very powerful. I need a much heavier weapon.\"",
+      "zh": "“但我的力量很大，我需要更重的兵器。”",
+      "words": {
+        "but": {
+          "zh": "可是、但是（表转折）",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "i": {
+          "zh": "我（悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "am": {
+          "zh": "是（第一人称系动词）",
+          "pos": "v.",
+          "ipa": "/æm/"
+        },
+        "very": {
+          "zh": "非常、很（修饰 powerful）",
+          "pos": "adv.",
+          "ipa": "/ˈveri/"
+        },
+        "powerful": {
+          "zh": "强大的、力气大的",
+          "pos": "adj.",
+          "ipa": "/ˈpaʊərfəl/"
+        },
+        "need": {
+          "zh": "需要、得有",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "a": {
+          "zh": "一件（a weapon 一件兵器）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "much": {
+          "zh": "…得多（much heavier 重得多）",
+          "pos": "adv.",
+          "ipa": "/mʌtʃ/"
+        },
+        "heavier": {
+          "zh": "更重的（heavy 的比较级）",
+          "pos": "adj.",
+          "ipa": "/ˈheviər/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        }
+      },
+      "explanation": "**重点单词**：powerful：强大的；need：需要；heavier：更重的；weapon：兵器。\n**短语**：much heavier = 重得多；need a weapon = 需要一件兵器。\n**语法**：heavier 是 heavy 的“更……”的写法，much 放在前面加强程度，表示“重得多”。\n**文化背景**：悟空力气太大，轻兵器拿在手里像拿根筷子，所以他要找一件特别重的兵器。\n**整句意思**：“但我非常强大。我需要一件重得多的兵器。”",
+      "shot": "shots/ep006/003.jpg"
     },
-    "our": {
-     "zh": "我们的（指猴群的）",
-     "pos": "pron.",
-     "ipa": "/ˈaʊər/"
+    {
+      "en": "The gibbon thought for a minute.",
+      "zh": "长臂猿想了想。",
+      "words": {
+        "the": {
+          "zh": "那只（特指长臂猿）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "gibbon": {
+          "zh": "长臂猿（本句主语）",
+          "pos": "n.",
+          "ipa": "/ˈɡɪbən/"
+        },
+        "thought": {
+          "zh": "思考、想了想（think 的过去式）",
+          "pos": "v.",
+          "ipa": "/θɔːt/"
+        },
+        "for": {
+          "zh": "持续（for a minute 想了一会儿）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "a": {
+          "zh": "一（a minute 一会儿）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "minute": {
+          "zh": "分钟、片刻",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪt/"
+        }
+      },
+      "explanation": "**重点单词**：thought：想；minute：一分钟、一会儿。\n**短语**：think for a minute = 想了一会儿。\n**语法**：thought 是 think 的“已经做过”的样子。for a minute 表示持续了一小会儿。\n**文化背景**：长臂猿是猴群里的智者，一遇到难题，大家就等他想办法。\n**整句意思**：长臂猿想了一会儿。",
+      "shot": "shots/ep006/004.jpg"
     },
-    "swords": {
-     "zh": "剑（复数）",
-     "pos": "n.",
-     "ipa": "/sɔːrdz/"
+    {
+      "en": "\"A dragon king lives at the bottom of the Eastern Sea,\" he said.",
+      "zh": "“东海海底有位龙王，”",
+      "words": {
+        "a": {
+          "zh": "一位（a dragon king 一位龙王）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王、国王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "lives": {
+          "zh": "居住、住在（live 的第三人称单数）",
+          "pos": "v.",
+          "ipa": "/lɪvz/"
+        },
+        "at": {
+          "zh": "在（at the bottom 在底部）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "那个（特指海底）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "bottom": {
+          "zh": "底部、最深处",
+          "pos": "n.",
+          "ipa": "/ˈbɑːtəm/"
+        },
+        "of": {
+          "zh": "…的（表所属）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "eastern": {
+          "zh": "东方的（Eastern Sea 东海）",
+          "pos": "adj.",
+          "ipa": "/ˈiːstərn/"
+        },
+        "sea": {
+          "zh": "海、大海（指东海）",
+          "pos": "n.",
+          "ipa": "/siː/"
+        },
+        "he": {
+          "zh": "他（指长臂猿）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "said": {
+          "zh": "说道（长臂猿介绍）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        }
+      },
+      "explanation": "**重点单词**：dragon：龙；king：王；bottom：底部；Eastern Sea：东海。\n**短语**：at the bottom of = 在……的底部；the Eastern Sea = 东海。\n**语法**：lives 是 live 跟着 a dragon king 变化的样子，表示“住在”。\n**文化背景**：中国古代神话里，东南西北四海各有一位龙王，管着海洋和风雨。东海龙王叫敖广。\n**整句意思**：“东海海底住着一位龙王。”他说。",
+      "shot": "shots/ep006/005.jpg"
     },
-    "and": {
-     "zh": "和（连接剑与矛）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
+    {
+      "en": "\"Maybe he has a weapon you can use.\"",
+      "zh": "“也许他那里有您可以用的兵器。”",
+      "words": {
+        "maybe": {
+          "zh": "也许、或许（表推测）",
+          "pos": "adv.",
+          "ipa": "/ˈmeɪbi/"
+        },
+        "he": {
+          "zh": "他（指东海龙王）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "has": {
+          "zh": "有、藏着（表拥有）",
+          "pos": "v.",
+          "ipa": "/hæz/"
+        },
+        "a": {
+          "zh": "一件（a weapon 一件兵器）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "can": {
+          "zh": "能、可以（表能力）",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "use": {
+          "zh": "使用、用得上",
+          "pos": "v.",
+          "ipa": "/juːz/"
+        }
+      },
+      "explanation": "**重点单词**：maybe：也许；weapon：兵器；use：使用。\n**短语**：a weapon you can use = 一件你能用的兵器。\n**语法**：you can use 放在 weapon 后面，说明是“你能用的兵器”。maybe 表示“也许”。\n**文化背景**：龙王的水晶宫里宝贝很多，长臂猿觉得那里也许能有配得上悟空的兵器。\n**整句意思**：“也许他那里有一件你能用的兵器。”",
+      "shot": "shots/ep006/006.jpg"
     },
-    "spears": {
-     "zh": "矛、长枪（复数）",
-     "pos": "n.",
-     "ipa": "/spɪrz/"
+    {
+      "en": "\"That's a good idea,\" said Wukong. \"I'll be back soon!\"",
+      "zh": "“这个主意不错。”悟空说。",
+      "words": {
+        "that's": {
+          "zh": "那是个（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "a": {
+          "zh": "一个（a good idea）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "good": {
+          "zh": "好的、不错的",
+          "pos": "adj.",
+          "ipa": "/ɡʊd/"
+        },
+        "idea": {
+          "zh": "主意、想法",
+          "pos": "n.",
+          "ipa": "/aɪˈdiːə/"
+        },
+        "said": {
+          "zh": "说道（悟空赞同）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        },
+        "i'll": {
+          "zh": "我会（I will 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪl/"
+        },
+        "be": {
+          "zh": "是、在（be back 回来）",
+          "pos": "v.",
+          "ipa": "/biː/"
+        },
+        "back": {
+          "zh": "回来、返回（be back 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "soon": {
+          "zh": "很快、马上",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        }
+      },
+      "explanation": "**重点单词**：idea：主意；soon：很快。\n**短语**：a good idea = 好主意；be back = 回来；I'll = I will，我会。\n**语法**：That's 是 that is 的简写。I'll be back 表示“我会回来”，will 表示以后的事。\n**文化背景**：悟空说干就干，一刻也不耽搁，这就是他的性子。\n**整句意思**：“这是个好主意，”悟空说，“我很快就回来！”",
+      "shot": "shots/ep006/007.jpg"
     },
-    "asked": {
-     "zh": "问道（长臂猿发问）",
-     "pos": "v.",
-     "ipa": "/æskt/"
+    {
+      "en": "He said a quick spell so he could breathe underwater.",
+      "zh": "他念了个咒语，这样他就可以在水下呼吸了。",
+      "words": {
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "said": {
+          "zh": "念、说出（said a spell 念咒）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "a": {
+          "zh": "一个（a quick spell）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "quick": {
+          "zh": "简短的、快速的",
+          "pos": "adj.",
+          "ipa": "/kwɪk/"
+        },
+        "spell": {
+          "zh": "咒语、法术",
+          "pos": "n.",
+          "ipa": "/spel/"
+        },
+        "so": {
+          "zh": "以便、这样（引导目的从句）",
+          "pos": "conj.",
+          "ipa": "/soʊ/"
+        },
+        "could": {
+          "zh": "能够（can 的过去式）",
+          "pos": "v.",
+          "ipa": "/kʊd/"
+        },
+        "breathe": {
+          "zh": "呼吸（breathe underwater 在水下呼吸）",
+          "pos": "v.",
+          "ipa": "/briːð/"
+        },
+        "underwater": {
+          "zh": "在水下、水中的",
+          "pos": "adv.",
+          "ipa": "/ˌʌndərˈwɔːtər/"
+        }
+      },
+      "explanation": "**重点单词**：spell：咒语；breathe：呼吸；underwater：在水下。\n**短语**：say a spell = 念咒语；so he could = 这样他就能……；breathe underwater = 在水下呼吸。\n**语法**：so 表示“以便、这样就能”，说明念咒的目的。\n**文化背景**：悟空学了七十二变，念个咒就能在水里呼吸，这是神仙的本领之一。\n**整句意思**：他快速念了一个咒语，这样就能在水下呼吸了。",
+      "shot": "shots/ep006/008.jpg"
     },
-    "the": {
-     "zh": "那只（特指长臂猿）",
-     "pos": "art.",
-     "ipa": "/ðə/"
+    {
+      "en": "Then he dived into the stream.",
+      "zh": "他跳进小溪，向大海游去。",
+      "words": {
+        "then": {
+          "zh": "然后、接着",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "dived": {
+          "zh": "纵身跳入（dive 的过去式）",
+          "pos": "v.",
+          "ipa": "/daɪvd/"
+        },
+        "into": {
+          "zh": "跳进、进入（into the stream）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "the": {
+          "zh": "那条（特指小溪）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "stream": {
+          "zh": "小溪、溪流",
+          "pos": "n.",
+          "ipa": "/striːm/"
+        }
+      },
+      "explanation": "**重点单词**：dived：跳水、潜入；stream：小溪。\n**短语**：dive into = 跳进、潜入……。\n**语法**：dived 是 dive 的“已经做过”的样子。Then 表示“然后”。\n**文化背景**：花果山的水帘洞前有条小溪通向大海，悟空就从这里潜下去，一路游到东海。\n**整句意思**：然后他潜进了小溪。",
+      "shot": "shots/ep006/009.jpg"
     },
-    "gibbon": {
-     "zh": "长臂猿（说话人）",
-     "pos": "n.",
-     "ipa": "/ˈɡɪbən/"
+    {
+      "en": "He swam to the ocean and went deeper and deeper.",
+      "zh": "他游向大海，越游越深。",
+      "words": {
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "swam": {
+          "zh": "游（swim 的过去式）",
+          "pos": "v.",
+          "ipa": "/swæm/"
+        },
+        "to": {
+          "zh": "向、到（swim to 游向）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "the": {
+          "zh": "那个（特指大海）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "ocean": {
+          "zh": "海洋、大海",
+          "pos": "n.",
+          "ipa": "/ˈoʊʃən/"
+        },
+        "and": {
+          "zh": "并且（连接两个动作）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "went": {
+          "zh": "去、变得（go 的过去式）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "deeper": {
+          "zh": "更深（deep 的比较级，越潜越深）",
+          "pos": "adv.",
+          "ipa": "/ˈdiːpər/"
+        }
+      },
+      "explanation": "**重点单词**：swam：游；ocean：大海；deeper：更深。\n**短语**：deeper and deeper = 越来越深；swim to = 游到……。\n**语法**：deeper and deeper 这种“重复比较”的写法表示“越来越……”。\n**文化背景**：龙王的宫殿在海底深处，悟空一路往下潜，水越来越深。\n**整句意思**：他游到了大海，越潜越深。",
+      "shot": "shots/ep006/010.jpg"
+    },
+    {
+      "en": "Soon he arrived at a large palace.",
+      "words": {
+        "soon": {
+          "zh": "不久、很快",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        },
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "arrived": {
+          "zh": "到达（arrive at 抵达）",
+          "pos": "v.",
+          "ipa": "/əˈraɪvd/"
+        },
+        "at": {
+          "zh": "在、到达（arrive at 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "a": {
+          "zh": "一座（a large palace）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "large": {
+          "zh": "大的、宽敞的",
+          "pos": "adj.",
+          "ipa": "/lɑːrdʒ/"
+        },
+        "palace": {
+          "zh": "宫殿、龙宫",
+          "pos": "n.",
+          "ipa": "/ˈpælɪs/"
+        }
+      },
+      "explanation": "**重点单词**：soon：很快；arrived：到达；large：大的；palace：宫殿。\n**短语**：arrive at = 到达……。\n**语法**：arrived 是 arrive 的“已经做过”的样子。Soon 放在句首表示“很快”。\n**文化背景**：海底的宫殿就是“水晶宫”，是龙王住的地方，原著里描写得金碧辉煌。\n**整句意思**：很快，他来到了一座巨大的宫殿。",
+      "shot": "shots/ep006/011.jpg",
+      "zh": "很快就来到了一座非常大的宫殿。"
+    },
+    {
+      "en": "The Dragon King and the Dragon Queen were sitting at a table, having tea.",
+      "zh": "龙王和龙后正坐在桌边喝茶。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "and": {
+          "zh": "和（连接龙王与龙后）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "queen": {
+          "zh": "王后、龙后",
+          "pos": "n.",
+          "ipa": "/kwiːn/"
+        },
+        "were": {
+          "zh": "正在（构成过去进行时）",
+          "pos": "v.",
+          "ipa": "/wɜːr/"
+        },
+        "sitting": {
+          "zh": "坐着（sit 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈsɪtɪŋ/"
+        },
+        "at": {
+          "zh": "在…旁（at a table 在桌边）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "a": {
+          "zh": "一张（a table）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "table": {
+          "zh": "桌子、茶桌",
+          "pos": "n.",
+          "ipa": "/ˈteɪbəl/"
+        },
+        "having": {
+          "zh": "喝着、享用（have tea 喝茶）",
+          "pos": "v.",
+          "ipa": "/ˈhævɪŋ/"
+        },
+        "tea": {
+          "zh": "茶、茶水（龙王夫妇正在喝）",
+          "pos": "n.",
+          "ipa": "/tiː/"
+        }
+      },
+      "explanation": "**重点单词**：queen：王后；sitting：坐；having tea：喝茶。\n**短语**：at a table = 在桌边；have tea = 喝茶。\n**语法**：were sitting 表示“那时正坐着”。having tea 放在后面，补充说明他们在做什么。\n**文化背景**：龙王和龙后在宫里悠闲喝茶，根本没想到马上会来一位不速之客。\n**整句意思**：龙王和龙后正坐在桌边喝茶。",
+      "shot": "shots/ep006/012.jpg"
+    },
+    {
+      "en": "The Dragon King looked over when Wukong walked in.",
+      "zh": "悟空走进来的时候，龙王抬眼看了下他。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "looked": {
+          "zh": "看、抬眼看去（look over 看过来）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "over": {
+          "zh": "过来、朝这边（look over 看过来）",
+          "pos": "adv.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "when": {
+          "zh": "当…的时候（引导时间从句）",
+          "pos": "conj.",
+          "ipa": "/wen/"
+        },
+        "wukong": {
+          "zh": "悟空（走进来的人）",
+          "pos": "n."
+        },
+        "walked": {
+          "zh": "走、走进（walk in 走进来）",
+          "pos": "v.",
+          "ipa": "/wɔːkt/"
+        },
+        "in": {
+          "zh": "进入、向里（walk in 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/ɪn/"
+        }
+      },
+      "explanation": "**重点单词**：looked over：抬眼看、转头看；walked in：走进来。\n**短语**：look over = 转过头看；walk in = 走进来。\n**语法**：when 表示“当……的时候”：悟空一走进来，龙王就看了过来。\n**文化背景**：水晶宫一下子进来一只猴子，龙王当然要注意看是谁来了。\n**整句意思**：悟空走进来的时候，龙王抬眼看了看。",
+      "shot": "shots/ep006/013.jpg"
+    },
+    {
+      "en": "\"Who are you?\" asked the Dragon King.",
+      "zh": "“你是谁？”龙王问。",
+      "words": {
+        "who": {
+          "zh": "谁（询问身份）",
+          "pos": "pron.",
+          "ipa": "/huː/"
+        },
+        "are": {
+          "zh": "是（第二人称系动词）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "asked": {
+          "zh": "问道（龙王发问）",
+          "pos": "v.",
+          "ipa": "/æskt/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：who：谁；asked：问。\n**短语**：Who are you? = 你是谁？\n**语法**：这是用 who 开头的问句，问对方是什么人。asked the Dragon King 放在后面，说明是谁问的。\n**文化背景**：龙王是一海之主，不认识的人突然闯进宫里，当然要先问清楚对方是谁。\n**整句意思**：“你是谁？”龙王问。",
+      "shot": "shots/ep006/014.jpg"
+    },
+    {
+      "en": "\"I'm king of the Fruit and Flower Mountain,\" said Wukong.",
+      "zh": "“我是花果山的大王。”悟空说。",
+      "words": {
+        "i'm": {
+          "zh": "我是（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "king": {
+          "zh": "大王、国王",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "of": {
+          "zh": "…的（king of 花果山之王）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "the": {
+          "zh": "那座（特指花果山）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "fruit": {
+          "zh": "水果（花果山山名）",
+          "pos": "n.",
+          "ipa": "/fruːt/"
+        },
+        "and": {
+          "zh": "和（连接山名）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "flower": {
+          "zh": "花（花果山山名）",
+          "pos": "n.",
+          "ipa": "/ˈflaʊər/"
+        },
+        "mountain": {
+          "zh": "山（指花果山）",
+          "pos": "n.",
+          "ipa": "/ˈmaʊntən/"
+        },
+        "said": {
+          "zh": "说道（悟空自报身份）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：king：大王；Fruit and Flower Mountain：花果山。\n**短语**：king of ... = ……的大王。\n**语法**：I'm 是 I am 的简写。of 表示“……的”。\n**文化背景**：悟空报上名号，说自己是花果山之王，一点不胆怯。\n**整句意思**：“我是花果山的大王。”悟空说。",
+      "shot": "shots/ep006/015.jpg"
+    },
+    {
+      "en": "\"It's nice to meet you,\" said the queen. \"Would you like some tea?\"",
+      "zh": "“很高兴认识你。”龙后说。",
+      "words": {
+        "it's": {
+          "zh": "这是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "nice": {
+          "zh": "令人愉快的（nice to meet you 幸会）",
+          "pos": "adj.",
+          "ipa": "/naɪs/"
+        },
+        "to": {
+          "zh": "去（不定式符号）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "meet": {
+          "zh": "见到、认识（meet you 见到你）",
+          "pos": "v.",
+          "ipa": "/miːt/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "said": {
+          "zh": "说道（龙后招呼）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙后）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "queen": {
+          "zh": "王后、龙后",
+          "pos": "n.",
+          "ipa": "/kwiːn/"
+        },
+        "would": {
+          "zh": "想要（would you like 您想…吗）",
+          "pos": "v.",
+          "ipa": "/wʊd/"
+        },
+        "like": {
+          "zh": "想要（would like 想要）",
+          "pos": "v.",
+          "ipa": "/laɪk/"
+        },
+        "some": {
+          "zh": "一些（some tea 一些茶）",
+          "pos": "adj.",
+          "ipa": "/sʌm/"
+        },
+        "tea": {
+          "zh": "茶、茶水（龙后待客之茶）",
+          "pos": "n.",
+          "ipa": "/tiː/"
+        }
+      },
+      "explanation": "**重点单词**：nice：高兴的；meet：见面、认识；tea：茶。\n**短语**：It's nice to meet you = 很高兴认识你；Would you like ...? = 你想要……吗？\n**语法**：Would you like ...? 是礼貌地请别人吃东西的问句。\n**文化背景**：龙后很有礼貌，客人来了先请喝茶，这是中国人待客的传统。\n**整句意思**：“很高兴认识你，”龙后说，“你想喝点茶吗？”",
+      "shot": "shots/ep006/016.jpg"
+    },
+    {
+      "en": "\"No, thank you,\" said Wukong.",
+      "zh": "“不了，谢谢！”悟空说。",
+      "words": {
+        "no": {
+          "zh": "不、不用（表示谢绝）",
+          "pos": "adv.",
+          "ipa": "/noʊ/"
+        },
+        "thank": {
+          "zh": "谢谢（no, thank you 不了，谢谢）",
+          "pos": "v.",
+          "ipa": "/θæŋk/"
+        },
+        "you": {
+          "zh": "您（道谢的对象）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "said": {
+          "zh": "说道（悟空谢绝）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：no：不用；thank you：谢谢。\n**短语**：No, thank you. = 不用了，谢谢。\n**语法**：这是礼貌地拒绝别人的常用说法：先说不要，再道谢。拒绝别人时加上 thank you 才不失礼。\n**文化背景**：悟空性子急，心里只想着兵器，连龙后请的茶都顾不上喝。\n**整句意思**：“不用了，谢谢。”悟空说。",
+      "shot": "shots/ep006/017.jpg"
+    },
+    {
+      "en": "\"I need a heavy weapon because I'm as strong as a god. I want one of yours.\"",
+      "zh": "“我需要一件比较重的兵器，因为我的力量和神仙一样强大。”",
+      "words": {
+        "i": {
+          "zh": "我（悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "need": {
+          "zh": "需要、要（缺一件重兵器）",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "a": {
+          "zh": "一件（a heavy weapon）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "heavy": {
+          "zh": "重的、沉甸甸的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "because": {
+          "zh": "因为（引导原因从句）",
+          "pos": "conj.",
+          "ipa": "/bɪˈkɔːz/"
+        },
+        "i'm": {
+          "zh": "我（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "as": {
+          "zh": "像…一样（as strong as 和…一样强）",
+          "pos": "adv.",
+          "ipa": "/æz/"
+        },
+        "strong": {
+          "zh": "强壮的、力气大的",
+          "pos": "adj.",
+          "ipa": "/strɔːŋ/"
+        },
+        "god": {
+          "zh": "神、神仙（悟空自比的对象）",
+          "pos": "n.",
+          "ipa": "/ɡɑːd/"
+        },
+        "want": {
+          "zh": "想要、要（索要龙王的一件）",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "one": {
+          "zh": "一件（one of yours 你的一件）",
+          "pos": "pron.",
+          "ipa": "/wʌn/"
+        },
+        "of": {
+          "zh": "…中的（one of 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "yours": {
+          "zh": "你的（指龙王的兵器）",
+          "pos": "pron.",
+          "ipa": "/jʊrz/"
+        }
+      },
+      "explanation": "**重点单词**：heavy：重的；because：因为；strong：强壮；god：神仙。\n**短语**：as strong as = 和……一样强壮；as ... as = 和……一样；one of yours = 你们的一件。\n**语法**：because 引出原因（“因为我和神仙一样强”）。one of yours 表示“你们的东西中的一件”。\n**文化背景**：悟空说话直接，一开口就向龙王要兵器，一点不客气。\n**整句意思**：“我需要一件重兵器，因为我和神仙一样强壮。我想要你们的一件。”",
+      "shot": "shots/ep006/018.jpg"
+    },
+    {
+      "en": "\"Well,\" said the Dragon King, \"I suppose I could find a weapon for you.\"",
+      "zh": "“好啊！”龙王说。",
+      "words": {
+        "well": {
+          "zh": "好吧、那么（表示沉吟）",
+          "pos": "int.",
+          "ipa": "/wel/"
+        },
+        "said": {
+          "zh": "说道（龙王回应）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "i": {
+          "zh": "我（龙王自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "suppose": {
+          "zh": "想、估摸（I suppose 我想）",
+          "pos": "v.",
+          "ipa": "/səˈpoʊz/"
+        },
+        "could": {
+          "zh": "可以、能（表委婉）",
+          "pos": "v.",
+          "ipa": "/kʊd/"
+        },
+        "find": {
+          "zh": "找、找到（find a weapon）",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "a": {
+          "zh": "一件（a weapon）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "for": {
+          "zh": "给、为（find sth for sb）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：suppose：猜想、认为；could：可以；find：找到。\n**短语**：I suppose = 我想、我觉得；find ... for you = 给你找……。\n**语法**：Well 是开口前的语气词。I suppose 表示“我想应该可以”，语气不很肯定。\n**文化背景**：龙王被突兀地要兵器，有点为难，但又不好意思直接拒绝。\n**整句意思**：“好吧，”龙王说，“我想我可以给你找一件兵器。”",
+      "shot": "shots/ep006/019.jpg"
+    },
+    {
+      "en": "The Dragon King looked at a turtle soldier.",
+      "zh": "龙王看着一个龟兵。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "looked": {
+          "zh": "看、望向（look at）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "朝、向（look at 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "a": {
+          "zh": "一个（a turtle soldier）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "turtle": {
+          "zh": "龟、海龟（龟兵）",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "soldier": {
+          "zh": "士兵、兵（turtle soldier 龟兵）",
+          "pos": "n.",
+          "ipa": "/ˈsoʊldʒər/"
+        }
+      },
+      "explanation": "**重点单词**：turtle：乌龟；soldier：士兵。\n**短语**：look at = 看着……；turtle soldier = 龟兵。\n**语法**：这是一句很短的话：龙王看了一名龟兵。turtle soldier 是龙王手下的士兵。\n**文化背景**：龙宫里的士兵都是虾兵蟹将、龟兵等水族，这是中国神话的特色。\n**整句意思**：龙王看向一名龟兵。",
+      "shot": "shots/ep006/020.jpg"
+    },
+    {
+      "en": "\"Find a heavy weapon for Sun Wukong.\"",
+      "zh": "“去给孙悟空找一件重些的兵器。”",
+      "words": {
+        "find": {
+          "zh": "找、取来（祈使句，下令）",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "a": {
+          "zh": "一件（a heavy weapon）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "heavy": {
+          "zh": "重的、沉的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "for": {
+          "zh": "给、替（find sth for sb）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "sun": {
+          "zh": "孙（Sun Wukong 孙悟空）",
+          "pos": "n.",
+          "ipa": "/sʌn/"
+        },
+        "wukong": {
+          "zh": "悟空（要找兵器的对象）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：find：找；heavy：重的；weapon：兵器。\n**短语**：find ... for ... = 给……找……。\n**语法**：Find 开头是命令的话。for Sun Wukong 说明是“给孙悟空找”。\n**文化背景**：龙王叫手下给悟空找兵器，龟兵领命去了。\n**整句意思**：“给孙悟空找一件重兵器来。”",
+      "shot": "shots/ep006/021.jpg"
+    },
+    {
+      "en": "The turtle went out of the room.",
+      "zh": "龟兵跑了出去。",
+      "words": {
+        "the": {
+          "zh": "那只（特指龟兵）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "龟、海龟（龟兵）",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "went": {
+          "zh": "走出（go out of 从…出去）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "out": {
+          "zh": "出去、离开（out of 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "从…（out of 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "room": {
+          "zh": "房间、厅堂",
+          "pos": "n.",
+          "ipa": "/ruːm/"
+        }
+      },
+      "explanation": "**重点单词**：turtle：乌龟；went out：出去；room：房间。\n**短语**：go out of = 走出……。\n**语法**：went 是 go 的“已经做过”的样子。out of 表示“从……出来”。\n**文化背景**：龟兵听令，出去找兵器了。\n**整句意思**：龟兵走出了房间。",
+      "shot": "shots/ep006/022.jpg"
+    },
+    {
+      "en": "He soon came back, slowly dragging a huge sword.",
+      "zh": "他很快就回来了，慢慢地拖着一把巨大的剑。",
+      "words": {
+        "he": {
+          "zh": "他（指龟兵）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "soon": {
+          "zh": "很快、不久",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        },
+        "came": {
+          "zh": "回来（come back 返回）",
+          "pos": "v.",
+          "ipa": "/keɪm/"
+        },
+        "back": {
+          "zh": "回来、返回（come back 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "slowly": {
+          "zh": "缓慢地、慢慢地",
+          "pos": "adv.",
+          "ipa": "/ˈsloʊli/"
+        },
+        "dragging": {
+          "zh": "拖、拉着（drag 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈdræɡɪŋ/"
+        },
+        "a": {
+          "zh": "一把（a huge sword）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "huge": {
+          "zh": "巨大的、很大的",
+          "pos": "adj.",
+          "ipa": "/hjuːdʒ/"
+        },
+        "sword": {
+          "zh": "剑、宝剑（龟兵拖来的巨剑）",
+          "pos": "n.",
+          "ipa": "/sɔːrd/"
+        }
+      },
+      "explanation": "**重点单词**：came back：回来；slowly：慢慢地；dragging：拖着；huge：巨大的。\n**短语**：come back = 回来；drag a sword = 拖着一把剑。\n**语法**：slowly dragging ... 放在逗号后面，说明回来时是怎么做的：慢慢拖着一柄大剑。\n**文化背景**：这把剑太重了，龟兵只能在地上拖着走，可见龙宫的兵器确实不一般。\n**整句意思**：他很快回来了，慢慢地拖着一柄巨大的剑。",
+      "shot": "shots/ep006/023.jpg"
+    },
+    {
+      "en": "He dropped the sword and then fell down, out of breath.",
+      "zh": "他把剑放在地上，就摔倒了。",
+      "words": {
+        "he": {
+          "zh": "他（指龟兵）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "dropped": {
+          "zh": "放下、丢下（drop 的过去式）",
+          "pos": "v.",
+          "ipa": "/drɑːpt/"
+        },
+        "the": {
+          "zh": "那把（特指巨剑）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "sword": {
+          "zh": "剑、宝剑（龟兵放下的大剑）",
+          "pos": "n.",
+          "ipa": "/sɔːrd/"
+        },
+        "and": {
+          "zh": "然后（连接后续动作）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "then": {
+          "zh": "接着、然后",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "fell": {
+          "zh": "倒下、跌倒（fall 的过去式）",
+          "pos": "v.",
+          "ipa": "/fel/"
+        },
+        "down": {
+          "zh": "倒下（fall down 摔倒）",
+          "pos": "adv.",
+          "ipa": "/daʊn/"
+        },
+        "out": {
+          "zh": "（out of breath 上气不接下气）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "（out of breath 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "breath": {
+          "zh": "呼吸、气息（out of breath 喘不上气）",
+          "pos": "n.",
+          "ipa": "/breθ/"
+        }
+      },
+      "explanation": "**重点单词**：dropped：放下、扔下；fell down：摔倒；out of breath：喘不过气、累坏了。\n**短语**：drop the sword = 放下剑；fall down = 倒下；out of breath = 上气不接下气。\n**语法**：and then 连了“放下剑”和“摔倒”两个动作。out of breath 放在最后，说明摔倒时的状态。\n**文化背景**：龟兵搬这把剑累得半死，可悟空却嫌它太轻，对比很明显。\n**整句意思**：他放下剑，然后就累得倒在地上，喘不过气来。",
+      "shot": "shots/ep006/024.jpg"
+    },
+    {
+      "en": "Wukong picked up the sword with no trouble at all.",
+      "zh": "悟空一下子就拿起了那把剑。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（本句主语）",
+          "pos": "n."
+        },
+        "picked": {
+          "zh": "拿起、拾起（pick up 捡起）",
+          "pos": "v.",
+          "ipa": "/pɪkt/"
+        },
+        "up": {
+          "zh": "起、起来（pick up 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "the": {
+          "zh": "那把（特指巨剑）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "sword": {
+          "zh": "剑、宝剑（悟空单手拾起）",
+          "pos": "n.",
+          "ipa": "/sɔːrd/"
+        },
+        "with": {
+          "zh": "带着、凭着（with no trouble 毫不费力）",
+          "pos": "prep.",
+          "ipa": "/wɪð/"
+        },
+        "no": {
+          "zh": "没有、毫无（no trouble 不费劲）",
+          "pos": "adj.",
+          "ipa": "/noʊ/"
+        },
+        "trouble": {
+          "zh": "费力、困难（with no trouble 毫不费力）",
+          "pos": "n.",
+          "ipa": "/ˈtrʌbəl/"
+        },
+        "at": {
+          "zh": "在（at all 完全、根本）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "all": {
+          "zh": "完全（not…at all 一点也不）",
+          "pos": "adv.",
+          "ipa": "/ɔːl/"
+        }
+      },
+      "explanation": "**重点单词**：picked up：拿起；trouble：麻烦、困难。\n**短语**：pick up = 拿起；with no trouble = 毫不费力；at all = 根本、完全。\n**语法**：with no trouble at all 表示“一点困难都没有”，说明悟空轻松得很。\n**文化背景**：龟兵搬不动的剑，悟空一只手就拿起来了，力气差距太大。\n**整句意思**：悟空毫不费力地拿起了那把剑。",
+      "shot": "shots/ep006/025.jpg"
+    },
+    {
+      "en": "Swish! Swoosh! He waved the sword through the air, pretending to fight.",
+      "zh": "嗖！嗖！他拿着剑，一副要战斗的样子。",
+      "words": {
+        "swish": {
+          "zh": "嗖（挥剑的拟声词）",
+          "pos": "int.",
+          "ipa": "/swɪʃ/"
+        },
+        "swoosh": {
+          "zh": "唰（剑划空气的拟声词）",
+          "pos": "int.",
+          "ipa": "/swuːʃ/"
+        },
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "waved": {
+          "zh": "挥舞、挥动（wave 的过去式）",
+          "pos": "v.",
+          "ipa": "/weɪvd/"
+        },
+        "the": {
+          "zh": "那把（特指巨剑）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "sword": {
+          "zh": "剑、宝剑（悟空挥舞的那把）",
+          "pos": "n.",
+          "ipa": "/sɔːrd/"
+        },
+        "through": {
+          "zh": "穿过、在…中（through the air）",
+          "pos": "prep.",
+          "ipa": "/θruː/"
+        },
+        "air": {
+          "zh": "空中、空气",
+          "pos": "n.",
+          "ipa": "/er/"
+        },
+        "pretending": {
+          "zh": "假装（pretend to do 装作做）",
+          "pos": "v.",
+          "ipa": "/prɪˈtendɪŋ/"
+        },
+        "to": {
+          "zh": "去（不定式符号）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "fight": {
+          "zh": "打斗、作战",
+          "pos": "v.",
+          "ipa": "/faɪt/"
+        }
+      },
+      "explanation": "**重点单词**：swish、swoosh：嗖嗖（挥剑的声音）；waved：挥舞；pretending：假装。\n**短语**：wave through the air = 在空中挥舞；pretend to = 假装做……。\n**语法**：Swish! Swoosh! 是模仿声音的词。pretending to fight 放在后面，说明挥剑是在假装打仗。\n**文化背景**：悟空拿到兵器先耍两下试试手感，这在中国武术里叫“试手”。\n**整句意思**：嗖！嗖！他在空中挥舞着剑，假装在打仗。",
+      "shot": "shots/ep006/026.jpg"
+    },
+    {
+      "en": "\"This sword is too light,\" said Wukong. \"Find me a better weapon!\"",
+      "zh": "“这把剑太轻了！”悟空说。",
+      "words": {
+        "this": {
+          "zh": "这把（特指手中之剑）",
+          "pos": "adj.",
+          "ipa": "/ðɪs/"
+        },
+        "sword": {
+          "zh": "剑、宝剑（悟空嫌它太轻）",
+          "pos": "n.",
+          "ipa": "/sɔːrd/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "too": {
+          "zh": "太、过于（too light 太轻）",
+          "pos": "adv.",
+          "ipa": "/tuː/"
+        },
+        "light": {
+          "zh": "轻的、不压手的",
+          "pos": "adj.",
+          "ipa": "/laɪt/"
+        },
+        "said": {
+          "zh": "说道（悟空评价）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        },
+        "find": {
+          "zh": "找、取（祈使句）",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "me": {
+          "zh": "给我（间接宾语）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "a": {
+          "zh": "一件（a better weapon）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "better": {
+          "zh": "更好的、更合适的",
+          "pos": "adj.",
+          "ipa": "/ˈbetər/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        }
+      },
+      "explanation": "**重点单词**：light：轻的；better：更好的；weapon：兵器。\n**短语**：too light = 太轻了；find me ... = 给我找……。\n**语法**：too 表示“太……”。Find me a better weapon 是命令的话。\n**文化背景**：悟空力气太大，龙宫的大剑在他手里像根树枝，所以他要求换一件。\n**整句意思**：“这把剑太轻了，”悟空说，“给我找件更好的兵器！”",
+      "shot": "shots/ep006/027.jpg"
+    },
+    {
+      "en": "\"This monkey is rude,\" the Dragon Queen whispered to her husband.",
+      "zh": "“这猴子太过分了！”",
+      "words": {
+        "this": {
+          "zh": "这只（特指悟空）",
+          "pos": "adj.",
+          "ipa": "/ðɪs/"
+        },
+        "monkey": {
+          "zh": "猴子（指悟空）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "rude": {
+          "zh": "无礼的、粗鲁的",
+          "pos": "adj.",
+          "ipa": "/ruːd/"
+        },
+        "the": {
+          "zh": "那位（特指龙后）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon Queen 龙后）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "queen": {
+          "zh": "王后、龙后",
+          "pos": "n.",
+          "ipa": "/kwiːn/"
+        },
+        "whispered": {
+          "zh": "低声说、耳语（whisper to sb）",
+          "pos": "v.",
+          "ipa": "/ˈwɪspərd/"
+        },
+        "to": {
+          "zh": "对、向（whisper to 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "her": {
+          "zh": "她的（指龙后的）",
+          "pos": "pron.",
+          "ipa": "/hɜːr/"
+        },
+        "husband": {
+          "zh": "丈夫（指龙王）",
+          "pos": "n.",
+          "ipa": "/ˈhʌzbənd/"
+        }
+      },
+      "explanation": "**重点单词**：rude：无礼的；whispered：低声说；husband：丈夫。\n**短语**：whisper to = 对……低声说。\n**语法**：whispered 是 whisper 的“已经做过”的样子。her husband 指龙王。\n**文化背景**：龙后觉得悟空一点礼貌都没有，所以凑到丈夫耳边悄悄抱怨。\n**整句意思**：“这猴子真无礼。”龙后对丈夫低声说。",
+      "shot": "shots/ep006/028.jpg"
+    },
+    {
+      "en": "\"You're right, dear,\" the Dragon King whispered back.",
+      "zh": "“是的！”龙王也轻声说。",
+      "words": {
+        "you're": {
+          "zh": "你说得（you are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/jʊr/"
+        },
+        "right": {
+          "zh": "对的、说得对",
+          "pos": "adj.",
+          "ipa": "/raɪt/"
+        },
+        "dear": {
+          "zh": "亲爱的（对配偶的称呼）",
+          "pos": "n.",
+          "ipa": "/dɪr/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "whispered": {
+          "zh": "低声回应、小声说",
+          "pos": "v.",
+          "ipa": "/ˈwɪspərd/"
+        },
+        "back": {
+          "zh": "回、回应（whisper back 低声回话）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        }
+      },
+      "explanation": "**重点单词**：dear：亲爱的；whispered back：低声回答。\n**短语**：whisper back = 小声回应；You're right = 你说得对。\n**语法**：You're 是 you are 的简写。back 表示“回过去”，也就是回答她。\n**文化背景**：龙王也觉得悟空太无礼，但他不敢得罪这只和神仙一样强的猴子。\n**整句意思**：“你说得对，亲爱的。”龙王小声回答。",
+      "shot": "shots/ep006/029.jpg"
+    },
+    {
+      "en": "\"Let's find him something quickly so he'll leave.\"",
+      "zh": "“我们快点给他找件兵器把他打发走吧。”",
+      "words": {
+        "let's": {
+          "zh": "让我们（let us 的缩写，表提议）",
+          "pos": "v.",
+          "ipa": "/lets/"
+        },
+        "find": {
+          "zh": "找、找一件（find him sth）",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "him": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "something": {
+          "zh": "某件东西、一样东西",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "quickly": {
+          "zh": "快点、迅速地",
+          "pos": "adv.",
+          "ipa": "/ˈkwɪkli/"
+        },
+        "so": {
+          "zh": "这样、以便（so + 从句表目的）",
+          "pos": "conj.",
+          "ipa": "/soʊ/"
+        },
+        "he'll": {
+          "zh": "他会（he will 的缩写）",
+          "pos": "pron.",
+          "ipa": "/hiːl/"
+        },
+        "leave": {
+          "zh": "离开、走人",
+          "pos": "v.",
+          "ipa": "/liːv/"
+        }
+      },
+      "explanation": "**重点单词**：quickly：快点；leave：离开。\n**短语**：find him something = 给他找件东西；so he'll leave = 这样他就会走。\n**语法**：so 表示“这样、以便”，说明目的：快点找件东西打发他走。\n**文化背景**：龙王夫妇想赶紧把悟空打发走，不想让他在宫里多待。\n**整句意思**：“我们快点给他找件东西，这样他就走了。”",
+      "shot": "shots/ep006/030.jpg"
+    },
+    {
+      "en": "A few minutes later, several turtles and octopuses dragged an enormous spear into the room.",
+      "zh": "过了一会儿，几只乌龟和章鱼把一杆巨大的长枪拖进了大殿。",
+      "words": {
+        "a": {
+          "zh": "几（a few minutes 几分钟）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "few": {
+          "zh": "几个（a few 一些）",
+          "pos": "adj.",
+          "ipa": "/fjuː/"
+        },
+        "minutes": {
+          "zh": "分钟（复数）",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪts/"
+        },
+        "later": {
+          "zh": "之后、以后（a few minutes later）",
+          "pos": "adv.",
+          "ipa": "/ˈleɪtər/"
+        },
+        "several": {
+          "zh": "好几个、数个",
+          "pos": "adj.",
+          "ipa": "/ˈsevrəl/"
+        },
+        "turtles": {
+          "zh": "龟、海龟（复数）",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəlz/"
+        },
+        "and": {
+          "zh": "和（连接龟与章鱼）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "octopuses": {
+          "zh": "章鱼（复数）",
+          "pos": "n.",
+          "ipa": "/ˈɑːktəpʊsɪz/"
+        },
+        "dragged": {
+          "zh": "拖、拽（drag 的过去式）",
+          "pos": "v.",
+          "ipa": "/dræɡd/"
+        },
+        "an": {
+          "zh": "一支（an enormous spear）",
+          "pos": "art.",
+          "ipa": "/ən/"
+        },
+        "enormous": {
+          "zh": "巨大的、硕大的",
+          "pos": "adj.",
+          "ipa": "/ɪˈnɔːrməs/"
+        },
+        "spear": {
+          "zh": "矛、长枪（众龟拖进来的巨矛）",
+          "pos": "n.",
+          "ipa": "/spɪr/"
+        },
+        "into": {
+          "zh": "进入、拖进（into the room）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "the": {
+          "zh": "那个（特指厅堂）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "room": {
+          "zh": "房间、厅堂",
+          "pos": "n.",
+          "ipa": "/ruːm/"
+        }
+      },
+      "explanation": "**重点单词**：several：几个；octopuses：章鱼；enormous：巨大的；spear：矛。\n**短语**：a few minutes later = 几分钟后；drag into = 拖进……。\n**语法**：A few minutes later 放在句首交代时间。turtles and octopuses 是好几个人一起拖。\n**文化背景**：龙宫里的龟兵、章鱼兵都是龙王的手下，这次出动了好几个才把大矛拖来。\n**整句意思**：几分钟后，几只乌龟和章鱼拖着一杆巨大的矛进了房间。",
+      "shot": "shots/ep006/031.jpg"
+    },
+    {
+      "en": "\"There,\" said the Dragon King.",
+      "zh": "“在这！”龙王说。",
+      "words": {
+        "there": {
+          "zh": "喏、就在那儿（递东西时的招呼）",
+          "pos": "adv.",
+          "ipa": "/ðer/"
+        },
+        "said": {
+          "zh": "说道（龙王示意）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：there：在那里、给你。\n**短语**：There. = 喏，给你。\n**语法**：There 单独说，是指着东西给对方看的意思，相当于中文的“喏，给你”。said the Dragon King 放在后面说明是谁说的。\n**文化背景**：龙王觉得这次拿来的大矛够重了，悟空这回应该满意了。\n**整句意思**：“喏。”龙王说。",
+      "shot": "shots/ep006/032.jpg"
+    },
+    {
+      "en": "\"That looks like a very heavy weapon. Right, Wukong?\"",
+      "zh": "“这个兵器够重了吧？可以了吗，悟空？”",
+      "words": {
+        "that": {
+          "zh": "那（指那支矛）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "looks": {
+          "zh": "看上去（look like 看起来像）",
+          "pos": "v.",
+          "ipa": "/lʊks/"
+        },
+        "like": {
+          "zh": "像（look like 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/laɪk/"
+        },
+        "a": {
+          "zh": "一件（a weapon）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "very": {
+          "zh": "非常、很（修饰 heavy）",
+          "pos": "adv.",
+          "ipa": "/ˈveri/"
+        },
+        "heavy": {
+          "zh": "重的、沉的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "right": {
+          "zh": "对吧、是吧（征求同意）",
+          "pos": "adv.",
+          "ipa": "/raɪt/"
+        },
+        "wukong": {
+          "zh": "悟空（被询问的人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：looks like：看起来像；heavy：重的；right：对吧。\n**短语**：look like = 看起来像……；Right? = 对吧？\n**语法**：Right, Wukong? 放在句末，是征求对方同意的简短问句。\n**文化背景**：龙王有点紧张，希望悟空点头说“对”，好早点把他送走。\n**整句意思**：“那看起来可是件很重的兵器，对吧，悟空？”",
+      "shot": "shots/ep006/033.jpg"
+    },
+    {
+      "en": "Wukong lifted the spear and began stabbing at the air.",
+      "zh": "悟空举起了矛，开始朝着空中刺去。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（本句主语）",
+          "pos": "n."
+        },
+        "lifted": {
+          "zh": "举起、抬起",
+          "pos": "v.",
+          "ipa": "/ˈlɪftɪd/"
+        },
+        "the": {
+          "zh": "那支（特指长矛）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "spear": {
+          "zh": "矛、长枪（悟空举起的长矛）",
+          "pos": "n.",
+          "ipa": "/spɪr/"
+        },
+        "and": {
+          "zh": "然后（连接后续动作）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "began": {
+          "zh": "开始（begin 的过去式）",
+          "pos": "v.",
+          "ipa": "/bɪˈɡæn/"
+        },
+        "stabbing": {
+          "zh": "刺、戳（stab 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈstæbɪŋ/"
+        },
+        "at": {
+          "zh": "朝、向（stab at 朝…刺）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "air": {
+          "zh": "空中、空气",
+          "pos": "n.",
+          "ipa": "/er/"
+        }
+      },
+      "explanation": "**重点单词**：lifted：举起；began：开始；stabbing：刺；air：空中。\n**短语**：begin doing = 开始做……；stab at the air = 朝空中刺。\n**语法**：and 连了“举起”和“开始刺”两个动作。began 是 begin 的“已经做过”的样子。\n**文化背景**：悟空试兵器就是耍几下，看手感好不好、够不够重。\n**整句意思**：悟空举起矛，开始朝空中刺去。",
+      "shot": "shots/ep006/034.jpg"
+    },
+    {
+      "en": "He shook his head. \"This spear is too light.\"",
+      "zh": "他摇摇头。",
+      "words": {
+        "he": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "shook": {
+          "zh": "摇（shake 的过去式，shake one's head 摇头）",
+          "pos": "v.",
+          "ipa": "/ʃʊk/"
+        },
+        "his": {
+          "zh": "他的（指悟空的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "head": {
+          "zh": "头（shake one's head 摇头）",
+          "pos": "n.",
+          "ipa": "/hed/"
+        },
+        "this": {
+          "zh": "这支（特指长矛）",
+          "pos": "adj.",
+          "ipa": "/ðɪs/"
+        },
+        "spear": {
+          "zh": "矛、长枪（悟空嫌轻的这支）",
+          "pos": "n.",
+          "ipa": "/spɪr/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "too": {
+          "zh": "太、过于（too light 太轻）",
+          "pos": "adv.",
+          "ipa": "/tuː/"
+        },
+        "light": {
+          "zh": "轻的、不压手的",
+          "pos": "adj.",
+          "ipa": "/laɪt/"
+        }
+      },
+      "explanation": "**重点单词**：shook：摇；head：头；light：轻的。\n**短语**：shake one's head = 摇头；too light = 太轻了。\n**语法**：shook 是 shake 的“已经做过”的样子。too 表示“太……”。\n**文化背景**：连几个士兵都拖不动的大矛，悟空还是嫌轻，龙王快没辙了。\n**整句意思**：他摇了摇头。“这杆矛太轻了。”",
+      "shot": "shots/ep006/035.jpg"
+    },
+    {
+      "en": "The Dragon King snorted.",
+      "zh": "龙王哼了一声：",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "snorted": {
+          "zh": "哼了一声、嗤鼻（表不满）",
+          "pos": "v.",
+          "ipa": "/ˈsnɔːrtɪd/"
+        }
+      },
+      "explanation": "**重点单词**：snorted：哼了一声（鼻子出气表示不满）。\n**短语**：snort = 哼、喷鼻息。\n**语法**：这是一句很短的话，只说了一个动作，但把龙王的不耐烦写得活灵活现。\n**文化背景**：龙王心里很不高兴：这猴子也太挑剔了，这么重的矛还说轻。可他又不敢得罪悟空，只能哼一声。\n**整句意思**：龙王哼了一声。",
+      "shot": "shots/ep006/036.jpg"
+    },
+    {
+      "en": "\"That spear is very heavy! How can you say it's too light?\"",
+      "zh": "“这支矛已经很重了！你怎么能说它轻呢？”",
+      "words": {
+        "that": {
+          "zh": "那支（特指长矛）",
+          "pos": "adj.",
+          "ipa": "/ðæt/"
+        },
+        "spear": {
+          "zh": "矛、长枪（龙王坚称很重的那支）",
+          "pos": "n.",
+          "ipa": "/spɪr/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "very": {
+          "zh": "非常、很（修饰 heavy）",
+          "pos": "adv.",
+          "ipa": "/ˈveri/"
+        },
+        "heavy": {
+          "zh": "重的、沉重的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "how": {
+          "zh": "怎么、如何（how can you 你怎么能）",
+          "pos": "adv.",
+          "ipa": "/haʊ/"
+        },
+        "can": {
+          "zh": "能、可以（表反问）",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "say": {
+          "zh": "说、讲（say it's light 说它轻）",
+          "pos": "v.",
+          "ipa": "/seɪ/"
+        },
+        "it's": {
+          "zh": "它是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "too": {
+          "zh": "太、过于（too light 太轻）",
+          "pos": "adv.",
+          "ipa": "/tuː/"
+        },
+        "light": {
+          "zh": "轻的、不重的",
+          "pos": "adj.",
+          "ipa": "/laɪt/"
+        }
+      },
+      "explanation": "**重点单词**：heavy：重的；say：说；light：轻的。\n**短语**：How can you ...? = 你怎么能……？\n**语法**：How can you say ...? 是表示不满的问句。it's 是 it is 的简写。\n**文化背景**：龙王忍不住了，直接质问悟空，可见他真的有点生气了。\n**整句意思**：“那杆矛已经很重了！你怎么能说它轻呢？”",
+      "shot": "shots/ep006/037.jpg"
+    },
+    {
+      "en": "\"To me, it's light,\" said Wukong. \"Find me something else!\"",
+      "zh": "“对我来说，就是太轻了。”悟空说。",
+      "words": {
+        "to": {
+          "zh": "对…来说（to me 在我看来）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "me": {
+          "zh": "我（悟空自己）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "it's": {
+          "zh": "它是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "light": {
+          "zh": "轻的、不压手的",
+          "pos": "adj.",
+          "ipa": "/laɪt/"
+        },
+        "said": {
+          "zh": "说道（悟空坚持）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        },
+        "find": {
+          "zh": "找、拿（祈使句）",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "something": {
+          "zh": "别的什么、其他东西",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "else": {
+          "zh": "别的、其他的（something else）",
+          "pos": "adv.",
+          "ipa": "/els/"
+        }
+      },
+      "explanation": "**重点单词**：to me：对我来说；light：轻的；else：别的。\n**短语**：to me = 对我来说；something else = 别的东西。\n**语法**：something else 表示“别的东西”，else 放在后面表示“其他的”。\n**文化背景**：悟空完全不管龙王生不生气，他只认一个理：对我来说太轻，就得换。\n**整句意思**：“对我来说它就是轻，”悟空说，“给我找件别的！”",
+      "shot": "shots/ep006/038.jpg"
+    },
+    {
+      "en": "\"We don't have anything else,\" said the Dragon King.",
+      "zh": "“我们没有别的兵器了。”龙王说。",
+      "words": {
+        "we": {
+          "zh": "我们（龙王夫妇）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "don't": {
+          "zh": "不（do not 的缩写，表否定）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "have": {
+          "zh": "有、拥有（我们现有的）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "anything": {
+          "zh": "任何东西（用于否定句）",
+          "pos": "pron.",
+          "ipa": "/ˈeniθɪŋ/"
+        },
+        "else": {
+          "zh": "别的、其他的（anything else）",
+          "pos": "adv.",
+          "ipa": "/els/"
+        },
+        "said": {
+          "zh": "说道（龙王摊手）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：anything else：别的东西；have：有。\n**短语**：don't have anything = 什么也没有；anything else = 其他任何东西。\n**语法**：don't 是 do not 的简写。anything 用在否定句里表示“任何东西”。\n**文化背景**：龙王说兵器都拿完了，其实他心里还藏着一件宝贝不想拿出来。\n**整句意思**：“我们没有别的兵器了。”龙王说。",
+      "shot": "shots/ep006/039.jpg"
+    },
+    {
+      "en": "\"That's the heaviest weapon we have.\"",
+      "zh": "“这就是我们最重的兵器了。”",
+      "words": {
+        "that's": {
+          "zh": "那是（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "the": {
+          "zh": "那件（特指最重的兵器）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "heaviest": {
+          "zh": "最重的（heavy 的最高级）",
+          "pos": "adj.",
+          "ipa": "/ˈheviɪst/"
+        },
+        "weapon": {
+          "zh": "武器、兵器",
+          "pos": "n.",
+          "ipa": "/ˈwepən/"
+        },
+        "we": {
+          "zh": "我们（龙王这边）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "have": {
+          "zh": "有、拥有（we have 我们有的）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        }
+      },
+      "explanation": "**重点单词**：heaviest：最重的；weapon：兵器。\n**短语**：the heaviest = 最重的；we have = 我们有的。\n**语法**：heaviest 是 heavy 的“最……”的写法，前面加 the。we have 放在 weapon 后面说明是哪一件。\n**文化背景**：龙王想用这句话让悟空死心，可他低估了悟空的执着。\n**整句意思**：“那就是我们最重的兵器了。”",
+      "shot": "shots/ep006/040.jpg"
+    },
+    {
+      "en": "Wukong stomped his foot. \"I'm not leaving until I get what I want!\"",
+      "zh": "悟空跺了跺脚。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（本句主语）",
+          "pos": "n."
+        },
+        "stomped": {
+          "zh": "跺（stomp one's foot 跺脚）",
+          "pos": "v.",
+          "ipa": "/stɑːmpt/"
+        },
+        "his": {
+          "zh": "他的（指悟空的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "foot": {
+          "zh": "脚（stomp one's foot 跺脚）",
+          "pos": "n.",
+          "ipa": "/fʊt/"
+        },
+        "i'm": {
+          "zh": "我（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "not": {
+          "zh": "不（表否定，not leaving 不走）",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "leaving": {
+          "zh": "离开、走（leave 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈliːvɪŋ/"
+        },
+        "until": {
+          "zh": "直到…才（引导时间从句）",
+          "pos": "conj.",
+          "ipa": "/ənˈtɪl/"
+        },
+        "i": {
+          "zh": "我（悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "get": {
+          "zh": "得到、拿到",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "what": {
+          "zh": "什么（what I want 我想要的东西）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "want": {
+          "zh": "想要、要（what I want 我想要的）",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        }
+      },
+      "explanation": "**重点单词**：stomped：跺（脚）；leaving：离开；until：直到；want：想要。\n**短语**：stomp one's foot = 跺脚；not ... until = 直到……才……；what I want = 我想要的东西。\n**语法**：not leaving until ... 表示“直到拿到才走”。what I want 整体表示“我想要的东西”。\n**文化背景**：悟空耍起赖来：你不给我就不走！龙王一家人拿他没办法。\n**整句意思**：悟空跺了跺脚。“不拿到我要的东西，我就不走！”",
+      "shot": "shots/ep006/041.jpg"
+    },
+    {
+      "en": "\"This is an outrage!\" said the Dragon King.",
+      "zh": "“这简直太让人生气了！”龙王说。",
+      "words": {
+        "this": {
+          "zh": "这（指悟空的行为）",
+          "pos": "pron.",
+          "ipa": "/ðɪs/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "an": {
+          "zh": "一种（an outrage 一种暴行）",
+          "pos": "art.",
+          "ipa": "/ən/"
+        },
+        "outrage": {
+          "zh": "暴行、无法无天的事",
+          "pos": "n.",
+          "ipa": "/ˈaʊtreɪdʒ/"
+        },
+        "said": {
+          "zh": "说道（龙王怒斥）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：outrage：令人愤怒的事、欺人太甚。\n**短语**：This is an outrage! = 这太不像话了！欺人太甚！\n**语法**：This 指悟空刚才耍赖的行为。an 放在 outrage 前面。\n**文化背景**：龙王一海之主，被一只猴子在宫里耍赖，气得说不出话来。\n**整句意思**：“这简直是欺人太甚！”龙王说。",
+      "shot": "shots/ep006/042.jpg"
+    },
+    {
+      "en": "The queen whispered to him again.",
+      "zh": "龙后再次跟龙王耳边说。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙后）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "queen": {
+          "zh": "王后、龙后",
+          "pos": "n.",
+          "ipa": "/kwiːn/"
+        },
+        "whispered": {
+          "zh": "低声说、耳语",
+          "pos": "v.",
+          "ipa": "/ˈwɪspərd/"
+        },
+        "to": {
+          "zh": "对、向（whisper to 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "him": {
+          "zh": "他（指龙王）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "again": {
+          "zh": "又、再次（龙后再劝一次）",
+          "pos": "adv.",
+          "ipa": "/əˈɡen/"
+        }
+      },
+      "explanation": "**重点单词**：whispered：低声说；again：再次。\n**短语**：whisper to = 对……低声说。\n**语法**：again 表示“又、再”，说明龙后又一次凑到龙王耳边说话。him 指的是龙王。\n**文化背景**：龙后见龙王生气也没用，就又想了一个办法，要提议拿出那件宝贝来。\n**整句意思**：龙后又对他低声说起来。",
+      "shot": "shots/ep006/043.jpg"
+    },
+    {
+      "en": "\"What about the magical iron bar in the treasury?",
+      "zh": "“不如让他去看看宝库里的金箍棒吧？",
+      "words": {
+        "what": {
+          "zh": "怎么样、如何（what about 提议）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "about": {
+          "zh": "关于（what about 你觉得…如何）",
+          "pos": "prep.",
+          "ipa": "/əˈbaʊt/"
+        },
+        "the": {
+          "zh": "那根（特指铁柱）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "magical": {
+          "zh": "有魔力的、神奇的",
+          "pos": "adj.",
+          "ipa": "/ˈmædʒɪkəl/"
+        },
+        "iron": {
+          "zh": "铁（iron bar 铁棒）",
+          "pos": "n.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "bar": {
+          "zh": "棒、条（iron bar 铁棒）",
+          "pos": "n.",
+          "ipa": "/bɑːr/"
+        },
+        "in": {
+          "zh": "在…里（in the treasury 在宝库里）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "treasury": {
+          "zh": "宝库、藏宝室",
+          "pos": "n.",
+          "ipa": "/ˈtreʒəri/"
+        }
+      },
+      "explanation": "**重点单词**：magical：有魔法的、神奇的；iron：铁；bar：棒、棍；treasury：宝库。\n**短语**：What about ...? = ……怎么样？；iron bar = 铁棒。\n**语法**：What about 用来提议某件事。in the treasury 说明铁棒放在哪里。\n**文化背景**：这根神奇的铁棒就是“金箍棒”，原著里叫“定海神针铁”，是大禹治水时用过的宝物。\n**整句意思**：“宝库里那根神奇的铁棒怎么样？”",
+      "shot": "shots/ep006/044.jpg"
+    },
+    {
+      "en": "I'm sure that's heavy enough.\"",
+      "zh": "我敢保证，那一定够重了。”",
+      "words": {
+        "i'm": {
+          "zh": "我（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "sure": {
+          "zh": "确信的、敢肯定（I'm sure 我敢肯定）",
+          "pos": "adj.",
+          "ipa": "/ʃʊr/"
+        },
+        "that's": {
+          "zh": "那（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "heavy": {
+          "zh": "重的、够沉的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "enough": {
+          "zh": "足够地（heavy enough 够重）",
+          "pos": "adv.",
+          "ipa": "/ɪˈnʌf/"
+        }
+      },
+      "explanation": "**重点单词**：sure：确定；heavy enough：够重。\n**短语**：be sure = 确定；enough = 足够。\n**语法**：enough 放在 heavy 后面，表示“够重的”。that 指那根铁棒。\n**文化背景**：金箍棒重一万三千五百斤，谁也拿不动，龙后觉得这次肯定够重了。\n**整句意思**：“我确定那根够重了。”",
+      "shot": "shots/ep006/045.jpg"
+    },
+    {
+      "en": "\"We can't give that to him,\" said the Dragon King.",
+      "zh": "“我们不能给他！”龙王说。",
+      "words": {
+        "we": {
+          "zh": "我们（龙王夫妇）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "can't": {
+          "zh": "不能（cannot 的缩写）",
+          "pos": "v.",
+          "ipa": "/kænt/"
+        },
+        "give": {
+          "zh": "给、送给（give sth to sb）",
+          "pos": "v.",
+          "ipa": "/ɡɪv/"
+        },
+        "that": {
+          "zh": "那个（指那根铁棒）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "to": {
+          "zh": "给（give sth to sb 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "him": {
+          "zh": "他（指悟空）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "said": {
+          "zh": "说道（龙王反对）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：give：给；can't：不能。\n**短语**：give ... to ... = 把……给……。\n**语法**：can't 是 cannot 的简写。to him 说明给谁。\n**文化背景**：龙王不想把镇海之宝给一只猴子，这可是龙宫最珍贵的宝贝。\n**整句意思**：“我们不能把那个给他。”龙王说。",
+      "shot": "shots/ep006/046.jpg"
+    },
+    {
+      "en": "\"It's a treasure from Heaven.\"",
+      "zh": "“那是天庭赐下的宝贝。”",
+      "words": {
+        "it's": {
+          "zh": "它是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "a": {
+          "zh": "一件（a treasure 一件宝物）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "treasure": {
+          "zh": "宝物、珍宝",
+          "pos": "n.",
+          "ipa": "/ˈtreʒər/"
+        },
+        "from": {
+          "zh": "来自、出自（from Heaven 天庭所赐）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "heaven": {
+          "zh": "天庭、天界",
+          "pos": "n.",
+          "ipa": "/ˈhevən/"
+        }
+      },
+      "explanation": "**重点单词**：treasure：宝贝、珍宝；Heaven：天、天庭。\n**短语**：a treasure from Heaven = 天上来的宝贝、天庭赐下的宝物。\n**语法**：from 表示“从……来”，说明宝贝的来源。\n**文化背景**：中国神话里，“天庭”是天上的皇宫，住着玉皇大帝和神仙们，这根铁棒就是天庭留下来的宝物。\n**整句意思**：“那是天庭赐下的宝贝。”",
+      "shot": "shots/ep006/047.jpg"
+    },
+    {
+      "en": "\"Who cares?\" said the queen. \"I just want this monkey out of my palace!\"",
+      "zh": "“你担心什么？”龙后说。",
+      "words": {
+        "who": {
+          "zh": "谁（who cares 谁在乎）",
+          "pos": "pron.",
+          "ipa": "/huː/"
+        },
+        "cares": {
+          "zh": "在乎、在意（who cares 管他呢）",
+          "pos": "v.",
+          "ipa": "/kerz/"
+        },
+        "said": {
+          "zh": "说道（龙后不以为然）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙后）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "queen": {
+          "zh": "王后、龙后",
+          "pos": "n.",
+          "ipa": "/kwiːn/"
+        },
+        "i": {
+          "zh": "我（龙后自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "just": {
+          "zh": "只、就（just want 只想）",
+          "pos": "adv.",
+          "ipa": "/dʒʌst/"
+        },
+        "want": {
+          "zh": "想要、希望",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "this": {
+          "zh": "这只（特指悟空）",
+          "pos": "adj.",
+          "ipa": "/ðɪs/"
+        },
+        "monkey": {
+          "zh": "猴子（指悟空）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "out": {
+          "zh": "出去、离开（out of 从…出去）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "从…（out of 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "my": {
+          "zh": "我的（指龙后的）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "palace": {
+          "zh": "宫殿、龙宫",
+          "pos": "n.",
+          "ipa": "/ˈpælɪs/"
+        }
+      },
+      "explanation": "**重点单词**：cares：在乎；just：只是；palace：宫殿。\n**短语**：Who cares? = 谁在乎呢？；want ... out of ... = 想让……离开……。\n**语法**：Who cares? 是口语里表示“无所谓”的说法。want this monkey out 表示“想让这猴子出去”。\n**文化背景**：龙后被悟空烦透了，觉得宝贝再贵重，也不如把猴子送走重要。\n**整句意思**：“谁在乎呢？”龙后说，“我只想让这猴子离开我的宫殿！”",
+      "shot": "shots/ep006/048.jpg"
+    },
+    {
+      "en": "The Dragon King sighed.",
+      "zh": "龙王叹了口气。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "sighed": {
+          "zh": "叹了口气（表无奈）",
+          "pos": "v.",
+          "ipa": "/saɪd/"
+        }
+      },
+      "explanation": "**重点单词**：sighed：叹气。\n**短语**：sigh = 叹气。\n**语法**：这是一句很短的话，但一个“叹气”就把龙王无奈的心情写出来了。sighed 是 sigh 的“已经做过”的样子。\n**文化背景**：龙王拗不过妻子，又怕悟空，只好叹口气，答应让他去看看那根铁棒。\n**整句意思**：龙王叹了口气。",
+      "shot": "shots/ep006/049.jpg"
+    },
+    {
+      "en": "\"Wukong, we might have something heavy enough for you.\"",
+      "zh": "“悟空，我有件宝贝，对你来说肯定够重了。”",
+      "words": {
+        "wukong": {
+          "zh": "悟空（被呼唤的人）",
+          "pos": "n."
+        },
+        "we": {
+          "zh": "我们（龙王这边）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "might": {
+          "zh": "也许、可能（表推测）",
+          "pos": "v.",
+          "ipa": "/maɪt/"
+        },
+        "have": {
+          "zh": "有、藏着（或许存着一件）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "something": {
+          "zh": "某样东西、一件东西",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/"
+        },
+        "heavy": {
+          "zh": "重的、够沉的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "enough": {
+          "zh": "足够地（heavy enough 够重）",
+          "pos": "adv.",
+          "ipa": "/ɪˈnʌf/"
+        },
+        "for": {
+          "zh": "给、对（enough for you 对你够）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：might：可能；something：某样东西；heavy enough：够重。\n**短语**：might have = 可能有；heavy enough for you = 对你来说够重。\n**语法**：might 表示“可能”，语气不肯定，说明龙王还抱着一丝希望悟空拿不动。\n**文化背景**：龙王故意说得不确定，心想那铁棒谁都拿不动，悟空试一下就会死心了。\n**整句意思**：“悟空，我们也许有件对你来说够重的东西。”",
+      "shot": "shots/ep006/050.jpg"
+    },
+    {
+      "en": "\"Bring it here,\" said Wukong.",
+      "zh": "“拿来吧！”悟空说。",
+      "words": {
+        "bring": {
+          "zh": "拿来、取来（bring it here）",
+          "pos": "v.",
+          "ipa": "/brɪŋ/"
+        },
+        "it": {
+          "zh": "它（指那件重兵器）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "here": {
+          "zh": "到这里、拿过来",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        },
+        "said": {
+          "zh": "说道（悟空催促）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：bring：拿来；here：这里。\n**短语**：bring it here = 把它拿到这里来。\n**语法**：Bring 开头是命令的话。here 表示方向“到这里”。it 指的是龙王说的那件重兵器。\n**文化背景**：悟空一听有重兵器，立刻叫人拿来，在龙宫里一点不客气。\n**整句意思**：“把它拿来。”悟空说。",
+      "shot": "shots/ep006/051.jpg"
+    },
+    {
+      "en": "\"We can't,\" said the Dragon King. \"It's too heavy for anyone to lift.",
+      "zh": "“我们拿不动。”龙王说。",
+      "words": {
+        "we": {
+          "zh": "我们（龙王这边）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "can't": {
+          "zh": "不能、拿不动（cannot 的缩写）",
+          "pos": "v.",
+          "ipa": "/kænt/"
+        },
+        "said": {
+          "zh": "说道（龙王为难）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "it's": {
+          "zh": "它是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "too": {
+          "zh": "太、过于（too heavy 太重）",
+          "pos": "adv.",
+          "ipa": "/tuː/"
+        },
+        "heavy": {
+          "zh": "重的、沉得搬不动的",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/"
+        },
+        "for": {
+          "zh": "对…来说（for anyone 对任何人）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "anyone": {
+          "zh": "任何人（for anyone to lift）",
+          "pos": "pron.",
+          "ipa": "/ˈeniwʌn/"
+        },
+        "to": {
+          "zh": "去（不定式符号）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "lift": {
+          "zh": "举起、抬起",
+          "pos": "v.",
+          "ipa": "/lɪft/"
+        }
+      },
+      "explanation": "**重点单词**：anyone：任何人；lift：举起、抬。\n**短语**：too ... to ... = 太……而不能……；too heavy to lift = 重得抬不起来。\n**语法**：too heavy for anyone to lift 表示“重得任何人都抬不起来”，too ... to 表示“太……以致不能”。\n**文化背景**：金箍棒重一万三千五百斤，龙宫里谁也拿不动，所以龙王说拿不来。\n**整句意思**：“我们拿不动，”龙王说，“它太重了，谁都抬不起来。”",
+      "shot": "shots/ep006/052.jpg"
+    },
+    {
+      "en": "But if you can lift it, we'll let you have it.\"",
+      "zh": "如果你抬得动的话，我们就把它送给你。”",
+      "words": {
+        "but": {
+          "zh": "但是（表条件转折）",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "if": {
+          "zh": "如果（引导条件从句）",
+          "pos": "conj.",
+          "ipa": "/ɪf/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "can": {
+          "zh": "能、可以（表能力）",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "lift": {
+          "zh": "举起、抬得动",
+          "pos": "v.",
+          "ipa": "/lɪft/"
+        },
+        "it": {
+          "zh": "它（指那根铁棒）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "we'll": {
+          "zh": "我们就（we will 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wiːl/"
+        },
+        "let": {
+          "zh": "让、允许（let sb have sth）",
+          "pos": "v.",
+          "ipa": "/let/"
+        },
+        "have": {
+          "zh": "拥有、拿去（let you have it 给你）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        }
+      },
+      "explanation": "**重点单词**：if：如果；lift：举起；let：让。\n**短语**：let you have it = 让你拥有它；we'll = we will，我们会。\n**语法**：if 引出条件（“如果你能抬起来”），we'll 表示“我们就会”。\n**文化背景**：龙王打的好算盘：反正你也拿不动，就说拿得动就送你，做个顺水人情。\n**整句意思**：“但如果你能抬起来，我们就把它送给你。”",
+      "shot": "shots/ep006/053.jpg"
+    },
+    {
+      "en": "\"Show me where it is,\" said Wukong.",
+      "zh": "“带我看看那宝贝在哪儿。”悟空说。",
+      "words": {
+        "show": {
+          "zh": "带…看、指给（show me 带我去看）",
+          "pos": "v.",
+          "ipa": "/ʃoʊ/"
+        },
+        "me": {
+          "zh": "我（悟空自己）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "where": {
+          "zh": "哪里、在哪儿（where it is）",
+          "pos": "adv.",
+          "ipa": "/wer/"
+        },
+        "it": {
+          "zh": "它（指那件宝物）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "is": {
+          "zh": "在、位于（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "said": {
+          "zh": "说道（悟空要求）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（说话人）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：show：给……看、带；where：哪里。\n**短语**：show me where ... is = 带我看看……在哪里。\n**语法**：where it is 整体表示“它在哪里”，放在 show me 后面。\n**文化背景**：悟空巴不得马上看到这件宝贝，好证明自己拿得动。\n**整句意思**：“带我去看看它在哪儿。”悟空说。",
+      "shot": "shots/ep006/054.jpg"
+    },
+    {
+      "en": "The group went to the treasury.",
+      "zh": "大家一起去了宝库。",
+      "words": {
+        "the": {
+          "zh": "那一（the group 一行人）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "group": {
+          "zh": "一行人、一群人",
+          "pos": "n.",
+          "ipa": "/ɡruːp/"
+        },
+        "went": {
+          "zh": "去、走向（go to 前往）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "to": {
+          "zh": "到、往（go to 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "treasury": {
+          "zh": "宝库、藏宝室",
+          "pos": "n.",
+          "ipa": "/ˈtreʒəri/"
+        }
+      },
+      "explanation": "**重点单词**：group：一群人；went：去；treasury：宝库。\n**短语**：go to = 去……；the treasury = 宝库。\n**语法**：went 是 go 的“已经做过”的样子。the group 指悟空和龙王一家人。\n**文化背景**：宝库是龙王存放珍宝的地方，一般人可进不去。\n**整句意思**：大家一起去了宝库。",
+      "shot": "shots/ep006/055.jpg"
+    },
+    {
+      "en": "An enormous iron pillar stood in the center of the room.",
+      "zh": "宝库里立着一根巨大的铁柱。",
+      "words": {
+        "an": {
+          "zh": "一根（an iron pillar）",
+          "pos": "art.",
+          "ipa": "/ən/"
+        },
+        "enormous": {
+          "zh": "巨大的、粗大的",
+          "pos": "adj.",
+          "ipa": "/ɪˈnɔːrməs/"
+        },
+        "iron": {
+          "zh": "铁（iron pillar 铁柱）",
+          "pos": "n.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "pillar": {
+          "zh": "柱子、铁柱",
+          "pos": "n.",
+          "ipa": "/ˈpɪlər/"
+        },
+        "stood": {
+          "zh": "立着、矗立（stand 的过去式）",
+          "pos": "v.",
+          "ipa": "/stʊd/"
+        },
+        "in": {
+          "zh": "在…中（in the center 在中央）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "the": {
+          "zh": "那个（特指宝库中央）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "center": {
+          "zh": "中央、正中",
+          "pos": "n.",
+          "ipa": "/ˈsentər/"
+        },
+        "of": {
+          "zh": "…的（表位置）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "room": {
+          "zh": "房间、宝库",
+          "pos": "n.",
+          "ipa": "/ruːm/"
+        }
+      },
+      "explanation": "**重点单词**：enormous：巨大的；iron：铁；pillar：柱子；center：中心。\n**短语**：iron pillar = 铁柱；in the center of = 在……的中央。\n**语法**：stood 是 stand 的“已经做过”的样子，表示“立着”。\n**文化背景**：这根大铁柱就是金箍棒，原著里说它“二丈多长，斗来粗细”，像一根撑天的柱子。\n**整句意思**：一根巨大的铁柱立在房间中央。",
+      "shot": "shots/ep006/056.jpg"
+    },
+    {
+      "en": "Beams of golden light shone from it.",
+      "zh": "那铁柱闪着金光。",
+      "words": {
+        "beams": {
+          "zh": "光束、道道光线",
+          "pos": "n.",
+          "ipa": "/biːmz/"
+        },
+        "of": {
+          "zh": "…的（表内容）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "golden": {
+          "zh": "金色的、金黄的",
+          "pos": "adj.",
+          "ipa": "/ˈɡoʊldən/"
+        },
+        "light": {
+          "zh": "光、光芒（铁柱射出的道道金光）",
+          "pos": "n.",
+          "ipa": "/laɪt/"
+        },
+        "shone": {
+          "zh": "照射、闪耀（shine 的过去式）",
+          "pos": "v.",
+          "ipa": "/ʃoʊn/"
+        },
+        "from": {
+          "zh": "从、自（shine from 从…射出）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "it": {
+          "zh": "它（指那根铁柱）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        }
+      },
+      "explanation": "**重点单词**：beams：光柱、光束；golden：金色的；shone：发光。\n**短语**：beams of golden light = 一道道金光；shine from = 从……发出光。\n**语法**：shone 是 shine 的“已经做过”的样子。from it 表示“从它那里”。\n**文化背景**：宝贝都会发光，金箍棒闪着金光，一看就知道不是普通的铁。\n**整句意思**：一道道金光从它身上射出来。",
+      "shot": "shots/ep006/057.jpg"
+    },
+    {
+      "en": "\"That pillar was used to measure all the oceans and rivers,\" said the Dragon King.",
+      "zh": "“这根铁柱，被称为金箍棒，”",
+      "words": {
+        "that": {
+          "zh": "那根（特指铁柱）",
+          "pos": "adj.",
+          "ipa": "/ðæt/"
+        },
+        "pillar": {
+          "zh": "柱子、铁柱",
+          "pos": "n.",
+          "ipa": "/ˈpɪlər/"
+        },
+        "was": {
+          "zh": "被（构成被动语态）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "used": {
+          "zh": "用来、被用于（be used to do）",
+          "pos": "v.",
+          "ipa": "/juːzd/"
+        },
+        "to": {
+          "zh": "去（不定式符号，表用途）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "measure": {
+          "zh": "测量、丈量",
+          "pos": "v.",
+          "ipa": "/ˈmeʒər/"
+        },
+        "all": {
+          "zh": "所有的（all the oceans）",
+          "pos": "adj.",
+          "ipa": "/ɔːl/"
+        },
+        "the": {
+          "zh": "那些（特指海洋江河）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "oceans": {
+          "zh": "海洋（复数）",
+          "pos": "n.",
+          "ipa": "/ˈoʊʃənz/"
+        },
+        "and": {
+          "zh": "和（连接海洋与河流）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "rivers": {
+          "zh": "河流、江河（复数）",
+          "pos": "n.",
+          "ipa": "/ˈrɪvərz/"
+        },
+        "said": {
+          "zh": "说道（龙王介绍）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：used：被用来；measure：测量；oceans：海洋；rivers：河流。\n**短语**：be used to = 被用来做……；all the oceans and rivers = 所有的海洋河流。\n**语法**：was used to measure 表示“过去被用来测量”，说明这根柱子以前的用途。\n**文化背景**：金箍棒原本是“定海神针铁”，传说是大禹治水时用来测量江海深浅的宝物。\n**整句意思**：“那根柱子以前被用来测量所有的海洋和河流。”龙王说。",
+      "shot": "shots/ep006/058.jpg"
+    },
+    {
+      "en": "Wukong went closer and looked up at the large piece of iron.",
+      "zh": "悟空走近了些，抬头看着这根巨大的金箍棒。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（本句主语）",
+          "pos": "n."
+        },
+        "went": {
+          "zh": "走、走近（went closer 走近些）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "closer": {
+          "zh": "更近、靠近些",
+          "pos": "adv.",
+          "ipa": "/ˈkloʊsər/"
+        },
+        "and": {
+          "zh": "然后（连接后续动作）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "looked": {
+          "zh": "看、抬头看（look up）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "up": {
+          "zh": "向上、抬头（look up 抬头看）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "at": {
+          "zh": "朝、向（look at）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "那根（特指铁柱）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "large": {
+          "zh": "巨大的、粗大的",
+          "pos": "adj.",
+          "ipa": "/lɑːrdʒ/"
+        },
+        "piece": {
+          "zh": "一块、一根（a piece of iron）",
+          "pos": "n.",
+          "ipa": "/piːs/"
+        },
+        "of": {
+          "zh": "…的（a piece of 固定搭配）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "iron": {
+          "zh": "铁（a piece of iron 一根铁）",
+          "pos": "n.",
+          "ipa": "/ˈaɪərn/"
+        }
+      },
+      "explanation": "**重点单词**：closer：更近；looked up：抬头看；piece：块、根。\n**短语**：go closer = 走近一些；look up at = 抬头看……；a piece of iron = 一根铁。\n**语法**：and 连了“走近”和“抬头看”两个动作。a piece of iron 表示“一根铁柱”。\n**文化背景**：金箍棒有两丈多长，悟空个子矮，所以要抬头看。\n**整句意思**：悟空走近了些，抬头看着这根巨大的铁柱。",
+      "shot": "shots/ep006/059.jpg"
+    },
+    {
+      "en": "The Dragon King folded his arms. \"If you can pick it up, you can have it.\"",
+      "zh": "龙王双臂交叉。",
+      "words": {
+        "the": {
+          "zh": "那位（特指龙王）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "dragon": {
+          "zh": "龙（Dragon King 龙王）",
+          "pos": "n.",
+          "ipa": "/ˈdræɡən/"
+        },
+        "king": {
+          "zh": "王（龙王）",
+          "pos": "n.",
+          "ipa": "/kɪŋ/"
+        },
+        "folded": {
+          "zh": "交叉、抱起（fold one's arms 抱臂）",
+          "pos": "v.",
+          "ipa": "/ˈfoʊldɪd/"
+        },
+        "his": {
+          "zh": "他的（指龙王的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "arms": {
+          "zh": "双臂（复数）",
+          "pos": "n.",
+          "ipa": "/ɑːrmz/"
+        },
+        "if": {
+          "zh": "如果（引导条件从句）",
+          "pos": "conj.",
+          "ipa": "/ɪf/"
+        },
+        "you": {
+          "zh": "你（指悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "can": {
+          "zh": "能、可以（表能力）",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "pick": {
+          "zh": "拿起、举起（pick it up 把它举起）",
+          "pos": "v.",
+          "ipa": "/pɪk/"
+        },
+        "it": {
+          "zh": "它（指那根铁柱）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "up": {
+          "zh": "起（pick up 固定搭配）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "have": {
+          "zh": "归你、拿去（you can have it）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        }
+      },
+      "explanation": "**重点单词**：folded：交叉；arms：手臂；pick up：拿起来。\n**短语**：fold one's arms = 抱起手臂；pick up = 拿起；you can have it = 你可以拿走。\n**语法**：if 引出条件（“如果你能拿起来”），后面说结果（“它就是你的”）。\n**文化背景**：龙王抱着手臂等着看笑话，他坚信悟空绝对拿不动这根一万三千五百斤的神铁。\n**整句意思**：龙王抱起手臂。“如果你能把它拿起来，它就是你的了。”",
+      "shot": "shots/ep006/060.jpg"
     }
-   },
-   "explanation": "**重点单词**：wrong：有问题、不对劲；swords：剑；spears：矛。\n**短语**：What's wrong with ...? = ……有什么问题？\n**语法**：What's 是 what is 的简写。What's wrong with ... 是问“有什么毛病”的常用句。\n**文化背景**：悟空说现有兵器都用不了，长臂猿不明白，为什么猴群用的剑和矛不行。\n**整句意思**：“我们的剑和矛有什么问题吗？”长臂猿问。",
-   "shot": "shots/ep006/001.jpg"
-  },
-  {
-   "en": "\"They're fine for normal monkeys and apes,\" said Wukong.",
-   "zh": "“对于你们来说是好兵器，”悟空说，",
-   "words": {
-    "they're": {
-     "zh": "它们（they are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðer/"
-    },
-    "fine": {
-     "zh": "好的、不错的（表满意）",
-     "pos": "adj.",
-     "ipa": "/faɪn/"
-    },
-    "for": {
-     "zh": "对…来说（for normal monkeys）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "normal": {
-     "zh": "普通的、一般的",
-     "pos": "adj.",
-     "ipa": "/ˈnɔːrməl/"
-    },
-    "monkeys": {
-     "zh": "猴子（复数）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋkiz/"
-    },
-    "and": {
-     "zh": "和（连接猴子与猿）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "apes": {
-     "zh": "猿（复数）",
-     "pos": "n.",
-     "ipa": "/eɪps/"
-    },
-    "said": {
-     "zh": "说道（悟空回应）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：fine：好的、合适的；normal：普通的；monkeys and apes：猴子和猿。\n**短语**：be fine for = 对……来说合适。\n**语法**：They're 是 they are 的简写。for 表示“对……来说”。\n**文化背景**：悟空学了一身本领，力气大得和神仙一样，普通猴子用的兵器当然配不上他。\n**整句意思**：“对普通猴子和猿来说，它们挺好的。”悟空说。",
-   "shot": "shots/ep006/002.jpg"
-  },
-  {
-   "en": "\"But I am very powerful. I need a much heavier weapon.\"",
-   "zh": "“但我的力量很大，我需要更重的兵器。”",
-   "words": {
-    "but": {
-     "zh": "可是、但是（表转折）",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "i": {
-     "zh": "我（悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "am": {
-     "zh": "是（第一人称系动词）",
-     "pos": "v.",
-     "ipa": "/æm/"
-    },
-    "very": {
-     "zh": "非常、很（修饰 powerful）",
-     "pos": "adv.",
-     "ipa": "/ˈveri/"
-    },
-    "powerful": {
-     "zh": "强大的、力气大的",
-     "pos": "adj.",
-     "ipa": "/ˈpaʊərfəl/"
-    },
-    "need": {
-     "zh": "需要、得有",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "a": {
-     "zh": "一件（a weapon 一件兵器）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "much": {
-     "zh": "…得多（much heavier 重得多）",
-     "pos": "adv.",
-     "ipa": "/mʌtʃ/"
-    },
-    "heavier": {
-     "zh": "更重的（heavy 的比较级）",
-     "pos": "adj.",
-     "ipa": "/ˈheviər/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    }
-   },
-   "explanation": "**重点单词**：powerful：强大的；need：需要；heavier：更重的；weapon：兵器。\n**短语**：much heavier = 重得多；need a weapon = 需要一件兵器。\n**语法**：heavier 是 heavy 的“更……”的写法，much 放在前面加强程度，表示“重得多”。\n**文化背景**：悟空力气太大，轻兵器拿在手里像拿根筷子，所以他要找一件特别重的兵器。\n**整句意思**：“但我非常强大。我需要一件重得多的兵器。”",
-   "shot": "shots/ep006/003.jpg"
-  },
-  {
-   "en": "The gibbon thought for a minute.",
-   "zh": "长臂猿想了想。",
-   "words": {
-    "the": {
-     "zh": "那只（特指长臂猿）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "gibbon": {
-     "zh": "长臂猿（本句主语）",
-     "pos": "n.",
-     "ipa": "/ˈɡɪbən/"
-    },
-    "thought": {
-     "zh": "思考、想了想（think 的过去式）",
-     "pos": "v.",
-     "ipa": "/θɔːt/"
-    },
-    "for": {
-     "zh": "持续（for a minute 想了一会儿）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "a": {
-     "zh": "一（a minute 一会儿）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "minute": {
-     "zh": "分钟、片刻",
-     "pos": "n.",
-     "ipa": "/ˈmɪnɪt/"
-    }
-   },
-   "explanation": "**重点单词**：thought：想；minute：一分钟、一会儿。\n**短语**：think for a minute = 想了一会儿。\n**语法**：thought 是 think 的“已经做过”的样子。for a minute 表示持续了一小会儿。\n**文化背景**：长臂猿是猴群里的智者，一遇到难题，大家就等他想办法。\n**整句意思**：长臂猿想了一会儿。",
-   "shot": "shots/ep006/004.jpg"
-  },
-  {
-   "en": "\"A dragon king lives at the bottom of the Eastern Sea,\" he said.",
-   "zh": "“东海海底有位龙王，”",
-   "words": {
-    "a": {
-     "zh": "一位（a dragon king 一位龙王）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王、国王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "lives": {
-     "zh": "居住、住在（live 的第三人称单数）",
-     "pos": "v.",
-     "ipa": "/lɪvz/"
-    },
-    "at": {
-     "zh": "在（at the bottom 在底部）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "那个（特指海底）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "bottom": {
-     "zh": "底部、最深处",
-     "pos": "n.",
-     "ipa": "/ˈbɑːtəm/"
-    },
-    "of": {
-     "zh": "…的（表所属）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "eastern": {
-     "zh": "东方的（Eastern Sea 东海）",
-     "pos": "adj.",
-     "ipa": "/ˈiːstərn/"
-    },
-    "sea": {
-     "zh": "海、大海（指东海）",
-     "pos": "n.",
-     "ipa": "/siː/"
-    },
-    "he": {
-     "zh": "他（指长臂猿）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "said": {
-     "zh": "说道（长臂猿介绍）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    }
-   },
-   "explanation": "**重点单词**：dragon：龙；king：王；bottom：底部；Eastern Sea：东海。\n**短语**：at the bottom of = 在……的底部；the Eastern Sea = 东海。\n**语法**：lives 是 live 跟着 a dragon king 变化的样子，表示“住在”。\n**文化背景**：中国古代神话里，东南西北四海各有一位龙王，管着海洋和风雨。东海龙王叫敖广。\n**整句意思**：“东海海底住着一位龙王。”他说。",
-   "shot": "shots/ep006/005.jpg"
-  },
-  {
-   "en": "\"Maybe he has a weapon you can use.\"",
-   "zh": "“也许他那里有您可以用的兵器。”",
-   "words": {
-    "maybe": {
-     "zh": "也许、或许（表推测）",
-     "pos": "adv.",
-     "ipa": "/ˈmeɪbi/"
-    },
-    "he": {
-     "zh": "他（指东海龙王）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "has": {
-     "zh": "有、藏着（表拥有）",
-     "pos": "v.",
-     "ipa": "/hæz/"
-    },
-    "a": {
-     "zh": "一件（a weapon 一件兵器）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "can": {
-     "zh": "能、可以（表能力）",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "use": {
-     "zh": "使用、用得上",
-     "pos": "v.",
-     "ipa": "/juːz/"
-    }
-   },
-   "explanation": "**重点单词**：maybe：也许；weapon：兵器；use：使用。\n**短语**：a weapon you can use = 一件你能用的兵器。\n**语法**：you can use 放在 weapon 后面，说明是“你能用的兵器”。maybe 表示“也许”。\n**文化背景**：龙王的水晶宫里宝贝很多，长臂猿觉得那里也许能有配得上悟空的兵器。\n**整句意思**：“也许他那里有一件你能用的兵器。”",
-   "shot": "shots/ep006/006.jpg"
-  },
-  {
-   "en": "\"That's a good idea,\" said Wukong. \"I'll be back soon!\"",
-   "zh": "“这个主意不错。”悟空说，",
-   "words": {
-    "that's": {
-     "zh": "那是个（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "a": {
-     "zh": "一个（a good idea）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "good": {
-     "zh": "好的、不错的",
-     "pos": "adj.",
-     "ipa": "/ɡʊd/"
-    },
-    "idea": {
-     "zh": "主意、想法",
-     "pos": "n.",
-     "ipa": "/aɪˈdiːə/"
-    },
-    "said": {
-     "zh": "说道（悟空赞同）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    },
-    "i'll": {
-     "zh": "我会（I will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪl/"
-    },
-    "be": {
-     "zh": "是、在（be back 回来）",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "back": {
-     "zh": "回来、返回（be back 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "soon": {
-     "zh": "很快、马上",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    }
-   },
-   "explanation": "**重点单词**：idea：主意；soon：很快。\n**短语**：a good idea = 好主意；be back = 回来；I'll = I will，我会。\n**语法**：That's 是 that is 的简写。I'll be back 表示“我会回来”，will 表示以后的事。\n**文化背景**：悟空说干就干，一刻也不耽搁，这就是他的性子。\n**整句意思**：“这是个好主意，”悟空说，“我很快就回来！”",
-   "shot": "shots/ep006/007.jpg"
-  },
-  {
-   "en": "He said a quick spell so he could breathe underwater.",
-   "zh": "他念了个咒语，这样他就可以在水下呼吸了。",
-   "words": {
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "said": {
-     "zh": "念、说出（said a spell 念咒）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "a": {
-     "zh": "一个（a quick spell）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "quick": {
-     "zh": "简短的、快速的",
-     "pos": "adj.",
-     "ipa": "/kwɪk/"
-    },
-    "spell": {
-     "zh": "咒语、法术",
-     "pos": "n.",
-     "ipa": "/spel/"
-    },
-    "so": {
-     "zh": "以便、这样（引导目的从句）",
-     "pos": "conj.",
-     "ipa": "/soʊ/"
-    },
-    "could": {
-     "zh": "能够（can 的过去式）",
-     "pos": "v.",
-     "ipa": "/kʊd/"
-    },
-    "breathe": {
-     "zh": "呼吸（breathe underwater 在水下呼吸）",
-     "pos": "v.",
-     "ipa": "/briːð/"
-    },
-    "underwater": {
-     "zh": "在水下、水中的",
-     "pos": "adv.",
-     "ipa": "/ˌʌndərˈwɔːtər/"
-    }
-   },
-   "explanation": "**重点单词**：spell：咒语；breathe：呼吸；underwater：在水下。\n**短语**：say a spell = 念咒语；so he could = 这样他就能……；breathe underwater = 在水下呼吸。\n**语法**：so 表示“以便、这样就能”，说明念咒的目的。\n**文化背景**：悟空学了七十二变，念个咒就能在水里呼吸，这是神仙的本领之一。\n**整句意思**：他快速念了一个咒语，这样就能在水下呼吸了。",
-   "shot": "shots/ep006/008.jpg"
-  },
-  {
-   "en": "Then he dived into the stream.",
-   "zh": "他跳进小溪，向大海游去。",
-   "words": {
-    "then": {
-     "zh": "然后、接着",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "dived": {
-     "zh": "纵身跳入（dive 的过去式）",
-     "pos": "v.",
-     "ipa": "/daɪvd/"
-    },
-    "into": {
-     "zh": "跳进、进入（into the stream）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "the": {
-     "zh": "那条（特指小溪）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "stream": {
-     "zh": "小溪、溪流",
-     "pos": "n.",
-     "ipa": "/striːm/"
-    }
-   },
-   "explanation": "**重点单词**：dived：跳水、潜入；stream：小溪。\n**短语**：dive into = 跳进、潜入……。\n**语法**：dived 是 dive 的“已经做过”的样子。Then 表示“然后”。\n**文化背景**：花果山的水帘洞前有条小溪通向大海，悟空就从这里潜下去，一路游到东海。\n**整句意思**：然后他潜进了小溪。",
-   "shot": "shots/ep006/009.jpg"
-  },
-  {
-   "en": "He swam to the ocean and went deeper and deeper.",
-   "zh": "水越来越深，很快就来到了一座非常大的宫殿。",
-   "words": {
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "swam": {
-     "zh": "游（swim 的过去式）",
-     "pos": "v.",
-     "ipa": "/swæm/"
-    },
-    "to": {
-     "zh": "向、到（swim to 游向）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "the": {
-     "zh": "那个（特指大海）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "ocean": {
-     "zh": "海洋、大海",
-     "pos": "n.",
-     "ipa": "/ˈoʊʃən/"
-    },
-    "and": {
-     "zh": "并且（连接两个动作）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "went": {
-     "zh": "去、变得（go 的过去式）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "deeper": {
-     "zh": "更深（deep 的比较级，越潜越深）",
-     "pos": "adv.",
-     "ipa": "/ˈdiːpər/"
-    }
-   },
-   "explanation": "**重点单词**：swam：游；ocean：大海；deeper：更深。\n**短语**：deeper and deeper = 越来越深；swim to = 游到……。\n**语法**：deeper and deeper 这种“重复比较”的写法表示“越来越……”。\n**文化背景**：龙王的宫殿在海底深处，悟空一路往下潜，水越来越深。\n**整句意思**：他游到了大海，越潜越深。",
-   "shot": "shots/ep006/010.jpg"
-  },
-  {
-   "en": "Soon he arrived at a large palace.",
-   "words": {
-    "soon": {
-     "zh": "不久、很快",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    },
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "arrived": {
-     "zh": "到达（arrive at 抵达）",
-     "pos": "v.",
-     "ipa": "/əˈraɪvd/"
-    },
-    "at": {
-     "zh": "在、到达（arrive at 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "a": {
-     "zh": "一座（a large palace）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "large": {
-     "zh": "大的、宽敞的",
-     "pos": "adj.",
-     "ipa": "/lɑːrdʒ/"
-    },
-    "palace": {
-     "zh": "宫殿、龙宫",
-     "pos": "n.",
-     "ipa": "/ˈpælɪs/"
-    }
-   },
-   "explanation": "**重点单词**：soon：很快；arrived：到达；large：大的；palace：宫殿。\n**短语**：arrive at = 到达……。\n**语法**：arrived 是 arrive 的“已经做过”的样子。Soon 放在句首表示“很快”。\n**文化背景**：海底的宫殿就是“水晶宫”，是龙王住的地方，原著里描写得金碧辉煌。\n**整句意思**：很快，他来到了一座巨大的宫殿。",
-   "shot": "shots/ep006/011.jpg"
-  },
-  {
-   "en": "The Dragon King and the Dragon Queen were sitting at a table, having tea.",
-   "zh": "龙王和龙后正坐在桌边喝茶。",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "and": {
-     "zh": "和（连接龙王与龙后）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "queen": {
-     "zh": "王后、龙后",
-     "pos": "n.",
-     "ipa": "/kwiːn/"
-    },
-    "were": {
-     "zh": "正在（构成过去进行时）",
-     "pos": "v.",
-     "ipa": "/wɜːr/"
-    },
-    "sitting": {
-     "zh": "坐着（sit 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈsɪtɪŋ/"
-    },
-    "at": {
-     "zh": "在…旁（at a table 在桌边）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "a": {
-     "zh": "一张（a table）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "table": {
-     "zh": "桌子、茶桌",
-     "pos": "n.",
-     "ipa": "/ˈteɪbəl/"
-    },
-    "having": {
-     "zh": "喝着、享用（have tea 喝茶）",
-     "pos": "v.",
-     "ipa": "/ˈhævɪŋ/"
-    },
-    "tea": {
-     "zh": "茶、茶水（龙王夫妇正在喝）",
-     "pos": "n.",
-     "ipa": "/tiː/"
-    }
-   },
-   "explanation": "**重点单词**：queen：王后；sitting：坐；having tea：喝茶。\n**短语**：at a table = 在桌边；have tea = 喝茶。\n**语法**：were sitting 表示“那时正坐着”。having tea 放在后面，补充说明他们在做什么。\n**文化背景**：龙王和龙后在宫里悠闲喝茶，根本没想到马上会来一位不速之客。\n**整句意思**：龙王和龙后正坐在桌边喝茶。",
-   "shot": "shots/ep006/012.jpg"
-  },
-  {
-   "en": "The Dragon King looked over when Wukong walked in.",
-   "zh": "悟空走进来的时候，龙王抬眼看了下他。",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "looked": {
-     "zh": "看、抬眼看去（look over 看过来）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "over": {
-     "zh": "过来、朝这边（look over 看过来）",
-     "pos": "adv.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "when": {
-     "zh": "当…的时候（引导时间从句）",
-     "pos": "conj.",
-     "ipa": "/wen/"
-    },
-    "wukong": {
-     "zh": "悟空（走进来的人）",
-     "pos": "n."
-    },
-    "walked": {
-     "zh": "走、走进（walk in 走进来）",
-     "pos": "v.",
-     "ipa": "/wɔːkt/"
-    },
-    "in": {
-     "zh": "进入、向里（walk in 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/ɪn/"
-    }
-   },
-   "explanation": "**重点单词**：looked over：抬眼看、转头看；walked in：走进来。\n**短语**：look over = 转过头看；walk in = 走进来。\n**语法**：when 表示“当……的时候”：悟空一走进来，龙王就看了过来。\n**文化背景**：水晶宫一下子进来一只猴子，龙王当然要注意看是谁来了。\n**整句意思**：悟空走进来的时候，龙王抬眼看了看。",
-   "shot": "shots/ep006/013.jpg"
-  },
-  {
-   "en": "\"Who are you?\" asked the Dragon King.",
-   "zh": "“你是谁？”龙王问。",
-   "words": {
-    "who": {
-     "zh": "谁（询问身份）",
-     "pos": "pron.",
-     "ipa": "/huː/"
-    },
-    "are": {
-     "zh": "是（第二人称系动词）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "asked": {
-     "zh": "问道（龙王发问）",
-     "pos": "v.",
-     "ipa": "/æskt/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：who：谁；asked：问。\n**短语**：Who are you? = 你是谁？\n**语法**：这是用 who 开头的问句，问对方是什么人。asked the Dragon King 放在后面，说明是谁问的。\n**文化背景**：龙王是一海之主，不认识的人突然闯进宫里，当然要先问清楚对方是谁。\n**整句意思**：“你是谁？”龙王问。",
-   "shot": "shots/ep006/014.jpg"
-  },
-  {
-   "en": "\"I'm king of the Fruit and Flower Mountain,\" said Wukong.",
-   "zh": "“我是花果山的大王。”悟空说，",
-   "words": {
-    "i'm": {
-     "zh": "我是（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "king": {
-     "zh": "大王、国王",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "of": {
-     "zh": "…的（king of 花果山之王）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "the": {
-     "zh": "那座（特指花果山）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "fruit": {
-     "zh": "水果（花果山山名）",
-     "pos": "n.",
-     "ipa": "/fruːt/"
-    },
-    "and": {
-     "zh": "和（连接山名）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "flower": {
-     "zh": "花（花果山山名）",
-     "pos": "n.",
-     "ipa": "/ˈflaʊər/"
-    },
-    "mountain": {
-     "zh": "山（指花果山）",
-     "pos": "n.",
-     "ipa": "/ˈmaʊntən/"
-    },
-    "said": {
-     "zh": "说道（悟空自报身份）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：king：大王；Fruit and Flower Mountain：花果山。\n**短语**：king of ... = ……的大王。\n**语法**：I'm 是 I am 的简写。of 表示“……的”。\n**文化背景**：悟空报上名号，说自己是花果山之王，一点不胆怯。\n**整句意思**：“我是花果山的大王。”悟空说。",
-   "shot": "shots/ep006/015.jpg"
-  },
-  {
-   "en": "\"It's nice to meet you,\" said the queen. \"Would you like some tea?\"",
-   "zh": "“很高兴认识你。”龙后说，",
-   "words": {
-    "it's": {
-     "zh": "这是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "nice": {
-     "zh": "令人愉快的（nice to meet you 幸会）",
-     "pos": "adj.",
-     "ipa": "/naɪs/"
-    },
-    "to": {
-     "zh": "去（不定式符号）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "meet": {
-     "zh": "见到、认识（meet you 见到你）",
-     "pos": "v.",
-     "ipa": "/miːt/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "said": {
-     "zh": "说道（龙后招呼）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙后）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "queen": {
-     "zh": "王后、龙后",
-     "pos": "n.",
-     "ipa": "/kwiːn/"
-    },
-    "would": {
-     "zh": "想要（would you like 您想…吗）",
-     "pos": "v.",
-     "ipa": "/wʊd/"
-    },
-    "like": {
-     "zh": "想要（would like 想要）",
-     "pos": "v.",
-     "ipa": "/laɪk/"
-    },
-    "some": {
-     "zh": "一些（some tea 一些茶）",
-     "pos": "adj.",
-     "ipa": "/sʌm/"
-    },
-    "tea": {
-     "zh": "茶、茶水（龙后待客之茶）",
-     "pos": "n.",
-     "ipa": "/tiː/"
-    }
-   },
-   "explanation": "**重点单词**：nice：高兴的；meet：见面、认识；tea：茶。\n**短语**：It's nice to meet you = 很高兴认识你；Would you like ...? = 你想要……吗？\n**语法**：Would you like ...? 是礼貌地请别人吃东西的问句。\n**文化背景**：龙后很有礼貌，客人来了先请喝茶，这是中国人待客的传统。\n**整句意思**：“很高兴认识你，”龙后说，“你想喝点茶吗？”",
-   "shot": "shots/ep006/016.jpg"
-  },
-  {
-   "en": "\"No, thank you,\" said Wukong.",
-   "zh": "“不了，谢谢！”悟空说，",
-   "words": {
-    "no": {
-     "zh": "不、不用（表示谢绝）",
-     "pos": "adv.",
-     "ipa": "/noʊ/"
-    },
-    "thank": {
-     "zh": "谢谢（no, thank you 不了，谢谢）",
-     "pos": "v.",
-     "ipa": "/θæŋk/"
-    },
-    "you": {
-     "zh": "您（道谢的对象）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "said": {
-     "zh": "说道（悟空谢绝）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：no：不用；thank you：谢谢。\n**短语**：No, thank you. = 不用了，谢谢。\n**语法**：这是礼貌地拒绝别人的常用说法：先说不要，再道谢。拒绝别人时加上 thank you 才不失礼。\n**文化背景**：悟空性子急，心里只想着兵器，连龙后请的茶都顾不上喝。\n**整句意思**：“不用了，谢谢。”悟空说。",
-   "shot": "shots/ep006/017.jpg"
-  },
-  {
-   "en": "\"I need a heavy weapon because I'm as strong as a god. I want one of yours.\"",
-   "zh": "“我需要一件比较重的兵器，因为我的力量和神仙一样强大。”",
-   "words": {
-    "i": {
-     "zh": "我（悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "need": {
-     "zh": "需要、要（缺一件重兵器）",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "a": {
-     "zh": "一件（a heavy weapon）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "heavy": {
-     "zh": "重的、沉甸甸的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "because": {
-     "zh": "因为（引导原因从句）",
-     "pos": "conj.",
-     "ipa": "/bɪˈkɔːz/"
-    },
-    "i'm": {
-     "zh": "我（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "as": {
-     "zh": "像…一样（as strong as 和…一样强）",
-     "pos": "adv.",
-     "ipa": "/æz/"
-    },
-    "strong": {
-     "zh": "强壮的、力气大的",
-     "pos": "adj.",
-     "ipa": "/strɔːŋ/"
-    },
-    "god": {
-     "zh": "神、神仙（悟空自比的对象）",
-     "pos": "n.",
-     "ipa": "/ɡɑːd/"
-    },
-    "want": {
-     "zh": "想要、要（索要龙王的一件）",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "one": {
-     "zh": "一件（one of yours 你的一件）",
-     "pos": "pron.",
-     "ipa": "/wʌn/"
-    },
-    "of": {
-     "zh": "…中的（one of 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "yours": {
-     "zh": "你的（指龙王的兵器）",
-     "pos": "pron.",
-     "ipa": "/jʊrz/"
-    }
-   },
-   "explanation": "**重点单词**：heavy：重的；because：因为；strong：强壮；god：神仙。\n**短语**：as strong as = 和……一样强壮；as ... as = 和……一样；one of yours = 你们的一件。\n**语法**：because 引出原因（“因为我和神仙一样强”）。one of yours 表示“你们的东西中的一件”。\n**文化背景**：悟空说话直接，一开口就向龙王要兵器，一点不客气。\n**整句意思**：“我需要一件重兵器，因为我和神仙一样强壮。我想要你们的一件。”",
-   "shot": "shots/ep006/018.jpg"
-  },
-  {
-   "en": "\"Well,\" said the Dragon King, \"I suppose I could find a weapon for you.\"",
-   "zh": "“好啊！”龙王说，",
-   "words": {
-    "well": {
-     "zh": "好吧、那么（表示沉吟）",
-     "pos": "int.",
-     "ipa": "/wel/"
-    },
-    "said": {
-     "zh": "说道（龙王回应）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "i": {
-     "zh": "我（龙王自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "suppose": {
-     "zh": "想、估摸（I suppose 我想）",
-     "pos": "v.",
-     "ipa": "/səˈpoʊz/"
-    },
-    "could": {
-     "zh": "可以、能（表委婉）",
-     "pos": "v.",
-     "ipa": "/kʊd/"
-    },
-    "find": {
-     "zh": "找、找到（find a weapon）",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "a": {
-     "zh": "一件（a weapon）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "for": {
-     "zh": "给、为（find sth for sb）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：suppose：猜想、认为；could：可以；find：找到。\n**短语**：I suppose = 我想、我觉得；find ... for you = 给你找……。\n**语法**：Well 是开口前的语气词。I suppose 表示“我想应该可以”，语气不很肯定。\n**文化背景**：龙王被突兀地要兵器，有点为难，但又不好意思直接拒绝。\n**整句意思**：“好吧，”龙王说，“我想我可以给你找一件兵器。”",
-   "shot": "shots/ep006/019.jpg"
-  },
-  {
-   "en": "The Dragon King looked at a turtle soldier.",
-   "zh": "龙王看着一个龟兵说：“给孙悟空找件重的兵器来。”",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "looked": {
-     "zh": "看、望向（look at）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "朝、向（look at 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "a": {
-     "zh": "一个（a turtle soldier）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "turtle": {
-     "zh": "龟、海龟（龟兵）",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "soldier": {
-     "zh": "士兵、兵（turtle soldier 龟兵）",
-     "pos": "n.",
-     "ipa": "/ˈsoʊldʒər/"
-    }
-   },
-   "explanation": "**重点单词**：turtle：乌龟；soldier：士兵。\n**短语**：look at = 看着……；turtle soldier = 龟兵。\n**语法**：这是一句很短的话：龙王看了一名龟兵。turtle soldier 是龙王手下的士兵。\n**文化背景**：龙宫里的士兵都是虾兵蟹将、龟兵等水族，这是中国神话的特色。\n**整句意思**：龙王看向一名龟兵。",
-   "shot": "shots/ep006/020.jpg"
-  },
-  {
-   "en": "\"Find a heavy weapon for Sun Wukong.\"",
-   "zh": "龟兵跑出去，很快就回来了，",
-   "words": {
-    "find": {
-     "zh": "找、取来（祈使句，下令）",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "a": {
-     "zh": "一件（a heavy weapon）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "heavy": {
-     "zh": "重的、沉的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "for": {
-     "zh": "给、替（find sth for sb）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "sun": {
-     "zh": "孙（Sun Wukong 孙悟空）",
-     "pos": "n.",
-     "ipa": "/sʌn/"
-    },
-    "wukong": {
-     "zh": "悟空（要找兵器的对象）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：find：找；heavy：重的；weapon：兵器。\n**短语**：find ... for ... = 给……找……。\n**语法**：Find 开头是命令的话。for Sun Wukong 说明是“给孙悟空找”。\n**文化背景**：龙王叫手下给悟空找兵器，龟兵领命去了。\n**整句意思**：“给孙悟空找一件重兵器来。”",
-   "shot": "shots/ep006/021.jpg"
-  },
-  {
-   "en": "The turtle went out of the room.",
-   "zh": "龟兵跑出去，很快就回来了，",
-   "words": {
-    "the": {
-     "zh": "那只（特指龟兵）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "龟、海龟（龟兵）",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "went": {
-     "zh": "走出（go out of 从…出去）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "out": {
-     "zh": "出去、离开（out of 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "从…（out of 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "room": {
-     "zh": "房间、厅堂",
-     "pos": "n.",
-     "ipa": "/ruːm/"
-    }
-   },
-   "explanation": "**重点单词**：turtle：乌龟；went out：出去；room：房间。\n**短语**：go out of = 走出……。\n**语法**：went 是 go 的“已经做过”的样子。out of 表示“从……出来”。\n**文化背景**：龟兵听令，出去找兵器了。\n**整句意思**：龟兵走出了房间。",
-   "shot": "shots/ep006/022.jpg"
-  },
-  {
-   "en": "He soon came back, slowly dragging a huge sword.",
-   "zh": "慢慢地拖着一把巨大的剑。",
-   "words": {
-    "he": {
-     "zh": "他（指龟兵）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "soon": {
-     "zh": "很快、不久",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    },
-    "came": {
-     "zh": "回来（come back 返回）",
-     "pos": "v.",
-     "ipa": "/keɪm/"
-    },
-    "back": {
-     "zh": "回来、返回（come back 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "slowly": {
-     "zh": "缓慢地、慢慢地",
-     "pos": "adv.",
-     "ipa": "/ˈsloʊli/"
-    },
-    "dragging": {
-     "zh": "拖、拉着（drag 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈdræɡɪŋ/"
-    },
-    "a": {
-     "zh": "一把（a huge sword）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "huge": {
-     "zh": "巨大的、很大的",
-     "pos": "adj.",
-     "ipa": "/hjuːdʒ/"
-    },
-    "sword": {
-     "zh": "剑、宝剑（龟兵拖来的巨剑）",
-     "pos": "n.",
-     "ipa": "/sɔːrd/"
-    }
-   },
-   "explanation": "**重点单词**：came back：回来；slowly：慢慢地；dragging：拖着；huge：巨大的。\n**短语**：come back = 回来；drag a sword = 拖着一把剑。\n**语法**：slowly dragging ... 放在逗号后面，说明回来时是怎么做的：慢慢拖着一柄大剑。\n**文化背景**：这把剑太重了，龟兵只能在地上拖着走，可见龙宫的兵器确实不一般。\n**整句意思**：他很快回来了，慢慢地拖着一柄巨大的剑。",
-   "shot": "shots/ep006/023.jpg"
-  },
-  {
-   "en": "He dropped the sword and then fell down, out of breath.",
-   "zh": "他把剑放在地上，就摔倒了。",
-   "words": {
-    "he": {
-     "zh": "他（指龟兵）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "dropped": {
-     "zh": "放下、丢下（drop 的过去式）",
-     "pos": "v.",
-     "ipa": "/drɑːpt/"
-    },
-    "the": {
-     "zh": "那把（特指巨剑）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "sword": {
-     "zh": "剑、宝剑（龟兵放下的大剑）",
-     "pos": "n.",
-     "ipa": "/sɔːrd/"
-    },
-    "and": {
-     "zh": "然后（连接后续动作）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "then": {
-     "zh": "接着、然后",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "fell": {
-     "zh": "倒下、跌倒（fall 的过去式）",
-     "pos": "v.",
-     "ipa": "/fel/"
-    },
-    "down": {
-     "zh": "倒下（fall down 摔倒）",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    },
-    "out": {
-     "zh": "（out of breath 上气不接下气）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "（out of breath 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "breath": {
-     "zh": "呼吸、气息（out of breath 喘不上气）",
-     "pos": "n.",
-     "ipa": "/breθ/"
-    }
-   },
-   "explanation": "**重点单词**：dropped：放下、扔下；fell down：摔倒；out of breath：喘不过气、累坏了。\n**短语**：drop the sword = 放下剑；fall down = 倒下；out of breath = 上气不接下气。\n**语法**：and then 连了“放下剑”和“摔倒”两个动作。out of breath 放在最后，说明摔倒时的状态。\n**文化背景**：龟兵搬这把剑累得半死，可悟空却嫌它太轻，对比很明显。\n**整句意思**：他放下剑，然后就累得倒在地上，喘不过气来。",
-   "shot": "shots/ep006/024.jpg"
-  },
-  {
-   "en": "Wukong picked up the sword with no trouble at all.",
-   "zh": "悟空一下子就拿起了那把剑。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（本句主语）",
-     "pos": "n."
-    },
-    "picked": {
-     "zh": "拿起、拾起（pick up 捡起）",
-     "pos": "v.",
-     "ipa": "/pɪkt/"
-    },
-    "up": {
-     "zh": "起、起来（pick up 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "the": {
-     "zh": "那把（特指巨剑）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "sword": {
-     "zh": "剑、宝剑（悟空单手拾起）",
-     "pos": "n.",
-     "ipa": "/sɔːrd/"
-    },
-    "with": {
-     "zh": "带着、凭着（with no trouble 毫不费力）",
-     "pos": "prep.",
-     "ipa": "/wɪð/"
-    },
-    "no": {
-     "zh": "没有、毫无（no trouble 不费劲）",
-     "pos": "adj.",
-     "ipa": "/noʊ/"
-    },
-    "trouble": {
-     "zh": "费力、困难（with no trouble 毫不费力）",
-     "pos": "n.",
-     "ipa": "/ˈtrʌbəl/"
-    },
-    "at": {
-     "zh": "在（at all 完全、根本）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "all": {
-     "zh": "完全（not…at all 一点也不）",
-     "pos": "adv.",
-     "ipa": "/ɔːl/"
-    }
-   },
-   "explanation": "**重点单词**：picked up：拿起；trouble：麻烦、困难。\n**短语**：pick up = 拿起；with no trouble = 毫不费力；at all = 根本、完全。\n**语法**：with no trouble at all 表示“一点困难都没有”，说明悟空轻松得很。\n**文化背景**：龟兵搬不动的剑，悟空一只手就拿起来了，力气差距太大。\n**整句意思**：悟空毫不费力地拿起了那把剑。",
-   "shot": "shots/ep006/025.jpg"
-  },
-  {
-   "en": "Swish! Swoosh! He waved the sword through the air, pretending to fight.",
-   "zh": "嗖！嗖！他拿着剑，一副要战斗的样子。",
-   "words": {
-    "swish": {
-     "zh": "嗖（挥剑的拟声词）",
-     "pos": "int.",
-     "ipa": "/swɪʃ/"
-    },
-    "swoosh": {
-     "zh": "唰（剑划空气的拟声词）",
-     "pos": "int.",
-     "ipa": "/swuːʃ/"
-    },
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "waved": {
-     "zh": "挥舞、挥动（wave 的过去式）",
-     "pos": "v.",
-     "ipa": "/weɪvd/"
-    },
-    "the": {
-     "zh": "那把（特指巨剑）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "sword": {
-     "zh": "剑、宝剑（悟空挥舞的那把）",
-     "pos": "n.",
-     "ipa": "/sɔːrd/"
-    },
-    "through": {
-     "zh": "穿过、在…中（through the air）",
-     "pos": "prep.",
-     "ipa": "/θruː/"
-    },
-    "air": {
-     "zh": "空中、空气",
-     "pos": "n.",
-     "ipa": "/er/"
-    },
-    "pretending": {
-     "zh": "假装（pretend to do 装作做）",
-     "pos": "v.",
-     "ipa": "/prɪˈtendɪŋ/"
-    },
-    "to": {
-     "zh": "去（不定式符号）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "fight": {
-     "zh": "打斗、作战",
-     "pos": "v.",
-     "ipa": "/faɪt/"
-    }
-   },
-   "explanation": "**重点单词**：swish、swoosh：嗖嗖（挥剑的声音）；waved：挥舞；pretending：假装。\n**短语**：wave through the air = 在空中挥舞；pretend to = 假装做……。\n**语法**：Swish! Swoosh! 是模仿声音的词。pretending to fight 放在后面，说明挥剑是在假装打仗。\n**文化背景**：悟空拿到兵器先耍两下试试手感，这在中国武术里叫“试手”。\n**整句意思**：嗖！嗖！他在空中挥舞着剑，假装在打仗。",
-   "shot": "shots/ep006/026.jpg"
-  },
-  {
-   "en": "\"This sword is too light,\" said Wukong. \"Find me a better weapon!\"",
-   "zh": "“这把剑太轻了！”悟空说，",
-   "words": {
-    "this": {
-     "zh": "这把（特指手中之剑）",
-     "pos": "adj.",
-     "ipa": "/ðɪs/"
-    },
-    "sword": {
-     "zh": "剑、宝剑（悟空嫌它太轻）",
-     "pos": "n.",
-     "ipa": "/sɔːrd/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "too": {
-     "zh": "太、过于（too light 太轻）",
-     "pos": "adv.",
-     "ipa": "/tuː/"
-    },
-    "light": {
-     "zh": "轻的、不压手的",
-     "pos": "adj.",
-     "ipa": "/laɪt/"
-    },
-    "said": {
-     "zh": "说道（悟空评价）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    },
-    "find": {
-     "zh": "找、取（祈使句）",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "me": {
-     "zh": "给我（间接宾语）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "a": {
-     "zh": "一件（a better weapon）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "better": {
-     "zh": "更好的、更合适的",
-     "pos": "adj.",
-     "ipa": "/ˈbetər/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    }
-   },
-   "explanation": "**重点单词**：light：轻的；better：更好的；weapon：兵器。\n**短语**：too light = 太轻了；find me ... = 给我找……。\n**语法**：too 表示“太……”。Find me a better weapon 是命令的话。\n**文化背景**：悟空力气太大，龙宫的大剑在他手里像根树枝，所以他要求换一件。\n**整句意思**：“这把剑太轻了，”悟空说，“给我找件更好的兵器！”",
-   "shot": "shots/ep006/027.jpg"
-  },
-  {
-   "en": "\"This monkey is rude,\" the Dragon Queen whispered to her husband.",
-   "zh": "“这猴子太过分了！”",
-   "words": {
-    "this": {
-     "zh": "这只（特指悟空）",
-     "pos": "adj.",
-     "ipa": "/ðɪs/"
-    },
-    "monkey": {
-     "zh": "猴子（指悟空）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "rude": {
-     "zh": "无礼的、粗鲁的",
-     "pos": "adj.",
-     "ipa": "/ruːd/"
-    },
-    "the": {
-     "zh": "那位（特指龙后）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon Queen 龙后）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "queen": {
-     "zh": "王后、龙后",
-     "pos": "n.",
-     "ipa": "/kwiːn/"
-    },
-    "whispered": {
-     "zh": "低声说、耳语（whisper to sb）",
-     "pos": "v.",
-     "ipa": "/ˈwɪspərd/"
-    },
-    "to": {
-     "zh": "对、向（whisper to 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "her": {
-     "zh": "她的（指龙后的）",
-     "pos": "pron.",
-     "ipa": "/hɜːr/"
-    },
-    "husband": {
-     "zh": "丈夫（指龙王）",
-     "pos": "n.",
-     "ipa": "/ˈhʌzbənd/"
-    }
-   },
-   "explanation": "**重点单词**：rude：无礼的；whispered：低声说；husband：丈夫。\n**短语**：whisper to = 对……低声说。\n**语法**：whispered 是 whisper 的“已经做过”的样子。her husband 指龙王。\n**文化背景**：龙后觉得悟空一点礼貌都没有，所以凑到丈夫耳边悄悄抱怨。\n**整句意思**：“这猴子真无礼。”龙后对丈夫低声说。",
-   "shot": "shots/ep006/028.jpg"
-  },
-  {
-   "en": "\"You're right, dear,\" the Dragon King whispered back.",
-   "zh": "“是的！”龙王也轻声说，",
-   "words": {
-    "you're": {
-     "zh": "你说得（you are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "right": {
-     "zh": "对的、说得对",
-     "pos": "adj.",
-     "ipa": "/raɪt/"
-    },
-    "dear": {
-     "zh": "亲爱的（对配偶的称呼）",
-     "pos": "n.",
-     "ipa": "/dɪr/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "whispered": {
-     "zh": "低声回应、小声说",
-     "pos": "v.",
-     "ipa": "/ˈwɪspərd/"
-    },
-    "back": {
-     "zh": "回、回应（whisper back 低声回话）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    }
-   },
-   "explanation": "**重点单词**：dear：亲爱的；whispered back：低声回答。\n**短语**：whisper back = 小声回应；You're right = 你说得对。\n**语法**：You're 是 you are 的简写。back 表示“回过去”，也就是回答她。\n**文化背景**：龙王也觉得悟空太无礼，但他不敢得罪这只和神仙一样强的猴子。\n**整句意思**：“你说得对，亲爱的。”龙王小声回答。",
-   "shot": "shots/ep006/029.jpg"
-  },
-  {
-   "en": "\"Let's find him something quickly so he'll leave.\"",
-   "zh": "“我们快点给他找件兵器把他打发走吧。”",
-   "words": {
-    "let's": {
-     "zh": "让我们（let us 的缩写，表提议）",
-     "pos": "v.",
-     "ipa": "/lets/"
-    },
-    "find": {
-     "zh": "找、找一件（find him sth）",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "him": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "something": {
-     "zh": "某件东西、一样东西",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmθɪŋ/"
-    },
-    "quickly": {
-     "zh": "快点、迅速地",
-     "pos": "adv.",
-     "ipa": "/ˈkwɪkli/"
-    },
-    "so": {
-     "zh": "这样、以便（so + 从句表目的）",
-     "pos": "conj.",
-     "ipa": "/soʊ/"
-    },
-    "he'll": {
-     "zh": "他会（he will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/hiːl/"
-    },
-    "leave": {
-     "zh": "离开、走人",
-     "pos": "v.",
-     "ipa": "/liːv/"
-    }
-   },
-   "explanation": "**重点单词**：quickly：快点；leave：离开。\n**短语**：find him something = 给他找件东西；so he'll leave = 这样他就会走。\n**语法**：so 表示“这样、以便”，说明目的：快点找件东西打发他走。\n**文化背景**：龙王夫妇想赶紧把悟空打发走，不想让他在宫里多待。\n**整句意思**：“我们快点给他找件东西，这样他就走了。”",
-   "shot": "shots/ep006/030.jpg"
-  },
-  {
-   "en": "A few minutes later, several turtles and octopuses dragged an enormous spear into the room.",
-   "zh": "过了一会儿，",
-   "words": {
-    "a": {
-     "zh": "几（a few minutes 几分钟）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "few": {
-     "zh": "几个（a few 一些）",
-     "pos": "adj.",
-     "ipa": "/fjuː/"
-    },
-    "minutes": {
-     "zh": "分钟（复数）",
-     "pos": "n.",
-     "ipa": "/ˈmɪnɪts/"
-    },
-    "later": {
-     "zh": "之后、以后（a few minutes later）",
-     "pos": "adv.",
-     "ipa": "/ˈleɪtər/"
-    },
-    "several": {
-     "zh": "好几个、数个",
-     "pos": "adj.",
-     "ipa": "/ˈsevrəl/"
-    },
-    "turtles": {
-     "zh": "龟、海龟（复数）",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəlz/"
-    },
-    "and": {
-     "zh": "和（连接龟与章鱼）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "octopuses": {
-     "zh": "章鱼（复数）",
-     "pos": "n.",
-     "ipa": "/ˈɑːktəpʊsɪz/"
-    },
-    "dragged": {
-     "zh": "拖、拽（drag 的过去式）",
-     "pos": "v.",
-     "ipa": "/dræɡd/"
-    },
-    "an": {
-     "zh": "一支（an enormous spear）",
-     "pos": "art.",
-     "ipa": "/ən/"
-    },
-    "enormous": {
-     "zh": "巨大的、硕大的",
-     "pos": "adj.",
-     "ipa": "/ɪˈnɔːrməs/"
-    },
-    "spear": {
-     "zh": "矛、长枪（众龟拖进来的巨矛）",
-     "pos": "n.",
-     "ipa": "/spɪr/"
-    },
-    "into": {
-     "zh": "进入、拖进（into the room）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "the": {
-     "zh": "那个（特指厅堂）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "room": {
-     "zh": "房间、厅堂",
-     "pos": "n.",
-     "ipa": "/ruːm/"
-    }
-   },
-   "explanation": "**重点单词**：several：几个；octopuses：章鱼；enormous：巨大的；spear：矛。\n**短语**：a few minutes later = 几分钟后；drag into = 拖进……。\n**语法**：A few minutes later 放在句首交代时间。turtles and octopuses 是好几个人一起拖。\n**文化背景**：龙宫里的龟兵、章鱼兵都是龙王的手下，这次出动了好几个才把大矛拖来。\n**整句意思**：几分钟后，几只乌龟和章鱼拖着一杆巨大的矛进了房间。",
-   "shot": "shots/ep006/031.jpg"
-  },
-  {
-   "en": "\"There,\" said the Dragon King.",
-   "zh": "“在这！”龙王说，",
-   "words": {
-    "there": {
-     "zh": "喏、就在那儿（递东西时的招呼）",
-     "pos": "adv.",
-     "ipa": "/ðer/"
-    },
-    "said": {
-     "zh": "说道（龙王示意）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：there：在那里、给你。\n**短语**：There. = 喏，给你。\n**语法**：There 单独说，是指着东西给对方看的意思，相当于中文的“喏，给你”。said the Dragon King 放在后面说明是谁说的。\n**文化背景**：龙王觉得这次拿来的大矛够重了，悟空这回应该满意了。\n**整句意思**：“喏。”龙王说。",
-   "shot": "shots/ep006/032.jpg"
-  },
-  {
-   "en": "\"That looks like a very heavy weapon. Right, Wukong?\"",
-   "zh": "“这个兵器够重了吧？可以了吗，悟空？”",
-   "words": {
-    "that": {
-     "zh": "那（指那支矛）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "looks": {
-     "zh": "看上去（look like 看起来像）",
-     "pos": "v.",
-     "ipa": "/lʊks/"
-    },
-    "like": {
-     "zh": "像（look like 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/laɪk/"
-    },
-    "a": {
-     "zh": "一件（a weapon）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "very": {
-     "zh": "非常、很（修饰 heavy）",
-     "pos": "adv.",
-     "ipa": "/ˈveri/"
-    },
-    "heavy": {
-     "zh": "重的、沉的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "right": {
-     "zh": "对吧、是吧（征求同意）",
-     "pos": "adv.",
-     "ipa": "/raɪt/"
-    },
-    "wukong": {
-     "zh": "悟空（被询问的人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：looks like：看起来像；heavy：重的；right：对吧。\n**短语**：look like = 看起来像……；Right? = 对吧？\n**语法**：Right, Wukong? 放在句末，是征求对方同意的简短问句。\n**文化背景**：龙王有点紧张，希望悟空点头说“对”，好早点把他送走。\n**整句意思**：“那看起来可是件很重的兵器，对吧，悟空？”",
-   "shot": "shots/ep006/033.jpg"
-  },
-  {
-   "en": "Wukong lifted the spear and began stabbing at the air.",
-   "zh": "悟空举起了矛，开始朝着空中刺去。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（本句主语）",
-     "pos": "n."
-    },
-    "lifted": {
-     "zh": "举起、抬起",
-     "pos": "v.",
-     "ipa": "/ˈlɪftɪd/"
-    },
-    "the": {
-     "zh": "那支（特指长矛）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "spear": {
-     "zh": "矛、长枪（悟空举起的长矛）",
-     "pos": "n.",
-     "ipa": "/spɪr/"
-    },
-    "and": {
-     "zh": "然后（连接后续动作）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "began": {
-     "zh": "开始（begin 的过去式）",
-     "pos": "v.",
-     "ipa": "/bɪˈɡæn/"
-    },
-    "stabbing": {
-     "zh": "刺、戳（stab 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈstæbɪŋ/"
-    },
-    "at": {
-     "zh": "朝、向（stab at 朝…刺）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "air": {
-     "zh": "空中、空气",
-     "pos": "n.",
-     "ipa": "/er/"
-    }
-   },
-   "explanation": "**重点单词**：lifted：举起；began：开始；stabbing：刺；air：空中。\n**短语**：begin doing = 开始做……；stab at the air = 朝空中刺。\n**语法**：and 连了“举起”和“开始刺”两个动作。began 是 begin 的“已经做过”的样子。\n**文化背景**：悟空试兵器就是耍几下，看手感好不好、够不够重。\n**整句意思**：悟空举起矛，开始朝空中刺去。",
-   "shot": "shots/ep006/034.jpg"
-  },
-  {
-   "en": "He shook his head. \"This spear is too light.\"",
-   "zh": "他摇摇头。",
-   "words": {
-    "he": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "shook": {
-     "zh": "摇（shake 的过去式，shake one's head 摇头）",
-     "pos": "v.",
-     "ipa": "/ʃʊk/"
-    },
-    "his": {
-     "zh": "他的（指悟空的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "head": {
-     "zh": "头（shake one's head 摇头）",
-     "pos": "n.",
-     "ipa": "/hed/"
-    },
-    "this": {
-     "zh": "这支（特指长矛）",
-     "pos": "adj.",
-     "ipa": "/ðɪs/"
-    },
-    "spear": {
-     "zh": "矛、长枪（悟空嫌轻的这支）",
-     "pos": "n.",
-     "ipa": "/spɪr/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "too": {
-     "zh": "太、过于（too light 太轻）",
-     "pos": "adv.",
-     "ipa": "/tuː/"
-    },
-    "light": {
-     "zh": "轻的、不压手的",
-     "pos": "adj.",
-     "ipa": "/laɪt/"
-    }
-   },
-   "explanation": "**重点单词**：shook：摇；head：头；light：轻的。\n**短语**：shake one's head = 摇头；too light = 太轻了。\n**语法**：shook 是 shake 的“已经做过”的样子。too 表示“太……”。\n**文化背景**：连几个士兵都拖不动的大矛，悟空还是嫌轻，龙王快没辙了。\n**整句意思**：他摇了摇头。“这杆矛太轻了。”",
-   "shot": "shots/ep006/035.jpg"
-  },
-  {
-   "en": "The Dragon King snorted.",
-   "zh": "龙王哼了一声：",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "snorted": {
-     "zh": "哼了一声、嗤鼻（表不满）",
-     "pos": "v.",
-     "ipa": "/ˈsnɔːrtɪd/"
-    }
-   },
-   "explanation": "**重点单词**：snorted：哼了一声（鼻子出气表示不满）。\n**短语**：snort = 哼、喷鼻息。\n**语法**：这是一句很短的话，只说了一个动作，但把龙王的不耐烦写得活灵活现。\n**文化背景**：龙王心里很不高兴：这猴子也太挑剔了，这么重的矛还说轻。可他又不敢得罪悟空，只能哼一声。\n**整句意思**：龙王哼了一声。",
-   "shot": "shots/ep006/036.jpg"
-  },
-  {
-   "en": "\"That spear is very heavy! How can you say it's too light?\"",
-   "zh": "“这支矛已经很重了！你怎么能说它轻呢？”",
-   "words": {
-    "that": {
-     "zh": "那支（特指长矛）",
-     "pos": "adj.",
-     "ipa": "/ðæt/"
-    },
-    "spear": {
-     "zh": "矛、长枪（龙王坚称很重的那支）",
-     "pos": "n.",
-     "ipa": "/spɪr/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "very": {
-     "zh": "非常、很（修饰 heavy）",
-     "pos": "adv.",
-     "ipa": "/ˈveri/"
-    },
-    "heavy": {
-     "zh": "重的、沉重的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "how": {
-     "zh": "怎么、如何（how can you 你怎么能）",
-     "pos": "adv.",
-     "ipa": "/haʊ/"
-    },
-    "can": {
-     "zh": "能、可以（表反问）",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "say": {
-     "zh": "说、讲（say it's light 说它轻）",
-     "pos": "v.",
-     "ipa": "/seɪ/"
-    },
-    "it's": {
-     "zh": "它是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "too": {
-     "zh": "太、过于（too light 太轻）",
-     "pos": "adv.",
-     "ipa": "/tuː/"
-    },
-    "light": {
-     "zh": "轻的、不重的",
-     "pos": "adj.",
-     "ipa": "/laɪt/"
-    }
-   },
-   "explanation": "**重点单词**：heavy：重的；say：说；light：轻的。\n**短语**：How can you ...? = 你怎么能……？\n**语法**：How can you say ...? 是表示不满的问句。it's 是 it is 的简写。\n**文化背景**：龙王忍不住了，直接质问悟空，可见他真的有点生气了。\n**整句意思**：“那杆矛已经很重了！你怎么能说它轻呢？”",
-   "shot": "shots/ep006/037.jpg"
-  },
-  {
-   "en": "\"To me, it's light,\" said Wukong. \"Find me something else!\"",
-   "zh": "“对我来说，就是太轻了。”悟空说，",
-   "words": {
-    "to": {
-     "zh": "对…来说（to me 在我看来）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "me": {
-     "zh": "我（悟空自己）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "it's": {
-     "zh": "它是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "light": {
-     "zh": "轻的、不压手的",
-     "pos": "adj.",
-     "ipa": "/laɪt/"
-    },
-    "said": {
-     "zh": "说道（悟空坚持）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    },
-    "find": {
-     "zh": "找、拿（祈使句）",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "something": {
-     "zh": "别的什么、其他东西",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmθɪŋ/"
-    },
-    "else": {
-     "zh": "别的、其他的（something else）",
-     "pos": "adv.",
-     "ipa": "/els/"
-    }
-   },
-   "explanation": "**重点单词**：to me：对我来说；light：轻的；else：别的。\n**短语**：to me = 对我来说；something else = 别的东西。\n**语法**：something else 表示“别的东西”，else 放在后面表示“其他的”。\n**文化背景**：悟空完全不管龙王生不生气，他只认一个理：对我来说太轻，就得换。\n**整句意思**：“对我来说它就是轻，”悟空说，“给我找件别的！”",
-   "shot": "shots/ep006/038.jpg"
-  },
-  {
-   "en": "\"We don't have anything else,\" said the Dragon King.",
-   "zh": "“我们没有别的兵器了。”龙王说，",
-   "words": {
-    "we": {
-     "zh": "我们（龙王夫妇）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "don't": {
-     "zh": "不（do not 的缩写，表否定）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "have": {
-     "zh": "有、拥有（我们现有的）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "anything": {
-     "zh": "任何东西（用于否定句）",
-     "pos": "pron.",
-     "ipa": "/ˈeniθɪŋ/"
-    },
-    "else": {
-     "zh": "别的、其他的（anything else）",
-     "pos": "adv.",
-     "ipa": "/els/"
-    },
-    "said": {
-     "zh": "说道（龙王摊手）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：anything else：别的东西；have：有。\n**短语**：don't have anything = 什么也没有；anything else = 其他任何东西。\n**语法**：don't 是 do not 的简写。anything 用在否定句里表示“任何东西”。\n**文化背景**：龙王说兵器都拿完了，其实他心里还藏着一件宝贝不想拿出来。\n**整句意思**：“我们没有别的兵器了。”龙王说。",
-   "shot": "shots/ep006/039.jpg"
-  },
-  {
-   "en": "\"That's the heaviest weapon we have.\"",
-   "zh": "“这就是我们最重的兵器了。”",
-   "words": {
-    "that's": {
-     "zh": "那是（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "the": {
-     "zh": "那件（特指最重的兵器）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "heaviest": {
-     "zh": "最重的（heavy 的最高级）",
-     "pos": "adj.",
-     "ipa": "/ˈheviɪst/"
-    },
-    "weapon": {
-     "zh": "武器、兵器",
-     "pos": "n.",
-     "ipa": "/ˈwepən/"
-    },
-    "we": {
-     "zh": "我们（龙王这边）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "have": {
-     "zh": "有、拥有（we have 我们有的）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    }
-   },
-   "explanation": "**重点单词**：heaviest：最重的；weapon：兵器。\n**短语**：the heaviest = 最重的；we have = 我们有的。\n**语法**：heaviest 是 heavy 的“最……”的写法，前面加 the。we have 放在 weapon 后面说明是哪一件。\n**文化背景**：龙王想用这句话让悟空死心，可他低估了悟空的执着。\n**整句意思**：“那就是我们最重的兵器了。”",
-   "shot": "shots/ep006/040.jpg"
-  },
-  {
-   "en": "Wukong stomped his foot. \"I'm not leaving until I get what I want!\"",
-   "zh": "悟空跺了跺脚。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（本句主语）",
-     "pos": "n."
-    },
-    "stomped": {
-     "zh": "跺（stomp one's foot 跺脚）",
-     "pos": "v.",
-     "ipa": "/stɑːmpt/"
-    },
-    "his": {
-     "zh": "他的（指悟空的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "foot": {
-     "zh": "脚（stomp one's foot 跺脚）",
-     "pos": "n.",
-     "ipa": "/fʊt/"
-    },
-    "i'm": {
-     "zh": "我（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "not": {
-     "zh": "不（表否定，not leaving 不走）",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "leaving": {
-     "zh": "离开、走（leave 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈliːvɪŋ/"
-    },
-    "until": {
-     "zh": "直到…才（引导时间从句）",
-     "pos": "conj.",
-     "ipa": "/ənˈtɪl/"
-    },
-    "i": {
-     "zh": "我（悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "get": {
-     "zh": "得到、拿到",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "what": {
-     "zh": "什么（what I want 我想要的东西）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "want": {
-     "zh": "想要、要（what I want 我想要的）",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    }
-   },
-   "explanation": "**重点单词**：stomped：跺（脚）；leaving：离开；until：直到；want：想要。\n**短语**：stomp one's foot = 跺脚；not ... until = 直到……才……；what I want = 我想要的东西。\n**语法**：not leaving until ... 表示“直到拿到才走”。what I want 整体表示“我想要的东西”。\n**文化背景**：悟空耍起赖来：你不给我就不走！龙王一家人拿他没办法。\n**整句意思**：悟空跺了跺脚。“不拿到我要的东西，我就不走！”",
-   "shot": "shots/ep006/041.jpg"
-  },
-  {
-   "en": "\"This is an outrage!\" said the Dragon King.",
-   "zh": "“这简直太让人生气了！”龙王说。",
-   "words": {
-    "this": {
-     "zh": "这（指悟空的行为）",
-     "pos": "pron.",
-     "ipa": "/ðɪs/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "an": {
-     "zh": "一种（an outrage 一种暴行）",
-     "pos": "art.",
-     "ipa": "/ən/"
-    },
-    "outrage": {
-     "zh": "暴行、无法无天的事",
-     "pos": "n.",
-     "ipa": "/ˈaʊtreɪdʒ/"
-    },
-    "said": {
-     "zh": "说道（龙王怒斥）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：outrage：令人愤怒的事、欺人太甚。\n**短语**：This is an outrage! = 这太不像话了！欺人太甚！\n**语法**：This 指悟空刚才耍赖的行为。an 放在 outrage 前面。\n**文化背景**：龙王一海之主，被一只猴子在宫里耍赖，气得说不出话来。\n**整句意思**：“这简直是欺人太甚！”龙王说。",
-   "shot": "shots/ep006/042.jpg"
-  },
-  {
-   "en": "The queen whispered to him again.",
-   "zh": "龙后再次跟龙王耳边说。",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙后）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "queen": {
-     "zh": "王后、龙后",
-     "pos": "n.",
-     "ipa": "/kwiːn/"
-    },
-    "whispered": {
-     "zh": "低声说、耳语",
-     "pos": "v.",
-     "ipa": "/ˈwɪspərd/"
-    },
-    "to": {
-     "zh": "对、向（whisper to 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "him": {
-     "zh": "他（指龙王）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "again": {
-     "zh": "又、再次（龙后再劝一次）",
-     "pos": "adv.",
-     "ipa": "/əˈɡen/"
-    }
-   },
-   "explanation": "**重点单词**：whispered：低声说；again：再次。\n**短语**：whisper to = 对……低声说。\n**语法**：again 表示“又、再”，说明龙后又一次凑到龙王耳边说话。him 指的是龙王。\n**文化背景**：龙后见龙王生气也没用，就又想了一个办法，要提议拿出那件宝贝来。\n**整句意思**：龙后又对他低声说起来。",
-   "shot": "shots/ep006/043.jpg"
-  },
-  {
-   "en": "\"What about the magical iron bar in the treasury?",
-   "zh": "“不如让他去看看宝库里的金箍棒吧？",
-   "words": {
-    "what": {
-     "zh": "怎么样、如何（what about 提议）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "about": {
-     "zh": "关于（what about 你觉得…如何）",
-     "pos": "prep.",
-     "ipa": "/əˈbaʊt/"
-    },
-    "the": {
-     "zh": "那根（特指铁柱）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "magical": {
-     "zh": "有魔力的、神奇的",
-     "pos": "adj.",
-     "ipa": "/ˈmædʒɪkəl/"
-    },
-    "iron": {
-     "zh": "铁（iron bar 铁棒）",
-     "pos": "n.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "bar": {
-     "zh": "棒、条（iron bar 铁棒）",
-     "pos": "n.",
-     "ipa": "/bɑːr/"
-    },
-    "in": {
-     "zh": "在…里（in the treasury 在宝库里）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "treasury": {
-     "zh": "宝库、藏宝室",
-     "pos": "n.",
-     "ipa": "/ˈtreʒəri/"
-    }
-   },
-   "explanation": "**重点单词**：magical：有魔法的、神奇的；iron：铁；bar：棒、棍；treasury：宝库。\n**短语**：What about ...? = ……怎么样？；iron bar = 铁棒。\n**语法**：What about 用来提议某件事。in the treasury 说明铁棒放在哪里。\n**文化背景**：这根神奇的铁棒就是“金箍棒”，原著里叫“定海神针铁”，是大禹治水时用过的宝物。\n**整句意思**：“宝库里那根神奇的铁棒怎么样？”",
-   "shot": "shots/ep006/044.jpg"
-  },
-  {
-   "en": "I'm sure that's heavy enough.\"",
-   "zh": "我敢保证，那一定够重了。”",
-   "words": {
-    "i'm": {
-     "zh": "我（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "sure": {
-     "zh": "确信的、敢肯定（I'm sure 我敢肯定）",
-     "pos": "adj.",
-     "ipa": "/ʃʊr/"
-    },
-    "that's": {
-     "zh": "那（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "heavy": {
-     "zh": "重的、够沉的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "enough": {
-     "zh": "足够地（heavy enough 够重）",
-     "pos": "adv.",
-     "ipa": "/ɪˈnʌf/"
-    }
-   },
-   "explanation": "**重点单词**：sure：确定；heavy enough：够重。\n**短语**：be sure = 确定；enough = 足够。\n**语法**：enough 放在 heavy 后面，表示“够重的”。that 指那根铁棒。\n**文化背景**：金箍棒重一万三千五百斤，谁也拿不动，龙后觉得这次肯定够重了。\n**整句意思**：“我确定那根够重了。”",
-   "shot": "shots/ep006/045.jpg"
-  },
-  {
-   "en": "\"We can't give that to him,\" said the Dragon King.",
-   "zh": "“我们不能给他！”龙王说，",
-   "words": {
-    "we": {
-     "zh": "我们（龙王夫妇）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "can't": {
-     "zh": "不能（cannot 的缩写）",
-     "pos": "v.",
-     "ipa": "/kænt/"
-    },
-    "give": {
-     "zh": "给、送给（give sth to sb）",
-     "pos": "v.",
-     "ipa": "/ɡɪv/"
-    },
-    "that": {
-     "zh": "那个（指那根铁棒）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "to": {
-     "zh": "给（give sth to sb 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "him": {
-     "zh": "他（指悟空）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "said": {
-     "zh": "说道（龙王反对）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：give：给；can't：不能。\n**短语**：give ... to ... = 把……给……。\n**语法**：can't 是 cannot 的简写。to him 说明给谁。\n**文化背景**：龙王不想把镇海之宝给一只猴子，这可是龙宫最珍贵的宝贝。\n**整句意思**：“我们不能把那个给他。”龙王说。",
-   "shot": "shots/ep006/046.jpg"
-  },
-  {
-   "en": "\"It's a treasure from Heaven.\"",
-   "zh": "“那是天庭赐下的宝贝。”",
-   "words": {
-    "it's": {
-     "zh": "它是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "a": {
-     "zh": "一件（a treasure 一件宝物）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "treasure": {
-     "zh": "宝物、珍宝",
-     "pos": "n.",
-     "ipa": "/ˈtreʒər/"
-    },
-    "from": {
-     "zh": "来自、出自（from Heaven 天庭所赐）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "heaven": {
-     "zh": "天庭、天界",
-     "pos": "n.",
-     "ipa": "/ˈhevən/"
-    }
-   },
-   "explanation": "**重点单词**：treasure：宝贝、珍宝；Heaven：天、天庭。\n**短语**：a treasure from Heaven = 天上来的宝贝、天庭赐下的宝物。\n**语法**：from 表示“从……来”，说明宝贝的来源。\n**文化背景**：中国神话里，“天庭”是天上的皇宫，住着玉皇大帝和神仙们，这根铁棒就是天庭留下来的宝物。\n**整句意思**：“那是天庭赐下的宝贝。”",
-   "shot": "shots/ep006/047.jpg"
-  },
-  {
-   "en": "\"Who cares?\" said the queen. \"I just want this monkey out of my palace!\"",
-   "zh": "“你担心什么？”龙后说，",
-   "words": {
-    "who": {
-     "zh": "谁（who cares 谁在乎）",
-     "pos": "pron.",
-     "ipa": "/huː/"
-    },
-    "cares": {
-     "zh": "在乎、在意（who cares 管他呢）",
-     "pos": "v.",
-     "ipa": "/kerz/"
-    },
-    "said": {
-     "zh": "说道（龙后不以为然）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙后）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "queen": {
-     "zh": "王后、龙后",
-     "pos": "n.",
-     "ipa": "/kwiːn/"
-    },
-    "i": {
-     "zh": "我（龙后自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "just": {
-     "zh": "只、就（just want 只想）",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "want": {
-     "zh": "想要、希望",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "this": {
-     "zh": "这只（特指悟空）",
-     "pos": "adj.",
-     "ipa": "/ðɪs/"
-    },
-    "monkey": {
-     "zh": "猴子（指悟空）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "out": {
-     "zh": "出去、离开（out of 从…出去）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "从…（out of 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "my": {
-     "zh": "我的（指龙后的）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "palace": {
-     "zh": "宫殿、龙宫",
-     "pos": "n.",
-     "ipa": "/ˈpælɪs/"
-    }
-   },
-   "explanation": "**重点单词**：cares：在乎；just：只是；palace：宫殿。\n**短语**：Who cares? = 谁在乎呢？；want ... out of ... = 想让……离开……。\n**语法**：Who cares? 是口语里表示“无所谓”的说法。want this monkey out 表示“想让这猴子出去”。\n**文化背景**：龙后被悟空烦透了，觉得宝贝再贵重，也不如把猴子送走重要。\n**整句意思**：“谁在乎呢？”龙后说，“我只想让这猴子离开我的宫殿！”",
-   "shot": "shots/ep006/048.jpg"
-  },
-  {
-   "en": "The Dragon King sighed.",
-   "zh": "龙王叹了口气。",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "sighed": {
-     "zh": "叹了口气（表无奈）",
-     "pos": "v.",
-     "ipa": "/saɪd/"
-    }
-   },
-   "explanation": "**重点单词**：sighed：叹气。\n**短语**：sigh = 叹气。\n**语法**：这是一句很短的话，但一个“叹气”就把龙王无奈的心情写出来了。sighed 是 sigh 的“已经做过”的样子。\n**文化背景**：龙王拗不过妻子，又怕悟空，只好叹口气，答应让他去看看那根铁棒。\n**整句意思**：龙王叹了口气。",
-   "shot": "shots/ep006/049.jpg"
-  },
-  {
-   "en": "\"Wukong, we might have something heavy enough for you.\"",
-   "zh": "“悟空，我有件宝贝，对你来说肯定够重了。”",
-   "words": {
-    "wukong": {
-     "zh": "悟空（被呼唤的人）",
-     "pos": "n."
-    },
-    "we": {
-     "zh": "我们（龙王这边）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "might": {
-     "zh": "也许、可能（表推测）",
-     "pos": "v.",
-     "ipa": "/maɪt/"
-    },
-    "have": {
-     "zh": "有、藏着（或许存着一件）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "something": {
-     "zh": "某样东西、一件东西",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmθɪŋ/"
-    },
-    "heavy": {
-     "zh": "重的、够沉的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "enough": {
-     "zh": "足够地（heavy enough 够重）",
-     "pos": "adv.",
-     "ipa": "/ɪˈnʌf/"
-    },
-    "for": {
-     "zh": "给、对（enough for you 对你够）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：might：可能；something：某样东西；heavy enough：够重。\n**短语**：might have = 可能有；heavy enough for you = 对你来说够重。\n**语法**：might 表示“可能”，语气不肯定，说明龙王还抱着一丝希望悟空拿不动。\n**文化背景**：龙王故意说得不确定，心想那铁棒谁都拿不动，悟空试一下就会死心了。\n**整句意思**：“悟空，我们也许有件对你来说够重的东西。”",
-   "shot": "shots/ep006/050.jpg"
-  },
-  {
-   "en": "\"Bring it here,\" said Wukong.",
-   "zh": "“拿来吧！”悟空说。",
-   "words": {
-    "bring": {
-     "zh": "拿来、取来（bring it here）",
-     "pos": "v.",
-     "ipa": "/brɪŋ/"
-    },
-    "it": {
-     "zh": "它（指那件重兵器）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "here": {
-     "zh": "到这里、拿过来",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    },
-    "said": {
-     "zh": "说道（悟空催促）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：bring：拿来；here：这里。\n**短语**：bring it here = 把它拿到这里来。\n**语法**：Bring 开头是命令的话。here 表示方向“到这里”。it 指的是龙王说的那件重兵器。\n**文化背景**：悟空一听有重兵器，立刻叫人拿来，在龙宫里一点不客气。\n**整句意思**：“把它拿来。”悟空说。",
-   "shot": "shots/ep006/051.jpg"
-  },
-  {
-   "en": "\"We can't,\" said the Dragon King. \"It's too heavy for anyone to lift.",
-   "zh": "“我们拿不动。”龙王说，",
-   "words": {
-    "we": {
-     "zh": "我们（龙王这边）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "can't": {
-     "zh": "不能、拿不动（cannot 的缩写）",
-     "pos": "v.",
-     "ipa": "/kænt/"
-    },
-    "said": {
-     "zh": "说道（龙王为难）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "it's": {
-     "zh": "它是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "too": {
-     "zh": "太、过于（too heavy 太重）",
-     "pos": "adv.",
-     "ipa": "/tuː/"
-    },
-    "heavy": {
-     "zh": "重的、沉得搬不动的",
-     "pos": "adj.",
-     "ipa": "/ˈhevi/"
-    },
-    "for": {
-     "zh": "对…来说（for anyone 对任何人）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "anyone": {
-     "zh": "任何人（for anyone to lift）",
-     "pos": "pron.",
-     "ipa": "/ˈeniwʌn/"
-    },
-    "to": {
-     "zh": "去（不定式符号）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "lift": {
-     "zh": "举起、抬起",
-     "pos": "v.",
-     "ipa": "/lɪft/"
-    }
-   },
-   "explanation": "**重点单词**：anyone：任何人；lift：举起、抬。\n**短语**：too ... to ... = 太……而不能……；too heavy to lift = 重得抬不起来。\n**语法**：too heavy for anyone to lift 表示“重得任何人都抬不起来”，too ... to 表示“太……以致不能”。\n**文化背景**：金箍棒重一万三千五百斤，龙宫里谁也拿不动，所以龙王说拿不来。\n**整句意思**：“我们拿不动，”龙王说，“它太重了，谁都抬不起来。”",
-   "shot": "shots/ep006/052.jpg"
-  },
-  {
-   "en": "But if you can lift it, we'll let you have it.\"",
-   "zh": "如果你抬得动的话，我们就把它送给你。”",
-   "words": {
-    "but": {
-     "zh": "但是（表条件转折）",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "if": {
-     "zh": "如果（引导条件从句）",
-     "pos": "conj.",
-     "ipa": "/ɪf/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "can": {
-     "zh": "能、可以（表能力）",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "lift": {
-     "zh": "举起、抬得动",
-     "pos": "v.",
-     "ipa": "/lɪft/"
-    },
-    "it": {
-     "zh": "它（指那根铁棒）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "we'll": {
-     "zh": "我们就（we will 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wiːl/"
-    },
-    "let": {
-     "zh": "让、允许（let sb have sth）",
-     "pos": "v.",
-     "ipa": "/let/"
-    },
-    "have": {
-     "zh": "拥有、拿去（let you have it 给你）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    }
-   },
-   "explanation": "**重点单词**：if：如果；lift：举起；let：让。\n**短语**：let you have it = 让你拥有它；we'll = we will，我们会。\n**语法**：if 引出条件（“如果你能抬起来”），we'll 表示“我们就会”。\n**文化背景**：龙王打的好算盘：反正你也拿不动，就说拿得动就送你，做个顺水人情。\n**整句意思**：“但如果你能抬起来，我们就把它送给你。”",
-   "shot": "shots/ep006/053.jpg"
-  },
-  {
-   "en": "\"Show me where it is,\" said Wukong.",
-   "zh": "“带我看看那宝贝在哪儿。”悟空说。",
-   "words": {
-    "show": {
-     "zh": "带…看、指给（show me 带我去看）",
-     "pos": "v.",
-     "ipa": "/ʃoʊ/"
-    },
-    "me": {
-     "zh": "我（悟空自己）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "where": {
-     "zh": "哪里、在哪儿（where it is）",
-     "pos": "adv.",
-     "ipa": "/wer/"
-    },
-    "it": {
-     "zh": "它（指那件宝物）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "is": {
-     "zh": "在、位于（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "said": {
-     "zh": "说道（悟空要求）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（说话人）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：show：给……看、带；where：哪里。\n**短语**：show me where ... is = 带我看看……在哪里。\n**语法**：where it is 整体表示“它在哪里”，放在 show me 后面。\n**文化背景**：悟空巴不得马上看到这件宝贝，好证明自己拿得动。\n**整句意思**：“带我去看看它在哪儿。”悟空说。",
-   "shot": "shots/ep006/054.jpg"
-  },
-  {
-   "en": "The group went to the treasury.",
-   "zh": "大家一起去了宝库。",
-   "words": {
-    "the": {
-     "zh": "那一（the group 一行人）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "group": {
-     "zh": "一行人、一群人",
-     "pos": "n.",
-     "ipa": "/ɡruːp/"
-    },
-    "went": {
-     "zh": "去、走向（go to 前往）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "to": {
-     "zh": "到、往（go to 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "treasury": {
-     "zh": "宝库、藏宝室",
-     "pos": "n.",
-     "ipa": "/ˈtreʒəri/"
-    }
-   },
-   "explanation": "**重点单词**：group：一群人；went：去；treasury：宝库。\n**短语**：go to = 去……；the treasury = 宝库。\n**语法**：went 是 go 的“已经做过”的样子。the group 指悟空和龙王一家人。\n**文化背景**：宝库是龙王存放珍宝的地方，一般人可进不去。\n**整句意思**：大家一起去了宝库。",
-   "shot": "shots/ep006/055.jpg"
-  },
-  {
-   "en": "An enormous iron pillar stood in the center of the room.",
-   "zh": "宝库里立着一根巨大的铁柱。",
-   "words": {
-    "an": {
-     "zh": "一根（an iron pillar）",
-     "pos": "art.",
-     "ipa": "/ən/"
-    },
-    "enormous": {
-     "zh": "巨大的、粗大的",
-     "pos": "adj.",
-     "ipa": "/ɪˈnɔːrməs/"
-    },
-    "iron": {
-     "zh": "铁（iron pillar 铁柱）",
-     "pos": "n.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "pillar": {
-     "zh": "柱子、铁柱",
-     "pos": "n.",
-     "ipa": "/ˈpɪlər/"
-    },
-    "stood": {
-     "zh": "立着、矗立（stand 的过去式）",
-     "pos": "v.",
-     "ipa": "/stʊd/"
-    },
-    "in": {
-     "zh": "在…中（in the center 在中央）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "the": {
-     "zh": "那个（特指宝库中央）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "center": {
-     "zh": "中央、正中",
-     "pos": "n.",
-     "ipa": "/ˈsentər/"
-    },
-    "of": {
-     "zh": "…的（表位置）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "room": {
-     "zh": "房间、宝库",
-     "pos": "n.",
-     "ipa": "/ruːm/"
-    }
-   },
-   "explanation": "**重点单词**：enormous：巨大的；iron：铁；pillar：柱子；center：中心。\n**短语**：iron pillar = 铁柱；in the center of = 在……的中央。\n**语法**：stood 是 stand 的“已经做过”的样子，表示“立着”。\n**文化背景**：这根大铁柱就是金箍棒，原著里说它“二丈多长，斗来粗细”，像一根撑天的柱子。\n**整句意思**：一根巨大的铁柱立在房间中央。",
-   "shot": "shots/ep006/056.jpg"
-  },
-  {
-   "en": "Beams of golden light shone from it.",
-   "zh": "那铁柱闪着金光。",
-   "words": {
-    "beams": {
-     "zh": "光束、道道光线",
-     "pos": "n.",
-     "ipa": "/biːmz/"
-    },
-    "of": {
-     "zh": "…的（表内容）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "golden": {
-     "zh": "金色的、金黄的",
-     "pos": "adj.",
-     "ipa": "/ˈɡoʊldən/"
-    },
-    "light": {
-     "zh": "光、光芒（铁柱射出的道道金光）",
-     "pos": "n.",
-     "ipa": "/laɪt/"
-    },
-    "shone": {
-     "zh": "照射、闪耀（shine 的过去式）",
-     "pos": "v.",
-     "ipa": "/ʃoʊn/"
-    },
-    "from": {
-     "zh": "从、自（shine from 从…射出）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "it": {
-     "zh": "它（指那根铁柱）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    }
-   },
-   "explanation": "**重点单词**：beams：光柱、光束；golden：金色的；shone：发光。\n**短语**：beams of golden light = 一道道金光；shine from = 从……发出光。\n**语法**：shone 是 shine 的“已经做过”的样子。from it 表示“从它那里”。\n**文化背景**：宝贝都会发光，金箍棒闪着金光，一看就知道不是普通的铁。\n**整句意思**：一道道金光从它身上射出来。",
-   "shot": "shots/ep006/057.jpg"
-  },
-  {
-   "en": "\"That pillar was used to measure all the oceans and rivers,\" said the Dragon King.",
-   "zh": "“这根铁柱，被称为金箍棒，”",
-   "words": {
-    "that": {
-     "zh": "那根（特指铁柱）",
-     "pos": "adj.",
-     "ipa": "/ðæt/"
-    },
-    "pillar": {
-     "zh": "柱子、铁柱",
-     "pos": "n.",
-     "ipa": "/ˈpɪlər/"
-    },
-    "was": {
-     "zh": "被（构成被动语态）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "used": {
-     "zh": "用来、被用于（be used to do）",
-     "pos": "v.",
-     "ipa": "/juːzd/"
-    },
-    "to": {
-     "zh": "去（不定式符号，表用途）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "measure": {
-     "zh": "测量、丈量",
-     "pos": "v.",
-     "ipa": "/ˈmeʒər/"
-    },
-    "all": {
-     "zh": "所有的（all the oceans）",
-     "pos": "adj.",
-     "ipa": "/ɔːl/"
-    },
-    "the": {
-     "zh": "那些（特指海洋江河）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "oceans": {
-     "zh": "海洋（复数）",
-     "pos": "n.",
-     "ipa": "/ˈoʊʃənz/"
-    },
-    "and": {
-     "zh": "和（连接海洋与河流）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "rivers": {
-     "zh": "河流、江河（复数）",
-     "pos": "n.",
-     "ipa": "/ˈrɪvərz/"
-    },
-    "said": {
-     "zh": "说道（龙王介绍）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：used：被用来；measure：测量；oceans：海洋；rivers：河流。\n**短语**：be used to = 被用来做……；all the oceans and rivers = 所有的海洋河流。\n**语法**：was used to measure 表示“过去被用来测量”，说明这根柱子以前的用途。\n**文化背景**：金箍棒原本是“定海神针铁”，传说是大禹治水时用来测量江海深浅的宝物。\n**整句意思**：“那根柱子以前被用来测量所有的海洋和河流。”龙王说。",
-   "shot": "shots/ep006/058.jpg"
-  },
-  {
-   "en": "Wukong went closer and looked up at the large piece of iron.",
-   "zh": "悟空走近了些，抬头看着这根巨大的金箍棒。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（本句主语）",
-     "pos": "n."
-    },
-    "went": {
-     "zh": "走、走近（went closer 走近些）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "closer": {
-     "zh": "更近、靠近些",
-     "pos": "adv.",
-     "ipa": "/ˈkloʊsər/"
-    },
-    "and": {
-     "zh": "然后（连接后续动作）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "looked": {
-     "zh": "看、抬头看（look up）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "up": {
-     "zh": "向上、抬头（look up 抬头看）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "at": {
-     "zh": "朝、向（look at）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "那根（特指铁柱）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "large": {
-     "zh": "巨大的、粗大的",
-     "pos": "adj.",
-     "ipa": "/lɑːrdʒ/"
-    },
-    "piece": {
-     "zh": "一块、一根（a piece of iron）",
-     "pos": "n.",
-     "ipa": "/piːs/"
-    },
-    "of": {
-     "zh": "…的（a piece of 固定搭配）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "iron": {
-     "zh": "铁（a piece of iron 一根铁）",
-     "pos": "n.",
-     "ipa": "/ˈaɪərn/"
-    }
-   },
-   "explanation": "**重点单词**：closer：更近；looked up：抬头看；piece：块、根。\n**短语**：go closer = 走近一些；look up at = 抬头看……；a piece of iron = 一根铁。\n**语法**：and 连了“走近”和“抬头看”两个动作。a piece of iron 表示“一根铁柱”。\n**文化背景**：金箍棒有两丈多长，悟空个子矮，所以要抬头看。\n**整句意思**：悟空走近了些，抬头看着这根巨大的铁柱。",
-   "shot": "shots/ep006/059.jpg"
-  },
-  {
-   "en": "The Dragon King folded his arms. \"If you can pick it up, you can have it.\"",
-   "zh": "龙王双臂交叉。",
-   "words": {
-    "the": {
-     "zh": "那位（特指龙王）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "dragon": {
-     "zh": "龙（Dragon King 龙王）",
-     "pos": "n.",
-     "ipa": "/ˈdræɡən/"
-    },
-    "king": {
-     "zh": "王（龙王）",
-     "pos": "n.",
-     "ipa": "/kɪŋ/"
-    },
-    "folded": {
-     "zh": "交叉、抱起（fold one's arms 抱臂）",
-     "pos": "v.",
-     "ipa": "/ˈfoʊldɪd/"
-    },
-    "his": {
-     "zh": "他的（指龙王的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "arms": {
-     "zh": "双臂（复数）",
-     "pos": "n.",
-     "ipa": "/ɑːrmz/"
-    },
-    "if": {
-     "zh": "如果（引导条件从句）",
-     "pos": "conj.",
-     "ipa": "/ɪf/"
-    },
-    "you": {
-     "zh": "你（指悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "can": {
-     "zh": "能、可以（表能力）",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "pick": {
-     "zh": "拿起、举起（pick it up 把它举起）",
-     "pos": "v.",
-     "ipa": "/pɪk/"
-    },
-    "it": {
-     "zh": "它（指那根铁柱）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "up": {
-     "zh": "起（pick up 固定搭配）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "have": {
-     "zh": "归你、拿去（you can have it）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    }
-   },
-   "explanation": "**重点单词**：folded：交叉；arms：手臂；pick up：拿起来。\n**短语**：fold one's arms = 抱起手臂；pick up = 拿起；you can have it = 你可以拿走。\n**语法**：if 引出条件（“如果你能拿起来”），后面说结果（“它就是你的”）。\n**文化背景**：龙王抱着手臂等着看笑话，他坚信悟空绝对拿不动这根一万三千五百斤的神铁。\n**整句意思**：龙王抱起手臂。“如果你能把它拿起来，它就是你的了。”",
-   "shot": "shots/ep006/060.jpg"
-  }
- ]
+  ]
 }

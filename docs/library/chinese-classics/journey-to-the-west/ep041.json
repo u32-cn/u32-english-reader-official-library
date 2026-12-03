@@ -1,3274 +1,3277 @@
 {
- "title": "第四十一章 交易",
- "sentences": [
-  {
-   "en": "Wukong was angry at the guard at the southern gate of Heaven.",
-   "zh": "听了门将的话，悟空非常生气。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（生气的一方）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "was": {
-     "zh": "感到（was angry 处于怒中）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "angry": {
-     "zh": "生气的、恼火的（气坏了）",
-     "pos": "adj.",
-     "ipa": "/ˈæŋɡri/"
-    },
-    "at": {
-     "zh": "对、冲着（生某人的气）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "（定冠词，指守门那位）",
-     "pos": "art."
-    },
-    "guard": {
-     "zh": "门将（惹他生气的人）",
-     "pos": "n.",
-     "ipa": "/ɡɑːrd/"
-    },
-    "southern": {
-     "zh": "南方的（南天门的）",
-     "pos": "adj.",
-     "ipa": "/ˈsʌðərn/"
-    },
-    "gate": {
-     "zh": "门（天庭的南门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "of": {
-     "zh": "……的（属于天庭的）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "heaven": {
-     "zh": "天庭（神仙的天界）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    }
-   },
-   "explanation": "**重点单词**：angry = 生气的；guard = 门将；southern = 南边的。\n**短语**：be angry at = 对……生气；the southern gate of Heaven = 南天门。\n**语法**：这句话讲的是过去的事，所以用 was angry。\n**文化背景**：南天门是天庭的正门，悟空请门将帮忙\"装天\"，门将不答应，悟空火了。\n**整句意思**：听了南天门门将的话，悟空非常生气。",
-   "shot": "shots/ep041/001.jpg"
-  },
-  {
-   "en": "\"Why can't you close the gate and dim the stars?\"",
-   "zh": "“你为什么不能关上天门，熄灭星辰？”",
-   "words": {
-    "why": {
-     "zh": "为什么（质问原因）",
-     "pos": "adv.",
-     "ipa": "/waɪ/"
-    },
-    "can't": {
-     "zh": "不能（cannot 的缩写，为何不肯）",
-     "pos": "v.",
-     "ipa": "/kænt/"
-    },
-    "you": {
-     "zh": "你（被质问的门将）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "close": {
-     "zh": "关上（把天门合拢）",
-     "pos": "v.",
-     "ipa": "/kloʊz/"
-    },
-    "the": {
-     "zh": "（定冠词，指那扇天门）",
-     "pos": "art."
-    },
-    "gate": {
-     "zh": "大门（南天门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "and": {
-     "zh": "并且（连接两个动作）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "dim": {
-     "zh": "使变暗（熄灭星光）",
-     "pos": "v.",
-     "ipa": "/dɪm/"
-    },
-    "stars": {
-     "zh": "星辰（天上的群星）",
-     "pos": "n.",
-     "ipa": "/stɑːrz/"
-    }
-   },
-   "explanation": "**重点单词**：close = 关上；gate = 门；dim = 弄暗；stars = 星星。\n**短语**：close the gate = 关门；dim the stars = 把星星弄暗。\n**语法**：Why can't you 是问句，问对方\"为什么不能\"，带有责怪的口气。\n**文化背景**：悟空要制造\"天被吸进葫芦\"的假象，必须让天门关上、星星熄灭。\n**整句意思**：悟空问：\"你为什么不能关上天门，把星星弄暗？\"",
-   "shot": "shots/ep041/002.jpg"
-  },
-  {
-   "en": "The guard looked nervous.",
-   "zh": "门将有点儿紧张。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指那门将）",
-     "pos": "art."
-    },
-    "guard": {
-     "zh": "门将（被逼问的人）",
-     "pos": "n.",
-     "ipa": "/ɡɑːrd/"
-    },
-    "looked": {
-     "zh": "显得（look nervous 看上去紧张）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "nervous": {
-     "zh": "紧张的、忐忑的（心里发慌）",
-     "pos": "adj.",
-     "ipa": "/ˈnɜːrvəs/"
-    }
-   },
-   "explanation": "**重点单词**：guard = 门将；nervous = 紧张的；looked = 看起来。\n**短语**：这句没有特别短语。\n**语法**：looked 加上 nervous，表示\"看起来很紧张\"，说的是他的样子。\n**文化背景**：悟空大闹天宫时谁都不怕，门将一看到他发火，心里直打鼓。\n**整句意思**：门将看起来有点紧张。",
-   "shot": "shots/ep041/003.jpg"
-  },
-  {
-   "en": "\"I can do that only if I have permission from the Jade Emperor.\"",
-   "zh": "“只有得到玉帝的同意，我才能那么做。”",
-   "words": {
-    "i": {
-     "zh": "我（守门的小神）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "can": {
-     "zh": "能（有那个本事）",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "do": {
-     "zh": "做（办那件事）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "that": {
-     "zh": "那个（指关天门熄星）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "only": {
-     "zh": "只、仅仅（only if 只有……才）",
-     "pos": "adv.",
-     "ipa": "/ˈoʊnli/"
-    },
-    "if": {
-     "zh": "如果、只有（表条件）",
-     "pos": "conj.",
-     "ipa": "/ɪf/"
-    },
-    "have": {
-     "zh": "有、得到（获得许可）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "permission": {
-     "zh": "准许、许可（上级的批准）",
-     "pos": "n.",
-     "ipa": "/pərˈmɪʃn/"
-    },
-    "from": {
-     "zh": "从、由（来自玉帝的）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "the": {
-     "zh": "（定冠词，指那位玉帝）",
-     "pos": "art."
-    },
-    "jade": {
-     "zh": "玉的（Jade Emperor 玉帝）",
-     "pos": "adj.",
-     "ipa": "/dʒeɪd/"
-    },
-    "emperor": {
-     "zh": "皇帝（天庭之主玉帝）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    }
-   },
-   "explanation": "**重点单词**：permission = 许可、同意；Jade Emperor = 玉皇大帝；only = 只是、只有。\n**短语**：only if = 只有在……的条件下。\n**语法**：only if 说明\"必须要有一个条件\"——得到玉帝同意才能做。\n**文化背景**：玉帝是天庭的皇帝，管着所有神仙，关天门这种大事得他点头。\n**整句意思**：门将说：\"只有得到玉帝的同意，我才能那么做。\"",
-   "shot": "shots/ep041/004.jpg"
-  },
-  {
-   "en": "\"I'm trying to save the Tang Monk!\" cried Wukong.",
-   "zh": "“我是要救唐僧！”悟空叫道，",
-   "words": {
-    "i'm": {
-     "zh": "我（I am 的缩写，我正在）",
-     "pos": "pron."
-    },
-    "trying": {
-     "zh": "努力、设法（try 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈtraɪɪŋ/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 save）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "save": {
-     "zh": "救、救出（把师父救出来）",
-     "pos": "v.",
-     "ipa": "/seɪv/"
-    },
-    "the": {
-     "zh": "（定冠词，指唐僧）",
-     "pos": "art."
-    },
-    "tang": {
-     "zh": "唐朝的（Tang Monk 唐僧）",
-     "pos": "adj."
-    },
-    "monk": {
-     "zh": "和尚（要被救的师父）",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "cried": {
-     "zh": "叫道（cry 的过去式，急着解释）",
-     "pos": "v.",
-     "ipa": "/kraɪd/"
-    },
-    "wukong": {
-     "zh": "悟空（着急的一方）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    }
-   },
-   "explanation": "**重点单词**：save = 救；cried 是 cry 的过去式，\"叫道\"。\n**短语**：try to = 试着做某事。\n**语法**：am trying 表示\"正在努力\"，说明悟空正在为救师父想办法。\n**文化背景**：唐僧被金角大王抓走了，悟空要去救师父，所以才来天庭求助。\n**整句意思**：悟空叫道：\"我是要救唐僧！\"",
-   "shot": "shots/ep041/005.jpg"
-  },
-  {
-   "en": "\"A demon is planning to eat him.\"",
-   "zh": "“有个妖怪要吃了他。”",
-   "words": {
-    "a": {
-     "zh": "一个（不定冠词，某妖怪）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（要吃师父的那个）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "is": {
-     "zh": "正在（构成现在进行时）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "planning": {
-     "zh": "打算、谋划（plan 的现在分词）",
-     "pos": "v.",
-     "ipa": "/ˈplænɪŋ/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 eat）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "eat": {
-     "zh": "吃掉（把唐僧当菜）",
-     "pos": "v.",
-     "ipa": "/iːt/"
-    },
-    "him": {
-     "zh": "他（指唐僧）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：demon = 妖怪；planning = 计划；eat = 吃。\n**短语**：plan to = 打算做某事。\n**语法**：is planning 表示\"正在打算\"，妖怪还没有吃，正准备动手。\n**文化背景**：传说吃了唐僧肉能长生不老，所以妖怪抓了唐僧就想吃掉他。\n**整句意思**：悟空说：\"有个妖怪打算吃掉他。\"",
-   "shot": "shots/ep041/006.jpg"
-  },
-  {
-   "en": "\"I'm sorry,\" said the guard. \"But I can't help you.\"",
-   "zh": "“我很抱歉。”门将说，“我帮不了你。”",
-   "words": {
-    "i'm": {
-     "zh": "我（I am 的缩写，我很抱歉）",
-     "pos": "pron."
-    },
-    "sorry": {
-     "zh": "抱歉的、遗憾的（无能为力）",
-     "pos": "adj.",
-     "ipa": "/ˈsɑːri/"
-    },
-    "said": {
-     "zh": "说（门将推辞）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那门将）",
-     "pos": "art."
-    },
-    "guard": {
-     "zh": "门将（不能通融者）",
-     "pos": "n.",
-     "ipa": "/ɡɑːrd/"
-    },
-    "but": {
-     "zh": "但是（转折，话锋一转）",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "i": {
-     "zh": "我（道歉的门将）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "can't": {
-     "zh": "不能（cannot 的缩写，帮不上）",
-     "pos": "v.",
-     "ipa": "/kænt/"
-    },
-    "help": {
-     "zh": "帮助、帮忙（没法通融）",
-     "pos": "v.",
-     "ipa": "/help/"
-    },
-    "you": {
-     "zh": "你（求助的悟空）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：sorry = 抱歉；guard = 门将；help = 帮助。\n**短语**：I'm sorry = 对不起。\n**语法**：But 表示转折——很抱歉，\"但是\"帮不了你。\n**文化背景**：天庭规矩很严，门将自己不敢做主，只好拒绝悟空。\n**整句意思**：门将说：\"对不起，我帮不了你。\"",
-   "shot": "shots/ep041/007.jpg"
-  },
-  {
-   "en": "Wukong's eyes became dark and angry.",
-   "zh": "悟空的眼里充满了怒火。",
-   "words": {
-    "wukong's": {
-     "zh": "悟空的（所有格，指他的双眼）",
-     "pos": "n."
-    },
-    "eyes": {
-     "zh": "眼睛、双眼（目光如炬）",
-     "pos": "n.",
-     "ipa": "/aɪz/"
-    },
-    "became": {
-     "zh": "变得（become 的过去式）",
-     "pos": "v.",
-     "ipa": "/bɪˈkeɪm/"
-    },
-    "dark": {
-     "zh": "阴沉、发暗（眼里透着杀气）",
-     "pos": "adj.",
-     "ipa": "/dɑːrk/"
-    },
-    "and": {
-     "zh": "并且（连接两个特征）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "angry": {
-     "zh": "愤怒的（火气上来了）",
-     "pos": "adj.",
-     "ipa": "/ˈæŋɡri/"
-    }
-   },
-   "explanation": "**重点单词**：eyes = 眼睛；became 是 become 的过去式，\"变得\"；angry = 生气的。\n**短语**：这句没有特别短语。\n**语法**：became 表示\"变成了\"，说明悟空的眼神从平常变成了愤怒。\n**文化背景**：悟空脾气火爆，当年大闹天宫就是被人惹火了。\n**整句意思**：悟空的眼睛变得阴沉，充满怒火。",
-   "shot": "shots/ep041/008.jpg"
-  },
-  {
-   "en": "He pulled the iron bar out of his ear.",
-   "zh": "他从耳朵里抽出了金箍棒。",
-   "words": {
-    "he": {
-     "zh": "他（动怒的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "pulled": {
-     "zh": "抽出、拉出（pull 的过去式）",
-     "pos": "v.",
-     "ipa": "/pʊld/"
-    },
-    "the": {
-     "zh": "（定冠词，指那根铁棒）",
-     "pos": "art."
-    },
-    "iron": {
-     "zh": "铁的（iron bar 铁棒）",
-     "pos": "adj.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "bar": {
-     "zh": "棒、棍（金箍棒）",
-     "pos": "n.",
-     "ipa": "/bɑːr/"
-    },
-    "out": {
-     "zh": "出来（pull out 取出来）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "从……里（从耳朵里）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "his": {
-     "zh": "他的（悟空自己的耳朵）",
-     "pos": "pron."
-    },
-    "ear": {
-     "zh": "耳朵（藏棒的所在）",
-     "pos": "n.",
-     "ipa": "/ɪr/"
-    }
-   },
-   "explanation": "**重点单词**：pulled = 拉、抽；iron = 铁的；bar = 棒；ear = 耳朵。\n**短语**：pull ... out of ... = 从……里抽出……。\n**语法**：这句话讲过去的事，所以用 pulled。\n**文化背景**：金箍棒平时缩成绣花针大小，藏在悟空的耳朵里，用的时候才拿出来。\n**整句意思**：他从耳朵里抽出了金箍棒。",
-   "shot": "shots/ep041/009.jpg"
-  },
-  {
-   "en": "A messenger ran into the Cloud Palace and bowed.",
-   "zh": "一个信使跑进了凌霄宝殿。",
-   "words": {
-    "a": {
-     "zh": "一个（不定冠词，某信使）",
-     "pos": "art."
-    },
-    "messenger": {
-     "zh": "信使、传令兵（飞奔报信者）",
-     "pos": "n.",
-     "ipa": "/ˈmesɪndʒər/"
-    },
-    "ran": {
-     "zh": "跑（run 的过去式，急奔）",
-     "pos": "v.",
-     "ipa": "/ræn/"
-    },
-    "into": {
-     "zh": "进入（跑进殿内）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "the": {
-     "zh": "（定冠词，指那座宝殿）",
-     "pos": "art."
-    },
-    "cloud": {
-     "zh": "云的（Cloud Palace 凌霄宝殿）",
-     "pos": "n.",
-     "ipa": "/klaʊd/"
-    },
-    "palace": {
-     "zh": "宫殿（玉帝的宝殿）",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
-    },
-    "and": {
-     "zh": "然后（接着行礼）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "bowed": {
-     "zh": "行了礼（bow 的过去式，鞠躬）",
-     "pos": "v.",
-     "ipa": "/baʊd/"
-    }
-   },
-   "explanation": "**重点单词**：messenger = 信使；ran 是 run 的过去式，\"跑\"；bowed = 鞠躬。\n**短语**：run into = 跑进……。\n**语法**：and 连接先后两个动作：先跑进去，再鞠躬。\n**文化背景**：凌霄宝殿是玉皇大帝办公的大殿，就像天庭的皇宫。\n**整句意思**：一个信使跑进凌霄宝殿，鞠了一躬。",
-   "shot": "shots/ep041/010.jpg"
-  },
-  {
-   "en": "\"Sun Wukong is at the southern gate of Heaven, Your Majesty.",
-   "zh": "他行礼，说道：“陛下，孙悟空现在在南天门。",
-   "words": {
-    "sun": {
-     "zh": "孙（姓氏，孙悟空）",
-     "pos": "n.",
-     "ipa": "/sʌn/"
-    },
-    "wukong": {
-     "zh": "悟空（堵在天门的那位）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "is": {
-     "zh": "在（is at 位于某处）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "at": {
-     "zh": "在（在门口那儿）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "（定冠词，指那道天门）",
-     "pos": "art."
-    },
-    "southern": {
-     "zh": "南方的（南天门的）",
-     "pos": "adj.",
-     "ipa": "/ˈsʌðərn/"
-    },
-    "gate": {
-     "zh": "门（天门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "of": {
-     "zh": "……的（天庭的门）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "heaven": {
-     "zh": "天庭（天界）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "your": {
-     "zh": "您的（对皇帝的敬称部分）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "majesty": {
-     "zh": "陛下（对帝王的尊称）",
-     "pos": "n.",
-     "ipa": "/ˈmædʒəsti/"
-    }
-   },
-   "explanation": "**重点单词**：Majesty = 陛下；southern = 南边的；gate = 门。\n**短语**：Your Majesty = 陛下（对皇帝的尊称）；the southern gate of Heaven = 南天门。\n**语法**：is at 表示\"现在在\"某地，说明悟空此刻就在南天门。\n**文化背景**：信使是专门传话的人，他赶紧把悟空大闹南天门的事报告给玉帝。\n**整句意思**：信使说：\"陛下，孙悟空现在在南天门。\"",
-   "shot": "shots/ep041/011.jpg"
-  },
-  {
-   "en": "He's going to destroy Heaven if we don't do what he says.\"",
-   "zh": "如果我们不按他说的做，他就要毁了天庭。”",
-   "words": {
-    "he's": {
-     "zh": "他正（he is 的缩写）",
-     "pos": "pron."
-    },
-    "going": {
-     "zh": "将要（be going to 打算）",
-     "pos": "v.",
-     "ipa": "/ˈɡoʊɪŋ/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 destroy）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "destroy": {
-     "zh": "毁掉、摧毁（把天庭砸烂）",
-     "pos": "v.",
-     "ipa": "/dɪˈstrɔɪ/"
-    },
-    "heaven": {
-     "zh": "天庭（要被毁的地方）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "if": {
-     "zh": "如果（表条件）",
-     "pos": "conj.",
-     "ipa": "/ɪf/"
-    },
-    "we": {
-     "zh": "我们（天庭一方）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "don't": {
-     "zh": "不（do not 的缩写，表否定）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "do": {
-     "zh": "做、照办（按他说的行事）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "what": {
-     "zh": "（what he says 他说的那些事）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "he": {
-     "zh": "他（指孙悟空本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "says": {
-     "zh": "说（say 的第三人称单数）",
-     "pos": "v.",
-     "ipa": "/sez/"
-    }
-   },
-   "explanation": "**重点单词**：destroy = 毁灭；Heaven = 天庭；says = 说。\n**短语**：be going to = 将要；do what he says = 按他说的做。\n**语法**：if 表示\"如果\"——如果我们不照办，他就要毁掉天庭。\n**文化背景**：悟空大闹天宫时把天庭搅得鸡犬不宁，神仙们至今还记得，所以很害怕。\n**整句意思**：信使说：\"如果我们不按他说的做，他就要毁掉天庭。\"",
-   "shot": "shots/ep041/012.jpg"
-  },
-  {
-   "en": "The Jade Emperor slammed his fist down.",
-   "zh": "玉帝生气地用力砸了一拳。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指玉帝）",
-     "pos": "art."
-    },
-    "jade": {
-     "zh": "玉的（Jade Emperor 玉帝）",
-     "pos": "adj.",
-     "ipa": "/dʒeɪd/"
-    },
-    "emperor": {
-     "zh": "皇帝（天庭之主）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    },
-    "slammed": {
-     "zh": "猛砸（slam 的过去式，重重拍下）",
-     "pos": "v.",
-     "ipa": "/slæmd/"
-    },
-    "his": {
-     "zh": "他的（玉帝自己的拳头）",
-     "pos": "pron."
-    },
-    "fist": {
-     "zh": "拳头（气得握紧的）",
-     "pos": "n.",
-     "ipa": "/fɪst/"
-    },
-    "down": {
-     "zh": "向下（往案上砸下去）",
-     "pos": "adv.",
-     "ipa": "/daʊn/"
-    }
-   },
-   "explanation": "**重点单词**：Emperor = 皇帝；slammed = 猛地砸下；fist = 拳头。\n**短语**：slam one's fist down = 用力拍桌子、砸拳头。\n**语法**：这句话讲过去的事，slammed 用了过去式。\n**文化背景**：玉皇大帝是天庭最高的统治者，一听又是孙悟空来捣乱，气得拍桌子。\n**整句意思**：玉帝生气地猛捶了一下拳头。",
-   "shot": "shots/ep041/013.jpg"
-  },
-  {
-   "en": "\"That rotten monkey! What does he want?\"",
-   "zh": "“那可恶的猴子！他到底要干什么？”",
-   "words": {
-    "that": {
-     "zh": "那个（表厌恶的指代）",
-     "pos": "art.",
-     "ipa": "/ðæt/"
-    },
-    "rotten": {
-     "zh": "可恶的、讨厌的（骂人的话）",
-     "pos": "adj.",
-     "ipa": "/ˈrɑːtn/"
-    },
-    "monkey": {
-     "zh": "猴子（指孙悟空）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "what": {
-     "zh": "什么（问他到底要什么）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "does": {
-     "zh": "（助动词，构成疑问句）",
-     "pos": "v.",
-     "ipa": "/dʌz/"
-    },
-    "he": {
-     "zh": "他（那猴子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "want": {
-     "zh": "想要、要求（到底想干什么）",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    }
-   },
-   "explanation": "**重点单词**：rotten = 可恶的、讨厌的；monkey = 猴子；want = 想要。\n**短语**：这句没有特别短语。\n**语法**：What does he want 是问句，问\"他想要什么\"。\n**文化背景**：玉帝被悟空大闹天宫的事气怕了，一提起他就叫\"那可恶的猴子\"。\n**整句意思**：玉帝说：\"那可恶的猴子！他到底想干什么？\"",
-   "shot": "shots/ep041/014.jpg"
-  },
-  {
-   "en": "\"He wants us to close the gate and dim the stars,\" said the messenger.",
-   "zh": "“他想让我们关上天门，熄灭星辰。”信使说。",
-   "words": {
-    "he": {
-     "zh": "他（孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "wants": {
-     "zh": "要求（想要我们照办）",
-     "pos": "v.",
-     "ipa": "/wɑːnts/"
-    },
-    "us": {
-     "zh": "我们（天庭这边）",
-     "pos": "pron.",
-     "ipa": "/ʌs/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 close）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "close": {
-     "zh": "关上（合拢天门）",
-     "pos": "v.",
-     "ipa": "/kloʊz/"
-    },
-    "the": {
-     "zh": "（定冠词，指南天门）",
-     "pos": "art."
-    },
-    "gate": {
-     "zh": "大门（那道天门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "and": {
-     "zh": "并且（一并熄星）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "dim": {
-     "zh": "使昏暗（把星光弄暗）",
-     "pos": "v.",
-     "ipa": "/dɪm/"
-    },
-    "stars": {
-     "zh": "星斗（满天的星）",
-     "pos": "n.",
-     "ipa": "/stɑːrz/"
-    },
-    "said": {
-     "zh": "说（信使回禀）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "messenger": {
-     "zh": "信使（传话的人）",
-     "pos": "n.",
-     "ipa": "/ˈmesɪndʒər/"
-    }
-   },
-   "explanation": "**重点单词**：wants = 想要；close = 关上；dim = 弄暗；stars = 星星。\n**短语**：want ... to ... = 想让……做……；close the gate = 关门。\n**语法**：want us to close 表示\"想让我们去关\"，说的是别人要做的事。\n**文化背景**：悟空要\"装天\"骗妖怪，必须让天庭配合，把天门关上、星星熄灭。\n**整句意思**：信使说：\"他想让我们关上天门，把星星弄暗。\"",
-   "shot": "shots/ep041/015.jpg"
-  },
-  {
-   "en": "\"Why?\" asked the emperor.",
-   "zh": "“为什么？”玉帝问。",
-   "words": {
-    "why": {
-     "zh": "为什么（追问缘由）",
-     "pos": "adv.",
-     "ipa": "/waɪ/"
-    },
-    "asked": {
-     "zh": "问（ask 的过去式）",
-     "pos": "v.",
-     "ipa": "/æskt/"
-    },
-    "the": {
-     "zh": "（定冠词，指玉帝）",
-     "pos": "art."
-    },
-    "emperor": {
-     "zh": "皇帝（发问的玉帝）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    }
-   },
-   "explanation": "**重点单词**：why = 为什么；asked = 问；emperor = 皇帝。\n**短语**：这句没有特别短语。\n**语法**：Why 是简短的问句，只问一个\"为什么\"；asked 是 ask 的过去式。\n**文化背景**：玉帝不明白悟空为什么要做这种奇怪的事，他从来没听说过葫芦能装天。\n**整句意思**：玉帝问信使：\"为什么要关天门、弄暗星星？\"",
-   "shot": "shots/ep041/016.jpg"
-  },
-  {
-   "en": "\"He wants to pretend Heaven got sucked into a gourd,\" said the messenger.",
-   "zh": "“他想要制造出整个天庭被吸进净瓶里的假象。”信使说。",
-   "words": {
-    "he": {
-     "zh": "他（那猴子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "wants": {
-     "zh": "想要（打算造假象）",
-     "pos": "v.",
-     "ipa": "/wɑːnts/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 pretend）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "pretend": {
-     "zh": "假装、装作（制造假象）",
-     "pos": "v.",
-     "ipa": "/prɪˈtend/"
-    },
-    "heaven": {
-     "zh": "天庭（被装进瓶的假象）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "got": {
-     "zh": "被（get sucked 被吸走）",
-     "pos": "v.",
-     "ipa": "/ɡɑːt/"
-    },
-    "sucked": {
-     "zh": "吸（suck 的过去分词，卷入）",
-     "pos": "v.",
-     "ipa": "/sʌkt/"
-    },
-    "into": {
-     "zh": "进入（吸到瓶子里）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，某净瓶）",
-     "pos": "art."
-    },
-    "gourd": {
-     "zh": "净瓶（骗人的法宝）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "said": {
-     "zh": "说（信使转述）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那位信使）",
-     "pos": "art."
-    },
-    "messenger": {
-     "zh": "信使（回话的人）",
-     "pos": "n.",
-     "ipa": "/ˈmesɪndʒər/"
-    }
-   },
-   "explanation": "**重点单词**：pretend = 假装；sucked = 吸；gourd = 葫芦、净瓶。\n**短语**：pretend that = 假装……；get sucked into = 被吸进……。\n**语法**：want to 表示\"想要做\"，got sucked 是\"被吸\"，不过只是悟空要装的假象。\n**文化背景**：悟空要把真葫芦从小妖手里骗过来，就得让小妖相信天真的被装进去了。\n**整句意思**：信使说：\"他想假装天庭被吸进了一个葫芦里。\"",
-   "shot": "shots/ep041/017.jpg"
-  },
-  {
-   "en": "The Jade Emperor looked confused. \"Why does he want to do that?\"",
-   "zh": "玉帝看上去很疑惑。“他为什么要那么做？”",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指玉帝）",
-     "pos": "art."
-    },
-    "jade": {
-     "zh": "玉的（Jade Emperor 玉帝）",
-     "pos": "adj.",
-     "ipa": "/dʒeɪd/"
-    },
-    "emperor": {
-     "zh": "皇帝（听得一头雾水）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    },
-    "looked": {
-     "zh": "显得（look confused 一脸困惑）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "confused": {
-     "zh": "困惑的、糊涂的（摸不着头脑）",
-     "pos": "adj.",
-     "ipa": "/kənˈfjuːzd/"
-    },
-    "why": {
-     "zh": "为什么（他想弄清动机）",
-     "pos": "adv.",
-     "ipa": "/waɪ/"
-    },
-    "does": {
-     "zh": "（助动词，构成疑问）",
-     "pos": "v.",
-     "ipa": "/dʌz/"
-    },
-    "he": {
-     "zh": "他（那猴子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "want": {
-     "zh": "想（要做那事）",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 do）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "do": {
-     "zh": "做（干那种事）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "that": {
-     "zh": "那（指造假象一事）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    }
-   },
-   "explanation": "**重点单词**：confused = 困惑的、搞不懂的；looked = 看起来。\n**短语**：look confused = 一脸疑惑。\n**语法**：looked confused 表示\"看起来很疑惑\"；Why does he want 是问句。\n**文化背景**：玉帝是一国之主，听到这么离奇的要求，当然觉得莫名其妙。\n**整句意思**：玉帝一脸疑惑地问：\"他为什么要那么做？\"",
-   "shot": "shots/ep041/018.jpg"
-  },
-  {
-   "en": "\"He didn't say,\" said the messenger.",
-   "zh": "“他没说。”信使说，“他只是说他是为了救唐僧。”",
-   "words": {
-    "he": {
-     "zh": "他（那猴子）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "didn't": {
-     "zh": "没有（did not 的缩写）",
-     "pos": "v.",
-     "ipa": "/ˈdɪdnt/"
-    },
-    "say": {
-     "zh": "说（没讲明原因）",
-     "pos": "v.",
-     "ipa": "/seɪ/"
-    },
-    "said": {
-     "zh": "说（信使据实回答）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那位信使）",
-     "pos": "art."
-    },
-    "messenger": {
-     "zh": "信使（如实回禀者）",
-     "pos": "n.",
-     "ipa": "/ˈmesɪndʒər/"
-    }
-   },
-   "explanation": "**重点单词**：didn't = 没有（do not 的过去式）；said = 说。\n**短语**：这句没有特别短语。\n**语法**：didn't 是过去式的否定，表示\"当时没说\"；didn't say 就是\"没有说\"。\n**文化背景**：信使只负责传话，悟空没说原因，他也答不上来，只能如实报告。\n**整句意思**：信使回答玉帝说：\"他没有说为什么。\"",
-   "shot": "shots/ep041/019.jpg"
-  },
-  {
-   "en": "\"He just said he's trying to save the Tang Monk.\"",
-   "words": {
-    "he": {
-     "zh": "他（孙悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "just": {
-     "zh": "只是、仅仅（只说了一句）",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "said": {
-     "zh": "说（他的原话）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "he's": {
-     "zh": "他正（he is 的缩写）",
-     "pos": "pron."
-    },
-    "trying": {
-     "zh": "设法（try 的现在分词，努力）",
-     "pos": "v.",
-     "ipa": "/ˈtraɪɪŋ/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 save）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "save": {
-     "zh": "救（把师父救出险境）",
-     "pos": "v.",
-     "ipa": "/seɪv/"
-    },
-    "the": {
-     "zh": "（定冠词，指唐僧）",
-     "pos": "art."
-    },
-    "tang": {
-     "zh": "唐朝的（Tang Monk 唐僧）",
-     "pos": "adj."
-    },
-    "monk": {
-     "zh": "和尚（要被救的师父）",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：just = 只是；trying = 努力；save = 救。\n**短语**：try to = 试着做某事。\n**语法**：he's trying 是\"他正在努力\"，放在 said 后面，是悟空说过的内容。\n**文化背景**：悟空做这一切都是为了救师父唐僧，他对师父最忠心。\n**整句意思**：信使说：\"他只说他是为了救唐僧。\"",
-   "shot": "shots/ep041/020.jpg"
-  },
-  {
-   "en": "The Jade Emperor sighed.",
-   "zh": "“你们传我的话，关上天门，熄灭星辰。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指玉帝）",
-     "pos": "art."
-    },
-    "jade": {
-     "zh": "玉的（Jade Emperor 玉帝）",
-     "pos": "adj.",
-     "ipa": "/dʒeɪd/"
-    },
-    "emperor": {
-     "zh": "皇帝（无奈的天庭之主）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    },
-    "sighed": {
-     "zh": "叹了口气（sigh 的过去式）",
-     "pos": "v.",
-     "ipa": "/saɪd/"
-    }
-   },
-   "explanation": "**重点单词**：sighed = 叹气；Emperor = 皇帝。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，sighed 用了过去式；整句很短，只有一个动作。\n**文化背景**：玉帝对悟空又气又无奈，当年大闹天宫都拿他没办法，只好叹口气答应他。\n**整句意思**：玉帝无奈地叹了一口长气。",
-   "shot": "shots/ep041/021.jpg"
-  },
-  {
-   "en": "\"You have my permission to close the gate and dim the stars.",
-   "zh": "“你们传我的话，关上天门，熄灭星辰。",
-   "words": {
-    "you": {
-     "zh": "你们（门将等人）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "have": {
-     "zh": "有、得到（蒙我准许）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "my": {
-     "zh": "我的（玉帝本人的）",
-     "pos": "pron."
-    },
-    "permission": {
-     "zh": "许可、准许（正式批准）",
-     "pos": "n.",
-     "ipa": "/pərˈmɪʃn/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 close）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "close": {
-     "zh": "关上（把天门合上）",
-     "pos": "v.",
-     "ipa": "/kloʊz/"
-    },
-    "the": {
-     "zh": "（定冠词，指南天门）",
-     "pos": "art."
-    },
-    "gate": {
-     "zh": "大门（天庭南门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "and": {
-     "zh": "并且（同时熄星）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "dim": {
-     "zh": "使变暗（让星光黯淡）",
-     "pos": "v.",
-     "ipa": "/dɪm/"
-    },
-    "stars": {
-     "zh": "星辰（天上的群星）",
-     "pos": "n.",
-     "ipa": "/stɑːrz/"
-    }
-   },
-   "explanation": "**重点单词**：permission = 许可；close = 关上；dim = 弄暗。\n**短语**：have one's permission = 得到某人的同意。\n**语法**：You have my permission 表示\"我同意了\"，是正式的许可。\n**文化背景**：玉帝是天庭的皇帝，他点了头，门将才敢关天门。\n**整句意思**：玉帝说：\"我同意你们关上天门，把星星弄暗。\"",
-   "shot": "shots/ep041/022.jpg"
-  },
-  {
-   "en": "I don't want any more trouble from that monkey.\"",
-   "zh": "我不想让那猴子再惹出什么麻烦了。”",
-   "words": {
-    "i": {
-     "zh": "我（玉帝自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "don't": {
-     "zh": "不（do not 的缩写，表否定）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "want": {
-     "zh": "想要（不愿再看到）",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "any": {
-     "zh": "任何（用于否定句）",
-     "pos": "art.",
-     "ipa": "/ˈeni/"
-    },
-    "more": {
-     "zh": "更多的（额外的麻烦）",
-     "pos": "adj.",
-     "ipa": "/mɔːr/"
-    },
-    "trouble": {
-     "zh": "麻烦、祸事（惹是生非）",
-     "pos": "n.",
-     "ipa": "/ˈtrʌbl/"
-    },
-    "from": {
-     "zh": "来自（出自那猴子）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "that": {
-     "zh": "那个（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðæt/"
-    },
-    "monkey": {
-     "zh": "猴子（惹麻烦的那位）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    }
-   },
-   "explanation": "**重点单词**：trouble = 麻烦；monkey = 猴子；more = 更多。\n**短语**：not ... any more = 不再……。\n**语法**：don't ... any more 表示\"不想再有\"，是对以后的希望。\n**文化背景**：玉帝被悟空大闹天宫的事吓怕了，只想让他赶紧走，别再惹事。\n**整句意思**：玉帝说：\"我不想再让那猴子惹出什么麻烦了。\"",
-   "shot": "shots/ep041/023.jpg"
-  },
-  {
-   "en": "The messenger returned to the gate.",
-   "zh": "信使返回了南天门。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指那位信使）",
-     "pos": "art."
-    },
-    "messenger": {
-     "zh": "信使（领命回门）",
-     "pos": "n.",
-     "ipa": "/ˈmesɪndʒər/"
-    },
-    "returned": {
-     "zh": "返回（return 的过去式）",
-     "pos": "v.",
-     "ipa": "/rɪˈtɜːrnd/"
-    },
-    "to": {
-     "zh": "到、回（回到天门处）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "gate": {
-     "zh": "门（南天门）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    }
-   },
-   "explanation": "**重点单词**：messenger = 信使；returned = 返回；gate = 门。\n**短语**：return to = 回到……。\n**语法**：这句话讲过去的事，returned 用了过去式。\n**文化背景**：信使得到玉帝的命令，赶紧回南天门告诉门将。\n**整句意思**：信使回到了南天门。",
-   "shot": "shots/ep041/024.jpg"
-  },
-  {
-   "en": "\"We will close the gate and dim the stars,\" he said.",
-   "zh": "“我们会关上天门，熄灭星辰。”他说。",
-   "words": {
-    "we": {
-     "zh": "我们（守门的一方）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "will": {
-     "zh": "将会、愿意（表承诺）",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "close": {
-     "zh": "关上（按要求合门）",
-     "pos": "v.",
-     "ipa": "/kloʊz/"
-    },
-    "the": {
-     "zh": "（定冠词，指南天门）",
-     "pos": "art."
-    },
-    "gate": {
-     "zh": "大门（天庭门户）",
-     "pos": "n.",
-     "ipa": "/ɡeɪt/"
-    },
-    "and": {
-     "zh": "并且（一并熄星）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "dim": {
-     "zh": "使昏暗（把星光弄暗）",
-     "pos": "v.",
-     "ipa": "/dɪm/"
-    },
-    "stars": {
-     "zh": "星辰（满天星斗）",
-     "pos": "n.",
-     "ipa": "/stɑːrz/"
-    },
-    "he": {
-     "zh": "他（传话的信使）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "said": {
-     "zh": "说（带来消息）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    }
-   },
-   "explanation": "**重点单词**：close = 关上；dim = 弄暗；stars = 星星。\n**短语**：close the gate = 关门；dim the stars = 把星星弄暗。\n**语法**：will 表示\"将会\"，是门将对悟空的承诺。\n**文化背景**：有了玉帝的许可，门将终于可以配合悟空\"装天\"了。\n**整句意思**：他说：\"我们会关上天门，把星星弄暗。\"",
-   "shot": "shots/ep041/025.jpg"
-  },
-  {
-   "en": "\"Good,\" said Wukong. He put the iron bar back in his ear.",
-   "zh": "“太好了。”悟空说。他把金箍棒放回了耳朵里。",
-   "words": {
-    "good": {
-     "zh": "好、很好（表示满意）",
-     "pos": "adj.",
-     "ipa": "/ɡʊd/"
-    },
-    "said": {
-     "zh": "说（悟空应声）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（达成目的者）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "he": {
-     "zh": "他（悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "put": {
-     "zh": "放（put back 放回原处）",
-     "pos": "v.",
-     "ipa": "/pʊt/"
-    },
-    "the": {
-     "zh": "（定冠词，指那根铁棒）",
-     "pos": "art."
-    },
-    "iron": {
-     "zh": "铁的（iron bar 铁棒）",
-     "pos": "adj.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "bar": {
-     "zh": "棒（金箍棒）",
-     "pos": "n.",
-     "ipa": "/bɑːr/"
-    },
-    "back": {
-     "zh": "回（放回耳朵里）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "in": {
-     "zh": "在……里（塞回耳中）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "his": {
-     "zh": "他的（自己的耳朵）",
-     "pos": "pron."
-    },
-    "ear": {
-     "zh": "耳朵（藏棒之处）",
-     "pos": "n.",
-     "ipa": "/ɪr/"
-    }
-   },
-   "explanation": "**重点单词**：good = 好的；put = 放；iron bar = 金箍棒；ear = 耳朵。\n**短语**：put ... back = 把……放回去。\n**语法**：put 的过去式还是 put，表示\"放回去了\"。\n**文化背景**：金箍棒平时缩成绣花针大小，藏在悟空的耳朵里。\n**整句意思**：悟空说：\"太好了。\"然后把金箍棒放回耳朵里。",
-   "shot": "shots/ep041/026.jpg"
-  },
-  {
-   "en": "\"Wait until I say 'Heaven.'\"",
-   "zh": "“等我说‘天庭’，再行动。”",
-   "words": {
-    "wait": {
-     "zh": "等（wait until 等到……）",
-     "pos": "v.",
-     "ipa": "/weɪt/"
-    },
-    "until": {
-     "zh": "直到（到某个时刻为止）",
-     "pos": "conj.",
-     "ipa": "/ənˈtɪl/"
-    },
-    "i": {
-     "zh": "我（喊暗号的人）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "say": {
-     "zh": "说出（喊出暗语）",
-     "pos": "v.",
-     "ipa": "/seɪ/"
-    },
-    "heaven": {
-     "zh": "“天庭”（约定的暗号）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    }
-   },
-   "explanation": "**重点单词**：wait = 等；until = 直到；say = 说；Heaven = 天庭。\n**短语**：wait until = 等到……的时候。\n**语法**：Wait 开头没有主语，是直接的吩咐。\n**文化背景**：悟空要等地上喊一声\"天庭\"，天庭这边再关灯，配合得天衣无缝。\n**整句意思**：悟空说：\"等我说'天庭'的时候再动手。\"",
-   "shot": "shots/ep041/027.jpg"
-  },
-  {
-   "en": "Wukong returned to his body, which was still in disguise as a demon.",
-   "zh": "悟空的灵魂回到了自己的身体里，",
-   "words": {
-    "wukong": {
-     "zh": "悟空（魂魄归体）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "returned": {
-     "zh": "回到（return to 返归肉身）",
-     "pos": "v.",
-     "ipa": "/rɪˈtɜːrnd/"
-    },
-    "to": {
-     "zh": "到（回到自己身体）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "his": {
-     "zh": "他的（自己的身体）",
-     "pos": "pron."
-    },
-    "body": {
-     "zh": "身体、肉身（留在路上）",
-     "pos": "n.",
-     "ipa": "/ˈbɑːdi/"
-    },
-    "which": {
-     "zh": "（引导定语从句，指那肉身）",
-     "pos": "pron.",
-     "ipa": "/wɪtʃ/"
-    },
-    "was": {
-     "zh": "正（was in disguise 正乔装着）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "still": {
-     "zh": "仍然、还（一直保持）",
-     "pos": "adv.",
-     "ipa": "/stɪl/"
-    },
-    "in": {
-     "zh": "处于（in disguise 处于伪装中）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "disguise": {
-     "zh": "伪装、假扮（变了模样）",
-     "pos": "n.",
-     "ipa": "/dɪsˈɡaɪz/"
-    },
-    "as": {
-     "zh": "作为（装扮成小妖）",
-     "pos": "prep.",
-     "ipa": "/æz/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，某小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（伪装的身份）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    }
-   },
-   "explanation": "**重点单词**：returned = 回到；body = 身体；disguise = 伪装；demon = 妖怪。\n**短语**：in disguise as = 伪装成……的样子。\n**语法**：which was still in disguise 是在补充说明\"身体\"——还扮成妖怪的样子。\n**文化背景**：悟空之前元神出窍飞上天，身体留在路上，还是小妖的模样。\n**整句意思**：悟空的灵魂回到了自己的身体里，身体还扮成妖怪的样子。",
-   "shot": "shots/ep041/028.jpg"
-  },
-  {
-   "en": "\"Now I will call to Heaven,\" said the monkey to the demon.",
-   "zh": "“现在我要叫‘天庭’了。”悟空对小妖说，",
-   "words": {
-    "now": {
-     "zh": "现在（时机已到）",
-     "pos": "adv.",
-     "ipa": "/naʊ/"
-    },
-    "i": {
-     "zh": "我（假扮的悟空）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要（马上要做）",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "call": {
-     "zh": "喊（call to 朝某处呼喊）",
-     "pos": "v.",
-     "ipa": "/kɔːl/"
-    },
-    "to": {
-     "zh": "向（朝天上喊）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "heaven": {
-     "zh": "天庭（喊暗号的对象）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "said": {
-     "zh": "说（对身边小妖讲）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指悟空）",
-     "pos": "art."
-    },
-    "monkey": {
-     "zh": "猴子（悟空的代称）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "demon": {
-     "zh": "妖怪（旁听的小妖）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    }
-   },
-   "explanation": "**重点单词**：call = 喊；Heaven = 天庭；demon = 妖怪。\n**短语**：call to = 朝……喊。\n**语法**：will 表示\"将要\"，是悟空接下来要做的事。\n**文化背景**：悟空要当着小妖的面\"装天\"，让他相信假葫芦真能装天。\n**整句意思**：悟空对小妖说：\"现在我要叫'天庭'了。\"",
-   "shot": "shots/ep041/029.jpg"
-  },
-  {
-   "en": "\"The whole place will get sucked into this gourd.\"",
-   "zh": "“整个天庭都会被吸进这个净瓶里的。”",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指整个天界）",
-     "pos": "art."
-    },
-    "whole": {
-     "zh": "整个的、全部的（一点不剩）",
-     "pos": "adj.",
-     "ipa": "/hoʊl/"
-    },
-    "place": {
-     "zh": "地方（整片天庭）",
-     "pos": "n.",
-     "ipa": "/pleɪs/"
-    },
-    "will": {
-     "zh": "将会（表将来结果）",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "get": {
-     "zh": "被（get sucked 被吸进去）",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "sucked": {
-     "zh": "吸（suck 的过去分词，卷入）",
-     "pos": "v.",
-     "ipa": "/sʌkt/"
-    },
-    "into": {
-     "zh": "进入（吸进瓶里）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "this": {
-     "zh": "这个（指手中净瓶）",
-     "pos": "art.",
-     "ipa": "/ðɪs/"
-    },
-    "gourd": {
-     "zh": "净瓶（装作吸天之物）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    }
-   },
-   "explanation": "**重点单词**：whole = 整个的；place = 地方；sucked = 吸；gourd = 葫芦、净瓶。\n**短语**：get sucked into = 被吸进……里。\n**语法**：will 表示\"将会\"，是悟空对接下来要发生的事的预告。\n**文化背景**：悟空在吹牛，说他的假葫芦能把整个天庭吸进去。\n**整句意思**：悟空说：\"整个天庭都会被吸进这个葫芦里。\"",
-   "shot": "shots/ep041/030.jpg"
-  },
-  {
-   "en": "He held up the gourd. \"Heaven!\"",
-   "zh": "他举起了净瓶。“天庭！”天空立刻变暗了。",
-   "words": {
-    "he": {
-     "zh": "他（假扮小妖的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "held": {
-     "zh": "举（hold up 举起示人）",
-     "pos": "v.",
-     "ipa": "/held/"
-    },
-    "up": {
-     "zh": "向上（高举起来）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "the": {
-     "zh": "（定冠词，指那只净瓶）",
-     "pos": "art."
-    },
-    "gourd": {
-     "zh": "净瓶（要施法的法宝）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "heaven": {
-     "zh": "“天庭”（大声喊出的暗号）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    }
-   },
-   "explanation": "**重点单词**：held 是 hold 的过去式，\"举着\"；gourd = 葫芦、净瓶；Heaven = 天庭。\n**短语**：hold up = 举起。\n**语法**：先举起葫芦，再喊一声，两个动作连着发生。\n**文化背景**：这是悟空和小妖约好的暗号，他一喊\"天庭\"，天上的门将就关灯。\n**整句意思**：他举起葫芦，大喊一声：\"天庭！\"",
-   "shot": "shots/ep041/031.jpg"
-  },
-  {
-   "en": "Right away the sky went dark.",
-   "zh": "“太神奇了！”小妖叫道，",
-   "words": {
-    "right": {
-     "zh": "立刻（right away 当即）",
-     "pos": "adv.",
-     "ipa": "/raɪt/"
-    },
-    "away": {
-     "zh": "（right away 马上、立即）",
-     "pos": "adv.",
-     "ipa": "/əˈweɪ/"
-    },
-    "the": {
-     "zh": "（定冠词，指头顶天空）",
-     "pos": "art."
-    },
-    "sky": {
-     "zh": "天空（一下子黑下来）",
-     "pos": "n.",
-     "ipa": "/skaɪ/"
-    },
-    "went": {
-     "zh": "变得（go dark 转暗）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "dark": {
-     "zh": "黑的、暗的（天色骤暗）",
-     "pos": "adj.",
-     "ipa": "/dɑːrk/"
-    }
-   },
-   "explanation": "**重点单词**：right away = 立刻；sky = 天空；went = 变得（go 的过去式）；dark = 黑暗的。\n**短语**：right away = 马上；go dark = 变黑。\n**语法**：went dark 表示\"变黑了\"，went 是 go 的过去式，这里意思是\"变得\"。\n**文化背景**：南天门的门将关了天门，把星星都弄暗了，所以天一下子黑了。\n**整句意思**：天空立刻暗了下来。",
-   "shot": "shots/ep041/032.jpg"
-  },
-  {
-   "en": "\"Amazing!\" cried the demon. \"All of Heaven is now in that gourd?\"",
-   "zh": "“太神奇了！”小妖叫道，",
-   "words": {
-    "amazing": {
-     "zh": "太神奇了（惊叹之词）",
-     "pos": "adj.",
-     "ipa": "/əˈmeɪzɪŋ/"
-    },
-    "cried": {
-     "zh": "叫道（cry 的过去式，惊呼）",
-     "pos": "v.",
-     "ipa": "/kraɪd/"
-    },
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（看得目瞪口呆）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "all": {
-     "zh": "全部（整个天庭）",
-     "pos": "art.",
-     "ipa": "/ɔːl/"
-    },
-    "of": {
-     "zh": "（all of 全部，表整体）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "heaven": {
-     "zh": "天庭（天界所有）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "is": {
-     "zh": "在（is in 处于其中）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "now": {
-     "zh": "现在（此刻已装进去）",
-     "pos": "adv.",
-     "ipa": "/naʊ/"
-    },
-    "in": {
-     "zh": "在……里（装在瓶内）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "that": {
-     "zh": "那个（指眼前那只瓶）",
-     "pos": "art.",
-     "ipa": "/ðæt/"
-    },
-    "gourd": {
-     "zh": "净瓶（看似装天之物）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    }
-   },
-   "explanation": "**重点单词**：amazing = 令人惊奇的；cried = 叫道；gourd = 葫芦、净瓶。\n**短语**：all of Heaven = 整个天庭。\n**语法**：句末的问号说明小妖是在问\"天真的在葫芦里吗\"，带着不敢相信的口气。\n**文化背景**：小妖看见天黑了，真以为天被装进了葫芦，完全上了悟空的当。\n**整句意思**：小妖叫道：\"太神奇了！整个天庭现在都在那个葫芦里？\"",
-   "shot": "shots/ep041/033.jpg"
-  },
-  {
-   "en": "\"Yes,\" said Wukong.",
-   "zh": "“是的！”悟空说，",
-   "words": {
-    "yes": {
-     "zh": "是的（确认对方猜测）",
-     "pos": "adv.",
-     "ipa": "/jes/"
-    },
-    "said": {
-     "zh": "说（悟空点头）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（装模作样者）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    }
-   },
-   "explanation": "**重点单词**：yes = 是的；said = 说。\n**短语**：这句没有特别短语。\n**语法**：这是悟空简短的回答，只用一个\"是的\"；said 是 say 的过去式。\n**文化背景**：悟空一边骗小妖，一边在心里偷偷笑，等着小妖主动提出交换葫芦。\n**整句意思**：悟空点点头说：\"是的，天庭现在就在葫芦里。\"",
-   "shot": "shots/ep041/034.jpg"
-  },
-  {
-   "en": "\"All the stars, planets, spirits, and gods are in here.",
-   "zh": "“所有星辰、星宿和神仙都在里面。",
-   "words": {
-    "all": {
-     "zh": "所有的（一个不落）",
-     "pos": "art.",
-     "ipa": "/ɔːl/"
-    },
-    "the": {
-     "zh": "（定冠词，指天上那些）",
-     "pos": "art."
-    },
-    "stars": {
-     "zh": "星星（夜空的群星）",
-     "pos": "n.",
-     "ipa": "/stɑːrz/"
-    },
-    "planets": {
-     "zh": "行星、星宿（天上的星辰）",
-     "pos": "n.",
-     "ipa": "/ˈplænɪts/"
-    },
-    "spirits": {
-     "zh": "神灵、仙灵（各处神祇）",
-     "pos": "n.",
-     "ipa": "/ˈspɪrɪts/"
-    },
-    "and": {
-     "zh": "和（连接并列成分）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "gods": {
-     "zh": "神、神仙（天庭众神）",
-     "pos": "n.",
-     "ipa": "/ɡɑːdz/"
-    },
-    "are": {
-     "zh": "在（are in 位于里面）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "in": {
-     "zh": "在……里（在瓶中）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "here": {
-     "zh": "这里（in here 在这儿）",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    }
-   },
-   "explanation": "**重点单词**：stars = 星星；planets = 星球；spirits = 神灵；gods = 神仙。\n**短语**：all the ... = 所有的……。\n**语法**：are in here 表示\"都在这里面\"，说的是现在的状态。\n**文化背景**：天庭里住着各路神仙——星宿、天兵天将、玉帝和大臣，悟空说他们全被装进去了。\n**整句意思**：悟空说：\"所有的星星、星球、神灵和神仙都在这里面。\"",
-   "shot": "shots/ep041/035.jpg"
-  },
-  {
-   "en": "Even the Cloud Palace is in here, with the Jade Emperor too!",
-   "zh": "凌霄宝殿也在这里，还有玉帝！",
-   "words": {
-    "even": {
-     "zh": "就连、甚至（进一步夸张）",
-     "pos": "adv.",
-     "ipa": "/ˈiːvn/"
-    },
-    "the": {
-     "zh": "（定冠词，指那座宝殿）",
-     "pos": "art."
-    },
-    "cloud": {
-     "zh": "云的（Cloud Palace 凌霄宝殿）",
-     "pos": "n.",
-     "ipa": "/klaʊd/"
-    },
-    "palace": {
-     "zh": "宫殿（玉帝的宝殿）",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
-    },
-    "is": {
-     "zh": "在（也装在里面）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "in": {
-     "zh": "在……里（在瓶中）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "here": {
-     "zh": "这里（在这里头）",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    },
-    "with": {
-     "zh": "连同、和（连同玉帝一起）",
-     "pos": "prep.",
-     "ipa": "/wɪð/"
-    },
-    "jade": {
-     "zh": "玉的（Jade Emperor 玉帝）",
-     "pos": "adj.",
-     "ipa": "/dʒeɪd/"
-    },
-    "emperor": {
-     "zh": "皇帝（天庭之主）",
-     "pos": "n.",
-     "ipa": "/ˈempərər/"
-    },
-    "too": {
-     "zh": "也、还（连他也算上）",
-     "pos": "adv.",
-     "ipa": "/tuː/"
-    }
-   },
-   "explanation": "**重点单词**：even = 甚至；Cloud Palace = 凌霄宝殿；Jade Emperor = 玉帝。\n**短语**：in here = 在这里面。\n**语法**：Even 开头表示\"连……也\"，强调连最重要的玉帝都在葫芦里。\n**文化背景**：凌霄宝殿是玉帝的大殿，玉帝是天庭最厉害的神，悟空故意吹得更大。\n**整句意思**：悟空说：\"连凌霄宝殿都在里面，玉帝也在！\"",
-   "shot": "shots/ep041/036.jpg"
-  },
-  {
-   "en": "Now I will let Heaven back out.\" He held up the gourd. \"Heaven, return!\"",
-   "zh": "现在，我要把天庭放出来了。”",
-   "words": {
-    "now": {
-     "zh": "现在（换个玩法）",
-     "pos": "adv.",
-     "ipa": "/naʊ/"
-    },
-    "i": {
-     "zh": "我（演示的悟空）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要（准备放出来）",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "let": {
-     "zh": "让（let out 放出）",
-     "pos": "v.",
-     "ipa": "/let/"
-    },
-    "heaven": {
-     "zh": "天庭（要从瓶中放出）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "back": {
-     "zh": "回来（back out 重新出来）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "out": {
-     "zh": "出来（放出来）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "he": {
-     "zh": "他（举瓶的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "held": {
-     "zh": "举起（hold up 高高举起）",
-     "pos": "v.",
-     "ipa": "/held/"
-    },
-    "up": {
-     "zh": "向上（往高处举）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "the": {
-     "zh": "（定冠词，指那只净瓶）",
-     "pos": "art."
-    },
-    "gourd": {
-     "zh": "净瓶（施法的道具）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "return": {
-     "zh": "回来（命令天庭归位）",
-     "pos": "v.",
-     "ipa": "/rɪˈtɜːrn/"
-    }
-   },
-   "explanation": "**重点单词**：let = 让；return = 回来；held = 举着；gourd = 葫芦、净瓶。\n**短语**：let ... back out = 让……出来；hold up = 举起。\n**语法**：will 表示\"将要\"；Heaven, return 是直接的命令。\n**文化背景**：悟空再喊一声，天庭的门将就会重新打开天门，把星星点亮。\n**整句意思**：悟空说：\"现在我要把天庭放出来了。\"他举起葫芦喊：\"天庭，回来！\"",
-   "shot": "shots/ep041/037.jpg"
-  },
-  {
-   "en": "The sky lit up again.",
-   "zh": "天空又亮了起来。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指头顶的天空）",
-     "pos": "art."
-    },
-    "sky": {
-     "zh": "天空（又恢复了光）",
-     "pos": "n.",
-     "ipa": "/skaɪ/"
-    },
-    "lit": {
-     "zh": "亮起（light up 照亮）",
-     "pos": "v.",
-     "ipa": "/lɪt/"
-    },
-    "up": {
-     "zh": "起来（逐渐明亮）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "again": {
-     "zh": "再次、又（重新）",
-     "pos": "adv.",
-     "ipa": "/əˈɡen/"
-    }
-   },
-   "explanation": "**重点单词**：sky = 天空；lit 是 light 的过去式，\"点亮\"；again = 又。\n**短语**：light up = 亮起来。\n**语法**：lit up 表示\"变亮了\"；again 表示\"再一次\"。\n**文化背景**：门将听悟空的暗号，把天门打开、星星重新点亮，天又亮了。\n**整句意思**：天空又亮了起来。",
-   "shot": "shots/ep041/038.jpg"
-  },
-  {
-   "en": "\"Fascinating!\" said the demon. \"Let's trade gourds!\"",
-   "zh": "“太棒了！”小妖说，“我们现在交换净瓶吧。”",
-   "words": {
-    "fascinating": {
-     "zh": "太奇妙了（啧啧称奇）",
-     "pos": "adj.",
-     "ipa": "/ˈfæsɪneɪtɪŋ/"
-    },
-    "said": {
-     "zh": "说（小妖赞叹）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（彻底上钩者）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "let's": {
-     "zh": "我们来……吧（提出建议）",
-     "pos": "v."
-    },
-    "trade": {
-     "zh": "交换（互换法宝）",
-     "pos": "v.",
-     "ipa": "/treɪd/"
-    },
-    "gourds": {
-     "zh": "净瓶（两只瓶子互换）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrdz/"
-    }
-   },
-   "explanation": "**重点单词**：fascinating = 太棒了、太神奇了；trade = 交换；gourds = 葫芦（复数）。\n**短语**：Let's = let us，\"咱们……吧\"；trade gourds = 交换葫芦。\n**语法**：Let's 开头是提建议，表示\"咱们一起做吧\"。\n**文化背景**：小妖完全相信了悟空的假葫芦能装天，急着用真葫芦来换。\n**整句意思**：小妖说：\"太棒了！咱们交换葫芦吧！\"",
-   "shot": "shots/ep041/039.jpg"
-  },
-  {
-   "en": "He handed his gourd to Wukong.",
-   "zh": "他把自己的净瓶递给了悟空。",
-   "words": {
-    "he": {
-     "zh": "他（那小妖）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "handed": {
-     "zh": "递（hand 的过去式，交到手上）",
-     "pos": "v.",
-     "ipa": "/ˈhændɪd/"
-    },
-    "his": {
-     "zh": "他的（小妖自己的瓶）",
-     "pos": "pron."
-    },
-    "gourd": {
-     "zh": "净瓶（真法宝）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "to": {
-     "zh": "给（递给悟空）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "wukong": {
-     "zh": "悟空（接收的一方）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    }
-   },
-   "explanation": "**重点单词**：handed = 递给；gourd = 葫芦、净瓶。\n**短语**：hand ... to ... = 把……交给……。\n**语法**：这句话讲过去的事，handed 用了过去式。\n**文化背景**：小妖把真正的紫金红葫芦交给了悟空，自己还蒙在鼓里。\n**整句意思**：他把自己的葫芦递给了悟空。",
-   "shot": "shots/ep041/040.jpg"
-  },
-  {
-   "en": "Wukong gave the fake gourd to the demon.",
-   "zh": "悟空也把假净瓶给了小妖。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（交假货的人）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "gave": {
-     "zh": "给（give 的过去式，交出）",
-     "pos": "v.",
-     "ipa": "/ɡeɪv/"
-    },
-    "the": {
-     "zh": "（定冠词，指那只假瓶）",
-     "pos": "art."
-    },
-    "fake": {
-     "zh": "假的（毫毛变的）",
-     "pos": "adj.",
-     "ipa": "/feɪk/"
-    },
-    "gourd": {
-     "zh": "净瓶（骗人的赝品）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "to": {
-     "zh": "给（交给小妖）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "demon": {
-     "zh": "妖怪（被骗的一方）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    }
-   },
-   "explanation": "**重点单词**：gave 是 give 的过去式，\"给\"；fake = 假的；gourd = 葫芦。\n**短语**：give ... to ... = 把……给……。\n**语法**：fake 用来形容 gourd，说明这是悟空用毫毛变的假货。\n**文化背景**：悟空用一根毫毛变出假葫芦，就这么把真宝贝骗到了手。\n**整句意思**：悟空把假葫芦给了小妖。",
-   "shot": "shots/ep041/041.jpg"
-  },
-  {
-   "en": "Then he made the real gourd tiny and hid it in his robe.",
-   "zh": "然后，他把真净瓶变小放进了袍子里。",
-   "words": {
-    "then": {
-     "zh": "然后（紧接着做）",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "he": {
-     "zh": "他（得了真瓶的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "made": {
-     "zh": "使（make sth tiny 使变小）",
-     "pos": "v.",
-     "ipa": "/meɪd/"
-    },
-    "the": {
-     "zh": "（定冠词，指真净瓶）",
-     "pos": "art."
-    },
-    "real": {
-     "zh": "真的（不是毫毛变的）",
-     "pos": "adj.",
-     "ipa": "/ˈriːəl/"
-    },
-    "gourd": {
-     "zh": "净瓶（换来的真货）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "tiny": {
-     "zh": "极小的（缩成一小点）",
-     "pos": "adj.",
-     "ipa": "/ˈtaɪni/"
-    },
-    "and": {
-     "zh": "并且（接着藏起来）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "hid": {
-     "zh": "藏（hide 的过去式，悄悄收起）",
-     "pos": "v.",
-     "ipa": "/hɪd/"
-    },
-    "it": {
-     "zh": "它（那只真瓶）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "in": {
-     "zh": "在……里（藏进袍内）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "his": {
-     "zh": "他的（自己的袍子）",
-     "pos": "pron."
-    },
-    "robe": {
-     "zh": "袍子（宽大的僧袍）",
-     "pos": "n.",
-     "ipa": "/roʊb/"
-    }
-   },
-   "explanation": "**重点单词**：real = 真的；tiny = 很小的；hid 是 hide 的过去式，\"藏\"；robe = 袍子。\n**短语**：make ... tiny = 把……变小；hide ... in ... = 把……藏在……里。\n**语法**：and 连接先后两个动作：先变小，再藏起来。\n**文化背景**：悟空会把东西变小收起来，就像金箍棒能缩成针放进耳朵一样。\n**整句意思**：然后他把真葫芦变小，藏进了自己的袍子里。",
-   "shot": "shots/ep041/042.jpg"
-  },
-  {
-   "en": "\"I'll try to capture Heaven now,\" said the demon.",
-   "zh": "“我现在要去收天庭了。”小妖说。",
-   "words": {
-    "i'll": {
-     "zh": "我将（I will 的缩写）",
-     "pos": "pron."
-    },
-    "try": {
-     "zh": "尝试（试着去收天）",
-     "pos": "v.",
-     "ipa": "/traɪ/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 capture）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "capture": {
-     "zh": "收、把……吸入（用瓶收天）",
-     "pos": "v.",
-     "ipa": "/ˈkæptʃər/"
-    },
-    "heaven": {
-     "zh": "天庭（假装要收的）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "now": {
-     "zh": "现在（马上动手）",
-     "pos": "adv.",
-     "ipa": "/naʊ/"
-    },
-    "said": {
-     "zh": "说（小妖跃跃欲试）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（被蒙在鼓里）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    }
-   },
-   "explanation": "**重点单词**：capture = 抓、收；Heaven = 天庭；try = 试。\n**短语**：try to = 试着做某事。\n**语法**：I'll 是 I will，表示\"我将会\"，是小妖接下来要做的事。\n**文化背景**：小妖拿着假葫芦，还以为自己也能像悟空一样\"装天\"呢。\n**整句意思**：小妖说：\"我现在要去收天庭了。\"",
-   "shot": "shots/ep041/043.jpg"
-  },
-  {
-   "en": "He held up the gourd. \"Heaven!\"",
-   "zh": "他高举着净瓶说：“天庭！”什么都没有发生。",
-   "words": {
-    "he": {
-     "zh": "他（拿假瓶的小妖）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "held": {
-     "zh": "举起（hold up 举高）",
-     "pos": "v.",
-     "ipa": "/held/"
-    },
-    "up": {
-     "zh": "向上（举过头顶）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "the": {
-     "zh": "（定冠词，指那假瓶）",
-     "pos": "art."
-    },
-    "gourd": {
-     "zh": "净瓶（毫毛变的赝品）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "heaven": {
-     "zh": "“天庭”（照喊暗号）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    }
-   },
-   "explanation": "**重点单词**：held = 举着；gourd = 葫芦、净瓶；Heaven = 天庭。\n**短语**：hold up = 举起。\n**语法**：先举起葫芦，再喊一声，两个动作连着发生。\n**文化背景**：小妖学悟空的样子喊\"天庭\"，可这次天上没人配合他。\n**整句意思**：他举起葫芦，喊道：\"天庭！\"",
-   "shot": "shots/ep041/044.jpg"
-  },
-  {
-   "en": "Nothing happened.",
-   "zh": "“天庭！”小妖又叫了一声，“天庭！天庭！”",
-   "words": {
-    "nothing": {
-     "zh": "什么也没有（毫无动静）",
-     "pos": "pron.",
-     "ipa": "/ˈnʌθɪŋ/"
-    },
-    "happened": {
-     "zh": "发生（happen 的过去式）",
-     "pos": "v.",
-     "ipa": "/ˈhæpənd/"
-    }
-   },
-   "explanation": "**重点单词**：nothing = 什么也没有；happened = 发生。\n**短语**：这句没有特别短语。\n**语法**：nothing 表示\"没有任何东西\"，happened 用过去式，说明什么都没发生。\n**文化背景**：这次天庭没有配合，所以天还是亮的，小妖的假葫芦一点用都没有。\n**整句意思**：什么都没有发生。",
-   "shot": "shots/ep041/045.jpg"
-  },
-  {
-   "en": "\"Heaven!\" said the demon again. \"Heaven! Heaven!\"",
-   "zh": "“天庭！”小妖又叫了一声，“天庭！天庭！”",
-   "words": {
-    "heaven": {
-     "zh": "“天庭”（一遍遍喊的暗号）",
-     "pos": "n.",
-     "ipa": "/ˈhevn/"
-    },
-    "said": {
-     "zh": "说（又喊了一遍）",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（越喊越心虚）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "again": {
-     "zh": "再一次（重复动作）",
-     "pos": "adv.",
-     "ipa": "/əˈɡen/"
-    }
-   },
-   "explanation": "**重点单词**：again = 又、再次；demon = 妖怪；Heaven = 天庭。\n**短语**：这句没有特别短语。\n**语法**：again 说明小妖又喊了一次，后面的 Heaven! Heaven! 是不停地重复。\n**文化背景**：小妖还不死心，一遍又一遍地喊，可假葫芦怎么喊都没反应。\n**整句意思**：小妖又喊：\"天庭！天庭！天庭！\"",
-   "shot": "shots/ep041/046.jpg"
-  },
-  {
-   "en": "He looked at the gourd.",
-   "zh": "他看着净瓶。“这净瓶没用啊！怎么回事？”",
-   "words": {
-    "he": {
-     "zh": "他（纳闷的小妖）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "looked": {
-     "zh": "看（look at 盯着看）",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "朝、向（目光落在瓶上）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "（定冠词，指那只净瓶）",
-     "pos": "art."
-    },
-    "gourd": {
-     "zh": "净瓶（没反应的瓶子）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    }
-   },
-   "explanation": "**重点单词**：looked = 看；gourd = 葫芦、净瓶。\n**短语**：look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式；at 后面接看的东西。\n**文化背景**：小妖盯着葫芦看，想弄明白为什么它不灵了，完全没想到自己被骗了。\n**整句意思**：他盯着那个葫芦，翻来覆去地看。",
-   "shot": "shots/ep041/047.jpg"
-  },
-  {
-   "en": "\"This gourd isn't working. What's wrong with it?\"",
-   "words": {
-    "this": {
-     "zh": "这个（指手里这只瓶）",
-     "pos": "art.",
-     "ipa": "/ðɪs/"
-    },
-    "gourd": {
-     "zh": "净瓶（不灵光了）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "isn't": {
-     "zh": "不（is not 的缩写，不顶用）",
-     "pos": "v.",
-     "ipa": "/ˈɪznt/"
-    },
-    "working": {
-     "zh": "起作用（work 的现在分词，管用）",
-     "pos": "v.",
-     "ipa": "/ˈwɜːrkɪŋ/"
-    },
-    "what's": {
-     "zh": "是什么（what is 的缩写）",
-     "pos": "pron."
-    },
-    "wrong": {
-     "zh": "毛病、不对（出什么岔子）",
-     "pos": "adj.",
-     "ipa": "/rɔːŋ/"
-    },
-    "with": {
-     "zh": "（what's wrong with 某物怎么了）",
-     "pos": "prep.",
-     "ipa": "/wɪð/"
-    },
-    "it": {
-     "zh": "它（指这只净瓶）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    }
-   },
-   "explanation": "**重点单词**：working = 起作用；wrong = 不对劲、有问题。\n**短语**：What's wrong with ...? = ……怎么了？；not work = 不起作用。\n**语法**：isn't working 表示\"现在不起作用\"；What's wrong 是问\"出了什么问题\"。\n**文化背景**：小妖还不知道自己上了当，以为是葫芦坏了。\n**整句意思**：小妖说：\"这葫芦不灵了，怎么回事？\"",
-   "shot": "shots/ep041/048.jpg"
-  },
-  {
-   "en": "Wukong laughed and made the fake gourd disappear.",
-   "zh": "悟空大笑，把假净瓶变没了。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（露出真本事）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "laughed": {
-     "zh": "大笑（laugh 的过去式，得意）",
-     "pos": "v.",
-     "ipa": "/læft/"
-    },
-    "and": {
-     "zh": "然后（接着施法）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "made": {
-     "zh": "使（make sth do 让某物如何）",
-     "pos": "v.",
-     "ipa": "/meɪd/"
-    },
-    "the": {
-     "zh": "（定冠词，指那假瓶）",
-     "pos": "art."
-    },
-    "fake": {
-     "zh": "假的（毫毛变的）",
-     "pos": "adj.",
-     "ipa": "/feɪk/"
-    },
-    "gourd": {
-     "zh": "净瓶（赝品本体）",
-     "pos": "n.",
-     "ipa": "/ɡɔːrd/"
-    },
-    "disappear": {
-     "zh": "消失（凭空不见）",
-     "pos": "v.",
-     "ipa": "/ˌdɪsəˈpɪr/"
-    }
-   },
-   "explanation": "**重点单词**：laughed = 大笑；fake = 假的；disappear = 消失。\n**短语**：make ... disappear = 让……消失。\n**语法**：made ... disappear 表示\"让……消失了\"，made 是 make 的过去式。\n**文化背景**：假葫芦是悟空的毫毛变的，他一念咒就变回毫毛飞走了。\n**整句意思**：悟空大笑起来，让假葫芦消失了。",
-   "shot": "shots/ep041/049.jpg"
-  },
-  {
-   "en": "Then he made himself invisible.",
-   "zh": "然后，自己也隐身了。",
-   "words": {
-    "then": {
-     "zh": "然后（紧接着）",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "he": {
-     "zh": "他（悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "made": {
-     "zh": "使（make oneself invisible 隐形）",
-     "pos": "v.",
-     "ipa": "/meɪd/"
-    },
-    "himself": {
-     "zh": "他自己（悟空本人）",
-     "pos": "pron.",
-     "ipa": "/hɪmˈself/"
-    },
-    "invisible": {
-     "zh": "看不见的、隐形的（隐身法）",
-     "pos": "adj.",
-     "ipa": "/ɪnˈvɪzəbl/"
-    }
-   },
-   "explanation": "**重点单词**：invisible = 看不见的、隐身的；himself = 他自己。\n**短语**：make oneself invisible = 让自己隐身。\n**语法**：made himself invisible 表示\"让自己隐身\"，是悟空对自己施的法术。\n**文化背景**：悟空会隐身法，别人看不见他，他却能跟着妖怪找到老巢。\n**整句意思**：然后他让自己隐身了。",
-   "shot": "shots/ep041/050.jpg"
-  },
-  {
-   "en": "\"I was tricked!\" cried the demon. \"I must tell Golden Horn.\"",
-   "zh": "“我被骗了！”小妖叫道，“我得告诉金角大王。”",
-   "words": {
-    "i": {
-     "zh": "我（上当的小妖）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "was": {
-     "zh": "被（构成被动语态）",
-     "pos": "v.",
-     "ipa": "/wʌz/"
-    },
-    "tricked": {
-     "zh": "骗了（trick 的过去分词，中了圈套）",
-     "pos": "v.",
-     "ipa": "/trɪkt/"
-    },
-    "cried": {
-     "zh": "叫道（cry 的过去式，气急败坏）",
-     "pos": "v.",
-     "ipa": "/kraɪd/"
-    },
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（被骗的一方）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "must": {
-     "zh": "必须、得（非报不可）",
-     "pos": "v.",
-     "ipa": "/mʌst/"
-    },
-    "tell": {
-     "zh": "告诉（向大王禀报）",
-     "pos": "v.",
-     "ipa": "/tel/"
-    },
-    "golden": {
-     "zh": "金的（妖怪名的一部分）",
-     "pos": "adj.",
-     "ipa": "/ˈɡoʊldən/"
-    },
-    "horn": {
-     "zh": "角（金角大王）",
-     "pos": "n.",
-     "ipa": "/hɔːrn/"
-    }
-   },
-   "explanation": "**重点单词**：tricked = 被骗；cried = 叫道；tell = 告诉。\n**短语**：be tricked = 被骗了。\n**语法**：was tricked 是\"被骗\"，说明小妖是被别人骗的；must 表示\"必须\"。\n**文化背景**：小妖知道自己上了当，把宝贝弄丢了，吓得要回去向金角大王报告。\n**整句意思**：小妖叫道：\"我被骗了！我得告诉金角大王。\"",
-   "shot": "shots/ep041/051.jpg"
-  },
-  {
-   "en": "The demon ran off, and Wukong followed.",
-   "zh": "小妖跑了，悟空跟在他后面。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指那小妖）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（撒腿就跑者）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "ran": {
-     "zh": "跑（run 的过去式，溜走）",
-     "pos": "v.",
-     "ipa": "/ræn/"
-    },
-    "off": {
-     "zh": "离开（run off 跑掉）",
-     "pos": "adv.",
-     "ipa": "/ɔːf/"
-    },
-    "and": {
-     "zh": "而（引出跟随者）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "wukong": {
-     "zh": "悟空（悄悄跟上）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "followed": {
-     "zh": "跟随（follow 的过去式，尾随）",
-     "pos": "v.",
-     "ipa": "/ˈfɑːloʊd/"
-    }
-   },
-   "explanation": "**重点单词**：ran off = 跑掉；followed = 跟着、跟上。\n**短语**：run off = 跑走。\n**语法**：and 连接两件事：小妖跑了，悟空跟着；ran 和 followed 都是过去式。\n**文化背景**：悟空正愁找不到妖怪的老巢，小妖一带路，正好悄悄跟过去。\n**整句意思**：小妖转身跑掉了，悟空隐着身悄悄跟在后面。",
-   "shot": "shots/ep041/052.jpg"
-  },
-  {
-   "en": "Soon the road went up a mountain. The demon ran into a cave.",
-   "zh": "这条路通向一座山。",
-   "words": {
-    "soon": {
-     "zh": "不久、很快（过了一会儿）",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    },
-    "the": {
-     "zh": "（定冠词，指脚下那条路）",
-     "pos": "art."
-    },
-    "road": {
-     "zh": "路（通向山里的道）",
-     "pos": "n.",
-     "ipa": "/roʊd/"
-    },
-    "went": {
-     "zh": "延伸（go up 向上通往）",
-     "pos": "v.",
-     "ipa": "/went/"
-    },
-    "up": {
-     "zh": "向上（往山上走）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，某山）",
-     "pos": "art."
-    },
-    "mountain": {
-     "zh": "山（妖怪的老巢所在）",
-     "pos": "n.",
-     "ipa": "/ˈmaʊntn/"
-    },
-    "demon": {
-     "zh": "妖怪（逃命的那位）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "ran": {
-     "zh": "跑（run 的过去式，钻进去）",
-     "pos": "v.",
-     "ipa": "/ræn/"
-    },
-    "into": {
-     "zh": "进入（跑进洞内）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "cave": {
-     "zh": "洞穴（妖怪的巢穴）",
-     "pos": "n.",
-     "ipa": "/keɪv/"
-    }
-   },
-   "explanation": "**重点单词**：soon = 不久；mountain = 山；cave = 山洞。\n**短语**：go up = 往上走；run into = 跑进……。\n**语法**：went 是 go 的过去式，表示路\"通向\"山上；两句话讲的都是过去的事。\n**文化背景**：金角大王的老巢莲花洞就在平顶山上，小妖跑回去了。\n**整句意思**：不久路上了山，小妖跑进了一个山洞。",
-   "shot": "shots/ep041/053.jpg"
-  },
-  {
-   "en": "Wukong made himself visible and stormed into the cave.",
-   "zh": "悟空现了身，然后飞快地跑进了洞穴。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（现了身的）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "made": {
-     "zh": "使（make oneself visible 现身）",
-     "pos": "v.",
-     "ipa": "/meɪd/"
-    },
-    "himself": {
-     "zh": "他自己（悟空本人）",
-     "pos": "pron.",
-     "ipa": "/hɪmˈself/"
-    },
-    "visible": {
-     "zh": "可见的、现出身形（不再隐形）",
-     "pos": "adj.",
-     "ipa": "/ˈvɪzəbl/"
-    },
-    "and": {
-     "zh": "然后（接着冲进去）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "stormed": {
-     "zh": "猛冲（storm 的过去式，怒气冲冲闯入）",
-     "pos": "v.",
-     "ipa": "/stɔːrmd/"
-    },
-    "into": {
-     "zh": "进入（冲进洞里）",
-     "pos": "prep.",
-     "ipa": "/ˈɪntuː/"
-    },
-    "the": {
-     "zh": "（定冠词，指那座洞穴）",
-     "pos": "art."
-    },
-    "cave": {
-     "zh": "洞穴（妖怪的老窝）",
-     "pos": "n.",
-     "ipa": "/keɪv/"
-    }
-   },
-   "explanation": "**重点单词**：visible = 看得见的；stormed = 猛冲。\n**短语**：make oneself visible = 让自己现身；storm into = 猛冲进……。\n**语法**：and 连接先后两件事：先现身，再冲进去。\n**文化背景**：悟空找到了妖怪的老巢，不用再躲了，直接冲进去救人。\n**整句意思**：悟空现了身，猛地冲进洞里。",
-   "shot": "shots/ep041/054.jpg"
-  },
-  {
-   "en": "Looking around at the group of demons, he pulled out his iron bar.",
-   "zh": "他看了一下妖怪们，抽出了金箍棒。",
-   "words": {
-    "looking": {
-     "zh": "看（look 的现在分词，环顾）",
-     "pos": "v.",
-     "ipa": "/ˈlʊkɪŋ/"
-    },
-    "around": {
-     "zh": "四下、周围（环视四周）",
-     "pos": "adv.",
-     "ipa": "/əˈraʊnd/"
-    },
-    "at": {
-     "zh": "朝、向（目光投向群妖）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "（定冠词，指那伙妖怪）",
-     "pos": "art."
-    },
-    "group": {
-     "zh": "一群（聚在一起的一伙）",
-     "pos": "n.",
-     "ipa": "/ɡruːp/"
-    },
-    "of": {
-     "zh": "（a group of 一群……）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "demons": {
-     "zh": "妖怪（洞里的小妖们）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmənz/"
-    },
-    "he": {
-     "zh": "他（闯入的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "pulled": {
-     "zh": "抽出（pull out 取出兵器）",
-     "pos": "v.",
-     "ipa": "/pʊld/"
-    },
-    "out": {
-     "zh": "出来（抽出来）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "his": {
-     "zh": "他的（自己的兵器）",
-     "pos": "pron."
-    },
-    "iron": {
-     "zh": "铁的（iron bar 铁棒）",
-     "pos": "adj.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "bar": {
-     "zh": "棒（金箍棒）",
-     "pos": "n.",
-     "ipa": "/bɑːr/"
-    }
-   },
-   "explanation": "**重点单词**：looking around = 四处看；group = 一群；pulled out = 抽出；iron bar = 金箍棒。\n**短语**：look around = 环顾四周；pull out = 抽出。\n**语法**：Looking 开头表示\"一边看一边做\"，先看一圈，再抽出棒子。\n**文化背景**：洞里都是金角大王的小妖，悟空拔出金箍棒准备开打。\n**整句意思**：他环顾一圈洞里的妖怪们，抽出了金箍棒。",
-   "shot": "shots/ep041/055.jpg"
-  },
-  {
-   "en": "\"Return my friends at once!\" he shouted. \"Or I'll clobber all of you!\"",
-   "zh": "“立刻把我的朋友们还回来。”悟空叫道，",
-   "words": {
-    "return": {
-     "zh": "放回、交还（把我朋友还来）",
-     "pos": "v.",
-     "ipa": "/rɪˈtɜːrn/"
-    },
-    "my": {
-     "zh": "我的（自己的朋友）",
-     "pos": "pron."
-    },
-    "friends": {
-     "zh": "朋友们（师父和师弟）",
-     "pos": "n.",
-     "ipa": "/frendz/"
-    },
-    "at": {
-     "zh": "（at once 立刻、马上）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "once": {
-     "zh": "（at once 立即，不拖延）",
-     "pos": "adv.",
-     "ipa": "/wʌns/"
-    },
-    "he": {
-     "zh": "他（怒吼的悟空）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "shouted": {
-     "zh": "吼道（shout 的过去式）",
-     "pos": "v.",
-     "ipa": "/ˈʃaʊtɪd/"
-    },
-    "or": {
-     "zh": "否则（表警告后果）",
-     "pos": "conj.",
-     "ipa": "/ɔːr/"
-    },
-    "i'll": {
-     "zh": "我将（I will 的缩写）",
-     "pos": "pron."
-    },
-    "clobber": {
-     "zh": "狠揍、打个稀烂",
-     "pos": "v.",
-     "ipa": "/ˈklɑːbər/"
-    },
-    "all": {
-     "zh": "全部（一个都不放过）",
-     "pos": "art.",
-     "ipa": "/ɔːl/"
-    },
-    "of": {
-     "zh": "（all of 全部，表整体）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "you": {
-     "zh": "你们（洞里那伙妖）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：return = 归还；at once = 立刻；shouted = 大喊；clobber = 狠揍。\n**短语**：at once = 马上、立刻。\n**语法**：Or 表示\"不然的话\"——不还人就揍你们。\n**文化背景**：悟空的朋友就是师父唐僧、八戒和沙僧，他们都被绑在洞里。\n**整句意思**：悟空大喊：\"立刻把我的朋友们还回来！不然我把你们统统揍一顿！\"",
-   "shot": "shots/ep041/056.jpg"
-  },
-  {
-   "en": "\"Ahh!\" cried the small demons.",
-   "zh": "“啊！”小妖们大叫着向四处逃跑，互相绊倒。",
-   "words": {
-    "ahh": {
-     "zh": "啊（惊恐的叫声）",
-     "pos": "int.",
-     "ipa": "/ɑː/"
-    },
-    "cried": {
-     "zh": "叫（cry 的过去式，惊叫）",
-     "pos": "v.",
-     "ipa": "/kraɪd/"
-    },
-    "the": {
-     "zh": "（定冠词，指那群小妖）",
-     "pos": "art."
-    },
-    "small": {
-     "zh": "小个的（不起眼的小妖）",
-     "pos": "adj.",
-     "ipa": "/smɔːl/"
-    },
-    "demons": {
-     "zh": "妖怪（吓得乱窜的）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmənz/"
-    }
-   },
-   "explanation": "**重点单词**：Ahh = 啊（尖叫）；cried = 叫道；small = 小的。\n**短语**：这句没有特别短语。\n**语法**：Ahh 是感叹词，表示吓坏了的叫声；cried 是 cry 的过去式。\n**文化背景**：小妖们一听孙悟空来了，想起他大闹天宫的本事，吓得四处逃命。\n**整句意思**：小妖们吓得尖叫起来：\"啊！孙悟空来了！\"",
-   "shot": "shots/ep041/057.jpg"
-  },
-  {
-   "en": "They ran in every direction, tripping over one another.",
-   "words": {
-    "they": {
-     "zh": "他们（那群小妖）",
-     "pos": "pron.",
-     "ipa": "/ðeɪ/"
-    },
-    "ran": {
-     "zh": "跑（run 的过去式，四散奔逃）",
-     "pos": "v.",
-     "ipa": "/ræn/"
-    },
-    "in": {
-     "zh": "朝（in every direction 每个方向）",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "every": {
-     "zh": "每一个（every direction 四面）",
-     "pos": "art.",
-     "ipa": "/ˈevri/"
-    },
-    "direction": {
-     "zh": "方向（四面八方）",
-     "pos": "n.",
-     "ipa": "/dəˈrekʃn/"
-    },
-    "tripping": {
-     "zh": "绊倒（trip 的现在分词，脚下打绊）",
-     "pos": "v.",
-     "ipa": "/ˈtrɪpɪŋ/"
-    },
-    "over": {
-     "zh": "（trip over 绊到某物）",
-     "pos": "prep.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "one": {
-     "zh": "（one another 彼此、互相）",
-     "pos": "pron.",
-     "ipa": "/wʌn/"
-    },
-    "another": {
-     "zh": "（one another 相互之间）",
-     "pos": "pron.",
-     "ipa": "/əˈnʌðər/"
-    }
-   },
-   "explanation": "**重点单词**：direction = 方向；tripping = 绊倒；one another = 彼此。\n**短语**：in every direction = 四面八方；trip over = 被……绊倒。\n**语法**：tripping 表示\"一边跑一边绊倒\"，说明跑得乱糟糟的。\n**文化背景**：小妖们吓坏了，你踩我、我绊你，乱成一团。\n**整句意思**：他们四处乱跑，你绊我我绊你，摔成一片。",
-   "shot": "shots/ep041/058.jpg"
-  },
-  {
-   "en": "Wukong swung his iron bar at Golden Horn.",
-   "zh": "悟空拿着金箍棒朝金角大王打过去。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（抡棒进攻）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "swung": {
-     "zh": "挥（swing 的过去式，抡起）",
-     "pos": "v.",
-     "ipa": "/swʌŋ/"
-    },
-    "his": {
-     "zh": "他的（自己那根棒）",
-     "pos": "pron."
-    },
-    "iron": {
-     "zh": "铁的（iron bar 铁棒）",
-     "pos": "adj.",
-     "ipa": "/ˈaɪərn/"
-    },
-    "bar": {
-     "zh": "棒（金箍棒）",
-     "pos": "n.",
-     "ipa": "/bɑːr/"
-    },
-    "at": {
-     "zh": "朝、向（朝妖怪打去）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "golden": {
-     "zh": "金的（妖怪名的一部分）",
-     "pos": "adj.",
-     "ipa": "/ˈɡoʊldən/"
-    },
-    "horn": {
-     "zh": "角（金角大王）",
-     "pos": "n.",
-     "ipa": "/hɔːrn/"
-    }
-   },
-   "explanation": "**重点单词**：swung 是 swing 的过去式，\"挥动\"；iron bar = 金箍棒；Golden Horn = 金角大王。\n**短语**：swing ... at ... = 朝……挥打……。\n**语法**：这句话讲过去的事，swung 用了过去式。\n**文化背景**：金角大王就是抓走唐僧、用山压悟空的妖怪，悟空当然先打他。\n**整句意思**：悟空挥起金箍棒朝金角大王打过去。",
-   "shot": "shots/ep041/059.jpg"
-  },
-  {
-   "en": "The demon stepped out of the way and pulled a golden rope from his sleeve.",
-   "zh": "那妖怪躲开了，然后从袖子里抽出了一根金绳。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指金角大王）",
-     "pos": "art."
-    },
-    "demon": {
-     "zh": "妖怪（躲开的对手）",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "stepped": {
-     "zh": "迈步（step out of 侧身让开）",
-     "pos": "v.",
-     "ipa": "/stept/"
-    },
-    "out": {
-     "zh": "离开（step out of 从……让出）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "从（从原位置挪开）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "way": {
-     "zh": "路、道（out of the way 闪开）",
-     "pos": "n.",
-     "ipa": "/weɪ/"
-    },
-    "and": {
-     "zh": "然后（反手出招）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "pulled": {
-     "zh": "抽出（pull 的过去式，拽出绳子）",
-     "pos": "v.",
-     "ipa": "/pʊld/"
-    },
-    "a": {
-     "zh": "一根（不定冠词，某条绳）",
-     "pos": "art."
-    },
-    "golden": {
-     "zh": "金的（金色的绳）",
-     "pos": "adj.",
-     "ipa": "/ˈɡoʊldən/"
-    },
-    "rope": {
-     "zh": "绳子（捆人的法宝）",
-     "pos": "n.",
-     "ipa": "/roʊp/"
-    },
-    "from": {
-     "zh": "从（from his sleeve 从袖中）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "his": {
-     "zh": "他的（妖怪自己的袖子）",
-     "pos": "pron."
-    },
-    "sleeve": {
-     "zh": "袖子（藏法宝之处）",
-     "pos": "n.",
-     "ipa": "/sliːv/"
-    }
-   },
-   "explanation": "**重点单词**：stepped = 迈步；golden = 金色的；rope = 绳子；sleeve = 袖子。\n**短语**：step out of the way = 躲开；pull ... from ... = 从……抽出……。\n**语法**：and 连接先后两件事：先躲开，再抽绳子。\n**文化背景**：金角大王还有一件宝贝叫幌金绳，是一条能自动捆人的金绳子。\n**整句意思**：妖怪侧身躲开，从袖子里抽出一根金绳子。",
-   "shot": "shots/ep041/060.jpg"
-  },
-  {
-   "en": "He swung the rope, and it shot toward Wukong.",
-   "zh": "悟空想躲开，但那金绳缠住了他。",
-   "words": {
-    "he": {
-     "zh": "他（挥绳的妖怪）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "swung": {
-     "zh": "甩（swing 的过去式，抡起绳子）",
-     "pos": "v.",
-     "ipa": "/swʌŋ/"
-    },
-    "the": {
-     "zh": "（定冠词，指那根金绳）",
-     "pos": "art."
-    },
-    "rope": {
-     "zh": "绳子（飞舞的金索）",
-     "pos": "n.",
-     "ipa": "/roʊp/"
-    },
-    "and": {
-     "zh": "然后（接着飞射过去）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "it": {
-     "zh": "它（那根绳子）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "shot": {
-     "zh": "飞射（shoot 的过去式，疾飞而出）",
-     "pos": "v.",
-     "ipa": "/ʃɑːt/"
-    },
-    "toward": {
-     "zh": "朝、向着（直扑悟空）",
-     "pos": "prep.",
-     "ipa": "/təˈwɔːrd/"
-    },
-    "wukong": {
-     "zh": "悟空（被袭击的一方）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    }
-   },
-   "explanation": "**重点单词**：swung = 挥动；shot 是 shoot 的过去式，\"射出\"；toward = 朝向。\n**短语**：shoot toward = 朝……飞射过去。\n**语法**：and 表示先后：先一甩，绳子就飞了出去。\n**文化背景**：幌金绳是法宝，妖怪一甩，它就自己飞出去捆人。\n**整句意思**：他一甩绳子，绳子就朝悟空飞射过去。",
-   "shot": "shots/ep041/061.jpg"
-  },
-  {
-   "en": "The monkey tried to get out of the way, but the rope snagged him.",
-   "zh": "悟空想躲开，但那金绳缠住了他。",
-   "words": {
-    "the": {
-     "zh": "（定冠词，指悟空）",
-     "pos": "art."
-    },
-    "monkey": {
-     "zh": "猴子（悟空的代称）",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "tried": {
-     "zh": "试图（try 的过去式，想闪避）",
-     "pos": "v.",
-     "ipa": "/traɪd/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 get）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "get": {
-     "zh": "脱身（get out of the way 让开）",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "out": {
-     "zh": "出来（从原处避开）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "of": {
-     "zh": "从（get out of 从……离开）",
-     "pos": "prep.",
-     "ipa": "/əv/"
-    },
-    "way": {
-     "zh": "路（out of the way 躲开道）",
-     "pos": "n.",
-     "ipa": "/weɪ/"
-    },
-    "but": {
-     "zh": "但是（躲闪不及）",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "rope": {
-     "zh": "绳子（那条金索）",
-     "pos": "n.",
-     "ipa": "/roʊp/"
-    },
-    "snagged": {
-     "zh": "钩住、缠住（snag 的过去式）",
-     "pos": "v.",
-     "ipa": "/snæɡd/"
-    },
-    "him": {
-     "zh": "他（被缠住的悟空）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：tried = 试着；snagged = 钩住、缠住。\n**短语**：get out of the way = 躲开。\n**语法**：but 表示转折——想躲，\"但是\"没躲过，被绳子缠住了。\n**文化背景**：幌金绳是太上老君的宝贝，自动追人，悟空也没躲开。\n**整句意思**：悟空想躲开，可那金绳子一下子缠住了他。",
-   "shot": "shots/ep041/062.jpg"
-  },
-  {
-   "en": "It looped around his waist.",
-   "zh": "金绳在悟空腰上绕了个圈。",
-   "words": {
-    "it": {
-     "zh": "它（那根金绳）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "looped": {
-     "zh": "绕成圈（loop 的过去式，套住）",
-     "pos": "v.",
-     "ipa": "/luːpt/"
-    },
-    "around": {
-     "zh": "环绕（绕在腰上）",
-     "pos": "prep.",
-     "ipa": "/əˈraʊnd/"
-    },
-    "his": {
-     "zh": "他的（悟空的腰部）",
-     "pos": "pron."
-    },
-    "waist": {
-     "zh": "腰、腰部（被缠住处）",
-     "pos": "n.",
-     "ipa": "/weɪst/"
-    }
-   },
-   "explanation": "**重点单词**：looped = 绕圈；waist = 腰；his = 他的。\n**短语**：loop around = 绕在……上。\n**语法**：It 指的是那根金绳子；这句话讲过去的事，looped 用了过去式。\n**文化背景**：幌金绳一缠上人，就会在身上绕圈，把人捆得结结实实。\n**整句意思**：金绳子在悟空的腰上绕了一圈。",
-   "shot": "shots/ep041/063.jpg"
-  },
-  {
-   "en": "The more Wukong tried to wriggle free, the tighter the rope got.",
-   "zh": "悟空越挣扎，那金绳缠得就越紧。",
-   "words": {
-    "the": {
-     "zh": "（the more...the tighter 越……越）",
-     "pos": "art."
-    },
-    "more": {
-     "zh": "越是（the more 越……）",
-     "pos": "adv.",
-     "ipa": "/mɔːr/"
-    },
-    "wukong": {
-     "zh": "悟空（拼命挣扎者）",
-     "pos": "n.",
-     "ipa": "/ˈwuːkɔːŋ/"
-    },
-    "tried": {
-     "zh": "努力（try 的过去式，使劲）",
-     "pos": "v.",
-     "ipa": "/traɪd/"
-    },
-    "to": {
-     "zh": "（不定式符号，引出 wriggle）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "wriggle": {
-     "zh": "扭动、挣扎（身子乱扭想脱身）",
-     "pos": "v.",
-     "ipa": "/ˈrɪɡl/"
-    },
-    "free": {
-     "zh": "自由、脱身（wriggle free 挣脱）",
-     "pos": "adj.",
-     "ipa": "/friː/"
-    },
-    "tighter": {
-     "zh": "更紧（勒得越死）",
-     "pos": "adj.",
-     "ipa": "/ˈtaɪtər/"
-    },
-    "rope": {
-     "zh": "绳子（那条金索）",
-     "pos": "n.",
-     "ipa": "/roʊp/"
-    },
-    "got": {
-     "zh": "变得（get tight 变紧）",
-     "pos": "v.",
-     "ipa": "/ɡɑːt/"
-    }
-   },
-   "explanation": "**重点单词**：wriggle = 扭动、挣扎；free = 自由、脱身；tighter = 更紧。\n**短语**：the more ..., the more ... = 越……就越……；wriggle free = 挣扎着脱身。\n**语法**：the more ... the tighter 是\"越……越……\"的说法，两边一起变化。\n**文化背景**：幌金绳有个特点：越挣扎它捆得越紧，所以悟空越动越麻烦。\n**整句意思**：悟空越想挣脱，那绳子就缠得越紧。",
-   "shot": "shots/ep041/064.jpg"
-  },
-  {
-   "en": "Golden Horn laughed. \"You'll never escape the golden rope.",
-   "zh": "金角大王大笑。“你绝对挣脱不了金绳的。",
-   "words": {
-    "golden": {
-     "zh": "金的（妖怪名的部分）",
-     "pos": "adj.",
-     "ipa": "/ˈɡoʊldən/"
-    },
-    "horn": {
-     "zh": "角（金角大王）",
-     "pos": "n.",
-     "ipa": "/hɔːrn/"
-    },
-    "laughed": {
-     "zh": "大笑（laugh 的过去式，胜券在握）",
-     "pos": "v.",
-     "ipa": "/læft/"
-    },
-    "you'll": {
-     "zh": "你将（you will 的缩写）",
-     "pos": "pron."
-    },
-    "never": {
-     "zh": "绝不、永远不（休想）",
-     "pos": "adv.",
-     "ipa": "/ˈnevər/"
-    },
-    "escape": {
-     "zh": "逃脱（从绳中挣脱）",
-     "pos": "v.",
-     "ipa": "/ɪˈskeɪp/"
-    },
-    "the": {
-     "zh": "（定冠词，指那条金绳）",
-     "pos": "art."
-    },
-    "rope": {
-     "zh": "绳子（法宝金绳）",
-     "pos": "n.",
-     "ipa": "/roʊp/"
-    }
-   },
-   "explanation": "**重点单词**：laughed = 大笑；escape = 逃脱；golden rope = 金绳子。\n**短语**：escape ... = 从……逃脱（这里后面直接跟 the golden rope）。\n**语法**：never 表示\"永远不\"，是金角大王得意的话；You'll 是 you will。\n**文化背景**：金角大王见自己的法宝捆住了悟空，以为这下赢了，得意得大笑。\n**整句意思**：金角大王大笑：\"你永远也逃不出这根金绳子。\"",
-   "shot": "shots/ep041/065.jpg"
-  },
-  {
-   "en": "Tonight I will dine on the Tang Monk!\"",
-   "zh": "今晚我就要吃了唐僧！”",
-   "words": {
-    "tonight": {
-     "zh": "今晚（就在今夜）",
-     "pos": "adv.",
-     "ipa": "/təˈnaɪt/"
-    },
-    "i": {
-     "zh": "我（金角大王自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要（表将来）",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "dine": {
-     "zh": "用餐（dine on 以……为食）",
-     "pos": "v.",
-     "ipa": "/daɪn/"
-    },
-    "on": {
-     "zh": "以……为食（吃唐僧肉）",
-     "pos": "prep.",
-     "ipa": "/ɑːn/"
-    },
-    "the": {
-     "zh": "（定冠词，指唐僧）",
-     "pos": "art."
-    },
-    "tang": {
-     "zh": "唐朝的（Tang Monk 唐僧）",
-     "pos": "adj."
-    },
-    "monk": {
-     "zh": "和尚（今晚的盘中餐）",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：tonight = 今晚；dine = 用餐、吃；Tang Monk = 唐僧。\n**短语**：dine on = 以……为食、吃……。\n**语法**：will 表示\"将要\"，是妖怪对今晚的计划。\n**文化背景**：传说吃了唐僧肉能长生不老，妖怪们抓到唐僧都想吃掉他。\n**整句意思**：金角大王说：\"今晚我就要吃唐僧肉啦！\"",
-   "shot": "shots/ep041/066.jpg"
-  }
- ]
+  "title": "第四十一章 交易",
+  "sentences": [
+    {
+      "en": "Wukong was angry at the guard at the southern gate of Heaven.",
+      "zh": "听了门将的话，悟空非常生气。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（生气的一方）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "was": {
+          "zh": "感到（was angry 处于怒中）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "angry": {
+          "zh": "生气的、恼火的（气坏了）",
+          "pos": "adj.",
+          "ipa": "/ˈæŋɡri/"
+        },
+        "at": {
+          "zh": "对、冲着（生某人的气）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "（定冠词，指守门那位）",
+          "pos": "art."
+        },
+        "guard": {
+          "zh": "门将（惹他生气的人）",
+          "pos": "n.",
+          "ipa": "/ɡɑːrd/"
+        },
+        "southern": {
+          "zh": "南方的（南天门的）",
+          "pos": "adj.",
+          "ipa": "/ˈsʌðərn/"
+        },
+        "gate": {
+          "zh": "门（天庭的南门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "of": {
+          "zh": "……的（属于天庭的）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "heaven": {
+          "zh": "天庭（神仙的天界）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        }
+      },
+      "explanation": "**重点单词**：angry = 生气的；guard = 门将；southern = 南边的。\n**短语**：be angry at = 对……生气；the southern gate of Heaven = 南天门。\n**语法**：这句话讲的是过去的事，所以用 was angry。\n**文化背景**：南天门是天庭的正门，悟空请门将帮忙\"装天\"，门将不答应，悟空火了。\n**整句意思**：听了南天门门将的话，悟空非常生气。",
+      "shot": "shots/ep041/001.jpg"
+    },
+    {
+      "en": "\"Why can't you close the gate and dim the stars?\"",
+      "zh": "“你为什么不能关上天门，熄灭星辰？”",
+      "words": {
+        "why": {
+          "zh": "为什么（质问原因）",
+          "pos": "adv.",
+          "ipa": "/waɪ/"
+        },
+        "can't": {
+          "zh": "不能（cannot 的缩写，为何不肯）",
+          "pos": "v.",
+          "ipa": "/kænt/"
+        },
+        "you": {
+          "zh": "你（被质问的门将）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "close": {
+          "zh": "关上（把天门合拢）",
+          "pos": "v.",
+          "ipa": "/kloʊz/"
+        },
+        "the": {
+          "zh": "（定冠词，指那扇天门）",
+          "pos": "art."
+        },
+        "gate": {
+          "zh": "大门（南天门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "and": {
+          "zh": "并且（连接两个动作）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "dim": {
+          "zh": "使变暗（熄灭星光）",
+          "pos": "v.",
+          "ipa": "/dɪm/"
+        },
+        "stars": {
+          "zh": "星辰（天上的群星）",
+          "pos": "n.",
+          "ipa": "/stɑːrz/"
+        }
+      },
+      "explanation": "**重点单词**：close = 关上；gate = 门；dim = 弄暗；stars = 星星。\n**短语**：close the gate = 关门；dim the stars = 把星星弄暗。\n**语法**：Why can't you 是问句，问对方\"为什么不能\"，带有责怪的口气。\n**文化背景**：悟空要制造\"天被吸进葫芦\"的假象，必须让天门关上、星星熄灭。\n**整句意思**：悟空问：\"你为什么不能关上天门，把星星弄暗？\"",
+      "shot": "shots/ep041/002.jpg"
+    },
+    {
+      "en": "The guard looked nervous.",
+      "zh": "门将有点儿紧张。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指那门将）",
+          "pos": "art."
+        },
+        "guard": {
+          "zh": "门将（被逼问的人）",
+          "pos": "n.",
+          "ipa": "/ɡɑːrd/"
+        },
+        "looked": {
+          "zh": "显得（look nervous 看上去紧张）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "nervous": {
+          "zh": "紧张的、忐忑的（心里发慌）",
+          "pos": "adj.",
+          "ipa": "/ˈnɜːrvəs/"
+        }
+      },
+      "explanation": "**重点单词**：guard = 门将；nervous = 紧张的；looked = 看起来。\n**短语**：这句没有特别短语。\n**语法**：looked 加上 nervous，表示\"看起来很紧张\"，说的是他的样子。\n**文化背景**：悟空大闹天宫时谁都不怕，门将一看到他发火，心里直打鼓。\n**整句意思**：门将看起来有点紧张。",
+      "shot": "shots/ep041/003.jpg"
+    },
+    {
+      "en": "\"I can do that only if I have permission from the Jade Emperor.\"",
+      "zh": "“只有得到玉帝的同意，我才能那么做。”",
+      "words": {
+        "i": {
+          "zh": "我（守门的小神）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "can": {
+          "zh": "能（有那个本事）",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "do": {
+          "zh": "做（办那件事）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "that": {
+          "zh": "那个（指关天门熄星）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "only": {
+          "zh": "只、仅仅（only if 只有……才）",
+          "pos": "adv.",
+          "ipa": "/ˈoʊnli/"
+        },
+        "if": {
+          "zh": "如果、只有（表条件）",
+          "pos": "conj.",
+          "ipa": "/ɪf/"
+        },
+        "have": {
+          "zh": "有、得到（获得许可）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "permission": {
+          "zh": "准许、许可（上级的批准）",
+          "pos": "n.",
+          "ipa": "/pərˈmɪʃn/"
+        },
+        "from": {
+          "zh": "从、由（来自玉帝的）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "the": {
+          "zh": "（定冠词，指那位玉帝）",
+          "pos": "art."
+        },
+        "jade": {
+          "zh": "玉的（Jade Emperor 玉帝）",
+          "pos": "adj.",
+          "ipa": "/dʒeɪd/"
+        },
+        "emperor": {
+          "zh": "皇帝（天庭之主玉帝）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        }
+      },
+      "explanation": "**重点单词**：permission = 许可、同意；Jade Emperor = 玉皇大帝；only = 只是、只有。\n**短语**：only if = 只有在……的条件下。\n**语法**：only if 说明\"必须要有一个条件\"——得到玉帝同意才能做。\n**文化背景**：玉帝是天庭的皇帝，管着所有神仙，关天门这种大事得他点头。\n**整句意思**：门将说：\"只有得到玉帝的同意，我才能那么做。\"",
+      "shot": "shots/ep041/004.jpg"
+    },
+    {
+      "en": "\"I'm trying to save the Tang Monk!\" cried Wukong.",
+      "zh": "“我是要救唐僧！”悟空叫道。",
+      "words": {
+        "i'm": {
+          "zh": "我（I am 的缩写，我正在）",
+          "pos": "pron."
+        },
+        "trying": {
+          "zh": "努力、设法（try 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈtraɪɪŋ/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 save）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "save": {
+          "zh": "救、救出（把师父救出来）",
+          "pos": "v.",
+          "ipa": "/seɪv/"
+        },
+        "the": {
+          "zh": "（定冠词，指唐僧）",
+          "pos": "art."
+        },
+        "tang": {
+          "zh": "唐朝的（Tang Monk 唐僧）",
+          "pos": "adj."
+        },
+        "monk": {
+          "zh": "和尚（要被救的师父）",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "cried": {
+          "zh": "叫道（cry 的过去式，急着解释）",
+          "pos": "v.",
+          "ipa": "/kraɪd/"
+        },
+        "wukong": {
+          "zh": "悟空（着急的一方）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        }
+      },
+      "explanation": "**重点单词**：save = 救；cried 是 cry 的过去式，\"叫道\"。\n**短语**：try to = 试着做某事。\n**语法**：am trying 表示\"正在努力\"，说明悟空正在为救师父想办法。\n**文化背景**：唐僧被金角大王抓走了，悟空要去救师父，所以才来天庭求助。\n**整句意思**：悟空叫道：\"我是要救唐僧！\"",
+      "shot": "shots/ep041/005.jpg"
+    },
+    {
+      "en": "\"A demon is planning to eat him.\"",
+      "zh": "“有个妖怪要吃了他。”",
+      "words": {
+        "a": {
+          "zh": "一个（不定冠词，某妖怪）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（要吃师父的那个）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "is": {
+          "zh": "正在（构成现在进行时）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "planning": {
+          "zh": "打算、谋划（plan 的现在分词）",
+          "pos": "v.",
+          "ipa": "/ˈplænɪŋ/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 eat）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "eat": {
+          "zh": "吃掉（把唐僧当菜）",
+          "pos": "v.",
+          "ipa": "/iːt/"
+        },
+        "him": {
+          "zh": "他（指唐僧）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：demon = 妖怪；planning = 计划；eat = 吃。\n**短语**：plan to = 打算做某事。\n**语法**：is planning 表示\"正在打算\"，妖怪还没有吃，正准备动手。\n**文化背景**：传说吃了唐僧肉能长生不老，所以妖怪抓了唐僧就想吃掉他。\n**整句意思**：悟空说：\"有个妖怪打算吃掉他。\"",
+      "shot": "shots/ep041/006.jpg"
+    },
+    {
+      "en": "\"I'm sorry,\" said the guard. \"But I can't help you.\"",
+      "zh": "“我很抱歉。”门将说，“我帮不了你。”",
+      "words": {
+        "i'm": {
+          "zh": "我（I am 的缩写，我很抱歉）",
+          "pos": "pron."
+        },
+        "sorry": {
+          "zh": "抱歉的、遗憾的（无能为力）",
+          "pos": "adj.",
+          "ipa": "/ˈsɑːri/"
+        },
+        "said": {
+          "zh": "说（门将推辞）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那门将）",
+          "pos": "art."
+        },
+        "guard": {
+          "zh": "门将（不能通融者）",
+          "pos": "n.",
+          "ipa": "/ɡɑːrd/"
+        },
+        "but": {
+          "zh": "但是（转折，话锋一转）",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "i": {
+          "zh": "我（道歉的门将）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "can't": {
+          "zh": "不能（cannot 的缩写，帮不上）",
+          "pos": "v.",
+          "ipa": "/kænt/"
+        },
+        "help": {
+          "zh": "帮助、帮忙（没法通融）",
+          "pos": "v.",
+          "ipa": "/help/"
+        },
+        "you": {
+          "zh": "你（求助的悟空）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：sorry = 抱歉；guard = 门将；help = 帮助。\n**短语**：I'm sorry = 对不起。\n**语法**：But 表示转折——很抱歉，\"但是\"帮不了你。\n**文化背景**：天庭规矩很严，门将自己不敢做主，只好拒绝悟空。\n**整句意思**：门将说：\"对不起，我帮不了你。\"",
+      "shot": "shots/ep041/007.jpg"
+    },
+    {
+      "en": "Wukong's eyes became dark and angry.",
+      "zh": "悟空的眼里充满了怒火。",
+      "words": {
+        "wukong's": {
+          "zh": "悟空的（所有格，指他的双眼）",
+          "pos": "n."
+        },
+        "eyes": {
+          "zh": "眼睛、双眼（目光如炬）",
+          "pos": "n.",
+          "ipa": "/aɪz/"
+        },
+        "became": {
+          "zh": "变得（become 的过去式）",
+          "pos": "v.",
+          "ipa": "/bɪˈkeɪm/"
+        },
+        "dark": {
+          "zh": "阴沉、发暗（眼里透着杀气）",
+          "pos": "adj.",
+          "ipa": "/dɑːrk/"
+        },
+        "and": {
+          "zh": "并且（连接两个特征）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "angry": {
+          "zh": "愤怒的（火气上来了）",
+          "pos": "adj.",
+          "ipa": "/ˈæŋɡri/"
+        }
+      },
+      "explanation": "**重点单词**：eyes = 眼睛；became 是 become 的过去式，\"变得\"；angry = 生气的。\n**短语**：这句没有特别短语。\n**语法**：became 表示\"变成了\"，说明悟空的眼神从平常变成了愤怒。\n**文化背景**：悟空脾气火爆，当年大闹天宫就是被人惹火了。\n**整句意思**：悟空的眼睛变得阴沉，充满怒火。",
+      "shot": "shots/ep041/008.jpg"
+    },
+    {
+      "en": "He pulled the iron bar out of his ear.",
+      "zh": "他从耳朵里抽出了金箍棒。",
+      "words": {
+        "he": {
+          "zh": "他（动怒的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "pulled": {
+          "zh": "抽出、拉出（pull 的过去式）",
+          "pos": "v.",
+          "ipa": "/pʊld/"
+        },
+        "the": {
+          "zh": "（定冠词，指那根铁棒）",
+          "pos": "art."
+        },
+        "iron": {
+          "zh": "铁的（iron bar 铁棒）",
+          "pos": "adj.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "bar": {
+          "zh": "棒、棍（金箍棒）",
+          "pos": "n.",
+          "ipa": "/bɑːr/"
+        },
+        "out": {
+          "zh": "出来（pull out 取出来）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "从……里（从耳朵里）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "his": {
+          "zh": "他的（悟空自己的耳朵）",
+          "pos": "pron."
+        },
+        "ear": {
+          "zh": "耳朵（藏棒的所在）",
+          "pos": "n.",
+          "ipa": "/ɪr/"
+        }
+      },
+      "explanation": "**重点单词**：pulled = 拉、抽；iron = 铁的；bar = 棒；ear = 耳朵。\n**短语**：pull ... out of ... = 从……里抽出……。\n**语法**：这句话讲过去的事，所以用 pulled。\n**文化背景**：金箍棒平时缩成绣花针大小，藏在悟空的耳朵里，用的时候才拿出来。\n**整句意思**：他从耳朵里抽出了金箍棒。",
+      "shot": "shots/ep041/009.jpg"
+    },
+    {
+      "en": "A messenger ran into the Cloud Palace and bowed.",
+      "zh": "一个信使跑进了凌霄宝殿。",
+      "words": {
+        "a": {
+          "zh": "一个（不定冠词，某信使）",
+          "pos": "art."
+        },
+        "messenger": {
+          "zh": "信使、传令兵（飞奔报信者）",
+          "pos": "n.",
+          "ipa": "/ˈmesɪndʒər/"
+        },
+        "ran": {
+          "zh": "跑（run 的过去式，急奔）",
+          "pos": "v.",
+          "ipa": "/ræn/"
+        },
+        "into": {
+          "zh": "进入（跑进殿内）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "the": {
+          "zh": "（定冠词，指那座宝殿）",
+          "pos": "art."
+        },
+        "cloud": {
+          "zh": "云的（Cloud Palace 凌霄宝殿）",
+          "pos": "n.",
+          "ipa": "/klaʊd/"
+        },
+        "palace": {
+          "zh": "宫殿（玉帝的宝殿）",
+          "pos": "n.",
+          "ipa": "/ˈpæləs/"
+        },
+        "and": {
+          "zh": "然后（接着行礼）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "bowed": {
+          "zh": "行了礼（bow 的过去式，鞠躬）",
+          "pos": "v.",
+          "ipa": "/baʊd/"
+        }
+      },
+      "explanation": "**重点单词**：messenger = 信使；ran 是 run 的过去式，\"跑\"；bowed = 鞠躬。\n**短语**：run into = 跑进……。\n**语法**：and 连接先后两个动作：先跑进去，再鞠躬。\n**文化背景**：凌霄宝殿是玉皇大帝办公的大殿，就像天庭的皇宫。\n**整句意思**：一个信使跑进凌霄宝殿，鞠了一躬。",
+      "shot": "shots/ep041/010.jpg"
+    },
+    {
+      "en": "\"Sun Wukong is at the southern gate of Heaven, Your Majesty.",
+      "zh": "他行礼，说道：“陛下，孙悟空现在在南天门。",
+      "words": {
+        "sun": {
+          "zh": "孙（姓氏，孙悟空）",
+          "pos": "n.",
+          "ipa": "/sʌn/"
+        },
+        "wukong": {
+          "zh": "悟空（堵在天门的那位）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "is": {
+          "zh": "在（is at 位于某处）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "at": {
+          "zh": "在（在门口那儿）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "（定冠词，指那道天门）",
+          "pos": "art."
+        },
+        "southern": {
+          "zh": "南方的（南天门的）",
+          "pos": "adj.",
+          "ipa": "/ˈsʌðərn/"
+        },
+        "gate": {
+          "zh": "门（天门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "of": {
+          "zh": "……的（天庭的门）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "heaven": {
+          "zh": "天庭（天界）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "your": {
+          "zh": "您的（对皇帝的敬称部分）",
+          "pos": "pron.",
+          "ipa": "/jʊr/"
+        },
+        "majesty": {
+          "zh": "陛下（对帝王的尊称）",
+          "pos": "n.",
+          "ipa": "/ˈmædʒəsti/"
+        }
+      },
+      "explanation": "**重点单词**：Majesty = 陛下；southern = 南边的；gate = 门。\n**短语**：Your Majesty = 陛下（对皇帝的尊称）；the southern gate of Heaven = 南天门。\n**语法**：is at 表示\"现在在\"某地，说明悟空此刻就在南天门。\n**文化背景**：信使是专门传话的人，他赶紧把悟空大闹南天门的事报告给玉帝。\n**整句意思**：信使说：\"陛下，孙悟空现在在南天门。\"",
+      "shot": "shots/ep041/011.jpg"
+    },
+    {
+      "en": "He's going to destroy Heaven if we don't do what he says.\"",
+      "zh": "如果我们不按他说的做，他就要毁了天庭。”",
+      "words": {
+        "he's": {
+          "zh": "他正（he is 的缩写）",
+          "pos": "pron."
+        },
+        "going": {
+          "zh": "将要（be going to 打算）",
+          "pos": "v.",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 destroy）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "destroy": {
+          "zh": "毁掉、摧毁（把天庭砸烂）",
+          "pos": "v.",
+          "ipa": "/dɪˈstrɔɪ/"
+        },
+        "heaven": {
+          "zh": "天庭（要被毁的地方）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "if": {
+          "zh": "如果（表条件）",
+          "pos": "conj.",
+          "ipa": "/ɪf/"
+        },
+        "we": {
+          "zh": "我们（天庭一方）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "don't": {
+          "zh": "不（do not 的缩写，表否定）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "do": {
+          "zh": "做、照办（按他说的行事）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "what": {
+          "zh": "（what he says 他说的那些事）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "he": {
+          "zh": "他（指孙悟空本人）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "says": {
+          "zh": "说（say 的第三人称单数）",
+          "pos": "v.",
+          "ipa": "/sez/"
+        }
+      },
+      "explanation": "**重点单词**：destroy = 毁灭；Heaven = 天庭；says = 说。\n**短语**：be going to = 将要；do what he says = 按他说的做。\n**语法**：if 表示\"如果\"——如果我们不照办，他就要毁掉天庭。\n**文化背景**：悟空大闹天宫时把天庭搅得鸡犬不宁，神仙们至今还记得，所以很害怕。\n**整句意思**：信使说：\"如果我们不按他说的做，他就要毁掉天庭。\"",
+      "shot": "shots/ep041/012.jpg"
+    },
+    {
+      "en": "The Jade Emperor slammed his fist down.",
+      "zh": "玉帝生气地用力砸了一拳。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指玉帝）",
+          "pos": "art."
+        },
+        "jade": {
+          "zh": "玉的（Jade Emperor 玉帝）",
+          "pos": "adj.",
+          "ipa": "/dʒeɪd/"
+        },
+        "emperor": {
+          "zh": "皇帝（天庭之主）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        },
+        "slammed": {
+          "zh": "猛砸（slam 的过去式，重重拍下）",
+          "pos": "v.",
+          "ipa": "/slæmd/"
+        },
+        "his": {
+          "zh": "他的（玉帝自己的拳头）",
+          "pos": "pron."
+        },
+        "fist": {
+          "zh": "拳头（气得握紧的）",
+          "pos": "n.",
+          "ipa": "/fɪst/"
+        },
+        "down": {
+          "zh": "向下（往案上砸下去）",
+          "pos": "adv.",
+          "ipa": "/daʊn/"
+        }
+      },
+      "explanation": "**重点单词**：Emperor = 皇帝；slammed = 猛地砸下；fist = 拳头。\n**短语**：slam one's fist down = 用力拍桌子、砸拳头。\n**语法**：这句话讲过去的事，slammed 用了过去式。\n**文化背景**：玉皇大帝是天庭最高的统治者，一听又是孙悟空来捣乱，气得拍桌子。\n**整句意思**：玉帝生气地猛捶了一下拳头。",
+      "shot": "shots/ep041/013.jpg"
+    },
+    {
+      "en": "\"That rotten monkey! What does he want?\"",
+      "zh": "“那可恶的猴子！他到底要干什么？”",
+      "words": {
+        "that": {
+          "zh": "那个（表厌恶的指代）",
+          "pos": "art.",
+          "ipa": "/ðæt/"
+        },
+        "rotten": {
+          "zh": "可恶的、讨厌的（骂人的话）",
+          "pos": "adj.",
+          "ipa": "/ˈrɑːtn/"
+        },
+        "monkey": {
+          "zh": "猴子（指孙悟空）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "what": {
+          "zh": "什么（问他到底要什么）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "does": {
+          "zh": "（助动词，构成疑问句）",
+          "pos": "v.",
+          "ipa": "/dʌz/"
+        },
+        "he": {
+          "zh": "他（那猴子）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "want": {
+          "zh": "想要、要求（到底想干什么）",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        }
+      },
+      "explanation": "**重点单词**：rotten = 可恶的、讨厌的；monkey = 猴子；want = 想要。\n**短语**：这句没有特别短语。\n**语法**：What does he want 是问句，问\"他想要什么\"。\n**文化背景**：玉帝被悟空大闹天宫的事气怕了，一提起他就叫\"那可恶的猴子\"。\n**整句意思**：玉帝说：\"那可恶的猴子！他到底想干什么？\"",
+      "shot": "shots/ep041/014.jpg"
+    },
+    {
+      "en": "\"He wants us to close the gate and dim the stars,\" said the messenger.",
+      "zh": "“他想让我们关上天门，熄灭星辰。”信使说。",
+      "words": {
+        "he": {
+          "zh": "他（孙悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "wants": {
+          "zh": "要求（想要我们照办）",
+          "pos": "v.",
+          "ipa": "/wɑːnts/"
+        },
+        "us": {
+          "zh": "我们（天庭这边）",
+          "pos": "pron.",
+          "ipa": "/ʌs/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 close）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "close": {
+          "zh": "关上（合拢天门）",
+          "pos": "v.",
+          "ipa": "/kloʊz/"
+        },
+        "the": {
+          "zh": "（定冠词，指南天门）",
+          "pos": "art."
+        },
+        "gate": {
+          "zh": "大门（那道天门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "and": {
+          "zh": "并且（一并熄星）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "dim": {
+          "zh": "使昏暗（把星光弄暗）",
+          "pos": "v.",
+          "ipa": "/dɪm/"
+        },
+        "stars": {
+          "zh": "星斗（满天的星）",
+          "pos": "n.",
+          "ipa": "/stɑːrz/"
+        },
+        "said": {
+          "zh": "说（信使回禀）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "messenger": {
+          "zh": "信使（传话的人）",
+          "pos": "n.",
+          "ipa": "/ˈmesɪndʒər/"
+        }
+      },
+      "explanation": "**重点单词**：wants = 想要；close = 关上；dim = 弄暗；stars = 星星。\n**短语**：want ... to ... = 想让……做……；close the gate = 关门。\n**语法**：want us to close 表示\"想让我们去关\"，说的是别人要做的事。\n**文化背景**：悟空要\"装天\"骗妖怪，必须让天庭配合，把天门关上、星星熄灭。\n**整句意思**：信使说：\"他想让我们关上天门，把星星弄暗。\"",
+      "shot": "shots/ep041/015.jpg"
+    },
+    {
+      "en": "\"Why?\" asked the emperor.",
+      "zh": "“为什么？”玉帝问。",
+      "words": {
+        "why": {
+          "zh": "为什么（追问缘由）",
+          "pos": "adv.",
+          "ipa": "/waɪ/"
+        },
+        "asked": {
+          "zh": "问（ask 的过去式）",
+          "pos": "v.",
+          "ipa": "/æskt/"
+        },
+        "the": {
+          "zh": "（定冠词，指玉帝）",
+          "pos": "art."
+        },
+        "emperor": {
+          "zh": "皇帝（发问的玉帝）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        }
+      },
+      "explanation": "**重点单词**：why = 为什么；asked = 问；emperor = 皇帝。\n**短语**：这句没有特别短语。\n**语法**：Why 是简短的问句，只问一个\"为什么\"；asked 是 ask 的过去式。\n**文化背景**：玉帝不明白悟空为什么要做这种奇怪的事，他从来没听说过葫芦能装天。\n**整句意思**：玉帝问信使：\"为什么要关天门、弄暗星星？\"",
+      "shot": "shots/ep041/016.jpg"
+    },
+    {
+      "en": "\"He wants to pretend Heaven got sucked into a gourd,\" said the messenger.",
+      "zh": "“他想要制造出整个天庭被吸进净瓶里的假象。”信使说。",
+      "words": {
+        "he": {
+          "zh": "他（那猴子）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "wants": {
+          "zh": "想要（打算造假象）",
+          "pos": "v.",
+          "ipa": "/wɑːnts/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 pretend）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "pretend": {
+          "zh": "假装、装作（制造假象）",
+          "pos": "v.",
+          "ipa": "/prɪˈtend/"
+        },
+        "heaven": {
+          "zh": "天庭（被装进瓶的假象）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "got": {
+          "zh": "被（get sucked 被吸走）",
+          "pos": "v.",
+          "ipa": "/ɡɑːt/"
+        },
+        "sucked": {
+          "zh": "吸（suck 的过去分词，卷入）",
+          "pos": "v.",
+          "ipa": "/sʌkt/"
+        },
+        "into": {
+          "zh": "进入（吸到瓶子里）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，某净瓶）",
+          "pos": "art."
+        },
+        "gourd": {
+          "zh": "净瓶（骗人的法宝）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "said": {
+          "zh": "说（信使转述）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那位信使）",
+          "pos": "art."
+        },
+        "messenger": {
+          "zh": "信使（回话的人）",
+          "pos": "n.",
+          "ipa": "/ˈmesɪndʒər/"
+        }
+      },
+      "explanation": "**重点单词**：pretend = 假装；sucked = 吸；gourd = 葫芦、净瓶。\n**短语**：pretend that = 假装……；get sucked into = 被吸进……。\n**语法**：want to 表示\"想要做\"，got sucked 是\"被吸\"，不过只是悟空要装的假象。\n**文化背景**：悟空要把真葫芦从小妖手里骗过来，就得让小妖相信天真的被装进去了。\n**整句意思**：信使说：\"他想假装天庭被吸进了一个葫芦里。\"",
+      "shot": "shots/ep041/017.jpg"
+    },
+    {
+      "en": "The Jade Emperor looked confused. \"Why does he want to do that?\"",
+      "zh": "玉帝看上去很疑惑。“他为什么要那么做？”",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指玉帝）",
+          "pos": "art."
+        },
+        "jade": {
+          "zh": "玉的（Jade Emperor 玉帝）",
+          "pos": "adj.",
+          "ipa": "/dʒeɪd/"
+        },
+        "emperor": {
+          "zh": "皇帝（听得一头雾水）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        },
+        "looked": {
+          "zh": "显得（look confused 一脸困惑）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "confused": {
+          "zh": "困惑的、糊涂的（摸不着头脑）",
+          "pos": "adj.",
+          "ipa": "/kənˈfjuːzd/"
+        },
+        "why": {
+          "zh": "为什么（他想弄清动机）",
+          "pos": "adv.",
+          "ipa": "/waɪ/"
+        },
+        "does": {
+          "zh": "（助动词，构成疑问）",
+          "pos": "v.",
+          "ipa": "/dʌz/"
+        },
+        "he": {
+          "zh": "他（那猴子）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "want": {
+          "zh": "想（要做那事）",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 do）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "do": {
+          "zh": "做（干那种事）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "that": {
+          "zh": "那（指造假象一事）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        }
+      },
+      "explanation": "**重点单词**：confused = 困惑的、搞不懂的；looked = 看起来。\n**短语**：look confused = 一脸疑惑。\n**语法**：looked confused 表示\"看起来很疑惑\"；Why does he want 是问句。\n**文化背景**：玉帝是一国之主，听到这么离奇的要求，当然觉得莫名其妙。\n**整句意思**：玉帝一脸疑惑地问：\"他为什么要那么做？\"",
+      "shot": "shots/ep041/018.jpg"
+    },
+    {
+      "en": "\"He didn't say,\" said the messenger.",
+      "zh": "“他没说。”信使说。",
+      "words": {
+        "he": {
+          "zh": "他（那猴子）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "didn't": {
+          "zh": "没有（did not 的缩写）",
+          "pos": "v.",
+          "ipa": "/ˈdɪdnt/"
+        },
+        "say": {
+          "zh": "说（没讲明原因）",
+          "pos": "v.",
+          "ipa": "/seɪ/"
+        },
+        "said": {
+          "zh": "说（信使据实回答）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那位信使）",
+          "pos": "art."
+        },
+        "messenger": {
+          "zh": "信使（如实回禀者）",
+          "pos": "n.",
+          "ipa": "/ˈmesɪndʒər/"
+        }
+      },
+      "explanation": "**重点单词**：didn't = 没有（do not 的过去式）；said = 说。\n**短语**：这句没有特别短语。\n**语法**：didn't 是过去式的否定，表示\"当时没说\"；didn't say 就是\"没有说\"。\n**文化背景**：信使只负责传话，悟空没说原因，他也答不上来，只能如实报告。\n**整句意思**：信使回答玉帝说：\"他没有说为什么。\"",
+      "shot": "shots/ep041/019.jpg"
+    },
+    {
+      "en": "\"He just said he's trying to save the Tang Monk.\"",
+      "words": {
+        "he": {
+          "zh": "他（孙悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "just": {
+          "zh": "只是、仅仅（只说了一句）",
+          "pos": "adv.",
+          "ipa": "/dʒʌst/"
+        },
+        "said": {
+          "zh": "说（他的原话）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "he's": {
+          "zh": "他正（he is 的缩写）",
+          "pos": "pron."
+        },
+        "trying": {
+          "zh": "设法（try 的现在分词，努力）",
+          "pos": "v.",
+          "ipa": "/ˈtraɪɪŋ/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 save）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "save": {
+          "zh": "救（把师父救出险境）",
+          "pos": "v.",
+          "ipa": "/seɪv/"
+        },
+        "the": {
+          "zh": "（定冠词，指唐僧）",
+          "pos": "art."
+        },
+        "tang": {
+          "zh": "唐朝的（Tang Monk 唐僧）",
+          "pos": "adj."
+        },
+        "monk": {
+          "zh": "和尚（要被救的师父）",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：just = 只是；trying = 努力；save = 救。\n**短语**：try to = 试着做某事。\n**语法**：he's trying 是\"他正在努力\"，放在 said 后面，是悟空说过的内容。\n**文化背景**：悟空做这一切都是为了救师父唐僧，他对师父最忠心。\n**整句意思**：信使说：\"他只说他是为了救唐僧。\"",
+      "shot": "shots/ep041/020.jpg",
+      "zh": "“他只是说他是为了救唐僧。”"
+    },
+    {
+      "en": "The Jade Emperor sighed.",
+      "zh": "“你们传我的话，关上天门，熄灭星辰。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指玉帝）",
+          "pos": "art."
+        },
+        "jade": {
+          "zh": "玉的（Jade Emperor 玉帝）",
+          "pos": "adj.",
+          "ipa": "/dʒeɪd/"
+        },
+        "emperor": {
+          "zh": "皇帝（无奈的天庭之主）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        },
+        "sighed": {
+          "zh": "叹了口气（sigh 的过去式）",
+          "pos": "v.",
+          "ipa": "/saɪd/"
+        }
+      },
+      "explanation": "**重点单词**：sighed = 叹气；Emperor = 皇帝。\n**短语**：这句没有特别短语。\n**语法**：这句话讲过去的事，sighed 用了过去式；整句很短，只有一个动作。\n**文化背景**：玉帝对悟空又气又无奈，当年大闹天宫都拿他没办法，只好叹口气答应他。\n**整句意思**：玉帝无奈地叹了一口长气。",
+      "shot": "shots/ep041/021.jpg"
+    },
+    {
+      "en": "\"You have my permission to close the gate and dim the stars.",
+      "zh": "“你们传我的话，关上天门，熄灭星辰。",
+      "words": {
+        "you": {
+          "zh": "你们（门将等人）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "have": {
+          "zh": "有、得到（蒙我准许）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "my": {
+          "zh": "我的（玉帝本人的）",
+          "pos": "pron."
+        },
+        "permission": {
+          "zh": "许可、准许（正式批准）",
+          "pos": "n.",
+          "ipa": "/pərˈmɪʃn/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 close）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "close": {
+          "zh": "关上（把天门合上）",
+          "pos": "v.",
+          "ipa": "/kloʊz/"
+        },
+        "the": {
+          "zh": "（定冠词，指南天门）",
+          "pos": "art."
+        },
+        "gate": {
+          "zh": "大门（天庭南门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "and": {
+          "zh": "并且（同时熄星）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "dim": {
+          "zh": "使变暗（让星光黯淡）",
+          "pos": "v.",
+          "ipa": "/dɪm/"
+        },
+        "stars": {
+          "zh": "星辰（天上的群星）",
+          "pos": "n.",
+          "ipa": "/stɑːrz/"
+        }
+      },
+      "explanation": "**重点单词**：permission = 许可；close = 关上；dim = 弄暗。\n**短语**：have one's permission = 得到某人的同意。\n**语法**：You have my permission 表示\"我同意了\"，是正式的许可。\n**文化背景**：玉帝是天庭的皇帝，他点了头，门将才敢关天门。\n**整句意思**：玉帝说：\"我同意你们关上天门，把星星弄暗。\"",
+      "shot": "shots/ep041/022.jpg"
+    },
+    {
+      "en": "I don't want any more trouble from that monkey.\"",
+      "zh": "我不想让那猴子再惹出什么麻烦了。”",
+      "words": {
+        "i": {
+          "zh": "我（玉帝自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "don't": {
+          "zh": "不（do not 的缩写，表否定）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "want": {
+          "zh": "想要（不愿再看到）",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "any": {
+          "zh": "任何（用于否定句）",
+          "pos": "art.",
+          "ipa": "/ˈeni/"
+        },
+        "more": {
+          "zh": "更多的（额外的麻烦）",
+          "pos": "adj.",
+          "ipa": "/mɔːr/"
+        },
+        "trouble": {
+          "zh": "麻烦、祸事（惹是生非）",
+          "pos": "n.",
+          "ipa": "/ˈtrʌbl/"
+        },
+        "from": {
+          "zh": "来自（出自那猴子）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "that": {
+          "zh": "那个（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðæt/"
+        },
+        "monkey": {
+          "zh": "猴子（惹麻烦的那位）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        }
+      },
+      "explanation": "**重点单词**：trouble = 麻烦；monkey = 猴子；more = 更多。\n**短语**：not ... any more = 不再……。\n**语法**：don't ... any more 表示\"不想再有\"，是对以后的希望。\n**文化背景**：玉帝被悟空大闹天宫的事吓怕了，只想让他赶紧走，别再惹事。\n**整句意思**：玉帝说：\"我不想再让那猴子惹出什么麻烦了。\"",
+      "shot": "shots/ep041/023.jpg"
+    },
+    {
+      "en": "The messenger returned to the gate.",
+      "zh": "信使返回了南天门。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指那位信使）",
+          "pos": "art."
+        },
+        "messenger": {
+          "zh": "信使（领命回门）",
+          "pos": "n.",
+          "ipa": "/ˈmesɪndʒər/"
+        },
+        "returned": {
+          "zh": "返回（return 的过去式）",
+          "pos": "v.",
+          "ipa": "/rɪˈtɜːrnd/"
+        },
+        "to": {
+          "zh": "到、回（回到天门处）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "gate": {
+          "zh": "门（南天门）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        }
+      },
+      "explanation": "**重点单词**：messenger = 信使；returned = 返回；gate = 门。\n**短语**：return to = 回到……。\n**语法**：这句话讲过去的事，returned 用了过去式。\n**文化背景**：信使得到玉帝的命令，赶紧回南天门告诉门将。\n**整句意思**：信使回到了南天门。",
+      "shot": "shots/ep041/024.jpg"
+    },
+    {
+      "en": "\"We will close the gate and dim the stars,\" he said.",
+      "zh": "“我们会关上天门，熄灭星辰。”他说。",
+      "words": {
+        "we": {
+          "zh": "我们（守门的一方）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "will": {
+          "zh": "将会、愿意（表承诺）",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "close": {
+          "zh": "关上（按要求合门）",
+          "pos": "v.",
+          "ipa": "/kloʊz/"
+        },
+        "the": {
+          "zh": "（定冠词，指南天门）",
+          "pos": "art."
+        },
+        "gate": {
+          "zh": "大门（天庭门户）",
+          "pos": "n.",
+          "ipa": "/ɡeɪt/"
+        },
+        "and": {
+          "zh": "并且（一并熄星）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "dim": {
+          "zh": "使昏暗（把星光弄暗）",
+          "pos": "v.",
+          "ipa": "/dɪm/"
+        },
+        "stars": {
+          "zh": "星辰（满天星斗）",
+          "pos": "n.",
+          "ipa": "/stɑːrz/"
+        },
+        "he": {
+          "zh": "他（传话的信使）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "said": {
+          "zh": "说（带来消息）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        }
+      },
+      "explanation": "**重点单词**：close = 关上；dim = 弄暗；stars = 星星。\n**短语**：close the gate = 关门；dim the stars = 把星星弄暗。\n**语法**：will 表示\"将会\"，是门将对悟空的承诺。\n**文化背景**：有了玉帝的许可，门将终于可以配合悟空\"装天\"了。\n**整句意思**：他说：\"我们会关上天门，把星星弄暗。\"",
+      "shot": "shots/ep041/025.jpg"
+    },
+    {
+      "en": "\"Good,\" said Wukong. He put the iron bar back in his ear.",
+      "zh": "“太好了。”悟空说。他把金箍棒放回了耳朵里。",
+      "words": {
+        "good": {
+          "zh": "好、很好（表示满意）",
+          "pos": "adj.",
+          "ipa": "/ɡʊd/"
+        },
+        "said": {
+          "zh": "说（悟空应声）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（达成目的者）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "he": {
+          "zh": "他（悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "put": {
+          "zh": "放（put back 放回原处）",
+          "pos": "v.",
+          "ipa": "/pʊt/"
+        },
+        "the": {
+          "zh": "（定冠词，指那根铁棒）",
+          "pos": "art."
+        },
+        "iron": {
+          "zh": "铁的（iron bar 铁棒）",
+          "pos": "adj.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "bar": {
+          "zh": "棒（金箍棒）",
+          "pos": "n.",
+          "ipa": "/bɑːr/"
+        },
+        "back": {
+          "zh": "回（放回耳朵里）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "in": {
+          "zh": "在……里（塞回耳中）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "his": {
+          "zh": "他的（自己的耳朵）",
+          "pos": "pron."
+        },
+        "ear": {
+          "zh": "耳朵（藏棒之处）",
+          "pos": "n.",
+          "ipa": "/ɪr/"
+        }
+      },
+      "explanation": "**重点单词**：good = 好的；put = 放；iron bar = 金箍棒；ear = 耳朵。\n**短语**：put ... back = 把……放回去。\n**语法**：put 的过去式还是 put，表示\"放回去了\"。\n**文化背景**：金箍棒平时缩成绣花针大小，藏在悟空的耳朵里。\n**整句意思**：悟空说：\"太好了。\"然后把金箍棒放回耳朵里。",
+      "shot": "shots/ep041/026.jpg"
+    },
+    {
+      "en": "\"Wait until I say 'Heaven.'\"",
+      "zh": "“等我说‘天庭’，再行动。”",
+      "words": {
+        "wait": {
+          "zh": "等（wait until 等到……）",
+          "pos": "v.",
+          "ipa": "/weɪt/"
+        },
+        "until": {
+          "zh": "直到（到某个时刻为止）",
+          "pos": "conj.",
+          "ipa": "/ənˈtɪl/"
+        },
+        "i": {
+          "zh": "我（喊暗号的人）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "say": {
+          "zh": "说出（喊出暗语）",
+          "pos": "v.",
+          "ipa": "/seɪ/"
+        },
+        "heaven": {
+          "zh": "“天庭”（约定的暗号）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        }
+      },
+      "explanation": "**重点单词**：wait = 等；until = 直到；say = 说；Heaven = 天庭。\n**短语**：wait until = 等到……的时候。\n**语法**：Wait 开头没有主语，是直接的吩咐。\n**文化背景**：悟空要等地上喊一声\"天庭\"，天庭这边再关灯，配合得天衣无缝。\n**整句意思**：悟空说：\"等我说'天庭'的时候再动手。\"",
+      "shot": "shots/ep041/027.jpg"
+    },
+    {
+      "en": "Wukong returned to his body, which was still in disguise as a demon.",
+      "zh": "悟空的灵魂回到了还在扮成小妖的身体里。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（魂魄归体）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "returned": {
+          "zh": "回到（return to 返归肉身）",
+          "pos": "v.",
+          "ipa": "/rɪˈtɜːrnd/"
+        },
+        "to": {
+          "zh": "到（回到自己身体）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "his": {
+          "zh": "他的（自己的身体）",
+          "pos": "pron."
+        },
+        "body": {
+          "zh": "身体、肉身（留在路上）",
+          "pos": "n.",
+          "ipa": "/ˈbɑːdi/"
+        },
+        "which": {
+          "zh": "（引导定语从句，指那肉身）",
+          "pos": "pron.",
+          "ipa": "/wɪtʃ/"
+        },
+        "was": {
+          "zh": "正（was in disguise 正乔装着）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "still": {
+          "zh": "仍然、还（一直保持）",
+          "pos": "adv.",
+          "ipa": "/stɪl/"
+        },
+        "in": {
+          "zh": "处于（in disguise 处于伪装中）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "disguise": {
+          "zh": "伪装、假扮（变了模样）",
+          "pos": "n.",
+          "ipa": "/dɪsˈɡaɪz/"
+        },
+        "as": {
+          "zh": "作为（装扮成小妖）",
+          "pos": "prep.",
+          "ipa": "/æz/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，某小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（伪装的身份）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        }
+      },
+      "explanation": "**重点单词**：returned = 回到；body = 身体；disguise = 伪装；demon = 妖怪。\n**短语**：in disguise as = 伪装成……的样子。\n**语法**：which was still in disguise 是在补充说明\"身体\"——还扮成妖怪的样子。\n**文化背景**：悟空之前元神出窍飞上天，身体留在路上，还是小妖的模样。\n**整句意思**：悟空的灵魂回到了自己的身体里，身体还扮成妖怪的样子。",
+      "shot": "shots/ep041/028.jpg"
+    },
+    {
+      "en": "\"Now I will call to Heaven,\" said the monkey to the demon.",
+      "zh": "“现在我要叫‘天庭’了。”悟空对小妖说。",
+      "words": {
+        "now": {
+          "zh": "现在（时机已到）",
+          "pos": "adv.",
+          "ipa": "/naʊ/"
+        },
+        "i": {
+          "zh": "我（假扮的悟空）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将要（马上要做）",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "call": {
+          "zh": "喊（call to 朝某处呼喊）",
+          "pos": "v.",
+          "ipa": "/kɔːl/"
+        },
+        "to": {
+          "zh": "向（朝天上喊）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "heaven": {
+          "zh": "天庭（喊暗号的对象）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "said": {
+          "zh": "说（对身边小妖讲）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指悟空）",
+          "pos": "art."
+        },
+        "monkey": {
+          "zh": "猴子（悟空的代称）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "demon": {
+          "zh": "妖怪（旁听的小妖）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        }
+      },
+      "explanation": "**重点单词**：call = 喊；Heaven = 天庭；demon = 妖怪。\n**短语**：call to = 朝……喊。\n**语法**：will 表示\"将要\"，是悟空接下来要做的事。\n**文化背景**：悟空要当着小妖的面\"装天\"，让他相信假葫芦真能装天。\n**整句意思**：悟空对小妖说：\"现在我要叫'天庭'了。\"",
+      "shot": "shots/ep041/029.jpg"
+    },
+    {
+      "en": "\"The whole place will get sucked into this gourd.\"",
+      "zh": "“整个天庭都会被吸进这个净瓶里的。”",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指整个天界）",
+          "pos": "art."
+        },
+        "whole": {
+          "zh": "整个的、全部的（一点不剩）",
+          "pos": "adj.",
+          "ipa": "/hoʊl/"
+        },
+        "place": {
+          "zh": "地方（整片天庭）",
+          "pos": "n.",
+          "ipa": "/pleɪs/"
+        },
+        "will": {
+          "zh": "将会（表将来结果）",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "get": {
+          "zh": "被（get sucked 被吸进去）",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "sucked": {
+          "zh": "吸（suck 的过去分词，卷入）",
+          "pos": "v.",
+          "ipa": "/sʌkt/"
+        },
+        "into": {
+          "zh": "进入（吸进瓶里）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "this": {
+          "zh": "这个（指手中净瓶）",
+          "pos": "art.",
+          "ipa": "/ðɪs/"
+        },
+        "gourd": {
+          "zh": "净瓶（装作吸天之物）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        }
+      },
+      "explanation": "**重点单词**：whole = 整个的；place = 地方；sucked = 吸；gourd = 葫芦、净瓶。\n**短语**：get sucked into = 被吸进……里。\n**语法**：will 表示\"将会\"，是悟空对接下来要发生的事的预告。\n**文化背景**：悟空在吹牛，说他的假葫芦能把整个天庭吸进去。\n**整句意思**：悟空说：\"整个天庭都会被吸进这个葫芦里。\"",
+      "shot": "shots/ep041/030.jpg"
+    },
+    {
+      "en": "He held up the gourd. \"Heaven!\"",
+      "zh": "他举起了净瓶。“天庭！”天空立刻变暗了。",
+      "words": {
+        "he": {
+          "zh": "他（假扮小妖的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "held": {
+          "zh": "举（hold up 举起示人）",
+          "pos": "v.",
+          "ipa": "/held/"
+        },
+        "up": {
+          "zh": "向上（高举起来）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "the": {
+          "zh": "（定冠词，指那只净瓶）",
+          "pos": "art."
+        },
+        "gourd": {
+          "zh": "净瓶（要施法的法宝）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "heaven": {
+          "zh": "“天庭”（大声喊出的暗号）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        }
+      },
+      "explanation": "**重点单词**：held 是 hold 的过去式，\"举着\"；gourd = 葫芦、净瓶；Heaven = 天庭。\n**短语**：hold up = 举起。\n**语法**：先举起葫芦，再喊一声，两个动作连着发生。\n**文化背景**：这是悟空和小妖约好的暗号，他一喊\"天庭\"，天上的门将就关灯。\n**整句意思**：他举起葫芦，大喊一声：\"天庭！\"",
+      "shot": "shots/ep041/031.jpg"
+    },
+    {
+      "en": "Right away the sky went dark.",
+      "zh": "“太神奇了！”小妖叫道。",
+      "words": {
+        "right": {
+          "zh": "立刻（right away 当即）",
+          "pos": "adv.",
+          "ipa": "/raɪt/"
+        },
+        "away": {
+          "zh": "（right away 马上、立即）",
+          "pos": "adv.",
+          "ipa": "/əˈweɪ/"
+        },
+        "the": {
+          "zh": "（定冠词，指头顶天空）",
+          "pos": "art."
+        },
+        "sky": {
+          "zh": "天空（一下子黑下来）",
+          "pos": "n.",
+          "ipa": "/skaɪ/"
+        },
+        "went": {
+          "zh": "变得（go dark 转暗）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "dark": {
+          "zh": "黑的、暗的（天色骤暗）",
+          "pos": "adj.",
+          "ipa": "/dɑːrk/"
+        }
+      },
+      "explanation": "**重点单词**：right away = 立刻；sky = 天空；went = 变得（go 的过去式）；dark = 黑暗的。\n**短语**：right away = 马上；go dark = 变黑。\n**语法**：went dark 表示\"变黑了\"，went 是 go 的过去式，这里意思是\"变得\"。\n**文化背景**：南天门的门将关了天门，把星星都弄暗了，所以天一下子黑了。\n**整句意思**：天空立刻暗了下来。",
+      "shot": "shots/ep041/032.jpg"
+    },
+    {
+      "en": "\"Amazing!\" cried the demon. \"All of Heaven is now in that gourd?\"",
+      "zh": "“太神奇了！”小妖叫道。",
+      "words": {
+        "amazing": {
+          "zh": "太神奇了（惊叹之词）",
+          "pos": "adj.",
+          "ipa": "/əˈmeɪzɪŋ/"
+        },
+        "cried": {
+          "zh": "叫道（cry 的过去式，惊呼）",
+          "pos": "v.",
+          "ipa": "/kraɪd/"
+        },
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（看得目瞪口呆）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "all": {
+          "zh": "全部（整个天庭）",
+          "pos": "art.",
+          "ipa": "/ɔːl/"
+        },
+        "of": {
+          "zh": "（all of 全部，表整体）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "heaven": {
+          "zh": "天庭（天界所有）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "is": {
+          "zh": "在（is in 处于其中）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "now": {
+          "zh": "现在（此刻已装进去）",
+          "pos": "adv.",
+          "ipa": "/naʊ/"
+        },
+        "in": {
+          "zh": "在……里（装在瓶内）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "that": {
+          "zh": "那个（指眼前那只瓶）",
+          "pos": "art.",
+          "ipa": "/ðæt/"
+        },
+        "gourd": {
+          "zh": "净瓶（看似装天之物）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        }
+      },
+      "explanation": "**重点单词**：amazing = 令人惊奇的；cried = 叫道；gourd = 葫芦、净瓶。\n**短语**：all of Heaven = 整个天庭。\n**语法**：句末的问号说明小妖是在问\"天真的在葫芦里吗\"，带着不敢相信的口气。\n**文化背景**：小妖看见天黑了，真以为天被装进了葫芦，完全上了悟空的当。\n**整句意思**：小妖叫道：\"太神奇了！整个天庭现在都在那个葫芦里？\"",
+      "shot": "shots/ep041/033.jpg"
+    },
+    {
+      "en": "\"Yes,\" said Wukong.",
+      "zh": "“是的！”悟空说。",
+      "words": {
+        "yes": {
+          "zh": "是的（确认对方猜测）",
+          "pos": "adv.",
+          "ipa": "/jes/"
+        },
+        "said": {
+          "zh": "说（悟空点头）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（装模作样者）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        }
+      },
+      "explanation": "**重点单词**：yes = 是的；said = 说。\n**短语**：这句没有特别短语。\n**语法**：这是悟空简短的回答，只用一个\"是的\"；said 是 say 的过去式。\n**文化背景**：悟空一边骗小妖，一边在心里偷偷笑，等着小妖主动提出交换葫芦。\n**整句意思**：悟空点点头说：\"是的，天庭现在就在葫芦里。\"",
+      "shot": "shots/ep041/034.jpg"
+    },
+    {
+      "en": "\"All the stars, planets, spirits, and gods are in here.",
+      "zh": "“所有星辰、星宿和神仙都在里面。",
+      "words": {
+        "all": {
+          "zh": "所有的（一个不落）",
+          "pos": "art.",
+          "ipa": "/ɔːl/"
+        },
+        "the": {
+          "zh": "（定冠词，指天上那些）",
+          "pos": "art."
+        },
+        "stars": {
+          "zh": "星星（夜空的群星）",
+          "pos": "n.",
+          "ipa": "/stɑːrz/"
+        },
+        "planets": {
+          "zh": "行星、星宿（天上的星辰）",
+          "pos": "n.",
+          "ipa": "/ˈplænɪts/"
+        },
+        "spirits": {
+          "zh": "神灵、仙灵（各处神祇）",
+          "pos": "n.",
+          "ipa": "/ˈspɪrɪts/"
+        },
+        "and": {
+          "zh": "和（连接并列成分）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "gods": {
+          "zh": "神、神仙（天庭众神）",
+          "pos": "n.",
+          "ipa": "/ɡɑːdz/"
+        },
+        "are": {
+          "zh": "在（are in 位于里面）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "in": {
+          "zh": "在……里（在瓶中）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "here": {
+          "zh": "这里（in here 在这儿）",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        }
+      },
+      "explanation": "**重点单词**：stars = 星星；planets = 星球；spirits = 神灵；gods = 神仙。\n**短语**：all the ... = 所有的……。\n**语法**：are in here 表示\"都在这里面\"，说的是现在的状态。\n**文化背景**：天庭里住着各路神仙——星宿、天兵天将、玉帝和大臣，悟空说他们全被装进去了。\n**整句意思**：悟空说：\"所有的星星、星球、神灵和神仙都在这里面。\"",
+      "shot": "shots/ep041/035.jpg"
+    },
+    {
+      "en": "Even the Cloud Palace is in here, with the Jade Emperor too!",
+      "zh": "凌霄宝殿也在这里，还有玉帝！",
+      "words": {
+        "even": {
+          "zh": "就连、甚至（进一步夸张）",
+          "pos": "adv.",
+          "ipa": "/ˈiːvn/"
+        },
+        "the": {
+          "zh": "（定冠词，指那座宝殿）",
+          "pos": "art."
+        },
+        "cloud": {
+          "zh": "云的（Cloud Palace 凌霄宝殿）",
+          "pos": "n.",
+          "ipa": "/klaʊd/"
+        },
+        "palace": {
+          "zh": "宫殿（玉帝的宝殿）",
+          "pos": "n.",
+          "ipa": "/ˈpæləs/"
+        },
+        "is": {
+          "zh": "在（也装在里面）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "in": {
+          "zh": "在……里（在瓶中）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "here": {
+          "zh": "这里（在这里头）",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        },
+        "with": {
+          "zh": "连同、和（连同玉帝一起）",
+          "pos": "prep.",
+          "ipa": "/wɪð/"
+        },
+        "jade": {
+          "zh": "玉的（Jade Emperor 玉帝）",
+          "pos": "adj.",
+          "ipa": "/dʒeɪd/"
+        },
+        "emperor": {
+          "zh": "皇帝（天庭之主）",
+          "pos": "n.",
+          "ipa": "/ˈempərər/"
+        },
+        "too": {
+          "zh": "也、还（连他也算上）",
+          "pos": "adv.",
+          "ipa": "/tuː/"
+        }
+      },
+      "explanation": "**重点单词**：even = 甚至；Cloud Palace = 凌霄宝殿；Jade Emperor = 玉帝。\n**短语**：in here = 在这里面。\n**语法**：Even 开头表示\"连……也\"，强调连最重要的玉帝都在葫芦里。\n**文化背景**：凌霄宝殿是玉帝的大殿，玉帝是天庭最厉害的神，悟空故意吹得更大。\n**整句意思**：悟空说：\"连凌霄宝殿都在里面，玉帝也在！\"",
+      "shot": "shots/ep041/036.jpg"
+    },
+    {
+      "en": "Now I will let Heaven back out.\" He held up the gourd. \"Heaven, return!\"",
+      "zh": "现在，我要把天庭放出来了。”",
+      "words": {
+        "now": {
+          "zh": "现在（换个玩法）",
+          "pos": "adv.",
+          "ipa": "/naʊ/"
+        },
+        "i": {
+          "zh": "我（演示的悟空）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将要（准备放出来）",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "let": {
+          "zh": "让（let out 放出）",
+          "pos": "v.",
+          "ipa": "/let/"
+        },
+        "heaven": {
+          "zh": "天庭（要从瓶中放出）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "back": {
+          "zh": "回来（back out 重新出来）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "out": {
+          "zh": "出来（放出来）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "he": {
+          "zh": "他（举瓶的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "held": {
+          "zh": "举起（hold up 高高举起）",
+          "pos": "v.",
+          "ipa": "/held/"
+        },
+        "up": {
+          "zh": "向上（往高处举）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "the": {
+          "zh": "（定冠词，指那只净瓶）",
+          "pos": "art."
+        },
+        "gourd": {
+          "zh": "净瓶（施法的道具）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "return": {
+          "zh": "回来（命令天庭归位）",
+          "pos": "v.",
+          "ipa": "/rɪˈtɜːrn/"
+        }
+      },
+      "explanation": "**重点单词**：let = 让；return = 回来；held = 举着；gourd = 葫芦、净瓶。\n**短语**：let ... back out = 让……出来；hold up = 举起。\n**语法**：will 表示\"将要\"；Heaven, return 是直接的命令。\n**文化背景**：悟空再喊一声，天庭的门将就会重新打开天门，把星星点亮。\n**整句意思**：悟空说：\"现在我要把天庭放出来了。\"他举起葫芦喊：\"天庭，回来！\"",
+      "shot": "shots/ep041/037.jpg"
+    },
+    {
+      "en": "The sky lit up again.",
+      "zh": "天空又亮了起来。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指头顶的天空）",
+          "pos": "art."
+        },
+        "sky": {
+          "zh": "天空（又恢复了光）",
+          "pos": "n.",
+          "ipa": "/skaɪ/"
+        },
+        "lit": {
+          "zh": "亮起（light up 照亮）",
+          "pos": "v.",
+          "ipa": "/lɪt/"
+        },
+        "up": {
+          "zh": "起来（逐渐明亮）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "again": {
+          "zh": "再次、又（重新）",
+          "pos": "adv.",
+          "ipa": "/əˈɡen/"
+        }
+      },
+      "explanation": "**重点单词**：sky = 天空；lit 是 light 的过去式，\"点亮\"；again = 又。\n**短语**：light up = 亮起来。\n**语法**：lit up 表示\"变亮了\"；again 表示\"再一次\"。\n**文化背景**：门将听悟空的暗号，把天门打开、星星重新点亮，天又亮了。\n**整句意思**：天空又亮了起来。",
+      "shot": "shots/ep041/038.jpg"
+    },
+    {
+      "en": "\"Fascinating!\" said the demon. \"Let's trade gourds!\"",
+      "zh": "“太棒了！”小妖说，“我们现在交换净瓶吧。”",
+      "words": {
+        "fascinating": {
+          "zh": "太奇妙了（啧啧称奇）",
+          "pos": "adj.",
+          "ipa": "/ˈfæsɪneɪtɪŋ/"
+        },
+        "said": {
+          "zh": "说（小妖赞叹）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（彻底上钩者）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "let's": {
+          "zh": "我们来……吧（提出建议）",
+          "pos": "v."
+        },
+        "trade": {
+          "zh": "交换（互换法宝）",
+          "pos": "v.",
+          "ipa": "/treɪd/"
+        },
+        "gourds": {
+          "zh": "净瓶（两只瓶子互换）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrdz/"
+        }
+      },
+      "explanation": "**重点单词**：fascinating = 太棒了、太神奇了；trade = 交换；gourds = 葫芦（复数）。\n**短语**：Let's = let us，\"咱们……吧\"；trade gourds = 交换葫芦。\n**语法**：Let's 开头是提建议，表示\"咱们一起做吧\"。\n**文化背景**：小妖完全相信了悟空的假葫芦能装天，急着用真葫芦来换。\n**整句意思**：小妖说：\"太棒了！咱们交换葫芦吧！\"",
+      "shot": "shots/ep041/039.jpg"
+    },
+    {
+      "en": "He handed his gourd to Wukong.",
+      "zh": "他把自己的净瓶递给了悟空。",
+      "words": {
+        "he": {
+          "zh": "他（那小妖）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "handed": {
+          "zh": "递（hand 的过去式，交到手上）",
+          "pos": "v.",
+          "ipa": "/ˈhændɪd/"
+        },
+        "his": {
+          "zh": "他的（小妖自己的瓶）",
+          "pos": "pron."
+        },
+        "gourd": {
+          "zh": "净瓶（真法宝）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "to": {
+          "zh": "给（递给悟空）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "wukong": {
+          "zh": "悟空（接收的一方）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        }
+      },
+      "explanation": "**重点单词**：handed = 递给；gourd = 葫芦、净瓶。\n**短语**：hand ... to ... = 把……交给……。\n**语法**：这句话讲过去的事，handed 用了过去式。\n**文化背景**：小妖把真正的紫金红葫芦交给了悟空，自己还蒙在鼓里。\n**整句意思**：他把自己的葫芦递给了悟空。",
+      "shot": "shots/ep041/040.jpg"
+    },
+    {
+      "en": "Wukong gave the fake gourd to the demon.",
+      "zh": "悟空也把假净瓶给了小妖。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（交假货的人）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "gave": {
+          "zh": "给（give 的过去式，交出）",
+          "pos": "v.",
+          "ipa": "/ɡeɪv/"
+        },
+        "the": {
+          "zh": "（定冠词，指那只假瓶）",
+          "pos": "art."
+        },
+        "fake": {
+          "zh": "假的（毫毛变的）",
+          "pos": "adj.",
+          "ipa": "/feɪk/"
+        },
+        "gourd": {
+          "zh": "净瓶（骗人的赝品）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "to": {
+          "zh": "给（交给小妖）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "demon": {
+          "zh": "妖怪（被骗的一方）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        }
+      },
+      "explanation": "**重点单词**：gave 是 give 的过去式，\"给\"；fake = 假的；gourd = 葫芦。\n**短语**：give ... to ... = 把……给……。\n**语法**：fake 用来形容 gourd，说明这是悟空用毫毛变的假货。\n**文化背景**：悟空用一根毫毛变出假葫芦，就这么把真宝贝骗到了手。\n**整句意思**：悟空把假葫芦给了小妖。",
+      "shot": "shots/ep041/041.jpg"
+    },
+    {
+      "en": "Then he made the real gourd tiny and hid it in his robe.",
+      "zh": "然后，他把真净瓶变小放进了袍子里。",
+      "words": {
+        "then": {
+          "zh": "然后（紧接着做）",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "he": {
+          "zh": "他（得了真瓶的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "made": {
+          "zh": "使（make sth tiny 使变小）",
+          "pos": "v.",
+          "ipa": "/meɪd/"
+        },
+        "the": {
+          "zh": "（定冠词，指真净瓶）",
+          "pos": "art."
+        },
+        "real": {
+          "zh": "真的（不是毫毛变的）",
+          "pos": "adj.",
+          "ipa": "/ˈriːəl/"
+        },
+        "gourd": {
+          "zh": "净瓶（换来的真货）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "tiny": {
+          "zh": "极小的（缩成一小点）",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪni/"
+        },
+        "and": {
+          "zh": "并且（接着藏起来）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "hid": {
+          "zh": "藏（hide 的过去式，悄悄收起）",
+          "pos": "v.",
+          "ipa": "/hɪd/"
+        },
+        "it": {
+          "zh": "它（那只真瓶）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "in": {
+          "zh": "在……里（藏进袍内）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "his": {
+          "zh": "他的（自己的袍子）",
+          "pos": "pron."
+        },
+        "robe": {
+          "zh": "袍子（宽大的僧袍）",
+          "pos": "n.",
+          "ipa": "/roʊb/"
+        }
+      },
+      "explanation": "**重点单词**：real = 真的；tiny = 很小的；hid 是 hide 的过去式，\"藏\"；robe = 袍子。\n**短语**：make ... tiny = 把……变小；hide ... in ... = 把……藏在……里。\n**语法**：and 连接先后两个动作：先变小，再藏起来。\n**文化背景**：悟空会把东西变小收起来，就像金箍棒能缩成针放进耳朵一样。\n**整句意思**：然后他把真葫芦变小，藏进了自己的袍子里。",
+      "shot": "shots/ep041/042.jpg"
+    },
+    {
+      "en": "\"I'll try to capture Heaven now,\" said the demon.",
+      "zh": "“我现在要去收天庭了。”小妖说。",
+      "words": {
+        "i'll": {
+          "zh": "我将（I will 的缩写）",
+          "pos": "pron."
+        },
+        "try": {
+          "zh": "尝试（试着去收天）",
+          "pos": "v.",
+          "ipa": "/traɪ/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 capture）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "capture": {
+          "zh": "收、把……吸入（用瓶收天）",
+          "pos": "v.",
+          "ipa": "/ˈkæptʃər/"
+        },
+        "heaven": {
+          "zh": "天庭（假装要收的）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "now": {
+          "zh": "现在（马上动手）",
+          "pos": "adv.",
+          "ipa": "/naʊ/"
+        },
+        "said": {
+          "zh": "说（小妖跃跃欲试）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（被蒙在鼓里）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        }
+      },
+      "explanation": "**重点单词**：capture = 抓、收；Heaven = 天庭；try = 试。\n**短语**：try to = 试着做某事。\n**语法**：I'll 是 I will，表示\"我将会\"，是小妖接下来要做的事。\n**文化背景**：小妖拿着假葫芦，还以为自己也能像悟空一样\"装天\"呢。\n**整句意思**：小妖说：\"我现在要去收天庭了。\"",
+      "shot": "shots/ep041/043.jpg"
+    },
+    {
+      "en": "He held up the gourd. \"Heaven!\"",
+      "zh": "他高举着净瓶说：“天庭！”什么都没有发生。",
+      "words": {
+        "he": {
+          "zh": "他（拿假瓶的小妖）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "held": {
+          "zh": "举起（hold up 举高）",
+          "pos": "v.",
+          "ipa": "/held/"
+        },
+        "up": {
+          "zh": "向上（举过头顶）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "the": {
+          "zh": "（定冠词，指那假瓶）",
+          "pos": "art."
+        },
+        "gourd": {
+          "zh": "净瓶（毫毛变的赝品）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "heaven": {
+          "zh": "“天庭”（照喊暗号）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        }
+      },
+      "explanation": "**重点单词**：held = 举着；gourd = 葫芦、净瓶；Heaven = 天庭。\n**短语**：hold up = 举起。\n**语法**：先举起葫芦，再喊一声，两个动作连着发生。\n**文化背景**：小妖学悟空的样子喊\"天庭\"，可这次天上没人配合他。\n**整句意思**：他举起葫芦，喊道：\"天庭！\"",
+      "shot": "shots/ep041/044.jpg"
+    },
+    {
+      "en": "Nothing happened.",
+      "zh": "“天庭！”小妖又叫了一声，“天庭！天庭！”",
+      "words": {
+        "nothing": {
+          "zh": "什么也没有（毫无动静）",
+          "pos": "pron.",
+          "ipa": "/ˈnʌθɪŋ/"
+        },
+        "happened": {
+          "zh": "发生（happen 的过去式）",
+          "pos": "v.",
+          "ipa": "/ˈhæpənd/"
+        }
+      },
+      "explanation": "**重点单词**：nothing = 什么也没有；happened = 发生。\n**短语**：这句没有特别短语。\n**语法**：nothing 表示\"没有任何东西\"，happened 用过去式，说明什么都没发生。\n**文化背景**：这次天庭没有配合，所以天还是亮的，小妖的假葫芦一点用都没有。\n**整句意思**：什么都没有发生。",
+      "shot": "shots/ep041/045.jpg"
+    },
+    {
+      "en": "\"Heaven!\" said the demon again. \"Heaven! Heaven!\"",
+      "zh": "“天庭！”小妖又叫了一声，“天庭！天庭！”",
+      "words": {
+        "heaven": {
+          "zh": "“天庭”（一遍遍喊的暗号）",
+          "pos": "n.",
+          "ipa": "/ˈhevn/"
+        },
+        "said": {
+          "zh": "说（又喊了一遍）",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（越喊越心虚）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "again": {
+          "zh": "再一次（重复动作）",
+          "pos": "adv.",
+          "ipa": "/əˈɡen/"
+        }
+      },
+      "explanation": "**重点单词**：again = 又、再次；demon = 妖怪；Heaven = 天庭。\n**短语**：这句没有特别短语。\n**语法**：again 说明小妖又喊了一次，后面的 Heaven! Heaven! 是不停地重复。\n**文化背景**：小妖还不死心，一遍又一遍地喊，可假葫芦怎么喊都没反应。\n**整句意思**：小妖又喊：\"天庭！天庭！天庭！\"",
+      "shot": "shots/ep041/046.jpg"
+    },
+    {
+      "en": "He looked at the gourd.",
+      "zh": "他看着净瓶。",
+      "words": {
+        "he": {
+          "zh": "他（纳闷的小妖）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "looked": {
+          "zh": "看（look at 盯着看）",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "朝、向（目光落在瓶上）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "（定冠词，指那只净瓶）",
+          "pos": "art."
+        },
+        "gourd": {
+          "zh": "净瓶（没反应的瓶子）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        }
+      },
+      "explanation": "**重点单词**：looked = 看；gourd = 葫芦、净瓶。\n**短语**：look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式；at 后面接看的东西。\n**文化背景**：小妖盯着葫芦看，想弄明白为什么它不灵了，完全没想到自己被骗了。\n**整句意思**：他盯着那个葫芦，翻来覆去地看。",
+      "shot": "shots/ep041/047.jpg"
+    },
+    {
+      "en": "\"This gourd isn't working. What's wrong with it?\"",
+      "words": {
+        "this": {
+          "zh": "这个（指手里这只瓶）",
+          "pos": "art.",
+          "ipa": "/ðɪs/"
+        },
+        "gourd": {
+          "zh": "净瓶（不灵光了）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "isn't": {
+          "zh": "不（is not 的缩写，不顶用）",
+          "pos": "v.",
+          "ipa": "/ˈɪznt/"
+        },
+        "working": {
+          "zh": "起作用（work 的现在分词，管用）",
+          "pos": "v.",
+          "ipa": "/ˈwɜːrkɪŋ/"
+        },
+        "what's": {
+          "zh": "是什么（what is 的缩写）",
+          "pos": "pron."
+        },
+        "wrong": {
+          "zh": "毛病、不对（出什么岔子）",
+          "pos": "adj.",
+          "ipa": "/rɔːŋ/"
+        },
+        "with": {
+          "zh": "（what's wrong with 某物怎么了）",
+          "pos": "prep.",
+          "ipa": "/wɪð/"
+        },
+        "it": {
+          "zh": "它（指这只净瓶）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        }
+      },
+      "explanation": "**重点单词**：working = 起作用；wrong = 不对劲、有问题。\n**短语**：What's wrong with ...? = ……怎么了？；not work = 不起作用。\n**语法**：isn't working 表示\"现在不起作用\"；What's wrong 是问\"出了什么问题\"。\n**文化背景**：小妖还不知道自己上了当，以为是葫芦坏了。\n**整句意思**：小妖说：\"这葫芦不灵了，怎么回事？\"",
+      "shot": "shots/ep041/048.jpg",
+      "zh": "“这净瓶没用啊！怎么回事？”"
+    },
+    {
+      "en": "Wukong laughed and made the fake gourd disappear.",
+      "zh": "悟空大笑，把假净瓶变没了。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（露出真本事）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "laughed": {
+          "zh": "大笑（laugh 的过去式，得意）",
+          "pos": "v.",
+          "ipa": "/læft/"
+        },
+        "and": {
+          "zh": "然后（接着施法）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "made": {
+          "zh": "使（make sth do 让某物如何）",
+          "pos": "v.",
+          "ipa": "/meɪd/"
+        },
+        "the": {
+          "zh": "（定冠词，指那假瓶）",
+          "pos": "art."
+        },
+        "fake": {
+          "zh": "假的（毫毛变的）",
+          "pos": "adj.",
+          "ipa": "/feɪk/"
+        },
+        "gourd": {
+          "zh": "净瓶（赝品本体）",
+          "pos": "n.",
+          "ipa": "/ɡɔːrd/"
+        },
+        "disappear": {
+          "zh": "消失（凭空不见）",
+          "pos": "v.",
+          "ipa": "/ˌdɪsəˈpɪr/"
+        }
+      },
+      "explanation": "**重点单词**：laughed = 大笑；fake = 假的；disappear = 消失。\n**短语**：make ... disappear = 让……消失。\n**语法**：made ... disappear 表示\"让……消失了\"，made 是 make 的过去式。\n**文化背景**：假葫芦是悟空的毫毛变的，他一念咒就变回毫毛飞走了。\n**整句意思**：悟空大笑起来，让假葫芦消失了。",
+      "shot": "shots/ep041/049.jpg"
+    },
+    {
+      "en": "Then he made himself invisible.",
+      "zh": "然后，自己也隐身了。",
+      "words": {
+        "then": {
+          "zh": "然后（紧接着）",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "he": {
+          "zh": "他（悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "made": {
+          "zh": "使（make oneself invisible 隐形）",
+          "pos": "v.",
+          "ipa": "/meɪd/"
+        },
+        "himself": {
+          "zh": "他自己（悟空本人）",
+          "pos": "pron.",
+          "ipa": "/hɪmˈself/"
+        },
+        "invisible": {
+          "zh": "看不见的、隐形的（隐身法）",
+          "pos": "adj.",
+          "ipa": "/ɪnˈvɪzəbl/"
+        }
+      },
+      "explanation": "**重点单词**：invisible = 看不见的、隐身的；himself = 他自己。\n**短语**：make oneself invisible = 让自己隐身。\n**语法**：made himself invisible 表示\"让自己隐身\"，是悟空对自己施的法术。\n**文化背景**：悟空会隐身法，别人看不见他，他却能跟着妖怪找到老巢。\n**整句意思**：然后他让自己隐身了。",
+      "shot": "shots/ep041/050.jpg"
+    },
+    {
+      "en": "\"I was tricked!\" cried the demon. \"I must tell Golden Horn.\"",
+      "zh": "“我被骗了！”小妖叫道，“我得告诉金角大王。”",
+      "words": {
+        "i": {
+          "zh": "我（上当的小妖）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "was": {
+          "zh": "被（构成被动语态）",
+          "pos": "v.",
+          "ipa": "/wʌz/"
+        },
+        "tricked": {
+          "zh": "骗了（trick 的过去分词，中了圈套）",
+          "pos": "v.",
+          "ipa": "/trɪkt/"
+        },
+        "cried": {
+          "zh": "叫道（cry 的过去式，气急败坏）",
+          "pos": "v.",
+          "ipa": "/kraɪd/"
+        },
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（被骗的一方）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "must": {
+          "zh": "必须、得（非报不可）",
+          "pos": "v.",
+          "ipa": "/mʌst/"
+        },
+        "tell": {
+          "zh": "告诉（向大王禀报）",
+          "pos": "v.",
+          "ipa": "/tel/"
+        },
+        "golden": {
+          "zh": "金的（妖怪名的一部分）",
+          "pos": "adj.",
+          "ipa": "/ˈɡoʊldən/"
+        },
+        "horn": {
+          "zh": "角（金角大王）",
+          "pos": "n.",
+          "ipa": "/hɔːrn/"
+        }
+      },
+      "explanation": "**重点单词**：tricked = 被骗；cried = 叫道；tell = 告诉。\n**短语**：be tricked = 被骗了。\n**语法**：was tricked 是\"被骗\"，说明小妖是被别人骗的；must 表示\"必须\"。\n**文化背景**：小妖知道自己上了当，把宝贝弄丢了，吓得要回去向金角大王报告。\n**整句意思**：小妖叫道：\"我被骗了！我得告诉金角大王。\"",
+      "shot": "shots/ep041/051.jpg"
+    },
+    {
+      "en": "The demon ran off, and Wukong followed.",
+      "zh": "小妖跑了，悟空跟在他后面。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指那小妖）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（撒腿就跑者）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "ran": {
+          "zh": "跑（run 的过去式，溜走）",
+          "pos": "v.",
+          "ipa": "/ræn/"
+        },
+        "off": {
+          "zh": "离开（run off 跑掉）",
+          "pos": "adv.",
+          "ipa": "/ɔːf/"
+        },
+        "and": {
+          "zh": "而（引出跟随者）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "wukong": {
+          "zh": "悟空（悄悄跟上）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "followed": {
+          "zh": "跟随（follow 的过去式，尾随）",
+          "pos": "v.",
+          "ipa": "/ˈfɑːloʊd/"
+        }
+      },
+      "explanation": "**重点单词**：ran off = 跑掉；followed = 跟着、跟上。\n**短语**：run off = 跑走。\n**语法**：and 连接两件事：小妖跑了，悟空跟着；ran 和 followed 都是过去式。\n**文化背景**：悟空正愁找不到妖怪的老巢，小妖一带路，正好悄悄跟过去。\n**整句意思**：小妖转身跑掉了，悟空隐着身悄悄跟在后面。",
+      "shot": "shots/ep041/052.jpg"
+    },
+    {
+      "en": "Soon the road went up a mountain. The demon ran into a cave.",
+      "zh": "这条路很快通向一座山。小妖跑进了一个山洞。",
+      "words": {
+        "soon": {
+          "zh": "不久、很快（过了一会儿）",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        },
+        "the": {
+          "zh": "（定冠词，指脚下那条路）",
+          "pos": "art."
+        },
+        "road": {
+          "zh": "路（通向山里的道）",
+          "pos": "n.",
+          "ipa": "/roʊd/"
+        },
+        "went": {
+          "zh": "延伸（go up 向上通往）",
+          "pos": "v.",
+          "ipa": "/went/"
+        },
+        "up": {
+          "zh": "向上（往山上走）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "a": {
+          "zh": "一座（不定冠词，某山）",
+          "pos": "art."
+        },
+        "mountain": {
+          "zh": "山（妖怪的老巢所在）",
+          "pos": "n.",
+          "ipa": "/ˈmaʊntn/"
+        },
+        "demon": {
+          "zh": "妖怪（逃命的那位）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "ran": {
+          "zh": "跑（run 的过去式，钻进去）",
+          "pos": "v.",
+          "ipa": "/ræn/"
+        },
+        "into": {
+          "zh": "进入（跑进洞内）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "cave": {
+          "zh": "洞穴（妖怪的巢穴）",
+          "pos": "n.",
+          "ipa": "/keɪv/"
+        }
+      },
+      "explanation": "**重点单词**：soon = 不久；mountain = 山；cave = 山洞。\n**短语**：go up = 往上走；run into = 跑进……。\n**语法**：went 是 go 的过去式，表示路\"通向\"山上；两句话讲的都是过去的事。\n**文化背景**：金角大王的老巢莲花洞就在平顶山上，小妖跑回去了。\n**整句意思**：不久路上了山，小妖跑进了一个山洞。",
+      "shot": "shots/ep041/053.jpg"
+    },
+    {
+      "en": "Wukong made himself visible and stormed into the cave.",
+      "zh": "悟空现了身，然后飞快地跑进了洞穴。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（现了身的）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "made": {
+          "zh": "使（make oneself visible 现身）",
+          "pos": "v.",
+          "ipa": "/meɪd/"
+        },
+        "himself": {
+          "zh": "他自己（悟空本人）",
+          "pos": "pron.",
+          "ipa": "/hɪmˈself/"
+        },
+        "visible": {
+          "zh": "可见的、现出身形（不再隐形）",
+          "pos": "adj.",
+          "ipa": "/ˈvɪzəbl/"
+        },
+        "and": {
+          "zh": "然后（接着冲进去）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "stormed": {
+          "zh": "猛冲（storm 的过去式，怒气冲冲闯入）",
+          "pos": "v.",
+          "ipa": "/stɔːrmd/"
+        },
+        "into": {
+          "zh": "进入（冲进洞里）",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/"
+        },
+        "the": {
+          "zh": "（定冠词，指那座洞穴）",
+          "pos": "art."
+        },
+        "cave": {
+          "zh": "洞穴（妖怪的老窝）",
+          "pos": "n.",
+          "ipa": "/keɪv/"
+        }
+      },
+      "explanation": "**重点单词**：visible = 看得见的；stormed = 猛冲。\n**短语**：make oneself visible = 让自己现身；storm into = 猛冲进……。\n**语法**：and 连接先后两件事：先现身，再冲进去。\n**文化背景**：悟空找到了妖怪的老巢，不用再躲了，直接冲进去救人。\n**整句意思**：悟空现了身，猛地冲进洞里。",
+      "shot": "shots/ep041/054.jpg"
+    },
+    {
+      "en": "Looking around at the group of demons, he pulled out his iron bar.",
+      "zh": "他看了一下妖怪们，抽出了金箍棒。",
+      "words": {
+        "looking": {
+          "zh": "看（look 的现在分词，环顾）",
+          "pos": "v.",
+          "ipa": "/ˈlʊkɪŋ/"
+        },
+        "around": {
+          "zh": "四下、周围（环视四周）",
+          "pos": "adv.",
+          "ipa": "/əˈraʊnd/"
+        },
+        "at": {
+          "zh": "朝、向（目光投向群妖）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "（定冠词，指那伙妖怪）",
+          "pos": "art."
+        },
+        "group": {
+          "zh": "一群（聚在一起的一伙）",
+          "pos": "n.",
+          "ipa": "/ɡruːp/"
+        },
+        "of": {
+          "zh": "（a group of 一群……）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "demons": {
+          "zh": "妖怪（洞里的小妖们）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmənz/"
+        },
+        "he": {
+          "zh": "他（闯入的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "pulled": {
+          "zh": "抽出（pull out 取出兵器）",
+          "pos": "v.",
+          "ipa": "/pʊld/"
+        },
+        "out": {
+          "zh": "出来（抽出来）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "his": {
+          "zh": "他的（自己的兵器）",
+          "pos": "pron."
+        },
+        "iron": {
+          "zh": "铁的（iron bar 铁棒）",
+          "pos": "adj.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "bar": {
+          "zh": "棒（金箍棒）",
+          "pos": "n.",
+          "ipa": "/bɑːr/"
+        }
+      },
+      "explanation": "**重点单词**：looking around = 四处看；group = 一群；pulled out = 抽出；iron bar = 金箍棒。\n**短语**：look around = 环顾四周；pull out = 抽出。\n**语法**：Looking 开头表示\"一边看一边做\"，先看一圈，再抽出棒子。\n**文化背景**：洞里都是金角大王的小妖，悟空拔出金箍棒准备开打。\n**整句意思**：他环顾一圈洞里的妖怪们，抽出了金箍棒。",
+      "shot": "shots/ep041/055.jpg"
+    },
+    {
+      "en": "\"Return my friends at once!\" he shouted. \"Or I'll clobber all of you!\"",
+      "zh": "“立刻把我的朋友们还回来。”悟空叫道。",
+      "words": {
+        "return": {
+          "zh": "放回、交还（把我朋友还来）",
+          "pos": "v.",
+          "ipa": "/rɪˈtɜːrn/"
+        },
+        "my": {
+          "zh": "我的（自己的朋友）",
+          "pos": "pron."
+        },
+        "friends": {
+          "zh": "朋友们（师父和师弟）",
+          "pos": "n.",
+          "ipa": "/frendz/"
+        },
+        "at": {
+          "zh": "（at once 立刻、马上）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "once": {
+          "zh": "（at once 立即，不拖延）",
+          "pos": "adv.",
+          "ipa": "/wʌns/"
+        },
+        "he": {
+          "zh": "他（怒吼的悟空）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "shouted": {
+          "zh": "吼道（shout 的过去式）",
+          "pos": "v.",
+          "ipa": "/ˈʃaʊtɪd/"
+        },
+        "or": {
+          "zh": "否则（表警告后果）",
+          "pos": "conj.",
+          "ipa": "/ɔːr/"
+        },
+        "i'll": {
+          "zh": "我将（I will 的缩写）",
+          "pos": "pron."
+        },
+        "clobber": {
+          "zh": "狠揍、打个稀烂",
+          "pos": "v.",
+          "ipa": "/ˈklɑːbər/"
+        },
+        "all": {
+          "zh": "全部（一个都不放过）",
+          "pos": "art.",
+          "ipa": "/ɔːl/"
+        },
+        "of": {
+          "zh": "（all of 全部，表整体）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "you": {
+          "zh": "你们（洞里那伙妖）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：return = 归还；at once = 立刻；shouted = 大喊；clobber = 狠揍。\n**短语**：at once = 马上、立刻。\n**语法**：Or 表示\"不然的话\"——不还人就揍你们。\n**文化背景**：悟空的朋友就是师父唐僧、八戒和沙僧，他们都被绑在洞里。\n**整句意思**：悟空大喊：\"立刻把我的朋友们还回来！不然我把你们统统揍一顿！\"",
+      "shot": "shots/ep041/056.jpg"
+    },
+    {
+      "en": "\"Ahh!\" cried the small demons.",
+      "zh": "“啊！”小妖们大叫。",
+      "words": {
+        "ahh": {
+          "zh": "啊（惊恐的叫声）",
+          "pos": "int.",
+          "ipa": "/ɑː/"
+        },
+        "cried": {
+          "zh": "叫（cry 的过去式，惊叫）",
+          "pos": "v.",
+          "ipa": "/kraɪd/"
+        },
+        "the": {
+          "zh": "（定冠词，指那群小妖）",
+          "pos": "art."
+        },
+        "small": {
+          "zh": "小个的（不起眼的小妖）",
+          "pos": "adj.",
+          "ipa": "/smɔːl/"
+        },
+        "demons": {
+          "zh": "妖怪（吓得乱窜的）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmənz/"
+        }
+      },
+      "explanation": "**重点单词**：Ahh = 啊（尖叫）；cried = 叫道；small = 小的。\n**短语**：这句没有特别短语。\n**语法**：Ahh 是感叹词，表示吓坏了的叫声；cried 是 cry 的过去式。\n**文化背景**：小妖们一听孙悟空来了，想起他大闹天宫的本事，吓得四处逃命。\n**整句意思**：小妖们吓得尖叫起来：\"啊！孙悟空来了！\"",
+      "shot": "shots/ep041/057.jpg"
+    },
+    {
+      "en": "They ran in every direction, tripping over one another.",
+      "words": {
+        "they": {
+          "zh": "他们（那群小妖）",
+          "pos": "pron.",
+          "ipa": "/ðeɪ/"
+        },
+        "ran": {
+          "zh": "跑（run 的过去式，四散奔逃）",
+          "pos": "v.",
+          "ipa": "/ræn/"
+        },
+        "in": {
+          "zh": "朝（in every direction 每个方向）",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "every": {
+          "zh": "每一个（every direction 四面）",
+          "pos": "art.",
+          "ipa": "/ˈevri/"
+        },
+        "direction": {
+          "zh": "方向（四面八方）",
+          "pos": "n.",
+          "ipa": "/dəˈrekʃn/"
+        },
+        "tripping": {
+          "zh": "绊倒（trip 的现在分词，脚下打绊）",
+          "pos": "v.",
+          "ipa": "/ˈtrɪpɪŋ/"
+        },
+        "over": {
+          "zh": "（trip over 绊到某物）",
+          "pos": "prep.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "one": {
+          "zh": "（one another 彼此、互相）",
+          "pos": "pron.",
+          "ipa": "/wʌn/"
+        },
+        "another": {
+          "zh": "（one another 相互之间）",
+          "pos": "pron.",
+          "ipa": "/əˈnʌðər/"
+        }
+      },
+      "explanation": "**重点单词**：direction = 方向；tripping = 绊倒；one another = 彼此。\n**短语**：in every direction = 四面八方；trip over = 被……绊倒。\n**语法**：tripping 表示\"一边跑一边绊倒\"，说明跑得乱糟糟的。\n**文化背景**：小妖们吓坏了，你踩我、我绊你，乱成一团。\n**整句意思**：他们四处乱跑，你绊我我绊你，摔成一片。",
+      "shot": "shots/ep041/058.jpg",
+      "zh": "他们向四处逃跑，互相绊倒。"
+    },
+    {
+      "en": "Wukong swung his iron bar at Golden Horn.",
+      "zh": "悟空拿着金箍棒朝金角大王打过去。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（抡棒进攻）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "swung": {
+          "zh": "挥（swing 的过去式，抡起）",
+          "pos": "v.",
+          "ipa": "/swʌŋ/"
+        },
+        "his": {
+          "zh": "他的（自己那根棒）",
+          "pos": "pron."
+        },
+        "iron": {
+          "zh": "铁的（iron bar 铁棒）",
+          "pos": "adj.",
+          "ipa": "/ˈaɪərn/"
+        },
+        "bar": {
+          "zh": "棒（金箍棒）",
+          "pos": "n.",
+          "ipa": "/bɑːr/"
+        },
+        "at": {
+          "zh": "朝、向（朝妖怪打去）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "golden": {
+          "zh": "金的（妖怪名的一部分）",
+          "pos": "adj.",
+          "ipa": "/ˈɡoʊldən/"
+        },
+        "horn": {
+          "zh": "角（金角大王）",
+          "pos": "n.",
+          "ipa": "/hɔːrn/"
+        }
+      },
+      "explanation": "**重点单词**：swung 是 swing 的过去式，\"挥动\"；iron bar = 金箍棒；Golden Horn = 金角大王。\n**短语**：swing ... at ... = 朝……挥打……。\n**语法**：这句话讲过去的事，swung 用了过去式。\n**文化背景**：金角大王就是抓走唐僧、用山压悟空的妖怪，悟空当然先打他。\n**整句意思**：悟空挥起金箍棒朝金角大王打过去。",
+      "shot": "shots/ep041/059.jpg"
+    },
+    {
+      "en": "The demon stepped out of the way and pulled a golden rope from his sleeve.",
+      "zh": "那妖怪躲开了，然后从袖子里抽出了一根金绳。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指金角大王）",
+          "pos": "art."
+        },
+        "demon": {
+          "zh": "妖怪（躲开的对手）",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "stepped": {
+          "zh": "迈步（step out of 侧身让开）",
+          "pos": "v.",
+          "ipa": "/stept/"
+        },
+        "out": {
+          "zh": "离开（step out of 从……让出）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "从（从原位置挪开）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "way": {
+          "zh": "路、道（out of the way 闪开）",
+          "pos": "n.",
+          "ipa": "/weɪ/"
+        },
+        "and": {
+          "zh": "然后（反手出招）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "pulled": {
+          "zh": "抽出（pull 的过去式，拽出绳子）",
+          "pos": "v.",
+          "ipa": "/pʊld/"
+        },
+        "a": {
+          "zh": "一根（不定冠词，某条绳）",
+          "pos": "art."
+        },
+        "golden": {
+          "zh": "金的（金色的绳）",
+          "pos": "adj.",
+          "ipa": "/ˈɡoʊldən/"
+        },
+        "rope": {
+          "zh": "绳子（捆人的法宝）",
+          "pos": "n.",
+          "ipa": "/roʊp/"
+        },
+        "from": {
+          "zh": "从（from his sleeve 从袖中）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "his": {
+          "zh": "他的（妖怪自己的袖子）",
+          "pos": "pron."
+        },
+        "sleeve": {
+          "zh": "袖子（藏法宝之处）",
+          "pos": "n.",
+          "ipa": "/sliːv/"
+        }
+      },
+      "explanation": "**重点单词**：stepped = 迈步；golden = 金色的；rope = 绳子；sleeve = 袖子。\n**短语**：step out of the way = 躲开；pull ... from ... = 从……抽出……。\n**语法**：and 连接先后两件事：先躲开，再抽绳子。\n**文化背景**：金角大王还有一件宝贝叫幌金绳，是一条能自动捆人的金绳子。\n**整句意思**：妖怪侧身躲开，从袖子里抽出一根金绳子。",
+      "shot": "shots/ep041/060.jpg"
+    },
+    {
+      "en": "He swung the rope, and it shot toward Wukong.",
+      "zh": "悟空想躲开，但那金绳缠住了他。",
+      "words": {
+        "he": {
+          "zh": "他（挥绳的妖怪）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "swung": {
+          "zh": "甩（swing 的过去式，抡起绳子）",
+          "pos": "v.",
+          "ipa": "/swʌŋ/"
+        },
+        "the": {
+          "zh": "（定冠词，指那根金绳）",
+          "pos": "art."
+        },
+        "rope": {
+          "zh": "绳子（飞舞的金索）",
+          "pos": "n.",
+          "ipa": "/roʊp/"
+        },
+        "and": {
+          "zh": "然后（接着飞射过去）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "it": {
+          "zh": "它（那根绳子）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "shot": {
+          "zh": "飞射（shoot 的过去式，疾飞而出）",
+          "pos": "v.",
+          "ipa": "/ʃɑːt/"
+        },
+        "toward": {
+          "zh": "朝、向着（直扑悟空）",
+          "pos": "prep.",
+          "ipa": "/təˈwɔːrd/"
+        },
+        "wukong": {
+          "zh": "悟空（被袭击的一方）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        }
+      },
+      "explanation": "**重点单词**：swung = 挥动；shot 是 shoot 的过去式，\"射出\"；toward = 朝向。\n**短语**：shoot toward = 朝……飞射过去。\n**语法**：and 表示先后：先一甩，绳子就飞了出去。\n**文化背景**：幌金绳是法宝，妖怪一甩，它就自己飞出去捆人。\n**整句意思**：他一甩绳子，绳子就朝悟空飞射过去。",
+      "shot": "shots/ep041/061.jpg"
+    },
+    {
+      "en": "The monkey tried to get out of the way, but the rope snagged him.",
+      "zh": "悟空想躲开，但那金绳缠住了他。",
+      "words": {
+        "the": {
+          "zh": "（定冠词，指悟空）",
+          "pos": "art."
+        },
+        "monkey": {
+          "zh": "猴子（悟空的代称）",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "tried": {
+          "zh": "试图（try 的过去式，想闪避）",
+          "pos": "v.",
+          "ipa": "/traɪd/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 get）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "get": {
+          "zh": "脱身（get out of the way 让开）",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "out": {
+          "zh": "出来（从原处避开）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "of": {
+          "zh": "从（get out of 从……离开）",
+          "pos": "prep.",
+          "ipa": "/əv/"
+        },
+        "way": {
+          "zh": "路（out of the way 躲开道）",
+          "pos": "n.",
+          "ipa": "/weɪ/"
+        },
+        "but": {
+          "zh": "但是（躲闪不及）",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "rope": {
+          "zh": "绳子（那条金索）",
+          "pos": "n.",
+          "ipa": "/roʊp/"
+        },
+        "snagged": {
+          "zh": "钩住、缠住（snag 的过去式）",
+          "pos": "v.",
+          "ipa": "/snæɡd/"
+        },
+        "him": {
+          "zh": "他（被缠住的悟空）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：tried = 试着；snagged = 钩住、缠住。\n**短语**：get out of the way = 躲开。\n**语法**：but 表示转折——想躲，\"但是\"没躲过，被绳子缠住了。\n**文化背景**：幌金绳是太上老君的宝贝，自动追人，悟空也没躲开。\n**整句意思**：悟空想躲开，可那金绳子一下子缠住了他。",
+      "shot": "shots/ep041/062.jpg"
+    },
+    {
+      "en": "It looped around his waist.",
+      "zh": "金绳在悟空腰上绕了个圈。",
+      "words": {
+        "it": {
+          "zh": "它（那根金绳）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "looped": {
+          "zh": "绕成圈（loop 的过去式，套住）",
+          "pos": "v.",
+          "ipa": "/luːpt/"
+        },
+        "around": {
+          "zh": "环绕（绕在腰上）",
+          "pos": "prep.",
+          "ipa": "/əˈraʊnd/"
+        },
+        "his": {
+          "zh": "他的（悟空的腰部）",
+          "pos": "pron."
+        },
+        "waist": {
+          "zh": "腰、腰部（被缠住处）",
+          "pos": "n.",
+          "ipa": "/weɪst/"
+        }
+      },
+      "explanation": "**重点单词**：looped = 绕圈；waist = 腰；his = 他的。\n**短语**：loop around = 绕在……上。\n**语法**：It 指的是那根金绳子；这句话讲过去的事，looped 用了过去式。\n**文化背景**：幌金绳一缠上人，就会在身上绕圈，把人捆得结结实实。\n**整句意思**：金绳子在悟空的腰上绕了一圈。",
+      "shot": "shots/ep041/063.jpg"
+    },
+    {
+      "en": "The more Wukong tried to wriggle free, the tighter the rope got.",
+      "zh": "悟空越挣扎，那金绳缠得就越紧。",
+      "words": {
+        "the": {
+          "zh": "（the more...the tighter 越……越）",
+          "pos": "art."
+        },
+        "more": {
+          "zh": "越是（the more 越……）",
+          "pos": "adv.",
+          "ipa": "/mɔːr/"
+        },
+        "wukong": {
+          "zh": "悟空（拼命挣扎者）",
+          "pos": "n.",
+          "ipa": "/ˈwuːkɔːŋ/"
+        },
+        "tried": {
+          "zh": "努力（try 的过去式，使劲）",
+          "pos": "v.",
+          "ipa": "/traɪd/"
+        },
+        "to": {
+          "zh": "（不定式符号，引出 wriggle）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "wriggle": {
+          "zh": "扭动、挣扎（身子乱扭想脱身）",
+          "pos": "v.",
+          "ipa": "/ˈrɪɡl/"
+        },
+        "free": {
+          "zh": "自由、脱身（wriggle free 挣脱）",
+          "pos": "adj.",
+          "ipa": "/friː/"
+        },
+        "tighter": {
+          "zh": "更紧（勒得越死）",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪtər/"
+        },
+        "rope": {
+          "zh": "绳子（那条金索）",
+          "pos": "n.",
+          "ipa": "/roʊp/"
+        },
+        "got": {
+          "zh": "变得（get tight 变紧）",
+          "pos": "v.",
+          "ipa": "/ɡɑːt/"
+        }
+      },
+      "explanation": "**重点单词**：wriggle = 扭动、挣扎；free = 自由、脱身；tighter = 更紧。\n**短语**：the more ..., the more ... = 越……就越……；wriggle free = 挣扎着脱身。\n**语法**：the more ... the tighter 是\"越……越……\"的说法，两边一起变化。\n**文化背景**：幌金绳有个特点：越挣扎它捆得越紧，所以悟空越动越麻烦。\n**整句意思**：悟空越想挣脱，那绳子就缠得越紧。",
+      "shot": "shots/ep041/064.jpg"
+    },
+    {
+      "en": "Golden Horn laughed. \"You'll never escape the golden rope.",
+      "zh": "金角大王大笑。“你绝对挣脱不了金绳的。",
+      "words": {
+        "golden": {
+          "zh": "金的（妖怪名的部分）",
+          "pos": "adj.",
+          "ipa": "/ˈɡoʊldən/"
+        },
+        "horn": {
+          "zh": "角（金角大王）",
+          "pos": "n.",
+          "ipa": "/hɔːrn/"
+        },
+        "laughed": {
+          "zh": "大笑（laugh 的过去式，胜券在握）",
+          "pos": "v.",
+          "ipa": "/læft/"
+        },
+        "you'll": {
+          "zh": "你将（you will 的缩写）",
+          "pos": "pron."
+        },
+        "never": {
+          "zh": "绝不、永远不（休想）",
+          "pos": "adv.",
+          "ipa": "/ˈnevər/"
+        },
+        "escape": {
+          "zh": "逃脱（从绳中挣脱）",
+          "pos": "v.",
+          "ipa": "/ɪˈskeɪp/"
+        },
+        "the": {
+          "zh": "（定冠词，指那条金绳）",
+          "pos": "art."
+        },
+        "rope": {
+          "zh": "绳子（法宝金绳）",
+          "pos": "n.",
+          "ipa": "/roʊp/"
+        }
+      },
+      "explanation": "**重点单词**：laughed = 大笑；escape = 逃脱；golden rope = 金绳子。\n**短语**：escape ... = 从……逃脱（这里后面直接跟 the golden rope）。\n**语法**：never 表示\"永远不\"，是金角大王得意的话；You'll 是 you will。\n**文化背景**：金角大王见自己的法宝捆住了悟空，以为这下赢了，得意得大笑。\n**整句意思**：金角大王大笑：\"你永远也逃不出这根金绳子。\"",
+      "shot": "shots/ep041/065.jpg"
+    },
+    {
+      "en": "Tonight I will dine on the Tang Monk!\"",
+      "zh": "今晚我就要吃了唐僧！”",
+      "words": {
+        "tonight": {
+          "zh": "今晚（就在今夜）",
+          "pos": "adv.",
+          "ipa": "/təˈnaɪt/"
+        },
+        "i": {
+          "zh": "我（金角大王自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将要（表将来）",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "dine": {
+          "zh": "用餐（dine on 以……为食）",
+          "pos": "v.",
+          "ipa": "/daɪn/"
+        },
+        "on": {
+          "zh": "以……为食（吃唐僧肉）",
+          "pos": "prep.",
+          "ipa": "/ɑːn/"
+        },
+        "the": {
+          "zh": "（定冠词，指唐僧）",
+          "pos": "art."
+        },
+        "tang": {
+          "zh": "唐朝的（Tang Monk 唐僧）",
+          "pos": "adj."
+        },
+        "monk": {
+          "zh": "和尚（今晚的盘中餐）",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：tonight = 今晚；dine = 用餐、吃；Tang Monk = 唐僧。\n**短语**：dine on = 以……为食、吃……。\n**语法**：will 表示\"将要\"，是妖怪对今晚的计划。\n**文化背景**：传说吃了唐僧肉能长生不老，妖怪们抓到唐僧都想吃掉他。\n**整句意思**：金角大王说：\"今晚我就要吃唐僧肉啦！\"",
+      "shot": "shots/ep041/066.jpg"
+    }
+  ]
 }

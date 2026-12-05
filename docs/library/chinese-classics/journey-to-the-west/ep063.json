@@ -1,3263 +1,3263 @@
 {
- "title": "第六十三章 老龟的问题",
- "pronunciation": {
-  "bajie": "bah-jyeh",
-  "tang": "tahng",
-  "tang monk": "tahng munk",
-  "wujing": "woo-jing",
-  "wukong": "woo kong"
- },
- "sentences": [
-  {
-   "en": "The Tang Monk jumped to his feet as the villagers hid behind trees.",
-   "zh": "唐僧跳了起来。村民们都躲到了树桩后面。",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "jumped": {
-     "zh": "跳起、猛地站起身来",
-     "pos": "v.",
-     "ipa": "/dʒʌmpt/"
-    },
-    "to": {
-     "zh": "到（jump to feet 起身短语）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "his": {
-     "zh": "他的（指唐僧的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "feet": {
-     "zh": "双脚（jump to one's feet 站起）",
-     "pos": "n.",
-     "ipa": "/fiːt/"
-    },
-    "as": {
-     "zh": "正当、与此同时",
-     "pos": "conj.",
-     "ipa": "/æz/"
-    },
-    "villagers": {
-     "zh": "村民、岸边居住的乡人",
-     "pos": "n.",
-     "ipa": "/ˈvɪlɪdʒərz/"
-    },
-    "hid": {
-     "zh": "躲藏、慌忙躲避起来",
-     "pos": "v.",
-     "ipa": "/hɪd/"
-    },
-    "behind": {
-     "zh": "在…后面、藏身其后",
-     "pos": "prep.",
-     "ipa": "/bɪˈhaɪnd/"
-    },
-    "trees": {
-     "zh": "树木、岸边林木后面",
-     "pos": "n.",
-     "ipa": "/triːz/"
-    }
-   },
-   "explanation": "**重点单词**：jumped = 跳；feet = 脚（复数）；villagers = 村民；hid = 躲（hide 的过去式）；behind = 在……后面；trees = 树。\n**短语**：jump to one's feet = 一跃而起；hide behind = 躲到……后面。\n**语法**：as 表示\"当……的时候\"，唐僧跳起来时村民们在躲。\n**文化背景**：河里冒出一个巨大的黑影，大家都以为是妖怪，吓坏了。\n**整句意思**：唐僧跳了起来，村民们躲到了树后面。",
-   "shot": "shots/ep063/001.jpg"
+  "title": "第六十三章 老龟的问题",
+  "pronunciation": {
+    "bajie": "bah-jyeh",
+    "tang": "tahng",
+    "tang monk": "tahng munk",
+    "wujing": "woo-jing",
+    "wukong": "woo kong"
   },
-  {
-   "en": "Wukong, Wujing, and Bajie pulled out their weapons.",
-   "zh": "悟空、悟净和八戒都拿起了兵器。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
+  "sentences": [
+    {
+      "en": "The Tang Monk jumped to his feet as the villagers hid behind trees.",
+      "zh": "唐僧跳了起来。村民们都躲到了树桩后面。",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "jumped": {
+          "zh": "跳起、猛地站起身来",
+          "pos": "v.",
+          "ipa": "/dʒʌmpt/"
+        },
+        "to": {
+          "zh": "到（jump to feet 起身短语）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "his": {
+          "zh": "他的（指唐僧的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "feet": {
+          "zh": "双脚（jump to one's feet 站起）",
+          "pos": "n.",
+          "ipa": "/fiːt/"
+        },
+        "as": {
+          "zh": "正当、与此同时",
+          "pos": "conj.",
+          "ipa": "/æz/"
+        },
+        "villagers": {
+          "zh": "村民、岸边居住的乡人",
+          "pos": "n.",
+          "ipa": "/ˈvɪlɪdʒərz/"
+        },
+        "hid": {
+          "zh": "躲藏、慌忙躲避起来",
+          "pos": "v.",
+          "ipa": "/hɪd/"
+        },
+        "behind": {
+          "zh": "在…后面、藏身其后",
+          "pos": "prep.",
+          "ipa": "/bɪˈhaɪnd/"
+        },
+        "trees": {
+          "zh": "树木、岸边林木后面",
+          "pos": "n.",
+          "ipa": "/triːz/"
+        }
+      },
+      "explanation": "**重点单词**：jumped = 跳；feet = 脚（复数）；villagers = 村民；hid = 躲（hide 的过去式）；behind = 在……后面；trees = 树。\n**短语**：jump to one's feet = 一跃而起；hide behind = 躲到……后面。\n**语法**：as 表示\"当……的时候\"，唐僧跳起来时村民们在躲。\n**文化背景**：河里冒出一个巨大的黑影，大家都以为是妖怪，吓坏了。\n**整句意思**：唐僧跳了起来，村民们躲到了树后面。",
+      "shot": "shots/ep063/001.jpg"
     },
-    "wujing": {
-     "zh": "悟净（沙悟净，即沙僧）",
-     "pos": "n."
+    {
+      "en": "Wukong, Wujing, and Bajie pulled out their weapons.",
+      "zh": "悟空、悟净和八戒都拿起了兵器。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "wujing": {
+          "zh": "悟净（沙悟净，即沙僧）",
+          "pos": "n."
+        },
+        "and": {
+          "zh": "和、连同八戒一道",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "pulled": {
+          "zh": "拔出、从身上取出",
+          "pos": "v.",
+          "ipa": "/pʊld/"
+        },
+        "out": {
+          "zh": "出来（pull out 拔出短语）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "their": {
+          "zh": "他们的（三位徒弟的）",
+          "pos": "pron.",
+          "ipa": "/ðer/"
+        },
+        "weapons": {
+          "zh": "兵器、随身趁手家伙",
+          "pos": "n.",
+          "ipa": "/ˈwepənz/"
+        }
+      },
+      "explanation": "**重点单词**：pulled out = 抽出；weapons = 兵器；Wukong = 悟空；Wujing = 悟净；Bajie = 八戒。\n**短语**：pull out = 拔出；their weapons = 他们的兵器。\n**语法**：这句话讲过去的事，pulled 用了过去式。\n**文化背景**：悟空拿金箍棒，悟净拿宝杖，八戒拿钉耙，三人准备好打妖怪。\n**整句意思**：悟空、悟净和八戒都拔出了兵器。",
+      "shot": "shots/ep063/002.jpg"
     },
-    "and": {
-     "zh": "和、连同八戒一道",
-     "pos": "conj.",
-     "ipa": "/ænd/"
+    {
+      "en": "A large shell rose from the water.",
+      "zh": "一只巨大的老龟露出了水面。",
+      "words": {
+        "a": {
+          "zh": "一个（不定冠词，指壳）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "large": {
+          "zh": "巨大的、个头庞大",
+          "pos": "adj.",
+          "ipa": "/lɑːrdʒ/"
+        },
+        "shell": {
+          "zh": "龟壳、老龟背甲",
+          "pos": "n.",
+          "ipa": "/ʃel/"
+        },
+        "rose": {
+          "zh": "浮起、露出水面升高",
+          "pos": "v.",
+          "ipa": "/roʊz/"
+        },
+        "from": {
+          "zh": "从（水底下浮上来）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "the": {
+          "zh": "那片（指河水）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "water": {
+          "zh": "水面、河中大水之中",
+          "pos": "n.",
+          "ipa": "/ˈwɔːtər/"
+        }
+      },
+      "explanation": "**重点单词**：large = 大的；shell = 壳；rose = 升起（rise 的过去式）；water = 水。\n**短语**：rise from = 从……升起；large shell = 大壳。\n**语法**：rose 用过去式；from the water 说明从水里出来。\n**文化背景**：这大壳是通天河的老乌龟的，它不是妖怪，是来报恩的。\n**整句意思**：一只巨大的壳从水里升了起来。",
+      "shot": "shots/ep063/003.jpg"
     },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
+    {
+      "en": "\"It's a giant turtle!\" said Bajie.",
+      "zh": "\"是只巨大的老龟！\"八戒说。",
+      "words": {
+        "it's": {
+          "zh": "那是（it is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "a": {
+          "zh": "一只（不定冠词，指龟）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "giant": {
+          "zh": "庞大的、个头出奇大",
+          "pos": "adj.",
+          "ipa": "/ˈdʒaɪənt/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "said": {
+          "zh": "说、开口惊呼道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：giant = 巨大的；turtle = 乌龟；said = 说；Bajie = 八戒。\n**短语**：a giant turtle = 一只巨龟。\n**语法**：It's 是 it is；said 是 say 的过去式。\n**文化背景**：八戒认出这是只大乌龟，不是妖怪。\n**整句意思**：八戒说：\"是只巨大的老龟！\"",
+      "shot": "shots/ep063/004.jpg"
     },
-    "pulled": {
-     "zh": "拔出、从身上取出",
-     "pos": "v.",
-     "ipa": "/pʊld/"
+    {
+      "en": "The turtle bowed its head toward Wukong.",
+      "zh": "老龟向悟空行礼。",
+      "words": {
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "bowed": {
+          "zh": "低头、俯首行礼致意",
+          "pos": "v.",
+          "ipa": "/baʊd/"
+        },
+        "its": {
+          "zh": "它的（指老龟自身）",
+          "pos": "pron.",
+          "ipa": "/ɪts/"
+        },
+        "head": {
+          "zh": "脑袋、低头伏首",
+          "pos": "n.",
+          "ipa": "/hed/"
+        },
+        "toward": {
+          "zh": "朝向、对着悟空方向",
+          "pos": "prep.",
+          "ipa": "/tɔːrd/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：turtle = 乌龟；bowed = 低（头）；head = 头；toward = 朝向；Wukong = 悟空。\n**短语**：bow one's head = 低头行礼；toward Wukong = 朝向悟空。\n**语法**：bowed 用过去式；toward 说明行礼的对象。\n**文化背景**：老乌龟知道是悟空赶走了霸占它水府的妖怪，特意来道谢。\n**整句意思**：老龟向悟空低头行礼。",
+      "shot": "shots/ep063/005.jpg"
     },
-    "out": {
-     "zh": "出来（pull out 拔出短语）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
+    {
+      "en": "\"That demon had taken over my house and river.",
+      "zh": "\"那妖怪占了我的水府。",
+      "words": {
+        "that": {
+          "zh": "那只（指先前作祟的妖）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "demon": {
+          "zh": "妖怪、强占水府之怪",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "had": {
+          "zh": "已经（过去完成式助动词）",
+          "pos": "v.",
+          "ipa": "/hæd/"
+        },
+        "taken": {
+          "zh": "占据、霸占（take over 过去分词）",
+          "pos": "v.",
+          "ipa": "/ˈteɪkən/"
+        },
+        "over": {
+          "zh": "接管（take over 霸占短语）",
+          "pos": "adv.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "my": {
+          "zh": "我的（老龟自家的）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "house": {
+          "zh": "水府、水底居住之所",
+          "pos": "n.",
+          "ipa": "/haʊs/"
+        },
+        "and": {
+          "zh": "和、连同这条河流",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "river": {
+          "zh": "河流、辖下水域",
+          "pos": "n.",
+          "ipa": "/ˈrɪvər/"
+        }
+      },
+      "explanation": "**重点单词**：demon = 妖怪；taken over = 占领；house = 家；river = 河。\n**短语**：take over = 占领、霸占；my house and river = 我的家和河。\n**语法**：had taken over 表示\"早就占领了\"，是过去的过去。\n**文化背景**：灵感大王这条金鱼精霸占了老乌龟的水府，把它赶了出去。\n**整句意思**：老龟说：\"那妖怪占了我的家和河。\"",
+      "shot": "shots/ep063/006.jpg"
     },
-    "their": {
-     "zh": "他们的（三位徒弟的）",
-     "pos": "pron.",
-     "ipa": "/ðer/"
+    {
+      "en": "Thank you for getting rid of him.",
+      "zh": "谢谢你赶走了他。",
+      "words": {
+        "thank": {
+          "zh": "感谢、向众师徒称谢",
+          "pos": "v.",
+          "ipa": "/θæŋk/"
+        },
+        "you": {
+          "zh": "你们（指取经师徒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "for": {
+          "zh": "为（出力除妖一事）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "getting": {
+          "zh": "除去（get rid of 摆脱短语）",
+          "pos": "v.",
+          "ipa": "/ˈɡetɪŋ/"
+        },
+        "rid": {
+          "zh": "摆脱（get rid of 除掉短语）",
+          "pos": "v.",
+          "ipa": "/rɪd/"
+        },
+        "of": {
+          "zh": "把（get rid of 除掉短语）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "him": {
+          "zh": "他（指那只妖怪，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：thank = 感谢；getting rid of = 除掉；him = 他。\n**短语**：thank sb for = 为……感谢某人；get rid of = 除掉、赶走。\n**语法**：for getting 表示\"为了除掉\"这件事；getting 是动名词。\n**文化背景**：悟空请来观音菩萨收走了金鱼精，老乌龟终于能回家了。\n**整句意思**：老龟说：\"谢谢你们赶走了他。\"",
+      "shot": "shots/ep063/007.jpg"
     },
-    "weapons": {
-     "zh": "兵器、随身趁手家伙",
-     "pos": "n.",
-     "ipa": "/ˈwepənz/"
+    {
+      "en": "The turtle then looked at the villagers.",
+      "zh": "老龟又看向村民们。",
+      "words": {
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "then": {
+          "zh": "接着、随即便又",
+          "pos": "adv.",
+          "ipa": "/ðen/"
+        },
+        "looked": {
+          "zh": "看向、目光扫向众人",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "对、朝（村民那边）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "villagers": {
+          "zh": "村民、岸边居住的乡人",
+          "pos": "n.",
+          "ipa": "/ˈvɪlɪdʒərz/"
+        }
+      },
+      "explanation": "**重点单词**：turtle = 乌龟；then = 然后；looked = 看；villagers = 村民。\n**短语**：look at = 看着……。\n**语法**：then 表示\"然后\"；looked 用过去式。\n**文化背景**：老乌龟谢完悟空，又转向村民们说话。\n**整句意思**：老龟然后看向村民们。",
+      "shot": "shots/ep063/008.jpg"
+    },
+    {
+      "en": "\"You don't need to make a boat. I can take the travelers across the river.",
+      "zh": "\"你们不用造船了。我会驮着他们过河的。\"",
+      "words": {
+        "you": {
+          "zh": "你们（指取经一行人）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "don't": {
+          "zh": "不必（do not 的缩写）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "need": {
+          "zh": "需要、非得去做",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "make": {
+          "zh": "造、动手打造",
+          "pos": "v.",
+          "ipa": "/meɪk/"
+        },
+        "a": {
+          "zh": "一条（不定冠词，指船）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "boat": {
+          "zh": "渡船、渡河用的木船",
+          "pos": "n.",
+          "ipa": "/boʊt/"
+        },
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "can": {
+          "zh": "能够、有能力相送",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "take": {
+          "zh": "驮载、背送众人过河",
+          "pos": "v.",
+          "ipa": "/teɪk/"
+        },
+        "the": {
+          "zh": "这队（取经行旅）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "travelers": {
+          "zh": "行旅、赶路的取经一行人",
+          "pos": "n.",
+          "ipa": "/ˈtrævələrz/"
+        },
+        "across": {
+          "zh": "横过、从这岸到那岸",
+          "pos": "prep.",
+          "ipa": "/əˈkrɔːs/"
+        },
+        "river": {
+          "zh": "河流、眼前这条大水",
+          "pos": "n.",
+          "ipa": "/ˈrɪvər/"
+        }
+      },
+      "explanation": "**重点单词**：need = 需要；make a boat = 造船；take = 带；travelers = 旅行者；across = 过；river = 河。\n**短语**：don't need to = 不需要；make a boat = 造船；take ... across = 带……过……。\n**语法**：don't need to 表示\"不需要\"；can 表示\"可以\"。\n**文化背景**：老乌龟要报恩，主动提出驮唐僧师徒过河。\n**整句意思**：老龟说：\"你们不用造船了，我可以带他们过河。\"",
+      "shot": "shots/ep063/009.jpg"
+    },
+    {
+      "en": "\"That's wonderful!\" said the Tang Monk. \"I'm from the Tang Empire, and—\"",
+      "zh": "\"那太好了！\"唐僧说。",
+      "words": {
+        "that's": {
+          "zh": "那可（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "wonderful": {
+          "zh": "太好了、正合心意",
+          "pos": "adj.",
+          "ipa": "/ˈwʌndərfəl/"
+        },
+        "said": {
+          "zh": "说、喜出望外道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "i'm": {
+          "zh": "我是（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "from": {
+          "zh": "来自、出生自那边",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "empire": {
+          "zh": "帝国（Tang Empire 大唐）",
+          "pos": "n.",
+          "ipa": "/ˈempaɪər/"
+        },
+        "and": {
+          "zh": "而、话说到一半",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        }
+      },
+      "explanation": "**重点单词**：wonderful = 太好了；said = 说；Tang Empire = 大唐；from = 来自。\n**短语**：That's wonderful = 那太好了；be from = 来自……。\n**语法**：That's 是 that is；I'm 是 I am；破折号表示话没说完就被打断。\n**文化背景**：唐僧正要自我介绍，却被老乌龟打断了。\n**整句意思**：唐僧说：\"那太好了！我是从大唐来的，还有——\"",
+      "shot": "shots/ep063/010.jpg"
+    },
+    {
+      "en": "\"I know who you are,\" interrupted the turtle.",
+      "zh": "“我知道你是谁。”老龟打断了唐僧的话。",
+      "words": {
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "know": {
+          "zh": "知道、早已晓得来历",
+          "pos": "v.",
+          "ipa": "/noʊ/"
+        },
+        "who": {
+          "zh": "谁、究竟是何人物",
+          "pos": "pron.",
+          "ipa": "/huː/"
+        },
+        "you": {
+          "zh": "你们（指师徒一行）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "are": {
+          "zh": "是（系动词，表身份）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "interrupted": {
+          "zh": "打断、抢先接过话头",
+          "pos": "v.",
+          "ipa": "/ˌɪntəˈrʌptɪd/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        }
+      },
+      "explanation": "**重点单词**：know = 知道；who = 谁；interrupted = 打断；turtle = 乌龟。\n**短语**：who you are = 你是谁；interrupt = 打断。\n**语法**：who you are 整体放在 know 后面，是\"知道\"的内容。\n**文化背景**：老乌龟早就知道唐僧要来，不用他自我介绍。\n**整句意思**：老龟打断说：\"我知道你是谁。\"",
+      "shot": "shots/ep063/011.jpg"
+    },
+    {
+      "en": "\"You're traveling to the Western Paradise to get scriptures from Buddha.",
+      "zh": "\"你们是去西天取经的。",
+      "words": {
+        "you're": {
+          "zh": "你们在（you are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/jʊr/"
+        },
+        "traveling": {
+          "zh": "赶路、一路往西天去",
+          "pos": "v.",
+          "ipa": "/ˈtrævlɪŋ/"
+        },
+        "to": {
+          "zh": "到、去往（目的地）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "the": {
+          "zh": "那片（极乐境域）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "western": {
+          "zh": "西方的（Western Paradise 西天）",
+          "pos": "adj.",
+          "ipa": "/ˈwestərn/"
+        },
+        "paradise": {
+          "zh": "极乐世界、西天佛祖去处",
+          "pos": "n.",
+          "ipa": "/ˈpærədaɪs/"
+        },
+        "get": {
+          "zh": "求取、取回真经",
+          "pos": "v.",
+          "ipa": "/ɡet/"
+        },
+        "scriptures": {
+          "zh": "真经、佛门经卷典籍",
+          "pos": "n.",
+          "ipa": "/ˈskrɪptʃərz/"
+        },
+        "from": {
+          "zh": "从（佛祖那里取得）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "buddha": {
+          "zh": "佛祖、如来世尊",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：traveling = 旅行；Western Paradise = 西天；scriptures = 经书；Buddha = 佛祖。\n**短语**：travel to = 去……；get scriptures = 取经。\n**语法**：You're traveling to 表示\"正要去\"；to get 表示去的目的。\n**文化背景**：去西天取经是唐僧的任务，连河里的老乌龟都知道。\n**整句意思**：老龟说：\"你们是去西天向佛祖取经的。\"",
+      "shot": "shots/ep063/012.jpg"
+    },
+    {
+      "en": "I knew you would cross my river eventually. Climb onto my shell.",
+      "zh": "我知道你们会经过我的河。到我的壳上来吧。\"",
+      "words": {
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "knew": {
+          "zh": "早知、早已料到",
+          "pos": "v.",
+          "ipa": "/nuː/"
+        },
+        "you": {
+          "zh": "你们（指取经师徒）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "would": {
+          "zh": "会、终将会来",
+          "pos": "v.",
+          "ipa": "/wʊd/"
+        },
+        "cross": {
+          "zh": "渡过、横过大河去",
+          "pos": "v.",
+          "ipa": "/krɔːs/"
+        },
+        "my": {
+          "zh": "我的（老龟辖下的河）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "river": {
+          "zh": "河流、眼前这条大水",
+          "pos": "n.",
+          "ipa": "/ˈrɪvər/"
+        },
+        "eventually": {
+          "zh": "终究、早晚总会经过",
+          "pos": "adv.",
+          "ipa": "/ɪˈventʃuəli/"
+        },
+        "climb": {
+          "zh": "爬上、攀援登上背甲",
+          "pos": "v.",
+          "ipa": "/klaɪm/"
+        },
+        "onto": {
+          "zh": "到…上面（climb onto 登上）",
+          "pos": "prep.",
+          "ipa": "/ˈɑːntuː/"
+        },
+        "shell": {
+          "zh": "龟壳、老龟的背甲",
+          "pos": "n.",
+          "ipa": "/ʃel/"
+        }
+      },
+      "explanation": "**重点单词**：knew = 知道（know 的过去式）；cross = 过；river = 河；eventually = 最终；climb = 爬；onto = 到……上；shell = 壳。\n**短语**：cross my river = 过我的河；climb onto = 爬上……；eventually = 最终。\n**语法**：knew 用过去式；would cross 是过去说的\"将会过\"；Climb 开头是直接的邀请。\n**文化背景**：老乌龟知道唐僧取经必须经过通天河，所以一直等着。\n**整句意思**：老龟说：\"我知道你们最终会过我的河，爬到我的壳上来吧。\"",
+      "shot": "shots/ep063/013.jpg"
+    },
+    {
+      "en": "Wukong eyed the turtle suspiciously. \"How do we know we can trust you?",
+      "zh": "悟空怀疑地看了看老龟。\"我们怎么知道能不能相信你？",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "eyed": {
+          "zh": "打量、上下盯着察看",
+          "pos": "v.",
+          "ipa": "/aɪd/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "suspiciously": {
+          "zh": "疑心地、将信将疑地",
+          "pos": "adv.",
+          "ipa": "/səˈspɪʃəsli/"
+        },
+        "how": {
+          "zh": "怎么、凭什么能",
+          "pos": "adv.",
+          "ipa": "/haʊ/"
+        },
+        "do": {
+          "zh": "助动词（构成疑问句）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "we": {
+          "zh": "我们（师兄弟几个）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "know": {
+          "zh": "知道、心里有底",
+          "pos": "v.",
+          "ipa": "/noʊ/"
+        },
+        "can": {
+          "zh": "能够、果真可以",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "trust": {
+          "zh": "信任、放心托付于你",
+          "pos": "v.",
+          "ipa": "/trʌst/"
+        },
+        "you": {
+          "zh": "你（指眼前这只老龟）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        }
+      },
+      "explanation": "**重点单词**：eyed = 打量；turtle = 乌龟；suspiciously = 怀疑地；trust = 相信；know = 知道。\n**短语**：eye sb suspiciously = 怀疑地打量某人；trust sb = 相信某人。\n**语法**：How do we know 是问句，问\"我们怎么知道\"；eyed 用过去式。\n**文化背景**：悟空警惕性高，不轻易相信陌生人，哪怕是乌龟。\n**整句意思**：悟空怀疑地打量着老龟：\"我们怎么知道能不能相信你？\"",
+      "shot": "shots/ep063/014.jpg"
+    },
+    {
+      "en": "Demons all along the way are waiting for my master to pass by.",
+      "zh": "这一路上妖怪都在等着我师父。\"",
+      "words": {
+        "demons": {
+          "zh": "妖怪、沿途作祟的精怪",
+          "pos": "n.",
+          "ipa": "/ˈdiːmənz/"
+        },
+        "all": {
+          "zh": "全都、无一例外",
+          "pos": "pron.",
+          "ipa": "/ɔːl/"
+        },
+        "along": {
+          "zh": "沿着、一路上两旁",
+          "pos": "prep.",
+          "ipa": "/əˈlɔːŋ/"
+        },
+        "the": {
+          "zh": "这趟（along the way 沿途）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "way": {
+          "zh": "路途、西行这一路",
+          "pos": "n.",
+          "ipa": "/weɪ/"
+        },
+        "are": {
+          "zh": "在（正在等候之中）",
+          "pos": "v.",
+          "ipa": "/ɑːr/"
+        },
+        "waiting": {
+          "zh": "等候、蹲守等着下手",
+          "pos": "v.",
+          "ipa": "/ˈweɪtɪŋ/"
+        },
+        "for": {
+          "zh": "为、等着（师父到来）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "my": {
+          "zh": "我的（悟空一方的）",
+          "pos": "pron.",
+          "ipa": "/maɪ/"
+        },
+        "master": {
+          "zh": "师父、三藏法师",
+          "pos": "n.",
+          "ipa": "/ˈmæstər/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "pass": {
+          "zh": "经过（pass by 路过短语）",
+          "pos": "v.",
+          "ipa": "/pæs/"
+        },
+        "by": {
+          "zh": "路过（pass by 经过短语）",
+          "pos": "adv.",
+          "ipa": "/baɪ/"
+        }
+      },
+      "explanation": "**重点单词**：demons = 妖怪；along the way = 沿路；waiting = 等待；master = 师父；pass by = 经过。\n**短语**：all along the way = 一路上；wait for = 等待……；pass by = 经过。\n**语法**：are waiting 表示\"正在等\"；to pass by 说明等的内容。\n**文化背景**：取经路上妖怪都想吃唐僧肉，一路埋伏了不少。\n**整句意思**：悟空说：\"这一路上妖怪都在等着师父经过。\"",
+      "shot": "shots/ep063/015.jpg"
+    },
+    {
+      "en": "\"They all want to eat him,\" added Bajie.",
+      "zh": "\"他们都想吃了我的师父。\"八戒补充说。",
+      "words": {
+        "they": {
+          "zh": "他们（沿途妖怪一伙）",
+          "pos": "pron.",
+          "ipa": "/ðeɪ/"
+        },
+        "all": {
+          "zh": "全都、个个都想",
+          "pos": "pron.",
+          "ipa": "/ɔːl/"
+        },
+        "want": {
+          "zh": "想要、心存贪图",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "eat": {
+          "zh": "吃掉、吞食以求延寿",
+          "pos": "v.",
+          "ipa": "/iːt/"
+        },
+        "him": {
+          "zh": "他（指唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "added": {
+          "zh": "补充道、跟着插上一句",
+          "pos": "v.",
+          "ipa": "/ˈædɪd/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        }
+      },
+      "explanation": "**重点单词**：want = 想；eat = 吃；him = 他；added = 补充说；Bajie = 八戒。\n**短语**：want to eat = 想吃；add = 补充说。\n**语法**：added 用过去式，说明八戒是在补充悟空的话。\n**文化背景**：妖怪们都想吃唐僧肉长生不老，这是八戒最担心的事。\n**整句意思**：八戒补充说：\"他们都想吃了师父。\"",
+      "shot": "shots/ep063/016.jpg"
+    },
+    {
+      "en": "\"I promise I won't hurt the Tang Monk,\" said the turtle.",
+      "zh": "\"我保证我不会伤害唐僧的。\"老龟说。",
+      "words": {
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "promise": {
+          "zh": "保证、当面立下承诺",
+          "pos": "v.",
+          "ipa": "/ˈprɑːmɪs/"
+        },
+        "won't": {
+          "zh": "不会（will not 的缩写）",
+          "pos": "v.",
+          "ipa": "/woʊnt/"
+        },
+        "hurt": {
+          "zh": "伤害、加害于唐僧",
+          "pos": "v.",
+          "ipa": "/hɜːrt/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "said": {
+          "zh": "说、开口作保道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        }
+      },
+      "explanation": "**重点单词**：promise = 保证；hurt = 伤害；Tang Monk = 唐僧；said = 说；turtle = 乌龟。\n**短语**：make a promise = 保证；hurt sb = 伤害某人；won't = will not。\n**语法**：won't 表示\"将不会\"；said 是 say 的过去式。\n**文化背景**：老乌龟是修行千年的善龟，真心想帮唐僧。\n**整句意思**：老龟说：\"我保证不会伤害唐僧。\"",
+      "shot": "shots/ep063/017.jpg"
+    },
+    {
+      "en": "\"I want to help him reach the Western Paradise.",
+      "zh": "“我想帮助他去西天取经。”",
+      "words": {
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "want": {
+          "zh": "想、有意出力相助",
+          "pos": "v.",
+          "ipa": "/wɑːnt/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "help": {
+          "zh": "帮助、搭救护送一程",
+          "pos": "v.",
+          "ipa": "/help/"
+        },
+        "him": {
+          "zh": "他（指唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "reach": {
+          "zh": "抵达、一路送到西天",
+          "pos": "v.",
+          "ipa": "/riːtʃ/"
+        },
+        "the": {
+          "zh": "那片（极乐境域）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "western": {
+          "zh": "西方的（Western Paradise 西天）",
+          "pos": "adj.",
+          "ipa": "/ˈwestərn/"
+        },
+        "paradise": {
+          "zh": "极乐世界、西天佛祖去处",
+          "pos": "n.",
+          "ipa": "/ˈpærədaɪs/"
+        }
+      },
+      "explanation": "**重点单词**：want = 想；help = 帮助；reach = 到达；Western Paradise = 西天。\n**短语**：help sb do = 帮某人做……；reach the Western Paradise = 到达西天。\n**语法**：want to 表示\"想要\"；help him reach 中 reach 前面不加 to。\n**文化背景**：老乌龟是虔诚的佛教徒，帮唐僧取经也是它的心愿。\n**整句意思**：老龟说：\"我想帮他到达西天。\"",
+      "shot": "shots/ep063/018.jpg"
+    },
+    {
+      "en": "After a little more hesitation, the travelers stepped onto the turtle's shell.",
+      "zh": "唐僧一行人犹豫了一会儿，走上了老龟的壳。",
+      "words": {
+        "after": {
+          "zh": "在…之后、迟疑过后",
+          "pos": "prep.",
+          "ipa": "/ˈæftər/"
+        },
+        "a": {
+          "zh": "一点（a little 少许）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "little": {
+          "zh": "少许（a little 略微）",
+          "pos": "adj.",
+          "ipa": "/ˈlɪtəl/"
+        },
+        "more": {
+          "zh": "再、还（more hesitation 再迟疑）",
+          "pos": "adv.",
+          "ipa": "/mɔːr/"
+        },
+        "hesitation": {
+          "zh": "犹豫、拿不定主意",
+          "pos": "n.",
+          "ipa": "/ˌhezɪˈteɪʃən/"
+        },
+        "the": {
+          "zh": "这队（取经行旅）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "travelers": {
+          "zh": "行旅、赶路的取经一行人",
+          "pos": "n.",
+          "ipa": "/ˈtrævələrz/"
+        },
+        "stepped": {
+          "zh": "踏上、抬脚登上背甲",
+          "pos": "v.",
+          "ipa": "/stept/"
+        },
+        "onto": {
+          "zh": "到…上面（step onto 登上）",
+          "pos": "prep.",
+          "ipa": "/ˈɑːntuː/"
+        },
+        "turtle's": {
+          "zh": "老龟的（所有格，龟壳）",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəlz/"
+        },
+        "shell": {
+          "zh": "龟壳、老龟的背甲",
+          "pos": "n.",
+          "ipa": "/ʃel/"
+        }
+      },
+      "explanation": "**重点单词**：hesitation = 犹豫；travelers = 旅行者；stepped = 踏；onto = 到……上；turtle's = 乌龟的；shell = 壳。\n**短语**：after hesitation = 犹豫之后；step onto = 踏上……；turtle's shell = 乌龟的壳。\n**语法**：After 引出时间；stepped 用过去式。\n**文化背景**：师徒几人还是有点不放心，但最后还是上了乌龟壳。\n**整句意思**：又犹豫了一下后，师徒们踏上了老龟的壳。",
+      "shot": "shots/ep063/019.jpg"
+    },
+    {
+      "en": "The turtle began to paddle.",
+      "zh": "老龟开始向河对岸游去。",
+      "words": {
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "began": {
+          "zh": "开始、动身启程划行",
+          "pos": "v.",
+          "ipa": "/bɪˈɡæn/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "paddle": {
+          "zh": "划水、拨动手脚往前游",
+          "pos": "v.",
+          "ipa": "/ˈpædəl/"
+        }
+      },
+      "explanation": "**重点单词**：turtle = 乌龟；began = 开始（begin 的过去式）；paddle = 划水。\n**短语**：begin to do = 开始做某事；paddle = 划水。\n**语法**：began to paddle 表示\"开始划水\"；began 用过去式。\n**文化背景**：老乌龟四只脚像船桨一样划水，向对岸游去。\n**整句意思**：老龟开始划水。",
+      "shot": "shots/ep063/020.jpg"
+    },
+    {
+      "en": "The villagers came out from behind the trees and waved.",
+      "zh": "村民们从树桩后面走了出来向唐僧他们挥手告别。",
+      "words": {
+        "the": {
+          "zh": "村民们（特指岸边乡人）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "villagers": {
+          "zh": "村民、岸边居住的乡人",
+          "pos": "n.",
+          "ipa": "/ˈvɪlɪdʒərz/"
+        },
+        "came": {
+          "zh": "走出、从树后现身",
+          "pos": "v.",
+          "ipa": "/keɪm/"
+        },
+        "out": {
+          "zh": "出来（come out 走出短语）",
+          "pos": "adv.",
+          "ipa": "/aʊt/"
+        },
+        "from": {
+          "zh": "从（藏身之处出来）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "behind": {
+          "zh": "在…后面、树后藏身地",
+          "pos": "prep.",
+          "ipa": "/bɪˈhaɪnd/"
+        },
+        "trees": {
+          "zh": "树木、岸边林木后面",
+          "pos": "n.",
+          "ipa": "/triːz/"
+        },
+        "and": {
+          "zh": "然后、随即抬手",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "waved": {
+          "zh": "挥手、招手道别相送",
+          "pos": "v.",
+          "ipa": "/weɪvd/"
+        }
+      },
+      "explanation": "**重点单词**：villagers = 村民；came out = 出来；behind = 在……后面；trees = 树；waved = 挥手。\n**短语**：come out from behind = 从……后面出来；wave = 挥手。\n**语法**：and 连接先后两个动作：先出来，再挥手。\n**文化背景**：村民们见是老乌龟不是妖怪，从树后出来送行。\n**整句意思**：村民们从树后走了出来，挥手告别。",
+      "shot": "shots/ep063/021.jpg"
+    },
+    {
+      "en": "\"Good-bye!\" called a woman.",
+      "zh": "\"再见！\"一个女人喊道。",
+      "words": {
+        "good-bye": {
+          "zh": "再见、辞别送别之语",
+          "pos": "int.",
+          "ipa": "/ˌɡʊdˈbaɪ/"
+        },
+        "called": {
+          "zh": "喊道、扬声招呼道别",
+          "pos": "v.",
+          "ipa": "/kɔːld/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，指人）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "woman": {
+          "zh": "妇人、岸边村民女子",
+          "pos": "n.",
+          "ipa": "/ˈwʊmən/"
+        }
+      },
+      "explanation": "**重点单词**：Good-bye = 再见；called = 喊道；woman = 女人。\n**短语**：good-bye = 再见。\n**语法**：called 是 call 的过去式；Good-bye 是告别的话。\n**文化背景**：村民们舍不得唐僧师徒，大声告别。\n**整句意思**：一个女人喊道：\"再见！\"",
+      "shot": "shots/ep063/022.jpg"
+    },
+    {
+      "en": "\"Please visit us on your way home!\" shouted someone else.",
+      "zh": "\"你们回大唐的时候，一定要来看我们！\"另一个人大声说道。",
+      "words": {
+        "please": {
+          "zh": "请、务必（客气恳请）",
+          "pos": "int.",
+          "ipa": "/pliːz/"
+        },
+        "visit": {
+          "zh": "探望、路过再来看看",
+          "pos": "v.",
+          "ipa": "/ˈvɪzɪt/"
+        },
+        "us": {
+          "zh": "我们（村民们，宾格）",
+          "pos": "pron.",
+          "ipa": "/ʌs/"
+        },
+        "on": {
+          "zh": "在（on your way 途中）",
+          "pos": "prep.",
+          "ipa": "/ɑːn/"
+        },
+        "your": {
+          "zh": "你们的（取经一行人）",
+          "pos": "pron.",
+          "ipa": "/jɔːr/"
+        },
+        "way": {
+          "zh": "路途、归乡这一程",
+          "pos": "n.",
+          "ipa": "/weɪ/"
+        },
+        "home": {
+          "zh": "归乡、回到大唐故地",
+          "pos": "n.",
+          "ipa": "/hoʊm/"
+        },
+        "shouted": {
+          "zh": "大声说道、扬声招呼",
+          "pos": "v.",
+          "ipa": "/ˈʃaʊtɪd/"
+        },
+        "someone": {
+          "zh": "有人、岸边另一位乡人",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmwʌn/"
+        },
+        "else": {
+          "zh": "另外（someone else 另一个人）",
+          "pos": "adv.",
+          "ipa": "/els/"
+        }
+      },
+      "explanation": "**重点单词**：visit = 拜访；way home = 回家的路；shouted = 大喊；someone else = 另一个人。\n**短语**：on your way home = 在你们回家的路上；visit us = 来看我们。\n**语法**：Please 开头是客气的请求；on your way home 说明时间。\n**文化背景**：村民们希望唐僧取经回来时再来看看他们。\n**整句意思**：另一个人大喊：\"你们回大唐的时候，一定要来看我们！\"",
+      "shot": "shots/ep063/023.jpg"
+    },
+    {
+      "en": "\"We will, I promise!\" called the monk.",
+      "zh": "\"我们会的，我保证！\"唐僧大声说道。",
+      "words": {
+        "we": {
+          "zh": "我们（取经一行人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "will": {
+          "zh": "会、必定照办",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "i": {
+          "zh": "我（唐僧自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "promise": {
+          "zh": "保证、当面许下承诺",
+          "pos": "v.",
+          "ipa": "/ˈprɑːmɪs/"
+        },
+        "called": {
+          "zh": "大声说道、扬声应答",
+          "pos": "v.",
+          "ipa": "/kɔːld/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：will = 将会；promise = 保证；called = 喊道；monk = 和尚。\n**短语**：I promise = 我保证；We will = 我们会的。\n**语法**：We will 表示\"我们将会\"；called 是 call 的过去式。\n**文化背景**：唐僧答应村民会回来看他们，这也是个伏笔，后面有事要发生。\n**整句意思**：唐僧喊道：\"我们会的，我保证！\"",
+      "shot": "shots/ep063/024.jpg"
+    },
+    {
+      "en": "Soon the turtle was far from shore. Bajie fell asleep.",
+      "zh": "不一会儿，老龟就离河岸很远了。八戒睡着了。",
+      "words": {
+        "soon": {
+          "zh": "不久、没多大工夫",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "was": {
+          "zh": "已、已然游到",
+          "pos": "v.",
+          "ipa": "/wɜːz/"
+        },
+        "far": {
+          "zh": "远、离岸边老远",
+          "pos": "adj.",
+          "ipa": "/fɑːr/"
+        },
+        "from": {
+          "zh": "离、离开（岸边）",
+          "pos": "prep.",
+          "ipa": "/frʌm/"
+        },
+        "shore": {
+          "zh": "岸边、出发这一侧",
+          "pos": "n.",
+          "ipa": "/ʃɔːr/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "fell": {
+          "zh": "进入（fall asleep 睡着短语）",
+          "pos": "v.",
+          "ipa": "/fel/"
+        },
+        "asleep": {
+          "zh": "睡着、沉沉睡去",
+          "pos": "adj.",
+          "ipa": "/əˈsliːp/"
+        }
+      },
+      "explanation": "**重点单词**：soon = 不久；turtle = 乌龟；far = 远；shore = 岸边；fell asleep = 睡着（fall 的过去式）。\n**短语**：far from shore = 离岸很远；fall asleep = 睡着。\n**语法**：was 用过去式；fell 是 fall 的过去式。\n**文化背景**：老乌龟游得平稳，八戒在龟壳上舒服得睡着了。\n**整句意思**：不一会儿，老龟就离岸很远了，八戒睡着了。",
+      "shot": "shots/ep063/025.jpg"
+    },
+    {
+      "en": "The turtle glanced back at the Tang Monk.",
+      "zh": "老龟回头看了看唐僧。",
+      "words": {
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "glanced": {
+          "zh": "瞥看、转眼回望一眼",
+          "pos": "v.",
+          "ipa": "/ɡlænst/"
+        },
+        "back": {
+          "zh": "回头（glance back 回望）",
+          "pos": "adv.",
+          "ipa": "/bæk/"
+        },
+        "at": {
+          "zh": "对、朝（唐僧那边）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：turtle = 乌龟；glanced = 瞥了一眼；back = 回头；Tang Monk = 唐僧。\n**短语**：glance back at = 回头看一眼。\n**语法**：glanced 用过去式；back 说明看的方向。\n**文化背景**：老乌龟回头看了看唐僧，它有件事想请唐僧帮忙。\n**整句意思**：老龟回头看了看唐僧。",
+      "shot": "shots/ep063/026.jpg"
+    },
+    {
+      "en": "\"Excuse me, but can you do me a favor?",
+      "zh": "\"不好意思，你可以帮我一个忙吗？\"",
+      "words": {
+        "excuse": {
+          "zh": "劳驾（excuse me 客套语）",
+          "pos": "int.",
+          "ipa": "/ɪkˈskjuːz/"
+        },
+        "me": {
+          "zh": "我（excuse me 打扰一下）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "but": {
+          "zh": "不过、话锋一转",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "can": {
+          "zh": "能够、可否帮忙",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "you": {
+          "zh": "你（指唐僧）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "do": {
+          "zh": "帮（do a favor 帮忙短语）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，指忙）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "favor": {
+          "zh": "帮忙、搭手帮个忙",
+          "pos": "n.",
+          "ipa": "/ˈfeɪvər/"
+        }
+      },
+      "explanation": "**重点单词**：Excuse me = 打扰一下；favor = 帮忙；do = 做。\n**短语**：do sb a favor = 帮某人一个忙；excuse me = 打扰一下。\n**语法**：can you 是请求的问句；but 表示转折。\n**文化背景**：老乌龟客气地开口，要请唐僧帮个忙。\n**整句意思**：老龟说：\"打扰一下，你能帮我一个忙吗？\"",
+      "shot": "shots/ep063/027.jpg"
+    },
+    {
+      "en": "\"Of course,\" said the monk. \"What do you need me to do?",
+      "zh": "\"当然。\"唐僧说，\"你需要我做什么？\"",
+      "words": {
+        "of": {
+          "zh": "当然（of course 当然短语）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "course": {
+          "zh": "当然（of course 理应如此）",
+          "pos": "n.",
+          "ipa": "/kɔːrs/"
+        },
+        "said": {
+          "zh": "说、爽快应承道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "what": {
+          "zh": "什么（究竟要办何事）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "do": {
+          "zh": "助动词（构成疑问句）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "you": {
+          "zh": "你（指老龟）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "need": {
+          "zh": "需要、有求于我",
+          "pos": "v.",
+          "ipa": "/niːd/"
+        },
+        "me": {
+          "zh": "我（唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        }
+      },
+      "explanation": "**重点单词**：of course = 当然；said = 说；need = 需要；do = 做；monk = 和尚。\n**短语**：of course = 当然；need sb to do = 需要某人做……。\n**语法**：What do you need me to do 是问句，问\"你需要我做什么\"。\n**文化背景**：唐僧心地善良，老乌龟帮了这么大的忙，他当然愿意回报。\n**整句意思**：唐僧说：\"当然，你需要我做什么？\"",
+      "shot": "shots/ep063/028.jpg"
+    },
+    {
+      "en": "\"I have been a good Buddhist for over a thousand years,\" said the turtle.",
+      "zh": "\"我已经在这里修行上千年了。\"老龟说。",
+      "words": {
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "have": {
+          "zh": "已经（完成式助动词）",
+          "pos": "v.",
+          "ipa": "/hæv/"
+        },
+        "been": {
+          "zh": "一直、一向如此",
+          "pos": "v.",
+          "ipa": "/bɪn/"
+        },
+        "a": {
+          "zh": "一位（不定冠词，指徒众）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "good": {
+          "zh": "虔诚的、一心向佛的",
+          "pos": "adj.",
+          "ipa": "/ɡʊd/"
+        },
+        "buddhist": {
+          "zh": "佛教徒、礼佛修行之人",
+          "pos": "n.",
+          "ipa": "/ˈbʊdɪst/"
+        },
+        "for": {
+          "zh": "计、历经（时长）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "over": {
+          "zh": "超过、多过（千年之数）",
+          "pos": "prep.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "thousand": {
+          "zh": "千（数词，千年修行）",
+          "pos": "num.",
+          "ipa": "/ˈθaʊzənd/"
+        },
+        "years": {
+          "zh": "年头、岁月修行光阴",
+          "pos": "n.",
+          "ipa": "/jɪrz/"
+        },
+        "said": {
+          "zh": "说、自陈修行道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        }
+      },
+      "explanation": "**重点单词**：Buddhist = 佛教徒；thousand = 千；years = 年；said = 说；turtle = 乌龟。\n**短语**：a good Buddhist = 一个好佛教徒；over a thousand years = 一千多年。\n**语法**：have been 是现在完成时，表示\"一直是\"；said 是 say 的过去式。\n**文化背景**：老乌龟在通天河修行了一千多年，是个虔诚的佛教徒。\n**整句意思**：老龟说：\"我当佛教徒已经一千多年了。\"",
+      "shot": "shots/ep063/029.jpg"
+    },
+    {
+      "en": "\"But sadly I'm still just a turtle.",
+      "zh": "\"但我现在还是只老龟。",
+      "words": {
+        "but": {
+          "zh": "可是、然而（表转折）",
+          "pos": "conj.",
+          "ipa": "/bʌt/"
+        },
+        "sadly": {
+          "zh": "遗憾的是、说来可惜",
+          "pos": "adv.",
+          "ipa": "/ˈsædli/"
+        },
+        "i'm": {
+          "zh": "我还是（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "still": {
+          "zh": "仍旧、至今未能改变",
+          "pos": "adv.",
+          "ipa": "/stɪl/"
+        },
+        "just": {
+          "zh": "只、仅仅是个老龟",
+          "pos": "adv.",
+          "ipa": "/dʒʌst/"
+        },
+        "a": {
+          "zh": "一只（不定冠词，指龟）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        }
+      },
+      "explanation": "**重点单词**：sadly = 遗憾地；still = 仍然；just = 只是；turtle = 乌龟。\n**短语**：still just = 仍然只是；sadly = 遗憾地。\n**语法**：I'm 是 I am；still 表示\"仍然\"。\n**文化背景**：修行千年还是乌龟身，老乌龟很遗憾，它想变成人。\n**整句意思**：老龟说：\"但遗憾的是，我仍然只是只乌龟。\"",
+      "shot": "shots/ep063/030.jpg"
+    },
+    {
+      "en": "Can you ask Buddha when I will be reborn as a human?",
+      "zh": "你能帮我问一下佛祖我什么时候才能修成人身吗？\"",
+      "words": {
+        "can": {
+          "zh": "能够、可否代为转达",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "you": {
+          "zh": "你（指唐僧）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "ask": {
+          "zh": "询问、当面请示佛祖",
+          "pos": "v.",
+          "ipa": "/æsk/"
+        },
+        "buddha": {
+          "zh": "佛祖、如来世尊",
+          "pos": "n."
+        },
+        "when": {
+          "zh": "何时、在哪一世轮回",
+          "pos": "adv.",
+          "ipa": "/wen/"
+        },
+        "i": {
+          "zh": "我（老龟自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "将要、终将会",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "be": {
+          "zh": "被（被动语态助动词）",
+          "pos": "v.",
+          "ipa": "/biː/"
+        },
+        "reborn": {
+          "zh": "转世、投胎再生为人",
+          "pos": "v.",
+          "ipa": "/ˌriːˈbɔːrn/"
+        },
+        "as": {
+          "zh": "成为、转成（人身）",
+          "pos": "prep.",
+          "ipa": "/æz/"
+        },
+        "a": {
+          "zh": "一个（不定冠词，指人）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "human": {
+          "zh": "人身、凡人之躯",
+          "pos": "n.",
+          "ipa": "/ˈhjuːmən/"
+        }
+      },
+      "explanation": "**重点单词**：ask = 问；Buddha = 佛祖；when = 什么时候；reborn = 转世；human = 人。\n**短语**：ask sb sth = 问某人某事；be reborn as = 转世成……；when I will be reborn = 我什么时候能转世。\n**语法**：when I will be reborn 整体放在 ask 后面，是\"问\"的内容。\n**文化背景**：佛教认为众生可以转世，老乌龟想知道自己什么时候能转世成人。\n**整句意思**：老龟问：\"你能帮我问问佛祖，我什么时候能转世成人吗？\"",
+      "shot": "shots/ep063/031.jpg"
+    },
+    {
+      "en": "The Tang Monk nodded. \"I will ask him.",
+      "zh": "唐僧点点头。\"我会问他的。\"",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "nodded": {
+          "zh": "点头、一口应承下来",
+          "pos": "v.",
+          "ipa": "/ˈnɑːdɪd/"
+        },
+        "i": {
+          "zh": "我（唐僧自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "会、必定替你去问",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "ask": {
+          "zh": "代为询问、当面请示",
+          "pos": "v.",
+          "ipa": "/æsk/"
+        },
+        "him": {
+          "zh": "他（指佛祖，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        }
+      },
+      "explanation": "**重点单词**：nodded = 点头；ask = 问；him = 他；Tang Monk = 唐僧。\n**短语**：nod = 点头；ask him = 问他。\n**语法**：nodded 用过去式；I will 表示\"我将会\"。\n**文化背景**：唐僧答应帮老乌龟问佛祖，这个承诺后面很重要。\n**整句意思**：唐僧点点头说：\"我会问他的。\"",
+      "shot": "shots/ep063/032.jpg"
+    },
+    {
+      "en": "A few hours later, the turtle reached the other side of the river.",
+      "zh": "几个小时后，老龟游到了河的对岸。",
+      "words": {
+        "a": {
+          "zh": "几个（a few 少许）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "few": {
+          "zh": "少数（a few 几个）",
+          "pos": "adj.",
+          "ipa": "/fjuː/"
+        },
+        "hours": {
+          "zh": "时辰、划水所费钟头",
+          "pos": "n.",
+          "ipa": "/ˈaʊərz/"
+        },
+        "later": {
+          "zh": "过后、游了一阵之后",
+          "pos": "adv.",
+          "ipa": "/ˈleɪtər/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "reached": {
+          "zh": "抵达、游到对岸岸边",
+          "pos": "v.",
+          "ipa": "/riːtʃt/"
+        },
+        "other": {
+          "zh": "对面（the other side 对岸）",
+          "pos": "pron.",
+          "ipa": "/ˈʌðər/"
+        },
+        "side": {
+          "zh": "岸边、河的那一侧",
+          "pos": "n.",
+          "ipa": "/saɪd/"
+        },
+        "of": {
+          "zh": "的（side of river 河岸）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "river": {
+          "zh": "河流、眼前这条大水",
+          "pos": "n.",
+          "ipa": "/ˈrɪvər/"
+        }
+      },
+      "explanation": "**重点单词**：hours = 小时；later = 之后；turtle = 乌龟；reached = 到达；other side = 对岸；river = 河。\n**短语**：a few hours later = 几小时后；reach the other side = 到达对岸。\n**语法**：reached 用过去式；the other side of the river 表示\"河的对岸\"。\n**文化背景**：通天河很宽，老乌龟游了好几个小时才到对岸。\n**整句意思**：几个小时后，老龟游到了河的对岸。",
+      "shot": "shots/ep063/033.jpg"
+    },
+    {
+      "en": "The travelers stepped onto dry land.",
+      "zh": "唐僧他们上了岸。",
+      "words": {
+        "the": {
+          "zh": "这队（取经行旅）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "travelers": {
+          "zh": "行旅、赶路的取经一行人",
+          "pos": "n.",
+          "ipa": "/ˈtrævələrz/"
+        },
+        "stepped": {
+          "zh": "踏上、抬脚登上岸地",
+          "pos": "v.",
+          "ipa": "/stept/"
+        },
+        "onto": {
+          "zh": "到…上面（step onto 登上）",
+          "pos": "prep.",
+          "ipa": "/ˈɑːntuː/"
+        },
+        "dry": {
+          "zh": "干燥的、无水的",
+          "pos": "adj.",
+          "ipa": "/draɪ/"
+        },
+        "land": {
+          "zh": "陆地、河岸干地",
+          "pos": "n.",
+          "ipa": "/lænd/"
+        }
+      },
+      "explanation": "**重点单词**：travelers = 旅行者；stepped = 踏；onto = 到……上；dry = 干的；land = 陆地。\n**短语**：step onto = 踏上……；dry land = 陆地、干地。\n**语法**：stepped 用过去式；onto dry land 说明踏上哪里。\n**文化背景**：师徒几人终于过了通天河，踏上了对岸的陆地。\n**整句意思**：唐僧他们上了岸。",
+      "shot": "shots/ep063/034.jpg"
+    },
+    {
+      "en": "\"Thank you,\" said the Tang Monk.",
+      "zh": "\"谢谢你。\"唐僧说。",
+      "words": {
+        "thank": {
+          "zh": "感谢、当面称谢道别",
+          "pos": "v.",
+          "ipa": "/θæŋk/"
+        },
+        "you": {
+          "zh": "你（指驮渡的老龟）",
+          "pos": "pron.",
+          "ipa": "/juː/"
+        },
+        "said": {
+          "zh": "说、道谢开口道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：thank = 感谢；said = 说；Tang Monk = 唐僧。\n**短语**：thank you = 谢谢。\n**语法**：said 是 say 的过去式；Thank you 是感谢的话。\n**文化背景**：唐僧礼貌地感谢老乌龟的帮助。\n**整句意思**：唐僧说：\"谢谢你。\"",
+      "shot": "shots/ep063/035.jpg"
+    },
+    {
+      "en": "\"You're welcome,\" said the turtle.",
+      "zh": "\"不客气。\"老龟说。",
+      "words": {
+        "you're": {
+          "zh": "你客气（you are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/jʊr/"
+        },
+        "welcome": {
+          "zh": "别客气（you're welcome 不客气）",
+          "pos": "adj.",
+          "ipa": "/ˈwelkəm/"
+        },
+        "said": {
+          "zh": "说、连忙还礼道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        }
+      },
+      "explanation": "**重点单词**：welcome = 不客气；said = 说；turtle = 乌龟。\n**短语**：You're welcome = 不客气。\n**语法**：You're 是 you are；said 是 say 的过去式。\n**文化背景**：老乌龟回答得很客气，它还有话要嘱咐唐僧。\n**整句意思**：老龟说：\"不客气。\"",
+      "shot": "shots/ep063/036.jpg"
+    },
+    {
+      "en": "\"Please don't forget to ask Buddha about me.",
+      "zh": "\"请不要忘了帮我问佛祖我的事情。\"",
+      "words": {
+        "please": {
+          "zh": "请、千万务必",
+          "pos": "int.",
+          "ipa": "/pliːz/"
+        },
+        "don't": {
+          "zh": "别（do not 的缩写）",
+          "pos": "v.",
+          "ipa": "/doʊnt/"
+        },
+        "forget": {
+          "zh": "忘记、搁在脑后",
+          "pos": "v.",
+          "ipa": "/fərˈɡet/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "ask": {
+          "zh": "代为询问、当面请示",
+          "pos": "v.",
+          "ipa": "/æsk/"
+        },
+        "buddha": {
+          "zh": "佛祖、如来世尊",
+          "pos": "n."
+        },
+        "about": {
+          "zh": "关于（询问我的事）",
+          "pos": "prep.",
+          "ipa": "/əˈbaʊt/"
+        },
+        "me": {
+          "zh": "我（老龟本人，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        }
+      },
+      "explanation": "**重点单词**：forget = 忘记；ask = 问；Buddha = 佛祖；about = 关于；me = 我。\n**短语**：don't forget to = 别忘了……；ask about = 询问关于……。\n**语法**：Please 开头是客气的请求；don't forget to do 表示\"别忘了做\"。\n**文化背景**：老乌龟特意再叮嘱一遍，就是怕唐僧忘了这件事。\n**整句意思**：老龟说：\"请不要忘了帮我问佛祖我的事情。\"",
+      "shot": "shots/ep063/037.jpg"
+    },
+    {
+      "en": "The turtle disappeared under the water.",
+      "zh": "老龟潜入水下消失了。",
+      "words": {
+        "the": {
+          "zh": "那只（指老龟）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "disappeared": {
+          "zh": "消失、潜没不见踪影",
+          "pos": "v.",
+          "ipa": "/ˌdɪsəˈpɪrd/"
+        },
+        "under": {
+          "zh": "到…下面、潜到水底",
+          "pos": "prep.",
+          "ipa": "/ˈʌndər/"
+        },
+        "water": {
+          "zh": "水下、河水深处之中",
+          "pos": "n.",
+          "ipa": "/ˈwɔːtər/"
+        }
+      },
+      "explanation": "**重点单词**：turtle = 乌龟；disappeared = 消失；under = 在……下面；water = 水。\n**短语**：disappear under = 消失在……下。\n**语法**：这句话讲过去的事，disappeared 用了过去式。\n**文化背景**：老乌龟交代完了，潜回水里回自己的水府去了。\n**整句意思**：老龟潜入水下消失了。",
+      "shot": "shots/ep063/038.jpg"
+    },
+    {
+      "en": "The Tang Monk climbed onto the horse, and the group continued on the road.",
+      "zh": "唐僧上了马。一行人继续赶路。",
+      "words": {
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "climbed": {
+          "zh": "登上、翻身上去",
+          "pos": "v.",
+          "ipa": "/klaɪmd/"
+        },
+        "onto": {
+          "zh": "到…上面（climb onto 登上）",
+          "pos": "prep.",
+          "ipa": "/ˈɑːntuː/"
+        },
+        "horse": {
+          "zh": "白马、取经坐骑",
+          "pos": "n.",
+          "ipa": "/hɔːrs/"
+        },
+        "and": {
+          "zh": "然后、随即启程",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "group": {
+          "zh": "一行人、取经师徒队伍",
+          "pos": "n.",
+          "ipa": "/ɡruːp/"
+        },
+        "continued": {
+          "zh": "继续、未作停歇赶路",
+          "pos": "v.",
+          "ipa": "/kənˈtɪnjuːd/"
+        },
+        "on": {
+          "zh": "走在（on the road 路上）",
+          "pos": "prep.",
+          "ipa": "/ɑːn/"
+        },
+        "road": {
+          "zh": "路途、西行官道",
+          "pos": "n.",
+          "ipa": "/roʊd/"
+        }
+      },
+      "explanation": "**重点单词**：climbed = 爬；onto = 到……上；horse = 马；group = 一行人；continued = 继续；road = 路。\n**短语**：climb onto the horse = 上马；continue on the road = 继续赶路。\n**语法**：and 连接先后两件事：先上马，再继续走。\n**文化背景**：过了通天河，取经队伍又踏上了西行的路。\n**整句意思**：唐僧上了马，一行人继续赶路。",
+      "shot": "shots/ep063/039.jpg"
+    },
+    {
+      "en": "As usual, Bajie soon started complaining. \"I'm tired of walking already.",
+      "zh": "和往常一样，八戒很快就开始抱怨了。\"我走不动了。",
+      "words": {
+        "as": {
+          "zh": "如同（as usual 一如既往）",
+          "pos": "conj.",
+          "ipa": "/æz/"
+        },
+        "usual": {
+          "zh": "往常（as usual 照例如此）",
+          "pos": "n.",
+          "ipa": "/ˈjuːʒuəl/"
+        },
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "soon": {
+          "zh": "很快、没走多远",
+          "pos": "adv.",
+          "ipa": "/suːn/"
+        },
+        "started": {
+          "zh": "开始、发起牢骚来",
+          "pos": "v.",
+          "ipa": "/ˈstɑːrtɪd/"
+        },
+        "complaining": {
+          "zh": "抱怨、嘀嘀咕咕诉苦",
+          "pos": "v.",
+          "ipa": "/kəmˈpleɪnɪŋ/"
+        },
+        "i'm": {
+          "zh": "我（八戒自称）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "tired": {
+          "zh": "疲倦的、脚上发软",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "of": {
+          "zh": "厌倦（tired of 厌烦短语）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "walking": {
+          "zh": "走路、长途跋涉赶路",
+          "pos": "v.",
+          "ipa": "/ˈwɔːkɪŋ/"
+        },
+        "already": {
+          "zh": "已经、这就撑不住了",
+          "pos": "adv.",
+          "ipa": "/ɔːlˈredi/"
+        }
+      },
+      "explanation": "**重点单词**：as usual = 和往常一样；started = 开始；complaining = 抱怨；tired = 累的；walking = 走；already = 已经。\n**短语**：as usual = 照例；start complaining = 开始抱怨；tired of = 厌倦……。\n**语法**：started doing 表示\"开始做\"；I'm tired of 表示\"我厌倦了\"。\n**文化背景**：八戒每次走不了多久就要抱怨，大家都习惯了。\n**整句意思**：和往常一样，八戒很快就开始抱怨：\"我已经走累了。\"",
+      "shot": "shots/ep063/040.jpg"
+    },
+    {
+      "en": "I wish we could ride that turtle the whole way to the west.",
+      "zh": "我希望我们可以骑着那老龟去西天。\"",
+      "words": {
+        "i": {
+          "zh": "我（猪八戒自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "wish": {
+          "zh": "但愿、心里巴不得",
+          "pos": "v.",
+          "ipa": "/wɪʃ/"
+        },
+        "we": {
+          "zh": "我们（师徒一行人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "could": {
+          "zh": "能、可以骑着代步",
+          "pos": "v.",
+          "ipa": "/kʊd/"
+        },
+        "ride": {
+          "zh": "骑乘、驮着往前走",
+          "pos": "v.",
+          "ipa": "/raɪd/"
+        },
+        "that": {
+          "zh": "那只（指送渡的老龟）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "turtle": {
+          "zh": "乌龟、水中老龟成精",
+          "pos": "n.",
+          "ipa": "/ˈtɜːrtəl/"
+        },
+        "the": {
+          "zh": "整条（the whole way 全程）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "whole": {
+          "zh": "全程的、从头到尾",
+          "pos": "adj.",
+          "ipa": "/hoʊl/"
+        },
+        "way": {
+          "zh": "路程、西行这一路",
+          "pos": "n.",
+          "ipa": "/weɪ/"
+        },
+        "to": {
+          "zh": "到、去往（西天）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "west": {
+          "zh": "西天、西方佛祖去处",
+          "pos": "n.",
+          "ipa": "/west/"
+        }
+      },
+      "explanation": "**重点单词**：wish = 希望；ride = 骑；turtle = 乌龟；whole = 整个的；way = 路；west = 西方。\n**短语**：I wish we could = 我希望我们能；the whole way = 一路上；ride the turtle = 骑乌龟。\n**语法**：I wish 后面用 could，表示\"真希望\"，可惜做不到。\n**文化背景**：八戒想得美，骑着乌龟去西天，省得自己走路。\n**整句意思**：八戒说：\"真希望我们能骑着那老龟一路去西天。\"",
+      "shot": "shots/ep063/041.jpg"
+    },
+    {
+      "en": "\"Stop complaining,\" said Wukong. \"Be happy that the road is flat here.",
+      "zh": "\"别抱怨了。\"悟空说\"这里的路很平坦，已经很好了。\"",
+      "words": {
+        "stop": {
+          "zh": "别住、打住牢骚",
+          "pos": "v.",
+          "ipa": "/stɑːp/"
+        },
+        "complaining": {
+          "zh": "抱怨、一路嘀嘀咕咕",
+          "pos": "v.",
+          "ipa": "/kəmˈpleɪnɪŋ/"
+        },
+        "said": {
+          "zh": "说、开口训诫道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "be": {
+          "zh": "要、应当（be happy 知足）",
+          "pos": "v.",
+          "ipa": "/biː/"
+        },
+        "happy": {
+          "zh": "知足、心里乐和些",
+          "pos": "adj.",
+          "ipa": "/ˈhæpi/"
+        },
+        "that": {
+          "zh": "这件事（the road is flat 一事）",
+          "pos": "conj.",
+          "ipa": "/ðæt/"
+        },
+        "the": {
+          "zh": "这趟（脚下所走的）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "road": {
+          "zh": "道路、脚下所行官道",
+          "pos": "n.",
+          "ipa": "/roʊd/"
+        },
+        "is": {
+          "zh": "是（系动词）",
+          "pos": "v.",
+          "ipa": "/ɪz/"
+        },
+        "flat": {
+          "zh": "平坦、好走不颠簸",
+          "pos": "adj.",
+          "ipa": "/flæt/"
+        },
+        "here": {
+          "zh": "这里、眼下这一段",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        }
+      },
+      "explanation": "**重点单词**：stop = 停止；complaining = 抱怨；happy = 高兴的；road = 路；flat = 平坦的；here = 这里。\n**短语**：stop complaining = 别抱怨了；be happy = 高兴点；flat road = 平坦的路。\n**语法**：Stop 和 Be 开头都没有主语，是直接的命令；stop 后面接 ing。\n**文化背景**：悟空受不了八戒的抱怨，让他知足一点。\n**整句意思**：悟空说：\"别抱怨了，这里的路很平坦，该高兴了。\"",
+      "shot": "shots/ep063/042.jpg"
+    },
+    {
+      "en": "They walked for another couple of hours.",
+      "zh": "他们又走了几个小时。",
+      "words": {
+        "they": {
+          "zh": "他们（取经一行人）",
+          "pos": "pron.",
+          "ipa": "/ðeɪ/"
+        },
+        "walked": {
+          "zh": "走、脚不停歇赶路",
+          "pos": "v.",
+          "ipa": "/wɔːkt/"
+        },
+        "for": {
+          "zh": "计、历经（一段时间）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "another": {
+          "zh": "又一个、再一段",
+          "pos": "adj.",
+          "ipa": "/əˈnʌðər/"
+        },
+        "couple": {
+          "zh": "几个（a couple 两三下）",
+          "pos": "n.",
+          "ipa": "/ˈkʌpəl/"
+        },
+        "of": {
+          "zh": "的（couple of hours 几个钟头）",
+          "pos": "prep.",
+          "ipa": "/ʌv/"
+        },
+        "hours": {
+          "zh": "时辰、行路所费钟头",
+          "pos": "n.",
+          "ipa": "/ˈaʊərz/"
+        }
+      },
+      "explanation": "**重点单词**：walked = 走；another = 又；couple = 几个；hours = 小时。\n**短语**：a couple of hours = 几个小时；another couple of = 又几个。\n**语法**：这句话讲过去的事，walked 用了过去式。\n**文化背景**：师徒几人又走了几个小时，路开始变难走了。\n**整句意思**：他们又走了几个小时。",
+      "shot": "shots/ep063/043.jpg"
+    },
+    {
+      "en": "The road started to go up a mountain, getting steeper and steeper.",
+      "zh": "接下来他们要走山路，越往上，路越难走。",
+      "words": {
+        "the": {
+          "zh": "这条（脚下所行的）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "road": {
+          "zh": "道路、脚下所行官道",
+          "pos": "n.",
+          "ipa": "/roʊd/"
+        },
+        "started": {
+          "zh": "开始、渐渐抬升起来",
+          "pos": "v.",
+          "ipa": "/ˈstɑːrtɪd/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "go": {
+          "zh": "走向（go up 往上攀）",
+          "pos": "v.",
+          "ipa": "/ɡoʊ/"
+        },
+        "up": {
+          "zh": "向上（go up 攀登山）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "a": {
+          "zh": "一座（不定冠词，指山）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "mountain": {
+          "zh": "大山、眼前所攀山岭",
+          "pos": "n.",
+          "ipa": "/ˈmaʊntən/"
+        },
+        "getting": {
+          "zh": "变得（getting 变得…起来）",
+          "pos": "v.",
+          "ipa": "/ˈɡetɪŋ/"
+        },
+        "steeper": {
+          "zh": "更陡、越往上越险",
+          "pos": "adj.",
+          "ipa": "/ˈstiːpər/"
+        },
+        "and": {
+          "zh": "越…越（and steeper 越发陡）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        }
+      },
+      "explanation": "**重点单词**：road = 路；started = 开始；go up = 上（山）；mountain = 山；steeper = 更陡的。\n**短语**：go up a mountain = 上山；steeper and steeper = 越来越陡。\n**语法**：started to go 表示\"开始往上走\"；getting 表示\"同时变得越来越陡\"。\n**文化背景**：出了通天河，前面又是大山，山路越走越陡。\n**整句意思**：路开始往山上走，越来越陡。",
+      "shot": "shots/ep063/044.jpg"
+    },
+    {
+      "en": "The pig moaned, \"The road isn't flat anymore!",
+      "zh": "八戒抱怨起来。\"这路太难走了！\"",
+      "words": {
+        "the": {
+          "zh": "这头（指猪八戒）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "pig": {
+          "zh": "猪妖、猪八戒本人",
+          "pos": "n.",
+          "ipa": "/pɪɡ/"
+        },
+        "moaned": {
+          "zh": "唉声叹气、哼哼抱怨起来",
+          "pos": "v.",
+          "ipa": "/moʊnd/"
+        },
+        "road": {
+          "zh": "道路、脚下所行山路",
+          "pos": "n.",
+          "ipa": "/roʊd/"
+        },
+        "isn't": {
+          "zh": "不平（is not 的缩写）",
+          "pos": "v.",
+          "ipa": "/ˈɪznt/"
+        },
+        "flat": {
+          "zh": "平坦、好走不颠簸",
+          "pos": "adj.",
+          "ipa": "/flæt/"
+        },
+        "anymore": {
+          "zh": "再（not anymore 不再平坦）",
+          "pos": "adv.",
+          "ipa": "/ˈeniˌmɔːr/"
+        }
+      },
+      "explanation": "**重点单词**：pig = 猪；moaned = 嘟囔；road = 路；flat = 平坦的；anymore = 不再。\n**短语**：not ... anymore = 不再……；moan = 嘟囔抱怨。\n**语法**：isn't 是 is not；anymore 表示\"不再\"。\n**文化背景**：悟空刚说完路平坦，路就陡了，八戒赶紧抱怨。\n**整句意思**：八戒嘟囔道：\"这路不平坦了！\"",
+      "shot": "shots/ep063/045.jpg"
+    },
+    {
+      "en": "A cold wind whipped past them.",
+      "zh": "一阵寒风吹过。",
+      "words": {
+        "a": {
+          "zh": "一阵（不定冠词，指风）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "cold": {
+          "zh": "寒冷的、砭人肌骨",
+          "pos": "adj.",
+          "ipa": "/koʊld/"
+        },
+        "wind": {
+          "zh": "风、从山岗吹来",
+          "pos": "n.",
+          "ipa": "/wɪnd/"
+        },
+        "whipped": {
+          "zh": "抽扫、飕地掠身而过",
+          "pos": "v.",
+          "ipa": "/wɪpt/"
+        },
+        "past": {
+          "zh": "吹过、从身旁掠过",
+          "pos": "prep.",
+          "ipa": "/pæst/"
+        },
+        "them": {
+          "zh": "他们（师徒一行，宾格）",
+          "pos": "pron.",
+          "ipa": "/ðem/"
+        }
+      },
+      "explanation": "**重点单词**：cold = 寒冷的；wind = 风；whipped = 鞭打、猛刮（whip 的过去式）；past = 经过；them = 他们。\n**短语**：whip past = 猛刮过……；a cold wind = 一阵寒风。\n**语法**：whipped 用过去式，形容风刮得又急又猛。\n**文化背景**：山高风大，一阵寒风刮过，师徒几人都打了个寒颤。\n**整句意思**：一阵寒风猛地刮过他们。",
+      "shot": "shots/ep063/046.jpg"
+    },
+    {
+      "en": "\"Brr!\" Wujing shivered.",
+      "zh": "\"呃！\"悟净哆嗦起来。",
+      "words": {
+        "brr": {
+          "zh": "呃、冻得嘶嘶发颤",
+          "pos": "int.",
+          "ipa": "/br/"
+        },
+        "wujing": {
+          "zh": "悟净（沙悟净，即沙僧）",
+          "pos": "n."
+        },
+        "shivered": {
+          "zh": "哆嗦、冷得浑身发抖",
+          "pos": "v.",
+          "ipa": "/ˈʃɪvərd/"
+        }
+      },
+      "explanation": "**重点单词**：Brr = 呃（发抖的声音）；Wujing = 悟净；shivered = 发抖。\n**短语**：shiver = 发抖；Brr = 冷得发抖的声音。\n**语法**：shivered 用过去式；Brr 是拟声词。\n**文化背景**：悟净也冷得发抖，山上比山下冷多了。\n**整句意思**：悟净发抖着说：\"呃，好冷！\"",
+      "shot": "shots/ep063/047.jpg"
+    },
+    {
+      "en": "\"Look!\" said the Tang Monk, pointing.",
+      "zh": "\"看！\"唐僧指着前方说。",
+      "words": {
+        "look": {
+          "zh": "看、瞧那边所指方向",
+          "pos": "int.",
+          "ipa": "/lʊk/"
+        },
+        "said": {
+          "zh": "说、抬手指向前方道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "pointing": {
+          "zh": "指着、抬手指向远处",
+          "pos": "v.",
+          "ipa": "/ˈpɔɪntɪŋ/"
+        }
+      },
+      "explanation": "**重点单词**：look = 看；said = 说；Tang Monk = 唐僧；pointing = 指着。\n**短语**：point at = 指着……；Look! = 看！\n**语法**：Look 开头没有主语，是提醒别人看；pointing 表示\"一边说一边指\"。\n**文化背景**：唐僧看到山上有座庙，想让大家看看。\n**整句意思**：唐僧指着前方说：\"看！\"",
+      "shot": "shots/ep063/048.jpg"
+    },
+    {
+      "en": "Higher up the mountain was a large monastery. \"Maybe we can rest there.",
+      "zh": "不远处的山上有个很大的庙。\"也许我们可以在那里休息一下。\"",
+      "words": {
+        "higher": {
+          "zh": "更高处、往山上再走些",
+          "pos": "adv.",
+          "ipa": "/ˈhaɪər/"
+        },
+        "up": {
+          "zh": "向上（higher up 高处）",
+          "pos": "adv.",
+          "ipa": "/ʌp/"
+        },
+        "the": {
+          "zh": "这座（脚下所攀山岭）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "mountain": {
+          "zh": "大山、眼前所攀山岭",
+          "pos": "n.",
+          "ipa": "/ˈmaʊntən/"
+        },
+        "was": {
+          "zh": "有、坐落矗立在那里",
+          "pos": "v.",
+          "ipa": "/wɜːz/"
+        },
+        "a": {
+          "zh": "一座（不定冠词，指庙）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "large": {
+          "zh": "宏大的、规模不小",
+          "pos": "adj.",
+          "ipa": "/lɑːrdʒ/"
+        },
+        "monastery": {
+          "zh": "寺庙、山中古刹禅院",
+          "pos": "n.",
+          "ipa": "/ˈmɑːnəsteri/"
+        },
+        "maybe": {
+          "zh": "或许、说不定可以",
+          "pos": "adv.",
+          "ipa": "/ˈmeɪbi/"
+        },
+        "we": {
+          "zh": "我们（取经一行人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "can": {
+          "zh": "能够、得以歇息",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "rest": {
+          "zh": "歇息、停下歇脚片刻",
+          "pos": "v.",
+          "ipa": "/rest/"
+        },
+        "there": {
+          "zh": "那里（指这座庙宇）",
+          "pos": "adv.",
+          "ipa": "/ðer/"
+        }
+      },
+      "explanation": "**重点单词**：higher = 更高的；mountain = 山；large = 大的；monastery = 寺院；rest = 休息。\n**短语**：higher up the mountain = 山的高处；a large monastery = 一座大庙；rest there = 在那里休息。\n**语法**：Higher up the mountain 放在句首，表示\"在山的高处有……\"。\n**文化背景**：唐僧看到山上有庙，很高兴，以为可以借宿了。\n**整句意思**：山的高处有一座大庙，唐僧说：\"也许我们可以在那里休息一下。\"",
+      "shot": "shots/ep063/049.jpg"
+    },
+    {
+      "en": "Wukong looked at the monastery. A dark mist hung over it.",
+      "zh": "悟空看了看那座庙。它的顶上笼罩着一层黑雾。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "looked": {
+          "zh": "打量、抬眼细看一番",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "对、朝（那座庙宇）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "那座（山中禅院）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monastery": {
+          "zh": "寺庙、山中古刹禅院",
+          "pos": "n.",
+          "ipa": "/ˈmɑːnəsteri/"
+        },
+        "a": {
+          "zh": "一团（不定冠词，指雾）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "dark": {
+          "zh": "阴沉的、浓重晦暗",
+          "pos": "adj.",
+          "ipa": "/dɑːrk/"
+        },
+        "mist": {
+          "zh": "雾气、缭绕不散的妖云",
+          "pos": "n.",
+          "ipa": "/mɪst/"
+        },
+        "hung": {
+          "zh": "笼罩、悬压在上方",
+          "pos": "v.",
+          "ipa": "/hʌŋ/"
+        },
+        "over": {
+          "zh": "笼罩在…上方、压着",
+          "pos": "prep.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "it": {
+          "zh": "它（指那座庙宇，宾格）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        }
+      },
+      "explanation": "**重点单词**：looked = 看；monastery = 寺院；dark = 黑暗的；mist = 雾；hung = 笼罩（hang 的过去式）；over = 在……上方。\n**短语**：dark mist = 黑雾；hang over = 笼罩在……上方；look at = 看着……。\n**语法**：hung 用过去式；over it 说明雾在庙的上方。\n**文化背景**：悟空有火眼金睛，一眼看出庙上有妖气。\n**整句意思**：悟空看了看那座庙，一层黑雾笼罩在庙的上空。",
+      "shot": "shots/ep063/050.jpg"
+    },
+    {
+      "en": "The monkey shook his head.",
+      "zh": "悟空摇摇头。",
+      "words": {
+        "the": {
+          "zh": "那只（指孙悟空）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monkey": {
+          "zh": "猴子、孙悟空本人",
+          "pos": "n.",
+          "ipa": "/ˈmʌŋki/"
+        },
+        "shook": {
+          "zh": "摇（shake his head 摇头）",
+          "pos": "v.",
+          "ipa": "/ʃʊk/"
+        },
+        "his": {
+          "zh": "他的（指孙悟空的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "head": {
+          "zh": "脑袋、左右摆动表示不赞成",
+          "pos": "n.",
+          "ipa": "/hed/"
+        }
+      },
+      "explanation": "**重点单词**：monkey = 猴子；shook = 摇（shake 的过去式）；head = 头。\n**短语**：shake one's head = 摇头。\n**语法**：这句话讲过去的事，shook 用了过去式。\n**文化背景**：悟空摇头，表示那庙去不得。\n**整句意思**：悟空摇了摇头。",
+      "shot": "shots/ep063/051.jpg"
+    },
+    {
+      "en": "\"That's a bad place. We're not going there.",
+      "zh": "\"那个地方不太好，我们不去那里。\"",
+      "words": {
+        "that's": {
+          "zh": "那是（that is 的缩写）",
+          "pos": "pron.",
+          "ipa": "/ðæts/"
+        },
+        "a": {
+          "zh": "一处（不定冠词，指地）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "bad": {
+          "zh": "凶险的、不宜落脚",
+          "pos": "adj.",
+          "ipa": "/bæd/"
+        },
+        "place": {
+          "zh": "地方、这处山中庙宇",
+          "pos": "n.",
+          "ipa": "/pleɪs/"
+        },
+        "we're": {
+          "zh": "我们不去（we are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wɪr/"
+        },
+        "not": {
+          "zh": "不（表否定，不去）",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "going": {
+          "zh": "去、打算前往那里",
+          "pos": "v.",
+          "ipa": "/ˈɡoʊɪŋ/"
+        },
+        "there": {
+          "zh": "那里（指那座庙宇）",
+          "pos": "adv.",
+          "ipa": "/ðer/"
+        }
+      },
+      "explanation": "**重点单词**：bad = 坏的；place = 地方；going = 去；there = 那里。\n**短语**：a bad place = 一个坏地方；not going there = 不去那里。\n**语法**：We're not going 表示\"我们不去\"；That's 是 that is。\n**文化背景**：悟空看出庙里有妖怪，坚决不让师父去。\n**整句意思**：悟空说：\"那是个坏地方，我们不去那里。\"",
+      "shot": "shots/ep063/052.jpg"
+    },
+    {
+      "en": "\"It looks fine to me,\" said the monk.",
+      "zh": "\"我觉得挺好啊。\"唐僧说。",
+      "words": {
+        "it": {
+          "zh": "它（指山中那座庙宇）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        },
+        "looks": {
+          "zh": "看起来、望上去情形",
+          "pos": "v.",
+          "ipa": "/lʊks/"
+        },
+        "fine": {
+          "zh": "挺好、看着安稳不错",
+          "pos": "adj.",
+          "ipa": "/faɪn/"
+        },
+        "to": {
+          "zh": "依（to me 在我看来）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "me": {
+          "zh": "我（唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/miː/"
+        },
+        "said": {
+          "zh": "说、心存不解道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：looks = 看起来；fine = 好的；me = 我；said = 说；monk = 和尚。\n**短语**：look fine = 看起来没问题；to me = 在我看来。\n**语法**：looks 加 s 是因为主语是 it；said 是 say 的过去式。\n**文化背景**：唐僧是凡人，看不出妖气，只觉得庙挺好的。\n**整句意思**：唐僧说：\"我觉得挺好啊。\"",
+      "shot": "shots/ep063/053.jpg"
+    },
+    {
+      "en": "\"I can see things that humans can't see,\" said Wukong.",
+      "zh": "\"我可以看到凡人看不见的东西。\"悟空说。",
+      "words": {
+        "i": {
+          "zh": "我（孙悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "can": {
+          "zh": "能够、有火眼金睛",
+          "pos": "v.",
+          "ipa": "/kæn/"
+        },
+        "see": {
+          "zh": "看见、辨得清楚明白",
+          "pos": "v.",
+          "ipa": "/siː/"
+        },
+        "things": {
+          "zh": "东西、异样情形与端倪",
+          "pos": "n.",
+          "ipa": "/θɪŋz/"
+        },
+        "that": {
+          "zh": "那些（定语从句所指）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "humans": {
+          "zh": "凡人、寻常肉眼之人",
+          "pos": "n.",
+          "ipa": "/ˈhjuːmənz/"
+        },
+        "can't": {
+          "zh": "不能（can not 的缩写）",
+          "pos": "v.",
+          "ipa": "/kænt/"
+        },
+        "said": {
+          "zh": "说、点明自己本事",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        }
+      },
+      "explanation": "**重点单词**：see = 看见；things = 东西；humans = 凡人；can't = 不能；said = 说。\n**短语**：see things = 看见东西；humans can't see = 凡人看不见的。\n**语法**：that humans can't see 是在说明是\"怎样的东西\"——凡人看不见的。\n**文化背景**：悟空有火眼金睛，能看见凡人看不见的妖气和鬼怪。\n**整句意思**：悟空说：\"我能看见凡人看不见的东西。\"",
+      "shot": "shots/ep063/054.jpg"
+    },
+    {
+      "en": "\"And I see a dark mist hanging over that monastery.",
+      "zh": "\"我看到那庙上有一层黑雾。",
+      "words": {
+        "and": {
+          "zh": "再说、还有一层情形",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "i": {
+          "zh": "我（孙悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "see": {
+          "zh": "看见、一眼瞧出端倪",
+          "pos": "v.",
+          "ipa": "/siː/"
+        },
+        "a": {
+          "zh": "一层（不定冠词，指雾）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "dark": {
+          "zh": "阴沉的、浓重晦暗",
+          "pos": "adj.",
+          "ipa": "/dɑːrk/"
+        },
+        "mist": {
+          "zh": "雾气、缭绕不散的妖云",
+          "pos": "n.",
+          "ipa": "/mɪst/"
+        },
+        "hanging": {
+          "zh": "笼罩着、悬压在庙顶",
+          "pos": "v.",
+          "ipa": "/ˈhæŋɪŋ/"
+        },
+        "over": {
+          "zh": "笼罩在…上方、压着",
+          "pos": "prep.",
+          "ipa": "/ˈoʊvər/"
+        },
+        "that": {
+          "zh": "那座（指山中禅院）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "monastery": {
+          "zh": "寺庙、山中古刹禅院",
+          "pos": "n.",
+          "ipa": "/ˈmɑːnəsteri/"
+        }
+      },
+      "explanation": "**重点单词**：dark = 黑暗的；mist = 雾；hanging = 笼罩；over = 在……上方；monastery = 寺院。\n**短语**：dark mist = 黑雾；hang over = 笼罩在……上。\n**语法**：see ... hanging 表示\"看见……正笼罩着\"，hanging 是 ing 形式。\n**文化背景**：悟空再解释一次，庙上有黑雾，这是妖怪的标志。\n**整句意思**：悟空说：\"我看到那庙上笼罩着一层黑雾。\"",
+      "shot": "shots/ep063/055.jpg"
+    },
+    {
+      "en": "A demon could be in there.",
+      "zh": "里面可能有妖怪。\"",
+      "words": {
+        "a": {
+          "zh": "一只（不定冠词，指妖）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "demon": {
+          "zh": "妖怪、藏在庙内作祟之怪",
+          "pos": "n.",
+          "ipa": "/ˈdiːmən/"
+        },
+        "could": {
+          "zh": "可能、说不定就藏着",
+          "pos": "v.",
+          "ipa": "/kʊd/"
+        },
+        "be": {
+          "zh": "存在、藏身于其中",
+          "pos": "v.",
+          "ipa": "/biː/"
+        },
+        "in": {
+          "zh": "在里面、庙宇之内",
+          "pos": "prep.",
+          "ipa": "/ɪn/"
+        },
+        "there": {
+          "zh": "那里（指那座庙宇）",
+          "pos": "adv.",
+          "ipa": "/ðer/"
+        }
+      },
+      "explanation": "**重点单词**：demon = 妖怪；could = 可能；in there = 在里面。\n**短语**：could be = 可能在；in there = 在那里面。\n**语法**：could be 表示\"可能有\"，是悟空的推测。\n**文化背景**：黑雾说明庙里有妖怪，这是悟空的经验。\n**整句意思**：悟空说：\"里面可能有妖怪。\"",
+      "shot": "shots/ep063/056.jpg"
+    },
+    {
+      "en": "There was a sudden growling sound.",
+      "zh": "突然，传来了一阵咕噜咕噜声。",
+      "words": {
+        "there": {
+          "zh": "那里（there be 存在句引导）",
+          "pos": "pron.",
+          "ipa": "/ðer/"
+        },
+        "was": {
+          "zh": "传来、忽然响起一阵",
+          "pos": "v.",
+          "ipa": "/wɜːz/"
+        },
+        "a": {
+          "zh": "一阵（不定冠词，指声）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "sudden": {
+          "zh": "突然的、冷不丁响起",
+          "pos": "adj.",
+          "ipa": "/ˈsʌdən/"
+        },
+        "growling": {
+          "zh": "咕噜响、肚子咕咕乱叫",
+          "pos": "v.",
+          "ipa": "/ˈɡraʊlɪŋ/"
+        },
+        "sound": {
+          "zh": "声响、耳边传来的动静",
+          "pos": "n.",
+          "ipa": "/saʊnd/"
+        }
+      },
+      "explanation": "**重点单词**：sudden = 突然的；growling = 咕噜咕噜（肚子叫）；sound = 声音。\n**短语**：a growling sound = 一阵咕噜声；sudden = 突然的。\n**语法**：There was 表示\"有……\"，说明有一个声音出现。\n**文化背景**：这不是妖怪的声音，是八戒的肚子在叫。\n**整句意思**：突然传来一阵咕噜咕噜的声音。",
+      "shot": "shots/ep063/057.jpg"
+    },
+    {
+      "en": "Wukong looked around to see what had caused it.",
+      "zh": "悟空看了看四周，想知道那声音是从哪里来的。",
+      "words": {
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "looked": {
+          "zh": "察看、转头打量一圈",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "around": {
+          "zh": "四周、前后左右察看",
+          "pos": "adv.",
+          "ipa": "/əˈraʊnd/"
+        },
+        "to": {
+          "zh": "不定式符号（无实义）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "see": {
+          "zh": "察看、弄清声响来历",
+          "pos": "v.",
+          "ipa": "/siː/"
+        },
+        "what": {
+          "zh": "什么（是什么弄出声响）",
+          "pos": "pron.",
+          "ipa": "/wʌt/"
+        },
+        "had": {
+          "zh": "已经（过去完成式助动词）",
+          "pos": "v.",
+          "ipa": "/hæd/"
+        },
+        "caused": {
+          "zh": "引起、弄出这阵声响",
+          "pos": "v.",
+          "ipa": "/kɔːzd/"
+        },
+        "it": {
+          "zh": "它（指那阵咕噜声响）",
+          "pos": "pron.",
+          "ipa": "/ɪt/"
+        }
+      },
+      "explanation": "**重点单词**：looked around = 四处看；see = 看见；caused = 引起；it = 它（声音）。\n**短语**：look around = 环顾四周；cause the sound = 引起声音。\n**语法**：to see 表示看的目的；what had caused it 是\"看\"的内容。\n**文化背景**：悟空警惕，听到怪声就四处查看是什么引起的。\n**整句意思**：悟空看了看四周，想知道那声音是什么引起的。",
+      "shot": "shots/ep063/058.jpg"
+    },
+    {
+      "en": "Bajie patted his stomach. \"Sorry, I'm a bit hungry.",
+      "zh": "八戒拍了拍肚子。\"抱歉，我有点儿饿了。\"",
+      "words": {
+        "bajie": {
+          "zh": "猪八戒（二师兄，猪妖）",
+          "pos": "n.",
+          "ipa": "/bəˈdʒiː/"
+        },
+        "patted": {
+          "zh": "拍了拍、手按在肚上",
+          "pos": "v.",
+          "ipa": "/ˈpætɪd/"
+        },
+        "his": {
+          "zh": "他的（指八戒自己的）",
+          "pos": "pron.",
+          "ipa": "/hɪz/"
+        },
+        "stomach": {
+          "zh": "肚子、咕咕作响的肚皮",
+          "pos": "n.",
+          "ipa": "/ˈstʌmək/"
+        },
+        "sorry": {
+          "zh": "不好意思、先赔个不是",
+          "pos": "int.",
+          "ipa": "/ˈsɑːri/"
+        },
+        "i'm": {
+          "zh": "我有点儿（I am 的缩写）",
+          "pos": "pron.",
+          "ipa": "/aɪm/"
+        },
+        "a": {
+          "zh": "一点（a bit 些许）",
+          "pos": "art.",
+          "ipa": "/ə/"
+        },
+        "bit": {
+          "zh": "一点儿（a bit 些许）",
+          "pos": "n.",
+          "ipa": "/bɪt/"
+        },
+        "hungry": {
+          "zh": "饿、肚子空得发慌",
+          "pos": "adj.",
+          "ipa": "/ˈhʌŋɡri/"
+        }
+      },
+      "explanation": "**重点单词**：patted = 拍；stomach = 肚子；sorry = 抱歉；bit = 一点；hungry = 饿的。\n**短语**：pat one's stomach = 拍拍肚子；a bit hungry = 有点饿。\n**语法**：patted 用过去式；I'm 是 I am。\n**文化背景**：原来是八戒的肚子在叫，他不好意思地拍了拍肚子。\n**整句意思**：八戒拍了拍肚子说：\"抱歉，我有点饿了。\"",
+      "shot": "shots/ep063/059.jpg"
+    },
+    {
+      "en": "\"We're all tired and hungry,\" said the Tang Monk.",
+      "zh": "\"我们都又累又饿。\"唐僧说。",
+      "words": {
+        "we're": {
+          "zh": "我们都（we are 的缩写）",
+          "pos": "pron.",
+          "ipa": "/wɪr/"
+        },
+        "all": {
+          "zh": "全都、无一例外",
+          "pos": "pron.",
+          "ipa": "/ɔːl/"
+        },
+        "tired": {
+          "zh": "疲倦的、赶路累坏了",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪərd/"
+        },
+        "and": {
+          "zh": "又、同时（又累又饿）",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "hungry": {
+          "zh": "饥饿的、肚子空得发慌",
+          "pos": "adj.",
+          "ipa": "/ˈhʌŋɡri/"
+        },
+        "said": {
+          "zh": "说、开口诉苦道",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "tang": {
+          "zh": "唐（Tang Monk 唐僧）",
+          "pos": "n.",
+          "ipa": "/tæŋ/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        }
+      },
+      "explanation": "**重点单词**：tired = 累的；hungry = 饿的；said = 说；Tang Monk = 唐僧。\n**短语**：tired and hungry = 又累又饿；all = 都。\n**语法**：We're 是 we are；said 是 say 的过去式。\n**文化背景**：唐僧也累了饿了，想去庙里休息。\n**整句意思**：唐僧说：\"我们都又累又饿。\"",
+      "shot": "shots/ep063/060.jpg"
+    },
+    {
+      "en": "\"We should just go to that monastery.",
+      "zh": "\"我们就去那座庙吧。\"",
+      "words": {
+        "we": {
+          "zh": "我们（取经一行人）",
+          "pos": "pron.",
+          "ipa": "/wiː/"
+        },
+        "should": {
+          "zh": "就该、不妨前去落脚",
+          "pos": "v.",
+          "ipa": "/ʃʊd/"
+        },
+        "just": {
+          "zh": "干脆、索性直接前往",
+          "pos": "adv.",
+          "ipa": "/dʒʌst/"
+        },
+        "go": {
+          "zh": "去、动身往庙里去",
+          "pos": "v.",
+          "ipa": "/ɡoʊ/"
+        },
+        "to": {
+          "zh": "到、去往（庙宇之处）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "that": {
+          "zh": "那座（指山中禅院）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "monastery": {
+          "zh": "寺庙、山中古刹禅院",
+          "pos": "n.",
+          "ipa": "/ˈmɑːnəsteri/"
+        }
+      },
+      "explanation": "**重点单词**：should = 应该；just = 就；go to = 去；monastery = 寺院。\n**短语**：go to the monastery = 去那座庙；should just = 就应该。\n**语法**：should 表示\"应该\"，是唐僧的建议。\n**文化背景**：唐僧不信悟空的话，坚持要去庙里。\n**整句意思**：唐僧说：\"我们就去那座庙吧。\"",
+      "shot": "shots/ep063/061.jpg"
+    },
+    {
+      "en": "\"No,\" said Wukong sharply. \"Stay here. I will find food for us.",
+      "zh": "\"不行。\"悟空厉声说\"呆在这里。我去找食物。\"",
+      "words": {
+        "no": {
+          "zh": "不行、断然不许前去",
+          "pos": "int.",
+          "ipa": "/noʊ/"
+        },
+        "said": {
+          "zh": "说、当即出声阻拦",
+          "pos": "v.",
+          "ipa": "/sed/"
+        },
+        "wukong": {
+          "zh": "悟空（孙悟空，大师兄）",
+          "pos": "n."
+        },
+        "sharply": {
+          "zh": "厉声、语气斩钉截铁",
+          "pos": "adv.",
+          "ipa": "/ˈʃɑːrpli/"
+        },
+        "stay": {
+          "zh": "留下、原地守着别动",
+          "pos": "v.",
+          "ipa": "/steɪ/"
+        },
+        "here": {
+          "zh": "这里、就地等候悟空",
+          "pos": "adv.",
+          "ipa": "/hɪr/"
+        },
+        "i": {
+          "zh": "我（孙悟空自称）",
+          "pos": "pron.",
+          "ipa": "/aɪ/"
+        },
+        "will": {
+          "zh": "会、定当前去寻来",
+          "pos": "v.",
+          "ipa": "/wɪl/"
+        },
+        "find": {
+          "zh": "找来、寻些吃食回来",
+          "pos": "v.",
+          "ipa": "/faɪnd/"
+        },
+        "food": {
+          "zh": "食物、充饥的干粮吃食",
+          "pos": "n.",
+          "ipa": "/fuːd/"
+        },
+        "for": {
+          "zh": "给、为（众人寻来）",
+          "pos": "prep.",
+          "ipa": "/fɔːr/"
+        },
+        "us": {
+          "zh": "我们（取经一行人，宾格）",
+          "pos": "pron.",
+          "ipa": "/ʌs/"
+        }
+      },
+      "explanation": "**重点单词**：No = 不；sharply = 严厉地；Stay = 待着；here = 这里；find = 找；food = 食物。\n**短语**：stay here = 呆在这里；find food = 找食物；say sharply = 严厉地说。\n**语法**：Stay 开头没有主语，是直接的命令；I will 表示\"我将会\"。\n**文化背景**：悟空坚决不让师父去庙里，要自己去找吃的。\n**整句意思**：悟空严厉地说：\"不行，呆在这里，我去给我们找吃的。\"",
+      "shot": "shots/ep063/062.jpg"
+    },
+    {
+      "en": "He looked at the monk and warned him again, \"Do not go to that monastery!",
+      "zh": "他看了看唐僧，又警告了他一次。\"绝对不能去那座庙！\"",
+      "words": {
+        "he": {
+          "zh": "他（指孙悟空本人）",
+          "pos": "pron.",
+          "ipa": "/hiː/"
+        },
+        "looked": {
+          "zh": "看着、目光落到师父身上",
+          "pos": "v.",
+          "ipa": "/lʊkt/"
+        },
+        "at": {
+          "zh": "对、朝（唐僧那边）",
+          "pos": "prep.",
+          "ipa": "/æt/"
+        },
+        "the": {
+          "zh": "那位（指唐僧）",
+          "pos": "art.",
+          "ipa": "/ðə/"
+        },
+        "monk": {
+          "zh": "僧人、三藏法师",
+          "pos": "n.",
+          "ipa": "/mʌŋk/"
+        },
+        "and": {
+          "zh": "然后、随即开口告诫",
+          "pos": "conj.",
+          "ipa": "/ænd/"
+        },
+        "warned": {
+          "zh": "警告、郑重提醒提防",
+          "pos": "v.",
+          "ipa": "/wɔːrnd/"
+        },
+        "him": {
+          "zh": "他（指唐僧，宾格）",
+          "pos": "pron.",
+          "ipa": "/hɪm/"
+        },
+        "again": {
+          "zh": "再次、又叮嘱了一遍",
+          "pos": "adv.",
+          "ipa": "/əˈɡen/"
+        },
+        "do": {
+          "zh": "切莫（祈使否定助动词）",
+          "pos": "v.",
+          "ipa": "/duː/"
+        },
+        "not": {
+          "zh": "不（do not 千万别）",
+          "pos": "adv.",
+          "ipa": "/nɑːt/"
+        },
+        "go": {
+          "zh": "去、贸然前往庙宇",
+          "pos": "v.",
+          "ipa": "/ɡoʊ/"
+        },
+        "to": {
+          "zh": "到、去往（那座庙）",
+          "pos": "prep.",
+          "ipa": "/tuː/"
+        },
+        "that": {
+          "zh": "那座（指山中禅院）",
+          "pos": "pron.",
+          "ipa": "/ðæt/"
+        },
+        "monastery": {
+          "zh": "寺庙、山中古刹禅院",
+          "pos": "n.",
+          "ipa": "/ˈmɑːnəsteri/"
+        }
+      },
+      "explanation": "**重点单词**：looked = 看；monk = 和尚；warned = 警告；again = 又；Do not = 不要；monastery = 寺院。\n**短语**：warn sb = 警告某人；warn again = 再次警告；do not go = 不要去。\n**语法**：Do not 开头是严厉的禁止；warned 用过去式。\n**文化背景**：悟空不放心，走之前又警告了师父一次。\n**整句意思**：他看着唐僧，再次警告说：\"绝对不能去那座庙！\"",
+      "shot": "shots/ep063/063.jpg"
     }
-   },
-   "explanation": "**重点单词**：pulled out = 抽出；weapons = 兵器；Wukong = 悟空；Wujing = 悟净；Bajie = 八戒。\n**短语**：pull out = 拔出；their weapons = 他们的兵器。\n**语法**：这句话讲过去的事，pulled 用了过去式。\n**文化背景**：悟空拿金箍棒，悟净拿宝杖，八戒拿钉耙，三人准备好打妖怪。\n**整句意思**：悟空、悟净和八戒都拔出了兵器。",
-   "shot": "shots/ep063/002.jpg"
-  },
-  {
-   "en": "A large shell rose from the water.",
-   "zh": "一只巨大的老龟露出了水面。",
-   "words": {
-    "a": {
-     "zh": "一个（不定冠词，指壳）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "large": {
-     "zh": "巨大的、个头庞大",
-     "pos": "adj.",
-     "ipa": "/lɑːrdʒ/"
-    },
-    "shell": {
-     "zh": "龟壳、老龟背甲",
-     "pos": "n.",
-     "ipa": "/ʃel/"
-    },
-    "rose": {
-     "zh": "浮起、露出水面升高",
-     "pos": "v.",
-     "ipa": "/roʊz/"
-    },
-    "from": {
-     "zh": "从（水底下浮上来）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "the": {
-     "zh": "那片（指河水）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "water": {
-     "zh": "水面、河中大水之中",
-     "pos": "n.",
-     "ipa": "/ˈwɔːtər/"
-    }
-   },
-   "explanation": "**重点单词**：large = 大的；shell = 壳；rose = 升起（rise 的过去式）；water = 水。\n**短语**：rise from = 从……升起；large shell = 大壳。\n**语法**：rose 用过去式；from the water 说明从水里出来。\n**文化背景**：这大壳是通天河的老乌龟的，它不是妖怪，是来报恩的。\n**整句意思**：一只巨大的壳从水里升了起来。",
-   "shot": "shots/ep063/003.jpg"
-  },
-  {
-   "en": "\"It's a giant turtle!\" said Bajie.",
-   "zh": "\"是只巨大的老龟！\"八戒说。",
-   "words": {
-    "it's": {
-     "zh": "那是（it is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "a": {
-     "zh": "一只（不定冠词，指龟）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "giant": {
-     "zh": "庞大的、个头出奇大",
-     "pos": "adj.",
-     "ipa": "/ˈdʒaɪənt/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "said": {
-     "zh": "说、开口惊呼道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：giant = 巨大的；turtle = 乌龟；said = 说；Bajie = 八戒。\n**短语**：a giant turtle = 一只巨龟。\n**语法**：It's 是 it is；said 是 say 的过去式。\n**文化背景**：八戒认出这是只大乌龟，不是妖怪。\n**整句意思**：八戒说：\"是只巨大的老龟！\"",
-   "shot": "shots/ep063/004.jpg"
-  },
-  {
-   "en": "The turtle bowed its head toward Wukong.",
-   "zh": "老龟向悟空行礼。",
-   "words": {
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "bowed": {
-     "zh": "低头、俯首行礼致意",
-     "pos": "v.",
-     "ipa": "/baʊd/"
-    },
-    "its": {
-     "zh": "它的（指老龟自身）",
-     "pos": "pron.",
-     "ipa": "/ɪts/"
-    },
-    "head": {
-     "zh": "脑袋、低头伏首",
-     "pos": "n.",
-     "ipa": "/hed/"
-    },
-    "toward": {
-     "zh": "朝向、对着悟空方向",
-     "pos": "prep.",
-     "ipa": "/tɔːrd/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：turtle = 乌龟；bowed = 低（头）；head = 头；toward = 朝向；Wukong = 悟空。\n**短语**：bow one's head = 低头行礼；toward Wukong = 朝向悟空。\n**语法**：bowed 用过去式；toward 说明行礼的对象。\n**文化背景**：老乌龟知道是悟空赶走了霸占它水府的妖怪，特意来道谢。\n**整句意思**：老龟向悟空低头行礼。",
-   "shot": "shots/ep063/005.jpg"
-  },
-  {
-   "en": "\"That demon had taken over my house and river.",
-   "zh": "\"那妖怪占了我的水府。",
-   "words": {
-    "that": {
-     "zh": "那只（指先前作祟的妖）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "demon": {
-     "zh": "妖怪、强占水府之怪",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "had": {
-     "zh": "已经（过去完成式助动词）",
-     "pos": "v.",
-     "ipa": "/hæd/"
-    },
-    "taken": {
-     "zh": "占据、霸占（take over 过去分词）",
-     "pos": "v.",
-     "ipa": "/ˈteɪkən/"
-    },
-    "over": {
-     "zh": "接管（take over 霸占短语）",
-     "pos": "adv.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "my": {
-     "zh": "我的（老龟自家的）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "house": {
-     "zh": "水府、水底居住之所",
-     "pos": "n.",
-     "ipa": "/haʊs/"
-    },
-    "and": {
-     "zh": "和、连同这条河流",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "river": {
-     "zh": "河流、辖下水域",
-     "pos": "n.",
-     "ipa": "/ˈrɪvər/"
-    }
-   },
-   "explanation": "**重点单词**：demon = 妖怪；taken over = 占领；house = 家；river = 河。\n**短语**：take over = 占领、霸占；my house and river = 我的家和河。\n**语法**：had taken over 表示\"早就占领了\"，是过去的过去。\n**文化背景**：灵感大王这条金鱼精霸占了老乌龟的水府，把它赶了出去。\n**整句意思**：老龟说：\"那妖怪占了我的家和河。\"",
-   "shot": "shots/ep063/006.jpg"
-  },
-  {
-   "en": "Thank you for getting rid of him.",
-   "zh": "谢谢你赶走了他。",
-   "words": {
-    "thank": {
-     "zh": "感谢、向众师徒称谢",
-     "pos": "v.",
-     "ipa": "/θæŋk/"
-    },
-    "you": {
-     "zh": "你们（指取经师徒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "for": {
-     "zh": "为（出力除妖一事）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "getting": {
-     "zh": "除去（get rid of 摆脱短语）",
-     "pos": "v.",
-     "ipa": "/ˈɡetɪŋ/"
-    },
-    "rid": {
-     "zh": "摆脱（get rid of 除掉短语）",
-     "pos": "v.",
-     "ipa": "/rɪd/"
-    },
-    "of": {
-     "zh": "把（get rid of 除掉短语）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "him": {
-     "zh": "他（指那只妖怪，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：thank = 感谢；getting rid of = 除掉；him = 他。\n**短语**：thank sb for = 为……感谢某人；get rid of = 除掉、赶走。\n**语法**：for getting 表示\"为了除掉\"这件事；getting 是动名词。\n**文化背景**：悟空请来观音菩萨收走了金鱼精，老乌龟终于能回家了。\n**整句意思**：老龟说：\"谢谢你们赶走了他。\"",
-   "shot": "shots/ep063/007.jpg"
-  },
-  {
-   "en": "The turtle then looked at the villagers.",
-   "zh": "老龟又看向村民们。",
-   "words": {
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "then": {
-     "zh": "接着、随即便又",
-     "pos": "adv.",
-     "ipa": "/ðen/"
-    },
-    "looked": {
-     "zh": "看向、目光扫向众人",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "对、朝（村民那边）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "villagers": {
-     "zh": "村民、岸边居住的乡人",
-     "pos": "n.",
-     "ipa": "/ˈvɪlɪdʒərz/"
-    }
-   },
-   "explanation": "**重点单词**：turtle = 乌龟；then = 然后；looked = 看；villagers = 村民。\n**短语**：look at = 看着……。\n**语法**：then 表示\"然后\"；looked 用过去式。\n**文化背景**：老乌龟谢完悟空，又转向村民们说话。\n**整句意思**：老龟然后看向村民们。",
-   "shot": "shots/ep063/008.jpg"
-  },
-  {
-   "en": "\"You don't need to make a boat. I can take the travelers across the river.",
-   "zh": "\"你们不用造船了。我会驮着他们过河的。\"",
-   "words": {
-    "you": {
-     "zh": "你们（指取经一行人）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "don't": {
-     "zh": "不必（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "need": {
-     "zh": "需要、非得去做",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "make": {
-     "zh": "造、动手打造",
-     "pos": "v.",
-     "ipa": "/meɪk/"
-    },
-    "a": {
-     "zh": "一条（不定冠词，指船）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "boat": {
-     "zh": "渡船、渡河用的木船",
-     "pos": "n.",
-     "ipa": "/boʊt/"
-    },
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "can": {
-     "zh": "能够、有能力相送",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "take": {
-     "zh": "驮载、背送众人过河",
-     "pos": "v.",
-     "ipa": "/teɪk/"
-    },
-    "the": {
-     "zh": "这队（取经行旅）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "travelers": {
-     "zh": "行旅、赶路的取经一行人",
-     "pos": "n.",
-     "ipa": "/ˈtrævələrz/"
-    },
-    "across": {
-     "zh": "横过、从这岸到那岸",
-     "pos": "prep.",
-     "ipa": "/əˈkrɔːs/"
-    },
-    "river": {
-     "zh": "河流、眼前这条大水",
-     "pos": "n.",
-     "ipa": "/ˈrɪvər/"
-    }
-   },
-   "explanation": "**重点单词**：need = 需要；make a boat = 造船；take = 带；travelers = 旅行者；across = 过；river = 河。\n**短语**：don't need to = 不需要；make a boat = 造船；take ... across = 带……过……。\n**语法**：don't need to 表示\"不需要\"；can 表示\"可以\"。\n**文化背景**：老乌龟要报恩，主动提出驮唐僧师徒过河。\n**整句意思**：老龟说：\"你们不用造船了，我可以带他们过河。\"",
-   "shot": "shots/ep063/009.jpg"
-  },
-  {
-   "en": "\"That's wonderful!\" said the Tang Monk. \"I'm from the Tang Empire, and—\"",
-   "zh": "\"那太好了！\"唐僧说。",
-   "words": {
-    "that's": {
-     "zh": "那可（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "wonderful": {
-     "zh": "太好了、正合心意",
-     "pos": "adj.",
-     "ipa": "/ˈwʌndərfəl/"
-    },
-    "said": {
-     "zh": "说、喜出望外道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "i'm": {
-     "zh": "我是（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "from": {
-     "zh": "来自、出生自那边",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "empire": {
-     "zh": "帝国（Tang Empire 大唐）",
-     "pos": "n.",
-     "ipa": "/ˈempaɪər/"
-    },
-    "and": {
-     "zh": "而、话说到一半",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    }
-   },
-   "explanation": "**重点单词**：wonderful = 太好了；said = 说；Tang Empire = 大唐；from = 来自。\n**短语**：That's wonderful = 那太好了；be from = 来自……。\n**语法**：That's 是 that is；I'm 是 I am；破折号表示话没说完就被打断。\n**文化背景**：唐僧正要自我介绍，却被老乌龟打断了。\n**整句意思**：唐僧说：\"那太好了！我是从大唐来的，还有——\"",
-   "shot": "shots/ep063/010.jpg"
-  },
-  {
-   "en": "\"I know who you are,\" interrupted the turtle.",
-   "zh": "“我知道你是谁。”老龟打断了唐僧的话。",
-   "words": {
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "know": {
-     "zh": "知道、早已晓得来历",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    },
-    "who": {
-     "zh": "谁、究竟是何人物",
-     "pos": "pron.",
-     "ipa": "/huː/"
-    },
-    "you": {
-     "zh": "你们（指师徒一行）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "are": {
-     "zh": "是（系动词，表身份）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "interrupted": {
-     "zh": "打断、抢先接过话头",
-     "pos": "v.",
-     "ipa": "/ˌɪntəˈrʌptɪd/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    }
-   },
-   "explanation": "**重点单词**：know = 知道；who = 谁；interrupted = 打断；turtle = 乌龟。\n**短语**：who you are = 你是谁；interrupt = 打断。\n**语法**：who you are 整体放在 know 后面，是\"知道\"的内容。\n**文化背景**：老乌龟早就知道唐僧要来，不用他自我介绍。\n**整句意思**：老龟打断说：\"我知道你是谁。\"",
-   "shot": "shots/ep063/011.jpg"
-  },
-  {
-   "en": "\"You're traveling to the Western Paradise to get scriptures from Buddha.",
-   "zh": "\"你们是去西天取经的。",
-   "words": {
-    "you're": {
-     "zh": "你们在（you are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "traveling": {
-     "zh": "赶路、一路往西天去",
-     "pos": "v.",
-     "ipa": "/ˈtrævlɪŋ/"
-    },
-    "to": {
-     "zh": "到、去往（目的地）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "the": {
-     "zh": "那片（极乐境域）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "western": {
-     "zh": "西方的（Western Paradise 西天）",
-     "pos": "adj.",
-     "ipa": "/ˈwestərn/"
-    },
-    "paradise": {
-     "zh": "极乐世界、西天佛祖去处",
-     "pos": "n.",
-     "ipa": "/ˈpærədaɪs/"
-    },
-    "get": {
-     "zh": "求取、取回真经",
-     "pos": "v.",
-     "ipa": "/ɡet/"
-    },
-    "scriptures": {
-     "zh": "真经、佛门经卷典籍",
-     "pos": "n.",
-     "ipa": "/ˈskrɪptʃərz/"
-    },
-    "from": {
-     "zh": "从（佛祖那里取得）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "buddha": {
-     "zh": "佛祖、如来世尊",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：traveling = 旅行；Western Paradise = 西天；scriptures = 经书；Buddha = 佛祖。\n**短语**：travel to = 去……；get scriptures = 取经。\n**语法**：You're traveling to 表示\"正要去\"；to get 表示去的目的。\n**文化背景**：去西天取经是唐僧的任务，连河里的老乌龟都知道。\n**整句意思**：老龟说：\"你们是去西天向佛祖取经的。\"",
-   "shot": "shots/ep063/012.jpg"
-  },
-  {
-   "en": "I knew you would cross my river eventually. Climb onto my shell.",
-   "zh": "我知道你们会经过我的河。到我的壳上来吧。\"",
-   "words": {
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "knew": {
-     "zh": "早知、早已料到",
-     "pos": "v.",
-     "ipa": "/nuː/"
-    },
-    "you": {
-     "zh": "你们（指取经师徒）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "would": {
-     "zh": "会、终将会来",
-     "pos": "v.",
-     "ipa": "/wʊd/"
-    },
-    "cross": {
-     "zh": "渡过、横过大河去",
-     "pos": "v.",
-     "ipa": "/krɔːs/"
-    },
-    "my": {
-     "zh": "我的（老龟辖下的河）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "river": {
-     "zh": "河流、眼前这条大水",
-     "pos": "n.",
-     "ipa": "/ˈrɪvər/"
-    },
-    "eventually": {
-     "zh": "终究、早晚总会经过",
-     "pos": "adv.",
-     "ipa": "/ɪˈventʃuəli/"
-    },
-    "climb": {
-     "zh": "爬上、攀援登上背甲",
-     "pos": "v.",
-     "ipa": "/klaɪm/"
-    },
-    "onto": {
-     "zh": "到…上面（climb onto 登上）",
-     "pos": "prep.",
-     "ipa": "/ˈɑːntuː/"
-    },
-    "shell": {
-     "zh": "龟壳、老龟的背甲",
-     "pos": "n.",
-     "ipa": "/ʃel/"
-    }
-   },
-   "explanation": "**重点单词**：knew = 知道（know 的过去式）；cross = 过；river = 河；eventually = 最终；climb = 爬；onto = 到……上；shell = 壳。\n**短语**：cross my river = 过我的河；climb onto = 爬上……；eventually = 最终。\n**语法**：knew 用过去式；would cross 是过去说的\"将会过\"；Climb 开头是直接的邀请。\n**文化背景**：老乌龟知道唐僧取经必须经过通天河，所以一直等着。\n**整句意思**：老龟说：\"我知道你们最终会过我的河，爬到我的壳上来吧。\"",
-   "shot": "shots/ep063/013.jpg"
-  },
-  {
-   "en": "Wukong eyed the turtle suspiciously. \"How do we know we can trust you?",
-   "zh": "悟空怀疑地看了看老龟。\"我们怎么知道能不能相信你？",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "eyed": {
-     "zh": "打量、上下盯着察看",
-     "pos": "v.",
-     "ipa": "/aɪd/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "suspiciously": {
-     "zh": "疑心地、将信将疑地",
-     "pos": "adv.",
-     "ipa": "/səˈspɪʃəsli/"
-    },
-    "how": {
-     "zh": "怎么、凭什么能",
-     "pos": "adv.",
-     "ipa": "/haʊ/"
-    },
-    "do": {
-     "zh": "助动词（构成疑问句）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "we": {
-     "zh": "我们（师兄弟几个）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "know": {
-     "zh": "知道、心里有底",
-     "pos": "v.",
-     "ipa": "/noʊ/"
-    },
-    "can": {
-     "zh": "能够、果真可以",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "trust": {
-     "zh": "信任、放心托付于你",
-     "pos": "v.",
-     "ipa": "/trʌst/"
-    },
-    "you": {
-     "zh": "你（指眼前这只老龟）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    }
-   },
-   "explanation": "**重点单词**：eyed = 打量；turtle = 乌龟；suspiciously = 怀疑地；trust = 相信；know = 知道。\n**短语**：eye sb suspiciously = 怀疑地打量某人；trust sb = 相信某人。\n**语法**：How do we know 是问句，问\"我们怎么知道\"；eyed 用过去式。\n**文化背景**：悟空警惕性高，不轻易相信陌生人，哪怕是乌龟。\n**整句意思**：悟空怀疑地打量着老龟：\"我们怎么知道能不能相信你？\"",
-   "shot": "shots/ep063/014.jpg"
-  },
-  {
-   "en": "Demons all along the way are waiting for my master to pass by.",
-   "zh": "这一路上妖怪都在等着我师父。\"",
-   "words": {
-    "demons": {
-     "zh": "妖怪、沿途作祟的精怪",
-     "pos": "n.",
-     "ipa": "/ˈdiːmənz/"
-    },
-    "all": {
-     "zh": "全都、无一例外",
-     "pos": "pron.",
-     "ipa": "/ɔːl/"
-    },
-    "along": {
-     "zh": "沿着、一路上两旁",
-     "pos": "prep.",
-     "ipa": "/əˈlɔːŋ/"
-    },
-    "the": {
-     "zh": "这趟（along the way 沿途）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "way": {
-     "zh": "路途、西行这一路",
-     "pos": "n.",
-     "ipa": "/weɪ/"
-    },
-    "are": {
-     "zh": "在（正在等候之中）",
-     "pos": "v.",
-     "ipa": "/ɑːr/"
-    },
-    "waiting": {
-     "zh": "等候、蹲守等着下手",
-     "pos": "v.",
-     "ipa": "/ˈweɪtɪŋ/"
-    },
-    "for": {
-     "zh": "为、等着（师父到来）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "my": {
-     "zh": "我的（悟空一方的）",
-     "pos": "pron.",
-     "ipa": "/maɪ/"
-    },
-    "master": {
-     "zh": "师父、三藏法师",
-     "pos": "n.",
-     "ipa": "/ˈmæstər/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "pass": {
-     "zh": "经过（pass by 路过短语）",
-     "pos": "v.",
-     "ipa": "/pæs/"
-    },
-    "by": {
-     "zh": "路过（pass by 经过短语）",
-     "pos": "adv.",
-     "ipa": "/baɪ/"
-    }
-   },
-   "explanation": "**重点单词**：demons = 妖怪；along the way = 沿路；waiting = 等待；master = 师父；pass by = 经过。\n**短语**：all along the way = 一路上；wait for = 等待……；pass by = 经过。\n**语法**：are waiting 表示\"正在等\"；to pass by 说明等的内容。\n**文化背景**：取经路上妖怪都想吃唐僧肉，一路埋伏了不少。\n**整句意思**：悟空说：\"这一路上妖怪都在等着师父经过。\"",
-   "shot": "shots/ep063/015.jpg"
-  },
-  {
-   "en": "\"They all want to eat him,\" added Bajie.",
-   "zh": "\"他们都想吃了我的师父。\"八戒补充说。",
-   "words": {
-    "they": {
-     "zh": "他们（沿途妖怪一伙）",
-     "pos": "pron.",
-     "ipa": "/ðeɪ/"
-    },
-    "all": {
-     "zh": "全都、个个都想",
-     "pos": "pron.",
-     "ipa": "/ɔːl/"
-    },
-    "want": {
-     "zh": "想要、心存贪图",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "eat": {
-     "zh": "吃掉、吞食以求延寿",
-     "pos": "v.",
-     "ipa": "/iːt/"
-    },
-    "him": {
-     "zh": "他（指唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "added": {
-     "zh": "补充道、跟着插上一句",
-     "pos": "v.",
-     "ipa": "/ˈædɪd/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    }
-   },
-   "explanation": "**重点单词**：want = 想；eat = 吃；him = 他；added = 补充说；Bajie = 八戒。\n**短语**：want to eat = 想吃；add = 补充说。\n**语法**：added 用过去式，说明八戒是在补充悟空的话。\n**文化背景**：妖怪们都想吃唐僧肉长生不老，这是八戒最担心的事。\n**整句意思**：八戒补充说：\"他们都想吃了师父。\"",
-   "shot": "shots/ep063/016.jpg"
-  },
-  {
-   "en": "\"I promise I won't hurt the Tang Monk,\" said the turtle.",
-   "zh": "\"我保证我不会伤害唐僧的。\"老龟说。",
-   "words": {
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "promise": {
-     "zh": "保证、当面立下承诺",
-     "pos": "v.",
-     "ipa": "/ˈprɑːmɪs/"
-    },
-    "won't": {
-     "zh": "不会（will not 的缩写）",
-     "pos": "v.",
-     "ipa": "/woʊnt/"
-    },
-    "hurt": {
-     "zh": "伤害、加害于唐僧",
-     "pos": "v.",
-     "ipa": "/hɜːrt/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "said": {
-     "zh": "说、开口作保道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    }
-   },
-   "explanation": "**重点单词**：promise = 保证；hurt = 伤害；Tang Monk = 唐僧；said = 说；turtle = 乌龟。\n**短语**：make a promise = 保证；hurt sb = 伤害某人；won't = will not。\n**语法**：won't 表示\"将不会\"；said 是 say 的过去式。\n**文化背景**：老乌龟是修行千年的善龟，真心想帮唐僧。\n**整句意思**：老龟说：\"我保证不会伤害唐僧。\"",
-   "shot": "shots/ep063/017.jpg"
-  },
-  {
-   "en": "\"I want to help him reach the Western Paradise.",
-   "zh": "“我想帮助他去西天取经。”",
-   "words": {
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "want": {
-     "zh": "想、有意出力相助",
-     "pos": "v.",
-     "ipa": "/wɑːnt/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "help": {
-     "zh": "帮助、搭救护送一程",
-     "pos": "v.",
-     "ipa": "/help/"
-    },
-    "him": {
-     "zh": "他（指唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "reach": {
-     "zh": "抵达、一路送到西天",
-     "pos": "v.",
-     "ipa": "/riːtʃ/"
-    },
-    "the": {
-     "zh": "那片（极乐境域）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "western": {
-     "zh": "西方的（Western Paradise 西天）",
-     "pos": "adj.",
-     "ipa": "/ˈwestərn/"
-    },
-    "paradise": {
-     "zh": "极乐世界、西天佛祖去处",
-     "pos": "n.",
-     "ipa": "/ˈpærədaɪs/"
-    }
-   },
-   "explanation": "**重点单词**：want = 想；help = 帮助；reach = 到达；Western Paradise = 西天。\n**短语**：help sb do = 帮某人做……；reach the Western Paradise = 到达西天。\n**语法**：want to 表示\"想要\"；help him reach 中 reach 前面不加 to。\n**文化背景**：老乌龟是虔诚的佛教徒，帮唐僧取经也是它的心愿。\n**整句意思**：老龟说：\"我想帮他到达西天。\"",
-   "shot": "shots/ep063/018.jpg"
-  },
-  {
-   "en": "After a little more hesitation, the travelers stepped onto the turtle's shell.",
-   "zh": "唐僧一行人犹豫了一会儿，走上了老龟的壳。",
-   "words": {
-    "after": {
-     "zh": "在…之后、迟疑过后",
-     "pos": "prep.",
-     "ipa": "/ˈæftər/"
-    },
-    "a": {
-     "zh": "一点（a little 少许）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "little": {
-     "zh": "少许（a little 略微）",
-     "pos": "adj.",
-     "ipa": "/ˈlɪtəl/"
-    },
-    "more": {
-     "zh": "再、还（more hesitation 再迟疑）",
-     "pos": "adv.",
-     "ipa": "/mɔːr/"
-    },
-    "hesitation": {
-     "zh": "犹豫、拿不定主意",
-     "pos": "n.",
-     "ipa": "/ˌhezɪˈteɪʃən/"
-    },
-    "the": {
-     "zh": "这队（取经行旅）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "travelers": {
-     "zh": "行旅、赶路的取经一行人",
-     "pos": "n.",
-     "ipa": "/ˈtrævələrz/"
-    },
-    "stepped": {
-     "zh": "踏上、抬脚登上背甲",
-     "pos": "v.",
-     "ipa": "/stept/"
-    },
-    "onto": {
-     "zh": "到…上面（step onto 登上）",
-     "pos": "prep.",
-     "ipa": "/ˈɑːntuː/"
-    },
-    "turtle's": {
-     "zh": "老龟的（所有格，龟壳）",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəlz/"
-    },
-    "shell": {
-     "zh": "龟壳、老龟的背甲",
-     "pos": "n.",
-     "ipa": "/ʃel/"
-    }
-   },
-   "explanation": "**重点单词**：hesitation = 犹豫；travelers = 旅行者；stepped = 踏；onto = 到……上；turtle's = 乌龟的；shell = 壳。\n**短语**：after hesitation = 犹豫之后；step onto = 踏上……；turtle's shell = 乌龟的壳。\n**语法**：After 引出时间；stepped 用过去式。\n**文化背景**：师徒几人还是有点不放心，但最后还是上了乌龟壳。\n**整句意思**：又犹豫了一下后，师徒们踏上了老龟的壳。",
-   "shot": "shots/ep063/019.jpg"
-  },
-  {
-   "en": "The turtle began to paddle.",
-   "zh": "老龟开始向河对岸游去。",
-   "words": {
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "began": {
-     "zh": "开始、动身启程划行",
-     "pos": "v.",
-     "ipa": "/bɪˈɡæn/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "paddle": {
-     "zh": "划水、拨动手脚往前游",
-     "pos": "v.",
-     "ipa": "/ˈpædəl/"
-    }
-   },
-   "explanation": "**重点单词**：turtle = 乌龟；began = 开始（begin 的过去式）；paddle = 划水。\n**短语**：begin to do = 开始做某事；paddle = 划水。\n**语法**：began to paddle 表示\"开始划水\"；began 用过去式。\n**文化背景**：老乌龟四只脚像船桨一样划水，向对岸游去。\n**整句意思**：老龟开始划水。",
-   "shot": "shots/ep063/020.jpg"
-  },
-  {
-   "en": "The villagers came out from behind the trees and waved.",
-   "zh": "村民们从树桩后面走了出来向唐僧他们挥手告别。",
-   "words": {
-    "the": {
-     "zh": "村民们（特指岸边乡人）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "villagers": {
-     "zh": "村民、岸边居住的乡人",
-     "pos": "n.",
-     "ipa": "/ˈvɪlɪdʒərz/"
-    },
-    "came": {
-     "zh": "走出、从树后现身",
-     "pos": "v.",
-     "ipa": "/keɪm/"
-    },
-    "out": {
-     "zh": "出来（come out 走出短语）",
-     "pos": "adv.",
-     "ipa": "/aʊt/"
-    },
-    "from": {
-     "zh": "从（藏身之处出来）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "behind": {
-     "zh": "在…后面、树后藏身地",
-     "pos": "prep.",
-     "ipa": "/bɪˈhaɪnd/"
-    },
-    "trees": {
-     "zh": "树木、岸边林木后面",
-     "pos": "n.",
-     "ipa": "/triːz/"
-    },
-    "and": {
-     "zh": "然后、随即抬手",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "waved": {
-     "zh": "挥手、招手道别相送",
-     "pos": "v.",
-     "ipa": "/weɪvd/"
-    }
-   },
-   "explanation": "**重点单词**：villagers = 村民；came out = 出来；behind = 在……后面；trees = 树；waved = 挥手。\n**短语**：come out from behind = 从……后面出来；wave = 挥手。\n**语法**：and 连接先后两个动作：先出来，再挥手。\n**文化背景**：村民们见是老乌龟不是妖怪，从树后出来送行。\n**整句意思**：村民们从树后走了出来，挥手告别。",
-   "shot": "shots/ep063/021.jpg"
-  },
-  {
-   "en": "\"Good-bye!\" called a woman.",
-   "zh": "\"再见！\"一个女人喊道。",
-   "words": {
-    "good-bye": {
-     "zh": "再见、辞别送别之语",
-     "pos": "int.",
-     "ipa": "/ˌɡʊdˈbaɪ/"
-    },
-    "called": {
-     "zh": "喊道、扬声招呼道别",
-     "pos": "v.",
-     "ipa": "/kɔːld/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，指人）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "woman": {
-     "zh": "妇人、岸边村民女子",
-     "pos": "n.",
-     "ipa": "/ˈwʊmən/"
-    }
-   },
-   "explanation": "**重点单词**：Good-bye = 再见；called = 喊道；woman = 女人。\n**短语**：good-bye = 再见。\n**语法**：called 是 call 的过去式；Good-bye 是告别的话。\n**文化背景**：村民们舍不得唐僧师徒，大声告别。\n**整句意思**：一个女人喊道：\"再见！\"",
-   "shot": "shots/ep063/022.jpg"
-  },
-  {
-   "en": "\"Please visit us on your way home!\" shouted someone else.",
-   "zh": "\"你们回大唐的时候，一定要来看我们！\"另一个人大声说道。",
-   "words": {
-    "please": {
-     "zh": "请、务必（客气恳请）",
-     "pos": "int.",
-     "ipa": "/pliːz/"
-    },
-    "visit": {
-     "zh": "探望、路过再来看看",
-     "pos": "v.",
-     "ipa": "/ˈvɪzɪt/"
-    },
-    "us": {
-     "zh": "我们（村民们，宾格）",
-     "pos": "pron.",
-     "ipa": "/ʌs/"
-    },
-    "on": {
-     "zh": "在（on your way 途中）",
-     "pos": "prep.",
-     "ipa": "/ɑːn/"
-    },
-    "your": {
-     "zh": "你们的（取经一行人）",
-     "pos": "pron.",
-     "ipa": "/jɔːr/"
-    },
-    "way": {
-     "zh": "路途、归乡这一程",
-     "pos": "n.",
-     "ipa": "/weɪ/"
-    },
-    "home": {
-     "zh": "归乡、回到大唐故地",
-     "pos": "n.",
-     "ipa": "/hoʊm/"
-    },
-    "shouted": {
-     "zh": "大声说道、扬声招呼",
-     "pos": "v.",
-     "ipa": "/ˈʃaʊtɪd/"
-    },
-    "someone": {
-     "zh": "有人、岸边另一位乡人",
-     "pos": "pron.",
-     "ipa": "/ˈsʌmwʌn/"
-    },
-    "else": {
-     "zh": "另外（someone else 另一个人）",
-     "pos": "adv.",
-     "ipa": "/els/"
-    }
-   },
-   "explanation": "**重点单词**：visit = 拜访；way home = 回家的路；shouted = 大喊；someone else = 另一个人。\n**短语**：on your way home = 在你们回家的路上；visit us = 来看我们。\n**语法**：Please 开头是客气的请求；on your way home 说明时间。\n**文化背景**：村民们希望唐僧取经回来时再来看看他们。\n**整句意思**：另一个人大喊：\"你们回大唐的时候，一定要来看我们！\"",
-   "shot": "shots/ep063/023.jpg"
-  },
-  {
-   "en": "\"We will, I promise!\" called the monk.",
-   "zh": "\"我们会的，我保证！\"唐僧大声说道。",
-   "words": {
-    "we": {
-     "zh": "我们（取经一行人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "will": {
-     "zh": "会、必定照办",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "i": {
-     "zh": "我（唐僧自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "promise": {
-     "zh": "保证、当面许下承诺",
-     "pos": "v.",
-     "ipa": "/ˈprɑːmɪs/"
-    },
-    "called": {
-     "zh": "大声说道、扬声应答",
-     "pos": "v.",
-     "ipa": "/kɔːld/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：will = 将会；promise = 保证；called = 喊道；monk = 和尚。\n**短语**：I promise = 我保证；We will = 我们会的。\n**语法**：We will 表示\"我们将会\"；called 是 call 的过去式。\n**文化背景**：唐僧答应村民会回来看他们，这也是个伏笔，后面有事要发生。\n**整句意思**：唐僧喊道：\"我们会的，我保证！\"",
-   "shot": "shots/ep063/024.jpg"
-  },
-  {
-   "en": "Soon the turtle was far from shore. Bajie fell asleep.",
-   "zh": "不一会儿，老龟就离河岸很远了。八戒睡着了。",
-   "words": {
-    "soon": {
-     "zh": "不久、没多大工夫",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "was": {
-     "zh": "已、已然游到",
-     "pos": "v.",
-     "ipa": "/wɜːz/"
-    },
-    "far": {
-     "zh": "远、离岸边老远",
-     "pos": "adj.",
-     "ipa": "/fɑːr/"
-    },
-    "from": {
-     "zh": "离、离开（岸边）",
-     "pos": "prep.",
-     "ipa": "/frʌm/"
-    },
-    "shore": {
-     "zh": "岸边、出发这一侧",
-     "pos": "n.",
-     "ipa": "/ʃɔːr/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "fell": {
-     "zh": "进入（fall asleep 睡着短语）",
-     "pos": "v.",
-     "ipa": "/fel/"
-    },
-    "asleep": {
-     "zh": "睡着、沉沉睡去",
-     "pos": "adj.",
-     "ipa": "/əˈsliːp/"
-    }
-   },
-   "explanation": "**重点单词**：soon = 不久；turtle = 乌龟；far = 远；shore = 岸边；fell asleep = 睡着（fall 的过去式）。\n**短语**：far from shore = 离岸很远；fall asleep = 睡着。\n**语法**：was 用过去式；fell 是 fall 的过去式。\n**文化背景**：老乌龟游得平稳，八戒在龟壳上舒服得睡着了。\n**整句意思**：不一会儿，老龟就离岸很远了，八戒睡着了。",
-   "shot": "shots/ep063/025.jpg"
-  },
-  {
-   "en": "The turtle glanced back at the Tang Monk.",
-   "zh": "老龟回头看了看唐僧。",
-   "words": {
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "glanced": {
-     "zh": "瞥看、转眼回望一眼",
-     "pos": "v.",
-     "ipa": "/ɡlænst/"
-    },
-    "back": {
-     "zh": "回头（glance back 回望）",
-     "pos": "adv.",
-     "ipa": "/bæk/"
-    },
-    "at": {
-     "zh": "对、朝（唐僧那边）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：turtle = 乌龟；glanced = 瞥了一眼；back = 回头；Tang Monk = 唐僧。\n**短语**：glance back at = 回头看一眼。\n**语法**：glanced 用过去式；back 说明看的方向。\n**文化背景**：老乌龟回头看了看唐僧，它有件事想请唐僧帮忙。\n**整句意思**：老龟回头看了看唐僧。",
-   "shot": "shots/ep063/026.jpg"
-  },
-  {
-   "en": "\"Excuse me, but can you do me a favor?",
-   "zh": "\"不好意思，你可以帮我一个忙吗？\"",
-   "words": {
-    "excuse": {
-     "zh": "劳驾（excuse me 客套语）",
-     "pos": "int.",
-     "ipa": "/ɪkˈskjuːz/"
-    },
-    "me": {
-     "zh": "我（excuse me 打扰一下）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "but": {
-     "zh": "不过、话锋一转",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "can": {
-     "zh": "能够、可否帮忙",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "you": {
-     "zh": "你（指唐僧）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "do": {
-     "zh": "帮（do a favor 帮忙短语）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，指忙）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "favor": {
-     "zh": "帮忙、搭手帮个忙",
-     "pos": "n.",
-     "ipa": "/ˈfeɪvər/"
-    }
-   },
-   "explanation": "**重点单词**：Excuse me = 打扰一下；favor = 帮忙；do = 做。\n**短语**：do sb a favor = 帮某人一个忙；excuse me = 打扰一下。\n**语法**：can you 是请求的问句；but 表示转折。\n**文化背景**：老乌龟客气地开口，要请唐僧帮个忙。\n**整句意思**：老龟说：\"打扰一下，你能帮我一个忙吗？\"",
-   "shot": "shots/ep063/027.jpg"
-  },
-  {
-   "en": "\"Of course,\" said the monk. \"What do you need me to do?",
-   "zh": "\"当然。\"唐僧说，\"你需要我做什么？\"",
-   "words": {
-    "of": {
-     "zh": "当然（of course 当然短语）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "course": {
-     "zh": "当然（of course 理应如此）",
-     "pos": "n.",
-     "ipa": "/kɔːrs/"
-    },
-    "said": {
-     "zh": "说、爽快应承道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "what": {
-     "zh": "什么（究竟要办何事）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "do": {
-     "zh": "助动词（构成疑问句）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "you": {
-     "zh": "你（指老龟）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "need": {
-     "zh": "需要、有求于我",
-     "pos": "v.",
-     "ipa": "/niːd/"
-    },
-    "me": {
-     "zh": "我（唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    }
-   },
-   "explanation": "**重点单词**：of course = 当然；said = 说；need = 需要；do = 做；monk = 和尚。\n**短语**：of course = 当然；need sb to do = 需要某人做……。\n**语法**：What do you need me to do 是问句，问\"你需要我做什么\"。\n**文化背景**：唐僧心地善良，老乌龟帮了这么大的忙，他当然愿意回报。\n**整句意思**：唐僧说：\"当然，你需要我做什么？\"",
-   "shot": "shots/ep063/028.jpg"
-  },
-  {
-   "en": "\"I have been a good Buddhist for over a thousand years,\" said the turtle.",
-   "zh": "\"我已经在这里修行上千年了。\"老龟说。",
-   "words": {
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "have": {
-     "zh": "已经（完成式助动词）",
-     "pos": "v.",
-     "ipa": "/hæv/"
-    },
-    "been": {
-     "zh": "一直、一向如此",
-     "pos": "v.",
-     "ipa": "/bɪn/"
-    },
-    "a": {
-     "zh": "一位（不定冠词，指徒众）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "good": {
-     "zh": "虔诚的、一心向佛的",
-     "pos": "adj.",
-     "ipa": "/ɡʊd/"
-    },
-    "buddhist": {
-     "zh": "佛教徒、礼佛修行之人",
-     "pos": "n.",
-     "ipa": "/ˈbʊdɪst/"
-    },
-    "for": {
-     "zh": "计、历经（时长）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "over": {
-     "zh": "超过、多过（千年之数）",
-     "pos": "prep.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "thousand": {
-     "zh": "千（数词，千年修行）",
-     "pos": "num.",
-     "ipa": "/ˈθaʊzənd/"
-    },
-    "years": {
-     "zh": "年头、岁月修行光阴",
-     "pos": "n.",
-     "ipa": "/jɪrz/"
-    },
-    "said": {
-     "zh": "说、自陈修行道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    }
-   },
-   "explanation": "**重点单词**：Buddhist = 佛教徒；thousand = 千；years = 年；said = 说；turtle = 乌龟。\n**短语**：a good Buddhist = 一个好佛教徒；over a thousand years = 一千多年。\n**语法**：have been 是现在完成时，表示\"一直是\"；said 是 say 的过去式。\n**文化背景**：老乌龟在通天河修行了一千多年，是个虔诚的佛教徒。\n**整句意思**：老龟说：\"我当佛教徒已经一千多年了。\"",
-   "shot": "shots/ep063/029.jpg"
-  },
-  {
-   "en": "\"But sadly I'm still just a turtle.",
-   "zh": "\"但我现在还是只老龟。",
-   "words": {
-    "but": {
-     "zh": "可是、然而（表转折）",
-     "pos": "conj.",
-     "ipa": "/bʌt/"
-    },
-    "sadly": {
-     "zh": "遗憾的是、说来可惜",
-     "pos": "adv.",
-     "ipa": "/ˈsædli/"
-    },
-    "i'm": {
-     "zh": "我还是（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "still": {
-     "zh": "仍旧、至今未能改变",
-     "pos": "adv.",
-     "ipa": "/stɪl/"
-    },
-    "just": {
-     "zh": "只、仅仅是个老龟",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "a": {
-     "zh": "一只（不定冠词，指龟）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    }
-   },
-   "explanation": "**重点单词**：sadly = 遗憾地；still = 仍然；just = 只是；turtle = 乌龟。\n**短语**：still just = 仍然只是；sadly = 遗憾地。\n**语法**：I'm 是 I am；still 表示\"仍然\"。\n**文化背景**：修行千年还是乌龟身，老乌龟很遗憾，它想变成人。\n**整句意思**：老龟说：\"但遗憾的是，我仍然只是只乌龟。\"",
-   "shot": "shots/ep063/030.jpg"
-  },
-  {
-   "en": "Can you ask Buddha when I will be reborn as a human?",
-   "zh": "你能帮我问一下佛祖我什么时候才能修成人身吗？\"",
-   "words": {
-    "can": {
-     "zh": "能够、可否代为转达",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "you": {
-     "zh": "你（指唐僧）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "ask": {
-     "zh": "询问、当面请示佛祖",
-     "pos": "v.",
-     "ipa": "/æsk/"
-    },
-    "buddha": {
-     "zh": "佛祖、如来世尊",
-     "pos": "n."
-    },
-    "when": {
-     "zh": "何时、在哪一世轮回",
-     "pos": "adv.",
-     "ipa": "/wen/"
-    },
-    "i": {
-     "zh": "我（老龟自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "将要、终将会",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "be": {
-     "zh": "被（被动语态助动词）",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "reborn": {
-     "zh": "转世、投胎再生为人",
-     "pos": "v.",
-     "ipa": "/ˌriːˈbɔːrn/"
-    },
-    "as": {
-     "zh": "成为、转成（人身）",
-     "pos": "prep.",
-     "ipa": "/æz/"
-    },
-    "a": {
-     "zh": "一个（不定冠词，指人）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "human": {
-     "zh": "人身、凡人之躯",
-     "pos": "n.",
-     "ipa": "/ˈhjuːmən/"
-    }
-   },
-   "explanation": "**重点单词**：ask = 问；Buddha = 佛祖；when = 什么时候；reborn = 转世；human = 人。\n**短语**：ask sb sth = 问某人某事；be reborn as = 转世成……；when I will be reborn = 我什么时候能转世。\n**语法**：when I will be reborn 整体放在 ask 后面，是\"问\"的内容。\n**文化背景**：佛教认为众生可以转世，老乌龟想知道自己什么时候能转世成人。\n**整句意思**：老龟问：\"你能帮我问问佛祖，我什么时候能转世成人吗？\"",
-   "shot": "shots/ep063/031.jpg"
-  },
-  {
-   "en": "The Tang Monk nodded. \"I will ask him.",
-   "zh": "唐僧点点头。\"我会问他的。\"",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "nodded": {
-     "zh": "点头、一口应承下来",
-     "pos": "v.",
-     "ipa": "/ˈnɑːdɪd/"
-    },
-    "i": {
-     "zh": "我（唐僧自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "会、必定替你去问",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "ask": {
-     "zh": "代为询问、当面请示",
-     "pos": "v.",
-     "ipa": "/æsk/"
-    },
-    "him": {
-     "zh": "他（指佛祖，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    }
-   },
-   "explanation": "**重点单词**：nodded = 点头；ask = 问；him = 他；Tang Monk = 唐僧。\n**短语**：nod = 点头；ask him = 问他。\n**语法**：nodded 用过去式；I will 表示\"我将会\"。\n**文化背景**：唐僧答应帮老乌龟问佛祖，这个承诺后面很重要。\n**整句意思**：唐僧点点头说：\"我会问他的。\"",
-   "shot": "shots/ep063/032.jpg"
-  },
-  {
-   "en": "A few hours later, the turtle reached the other side of the river.",
-   "zh": "几个小时后，老龟游到了河的对岸。",
-   "words": {
-    "a": {
-     "zh": "几个（a few 少许）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "few": {
-     "zh": "少数（a few 几个）",
-     "pos": "adj.",
-     "ipa": "/fjuː/"
-    },
-    "hours": {
-     "zh": "时辰、划水所费钟头",
-     "pos": "n.",
-     "ipa": "/ˈaʊərz/"
-    },
-    "later": {
-     "zh": "过后、游了一阵之后",
-     "pos": "adv.",
-     "ipa": "/ˈleɪtər/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "reached": {
-     "zh": "抵达、游到对岸岸边",
-     "pos": "v.",
-     "ipa": "/riːtʃt/"
-    },
-    "other": {
-     "zh": "对面（the other side 对岸）",
-     "pos": "pron.",
-     "ipa": "/ˈʌðər/"
-    },
-    "side": {
-     "zh": "岸边、河的那一侧",
-     "pos": "n.",
-     "ipa": "/saɪd/"
-    },
-    "of": {
-     "zh": "的（side of river 河岸）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "river": {
-     "zh": "河流、眼前这条大水",
-     "pos": "n.",
-     "ipa": "/ˈrɪvər/"
-    }
-   },
-   "explanation": "**重点单词**：hours = 小时；later = 之后；turtle = 乌龟；reached = 到达；other side = 对岸；river = 河。\n**短语**：a few hours later = 几小时后；reach the other side = 到达对岸。\n**语法**：reached 用过去式；the other side of the river 表示\"河的对岸\"。\n**文化背景**：通天河很宽，老乌龟游了好几个小时才到对岸。\n**整句意思**：几个小时后，老龟游到了河的对岸。",
-   "shot": "shots/ep063/033.jpg"
-  },
-  {
-   "en": "The travelers stepped onto dry land.",
-   "zh": "唐僧他们上了岸。",
-   "words": {
-    "the": {
-     "zh": "这队（取经行旅）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "travelers": {
-     "zh": "行旅、赶路的取经一行人",
-     "pos": "n.",
-     "ipa": "/ˈtrævələrz/"
-    },
-    "stepped": {
-     "zh": "踏上、抬脚登上岸地",
-     "pos": "v.",
-     "ipa": "/stept/"
-    },
-    "onto": {
-     "zh": "到…上面（step onto 登上）",
-     "pos": "prep.",
-     "ipa": "/ˈɑːntuː/"
-    },
-    "dry": {
-     "zh": "干燥的、无水的",
-     "pos": "adj.",
-     "ipa": "/draɪ/"
-    },
-    "land": {
-     "zh": "陆地、河岸干地",
-     "pos": "n.",
-     "ipa": "/lænd/"
-    }
-   },
-   "explanation": "**重点单词**：travelers = 旅行者；stepped = 踏；onto = 到……上；dry = 干的；land = 陆地。\n**短语**：step onto = 踏上……；dry land = 陆地、干地。\n**语法**：stepped 用过去式；onto dry land 说明踏上哪里。\n**文化背景**：师徒几人终于过了通天河，踏上了对岸的陆地。\n**整句意思**：唐僧他们上了岸。",
-   "shot": "shots/ep063/034.jpg"
-  },
-  {
-   "en": "\"Thank you,\" said the Tang Monk.",
-   "zh": "\"谢谢你。\"唐僧说。",
-   "words": {
-    "thank": {
-     "zh": "感谢、当面称谢道别",
-     "pos": "v.",
-     "ipa": "/θæŋk/"
-    },
-    "you": {
-     "zh": "你（指驮渡的老龟）",
-     "pos": "pron.",
-     "ipa": "/juː/"
-    },
-    "said": {
-     "zh": "说、道谢开口道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：thank = 感谢；said = 说；Tang Monk = 唐僧。\n**短语**：thank you = 谢谢。\n**语法**：said 是 say 的过去式；Thank you 是感谢的话。\n**文化背景**：唐僧礼貌地感谢老乌龟的帮助。\n**整句意思**：唐僧说：\"谢谢你。\"",
-   "shot": "shots/ep063/035.jpg"
-  },
-  {
-   "en": "\"You're welcome,\" said the turtle.",
-   "zh": "\"不客气。\"老龟说。",
-   "words": {
-    "you're": {
-     "zh": "你客气（you are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/jʊr/"
-    },
-    "welcome": {
-     "zh": "别客气（you're welcome 不客气）",
-     "pos": "adj.",
-     "ipa": "/ˈwelkəm/"
-    },
-    "said": {
-     "zh": "说、连忙还礼道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    }
-   },
-   "explanation": "**重点单词**：welcome = 不客气；said = 说；turtle = 乌龟。\n**短语**：You're welcome = 不客气。\n**语法**：You're 是 you are；said 是 say 的过去式。\n**文化背景**：老乌龟回答得很客气，它还有话要嘱咐唐僧。\n**整句意思**：老龟说：\"不客气。\"",
-   "shot": "shots/ep063/036.jpg"
-  },
-  {
-   "en": "\"Please don't forget to ask Buddha about me.",
-   "zh": "\"请不要忘了帮我问佛祖我的事情。\"",
-   "words": {
-    "please": {
-     "zh": "请、千万务必",
-     "pos": "int.",
-     "ipa": "/pliːz/"
-    },
-    "don't": {
-     "zh": "别（do not 的缩写）",
-     "pos": "v.",
-     "ipa": "/doʊnt/"
-    },
-    "forget": {
-     "zh": "忘记、搁在脑后",
-     "pos": "v.",
-     "ipa": "/fərˈɡet/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "ask": {
-     "zh": "代为询问、当面请示",
-     "pos": "v.",
-     "ipa": "/æsk/"
-    },
-    "buddha": {
-     "zh": "佛祖、如来世尊",
-     "pos": "n."
-    },
-    "about": {
-     "zh": "关于（询问我的事）",
-     "pos": "prep.",
-     "ipa": "/əˈbaʊt/"
-    },
-    "me": {
-     "zh": "我（老龟本人，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    }
-   },
-   "explanation": "**重点单词**：forget = 忘记；ask = 问；Buddha = 佛祖；about = 关于；me = 我。\n**短语**：don't forget to = 别忘了……；ask about = 询问关于……。\n**语法**：Please 开头是客气的请求；don't forget to do 表示\"别忘了做\"。\n**文化背景**：老乌龟特意再叮嘱一遍，就是怕唐僧忘了这件事。\n**整句意思**：老龟说：\"请不要忘了帮我问佛祖我的事情。\"",
-   "shot": "shots/ep063/037.jpg"
-  },
-  {
-   "en": "The turtle disappeared under the water.",
-   "zh": "老龟潜入水下消失了。",
-   "words": {
-    "the": {
-     "zh": "那只（指老龟）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "disappeared": {
-     "zh": "消失、潜没不见踪影",
-     "pos": "v.",
-     "ipa": "/ˌdɪsəˈpɪrd/"
-    },
-    "under": {
-     "zh": "到…下面、潜到水底",
-     "pos": "prep.",
-     "ipa": "/ˈʌndər/"
-    },
-    "water": {
-     "zh": "水下、河水深处之中",
-     "pos": "n.",
-     "ipa": "/ˈwɔːtər/"
-    }
-   },
-   "explanation": "**重点单词**：turtle = 乌龟；disappeared = 消失；under = 在……下面；water = 水。\n**短语**：disappear under = 消失在……下。\n**语法**：这句话讲过去的事，disappeared 用了过去式。\n**文化背景**：老乌龟交代完了，潜回水里回自己的水府去了。\n**整句意思**：老龟潜入水下消失了。",
-   "shot": "shots/ep063/038.jpg"
-  },
-  {
-   "en": "The Tang Monk climbed onto the horse, and the group continued on the road.",
-   "zh": "唐僧上了马。一行人继续赶路。",
-   "words": {
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "climbed": {
-     "zh": "登上、翻身上去",
-     "pos": "v.",
-     "ipa": "/klaɪmd/"
-    },
-    "onto": {
-     "zh": "到…上面（climb onto 登上）",
-     "pos": "prep.",
-     "ipa": "/ˈɑːntuː/"
-    },
-    "horse": {
-     "zh": "白马、取经坐骑",
-     "pos": "n.",
-     "ipa": "/hɔːrs/"
-    },
-    "and": {
-     "zh": "然后、随即启程",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "group": {
-     "zh": "一行人、取经师徒队伍",
-     "pos": "n.",
-     "ipa": "/ɡruːp/"
-    },
-    "continued": {
-     "zh": "继续、未作停歇赶路",
-     "pos": "v.",
-     "ipa": "/kənˈtɪnjuːd/"
-    },
-    "on": {
-     "zh": "走在（on the road 路上）",
-     "pos": "prep.",
-     "ipa": "/ɑːn/"
-    },
-    "road": {
-     "zh": "路途、西行官道",
-     "pos": "n.",
-     "ipa": "/roʊd/"
-    }
-   },
-   "explanation": "**重点单词**：climbed = 爬；onto = 到……上；horse = 马；group = 一行人；continued = 继续；road = 路。\n**短语**：climb onto the horse = 上马；continue on the road = 继续赶路。\n**语法**：and 连接先后两件事：先上马，再继续走。\n**文化背景**：过了通天河，取经队伍又踏上了西行的路。\n**整句意思**：唐僧上了马，一行人继续赶路。",
-   "shot": "shots/ep063/039.jpg"
-  },
-  {
-   "en": "As usual, Bajie soon started complaining. \"I'm tired of walking already.",
-   "zh": "和往常一样，八戒很快就开始抱怨了。\"我走不动了。",
-   "words": {
-    "as": {
-     "zh": "如同（as usual 一如既往）",
-     "pos": "conj.",
-     "ipa": "/æz/"
-    },
-    "usual": {
-     "zh": "往常（as usual 照例如此）",
-     "pos": "n.",
-     "ipa": "/ˈjuːʒuəl/"
-    },
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "soon": {
-     "zh": "很快、没走多远",
-     "pos": "adv.",
-     "ipa": "/suːn/"
-    },
-    "started": {
-     "zh": "开始、发起牢骚来",
-     "pos": "v.",
-     "ipa": "/ˈstɑːrtɪd/"
-    },
-    "complaining": {
-     "zh": "抱怨、嘀嘀咕咕诉苦",
-     "pos": "v.",
-     "ipa": "/kəmˈpleɪnɪŋ/"
-    },
-    "i'm": {
-     "zh": "我（八戒自称）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "tired": {
-     "zh": "疲倦的、脚上发软",
-     "pos": "adj.",
-     "ipa": "/ˈtaɪərd/"
-    },
-    "of": {
-     "zh": "厌倦（tired of 厌烦短语）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "walking": {
-     "zh": "走路、长途跋涉赶路",
-     "pos": "v.",
-     "ipa": "/ˈwɔːkɪŋ/"
-    },
-    "already": {
-     "zh": "已经、这就撑不住了",
-     "pos": "adv.",
-     "ipa": "/ɔːlˈredi/"
-    }
-   },
-   "explanation": "**重点单词**：as usual = 和往常一样；started = 开始；complaining = 抱怨；tired = 累的；walking = 走；already = 已经。\n**短语**：as usual = 照例；start complaining = 开始抱怨；tired of = 厌倦……。\n**语法**：started doing 表示\"开始做\"；I'm tired of 表示\"我厌倦了\"。\n**文化背景**：八戒每次走不了多久就要抱怨，大家都习惯了。\n**整句意思**：和往常一样，八戒很快就开始抱怨：\"我已经走累了。\"",
-   "shot": "shots/ep063/040.jpg"
-  },
-  {
-   "en": "I wish we could ride that turtle the whole way to the west.",
-   "zh": "我希望我们可以骑着那老龟去西天。\"",
-   "words": {
-    "i": {
-     "zh": "我（猪八戒自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "wish": {
-     "zh": "但愿、心里巴不得",
-     "pos": "v.",
-     "ipa": "/wɪʃ/"
-    },
-    "we": {
-     "zh": "我们（师徒一行人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "could": {
-     "zh": "能、可以骑着代步",
-     "pos": "v.",
-     "ipa": "/kʊd/"
-    },
-    "ride": {
-     "zh": "骑乘、驮着往前走",
-     "pos": "v.",
-     "ipa": "/raɪd/"
-    },
-    "that": {
-     "zh": "那只（指送渡的老龟）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "turtle": {
-     "zh": "乌龟、水中老龟成精",
-     "pos": "n.",
-     "ipa": "/ˈtɜːrtəl/"
-    },
-    "the": {
-     "zh": "整条（the whole way 全程）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "whole": {
-     "zh": "全程的、从头到尾",
-     "pos": "adj.",
-     "ipa": "/hoʊl/"
-    },
-    "way": {
-     "zh": "路程、西行这一路",
-     "pos": "n.",
-     "ipa": "/weɪ/"
-    },
-    "to": {
-     "zh": "到、去往（西天）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "west": {
-     "zh": "西天、西方佛祖去处",
-     "pos": "n.",
-     "ipa": "/west/"
-    }
-   },
-   "explanation": "**重点单词**：wish = 希望；ride = 骑；turtle = 乌龟；whole = 整个的；way = 路；west = 西方。\n**短语**：I wish we could = 我希望我们能；the whole way = 一路上；ride the turtle = 骑乌龟。\n**语法**：I wish 后面用 could，表示\"真希望\"，可惜做不到。\n**文化背景**：八戒想得美，骑着乌龟去西天，省得自己走路。\n**整句意思**：八戒说：\"真希望我们能骑着那老龟一路去西天。\"",
-   "shot": "shots/ep063/041.jpg"
-  },
-  {
-   "en": "\"Stop complaining,\" said Wukong. \"Be happy that the road is flat here.",
-   "zh": "\"别抱怨了。\"悟空说\"这里的路很平坦，已经很好了。\"",
-   "words": {
-    "stop": {
-     "zh": "别住、打住牢骚",
-     "pos": "v.",
-     "ipa": "/stɑːp/"
-    },
-    "complaining": {
-     "zh": "抱怨、一路嘀嘀咕咕",
-     "pos": "v.",
-     "ipa": "/kəmˈpleɪnɪŋ/"
-    },
-    "said": {
-     "zh": "说、开口训诫道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "be": {
-     "zh": "要、应当（be happy 知足）",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "happy": {
-     "zh": "知足、心里乐和些",
-     "pos": "adj.",
-     "ipa": "/ˈhæpi/"
-    },
-    "that": {
-     "zh": "这件事（the road is flat 一事）",
-     "pos": "conj.",
-     "ipa": "/ðæt/"
-    },
-    "the": {
-     "zh": "这趟（脚下所走的）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "road": {
-     "zh": "道路、脚下所行官道",
-     "pos": "n.",
-     "ipa": "/roʊd/"
-    },
-    "is": {
-     "zh": "是（系动词）",
-     "pos": "v.",
-     "ipa": "/ɪz/"
-    },
-    "flat": {
-     "zh": "平坦、好走不颠簸",
-     "pos": "adj.",
-     "ipa": "/flæt/"
-    },
-    "here": {
-     "zh": "这里、眼下这一段",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    }
-   },
-   "explanation": "**重点单词**：stop = 停止；complaining = 抱怨；happy = 高兴的；road = 路；flat = 平坦的；here = 这里。\n**短语**：stop complaining = 别抱怨了；be happy = 高兴点；flat road = 平坦的路。\n**语法**：Stop 和 Be 开头都没有主语，是直接的命令；stop 后面接 ing。\n**文化背景**：悟空受不了八戒的抱怨，让他知足一点。\n**整句意思**：悟空说：\"别抱怨了，这里的路很平坦，该高兴了。\"",
-   "shot": "shots/ep063/042.jpg"
-  },
-  {
-   "en": "They walked for another couple of hours.",
-   "zh": "他们又走了几个小时。",
-   "words": {
-    "they": {
-     "zh": "他们（取经一行人）",
-     "pos": "pron.",
-     "ipa": "/ðeɪ/"
-    },
-    "walked": {
-     "zh": "走、脚不停歇赶路",
-     "pos": "v.",
-     "ipa": "/wɔːkt/"
-    },
-    "for": {
-     "zh": "计、历经（一段时间）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "another": {
-     "zh": "又一个、再一段",
-     "pos": "adj.",
-     "ipa": "/əˈnʌðər/"
-    },
-    "couple": {
-     "zh": "几个（a couple 两三下）",
-     "pos": "n.",
-     "ipa": "/ˈkʌpəl/"
-    },
-    "of": {
-     "zh": "的（couple of hours 几个钟头）",
-     "pos": "prep.",
-     "ipa": "/ʌv/"
-    },
-    "hours": {
-     "zh": "时辰、行路所费钟头",
-     "pos": "n.",
-     "ipa": "/ˈaʊərz/"
-    }
-   },
-   "explanation": "**重点单词**：walked = 走；another = 又；couple = 几个；hours = 小时。\n**短语**：a couple of hours = 几个小时；another couple of = 又几个。\n**语法**：这句话讲过去的事，walked 用了过去式。\n**文化背景**：师徒几人又走了几个小时，路开始变难走了。\n**整句意思**：他们又走了几个小时。",
-   "shot": "shots/ep063/043.jpg"
-  },
-  {
-   "en": "The road started to go up a mountain, getting steeper and steeper.",
-   "zh": "接下来他们要走山路，越往上，路越难走。",
-   "words": {
-    "the": {
-     "zh": "这条（脚下所行的）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "road": {
-     "zh": "道路、脚下所行官道",
-     "pos": "n.",
-     "ipa": "/roʊd/"
-    },
-    "started": {
-     "zh": "开始、渐渐抬升起来",
-     "pos": "v.",
-     "ipa": "/ˈstɑːrtɪd/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "go": {
-     "zh": "走向（go up 往上攀）",
-     "pos": "v.",
-     "ipa": "/ɡoʊ/"
-    },
-    "up": {
-     "zh": "向上（go up 攀登山）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，指山）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "mountain": {
-     "zh": "大山、眼前所攀山岭",
-     "pos": "n.",
-     "ipa": "/ˈmaʊntən/"
-    },
-    "getting": {
-     "zh": "变得（getting 变得…起来）",
-     "pos": "v.",
-     "ipa": "/ˈɡetɪŋ/"
-    },
-    "steeper": {
-     "zh": "更陡、越往上越险",
-     "pos": "adj.",
-     "ipa": "/ˈstiːpər/"
-    },
-    "and": {
-     "zh": "越…越（and steeper 越发陡）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    }
-   },
-   "explanation": "**重点单词**：road = 路；started = 开始；go up = 上（山）；mountain = 山；steeper = 更陡的。\n**短语**：go up a mountain = 上山；steeper and steeper = 越来越陡。\n**语法**：started to go 表示\"开始往上走\"；getting 表示\"同时变得越来越陡\"。\n**文化背景**：出了通天河，前面又是大山，山路越走越陡。\n**整句意思**：路开始往山上走，越来越陡。",
-   "shot": "shots/ep063/044.jpg"
-  },
-  {
-   "en": "The pig moaned, \"The road isn't flat anymore!",
-   "zh": "八戒抱怨起来。\"这路太难走了！\"",
-   "words": {
-    "the": {
-     "zh": "这头（指猪八戒）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "pig": {
-     "zh": "猪妖、猪八戒本人",
-     "pos": "n.",
-     "ipa": "/pɪɡ/"
-    },
-    "moaned": {
-     "zh": "唉声叹气、哼哼抱怨起来",
-     "pos": "v.",
-     "ipa": "/moʊnd/"
-    },
-    "road": {
-     "zh": "道路、脚下所行山路",
-     "pos": "n.",
-     "ipa": "/roʊd/"
-    },
-    "isn't": {
-     "zh": "不平（is not 的缩写）",
-     "pos": "v.",
-     "ipa": "/ˈɪznt/"
-    },
-    "flat": {
-     "zh": "平坦、好走不颠簸",
-     "pos": "adj.",
-     "ipa": "/flæt/"
-    },
-    "anymore": {
-     "zh": "再（not anymore 不再平坦）",
-     "pos": "adv.",
-     "ipa": "/ˈeniˌmɔːr/"
-    }
-   },
-   "explanation": "**重点单词**：pig = 猪；moaned = 嘟囔；road = 路；flat = 平坦的；anymore = 不再。\n**短语**：not ... anymore = 不再……；moan = 嘟囔抱怨。\n**语法**：isn't 是 is not；anymore 表示\"不再\"。\n**文化背景**：悟空刚说完路平坦，路就陡了，八戒赶紧抱怨。\n**整句意思**：八戒嘟囔道：\"这路不平坦了！\"",
-   "shot": "shots/ep063/045.jpg"
-  },
-  {
-   "en": "A cold wind whipped past them.",
-   "zh": "一阵寒风吹过。",
-   "words": {
-    "a": {
-     "zh": "一阵（不定冠词，指风）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "cold": {
-     "zh": "寒冷的、砭人肌骨",
-     "pos": "adj.",
-     "ipa": "/koʊld/"
-    },
-    "wind": {
-     "zh": "风、从山岗吹来",
-     "pos": "n.",
-     "ipa": "/wɪnd/"
-    },
-    "whipped": {
-     "zh": "抽扫、飕地掠身而过",
-     "pos": "v.",
-     "ipa": "/wɪpt/"
-    },
-    "past": {
-     "zh": "吹过、从身旁掠过",
-     "pos": "prep.",
-     "ipa": "/pæst/"
-    },
-    "them": {
-     "zh": "他们（师徒一行，宾格）",
-     "pos": "pron.",
-     "ipa": "/ðem/"
-    }
-   },
-   "explanation": "**重点单词**：cold = 寒冷的；wind = 风；whipped = 鞭打、猛刮（whip 的过去式）；past = 经过；them = 他们。\n**短语**：whip past = 猛刮过……；a cold wind = 一阵寒风。\n**语法**：whipped 用过去式，形容风刮得又急又猛。\n**文化背景**：山高风大，一阵寒风刮过，师徒几人都打了个寒颤。\n**整句意思**：一阵寒风猛地刮过他们。",
-   "shot": "shots/ep063/046.jpg"
-  },
-  {
-   "en": "\"Brr!\" Wujing shivered.",
-   "zh": "\"呃！\"悟净哆嗦起来。",
-   "words": {
-    "brr": {
-     "zh": "呃、冻得嘶嘶发颤",
-     "pos": "int.",
-     "ipa": "/br/"
-    },
-    "wujing": {
-     "zh": "悟净（沙悟净，即沙僧）",
-     "pos": "n."
-    },
-    "shivered": {
-     "zh": "哆嗦、冷得浑身发抖",
-     "pos": "v.",
-     "ipa": "/ˈʃɪvərd/"
-    }
-   },
-   "explanation": "**重点单词**：Brr = 呃（发抖的声音）；Wujing = 悟净；shivered = 发抖。\n**短语**：shiver = 发抖；Brr = 冷得发抖的声音。\n**语法**：shivered 用过去式；Brr 是拟声词。\n**文化背景**：悟净也冷得发抖，山上比山下冷多了。\n**整句意思**：悟净发抖着说：\"呃，好冷！\"",
-   "shot": "shots/ep063/047.jpg"
-  },
-  {
-   "en": "\"Look!\" said the Tang Monk, pointing.",
-   "zh": "\"看！\"唐僧指着前方说。",
-   "words": {
-    "look": {
-     "zh": "看、瞧那边所指方向",
-     "pos": "int.",
-     "ipa": "/lʊk/"
-    },
-    "said": {
-     "zh": "说、抬手指向前方道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "pointing": {
-     "zh": "指着、抬手指向远处",
-     "pos": "v.",
-     "ipa": "/ˈpɔɪntɪŋ/"
-    }
-   },
-   "explanation": "**重点单词**：look = 看；said = 说；Tang Monk = 唐僧；pointing = 指着。\n**短语**：point at = 指着……；Look! = 看！\n**语法**：Look 开头没有主语，是提醒别人看；pointing 表示\"一边说一边指\"。\n**文化背景**：唐僧看到山上有座庙，想让大家看看。\n**整句意思**：唐僧指着前方说：\"看！\"",
-   "shot": "shots/ep063/048.jpg"
-  },
-  {
-   "en": "Higher up the mountain was a large monastery. \"Maybe we can rest there.",
-   "zh": "不远处的山上有个很大的庙。\"也许我们可以在那里休息一下。\"",
-   "words": {
-    "higher": {
-     "zh": "更高处、往山上再走些",
-     "pos": "adv.",
-     "ipa": "/ˈhaɪər/"
-    },
-    "up": {
-     "zh": "向上（higher up 高处）",
-     "pos": "adv.",
-     "ipa": "/ʌp/"
-    },
-    "the": {
-     "zh": "这座（脚下所攀山岭）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "mountain": {
-     "zh": "大山、眼前所攀山岭",
-     "pos": "n.",
-     "ipa": "/ˈmaʊntən/"
-    },
-    "was": {
-     "zh": "有、坐落矗立在那里",
-     "pos": "v.",
-     "ipa": "/wɜːz/"
-    },
-    "a": {
-     "zh": "一座（不定冠词，指庙）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "large": {
-     "zh": "宏大的、规模不小",
-     "pos": "adj.",
-     "ipa": "/lɑːrdʒ/"
-    },
-    "monastery": {
-     "zh": "寺庙、山中古刹禅院",
-     "pos": "n.",
-     "ipa": "/ˈmɑːnəsteri/"
-    },
-    "maybe": {
-     "zh": "或许、说不定可以",
-     "pos": "adv.",
-     "ipa": "/ˈmeɪbi/"
-    },
-    "we": {
-     "zh": "我们（取经一行人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "can": {
-     "zh": "能够、得以歇息",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "rest": {
-     "zh": "歇息、停下歇脚片刻",
-     "pos": "v.",
-     "ipa": "/rest/"
-    },
-    "there": {
-     "zh": "那里（指这座庙宇）",
-     "pos": "adv.",
-     "ipa": "/ðer/"
-    }
-   },
-   "explanation": "**重点单词**：higher = 更高的；mountain = 山；large = 大的；monastery = 寺院；rest = 休息。\n**短语**：higher up the mountain = 山的高处；a large monastery = 一座大庙；rest there = 在那里休息。\n**语法**：Higher up the mountain 放在句首，表示\"在山的高处有……\"。\n**文化背景**：唐僧看到山上有庙，很高兴，以为可以借宿了。\n**整句意思**：山的高处有一座大庙，唐僧说：\"也许我们可以在那里休息一下。\"",
-   "shot": "shots/ep063/049.jpg"
-  },
-  {
-   "en": "Wukong looked at the monastery. A dark mist hung over it.",
-   "zh": "悟空看了看那座庙。它的顶上笼罩着一层黑雾。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "looked": {
-     "zh": "打量、抬眼细看一番",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "对、朝（那座庙宇）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "那座（山中禅院）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monastery": {
-     "zh": "寺庙、山中古刹禅院",
-     "pos": "n.",
-     "ipa": "/ˈmɑːnəsteri/"
-    },
-    "a": {
-     "zh": "一团（不定冠词，指雾）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "dark": {
-     "zh": "阴沉的、浓重晦暗",
-     "pos": "adj.",
-     "ipa": "/dɑːrk/"
-    },
-    "mist": {
-     "zh": "雾气、缭绕不散的妖云",
-     "pos": "n.",
-     "ipa": "/mɪst/"
-    },
-    "hung": {
-     "zh": "笼罩、悬压在上方",
-     "pos": "v.",
-     "ipa": "/hʌŋ/"
-    },
-    "over": {
-     "zh": "笼罩在…上方、压着",
-     "pos": "prep.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "it": {
-     "zh": "它（指那座庙宇，宾格）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    }
-   },
-   "explanation": "**重点单词**：looked = 看；monastery = 寺院；dark = 黑暗的；mist = 雾；hung = 笼罩（hang 的过去式）；over = 在……上方。\n**短语**：dark mist = 黑雾；hang over = 笼罩在……上方；look at = 看着……。\n**语法**：hung 用过去式；over it 说明雾在庙的上方。\n**文化背景**：悟空有火眼金睛，一眼看出庙上有妖气。\n**整句意思**：悟空看了看那座庙，一层黑雾笼罩在庙的上空。",
-   "shot": "shots/ep063/050.jpg"
-  },
-  {
-   "en": "The monkey shook his head.",
-   "zh": "悟空摇摇头。",
-   "words": {
-    "the": {
-     "zh": "那只（指孙悟空）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monkey": {
-     "zh": "猴子、孙悟空本人",
-     "pos": "n.",
-     "ipa": "/ˈmʌŋki/"
-    },
-    "shook": {
-     "zh": "摇（shake his head 摇头）",
-     "pos": "v.",
-     "ipa": "/ʃʊk/"
-    },
-    "his": {
-     "zh": "他的（指孙悟空的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "head": {
-     "zh": "脑袋、左右摆动表示不赞成",
-     "pos": "n.",
-     "ipa": "/hed/"
-    }
-   },
-   "explanation": "**重点单词**：monkey = 猴子；shook = 摇（shake 的过去式）；head = 头。\n**短语**：shake one's head = 摇头。\n**语法**：这句话讲过去的事，shook 用了过去式。\n**文化背景**：悟空摇头，表示那庙去不得。\n**整句意思**：悟空摇了摇头。",
-   "shot": "shots/ep063/051.jpg"
-  },
-  {
-   "en": "\"That's a bad place. We're not going there.",
-   "zh": "\"那个地方不太好，我们不去那里。\"",
-   "words": {
-    "that's": {
-     "zh": "那是（that is 的缩写）",
-     "pos": "pron.",
-     "ipa": "/ðæts/"
-    },
-    "a": {
-     "zh": "一处（不定冠词，指地）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "bad": {
-     "zh": "凶险的、不宜落脚",
-     "pos": "adj.",
-     "ipa": "/bæd/"
-    },
-    "place": {
-     "zh": "地方、这处山中庙宇",
-     "pos": "n.",
-     "ipa": "/pleɪs/"
-    },
-    "we're": {
-     "zh": "我们不去（we are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wɪr/"
-    },
-    "not": {
-     "zh": "不（表否定，不去）",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "going": {
-     "zh": "去、打算前往那里",
-     "pos": "v.",
-     "ipa": "/ˈɡoʊɪŋ/"
-    },
-    "there": {
-     "zh": "那里（指那座庙宇）",
-     "pos": "adv.",
-     "ipa": "/ðer/"
-    }
-   },
-   "explanation": "**重点单词**：bad = 坏的；place = 地方；going = 去；there = 那里。\n**短语**：a bad place = 一个坏地方；not going there = 不去那里。\n**语法**：We're not going 表示\"我们不去\"；That's 是 that is。\n**文化背景**：悟空看出庙里有妖怪，坚决不让师父去。\n**整句意思**：悟空说：\"那是个坏地方，我们不去那里。\"",
-   "shot": "shots/ep063/052.jpg"
-  },
-  {
-   "en": "\"It looks fine to me,\" said the monk.",
-   "zh": "\"我觉得挺好啊。\"唐僧说。",
-   "words": {
-    "it": {
-     "zh": "它（指山中那座庙宇）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    },
-    "looks": {
-     "zh": "看起来、望上去情形",
-     "pos": "v.",
-     "ipa": "/lʊks/"
-    },
-    "fine": {
-     "zh": "挺好、看着安稳不错",
-     "pos": "adj.",
-     "ipa": "/faɪn/"
-    },
-    "to": {
-     "zh": "依（to me 在我看来）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "me": {
-     "zh": "我（唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/miː/"
-    },
-    "said": {
-     "zh": "说、心存不解道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：looks = 看起来；fine = 好的；me = 我；said = 说；monk = 和尚。\n**短语**：look fine = 看起来没问题；to me = 在我看来。\n**语法**：looks 加 s 是因为主语是 it；said 是 say 的过去式。\n**文化背景**：唐僧是凡人，看不出妖气，只觉得庙挺好的。\n**整句意思**：唐僧说：\"我觉得挺好啊。\"",
-   "shot": "shots/ep063/053.jpg"
-  },
-  {
-   "en": "\"I can see things that humans can't see,\" said Wukong.",
-   "zh": "\"我可以看到凡人看不见的东西。\"悟空说。",
-   "words": {
-    "i": {
-     "zh": "我（孙悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "can": {
-     "zh": "能够、有火眼金睛",
-     "pos": "v.",
-     "ipa": "/kæn/"
-    },
-    "see": {
-     "zh": "看见、辨得清楚明白",
-     "pos": "v.",
-     "ipa": "/siː/"
-    },
-    "things": {
-     "zh": "东西、异样情形与端倪",
-     "pos": "n.",
-     "ipa": "/θɪŋz/"
-    },
-    "that": {
-     "zh": "那些（定语从句所指）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "humans": {
-     "zh": "凡人、寻常肉眼之人",
-     "pos": "n.",
-     "ipa": "/ˈhjuːmənz/"
-    },
-    "can't": {
-     "zh": "不能（can not 的缩写）",
-     "pos": "v.",
-     "ipa": "/kænt/"
-    },
-    "said": {
-     "zh": "说、点明自己本事",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    }
-   },
-   "explanation": "**重点单词**：see = 看见；things = 东西；humans = 凡人；can't = 不能；said = 说。\n**短语**：see things = 看见东西；humans can't see = 凡人看不见的。\n**语法**：that humans can't see 是在说明是\"怎样的东西\"——凡人看不见的。\n**文化背景**：悟空有火眼金睛，能看见凡人看不见的妖气和鬼怪。\n**整句意思**：悟空说：\"我能看见凡人看不见的东西。\"",
-   "shot": "shots/ep063/054.jpg"
-  },
-  {
-   "en": "\"And I see a dark mist hanging over that monastery.",
-   "zh": "\"我看到那庙上有一层黑雾。",
-   "words": {
-    "and": {
-     "zh": "再说、还有一层情形",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "i": {
-     "zh": "我（孙悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "see": {
-     "zh": "看见、一眼瞧出端倪",
-     "pos": "v.",
-     "ipa": "/siː/"
-    },
-    "a": {
-     "zh": "一层（不定冠词，指雾）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "dark": {
-     "zh": "阴沉的、浓重晦暗",
-     "pos": "adj.",
-     "ipa": "/dɑːrk/"
-    },
-    "mist": {
-     "zh": "雾气、缭绕不散的妖云",
-     "pos": "n.",
-     "ipa": "/mɪst/"
-    },
-    "hanging": {
-     "zh": "笼罩着、悬压在庙顶",
-     "pos": "v.",
-     "ipa": "/ˈhæŋɪŋ/"
-    },
-    "over": {
-     "zh": "笼罩在…上方、压着",
-     "pos": "prep.",
-     "ipa": "/ˈoʊvər/"
-    },
-    "that": {
-     "zh": "那座（指山中禅院）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "monastery": {
-     "zh": "寺庙、山中古刹禅院",
-     "pos": "n.",
-     "ipa": "/ˈmɑːnəsteri/"
-    }
-   },
-   "explanation": "**重点单词**：dark = 黑暗的；mist = 雾；hanging = 笼罩；over = 在……上方；monastery = 寺院。\n**短语**：dark mist = 黑雾；hang over = 笼罩在……上。\n**语法**：see ... hanging 表示\"看见……正笼罩着\"，hanging 是 ing 形式。\n**文化背景**：悟空再解释一次，庙上有黑雾，这是妖怪的标志。\n**整句意思**：悟空说：\"我看到那庙上笼罩着一层黑雾。\"",
-   "shot": "shots/ep063/055.jpg"
-  },
-  {
-   "en": "A demon could be in there.",
-   "zh": "里面可能有妖怪。\"",
-   "words": {
-    "a": {
-     "zh": "一只（不定冠词，指妖）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "demon": {
-     "zh": "妖怪、藏在庙内作祟之怪",
-     "pos": "n.",
-     "ipa": "/ˈdiːmən/"
-    },
-    "could": {
-     "zh": "可能、说不定就藏着",
-     "pos": "v.",
-     "ipa": "/kʊd/"
-    },
-    "be": {
-     "zh": "存在、藏身于其中",
-     "pos": "v.",
-     "ipa": "/biː/"
-    },
-    "in": {
-     "zh": "在里面、庙宇之内",
-     "pos": "prep.",
-     "ipa": "/ɪn/"
-    },
-    "there": {
-     "zh": "那里（指那座庙宇）",
-     "pos": "adv.",
-     "ipa": "/ðer/"
-    }
-   },
-   "explanation": "**重点单词**：demon = 妖怪；could = 可能；in there = 在里面。\n**短语**：could be = 可能在；in there = 在那里面。\n**语法**：could be 表示\"可能有\"，是悟空的推测。\n**文化背景**：黑雾说明庙里有妖怪，这是悟空的经验。\n**整句意思**：悟空说：\"里面可能有妖怪。\"",
-   "shot": "shots/ep063/056.jpg"
-  },
-  {
-   "en": "There was a sudden growling sound.",
-   "zh": "突然，传来了一阵咕噜咕噜声。",
-   "words": {
-    "there": {
-     "zh": "那里（there be 存在句引导）",
-     "pos": "pron.",
-     "ipa": "/ðer/"
-    },
-    "was": {
-     "zh": "传来、忽然响起一阵",
-     "pos": "v.",
-     "ipa": "/wɜːz/"
-    },
-    "a": {
-     "zh": "一阵（不定冠词，指声）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "sudden": {
-     "zh": "突然的、冷不丁响起",
-     "pos": "adj.",
-     "ipa": "/ˈsʌdən/"
-    },
-    "growling": {
-     "zh": "咕噜响、肚子咕咕乱叫",
-     "pos": "v.",
-     "ipa": "/ˈɡraʊlɪŋ/"
-    },
-    "sound": {
-     "zh": "声响、耳边传来的动静",
-     "pos": "n.",
-     "ipa": "/saʊnd/"
-    }
-   },
-   "explanation": "**重点单词**：sudden = 突然的；growling = 咕噜咕噜（肚子叫）；sound = 声音。\n**短语**：a growling sound = 一阵咕噜声；sudden = 突然的。\n**语法**：There was 表示\"有……\"，说明有一个声音出现。\n**文化背景**：这不是妖怪的声音，是八戒的肚子在叫。\n**整句意思**：突然传来一阵咕噜咕噜的声音。",
-   "shot": "shots/ep063/057.jpg"
-  },
-  {
-   "en": "Wukong looked around to see what had caused it.",
-   "zh": "悟空看了看四周，想知道那声音是从哪里来的。",
-   "words": {
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "looked": {
-     "zh": "察看、转头打量一圈",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "around": {
-     "zh": "四周、前后左右察看",
-     "pos": "adv.",
-     "ipa": "/əˈraʊnd/"
-    },
-    "to": {
-     "zh": "不定式符号（无实义）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "see": {
-     "zh": "察看、弄清声响来历",
-     "pos": "v.",
-     "ipa": "/siː/"
-    },
-    "what": {
-     "zh": "什么（是什么弄出声响）",
-     "pos": "pron.",
-     "ipa": "/wʌt/"
-    },
-    "had": {
-     "zh": "已经（过去完成式助动词）",
-     "pos": "v.",
-     "ipa": "/hæd/"
-    },
-    "caused": {
-     "zh": "引起、弄出这阵声响",
-     "pos": "v.",
-     "ipa": "/kɔːzd/"
-    },
-    "it": {
-     "zh": "它（指那阵咕噜声响）",
-     "pos": "pron.",
-     "ipa": "/ɪt/"
-    }
-   },
-   "explanation": "**重点单词**：looked around = 四处看；see = 看见；caused = 引起；it = 它（声音）。\n**短语**：look around = 环顾四周；cause the sound = 引起声音。\n**语法**：to see 表示看的目的；what had caused it 是\"看\"的内容。\n**文化背景**：悟空警惕，听到怪声就四处查看是什么引起的。\n**整句意思**：悟空看了看四周，想知道那声音是什么引起的。",
-   "shot": "shots/ep063/058.jpg"
-  },
-  {
-   "en": "Bajie patted his stomach. \"Sorry, I'm a bit hungry.",
-   "zh": "八戒拍了拍肚子。\"抱歉，我有点儿饿了。\"",
-   "words": {
-    "bajie": {
-     "zh": "猪八戒（二师兄，猪妖）",
-     "pos": "n.",
-     "ipa": "/bəˈdʒiː/"
-    },
-    "patted": {
-     "zh": "拍了拍、手按在肚上",
-     "pos": "v.",
-     "ipa": "/ˈpætɪd/"
-    },
-    "his": {
-     "zh": "他的（指八戒自己的）",
-     "pos": "pron.",
-     "ipa": "/hɪz/"
-    },
-    "stomach": {
-     "zh": "肚子、咕咕作响的肚皮",
-     "pos": "n.",
-     "ipa": "/ˈstʌmək/"
-    },
-    "sorry": {
-     "zh": "不好意思、先赔个不是",
-     "pos": "int.",
-     "ipa": "/ˈsɑːri/"
-    },
-    "i'm": {
-     "zh": "我有点儿（I am 的缩写）",
-     "pos": "pron.",
-     "ipa": "/aɪm/"
-    },
-    "a": {
-     "zh": "一点（a bit 些许）",
-     "pos": "art.",
-     "ipa": "/ə/"
-    },
-    "bit": {
-     "zh": "一点儿（a bit 些许）",
-     "pos": "n.",
-     "ipa": "/bɪt/"
-    },
-    "hungry": {
-     "zh": "饿、肚子空得发慌",
-     "pos": "adj.",
-     "ipa": "/ˈhʌŋɡri/"
-    }
-   },
-   "explanation": "**重点单词**：patted = 拍；stomach = 肚子；sorry = 抱歉；bit = 一点；hungry = 饿的。\n**短语**：pat one's stomach = 拍拍肚子；a bit hungry = 有点饿。\n**语法**：patted 用过去式；I'm 是 I am。\n**文化背景**：原来是八戒的肚子在叫，他不好意思地拍了拍肚子。\n**整句意思**：八戒拍了拍肚子说：\"抱歉，我有点饿了。\"",
-   "shot": "shots/ep063/059.jpg"
-  },
-  {
-   "en": "\"We're all tired and hungry,\" said the Tang Monk.",
-   "zh": "\"我们都又累又饿。\"唐僧说。",
-   "words": {
-    "we're": {
-     "zh": "我们都（we are 的缩写）",
-     "pos": "pron.",
-     "ipa": "/wɪr/"
-    },
-    "all": {
-     "zh": "全都、无一例外",
-     "pos": "pron.",
-     "ipa": "/ɔːl/"
-    },
-    "tired": {
-     "zh": "疲倦的、赶路累坏了",
-     "pos": "adj.",
-     "ipa": "/ˈtaɪərd/"
-    },
-    "and": {
-     "zh": "又、同时（又累又饿）",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "hungry": {
-     "zh": "饥饿的、肚子空得发慌",
-     "pos": "adj.",
-     "ipa": "/ˈhʌŋɡri/"
-    },
-    "said": {
-     "zh": "说、开口诉苦道",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "tang": {
-     "zh": "唐（Tang Monk 唐僧）",
-     "pos": "n.",
-     "ipa": "/tæŋ/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    }
-   },
-   "explanation": "**重点单词**：tired = 累的；hungry = 饿的；said = 说；Tang Monk = 唐僧。\n**短语**：tired and hungry = 又累又饿；all = 都。\n**语法**：We're 是 we are；said 是 say 的过去式。\n**文化背景**：唐僧也累了饿了，想去庙里休息。\n**整句意思**：唐僧说：\"我们都又累又饿。\"",
-   "shot": "shots/ep063/060.jpg"
-  },
-  {
-   "en": "\"We should just go to that monastery.",
-   "zh": "\"我们就去那座庙吧。\"",
-   "words": {
-    "we": {
-     "zh": "我们（取经一行人）",
-     "pos": "pron.",
-     "ipa": "/wiː/"
-    },
-    "should": {
-     "zh": "就该、不妨前去落脚",
-     "pos": "v.",
-     "ipa": "/ʃʊd/"
-    },
-    "just": {
-     "zh": "干脆、索性直接前往",
-     "pos": "adv.",
-     "ipa": "/dʒʌst/"
-    },
-    "go": {
-     "zh": "去、动身往庙里去",
-     "pos": "v.",
-     "ipa": "/ɡoʊ/"
-    },
-    "to": {
-     "zh": "到、去往（庙宇之处）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "that": {
-     "zh": "那座（指山中禅院）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "monastery": {
-     "zh": "寺庙、山中古刹禅院",
-     "pos": "n.",
-     "ipa": "/ˈmɑːnəsteri/"
-    }
-   },
-   "explanation": "**重点单词**：should = 应该；just = 就；go to = 去；monastery = 寺院。\n**短语**：go to the monastery = 去那座庙；should just = 就应该。\n**语法**：should 表示\"应该\"，是唐僧的建议。\n**文化背景**：唐僧不信悟空的话，坚持要去庙里。\n**整句意思**：唐僧说：\"我们就去那座庙吧。\"",
-   "shot": "shots/ep063/061.jpg"
-  },
-  {
-   "en": "\"No,\" said Wukong sharply. \"Stay here. I will find food for us.",
-   "zh": "\"不行。\"悟空厉声说\"呆在这里。我去找食物。\"",
-   "words": {
-    "no": {
-     "zh": "不行、断然不许前去",
-     "pos": "int.",
-     "ipa": "/noʊ/"
-    },
-    "said": {
-     "zh": "说、当即出声阻拦",
-     "pos": "v.",
-     "ipa": "/sed/"
-    },
-    "wukong": {
-     "zh": "悟空（孙悟空，大师兄）",
-     "pos": "n."
-    },
-    "sharply": {
-     "zh": "厉声、语气斩钉截铁",
-     "pos": "adv.",
-     "ipa": "/ˈʃɑːrpli/"
-    },
-    "stay": {
-     "zh": "留下、原地守着别动",
-     "pos": "v.",
-     "ipa": "/steɪ/"
-    },
-    "here": {
-     "zh": "这里、就地等候悟空",
-     "pos": "adv.",
-     "ipa": "/hɪr/"
-    },
-    "i": {
-     "zh": "我（孙悟空自称）",
-     "pos": "pron.",
-     "ipa": "/aɪ/"
-    },
-    "will": {
-     "zh": "会、定当前去寻来",
-     "pos": "v.",
-     "ipa": "/wɪl/"
-    },
-    "find": {
-     "zh": "找来、寻些吃食回来",
-     "pos": "v.",
-     "ipa": "/faɪnd/"
-    },
-    "food": {
-     "zh": "食物、充饥的干粮吃食",
-     "pos": "n.",
-     "ipa": "/fuːd/"
-    },
-    "for": {
-     "zh": "给、为（众人寻来）",
-     "pos": "prep.",
-     "ipa": "/fɔːr/"
-    },
-    "us": {
-     "zh": "我们（取经一行人，宾格）",
-     "pos": "pron.",
-     "ipa": "/ʌs/"
-    }
-   },
-   "explanation": "**重点单词**：No = 不；sharply = 严厉地；Stay = 待着；here = 这里；find = 找；food = 食物。\n**短语**：stay here = 呆在这里；find food = 找食物；say sharply = 严厉地说。\n**语法**：Stay 开头没有主语，是直接的命令；I will 表示\"我将会\"。\n**文化背景**：悟空坚决不让师父去庙里，要自己去找吃的。\n**整句意思**：悟空严厉地说：\"不行，呆在这里，我去给我们找吃的。\"",
-   "shot": "shots/ep063/062.jpg"
-  },
-  {
-   "en": "He looked at the monk and warned him again, \"Do not go to that monastery!",
-   "zh": "他看了看唐僧，又警告了他一次。\"绝对不能去那座庙！\"",
-   "words": {
-    "he": {
-     "zh": "他（指孙悟空本人）",
-     "pos": "pron.",
-     "ipa": "/hiː/"
-    },
-    "looked": {
-     "zh": "看着、目光落到师父身上",
-     "pos": "v.",
-     "ipa": "/lʊkt/"
-    },
-    "at": {
-     "zh": "对、朝（唐僧那边）",
-     "pos": "prep.",
-     "ipa": "/æt/"
-    },
-    "the": {
-     "zh": "那位（指唐僧）",
-     "pos": "art.",
-     "ipa": "/ðə/"
-    },
-    "monk": {
-     "zh": "僧人、三藏法师",
-     "pos": "n.",
-     "ipa": "/mʌŋk/"
-    },
-    "and": {
-     "zh": "然后、随即开口告诫",
-     "pos": "conj.",
-     "ipa": "/ænd/"
-    },
-    "warned": {
-     "zh": "警告、郑重提醒提防",
-     "pos": "v.",
-     "ipa": "/wɔːrnd/"
-    },
-    "him": {
-     "zh": "他（指唐僧，宾格）",
-     "pos": "pron.",
-     "ipa": "/hɪm/"
-    },
-    "again": {
-     "zh": "再次、又叮嘱了一遍",
-     "pos": "adv.",
-     "ipa": "/əˈɡen/"
-    },
-    "do": {
-     "zh": "切莫（祈使否定助动词）",
-     "pos": "v.",
-     "ipa": "/duː/"
-    },
-    "not": {
-     "zh": "不（do not 千万别）",
-     "pos": "adv.",
-     "ipa": "/nɑːt/"
-    },
-    "go": {
-     "zh": "去、贸然前往庙宇",
-     "pos": "v.",
-     "ipa": "/ɡoʊ/"
-    },
-    "to": {
-     "zh": "到、去往（那座庙）",
-     "pos": "prep.",
-     "ipa": "/tuː/"
-    },
-    "that": {
-     "zh": "那座（指山中禅院）",
-     "pos": "pron.",
-     "ipa": "/ðæt/"
-    },
-    "monastery": {
-     "zh": "寺庙、山中古刹禅院",
-     "pos": "n.",
-     "ipa": "/ˈmɑːnəsteri/"
-    }
-   },
-   "explanation": "**重点单词**：looked = 看；monk = 和尚；warned = 警告；again = 又；Do not = 不要；monastery = 寺院。\n**短语**：warn sb = 警告某人；warn again = 再次警告；do not go = 不要去。\n**语法**：Do not 开头是严厉的禁止；warned 用过去式。\n**文化背景**：悟空不放心，走之前又警告了师父一次。\n**整句意思**：他看着唐僧，再次警告说：\"绝对不能去那座庙！\"",
-   "shot": "shots/ep063/063.jpg"
-  }
- ]
+  ]
 }

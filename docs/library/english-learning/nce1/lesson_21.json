@@ -1,0 +1,83 @@
+{
+ "title": "哪一本书？（Which book?）",
+ "sentences": [
+  {
+   "en": "Give me a book please, Jane.",
+   "zh": "请拿本书给我，简。",
+   "words": {
+    "give": {
+     "zh": "给",
+     "pos": "v.",
+     "ipa": "/ɡˈɪv/"
+    }
+   },
+   "explanation": "**语法**：祈使句，省略主语 you，动词原形 give 开头。\n**词组**：give sb. sth.「给某人某物」，双宾语结构，相当于 give sth. to sb.（Give a book to me.）；please 可放句中或句末，本句位于句末且前不加逗号，其后逗号隔开的是呼语 Jane。"
+  },
+  {
+   "en": "Which book?",
+   "zh": "哪一本？",
+   "words": {
+    "which": {
+     "zh": "哪一个",
+     "pos": "pron.",
+     "ipa": "/ˈwɪtʃ/"
+    }
+   },
+   "explanation": "**语法**：省略句，完整形式为 Which book do you want?；which 引导的特殊疑问句。\n**词组**：which「哪一个」，在已知的范围内加以选择，后面直接接名词；what 则泛指「什么」。"
+  },
+  {
+   "en": "This one?",
+   "zh": "是这本吗？",
+   "words": {
+    "one": {
+     "zh": "一个",
+     "pos": "pron.",
+     "ipa": "/ˈwʌn/"
+    }
+   },
+   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want this one?，读升调。\n**词组**：one 是代词，代替上文出现过的单数可数名词 book，避免重复；this 指近处的那本。"
+  },
+  {
+   "en": "No, not that one. The red one.",
+   "zh": "不，不是那本。是那本红皮的。",
+   "words": {
+    "one": {
+     "zh": "一个",
+     "pos": "pron.",
+     "ipa": "/ˈwʌn/"
+    }
+   },
+   "explanation": "**语法**：省略句，not that one 表示否定，The red one 补充说明；that 指离说话人较远的那本。\n**词组**：one 代替 book；形容词修饰 one 时前面需加限定词（the / a / this 等），本句 the red one 用 the 特指双方都清楚的那本。"
+  },
+  {
+   "en": "This one?",
+   "zh": "这本吗？",
+   "words": {
+    "one": {
+     "zh": "一个",
+     "pos": "pron.",
+     "ipa": "/ˈwʌn/"
+    }
+   },
+   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want this one?，读升调。\n**词组**：one 是代词，代替上文出现过的单数可数名词 book，避免重复；this 指近处的那本。"
+  },
+  {
+   "en": "Yes, please.",
+   "zh": "是的，请给我。",
+   "words": {},
+   "explanation": "**语法**：肯定简答的省略形式，please 单独使用，表示客气地接受。\n**词组**：Yes, please.「好的，麻烦你了」用于接受对方的好意；拒绝则说 No, thanks."
+  },
+  {
+   "en": "Here you are.",
+   "zh": "给你。",
+   "words": {},
+   "explanation": "**句型**：固定表达，here 放句首，把东西递给对方时说「给你」。\n**词组**：Here you are. 不受单复数限制；同类表达 Here it is.（单数）/ Here they are.（复数）。"
+  },
+  {
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "words": {},
+   "explanation": "**语法**：省略主语 I 的致谢用语，完整形式为 (I) thank you.\n**词组**：回应可用 Not at all. / That's all right. / You're welcome."
+  }
+ ]
+}

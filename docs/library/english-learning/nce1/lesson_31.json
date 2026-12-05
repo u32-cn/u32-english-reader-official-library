@@ -1,0 +1,177 @@
+{
+ "title": "萨莉在哪里？（Where's Sally?）",
+ "sentences": [
+  {
+   "en": "Where's Sally, Jack?",
+   "zh": "杰克，萨莉在哪儿？",
+   "words": {},
+   "explanation": "**句型**：where 引导的特殊疑问句，Where's = Where is，结构为疑问词 + be + 主语。\n**词组**：Jack 为呼语，用逗号与句子主体隔开。"
+  },
+  {
+   "en": "She's in the garden, Jean.",
+   "zh": "她在花园里，琼。",
+   "words": {
+    "garden": {
+     "zh": "花园",
+     "pos": "n.",
+     "ipa": "/ɡˈɑɹdən/"
+    }
+   },
+   "explanation": "**语法**：She's = She is，主系表结构，介词短语 in the garden 作表语；Jean 为呼语。\n**词组**：in the garden「在花园里」。"
+  },
+  {
+   "en": "What's she doing?",
+   "zh": "她在干什么？",
+   "words": {},
+   "explanation": "**句型**：现在进行时的特殊疑问句：疑问词 what + is + 主语 + 动词-ing（What's = What is）。\n**词组**：询问某人正在做什么：What's + 人 + doing?"
+  },
+  {
+   "en": "She's sitting under the tree.",
+   "zh": "她正在树荫下坐着。",
+   "words": {
+    "under": {
+     "zh": "在……这下",
+     "pos": "prep.",
+     "ipa": "/ˈʌndɚ/"
+    },
+    "tree": {
+     "zh": "树",
+     "pos": "n.",
+     "ipa": "/ˈtɹi/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 is + sitting，表示此刻正在进行的动作；sit 双写 t 再加 -ing。\n**词组**：under the tree「在树下」。"
+  },
+  {
+   "en": "Is Tim in the garden, too?",
+   "zh": "蒂姆也在花园里吗？",
+   "words": {
+    "garden": {
+     "zh": "花园",
+     "pos": "n.",
+     "ipa": "/ɡˈɑɹdən/"
+    }
+   },
+   "explanation": "**句型**：一般疑问句，be 动词 is 提至句首；too 放句末表示「也」。\n**词组**：in the garden「在花园里」，介词短语作表语。"
+  },
+  {
+   "en": "Yes, he is.",
+   "zh": "是的，他也在花园里。",
+   "words": {},
+   "explanation": "**语法**：一般疑问句的肯定简答，he 代替 Tim；简答句末的 is 不缩写。\n**词组**：Is he...? 的回答为 Yes, he is. / No, he isn't.，答句用代词代替问句中的名词。"
+  },
+  {
+   "en": "He's climbing the tree.",
+   "zh": "他正在爬树。",
+   "words": {
+    "climbing": {
+     "zh": "爬，攀登",
+     "pos": "v.",
+     "ipa": "/ˈklaɪm/"
+    },
+    "tree": {
+     "zh": "树",
+     "pos": "n.",
+     "ipa": "/ˈtɹi/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 He's = He is，is + climbing 表示「正在爬」。\n**词组**：climb the tree「爬树」。"
+  },
+  {
+   "en": "I beg your pardon?",
+   "zh": "你说什么？",
+   "words": {},
+   "explanation": "**语法**：完整的礼貌用语，口语也可简化为 Pardon? 或 Beg your pardon?，读升调。\n**词组**：I beg your pardon「请再说一遍」，用于没听清对方的话。"
+  },
+  {
+   "en": "Who's climbing the tree?",
+   "zh": "谁在爬树？",
+   "words": {
+    "who's": {
+     "zh": "谁",
+     "pos": "pron.",
+     "ipa": "/ˈhu/"
+    },
+    "climbing": {
+     "zh": "爬，攀登",
+     "pos": "v.",
+     "ipa": "/ˈklaɪm/"
+    },
+    "tree": {
+     "zh": "树",
+     "pos": "n.",
+     "ipa": "/ˈtɹi/"
+    }
+   },
+   "explanation": "**句型**：who 对主语提问，用陈述句语序：Who's = Who is，后直接接 climbing。\n**语法**：对主语提问时不必把 be 动词提前倒装。"
+  },
+  {
+   "en": "Tim is.",
+   "zh": "蒂姆在爬树。",
+   "words": {},
+   "explanation": "**语法**：省略回答，完整形式为 Tim is climbing the tree，省去与问句相同的部分。\n**词组**：主语疑问句可用「主语 + be」简答。"
+  },
+  {
+   "en": "What about the dog?",
+   "zh": "那么狗呢？",
+   "words": {},
+   "explanation": "**语法**：省略句，可视为 What is the dog doing? 的简略说法。\n**词组**：What about + 名词/doing?「……呢？」，用于顺势提出另一个对象。"
+  },
+  {
+   "en": "The dog's in the garden, too.",
+   "zh": "狗也在花园里。",
+   "words": {
+    "garden": {
+     "zh": "花园",
+     "pos": "n.",
+     "ipa": "/ɡˈɑɹdən/"
+    }
+   },
+   "explanation": "**语法**：The dog's = The dog is，主系表结构；too 置于句末表示「也」。\n**词组**：in the garden「在花园里」。"
+  },
+  {
+   "en": "It's running across the grass.",
+   "zh": "它正在草地上跑。",
+   "words": {
+    "running": {
+     "zh": "跑",
+     "pos": "v.",
+     "ipa": "/ˈɹʌn/"
+    },
+    "across": {
+     "zh": "横过，穿过",
+     "pos": "prep.",
+     "ipa": "/əkɹˈɔs/"
+    },
+    "grass": {
+     "zh": "草，草地",
+     "pos": "n.",
+     "ipa": "/ɡɹˈæs/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 It's = It is，is + running；run 双写 n 再加 -ing。\n**词组**：across the grass「穿过草地」，across 表示从物体表面穿过。"
+  },
+  {
+   "en": "It's running after a cat.",
+   "zh": "在追一只猫。",
+   "words": {
+    "running": {
+     "zh": "跑",
+     "pos": "v.",
+     "ipa": "/ˈɹʌn/"
+    },
+    "after": {
+     "zh": "在……之后",
+     "pos": "prep.",
+     "ipa": "/ˈæftɚ/"
+    },
+    "cat": {
+     "zh": "猫",
+     "pos": "n.",
+     "ipa": "/ˈkæt/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 is running，主语 it 指代 the dog。\n**词组**：run after「追赶」，after 在此表示「跟在……后面」。"
+  }
+ ]
+}

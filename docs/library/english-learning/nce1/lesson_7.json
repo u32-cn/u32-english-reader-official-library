@@ -1,0 +1,219 @@
+{
+ "title": "你是教师吗？（Are you a teacher?）",
+ "sentences": [
+  {
+   "en": "I am a new student.",
+   "zh": "我是个新学生。",
+   "words": {
+    "i": {
+     "zh": "我",
+     "pos": "pron.",
+     "ipa": "/ˈaɪ/"
+    },
+    "am": {
+     "zh": "be 动词现在时第一人称单数",
+     "pos": "v.",
+     "ipa": "/ˈæm/"
+    }
+   },
+   "explanation": "**句型**：主语 + am + a + 单数名词，「主系表」结构说明身份。\n**语法**：主语是 I，be 动词用 am；student 为单数可数名词，前须加冠词 a。"
+  },
+  {
+   "en": "My name's Robert.",
+   "zh": "我的名字叫罗伯特。",
+   "words": {
+    "name's": {
+     "zh": "名字",
+     "pos": "n.",
+     "ipa": "/ˈneɪm/"
+    }
+   },
+   "explanation": "**句型**：My name is + 人名，自我介绍句型。\n**语法**：name's = name is，'s 在此是 is 的缩写，不是名词所有格。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {},
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  },
+  {
+   "en": "My name's Sophie.",
+   "zh": "我的名字叫索菲娅。",
+   "words": {
+    "name's": {
+     "zh": "名字",
+     "pos": "n.",
+     "ipa": "/ˈneɪm/"
+    }
+   },
+   "explanation": "**句型**：My name is + 人名，自我介绍句型。\n**语法**：name's 为 name is 的缩写；也可说 I'm Sophie."
+  },
+  {
+   "en": "Are you French?",
+   "zh": "你是法国人吗？",
+   "words": {
+    "are": {
+     "zh": "be 动词现在时复数",
+     "pos": "v.",
+     "ipa": "/ˈɑɹ/"
+    }
+   },
+   "explanation": "**句型**：一般疑问句，be 动词 Are 提到句首；主语 you 对应 are。\n**语法**：国籍词 French 作表语，前不加冠词（不说 a French）。"
+  },
+  {
+   "en": "Yes, I am.",
+   "zh": "是的，我是法国人。",
+   "words": {
+    "i": {
+     "zh": "我",
+     "pos": "pron.",
+     "ipa": "/ˈaɪ/"
+    },
+    "am": {
+     "zh": "be 动词现在时第一人称单数",
+     "pos": "v.",
+     "ipa": "/ˈæm/"
+    }
+   },
+   "explanation": "**句型**：Are you...? 的肯定简答，I am 不缩写（不说 Yes, I'm.），读降调。\n**语法**：简答中主语用 I，be 动词随之用 am（问句主语 you 配 are，答句主语 I 配 am），不再重复 French。"
+  },
+  {
+   "en": "Are you French too?",
+   "zh": "你也是法国人吗？",
+   "words": {
+    "are": {
+     "zh": "be 动词现在时复数",
+     "pos": "v.",
+     "ipa": "/ˈɑɹ/"
+    }
+   },
+   "explanation": "**语法**：too「也」，置于句末，前面可加逗号也可不加。\n**词组**：too 用于肯定句和疑问句，否定句用 either。"
+  },
+  {
+   "en": "No, I am not.",
+   "zh": "不，我不是。",
+   "words": {
+    "i": {
+     "zh": "我",
+     "pos": "pron.",
+     "ipa": "/ˈaɪ/"
+    },
+    "am": {
+     "zh": "be 动词现在时第一人称单数",
+     "pos": "v.",
+     "ipa": "/ˈæm/"
+    }
+   },
+   "explanation": "**句型**：否定简答，not 放在 be 动词之后构成否定；可缩写为 No, I'm not.\n**语法**：对比后文 Are you a teacher? 的回答 No, I'm not.，不缩写形式语气更正式、更强。"
+  },
+  {
+   "en": "What nationality are you?",
+   "zh": "你是哪国人？",
+   "words": {
+    "what": {
+     "zh": "什么",
+     "pos": "adj.",
+     "ipa": "/ˈwʌt/"
+    },
+    "nationality": {
+     "zh": "国籍",
+     "pos": "n.",
+     "ipa": "/ˌnæʃənˈæləti/"
+    },
+    "are": {
+     "zh": "be 动词现在时复数",
+     "pos": "v.",
+     "ipa": "/ˈɑɹ/"
+    }
+   },
+   "explanation": "**句型**：特殊疑问句：疑问词组 + 一般疑问句语序（be 动词 are 提前）。\n**词组**：What nationality...?「是哪国人？」，回答用 I'm + 国籍词；nationality「国籍」。"
+  },
+  {
+   "en": "I'm Italian.",
+   "zh": "我是意大利人。",
+   "words": {},
+   "explanation": "**语法**：I'm = I am；国籍词 Italian 作表语，首字母大写。\n**词组**：Italy「意大利」→ Italian「意大利人；意大利语」。"
+  },
+  {
+   "en": "Are you a teacher?",
+   "zh": "你是教师吗？",
+   "words": {
+    "are": {
+     "zh": "be 动词现在时复数",
+     "pos": "v.",
+     "ipa": "/ˈɑɹ/"
+    }
+   },
+   "explanation": "**句型**：一般疑问句，be 动词 Are 提前，询问对方职业。\n**语法**：职业名词 teacher 是单数可数名词，前必须加冠词 a（对比国籍词 French 前不加冠词）。"
+  },
+  {
+   "en": "No, I'm not.",
+   "zh": "不，我不是。",
+   "words": {},
+   "explanation": "**句型**：否定简答，I'm not = I am not。\n**语法**：对比前文 Are you French too? 的回答 No, I am not.，缩写形式更口语化。"
+  },
+  {
+   "en": "What's your job?",
+   "zh": "你是做什么工作的？",
+   "words": {
+    "what's": {
+     "zh": "什么",
+     "pos": "adj.",
+     "ipa": "/ˈwʌt/"
+    },
+    "job": {
+     "zh": "工作",
+     "pos": "n.",
+     "ipa": "/ˈdʒɑb/"
+    }
+   },
+   "explanation": "**句型**：What's + 名词？特殊疑问句，询问职业，相当于 What do you do?\n**语法**：What's = What is；回答用 I'm a/an + 职业名词。"
+  },
+  {
+   "en": "I'm a keyboard operator.",
+   "zh": "我是电脑录入员。",
+   "words": {
+    "keyboard": {
+     "zh": "电脑键盘",
+     "pos": "n.",
+     "ipa": "/ˈkibˌɔɹd/"
+    },
+    "operator": {
+     "zh": "操作人员",
+     "pos": "n.",
+     "ipa": "/ˈɑpɚˌeɪtɚ/"
+    }
+   },
+   "explanation": "**语法**：keyboard 以辅音音素开头，冠词用 a；keyboard 作定语修饰 operator，说明职业类别。\n**词组**：keyboard operator「电脑录入员」；名词修饰名词时，前面的名词用单数。"
+  },
+  {
+   "en": "What's your job?",
+   "zh": "你是做什么工作的？",
+   "words": {
+    "what's": {
+     "zh": "什么",
+     "pos": "adj.",
+     "ipa": "/ˈwʌt/"
+    },
+    "job": {
+     "zh": "工作",
+     "pos": "n.",
+     "ipa": "/ˈdʒɑb/"
+    }
+   },
+   "explanation": "**句型**：What's + 名词？特殊疑问句，询问职业，相当于 What do you do?\n**语法**：What's = What is；回答用 I'm a/an + 职业名词。"
+  },
+  {
+   "en": "I'm an engineer.",
+   "zh": "我是工程师。",
+   "words": {
+    "engineer": {
+     "zh": "工程师",
+     "pos": "n.",
+     "ipa": "/ˈɛndʒənˈɪɹ/"
+    }
+   },
+   "explanation": "**语法**：engineer 以元音音素开头，冠词用 an（不看拼写看读音）。\n**词组**：engineer「工程师」，词尾 -eer；对比 teacher、driver 等词尾 -er 的职业词。"
+  }
+ ]
+}

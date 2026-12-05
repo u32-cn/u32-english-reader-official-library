@@ -1,0 +1,27 @@
+{
+ "name": "英语学习",
+ "books": [
+  {
+   "name": "新概念英语第一册",
+   "index": "nce1/index.json",
+   "articleCount": 72
+  },
+  {
+   "name": "新概念英语第二册",
+   "index": "nce2/index.json",
+   "articleCount": 96
+  },
+  {
+   "name": "新概念英语第三册",
+   "index": "nce3/index.json",
+   "articleCount": 60
+  },
+  {
+   "name": "新概念英语第四册",
+   "index": "nce4/index.json",
+   "articleCount": 48
+  }
+ ],
+ "bookCount": 4,
+ "articleCount": 276
+}

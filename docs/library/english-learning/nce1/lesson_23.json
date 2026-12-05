@@ -1,0 +1,64 @@
+{
+ "title": "哪几只杯子？（Which glasses?）",
+ "sentences": [
+  {
+   "en": "Give me some glasses please, Jane.",
+   "zh": "请拿给我几只玻璃杯，简。",
+   "words": {},
+   "explanation": "**语法**：祈使句，双宾语结构：give + 间接宾语 me + 直接宾语 some glasses。\n**词组**：some「一些」，修饰复数可数名词或不可数名词，多用于肯定句和请求；glass 作「玻璃杯」讲是可数名词，复数为 glasses（作「玻璃」讲不可数）。"
+  },
+  {
+   "en": "Which glasses?",
+   "zh": "哪几只？",
+   "words": {},
+   "explanation": "**语法**：省略句，完整形式为 Which glasses do you want?\n**词组**：which + 复数名词「哪些」，指在一定的范围内选择。"
+  },
+  {
+   "en": "These glasses?",
+   "zh": "这几只吗？",
+   "words": {},
+   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want these glasses?，读升调。\n**词组**：these「这些」，this 的复数，指离说话人较近的几只杯子。"
+  },
+  {
+   "en": "No, not those. The one on the shelf.",
+   "zh": "不，不是那几只。是架子上的那几只。",
+   "words": {
+    "on": {
+     "zh": "在……之上",
+     "pos": "prep.",
+     "ipa": "/ˈɑn/"
+    },
+    "shelf": {
+     "zh": "架子，搁板",
+     "pos": "n.",
+     "ipa": "/ˈʃɛlf/"
+    }
+   },
+   "explanation": "**语法**：省略句，not those 表示否定；those 是 that 的复数「那些」。\n**词组**：on the shelf「在架子上」，介词短语作后置定语，修饰前面的 one；one 代替 glasses，此处指多只杯子，规范写法用复数 The ones on the shelf."
+  },
+  {
+   "en": "These?",
+   "zh": "这几只？",
+   "words": {},
+   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want these?，读升调。\n**词组**：these 单独使用，指近处的几只杯子，后面不再接名词。"
+  },
+  {
+   "en": "Yes, please.",
+   "zh": "是的，请拿给我。",
+   "words": {},
+   "explanation": "**语法**：肯定简答的省略形式，please 单独使用，表示客气地接受。\n**词组**：Yes, please.「好的，麻烦你了」用于接受对方的好意；拒绝则说 No, thanks."
+  },
+  {
+   "en": "Here you are.",
+   "zh": "给你。",
+   "words": {},
+   "explanation": "**句型**：固定表达，here 放句首，把东西递给对方时说「给你」。\n**词组**：Here you are. 不受单复数限制；同类表达 Here it is.（单数）/ Here they are.（复数）。"
+  },
+  {
+   "en": "Thanks.",
+   "zh": "谢谢。",
+   "words": {},
+   "explanation": "**语法**：Thanks 比 Thank you 更随意，是口语中常用的致谢用语。\n**词组**：可加强为 Thanks a lot. / Many thanks；回应可说 Not at all. / That's all right."
+  }
+ ]
+}

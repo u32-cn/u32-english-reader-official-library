@@ -1,0 +1,167 @@
+{
+ "title": "史密斯太太的厨房（Mrs. Smith's Kitchen）",
+ "sentences": [
+  {
+   "en": "Mrs. Smith's kitchen is small.",
+   "zh": "史密斯夫人的厨房很小。",
+   "words": {
+    "mrs": {
+     "zh": "夫人",
+     "pos": "",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "kitchen": {
+     "zh": "厨房",
+     "pos": "n.",
+     "ipa": "/ˈkɪtʃən/"
+    }
+   },
+   "explanation": "**句型**：主系表结构，Mrs. Smith's（名词所有格）修饰 kitchen 作主语，is + 形容词 small 作表语。\n**词组**：单数名词加 's 构成名词所有格，表示所属关系：Mrs. Smith's kitchen = 史密斯夫人的厨房。"
+  },
+  {
+   "en": "There is a refrigerator in the kitchen.",
+   "zh": "厨房里有个电冰箱。",
+   "words": {
+    "refrigerator": {
+     "zh": "电冰箱",
+     "pos": "n.",
+     "ipa": "/ɹəfɹˈɪdʒɚˌeɪtɚ/"
+    },
+    "kitchen": {
+     "zh": "厨房",
+     "pos": "n.",
+     "ipa": "/ˈkɪtʃən/"
+    }
+   },
+   "explanation": "**句型**：there be 句型表示「某处有某物」，主语 a refrigerator 为单数，故用 is；in the kitchen 为地点状语。\n**词组**：There is + 单数可数名词 + 地点；首次提到某物，用不定冠词 a。"
+  },
+  {
+   "en": "The refrigerator is white.",
+   "zh": "冰箱的颜色是白的。",
+   "words": {
+    "refrigerator": {
+     "zh": "电冰箱",
+     "pos": "n.",
+     "ipa": "/ɹəfɹˈɪdʒɚˌeɪtɚ/"
+    }
+   },
+   "explanation": "**语法**：第二次提到 refrigerator，用定冠词 the 特指上句说的那台冰箱。\n**词组**：be + 颜色形容词「是……颜色的」，说明物体颜色。"
+  },
+  {
+   "en": "It is on the right.",
+   "zh": "它位于房间右侧。",
+   "words": {
+    "right": {
+     "zh": "右边",
+     "pos": "n.",
+     "ipa": "/ˈɹaɪt/"
+    }
+   },
+   "explanation": "**语法**：it 代替上文的 the refrigerator，避免重复。\n**词组**：on the right「在右边」，right 此处为名词；反义为 on the left「在左边」。"
+  },
+  {
+   "en": "There is an electric cooker in the kitchen.",
+   "zh": "厨房里有个电灶。",
+   "words": {
+    "electric": {
+     "zh": "带电的，可通电的",
+     "pos": "adj.",
+     "ipa": "/ɪlˈɛktɹɪk/"
+    },
+    "cooker": {
+     "zh": "炉子，炊具",
+     "pos": "n.",
+     "ipa": "/ˈkʊkɚ/"
+    },
+    "kitchen": {
+     "zh": "厨房",
+     "pos": "n.",
+     "ipa": "/ˈkɪtʃən/"
+    }
+   },
+   "explanation": "**句型**：there be 句型，主语 an electric cooker 为单数，用 is。\n**语法**：electric 以元音音素开头，不定冠词用 an，不用 a。"
+  },
+  {
+   "en": "The cooker is blue.",
+   "zh": "电灶的颜色是蓝的。",
+   "words": {
+    "cooker": {
+     "zh": "炉子，炊具",
+     "pos": "n.",
+     "ipa": "/ˈkʊkɚ/"
+    }
+   },
+   "explanation": "**语法**：the cooker 特指上句提到的电灶；is + 颜色形容词 blue 作表语。\n**词组**：blue「蓝色的」，be + 颜色形容词说明物体颜色。"
+  },
+  {
+   "en": "It is on the left.",
+   "zh": "它位于房间左侧。",
+   "words": {
+    "left": {
+     "zh": "左边",
+     "pos": "n.",
+     "ipa": "/ˈlɛft/"
+    }
+   },
+   "explanation": "**语法**：it 指代 the cooker。\n**词组**：on the left「在左边」，与 on the right 相对。"
+  },
+  {
+   "en": "There is a table in the middle of the room.",
+   "zh": "房间的中央有张桌子。",
+   "words": {
+    "middle": {
+     "zh": "中间",
+     "pos": "n.",
+     "ipa": "/ˈmɪdəl/"
+    },
+    "of": {
+     "zh": "（属于）……的",
+     "pos": "prep.",
+     "ipa": "/ˈʌv/"
+    },
+    "room": {
+     "zh": "房间",
+     "pos": "n.",
+     "ipa": "/ˈɹum/"
+    }
+   },
+   "explanation": "**句型**：there be 句型，in the middle of the room 作地点状语。\n**词组**：in the middle of + 名词「在……的中央」。"
+  },
+  {
+   "en": "There is a bottle on the table.",
+   "zh": "桌子上有个瓶子。",
+   "words": {},
+   "explanation": "**句型**：there be 句型，单数主语 a bottle，用 is；on the table 作地点状语。\n**词组**：on + 物体表面「在……上面」。"
+  },
+  {
+   "en": "The bottle is empty.",
+   "zh": "瓶子是空的。",
+   "words": {},
+   "explanation": "**语法**：the bottle 特指上句提到的瓶子；is + 形容词 empty 作表语。\n**词组**：empty「空的」，反义为 full「满的」。"
+  },
+  {
+   "en": "There is a cup on the table, too.",
+   "zh": "桌子上还有一只杯子。",
+   "words": {
+    "cup": {
+     "zh": "杯子",
+     "pos": "n.",
+     "ipa": "/ˈkʌp/"
+    }
+   },
+   "explanation": "**语法**：too「也」用于肯定句句末，前面用逗号隔开。\n**词组**：too ≈ also / as well，都表示「也」，但 too 通常置于句末。"
+  },
+  {
+   "en": "The cup is clean.",
+   "zh": "杯子很干净。",
+   "words": {
+    "cup": {
+     "zh": "杯子",
+     "pos": "n.",
+     "ipa": "/ˈkʌp/"
+    }
+   },
+   "explanation": "**语法**：the cup 特指上句提到的杯子；is + 形容词 clean 作表语。\n**词组**：clean「干净的」，反义为 dirty「脏的」。"
+  }
+ ]
+}

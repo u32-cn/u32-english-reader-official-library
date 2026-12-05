@@ -1,0 +1,190 @@
+{
+ "title": "重感冒（A bad cold）",
+ "sentences": [
+  {
+   "en": "Where's Jimmy?",
+   "zh": "吉米在哪儿？",
+   "words": {},
+   "explanation": "**句型**：Where + be + 主语？特殊疑问句，询问某人所在的位置；Where's = Where is。"
+  },
+  {
+   "en": "He's in bed.",
+   "zh": "他躺在床上。",
+   "words": {},
+   "explanation": "**语法**：主系表结构，介词短语 in bed 作表语；He's = He is。\n**词组**：in bed「卧床、躺在床上」，bed 前不加冠词，同类 go to bed / stay in bed。"
+  },
+  {
+   "en": "What's the matter with him?",
+   "zh": "他怎么啦？",
+   "words": {},
+   "explanation": "**句型**：What's the matter with + 人？「某人怎么啦？」固定句型，询问状况；him 为宾格。\n**词组**：the matter「毛病、问题」，相当于 wrong（What's wrong with him?）。"
+  },
+  {
+   "en": "He feels ill.",
+   "zh": "他觉得不舒服。",
+   "words": {
+    "feels": {
+     "zh": "感觉",
+     "pos": "v.",
+     "ipa": "/ˈfil/"
+    }
+   },
+   "explanation": "**语法**：feel 作系动词，后接形容词 ill 作表语，不用副词；主语第三人称单数，feel 加 -s。\n**词组**：feel ill「感觉不舒服」。"
+  },
+  {
+   "en": "He looks ill.",
+   "zh": "他看上去是病了。",
+   "words": {
+    "looks": {
+     "zh": "看（起来）",
+     "pos": "v.",
+     "ipa": "/ˈlʊk/"
+    }
+   },
+   "explanation": "**语法**：look「看起来」作系动词，后接形容词 ill 作表语，与上句 feel ill 句型相同。\n**词组**：look ill「看上去病了」；look / feel / sound + 形容词是常见搭配。"
+  },
+  {
+   "en": "We must call the doctor.",
+   "zh": "我们得去请医生。",
+   "words": {
+    "must": {
+     "zh": "必须",
+     "pos": "v.",
+     "ipa": "/ˈmʌst/"
+    },
+    "call": {
+     "zh": "叫，请",
+     "pos": "v.",
+     "ipa": "/ˈkɔl/"
+    },
+    "doctor": {
+     "zh": "医生",
+     "pos": "n.",
+     "ipa": "/ˈdɑktɚ/"
+    }
+   },
+   "explanation": "**语法**：情态动词 must + 动词原形，表示「必须」，无人称变化。\n**词组**：call the doctor「请医生」，call 此处意为「找……来」。"
+  },
+  {
+   "en": "Yes, we must.",
+   "zh": "是的，一定得请。",
+   "words": {
+    "must": {
+     "zh": "必须",
+     "pos": "v.",
+     "ipa": "/ˈmʌst/"
+    }
+   },
+   "explanation": "**语法**：情态动词的简短回答，重复 must，不再接动词原形；否定回答用 No, we needn't。"
+  },
+  {
+   "en": "Can you remember the doctor's telephone number?",
+   "zh": "你记得医生的电话号码吗？",
+   "words": {
+    "remember": {
+     "zh": "记得，记住",
+     "pos": "v.",
+     "ipa": "/ɹɪmˈɛmbɚ/"
+    },
+    "doctor's": {
+     "zh": "医生",
+     "pos": "n.",
+     "ipa": "/ˈdɑktɚ/"
+    },
+    "telephone": {
+     "zh": "电话",
+     "pos": "n.",
+     "ipa": "/ˈtɛləfˌoʊn/"
+    }
+   },
+   "explanation": "**句型**：Can + 主语 + 动词原形？一般疑问句，can 表示能力「能、会」。\n**词组**：名词所有格 the doctor's「医生的」；telephone number「电话号码」。"
+  },
+  {
+   "en": "Yes. It's 09754.",
+   "zh": "记得。是09754。",
+   "words": {},
+   "explanation": "**语法**：It 指代上句的 the doctor's telephone number，避免重复。\n**词组**：电话号码逐位读出，0 可读作 oh 或 zero。"
+  },
+  {
+   "en": "Open your mouth, Jimmy. Show me your tongue. Say, 'Ah'.",
+   "zh": "把嘴张开，吉米。让我们看看你的舌头。说「啊——」",
+   "words": {
+    "mouth": {
+     "zh": "嘴",
+     "pos": "n.",
+     "ipa": "/ˈmaʊθ/"
+    },
+    "tongue": {
+     "zh": "舌头",
+     "pos": "n.",
+     "ipa": "/ˈtʌŋ/"
+    }
+   },
+   "explanation": "**句型**：三个祈使句，动词原形开头，省略主语 you；Jimmy 为称呼语。\n**词组**：show + 人 + 物「给某人看某物」，双宾语结构；open your mouth「张开嘴」。"
+  },
+  {
+   "en": "What's the matter with him, doctor?",
+   "zh": "他得了什么病，医生？",
+   "words": {
+    "doctor": {
+     "zh": "医生",
+     "pos": "n.",
+     "ipa": "/ˈdɑktɚ/"
+    }
+   },
+   "explanation": "**句型**：What's the matter with + 人？询问病情，与上文同一句型；句末 doctor 为称呼语，直接称呼对方。\n**词组**：the matter「毛病、问题」，相当于 wrong。"
+  },
+  {
+   "en": "He has a bad cold, Mr. Williams, so he must stay in bed for a week.",
+   "zh": "他得了重感冒，威廉斯先生，因此他必须卧床一周。",
+   "words": {
+    "bad": {
+     "zh": "坏的，严重的",
+     "pos": "adj.",
+     "ipa": "/ˈbæd/"
+    },
+    "cold": {
+     "zh": "感冒",
+     "pos": "n.",
+     "ipa": "/ˈkoʊld/"
+    },
+    "must": {
+     "zh": "必须",
+     "pos": "v.",
+     "ipa": "/ˈmʌst/"
+    }
+   },
+   "explanation": "**语法**：so 并列连词「所以」，连接两个分句表示结果；Mr. Williams 为插入的称呼语，用逗号隔开，不充当句子成分；must + 动词原形。\n**词组**：have a bad cold「患重感冒」，cold 作「感冒」讲是可数名词；stay in bed「卧床」；for + 时间段（for a week「一周」）。"
+  },
+  {
+   "en": "That's good news for Jimmy.",
+   "zh": "对吉米来说，这可是个好消息。",
+   "words": {
+    "news": {
+     "zh": "消息",
+     "pos": "n.",
+     "ipa": "/ˈnuz/"
+    }
+   },
+   "explanation": "**语法**：That 指代上文「卧床一周」这件事；news 为不可数名词，前面不加 a。\n**词组**：good news for sb.「对某人是好消息」。"
+  },
+  {
+   "en": "Good news? Why?",
+   "zh": "好消息？为什么？",
+   "words": {
+    "news": {
+     "zh": "消息",
+     "pos": "n.",
+     "ipa": "/ˈnuz/"
+    }
+   },
+   "explanation": "**句型**：省略句，只保留关键词表示反问和追问，是口语常见说法。"
+  },
+  {
+   "en": "Because he doesn't like school!",
+   "zh": "因为他不喜欢上学。",
+   "words": {},
+   "explanation": "**语法**：because 引导原因状语从句，单独成句回答 Why?；主语第三人称单数，否定用 doesn't + 动词原形。\n**词组**：like school「喜欢上学」，school 前不加冠词。"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "title": "晴天（A fine day）",
+ "sentences": [
+  {
+   "en": "It is a fine day today.",
+   "zh": "今天天气好。",
+   "words": {
+    "day": {
+     "zh": "日子",
+     "pos": "n.",
+     "ipa": "/ˈdeɪ/"
+    }
+   },
+   "explanation": "**句型**：主系表结构，it 指天气；today 为时间状语，置于句末。\n**词组**：a fine day「晴朗的好天气」。"
+  },
+  {
+   "en": "There are some clouds in the sky,",
+   "zh": "天空中飘着几朵云。",
+   "words": {
+    "clouds": {
+     "zh": "云",
+     "pos": "n.",
+     "ipa": "/ˈklaʊd/"
+    },
+    "sky": {
+     "zh": "天空",
+     "pos": "n.",
+     "ipa": "/ˈskaɪ/"
+    }
+   },
+   "explanation": "**句型**：there be 句型，主语 some clouds 为复数，be 用 are。\n**词组**：in the sky「在天空中」；句末逗号提示与下句 but 连成一句。"
+  },
+  {
+   "en": "but the sun is shining.",
+   "zh": "但阳光灿烂。",
+   "words": {
+    "sun": {
+     "zh": "太阳",
+     "pos": "n.",
+     "ipa": "/ˈsʌn/"
+    },
+    "shining": {
+     "zh": "照耀",
+     "pos": "v.",
+     "ipa": "/ˈʃaɪn/"
+    }
+   },
+   "explanation": "**语法**：but 为并列连词，连接两个分句，表示转折。\n**语法**：现在进行时 is shining，表示此刻阳光正照耀；shine 去 e 再加 -ing。"
+  },
+  {
+   "en": "Mr. Jones is with his family.",
+   "zh": "琼斯先生同他的家人在一起。",
+   "words": {
+    "with": {
+     "zh": "和……在一起",
+     "pos": "prep.",
+     "ipa": "/ˈwɪð/"
+    },
+    "family": {
+     "zh": "家庭（成员）",
+     "pos": "n.",
+     "ipa": "/ˈfæməli/"
+    }
+   },
+   "explanation": "**语法**：主系表结构，介词短语 with his family 作表语；his 为形容词性物主代词。\n**词组**：be with + 人「和……在一起」。"
+  },
+  {
+   "en": "They are walking over the bridge.",
+   "zh": "他们正在过桥。",
+   "words": {
+    "walking": {
+     "zh": "走路, 步行",
+     "pos": "v.",
+     "ipa": "/ˈwɔk/"
+    },
+    "over": {
+     "zh": "跨越，在……之上",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvɚ/"
+    },
+    "bridge": {
+     "zh": "桥",
+     "pos": "n.",
+     "ipa": "/ˈbɹɪdʒ/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 are + walking，表示正在进行的动作。\n**词组**：over the bridge「过桥」，over 表示从上方跨越。"
+  },
+  {
+   "en": "There are some boats on the river.",
+   "zh": "河上有几艘船。",
+   "words": {
+    "boats": {
+     "zh": "船",
+     "pos": "n.",
+     "ipa": "/ˈboʊt/"
+    },
+    "river": {
+     "zh": "河",
+     "pos": "n.",
+     "ipa": "/ˈɹɪvɚ/"
+    }
+   },
+   "explanation": "**句型**：there be 句型，复数主语 some boats，用 are。\n**词组**：on the river「在河面上」。"
+  },
+  {
+   "en": "Mr. Jones and his wife are looking at them.",
+   "zh": "琼斯先生和他的妻子正在看这些船。",
+   "words": {},
+   "explanation": "**语法**：并列主语 Mr. Jones and his wife 为复数，be 用 are；现在进行时 are looking。\n**词组**：look at + 宾语「看……」；them 代替上句的 some boats。"
+  },
+  {
+   "en": "Sally is looking at a big ship.",
+   "zh": "莎莉正在观看一艘大船。",
+   "words": {
+    "ship": {
+     "zh": "轮船",
+     "pos": "n.",
+     "ipa": "/ˈʃɪp/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 is looking；形容词 big 作定语修饰 ship。\n**词组**：look at「看」，at 为介词，后接名词或代词。"
+  },
+  {
+   "en": "The ship is going under the bridge.",
+   "zh": "那船正从桥下驶过。",
+   "words": {
+    "ship": {
+     "zh": "轮船",
+     "pos": "n.",
+     "ipa": "/ˈʃɪp/"
+    },
+    "bridge": {
+     "zh": "桥",
+     "pos": "n.",
+     "ipa": "/ˈbɹɪdʒ/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 is going；the ship 特指上句的大船。\n**词组**：under the bridge「在桥下」，与 over the bridge「过桥」相对。"
+  },
+  {
+   "en": "Tim is looking at an aeroplane.",
+   "zh": "蒂姆正望着一架飞机。",
+   "words": {
+    "aeroplane": {
+     "zh": "飞机",
+     "pos": "n.",
+     "ipa": "/ˈɛroʊpleɪn/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 is looking。\n**词组**：aeroplane 以元音音素开头，不定冠词用 an；英式 aeroplane = 美式 airplane。"
+  },
+  {
+   "en": "The aeroplane is flying over the river.",
+   "zh": "飞机正从河上飞过。",
+   "words": {
+    "aeroplane": {
+     "zh": "飞机",
+     "pos": "n.",
+     "ipa": "/ˈɛroʊpleɪn/"
+    },
+    "flying": {
+     "zh": "飞",
+     "pos": "v.",
+     "ipa": "/ˈflaɪ/"
+    },
+    "over": {
+     "zh": "跨越，在……之上",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvɚ/"
+    },
+    "river": {
+     "zh": "河",
+     "pos": "n.",
+     "ipa": "/ˈɹɪvɚ/"
+    }
+   },
+   "explanation": "**语法**：the aeroplane 特指上句提到的飞机；现在进行时 is flying，fly 直接加 -ing。\n**词组**：fly over「飞越……」。"
+  }
+ ]
+}

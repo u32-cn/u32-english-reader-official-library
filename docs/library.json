@@ -1,6 +1,6 @@
 {
  "name": "U32官方资料库",
- "description": "U32英语阅读器的官方资料库，收录西游记英文版等逐句中英对照读物",
+ "description": "U32英语阅读器的官方资料库，收录西游记英文版、新概念英语等逐句中英对照读物",
  "version": 2,
  "series": [
   {
@@ -8,6 +8,12 @@
    "index": "library/chinese-classics/index.json",
    "bookCount": 1,
    "articleCount": 108
+  },
+  {
+   "name": "英语学习",
+   "index": "library/english-learning/index.json",
+   "bookCount": 4,
+   "articleCount": 276
   }
  ]
 }

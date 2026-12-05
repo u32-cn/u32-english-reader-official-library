@@ -1,0 +1,152 @@
+{
+ "title": "卡罗尔的购物单（Carol's shopping list）",
+ "sentences": [
+  {
+   "en": "What are you doing, Carol?",
+   "zh": "卡罗尔，你在干什么？",
+   "words": {},
+   "explanation": "**语法**：现在进行时疑问句：be + 现在分词，询问正在做的事。"
+  },
+  {
+   "en": "I'm making a shopping list, Tom.",
+   "zh": "我在写购物单，汤姆。",
+   "words": {
+    "shopping": {
+     "zh": "购物",
+     "pos": "n.",
+     "ipa": "/ˈʃɑpɪŋ/"
+    },
+    "list": {
+     "zh": "单子",
+     "pos": "n.",
+     "ipa": "/ˈlɪst/"
+    }
+   },
+   "explanation": "**语法**：现在进行时 be + doing（make → making）。\n**词组**：make a shopping list「列购物单」。"
+  },
+  {
+   "en": "What do we need?",
+   "zh": "我们都需要什么？",
+   "words": {
+    "need": {
+     "zh": "需要",
+     "pos": "v.",
+     "ipa": "/ˈnid/"
+    }
+   },
+   "explanation": "**句型**：特殊疑问句：疑问词 + 助动词 do + 主语 + 动词原形。\n**词组**：need + 名词「需要某物」。"
+  },
+  {
+   "en": "We need a lot of things this week.",
+   "zh": "这星期我们需要很多东西。",
+   "words": {
+    "need": {
+     "zh": "需要",
+     "pos": "v.",
+     "ipa": "/ˈnid/"
+    },
+    "things": {
+     "zh": "事情",
+     "pos": "n.",
+     "ipa": "/θˈɪŋ/"
+    }
+   },
+   "explanation": "**词组**：a lot of + 复数/不可数名词「许多」；this week 与现在时连用。"
+  },
+  {
+   "en": "I must go to the grocer's.",
+   "zh": "我得去一下食品店。",
+   "words": {},
+   "explanation": "**语法**：must + 动词原形，表必须。\n**词组**：the grocer's「食品店」，名词所有格表店铺。"
+  },
+  {
+   "en": "We haven't got much tea or coffee, and we haven't got any sugar or jam.",
+   "zh": "我们的茶叶和咖啡不多了，糖和果酱也没有了。",
+   "words": {},
+   "explanation": "**语法**：have got = have「有」，否定式 haven't got；否定句中用 or 连接。\n**词组**：much + 不可数名词「许多」；any 用于否定句。"
+  },
+  {
+   "en": "What about vegetables?",
+   "zh": "蔬菜呢？",
+   "words": {
+    "vegetables": {
+     "zh": "蔬菜",
+     "pos": "n.",
+     "ipa": "/ˈvɛdʒtəbəl/"
+    }
+   },
+   "explanation": "**句型**：What about + 名词?「……呢？」用于询问或提出建议。"
+  },
+  {
+   "en": "I must go to the greengrocer's.",
+   "zh": "我还得到蔬菜水果店去一下。",
+   "words": {},
+   "explanation": "**词组**：the greengrocer's「蔬菜水果店」，名词所有格表店铺。"
+  },
+  {
+   "en": "We haven't got many tomatoes, but we've got a lot of potatoes.",
+   "zh": "我们番茄不多了，但土豆还有不少。",
+   "words": {},
+   "explanation": "**语法**：many + 复数可数名词；but 表转折。\n**词组**：a lot of「许多」，可修饰可数与不可数名词。"
+  },
+  {
+   "en": "I must go to the butcher's, too.",
+   "zh": "我还要到肉店去一下。",
+   "words": {},
+   "explanation": "**词组**：the butcher's「肉店」；too「也」，肯定句句末。"
+  },
+  {
+   "en": "We need some meat.",
+   "zh": "我们需要些肉。",
+   "words": {
+    "need": {
+     "zh": "需要",
+     "pos": "v.",
+     "ipa": "/ˈnid/"
+    }
+   },
+   "explanation": "**语法**：some + 不可数名词，用于肯定句。"
+  },
+  {
+   "en": "We haven't got any meat at all.",
+   "zh": "我们一点肉也没有了。",
+   "words": {},
+   "explanation": "**词组**：not...at all「根本没有」，加强否定。"
+  },
+  {
+   "en": "Have we got any beer and wine? And I'm not going to get any!",
+   "zh": "我们还有啤酒和葡萄酒吗？没有了。不过，我不打算去买。",
+   "words": {},
+   "explanation": "**语法**：疑问句用 any；be going to + 动词原形表打算。\n**词组**：get = buy「买」。"
+  },
+  {
+   "en": "I hope that you've got some money.",
+   "zh": "我希望你还有钱。",
+   "words": {
+    "hope": {
+     "zh": "希望",
+     "pos": "v.",
+     "ipa": "/ˈhoʊp/"
+    },
+    "money": {
+     "zh": "钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    }
+   },
+   "explanation": "**句型**：hope + that 宾语从句，that 可省略。\n**词组**：you've got = you have got「你有」。"
+  },
+  {
+   "en": "I haven't got much.",
+   "zh": "我的钱不多了。",
+   "words": {},
+   "explanation": "**语法**：much 作代词，代指不可数名词 money。"
+  },
+  {
+   "en": "Well, I haven't got much either.",
+   "zh": "唉，我也不多了。",
+   "words": {},
+   "explanation": "**词组**：either「也」，用于否定句句末；well「唉/好吧」，语气词。"
+  }
+ ]
+}

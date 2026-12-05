@@ -1,0 +1,255 @@
+{
+ "title": "很高兴见到你。（Nice to meet you）",
+ "sentences": [
+  {
+   "en": "Good morning.",
+   "zh": "早上好。",
+   "words": {
+    "good": {
+     "zh": "好",
+     "pos": "adj.",
+     "ipa": "/ɡˈʊd/"
+    }
+   },
+   "explanation": "**语法**：问候语，独立成句，省略主语和动词。\n**词组**：Good morning「早上好」，用于中午 12 点前；对方用同样的 Good morning 回答。"
+  },
+  {
+   "en": "Good morning, Mr. Blake.",
+   "zh": "早上好，布莱克先生。",
+   "words": {
+    "good": {
+     "zh": "好",
+     "pos": "adj.",
+     "ipa": "/ɡˈʊd/"
+    },
+    "mr": {
+     "zh": "先生",
+     "pos": "",
+     "ipa": "/ˈmɪstɚ/"
+    }
+   },
+   "explanation": "**语法**：称呼语 Mr. Blake 置于问候语之后，用逗号隔开。\n**词组**：Mr.「先生」+ 姓氏（也可接姓名全称），不单独接名；对应 Mrs.「夫人」（已婚）、Miss「小姐」（未婚）。"
+  },
+  {
+   "en": "This is Miss Sophie Dupont.",
+   "zh": "这位是索菲娅·杜邦小姐。",
+   "words": {
+    "miss": {
+     "zh": "小姐",
+     "pos": "",
+     "ipa": "/ˈmɪs/"
+    }
+   },
+   "explanation": "**句型**：This is + 人，介绍他人时的固定句型（不用 She is 来介绍）。\n**词组**：Miss 用于未婚女子，可接名字或姓名；Mrs. 用于已婚女子；Ms. 不分婚否。"
+  },
+  {
+   "en": "Sophie is a new student.",
+   "zh": "索菲娅是个新学生。",
+   "words": {
+    "new": {
+     "zh": "新的",
+     "pos": "adj.",
+     "ipa": "/ˈnu/"
+    },
+    "student": {
+     "zh": "学生",
+     "pos": "n.",
+     "ipa": "/ˈstudənt/"
+    }
+   },
+   "explanation": "**句型**：主语 + is + a + 单数名词，「主系表」结构说明身份。\n**语法**：student 是单数可数名词，前面必须加冠词 a；new 作定语修饰 student。"
+  },
+  {
+   "en": "She is French.",
+   "zh": "她是法国人。",
+   "words": {
+    "french": {
+     "zh": "法国的",
+     "pos": "adj.",
+     "ipa": "/ˈfɹɛntʃ/"
+    }
+   },
+   "explanation": "**语法**：国籍形容词 French 作表语，说明「是哪国人」；国籍词前不加冠词，首字母大写。\n**词组**：对比 French 作定语：a French girl；France「法国」→ French「法国的；法国人」。"
+  },
+  {
+   "en": "Sophie, this is Hans.",
+   "zh": "索菲娅，这位是汉斯。",
+   "words": {},
+   "explanation": "**句型**：呼语 + This is + 人，介绍句型：先叫住一方，再把另一方介绍给 TA。\n**语法**：呼语 Sophie 与句子之间用逗号隔开，不作句子成分。"
+  },
+  {
+   "en": "He is German.",
+   "zh": "他是德国人。",
+   "words": {
+    "german": {
+     "zh": "德国的",
+     "pos": "adj.",
+     "ipa": "/ˈdʒɝmən/"
+    }
+   },
+   "explanation": "**语法**：国籍词 German 作表语，首字母大写，前不加冠词。\n**词组**：Germany「德国」→ German「德国的；德国人；德语」。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {
+    "nice": {
+     "zh": "美好的",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪs/"
+    },
+    "meet": {
+     "zh": "遇见",
+     "pos": "v.",
+     "ipa": "/ˈmit/"
+    }
+   },
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you，it 为形式主语，真正主语是不定式 to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  },
+  {
+   "en": "And this is Naoko.",
+   "zh": "这位是直子。",
+   "words": {},
+   "explanation": "**句型**：And this is + 人，连续介绍时的句型，and 表示承接「接下来」。\n**语法**：口语中句子常以 And 开头，使语气连贯。"
+  },
+  {
+   "en": "She's Japanese.",
+   "zh": "她是日本人。",
+   "words": {
+    "japanese": {
+     "zh": "日本的",
+     "pos": "adj.",
+     "ipa": "/ˌdʒæpənˈiz/"
+    }
+   },
+   "explanation": "**语法**：She's = She is；Japanese 作表语，单复数同形。\n**词组**：Japan「日本」→ Japanese「日本的；日本人；日语」。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {
+    "nice": {
+     "zh": "美好的",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪs/"
+    },
+    "meet": {
+     "zh": "遇见",
+     "pos": "v.",
+     "ipa": "/ˈmit/"
+    }
+   },
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you，it 为形式主语，真正主语是不定式 to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  },
+  {
+   "en": "And this is Chang-woo.",
+   "zh": "这位是昌宇。",
+   "words": {},
+   "explanation": "**句型**：And this is + 人名，介绍句型，and 承接上一位。\n**语法**：Chang-woo 是人名，两个音节用连字符连接。"
+  },
+  {
+   "en": "He's Korean.",
+   "zh": "他是韩国人。",
+   "words": {
+    "korean": {
+     "zh": "韩国的",
+     "pos": "adj.",
+     "ipa": "/ˌkɔɹˈiən/"
+    }
+   },
+   "explanation": "**语法**：He's = He is；国籍词 Korean 作表语，首字母大写。\n**词组**：Korea「韩国/朝鲜」→ Korean「韩国人；韩语」。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {
+    "nice": {
+     "zh": "美好的",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪs/"
+    },
+    "meet": {
+     "zh": "遇见",
+     "pos": "v.",
+     "ipa": "/ˈmit/"
+    }
+   },
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you，it 为形式主语，真正主语是不定式 to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  },
+  {
+   "en": "And this is Luming.",
+   "zh": "这位是鲁明。",
+   "words": {},
+   "explanation": "**句型**：And this is + 人名，介绍句型。\n**语法**：Luming 是双音节名字的拼音，连写为一个单词，仅首字母大写。"
+  },
+  {
+   "en": "He is Chinese.",
+   "zh": "他是中国人。",
+   "words": {
+    "chinese": {
+     "zh": "中国的",
+     "pos": "adj.",
+     "ipa": "/tʃaɪnˈiz/"
+    }
+   },
+   "explanation": "**语法**：Chinese 作表语，单复数同形；作名词时还可指「汉语」。\n**词组**：China「中国」→ Chinese「中国的；中国人；中文」。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {
+    "nice": {
+     "zh": "美好的",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪs/"
+    },
+    "meet": {
+     "zh": "遇见",
+     "pos": "v.",
+     "ipa": "/ˈmit/"
+    }
+   },
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you，it 为形式主语，真正主语是不定式 to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  },
+  {
+   "en": "And this is Xiaohui.",
+   "zh": "这位是晓惠。",
+   "words": {},
+   "explanation": "**句型**：And this is + 人名，介绍句型，and 承接上一位。\n**语法**：Xiaohui 为双音节名字的拼音，连写为一个单词，仅首字母大写。"
+  },
+  {
+   "en": "She's Chinese, too.",
+   "zh": "她也是中国人。",
+   "words": {
+    "chinese": {
+     "zh": "中国的",
+     "pos": "adj.",
+     "ipa": "/tʃaɪnˈiz/"
+    },
+    "too": {
+     "zh": "也",
+     "pos": "adv.",
+     "ipa": "/ˈtu/"
+    }
+   },
+   "explanation": "**语法**：She's = She is；too「也」用于肯定句句末，前面加逗号。\n**词组**：句末 too 表「也」，否定句用 either，also 用于句中。"
+  },
+  {
+   "en": "Nice to meet you.",
+   "zh": "很高兴见到你。",
+   "words": {
+    "nice": {
+     "zh": "美好的",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪs/"
+    },
+    "meet": {
+     "zh": "遇见",
+     "pos": "v.",
+     "ipa": "/ˈmit/"
+    }
+   },
+   "explanation": "**句型**：省略句，完整形式为 (It's) nice to meet you，it 为形式主语，真正主语是不定式 to meet you。\n**词组**：初次见面时的客套话「很高兴认识你」，对方回答 Nice to meet you, too."
+  }
+ ]
+}

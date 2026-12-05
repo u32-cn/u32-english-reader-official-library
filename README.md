@@ -1,6 +1,11 @@
 # U32官方资料库
 
-给 [U32英语阅读器](https://u32-english-reader.u32.cn/) 用的官方资料库。目前收录《西游记》英文版 108 集逐句中英对照（6,810 句、60,286 条词释义），后续可持续加入其他作品。
+给 [U32英语阅读器](https://u32-english-reader.u32.cn/) 用的官方资料库。目前收录两套逐句中英对照读物，合计 2 个系列、5 部作品、384 篇、11,080 句：
+
+- 《西游记》英文版 108 集（6,810 句、60,286 条词释义，A2，逐句配视频截图）
+- 《新概念英语》第一至四册 276 篇（4,270 句、4,284 条词释义，A1/B1/B2/C1，无截图）
+
+后续可持续加入其他作品。
 
 站点首页：<https://u32-english-reader-official-library.u32.cn/>
 
@@ -13,12 +18,13 @@
 ## 数据
 
 - 索引：`docs/library.json`（library v2 分层索引：根只存系列，系列/书各自存 `index.json`）
-- 文章：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图）
-- 难度标签：全 A2；标题、译文、词条均已就位，无需二次加工
+- 文章（中国古典名著）：`docs/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json`（schema v1：每句 `en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图、`pronunciation` 读音表）
+- 文章（英语学习）：`docs/library/english-learning/nce1/lesson_NN.json`、`nce2/`、`nce3/`、`nce4/`（同一 schema v1；第一册取课次 1/3/5…143 共 72 篇，其余三册为连号课文；暂无 `shot` 截图）
+- 难度标签：西游记 A2；新概念第一册 A1、第二册 B1、第三册 B2、第四册 C1；标题、译文、词条均已就位，无需二次加工
 
 ## 截图（shot）规范
 
-`sentences[].shot` 是本句的视频截图，选填。本库西游记 6,810 句已全部配图。
+`sentences[].shot` 是本句的视频截图，选填。本库西游记 6,810 句已全部配图；新概念英语 276 篇暂无截图，`shot` 一律省略。
 
 **尺寸与质量**
 
@@ -72,12 +78,18 @@ cd <本仓库>/docs && python -m http.server 8000
 docs/
 ├── library.json                              根索引（library v2：只存系列）
 ├── library/
-│   └── chinese-classics/
+│   ├── chinese-classics/
+│   │   ├── index.json                        系列索引（只存书）
+│   │   └── journey-to-the-west/
+│   │       ├── index.json                    书索引（只存文章）
+│   │       ├── ep001.json … ep108.json       文章正文
+│   │       └── shots/epNNN/NNN.jpg           逐句视频截图（320×150，相对文章 JSON 路径）
+│   └── english-learning/
 │       ├── index.json                        系列索引（只存书）
-│       └── journey-to-the-west/
-│           ├── index.json                    书索引（只存文章）
-│           ├── ep001.json … ep108.json       文章正文
-│           └── shots/epNNN/NNN.jpg            逐句视频截图（320×150，相对文章 JSON 路径）
+│       ├── nce1/                             index.json + lesson_1…143.json（72 篇）
+│       ├── nce2/                             index.json + lesson_1…96.json（96 篇）
+│       ├── nce3/                             index.json + lesson_1…60.json（60 篇）
+│       └── nce4/                             index.json + lesson_1…48.json（48 篇）
 ├── index.html                                站点首页
 ├── llms.txt                                  AI 入口
 ├── screenshot-home.jpg                       首页截图

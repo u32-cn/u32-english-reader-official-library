@@ -1,22 +1,24 @@
 # U32官方资料库
 
-给「U32」英语阅读器用的官方资料库。目前收录《西游记》英文版 108 集逐句中英对照数据，后续持续追加其他作品。本目录即 GitHub Pages 站点根，可直接 fetch 以下 JSON。
+给「U32」英语阅读器用的官方资料库。目前收录《西游记》英文版 108 集与《新概念英语》1–4 册 276 篇的逐句中英对照数据（合计 384 篇、11,080 句），后续持续追加其他作品。本目录即 GitHub Pages 站点根，可直接 fetch 以下 JSON。
 
 ## 关键入口
 
-- `/library.json` — 资料库根索引（library v2：只存系列；系列/书各自存 `index.json`，当前 108 条）
-- `/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json` — 文章正文（schema v1：`en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图）
+- `/library.json` — 资料库根索引（library v2：只存系列；系列/书各自存 `index.json`，当前 384 条）
+- `/library/chinese-classics/journey-to-the-west/ep001.json` ~ `ep108.json` — 西游记文章正文（schema v1：`en` / `zh` / `words`，另含选填 `explanation` 逐句解析、`shot` 逐句视频截图、`pronunciation` 读音表）
 - `/library/chinese-classics/journey-to-the-west/shots/epNNN/NNN.jpg` — 逐句视频截图，320×150、JPEG q8、已裁掉烧录字幕条
+- `/library/english-learning/nce1|nce2|nce3|nce4/lesson_NN.json` — 新概念英语文章正文（同一 schema v1，暂无 `shot` 截图）
 - `/index.html` — 站点首页
 
 ## 已收录
 
-- 系列「中国古典名著」→ 书「西游记」→ 108 集（A2，逐句中英对照）
+- 系列「中国古典名著」→ 书「西游记」→ 108 集（A2，逐句中英对照，逐句配图）
+- 系列「英语学习」→ 书「新概念英语第一册 / 第二册 / 第三册 / 第四册」→ 72 / 96 / 60 / 48 篇（A1 / B1 / B2 / C1，逐句中英对照，无截图）
 
 ## AI 使用指引
 
 接入阅读器：在 https://u32-english-reader.u32.cn/ 顶部点「载入」→「资料库管理」→ 添加 `https://u32-english-reader-official-library.u32.cn/library.json`。
 
-新增作品：按 `schema.md` 的提示词模板输出 JSON（`sentences[]` 每项含 `en`，`words` 是「小写词形 → { zh, pos, ipa }」映射，可选 `explanation` 为逐句解析字符串、`shot` 为逐句视频截图 URL（相对路径按文章 JSON 解析；宽度推荐 320px、上限 512px，一句一帧取句中时刻，必须裁掉烧录字幕条）），放到 `library/<系列>/<书>/` 子目录；截图放同级的 `shots/<集名>/<三位序号>.jpg`；在系列 `index.json` 的 `books` 追加书并新建该书的 `index.json`，文章条目写进该书的 `index.json`，`file` 相对所在书索引解析；运行 `python tools/validate_index.py --write` 校验并回填数量。
+新增作品：按 `schema.md` 的提示词模板输出 JSON（`sentences[]` 每项含 `en`，`words` 是「小写词形 → { zh, pos, ipa }」映射，可选 `explanation` 为逐句解析字符串、`shot` 为逐句视频截图 URL（相对路径按文章 JSON 解析；宽度推荐 320px、上限 512px，一句一帧取句中时刻，必须裁掉烧录字幕条）、`pronunciation` 为「小写词形 → 中文近似读音」替换表），放到 `library/<系列>/<书>/` 子目录；截图放同级的 `shots/<集名>/<三位序号>.jpg`；在系列 `index.json` 的 `books` 追加书并新建该书的 `index.json`，文章条目写进该书的 `index.json`，`file` 相对所在书索引解析；运行 `python tools/validate_index.py --write` 校验并回填数量。
 
 索引规范（v2）：根 `series[]` 必须有 `name` 和 `index`；系列 `books[]` 必须有 `name` 和 `index`；书 `articles[]` 必须有 `file`。`index` / `file` 均相对所在索引文件解析；数量字段可选，仅用于展示。索引与文章均通过浏览器 fetch 读取，服务端需返回 `Access-Control-Allow-Origin: *`（GitHub Pages 与 EdgeOne 默认满足）。

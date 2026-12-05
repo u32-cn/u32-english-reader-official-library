@@ -1,3223 +1,3230 @@
 {
-  "title": "第八十二章 有法力的布",
-  "sentences": [
-    {
-      "en": "\"Oh no,\" thought Wukong. \"Yellow Brows is coming!\"",
-      "zh": "\"哦，天啊。\"悟空想，\"黄眉大王来了！\"",
-      "words": {
-        "oh": {
-          "zh": "哦、唉（懊恼的叹声）",
-          "pos": "int.",
-          "ipa": "/oʊ/"
-        },
-        "no": {
-          "zh": "糟了、糟糕（惊呼不妙）",
-          "pos": "int.",
-          "ipa": "/noʊ/"
-        },
-        "thought": {
-          "zh": "心想、暗想（think 过去式）",
-          "pos": "v.",
-          "ipa": "/θɔːt/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，心想之人）",
-          "pos": "n."
-        },
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "is": {
-          "zh": "正在（be 动词，进行式助动）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "coming": {
-          "zh": "过来、赶来（come 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈkʌmɪŋ/"
-        }
-      },
-      "explanation": "**重点单词**：thought = 想；Yellow Brows = 黄眉大王；coming = 来了；Oh no = 糟了。\n**短语**：Oh no = 糟了；is coming = 正要来了；thought Wukong = 悟空想。\n**语法**：is coming 表示“正要过来”。thought Wukong 说明这是悟空心里想的。\n**文化背景**：悟空撞倒了雕像，把妖怪吵醒了。他一听妖怪的喊声，知道糟了。\n**整句意思**：“哦，天啊，”悟空想，“黄眉大王来了！”",
-      "shot": "shots/ep082/001.jpg"
+ "title": "第八十二章 有法力的布",
+ "pronunciation": {
+  "bajie": "bah-jyeh",
+  "guanyin": "gwan-yin",
+  "tang monk": "tahng munk",
+  "wujing": "woo-jing",
+  "wukong": "woo kong"
+ },
+ "sentences": [
+  {
+   "en": "\"Oh no,\" thought Wukong. \"Yellow Brows is coming!\"",
+   "zh": "\"哦，天啊。\"悟空想，\"黄眉大王来了！\"",
+   "words": {
+    "oh": {
+     "zh": "哦、唉（懊恼的叹声）",
+     "pos": "int.",
+     "ipa": "/oʊ/"
     },
-    {
-      "en": "The monkey jumped back to his feet and ran fast out of the monastery.",
-      "zh": "悟空跳起来，飞快地从寺院里跑了出去。",
-      "words": {
-        "the": {
-          "zh": "这（定冠词，指猴王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指孙悟空本人）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "jumped": {
-          "zh": "跳起、一跃（jump 过去式）",
-          "pos": "v.",
-          "ipa": "/dʒʌmpt/"
-        },
-        "back": {
-          "zh": "回身、向后（跳起身来）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "to": {
-          "zh": "到、成（back to feet 起身）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "his": {
-          "zh": "他的（悟空自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "feet": {
-          "zh": "双脚、脚底（foot 复数）",
-          "pos": "n.",
-          "ipa": "/fiːt/"
-        },
-        "and": {
-          "zh": "然后、接着（奔逃动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "ran": {
-          "zh": "奔跑、逃窜（run 过去式）",
-          "pos": "v.",
-          "ipa": "/ræn/"
-        },
-        "fast": {
-          "zh": "飞快地、迅速地（跑得很快）",
-          "pos": "adv.",
-          "ipa": "/fæst/"
-        },
-        "out": {
-          "zh": "出来、逃出（out of 出）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "of": {
-          "zh": "从、自（out of 从中出来）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（逃出之处）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        }
-      },
-      "explanation": "**重点单词**：jumped = 跳；feet = 脚；ran = 跑；fast = 快；monastery = 寺院；out of = 出去。\n**短语**：jump back to one's feet = 一跃而起；run out of = 从……跑出去。\n**语法**：and 连接“跳起”和“跑出”两个动作。jumped 和 ran 都是“已经做过”的样子。\n**文化背景**：悟空一跃而起，飞快地跑出寺院。他可不想再被那块布包住。\n**整句意思**：悟空跳起来，飞快地从寺院里跑了出去。",
-      "shot": "shots/ep082/002.jpg"
+    "no": {
+     "zh": "糟了、糟糕（惊呼不妙）",
+     "pos": "int.",
+     "ipa": "/noʊ/"
     },
-    {
-      "en": "When he got outside, everyone was waiting for him.",
-      "zh": "他跑到外面时，大家都在等着他。",
-      "words": {
-        "when": {
-          "zh": "当……时（时间连词）",
-          "pos": "conj.",
-          "ipa": "/wen/"
-        },
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "got": {
-          "zh": "到达、走到（get 过去式）",
-          "pos": "v.",
-          "ipa": "/ɡɑːt/"
-        },
-        "outside": {
-          "zh": "外面、门外（寺外之地）",
-          "pos": "adv.",
-          "ipa": "/ˌaʊtˈsaɪd/"
-        },
-        "everyone": {
-          "zh": "大伙、所有人（等候众人）",
-          "pos": "pron.",
-          "ipa": "/ˈevriwʌn/"
-        },
-        "was": {
-          "zh": "正在（be 过去进行式助动）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "waiting": {
-          "zh": "等候、盼着（wait 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈweɪtɪŋ/"
-        },
-        "for": {
-          "zh": "等、盼（wait for 等候）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "him": {
-          "zh": "他（宾格，指悟空）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        }
-      },
-      "explanation": "**重点单词**：outside = 外面；everyone = 大家；waiting = 等待；got = 到达。\n**短语**：wait for = 等待……；when he got outside = 当他到外面时。\n**语法**：when 表示“当……的时候”。was waiting 表示“那时正在等”。\n**文化背景**：师父他们按照悟空的话在外面等着，见他跑出来，都松了口气。\n**整句意思**：他跑到外面时，大家都在等着他。",
-      "shot": "shots/ep082/003.jpg"
+    "thought": {
+     "zh": "心想、暗想（think 过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
     },
-    {
-      "en": "\"Where are the bags?\" asked Wujing.",
-      "zh": "\"行李呢？\"悟净问。",
-      "words": {
-        "where": {
-          "zh": "哪里、何处（行李在哪里）",
-          "pos": "adv.",
-          "ipa": "/wer/"
-        },
-        "are": {
-          "zh": "在、置于（be 动词现在式）",
-          "pos": "v.",
-          "ipa": "/ɑːr/"
-        },
-        "the": {
-          "zh": "那（定冠词，指行李）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "bags": {
-          "zh": "行李、包袱（bag 复数）",
-          "pos": "n.",
-          "ipa": "/bæɡz/"
-        },
-        "asked": {
-          "zh": "问道（ask 过去式，悟净问）",
-          "pos": "v.",
-          "ipa": "/æskt/"
-        },
-        "wujing": {
-          "zh": "悟净（沙和尚，唐僧三徒弟）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：bags = 行李；asked = 问；Wujing = 悟净；where = 哪里。\n**短语**：Where are the bags? = 行李在哪？\n**语法**：这是一个问句，where 放在最前面。asked Wujing 说明问话的是悟净。\n**文化背景**：悟净第一句就问行李。他也知道行李里的袈裟很重要。\n**整句意思**：“行李呢？”悟净问。",
-      "shot": "shots/ep082/004.jpg"
+    "wukong": {
+     "zh": "悟空（孙悟空，心想之人）",
+     "pos": "n."
     },
-    {
-      "en": "The monkey looked at his empty hands. He slapped his forehead.",
-      "zh": "悟空看了看自己空着的手。",
-      "words": {
-        "the": {
-          "zh": "这（定冠词，指猴王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指孙悟空本人）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "looked": {
-          "zh": "看着、瞧（look 过去式）",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "at": {
-          "zh": "朝、对着（看向双手）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "his": {
-          "zh": "自己的（悟空的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "empty": {
-          "zh": "空着的、一无所有（手中无物）",
-          "pos": "adj.",
-          "ipa": "/ˈempti/"
-        },
-        "hands": {
-          "zh": "双手、手掌（hand 复数）",
-          "pos": "n.",
-          "ipa": "/hændz/"
-        },
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "slapped": {
-          "zh": "一拍、掴了一下（slap 过去式）",
-          "pos": "v.",
-          "ipa": "/slæpt/"
-        },
-        "forehead": {
-          "zh": "额头、脑门（拍打之处）",
-          "pos": "n.",
-          "ipa": "/ˈfɔːrhed/"
-        }
-      },
-      "explanation": "**重点单词**：looked = 看；empty = 空的；hands = 手；slapped = 拍；forehead = 额头。\n**短语**：look at = 看着；empty hands = 空空的手；slap one's forehead = 拍了一下额头（表示“糟糕”）。\n**语法**：and 连接两件事：悟空看手，然后拍额头。slapped 是 slap 的“已经做过”的样子。\n**文化背景**：悟空一看自己两手空空，拍了下额头——他光顾着跑，把行李给忘了！\n**整句意思**：悟空看了看自己空空的手。他拍了一下额头。",
-      "shot": "shots/ep082/005.jpg"
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
     },
-    {
-      "en": "\"I must have dropped them.\"",
-      "zh": "他打了一下额头。\"行李好像掉了。\"",
-      "words": {
-        "i": {
-          "zh": "我（悟空自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "must": {
-          "zh": "一定、想必（表有把握推测）",
-          "pos": "v."
-        },
-        "have": {
-          "zh": "已经（must have 完成式助动）",
-          "pos": "v.",
-          "ipa": "/hæv/"
-        },
-        "dropped": {
-          "zh": "掉落、遗失（drop 过去分词）",
-          "pos": "v.",
-          "ipa": "/drɑːpt/"
-        },
-        "them": {
-          "zh": "它们（宾格，指行李）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        }
-      },
-      "explanation": "**重点单词**：dropped = 掉了；must = 一定；them = 它们；have = 已经。\n**短语**：must have dropped = 一定是掉了；I must = 我肯定。\n**语法**：must have done 表示“一定是做了”，是一种很有把握的猜测。\n**文化背景**：悟空猜自己绊倒的时候把行李弄丢了。平时细心的悟空，这次也慌了神。\n**整句意思**：“我一定是把它们弄丢了。”",
-      "shot": "shots/ep082/006.jpg"
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
     },
-    {
-      "en": "He heard footsteps approaching from inside the monastery.",
-      "zh": "悟空听见寺院里传来脚步声。",
-      "words": {
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "heard": {
-          "zh": "听见、听到（hear 过去式）",
-          "pos": "v.",
-          "ipa": "/hɜːrd/"
-        },
-        "footsteps": {
-          "zh": "脚步声、脚步（footstep 复数）",
-          "pos": "n.",
-          "ipa": "/ˈfʊtsteps/"
-        },
-        "approaching": {
-          "zh": "走近、逼近（approach 现在分词）",
-          "pos": "v.",
-          "ipa": "/əˈproʊtʃɪŋ/"
-        },
-        "from": {
-          "zh": "从、自（自寺内传来）",
-          "pos": "prep.",
-          "ipa": "/frʌm/"
-        },
-        "inside": {
-          "zh": "内部、里头（寺院之内）",
-          "pos": "n.",
-          "ipa": "/ˌɪnˈsaɪd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指寺院）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（声响来源）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        }
-      },
-      "explanation": "**重点单词**：heard = 听到；footsteps = 脚步声；approaching = 接近；inside = 里面；monastery = 寺院。\n**短语**：footsteps approaching = 脚步声越来越近；from inside the monastery = 从寺院里。\n**语法**：approaching 表示脚步声“正在靠近”。heard 是 hear 的“已经做过”的样子。\n**文化背景**：寺院里传来脚步声，是妖怪追出来了！情况很紧急。\n**整句意思**：他听到寺院里传来脚步声，越来越近。",
-      "shot": "shots/ep082/007.jpg"
+    "is": {
+     "zh": "正在（be 动词，进行式助动）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
     },
-    {
-      "en": "\"We can't worry about the bags now,\" whispered Wukong.",
-      "zh": "\"现在不是担心行李的时候。\"悟空小声说。",
-      "words": {
-        "we": {
-          "zh": "我们（师徒一行人）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "can't": {
-          "zh": "不能、不必（cannot 的缩写）",
-          "pos": "v.",
-          "ipa": "/kænt/"
-        },
-        "worry": {
-          "zh": "担心、挂怀（为行李发愁）",
-          "pos": "v.",
-          "ipa": "/ˈwɜːri/"
-        },
-        "about": {
-          "zh": "为、对于（worry about 忧虑）",
-          "pos": "prep.",
-          "ipa": "/əˈbaʊt/"
-        },
-        "the": {
-          "zh": "那（定冠词，指行李）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "bags": {
-          "zh": "行李、包袱（bag 复数）",
-          "pos": "n.",
-          "ipa": "/bæɡz/"
-        },
-        "now": {
-          "zh": "眼下、现在（当下关头）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "whispered": {
-          "zh": "低声说（whisper 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈwɪspərd/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，低语之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：worry = 担心；bags = 行李；whispered = 低声说；now = 现在；can't = 不能。\n**短语**：worry about = 担心……；can't = cannot；whisper = 小声说。\n**语法**：can't worry about 表示“不能担心”。whispered 说明悟空压低声音说话。\n**文化背景**：悟空当机立断：行李先不管了，逃命要紧！\n**整句意思**：“现在管不了行李了，”悟空小声说，",
-      "shot": "shots/ep082/008.jpg"
-    },
-    {
-      "en": "\"Yellow Brows is coming. We have to go—quickly!\"",
-      "zh": "\"黄眉大王来了。我们得走，快！\"",
-      "words": {
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "is": {
-          "zh": "正在（be 动词，进行式助动）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "coming": {
-          "zh": "追来、赶到（come 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈkʌmɪŋ/"
-        },
-        "we": {
-          "zh": "我们（师徒众人自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "have": {
-          "zh": "得、必须（have to 不得不）",
-          "pos": "v.",
-          "ipa": "/hæv/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "go": {
-          "zh": "离开、动身（赶紧走）",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "quickly": {
-          "zh": "赶快、麻利地（动作要快）",
-          "pos": "adv.",
-          "ipa": "/ˈkwɪkli/"
-        }
-      },
-      "explanation": "**重点单词**：coming = 来了；quickly = 快点；have to = 必须；go = 走。\n**短语**：have to = 不得不、必须；We have to go = 我们得走了。\n**语法**：have to 表示“必须”。破折号加强语气，Quickly! 是催促。\n**文化背景**：悟空催大家快走。妖怪一出来，大家都得被那块布包走。\n**整句意思**：“黄眉大王来了。我们得走了——快！”",
-      "shot": "shots/ep082/009.jpg"
-    },
-    {
-      "en": "He helped the Tang Monk up onto the horse.",
-      "zh": "他帮唐僧骑上马。他们赶紧上了路。",
-      "words": {
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "helped": {
-          "zh": "搀扶、帮助（help 过去式）",
-          "pos": "v.",
-          "ipa": "/helpt/"
-        },
-        "the": {
-          "zh": "这（定冠词，特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的姓氏，指唐朝）",
-          "pos": "n."
-        },
-        "monk": {
-          "zh": "和尚（此特指唐僧师父）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "up": {
-          "zh": "上去、起身（扶上马）",
-          "pos": "adv.",
-          "ipa": "/ʌp/"
-        },
-        "onto": {
-          "zh": "到……上面（骑上马背）",
-          "pos": "prep.",
-          "ipa": "/ˈɑːntuː/"
-        },
-        "horse": {
-          "zh": "马、坐骑（白龙马）",
-          "pos": "n.",
-          "ipa": "/hɔːrs/"
-        }
-      },
-      "explanation": "**重点单词**：helped = 帮；up onto = 上到；horse = 马；Tang Monk = 唐僧。\n**短语**：help sb. up onto = 帮某人爬上……。\n**语法**：helped 是 help 的“已经做过”的样子。up onto the horse 说明“上到马上”。\n**文化背景**：唐僧是凡人，不会驾云，得骑马跑。悟空赶紧扶师父上马。\n**整句意思**：他帮唐僧骑上马。",
-      "shot": "shots/ep082/010.jpg"
-    },
-    {
-      "en": "The group hurried down the road.",
-      "zh": "他帮唐僧骑上马。他们赶紧上了路。",
-      "words": {
-        "the": {
-          "zh": "这（定冠词，指一行人）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "group": {
-          "zh": "一行人、师徒一伙（全体同伴）",
-          "pos": "n.",
-          "ipa": "/ɡruːp/"
-        },
-        "hurried": {
-          "zh": "匆忙赶路（hurry 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈhɜːrid/"
-        },
-        "down": {
-          "zh": "沿着、顺着（沿路而行）",
-          "pos": "prep.",
-          "ipa": "/daʊn/"
-        },
-        "road": {
-          "zh": "道路、路途（前行所循）",
-          "pos": "n.",
-          "ipa": "/roʊd/"
-        }
-      },
-      "explanation": "**重点单词**：hurried = 匆忙；down = 沿着；road = 路；group = 一群人。\n**短语**：hurry down the road = 沿着路匆匆走。\n**语法**：hurried 是 hurry 的“已经做过”的样子。down the road 表示“沿着路”。\n**文化背景**：师徒们匆匆上路。骑马的骑马，跑的跑，都想着离妖怪越远越好。\n**整句意思**：他们沿着路匆匆逃走。",
-      "shot": "shots/ep082/011.jpg"
-    },
-    {
-      "en": "\"Run faster, Bajie!\" hissed Wujing.",
-      "zh": "\"快跑，八戒！\"悟净生气地低声说。",
-      "words": {
-        "run": {
-          "zh": "跑、奔命（加快脚步）",
-          "pos": "v.",
-          "ipa": "/rʌn/"
-        },
-        "faster": {
-          "zh": "再快些、更迅速（比较级）",
-          "pos": "adv.",
-          "ipa": "/ˈfæstər/"
-        },
-        "bajie": {
-          "zh": "八戒（猪悟能，被催促者）",
-          "pos": "n."
-        },
-        "hissed": {
-          "zh": "压低声音呵斥（hiss 过去式）",
-          "pos": "v.",
-          "ipa": "/hɪst/"
-        },
-        "wujing": {
-          "zh": "悟净（沙和尚，催促之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：faster = 更快；hissed = 低声怒吼；Wujing = 悟净；run = 跑。\n**短语**：run faster = 跑快点；hiss = 压低声音生气地说。\n**语法**：Run faster 是命令。faster 是 fast 的“更快”。hissed 说明悟净压着嗓子喊。\n**文化背景**：悟净压低声音催八戒快点跑。声音大了怕引来妖怪，可八戒跑得实在太慢了。\n**整句意思**：“跑快点，八戒！”悟净压着嗓子说。",
-      "shot": "shots/ep082/012.jpg"
-    },
-    {
-      "en": "Zhu Bajie breathed heavily. \"I . . . don't . . . like . . . running!\"",
-      "zh": "八戒气喘吁吁地说：\"我……不……喜欢……跑！\"",
-      "words": {
-        "zhu": {
-          "zh": "朱（猪八戒的姓氏）",
-          "pos": "n.",
-          "ipa": "/dʒuː/"
-        },
-        "bajie": {
-          "zh": "八戒（猪悟能，唐僧二徒弟）",
-          "pos": "n."
-        },
-        "breathed": {
-          "zh": "喘气、喘息（breathe 过去式）",
-          "pos": "v.",
-          "ipa": "/briːðd/"
-        },
-        "heavily": {
-          "zh": "粗重地、急促地（气喘吁吁）",
-          "pos": "adv.",
-          "ipa": "/ˈhevɪli/"
-        },
-        "i": {
-          "zh": "我（八戒自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "don't": {
-          "zh": "不、不肯（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "like": {
-          "zh": "喜欢、乐意（喜爱去做）",
-          "pos": "v.",
-          "ipa": "/laɪk/"
-        },
-        "running": {
-          "zh": "奔跑、赶路（run 动名词）",
-          "pos": "v.",
-          "ipa": "/ˈrʌnɪŋ/"
-        }
-      },
-      "explanation": "**重点单词**：breathed = 呼吸；heavily = 沉重地；like = 喜欢；running = 跑步；Zhu Bajie = 猪八戒。\n**短语**：breathe heavily = 气喘吁吁；don't like running = 不喜欢跑步。\n**语法**：breathed heavily 表示“喘着粗气”。running 是“跑步”这件事。\n**文化背景**：八戒身体胖，跑几步就喘。他一边喘一边说“我……不……喜欢……跑”，真让人哭笑不得。\n**整句意思**：猪八戒气喘吁吁地说：“我……不……喜欢……跑！”",
-      "shot": "shots/ep082/013.jpg"
-    },
-    {
-      "en": "They hadn't gotten far before Yellow Brows flew over them.",
-      "zh": "他们没跑多远，黄眉大王就飞到了他们上面。",
-      "words": {
-        "they": {
-          "zh": "他们（师徒众人）",
-          "pos": "pron.",
-          "ipa": "/ðeɪ/"
-        },
-        "hadn't": {
-          "zh": "还没有（had not 的缩写）",
-          "pos": "v.",
-          "ipa": "/ˈhædnt/"
-        },
-        "gotten": {
-          "zh": "走到、抵达（get 过去分词）",
-          "pos": "v.",
-          "ipa": "/ˈɡɑːtn/"
-        },
-        "far": {
-          "zh": "远处、很远（走得有多远）",
-          "pos": "adv.",
-          "ipa": "/fɑːr/"
-        },
-        "before": {
-          "zh": "还没等到、在……之前",
-          "pos": "conj.",
-          "ipa": "/bɪˈfɔːr/"
-        },
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "flew": {
-          "zh": "飞来、掠过（fly 过去式）",
-          "pos": "v.",
-          "ipa": "/fluː/"
-        },
-        "over": {
-          "zh": "越过、在……上方（飞到头顶）",
-          "pos": "prep.",
-          "ipa": "/ˈoʊvər/"
-        },
-        "them": {
-          "zh": "他们（宾格，指众人）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        }
-      },
-      "explanation": "**重点单词**：gotten = 跑到；far = 远；before = 在……之前；flew = 飞；over = 在……上方。\n**短语**：hadn't gotten far = 没跑多远；before = 还没……就……；fly over = 飞到……上方。\n**语法**：hadn't gotten far 表示“在那之前没跑出多远”。before 说明两件事的先后。\n**文化背景**：师徒们还没跑多远，妖怪就飞到他们头顶上了。他飞得快，凡人哪里跑得过他。\n**整句意思**：他们还没跑多远，黄眉大王就飞到了他们头顶上。",
-      "shot": "shots/ep082/014.jpg"
-    },
-    {
-      "en": "\"You can't escape from me!\" shouted the demon.",
-      "zh": "\"你们逃不掉的！\"妖怪大喊。",
-      "words": {
-        "you": {
-          "zh": "你们（这里指师徒众人）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "can't": {
-          "zh": "逃不掉、无法（cannot 的缩写）",
-          "pos": "v.",
-          "ipa": "/kænt/"
-        },
-        "escape": {
-          "zh": "逃脱、脱身（逃出掌控）",
-          "pos": "v.",
-          "ipa": "/ɪˈskeɪp/"
-        },
-        "from": {
-          "zh": "从、自（从我手中）",
-          "pos": "prep.",
-          "ipa": "/frʌm/"
-        },
-        "me": {
-          "zh": "我（宾格，妖怪自称）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        },
-        "shouted": {
-          "zh": "大喊、喝叫（shout 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈʃaʊtɪd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指妖怪）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "demon": {
-          "zh": "妖怪、妖魔（发话的怪物）",
-          "pos": "n.",
-          "ipa": "/ˈdiːmən/"
-        }
-      },
-      "explanation": "**重点单词**：escape = 逃走；shouted = 大喊；can't = 不能；me = 我；demon = 妖怪。\n**短语**：escape from = 从……逃走；You can't escape from me! = 你们逃不出我的手心！\n**语法**：can't = cannot。from 说明“从谁那里”逃走。\n**文化背景**：妖怪在空中大喊，他很有把握：这几个人根本跑不掉。\n**整句意思**：“你们逃不掉的！”妖怪大喊，",
-      "shot": "shots/ep082/015.jpg"
-    },
-    {
-      "en": "\"And you will not be going to the west.",
-      "zh": "\"还有，你们去不了西天。",
-      "words": {
-        "and": {
-          "zh": "再说、还有（补充威胁）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "you": {
-          "zh": "你们（师徒一行人）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "will": {
-          "zh": "将、会（表将来之事）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "not": {
-          "zh": "不能、不得（否定成行）",
-          "pos": "adv.",
-          "ipa": "/nɑːt/"
-        },
-        "be": {
-          "zh": "去、走（be going to 结构）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "going": {
-          "zh": "前往、动身（go 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈɡoʊɪŋ/"
-        },
-        "to": {
-          "zh": "去、往（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指西天）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "west": {
-          "zh": "西方、西天（西边方向）",
-          "pos": "n.",
-          "ipa": "/west/"
-        }
-      },
-      "explanation": "**重点单词**：will = 将会；going = 去；west = 西方；not = 不。\n**短语**：will not = 不会；go to the west = 去西天。\n**语法**：will not be going 表示“将不会去”。And 表示“还有”。\n**文化背景**：妖怪不许他们去西天，因为他要自己去取经。这是他和取经队伍最大的冲突。\n**整句意思**：“还有，你们去不了西天。",
-      "shot": "shots/ep082/016.jpg"
-    },
-    {
-      "en": "I am a true Buddhist, and I will be the one to get the True Scriptures!\"",
-      "zh": "我是真正的佛教徒。我会拿到真经的！\"",
-      "words": {
-        "i": {
-          "zh": "我（妖怪自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "am": {
-          "zh": "是、为（be 动词现在式）",
-          "pos": "v.",
-          "ipa": "/æm/"
-        },
-        "a": {
-          "zh": "一名（不定冠词，指信徒）",
-          "pos": "art."
-        },
-        "true": {
-          "zh": "真正的、虔诚的（真信佛）",
-          "pos": "adj.",
-          "ipa": "/truː/"
-        },
-        "buddhist": {
-          "zh": "佛教徒、信佛之人",
-          "pos": "n.",
-          "ipa": "/ˈbʊdɪst/"
-        },
-        "and": {
-          "zh": "而且、并且（接着宣称）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "will": {
-          "zh": "将要、会（表将来）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "be": {
-          "zh": "成为、做（be 动词原形）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "the": {
-          "zh": "那个（定冠词，指取经人）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "one": {
-          "zh": "那个人、这一个（one 指代人）",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "get": {
-          "zh": "取得、奉取（拿到真经）",
-          "pos": "v.",
-          "ipa": "/ɡet/"
-        },
-        "scriptures": {
-          "zh": "经书、真经（scripture 复数）",
-          "pos": "n.",
-          "ipa": "/ˈskrɪptʃərz/"
-        }
-      },
-      "explanation": "**重点单词**：true = 真正的；Buddhist = 佛教徒；True Scriptures = 真经；one = 那个人；get = 拿到。\n**短语**：a true Buddhist = 一个真正的佛教徒；the one to get the True Scriptures = 取真经的那个人。\n**语法**：and 连接两句话。I will be the one 表示“我将是那个人”。\n**文化背景**：妖怪自认为是真佛教徒，要去西天取经。可他是妖怪，佛祖怎么可能把真经传给他呢？\n**整句意思**：我是真正的佛教徒。我才是取真经的那个人！”",
-      "shot": "shots/ep082/017.jpg"
-    },
-    {
-      "en": "Wukong, Bajie, and Wujing pulled out their weapons.",
-      "zh": "悟空、八戒，还有悟净，都拿出了兵器。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，持棒之人）",
-          "pos": "n."
-        },
-        "bajie": {
-          "zh": "八戒（猪悟能，唐僧二徒弟）",
-          "pos": "n."
-        },
-        "and": {
-          "zh": "以及、连同（悟净一起）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "wujing": {
-          "zh": "悟净（沙和尚，唐僧三徒弟）",
-          "pos": "n."
-        },
-        "pulled": {
-          "zh": "抽出、亮出（pull 过去式）",
-          "pos": "v.",
-          "ipa": "/pʊld/"
-        },
-        "out": {
-          "zh": "出来、取出（pull out 拿出）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "their": {
-          "zh": "他们的（三人各自的）",
-          "pos": "pron.",
-          "ipa": "/ðer/"
-        },
-        "weapons": {
-          "zh": "兵器、武器（打斗器械）",
-          "pos": "n.",
-          "ipa": "/ˈwepənz/"
-        }
-      },
-      "explanation": "**重点单词**：pulled out = 拿出；weapons = 兵器；Wukong = 悟空；Bajie = 八戒；Wujing = 悟净。\n**短语**：pull out = 拿出；their weapons = 他们的兵器。\n**语法**：pulled 是 pull 的“已经做过”的样子。三个人名用 and 连起来。\n**文化背景**：悟空拿金箍棒，八戒拿钉耙，悟净拿宝杖。三兄弟准备迎战。\n**整句意思**：悟空、八戒和悟净都拿出了兵器。",
-      "shot": "shots/ep082/018.jpg"
-    },
-    {
-      "en": "The Gold Dragon bared its claws.",
-      "zh": "亢金龙露出了爪子。",
-      "words": {
-        "the": {
-          "zh": "那条（定冠词，指金龙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "gold": {
-          "zh": "金色的、黄金的（龙的称谓）",
-          "pos": "adj.",
-          "ipa": "/ɡoʊld/"
-        },
-        "dragon": {
-          "zh": "龙（亢金龙，助阵之人）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        },
-        "bared": {
-          "zh": "亮出、张开（bare 过去式）",
-          "pos": "v.",
-          "ipa": "/berd/"
-        },
-        "its": {
-          "zh": "它的（金龙自身的）",
-          "pos": "pron.",
-          "ipa": "/ɪts/"
-        },
-        "claws": {
-          "zh": "爪子、利爪（claw 复数）",
-          "pos": "n.",
-          "ipa": "/klɔːz/"
-        }
-      },
-      "explanation": "**重点单词**：Gold Dragon = 亢金龙；bared = 露出；claws = 爪子；its = 它的。\n**短语**：bare one's claws = 亮出爪子。\n**语法**：bared 是 bare 的“已经做过”的样子。its 说明“它的爪子”。\n**文化背景**：亢金龙是条龙，他的武器就是龙爪。他也做好了战斗准备。\n**整句意思**：亢金龙亮出了爪子。",
-      "shot": "shots/ep082/019.jpg"
-    },
-    {
-      "en": "Yellow Brows scoffed. \"Do you really think you can fight me?\"",
-      "zh": "黄眉大王嘲笑说：\"你们真的以为能打得过我？\"",
-      "words": {
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "scoffed": {
-          "zh": "嗤笑、讥讽（scoff 过去式）",
-          "pos": "v.",
-          "ipa": "/skɑːft/"
-        },
-        "do": {
-          "zh": "究竟（助动词，构成疑问）",
-          "pos": "v.",
-          "ipa": "/duː/"
-        },
-        "you": {
-          "zh": "你们（这里指师徒）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "really": {
-          "zh": "当真、真的（表反问语气）",
-          "pos": "adv.",
-          "ipa": "/ˈriːəli/"
-        },
-        "think": {
-          "zh": "以为、觉得（think 想法）",
-          "pos": "v.",
-          "ipa": "/θɪŋk/"
-        },
-        "can": {
-          "zh": "能够、可以（打得过）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "fight": {
-          "zh": "打斗、较量（交手对战）",
-          "pos": "v.",
-          "ipa": "/faɪt/"
-        },
-        "me": {
-          "zh": "我（宾格，妖怪自称）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        }
-      },
-      "explanation": "**重点单词**：scoffed = 嘲笑；really = 真的；think = 认为；fight = 打；Yellow Brows = 黄眉大王。\n**短语**：scoff = 嘲笑、不屑；Do you really think...? = 你们真以为……？\n**语法**：Do you really think 开头是问句。can fight me 表示“能打赢我”。\n**文化背景**：妖怪嘲笑他们，根本不把这几个对手放在眼里。他有法宝，当然有底气。\n**整句意思**：黄眉大王嘲笑说：“你们真以为能打得过我？”",
-      "shot": "shots/ep082/020.jpg"
-    },
-    {
-      "en": "He reached into his robe and pulled out the cloth.",
-      "zh": "他从袍子里拿出了那块布。",
-      "words": {
-        "he": {
-          "zh": "他（这里指妖怪）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "reached": {
-          "zh": "探手、伸手（reach 过去式）",
-          "pos": "v.",
-          "ipa": "/riːtʃt/"
-        },
-        "into": {
-          "zh": "伸进、探入（袍中）",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "his": {
-          "zh": "他的（妖怪自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "robe": {
-          "zh": "袍子、长袍（身上的衣袍）",
-          "pos": "n.",
-          "ipa": "/roʊb/"
-        },
-        "and": {
-          "zh": "然后、接着（取出动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "pulled": {
-          "zh": "掏出、抽出（pull 过去式）",
-          "pos": "v.",
-          "ipa": "/pʊld/"
-        },
-        "out": {
-          "zh": "出来、拿出（pull out 取出）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "the": {
-          "zh": "那块（定冠词，指布）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "cloth": {
-          "zh": "布片、妖布（施法之物）",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        }
-      },
-      "explanation": "**重点单词**：reached into = 伸手进；robe = 袍子；pulled out = 拿出；cloth = 布。\n**短语**：reach into one's robe = 伸手进袍子里；pull out = 拿出。\n**语法**：and 连接“伸手”和“拿出”两个动作。reached 和 pulled 都是“已经做过”的样子。\n**文化背景**：妖怪又拿出了那块布。这布是他的法宝，叫人种袋，什么都能装进去。\n**整句意思**：他伸手进袍子，拿出了那块布。",
-      "shot": "shots/ep082/021.jpg"
-    },
-    {
-      "en": "Bajie lowered his rake and laughed.",
-      "zh": "八戒放下钉耙笑了。",
-      "words": {
-        "bajie": {
-          "zh": "八戒（猪悟能，唐僧二徒弟）",
-          "pos": "n."
-        },
-        "lowered": {
-          "zh": "放下、垂下（lower 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈloʊərd/"
-        },
-        "his": {
-          "zh": "他的（八戒自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "rake": {
-          "zh": "钉耙、九齿耙（八戒兵器）",
-          "pos": "n.",
-          "ipa": "/reɪk/"
-        },
-        "and": {
-          "zh": "然后、接着（发笑动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "laughed": {
-          "zh": "大笑、嗤笑（laugh 过去式）",
-          "pos": "v.",
-          "ipa": "/læft/"
-        }
-      },
-      "explanation": "**重点单词**：lowered = 放下；rake = 钉耙；laughed = 大笑；Bajie = 八戒。\n**短语**：lower one's rake = 放下钉耙；laugh = 大笑。\n**语法**：and 连接“放下钉耙”和“大笑”两个动作。lowered 和 laughed 都是“已经做过”的样子。\n**文化背景**：八戒见妖怪只拿出一块布，放下钉耙哈哈大笑。他哪里知道这布的厉害！\n**整句意思**：八戒放下钉耙，大笑起来。",
-      "shot": "shots/ep082/022.jpg"
-    },
-    {
-      "en": "\"We have powerful weapons. And all you have is a piece of cloth!\"",
-      "zh": "\"我们有很厉害的兵器，而你只有一块布！\"",
-      "words": {
-        "we": {
-          "zh": "我们（师徒一方）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "have": {
-          "zh": "持有、握着（兵器在手）",
-          "pos": "v.",
-          "ipa": "/hæv/"
-        },
-        "powerful": {
-          "zh": "厉害的、强劲的（兵器高强）",
-          "pos": "adj.",
-          "ipa": "/ˈpaʊərfl/"
-        },
-        "weapons": {
-          "zh": "兵器、兵刃（手中器械）",
-          "pos": "n.",
-          "ipa": "/ˈwepənz/"
-        },
-        "and": {
-          "zh": "而、可是（对比转折）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "all": {
-          "zh": "全部、所有（all you have 你所有的）",
-          "pos": "pron.",
-          "ipa": "/ɔːl/"
-        },
-        "you": {
-          "zh": "你（这里指妖怪）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "is": {
-          "zh": "只是、算（be 动词现在式）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "a": {
-          "zh": "一块（不定冠词，指布）",
-          "pos": "art."
-        },
-        "piece": {
-          "zh": "片、块（a piece of 量词）",
-          "pos": "n.",
-          "ipa": "/piːs/"
-        },
-        "of": {
-          "zh": "张、片（piece of 结构）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "cloth": {
-          "zh": "布料、布片（妖法之物）",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        }
-      },
-      "explanation": "**重点单词**：powerful = 厉害的；weapons = 兵器；piece = 一块；cloth = 布；all = 全部。\n**短语**：a piece of cloth = 一块布；all you have = 你所有的。\n**语法**：all you have is... 表示“你所有的只是……”。a piece of 表示“一块”。\n**文化背景**：八戒嘲笑妖怪只有一块布，可他忘了悟空和亢金龙就是被这块布抓走的。\n**整句意思**：“我们有厉害的兵器，而你只有一块布！”",
-      "shot": "shots/ep082/023.jpg"
-    },
-    {
-      "en": "\"That's not an ordinary cloth,\" warned the dragon.",
-      "zh": "\"那不是普通的布。\"亢金龙提醒道。",
-      "words": {
-        "that's": {
-          "zh": "那是（that is 的缩写形式）",
-          "pos": "v."
-        },
-        "not": {
-          "zh": "并非、不是（否定普通）",
-          "pos": "adv.",
-          "ipa": "/nɑːt/"
-        },
-        "an": {
-          "zh": "一块（不定冠词，元音前用）",
-          "pos": "art.",
-          "ipa": "/ən/"
-        },
-        "ordinary": {
-          "zh": "普通的、平常的（寻常之物）",
-          "pos": "adj.",
-          "ipa": "/ˈɔːrdneri/"
-        },
-        "cloth": {
-          "zh": "布料、妖布（所指之物）",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "warned": {
-          "zh": "提醒、告诫（warn 过去式）",
-          "pos": "v.",
-          "ipa": "/wɔːrnd/"
-        },
-        "the": {
-          "zh": "那条（定冠词，指金龙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "dragon": {
-          "zh": "龙（亢金龙，提醒之人）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        }
-      },
-      "explanation": "**重点单词**：ordinary = 普通的；cloth = 布；warned = 提醒；dragon = 龙；That's = That is 的简写。\n**短语**：an ordinary cloth = 一块普通的布；warn = 提醒、警告。\n**语法**：not an ordinary cloth 表示“不是普通的布”。warned 比 said 多一层“提醒注意”的意思。\n**文化背景**：亢金龙被那块布包过，知道它的厉害，赶紧提醒八戒别大意。\n**整句意思**：“那不是普通的布，”龙提醒道。",
-      "shot": "shots/ep082/024.jpg"
-    },
-    {
-      "en": "Yellow Brows threw the cloth toward the group.",
-      "zh": "黄眉大王把布扔向他们。",
-      "words": {
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "threw": {
-          "zh": "掷出、扔出（throw 过去式）",
-          "pos": "v.",
-          "ipa": "/θruː/"
-        },
-        "the": {
-          "zh": "那块（定冠词，指妖布）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "cloth": {
-          "zh": "布片、施法之布",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "toward": {
-          "zh": "朝向、对着（抛向众人）",
-          "pos": "prep.",
-          "ipa": "/tɔːrd/"
-        },
-        "group": {
-          "zh": "一行人、师徒一伙（全体）",
-          "pos": "n.",
-          "ipa": "/ɡruːp/"
-        }
-      },
-      "explanation": "**重点单词**：threw = 扔；cloth = 布；toward = 朝向；group = 一群人；Yellow Brows = 黄眉大王。\n**短语**：throw sth. toward = 把某物朝……扔过去。\n**语法**：threw 是 throw 的“已经做过”的样子。toward 说明扔的方向。\n**文化背景**：妖怪把布朝他们扔过来。这块布一出手，就要把人装进去了。\n**整句意思**：黄眉大王把布朝他们扔了过来。",
-      "shot": "shots/ep082/025.jpg"
-    },
-    {
-      "en": "\"Look out!\" cried Wukong.",
-      "zh": "\"小心！\"悟空大喊。",
-      "words": {
-        "look": {
-          "zh": "留神、当心（look out 当心）",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "out": {
-          "zh": "留神、提防（look out 短语）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "cried": {
-          "zh": "喊道、急叫（cry 过去式）",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，示警之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：look out = 小心；cried = 大喊；Wukong = 悟空。\n**短语**：Look out! = 小心！当心！\n**语法**：Look out 是提醒别人“当心”的喊声。cried 说明悟空叫得很急。\n**文化背景**：悟空知道这块布的厉害，大喊提醒大家躲开。\n**整句意思**：“小心！”悟空大喊。",
-      "shot": "shots/ep082/026.jpg"
-    },
-    {
-      "en": "The monkey leaped up to the sky just before the cloth wrapped around his companions.",
-      "zh": "悟空在那块布要包住其他人时，飞到了空中。",
-      "words": {
-        "the": {
-          "zh": "这（定冠词，指猴王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指孙悟空本人）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "leaped": {
-          "zh": "跃起、纵身（leap 过去式）",
-          "pos": "v.",
-          "ipa": "/liːpt/"
-        },
-        "up": {
-          "zh": "向上、朝上（跃起升空）",
-          "pos": "adv.",
-          "ipa": "/ʌp/"
-        },
-        "to": {
-          "zh": "到、往（升到空中）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "sky": {
-          "zh": "天空、云天（半空之中）",
-          "pos": "n.",
-          "ipa": "/skaɪ/"
-        },
-        "just": {
-          "zh": "正、刚好（就在那一刻）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "before": {
-          "zh": "在……之前（布裹住之前）",
-          "pos": "prep.",
-          "ipa": "/bɪˈfɔːr/"
-        },
-        "cloth": {
-          "zh": "那块妖布（袭来之物）",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "wrapped": {
-          "zh": "裹住、缠住（wrap 过去式）",
-          "pos": "v.",
-          "ipa": "/ræpt/"
-        },
-        "around": {
-          "zh": "围绕、兜住（缠住周身）",
-          "pos": "prep.",
-          "ipa": "/əˈraʊnd/"
-        },
-        "his": {
-          "zh": "他的（悟空同伴们的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "companions": {
-          "zh": "同伴们、师兄弟（随行之人）",
-          "pos": "n.",
-          "ipa": "/kəmˈpænjənz/"
-        }
-      },
-      "explanation": "**重点单词**：leaped = 跳；sky = 天空；just = 刚好；before = 在……之前；wrapped = 包住；companions = 伙伴。\n**短语**：leap up to the sky = 跳上天空；just before = 就在……之前；wrap around = 包住……。\n**语法**：just before the cloth wrapped around... 说明时间——“就在布包住之前”。leaped 是 leap 的“已经做过”的样子。\n**文化背景**：悟空反应最快，在布包住大家之前跳上了天。可其他人就没这么快了。\n**整句意思**：就在那块布要包住他伙伴之前，悟空跳上了天空。",
-      "shot": "shots/ep082/027.jpg"
-    },
-    {
-      "en": "Quickly the demon grabbed the cloth, with the group in it.",
-      "zh": "妖怪马上捡起了布，师徒几人都在里面。",
-      "words": {
-        "quickly": {
-          "zh": "迅速地、赶忙（立刻动手）",
-          "pos": "adv.",
-          "ipa": "/ˈkwɪkli/"
-        },
-        "the": {
-          "zh": "那（定冠词，指妖怪）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "demon": {
-          "zh": "妖怪、妖魔（收布之人）",
-          "pos": "n.",
-          "ipa": "/ˈdiːmən/"
-        },
-        "grabbed": {
-          "zh": "抓起、攥住（grab 过去式）",
-          "pos": "v.",
-          "ipa": "/ɡræbd/"
-        },
-        "cloth": {
-          "zh": "妖布、裹人之布",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "with": {
-          "zh": "连同、带着（布裹着众人）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "group": {
-          "zh": "一行人、被裹的众人",
-          "pos": "n.",
-          "ipa": "/ɡruːp/"
-        },
-        "in": {
-          "zh": "在……里面（布中）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "it": {
-          "zh": "它（指代那块布）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        }
-      },
-      "explanation": "**重点单词**：quickly = 迅速地；grabbed = 抓住；cloth = 布；group = 一群人；in = 在里面。\n**短语**：grab the cloth = 抓起布；with the group in it = 里面装着那群人。\n**语法**：with the group in it 说明布里的情况——“人都装在里面”。grabbed 是 grab 的“已经做过”的样子。\n**文化背景**：布把大家都装进去了，还缩得很小。妖怪一把抓起来，轻松得很。\n**整句意思**：妖怪迅速抓起那块布，里面装着那群人。",
-      "shot": "shots/ep082/028.jpg"
-    },
-    {
-      "en": "He ran back into his monastery and slammed the door shut.",
-      "zh": "他跑回寺院，摔上了门。",
-      "words": {
-        "he": {
-          "zh": "他（这里指妖怪）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "ran": {
-          "zh": "跑回、奔回（run 过去式）",
-          "pos": "v.",
-          "ipa": "/ræn/"
-        },
-        "back": {
-          "zh": "回身、返回（跑回寺中）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "into": {
-          "zh": "进入、冲进（寺内）",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "his": {
-          "zh": "他的（妖怪自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "monastery": {
-          "zh": "寺院、他的庙门",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        },
-        "and": {
-          "zh": "然后、接着（关门动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "slammed": {
-          "zh": "摔上、猛地关（slam 过去式）",
-          "pos": "v.",
-          "ipa": "/slæmd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指寺门）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "door": {
-          "zh": "门扇、大门（摔上的门）",
-          "pos": "n.",
-          "ipa": "/dɔːr/"
-        },
-        "shut": {
-          "zh": "紧闭、关上（shut 补语）",
-          "pos": "adj.",
-          "ipa": "/ʃʌt/"
-        }
-      },
-      "explanation": "**重点单词**：ran back = 跑回；monastery = 寺院；slammed = 砰地关上；door = 门；shut = 关紧。\n**短语**：run back into = 跑回……里；slam the door shut = 砰地把门关紧。\n**语法**：and 连接“跑回”和“关门”两个动作。ran 和 slammed 都是“已经做过”的样子。\n**文化背景**：妖怪抓了人，跑回寺院，把门一关。上次独角兕大王也是这么关门的，妖怪们都爱这一招。\n**整句意思**：他跑回寺院，砰地把门关上了。",
-      "shot": "shots/ep082/029.jpg"
-    },
-    {
-      "en": "Wukong sat down on a cloud to think. How could he rescue his companions?",
-      "zh": "悟空坐在云上思考。他怎么才能救出其他人呢？",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，思考之人）",
-          "pos": "n."
-        },
-        "sat": {
-          "zh": "坐下、落座（sit 过去式）",
-          "pos": "v.",
-          "ipa": "/sæt/"
-        },
-        "down": {
-          "zh": "下来、坐下（sit down 坐下）",
-          "pos": "adv.",
-          "ipa": "/daʊn/"
-        },
-        "on": {
-          "zh": "在……之上（坐在云上）",
-          "pos": "prep.",
-          "ipa": "/ɑːn/"
-        },
-        "a": {
-          "zh": "一朵（不定冠词，指云）",
-          "pos": "art."
-        },
-        "cloud": {
-          "zh": "云朵、云头（脚下的云）",
-          "pos": "n.",
-          "ipa": "/klaʊd/"
-        },
-        "to": {
-          "zh": "来、去（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "think": {
-          "zh": "思索、思量（琢磨对策）",
-          "pos": "v.",
-          "ipa": "/θɪŋk/"
-        },
-        "how": {
-          "zh": "怎样、如何（how 引导问句）",
-          "pos": "adv.",
-          "ipa": "/haʊ/"
-        },
-        "could": {
-          "zh": "能够、得以（can 过去式）",
-          "pos": "v.",
-          "ipa": "/kʊd/"
-        },
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "rescue": {
-          "zh": "救出、搭救（救出同伴）",
-          "pos": "v.",
-          "ipa": "/ˈreskjuː/"
-        },
-        "his": {
-          "zh": "他的（悟空的同伴们）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "companions": {
-          "zh": "同伴们、师兄弟（随行之人）",
-          "pos": "n.",
-          "ipa": "/kəmˈpænjənz/"
-        }
-      },
-      "explanation": "**重点单词**：sat down = 坐下；cloud = 云；think = 思考；rescue = 营救；companions = 伙伴。\n**短语**：sit on a cloud = 坐在云上；to think 表示目的——“为了思考”；How could he...? = 他怎么能……？\n**语法**：to think 说明坐下来的目的。How could he rescue 是一个问句，“他怎么能救出”。\n**文化背景**：悟空一个人逃了出来，坐在云上发愁。师父、师弟、亢金龙都被抓了，怎么办？\n**整句意思**：悟空坐在云上思考。他怎么才能救出伙伴们呢？",
-      "shot": "shots/ep082/030.jpg"
-    },
-    {
-      "en": "\"I can't ask the Jade Emperor for help,\" thought Wukong.",
-      "zh": "\"不能求玉帝帮忙。",
-      "words": {
-        "i": {
-          "zh": "我（悟空自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "can't": {
-          "zh": "不能、不便（cannot 的缩写）",
-          "pos": "v.",
-          "ipa": "/kænt/"
-        },
-        "ask": {
-          "zh": "求助、请求（ask for 求助）",
-          "pos": "v.",
-          "ipa": "/æsk/"
-        },
-        "the": {
-          "zh": "那位（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（jade emperor 玉帝名号用字）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "皇帝、天帝（天庭之主）",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "for": {
-          "zh": "求、为（ask for 求取）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "help": {
-          "zh": "帮助、援手（搭救之力）",
-          "pos": "n.",
-          "ipa": "/help/"
-        },
-        "thought": {
-          "zh": "心想、暗自琢磨（think 过去式）",
-          "pos": "v.",
-          "ipa": "/θɔːt/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，心想之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：ask = 请求；Jade Emperor = 玉帝；help = 帮助；can't = 不能；thought = 想。\n**短语**：ask sb. for help = 向某人求助；can't = cannot。\n**语法**：can't 表示“不能”。thought Wukong 说明这是悟空心里想的。\n**文化背景**：悟空想找玉帝帮忙，可又觉得不好意思——玉帝已经派过亢金龙了，也被抓了。\n**整句意思**：“我不能去求玉帝帮忙，”悟空想，",
-      "shot": "shots/ep082/031.jpg"
-    },
-    {
-      "en": "\"He already sent the Gold Dragon, who was just captured again.",
-      "zh": "他已经派了亢金龙，可亢金龙刚才又被抓住了。",
-      "words": {
-        "he": {
-          "zh": "他（这里指玉帝）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "already": {
-          "zh": "已经、早已（先前就）",
-          "pos": "adv.",
-          "ipa": "/ɔːlˈredi/"
-        },
-        "sent": {
-          "zh": "派出、差遣（send 过去式）",
-          "pos": "v.",
-          "ipa": "/sent/"
-        },
-        "the": {
-          "zh": "那条（定冠词，指金龙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "gold": {
-          "zh": "金色的（金龙称谓用字）",
-          "pos": "adj.",
-          "ipa": "/ɡoʊld/"
-        },
-        "dragon": {
-          "zh": "龙（亢金龙，先前帮手）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        },
-        "who": {
-          "zh": "谁、那个人（引导从句指金龙）",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "was": {
-          "zh": "被、遭（be 过去式被动）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "just": {
-          "zh": "刚刚、方才（就在刚才）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "captured": {
-          "zh": "擒住、逮住（capture 过去分词）",
-          "pos": "v.",
-          "ipa": "/ˈkæptʃərd/"
-        },
-        "again": {
-          "zh": "又一次、再度（再次被擒）",
-          "pos": "adv.",
-          "ipa": "/əˈɡen/"
-        }
-      },
-      "explanation": "**重点单词**：already = 已经；sent = 派；Gold Dragon = 亢金龙；captured = 抓住；again = 再次。\n**短语**：who was just captured again = 刚刚又被抓住了的；send = 派。\n**语法**：who was just captured again 是在说明亢金龙——“刚又被抓的”。was captured 表示“被抓了”。\n**文化背景**：玉帝派来的亢金龙也被抓了，再去找玉帝，他还能派谁呢？悟空觉得很为难。\n**整句意思**：他已经派了亢金龙，可亢金龙刚又被抓了。",
-      "shot": "shots/ep082/032.jpg"
-    },
-    {
-      "en": "Maybe I can ask Guanyin for help.\"",
-      "zh": "可以求观音菩萨帮忙。\"",
-      "words": {
-        "maybe": {
-          "zh": "或许、不妨（表设想打算）",
-          "pos": "adv.",
-          "ipa": "/ˈmeɪbi/"
-        },
-        "i": {
-          "zh": "我（悟空自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "can": {
-          "zh": "可以、能够（可以去求）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "ask": {
-          "zh": "请求、求助（ask for 求告）",
-          "pos": "v.",
-          "ipa": "/æsk/"
-        },
-        "guanyin": {
-          "zh": "观音菩萨（南海救苦尊者）",
-          "pos": "n."
-        },
-        "for": {
-          "zh": "求、为（ask for 求取）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "help": {
-          "zh": "援手、帮助（解围之力）",
-          "pos": "n.",
-          "ipa": "/help/"
-        }
-      },
-      "explanation": "**重点单词**：maybe = 也许；Guanyin = 观音；help = 帮助；ask = 请求。\n**短语**：ask Guanyin for help = 向观音求助；Maybe = 也许。\n**语法**：can 表示“能够”。maybe 表示“也许”，是悟空在想办法。\n**文化背景**：悟空想到观音菩萨。菩萨法力高强，多次帮过他，也许这次也能帮忙。\n**整句意思**：也许我可以求观音菩萨帮忙。”",
-      "shot": "shots/ep082/033.jpg"
-    },
-    {
-      "en": "As Wukong was wondering what to do, two spirits approached him.",
-      "zh": "悟空正在想该怎么办，有两个神仙来了。",
-      "words": {
-        "as": {
-          "zh": "正当、趁（as 引导时间）",
-          "pos": "conj.",
-          "ipa": "/æz/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，发愁之人）",
-          "pos": "n."
-        },
-        "was": {
-          "zh": "正、在（be 过去进行式）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "wondering": {
-          "zh": "发愁、盘算（wonder 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈwʌndərɪŋ/"
-        },
-        "what": {
-          "zh": "什么、何事（what to do 做什么）",
-          "pos": "pron.",
-          "ipa": "/wʌt/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "do": {
-          "zh": "办、做（该怎么办）",
-          "pos": "v.",
-          "ipa": "/duː/"
-        },
-        "two": {
-          "zh": "两位、两个（数字二）",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "spirits": {
-          "zh": "神仙、灵仙（spirit 复数）",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪts/"
-        },
-        "approached": {
-          "zh": "走近、来到（approach 过去式）",
-          "pos": "v.",
-          "ipa": "/əˈproʊtʃt/"
-        },
-        "him": {
-          "zh": "他（宾格，指悟空）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        }
-      },
-      "explanation": "**重点单词**：wondering = 想知道；spirits = 神仙；approached = 靠近；two = 两个；as = 当……的时候。\n**短语**：wonder what to do = 不知道该怎么办；approach = 走近。\n**语法**：was wondering 表示“那时正在想”。what to do 说明想的内容——“做什么”。\n**文化背景**：悟空正在发愁，两个神仙主动来找他。看来取经的事，很多神仙都在关心。\n**整句意思**：悟空正在想该怎么办，两个神仙朝他走了过来。",
-      "shot": "shots/ep082/034.jpg"
-    },
-    {
-      "en": "One was a turtle, and the other was a serpent.",
-      "zh": "一个是乌龟，一个是大蛇。",
-      "words": {
-        "one": {
-          "zh": "一位、其中一个（one 指前者）",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "was": {
-          "zh": "是、为（be 过去式）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "a": {
-          "zh": "一只（不定冠词，指龟）",
-          "pos": "art."
-        },
-        "turtle": {
-          "zh": "乌龟、老龟（现身仙将）",
-          "pos": "n.",
-          "ipa": "/ˈtɜːrtl/"
-        },
-        "and": {
-          "zh": "而、另外（并列两者）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "the": {
-          "zh": "另一个（the other 另一位）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、其余的（the other 另一位）",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "serpent": {
-          "zh": "大蛇、长虫（现身仙将）",
-          "pos": "n.",
-          "ipa": "/ˈsɜːrpənt/"
-        }
-      },
-      "explanation": "**重点单词**：turtle = 乌龟；serpent = 大蛇；other = 另一个；one = 一个。\n**短语**：one...the other... = 一个……另一个……。\n**语法**：One was... and the other was... 表示“一个是……，另一个是……”。\n**文化背景**：一个乌龟精，一个蛇精？在《西游记》里，动物修炼成精后可以成仙，这两位就是乌龟和蛇修炼成的神仙。\n**整句意思**：一个是乌龟，另一个是大蛇。",
-      "shot": "shots/ep082/035.jpg"
-    },
-    {
-      "en": "The two spirits each carried a sword and a shield.",
-      "zh": "两个神仙各拿着剑和盾。",
-      "words": {
-        "the": {
-          "zh": "这两位（定冠词，指神仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两位、两个（数字二）",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "spirits": {
-          "zh": "神仙、灵仙（spirit 复数）",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪts/"
-        },
-        "each": {
-          "zh": "各自、每人（两仙分别）",
-          "pos": "pron.",
-          "ipa": "/iːtʃ/"
-        },
-        "carried": {
-          "zh": "拿着、携带着（carry 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈkærid/"
-        },
-        "a": {
-          "zh": "一把（不定冠词，指剑）",
-          "pos": "art."
-        },
-        "sword": {
-          "zh": "宝剑、利剑（随身兵器）",
-          "pos": "n.",
-          "ipa": "/sɔːrd/"
-        },
-        "and": {
-          "zh": "以及、和（连同盾牌）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "shield": {
-          "zh": "盾牌、挡牌（护身兵器）",
-          "pos": "n.",
-          "ipa": "/ʃiːld/"
-        }
-      },
-      "explanation": "**重点单词**：each = 各自；carried = 拿着；sword = 剑；shield = 盾。\n**短语**：each carried = 各自拿着；a sword and a shield = 一把剑和一面盾。\n**语法**：each 说明“每一个都”。carried 是 carry 的“已经做过”的样子。\n**文化背景**：两位神仙拿着剑和盾，全副武装，看来是专门来帮忙打仗的。\n**整句意思**：两个神仙各自拿着一把剑和一面盾。",
-      "shot": "shots/ep082/036.jpg"
-    },
-    {
-      "en": "\"We're from Wudang Mountain,\" said the turtle. \"We've come to help you.\"",
-      "zh": "\"我们来自武当山。\"乌龟说，\"是来帮你的。\"",
-      "words": {
-        "we're": {
-          "zh": "我们是（we are 的缩写形式）",
-          "pos": "v."
-        },
-        "from": {
-          "zh": "来自、出身于（出自某处）",
-          "pos": "prep.",
-          "ipa": "/frʌm/"
-        },
-        "wudang": {
-          "zh": "武当（武当山名号用字）",
-          "pos": "n."
-        },
-        "mountain": {
-          "zh": "山（武当山）",
-          "pos": "n.",
-          "ipa": "/ˈmaʊntən/"
-        },
-        "said": {
-          "zh": "说道（say 过去式，乌龟说）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那（定冠词，指乌龟）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "turtle": {
-          "zh": "乌龟（老龟仙将）",
-          "pos": "n.",
-          "ipa": "/ˈtɜːrtl/"
-        },
-        "we've": {
-          "zh": "我们已经（we have 的缩写）",
-          "pos": "v."
-        },
-        "come": {
-          "zh": "前来、来到（come 到此）",
-          "pos": "v.",
-          "ipa": "/kʌm/"
-        },
-        "to": {
-          "zh": "来、去（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "help": {
-          "zh": "帮助、搭救（出手相助）",
-          "pos": "v.",
-          "ipa": "/help/"
-        },
-        "you": {
-          "zh": "你（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：Wudang Mountain = 武当山；turtle = 乌龟；We're = We are 的简写；come = 来；help = 帮助；We've = We have 的简写。\n**短语**：be from = 来自……；come to help = 来帮忙。\n**语法**：are from 说明“来自哪里”。have come to help 表示“已经来帮忙了”。\n**文化背景**：武当山是中国有名的道教名山。这两位神仙是武当山上的，听说唐僧有难，赶来帮忙。\n**整句意思**：“我们来自武当山，”乌龟说，“是来帮你的。”",
-      "shot": "shots/ep082/037.jpg"
-    },
-    {
-      "en": "The serpent nodded.",
-      "zh": "大蛇点了点头。",
-      "words": {
-        "the": {
-          "zh": "那条（定冠词，指大蛇）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "serpent": {
-          "zh": "大蛇、长虫（蛇仙本人）",
-          "pos": "n.",
-          "ipa": "/ˈsɜːrpənt/"
-        },
-        "nodded": {
-          "zh": "点头、颔首（nod 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈnɑːdɪd/"
-        }
-      },
-      "explanation": "**重点单词**：serpent = 大蛇；nodded = 点头。\n**短语**：nod = 点头。\n**语法**：这句话讲过去的事，nod 变成 nodded。很短。\n**文化背景**：大蛇点点头，表示同意乌龟的话。两位神仙很齐心，一起从武当山赶来帮忙，说话也是一个口气。\n**整句意思**：大蛇点了点头。",
-      "shot": "shots/ep082/038.jpg"
-    },
-    {
-      "en": "\"We heard the Tang Monk was captured by a demon called Yellow Brows.\"",
-      "zh": "\"听说唐僧被叫黄眉大王的妖怪抓住了。\"",
-      "words": {
-        "we": {
-          "zh": "我们（两位仙将自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "heard": {
-          "zh": "听说、闻知（hear 过去式）",
-          "pos": "v.",
-          "ipa": "/hɜːrd/"
-        },
-        "the": {
-          "zh": "这（定冠词，特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的姓氏，指唐朝）",
-          "pos": "n."
-        },
-        "monk": {
-          "zh": "和尚（此特指唐僧师父）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "was": {
-          "zh": "被、遭（be 过去式被动）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "captured": {
-          "zh": "抓住、擒获（capture 过去分词）",
-          "pos": "v.",
-          "ipa": "/ˈkæptʃərd/"
-        },
-        "by": {
-          "zh": "被、让（by 引出施动者）",
-          "pos": "prep.",
-          "ipa": "/baɪ/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指妖怪）",
-          "pos": "art."
-        },
-        "demon": {
-          "zh": "妖怪、妖魔（作乱怪物）",
-          "pos": "n.",
-          "ipa": "/ˈdiːmən/"
-        },
-        "called": {
-          "zh": "名叫、称作（call 过去分词）",
-          "pos": "v.",
-          "ipa": "/kɔːld/"
-        },
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        }
-      },
-      "explanation": "**重点单词**：heard = 听说；captured = 抓住；demon = 妖怪；called = 叫做；Yellow Brows = 黄眉大王。\n**短语**：be captured by = 被……抓住；a demon called... = 一个叫……的妖怪。\n**语法**：was captured 表示唐僧“被抓了”。by 说明是谁抓的。called 说明妖怪的名字。\n**文化背景**：两位神仙听说了唐僧被抓的消息，专程赶来。唐僧取经的事，天上地下都在关注。\n**整句意思**：“我们听说唐僧被一个叫黄眉大王的妖怪抓住了。”",
-      "shot": "shots/ep082/039.jpg"
-    },
-    {
-      "en": "\"Thank you for coming,\" said Wukong.",
-      "zh": "\"谢谢你们来。\"悟空说。",
-      "words": {
-        "thank": {
-          "zh": "感谢、多谢（开口道谢）",
-          "pos": "v.",
-          "ipa": "/θæŋk/"
-        },
-        "you": {
-          "zh": "你们（指两位仙将）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "for": {
-          "zh": "为、因（为到来道谢）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "coming": {
-          "zh": "前来、赶来（come 动名词）",
-          "pos": "v.",
-          "ipa": "/ˈkʌmɪŋ/"
-        },
-        "said": {
-          "zh": "说道（say 过去式，悟空说）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，道谢之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：thank = 感谢；coming = 来；said = 说；Wukong = 悟空。\n**短语**：Thank you for coming. = 谢谢你们来；thank sb. for doing = 为某事感谢某人。\n**语法**：for 后面接“感谢的原因”——来了。coming 是“来”这件事。\n**文化背景**：悟空谢过两位神仙。他现在最需要的就是帮手。\n**整句意思**：“谢谢你们来，”悟空说。",
-      "shot": "shots/ep082/040.jpg"
-    },
-    {
-      "en": "He quickly told them what had happened.",
-      "zh": "他马上把发生的事情告诉了他们。",
-      "words": {
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "quickly": {
-          "zh": "赶忙、连忙（立刻讲）",
-          "pos": "adv.",
-          "ipa": "/ˈkwɪkli/"
-        },
-        "told": {
-          "zh": "告诉、讲述（tell 过去式）",
-          "pos": "v.",
-          "ipa": "/toʊld/"
-        },
-        "them": {
-          "zh": "他们（宾格，指两仙）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        },
-        "what": {
-          "zh": "什么事、何事（what 引导从句）",
-          "pos": "pron.",
-          "ipa": "/wʌt/"
-        },
-        "had": {
-          "zh": "已经（had 过去完成助动）",
-          "pos": "v.",
-          "ipa": "/hæd/"
-        },
-        "happened": {
-          "zh": "发生、出了何事（happen 过去分词）",
-          "pos": "v.",
-          "ipa": "/ˈhæpənd/"
-        }
-      },
-      "explanation": "**重点单词**：quickly = 很快；told = 告诉；happened = 发生；them = 他们。\n**短语**：tell sb. what had happened = 把发生的事告诉某人。\n**语法**：what had happened 是“告诉”的内容。had happened 表示“之前已经发生的”。\n**文化背景**：悟空把事情简单说了一遍，好让两位神仙知道对手是谁，有什么法宝。\n**整句意思**：他很快把发生的事情告诉了他们。",
-      "shot": "shots/ep082/041.jpg"
-    },
-    {
-      "en": "\"Let's go to the monastery now,\" said the turtle.",
-      "zh": "\"现在去寺院吧。\"乌龟说。",
-      "words": {
-        "let's": {
-          "zh": "咱们、让我们（let us 缩写，提议）",
-          "pos": "v.",
-          "ipa": "/lets/"
-        },
-        "go": {
-          "zh": "前去、动身（赶往寺院）",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "to": {
-          "zh": "去、往（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指寺院）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（要去之处）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        },
-        "now": {
-          "zh": "眼下、现在（即刻动身）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "said": {
-          "zh": "说道（say 过去式，乌龟说）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "turtle": {
-          "zh": "乌龟（老龟仙将）",
-          "pos": "n.",
-          "ipa": "/ˈtɜːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：monastery = 寺院；now = 现在；turtle = 乌龟；Let's = Let us 的简写。\n**短语**：Let's go to... = 我们去……吧。\n**语法**：Let's 表示提议“我们一起”。said the turtle 说明说话的是乌龟。\n**文化背景**：两位神仙很有信心，想立刻去寺院救人。\n**整句意思**：“我们现在去寺院吧，”乌龟说，",
-      "shot": "shots/ep082/042.jpg"
-    },
-    {
-      "en": "\"Yellow Brows won't be able to fight all three of us.\"",
-      "zh": "\"黄眉大王打不过我们三个的。\"",
-      "words": {
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "won't": {
-          "zh": "不能、无法（will not 的缩写）",
-          "pos": "v.",
-          "ipa": "/woʊnt/"
-        },
-        "be": {
-          "zh": "能够、得以（be able to 能够）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "able": {
-          "zh": "有能力的、胜任的（able to 能够）",
-          "pos": "adj.",
-          "ipa": "/ˈeɪbl/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "fight": {
-          "zh": "打赢、较量（交手对战）",
-          "pos": "v.",
-          "ipa": "/faɪt/"
-        },
-        "all": {
-          "zh": "全部、所有（all three 三个都）",
-          "pos": "pron.",
-          "ipa": "/ɔːl/"
-        },
-        "three": {
-          "zh": "三个、三人（数字三）",
-          "pos": "num.",
-          "ipa": "/θriː/"
-        },
-        "of": {
-          "zh": "之中、里（all three of us）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "us": {
-          "zh": "我们（宾格，师徒一方）",
-          "pos": "pron.",
-          "ipa": "/ʌs/"
-        }
-      },
-      "explanation": "**重点单词**：able = 能够；fight = 打；three = 三个；won't = 不会；all = 全部。\n**短语**：won't be able to = 将不能；all three of us = 我们三个。\n**语法**：will be able to 表示“将能够”，否定就是“将不能”。\n**文化背景**：乌龟觉得三个人打一个，妖怪肯定打不过。可他不知道妖怪的法宝有多厉害。\n**整句意思**：“黄眉大王打不过我们三个的。”",
-      "shot": "shots/ep082/043.jpg"
-    },
-    {
-      "en": "\"We are much too powerful for him,\" added the serpent.",
-      "zh": "\"我们太厉害了。他不是我们的对手。\"大蛇补充道。",
-      "words": {
-        "we": {
-          "zh": "我们（两位仙将自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "are": {
-          "zh": "是、为（be 动词现在式）",
-          "pos": "v.",
-          "ipa": "/ɑːr/"
-        },
-        "much": {
-          "zh": "大大地、远远（程度超出）",
-          "pos": "adv.",
-          "ipa": "/mʌtʃ/"
-        },
-        "too": {
-          "zh": "太、过于（too 加形容词）",
-          "pos": "adv.",
-          "ipa": "/tuː/"
-        },
-        "powerful": {
-          "zh": "厉害的、高强的（本领过人）",
-          "pos": "adj.",
-          "ipa": "/ˈpaʊərfl/"
-        },
-        "for": {
-          "zh": "对、对付（for 而言）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "him": {
-          "zh": "他（宾格，指妖怪）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        },
-        "added": {
-          "zh": "补充说、又加一句（add 过去式）",
-          "pos": "v.",
-          "ipa": "/ˈædɪd/"
-        },
-        "the": {
-          "zh": "那条（定冠词，指大蛇）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "serpent": {
-          "zh": "大蛇（蛇仙本人）",
-          "pos": "n.",
-          "ipa": "/ˈsɜːrpənt/"
-        }
-      },
-      "explanation": "**重点单词**：powerful = 厉害的；added = 补充说；serpent = 大蛇；much = 得多；too = 太。\n**短语**：much too powerful = 实在太厉害；add = 补充说。\n**语法**：for him 表示“对他来说”。added 是 add 的“已经做过”的样子。\n**文化背景**：大蛇也很有自信，觉得妖怪不是对手。他们太轻敌了。\n**整句意思**：“我们太厉害了，”",
-      "shot": "shots/ep082/044.jpg"
-    },
-    {
-      "en": "Wukong led the two spirits down to the monastery.",
-      "zh": "悟空带着两个神仙去了寺院。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，带路之人）",
-          "pos": "n."
-        },
-        "led": {
-          "zh": "带领、领着（lead 过去式）",
-          "pos": "v.",
-          "ipa": "/led/"
-        },
-        "the": {
-          "zh": "这两位（定冠词，指神仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两位、两个（数字二）",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "spirits": {
-          "zh": "神仙、灵仙（spirit 复数）",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪts/"
-        },
-        "down": {
-          "zh": "沿下、往下（下山而行）",
-          "pos": "adv.",
-          "ipa": "/daʊn/"
-        },
-        "to": {
-          "zh": "到、往（去到寺院）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（目的地）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        }
-      },
-      "explanation": "**重点单词**：led = 带领；spirits = 神仙；down = 下去；monastery = 寺院。\n**短语**：lead sb. to = 带某人去……；down to = 下到……。\n**语法**：led 是 lead 的“已经做过”的样子。two spirits 说明“两个神仙”。\n**文化背景**：悟空带着两位神仙下到寺院。这是他第三次去小雷音寺了。\n**整句意思**：悟空带着两个神仙去了寺院。",
-      "shot": "shots/ep082/045.jpg"
-    },
-    {
-      "en": "\"Just be careful of his cloth,\" warned the monkey.",
-      "zh": "\"你们要小心那妖怪的一块布。\"悟空提醒道。",
-      "words": {
-        "just": {
-          "zh": "只管、务必（叮嘱语气）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "be": {
-          "zh": "保持、留神（be 动词原形）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "careful": {
-          "zh": "当心的、提防的（小心防备）",
-          "pos": "adj.",
-          "ipa": "/ˈkerfl/"
-        },
-        "of": {
-          "zh": "对、对于（be careful of 提防）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "his": {
-          "zh": "他的（妖怪自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "cloth": {
-          "zh": "妖布、那块布（危险之物）",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "warned": {
-          "zh": "提醒、告诫（warn 过去式）",
-          "pos": "v.",
-          "ipa": "/wɔːrnd/"
-        },
-        "the": {
-          "zh": "这（定冠词，指猴王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指孙悟空本人）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        }
-      },
-      "explanation": "**重点单词**：careful = 小心的；cloth = 布；warned = 提醒；monkey = 猴子；just = 只是。\n**短语**：be careful of = 小心……；warn = 提醒。\n**语法**：Just 放在句首，强调“一定要”。warned the monkey 说明悟空在提醒。\n**文化背景**：悟空吃过那块布的亏，特意提醒两位神仙要小心。他知道法宝比武功厉害。\n**整句意思**：“一定要小心他的那块布，”悟空提醒道，",
-      "shot": "shots/ep082/046.jpg"
-    },
-    {
-      "en": "\"He'll try to capture us with it.\"",
-      "zh": "\"他会用那个抓我们的。\"",
-      "words": {
-        "he'll": {
-          "zh": "他会（he will 的缩写形式）",
-          "pos": "v.",
-          "ipa": "/hiːl/"
-        },
-        "try": {
-          "zh": "设法、企图（try to 试图）",
-          "pos": "v.",
-          "ipa": "/traɪ/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "capture": {
-          "zh": "擒住、逮住（抓住我们）",
-          "pos": "v.",
-          "ipa": "/ˈkæptʃər/"
-        },
-        "us": {
-          "zh": "我们（宾格，师徒一方）",
-          "pos": "pron.",
-          "ipa": "/ʌs/"
-        },
-        "with": {
-          "zh": "用、拿（with 表工具）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "it": {
-          "zh": "它（指代那块妖布）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        }
-      },
-      "explanation": "**重点单词**：try = 尝试；capture = 抓住；He'll = He will 的简写；with = 用。\n**短语**：try to do = 试图做某事；capture us with it = 用它抓我们。\n**语法**：will try to capture 表示“将会试图抓住”。with it 说明用什么抓。\n**文化背景**：悟空知道妖怪的套路：一出手就是那块布。只要躲开布，就有机会赢。\n**整句意思**：“他会用那块布来抓我们的。”",
-      "shot": "shots/ep082/047.jpg"
-    },
-    {
-      "en": "Wukong banged on the monastery door.",
-      "zh": "悟空敲了敲寺院的门。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，敲门之人）",
-          "pos": "n."
-        },
-        "banged": {
-          "zh": "敲、捶打（bang 过去式）",
-          "pos": "v.",
-          "ipa": "/bæŋd/"
-        },
-        "on": {
-          "zh": "敲在、叩在（on the door）",
-          "pos": "prep.",
-          "ipa": "/ɑːn/"
-        },
-        "the": {
-          "zh": "那（定冠词，指寺门）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（所在寺庙）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        },
-        "door": {
-          "zh": "门扇、大门（敲打的门）",
-          "pos": "n.",
-          "ipa": "/dɔːr/"
-        }
-      },
-      "explanation": "**重点单词**：banged = 使劲敲；monastery door = 寺院的门；Wukong = 悟空。\n**短语**：bang on = 使劲敲……。\n**语法**：banged 是 bang 的“已经做过”的样子。on 说明敲在哪里。\n**文化背景**：悟空又去砸门叫阵了。这已经是他第三次来小雷音寺救人了。\n**整句意思**：悟空使劲敲寺院的门。",
-      "shot": "shots/ep082/048.jpg"
-    },
-    {
-      "en": "\"Release my friends right now, Yellow Brows!",
-      "zh": "\"黄眉大王！马上放了唐僧他们！",
-      "words": {
-        "release": {
-          "zh": "放开、释放（放出被困者）",
-          "pos": "v.",
-          "ipa": "/rɪˈliːs/"
-        },
-        "my": {
-          "zh": "我的（悟空的同伴）",
-          "pos": "pron.",
-          "ipa": "/maɪ/"
-        },
-        "friends": {
-          "zh": "同伴们、师父师弟（friends 复数）",
-          "pos": "n.",
-          "ipa": "/frendz/"
-        },
-        "right": {
-          "zh": "立刻、当即（right now 马上）",
-          "pos": "adv.",
-          "ipa": "/raɪt/"
-        },
-        "now": {
-          "zh": "现在、即刻（眼下立刻）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        }
-      },
-      "explanation": "**重点单词**：release = 释放；friends = 朋友；right now = 立刻；Yellow Brows = 黄眉大王。\n**短语**：release sb. = 放了某人；right now = 马上。\n**语法**：Release 是命令。my friends 说明要放的人。\n**文化背景**：悟空一开口就是要人。这已经是他的老套路了：先礼后兵。\n**整句意思**：“黄眉大王！马上放了我的朋友们！",
-      "shot": "shots/ep082/049.jpg"
-    },
-    {
-      "en": "If you don't, I'll knock down your monastery!",
-      "zh": "否则，我推倒你的寺院！",
-      "words": {
-        "if": {
-          "zh": "如果、要是（假设条件）",
-          "pos": "conj.",
-          "ipa": "/ɪf/"
-        },
-        "you": {
-          "zh": "你（这里指妖怪）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "don't": {
-          "zh": "不、不肯（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "i'll": {
-          "zh": "我就（I will 的缩写形式）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "knock": {
-          "zh": "撞、砸（knock down 撞倒）",
-          "pos": "v.",
-          "ipa": "/nɑːk/"
-        },
-        "down": {
-          "zh": "倒下、推倒（knock down 拆倒）",
-          "pos": "adv.",
-          "ipa": "/daʊn/"
-        },
-        "your": {
-          "zh": "你的（妖怪自己的）",
-          "pos": "pron.",
-          "ipa": "/jɔːr/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（要推倒处）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        }
-      },
-      "explanation": "**重点单词**：knock down = 推倒；monastery = 寺院；If = 如果；don't = 不；I'll = I will 的简写。\n**短语**：if you don't = 如果你不（放人）；knock down = 推倒。\n**语法**：If you don't 后面省略了 release them。will knock down 表示“将会推倒”。\n**文化背景**：悟空威胁要推倒寺院。他的威胁从来不是说说而已。\n**整句意思**：否则，我就推倒你的寺院！",
-      "shot": "shots/ep082/050.jpg"
-    },
-    {
-      "en": "Then I'll smash your entire mountain!\"",
-      "zh": "然后，再毁了你整座山！\"",
-      "words": {
-        "then": {
-          "zh": "接着、然后（下一步动作）",
-          "pos": "adv.",
-          "ipa": "/ðen/"
-        },
-        "i'll": {
-          "zh": "我还要（I will 的缩写形式）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "smash": {
-          "zh": "砸碎、捣毁（打得粉碎）",
-          "pos": "v.",
-          "ipa": "/smæʃ/"
-        },
-        "your": {
-          "zh": "你的（妖怪所占的）",
-          "pos": "pron.",
-          "ipa": "/jɔːr/"
-        },
-        "entire": {
-          "zh": "整座、全部的（整个山头）",
-          "pos": "adj.",
-          "ipa": "/ɪnˈtaɪər/"
-        },
-        "mountain": {
-          "zh": "山头、山寨（所占之山）",
-          "pos": "n.",
-          "ipa": "/ˈmaʊntən/"
-        }
-      },
-      "explanation": "**重点单词**：smash = 砸烂；entire = 整个的；mountain = 山；Then = 然后；I'll = I will 的简写。\n**短语**：smash your entire mountain = 砸烂你整座山。\n**语法**：Then 表示“然后”。will smash 表示“将会砸烂”。\n**文化背景**：悟空叫阵的老话：推倒寺院，再毁掉整座山。妖怪听了不知道怕不怕。\n**整句意思**：然后，再砸烂你整座山！”",
-      "shot": "shots/ep082/051.jpg"
-    },
-    {
-      "en": "The door flew open. Yellow Brows stepped out and threw the cloth.",
-      "zh": "门突然打开了。黄眉大王出来，把那块布扔了过去。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指寺门）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "door": {
-          "zh": "门扇、大门（打开的门）",
-          "pos": "n.",
-          "ipa": "/dɔːr/"
-        },
-        "flew": {
-          "zh": "猛地被撞开（fly 过去式）",
-          "pos": "v.",
-          "ipa": "/fluː/"
-        },
-        "open": {
-          "zh": "敞开、打开（门开着）",
-          "pos": "adj.",
-          "ipa": "/ˈoʊpən/"
-        },
-        "yellow": {
-          "zh": "黄色的（大王名号用字）",
-          "pos": "adj.",
-          "ipa": "/ˈjeloʊ/"
-        },
-        "brows": {
-          "zh": "眉毛（brow 复数，名号部分）",
-          "pos": "n.",
-          "ipa": "/braʊz/"
-        },
-        "stepped": {
-          "zh": "迈步、跨出（step 过去式）",
-          "pos": "v.",
-          "ipa": "/stept/"
-        },
-        "out": {
-          "zh": "出来、跨出（step out 出门）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "and": {
-          "zh": "然后、接着（抛布动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "threw": {
-          "zh": "掷出、扔出（throw 过去式）",
-          "pos": "v.",
-          "ipa": "/θruː/"
-        },
-        "cloth": {
-          "zh": "妖布、袭来之布",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        }
-      },
-      "explanation": "**重点单词**：flew open = 猛地打开；stepped out = 走出；threw = 扔；cloth = 布；Yellow Brows = 黄眉大王。\n**短语**：flew open = 砰地打开；step out = 走出来；throw the cloth = 扔布。\n**语法**：and 连接“走出”和“扔布”两个动作。stepped 和 threw 都是“已经做过”的样子。\n**文化背景**：门一开，妖怪走出来，二话不说就扔布。他的打法太单一了，可就是管用。\n**整句意思**：门猛地打开了。黄眉大王走出来，扔出了那块布。",
-      "shot": "shots/ep082/052.jpg"
-    },
-    {
-      "en": "\"Look out!\" cried Wukong.",
-      "zh": "\"小心！\"悟空大喊。",
-      "words": {
-        "look": {
-          "zh": "留神、当心（look out 当心）",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "out": {
-          "zh": "提防、留神（look out 短语）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "cried": {
-          "zh": "喊道、急叫（cry 过去式）",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，示警之人）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：look out = 小心；cried = 大喊；Wukong = 悟空。\n**短语**：Look out! = 小心！\n**语法**：Look out 是提醒“当心”的喊声。cried 说明悟空叫得急。\n**文化背景**：悟空又大喊小心。上次他喊过，这次还是有人躲不开。\n**整句意思**：“小心！”悟空大喊。",
-      "shot": "shots/ep082/053.jpg"
-    },
-    {
-      "en": "The monkey jumped out of the way, but the turtle and serpent weren't fast enough.",
-      "zh": "悟空跳起躲开了。乌龟和大蛇不够快。",
-      "words": {
-        "the": {
-          "zh": "这（定冠词，指猴王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指孙悟空本人）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "jumped": {
-          "zh": "跳起、跃开（jump 过去式）",
-          "pos": "v.",
-          "ipa": "/dʒʌmpt/"
-        },
-        "out": {
-          "zh": "出来、闪开（out of 避开）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "of": {
-          "zh": "从、自（out of 脱离）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "way": {
-          "zh": "去路、道（避开的方位）",
-          "pos": "n.",
-          "ipa": "/weɪ/"
-        },
-        "but": {
-          "zh": "可是、然而（语意转折）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "turtle": {
-          "zh": "乌龟（老龟仙将）",
-          "pos": "n.",
-          "ipa": "/ˈtɜːrtl/"
-        },
-        "and": {
-          "zh": "和、连同（大蛇一起）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "serpent": {
-          "zh": "大蛇（蛇仙本人）",
-          "pos": "n.",
-          "ipa": "/ˈsɜːrpənt/"
-        },
-        "weren't": {
-          "zh": "没有、未能（were not 的缩写）",
-          "pos": "v.",
-          "ipa": "/wɜːrnt/"
-        },
-        "fast": {
-          "zh": "快的、迅速的（反应速度）",
-          "pos": "adj.",
-          "ipa": "/fæst/"
-        },
-        "enough": {
-          "zh": "足够地、赶得上（够快）",
-          "pos": "adv.",
-          "ipa": "/ɪˈnʌf/"
-        }
-      },
-      "explanation": "**重点单词**：jumped = 跳；way = 路、方向；turtle = 乌龟；serpent = 大蛇；fast = 快；enough = 足够；weren't = 不是。\n**短语**：jump out of the way = 跳开躲闪；not fast enough = 不够快。\n**语法**：but 表示“但是”，情况和悟空想的不一样。weren't = were not。\n**文化背景**：悟空跳开了，可乌龟和大蛇没他那么快。他们没有悟空那样的敏捷身手。\n**整句意思**：悟空跳开躲了，但乌龟和大蛇不够快。",
-      "shot": "shots/ep082/054.jpg"
-    },
-    {
-      "en": "The cloth wrapped around them.",
-      "zh": "布包住了他们。",
-      "words": {
-        "the": {
-          "zh": "那块（定冠词，指妖布）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "cloth": {
-          "zh": "妖布、裹人之布",
-          "pos": "n.",
-          "ipa": "/klɔːθ/"
-        },
-        "wrapped": {
-          "zh": "裹住、缠紧（wrap 过去式）",
-          "pos": "v.",
-          "ipa": "/ræpt/"
-        },
-        "around": {
-          "zh": "围绕、兜住（缠住周身）",
-          "pos": "prep.",
-          "ipa": "/əˈraʊnd/"
-        },
-        "them": {
-          "zh": "他们（宾格，指两仙）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        }
-      },
-      "explanation": "**重点单词**：wrapped = 包住；around = 围绕；them = 他们；cloth = 布。\n**短语**：wrap around = 包住……。\n**语法**：wrapped 是 wrap 的“已经做过”的样子。around them 说明“围着他们”。\n**文化背景**：布把两位神仙包住了。这块布一出手，从来没落空过。\n**整句意思**：布包住了他们。",
-      "shot": "shots/ep082/055.jpg"
-    },
-    {
-      "en": "Laughing, the demon grabbed the bundle and went back into the monastery.",
-      "zh": "妖怪笑着捡起布又回到寺院里。",
-      "words": {
-        "laughing": {
-          "zh": "大笑着、笑着（laugh 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈlæfɪŋ/"
-        },
-        "the": {
-          "zh": "那（定冠词，指妖怪）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "demon": {
-          "zh": "妖怪、妖魔（收布之人）",
-          "pos": "n.",
-          "ipa": "/ˈdiːmən/"
-        },
-        "grabbed": {
-          "zh": "抓起、拎起（grab 过去式）",
-          "pos": "v.",
-          "ipa": "/ɡræbd/"
-        },
-        "bundle": {
-          "zh": "包袱、布卷（裹人的布包）",
-          "pos": "n.",
-          "ipa": "/ˈbʌndl/"
-        },
-        "and": {
-          "zh": "然后、接着（返回动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "went": {
-          "zh": "回去、走去（go 过去式）",
-          "pos": "v.",
-          "ipa": "/went/"
-        },
-        "back": {
-          "zh": "回身、返回（go back 回去）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "into": {
-          "zh": "进入、回到（寺内）",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "monastery": {
-          "zh": "寺院、庙宇（返回之处）",
-          "pos": "n.",
-          "ipa": "/ˈmɑːnəsteri/"
-        }
-      },
-      "explanation": "**重点单词**：laughing = 大笑；bundle = 包裹；grabbed = 抓起；monastery = 寺院；went back = 回去。\n**短语**：Laughing 放在句首，表示“一边笑一边……”；grab the bundle = 抓起包裹；go back into = 回到……里。\n**语法**：Laughing 说明妖怪“一边大笑一边抓起布”。and 连接“抓起”和“回去”两个动作。\n**文化背景**：妖怪大笑着抓起布包，得意洋洋地回寺院去了。又赢了！\n**整句意思**：妖怪大笑着抓起布包，回了寺院。",
-      "shot": "shots/ep082/056.jpg"
-    },
-    {
-      "en": "Wukong flew back up into the sky. He sat on a cloud and moaned.",
-      "zh": "悟空又飞到天上。他坐在云上嘟囔道：\"现在我该怎么办呢？\"",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，升空之人）",
-          "pos": "n."
-        },
-        "flew": {
-          "zh": "飞回、腾空（fly 过去式）",
-          "pos": "v.",
-          "ipa": "/fluː/"
-        },
-        "back": {
-          "zh": "回身、返回（飞回空中）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "up": {
-          "zh": "向上、朝上（升到高处）",
-          "pos": "adv.",
-          "ipa": "/ʌp/"
-        },
-        "into": {
-          "zh": "进入、升到（天空中）",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指天空）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "sky": {
-          "zh": "天空、云天（半空之中）",
-          "pos": "n.",
-          "ipa": "/skaɪ/"
-        },
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "sat": {
-          "zh": "坐下、落座（sit 过去式）",
-          "pos": "v.",
-          "ipa": "/sæt/"
-        },
-        "on": {
-          "zh": "在……之上（坐在云上）",
-          "pos": "prep.",
-          "ipa": "/ɑːn/"
-        },
-        "a": {
-          "zh": "一朵（不定冠词，指云）",
-          "pos": "art."
-        },
-        "cloud": {
-          "zh": "云朵、云头（脚下祥云）",
-          "pos": "n.",
-          "ipa": "/klaʊd/"
-        },
-        "and": {
-          "zh": "然后、接着（叹气动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "moaned": {
-          "zh": "嘟囔、叹气（moan 过去式）",
-          "pos": "v.",
-          "ipa": "/moʊnd/"
-        }
-      },
-      "explanation": "**重点单词**：flew = 飞；sky = 天空；sat = 坐；cloud = 云；moaned = 呻吟、抱怨。\n**短语**：fly back up into the sky = 飞回天上；sit on a cloud = 坐在云上；moan = 哼哼唧唧地抱怨。\n**语法**：and 连接“飞上天”和“坐云上”两个动作。flew 和 sat 都是“已经做过”的样子。\n**文化背景**：悟空又飞回天上，坐在云上唉声叹气。连武当山的神仙都被抓了，他还能找谁？\n**整句意思**：悟空又飞回天上。他坐在云上唉声叹气。",
-      "shot": "shots/ep082/057.jpg"
-    },
-    {
-      "en": "\"Now what will I do?\"",
-      "zh": "他坐在云上嘟囔道：\"现在我该怎么办呢？\"",
-      "words": {
-        "now": {
-          "zh": "眼下、现在（当下关头）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "what": {
-          "zh": "什么、怎么办（what 问句）",
-          "pos": "pron.",
-          "ipa": "/wʌt/"
-        },
-        "will": {
-          "zh": "将要、会（表将来）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "i": {
-          "zh": "我（悟空自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "do": {
-          "zh": "办、做（该怎么办）",
-          "pos": "v.",
-          "ipa": "/duː/"
-        }
-      },
-      "explanation": "**重点单词**：what = 什么；will = 将；do = 做；now = 现在。\n**短语**：Now what will I do? = 现在我该怎么办？\n**语法**：这是一个问句，what 放在最前面。will 表示“将会”。\n**文化背景**：悟空也有一天没了主意。他能想的办法都试过了，可都失败了。\n**整句意思**：“现在我该怎么办呢？”",
-      "shot": "shots/ep082/058.jpg"
-    },
-    {
-      "en": "He was still thinking when he heard a voice. \"Hello, Wukong!\"",
-      "zh": "这时，一个声音传来：\"你好！悟空！\"",
-      "words": {
-        "he": {
-          "zh": "他（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "was": {
-          "zh": "正、在（be 过去进行式）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "still": {
-          "zh": "仍旧、还（仍在琢磨）",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "thinking": {
-          "zh": "思索、盘算（think 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈθɪŋkɪŋ/"
-        },
-        "when": {
-          "zh": "这时、正当……时（when 连词）",
-          "pos": "conj.",
-          "ipa": "/wen/"
-        },
-        "heard": {
-          "zh": "听到、听见（hear 过去式）",
-          "pos": "v.",
-          "ipa": "/hɜːrd/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指声音）",
-          "pos": "art."
-        },
-        "voice": {
-          "zh": "声音、嗓门（传来的声响）",
-          "pos": "n.",
-          "ipa": "/vɔɪs/"
-        },
-        "hello": {
-          "zh": "你好（招呼的叹声）",
-          "pos": "int.",
-          "ipa": "/həˈloʊ/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，被招呼者）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：still = 还在；thinking = 思考；voice = 声音；heard = 听到；Hello = 你好。\n**短语**：was still thinking = 还在思考；hear a voice = 听到一个声音；when = 就在这时。\n**语法**：was still thinking 表示“那时还在想”。when 表示“就在这时”。\n**文化背景**：悟空正发愁，忽然听到有人跟他打招呼。又是谁来了？\n**整句意思**：他还在想，忽然听到一个声音：“你好，悟空！”",
-      "shot": "shots/ep082/059.jpg"
-    },
-    {
-      "en": "Wukong looked toward the voice and saw a man with a big belly.",
-      "zh": "悟空朝声音传来的方向看过去。是一个大肚子男人。男人微笑着。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，望去之人）",
-          "pos": "n."
-        },
-        "looked": {
-          "zh": "望去、看向（look 过去式）",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "toward": {
-          "zh": "朝向、对着（声音方向）",
-          "pos": "prep.",
-          "ipa": "/tɔːrd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指声音）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "voice": {
-          "zh": "声音、嗓门（发声之处）",
-          "pos": "n.",
-          "ipa": "/vɔɪs/"
-        },
-        "and": {
-          "zh": "然后、接着（看见动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "saw": {
-          "zh": "看见、瞧见（see 过去式）",
-          "pos": "v.",
-          "ipa": "/sɔː/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指人）",
-          "pos": "art."
-        },
-        "man": {
-          "zh": "男子、汉子（现身之人）",
-          "pos": "n.",
-          "ipa": "/mæn/"
-        },
-        "with": {
-          "zh": "长着、带着（伴随特征）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "big": {
-          "zh": "大的、鼓大的（肚子）",
-          "pos": "adj.",
-          "ipa": "/bɪɡ/"
-        },
-        "belly": {
-          "zh": "肚子、腹肚（大肚子）",
-          "pos": "n.",
-          "ipa": "/ˈbeli/"
-        }
-      },
-      "explanation": "**重点单词**：looked = 看；toward = 朝向；voice = 声音；saw = 看见；man = 男人；belly = 肚子；big = 大的。\n**短语**：look toward = 朝……看去；a man with a big belly = 一个大肚子男人。\n**语法**：and 连接“看”和“看见”两个动作。with a big belly 说明男人的样子。\n**文化背景**：悟空看见一个大肚子男人。大肚子、笑眯眯，这是弥勒佛的经典形象！\n**整句意思**：悟空朝声音传来的方向看去，看见一个大肚子男人。",
-      "shot": "shots/ep082/060.jpg"
-    },
-    {
-      "en": "The man was smiling.",
-      "zh": "是一个大肚子男人。男人微笑着。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指男子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "man": {
-          "zh": "男子、现身之人",
-          "pos": "n.",
-          "ipa": "/mæn/"
-        },
-        "was": {
-          "zh": "正、在（be 过去进行式）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "smiling": {
-          "zh": "微笑、含笑（smile 现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈsmaɪlɪŋ/"
-        }
-      },
-      "explanation": "**重点单词**：smiling = 微笑；man = 男人；was = 那时。\n**短语**：be smiling = 正在微笑。\n**语法**：was smiling 表示“那时正笑着”。\n**文化背景**：大肚子男人笑眯眯的，看着就让人心情好。这笑容，只有弥勒佛才有。\n**整句意思**：男人微笑着。",
-      "shot": "shots/ep082/061.jpg"
-    },
-    {
-      "en": "\"Do you know who I am?\" asked the man.",
-      "zh": "\"你知道我是谁吗？\"那男人问。",
-      "words": {
-        "do": {
-          "zh": "究竟（助动词，构成疑问）",
-          "pos": "v.",
-          "ipa": "/duː/"
-        },
-        "you": {
-          "zh": "你（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "know": {
-          "zh": "认得、知道（识得身份）",
-          "pos": "v.",
-          "ipa": "/noʊ/"
-        },
-        "who": {
-          "zh": "谁、哪位（问自己身份）",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "i": {
-          "zh": "我（男子自称第一人称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "am": {
-          "zh": "是、为（be 动词现在式）",
-          "pos": "v.",
-          "ipa": "/æm/"
-        },
-        "asked": {
-          "zh": "问道（ask 过去式，男子问）",
-          "pos": "v.",
-          "ipa": "/æskt/"
-        },
-        "the": {
-          "zh": "那（定冠词，指男子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "man": {
-          "zh": "男子、现身之人",
-          "pos": "n.",
-          "ipa": "/mæn/"
-        }
-      },
-      "explanation": "**重点单词**：know = 知道；who = 谁；am = 是；asked = 问；man = 男人。\n**短语**：Do you know who I am? = 你知道我是谁吗？\n**语法**：Do you know 开头是问句。who I am 是“知道”的内容。\n**文化背景**：男人问悟空认不认识他。他故意卖个关子，想看悟空能不能认出来。\n**整句意思**：“你知道我是谁吗？”男人问。",
-      "shot": "shots/ep082/062.jpg"
-    },
-    {
-      "en": "Wukong smiled. \"You're the buddha Maitreya.\"",
-      "zh": "悟空笑着说：\"您是弥勒佛。\"",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，认出之人）",
-          "pos": "n."
-        },
-        "smiled": {
-          "zh": "笑了笑（smile 过去式）",
-          "pos": "v.",
-          "ipa": "/smaɪld/"
-        },
-        "you're": {
-          "zh": "你是（you are 的缩写形式）",
-          "pos": "v."
-        },
-        "the": {
-          "zh": "那位（定冠词，指弥勒佛）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "buddha": {
-          "zh": "佛、佛陀（佛门尊者）",
-          "pos": "n."
-        },
-        "maitreya": {
-          "zh": "弥勒佛（未来佛，现身尊者）",
-          "pos": "n."
-        }
-      },
-      "explanation": "**重点单词**：Maitreya = 弥勒佛；buddha = 佛；You're = You are 的简写；smiled = 微笑。\n**短语**：the buddha Maitreya = 弥勒佛。\n**语法**：You're 表示“你是”。smiled 说明悟空笑着说。\n**文化背景**：悟空一眼认出他是弥勒佛。弥勒佛是未来佛，也就是以后会成为佛祖的佛。黄眉大王正是他座下的童子！\n**整句意思**：悟空笑了。“您是弥勒佛。”",
-      "shot": "shots/ep082/063.jpg"
-    },
-    {
-      "en": "\"Yes,\" said Maitreya. \"And I've come to help you.\"",
-      "zh": "\"对。\"弥勒佛说，\"我是来帮你的。\"",
-      "words": {
-        "yes": {
-          "zh": "对、正是（肯定的应答）",
-          "pos": "int.",
-          "ipa": "/jes/"
-        },
-        "said": {
-          "zh": "说道（say 过去式，弥勒说）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "maitreya": {
-          "zh": "弥勒佛（未来佛，现身尊者）",
-          "pos": "n."
-        },
-        "and": {
-          "zh": "而且、并且（接着说明来意）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "i've": {
-          "zh": "我已经（I have 的缩写形式）",
-          "pos": "v."
-        },
-        "come": {
-          "zh": "前来、来到（come 到此）",
-          "pos": "v.",
-          "ipa": "/kʌm/"
-        },
-        "to": {
-          "zh": "来、去（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "help": {
-          "zh": "帮助、搭救（出手相助）",
-          "pos": "v.",
-          "ipa": "/help/"
-        },
-        "you": {
-          "zh": "你（这里指悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：Yes = 对；Maitreya = 弥勒佛；help = 帮助；I've = I have 的简写；come = 来。\n**短语**：have come to help = 来帮忙了。\n**语法**：And 表示“而且”。have come 表示“已经来了”。\n**文化背景**：弥勒佛亲自来了！黄眉大王是他座下的童子，偷了法宝下凡作怪。主人来了，妖怪还能嚣张吗？\n**整句意思**：“对，”弥勒佛说，“我是来帮你的。”",
-      "shot": "shots/ep082/064.jpg"
+    "coming": {
+     "zh": "过来、赶来（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
     }
-  ]
+   },
+   "explanation": "**重点单词**：thought = 想；Yellow Brows = 黄眉大王；coming = 来了；Oh no = 糟了。\n**短语**：Oh no = 糟了；is coming = 正要来了；thought Wukong = 悟空想。\n**语法**：is coming 表示“正要过来”。thought Wukong 说明这是悟空心里想的。\n**文化背景**：悟空撞倒了雕像，把妖怪吵醒了。他一听妖怪的喊声，知道糟了。\n**整句意思**：“哦，天啊，”悟空想，“黄眉大王来了！”",
+   "shot": "shots/ep082/001.jpg"
+  },
+  {
+   "en": "The monkey jumped back to his feet and ran fast out of the monastery.",
+   "zh": "悟空跳起来，飞快地从寺院里跑了出去。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指猴王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "jumped": {
+     "zh": "跳起、一跃（jump 过去式）",
+     "pos": "v.",
+     "ipa": "/dʒʌmpt/"
+    },
+    "back": {
+     "zh": "回身、向后（跳起身来）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "to": {
+     "zh": "到、成（back to feet 起身）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "his": {
+     "zh": "他的（悟空自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "feet": {
+     "zh": "双脚、脚底（foot 复数）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "and": {
+     "zh": "然后、接着（奔逃动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "ran": {
+     "zh": "奔跑、逃窜（run 过去式）",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "fast": {
+     "zh": "飞快地、迅速地（跑得很快）",
+     "pos": "adv.",
+     "ipa": "/fæst/"
+    },
+    "out": {
+     "zh": "出来、逃出（out of 出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of 从中出来）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（逃出之处）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    }
+   },
+   "explanation": "**重点单词**：jumped = 跳；feet = 脚；ran = 跑；fast = 快；monastery = 寺院；out of = 出去。\n**短语**：jump back to one's feet = 一跃而起；run out of = 从……跑出去。\n**语法**：and 连接“跳起”和“跑出”两个动作。jumped 和 ran 都是“已经做过”的样子。\n**文化背景**：悟空一跃而起，飞快地跑出寺院。他可不想再被那块布包住。\n**整句意思**：悟空跳起来，飞快地从寺院里跑了出去。",
+   "shot": "shots/ep082/002.jpg"
+  },
+  {
+   "en": "When he got outside, everyone was waiting for him.",
+   "zh": "他跑到外面时，大家都在等着他。",
+   "words": {
+    "when": {
+     "zh": "当……时（时间连词）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "got": {
+     "zh": "到达、走到（get 过去式）",
+     "pos": "v.",
+     "ipa": "/ɡɑːt/"
+    },
+    "outside": {
+     "zh": "外面、门外（寺外之地）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "everyone": {
+     "zh": "大伙、所有人（等候众人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "was": {
+     "zh": "正在（be 过去进行式助动）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "waiting": {
+     "zh": "等候、盼着（wait 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪŋ/"
+    },
+    "for": {
+     "zh": "等、盼（wait for 等候）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "him": {
+     "zh": "他（宾格，指悟空）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：outside = 外面；everyone = 大家；waiting = 等待；got = 到达。\n**短语**：wait for = 等待……；when he got outside = 当他到外面时。\n**语法**：when 表示“当……的时候”。was waiting 表示“那时正在等”。\n**文化背景**：师父他们按照悟空的话在外面等着，见他跑出来，都松了口气。\n**整句意思**：他跑到外面时，大家都在等着他。",
+   "shot": "shots/ep082/003.jpg"
+  },
+  {
+   "en": "\"Where are the bags?\" asked Wujing.",
+   "zh": "\"行李呢？\"悟净问。",
+   "words": {
+    "where": {
+     "zh": "哪里、何处（行李在哪里）",
+     "pos": "adv.",
+     "ipa": "/wer/"
+    },
+    "are": {
+     "zh": "在、置于（be 动词现在式）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "the": {
+     "zh": "那（定冠词，指行李）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bags": {
+     "zh": "行李、包袱（bag 复数）",
+     "pos": "n.",
+     "ipa": "/bæɡz/"
+    },
+    "asked": {
+     "zh": "问道（ask 过去式，悟净问）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚，唐僧三徒弟）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：bags = 行李；asked = 问；Wujing = 悟净；where = 哪里。\n**短语**：Where are the bags? = 行李在哪？\n**语法**：这是一个问句，where 放在最前面。asked Wujing 说明问话的是悟净。\n**文化背景**：悟净第一句就问行李。他也知道行李里的袈裟很重要。\n**整句意思**：“行李呢？”悟净问。",
+   "shot": "shots/ep082/004.jpg"
+  },
+  {
+   "en": "The monkey looked at his empty hands. He slapped his forehead.",
+   "zh": "悟空看了看自己空着的手。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指猴王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "looked": {
+     "zh": "看着、瞧（look 过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着（看向双手）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "his": {
+     "zh": "自己的（悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "empty": {
+     "zh": "空着的、一无所有（手中无物）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
+    "hands": {
+     "zh": "双手、手掌（hand 复数）",
+     "pos": "n.",
+     "ipa": "/hændz/"
+    },
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "slapped": {
+     "zh": "一拍、掴了一下（slap 过去式）",
+     "pos": "v.",
+     "ipa": "/slæpt/"
+    },
+    "forehead": {
+     "zh": "额头、脑门（拍打之处）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrhed/"
+    }
+   },
+   "explanation": "**重点单词**：looked = 看；empty = 空的；hands = 手；slapped = 拍；forehead = 额头。\n**短语**：look at = 看着；empty hands = 空空的手；slap one's forehead = 拍了一下额头（表示“糟糕”）。\n**语法**：and 连接两件事：悟空看手，然后拍额头。slapped 是 slap 的“已经做过”的样子。\n**文化背景**：悟空一看自己两手空空，拍了下额头——他光顾着跑，把行李给忘了！\n**整句意思**：悟空看了看自己空空的手。他拍了一下额头。",
+   "shot": "shots/ep082/005.jpg"
+  },
+  {
+   "en": "\"I must have dropped them.\"",
+   "zh": "他打了一下额头。\"行李好像掉了。\"",
+   "words": {
+    "i": {
+     "zh": "我（悟空自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "must": {
+     "zh": "一定、想必（表有把握推测）",
+     "pos": "v."
+    },
+    "have": {
+     "zh": "已经（must have 完成式助动）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "dropped": {
+     "zh": "掉落、遗失（drop 过去分词）",
+     "pos": "v.",
+     "ipa": "/drɑːpt/"
+    },
+    "them": {
+     "zh": "它们（宾格，指行李）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：dropped = 掉了；must = 一定；them = 它们；have = 已经。\n**短语**：must have dropped = 一定是掉了；I must = 我肯定。\n**语法**：must have done 表示“一定是做了”，是一种很有把握的猜测。\n**文化背景**：悟空猜自己绊倒的时候把行李弄丢了。平时细心的悟空，这次也慌了神。\n**整句意思**：“我一定是把它们弄丢了。”",
+   "shot": "shots/ep082/006.jpg"
+  },
+  {
+   "en": "He heard footsteps approaching from inside the monastery.",
+   "zh": "悟空听见寺院里传来脚步声。",
+   "words": {
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "footsteps": {
+     "zh": "脚步声、脚步（footstep 复数）",
+     "pos": "n.",
+     "ipa": "/ˈfʊtsteps/"
+    },
+    "approaching": {
+     "zh": "走近、逼近（approach 现在分词）",
+     "pos": "v.",
+     "ipa": "/əˈproʊtʃɪŋ/"
+    },
+    "from": {
+     "zh": "从、自（自寺内传来）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "inside": {
+     "zh": "内部、里头（寺院之内）",
+     "pos": "n.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指寺院）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（声响来源）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    }
+   },
+   "explanation": "**重点单词**：heard = 听到；footsteps = 脚步声；approaching = 接近；inside = 里面；monastery = 寺院。\n**短语**：footsteps approaching = 脚步声越来越近；from inside the monastery = 从寺院里。\n**语法**：approaching 表示脚步声“正在靠近”。heard 是 hear 的“已经做过”的样子。\n**文化背景**：寺院里传来脚步声，是妖怪追出来了！情况很紧急。\n**整句意思**：他听到寺院里传来脚步声，越来越近。",
+   "shot": "shots/ep082/007.jpg"
+  },
+  {
+   "en": "\"We can't worry about the bags now,\" whispered Wukong.",
+   "zh": "\"现在不是担心行李的时候。\"悟空小声说。",
+   "words": {
+    "we": {
+     "zh": "我们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can't": {
+     "zh": "不能、不必（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    },
+    "worry": {
+     "zh": "担心、挂怀（为行李发愁）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːri/"
+    },
+    "about": {
+     "zh": "为、对于（worry about 忧虑）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指行李）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bags": {
+     "zh": "行李、包袱（bag 复数）",
+     "pos": "n.",
+     "ipa": "/bæɡz/"
+    },
+    "now": {
+     "zh": "眼下、现在（当下关头）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "whispered": {
+     "zh": "低声说（whisper 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，低语之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：worry = 担心；bags = 行李；whispered = 低声说；now = 现在；can't = 不能。\n**短语**：worry about = 担心……；can't = cannot；whisper = 小声说。\n**语法**：can't worry about 表示“不能担心”。whispered 说明悟空压低声音说话。\n**文化背景**：悟空当机立断：行李先不管了，逃命要紧！\n**整句意思**：“现在管不了行李了，”悟空小声说，",
+   "shot": "shots/ep082/008.jpg"
+  },
+  {
+   "en": "\"Yellow Brows is coming. We have to go—quickly!\"",
+   "zh": "\"黄眉大王来了。我们得走，快！\"",
+   "words": {
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "is": {
+     "zh": "正在（be 动词，进行式助动）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "coming": {
+     "zh": "追来、赶到（come 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "we": {
+     "zh": "我们（师徒众人自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "have": {
+     "zh": "得、必须（have to 不得不）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "go": {
+     "zh": "离开、动身（赶紧走）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "quickly": {
+     "zh": "赶快、麻利地（动作要快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    }
+   },
+   "explanation": "**重点单词**：coming = 来了；quickly = 快点；have to = 必须；go = 走。\n**短语**：have to = 不得不、必须；We have to go = 我们得走了。\n**语法**：have to 表示“必须”。破折号加强语气，Quickly! 是催促。\n**文化背景**：悟空催大家快走。妖怪一出来，大家都得被那块布包走。\n**整句意思**：“黄眉大王来了。我们得走了——快！”",
+   "shot": "shots/ep082/009.jpg"
+  },
+  {
+   "en": "He helped the Tang Monk up onto the horse.",
+   "zh": "他帮唐僧骑上马。他们赶紧上了路。",
+   "words": {
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "helped": {
+     "zh": "搀扶、帮助（help 过去式）",
+     "pos": "v.",
+     "ipa": "/helpt/"
+    },
+    "the": {
+     "zh": "这（定冠词，特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的姓氏，指唐朝）",
+     "pos": "n."
+    },
+    "monk": {
+     "zh": "和尚（此特指唐僧师父）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "up": {
+     "zh": "上去、起身（扶上马）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "onto": {
+     "zh": "到……上面（骑上马背）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːntuː/"
+    },
+    "horse": {
+     "zh": "马、坐骑（白龙马）",
+     "pos": "n.",
+     "ipa": "/hɔːrs/"
+    }
+   },
+   "explanation": "**重点单词**：helped = 帮；up onto = 上到；horse = 马；Tang Monk = 唐僧。\n**短语**：help sb. up onto = 帮某人爬上……。\n**语法**：helped 是 help 的“已经做过”的样子。up onto the horse 说明“上到马上”。\n**文化背景**：唐僧是凡人，不会驾云，得骑马跑。悟空赶紧扶师父上马。\n**整句意思**：他帮唐僧骑上马。",
+   "shot": "shots/ep082/010.jpg"
+  },
+  {
+   "en": "The group hurried down the road.",
+   "zh": "他帮唐僧骑上马。他们赶紧上了路。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指一行人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "group": {
+     "zh": "一行人、师徒一伙（全体同伴）",
+     "pos": "n.",
+     "ipa": "/ɡruːp/"
+    },
+    "hurried": {
+     "zh": "匆忙赶路（hurry 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈhɜːrid/"
+    },
+    "down": {
+     "zh": "沿着、顺着（沿路而行）",
+     "pos": "prep.",
+     "ipa": "/daʊn/"
+    },
+    "road": {
+     "zh": "道路、路途（前行所循）",
+     "pos": "n.",
+     "ipa": "/roʊd/"
+    }
+   },
+   "explanation": "**重点单词**：hurried = 匆忙；down = 沿着；road = 路；group = 一群人。\n**短语**：hurry down the road = 沿着路匆匆走。\n**语法**：hurried 是 hurry 的“已经做过”的样子。down the road 表示“沿着路”。\n**文化背景**：师徒们匆匆上路。骑马的骑马，跑的跑，都想着离妖怪越远越好。\n**整句意思**：他们沿着路匆匆逃走。",
+   "shot": "shots/ep082/011.jpg"
+  },
+  {
+   "en": "\"Run faster, Bajie!\" hissed Wujing.",
+   "zh": "\"快跑，八戒！\"悟净生气地低声说。",
+   "words": {
+    "run": {
+     "zh": "跑、奔命（加快脚步）",
+     "pos": "v.",
+     "ipa": "/rʌn/"
+    },
+    "faster": {
+     "zh": "再快些、更迅速（比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈfæstər/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能，被催促者）",
+     "pos": "n."
+    },
+    "hissed": {
+     "zh": "压低声音呵斥（hiss 过去式）",
+     "pos": "v.",
+     "ipa": "/hɪst/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚，催促之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：faster = 更快；hissed = 低声怒吼；Wujing = 悟净；run = 跑。\n**短语**：run faster = 跑快点；hiss = 压低声音生气地说。\n**语法**：Run faster 是命令。faster 是 fast 的“更快”。hissed 说明悟净压着嗓子喊。\n**文化背景**：悟净压低声音催八戒快点跑。声音大了怕引来妖怪，可八戒跑得实在太慢了。\n**整句意思**：“跑快点，八戒！”悟净压着嗓子说。",
+   "shot": "shots/ep082/012.jpg"
+  },
+  {
+   "en": "Zhu Bajie breathed heavily. \"I . . . don't . . . like . . . running!\"",
+   "zh": "八戒气喘吁吁地说：\"我……不……喜欢……跑！\"",
+   "words": {
+    "zhu": {
+     "zh": "朱（猪八戒的姓氏）",
+     "pos": "n.",
+     "ipa": "/dʒuː/"
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能，唐僧二徒弟）",
+     "pos": "n."
+    },
+    "breathed": {
+     "zh": "喘气、喘息（breathe 过去式）",
+     "pos": "v.",
+     "ipa": "/briːðd/"
+    },
+    "heavily": {
+     "zh": "粗重地、急促地（气喘吁吁）",
+     "pos": "adv.",
+     "ipa": "/ˈhevɪli/"
+    },
+    "i": {
+     "zh": "我（八戒自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不、不肯（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "like": {
+     "zh": "喜欢、乐意（喜爱去做）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "running": {
+     "zh": "奔跑、赶路（run 动名词）",
+     "pos": "v.",
+     "ipa": "/ˈrʌnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：breathed = 呼吸；heavily = 沉重地；like = 喜欢；running = 跑步；Zhu Bajie = 猪八戒。\n**短语**：breathe heavily = 气喘吁吁；don't like running = 不喜欢跑步。\n**语法**：breathed heavily 表示“喘着粗气”。running 是“跑步”这件事。\n**文化背景**：八戒身体胖，跑几步就喘。他一边喘一边说“我……不……喜欢……跑”，真让人哭笑不得。\n**整句意思**：猪八戒气喘吁吁地说：“我……不……喜欢……跑！”",
+   "shot": "shots/ep082/013.jpg"
+  },
+  {
+   "en": "They hadn't gotten far before Yellow Brows flew over them.",
+   "zh": "他们没跑多远，黄眉大王就飞到了他们上面。",
+   "words": {
+    "they": {
+     "zh": "他们（师徒众人）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "hadn't": {
+     "zh": "还没有（had not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈhædnt/"
+    },
+    "gotten": {
+     "zh": "走到、抵达（get 过去分词）",
+     "pos": "v.",
+     "ipa": "/ˈɡɑːtn/"
+    },
+    "far": {
+     "zh": "远处、很远（走得有多远）",
+     "pos": "adv.",
+     "ipa": "/fɑːr/"
+    },
+    "before": {
+     "zh": "还没等到、在……之前",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔːr/"
+    },
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "flew": {
+     "zh": "飞来、掠过（fly 过去式）",
+     "pos": "v.",
+     "ipa": "/fluː/"
+    },
+    "over": {
+     "zh": "越过、在……上方（飞到头顶）",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "them": {
+     "zh": "他们（宾格，指众人）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：gotten = 跑到；far = 远；before = 在……之前；flew = 飞；over = 在……上方。\n**短语**：hadn't gotten far = 没跑多远；before = 还没……就……；fly over = 飞到……上方。\n**语法**：hadn't gotten far 表示“在那之前没跑出多远”。before 说明两件事的先后。\n**文化背景**：师徒们还没跑多远，妖怪就飞到他们头顶上了。他飞得快，凡人哪里跑得过他。\n**整句意思**：他们还没跑多远，黄眉大王就飞到了他们头顶上。",
+   "shot": "shots/ep082/014.jpg"
+  },
+  {
+   "en": "\"You can't escape from me!\" shouted the demon.",
+   "zh": "\"你们逃不掉的！\"妖怪大喊。",
+   "words": {
+    "you": {
+     "zh": "你们（这里指师徒众人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can't": {
+     "zh": "逃不掉、无法（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    },
+    "escape": {
+     "zh": "逃脱、脱身（逃出掌控）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/"
+    },
+    "from": {
+     "zh": "从、自（从我手中）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "me": {
+     "zh": "我（宾格，妖怪自称）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "shouted": {
+     "zh": "大喊、喝叫（shout 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "demon": {
+     "zh": "妖怪、妖魔（发话的怪物）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    }
+   },
+   "explanation": "**重点单词**：escape = 逃走；shouted = 大喊；can't = 不能；me = 我；demon = 妖怪。\n**短语**：escape from = 从……逃走；You can't escape from me! = 你们逃不出我的手心！\n**语法**：can't = cannot。from 说明“从谁那里”逃走。\n**文化背景**：妖怪在空中大喊，他很有把握：这几个人根本跑不掉。\n**整句意思**：“你们逃不掉的！”妖怪大喊，",
+   "shot": "shots/ep082/015.jpg"
+  },
+  {
+   "en": "\"And you will not be going to the west.",
+   "zh": "\"还有，你们去不了西天。",
+   "words": {
+    "and": {
+     "zh": "再说、还有（补充威胁）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "you": {
+     "zh": "你们（师徒一行人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "will": {
+     "zh": "将、会（表将来之事）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "not": {
+     "zh": "不能、不得（否定成行）",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "be": {
+     "zh": "去、走（be going to 结构）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "going": {
+     "zh": "前往、动身（go 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "to": {
+     "zh": "去、往（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指西天）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "west": {
+     "zh": "西方、西天（西边方向）",
+     "pos": "n.",
+     "ipa": "/west/"
+    }
+   },
+   "explanation": "**重点单词**：will = 将会；going = 去；west = 西方；not = 不。\n**短语**：will not = 不会；go to the west = 去西天。\n**语法**：will not be going 表示“将不会去”。And 表示“还有”。\n**文化背景**：妖怪不许他们去西天，因为他要自己去取经。这是他和取经队伍最大的冲突。\n**整句意思**：“还有，你们去不了西天。",
+   "shot": "shots/ep082/016.jpg"
+  },
+  {
+   "en": "I am a true Buddhist, and I will be the one to get the True Scriptures!\"",
+   "zh": "我是真正的佛教徒。我会拿到真经的！\"",
+   "words": {
+    "i": {
+     "zh": "我（妖怪自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是、为（be 动词现在式）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "a": {
+     "zh": "一名（不定冠词，指信徒）",
+     "pos": "art."
+    },
+    "true": {
+     "zh": "真正的、虔诚的（真信佛）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    },
+    "buddhist": {
+     "zh": "佛教徒、信佛之人",
+     "pos": "n.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "and": {
+     "zh": "而且、并且（接着宣称）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "will": {
+     "zh": "将要、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "成为、做（be 动词原形）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "the": {
+     "zh": "那个（定冠词，指取经人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "one": {
+     "zh": "那个人、这一个（one 指代人）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "get": {
+     "zh": "取得、奉取（拿到真经）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "scriptures": {
+     "zh": "经书、真经（scripture 复数）",
+     "pos": "n.",
+     "ipa": "/ˈskrɪptʃərz/"
+    }
+   },
+   "explanation": "**重点单词**：true = 真正的；Buddhist = 佛教徒；True Scriptures = 真经；one = 那个人；get = 拿到。\n**短语**：a true Buddhist = 一个真正的佛教徒；the one to get the True Scriptures = 取真经的那个人。\n**语法**：and 连接两句话。I will be the one 表示“我将是那个人”。\n**文化背景**：妖怪自认为是真佛教徒，要去西天取经。可他是妖怪，佛祖怎么可能把真经传给他呢？\n**整句意思**：我是真正的佛教徒。我才是取真经的那个人！”",
+   "shot": "shots/ep082/017.jpg"
+  },
+  {
+   "en": "Wukong, Bajie, and Wujing pulled out their weapons.",
+   "zh": "悟空、八戒，还有悟净，都拿出了兵器。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，持棒之人）",
+     "pos": "n."
+    },
+    "bajie": {
+     "zh": "八戒（猪悟能，唐僧二徒弟）",
+     "pos": "n."
+    },
+    "and": {
+     "zh": "以及、连同（悟净一起）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚，唐僧三徒弟）",
+     "pos": "n."
+    },
+    "pulled": {
+     "zh": "抽出、亮出（pull 过去式）",
+     "pos": "v.",
+     "ipa": "/pʊld/"
+    },
+    "out": {
+     "zh": "出来、取出（pull out 拿出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "their": {
+     "zh": "他们的（三人各自的）",
+     "pos": "pron.",
+     "ipa": "/ðer/"
+    },
+    "weapons": {
+     "zh": "兵器、武器（打斗器械）",
+     "pos": "n.",
+     "ipa": "/ˈwepənz/"
+    }
+   },
+   "explanation": "**重点单词**：pulled out = 拿出；weapons = 兵器；Wukong = 悟空；Bajie = 八戒；Wujing = 悟净。\n**短语**：pull out = 拿出；their weapons = 他们的兵器。\n**语法**：pulled 是 pull 的“已经做过”的样子。三个人名用 and 连起来。\n**文化背景**：悟空拿金箍棒，八戒拿钉耙，悟净拿宝杖。三兄弟准备迎战。\n**整句意思**：悟空、八戒和悟净都拿出了兵器。",
+   "shot": "shots/ep082/018.jpg"
+  },
+  {
+   "en": "The Gold Dragon bared its claws.",
+   "zh": "亢金龙露出了爪子。",
+   "words": {
+    "the": {
+     "zh": "那条（定冠词，指金龙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "gold": {
+     "zh": "金色的、黄金的（龙的称谓）",
+     "pos": "adj.",
+     "ipa": "/ɡoʊld/"
+    },
+    "dragon": {
+     "zh": "龙（亢金龙，助阵之人）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "bared": {
+     "zh": "亮出、张开（bare 过去式）",
+     "pos": "v.",
+     "ipa": "/berd/"
+    },
+    "its": {
+     "zh": "它的（金龙自身的）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "claws": {
+     "zh": "爪子、利爪（claw 复数）",
+     "pos": "n.",
+     "ipa": "/klɔːz/"
+    }
+   },
+   "explanation": "**重点单词**：Gold Dragon = 亢金龙；bared = 露出；claws = 爪子；its = 它的。\n**短语**：bare one's claws = 亮出爪子。\n**语法**：bared 是 bare 的“已经做过”的样子。its 说明“它的爪子”。\n**文化背景**：亢金龙是条龙，他的武器就是龙爪。他也做好了战斗准备。\n**整句意思**：亢金龙亮出了爪子。",
+   "shot": "shots/ep082/019.jpg"
+  },
+  {
+   "en": "Yellow Brows scoffed. \"Do you really think you can fight me?\"",
+   "zh": "黄眉大王嘲笑说：\"你们真的以为能打得过我？\"",
+   "words": {
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "scoffed": {
+     "zh": "嗤笑、讥讽（scoff 过去式）",
+     "pos": "v.",
+     "ipa": "/skɑːft/"
+    },
+    "do": {
+     "zh": "究竟（助动词，构成疑问）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你们（这里指师徒）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "really": {
+     "zh": "当真、真的（表反问语气）",
+     "pos": "adv.",
+     "ipa": "/ˈriːəli/"
+    },
+    "think": {
+     "zh": "以为、觉得（think 想法）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "can": {
+     "zh": "能够、可以（打得过）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "fight": {
+     "zh": "打斗、较量（交手对战）",
+     "pos": "v.",
+     "ipa": "/faɪt/"
+    },
+    "me": {
+     "zh": "我（宾格，妖怪自称）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：scoffed = 嘲笑；really = 真的；think = 认为；fight = 打；Yellow Brows = 黄眉大王。\n**短语**：scoff = 嘲笑、不屑；Do you really think...? = 你们真以为……？\n**语法**：Do you really think 开头是问句。can fight me 表示“能打赢我”。\n**文化背景**：妖怪嘲笑他们，根本不把这几个对手放在眼里。他有法宝，当然有底气。\n**整句意思**：黄眉大王嘲笑说：“你们真以为能打得过我？”",
+   "shot": "shots/ep082/020.jpg"
+  },
+  {
+   "en": "He reached into his robe and pulled out the cloth.",
+   "zh": "他从袍子里拿出了那块布。",
+   "words": {
+    "he": {
+     "zh": "他（这里指妖怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "reached": {
+     "zh": "探手、伸手（reach 过去式）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "into": {
+     "zh": "伸进、探入（袍中）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（妖怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "robe": {
+     "zh": "袍子、长袍（身上的衣袍）",
+     "pos": "n.",
+     "ipa": "/roʊb/"
+    },
+    "and": {
+     "zh": "然后、接着（取出动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "pulled": {
+     "zh": "掏出、抽出（pull 过去式）",
+     "pos": "v.",
+     "ipa": "/pʊld/"
+    },
+    "out": {
+     "zh": "出来、拿出（pull out 取出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "the": {
+     "zh": "那块（定冠词，指布）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cloth": {
+     "zh": "布片、妖布（施法之物）",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    }
+   },
+   "explanation": "**重点单词**：reached into = 伸手进；robe = 袍子；pulled out = 拿出；cloth = 布。\n**短语**：reach into one's robe = 伸手进袍子里；pull out = 拿出。\n**语法**：and 连接“伸手”和“拿出”两个动作。reached 和 pulled 都是“已经做过”的样子。\n**文化背景**：妖怪又拿出了那块布。这布是他的法宝，叫人种袋，什么都能装进去。\n**整句意思**：他伸手进袍子，拿出了那块布。",
+   "shot": "shots/ep082/021.jpg"
+  },
+  {
+   "en": "Bajie lowered his rake and laughed.",
+   "zh": "八戒放下钉耙笑了。",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪悟能，唐僧二徒弟）",
+     "pos": "n."
+    },
+    "lowered": {
+     "zh": "放下、垂下（lower 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈloʊərd/"
+    },
+    "his": {
+     "zh": "他的（八戒自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "rake": {
+     "zh": "钉耙、九齿耙（八戒兵器）",
+     "pos": "n.",
+     "ipa": "/reɪk/"
+    },
+    "and": {
+     "zh": "然后、接着（发笑动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "laughed": {
+     "zh": "大笑、嗤笑（laugh 过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    }
+   },
+   "explanation": "**重点单词**：lowered = 放下；rake = 钉耙；laughed = 大笑；Bajie = 八戒。\n**短语**：lower one's rake = 放下钉耙；laugh = 大笑。\n**语法**：and 连接“放下钉耙”和“大笑”两个动作。lowered 和 laughed 都是“已经做过”的样子。\n**文化背景**：八戒见妖怪只拿出一块布，放下钉耙哈哈大笑。他哪里知道这布的厉害！\n**整句意思**：八戒放下钉耙，大笑起来。",
+   "shot": "shots/ep082/022.jpg"
+  },
+  {
+   "en": "\"We have powerful weapons. And all you have is a piece of cloth!\"",
+   "zh": "\"我们有很厉害的兵器，而你只有一块布！\"",
+   "words": {
+    "we": {
+     "zh": "我们（师徒一方）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "have": {
+     "zh": "持有、握着（兵器在手）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "powerful": {
+     "zh": "厉害的、强劲的（兵器高强）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfl/"
+    },
+    "weapons": {
+     "zh": "兵器、兵刃（手中器械）",
+     "pos": "n.",
+     "ipa": "/ˈwepənz/"
+    },
+    "and": {
+     "zh": "而、可是（对比转折）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "all": {
+     "zh": "全部、所有（all you have 你所有的）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "you": {
+     "zh": "你（这里指妖怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "is": {
+     "zh": "只是、算（be 动词现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一块（不定冠词，指布）",
+     "pos": "art."
+    },
+    "piece": {
+     "zh": "片、块（a piece of 量词）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "of": {
+     "zh": "张、片（piece of 结构）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "cloth": {
+     "zh": "布料、布片（妖法之物）",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    }
+   },
+   "explanation": "**重点单词**：powerful = 厉害的；weapons = 兵器；piece = 一块；cloth = 布；all = 全部。\n**短语**：a piece of cloth = 一块布；all you have = 你所有的。\n**语法**：all you have is... 表示“你所有的只是……”。a piece of 表示“一块”。\n**文化背景**：八戒嘲笑妖怪只有一块布，可他忘了悟空和亢金龙就是被这块布抓走的。\n**整句意思**：“我们有厉害的兵器，而你只有一块布！”",
+   "shot": "shots/ep082/023.jpg"
+  },
+  {
+   "en": "\"That's not an ordinary cloth,\" warned the dragon.",
+   "zh": "\"那不是普通的布。\"亢金龙提醒道。",
+   "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写形式）",
+     "pos": "v."
+    },
+    "not": {
+     "zh": "并非、不是（否定普通）",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "an": {
+     "zh": "一块（不定冠词，元音前用）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "ordinary": {
+     "zh": "普通的、平常的（寻常之物）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːrdneri/"
+    },
+    "cloth": {
+     "zh": "布料、妖布（所指之物）",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "warned": {
+     "zh": "提醒、告诫（warn 过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːrnd/"
+    },
+    "the": {
+     "zh": "那条（定冠词，指金龙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dragon": {
+     "zh": "龙（亢金龙，提醒之人）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    }
+   },
+   "explanation": "**重点单词**：ordinary = 普通的；cloth = 布；warned = 提醒；dragon = 龙；That's = That is 的简写。\n**短语**：an ordinary cloth = 一块普通的布；warn = 提醒、警告。\n**语法**：not an ordinary cloth 表示“不是普通的布”。warned 比 said 多一层“提醒注意”的意思。\n**文化背景**：亢金龙被那块布包过，知道它的厉害，赶紧提醒八戒别大意。\n**整句意思**：“那不是普通的布，”龙提醒道。",
+   "shot": "shots/ep082/024.jpg"
+  },
+  {
+   "en": "Yellow Brows threw the cloth toward the group.",
+   "zh": "黄眉大王把布扔向他们。",
+   "words": {
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "threw": {
+     "zh": "掷出、扔出（throw 过去式）",
+     "pos": "v.",
+     "ipa": "/θruː/"
+    },
+    "the": {
+     "zh": "那块（定冠词，指妖布）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cloth": {
+     "zh": "布片、施法之布",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "toward": {
+     "zh": "朝向、对着（抛向众人）",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "group": {
+     "zh": "一行人、师徒一伙（全体）",
+     "pos": "n.",
+     "ipa": "/ɡruːp/"
+    }
+   },
+   "explanation": "**重点单词**：threw = 扔；cloth = 布；toward = 朝向；group = 一群人；Yellow Brows = 黄眉大王。\n**短语**：throw sth. toward = 把某物朝……扔过去。\n**语法**：threw 是 throw 的“已经做过”的样子。toward 说明扔的方向。\n**文化背景**：妖怪把布朝他们扔过来。这块布一出手，就要把人装进去了。\n**整句意思**：黄眉大王把布朝他们扔了过来。",
+   "shot": "shots/ep082/025.jpg"
+  },
+  {
+   "en": "\"Look out!\" cried Wukong.",
+   "zh": "\"小心！\"悟空大喊。",
+   "words": {
+    "look": {
+     "zh": "留神、当心（look out 当心）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "out": {
+     "zh": "留神、提防（look out 短语）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "cried": {
+     "zh": "喊道、急叫（cry 过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，示警之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：look out = 小心；cried = 大喊；Wukong = 悟空。\n**短语**：Look out! = 小心！当心！\n**语法**：Look out 是提醒别人“当心”的喊声。cried 说明悟空叫得很急。\n**文化背景**：悟空知道这块布的厉害，大喊提醒大家躲开。\n**整句意思**：“小心！”悟空大喊。",
+   "shot": "shots/ep082/026.jpg"
+  },
+  {
+   "en": "The monkey leaped up to the sky just before the cloth wrapped around his companions.",
+   "zh": "悟空在那块布要包住其他人时，飞到了空中。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指猴王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "leaped": {
+     "zh": "跃起、纵身（leap 过去式）",
+     "pos": "v.",
+     "ipa": "/liːpt/"
+    },
+    "up": {
+     "zh": "向上、朝上（跃起升空）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "to": {
+     "zh": "到、往（升到空中）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "sky": {
+     "zh": "天空、云天（半空之中）",
+     "pos": "n.",
+     "ipa": "/skaɪ/"
+    },
+    "just": {
+     "zh": "正、刚好（就在那一刻）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "before": {
+     "zh": "在……之前（布裹住之前）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔːr/"
+    },
+    "cloth": {
+     "zh": "那块妖布（袭来之物）",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "wrapped": {
+     "zh": "裹住、缠住（wrap 过去式）",
+     "pos": "v.",
+     "ipa": "/ræpt/"
+    },
+    "around": {
+     "zh": "围绕、兜住（缠住周身）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "his": {
+     "zh": "他的（悟空同伴们的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "companions": {
+     "zh": "同伴们、师兄弟（随行之人）",
+     "pos": "n.",
+     "ipa": "/kəmˈpænjənz/"
+    }
+   },
+   "explanation": "**重点单词**：leaped = 跳；sky = 天空；just = 刚好；before = 在……之前；wrapped = 包住；companions = 伙伴。\n**短语**：leap up to the sky = 跳上天空；just before = 就在……之前；wrap around = 包住……。\n**语法**：just before the cloth wrapped around... 说明时间——“就在布包住之前”。leaped 是 leap 的“已经做过”的样子。\n**文化背景**：悟空反应最快，在布包住大家之前跳上了天。可其他人就没这么快了。\n**整句意思**：就在那块布要包住他伙伴之前，悟空跳上了天空。",
+   "shot": "shots/ep082/027.jpg"
+  },
+  {
+   "en": "Quickly the demon grabbed the cloth, with the group in it.",
+   "zh": "妖怪马上捡起了布，师徒几人都在里面。",
+   "words": {
+    "quickly": {
+     "zh": "迅速地、赶忙（立刻动手）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "demon": {
+     "zh": "妖怪、妖魔（收布之人）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "grabbed": {
+     "zh": "抓起、攥住（grab 过去式）",
+     "pos": "v.",
+     "ipa": "/ɡræbd/"
+    },
+    "cloth": {
+     "zh": "妖布、裹人之布",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "with": {
+     "zh": "连同、带着（布裹着众人）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "group": {
+     "zh": "一行人、被裹的众人",
+     "pos": "n.",
+     "ipa": "/ɡruːp/"
+    },
+    "in": {
+     "zh": "在……里面（布中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "it": {
+     "zh": "它（指代那块布）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：quickly = 迅速地；grabbed = 抓住；cloth = 布；group = 一群人；in = 在里面。\n**短语**：grab the cloth = 抓起布；with the group in it = 里面装着那群人。\n**语法**：with the group in it 说明布里的情况——“人都装在里面”。grabbed 是 grab 的“已经做过”的样子。\n**文化背景**：布把大家都装进去了，还缩得很小。妖怪一把抓起来，轻松得很。\n**整句意思**：妖怪迅速抓起那块布，里面装着那群人。",
+   "shot": "shots/ep082/028.jpg"
+  },
+  {
+   "en": "He ran back into his monastery and slammed the door shut.",
+   "zh": "他跑回寺院，摔上了门。",
+   "words": {
+    "he": {
+     "zh": "他（这里指妖怪）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "ran": {
+     "zh": "跑回、奔回（run 过去式）",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "back": {
+     "zh": "回身、返回（跑回寺中）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "into": {
+     "zh": "进入、冲进（寺内）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（妖怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "monastery": {
+     "zh": "寺院、他的庙门",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    },
+    "and": {
+     "zh": "然后、接着（关门动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "slammed": {
+     "zh": "摔上、猛地关（slam 过去式）",
+     "pos": "v.",
+     "ipa": "/slæmd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指寺门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "door": {
+     "zh": "门扇、大门（摔上的门）",
+     "pos": "n.",
+     "ipa": "/dɔːr/"
+    },
+    "shut": {
+     "zh": "紧闭、关上（shut 补语）",
+     "pos": "adj.",
+     "ipa": "/ʃʌt/"
+    }
+   },
+   "explanation": "**重点单词**：ran back = 跑回；monastery = 寺院；slammed = 砰地关上；door = 门；shut = 关紧。\n**短语**：run back into = 跑回……里；slam the door shut = 砰地把门关紧。\n**语法**：and 连接“跑回”和“关门”两个动作。ran 和 slammed 都是“已经做过”的样子。\n**文化背景**：妖怪抓了人，跑回寺院，把门一关。上次独角兕大王也是这么关门的，妖怪们都爱这一招。\n**整句意思**：他跑回寺院，砰地把门关上了。",
+   "shot": "shots/ep082/029.jpg"
+  },
+  {
+   "en": "Wukong sat down on a cloud to think. How could he rescue his companions?",
+   "zh": "悟空坐在云上思考。他怎么才能救出其他人呢？",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，思考之人）",
+     "pos": "n."
+    },
+    "sat": {
+     "zh": "坐下、落座（sit 过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "down": {
+     "zh": "下来、坐下（sit down 坐下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "on": {
+     "zh": "在……之上（坐在云上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "a": {
+     "zh": "一朵（不定冠词，指云）",
+     "pos": "art."
+    },
+    "cloud": {
+     "zh": "云朵、云头（脚下的云）",
+     "pos": "n.",
+     "ipa": "/klaʊd/"
+    },
+    "to": {
+     "zh": "来、去（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "think": {
+     "zh": "思索、思量（琢磨对策）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "how": {
+     "zh": "怎样、如何（how 引导问句）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "could": {
+     "zh": "能够、得以（can 过去式）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "rescue": {
+     "zh": "救出、搭救（救出同伴）",
+     "pos": "v.",
+     "ipa": "/ˈreskjuː/"
+    },
+    "his": {
+     "zh": "他的（悟空的同伴们）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "companions": {
+     "zh": "同伴们、师兄弟（随行之人）",
+     "pos": "n.",
+     "ipa": "/kəmˈpænjənz/"
+    }
+   },
+   "explanation": "**重点单词**：sat down = 坐下；cloud = 云；think = 思考；rescue = 营救；companions = 伙伴。\n**短语**：sit on a cloud = 坐在云上；to think 表示目的——“为了思考”；How could he...? = 他怎么能……？\n**语法**：to think 说明坐下来的目的。How could he rescue 是一个问句，“他怎么能救出”。\n**文化背景**：悟空一个人逃了出来，坐在云上发愁。师父、师弟、亢金龙都被抓了，怎么办？\n**整句意思**：悟空坐在云上思考。他怎么才能救出伙伴们呢？",
+   "shot": "shots/ep082/030.jpg"
+  },
+  {
+   "en": "\"I can't ask the Jade Emperor for help,\" thought Wukong.",
+   "zh": "\"不能求玉帝帮忙。",
+   "words": {
+    "i": {
+     "zh": "我（悟空自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can't": {
+     "zh": "不能、不便（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    },
+    "ask": {
+     "zh": "求助、请求（ask for 求助）",
+     "pos": "v.",
+     "ipa": "/æsk/"
+    },
+    "the": {
+     "zh": "那位（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（jade emperor 玉帝名号用字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "皇帝、天帝（天庭之主）",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "for": {
+     "zh": "求、为（ask for 求取）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "help": {
+     "zh": "帮助、援手（搭救之力）",
+     "pos": "n.",
+     "ipa": "/help/"
+    },
+    "thought": {
+     "zh": "心想、暗自琢磨（think 过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，心想之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：ask = 请求；Jade Emperor = 玉帝；help = 帮助；can't = 不能；thought = 想。\n**短语**：ask sb. for help = 向某人求助；can't = cannot。\n**语法**：can't 表示“不能”。thought Wukong 说明这是悟空心里想的。\n**文化背景**：悟空想找玉帝帮忙，可又觉得不好意思——玉帝已经派过亢金龙了，也被抓了。\n**整句意思**：“我不能去求玉帝帮忙，”悟空想，",
+   "shot": "shots/ep082/031.jpg"
+  },
+  {
+   "en": "\"He already sent the Gold Dragon, who was just captured again.",
+   "zh": "他已经派了亢金龙，可亢金龙刚才又被抓住了。",
+   "words": {
+    "he": {
+     "zh": "他（这里指玉帝）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "already": {
+     "zh": "已经、早已（先前就）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "sent": {
+     "zh": "派出、差遣（send 过去式）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "the": {
+     "zh": "那条（定冠词，指金龙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "gold": {
+     "zh": "金色的（金龙称谓用字）",
+     "pos": "adj.",
+     "ipa": "/ɡoʊld/"
+    },
+    "dragon": {
+     "zh": "龙（亢金龙，先前帮手）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "who": {
+     "zh": "谁、那个人（引导从句指金龙）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "was": {
+     "zh": "被、遭（be 过去式被动）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "just": {
+     "zh": "刚刚、方才（就在刚才）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "captured": {
+     "zh": "擒住、逮住（capture 过去分词）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃərd/"
+    },
+    "again": {
+     "zh": "又一次、再度（再次被擒）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：already = 已经；sent = 派；Gold Dragon = 亢金龙；captured = 抓住；again = 再次。\n**短语**：who was just captured again = 刚刚又被抓住了的；send = 派。\n**语法**：who was just captured again 是在说明亢金龙——“刚又被抓的”。was captured 表示“被抓了”。\n**文化背景**：玉帝派来的亢金龙也被抓了，再去找玉帝，他还能派谁呢？悟空觉得很为难。\n**整句意思**：他已经派了亢金龙，可亢金龙刚又被抓了。",
+   "shot": "shots/ep082/032.jpg"
+  },
+  {
+   "en": "Maybe I can ask Guanyin for help.\"",
+   "zh": "可以求观音菩萨帮忙。\"",
+   "words": {
+    "maybe": {
+     "zh": "或许、不妨（表设想打算）",
+     "pos": "adv.",
+     "ipa": "/ˈmeɪbi/"
+    },
+    "i": {
+     "zh": "我（悟空自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "可以、能够（可以去求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "ask": {
+     "zh": "请求、求助（ask for 求告）",
+     "pos": "v.",
+     "ipa": "/æsk/"
+    },
+    "guanyin": {
+     "zh": "观音菩萨（南海救苦尊者）",
+     "pos": "n."
+    },
+    "for": {
+     "zh": "求、为（ask for 求取）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "help": {
+     "zh": "援手、帮助（解围之力）",
+     "pos": "n.",
+     "ipa": "/help/"
+    }
+   },
+   "explanation": "**重点单词**：maybe = 也许；Guanyin = 观音；help = 帮助；ask = 请求。\n**短语**：ask Guanyin for help = 向观音求助；Maybe = 也许。\n**语法**：can 表示“能够”。maybe 表示“也许”，是悟空在想办法。\n**文化背景**：悟空想到观音菩萨。菩萨法力高强，多次帮过他，也许这次也能帮忙。\n**整句意思**：也许我可以求观音菩萨帮忙。”",
+   "shot": "shots/ep082/033.jpg"
+  },
+  {
+   "en": "As Wukong was wondering what to do, two spirits approached him.",
+   "zh": "悟空正在想该怎么办，有两个神仙来了。",
+   "words": {
+    "as": {
+     "zh": "正当、趁（as 引导时间）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，发愁之人）",
+     "pos": "n."
+    },
+    "was": {
+     "zh": "正、在（be 过去进行式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "wondering": {
+     "zh": "发愁、盘算（wonder 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndərɪŋ/"
+    },
+    "what": {
+     "zh": "什么、何事（what to do 做什么）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "do": {
+     "zh": "办、做（该怎么办）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "two": {
+     "zh": "两位、两个（数字二）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "spirits": {
+     "zh": "神仙、灵仙（spirit 复数）",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪts/"
+    },
+    "approached": {
+     "zh": "走近、来到（approach 过去式）",
+     "pos": "v.",
+     "ipa": "/əˈproʊtʃt/"
+    },
+    "him": {
+     "zh": "他（宾格，指悟空）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：wondering = 想知道；spirits = 神仙；approached = 靠近；two = 两个；as = 当……的时候。\n**短语**：wonder what to do = 不知道该怎么办；approach = 走近。\n**语法**：was wondering 表示“那时正在想”。what to do 说明想的内容——“做什么”。\n**文化背景**：悟空正在发愁，两个神仙主动来找他。看来取经的事，很多神仙都在关心。\n**整句意思**：悟空正在想该怎么办，两个神仙朝他走了过来。",
+   "shot": "shots/ep082/034.jpg"
+  },
+  {
+   "en": "One was a turtle, and the other was a serpent.",
+   "zh": "一个是乌龟，一个是大蛇。",
+   "words": {
+    "one": {
+     "zh": "一位、其中一个（one 指前者）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "was": {
+     "zh": "是、为（be 过去式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "a": {
+     "zh": "一只（不定冠词，指龟）",
+     "pos": "art."
+    },
+    "turtle": {
+     "zh": "乌龟、老龟（现身仙将）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːrtl/"
+    },
+    "and": {
+     "zh": "而、另外（并列两者）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "the": {
+     "zh": "另一个（the other 另一位）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、其余的（the other 另一位）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "serpent": {
+     "zh": "大蛇、长虫（现身仙将）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːrpənt/"
+    }
+   },
+   "explanation": "**重点单词**：turtle = 乌龟；serpent = 大蛇；other = 另一个；one = 一个。\n**短语**：one...the other... = 一个……另一个……。\n**语法**：One was... and the other was... 表示“一个是……，另一个是……”。\n**文化背景**：一个乌龟精，一个蛇精？在《西游记》里，动物修炼成精后可以成仙，这两位就是乌龟和蛇修炼成的神仙。\n**整句意思**：一个是乌龟，另一个是大蛇。",
+   "shot": "shots/ep082/035.jpg"
+  },
+  {
+   "en": "The two spirits each carried a sword and a shield.",
+   "zh": "两个神仙各拿着剑和盾。",
+   "words": {
+    "the": {
+     "zh": "这两位（定冠词，指神仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两位、两个（数字二）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "spirits": {
+     "zh": "神仙、灵仙（spirit 复数）",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪts/"
+    },
+    "each": {
+     "zh": "各自、每人（两仙分别）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "carried": {
+     "zh": "拿着、携带着（carry 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈkærid/"
+    },
+    "a": {
+     "zh": "一把（不定冠词，指剑）",
+     "pos": "art."
+    },
+    "sword": {
+     "zh": "宝剑、利剑（随身兵器）",
+     "pos": "n.",
+     "ipa": "/sɔːrd/"
+    },
+    "and": {
+     "zh": "以及、和（连同盾牌）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "shield": {
+     "zh": "盾牌、挡牌（护身兵器）",
+     "pos": "n.",
+     "ipa": "/ʃiːld/"
+    }
+   },
+   "explanation": "**重点单词**：each = 各自；carried = 拿着；sword = 剑；shield = 盾。\n**短语**：each carried = 各自拿着；a sword and a shield = 一把剑和一面盾。\n**语法**：each 说明“每一个都”。carried 是 carry 的“已经做过”的样子。\n**文化背景**：两位神仙拿着剑和盾，全副武装，看来是专门来帮忙打仗的。\n**整句意思**：两个神仙各自拿着一把剑和一面盾。",
+   "shot": "shots/ep082/036.jpg"
+  },
+  {
+   "en": "\"We're from Wudang Mountain,\" said the turtle. \"We've come to help you.\"",
+   "zh": "\"我们来自武当山。\"乌龟说，\"是来帮你的。\"",
+   "words": {
+    "we're": {
+     "zh": "我们是（we are 的缩写形式）",
+     "pos": "v."
+    },
+    "from": {
+     "zh": "来自、出身于（出自某处）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "wudang": {
+     "zh": "武当（武当山名号用字）",
+     "pos": "n."
+    },
+    "mountain": {
+     "zh": "山（武当山）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    },
+    "said": {
+     "zh": "说道（say 过去式，乌龟说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指乌龟）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "turtle": {
+     "zh": "乌龟（老龟仙将）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːrtl/"
+    },
+    "we've": {
+     "zh": "我们已经（we have 的缩写）",
+     "pos": "v."
+    },
+    "come": {
+     "zh": "前来、来到（come 到此）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "to": {
+     "zh": "来、去（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "help": {
+     "zh": "帮助、搭救（出手相助）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：Wudang Mountain = 武当山；turtle = 乌龟；We're = We are 的简写；come = 来；help = 帮助；We've = We have 的简写。\n**短语**：be from = 来自……；come to help = 来帮忙。\n**语法**：are from 说明“来自哪里”。have come to help 表示“已经来帮忙了”。\n**文化背景**：武当山是中国有名的道教名山。这两位神仙是武当山上的，听说唐僧有难，赶来帮忙。\n**整句意思**：“我们来自武当山，”乌龟说，“是来帮你的。”",
+   "shot": "shots/ep082/037.jpg"
+  },
+  {
+   "en": "The serpent nodded.",
+   "zh": "大蛇点了点头。",
+   "words": {
+    "the": {
+     "zh": "那条（定冠词，指大蛇）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "serpent": {
+     "zh": "大蛇、长虫（蛇仙本人）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːrpənt/"
+    },
+    "nodded": {
+     "zh": "点头、颔首（nod 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈnɑːdɪd/"
+    }
+   },
+   "explanation": "**重点单词**：serpent = 大蛇；nodded = 点头。\n**短语**：nod = 点头。\n**语法**：这句话讲过去的事，nod 变成 nodded。很短。\n**文化背景**：大蛇点点头，表示同意乌龟的话。两位神仙很齐心，一起从武当山赶来帮忙，说话也是一个口气。\n**整句意思**：大蛇点了点头。",
+   "shot": "shots/ep082/038.jpg"
+  },
+  {
+   "en": "\"We heard the Tang Monk was captured by a demon called Yellow Brows.\"",
+   "zh": "\"听说唐僧被叫黄眉大王的妖怪抓住了。\"",
+   "words": {
+    "we": {
+     "zh": "我们（两位仙将自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "heard": {
+     "zh": "听说、闻知（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "the": {
+     "zh": "这（定冠词，特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的姓氏，指唐朝）",
+     "pos": "n."
+    },
+    "monk": {
+     "zh": "和尚（此特指唐僧师父）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "was": {
+     "zh": "被、遭（be 过去式被动）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "captured": {
+     "zh": "抓住、擒获（capture 过去分词）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃərd/"
+    },
+    "by": {
+     "zh": "被、让（by 引出施动者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指妖怪）",
+     "pos": "art."
+    },
+    "demon": {
+     "zh": "妖怪、妖魔（作乱怪物）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "called": {
+     "zh": "名叫、称作（call 过去分词）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    }
+   },
+   "explanation": "**重点单词**：heard = 听说；captured = 抓住；demon = 妖怪；called = 叫做；Yellow Brows = 黄眉大王。\n**短语**：be captured by = 被……抓住；a demon called... = 一个叫……的妖怪。\n**语法**：was captured 表示唐僧“被抓了”。by 说明是谁抓的。called 说明妖怪的名字。\n**文化背景**：两位神仙听说了唐僧被抓的消息，专程赶来。唐僧取经的事，天上地下都在关注。\n**整句意思**：“我们听说唐僧被一个叫黄眉大王的妖怪抓住了。”",
+   "shot": "shots/ep082/039.jpg"
+  },
+  {
+   "en": "\"Thank you for coming,\" said Wukong.",
+   "zh": "\"谢谢你们来。\"悟空说。",
+   "words": {
+    "thank": {
+     "zh": "感谢、多谢（开口道谢）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你们（指两位仙将）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "for": {
+     "zh": "为、因（为到来道谢）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "coming": {
+     "zh": "前来、赶来（come 动名词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "said": {
+     "zh": "说道（say 过去式，悟空说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，道谢之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：thank = 感谢；coming = 来；said = 说；Wukong = 悟空。\n**短语**：Thank you for coming. = 谢谢你们来；thank sb. for doing = 为某事感谢某人。\n**语法**：for 后面接“感谢的原因”——来了。coming 是“来”这件事。\n**文化背景**：悟空谢过两位神仙。他现在最需要的就是帮手。\n**整句意思**：“谢谢你们来，”悟空说。",
+   "shot": "shots/ep082/040.jpg"
+  },
+  {
+   "en": "He quickly told them what had happened.",
+   "zh": "他马上把发生的事情告诉了他们。",
+   "words": {
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "quickly": {
+     "zh": "赶忙、连忙（立刻讲）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "told": {
+     "zh": "告诉、讲述（tell 过去式）",
+     "pos": "v.",
+     "ipa": "/toʊld/"
+    },
+    "them": {
+     "zh": "他们（宾格，指两仙）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "what": {
+     "zh": "什么事、何事（what 引导从句）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "had": {
+     "zh": "已经（had 过去完成助动）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "happened": {
+     "zh": "发生、出了何事（happen 过去分词）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    }
+   },
+   "explanation": "**重点单词**：quickly = 很快；told = 告诉；happened = 发生；them = 他们。\n**短语**：tell sb. what had happened = 把发生的事告诉某人。\n**语法**：what had happened 是“告诉”的内容。had happened 表示“之前已经发生的”。\n**文化背景**：悟空把事情简单说了一遍，好让两位神仙知道对手是谁，有什么法宝。\n**整句意思**：他很快把发生的事情告诉了他们。",
+   "shot": "shots/ep082/041.jpg"
+  },
+  {
+   "en": "\"Let's go to the monastery now,\" said the turtle.",
+   "zh": "\"现在去寺院吧。\"乌龟说。",
+   "words": {
+    "let's": {
+     "zh": "咱们、让我们（let us 缩写，提议）",
+     "pos": "v.",
+     "ipa": "/lets/"
+    },
+    "go": {
+     "zh": "前去、动身（赶往寺院）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "to": {
+     "zh": "去、往（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指寺院）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（要去之处）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    },
+    "now": {
+     "zh": "眼下、现在（即刻动身）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "said": {
+     "zh": "说道（say 过去式，乌龟说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "turtle": {
+     "zh": "乌龟（老龟仙将）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：monastery = 寺院；now = 现在；turtle = 乌龟；Let's = Let us 的简写。\n**短语**：Let's go to... = 我们去……吧。\n**语法**：Let's 表示提议“我们一起”。said the turtle 说明说话的是乌龟。\n**文化背景**：两位神仙很有信心，想立刻去寺院救人。\n**整句意思**：“我们现在去寺院吧，”乌龟说，",
+   "shot": "shots/ep082/042.jpg"
+  },
+  {
+   "en": "\"Yellow Brows won't be able to fight all three of us.\"",
+   "zh": "\"黄眉大王打不过我们三个的。\"",
+   "words": {
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "won't": {
+     "zh": "不能、无法（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "be": {
+     "zh": "能够、得以（be able to 能够）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "able": {
+     "zh": "有能力的、胜任的（able to 能够）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪbl/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "fight": {
+     "zh": "打赢、较量（交手对战）",
+     "pos": "v.",
+     "ipa": "/faɪt/"
+    },
+    "all": {
+     "zh": "全部、所有（all three 三个都）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "three": {
+     "zh": "三个、三人（数字三）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "of": {
+     "zh": "之中、里（all three of us）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "us": {
+     "zh": "我们（宾格，师徒一方）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    }
+   },
+   "explanation": "**重点单词**：able = 能够；fight = 打；three = 三个；won't = 不会；all = 全部。\n**短语**：won't be able to = 将不能；all three of us = 我们三个。\n**语法**：will be able to 表示“将能够”，否定就是“将不能”。\n**文化背景**：乌龟觉得三个人打一个，妖怪肯定打不过。可他不知道妖怪的法宝有多厉害。\n**整句意思**：“黄眉大王打不过我们三个的。”",
+   "shot": "shots/ep082/043.jpg"
+  },
+  {
+   "en": "\"We are much too powerful for him,\" added the serpent.",
+   "zh": "\"我们太厉害了。他不是我们的对手。\"大蛇补充道。",
+   "words": {
+    "we": {
+     "zh": "我们（两位仙将自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是、为（be 动词现在式）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "much": {
+     "zh": "大大地、远远（程度超出）",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
+    },
+    "too": {
+     "zh": "太、过于（too 加形容词）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "powerful": {
+     "zh": "厉害的、高强的（本领过人）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfl/"
+    },
+    "for": {
+     "zh": "对、对付（for 而言）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "him": {
+     "zh": "他（宾格，指妖怪）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "added": {
+     "zh": "补充说、又加一句（add 过去式）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    },
+    "the": {
+     "zh": "那条（定冠词，指大蛇）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "serpent": {
+     "zh": "大蛇（蛇仙本人）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːrpənt/"
+    }
+   },
+   "explanation": "**重点单词**：powerful = 厉害的；added = 补充说；serpent = 大蛇；much = 得多；too = 太。\n**短语**：much too powerful = 实在太厉害；add = 补充说。\n**语法**：for him 表示“对他来说”。added 是 add 的“已经做过”的样子。\n**文化背景**：大蛇也很有自信，觉得妖怪不是对手。他们太轻敌了。\n**整句意思**：“我们太厉害了，”",
+   "shot": "shots/ep082/044.jpg"
+  },
+  {
+   "en": "Wukong led the two spirits down to the monastery.",
+   "zh": "悟空带着两个神仙去了寺院。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，带路之人）",
+     "pos": "n."
+    },
+    "led": {
+     "zh": "带领、领着（lead 过去式）",
+     "pos": "v.",
+     "ipa": "/led/"
+    },
+    "the": {
+     "zh": "这两位（定冠词，指神仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两位、两个（数字二）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "spirits": {
+     "zh": "神仙、灵仙（spirit 复数）",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪts/"
+    },
+    "down": {
+     "zh": "沿下、往下（下山而行）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "to": {
+     "zh": "到、往（去到寺院）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（目的地）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    }
+   },
+   "explanation": "**重点单词**：led = 带领；spirits = 神仙；down = 下去；monastery = 寺院。\n**短语**：lead sb. to = 带某人去……；down to = 下到……。\n**语法**：led 是 lead 的“已经做过”的样子。two spirits 说明“两个神仙”。\n**文化背景**：悟空带着两位神仙下到寺院。这是他第三次去小雷音寺了。\n**整句意思**：悟空带着两个神仙去了寺院。",
+   "shot": "shots/ep082/045.jpg"
+  },
+  {
+   "en": "\"Just be careful of his cloth,\" warned the monkey.",
+   "zh": "\"你们要小心那妖怪的一块布。\"悟空提醒道。",
+   "words": {
+    "just": {
+     "zh": "只管、务必（叮嘱语气）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "be": {
+     "zh": "保持、留神（be 动词原形）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "careful": {
+     "zh": "当心的、提防的（小心防备）",
+     "pos": "adj.",
+     "ipa": "/ˈkerfl/"
+    },
+    "of": {
+     "zh": "对、对于（be careful of 提防）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "his": {
+     "zh": "他的（妖怪自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "cloth": {
+     "zh": "妖布、那块布（危险之物）",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "warned": {
+     "zh": "提醒、告诫（warn 过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːrnd/"
+    },
+    "the": {
+     "zh": "这（定冠词，指猴王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   },
+   "explanation": "**重点单词**：careful = 小心的；cloth = 布；warned = 提醒；monkey = 猴子；just = 只是。\n**短语**：be careful of = 小心……；warn = 提醒。\n**语法**：Just 放在句首，强调“一定要”。warned the monkey 说明悟空在提醒。\n**文化背景**：悟空吃过那块布的亏，特意提醒两位神仙要小心。他知道法宝比武功厉害。\n**整句意思**：“一定要小心他的那块布，”悟空提醒道，",
+   "shot": "shots/ep082/046.jpg"
+  },
+  {
+   "en": "\"He'll try to capture us with it.\"",
+   "zh": "\"他会用那个抓我们的。\"",
+   "words": {
+    "he'll": {
+     "zh": "他会（he will 的缩写形式）",
+     "pos": "v.",
+     "ipa": "/hiːl/"
+    },
+    "try": {
+     "zh": "设法、企图（try to 试图）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "capture": {
+     "zh": "擒住、逮住（抓住我们）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃər/"
+    },
+    "us": {
+     "zh": "我们（宾格，师徒一方）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "with": {
+     "zh": "用、拿（with 表工具）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "it": {
+     "zh": "它（指代那块妖布）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：try = 尝试；capture = 抓住；He'll = He will 的简写；with = 用。\n**短语**：try to do = 试图做某事；capture us with it = 用它抓我们。\n**语法**：will try to capture 表示“将会试图抓住”。with it 说明用什么抓。\n**文化背景**：悟空知道妖怪的套路：一出手就是那块布。只要躲开布，就有机会赢。\n**整句意思**：“他会用那块布来抓我们的。”",
+   "shot": "shots/ep082/047.jpg"
+  },
+  {
+   "en": "Wukong banged on the monastery door.",
+   "zh": "悟空敲了敲寺院的门。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，敲门之人）",
+     "pos": "n."
+    },
+    "banged": {
+     "zh": "敲、捶打（bang 过去式）",
+     "pos": "v.",
+     "ipa": "/bæŋd/"
+    },
+    "on": {
+     "zh": "敲在、叩在（on the door）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "the": {
+     "zh": "那（定冠词，指寺门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（所在寺庙）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    },
+    "door": {
+     "zh": "门扇、大门（敲打的门）",
+     "pos": "n.",
+     "ipa": "/dɔːr/"
+    }
+   },
+   "explanation": "**重点单词**：banged = 使劲敲；monastery door = 寺院的门；Wukong = 悟空。\n**短语**：bang on = 使劲敲……。\n**语法**：banged 是 bang 的“已经做过”的样子。on 说明敲在哪里。\n**文化背景**：悟空又去砸门叫阵了。这已经是他第三次来小雷音寺救人了。\n**整句意思**：悟空使劲敲寺院的门。",
+   "shot": "shots/ep082/048.jpg"
+  },
+  {
+   "en": "\"Release my friends right now, Yellow Brows!",
+   "zh": "\"黄眉大王！马上放了唐僧他们！",
+   "words": {
+    "release": {
+     "zh": "放开、释放（放出被困者）",
+     "pos": "v.",
+     "ipa": "/rɪˈliːs/"
+    },
+    "my": {
+     "zh": "我的（悟空的同伴）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "friends": {
+     "zh": "同伴们、师父师弟（friends 复数）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "right": {
+     "zh": "立刻、当即（right now 马上）",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    },
+    "now": {
+     "zh": "现在、即刻（眼下立刻）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    }
+   },
+   "explanation": "**重点单词**：release = 释放；friends = 朋友；right now = 立刻；Yellow Brows = 黄眉大王。\n**短语**：release sb. = 放了某人；right now = 马上。\n**语法**：Release 是命令。my friends 说明要放的人。\n**文化背景**：悟空一开口就是要人。这已经是他的老套路了：先礼后兵。\n**整句意思**：“黄眉大王！马上放了我的朋友们！",
+   "shot": "shots/ep082/049.jpg"
+  },
+  {
+   "en": "If you don't, I'll knock down your monastery!",
+   "zh": "否则，我推倒你的寺院！",
+   "words": {
+    "if": {
+     "zh": "如果、要是（假设条件）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "you": {
+     "zh": "你（这里指妖怪）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "don't": {
+     "zh": "不、不肯（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "i'll": {
+     "zh": "我就（I will 的缩写形式）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "knock": {
+     "zh": "撞、砸（knock down 撞倒）",
+     "pos": "v.",
+     "ipa": "/nɑːk/"
+    },
+    "down": {
+     "zh": "倒下、推倒（knock down 拆倒）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "your": {
+     "zh": "你的（妖怪自己的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（要推倒处）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    }
+   },
+   "explanation": "**重点单词**：knock down = 推倒；monastery = 寺院；If = 如果；don't = 不；I'll = I will 的简写。\n**短语**：if you don't = 如果你不（放人）；knock down = 推倒。\n**语法**：If you don't 后面省略了 release them。will knock down 表示“将会推倒”。\n**文化背景**：悟空威胁要推倒寺院。他的威胁从来不是说说而已。\n**整句意思**：否则，我就推倒你的寺院！",
+   "shot": "shots/ep082/050.jpg"
+  },
+  {
+   "en": "Then I'll smash your entire mountain!\"",
+   "zh": "然后，再毁了你整座山！\"",
+   "words": {
+    "then": {
+     "zh": "接着、然后（下一步动作）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "i'll": {
+     "zh": "我还要（I will 的缩写形式）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "smash": {
+     "zh": "砸碎、捣毁（打得粉碎）",
+     "pos": "v.",
+     "ipa": "/smæʃ/"
+    },
+    "your": {
+     "zh": "你的（妖怪所占的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "entire": {
+     "zh": "整座、全部的（整个山头）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtaɪər/"
+    },
+    "mountain": {
+     "zh": "山头、山寨（所占之山）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    }
+   },
+   "explanation": "**重点单词**：smash = 砸烂；entire = 整个的；mountain = 山；Then = 然后；I'll = I will 的简写。\n**短语**：smash your entire mountain = 砸烂你整座山。\n**语法**：Then 表示“然后”。will smash 表示“将会砸烂”。\n**文化背景**：悟空叫阵的老话：推倒寺院，再毁掉整座山。妖怪听了不知道怕不怕。\n**整句意思**：然后，再砸烂你整座山！”",
+   "shot": "shots/ep082/051.jpg"
+  },
+  {
+   "en": "The door flew open. Yellow Brows stepped out and threw the cloth.",
+   "zh": "门突然打开了。黄眉大王出来，把那块布扔了过去。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指寺门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "door": {
+     "zh": "门扇、大门（打开的门）",
+     "pos": "n.",
+     "ipa": "/dɔːr/"
+    },
+    "flew": {
+     "zh": "猛地被撞开（fly 过去式）",
+     "pos": "v.",
+     "ipa": "/fluː/"
+    },
+    "open": {
+     "zh": "敞开、打开（门开着）",
+     "pos": "adj.",
+     "ipa": "/ˈoʊpən/"
+    },
+    "yellow": {
+     "zh": "黄色的（大王名号用字）",
+     "pos": "adj.",
+     "ipa": "/ˈjeloʊ/"
+    },
+    "brows": {
+     "zh": "眉毛（brow 复数，名号部分）",
+     "pos": "n.",
+     "ipa": "/braʊz/"
+    },
+    "stepped": {
+     "zh": "迈步、跨出（step 过去式）",
+     "pos": "v.",
+     "ipa": "/stept/"
+    },
+    "out": {
+     "zh": "出来、跨出（step out 出门）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "and": {
+     "zh": "然后、接着（抛布动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "threw": {
+     "zh": "掷出、扔出（throw 过去式）",
+     "pos": "v.",
+     "ipa": "/θruː/"
+    },
+    "cloth": {
+     "zh": "妖布、袭来之布",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    }
+   },
+   "explanation": "**重点单词**：flew open = 猛地打开；stepped out = 走出；threw = 扔；cloth = 布；Yellow Brows = 黄眉大王。\n**短语**：flew open = 砰地打开；step out = 走出来；throw the cloth = 扔布。\n**语法**：and 连接“走出”和“扔布”两个动作。stepped 和 threw 都是“已经做过”的样子。\n**文化背景**：门一开，妖怪走出来，二话不说就扔布。他的打法太单一了，可就是管用。\n**整句意思**：门猛地打开了。黄眉大王走出来，扔出了那块布。",
+   "shot": "shots/ep082/052.jpg"
+  },
+  {
+   "en": "\"Look out!\" cried Wukong.",
+   "zh": "\"小心！\"悟空大喊。",
+   "words": {
+    "look": {
+     "zh": "留神、当心（look out 当心）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "out": {
+     "zh": "提防、留神（look out 短语）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "cried": {
+     "zh": "喊道、急叫（cry 过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，示警之人）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：look out = 小心；cried = 大喊；Wukong = 悟空。\n**短语**：Look out! = 小心！\n**语法**：Look out 是提醒“当心”的喊声。cried 说明悟空叫得急。\n**文化背景**：悟空又大喊小心。上次他喊过，这次还是有人躲不开。\n**整句意思**：“小心！”悟空大喊。",
+   "shot": "shots/ep082/053.jpg"
+  },
+  {
+   "en": "The monkey jumped out of the way, but the turtle and serpent weren't fast enough.",
+   "zh": "悟空跳起躲开了。乌龟和大蛇不够快。",
+   "words": {
+    "the": {
+     "zh": "这（定冠词，指猴王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指孙悟空本人）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "jumped": {
+     "zh": "跳起、跃开（jump 过去式）",
+     "pos": "v.",
+     "ipa": "/dʒʌmpt/"
+    },
+    "out": {
+     "zh": "出来、闪开（out of 避开）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自（out of 脱离）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "way": {
+     "zh": "去路、道（避开的方位）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "but": {
+     "zh": "可是、然而（语意转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "turtle": {
+     "zh": "乌龟（老龟仙将）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːrtl/"
+    },
+    "and": {
+     "zh": "和、连同（大蛇一起）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "serpent": {
+     "zh": "大蛇（蛇仙本人）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːrpənt/"
+    },
+    "weren't": {
+     "zh": "没有、未能（were not 的缩写）",
+     "pos": "v.",
+     "ipa": "/wɜːrnt/"
+    },
+    "fast": {
+     "zh": "快的、迅速的（反应速度）",
+     "pos": "adj.",
+     "ipa": "/fæst/"
+    },
+    "enough": {
+     "zh": "足够地、赶得上（够快）",
+     "pos": "adv.",
+     "ipa": "/ɪˈnʌf/"
+    }
+   },
+   "explanation": "**重点单词**：jumped = 跳；way = 路、方向；turtle = 乌龟；serpent = 大蛇；fast = 快；enough = 足够；weren't = 不是。\n**短语**：jump out of the way = 跳开躲闪；not fast enough = 不够快。\n**语法**：but 表示“但是”，情况和悟空想的不一样。weren't = were not。\n**文化背景**：悟空跳开了，可乌龟和大蛇没他那么快。他们没有悟空那样的敏捷身手。\n**整句意思**：悟空跳开躲了，但乌龟和大蛇不够快。",
+   "shot": "shots/ep082/054.jpg"
+  },
+  {
+   "en": "The cloth wrapped around them.",
+   "zh": "布包住了他们。",
+   "words": {
+    "the": {
+     "zh": "那块（定冠词，指妖布）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cloth": {
+     "zh": "妖布、裹人之布",
+     "pos": "n.",
+     "ipa": "/klɔːθ/"
+    },
+    "wrapped": {
+     "zh": "裹住、缠紧（wrap 过去式）",
+     "pos": "v.",
+     "ipa": "/ræpt/"
+    },
+    "around": {
+     "zh": "围绕、兜住（缠住周身）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "them": {
+     "zh": "他们（宾格，指两仙）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：wrapped = 包住；around = 围绕；them = 他们；cloth = 布。\n**短语**：wrap around = 包住……。\n**语法**：wrapped 是 wrap 的“已经做过”的样子。around them 说明“围着他们”。\n**文化背景**：布把两位神仙包住了。这块布一出手，从来没落空过。\n**整句意思**：布包住了他们。",
+   "shot": "shots/ep082/055.jpg"
+  },
+  {
+   "en": "Laughing, the demon grabbed the bundle and went back into the monastery.",
+   "zh": "妖怪笑着捡起布又回到寺院里。",
+   "words": {
+    "laughing": {
+     "zh": "大笑着、笑着（laugh 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈlæfɪŋ/"
+    },
+    "the": {
+     "zh": "那（定冠词，指妖怪）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "demon": {
+     "zh": "妖怪、妖魔（收布之人）",
+     "pos": "n.",
+     "ipa": "/ˈdiːmən/"
+    },
+    "grabbed": {
+     "zh": "抓起、拎起（grab 过去式）",
+     "pos": "v.",
+     "ipa": "/ɡræbd/"
+    },
+    "bundle": {
+     "zh": "包袱、布卷（裹人的布包）",
+     "pos": "n.",
+     "ipa": "/ˈbʌndl/"
+    },
+    "and": {
+     "zh": "然后、接着（返回动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "went": {
+     "zh": "回去、走去（go 过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "back": {
+     "zh": "回身、返回（go back 回去）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "into": {
+     "zh": "进入、回到（寺内）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "monastery": {
+     "zh": "寺院、庙宇（返回之处）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːnəsteri/"
+    }
+   },
+   "explanation": "**重点单词**：laughing = 大笑；bundle = 包裹；grabbed = 抓起；monastery = 寺院；went back = 回去。\n**短语**：Laughing 放在句首，表示“一边笑一边……”；grab the bundle = 抓起包裹；go back into = 回到……里。\n**语法**：Laughing 说明妖怪“一边大笑一边抓起布”。and 连接“抓起”和“回去”两个动作。\n**文化背景**：妖怪大笑着抓起布包，得意洋洋地回寺院去了。又赢了！\n**整句意思**：妖怪大笑着抓起布包，回了寺院。",
+   "shot": "shots/ep082/056.jpg"
+  },
+  {
+   "en": "Wukong flew back up into the sky. He sat on a cloud and moaned.",
+   "zh": "悟空又飞到天上。他坐在云上嘟囔道：\"现在我该怎么办呢？\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，升空之人）",
+     "pos": "n."
+    },
+    "flew": {
+     "zh": "飞回、腾空（fly 过去式）",
+     "pos": "v.",
+     "ipa": "/fluː/"
+    },
+    "back": {
+     "zh": "回身、返回（飞回空中）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "up": {
+     "zh": "向上、朝上（升到高处）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "into": {
+     "zh": "进入、升到（天空中）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指天空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sky": {
+     "zh": "天空、云天（半空之中）",
+     "pos": "n.",
+     "ipa": "/skaɪ/"
+    },
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "sat": {
+     "zh": "坐下、落座（sit 过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "on": {
+     "zh": "在……之上（坐在云上）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "a": {
+     "zh": "一朵（不定冠词，指云）",
+     "pos": "art."
+    },
+    "cloud": {
+     "zh": "云朵、云头（脚下祥云）",
+     "pos": "n.",
+     "ipa": "/klaʊd/"
+    },
+    "and": {
+     "zh": "然后、接着（叹气动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "moaned": {
+     "zh": "嘟囔、叹气（moan 过去式）",
+     "pos": "v.",
+     "ipa": "/moʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：flew = 飞；sky = 天空；sat = 坐；cloud = 云；moaned = 呻吟、抱怨。\n**短语**：fly back up into the sky = 飞回天上；sit on a cloud = 坐在云上；moan = 哼哼唧唧地抱怨。\n**语法**：and 连接“飞上天”和“坐云上”两个动作。flew 和 sat 都是“已经做过”的样子。\n**文化背景**：悟空又飞回天上，坐在云上唉声叹气。连武当山的神仙都被抓了，他还能找谁？\n**整句意思**：悟空又飞回天上。他坐在云上唉声叹气。",
+   "shot": "shots/ep082/057.jpg"
+  },
+  {
+   "en": "\"Now what will I do?\"",
+   "zh": "他坐在云上嘟囔道：\"现在我该怎么办呢？\"",
+   "words": {
+    "now": {
+     "zh": "眼下、现在（当下关头）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "what": {
+     "zh": "什么、怎么办（what 问句）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "will": {
+     "zh": "将要、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "i": {
+     "zh": "我（悟空自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "办、做（该怎么办）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    }
+   },
+   "explanation": "**重点单词**：what = 什么；will = 将；do = 做；now = 现在。\n**短语**：Now what will I do? = 现在我该怎么办？\n**语法**：这是一个问句，what 放在最前面。will 表示“将会”。\n**文化背景**：悟空也有一天没了主意。他能想的办法都试过了，可都失败了。\n**整句意思**：“现在我该怎么办呢？”",
+   "shot": "shots/ep082/058.jpg"
+  },
+  {
+   "en": "He was still thinking when he heard a voice. \"Hello, Wukong!\"",
+   "zh": "这时，一个声音传来：\"你好！悟空！\"",
+   "words": {
+    "he": {
+     "zh": "他（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "正、在（be 过去进行式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "still": {
+     "zh": "仍旧、还（仍在琢磨）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "thinking": {
+     "zh": "思索、盘算（think 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈθɪŋkɪŋ/"
+    },
+    "when": {
+     "zh": "这时、正当……时（when 连词）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "heard": {
+     "zh": "听到、听见（hear 过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指声音）",
+     "pos": "art."
+    },
+    "voice": {
+     "zh": "声音、嗓门（传来的声响）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
+    },
+    "hello": {
+     "zh": "你好（招呼的叹声）",
+     "pos": "int.",
+     "ipa": "/həˈloʊ/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，被招呼者）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：still = 还在；thinking = 思考；voice = 声音；heard = 听到；Hello = 你好。\n**短语**：was still thinking = 还在思考；hear a voice = 听到一个声音；when = 就在这时。\n**语法**：was still thinking 表示“那时还在想”。when 表示“就在这时”。\n**文化背景**：悟空正发愁，忽然听到有人跟他打招呼。又是谁来了？\n**整句意思**：他还在想，忽然听到一个声音：“你好，悟空！”",
+   "shot": "shots/ep082/059.jpg"
+  },
+  {
+   "en": "Wukong looked toward the voice and saw a man with a big belly.",
+   "zh": "悟空朝声音传来的方向看过去。是一个大肚子男人。男人微笑着。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，望去之人）",
+     "pos": "n."
+    },
+    "looked": {
+     "zh": "望去、看向（look 过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "toward": {
+     "zh": "朝向、对着（声音方向）",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指声音）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "voice": {
+     "zh": "声音、嗓门（发声之处）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
+    },
+    "and": {
+     "zh": "然后、接着（看见动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "saw": {
+     "zh": "看见、瞧见（see 过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指人）",
+     "pos": "art."
+    },
+    "man": {
+     "zh": "男子、汉子（现身之人）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "with": {
+     "zh": "长着、带着（伴随特征）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "big": {
+     "zh": "大的、鼓大的（肚子）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "belly": {
+     "zh": "肚子、腹肚（大肚子）",
+     "pos": "n.",
+     "ipa": "/ˈbeli/"
+    }
+   },
+   "explanation": "**重点单词**：looked = 看；toward = 朝向；voice = 声音；saw = 看见；man = 男人；belly = 肚子；big = 大的。\n**短语**：look toward = 朝……看去；a man with a big belly = 一个大肚子男人。\n**语法**：and 连接“看”和“看见”两个动作。with a big belly 说明男人的样子。\n**文化背景**：悟空看见一个大肚子男人。大肚子、笑眯眯，这是弥勒佛的经典形象！\n**整句意思**：悟空朝声音传来的方向看去，看见一个大肚子男人。",
+   "shot": "shots/ep082/060.jpg"
+  },
+  {
+   "en": "The man was smiling.",
+   "zh": "是一个大肚子男人。男人微笑着。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指男子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "man": {
+     "zh": "男子、现身之人",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "was": {
+     "zh": "正、在（be 过去进行式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "smiling": {
+     "zh": "微笑、含笑（smile 现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsmaɪlɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：smiling = 微笑；man = 男人；was = 那时。\n**短语**：be smiling = 正在微笑。\n**语法**：was smiling 表示“那时正笑着”。\n**文化背景**：大肚子男人笑眯眯的，看着就让人心情好。这笑容，只有弥勒佛才有。\n**整句意思**：男人微笑着。",
+   "shot": "shots/ep082/061.jpg"
+  },
+  {
+   "en": "\"Do you know who I am?\" asked the man.",
+   "zh": "\"你知道我是谁吗？\"那男人问。",
+   "words": {
+    "do": {
+     "zh": "究竟（助动词，构成疑问）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "know": {
+     "zh": "认得、知道（识得身份）",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "who": {
+     "zh": "谁、哪位（问自己身份）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "i": {
+     "zh": "我（男子自称第一人称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是、为（be 动词现在式）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "asked": {
+     "zh": "问道（ask 过去式，男子问）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指男子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "man": {
+     "zh": "男子、现身之人",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    }
+   },
+   "explanation": "**重点单词**：know = 知道；who = 谁；am = 是；asked = 问；man = 男人。\n**短语**：Do you know who I am? = 你知道我是谁吗？\n**语法**：Do you know 开头是问句。who I am 是“知道”的内容。\n**文化背景**：男人问悟空认不认识他。他故意卖个关子，想看悟空能不能认出来。\n**整句意思**：“你知道我是谁吗？”男人问。",
+   "shot": "shots/ep082/062.jpg"
+  },
+  {
+   "en": "Wukong smiled. \"You're the buddha Maitreya.\"",
+   "zh": "悟空笑着说：\"您是弥勒佛。\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，认出之人）",
+     "pos": "n."
+    },
+    "smiled": {
+     "zh": "笑了笑（smile 过去式）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写形式）",
+     "pos": "v."
+    },
+    "the": {
+     "zh": "那位（定冠词，指弥勒佛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "buddha": {
+     "zh": "佛、佛陀（佛门尊者）",
+     "pos": "n."
+    },
+    "maitreya": {
+     "zh": "弥勒佛（未来佛，现身尊者）",
+     "pos": "n."
+    }
+   },
+   "explanation": "**重点单词**：Maitreya = 弥勒佛；buddha = 佛；You're = You are 的简写；smiled = 微笑。\n**短语**：the buddha Maitreya = 弥勒佛。\n**语法**：You're 表示“你是”。smiled 说明悟空笑着说。\n**文化背景**：悟空一眼认出他是弥勒佛。弥勒佛是未来佛，也就是以后会成为佛祖的佛。黄眉大王正是他座下的童子！\n**整句意思**：悟空笑了。“您是弥勒佛。”",
+   "shot": "shots/ep082/063.jpg"
+  },
+  {
+   "en": "\"Yes,\" said Maitreya. \"And I've come to help you.\"",
+   "zh": "\"对。\"弥勒佛说，\"我是来帮你的。\"",
+   "words": {
+    "yes": {
+     "zh": "对、正是（肯定的应答）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "said": {
+     "zh": "说道（say 过去式，弥勒说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "maitreya": {
+     "zh": "弥勒佛（未来佛，现身尊者）",
+     "pos": "n."
+    },
+    "and": {
+     "zh": "而且、并且（接着说明来意）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "i've": {
+     "zh": "我已经（I have 的缩写形式）",
+     "pos": "v."
+    },
+    "come": {
+     "zh": "前来、来到（come 到此）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "to": {
+     "zh": "来、去（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "help": {
+     "zh": "帮助、搭救（出手相助）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你（这里指悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：Yes = 对；Maitreya = 弥勒佛；help = 帮助；I've = I have 的简写；come = 来。\n**短语**：have come to help = 来帮忙了。\n**语法**：And 表示“而且”。have come 表示“已经来了”。\n**文化背景**：弥勒佛亲自来了！黄眉大王是他座下的童子，偷了法宝下凡作怪。主人来了，妖怪还能嚣张吗？\n**整句意思**：“对，”弥勒佛说，“我是来帮你的。”",
+   "shot": "shots/ep082/064.jpg"
+  }
+ ]
 }

@@ -1,3315 +1,3321 @@
 {
-  "title": "第五十七章 猜谜比赛",
-  "sentences": [
-    {
-      "en": "\"Don't make any rain yet,\" Wukong repeated.",
-      "zh": "\"不要再下雨了。\"悟空重复道。",
-      "words": {
-        "don't": {
-          "zh": "不要、别（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "make": {
-          "zh": "弄出、降下（make rain 即降雨）",
-          "pos": "v.",
-          "ipa": "/meɪk/"
-        },
-        "any": {
-          "zh": "任何、一点（否定句中表数量）",
-          "pos": "adj.",
-          "ipa": "/ˈeni/"
-        },
-        "rain": {
-          "zh": "雨、降雨（天降雨水）",
-          "pos": "n.",
-          "ipa": "/reɪn/"
-        },
-        "yet": {
-          "zh": "还、仍旧（此时尚未）",
-          "pos": "adv.",
-          "ipa": "/jet/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "repeated": {
-          "zh": "重复、重申（repeat 的过去式）",
-          "pos": "v.",
-          "ipa": "/rɪˈpiːtɪd/"
-        }
-      },
-      "explanation": "**重点单词**：rain = 下雨；yet = 还（没）；repeated = 重复。\n**短语**：make rain = 下雨；not ... yet = 还没……。\n**语法**：Don't 开头是直接的命令；repeated 用过去式。\n**文化背景**：悟空在天上拦住要下雨的神仙，让他们先别下。\n**整句意思**：悟空重复道：\"先别下雨。\"",
-      "shot": "shots/ep057/001.jpg"
-    },
-    {
-      "en": "\"But we must,\" said the Old Woman of the Wind.",
-      "zh": "\"我们必须得下雨。\"风婆婆说。",
-      "words": {
-        "but": {
-          "zh": "可是、但是（转折语义）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "we": {
-          "zh": "我们（风婆龙王自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "must": {
-          "zh": "必须、得（表必要性）",
-          "pos": "v.",
-          "ipa": "/mʌst/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指风婆婆）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "old": {
-          "zh": "老的、年长的（风婆婆）",
-          "pos": "adj.",
-          "ipa": "/oʊld/"
-        },
-        "woman": {
-          "zh": "妇人、婆婆（老年女性）",
-          "pos": "n.",
-          "ipa": "/ˈwʊmən/"
-        },
-        "of": {
-          "zh": "的（woman of wind 即风婆）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "wind": {
-          "zh": "风（风婆婆司掌风）",
-          "pos": "n.",
-          "ipa": "/wɪnd/"
-        }
-      },
-      "explanation": "**重点单词**：must = 必须；Old Woman of the Wind = 风婆婆。\n**短语**：the Old Woman of the Wind = 风婆婆。\n**语法**：But 表示转折；must 后面省略了 make rain。\n**文化背景**：风婆婆是天庭管风的神仙，下雨要靠她先扇风。\n**整句意思**：风婆婆说：\"可我们必须下啊。\"",
-      "shot": "shots/ep057/002.jpg"
-    },
-    {
-      "en": "\"Someone on Earth just prayed for it.\"",
-      "zh": "\"下界有人在求雨。\"",
-      "words": {
-        "someone": {
-          "zh": "有人、某人（下界不明者）",
-          "pos": "pron.",
-          "ipa": "/ˈsʌmwʌn/"
-        },
-        "on": {
-          "zh": "在（on earth 即在人间）",
-          "pos": "prep.",
-          "ipa": "/ɑːn/"
-        },
-        "earth": {
-          "zh": "下界、人间（凡人所居之地）",
-          "pos": "n.",
-          "ipa": "/ɜːrθ/"
-        },
-        "just": {
-          "zh": "正在、刚刚（方才之时）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "prayed": {
-          "zh": "祈求、祷告（pray 的过去式）",
-          "pos": "v.",
-          "ipa": "/preɪd/"
-        },
-        "for": {
-          "zh": "求、为了（求雨目的）",
-          "pos": "prep.",
-          "ipa": "/fɔːr/"
-        },
-        "it": {
-          "zh": "它（指雨水，宾格代词）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        }
-      },
-      "explanation": "**重点单词**：someone = 有人；Earth = 人间；prayed = 祈求；it = 它（雨）。\n**短语**：on Earth = 在人间；pray for = 祈求……。\n**语法**：just 表示\"刚刚\"；prayed 用过去式。\n**文化背景**：虎力大仙在人间求雨，天庭的神仙收到了请求就得下雨。\n**整句意思**：风婆婆说：\"人间刚有人在求雨。\"",
-      "shot": "shots/ep057/003.jpg"
-    },
-    {
-      "en": "\"And the Jade Emperor heard the prayers,\" added the Dragon King of the Eastern Sea.",
-      "zh": "\"玉帝听到了祈求。\"东海龙王补充说。",
-      "words": {
-        "and": {
-          "zh": "而且、再说（补充一句）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "the": {
-          "zh": "那位（特指玉皇大帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号用字）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "皇帝、玉帝（天庭之主）",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "heard": {
-          "zh": "听到、听见（hear 的过去式）",
-          "pos": "v.",
-          "ipa": "/hɜːrd/"
-        },
-        "prayers": {
-          "zh": "祈求、祷告（prayer 的复数）",
-          "pos": "n.",
-          "ipa": "/ˈprerərz/"
-        },
-        "added": {
-          "zh": "补充说、接着说（add 的过去式）",
-          "pos": "v.",
-          "ipa": "/ˈædɪd/"
-        },
-        "dragon": {
-          "zh": "龙（龙王司掌水族）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        },
-        "king": {
-          "zh": "龙王、君王（水族之主）",
-          "pos": "n.",
-          "ipa": "/kɪŋ/"
-        },
-        "of": {
-          "zh": "的（king of 即……之王）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "eastern": {
-          "zh": "东方的、东边的（东海方位）",
-          "pos": "adj.",
-          "ipa": "/ˈiːstərn/"
-        },
-        "sea": {
-          "zh": "海、海洋（龙王所居之水）",
-          "pos": "n.",
-          "ipa": "/siː/"
-        }
-      },
-      "explanation": "**重点单词**：Jade Emperor = 玉帝；heard = 听到（hear 的过去式）；prayers = 祈祷；added = 补充说。\n**短语**：the Dragon King of the Eastern Sea = 东海龙王；add = 补充说。\n**语法**：added 用过去式，说明龙王是在补充风婆婆的话。\n**文化背景**：东海龙王负责下雨，玉帝一下令，他就得来。\n**整句意思**：东海龙王补充说：\"玉帝听到了祈求。\"",
-      "shot": "shots/ep057/004.jpg"
-    },
-    {
-      "en": "\"The person who recited the prayers is bad,\" said Wukong.",
-      "zh": "\"求雨的那个人不是好人。\"悟空说。",
-      "words": {
-        "the": {
-          "zh": "那个（特指求雨之人）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "person": {
-          "zh": "人、来人（所求雨者）",
-          "pos": "n.",
-          "ipa": "/ˈpɜːrsn/"
-        },
-        "who": {
-          "zh": "那（关系代词，指来人）",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "recited": {
-          "zh": "念诵、背诵（recite 的过去式）",
-          "pos": "v.",
-          "ipa": "/rɪˈsaɪtɪd/"
-        },
-        "prayers": {
-          "zh": "祈求、祷告（prayer 的复数）",
-          "pos": "n.",
-          "ipa": "/ˈprerərz/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数现在式）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "bad": {
-          "zh": "坏的、不好的（品行恶劣）",
-          "pos": "adj.",
-          "ipa": "/bæd/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：person = 人；recited = 念；prayers = 祈祷；bad = 坏的。\n**短语**：recite prayers = 念祈祷文；who recited the prayers = 念祈祷的那个人。\n**语法**：who recited the prayers 是在说明是\"怎样的人\"——念祈祷的那个。\n**文化背景**：悟空要告诉神仙们，求雨的是个坏道士，不该给他下。\n**整句意思**：悟空说：\"念祈祷的那个人是坏人。\"",
-      "shot": "shots/ep057/005.jpg"
-    },
-    {
-      "en": "\"He's the Tiger Immortal, and he plans to make the Tang Monk a slave.\"",
-      "zh": "\"他是虎力大仙，他让唐僧做他的奴隶。\"",
-      "words": {
-        "he's": {
-          "zh": "他是（he is 的缩写）",
-          "pos": "v.",
-          "ipa": "/hiːz/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "and": {
-          "zh": "而且、并且（并列两事）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "he": {
-          "zh": "他（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "plans": {
-          "zh": "打算、谋划（plan 的第三人称单数）",
-          "pos": "v.",
-          "ipa": "/plænz/"
-        },
-        "to": {
-          "zh": "去（不定式符号，引出动作）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "make": {
-          "zh": "使、让（make sb 即使谁成为）",
-          "pos": "v.",
-          "ipa": "/meɪk/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指奴隶）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "slave": {
-          "zh": "奴隶、仆从（受奴役之人）",
-          "pos": "n.",
-          "ipa": "/sleɪv/"
-        }
-      },
-      "explanation": "**重点单词**：Tiger Immortal = 虎力大仙；plans = 打算；slave = 奴隶。\n**短语**：plan to = 打算做；make ... a slave = 使……成为奴隶。\n**语法**：and 连接两件事；plans to make 表示\"打算让……成为\"。\n**文化背景**：虎力大仙和悟空打赌，赢了就要唐僧师徒做奴隶。\n**整句意思**：悟空说：\"他是虎力大仙，他打算让唐僧做他的奴隶。\"",
-      "shot": "shots/ep057/006.jpg"
-    },
-    {
-      "en": "The Dragon King looked concerned.",
-      "zh": "龙王看上去有些担心。\"太可恶了。",
-      "words": {
-        "the": {
-          "zh": "那位（特指东海龙王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "dragon": {
-          "zh": "龙（龙王司掌水族）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        },
-        "king": {
-          "zh": "龙王、君王（水族之主）",
-          "pos": "n.",
-          "ipa": "/kɪŋ/"
-        },
-        "looked": {
-          "zh": "显得、看来（look 的过去式）",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "concerned": {
-          "zh": "担心、忧虑的（心里挂记）",
-          "pos": "adj.",
-          "ipa": "/kənˈsɜːrnd/"
-        }
-      },
-      "explanation": "**重点单词**：looked = 看起来；concerned = 担心的。\n**短语**：look concerned = 看起来很担心。\n**语法**：looked 加上 concerned，表示\"看起来很担心\"；用过去式。\n**文化背景**：龙王和悟空是老朋友，一听唐僧有难，当然担心。\n**整句意思**：龙王看上去有些担心。",
-      "shot": "shots/ep057/007.jpg"
-    },
-    {
-      "en": "\"That's terrible. We all want the Tang Monk to reach the Western Paradise.\"",
-      "zh": "龙王看上去有些担心。\"太可恶了。我们都希望唐僧能顺利到达西方。\"",
-      "words": {
-        "that's": {
-          "zh": "那真是（that is 的缩写）",
-          "pos": "v.",
-          "ipa": "/ðæts/"
-        },
-        "terrible": {
-          "zh": "可恶的、可怕的（令人愤慨）",
-          "pos": "adj.",
-          "ipa": "/ˈterəbl/"
-        },
-        "we": {
-          "zh": "我们（风婆龙王自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "all": {
-          "zh": "都、全部（无一例外）",
-          "pos": "pron.",
-          "ipa": "/ɔːl/"
-        },
-        "want": {
-          "zh": "希望、盼着（心里祝愿）",
-          "pos": "v.",
-          "ipa": "/wɑːnt/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "to": {
-          "zh": "去（不定式符号，引出动作）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "reach": {
-          "zh": "抵达、到达（走到目的地）",
-          "pos": "v.",
-          "ipa": "/riːtʃ/"
-        },
-        "western": {
-          "zh": "西方的、西天的（西天极乐处）",
-          "pos": "adj.",
-          "ipa": "/ˈwestərn/"
-        },
-        "paradise": {
-          "zh": "极乐世界、西天（佛祖所在处）",
-          "pos": "n.",
-          "ipa": "/ˈpærədaɪs/"
-        }
-      },
-      "explanation": "**重点单词**：terrible = 可恶的；want = 希望；reach = 到达；Western Paradise = 西天。\n**短语**：want sb to do = 希望某人做……；reach the Western Paradise = 到达西天。\n**语法**：That's 是 that is；want 后面接 to do，表示\"希望……做\"。\n**文化背景**：天庭的神仙大多支持唐僧取经，希望他能成功。\n**整句意思**：龙王说：\"太可恶了，我们都希望唐僧能顺利到达西天。\"",
-      "shot": "shots/ep057/008.jpg"
-    },
-    {
-      "en": "\"But we must obey the Jade Emperor's orders,\" said the woman.",
-      "zh": "\"但我们必须服从玉帝的命令。\"风婆婆说。",
-      "words": {
-        "but": {
-          "zh": "但是、可是（转折语义）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "we": {
-          "zh": "我们（风婆龙王自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "must": {
-          "zh": "必须、得（表必要性）",
-          "pos": "v.",
-          "ipa": "/mʌst/"
-        },
-        "obey": {
-          "zh": "服从、遵从（听命行事）",
-          "pos": "v.",
-          "ipa": "/əˈbeɪ/"
-        },
-        "the": {
-          "zh": "那位（特指玉皇大帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号用字）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor's": {
-          "zh": "玉帝的（所有格，指玉帝的）",
-          "pos": "n.",
-          "ipa": "/ˈempərərz/"
-        },
-        "orders": {
-          "zh": "命令、旨意（order 的复数）",
-          "pos": "n.",
-          "ipa": "/ˈɔːrdərz/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "woman": {
-          "zh": "妇人、婆婆（风婆婆）",
-          "pos": "n.",
-          "ipa": "/ˈwʊmən/"
-        }
-      },
-      "explanation": "**重点单词**：obey = 服从；Jade Emperor's = 玉帝的；orders = 命令；woman = 女人（风婆婆）。\n**短语**：obey orders = 服从命令；the Jade Emperor's orders = 玉帝的命令。\n**语法**：must 表示\"必须\"；said 是 say 的过去式。\n**文化背景**：玉帝是天庭的皇帝，神仙们必须听他的命令。\n**整句意思**：风婆婆说：\"但我们必须服从玉帝的命令。\"",
-      "shot": "shots/ep057/009.jpg"
-    },
-    {
-      "en": "\"Just wait a moment,\" said the monkey.",
-      "zh": "\"你们先等一会儿。\"悟空说。",
-      "words": {
-        "just": {
-          "zh": "先、暂且（暂且等候）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "wait": {
-          "zh": "等候、等待（原地等着）",
-          "pos": "v.",
-          "ipa": "/weɪt/"
-        },
-        "a": {
-          "zh": "一会儿（a moment 片刻）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "moment": {
-          "zh": "片刻、一会儿（短暂时间）",
-          "pos": "n.",
-          "ipa": "/ˈmoʊmənt/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那只（特指这只猴子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        }
-      },
-      "explanation": "**重点单词**：just = 只；wait = 等；moment = 片刻；said = 说。\n**短语**：wait a moment = 等一会儿。\n**语法**：Just 开头是请求；said 是 say 的过去式。\n**文化背景**：悟空让神仙们稍等，他要下去安排一下再下雨。\n**整句意思**：悟空说：\"你们先等一会儿。\"",
-      "shot": "shots/ep057/010.jpg"
-    },
-    {
-      "en": "\"I'll go back down to the ground now.",
-      "zh": "\"我现在回下界。",
-      "words": {
-        "i'll": {
-          "zh": "我将、我会（I will 的缩写）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "go": {
-          "zh": "回去、前往（go back 即返回）",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "back": {
-          "zh": "回、往回（折返原处）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "down": {
-          "zh": "下去、往下（从天界下界）",
-          "pos": "adv.",
-          "ipa": "/daʊn/"
-        },
-        "to": {
-          "zh": "到、往（抵达之地）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那片（特指地面）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "ground": {
-          "zh": "地面、地上（脚下之地）",
-          "pos": "n.",
-          "ipa": "/ɡraʊnd/"
-        },
-        "now": {
-          "zh": "现在、眼下（这个时候）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        }
-      },
-      "explanation": "**重点单词**：go back = 回去；ground = 地面；now = 现在。\n**短语**：go back down = 回下去；to the ground = 到地面。\n**语法**：I'll 是 I will，表示\"我将要\"。\n**文化背景**：悟空的灵魂要回到地上的身体里，才能参加比赛。\n**整句意思**：悟空说：\"我现在回地面去。\"",
-      "shot": "shots/ep057/011.jpg"
-    },
-    {
-      "en": "When I raise my iron bar, you can make it rain.\"",
-      "zh": "当我举起金箍棒的时候，你们就下雨。\"",
-      "words": {
-        "when": {
-          "zh": "当……的时候（引导时间从句）",
-          "pos": "conj.",
-          "ipa": "/wen/"
-        },
-        "i": {
-          "zh": "我（悟空自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "raise": {
-          "zh": "举起、扬起（raise 的原形）",
-          "pos": "v.",
-          "ipa": "/reɪz/"
-        },
-        "my": {
-          "zh": "我的（悟空自称）",
-          "pos": "pron.",
-          "ipa": "/maɪ/"
-        },
-        "iron": {
-          "zh": "铁的（金箍棒为铁铸）",
-          "pos": "adj.",
-          "ipa": "/ˈaɪərn/"
-        },
-        "bar": {
-          "zh": "棍棒（此指金箍棒）",
-          "pos": "n.",
-          "ipa": "/bɑːr/"
-        },
-        "you": {
-          "zh": "你们（风婆龙王）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "can": {
-          "zh": "能够、可以（表能力）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "make": {
-          "zh": "弄出、降下（make rain 即降雨）",
-          "pos": "v.",
-          "ipa": "/meɪk/"
-        },
-        "it": {
-          "zh": "它（指雨水，宾格代词）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        },
-        "rain": {
-          "zh": "下雨、落雨（天降雨水）",
-          "pos": "v.",
-          "ipa": "/reɪn/"
-        }
-      },
-      "explanation": "**重点单词**：raise = 举起；iron bar = 金箍棒；rain = 下雨。\n**短语**：raise one's iron bar = 举起金箍棒；make it rain = 下雨。\n**语法**：When 表示\"当……的时候\"；can 表示\"可以\"。\n**文化背景**：这是悟空和神仙们约好的信号，一举棒就下雨，雨就算悟空求的。\n**整句意思**：悟空说：\"等我举起金箍棒的时候，你们就可以下雨了。\"",
-      "shot": "shots/ep057/012.jpg"
-    },
-    {
-      "en": "The woman and the Dragon King agreed to wait a moment.",
-      "zh": "风婆婆和龙王都点头同意。",
-      "words": {
-        "the": {
-          "zh": "那位（特指风婆婆）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "woman": {
-          "zh": "妇人、婆婆（风婆婆）",
-          "pos": "n.",
-          "ipa": "/ˈwʊmən/"
-        },
-        "and": {
-          "zh": "和、与（并列两者）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "dragon": {
-          "zh": "龙（龙王司掌水族）",
-          "pos": "n.",
-          "ipa": "/ˈdræɡən/"
-        },
-        "king": {
-          "zh": "龙王、君王（水族之主）",
-          "pos": "n.",
-          "ipa": "/kɪŋ/"
-        },
-        "agreed": {
-          "zh": "同意、点头应下（agree 的过去式）",
-          "pos": "v.",
-          "ipa": "/əˈɡriːd/"
-        },
-        "to": {
-          "zh": "去（不定式符号，引出动作）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "wait": {
-          "zh": "等候、等待（原地等着）",
-          "pos": "v.",
-          "ipa": "/weɪt/"
-        },
-        "a": {
-          "zh": "一会儿（a moment 片刻）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "moment": {
-          "zh": "片刻、一会儿（短暂时间）",
-          "pos": "n.",
-          "ipa": "/ˈmoʊmənt/"
-        }
-      },
-      "explanation": "**重点单词**：agreed = 同意；wait = 等；moment = 片刻；woman = 风婆婆。\n**短语**：agree to do = 同意做某事；wait a moment = 等一会儿。\n**语法**：agreed to wait 表示\"同意等待\"；agreed 用过去式。\n**文化背景**：神仙们都给悟空面子，答应等他一下。\n**整句意思**：风婆婆和龙王都同意等一会儿。",
-      "shot": "shots/ep057/013.jpg"
-    },
-    {
-      "en": "Wukong returned to his body.",
-      "zh": "悟空回到了自己的身体里。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "returned": {
-          "zh": "回到、返回（return 的过去式）",
-          "pos": "v.",
-          "ipa": "/rɪˈtɜːrnd/"
-        },
-        "to": {
-          "zh": "到、进（回到肉身之中）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "his": {
-          "zh": "他的（指悟空的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "body": {
-          "zh": "身体、躯壳（肉身所在）",
-          "pos": "n.",
-          "ipa": "/ˈbɑːdi/"
-        }
-      },
-      "explanation": "**重点单词**：returned = 回到；body = 身体。\n**短语**：return to = 回到……。\n**语法**：这句话讲过去的事，returned 用了过去式；return to 是\"回到\"某处。\n**文化背景**：悟空的灵魂回到了地上站着的身体里，又是原来那个悟空了。\n**整句意思**：悟空的灵魂回到了自己的身体里。",
-      "shot": "shots/ep057/014.jpg"
-    },
-    {
-      "en": "The sky cleared, and the Tiger Immortal shook with anger.",
-      "zh": "天晴了，虎力大仙气得全身发抖。",
-      "words": {
-        "the": {
-          "zh": "那片（特指天空）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "sky": {
-          "zh": "天空、天穹（头顶上方）",
-          "pos": "n.",
-          "ipa": "/skaɪ/"
-        },
-        "cleared": {
-          "zh": "放晴、转亮（clear 的过去式）",
-          "pos": "v.",
-          "ipa": "/klɪrd/"
-        },
-        "and": {
-          "zh": "并且、还（连接两事）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "shook": {
-          "zh": "发抖、哆嗦（shake 的过去式）",
-          "pos": "v.",
-          "ipa": "/ʃʊk/"
-        },
-        "with": {
-          "zh": "因、带着（shake with anger 气抖）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "anger": {
-          "zh": "怒气、怒火（心头火气）",
-          "pos": "n.",
-          "ipa": "/ˈæŋɡər/"
-        }
-      },
-      "explanation": "**重点单词**：cleared = 放晴；shook = 发抖（shake 的过去式）；anger = 愤怒。\n**短语**：the sky cleared = 天放晴了；shake with anger = 气得发抖。\n**语法**：and 连接先后两件事：天先放晴，虎力大仙再气得发抖。\n**文化背景**：雨没下成，天反而晴了，虎力大仙在众人面前丢了脸。\n**整句意思**：天晴了，虎力大仙气得全身发抖。",
-      "shot": "shots/ep057/015.jpg"
-    },
-    {
-      "en": "\"Why didn't my spell work?\" he cried.",
-      "zh": "\"为什么我的咒语没用了？\"他大叫。",
-      "words": {
-        "why": {
-          "zh": "为什么、为何（疑问原因）",
-          "pos": "pron.",
-          "ipa": "/waɪ/"
-        },
-        "didn't": {
-          "zh": "没有、未能（did not 的缩写）",
-          "pos": "v.",
-          "ipa": "/ˈdɪdnt/"
-        },
-        "my": {
-          "zh": "我的（大仙自称）",
-          "pos": "pron.",
-          "ipa": "/maɪ/"
-        },
-        "spell": {
-          "zh": "咒语、口诀（作法的咒文）",
-          "pos": "n.",
-          "ipa": "/spel/"
-        },
-        "work": {
-          "zh": "奏效、灵验（work 的原形）",
-          "pos": "v.",
-          "ipa": "/wɜːrk/"
-        },
-        "he": {
-          "zh": "他（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "cried": {
-          "zh": "大叫、哭喊（cry 的过去式）",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        }
-      },
-      "explanation": "**重点单词**：spell = 咒语；work = 起作用；cried = 大叫。\n**短语**：spell work = 咒语起作用；Why didn't = 为什么没有。\n**语法**：Why didn't ... work 是问句，问\"为什么没起作用\"。\n**文化背景**：虎力大仙不知道悟空在天上做了手脚，还以为自己的法术失灵了。\n**整句意思**：他大叫：\"为什么我的咒语不灵了？\"",
-      "shot": "shots/ep057/016.jpg"
-    },
-    {
-      "en": "Bajie laughed at him. \"Some rain! You couldn't even summon one drop!\"",
-      "zh": "八戒嘲笑他。\"雨呢？你连一滴雨都没求来！\"",
-      "words": {
-        "bajie": {
-          "zh": "八戒（猪八戒，二徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈbɑːdʒieɪ/"
-        },
-        "laughed": {
-          "zh": "嘲笑、讥笑（laugh 的过去式）",
-          "pos": "v.",
-          "ipa": "/læft/"
-        },
-        "at": {
-          "zh": "对、朝（laugh at 即讥笑）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "him": {
-          "zh": "他（指虎力大仙，宾格）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        },
-        "some": {
-          "zh": "所谓的、像样的（反讽没下成）",
-          "pos": "adj.",
-          "ipa": "/sʌm/"
-        },
-        "rain": {
-          "zh": "雨、降雨（天降雨水）",
-          "pos": "n.",
-          "ipa": "/reɪn/"
-        },
-        "you": {
-          "zh": "你（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "couldn't": {
-          "zh": "不能、没能（could not 的缩写）",
-          "pos": "v.",
-          "ipa": "/ˈkʊdnt/"
-        },
-        "even": {
-          "zh": "甚至、连（连一滴都没成）",
-          "pos": "adv.",
-          "ipa": "/ˈiːvn/"
-        },
-        "summon": {
-          "zh": "求来、召唤（作法求雨）",
-          "pos": "v.",
-          "ipa": "/ˈsʌmən/"
-        },
-        "one": {
-          "zh": "一滴（one drop 即一滴）",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "drop": {
-          "zh": "一滴（雨水的量词）",
-          "pos": "n.",
-          "ipa": "/drɑːp/"
-        }
-      },
-      "explanation": "**重点单词**：laughed = 大笑；summon = 求来；drop = 滴；some rain = 好一场雨（讽刺）。\n**短语**：laugh at = 嘲笑；not even one drop = 连一滴都没有。\n**语法**：couldn't even 表示\"连……都不能\"；Some rain! 是讽刺的话。\n**文化背景**：八戒最爱看热闹，见虎力大仙出丑，赶紧嘲笑一番。\n**整句意思**：八戒嘲笑他：\"好一场雨啊！你连一滴雨都没求来！\"",
-      "shot": "shots/ep057/017.jpg"
-    },
-    {
-      "en": "\"I'll try again,\" said the Tiger Immortal.",
-      "zh": "\"我再试试。\"虎力大仙说。",
-      "words": {
-        "i'll": {
-          "zh": "我将、我会（I will 的缩写）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "try": {
-          "zh": "试、再试（再行作法）",
-          "pos": "v.",
-          "ipa": "/traɪ/"
-        },
-        "again": {
-          "zh": "又、再次（再试一回）",
-          "pos": "adv.",
-          "ipa": "/əˈɡen/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：try = 试；again = 再；said = 说。\n**短语**：try again = 再试一次。\n**语法**：I'll 是 I will，表示\"我将要\"；try again 是\"再试一次\"。\n**文化背景**：虎力大仙不甘心，想再求一次雨挽回面子，可在众人面前出丑。\n**整句意思**：虎力大仙不服气地说：\"我要再试一次。\"",
-      "shot": "shots/ep057/018.jpg"
-    },
-    {
-      "en": "\"No, you won't,\" said Wukong.",
-      "zh": "“不行，你不能。”悟空说。",
-      "words": {
-        "no": {
-          "zh": "不行、不准（断然拒绝）",
-          "pos": "int.",
-          "ipa": "/noʊ/"
-        },
-        "you": {
-          "zh": "你（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "won't": {
-          "zh": "不能、不可（will not 的缩写）",
-          "pos": "v.",
-          "ipa": "/woʊnt/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：won't = will not，\"不会\"；said = 说。\n**短语**：No, you won't = 不，你不能。\n**语法**：won't 是对 I'll 的否定回答；said 是 say 的过去式。\n**文化背景**：悟空不让虎力大仙再来一次，比赛规则是一人一次。\n**整句意思**：悟空说：\"不行，你不能。\"",
-      "shot": "shots/ep057/019.jpg"
-    },
-    {
-      "en": "\"You had a chance to summon rain, and you obviously can't.",
-      "zh": "“已经给过你机会求雨了，可你显然做不到。现在轮到我了。”",
-      "words": {
-        "you": {
-          "zh": "你（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "had": {
-          "zh": "有过、得到过（have 的过去式）",
-          "pos": "v.",
-          "ipa": "/hæd/"
-        },
-        "a": {
-          "zh": "一次（不定冠词，指机会）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "chance": {
-          "zh": "机会、机缘（比试的时机）",
-          "pos": "n.",
-          "ipa": "/tʃæns/"
-        },
-        "to": {
-          "zh": "去（不定式符号，引出动作）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "summon": {
-          "zh": "求来、召唤（作法求雨）",
-          "pos": "v.",
-          "ipa": "/ˈsʌmən/"
-        },
-        "rain": {
-          "zh": "雨、降雨（天降雨水）",
-          "pos": "n.",
-          "ipa": "/reɪn/"
-        },
-        "and": {
-          "zh": "可是、但是（转折语义）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "obviously": {
-          "zh": "显然、明摆着（一眼可见）",
-          "pos": "adv.",
-          "ipa": "/ˈɑːbviəsli/"
-        },
-        "can't": {
-          "zh": "不能、办不到（cannot 的缩写）",
-          "pos": "v.",
-          "ipa": "/kænt/"
-        }
-      },
-      "explanation": "**重点单词**：chance = 机会；summon = 求来；obviously = 明显地；can't = 不能。\n**短语**：have a chance = 有机会；summon rain = 求雨。\n**语法**：had 用过去式，表示\"已经有过机会\"；can't 表示\"不会\"。\n**文化背景**：悟空说虎力大仙已经试过了，没成功就是没本事。\n**整句意思**：悟空说：\"你已经有过求雨的机会了，可你明显不行。\"",
-      "shot": "shots/ep057/020.jpg"
-    },
-    {
-      "en": "Now it's my turn.\"",
-      "zh": "“现在轮到我了。”",
-      "words": {
-        "now": {
-          "zh": "现在、眼下（这个时候）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "it's": {
-          "zh": "轮到（it is 的缩写）",
-          "pos": "v.",
-          "ipa": "/ɪts/"
-        },
-        "my": {
-          "zh": "我的（悟空自称）",
-          "pos": "pron.",
-          "ipa": "/maɪ/"
-        },
-        "turn": {
-          "zh": "轮到、次序（one's turn 即轮到谁）",
-          "pos": "n.",
-          "ipa": "/tɜːrn/"
-        }
-      },
-      "explanation": "**重点单词**：turn = 轮次；now = 现在；my = 我的。\n**短语**：it's my turn = 轮到我了。\n**语法**：it's 是 it is；It's one's turn 是常用说法，表示\"轮到某人\"。\n**文化背景**：虎力大仙失败了，按规则该悟空求雨了。\n**整句意思**：悟空说：\"现在轮到我了。\"",
-      "shot": "shots/ep057/021.jpg"
-    },
-    {
-      "en": "The monkey raised his iron bar into the air.",
-      "zh": "悟空举起金箍棒。",
-      "words": {
-        "the": {
-          "zh": "那只（特指这只猴子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "raised": {
-          "zh": "举起、扬起（raise 的过去式）",
-          "pos": "v.",
-          "ipa": "/reɪzd/"
-        },
-        "his": {
-          "zh": "他的（指悟空的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "iron": {
-          "zh": "铁的（金箍棒为铁铸）",
-          "pos": "adj.",
-          "ipa": "/ˈaɪərn/"
-        },
-        "bar": {
-          "zh": "棍棒（此指金箍棒）",
-          "pos": "n.",
-          "ipa": "/bɑːr/"
-        },
-        "into": {
-          "zh": "到、进（举向空中）",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "air": {
-          "zh": "空中、天空（头顶上方）",
-          "pos": "n.",
-          "ipa": "/er/"
-        }
-      },
-      "explanation": "**重点单词**：raised = 举起；iron bar = 金箍棒；air = 空中。\n**短语**：raise ... into the air = 举到空中。\n**语法**：这句话讲过去的事，raised 用了过去式。\n**文化背景**：这是悟空和天上神仙约好的信号，一举棒就下雨。\n**整句意思**：悟空把金箍棒举到了空中。",
-      "shot": "shots/ep057/022.jpg"
-    },
-    {
-      "en": "Instantly clouds moved back in, and thunder boomed.",
-      "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。",
-      "words": {
-        "instantly": {
-          "zh": "立刻、霎时（转眼间）",
-          "pos": "adv.",
-          "ipa": "/ˈɪnstəntli/"
-        },
-        "clouds": {
-          "zh": "乌云、云层（cloud 的复数）",
-          "pos": "n.",
-          "ipa": "/klaʊdz/"
-        },
-        "moved": {
-          "zh": "涌来、移动（move 的过去式）",
-          "pos": "v.",
-          "ipa": "/muːvd/"
-        },
-        "back": {
-          "zh": "回（move back 即重新聚拢）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "in": {
-          "zh": "进来（move in 即聚拢过来）",
-          "pos": "adv.",
-          "ipa": "/ɪn/"
-        },
-        "and": {
-          "zh": "并且、还（连接两事）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "thunder": {
-          "zh": "雷声、惊雷（天上轰鸣）",
-          "pos": "n.",
-          "ipa": "/ˈθʌndər/"
-        },
-        "boomed": {
-          "zh": "轰鸣、轰隆作响（boom 的过去式）",
-          "pos": "v.",
-          "ipa": "/buːmd/"
-        }
-      },
-      "explanation": "**重点单词**：instantly = 立刻；clouds = 云；moved back in = 移回来；thunder = 雷；boomed = 轰鸣。\n**短语**：move back in = 移回来；thunder booms = 雷声隆隆。\n**语法**：and 连接先后两件事：乌云先来，雷声再响。\n**文化背景**：风婆婆和龙王看到信号，立刻按约定行事。\n**整句意思**：乌云立刻涌了回来，雷声隆隆。",
-      "shot": "shots/ep057/023.jpg"
-    },
-    {
-      "en": "Rain began to pour down. The crowd cheered.",
-      "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。围观的人们开始欢呼。",
-      "words": {
-        "rain": {
-          "zh": "雨、降雨（天降雨水）",
-          "pos": "n.",
-          "ipa": "/reɪn/"
-        },
-        "began": {
-          "zh": "开始、着手（begin 的过去式）",
-          "pos": "v.",
-          "ipa": "/bɪˈɡæn/"
-        },
-        "to": {
-          "zh": "去（不定式符号，引出动作）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "pour": {
-          "zh": "倾盆、倾泻（pour down 即大雨滂沱）",
-          "pos": "v.",
-          "ipa": "/pɔːr/"
-        },
-        "down": {
-          "zh": "落下、往下（pour down 即倾泻而下）",
-          "pos": "adv.",
-          "ipa": "/daʊn/"
-        },
-        "the": {
-          "zh": "那群（指围观百姓）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "crowd": {
-          "zh": "人群、众人（聚集的百姓）",
-          "pos": "n.",
-          "ipa": "/kraʊd/"
-        },
-        "cheered": {
-          "zh": "欢呼、喝彩（cheer 的过去式）",
-          "pos": "v.",
-          "ipa": "/tʃɪrd/"
-        }
-      },
-      "explanation": "**重点单词**：rain = 雨；began = 开始；pour down = 倾盆而下；crowd = 人群；cheered = 欢呼。\n**短语**：pour down = 倾盆而下；begin to do = 开始做。\n**语法**：began to pour 表示\"开始下\"；cheered 用过去式。\n**文化背景**：大雨哗哗下了起来，老百姓看热闹看得高兴，欢呼起来。\n**整句意思**：大雨开始倾盆而下，人群欢呼起来。",
-      "shot": "shots/ep057/024.jpg"
-    },
-    {
-      "en": "The Tang Monk sighed. \"Wonderful! Now all the Buddhist monks will be free.",
-      "zh": "唐僧松了口气。\"太好了！现在所有的和尚都自由了。",
-      "words": {
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "sighed": {
-          "zh": "松口气、叹气（sigh 的过去式）",
-          "pos": "v.",
-          "ipa": "/saɪd/"
-        },
-        "wonderful": {
-          "zh": "太好了、好极了（满心宽慰）",
-          "pos": "adj.",
-          "ipa": "/ˈwʌndərfl/"
-        },
-        "now": {
-          "zh": "现在、眼下（这个时候）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "all": {
-          "zh": "全部、所有（无一例外）",
-          "pos": "pron.",
-          "ipa": "/ɔːl/"
-        },
-        "buddhist": {
-          "zh": "佛门的、佛教的（出家僧人）",
-          "pos": "adj.",
-          "ipa": "/ˈbʊdɪst/"
-        },
-        "monks": {
-          "zh": "和尚们（monk 的复数，僧人）",
-          "pos": "n.",
-          "ipa": "/mʌŋks/"
-        },
-        "will": {
-          "zh": "将会、会（表将来）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "be": {
-          "zh": "处于（be free 即获自由）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "free": {
-          "zh": "自由、脱身（不再受奴役）",
-          "pos": "adj.",
-          "ipa": "/friː/"
-        }
-      },
-      "explanation": "**重点单词**：sighed = 叹气；wonderful = 太好了；Buddhist monks = 和尚；free = 自由。\n**短语**：set free = 释放；sigh with relief = 松了口气。\n**语法**：sighed 用过去式；will be free 表示\"将会自由\"。\n**文化背景**：按比赛约定，虎力大仙输了就得放人，和尚们有救了。\n**整句意思**：唐僧松了口气说：\"太好了！现在所有的和尚都会自由了。\"",
-      "shot": "shots/ep057/025.jpg"
-    },
-    {
-      "en": "And we can continue our journey.\"",
-      "zh": "我们也可以继续去西天取经了。\"",
-      "words": {
-        "and": {
-          "zh": "而且、此外（递进一层）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "we": {
-          "zh": "我们（师徒一行自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "can": {
-          "zh": "能够、可以（表能力）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "continue": {
-          "zh": "继续、接着（continue 行程）",
-          "pos": "v.",
-          "ipa": "/kənˈtɪnjuː/"
-        },
-        "our": {
-          "zh": "我们的（师徒的）",
-          "pos": "pron.",
-          "ipa": "/ˈaʊər/"
-        },
-        "journey": {
-          "zh": "旅程、取经路（西行路程）",
-          "pos": "n.",
-          "ipa": "/ˈdʒɜːrni/"
-        }
-      },
-      "explanation": "**重点单词**：continue = 继续；journey = 旅程。\n**短语**：continue one's journey = 继续旅程。\n**语法**：can 表示\"可以\"；And 连接补充的内容。\n**文化背景**：和尚们自由了，唐僧师徒也可以继续西行取经了。\n**整句意思**：唐僧说：\"我们也可以继续赶路了。\"",
-      "shot": "shots/ep057/026.jpg"
-    },
-    {
-      "en": "The Tiger Immortal stomped over to Wukong. \"I want another contest!\"",
-      "zh": "虎力大仙走向悟空。\"我要再比一次！\"",
-      "words": {
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "stomped": {
-          "zh": "跺脚大步走（stomp 的过去式）",
-          "pos": "v.",
-          "ipa": "/stɑːmpt/"
-        },
-        "over": {
-          "zh": "过来、上前（over to 即走到跟前）",
-          "pos": "adv.",
-          "ipa": "/ˈoʊvər/"
-        },
-        "to": {
-          "zh": "到、朝（走到何人面前）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "i": {
-          "zh": "我（虎力大仙自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "want": {
-          "zh": "想要、存心（心里巴不得）",
-          "pos": "v.",
-          "ipa": "/wɑːnt/"
-        },
-        "another": {
-          "zh": "再一次、又一场（再来一回）",
-          "pos": "adj.",
-          "ipa": "/əˈnʌðər/"
-        },
-        "contest": {
-          "zh": "比试、较量（比高下）",
-          "pos": "n.",
-          "ipa": "/ˈkɑːntest/"
-        }
-      },
-      "explanation": "**重点单词**：stomped = 跺着脚走；over = 过去；contest = 比赛；another = 另一场。\n**短语**：stomp over = 跺着脚走过去；another contest = 另一场比赛。\n**语法**：stomped 用过去式；I want 表示\"我想要\"。\n**文化背景**：虎力大仙输了不服气，气呼呼地来找悟空再比。\n**整句意思**：虎力大仙跺着脚走到悟空面前说：\"我要再比一次！\"",
-      "shot": "shots/ep057/027.jpg"
-    },
-    {
-      "en": "Wukong laughed. \"Why would you want another contest?",
-      "zh": "悟空大笑。\"为什么要再比一次？",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "laughed": {
-          "zh": "大笑、发笑（laugh 的过去式）",
-          "pos": "v.",
-          "ipa": "/læft/"
-        },
-        "why": {
-          "zh": "为什么、为何（疑问原因）",
-          "pos": "pron.",
-          "ipa": "/waɪ/"
-        },
-        "would": {
-          "zh": "会、能（would you 即你怎会）",
-          "pos": "v.",
-          "ipa": "/wʊd/"
-        },
-        "you": {
-          "zh": "你（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "want": {
-          "zh": "想要、存心（心里巴不得）",
-          "pos": "v.",
-          "ipa": "/wɑːnt/"
-        },
-        "another": {
-          "zh": "再一次、又一场（再来一回）",
-          "pos": "adj.",
-          "ipa": "/əˈnʌðər/"
-        },
-        "contest": {
-          "zh": "比试、较量（比高下）",
-          "pos": "n.",
-          "ipa": "/ˈkɑːntest/"
-        }
-      },
-      "explanation": "**重点单词**：laughed = 大笑；want = 想要；another = 另一场；contest = 比赛。\n**短语**：why would you = 你为什么要；another contest = 另一场比赛。\n**语法**：Why would you 是问句，问\"为什么要\"；laughed 用过去式。\n**文化背景**：悟空知道虎力大仙不是对手，所以笑他自不量力。\n**整句意思**：悟空大笑：\"你为什么还想再比一次？\"",
-      "shot": "shots/ep057/028.jpg"
-    },
-    {
-      "en": "You'll only lose again.\"",
-      "zh": "你还是会输的。\"",
-      "words": {
-        "you'll": {
-          "zh": "你会、你将（you will 的缩写）",
-          "pos": "v.",
-          "ipa": "/juːl/"
-        },
-        "only": {
-          "zh": "只会、终究（终归如此）",
-          "pos": "adv.",
-          "ipa": "/ˈoʊnli/"
-        },
-        "lose": {
-          "zh": "输、落败（比试失利）",
-          "pos": "v.",
-          "ipa": "/luːz/"
-        },
-        "again": {
-          "zh": "又、再次（再输一回）",
-          "pos": "adv.",
-          "ipa": "/əˈɡen/"
-        }
-      },
-      "explanation": "**重点单词**：lose = 输；again = 再；only = 只会。\n**短语**：lose again = 再输一次；only lose = 只会输。\n**语法**：You'll 是 you will，表示\"你将会\"。\n**文化背景**：悟空说得没错，虎力大仙再比也只是再输一次。\n**整句意思**：悟空说：\"你只会再输一次。\"",
-      "shot": "shots/ep057/029.jpg"
-    },
-    {
-      "en": "The Tiger Immortal ignored the monkey's question.",
-      "zh": "虎力大仙无视悟空的问题。",
-      "words": {
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "ignored": {
-          "zh": "不理会、不顾（ignore 的过去式）",
-          "pos": "v.",
-          "ipa": "/ɪɡˈnɔːrd/"
-        },
-        "monkey's": {
-          "zh": "猴子的（所有格，指悟空的）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "question": {
-          "zh": "问题、问话（悟空的发问）",
-          "pos": "n.",
-          "ipa": "/ˈkwestʃən/"
-        }
-      },
-      "explanation": "**重点单词**：ignored = 不理会；monkey's = 猴子的；question = 问题。\n**短语**：ignore the question = 不理会问题。\n**语法**：这句话讲过去的事，ignored 用了过去式。\n**文化背景**：虎力大仙自知说不过悟空，干脆不回答。\n**整句意思**：虎力大仙不理会悟空的问题。",
-      "shot": "shots/ep057/030.jpg"
-    },
-    {
-      "en": "\"I challenge the Tang Monk to a guessing game.\"",
-      "zh": "虎力大仙无视悟空的问题。\"我要和唐僧比猜谜。\"",
-      "words": {
-        "i": {
-          "zh": "我（虎力大仙自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "challenge": {
-          "zh": "挑战、约比（challenge sb 即邀比试）",
-          "pos": "v.",
-          "ipa": "/ˈtʃælɪndʒ/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "to": {
-          "zh": "向、对（challenge to 即约比）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "a": {
-          "zh": "一场（不定冠词，指游戏）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "guessing": {
-          "zh": "猜谜、猜测（猜字谜题）",
-          "pos": "v.",
-          "ipa": "/ˈɡesɪŋ/"
-        },
-        "game": {
-          "zh": "游戏、比试（猜谜游戏）",
-          "pos": "n.",
-          "ipa": "/ɡeɪm/"
-        }
-      },
-      "explanation": "**重点单词**：challenge = 挑战；Tang Monk = 唐僧；guessing game = 猜谜游戏。\n**短语**：challenge sb to = 向某人挑战……；guessing game = 猜谜游戏。\n**语法**：challenge sb to sth 表示\"向某人挑战某事\"。\n**文化背景**：虎力大仙打不过悟空，就想挑唐僧这个软柿子捏。\n**整句意思**：虎力大仙说：\"我要和唐僧比猜谜。\"",
-      "shot": "shots/ep057/031.jpg"
-    },
-    {
-      "en": "The Tang Monk's mouth fell open. \"But—\"",
-      "zh": "唐僧张大了嘴巴。\"但是……\"",
-      "words": {
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk's": {
-          "zh": "和尚的（所有格，指唐僧的）",
-          "pos": "n.",
-          "ipa": "/mʌŋks/"
-        },
-        "mouth": {
-          "zh": "嘴、口（说话的部位）",
-          "pos": "n.",
-          "ipa": "/maʊθ/"
-        },
-        "fell": {
-          "zh": "张开（fall open 即张嘴发愣）",
-          "pos": "v.",
-          "ipa": "/fel/"
-        },
-        "open": {
-          "zh": "张开、大开（嘴张着）",
-          "pos": "adj.",
-          "ipa": "/ˈoʊpən/"
-        },
-        "but": {
-          "zh": "可是、但是（话未说完）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        }
-      },
-      "explanation": "**重点单词**：mouth = 嘴巴；fell open = 张开；But = 但是。\n**短语**：one's mouth fell open = 张大了嘴。\n**语法**：fell 是 fall 的过去式；But— 表示话没说完。\n**文化背景**：唐僧一听要自己比，吓了一跳，想拒绝又没说出来。\n**整句意思**：唐僧张大了嘴巴：\"可是……\"",
-      "shot": "shots/ep057/032.jpg"
-    },
-    {
-      "en": "\"We accept your challenge,\" said the monkey with a smile.",
-      "zh": "\"我们接受比赛。\"悟空微笑着说。",
-      "words": {
-        "we": {
-          "zh": "我们（师徒一行自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "accept": {
-          "zh": "接受、应下（接住比试）",
-          "pos": "v.",
-          "ipa": "/əkˈsept/"
-        },
-        "your": {
-          "zh": "你的（指大仙的）",
-          "pos": "pron.",
-          "ipa": "/jɔːr/"
-        },
-        "challenge": {
-          "zh": "挑战、比试（交锋的约请）",
-          "pos": "n.",
-          "ipa": "/ˈtʃælɪndʒ/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那只（特指这只猴子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "with": {
-          "zh": "带着、面带（with a smile 即含笑）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "a": {
-          "zh": "一丝（不定冠词，指笑意）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "smile": {
-          "zh": "微笑、笑意（面带笑容）",
-          "pos": "n.",
-          "ipa": "/smaɪl/"
-        }
-      },
-      "explanation": "**重点单词**：accept = 接受；challenge = 挑战；smile = 微笑。\n**短语**：accept the challenge = 接受挑战；with a smile = 带着微笑。\n**语法**：We accept 用现在时表示\"接受\"；said 是 say 的过去式。\n**文化背景**：悟空有火眼金睛，又有七十二变，猜谜对他来说小菜一碟。\n**整句意思**：悟空微笑着说：\"我们接受你的挑战。\"",
-      "shot": "shots/ep057/033.jpg"
-    },
-    {
-      "en": "\"Good,\" said the Tiger Immortal.",
-      "zh": "\"好！\"虎力大仙说。",
-      "words": {
-        "good": {
-          "zh": "好、行（点头应允）",
-          "pos": "adj.",
-          "ipa": "/ɡʊd/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：good = 好；said = 说；Tiger Immortal = 虎力大仙。\n**短语**：这句没有特别短语。\n**语法**：Good 是简短的回答；said 是 say 的过去式。\n**文化背景**：虎力大仙以为胜券在握，高兴地答应了。\n**整句意思**：虎力大仙说：\"好。\"",
-      "shot": "shots/ep057/034.jpg"
-    },
-    {
-      "en": "\"I will be right back.\" He walked away.",
-      "zh": "\"我马上就回来。\"他走开了。",
-      "words": {
-        "i": {
-          "zh": "我（虎力大仙自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "will": {
-          "zh": "将要、会（表将来）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "be": {
-          "zh": "会、处于（be back 即回来）",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "right": {
-          "zh": "立刻、马上（right back 即速回）",
-          "pos": "adv.",
-          "ipa": "/raɪt/"
-        },
-        "back": {
-          "zh": "回来、返回（回到此处）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "he": {
-          "zh": "他（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "walked": {
-          "zh": "走、走开（walk 的过去式）",
-          "pos": "v.",
-          "ipa": "/wɔːkt/"
-        },
-        "away": {
-          "zh": "走开、离开（walk away 即走开）",
-          "pos": "adv.",
-          "ipa": "/əˈweɪ/"
-        }
-      },
-      "explanation": "**重点单词**：right back = 马上回来；walked away = 走开。\n**短语**：be right back = 马上回来；walk away = 走开。\n**语法**：I will be 表示\"我将会\"；walked 用过去式。\n**文化背景**：虎力大仙要去准备猜谜的东西，所以先走开一下。\n**整句意思**：虎力大仙说：\"我马上回来。\"然后走开了。",
-      "shot": "shots/ep057/035.jpg"
-    },
-    {
-      "en": "\"Wukong, why did you agree to this contest?\" asked the Tang Monk.",
-      "zh": "\"悟空，你为什么同意比赛？\"",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "why": {
-          "zh": "为什么、为何（疑问原因）",
-          "pos": "pron.",
-          "ipa": "/waɪ/"
-        },
-        "did": {
-          "zh": "究竟（疑问助动，do 过去式）",
-          "pos": "v.",
-          "ipa": "/dɪd/"
-        },
-        "you": {
-          "zh": "你（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "agree": {
-          "zh": "同意、应下（agree to 即答应）",
-          "pos": "v.",
-          "ipa": "/əˈɡriː/"
-        },
-        "to": {
-          "zh": "对、应下（agree to 即应允）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "this": {
-          "zh": "这场（指眼前比试）",
-          "pos": "pron.",
-          "ipa": "/ðɪs/"
-        },
-        "contest": {
-          "zh": "比试、较量（比高下）",
-          "pos": "n.",
-          "ipa": "/ˈkɑːntest/"
-        },
-        "asked": {
-          "zh": "问道、询问（ask 的过去式）",
-          "pos": "v.",
-          "ipa": "/æskt/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        }
-      },
-      "explanation": "**重点单词**：agree = 同意；contest = 比赛；asked = 问。\n**短语**：agree to = 同意……；why did you = 你为什么。\n**语法**：why did you agree 是问句，问\"为什么同意\"。\n**文化背景**：唐僧心虚，怕自己猜不中，埋怨悟空不该答应。\n**整句意思**：唐僧问：\"悟空，你为什么同意这场比赛？\"",
-      "shot": "shots/ep057/036.jpg"
-    },
-    {
-      "en": "\"I won't win.\"",
-      "zh": "唐僧问，\"我会输的。\"",
-      "words": {
-        "i": {
-          "zh": "我（唐僧自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "won't": {
-          "zh": "不会、不能（will not 的缩写）",
-          "pos": "v.",
-          "ipa": "/woʊnt/"
-        },
-        "win": {
-          "zh": "赢、获胜（比试得胜）",
-          "pos": "v.",
-          "ipa": "/wɪn/"
-        }
-      },
-      "explanation": "**重点单词**：win = 赢；won't = will not。\n**短语**：not win = 输。\n**语法**：won't 是 will not，表示\"将不会\"；win 是\"赢\"的意思。\n**文化背景**：唐僧对自己没信心，觉得自己肯定会输，他可不知道悟空会帮忙。\n**整句意思**：唐僧担心地说：\"我会输的，我赢不了。\"",
-      "shot": "shots/ep057/037.jpg"
-    },
-    {
-      "en": "\"Don't worry, Master,\" said the monkey. \"I'll help you.\"",
-      "zh": "\"别担心，师父。\"悟空说，\"我会帮你。\"",
-      "words": {
-        "don't": {
-          "zh": "不要、别（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "worry": {
-          "zh": "担心、发愁（心里不安）",
-          "pos": "v.",
-          "ipa": "/ˈwɜːri/"
-        },
-        "master": {
-          "zh": "师父（对唐僧的尊称）",
-          "pos": "n.",
-          "ipa": "/ˈmæstər/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那只（特指这只猴子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkey": {
-          "zh": "猴子（此指悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "i'll": {
-          "zh": "我将、我会（I will 的缩写）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "help": {
-          "zh": "帮助、相助（出手解围）",
-          "pos": "v.",
-          "ipa": "/help/"
-        },
-        "you": {
-          "zh": "你（指唐僧）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：worry = 担心；Master = 师父；help = 帮助。\n**短语**：don't worry = 别担心；help sb = 帮某人。\n**语法**：Don't 开头是劝别人\"别……\"；I'll 是 I will。\n**文化背景**：悟空早就想好了办法，要偷偷帮师父赢这场比赛。\n**整句意思**：悟空说：\"别担心，师父，我会帮你。\"",
-      "shot": "shots/ep057/038.jpg"
-    },
-    {
-      "en": "The Tiger Immortal soon came back with a small box.",
-      "zh": "虎力大仙很快就回来了。他手里拿着一个小箱子。",
-      "words": {
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "soon": {
-          "zh": "很快、不久（没过多久）",
-          "pos": "adv.",
-          "ipa": "/suːn/"
-        },
-        "came": {
-          "zh": "回来、前来（come 的过去式）",
-          "pos": "v.",
-          "ipa": "/keɪm/"
-        },
-        "back": {
-          "zh": "回、往回（折返原处）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "with": {
-          "zh": "带着、拿着（随身之物）",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指箱子）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "small": {
-          "zh": "小的、不大的（体积小巧）",
-          "pos": "adj.",
-          "ipa": "/smɔːl/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        }
-      },
-      "explanation": "**重点单词**：soon = 很快；came back = 回来；small = 小的；box = 箱子。\n**短语**：come back with = 带着……回来；a small box = 一个小箱子。\n**语法**：came 用过去式；with a small box 说明带的东西。\n**文化背景**：虎力大仙要拿箱子里的东西让唐僧猜，这是他的诡计。\n**整句意思**：虎力大仙很快带着一个小箱子回来了。",
-      "shot": "shots/ep057/039.jpg"
-    },
-    {
-      "en": "\"If you can guess what's in this box, I will let you all go free.\"",
-      "zh": "“如果你能猜出这个箱子里有什么，我就放你们所有人走。”",
-      "words": {
-        "if": {
-          "zh": "如果、假如（条件从句）",
-          "pos": "conj.",
-          "ipa": "/ɪf/"
-        },
-        "you": {
-          "zh": "你们（师徒一行）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "can": {
-          "zh": "能够、可以（表能力）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "guess": {
-          "zh": "猜出、猜中（猜谜答对）",
-          "pos": "v.",
-          "ipa": "/ɡes/"
-        },
-        "what's": {
-          "zh": "是什么（what is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/wʌts/"
-        },
-        "in": {
-          "zh": "在……里面（箱中之内）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "this": {
-          "zh": "这个（指眼前这只箱子）",
-          "pos": "pron.",
-          "ipa": "/ðɪs/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        },
-        "i": {
-          "zh": "我（虎力大仙自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "will": {
-          "zh": "将会、会（表将来）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "let": {
-          "zh": "准许、放（放人离去）",
-          "pos": "v.",
-          "ipa": "/let/"
-        },
-        "all": {
-          "zh": "全部、所有（一行人一同）",
-          "pos": "pron.",
-          "ipa": "/ɔːl/"
-        },
-        "go": {
-          "zh": "走、离开（脱身离去）",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "free": {
-          "zh": "自由、放走（go free 即获自由）",
-          "pos": "adj.",
-          "ipa": "/friː/"
-        }
-      },
-      "explanation": "**重点单词**：guess = 猜；box = 箱子；let = 让；free = 自由。\n**短语**：guess what's in = 猜……里有什么；let ... go free = 放……自由。\n**语法**：if 表示\"如果\"；what's in this box 是\"猜\"的内容。\n**文化背景**：虎力大仙又开出条件，猜中了就放人。\n**整句意思**：虎力大仙说：\"如果你能猜出箱子里有什么，我就放你们所有人走。\"",
-      "shot": "shots/ep057/040.jpg"
-    },
-    {
-      "en": "As the Tang Monk stared at the box, Wukong plucked a hair.",
-      "zh": "唐僧看着箱子。悟空拔了一根毫毛。",
-      "words": {
-        "as": {
-          "zh": "当……的时候（引导时间从句）",
-          "pos": "conj.",
-          "ipa": "/æz/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "stared": {
-          "zh": "盯着、凝视（stare 的过去式）",
-          "pos": "v.",
-          "ipa": "/sterd/"
-        },
-        "at": {
-          "zh": "朝向、对着（视线方向）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "plucked": {
-          "zh": "拔下、扯下（pluck 的过去式）",
-          "pos": "v.",
-          "ipa": "/plʌkt/"
-        },
-        "a": {
-          "zh": "一根（不定冠词，指毫毛）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "hair": {
-          "zh": "毫毛、毛发（悟空身上汗毛）",
-          "pos": "n.",
-          "ipa": "/her/"
-        }
-      },
-      "explanation": "**重点单词**：stared = 盯着；box = 箱子；plucked = 拔；hair = 毫毛。\n**短语**：stare at = 盯着……；pluck a hair = 拔一根毛。\n**语法**：As 表示\"当……的时候\"，唐僧看箱子时悟空在拔毛。\n**文化背景**：悟空要用毫毛变出假身，自己变成小虫钻进箱子偷看。\n**整句意思**：唐僧盯着箱子看的时候，悟空拔了一根毫毛。",
-      "shot": "shots/ep057/041.jpg"
-    },
-    {
-      "en": "Using his magic, he made the hair look like himself.",
-      "zh": "他施了个法术，把毫毛变成了自己的样子。",
-      "words": {
-        "using": {
-          "zh": "用、凭借（use 的现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈjuːzɪŋ/"
-        },
-        "his": {
-          "zh": "他的（指悟空的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "magic": {
-          "zh": "法术、神通（妖怪的本事）",
-          "pos": "n.",
-          "ipa": "/ˈmædʒɪk/"
-        },
-        "he": {
-          "zh": "他（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "made": {
-          "zh": "使、变成（make 的过去式）",
-          "pos": "v.",
-          "ipa": "/meɪd/"
-        },
-        "the": {
-          "zh": "那根（指拔下的毫毛）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "hair": {
-          "zh": "毫毛、毛发（悟空身上汗毛）",
-          "pos": "n.",
-          "ipa": "/her/"
-        },
-        "look": {
-          "zh": "看起来、显出模样",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "like": {
-          "zh": "像、如同（look like 即看上去像）",
-          "pos": "prep.",
-          "ipa": "/laɪk/"
-        },
-        "himself": {
-          "zh": "他自己（悟空本人模样）",
-          "pos": "pron.",
-          "ipa": "/hɪmˈself/"
-        }
-      },
-      "explanation": "**重点单词**：using = 使用；magic = 法术；made = 使；look like = 看起来像；himself = 他自己。\n**短语**：make ... look like = 使……看起来像；using his magic = 用法术。\n**语法**：Using his magic 放在句首说明方式；made 是 make 的过去式。\n**文化背景**：悟空用毫毛变出一个假悟空，站在原地替他装样子。\n**整句意思**：他施法把毫毛变得跟自己一模一样。",
-      "shot": "shots/ep057/042.jpg"
-    },
-    {
-      "en": "Then he made himself tiny and squeezed through a crack in the box.",
-      "zh": "然后他身体变小，从箱子上的裂缝里挤了进去。",
-      "words": {
-        "then": {
-          "zh": "然后、接着（紧接着发生）",
-          "pos": "adv.",
-          "ipa": "/ðen/"
-        },
-        "he": {
-          "zh": "他（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "made": {
-          "zh": "使、变得（make 的过去式）",
-          "pos": "v.",
-          "ipa": "/meɪd/"
-        },
-        "himself": {
-          "zh": "他自己（悟空自身）",
-          "pos": "pron.",
-          "ipa": "/hɪmˈself/"
-        },
-        "tiny": {
-          "zh": "微小的、缩成一点的",
-          "pos": "adj.",
-          "ipa": "/ˈtaɪni/"
-        },
-        "and": {
-          "zh": "然后、接着（连接两动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "squeezed": {
-          "zh": "挤入、挤过（squeeze 的过去式）",
-          "pos": "v.",
-          "ipa": "/skwiːzd/"
-        },
-        "through": {
-          "zh": "穿过、通过（从缝隙中）",
-          "pos": "prep.",
-          "ipa": "/θruː/"
-        },
-        "a": {
-          "zh": "一道（不定冠词，指裂缝）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "crack": {
-          "zh": "裂缝、缝隙（箱子上的裂口）",
-          "pos": "n.",
-          "ipa": "/kræk/"
-        },
-        "in": {
-          "zh": "在（in the box 即在箱上）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "the": {
-          "zh": "那只（指这只箱子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        }
-      },
-      "explanation": "**重点单词**：tiny = 很小的；squeezed = 挤；crack = 裂缝；box = 箱子。\n**短语**：make oneself tiny = 把自己变小；squeeze through = 从……挤过去；a crack in the box = 箱子上的裂缝。\n**语法**：and 连接先后两个动作：先变小，再挤进去。\n**文化背景**：悟空变成小虫子，从箱子的缝里钻进去偷看。\n**整句意思**：然后他把自己变得很小，从箱子上的裂缝挤了进去。",
-      "shot": "shots/ep057/043.jpg"
-    },
-    {
-      "en": "Inside the box was a ripe peach.",
-      "zh": "那箱子里有个桃子。",
-      "words": {
-        "inside": {
-          "zh": "里面、箱内（箱子之中）",
-          "pos": "adv.",
-          "ipa": "/ˌɪnˈsaɪd/"
-        },
-        "the": {
-          "zh": "那只（指这只箱子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        },
-        "was": {
-          "zh": "有、是（there was 存在句）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指桃子）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "ripe": {
-          "zh": "成熟的、熟透的（果子饱满）",
-          "pos": "adj.",
-          "ipa": "/raɪp/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        }
-      },
-      "explanation": "**重点单词**：inside = 在……里面；ripe = 熟的；peach = 桃子。\n**短语**：a ripe peach = 一个熟桃子；inside the box = 箱子里。\n**语法**：Inside the box 放在句首，表示\"箱子里有……\"。\n**文化背景**：虎力大仙在箱子里放了个桃子，想让唐僧猜不着。\n**整句意思**：箱子里是一个熟桃子。",
-      "shot": "shots/ep057/044.jpg"
-    },
-    {
-      "en": "Quickly he ate the peach, leaving only the pit.",
-      "zh": "悟空吃了那桃子，只留下一个桃核。",
-      "words": {
-        "quickly": {
-          "zh": "很快地、迅速地（动作利落）",
-          "pos": "adv.",
-          "ipa": "/ˈkwɪkli/"
-        },
-        "he": {
-          "zh": "他（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "ate": {
-          "zh": "吃（eat 的过去式，吞食）",
-          "pos": "v.",
-          "ipa": "/et/"
-        },
-        "the": {
-          "zh": "那个（指箱中桃子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        },
-        "leaving": {
-          "zh": "留下、剩下（leave 的现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈliːvɪŋ/"
-        },
-        "only": {
-          "zh": "只、仅仅（余下无几）",
-          "pos": "adv.",
-          "ipa": "/ˈoʊnli/"
-        },
-        "pit": {
-          "zh": "桃核、果核（桃子中间硬壳）",
-          "pos": "n.",
-          "ipa": "/pɪt/"
-        }
-      },
-      "explanation": "**重点单词**：quickly = 快速地；ate = 吃（eat 的过去式）；pit = 核；leaving = 留下。\n**短语**：eat the peach = 吃桃子；leave only = 只留下；peach pit = 桃核。\n**语法**：leaving 表示\"同时留下\"，说明吃的结果。\n**文化背景**：悟空把桃子吃了，只留个核，虎力大仙的谜底就变了。\n**整句意思**：他飞快地吃掉桃子，只留下一个桃核。",
-      "shot": "shots/ep057/045.jpg"
-    },
-    {
-      "en": "A moment later he was standing next to the Tang Monk again.",
-      "zh": "过了一会儿，他又站回了唐僧身边。",
-      "words": {
-        "a": {
-          "zh": "片刻（a moment 一会儿）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "moment": {
-          "zh": "片刻、一会儿（短暂时间）",
-          "pos": "n.",
-          "ipa": "/ˈmoʊmənt/"
-        },
-        "later": {
-          "zh": "过后、随后（过了一会儿）",
-          "pos": "adv.",
-          "ipa": "/ˈleɪtər/"
-        },
-        "he": {
-          "zh": "他（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "was": {
-          "zh": "正在（构成过去进行时助动）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "standing": {
-          "zh": "站立、站着（stand 的现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈstændɪŋ/"
-        },
-        "next": {
-          "zh": "挨着（next to 即紧靠）",
-          "pos": "adj.",
-          "ipa": "/nekst/"
-        },
-        "to": {
-          "zh": "挨着、靠近（next to 搭配）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "again": {
-          "zh": "又、再次（回到原处）",
-          "pos": "adv.",
-          "ipa": "/əˈɡen/"
-        }
-      },
-      "explanation": "**重点单词**：moment = 片刻；standing = 站；next to = 在……旁边；again = 又。\n**短语**：a moment later = 过了一会儿；next to = 在……旁边。\n**语法**：was standing 表示\"当时正站着\"；again 表示\"又一次\"。\n**文化背景**：悟空把毫毛收回，自己又站在师父身边了。\n**整句意思**：过了一会儿，他又站到了唐僧身边。",
-      "shot": "shots/ep057/046.jpg"
-    },
-    {
-      "en": "Wukong leaned toward the monk and whispered, \"It's a peach pit.\"",
-      "zh": "悟空靠近唐僧低声说：\"里面是个桃核。\"",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "leaned": {
-          "zh": "凑近、探身（lean 的过去式）",
-          "pos": "v.",
-          "ipa": "/liːnd/"
-        },
-        "toward": {
-          "zh": "朝向、对着（凑近何人）",
-          "pos": "prep.",
-          "ipa": "/tɔːrd/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "and": {
-          "zh": "然后、接着（连接两动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "whispered": {
-          "zh": "低声说、耳语（whisper 的过去式）",
-          "pos": "v.",
-          "ipa": "/ˈwɪspərd/"
-        },
-        "it's": {
-          "zh": "里面是（it is 的缩写）",
-          "pos": "v.",
-          "ipa": "/ɪts/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指桃核）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        },
-        "pit": {
-          "zh": "桃核、果核（桃子中间硬壳）",
-          "pos": "n.",
-          "ipa": "/pɪt/"
-        }
-      },
-      "explanation": "**重点单词**：leaned = 靠近；whispered = 低声说；peach pit = 桃核。\n**短语**：lean toward = 朝……靠近；whisper = 耳语。\n**语法**：and 连接先后两个动作：先靠近，再低声说。\n**文化背景**：悟空把偷看到的答案偷偷告诉师父。\n**整句意思**：悟空靠近唐僧低声说：\"里面是个桃核。\"",
-      "shot": "shots/ep057/047.jpg"
-    },
-    {
-      "en": "\"Are you sure?\" whispered the monk. \"How do you know?\"",
-      "zh": "\"你确定吗？\"唐僧低声说，\"你怎么知道？\"",
-      "words": {
-        "are": {
-          "zh": "是（be 第二人称现在式）",
-          "pos": "v.",
-          "ipa": "/ɑːr/"
-        },
-        "you": {
-          "zh": "你（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "sure": {
-          "zh": "确定的、有把握的（心里笃定）",
-          "pos": "adj.",
-          "ipa": "/ʃʊr/"
-        },
-        "whispered": {
-          "zh": "低声说、耳语（whisper 的过去式）",
-          "pos": "v.",
-          "ipa": "/ˈwɪspərd/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "how": {
-          "zh": "怎么、怎样（疑问方式）",
-          "pos": "adv.",
-          "ipa": "/haʊ/"
-        },
-        "do": {
-          "zh": "怎么（疑问助动）",
-          "pos": "v.",
-          "ipa": "/duː/"
-        },
-        "know": {
-          "zh": "知道、晓得（心里清楚）",
-          "pos": "v.",
-          "ipa": "/noʊ/"
-        }
-      },
-      "explanation": "**重点单词**：sure = 确定；whispered = 低声说；know = 知道。\n**短语**：be sure = 确定；How do you know? = 你怎么知道？\n**语法**：Are you sure 和 How do you know 都是问句。\n**文化背景**：唐僧不知道悟空钻进了箱子，奇怪他怎么知道的。\n**整句意思**：唐僧低声问：\"你确定吗？你怎么知道的？\"",
-      "shot": "shots/ep057/048.jpg"
-    },
-    {
-      "en": "\"Stop talking to each other!\" said the Tiger Immortal.",
-      "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
-      "words": {
-        "stop": {
-          "zh": "停止、住口（stop doing 即别再）",
-          "pos": "v.",
-          "ipa": "/stɑːp/"
-        },
-        "talking": {
-          "zh": "说话、交谈（talk 的现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈtɔːkɪŋ/"
-        },
-        "to": {
-          "zh": "跟、对（对彼此说话）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "each": {
-          "zh": "互相（each other 即彼此）",
-          "pos": "pron.",
-          "ipa": "/iːtʃ/"
-        },
-        "other": {
-          "zh": "彼此、对方（each other 搭配）",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：stop = 停止；talking = 说话；each other = 互相；said = 说。\n**短语**：stop doing = 停止做某事；talk to each other = 互相说话。\n**语法**：Stop 开头没有主语，是直接的命令；stop 后面接 ing 形式。\n**文化背景**：虎力大仙怕他们作弊，不让他们交头接耳。\n**整句意思**：虎力大仙说：\"不许互相说话！\"",
-      "shot": "shots/ep057/049.jpg"
-    },
-    {
-      "en": "\"What's in the box?\"",
-      "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
-      "words": {
-        "what's": {
-          "zh": "是什么（what is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/wʌts/"
-        },
-        "in": {
-          "zh": "在……里面（箱中之内）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "the": {
-          "zh": "那只（指这只箱子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        }
-      },
-      "explanation": "**重点单词**：what = 什么；box = 箱子；in = 在……里。\n**短语**：What's in the box? = 箱子里有什么？\n**语法**：What's 是 what is，这是问句。\n**文化背景**：虎力大仙催唐僧快猜，他以为唐僧肯定猜不中。\n**整句意思**：虎力大仙问：\"箱子里是什么？\"",
-      "shot": "shots/ep057/050.jpg"
-    },
-    {
-      "en": "\"I think it's a peach pit,\" said the monk nervously.",
-      "zh": "\"我猜是个桃核。\"唐僧紧张地说。",
-      "words": {
-        "i": {
-          "zh": "我（唐僧自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "think": {
-          "zh": "想、以为（心里揣测）",
-          "pos": "v.",
-          "ipa": "/θɪŋk/"
-        },
-        "it's": {
-          "zh": "是（it is 的缩写）",
-          "pos": "v.",
-          "ipa": "/ɪts/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指桃核）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        },
-        "pit": {
-          "zh": "桃核、果核（桃子中间硬壳）",
-          "pos": "n.",
-          "ipa": "/pɪt/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "nervously": {
-          "zh": "紧张地、惴惴不安地",
-          "pos": "adv.",
-          "ipa": "/ˈnɜːrvəsli/"
-        }
-      },
-      "explanation": "**重点单词**：think = 认为；peach pit = 桃核；nervously = 紧张地；said = 说。\n**短语**：I think = 我认为；peach pit = 桃核。\n**语法**：I think 后面接认为的内容；said 是 say 的过去式。\n**文化背景**：唐僧虽然紧张，还是把悟空告诉他的答案说了出来。\n**整句意思**：唐僧紧张地说：\"我猜是个桃核。\"",
-      "shot": "shots/ep057/051.jpg"
-    },
-    {
-      "en": "\"Ha!\" said the Tiger Immortal. \"You're wrong, Monk.",
-      "zh": "\"哈！\"虎力大仙说，\"你错了，和尚。",
-      "words": {
-        "ha": {
-          "zh": "哈（得意或嗤笑的喊声）",
-          "pos": "int.",
-          "ipa": "/hɑː/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "you're": {
-          "zh": "你是（you are 的缩写）",
-          "pos": "v.",
-          "ipa": "/jʊr/"
-        },
-        "wrong": {
-          "zh": "错的、不对的（判断有误）",
-          "pos": "adj.",
-          "ipa": "/rɔːŋ/"
-        },
-        "monk": {
-          "zh": "和尚（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        }
-      },
-      "explanation": "**重点单词**：Ha = 哈（嘲笑）；wrong = 错的；Monk = 和尚；said = 说。\n**短语**：be wrong = 错了；You're = you are。\n**语法**：You're wrong 表示\"你错了\"，是虎力大仙的判断。\n**文化背景**：虎力大仙以为箱子里还是桃子，得意地大笑唐僧猜错了。\n**整句意思**：虎力大仙大笑：\"哈！你错了，和尚。\"",
-      "shot": "shots/ep057/052.jpg"
-    },
-    {
-      "en": "It's not just a peach pit. It's a whole peach. I'll show you.\"",
-      "zh": "里面不是桃核，是一个完整的桃子。我给你看。\"",
-      "words": {
-        "it's": {
-          "zh": "是（it is 的缩写）",
-          "pos": "v.",
-          "ipa": "/ɪts/"
-        },
-        "not": {
-          "zh": "不、并非（否定判断）",
-          "pos": "adv.",
-          "ipa": "/nɑːt/"
-        },
-        "just": {
-          "zh": "只、仅仅（不过是）",
-          "pos": "adv.",
-          "ipa": "/dʒʌst/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指桃核）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        },
-        "pit": {
-          "zh": "桃核、果核（桃子中间硬壳）",
-          "pos": "n.",
-          "ipa": "/pɪt/"
-        },
-        "whole": {
-          "zh": "整个的、完整的（未被咬过）",
-          "pos": "adj.",
-          "ipa": "/hoʊl/"
-        },
-        "i'll": {
-          "zh": "我将、我来（I will 的缩写）",
-          "pos": "v.",
-          "ipa": "/aɪl/"
-        },
-        "show": {
-          "zh": "给……看、展示",
-          "pos": "v.",
-          "ipa": "/ʃoʊ/"
-        },
-        "you": {
-          "zh": "你（指唐僧一行）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：just = 只是；peach pit = 桃核；whole = 完整的；peach = 桃子；show = 展示。\n**短语**：a whole peach = 一个完整的桃子；show sb = 给某人看。\n**语法**：It's 是 it is；I'll 是 I will。\n**文化背景**：虎力大仙要打开箱子证明自己是对的，却不知道桃子早被吃了。\n**整句意思**：虎力大仙说：\"里面不只是个桃核，是一整个桃子，我给你看。\"",
-      "shot": "shots/ep057/053.jpg"
-    },
-    {
-      "en": "The Tiger Immortal opened the box and showed it to everyone. \"See?\"",
-      "zh": "虎力大仙打开了箱子给大家看。\"看到了吗？\"唐僧笑了起来。",
-      "words": {
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "opened": {
-          "zh": "打开、掀开（open 的过去式）",
-          "pos": "v.",
-          "ipa": "/ˈoʊpənd/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        },
-        "and": {
-          "zh": "然后、接着（连接两动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "showed": {
-          "zh": "给人看、展示（show 的过去式）",
-          "pos": "v.",
-          "ipa": "/ʃoʊd/"
-        },
-        "it": {
-          "zh": "它（指箱中桃子）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        },
-        "to": {
-          "zh": "给、向（show sth to 即展示给）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "everyone": {
-          "zh": "大家、众人（在场所有人）",
-          "pos": "pron.",
-          "ipa": "/ˈevriwʌn/"
-        },
-        "see": {
-          "zh": "看见、看到（问句：瞧见没）",
-          "pos": "v.",
-          "ipa": "/siː/"
-        }
-      },
-      "explanation": "**重点单词**：opened = 打开；showed = 展示；everyone = 每个人；See = 看见。\n**短语**：open the box = 打开箱子；show ... to = 把……给……看。\n**语法**：and 连接先后两个动作：先打开，再展示；See? 是反问。\n**文化背景**：虎力大仙打开箱子，想让所有人看到桃子。\n**整句意思**：虎力大仙打开箱子给大家看：\"看到没？\"",
-      "shot": "shots/ep057/054.jpg"
-    },
-    {
-      "en": "The Tang Monk smiled. \"I was right! It is a peach pit.\"",
-      "zh": "\"看到了吗？\"唐僧笑了起来。\"我说对了。就是个桃核。\"",
-      "words": {
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "smiled": {
-          "zh": "笑了、露出笑意（smile 的过去式）",
-          "pos": "v.",
-          "ipa": "/smaɪld/"
-        },
-        "i": {
-          "zh": "我（唐僧自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "was": {
-          "zh": "是（be 过去式，I was right）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "right": {
-          "zh": "对的、正确的（判断无误）",
-          "pos": "adj.",
-          "ipa": "/raɪt/"
-        },
-        "it": {
-          "zh": "它（指箱中东西）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        },
-        "is": {
-          "zh": "是（be 第三人称现在式）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指桃核）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        },
-        "pit": {
-          "zh": "桃核、果核（桃子中间硬壳）",
-          "pos": "n.",
-          "ipa": "/pɪt/"
-        }
-      },
-      "explanation": "**重点单词**：smiled = 微笑；right = 对的；peach pit = 桃核。\n**短语**：be right = 对的；I was right = 我说对了。\n**语法**：was 用过去式；It is 用现在时强调\"确实是\"。\n**文化背景**：箱子里只有桃核，唐僧的答案完全正确，虎力大仙傻眼了。\n**整句意思**：唐僧笑了：\"我说对了！就是个桃核。\"",
-      "shot": "shots/ep057/055.jpg"
-    },
-    {
-      "en": "\"What?\" cried the Tiger Immortal.",
-      "zh": "\"什么？\"虎力大仙大叫。",
-      "words": {
-        "what": {
-          "zh": "什么、怎么（惊问内容）",
-          "pos": "pron.",
-          "ipa": "/wʌt/"
-        },
-        "cried": {
-          "zh": "大叫、呼喊（cry 的过去式）",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：What = 什么；cried = 大叫；Tiger Immortal = 虎力大仙。\n**短语**：这句没有特别短语。\n**语法**：What 是吃惊的叫声；cried 是 cry 的过去式。\n**文化背景**：虎力大仙一看箱子里真的只有桃核，大吃一惊。\n**整句意思**：虎力大仙大叫：\"什么？\"",
-      "shot": "shots/ep057/056.jpg"
-    },
-    {
-      "en": "He looked in the box and gasped. \"Who ate the peach?\"",
-      "zh": "他看了一下箱子，大吃一惊。\"谁吃了桃子？\"",
-      "words": {
-        "he": {
-          "zh": "他（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "looked": {
-          "zh": "看、查看（look 的过去式）",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "in": {
-          "zh": "在……里面（往箱中瞧）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "the": {
-          "zh": "那只（指这只箱子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "box": {
-          "zh": "箱子、木匣（盛放之物）",
-          "pos": "n.",
-          "ipa": "/bɑːks/"
-        },
-        "and": {
-          "zh": "然后、接着（连接两动作）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "gasped": {
-          "zh": "倒吸气、惊叹（gasp 的过去式）",
-          "pos": "v.",
-          "ipa": "/ɡæspt/"
-        },
-        "who": {
-          "zh": "谁（疑问何人所为）",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "ate": {
-          "zh": "吃了（eat 的过去式，吞食）",
-          "pos": "v.",
-          "ipa": "/et/"
-        },
-        "peach": {
-          "zh": "桃子（鲜果果品）",
-          "pos": "n.",
-          "ipa": "/piːtʃ/"
-        }
-      },
-      "explanation": "**重点单词**：looked = 看；gasped = 倒吸一口气；ate = 吃（eat 的过去式）；peach = 桃子。\n**短语**：look in = 往里看；gasp = 倒吸一口气；eat the peach = 吃桃子。\n**语法**：and 连接先后两个动作：先看，再倒吸一口气；Who ate 是问句。\n**文化背景**：虎力大仙怎么也想不明白，桃子怎么会变成桃核。\n**整句意思**：他往箱子里一看，倒吸一口气：\"谁吃了桃子？\"",
-      "shot": "shots/ep057/057.jpg"
-    },
-    {
-      "en": "Wukong laughed. \"The Tang Monk guessed correctly!\"",
-      "zh": "悟空大笑。\"唐僧猜对了！\"",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "laughed": {
-          "zh": "大笑、发笑（laugh 的过去式）",
-          "pos": "v.",
-          "ipa": "/læft/"
-        },
-        "the": {
-          "zh": "那位（特指唐僧）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tang": {
-          "zh": "唐（唐僧的唐，指玄奘）",
-          "pos": "n.",
-          "ipa": "/tæŋ/"
-        },
-        "monk": {
-          "zh": "和尚、师父（此指唐僧）",
-          "pos": "n.",
-          "ipa": "/mʌŋk/"
-        },
-        "guessed": {
-          "zh": "猜中、猜对（guess 的过去式）",
-          "pos": "v.",
-          "ipa": "/ɡest/"
-        },
-        "correctly": {
-          "zh": "正确地、猜得没错",
-          "pos": "adv.",
-          "ipa": "/kəˈrektli/"
-        }
-      },
-      "explanation": "**重点单词**：laughed = 大笑；guessed = 猜；correctly = 正确地。\n**短语**：guess correctly = 猜对；laugh = 大笑。\n**语法**：guessed 用过去式；correctly 说明猜得\"正确\"。\n**文化背景**：悟空心里乐开了花，虎力大仙输了还得认账。\n**整句意思**：悟空大笑：\"唐僧猜对了！\"",
-      "shot": "shots/ep057/058.jpg"
-    },
-    {
-      "en": "\"I guess we can leave now,\" said Wujing.",
-      "zh": "\"我想我们现在可以走了。\"悟净说。",
-      "words": {
-        "i": {
-          "zh": "我（悟净自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "guess": {
-          "zh": "想、估计（guess 此处作揣测）",
-          "pos": "v.",
-          "ipa": "/ɡes/"
-        },
-        "we": {
-          "zh": "我们（师徒一行自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "can": {
-          "zh": "可以、能够（表许可）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "leave": {
-          "zh": "离开、动身（动身赶路）",
-          "pos": "v.",
-          "ipa": "/liːv/"
-        },
-        "now": {
-          "zh": "现在、眼下（这个时候）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "wujing": {
-          "zh": "悟净（沙和尚，三徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːdʒɪŋ/"
-        }
-      },
-      "explanation": "**重点单词**：guess = 猜想；leave = 离开；now = 现在；said = 说。\n**短语**：I guess = 我想；leave now = 现在离开。\n**语法**：I guess 表示\"我想\"；can leave 表示\"可以离开\"。\n**文化背景**：悟净老实，猜谜赢了，按约定他们可以走了。\n**整句意思**：悟净说：\"我想我们现在可以走了。\"",
-      "shot": "shots/ep057/059.jpg"
-    },
-    {
-      "en": "\"Yes, but we should eat some dinner first,\" said Bajie.",
-      "zh": "\"对，但我们应该先吃点儿晚饭。\"八戒说。",
-      "words": {
-        "yes": {
-          "zh": "对、是（附和赞同）",
-          "pos": "int.",
-          "ipa": "/jes/"
-        },
-        "but": {
-          "zh": "但是、不过（转折一层）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "we": {
-          "zh": "我们（师徒一行自称）",
-          "pos": "pron.",
-          "ipa": "/wiː/"
-        },
-        "should": {
-          "zh": "应该、理当（情理上该做）",
-          "pos": "v.",
-          "ipa": "/ʃʊd/"
-        },
-        "eat": {
-          "zh": "吃、进食（吃晚饭）",
-          "pos": "v.",
-          "ipa": "/iːt/"
-        },
-        "some": {
-          "zh": "一些、一点（少量饭菜）",
-          "pos": "adj.",
-          "ipa": "/sʌm/"
-        },
-        "dinner": {
-          "zh": "晚饭、晚餐（当天傍晚一餐）",
-          "pos": "n.",
-          "ipa": "/ˈdɪnər/"
-        },
-        "first": {
-          "zh": "先、首先（动身之前）",
-          "pos": "adv.",
-          "ipa": "/fɜːrst/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "bajie": {
-          "zh": "八戒（猪八戒，二徒弟）",
-          "pos": "n.",
-          "ipa": "/ˌbɑːˈdʒjeɪ/"
-        }
-      },
-      "explanation": "**重点单词**：dinner = 晚饭；first = 先；should = 应该；said = 说。\n**短语**：eat dinner = 吃晚饭；first = 首先。\n**语法**：but 表示转折——可以走，\"但是\"要先吃饭。\n**文化背景**：八戒最惦记吃的，一听\"桃子\"就饿了。\n**整句意思**：八戒说：\"对，但我们应该先吃点晚饭。\"",
-      "shot": "shots/ep057/060.jpg"
-    },
-    {
-      "en": "\"All this talk about peaches has made me hungry.\"",
-      "zh": "\"一直都在说桃子，我都饿了。\"",
-      "words": {
-        "all": {
-          "zh": "一直、所有（整段交谈）",
-          "pos": "adj.",
-          "ipa": "/ɔːl/"
-        },
-        "this": {
-          "zh": "这些、这段（指眼下谈的）",
-          "pos": "pron.",
-          "ipa": "/ðɪs/"
-        },
-        "talk": {
-          "zh": "谈论、话语（talk about 即说起）",
-          "pos": "n.",
-          "ipa": "/tɔːk/"
-        },
-        "about": {
-          "zh": "关于、说到（话题内容）",
-          "pos": "prep.",
-          "ipa": "/əˈbaʊt/"
-        },
-        "peaches": {
-          "zh": "桃子们（peach 的复数，果品）",
-          "pos": "n.",
-          "ipa": "/ˈpiːtʃɪz/"
-        },
-        "has": {
-          "zh": "已经（助动，构成完成时）",
-          "pos": "v.",
-          "ipa": "/hæz/"
-        },
-        "made": {
-          "zh": "使、弄得（make 的过去分词）",
-          "pos": "v.",
-          "ipa": "/meɪd/"
-        },
-        "me": {
-          "zh": "我（八戒自称，宾格）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        },
-        "hungry": {
-          "zh": "饿的、肚子空的（想吃东西）",
-          "pos": "adj.",
-          "ipa": "/ˈhʌŋɡri/"
-        }
-      },
-      "explanation": "**重点单词**：talk = 谈论；peaches = 桃子；hungry = 饿的；made = 使。\n**短语**：make sb hungry = 使某人饿；talk about = 谈论……。\n**语法**：has made 是现在完成时，表示\"已经让我饿了\"。\n**文化背景**：八戒听见桃子就流口水，真是十足的吃货。\n**整句意思**：八戒说：\"一直说桃子，我都饿了。\"",
-      "shot": "shots/ep057/061.jpg"
-    },
-    {
-      "en": "Wukong looked at the Tiger Immortal.",
-      "zh": "悟空看着虎力大仙说：",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空，大徒弟）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "looked": {
-          "zh": "看、望向（look 的过去式）",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "at": {
-          "zh": "朝向、对着（视线方向）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        }
-      },
-      "explanation": "**重点单词**：looked = 看；Tiger Immortal = 虎力大仙。\n**短语**：look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式；look at 是\"看着\"某人。\n**文化背景**：悟空要虎力大仙认账，按约定放了那些受苦的和尚。\n**整句意思**：悟空盯着虎力大仙看。",
-      "shot": "shots/ep057/062.jpg"
-    },
-    {
-      "en": "\"You will set the Buddhist monks free now, right?\"",
-      "zh": "\"现在你可以放了那些和尚了吧？\"",
-      "words": {
-        "you": {
-          "zh": "你（指虎力大仙）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "will": {
-          "zh": "将会、会（表承诺或义务）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "set": {
-          "zh": "释放、放开（set free 即放走）",
-          "pos": "v.",
-          "ipa": "/set/"
-        },
-        "the": {
-          "zh": "那些（指被掳的僧人）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "buddhist": {
-          "zh": "佛门的、佛教的（出家僧人）",
-          "pos": "adj.",
-          "ipa": "/ˈbʊdɪst/"
-        },
-        "monks": {
-          "zh": "和尚们（monk 的复数，僧人）",
-          "pos": "n.",
-          "ipa": "/mʌŋks/"
-        },
-        "free": {
-          "zh": "自由、脱身（set free 即释放）",
-          "pos": "adj.",
-          "ipa": "/friː/"
-        },
-        "now": {
-          "zh": "现在、眼下（这个时候）",
-          "pos": "adv.",
-          "ipa": "/naʊ/"
-        },
-        "right": {
-          "zh": "对吧、是吧（反问确认）",
-          "pos": "adv.",
-          "ipa": "/raɪt/"
-        }
-      },
-      "explanation": "**重点单词**：set free = 释放；Buddhist monks = 和尚；now = 现在；right = 对吧。\n**短语**：set ... free = 释放……；right = 对吧。\n**语法**：You will 是\"你将会\"；句末的 right 是在确认。\n**文化背景**：比赛赢了，虎力大仙按约定必须放了和尚们。\n**整句意思**：悟空说：\"你现在会放了那些和尚，对吧？\"",
-      "shot": "shots/ep057/063.jpg"
-    },
-    {
-      "en": "The Tiger Immortal glared at the monkey.",
-      "zh": "虎力大仙瞪着悟空。",
-      "words": {
-        "the": {
-          "zh": "那位（特指虎力大仙）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tiger": {
-          "zh": "老虎（虎力大仙名号用字）",
-          "pos": "n.",
-          "ipa": "/ˈtaɪɡər/"
-        },
-        "immortal": {
-          "zh": "大仙、仙人（得道的道人）",
-          "pos": "n.",
-          "ipa": "/ɪˈmɔːrtl/"
-        },
-        "glared": {
-          "zh": "瞪视、怒目而视（glare 的过去式）",
-          "pos": "v.",
-          "ipa": "/ɡlerd/"
-        },
-        "at": {
-          "zh": "对着、朝（怒视何人）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "monkey": {
-          "zh": "猴子（此指悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        }
-      },
-      "explanation": "**重点单词**：glared = 瞪；monkey = 猴子；Tiger Immortal = 虎力大仙。\n**短语**：glare at = 瞪着……。\n**语法**：这句话讲过去的事，glared 用了过去式。\n**文化背景**：虎力大仙输了还不服气，狠狠地瞪着悟空。\n**整句意思**：虎力大仙瞪着悟空。",
-      "shot": "shots/ep057/064.jpg"
-    },
-    {
-      "en": "\"I challenge you to another contest!\"",
-      "zh": "\"我要和你再比一次。\"",
-      "words": {
-        "i": {
-          "zh": "我（虎力大仙自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "challenge": {
-          "zh": "挑战、约比（challenge sb 即邀比试）",
-          "pos": "v.",
-          "ipa": "/ˈtʃælɪndʒ/"
-        },
-        "you": {
-          "zh": "你（指孙悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "to": {
-          "zh": "向、对（challenge to 即约比）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "another": {
-          "zh": "再一次、又一场（再来一回）",
-          "pos": "adj.",
-          "ipa": "/əˈnʌðər/"
-        },
-        "contest": {
-          "zh": "比试、较量（比高下）",
-          "pos": "n.",
-          "ipa": "/ˈkɑːntest/"
-        }
-      },
-      "explanation": "**重点单词**：challenge = 挑战；another = 另一场；contest = 比赛。\n**短语**：challenge sb to = 向某人挑战……；another contest = 另一场比赛。\n**语法**：I challenge 用现在时表示\"我挑战\"。\n**文化背景**：虎力大仙输了两次还不死心，还要再比，这就是车迟国斗法的故事。\n**整句意思**：虎力大仙说：\"我要和你再比一次！\"",
-      "shot": "shots/ep057/065.jpg"
+ "title": "第五十七章 猜谜比赛",
+ "pronunciation": {
+  "bajie": "bah-jyeh",
+  "tang monk": "tahng munk",
+  "wujing": "woo-jing",
+  "wukong": "woo kong"
+ },
+ "sentences": [
+  {
+   "en": "\"Don't make any rain yet,\" Wukong repeated.",
+   "zh": "\"不要再下雨了。\"悟空重复道。",
+   "words": {
+    "don't": {
+     "zh": "不要、别（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "make": {
+     "zh": "弄出、降下（make rain 即降雨）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "any": {
+     "zh": "任何、一点（否定句中表数量）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "yet": {
+     "zh": "还、仍旧（此时尚未）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "repeated": {
+     "zh": "重复、重申（repeat 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪd/"
     }
-  ]
+   },
+   "explanation": "**重点单词**：rain = 下雨；yet = 还（没）；repeated = 重复。\n**短语**：make rain = 下雨；not ... yet = 还没……。\n**语法**：Don't 开头是直接的命令；repeated 用过去式。\n**文化背景**：悟空在天上拦住要下雨的神仙，让他们先别下。\n**整句意思**：悟空重复道：\"先别下雨。\"",
+   "shot": "shots/ep057/001.jpg"
+  },
+  {
+   "en": "\"But we must,\" said the Old Woman of the Wind.",
+   "zh": "\"我们必须得下雨。\"风婆婆说。",
+   "words": {
+    "but": {
+     "zh": "可是、但是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得（表必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指风婆婆）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "old": {
+     "zh": "老的、年长的（风婆婆）",
+     "pos": "adj.",
+     "ipa": "/oʊld/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（老年女性）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "of": {
+     "zh": "的（woman of wind 即风婆）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "wind": {
+     "zh": "风（风婆婆司掌风）",
+     "pos": "n.",
+     "ipa": "/wɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：must = 必须；Old Woman of the Wind = 风婆婆。\n**短语**：the Old Woman of the Wind = 风婆婆。\n**语法**：But 表示转折；must 后面省略了 make rain。\n**文化背景**：风婆婆是天庭管风的神仙，下雨要靠她先扇风。\n**整句意思**：风婆婆说：\"可我们必须下啊。\"",
+   "shot": "shots/ep057/002.jpg"
+  },
+  {
+   "en": "\"Someone on Earth just prayed for it.\"",
+   "zh": "\"下界有人在求雨。\"",
+   "words": {
+    "someone": {
+     "zh": "有人、某人（下界不明者）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "on": {
+     "zh": "在（on earth 即在人间）",
+     "pos": "prep.",
+     "ipa": "/ɑːn/"
+    },
+    "earth": {
+     "zh": "下界、人间（凡人所居之地）",
+     "pos": "n.",
+     "ipa": "/ɜːrθ/"
+    },
+    "just": {
+     "zh": "正在、刚刚（方才之时）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "prayed": {
+     "zh": "祈求、祷告（pray 的过去式）",
+     "pos": "v.",
+     "ipa": "/preɪd/"
+    },
+    "for": {
+     "zh": "求、为了（求雨目的）",
+     "pos": "prep.",
+     "ipa": "/fɔːr/"
+    },
+    "it": {
+     "zh": "它（指雨水，宾格代词）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：someone = 有人；Earth = 人间；prayed = 祈求；it = 它（雨）。\n**短语**：on Earth = 在人间；pray for = 祈求……。\n**语法**：just 表示\"刚刚\"；prayed 用过去式。\n**文化背景**：虎力大仙在人间求雨，天庭的神仙收到了请求就得下雨。\n**整句意思**：风婆婆说：\"人间刚有人在求雨。\"",
+   "shot": "shots/ep057/003.jpg"
+  },
+  {
+   "en": "\"And the Jade Emperor heard the prayers,\" added the Dragon King of the Eastern Sea.",
+   "zh": "\"玉帝听到了祈求。\"东海龙王补充说。",
+   "words": {
+    "and": {
+     "zh": "而且、再说（补充一句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "the": {
+     "zh": "那位（特指玉皇大帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号用字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "皇帝、玉帝（天庭之主）",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "heard": {
+     "zh": "听到、听见（hear 的过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːrd/"
+    },
+    "prayers": {
+     "zh": "祈求、祷告（prayer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈprerərz/"
+    },
+    "added": {
+     "zh": "补充说、接着说（add 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "of": {
+     "zh": "的（king of 即……之王）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "eastern": {
+     "zh": "东方的、东边的（东海方位）",
+     "pos": "adj.",
+     "ipa": "/ˈiːstərn/"
+    },
+    "sea": {
+     "zh": "海、海洋（龙王所居之水）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：Jade Emperor = 玉帝；heard = 听到（hear 的过去式）；prayers = 祈祷；added = 补充说。\n**短语**：the Dragon King of the Eastern Sea = 东海龙王；add = 补充说。\n**语法**：added 用过去式，说明龙王是在补充风婆婆的话。\n**文化背景**：东海龙王负责下雨，玉帝一下令，他就得来。\n**整句意思**：东海龙王补充说：\"玉帝听到了祈求。\"",
+   "shot": "shots/ep057/004.jpg"
+  },
+  {
+   "en": "\"The person who recited the prayers is bad,\" said Wukong.",
+   "zh": "\"求雨的那个人不是好人。\"悟空说。",
+   "words": {
+    "the": {
+     "zh": "那个（特指求雨之人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "person": {
+     "zh": "人、来人（所求雨者）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːrsn/"
+    },
+    "who": {
+     "zh": "那（关系代词，指来人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "recited": {
+     "zh": "念诵、背诵（recite 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈsaɪtɪd/"
+    },
+    "prayers": {
+     "zh": "祈求、祷告（prayer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈprerərz/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "bad": {
+     "zh": "坏的、不好的（品行恶劣）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：person = 人；recited = 念；prayers = 祈祷；bad = 坏的。\n**短语**：recite prayers = 念祈祷文；who recited the prayers = 念祈祷的那个人。\n**语法**：who recited the prayers 是在说明是\"怎样的人\"——念祈祷的那个。\n**文化背景**：悟空要告诉神仙们，求雨的是个坏道士，不该给他下。\n**整句意思**：悟空说：\"念祈祷的那个人是坏人。\"",
+   "shot": "shots/ep057/005.jpg"
+  },
+  {
+   "en": "\"He's the Tiger Immortal, and he plans to make the Tang Monk a slave.\"",
+   "zh": "\"他是虎力大仙，他让唐僧做他的奴隶。\"",
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写）",
+     "pos": "v.",
+     "ipa": "/hiːz/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "and": {
+     "zh": "而且、并且（并列两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "plans": {
+     "zh": "打算、谋划（plan 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/plænz/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "make": {
+     "zh": "使、让（make sb 即使谁成为）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指奴隶）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "slave": {
+     "zh": "奴隶、仆从（受奴役之人）",
+     "pos": "n.",
+     "ipa": "/sleɪv/"
+    }
+   },
+   "explanation": "**重点单词**：Tiger Immortal = 虎力大仙；plans = 打算；slave = 奴隶。\n**短语**：plan to = 打算做；make ... a slave = 使……成为奴隶。\n**语法**：and 连接两件事；plans to make 表示\"打算让……成为\"。\n**文化背景**：虎力大仙和悟空打赌，赢了就要唐僧师徒做奴隶。\n**整句意思**：悟空说：\"他是虎力大仙，他打算让唐僧做他的奴隶。\"",
+   "shot": "shots/ep057/006.jpg"
+  },
+  {
+   "en": "The Dragon King looked concerned.",
+   "zh": "龙王看上去有些担心。\"太可恶了。",
+   "words": {
+    "the": {
+     "zh": "那位（特指东海龙王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "looked": {
+     "zh": "显得、看来（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "concerned": {
+     "zh": "担心、忧虑的（心里挂记）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɜːrnd/"
+    }
+   },
+   "explanation": "**重点单词**：looked = 看起来；concerned = 担心的。\n**短语**：look concerned = 看起来很担心。\n**语法**：looked 加上 concerned，表示\"看起来很担心\"；用过去式。\n**文化背景**：龙王和悟空是老朋友，一听唐僧有难，当然担心。\n**整句意思**：龙王看上去有些担心。",
+   "shot": "shots/ep057/007.jpg"
+  },
+  {
+   "en": "\"That's terrible. We all want the Tang Monk to reach the Western Paradise.\"",
+   "zh": "龙王看上去有些担心。\"太可恶了。我们都希望唐僧能顺利到达西方。\"",
+   "words": {
+    "that's": {
+     "zh": "那真是（that is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ðæts/"
+    },
+    "terrible": {
+     "zh": "可恶的、可怕的（令人愤慨）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "all": {
+     "zh": "都、全部（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "want": {
+     "zh": "希望、盼着（心里祝愿）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "reach": {
+     "zh": "抵达、到达（走到目的地）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "western": {
+     "zh": "西方的、西天的（西天极乐处）",
+     "pos": "adj.",
+     "ipa": "/ˈwestərn/"
+    },
+    "paradise": {
+     "zh": "极乐世界、西天（佛祖所在处）",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    }
+   },
+   "explanation": "**重点单词**：terrible = 可恶的；want = 希望；reach = 到达；Western Paradise = 西天。\n**短语**：want sb to do = 希望某人做……；reach the Western Paradise = 到达西天。\n**语法**：That's 是 that is；want 后面接 to do，表示\"希望……做\"。\n**文化背景**：天庭的神仙大多支持唐僧取经，希望他能成功。\n**整句意思**：龙王说：\"太可恶了，我们都希望唐僧能顺利到达西天。\"",
+   "shot": "shots/ep057/008.jpg"
+  },
+  {
+   "en": "\"But we must obey the Jade Emperor's orders,\" said the woman.",
+   "zh": "\"但我们必须服从玉帝的命令。\"风婆婆说。",
+   "words": {
+    "but": {
+     "zh": "但是、可是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（风婆龙王自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "must": {
+     "zh": "必须、得（表必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "obey": {
+     "zh": "服从、遵从（听命行事）",
+     "pos": "v.",
+     "ipa": "/əˈbeɪ/"
+    },
+    "the": {
+     "zh": "那位（特指玉皇大帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号用字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor's": {
+     "zh": "玉帝的（所有格，指玉帝的）",
+     "pos": "n.",
+     "ipa": "/ˈempərərz/"
+    },
+    "orders": {
+     "zh": "命令、旨意（order 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɔːrdərz/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（风婆婆）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    }
+   },
+   "explanation": "**重点单词**：obey = 服从；Jade Emperor's = 玉帝的；orders = 命令；woman = 女人（风婆婆）。\n**短语**：obey orders = 服从命令；the Jade Emperor's orders = 玉帝的命令。\n**语法**：must 表示\"必须\"；said 是 say 的过去式。\n**文化背景**：玉帝是天庭的皇帝，神仙们必须听他的命令。\n**整句意思**：风婆婆说：\"但我们必须服从玉帝的命令。\"",
+   "shot": "shots/ep057/009.jpg"
+  },
+  {
+   "en": "\"Just wait a moment,\" said the monkey.",
+   "zh": "\"你们先等一会儿。\"悟空说。",
+   "words": {
+    "just": {
+     "zh": "先、暂且（暂且等候）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "wait": {
+     "zh": "等候、等待（原地等着）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "a": {
+     "zh": "一会儿（a moment 片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   },
+   "explanation": "**重点单词**：just = 只；wait = 等；moment = 片刻；said = 说。\n**短语**：wait a moment = 等一会儿。\n**语法**：Just 开头是请求；said 是 say 的过去式。\n**文化背景**：悟空让神仙们稍等，他要下去安排一下再下雨。\n**整句意思**：悟空说：\"你们先等一会儿。\"",
+   "shot": "shots/ep057/010.jpg"
+  },
+  {
+   "en": "\"I'll go back down to the ground now.",
+   "zh": "\"我现在回下界。",
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "go": {
+     "zh": "回去、前往（go back 即返回）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "back": {
+     "zh": "回、往回（折返原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "down": {
+     "zh": "下去、往下（从天界下界）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "to": {
+     "zh": "到、往（抵达之地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那片（特指地面）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "ground": {
+     "zh": "地面、地上（脚下之地）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：go back = 回去；ground = 地面；now = 现在。\n**短语**：go back down = 回下去；to the ground = 到地面。\n**语法**：I'll 是 I will，表示\"我将要\"。\n**文化背景**：悟空的灵魂要回到地上的身体里，才能参加比赛。\n**整句意思**：悟空说：\"我现在回地面去。\"",
+   "shot": "shots/ep057/011.jpg"
+  },
+  {
+   "en": "When I raise my iron bar, you can make it rain.\"",
+   "zh": "当我举起金箍棒的时候，你们就下雨。\"",
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "i": {
+     "zh": "我（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "raise": {
+     "zh": "举起、扬起（raise 的原形）",
+     "pos": "v.",
+     "ipa": "/reɪz/"
+    },
+    "my": {
+     "zh": "我的（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "iron": {
+     "zh": "铁的（金箍棒为铁铸）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棍棒（此指金箍棒）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    },
+    "you": {
+     "zh": "你们（风婆龙王）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "make": {
+     "zh": "弄出、降下（make rain 即降雨）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "it": {
+     "zh": "它（指雨水，宾格代词）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "rain": {
+     "zh": "下雨、落雨（天降雨水）",
+     "pos": "v.",
+     "ipa": "/reɪn/"
+    }
+   },
+   "explanation": "**重点单词**：raise = 举起；iron bar = 金箍棒；rain = 下雨。\n**短语**：raise one's iron bar = 举起金箍棒；make it rain = 下雨。\n**语法**：When 表示\"当……的时候\"；can 表示\"可以\"。\n**文化背景**：这是悟空和神仙们约好的信号，一举棒就下雨，雨就算悟空求的。\n**整句意思**：悟空说：\"等我举起金箍棒的时候，你们就可以下雨了。\"",
+   "shot": "shots/ep057/012.jpg"
+  },
+  {
+   "en": "The woman and the Dragon King agreed to wait a moment.",
+   "zh": "风婆婆和龙王都点头同意。",
+   "words": {
+    "the": {
+     "zh": "那位（特指风婆婆）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "woman": {
+     "zh": "妇人、婆婆（风婆婆）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "and": {
+     "zh": "和、与（并列两者）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "dragon": {
+     "zh": "龙（龙王司掌水族）",
+     "pos": "n.",
+     "ipa": "/ˈdræɡən/"
+    },
+    "king": {
+     "zh": "龙王、君王（水族之主）",
+     "pos": "n.",
+     "ipa": "/kɪŋ/"
+    },
+    "agreed": {
+     "zh": "同意、点头应下（agree 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈɡriːd/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "wait": {
+     "zh": "等候、等待（原地等着）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "a": {
+     "zh": "一会儿（a moment 片刻）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    }
+   },
+   "explanation": "**重点单词**：agreed = 同意；wait = 等；moment = 片刻；woman = 风婆婆。\n**短语**：agree to do = 同意做某事；wait a moment = 等一会儿。\n**语法**：agreed to wait 表示\"同意等待\"；agreed 用过去式。\n**文化背景**：神仙们都给悟空面子，答应等他一下。\n**整句意思**：风婆婆和龙王都同意等一会儿。",
+   "shot": "shots/ep057/013.jpg"
+  },
+  {
+   "en": "Wukong returned to his body.",
+   "zh": "悟空回到了自己的身体里。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "returned": {
+     "zh": "回到、返回（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːrnd/"
+    },
+    "to": {
+     "zh": "到、进（回到肉身之中）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "body": {
+     "zh": "身体、躯壳（肉身所在）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːdi/"
+    }
+   },
+   "explanation": "**重点单词**：returned = 回到；body = 身体。\n**短语**：return to = 回到……。\n**语法**：这句话讲过去的事，returned 用了过去式；return to 是\"回到\"某处。\n**文化背景**：悟空的灵魂回到了地上站着的身体里，又是原来那个悟空了。\n**整句意思**：悟空的灵魂回到了自己的身体里。",
+   "shot": "shots/ep057/014.jpg"
+  },
+  {
+   "en": "The sky cleared, and the Tiger Immortal shook with anger.",
+   "zh": "天晴了，虎力大仙气得全身发抖。",
+   "words": {
+    "the": {
+     "zh": "那片（特指天空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sky": {
+     "zh": "天空、天穹（头顶上方）",
+     "pos": "n.",
+     "ipa": "/skaɪ/"
+    },
+    "cleared": {
+     "zh": "放晴、转亮（clear 的过去式）",
+     "pos": "v.",
+     "ipa": "/klɪrd/"
+    },
+    "and": {
+     "zh": "并且、还（连接两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "shook": {
+     "zh": "发抖、哆嗦（shake 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "with": {
+     "zh": "因、带着（shake with anger 气抖）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "anger": {
+     "zh": "怒气、怒火（心头火气）",
+     "pos": "n.",
+     "ipa": "/ˈæŋɡər/"
+    }
+   },
+   "explanation": "**重点单词**：cleared = 放晴；shook = 发抖（shake 的过去式）；anger = 愤怒。\n**短语**：the sky cleared = 天放晴了；shake with anger = 气得发抖。\n**语法**：and 连接先后两件事：天先放晴，虎力大仙再气得发抖。\n**文化背景**：雨没下成，天反而晴了，虎力大仙在众人面前丢了脸。\n**整句意思**：天晴了，虎力大仙气得全身发抖。",
+   "shot": "shots/ep057/015.jpg"
+  },
+  {
+   "en": "\"Why didn't my spell work?\" he cried.",
+   "zh": "\"为什么我的咒语没用了？\"他大叫。",
+   "words": {
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "didn't": {
+     "zh": "没有、未能（did not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "my": {
+     "zh": "我的（大仙自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "spell": {
+     "zh": "咒语、口诀（作法的咒文）",
+     "pos": "n.",
+     "ipa": "/spel/"
+    },
+    "work": {
+     "zh": "奏效、灵验（work 的原形）",
+     "pos": "v.",
+     "ipa": "/wɜːrk/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "cried": {
+     "zh": "大叫、哭喊（cry 的过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    }
+   },
+   "explanation": "**重点单词**：spell = 咒语；work = 起作用；cried = 大叫。\n**短语**：spell work = 咒语起作用；Why didn't = 为什么没有。\n**语法**：Why didn't ... work 是问句，问\"为什么没起作用\"。\n**文化背景**：虎力大仙不知道悟空在天上做了手脚，还以为自己的法术失灵了。\n**整句意思**：他大叫：\"为什么我的咒语不灵了？\"",
+   "shot": "shots/ep057/016.jpg"
+  },
+  {
+   "en": "Bajie laughed at him. \"Some rain! You couldn't even summon one drop!\"",
+   "zh": "八戒嘲笑他。\"雨呢？你连一滴雨都没求来！\"",
+   "words": {
+    "bajie": {
+     "zh": "八戒（猪八戒，二徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːdʒieɪ/"
+    },
+    "laughed": {
+     "zh": "嘲笑、讥笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "at": {
+     "zh": "对、朝（laugh at 即讥笑）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "him": {
+     "zh": "他（指虎力大仙，宾格）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "some": {
+     "zh": "所谓的、像样的（反讽没下成）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "couldn't": {
+     "zh": "不能、没能（could not 的缩写）",
+     "pos": "v.",
+     "ipa": "/ˈkʊdnt/"
+    },
+    "even": {
+     "zh": "甚至、连（连一滴都没成）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "one": {
+     "zh": "一滴（one drop 即一滴）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "drop": {
+     "zh": "一滴（雨水的量词）",
+     "pos": "n.",
+     "ipa": "/drɑːp/"
+    }
+   },
+   "explanation": "**重点单词**：laughed = 大笑；summon = 求来；drop = 滴；some rain = 好一场雨（讽刺）。\n**短语**：laugh at = 嘲笑；not even one drop = 连一滴都没有。\n**语法**：couldn't even 表示\"连……都不能\"；Some rain! 是讽刺的话。\n**文化背景**：八戒最爱看热闹，见虎力大仙出丑，赶紧嘲笑一番。\n**整句意思**：八戒嘲笑他：\"好一场雨啊！你连一滴雨都没求来！\"",
+   "shot": "shots/ep057/017.jpg"
+  },
+  {
+   "en": "\"I'll try again,\" said the Tiger Immortal.",
+   "zh": "\"我再试试。\"虎力大仙说。",
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "try": {
+     "zh": "试、再试（再行作法）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "again": {
+     "zh": "又、再次（再试一回）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：try = 试；again = 再；said = 说。\n**短语**：try again = 再试一次。\n**语法**：I'll 是 I will，表示\"我将要\"；try again 是\"再试一次\"。\n**文化背景**：虎力大仙不甘心，想再求一次雨挽回面子，可在众人面前出丑。\n**整句意思**：虎力大仙不服气地说：\"我要再试一次。\"",
+   "shot": "shots/ep057/018.jpg"
+  },
+  {
+   "en": "\"No, you won't,\" said Wukong.",
+   "zh": "“不行，你不能。”悟空说。",
+   "words": {
+    "no": {
+     "zh": "不行、不准（断然拒绝）",
+     "pos": "int.",
+     "ipa": "/noʊ/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "won't": {
+     "zh": "不能、不可（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：won't = will not，\"不会\"；said = 说。\n**短语**：No, you won't = 不，你不能。\n**语法**：won't 是对 I'll 的否定回答；said 是 say 的过去式。\n**文化背景**：悟空不让虎力大仙再来一次，比赛规则是一人一次。\n**整句意思**：悟空说：\"不行，你不能。\"",
+   "shot": "shots/ep057/019.jpg"
+  },
+  {
+   "en": "\"You had a chance to summon rain, and you obviously can't.",
+   "zh": "“已经给过你机会求雨了，可你显然做不到。现在轮到我了。”",
+   "words": {
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "had": {
+     "zh": "有过、得到过（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "a": {
+     "zh": "一次（不定冠词，指机会）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "chance": {
+     "zh": "机会、机缘（比试的时机）",
+     "pos": "n.",
+     "ipa": "/tʃæns/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "summon": {
+     "zh": "求来、召唤（作法求雨）",
+     "pos": "v.",
+     "ipa": "/ˈsʌmən/"
+    },
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "and": {
+     "zh": "可是、但是（转折语义）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "obviously": {
+     "zh": "显然、明摆着（一眼可见）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːbviəsli/"
+    },
+    "can't": {
+     "zh": "不能、办不到（cannot 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    }
+   },
+   "explanation": "**重点单词**：chance = 机会；summon = 求来；obviously = 明显地；can't = 不能。\n**短语**：have a chance = 有机会；summon rain = 求雨。\n**语法**：had 用过去式，表示\"已经有过机会\"；can't 表示\"不会\"。\n**文化背景**：悟空说虎力大仙已经试过了，没成功就是没本事。\n**整句意思**：悟空说：\"你已经有过求雨的机会了，可你明显不行。\"",
+   "shot": "shots/ep057/020.jpg"
+  },
+  {
+   "en": "Now it's my turn.\"",
+   "zh": "“现在轮到我了。”",
+   "words": {
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "it's": {
+     "zh": "轮到（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "my": {
+     "zh": "我的（悟空自称）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "turn": {
+     "zh": "轮到、次序（one's turn 即轮到谁）",
+     "pos": "n.",
+     "ipa": "/tɜːrn/"
+    }
+   },
+   "explanation": "**重点单词**：turn = 轮次；now = 现在；my = 我的。\n**短语**：it's my turn = 轮到我了。\n**语法**：it's 是 it is；It's one's turn 是常用说法，表示\"轮到某人\"。\n**文化背景**：虎力大仙失败了，按规则该悟空求雨了。\n**整句意思**：悟空说：\"现在轮到我了。\"",
+   "shot": "shots/ep057/021.jpg"
+  },
+  {
+   "en": "The monkey raised his iron bar into the air.",
+   "zh": "悟空举起金箍棒。",
+   "words": {
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "raised": {
+     "zh": "举起、扬起（raise 的过去式）",
+     "pos": "v.",
+     "ipa": "/reɪzd/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "iron": {
+     "zh": "铁的（金箍棒为铁铸）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棍棒（此指金箍棒）",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    },
+    "into": {
+     "zh": "到、进（举向空中）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "air": {
+     "zh": "空中、天空（头顶上方）",
+     "pos": "n.",
+     "ipa": "/er/"
+    }
+   },
+   "explanation": "**重点单词**：raised = 举起；iron bar = 金箍棒；air = 空中。\n**短语**：raise ... into the air = 举到空中。\n**语法**：这句话讲过去的事，raised 用了过去式。\n**文化背景**：这是悟空和天上神仙约好的信号，一举棒就下雨。\n**整句意思**：悟空把金箍棒举到了空中。",
+   "shot": "shots/ep057/022.jpg"
+  },
+  {
+   "en": "Instantly clouds moved back in, and thunder boomed.",
+   "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。",
+   "words": {
+    "instantly": {
+     "zh": "立刻、霎时（转眼间）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    },
+    "clouds": {
+     "zh": "乌云、云层（cloud 的复数）",
+     "pos": "n.",
+     "ipa": "/klaʊdz/"
+    },
+    "moved": {
+     "zh": "涌来、移动（move 的过去式）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "back": {
+     "zh": "回（move back 即重新聚拢）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "in": {
+     "zh": "进来（move in 即聚拢过来）",
+     "pos": "adv.",
+     "ipa": "/ɪn/"
+    },
+    "and": {
+     "zh": "并且、还（连接两事）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "thunder": {
+     "zh": "雷声、惊雷（天上轰鸣）",
+     "pos": "n.",
+     "ipa": "/ˈθʌndər/"
+    },
+    "boomed": {
+     "zh": "轰鸣、轰隆作响（boom 的过去式）",
+     "pos": "v.",
+     "ipa": "/buːmd/"
+    }
+   },
+   "explanation": "**重点单词**：instantly = 立刻；clouds = 云；moved back in = 移回来；thunder = 雷；boomed = 轰鸣。\n**短语**：move back in = 移回来；thunder booms = 雷声隆隆。\n**语法**：and 连接先后两件事：乌云先来，雷声再响。\n**文化背景**：风婆婆和龙王看到信号，立刻按约定行事。\n**整句意思**：乌云立刻涌了回来，雷声隆隆。",
+   "shot": "shots/ep057/023.jpg"
+  },
+  {
+   "en": "Rain began to pour down. The crowd cheered.",
+   "zh": "天上立刻乌云密布，雷声阵阵，下起了大雨。围观的人们开始欢呼。",
+   "words": {
+    "rain": {
+     "zh": "雨、降雨（天降雨水）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "began": {
+     "zh": "开始、着手（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "to": {
+     "zh": "去（不定式符号，引出动作）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "pour": {
+     "zh": "倾盆、倾泻（pour down 即大雨滂沱）",
+     "pos": "v.",
+     "ipa": "/pɔːr/"
+    },
+    "down": {
+     "zh": "落下、往下（pour down 即倾泻而下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "the": {
+     "zh": "那群（指围观百姓）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "crowd": {
+     "zh": "人群、众人（聚集的百姓）",
+     "pos": "n.",
+     "ipa": "/kraʊd/"
+    },
+    "cheered": {
+     "zh": "欢呼、喝彩（cheer 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʃɪrd/"
+    }
+   },
+   "explanation": "**重点单词**：rain = 雨；began = 开始；pour down = 倾盆而下；crowd = 人群；cheered = 欢呼。\n**短语**：pour down = 倾盆而下；begin to do = 开始做。\n**语法**：began to pour 表示\"开始下\"；cheered 用过去式。\n**文化背景**：大雨哗哗下了起来，老百姓看热闹看得高兴，欢呼起来。\n**整句意思**：大雨开始倾盆而下，人群欢呼起来。",
+   "shot": "shots/ep057/024.jpg"
+  },
+  {
+   "en": "The Tang Monk sighed. \"Wonderful! Now all the Buddhist monks will be free.",
+   "zh": "唐僧松了口气。\"太好了！现在所有的和尚都自由了。",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "sighed": {
+     "zh": "松口气、叹气（sigh 的过去式）",
+     "pos": "v.",
+     "ipa": "/saɪd/"
+    },
+    "wonderful": {
+     "zh": "太好了、好极了（满心宽慰）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndərfl/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "all": {
+     "zh": "全部、所有（无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "buddhist": {
+     "zh": "佛门的、佛教的（出家僧人）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monks": {
+     "zh": "和尚们（monk 的复数，僧人）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "will": {
+     "zh": "将会、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "处于（be free 即获自由）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "free": {
+     "zh": "自由、脱身（不再受奴役）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    }
+   },
+   "explanation": "**重点单词**：sighed = 叹气；wonderful = 太好了；Buddhist monks = 和尚；free = 自由。\n**短语**：set free = 释放；sigh with relief = 松了口气。\n**语法**：sighed 用过去式；will be free 表示\"将会自由\"。\n**文化背景**：按比赛约定，虎力大仙输了就得放人，和尚们有救了。\n**整句意思**：唐僧松了口气说：\"太好了！现在所有的和尚都会自由了。\"",
+   "shot": "shots/ep057/025.jpg"
+  },
+  {
+   "en": "And we can continue our journey.\"",
+   "zh": "我们也可以继续去西天取经了。\"",
+   "words": {
+    "and": {
+     "zh": "而且、此外（递进一层）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "continue": {
+     "zh": "继续、接着（continue 行程）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuː/"
+    },
+    "our": {
+     "zh": "我们的（师徒的）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊər/"
+    },
+    "journey": {
+     "zh": "旅程、取经路（西行路程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːrni/"
+    }
+   },
+   "explanation": "**重点单词**：continue = 继续；journey = 旅程。\n**短语**：continue one's journey = 继续旅程。\n**语法**：can 表示\"可以\"；And 连接补充的内容。\n**文化背景**：和尚们自由了，唐僧师徒也可以继续西行取经了。\n**整句意思**：唐僧说：\"我们也可以继续赶路了。\"",
+   "shot": "shots/ep057/026.jpg"
+  },
+  {
+   "en": "The Tiger Immortal stomped over to Wukong. \"I want another contest!\"",
+   "zh": "虎力大仙走向悟空。\"我要再比一次！\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "stomped": {
+     "zh": "跺脚大步走（stomp 的过去式）",
+     "pos": "v.",
+     "ipa": "/stɑːmpt/"
+    },
+    "over": {
+     "zh": "过来、上前（over to 即走到跟前）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "to": {
+     "zh": "到、朝（走到何人面前）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要、存心（心里巴不得）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   },
+   "explanation": "**重点单词**：stomped = 跺着脚走；over = 过去；contest = 比赛；another = 另一场。\n**短语**：stomp over = 跺着脚走过去；another contest = 另一场比赛。\n**语法**：stomped 用过去式；I want 表示\"我想要\"。\n**文化背景**：虎力大仙输了不服气，气呼呼地来找悟空再比。\n**整句意思**：虎力大仙跺着脚走到悟空面前说：\"我要再比一次！\"",
+   "shot": "shots/ep057/027.jpg"
+  },
+  {
+   "en": "Wukong laughed. \"Why would you want another contest?",
+   "zh": "悟空大笑。\"为什么要再比一次？",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "大笑、发笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "would": {
+     "zh": "会、能（would you 即你怎会）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、存心（心里巴不得）",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   },
+   "explanation": "**重点单词**：laughed = 大笑；want = 想要；another = 另一场；contest = 比赛。\n**短语**：why would you = 你为什么要；another contest = 另一场比赛。\n**语法**：Why would you 是问句，问\"为什么要\"；laughed 用过去式。\n**文化背景**：悟空知道虎力大仙不是对手，所以笑他自不量力。\n**整句意思**：悟空大笑：\"你为什么还想再比一次？\"",
+   "shot": "shots/ep057/028.jpg"
+  },
+  {
+   "en": "You'll only lose again.\"",
+   "zh": "你还是会输的。\"",
+   "words": {
+    "you'll": {
+     "zh": "你会、你将（you will 的缩写）",
+     "pos": "v.",
+     "ipa": "/juːl/"
+    },
+    "only": {
+     "zh": "只会、终究（终归如此）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊnli/"
+    },
+    "lose": {
+     "zh": "输、落败（比试失利）",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "again": {
+     "zh": "又、再次（再输一回）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：lose = 输；again = 再；only = 只会。\n**短语**：lose again = 再输一次；only lose = 只会输。\n**语法**：You'll 是 you will，表示\"你将会\"。\n**文化背景**：悟空说得没错，虎力大仙再比也只是再输一次。\n**整句意思**：悟空说：\"你只会再输一次。\"",
+   "shot": "shots/ep057/029.jpg"
+  },
+  {
+   "en": "The Tiger Immortal ignored the monkey's question.",
+   "zh": "虎力大仙无视悟空的问题。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "ignored": {
+     "zh": "不理会、不顾（ignore 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈnɔːrd/"
+    },
+    "monkey's": {
+     "zh": "猴子的（所有格，指悟空的）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "question": {
+     "zh": "问题、问话（悟空的发问）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/"
+    }
+   },
+   "explanation": "**重点单词**：ignored = 不理会；monkey's = 猴子的；question = 问题。\n**短语**：ignore the question = 不理会问题。\n**语法**：这句话讲过去的事，ignored 用了过去式。\n**文化背景**：虎力大仙自知说不过悟空，干脆不回答。\n**整句意思**：虎力大仙不理会悟空的问题。",
+   "shot": "shots/ep057/030.jpg"
+  },
+  {
+   "en": "\"I challenge the Tang Monk to a guessing game.\"",
+   "zh": "虎力大仙无视悟空的问题。\"我要和唐僧比猜谜。\"",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "challenge": {
+     "zh": "挑战、约比（challenge sb 即邀比试）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "to": {
+     "zh": "向、对（challenge to 即约比）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "a": {
+     "zh": "一场（不定冠词，指游戏）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "guessing": {
+     "zh": "猜谜、猜测（猜字谜题）",
+     "pos": "v.",
+     "ipa": "/ˈɡesɪŋ/"
+    },
+    "game": {
+     "zh": "游戏、比试（猜谜游戏）",
+     "pos": "n.",
+     "ipa": "/ɡeɪm/"
+    }
+   },
+   "explanation": "**重点单词**：challenge = 挑战；Tang Monk = 唐僧；guessing game = 猜谜游戏。\n**短语**：challenge sb to = 向某人挑战……；guessing game = 猜谜游戏。\n**语法**：challenge sb to sth 表示\"向某人挑战某事\"。\n**文化背景**：虎力大仙打不过悟空，就想挑唐僧这个软柿子捏。\n**整句意思**：虎力大仙说：\"我要和唐僧比猜谜。\"",
+   "shot": "shots/ep057/031.jpg"
+  },
+  {
+   "en": "The Tang Monk's mouth fell open. \"But—\"",
+   "zh": "唐僧张大了嘴巴。\"但是……\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk's": {
+     "zh": "和尚的（所有格，指唐僧的）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "mouth": {
+     "zh": "嘴、口（说话的部位）",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "fell": {
+     "zh": "张开（fall open 即张嘴发愣）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "open": {
+     "zh": "张开、大开（嘴张着）",
+     "pos": "adj.",
+     "ipa": "/ˈoʊpən/"
+    },
+    "but": {
+     "zh": "可是、但是（话未说完）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   },
+   "explanation": "**重点单词**：mouth = 嘴巴；fell open = 张开；But = 但是。\n**短语**：one's mouth fell open = 张大了嘴。\n**语法**：fell 是 fall 的过去式；But— 表示话没说完。\n**文化背景**：唐僧一听要自己比，吓了一跳，想拒绝又没说出来。\n**整句意思**：唐僧张大了嘴巴：\"可是……\"",
+   "shot": "shots/ep057/032.jpg"
+  },
+  {
+   "en": "\"We accept your challenge,\" said the monkey with a smile.",
+   "zh": "\"我们接受比赛。\"悟空微笑着说。",
+   "words": {
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "accept": {
+     "zh": "接受、应下（接住比试）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
+    },
+    "your": {
+     "zh": "你的（指大仙的）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "challenge": {
+     "zh": "挑战、比试（交锋的约请）",
+     "pos": "n.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "with": {
+     "zh": "带着、面带（with a smile 即含笑）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "a": {
+     "zh": "一丝（不定冠词，指笑意）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "smile": {
+     "zh": "微笑、笑意（面带笑容）",
+     "pos": "n.",
+     "ipa": "/smaɪl/"
+    }
+   },
+   "explanation": "**重点单词**：accept = 接受；challenge = 挑战；smile = 微笑。\n**短语**：accept the challenge = 接受挑战；with a smile = 带着微笑。\n**语法**：We accept 用现在时表示\"接受\"；said 是 say 的过去式。\n**文化背景**：悟空有火眼金睛，又有七十二变，猜谜对他来说小菜一碟。\n**整句意思**：悟空微笑着说：\"我们接受你的挑战。\"",
+   "shot": "shots/ep057/033.jpg"
+  },
+  {
+   "en": "\"Good,\" said the Tiger Immortal.",
+   "zh": "\"好！\"虎力大仙说。",
+   "words": {
+    "good": {
+     "zh": "好、行（点头应允）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：good = 好；said = 说；Tiger Immortal = 虎力大仙。\n**短语**：这句没有特别短语。\n**语法**：Good 是简短的回答；said 是 say 的过去式。\n**文化背景**：虎力大仙以为胜券在握，高兴地答应了。\n**整句意思**：虎力大仙说：\"好。\"",
+   "shot": "shots/ep057/034.jpg"
+  },
+  {
+   "en": "\"I will be right back.\" He walked away.",
+   "zh": "\"我马上就回来。\"他走开了。",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "will": {
+     "zh": "将要、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "会、处于（be back 即回来）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "right": {
+     "zh": "立刻、马上（right back 即速回）",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    },
+    "back": {
+     "zh": "回来、返回（回到此处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "walked": {
+     "zh": "走、走开（walk 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "away": {
+     "zh": "走开、离开（walk away 即走开）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：right back = 马上回来；walked away = 走开。\n**短语**：be right back = 马上回来；walk away = 走开。\n**语法**：I will be 表示\"我将会\"；walked 用过去式。\n**文化背景**：虎力大仙要去准备猜谜的东西，所以先走开一下。\n**整句意思**：虎力大仙说：\"我马上回来。\"然后走开了。",
+   "shot": "shots/ep057/035.jpg"
+  },
+  {
+   "en": "\"Wukong, why did you agree to this contest?\" asked the Tang Monk.",
+   "zh": "\"悟空，你为什么同意比赛？\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "why": {
+     "zh": "为什么、为何（疑问原因）",
+     "pos": "pron.",
+     "ipa": "/waɪ/"
+    },
+    "did": {
+     "zh": "究竟（疑问助动，do 过去式）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "agree": {
+     "zh": "同意、应下（agree to 即答应）",
+     "pos": "v.",
+     "ipa": "/əˈɡriː/"
+    },
+    "to": {
+     "zh": "对、应下（agree to 即应允）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "this": {
+     "zh": "这场（指眼前比试）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    },
+    "asked": {
+     "zh": "问道、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/æskt/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   },
+   "explanation": "**重点单词**：agree = 同意；contest = 比赛；asked = 问。\n**短语**：agree to = 同意……；why did you = 你为什么。\n**语法**：why did you agree 是问句，问\"为什么同意\"。\n**文化背景**：唐僧心虚，怕自己猜不中，埋怨悟空不该答应。\n**整句意思**：唐僧问：\"悟空，你为什么同意这场比赛？\"",
+   "shot": "shots/ep057/036.jpg"
+  },
+  {
+   "en": "\"I won't win.\"",
+   "zh": "唐僧问，\"我会输的。\"",
+   "words": {
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "不会、不能（will not 的缩写）",
+     "pos": "v.",
+     "ipa": "/woʊnt/"
+    },
+    "win": {
+     "zh": "赢、获胜（比试得胜）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    }
+   },
+   "explanation": "**重点单词**：win = 赢；won't = will not。\n**短语**：not win = 输。\n**语法**：won't 是 will not，表示\"将不会\"；win 是\"赢\"的意思。\n**文化背景**：唐僧对自己没信心，觉得自己肯定会输，他可不知道悟空会帮忙。\n**整句意思**：唐僧担心地说：\"我会输的，我赢不了。\"",
+   "shot": "shots/ep057/037.jpg"
+  },
+  {
+   "en": "\"Don't worry, Master,\" said the monkey. \"I'll help you.\"",
+   "zh": "\"别担心，师父。\"悟空说，\"我会帮你。\"",
+   "words": {
+    "don't": {
+     "zh": "不要、别（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "worry": {
+     "zh": "担心、发愁（心里不安）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːri/"
+    },
+    "master": {
+     "zh": "师父（对唐僧的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmæstər/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那只（特指这只猴子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "help": {
+     "zh": "帮助、相助（出手解围）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你（指唐僧）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：worry = 担心；Master = 师父；help = 帮助。\n**短语**：don't worry = 别担心；help sb = 帮某人。\n**语法**：Don't 开头是劝别人\"别……\"；I'll 是 I will。\n**文化背景**：悟空早就想好了办法，要偷偷帮师父赢这场比赛。\n**整句意思**：悟空说：\"别担心，师父，我会帮你。\"",
+   "shot": "shots/ep057/038.jpg"
+  },
+  {
+   "en": "The Tiger Immortal soon came back with a small box.",
+   "zh": "虎力大仙很快就回来了。他手里拿着一个小箱子。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "soon": {
+     "zh": "很快、不久（没过多久）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "came": {
+     "zh": "回来、前来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "back": {
+     "zh": "回、往回（折返原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "with": {
+     "zh": "带着、拿着（随身之物）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指箱子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "small": {
+     "zh": "小的、不大的（体积小巧）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   },
+   "explanation": "**重点单词**：soon = 很快；came back = 回来；small = 小的；box = 箱子。\n**短语**：come back with = 带着……回来；a small box = 一个小箱子。\n**语法**：came 用过去式；with a small box 说明带的东西。\n**文化背景**：虎力大仙要拿箱子里的东西让唐僧猜，这是他的诡计。\n**整句意思**：虎力大仙很快带着一个小箱子回来了。",
+   "shot": "shots/ep057/039.jpg"
+  },
+  {
+   "en": "\"If you can guess what's in this box, I will let you all go free.\"",
+   "zh": "“如果你能猜出这个箱子里有什么，我就放你们所有人走。”",
+   "words": {
+    "if": {
+     "zh": "如果、假如（条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "you": {
+     "zh": "你们（师徒一行）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能够、可以（表能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "guess": {
+     "zh": "猜出、猜中（猜谜答对）",
+     "pos": "v.",
+     "ipa": "/ɡes/"
+    },
+    "what's": {
+     "zh": "是什么（what is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/wʌts/"
+    },
+    "in": {
+     "zh": "在……里面（箱中之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "this": {
+     "zh": "这个（指眼前这只箱子）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "will": {
+     "zh": "将会、会（表将来）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "let": {
+     "zh": "准许、放（放人离去）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "all": {
+     "zh": "全部、所有（一行人一同）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "go": {
+     "zh": "走、离开（脱身离去）",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "free": {
+     "zh": "自由、放走（go free 即获自由）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    }
+   },
+   "explanation": "**重点单词**：guess = 猜；box = 箱子；let = 让；free = 自由。\n**短语**：guess what's in = 猜……里有什么；let ... go free = 放……自由。\n**语法**：if 表示\"如果\"；what's in this box 是\"猜\"的内容。\n**文化背景**：虎力大仙又开出条件，猜中了就放人。\n**整句意思**：虎力大仙说：\"如果你能猜出箱子里有什么，我就放你们所有人走。\"",
+   "shot": "shots/ep057/040.jpg"
+  },
+  {
+   "en": "As the Tang Monk stared at the box, Wukong plucked a hair.",
+   "zh": "唐僧看着箱子。悟空拔了一根毫毛。",
+   "words": {
+    "as": {
+     "zh": "当……的时候（引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "stared": {
+     "zh": "盯着、凝视（stare 的过去式）",
+     "pos": "v.",
+     "ipa": "/sterd/"
+    },
+    "at": {
+     "zh": "朝向、对着（视线方向）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "plucked": {
+     "zh": "拔下、扯下（pluck 的过去式）",
+     "pos": "v.",
+     "ipa": "/plʌkt/"
+    },
+    "a": {
+     "zh": "一根（不定冠词，指毫毛）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "hair": {
+     "zh": "毫毛、毛发（悟空身上汗毛）",
+     "pos": "n.",
+     "ipa": "/her/"
+    }
+   },
+   "explanation": "**重点单词**：stared = 盯着；box = 箱子；plucked = 拔；hair = 毫毛。\n**短语**：stare at = 盯着……；pluck a hair = 拔一根毛。\n**语法**：As 表示\"当……的时候\"，唐僧看箱子时悟空在拔毛。\n**文化背景**：悟空要用毫毛变出假身，自己变成小虫钻进箱子偷看。\n**整句意思**：唐僧盯着箱子看的时候，悟空拔了一根毫毛。",
+   "shot": "shots/ep057/041.jpg"
+  },
+  {
+   "en": "Using his magic, he made the hair look like himself.",
+   "zh": "他施了个法术，把毫毛变成了自己的样子。",
+   "words": {
+    "using": {
+     "zh": "用、凭借（use 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈjuːzɪŋ/"
+    },
+    "his": {
+     "zh": "他的（指悟空的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "magic": {
+     "zh": "法术、神通（妖怪的本事）",
+     "pos": "n.",
+     "ipa": "/ˈmædʒɪk/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "made": {
+     "zh": "使、变成（make 的过去式）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "the": {
+     "zh": "那根（指拔下的毫毛）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "hair": {
+     "zh": "毫毛、毛发（悟空身上汗毛）",
+     "pos": "n.",
+     "ipa": "/her/"
+    },
+    "look": {
+     "zh": "看起来、显出模样",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "like": {
+     "zh": "像、如同（look like 即看上去像）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "himself": {
+     "zh": "他自己（悟空本人模样）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    }
+   },
+   "explanation": "**重点单词**：using = 使用；magic = 法术；made = 使；look like = 看起来像；himself = 他自己。\n**短语**：make ... look like = 使……看起来像；using his magic = 用法术。\n**语法**：Using his magic 放在句首说明方式；made 是 make 的过去式。\n**文化背景**：悟空用毫毛变出一个假悟空，站在原地替他装样子。\n**整句意思**：他施法把毫毛变得跟自己一模一样。",
+   "shot": "shots/ep057/042.jpg"
+  },
+  {
+   "en": "Then he made himself tiny and squeezed through a crack in the box.",
+   "zh": "然后他身体变小，从箱子上的裂缝里挤了进去。",
+   "words": {
+    "then": {
+     "zh": "然后、接着（紧接着发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "made": {
+     "zh": "使、变得（make 的过去式）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "himself": {
+     "zh": "他自己（悟空自身）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "tiny": {
+     "zh": "微小的、缩成一点的",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "squeezed": {
+     "zh": "挤入、挤过（squeeze 的过去式）",
+     "pos": "v.",
+     "ipa": "/skwiːzd/"
+    },
+    "through": {
+     "zh": "穿过、通过（从缝隙中）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "a": {
+     "zh": "一道（不定冠词，指裂缝）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "crack": {
+     "zh": "裂缝、缝隙（箱子上的裂口）",
+     "pos": "n.",
+     "ipa": "/kræk/"
+    },
+    "in": {
+     "zh": "在（in the box 即在箱上）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   },
+   "explanation": "**重点单词**：tiny = 很小的；squeezed = 挤；crack = 裂缝；box = 箱子。\n**短语**：make oneself tiny = 把自己变小；squeeze through = 从……挤过去；a crack in the box = 箱子上的裂缝。\n**语法**：and 连接先后两个动作：先变小，再挤进去。\n**文化背景**：悟空变成小虫子，从箱子的缝里钻进去偷看。\n**整句意思**：然后他把自己变得很小，从箱子上的裂缝挤了进去。",
+   "shot": "shots/ep057/043.jpg"
+  },
+  {
+   "en": "Inside the box was a ripe peach.",
+   "zh": "那箱子里有个桃子。",
+   "words": {
+    "inside": {
+     "zh": "里面、箱内（箱子之中）",
+     "pos": "adv.",
+     "ipa": "/ˌɪnˈsaɪd/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "was": {
+     "zh": "有、是（there was 存在句）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃子）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "ripe": {
+     "zh": "成熟的、熟透的（果子饱满）",
+     "pos": "adj.",
+     "ipa": "/raɪp/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：inside = 在……里面；ripe = 熟的；peach = 桃子。\n**短语**：a ripe peach = 一个熟桃子；inside the box = 箱子里。\n**语法**：Inside the box 放在句首，表示\"箱子里有……\"。\n**文化背景**：虎力大仙在箱子里放了个桃子，想让唐僧猜不着。\n**整句意思**：箱子里是一个熟桃子。",
+   "shot": "shots/ep057/044.jpg"
+  },
+  {
+   "en": "Quickly he ate the peach, leaving only the pit.",
+   "zh": "悟空吃了那桃子，只留下一个桃核。",
+   "words": {
+    "quickly": {
+     "zh": "很快地、迅速地（动作利落）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "ate": {
+     "zh": "吃（eat 的过去式，吞食）",
+     "pos": "v.",
+     "ipa": "/et/"
+    },
+    "the": {
+     "zh": "那个（指箱中桃子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "leaving": {
+     "zh": "留下、剩下（leave 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈliːvɪŋ/"
+    },
+    "only": {
+     "zh": "只、仅仅（余下无几）",
+     "pos": "adv.",
+     "ipa": "/ˈoʊnli/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   },
+   "explanation": "**重点单词**：quickly = 快速地；ate = 吃（eat 的过去式）；pit = 核；leaving = 留下。\n**短语**：eat the peach = 吃桃子；leave only = 只留下；peach pit = 桃核。\n**语法**：leaving 表示\"同时留下\"，说明吃的结果。\n**文化背景**：悟空把桃子吃了，只留个核，虎力大仙的谜底就变了。\n**整句意思**：他飞快地吃掉桃子，只留下一个桃核。",
+   "shot": "shots/ep057/045.jpg"
+  },
+  {
+   "en": "A moment later he was standing next to the Tang Monk again.",
+   "zh": "过了一会儿，他又站回了唐僧身边。",
+   "words": {
+    "a": {
+     "zh": "片刻（a moment 一会儿）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（短暂时间）",
+     "pos": "n.",
+     "ipa": "/ˈmoʊmənt/"
+    },
+    "later": {
+     "zh": "过后、随后（过了一会儿）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtər/"
+    },
+    "he": {
+     "zh": "他（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "正在（构成过去进行时助动）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "standing": {
+     "zh": "站立、站着（stand 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "next": {
+     "zh": "挨着（next to 即紧靠）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "to": {
+     "zh": "挨着、靠近（next to 搭配）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "again": {
+     "zh": "又、再次（回到原处）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：moment = 片刻；standing = 站；next to = 在……旁边；again = 又。\n**短语**：a moment later = 过了一会儿；next to = 在……旁边。\n**语法**：was standing 表示\"当时正站着\"；again 表示\"又一次\"。\n**文化背景**：悟空把毫毛收回，自己又站在师父身边了。\n**整句意思**：过了一会儿，他又站到了唐僧身边。",
+   "shot": "shots/ep057/046.jpg"
+  },
+  {
+   "en": "Wukong leaned toward the monk and whispered, \"It's a peach pit.\"",
+   "zh": "悟空靠近唐僧低声说：\"里面是个桃核。\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "leaned": {
+     "zh": "凑近、探身（lean 的过去式）",
+     "pos": "v.",
+     "ipa": "/liːnd/"
+    },
+    "toward": {
+     "zh": "朝向、对着（凑近何人）",
+     "pos": "prep.",
+     "ipa": "/tɔːrd/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "whispered": {
+     "zh": "低声说、耳语（whisper 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "it's": {
+     "zh": "里面是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   },
+   "explanation": "**重点单词**：leaned = 靠近；whispered = 低声说；peach pit = 桃核。\n**短语**：lean toward = 朝……靠近；whisper = 耳语。\n**语法**：and 连接先后两个动作：先靠近，再低声说。\n**文化背景**：悟空把偷看到的答案偷偷告诉师父。\n**整句意思**：悟空靠近唐僧低声说：\"里面是个桃核。\"",
+   "shot": "shots/ep057/047.jpg"
+  },
+  {
+   "en": "\"Are you sure?\" whispered the monk. \"How do you know?\"",
+   "zh": "\"你确定吗？\"唐僧低声说，\"你怎么知道？\"",
+   "words": {
+    "are": {
+     "zh": "是（be 第二人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "sure": {
+     "zh": "确定的、有把握的（心里笃定）",
+     "pos": "adj.",
+     "ipa": "/ʃʊr/"
+    },
+    "whispered": {
+     "zh": "低声说、耳语（whisper 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɪspərd/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "how": {
+     "zh": "怎么、怎样（疑问方式）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "do": {
+     "zh": "怎么（疑问助动）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "know": {
+     "zh": "知道、晓得（心里清楚）",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    }
+   },
+   "explanation": "**重点单词**：sure = 确定；whispered = 低声说；know = 知道。\n**短语**：be sure = 确定；How do you know? = 你怎么知道？\n**语法**：Are you sure 和 How do you know 都是问句。\n**文化背景**：唐僧不知道悟空钻进了箱子，奇怪他怎么知道的。\n**整句意思**：唐僧低声问：\"你确定吗？你怎么知道的？\"",
+   "shot": "shots/ep057/048.jpg"
+  },
+  {
+   "en": "\"Stop talking to each other!\" said the Tiger Immortal.",
+   "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
+   "words": {
+    "stop": {
+     "zh": "停止、住口（stop doing 即别再）",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    },
+    "talking": {
+     "zh": "说话、交谈（talk 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "to": {
+     "zh": "跟、对（对彼此说话）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "each": {
+     "zh": "互相（each other 即彼此）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "other": {
+     "zh": "彼此、对方（each other 搭配）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：stop = 停止；talking = 说话；each other = 互相；said = 说。\n**短语**：stop doing = 停止做某事；talk to each other = 互相说话。\n**语法**：Stop 开头没有主语，是直接的命令；stop 后面接 ing 形式。\n**文化背景**：虎力大仙怕他们作弊，不让他们交头接耳。\n**整句意思**：虎力大仙说：\"不许互相说话！\"",
+   "shot": "shots/ep057/049.jpg"
+  },
+  {
+   "en": "\"What's in the box?\"",
+   "zh": "\"不许说话！\"虎力大仙说，\"箱子里是什么？\"",
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/wʌts/"
+    },
+    "in": {
+     "zh": "在……里面（箱中之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    }
+   },
+   "explanation": "**重点单词**：what = 什么；box = 箱子；in = 在……里。\n**短语**：What's in the box? = 箱子里有什么？\n**语法**：What's 是 what is，这是问句。\n**文化背景**：虎力大仙催唐僧快猜，他以为唐僧肯定猜不中。\n**整句意思**：虎力大仙问：\"箱子里是什么？\"",
+   "shot": "shots/ep057/050.jpg"
+  },
+  {
+   "en": "\"I think it's a peach pit,\" said the monk nervously.",
+   "zh": "\"我猜是个桃核。\"唐僧紧张地说。",
+   "words": {
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "think": {
+     "zh": "想、以为（心里揣测）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "it's": {
+     "zh": "是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "nervously": {
+     "zh": "紧张地、惴惴不安地",
+     "pos": "adv.",
+     "ipa": "/ˈnɜːrvəsli/"
+    }
+   },
+   "explanation": "**重点单词**：think = 认为；peach pit = 桃核；nervously = 紧张地；said = 说。\n**短语**：I think = 我认为；peach pit = 桃核。\n**语法**：I think 后面接认为的内容；said 是 say 的过去式。\n**文化背景**：唐僧虽然紧张，还是把悟空告诉他的答案说了出来。\n**整句意思**：唐僧紧张地说：\"我猜是个桃核。\"",
+   "shot": "shots/ep057/051.jpg"
+  },
+  {
+   "en": "\"Ha!\" said the Tiger Immortal. \"You're wrong, Monk.",
+   "zh": "\"哈！\"虎力大仙说，\"你错了，和尚。",
+   "words": {
+    "ha": {
+     "zh": "哈（得意或嗤笑的喊声）",
+     "pos": "int.",
+     "ipa": "/hɑː/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写）",
+     "pos": "v.",
+     "ipa": "/jʊr/"
+    },
+    "wrong": {
+     "zh": "错的、不对的（判断有误）",
+     "pos": "adj.",
+     "ipa": "/rɔːŋ/"
+    },
+    "monk": {
+     "zh": "和尚（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    }
+   },
+   "explanation": "**重点单词**：Ha = 哈（嘲笑）；wrong = 错的；Monk = 和尚；said = 说。\n**短语**：be wrong = 错了；You're = you are。\n**语法**：You're wrong 表示\"你错了\"，是虎力大仙的判断。\n**文化背景**：虎力大仙以为箱子里还是桃子，得意地大笑唐僧猜错了。\n**整句意思**：虎力大仙大笑：\"哈！你错了，和尚。\"",
+   "shot": "shots/ep057/052.jpg"
+  },
+  {
+   "en": "It's not just a peach pit. It's a whole peach. I'll show you.\"",
+   "zh": "里面不是桃核，是一个完整的桃子。我给你看。\"",
+   "words": {
+    "it's": {
+     "zh": "是（it is 的缩写）",
+     "pos": "v.",
+     "ipa": "/ɪts/"
+    },
+    "not": {
+     "zh": "不、并非（否定判断）",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "just": {
+     "zh": "只、仅仅（不过是）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    },
+    "whole": {
+     "zh": "整个的、完整的（未被咬过）",
+     "pos": "adj.",
+     "ipa": "/hoʊl/"
+    },
+    "i'll": {
+     "zh": "我将、我来（I will 的缩写）",
+     "pos": "v.",
+     "ipa": "/aɪl/"
+    },
+    "show": {
+     "zh": "给……看、展示",
+     "pos": "v.",
+     "ipa": "/ʃoʊ/"
+    },
+    "you": {
+     "zh": "你（指唐僧一行）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：just = 只是；peach pit = 桃核；whole = 完整的；peach = 桃子；show = 展示。\n**短语**：a whole peach = 一个完整的桃子；show sb = 给某人看。\n**语法**：It's 是 it is；I'll 是 I will。\n**文化背景**：虎力大仙要打开箱子证明自己是对的，却不知道桃子早被吃了。\n**整句意思**：虎力大仙说：\"里面不只是个桃核，是一整个桃子，我给你看。\"",
+   "shot": "shots/ep057/053.jpg"
+  },
+  {
+   "en": "The Tiger Immortal opened the box and showed it to everyone. \"See?\"",
+   "zh": "虎力大仙打开了箱子给大家看。\"看到了吗？\"唐僧笑了起来。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "opened": {
+     "zh": "打开、掀开（open 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈoʊpənd/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "showed": {
+     "zh": "给人看、展示（show 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃoʊd/"
+    },
+    "it": {
+     "zh": "它（指箱中桃子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "to": {
+     "zh": "给、向（show sth to 即展示给）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "everyone": {
+     "zh": "大家、众人（在场所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "see": {
+     "zh": "看见、看到（问句：瞧见没）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：opened = 打开；showed = 展示；everyone = 每个人；See = 看见。\n**短语**：open the box = 打开箱子；show ... to = 把……给……看。\n**语法**：and 连接先后两个动作：先打开，再展示；See? 是反问。\n**文化背景**：虎力大仙打开箱子，想让所有人看到桃子。\n**整句意思**：虎力大仙打开箱子给大家看：\"看到没？\"",
+   "shot": "shots/ep057/054.jpg"
+  },
+  {
+   "en": "The Tang Monk smiled. \"I was right! It is a peach pit.\"",
+   "zh": "\"看到了吗？\"唐僧笑了起来。\"我说对了。就是个桃核。\"",
+   "words": {
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "smiled": {
+     "zh": "笑了、露出笑意（smile 的过去式）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "i": {
+     "zh": "我（唐僧自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "was": {
+     "zh": "是（be 过去式，I was right）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "right": {
+     "zh": "对的、正确的（判断无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "it": {
+     "zh": "它（指箱中东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 第三人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指桃核）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    },
+    "pit": {
+     "zh": "桃核、果核（桃子中间硬壳）",
+     "pos": "n.",
+     "ipa": "/pɪt/"
+    }
+   },
+   "explanation": "**重点单词**：smiled = 微笑；right = 对的；peach pit = 桃核。\n**短语**：be right = 对的；I was right = 我说对了。\n**语法**：was 用过去式；It is 用现在时强调\"确实是\"。\n**文化背景**：箱子里只有桃核，唐僧的答案完全正确，虎力大仙傻眼了。\n**整句意思**：唐僧笑了：\"我说对了！就是个桃核。\"",
+   "shot": "shots/ep057/055.jpg"
+  },
+  {
+   "en": "\"What?\" cried the Tiger Immortal.",
+   "zh": "\"什么？\"虎力大仙大叫。",
+   "words": {
+    "what": {
+     "zh": "什么、怎么（惊问内容）",
+     "pos": "pron.",
+     "ipa": "/wʌt/"
+    },
+    "cried": {
+     "zh": "大叫、呼喊（cry 的过去式）",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：What = 什么；cried = 大叫；Tiger Immortal = 虎力大仙。\n**短语**：这句没有特别短语。\n**语法**：What 是吃惊的叫声；cried 是 cry 的过去式。\n**文化背景**：虎力大仙一看箱子里真的只有桃核，大吃一惊。\n**整句意思**：虎力大仙大叫：\"什么？\"",
+   "shot": "shots/ep057/056.jpg"
+  },
+  {
+   "en": "He looked in the box and gasped. \"Who ate the peach?\"",
+   "zh": "他看了一下箱子，大吃一惊。\"谁吃了桃子？\"",
+   "words": {
+    "he": {
+     "zh": "他（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "looked": {
+     "zh": "看、查看（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "in": {
+     "zh": "在……里面（往箱中瞧）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那只（指这只箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "box": {
+     "zh": "箱子、木匣（盛放之物）",
+     "pos": "n.",
+     "ipa": "/bɑːks/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "gasped": {
+     "zh": "倒吸气、惊叹（gasp 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡæspt/"
+    },
+    "who": {
+     "zh": "谁（疑问何人所为）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "ate": {
+     "zh": "吃了（eat 的过去式，吞食）",
+     "pos": "v.",
+     "ipa": "/et/"
+    },
+    "peach": {
+     "zh": "桃子（鲜果果品）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：looked = 看；gasped = 倒吸一口气；ate = 吃（eat 的过去式）；peach = 桃子。\n**短语**：look in = 往里看；gasp = 倒吸一口气；eat the peach = 吃桃子。\n**语法**：and 连接先后两个动作：先看，再倒吸一口气；Who ate 是问句。\n**文化背景**：虎力大仙怎么也想不明白，桃子怎么会变成桃核。\n**整句意思**：他往箱子里一看，倒吸一口气：\"谁吃了桃子？\"",
+   "shot": "shots/ep057/057.jpg"
+  },
+  {
+   "en": "Wukong laughed. \"The Tang Monk guessed correctly!\"",
+   "zh": "悟空大笑。\"唐僧猜对了！\"",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "laughed": {
+     "zh": "大笑、发笑（laugh 的过去式）",
+     "pos": "v.",
+     "ipa": "/læft/"
+    },
+    "the": {
+     "zh": "那位（特指唐僧）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tang": {
+     "zh": "唐（唐僧的唐，指玄奘）",
+     "pos": "n.",
+     "ipa": "/tæŋ/"
+    },
+    "monk": {
+     "zh": "和尚、师父（此指唐僧）",
+     "pos": "n.",
+     "ipa": "/mʌŋk/"
+    },
+    "guessed": {
+     "zh": "猜中、猜对（guess 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡest/"
+    },
+    "correctly": {
+     "zh": "正确地、猜得没错",
+     "pos": "adv.",
+     "ipa": "/kəˈrektli/"
+    }
+   },
+   "explanation": "**重点单词**：laughed = 大笑；guessed = 猜；correctly = 正确地。\n**短语**：guess correctly = 猜对；laugh = 大笑。\n**语法**：guessed 用过去式；correctly 说明猜得\"正确\"。\n**文化背景**：悟空心里乐开了花，虎力大仙输了还得认账。\n**整句意思**：悟空大笑：\"唐僧猜对了！\"",
+   "shot": "shots/ep057/058.jpg"
+  },
+  {
+   "en": "\"I guess we can leave now,\" said Wujing.",
+   "zh": "\"我想我们现在可以走了。\"悟净说。",
+   "words": {
+    "i": {
+     "zh": "我（悟净自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "guess": {
+     "zh": "想、估计（guess 此处作揣测）",
+     "pos": "v.",
+     "ipa": "/ɡes/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can": {
+     "zh": "可以、能够（表许可）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "leave": {
+     "zh": "离开、动身（动身赶路）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "wujing": {
+     "zh": "悟净（沙和尚，三徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːdʒɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：guess = 猜想；leave = 离开；now = 现在；said = 说。\n**短语**：I guess = 我想；leave now = 现在离开。\n**语法**：I guess 表示\"我想\"；can leave 表示\"可以离开\"。\n**文化背景**：悟净老实，猜谜赢了，按约定他们可以走了。\n**整句意思**：悟净说：\"我想我们现在可以走了。\"",
+   "shot": "shots/ep057/059.jpg"
+  },
+  {
+   "en": "\"Yes, but we should eat some dinner first,\" said Bajie.",
+   "zh": "\"对，但我们应该先吃点儿晚饭。\"八戒说。",
+   "words": {
+    "yes": {
+     "zh": "对、是（附和赞同）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "but": {
+     "zh": "但是、不过（转折一层）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "we": {
+     "zh": "我们（师徒一行自称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "should": {
+     "zh": "应该、理当（情理上该做）",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "eat": {
+     "zh": "吃、进食（吃晚饭）",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "some": {
+     "zh": "一些、一点（少量饭菜）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "dinner": {
+     "zh": "晚饭、晚餐（当天傍晚一餐）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnər/"
+    },
+    "first": {
+     "zh": "先、首先（动身之前）",
+     "pos": "adv.",
+     "ipa": "/fɜːrst/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "bajie": {
+     "zh": "八戒（猪八戒，二徒弟）",
+     "pos": "n.",
+     "ipa": "/ˌbɑːˈdʒjeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：dinner = 晚饭；first = 先；should = 应该；said = 说。\n**短语**：eat dinner = 吃晚饭；first = 首先。\n**语法**：but 表示转折——可以走，\"但是\"要先吃饭。\n**文化背景**：八戒最惦记吃的，一听\"桃子\"就饿了。\n**整句意思**：八戒说：\"对，但我们应该先吃点晚饭。\"",
+   "shot": "shots/ep057/060.jpg"
+  },
+  {
+   "en": "\"All this talk about peaches has made me hungry.\"",
+   "zh": "\"一直都在说桃子，我都饿了。\"",
+   "words": {
+    "all": {
+     "zh": "一直、所有（整段交谈）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "this": {
+     "zh": "这些、这段（指眼下谈的）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "talk": {
+     "zh": "谈论、话语（talk about 即说起）",
+     "pos": "n.",
+     "ipa": "/tɔːk/"
+    },
+    "about": {
+     "zh": "关于、说到（话题内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "peaches": {
+     "zh": "桃子们（peach 的复数，果品）",
+     "pos": "n.",
+     "ipa": "/ˈpiːtʃɪz/"
+    },
+    "has": {
+     "zh": "已经（助动，构成完成时）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "made": {
+     "zh": "使、弄得（make 的过去分词）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "me": {
+     "zh": "我（八戒自称，宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "hungry": {
+     "zh": "饿的、肚子空的（想吃东西）",
+     "pos": "adj.",
+     "ipa": "/ˈhʌŋɡri/"
+    }
+   },
+   "explanation": "**重点单词**：talk = 谈论；peaches = 桃子；hungry = 饿的；made = 使。\n**短语**：make sb hungry = 使某人饿；talk about = 谈论……。\n**语法**：has made 是现在完成时，表示\"已经让我饿了\"。\n**文化背景**：八戒听见桃子就流口水，真是十足的吃货。\n**整句意思**：八戒说：\"一直说桃子，我都饿了。\"",
+   "shot": "shots/ep057/061.jpg"
+  },
+  {
+   "en": "Wukong looked at the Tiger Immortal.",
+   "zh": "悟空看着虎力大仙说：",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空，大徒弟）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "looked": {
+     "zh": "看、望向（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝向、对着（视线方向）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    }
+   },
+   "explanation": "**重点单词**：looked = 看；Tiger Immortal = 虎力大仙。\n**短语**：look at = 看着……。\n**语法**：这句话讲过去的事，looked 用了过去式；look at 是\"看着\"某人。\n**文化背景**：悟空要虎力大仙认账，按约定放了那些受苦的和尚。\n**整句意思**：悟空盯着虎力大仙看。",
+   "shot": "shots/ep057/062.jpg"
+  },
+  {
+   "en": "\"You will set the Buddhist monks free now, right?\"",
+   "zh": "\"现在你可以放了那些和尚了吧？\"",
+   "words": {
+    "you": {
+     "zh": "你（指虎力大仙）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "will": {
+     "zh": "将会、会（表承诺或义务）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "set": {
+     "zh": "释放、放开（set free 即放走）",
+     "pos": "v.",
+     "ipa": "/set/"
+    },
+    "the": {
+     "zh": "那些（指被掳的僧人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "buddhist": {
+     "zh": "佛门的、佛教的（出家僧人）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊdɪst/"
+    },
+    "monks": {
+     "zh": "和尚们（monk 的复数，僧人）",
+     "pos": "n.",
+     "ipa": "/mʌŋks/"
+    },
+    "free": {
+     "zh": "自由、脱身（set free 即释放）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "now": {
+     "zh": "现在、眼下（这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "right": {
+     "zh": "对吧、是吧（反问确认）",
+     "pos": "adv.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：set free = 释放；Buddhist monks = 和尚；now = 现在；right = 对吧。\n**短语**：set ... free = 释放……；right = 对吧。\n**语法**：You will 是\"你将会\"；句末的 right 是在确认。\n**文化背景**：比赛赢了，虎力大仙按约定必须放了和尚们。\n**整句意思**：悟空说：\"你现在会放了那些和尚，对吧？\"",
+   "shot": "shots/ep057/063.jpg"
+  },
+  {
+   "en": "The Tiger Immortal glared at the monkey.",
+   "zh": "虎力大仙瞪着悟空。",
+   "words": {
+    "the": {
+     "zh": "那位（特指虎力大仙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tiger": {
+     "zh": "老虎（虎力大仙名号用字）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪɡər/"
+    },
+    "immortal": {
+     "zh": "大仙、仙人（得道的道人）",
+     "pos": "n.",
+     "ipa": "/ɪˈmɔːrtl/"
+    },
+    "glared": {
+     "zh": "瞪视、怒目而视（glare 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡlerd/"
+    },
+    "at": {
+     "zh": "对着、朝（怒视何人）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "monkey": {
+     "zh": "猴子（此指悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   },
+   "explanation": "**重点单词**：glared = 瞪；monkey = 猴子；Tiger Immortal = 虎力大仙。\n**短语**：glare at = 瞪着……。\n**语法**：这句话讲过去的事，glared 用了过去式。\n**文化背景**：虎力大仙输了还不服气，狠狠地瞪着悟空。\n**整句意思**：虎力大仙瞪着悟空。",
+   "shot": "shots/ep057/064.jpg"
+  },
+  {
+   "en": "\"I challenge you to another contest!\"",
+   "zh": "\"我要和你再比一次。\"",
+   "words": {
+    "i": {
+     "zh": "我（虎力大仙自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "challenge": {
+     "zh": "挑战、约比（challenge sb 即邀比试）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "you": {
+     "zh": "你（指孙悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "to": {
+     "zh": "向、对（challenge to 即约比）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "another": {
+     "zh": "再一次、又一场（再来一回）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðər/"
+    },
+    "contest": {
+     "zh": "比试、较量（比高下）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːntest/"
+    }
+   },
+   "explanation": "**重点单词**：challenge = 挑战；another = 另一场；contest = 比赛。\n**短语**：challenge sb to = 向某人挑战……；another contest = 另一场比赛。\n**语法**：I challenge 用现在时表示\"我挑战\"。\n**文化背景**：虎力大仙输了两次还不死心，还要再比，这就是车迟国斗法的故事。\n**整句意思**：虎力大仙说：\"我要和你再比一次！\"",
+   "shot": "shots/ep057/065.jpg"
+  }
+ ]
 }

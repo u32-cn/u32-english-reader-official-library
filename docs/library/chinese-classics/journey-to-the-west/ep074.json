@@ -1,3273 +1,3279 @@
 {
-  "title": "第七十四章 谛听",
-  "sentences": [
-    {
-      "en": "Guanyin recited the Tight Headband spell.",
-      "zh": "观音菩萨念起了紧箍咒。",
-      "words": {
-        "guanyin": {
-          "zh": "观音菩萨、南海尊者",
-          "pos": "n.",
-          "ipa": "/ˈɡwɑːnjɪn/"
-        },
-        "recited": {
-          "zh": "念起、口中诵念",
-          "pos": "v.",
-          "ipa": "/rɪˈsaɪtɪd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指紧箍咒）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "tight": {
-          "zh": "紧的、勒住头的",
-          "pos": "adj.",
-          "ipa": "/taɪt/"
-        },
-        "headband": {
-          "zh": "金箍、头上的箍儿",
-          "pos": "n.",
-          "ipa": "/ˈhedbænd/"
-        },
-        "spell": {
-          "zh": "咒语、紧箍的真言",
-          "pos": "n.",
-          "ipa": "/spel/"
-        }
-      },
-      "explanation": "**重点单词**：recited = 念诵；Tight Headband spell = 紧箍咒；Guanyin = 观音菩萨。\n**短语**：recite the spell = 念咒语；the Tight Headband spell = 紧箍咒。\n**语法**：这句话讲过去的事，recite 变成 recited。\n**文化背景**：紧箍咒是观音菩萨教给唐僧的咒语，一念，悟空头上的金箍就会收紧。菩萨自己当然也会念。\n**整句意思**：观音菩萨念起了紧箍咒。",
-      "shot": "shots/ep074/001.jpg"
+ "title": "第七十四章 谛听",
+ "pronunciation": {
+  "guanyin": "gwan-yin",
+  "sun wukong": "swun woo kong",
+  "wukong": "woo kong",
+  "wukongs": "woo kongs"
+ },
+ "sentences": [
+  {
+   "en": "Guanyin recited the Tight Headband spell.",
+   "zh": "观音菩萨念起了紧箍咒。",
+   "words": {
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
     },
-    {
-      "en": "Both Wukongs fell to the ground, howling in pain.",
-      "zh": "两个悟空都倒在了地上，痛苦地大叫。",
-      "words": {
-        "both": {
-          "zh": "两个、全都倒下",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "fell": {
-          "zh": "倒下、栽落地上（fall 过去式）",
-          "pos": "v.",
-          "ipa": "/fel/"
-        },
-        "to": {
-          "zh": "到、落到何处",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指地面）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "ground": {
-          "zh": "地上、脚踩的地面",
-          "pos": "n.",
-          "ipa": "/ɡraʊnd/"
-        },
-        "howling": {
-          "zh": "嚎叫、疼得大喊",
-          "pos": "v.",
-          "ipa": "/ˈhaʊlɪŋ/"
-        },
-        "in": {
-          "zh": "处于、带着何种状态",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "pain": {
-          "zh": "疼痛、被箍住的剧痛",
-          "pos": "n.",
-          "ipa": "/peɪn/"
-        }
-      },
-      "explanation": "**重点单词**：both = 两个都；fell = 倒下；ground = 地面；howling = 嚎叫；pain = 疼痛。\n**短语**：fall to the ground = 倒在地上；howl in pain = 疼得嚎叫。\n**语法**：Both 说明两个悟空都倒了。howling 表示“一边倒一边嚎叫”。\n**文化背景**：两个悟空都疼得倒地嚎叫！这说明假悟空头上也有一个真的金箍。这下更难分了。\n**整句意思**：两个悟空都倒在了地上，痛苦地大叫。",
-      "shot": "shots/ep074/002.jpg"
+    "recited": {
+     "zh": "念起、口中诵念",
+     "pos": "v.",
+     "ipa": "/rɪˈsaɪtɪd/"
     },
-    {
-      "en": "\"Please stop!\" they cried.",
-      "zh": "“请别念了！”他们叫道。",
-      "words": {
-        "please": {
-          "zh": "求你、千万慈悲",
-          "pos": "int.",
-          "ipa": "/pliːz/"
-        },
-        "stop": {
-          "zh": "停下、别再念咒",
-          "pos": "v.",
-          "ipa": "/stɑːp/"
-        },
-        "they": {
-          "zh": "他们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/ðeɪ/"
-        },
-        "cried": {
-          "zh": "叫道、忍痛哀求",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        }
-      },
-      "explanation": "**重点单词**：please = 请；stop = 停下；cried = 叫道；they = 他们。\n**短语**：Please stop! = 请停下！/请别念了！\n**语法**：Please stop 是请求对方“停止”。they 说明是两个悟空一起叫的。\n**文化背景**：两个悟空一起求饶，声音都一模一样。观音菩萨也犯难了。\n**整句意思**：“请别念了！”他们叫道。",
-      "shot": "shots/ep074/003.jpg"
+    "the": {
+     "zh": "那（定冠词，指紧箍咒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
-    {
-      "en": "Guanyin stopped reciting the spell, and the two monkeys stood back up.",
-      "zh": "观音菩萨停止了念咒。两个悟空站了起来。",
-      "words": {
-        "guanyin": {
-          "zh": "观音菩萨、南海尊者",
-          "pos": "n.",
-          "ipa": "/ˈɡwɑːnjɪn/"
-        },
-        "stopped": {
-          "zh": "停止、收住咒语",
-          "pos": "v.",
-          "ipa": "/stɑːpt/"
-        },
-        "reciting": {
-          "zh": "念诵、口中念咒",
-          "pos": "v.",
-          "ipa": "/rɪˈsaɪtɪŋ/"
-        },
-        "the": {
-          "zh": "那（定冠词，指咒语）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "spell": {
-          "zh": "咒语、紧箍的真言",
-          "pos": "n.",
-          "ipa": "/spel/"
-        },
-        "and": {
-          "zh": "然后、随即起身",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "monkeys": {
-          "zh": "猴子（真假两个悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "stood": {
-          "zh": "站起、立直身子",
-          "pos": "v.",
-          "ipa": "/stʊd/"
-        },
-        "back": {
-          "zh": "重新、再站起来",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "up": {
-          "zh": "起、起身离地",
-          "pos": "adv.",
-          "ipa": "/ʌp/"
-        }
-      },
-      "explanation": "**重点单词**：stopped = 停止；reciting = 念诵；monkeys = 猴子；stood back up = 重新站起来。\n**短语**：stop doing = 停止做某事；stand back up = 重新站起来。\n**语法**：stopped reciting 表示“停止念咒”。stood 是 stand 的“已经做过”的样子。\n**文化背景**：观音菩萨心慈，见两个悟空都疼成那样，就不念了。\n**整句意思**：观音菩萨停止了念咒，两只猴子重新站了起来。",
-      "shot": "shots/ep074/004.jpg"
+    "tight": {
+     "zh": "紧的、勒住头的",
+     "pos": "adj.",
+     "ipa": "/taɪt/"
     },
-    {
-      "en": "The bodhisattva frowned.",
-      "zh": "观音菩萨皱起了眉头。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指观音）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "bodhisattva": {
-          "zh": "菩萨、观音的尊称",
-          "pos": "n.",
-          "ipa": "/ˌbɑːdɪˈsʌtvə/"
-        },
-        "frowned": {
-          "zh": "皱眉、面露难色",
-          "pos": "v.",
-          "ipa": "/fraʊnd/"
-        }
-      },
-      "explanation": "**重点单词**：bodhisattva = 菩萨；frowned = 皱眉。\n**短语**：frown = 皱眉头。\n**语法**：这句话讲过去的事，frown 变成 frowned。很短。\n**文化背景**：连紧箍咒都分不出真假，观音菩萨也皱起了眉头。这可是很少见的事。\n**整句意思**：观音菩萨皱起了眉头。",
-      "shot": "shots/ep074/005.jpg"
+    "headband": {
+     "zh": "金箍、头上的箍儿",
+     "pos": "n.",
+     "ipa": "/ˈhedbænd/"
     },
-    {
-      "en": "\"I still don't know which of you is the real Wukong.",
-      "zh": "“我还是不知道你们谁才是真的。",
-      "words": {
-        "i": {
-          "zh": "我（观音菩萨自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "still": {
-          "zh": "仍然、到如今还",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "don't": {
-          "zh": "不（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "know": {
-          "zh": "知道、分辨不出来",
-          "pos": "v.",
-          "ipa": "/noʊ/"
-        },
-        "which": {
-          "zh": "哪个、是哪一个",
-          "pos": "pron.",
-          "ipa": "/wɪtʃ/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "the": {
-          "zh": "那（定冠词，指真身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真的、真身在世的",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：still = 仍然；know = 知道；which = 哪一个；real = 真的；Wukong = 悟空。\n**短语**：I still don't know = 我还是不知道；which of you = 你们当中哪个。\n**语法**：don't = do not 的简写。which of you is the real Wukong 是“不知道”的内容。\n**文化背景**：观音菩萨法力无边，可这次也分不出真假。这个假悟空的本事，真是大得吓人。\n**整句意思**：“我还是不知道你们哪个才是真悟空。",
-      "shot": "shots/ep074/006.jpg"
-    },
-    {
-      "en": "You should both go to Heaven. The real Wukong used to live there.",
-      "zh": "你们去天庭看看。真悟空曾经在天庭生活过。",
-      "words": {
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "should": {
-          "zh": "应当、不妨前去",
-          "pos": "v.",
-          "ipa": "/ʃʊd/"
-        },
-        "both": {
-          "zh": "两个、全都同去",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "go": {
-          "zh": "去、动身前往",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "to": {
-          "zh": "到、去往何处",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "heaven": {
-          "zh": "天庭、天界神仙处",
-          "pos": "n.",
-          "ipa": "/ˈhevən/"
-        },
-        "the": {
-          "zh": "那（定冠词，指真身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真的、真身在世的",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "used": {
-          "zh": "曾经（used to 固定）",
-          "pos": "v.",
-          "ipa": "/juːzd/"
-        },
-        "live": {
-          "zh": "居住、在何处安身",
-          "pos": "v.",
-          "ipa": "/lɪv/"
-        },
-        "there": {
-          "zh": "那里、天庭所在",
-          "pos": "adv.",
-          "ipa": "/ðer/"
-        }
-      },
-      "explanation": "**重点单词**：should = 应该；both = 都；Heaven = 天庭；used to = 曾经；live = 住；there = 那里。\n**短语**：used to live = 曾经住在；both of you = 你们两个都。\n**语法**：used to 表示“过去常常、曾经”。should 表示建议。\n**文化背景**：悟空当年在天庭当过官，做过弼马温，还自封齐天大圣，天庭里的神仙都认识他。\n**整句意思**：你们应该都去天庭看看。真悟空曾经在那里住过。",
-      "shot": "shots/ep074/007.jpg"
-    },
-    {
-      "en": "Maybe the Jade Emperor can tell who is who.\"",
-      "zh": "“好主意。”一个悟空说。",
-      "words": {
-        "maybe": {
-          "zh": "或许、说不定能成",
-          "pos": "adv.",
-          "ipa": "/ˈmeɪbi/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "can": {
-          "zh": "能、有眼力辨认",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "tell": {
-          "zh": "分辨、判别谁是谁",
-          "pos": "v.",
-          "ipa": "/tel/"
-        },
-        "who": {
-          "zh": "谁、哪一个身份",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        }
-      },
-      "explanation": "**重点单词**：maybe = 也许；Jade Emperor = 玉帝；tell = 分辨；who is who = 谁是谁。\n**短语**：tell who is who = 分清谁是谁；Maybe = 也许。\n**语法**：maybe 表示“也许”，是一种希望。can 表示“能够”。\n**文化背景**：玉帝是天庭的皇帝，管着所有神仙。观音菩萨想：玉帝见多识广，也许能分出来。\n**整句意思**：也许玉帝能分出谁是谁。”",
-      "shot": "shots/ep074/008.jpg"
-    },
-    {
-      "en": "\"Good idea,\" said one Wukong. He pointed at the other.",
-      "zh": "“好主意。”一个悟空说。",
-      "words": {
-        "good": {
-          "zh": "好的、可行的",
-          "pos": "adj.",
-          "ipa": "/ɡʊd/"
-        },
-        "idea": {
-          "zh": "主意、想出的办法",
-          "pos": "n.",
-          "ipa": "/aɪˈdɪə/"
-        },
-        "said": {
-          "zh": "说、赞同道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "one": {
-          "zh": "一个、其中之一",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "wukong": {
-          "zh": "悟空（名号，指其一）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "he": {
-          "zh": "他（指这一个）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "pointed": {
-          "zh": "指、抬手示意",
-          "pos": "v.",
-          "ipa": "/ˈpɔɪntɪd/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一个）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        }
-      },
-      "explanation": "**重点单词**：good = 好的；idea = 主意；pointed = 指；other = 另一个。\n**短语**：Good idea. = 好主意；point at = 指着。\n**语法**：said one Wukong 说明说话的是其中一个悟空。pointed 是 point 的“已经做过”的样子。\n**文化背景**：一个悟空觉得去天庭是好主意，还指着另一个悟空，好像在说“到了那儿你就露馅了”。\n**整句意思**：“好主意，”一个悟空说。他指着另一个。",
-      "shot": "shots/ep074/009.jpg"
-    },
-    {
-      "en": "\"The Jade Emperor will see that this monkey is a fake!\"",
-      "zh": "“玉帝会看出他是假的！”",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "will": {
-          "zh": "会、必定能够",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "see": {
-          "zh": "看出、辨认真假",
-          "pos": "v.",
-          "ipa": "/siː/"
-        },
-        "that": {
-          "zh": "那（引导从句的连接词）",
-          "pos": "conj.",
-          "ipa": "/ðæt/"
-        },
-        "this": {
-          "zh": "这、眼前这一个",
-          "pos": "pron.",
-          "ipa": "/ðɪs/"
-        },
-        "monkey": {
-          "zh": "猴子（指对方）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，假身）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "fake": {
-          "zh": "假身、冒充的妖怪",
-          "pos": "n.",
-          "ipa": "/feɪk/"
-        }
-      },
-      "explanation": "**重点单词**：Jade Emperor = 玉帝；see = 看出；monkey = 猴子；fake = 假的。\n**短语**：will see that = 会看出……；this monkey is a fake = 这猴子是假的。\n**语法**：that this monkey is a fake 是“看出”的内容。will 表示“将来会”。\n**文化背景**：这个悟空很自信，觉得玉帝一定能认出对面那个是假的。\n**整句意思**：“玉帝会看出这只猴子是假的！”",
-      "shot": "shots/ep074/010.jpg"
-    },
-    {
-      "en": "\"I'm not a fake!\" cried the other monkey. \"You are!\"",
-      "zh": "“我不是假的！”另一个悟空大叫“你才是假的！”",
-      "words": {
-        "i'm": {
-          "zh": "我是（i am 的缩写）",
-          "pos": "pron.",
-          "ipa": "/aɪm/"
-        },
-        "not": {
-          "zh": "不、并非假的",
-          "pos": "adv.",
-          "ipa": "/nɑːt/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，假身）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "fake": {
-          "zh": "假身、冒充的妖怪",
-          "pos": "n.",
-          "ipa": "/feɪk/"
-        },
-        "cried": {
-          "zh": "大叫、高声反驳",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "monkey": {
-          "zh": "猴子（指另一身）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "you": {
-          "zh": "你（指对方悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "are": {
-          "zh": "是（be 第二人称）",
-          "pos": "v.",
-          "ipa": "/ɑːr/"
-        }
-      },
-      "explanation": "**重点单词**：fake = 假的；cried = 大叫；other = 另一个；You are = 你才是。\n**短语**：I'm not a fake! = 我不是假的！；You are! = 你才是！\n**语法**：I'm = I am 的简写。You are 是简短的回答，省略了 a fake。\n**文化背景**：另一个悟空立刻反驳。两个悟空你一言我一语，谁都说对方是假的。\n**整句意思**：“我不是假的！”另一个悟空大叫，“你才是假的！”",
-      "shot": "shots/ep074/011.jpg"
-    },
-    {
-      "en": "He tried to strike the other Wukong.",
-      "zh": "他想去打另一个悟空。",
-      "words": {
-        "he": {
-          "zh": "他（指其中一个悟空）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "tried": {
-          "zh": "设法、想要动手",
-          "pos": "v.",
-          "ipa": "/traɪd/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "strike": {
-          "zh": "打、一棒击过去",
-          "pos": "v.",
-          "ipa": "/straɪk/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一个）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "wukong": {
-          "zh": "悟空（名号，指另一身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：tried = 尝试；strike = 打；other = 另一个。\n**短语**：try to do = 试着做某事；strike = 打过去。\n**语法**：tried to strike 表示“试着去打”。这句话讲过去的事。\n**文化背景**：说不过就动手，悟空的脾气就是这样。可对方和自己一模一样，打起来也分不出高下。\n**整句意思**：他想去打另一个悟空。",
-      "shot": "shots/ep074/012.jpg"
-    },
-    {
-      "en": "But that one dodged the blow and swung back.",
-      "zh": "那个悟空躲开了，然后他又打了回去。",
-      "words": {
-        "but": {
-          "zh": "可是、话锋一转",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "that": {
-          "zh": "那一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ðæt/"
-        },
-        "one": {
-          "zh": "人、指另一只猴",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "dodged": {
-          "zh": "躲开、闪身避过",
-          "pos": "v.",
-          "ipa": "/dɑːdʒd/"
-        },
-        "the": {
-          "zh": "这（定冠词，指来棒）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "blow": {
-          "zh": "一击、打来的棒招",
-          "pos": "n.",
-          "ipa": "/bloʊ/"
-        },
-        "and": {
-          "zh": "然后、随即还击",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "swung": {
-          "zh": "挥、摆棒打回去（swing 过去式）",
-          "pos": "v.",
-          "ipa": "/swʌŋ/"
-        },
-        "back": {
-          "zh": "回去、反向打还",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        }
-      },
-      "explanation": "**重点单词**：dodged = 躲开；blow = 打击；swung = 挥打；back = 回去。\n**短语**：dodge the blow = 躲开这一击；swing back = 打回去。\n**语法**：that one 指的是另一个悟空。and 连接“躲开”和“打回去”两个动作。\n**文化背景**：另一个悟空也机灵，一躲一还，两人的动作完全一样。\n**整句意思**：但那个悟空躲开了，然后又打了回去。",
-      "shot": "shots/ep074/013.jpg"
-    },
-    {
-      "en": "The two monkeys were still fighting when they arrived at the southern gate of Heaven.",
-      "zh": "他们到南天门时，两个悟空还在打。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "monkeys": {
-          "zh": "猴子（真假两个悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "were": {
-          "zh": "正在（be 过去进行时）",
-          "pos": "v.",
-          "ipa": "/wɜːr/"
-        },
-        "still": {
-          "zh": "仍然、一直没有停",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "fighting": {
-          "zh": "打斗、两人的交手",
-          "pos": "v.",
-          "ipa": "/ˈfaɪtɪŋ/"
-        },
-        "when": {
-          "zh": "这时、抵达之时",
-          "pos": "conj.",
-          "ipa": "/wen/"
-        },
-        "they": {
-          "zh": "他们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/ðeɪ/"
-        },
-        "arrived": {
-          "zh": "到达、赶到门前",
-          "pos": "v.",
-          "ipa": "/əˈraɪvd/"
-        },
-        "at": {
-          "zh": "在、到哪座门",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "southern": {
-          "zh": "南面的、正南方向的",
-          "pos": "adj.",
-          "ipa": "/ˈsʌðərn/"
-        },
-        "gate": {
-          "zh": "天门、天庭大门",
-          "pos": "n.",
-          "ipa": "/ɡeɪt/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "heaven": {
-          "zh": "天庭、天界神仙处",
-          "pos": "n.",
-          "ipa": "/ˈhevən/"
-        }
-      },
-      "explanation": "**重点单词**：still = 仍然；fighting = 打斗；arrived = 到达；southern gate = 南门；Heaven = 天庭。\n**短语**：were still fighting = 还在打；the southern gate of Heaven = 南天门。\n**语法**：when they arrived 表示“当他们到达时”。were fighting 表示“那时正在打”。\n**文化背景**：两个悟空一路打到南天门。南天门是天庭的正门，有守卫把守。\n**整句意思**：两个悟空一直打到了南天门。",
-      "shot": "shots/ep074/014.jpg"
-    },
-    {
-      "en": "The guard narrowed his eyes. \"Wukong? Is that you?\"",
-      "zh": "门将眯起眼睛问道：“悟空？是你吗？”",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指门将）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "guard": {
-          "zh": "门将、守门的天将",
-          "pos": "n.",
-          "ipa": "/ɡɑːrd/"
-        },
-        "narrowed": {
-          "zh": "眯起、眯缝双眼",
-          "pos": "v.",
-          "ipa": "/ˈnæroʊd/"
-        },
-        "his": {
-          "zh": "他的（门将自己的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "eyes": {
-          "zh": "眼睛、视物的部位",
-          "pos": "n.",
-          "ipa": "/aɪz/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "that": {
-          "zh": "那、指眼前来者",
-          "pos": "pron.",
-          "ipa": "/ðæt/"
-        },
-        "you": {
-          "zh": "你（指来者）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：guard = 守卫；narrowed = 眯起；eyes = 眼睛；Wukong = 悟空。\n**短语**：narrow one's eyes = 眯起眼睛；Is that you? = 是你吗？\n**语法**：narrowed 是 narrow 的“已经做过”的样子。Is that you? 是问句。\n**文化背景**：守卫认得悟空，可看到两个一模一样的，眯起眼睛也搞不清是哪个。\n**整句意思**：守卫眯起眼睛问道：“悟空？是你吗？”",
-      "shot": "shots/ep074/015.jpg"
-    },
-    {
-      "en": "\"Yes, it's me,\" said both of the Wukongs.",
-      "zh": "“是的，是我。”两个悟空同时回答道。",
-      "words": {
-        "yes": {
-          "zh": "是的、应声作答",
-          "pos": "int.",
-          "ipa": "/jes/"
-        },
-        "it's": {
-          "zh": "这是（it is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/ɪts/"
-        },
-        "me": {
-          "zh": "我（第一人称宾格）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        },
-        "said": {
-          "zh": "说、齐声答道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "both": {
-          "zh": "两个、全都应声",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "of": {
-          "zh": "中、在他们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "the": {
-          "zh": "那（定冠词，指两身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        }
-      },
-      "explanation": "**重点单词**：yes = 是的；me = 我；both = 两个都；Wukongs = 悟空们。\n**短语**：it's = it is 的简写；both of the Wukongs = 两个悟空。\n**语法**：said both of the Wukongs 说明两个悟空一起回答，声音都一样。\n**文化背景**：两个悟空异口同声，守卫听得一头雾水。\n**整句意思**：“是的，是我，”两个悟空同时回答道。",
-      "shot": "shots/ep074/016.jpg"
-    },
-    {
-      "en": "\"I must speak with the Jade Emperor,\" said one monkey.",
-      "zh": "“我有事要向玉帝求助。”一个悟空说。",
-      "words": {
-        "i": {
-          "zh": "我（其中一个自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "must": {
-          "zh": "必须、有事禀明",
-          "pos": "v.",
-          "ipa": "/mʌst/"
-        },
-        "speak": {
-          "zh": "禀告、当面说清",
-          "pos": "v.",
-          "ipa": "/spiːk/"
-        },
-        "with": {
-          "zh": "跟、对着谁讲",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "said": {
-          "zh": "说、告状道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "one": {
-          "zh": "一个、其中之一",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "monkey": {
-          "zh": "猴子（指其一）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        }
-      },
-      "explanation": "**重点单词**：must = 必须；speak = 说话；Jade Emperor = 玉帝；monkey = 猴子。\n**短语**：speak with = 和……说话；I must speak with... = 我必须见……。\n**语法**：must 表示“必须”。said one monkey 说明说话的是一个悟空。\n**文化背景**：悟空要见玉帝，是请玉帝分辨真假。\n**整句意思**：“我要见玉帝，”一个悟空说。",
-      "shot": "shots/ep074/017.jpg"
-    },
-    {
-      "en": "He pointed at the other monkey. \"He's a fake Wukong!\"",
-      "zh": "他指着另一个悟空。“他是假悟空！”",
-      "words": {
-        "he": {
-          "zh": "他（指这一个）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "pointed": {
-          "zh": "指、抬手示意方向",
-          "pos": "v.",
-          "ipa": "/ˈpɔɪntɪd/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一个）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "monkey": {
-          "zh": "猴子（指另一身）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "he's": {
-          "zh": "他是（he is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/hiːz/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，假身）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "fake": {
-          "zh": "假的、冒充出来的",
-          "pos": "adj.",
-          "ipa": "/feɪk/"
-        },
-        "wukong": {
-          "zh": "悟空（名号，指假身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：pointed = 指着；other = 另一个；fake = 假的；He's = He is 的简写。\n**短语**：point at = 指着；a fake Wukong = 假悟空。\n**语法**：He pointed at the other monkey 说明指着另一个悟空。He's a fake 是他的话。\n**文化背景**：一个悟空指着另一个悟空，说他是假的。另一个肯定不服气。\n**整句意思**：他指着另一个悟空。“他是假悟空！”",
-      "shot": "shots/ep074/018.jpg"
-    },
-    {
-      "en": "\"I'm not a fake Wukong!\" said the other monkey.",
-      "zh": "“我不是假的！”另一个悟空说。",
-      "words": {
-        "i'm": {
-          "zh": "我是（i am 的缩写）",
-          "pos": "pron.",
-          "ipa": "/aɪm/"
-        },
-        "not": {
-          "zh": "不、并非假的",
-          "pos": "adv.",
-          "ipa": "/nɑːt/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，假身）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "fake": {
-          "zh": "假的、冒充出来的",
-          "pos": "adj.",
-          "ipa": "/feɪk/"
-        },
-        "wukong": {
-          "zh": "悟空（名号，指自己）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "said": {
-          "zh": "说、反驳道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "monkey": {
-          "zh": "猴子（指另一身）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        }
-      },
-      "explanation": "**重点单词**：fake = 假的；other = 另一个；monkey = 猴子。\n**短语**：I'm not a fake! = 我不是假的！；I'm = I am 的简写。\n**语法**：not 表示否定。said the other monkey 说明说话的是另一个悟空。\n**文化背景**：另一个悟空立刻反驳，说对方才是假的。\n**整句意思**：“我不是假的！”另一个悟空说，",
-      "shot": "shots/ep074/019.jpg"
-    },
-    {
-      "en": "\"I'm the real one! I must speak with the Jade Emperor!\"",
-      "zh": "“我才是真的！我必须告诉玉帝！”",
-      "words": {
-        "i'm": {
-          "zh": "我是（i am 的缩写）",
-          "pos": "pron.",
-          "ipa": "/aɪm/"
-        },
-        "the": {
-          "zh": "那（定冠词，指真身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真的、真身在世的",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "one": {
-          "zh": "一个人、指自己这一身",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "i": {
-          "zh": "我（这一个自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "must": {
-          "zh": "必须、有事禀明",
-          "pos": "v.",
-          "ipa": "/mʌst/"
-        },
-        "speak": {
-          "zh": "禀告、当面说清",
-          "pos": "v.",
-          "ipa": "/spiːk/"
-        },
-        "with": {
-          "zh": "跟、对着谁讲",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        }
-      },
-      "explanation": "**重点单词**：real = 真的；must = 必须；speak = 说话；Jade Emperor = 玉帝。\n**短语**：the real one = 真的那个；I must speak with the Jade Emperor. = 我必须见玉帝。\n**语法**：I'm = I am 的简写。one 指的是悟空。\n**文化背景**：另一个悟空说自己才是真的，也要见玉帝。两人都抢着见玉帝。\n**整句意思**：“我才是真的！我必须告诉玉帝！”",
-      "shot": "shots/ep074/020.jpg"
-    },
-    {
-      "en": "The guard allowed both Wukongs to enter Heaven.",
-      "zh": "门将让两个悟空进了天庭。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指门将）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "guard": {
-          "zh": "门将、守门的天将",
-          "pos": "n.",
-          "ipa": "/ɡɑːrd/"
-        },
-        "allowed": {
-          "zh": "准许、放行进去",
-          "pos": "v.",
-          "ipa": "/əˈlaʊd/"
-        },
-        "both": {
-          "zh": "两个、全都进去",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "enter": {
-          "zh": "进入、踏进天门",
-          "pos": "v.",
-          "ipa": "/ˈentər/"
-        },
-        "heaven": {
-          "zh": "天庭、天界神仙处",
-          "pos": "n.",
-          "ipa": "/ˈhevən/"
-        }
-      },
-      "explanation": "**重点单词**：allowed = 允许；both = 都；enter = 进入；Heaven = 天庭。\n**短语**：allow sb. to do = 允许某人做某事；enter Heaven = 进入天庭。\n**语法**：allowed both Wukongs to enter 表示“允许两个悟空进入”。\n**文化背景**：守卫分不出真假，干脆两个都放进去，让玉帝来分辨。\n**整句意思**：守卫让两个悟空进了天庭。",
-      "shot": "shots/ep074/021.jpg"
-    },
-    {
-      "en": "Crash! Clang! Bang!",
-      "zh": "咔嚓！哐当！砰！两个悟空激烈地打斗。",
-      "words": {
-        "crash": {
-          "zh": "咔嚓、棒身磕碰声",
-          "pos": "int.",
-          "ipa": "/kræʃ/"
-        },
-        "clang": {
-          "zh": "哐当、铁棒相撞声",
-          "pos": "int.",
-          "ipa": "/klæŋ/"
-        },
-        "bang": {
-          "zh": "砰、重击的声响",
-          "pos": "int.",
-          "ipa": "/bæŋ/"
-        }
-      },
-      "explanation": "**重点单词**：Crash = 咔嚓；Clang = 哐当；Bang = 砰。\n**短语**：这三个词都是模拟撞击、打斗声音的词。\n**语法**：这句话只有三个拟声词，像漫画里的音效，让人“听到”打斗的声音。\n**文化背景**：两个悟空在天庭大打出手，到处都是乒乒乓乓的声音，把天庭搞得鸡飞狗跳。\n**整句意思**：咔嚓！哐当！砰！",
-      "shot": "shots/ep074/022.jpg"
-    },
-    {
-      "en": "Spirits and gods fled as the two Wukongs fought all over Heaven.",
-      "zh": "咔嚓！哐当！砰！两个悟空激烈地打斗。神仙们都四处躲避。",
-      "words": {
-        "spirits": {
-          "zh": "神祇、天庭众仙",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪts/"
-        },
-        "and": {
-          "zh": "与、连同谁一起",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "gods": {
-          "zh": "神仙、天兵天将",
-          "pos": "n.",
-          "ipa": "/ɡɑːdz/"
-        },
-        "fled": {
-          "zh": "躲避、四下逃开（flee 过去式）",
-          "pos": "v.",
-          "ipa": "/fled/"
-        },
-        "as": {
-          "zh": "当…的时候、打斗之际",
-          "pos": "conj.",
-          "ipa": "/æz/"
-        },
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "fought": {
-          "zh": "打斗、交起手来（fight 过去式）",
-          "pos": "v.",
-          "ipa": "/fɔːt/"
-        },
-        "all": {
-          "zh": "到处、遍处都是",
-          "pos": "adv.",
-          "ipa": "/ɔːl/"
-        },
-        "over": {
-          "zh": "遍及、席卷何处",
-          "pos": "prep.",
-          "ipa": "/ˈoʊvər/"
-        },
-        "heaven": {
-          "zh": "天庭、天界神仙处",
-          "pos": "n.",
-          "ipa": "/ˈhevən/"
-        }
-      },
-      "explanation": "**重点单词**：spirits = 神仙；gods = 神仙；fled = 逃跑；fought = 打斗；all over = 到处；Heaven = 天庭。\n**短语**：flee = 逃跑；all over Heaven = 天庭各处；as = 当……的时候。\n**语法**：as the two Wukongs fought 表示“当两个悟空打的时候”。fled 是 flee 的“已经做过”的样子。\n**文化背景**：两个悟空从南天门一路打进天庭，神仙们哪见过这阵势，纷纷躲避。\n**整句意思**：两个悟空在天庭到处打斗，神仙们纷纷逃跑。",
-      "shot": "shots/ep074/023.jpg"
-    },
-    {
-      "en": "The monkeys knocked over statues and trees.",
-      "zh": "两个悟空打倒了雕像和树木。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "monkeys": {
-          "zh": "猴子（真假两个悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "knocked": {
-          "zh": "撞倒、碰翻在地",
-          "pos": "v.",
-          "ipa": "/nɑːkt/"
-        },
-        "over": {
-          "zh": "翻倒、掀翻过来",
-          "pos": "adv.",
-          "ipa": "/ˈoʊvər/"
-        },
-        "statues": {
-          "zh": "雕像、殿中神像",
-          "pos": "n.",
-          "ipa": "/ˈstætʃuːz/"
-        },
-        "and": {
-          "zh": "与、连同何物",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "trees": {
-          "zh": "树木、天庭花木",
-          "pos": "n.",
-          "ipa": "/triːz/"
-        }
-      },
-      "explanation": "**重点单词**：knocked over = 撞倒；statues = 雕像；trees = 树木。\n**短语**：knock over = 撞倒、打翻；statues and trees = 雕像和树木。\n**语法**：knocked 是 knock 的“已经做过”的样子。statues 和 trees 都加了 s，表示不止一个。\n**文化背景**：天庭里有许多雕像和仙树，被两个悟空打得东倒西歪，一片狼藉。\n**整句意思**：两个悟空撞倒了雕像和树木。",
-      "shot": "shots/ep074/024.jpg"
-    },
-    {
-      "en": "Still fighting, they stormed into the Cloud Palace.",
-      "zh": "他们冲进凌霄宝殿，还在不停地打斗。",
-      "words": {
-        "still": {
-          "zh": "仍然、一刻不停",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "fighting": {
-          "zh": "打斗、两人的交手",
-          "pos": "v.",
-          "ipa": "/ˈfaɪtɪŋ/"
-        },
-        "they": {
-          "zh": "他们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/ðeɪ/"
-        },
-        "stormed": {
-          "zh": "冲进、气势汹汹闯入",
-          "pos": "v.",
-          "ipa": "/stɔːrmd/"
-        },
-        "into": {
-          "zh": "进入、闯到何处",
-          "pos": "prep.",
-          "ipa": "/ˈɪntuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指宝殿）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "cloud": {
-          "zh": "云（Cloud Palace 凌霄殿）",
-          "pos": "n.",
-          "ipa": "/klaʊd/"
-        },
-        "palace": {
-          "zh": "宫殿、玉帝的宝殿",
-          "pos": "n.",
-          "ipa": "/ˈpæləs/"
-        }
-      },
-      "explanation": "**重点单词**：still = 仍然；fighting = 打斗；stormed = 冲进；Cloud Palace = 凌霄宝殿。\n**短语**：storm into = 冲进；the Cloud Palace = 凌霄宝殿；Still fighting = 一边打一边。\n**语法**：Still fighting 放在句首，说明他们“还在打”的同时冲了进去。\n**文化背景**：凌霄宝殿是玉帝住的地方，是天庭最神圣的宫殿。两个悟空竟然打到玉帝的宫殿里去了。\n**整句意思**：他们一边打，一边冲进了凌霄宝殿。",
-      "shot": "shots/ep074/025.jpg"
-    },
-    {
-      "en": "When the Jade Emperor saw them, he was furious.",
-      "zh": "当玉帝看到他们的时候，非常生气。",
-      "words": {
-        "when": {
-          "zh": "当…的时候、看见之际",
-          "pos": "conj.",
-          "ipa": "/wen/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "saw": {
-          "zh": "看见、瞧见两人（see 过去式）",
-          "pos": "v.",
-          "ipa": "/sɔː/"
-        },
-        "them": {
-          "zh": "他们（宾格，指两猴）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        },
-        "he": {
-          "zh": "他（指玉帝）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "was": {
-          "zh": "变得（be 过去式）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "furious": {
-          "zh": "暴怒的、大为恼火",
-          "pos": "adj.",
-          "ipa": "/ˈfjʊriəs/"
-        }
-      },
-      "explanation": "**重点单词**：Jade Emperor = 玉帝；saw = 看见；furious = 暴怒的；when = 当……的时候。\n**短语**：be furious = 非常生气；When the Jade Emperor saw them = 当玉帝看到他们。\n**语法**：when 说明“看到他们的时候”。was furious 表示“那时非常生气”。\n**文化背景**：玉帝是天庭的皇帝，见两个悟空打到自己宫殿里来，当然气坏了。\n**整句意思**：当玉帝看到他们的时候，非常生气。",
-      "shot": "shots/ep074/026.jpg"
-    },
-    {
-      "en": "\"What's going on?\" he boomed.",
-      "zh": "“这到底是怎么回事？”玉帝大声问。",
-      "words": {
-        "what's": {
-          "zh": "什么（what is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/wʌts/"
-        },
-        "going": {
-          "zh": "发生、闹腾着何事",
-          "pos": "v.",
-          "ipa": "/ˈɡoʊɪŋ/"
-        },
-        "on": {
-          "zh": "（go on 固定，进行中）",
-          "pos": "adv.",
-          "ipa": "/ɑːn/"
-        },
-        "he": {
-          "zh": "他（指玉帝）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "boomed": {
-          "zh": "大声喝问、威严发声",
-          "pos": "v.",
-          "ipa": "/buːmd/"
-        }
-      },
-      "explanation": "**重点单词**：what's = what is 的简写；going on = 发生；boomed = 大声说。\n**短语**：What's going on? = 这是怎么回事？；boom = 用低沉的大嗓门说。\n**语法**：What's going on? 是问“发生了什么”的常用句。boomed 说明玉帝的声音很大。\n**文化背景**：玉帝说话声如洪钟，像打雷一样。他一声喝问，整个大殿都能听见。\n**整句意思**：“这到底是怎么回事？”玉帝大声问。",
-      "shot": "shots/ep074/027.jpg"
-    },
-    {
-      "en": "\"Your Majesty!\" said one of the Wukongs.",
-      "zh": "“玉帝！”一个悟空说。",
-      "words": {
-        "your": {
-          "zh": "您的（玉帝尊称）",
-          "pos": "pron.",
-          "ipa": "/jɔːr/"
-        },
-        "majesty": {
-          "zh": "陛下、帝王的称呼",
-          "pos": "n.",
-          "ipa": "/ˈmædʒəsti/"
-        },
-        "said": {
-          "zh": "说、跪禀道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "one": {
-          "zh": "一个、其中之一",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "of": {
-          "zh": "中、在他们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "the": {
-          "zh": "那（定冠词，指两身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        }
-      },
-      "explanation": "**重点单词**：Your Majesty = 陛下；said = 说；one of = 其中一个。\n**短语**：Your Majesty = 陛下，对皇帝的尊称；one of the Wukongs = 两个悟空中的一个。\n**语法**：Your Majesty 是称呼玉帝的敬语。said one of the Wukongs 说明说话的是一个悟空。\n**文化背景**：见玉帝要称“陛下”，这是规矩。悟空虽然顽皮，但在玉帝面前还是会用敬语。\n**整句意思**：“陛下！”一个悟空说，",
-      "shot": "shots/ep074/028.jpg"
-    },
-    {
-      "en": "\"Please punish this monkey. He's pretending to be me.\"",
-      "zh": "“请惩罚这只猴子。他假扮我。”",
-      "words": {
-        "please": {
-          "zh": "求你、恳请玉帝",
-          "pos": "int.",
-          "ipa": "/pliːz/"
-        },
-        "punish": {
-          "zh": "惩罚、降罪责罚",
-          "pos": "v.",
-          "ipa": "/ˈpʌnɪʃ/"
-        },
-        "this": {
-          "zh": "这、眼前这一只",
-          "pos": "pron.",
-          "ipa": "/ðɪs/"
-        },
-        "monkey": {
-          "zh": "猴子（指对方）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋki/"
-        },
-        "he's": {
-          "zh": "他在（he is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/hiːz/"
-        },
-        "pretending": {
-          "zh": "假扮、冒充我的身份",
-          "pos": "v.",
-          "ipa": "/prɪˈtendɪŋ/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "be": {
-          "zh": "做、充当是谁",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "me": {
-          "zh": "我（第一人称宾格）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        }
-      },
-      "explanation": "**重点单词**：punish = 惩罚；pretending = 假扮；please = 请；monkey = 猴子。\n**短语**：pretend to be = 假装是……；punish this monkey = 惩罚这只猴子。\n**语法**：Please punish 是请求。He's = He is 的简写。\n**文化背景**：悟空请玉帝惩罚假悟空。在他看来，这是最直接的解决办法。\n**整句意思**：“请惩罚这只猴子。他在假扮我。”",
-      "shot": "shots/ep074/029.jpg"
-    },
-    {
-      "en": "\"Punish him!\" cried the other. \"He's pretending to be me!\"",
-      "zh": "“该惩罚他！”另一个悟空大叫“是他在假扮我！”",
-      "words": {
-        "punish": {
-          "zh": "惩罚、降罪责罚",
-          "pos": "v.",
-          "ipa": "/ˈpʌnɪʃ/"
-        },
-        "him": {
-          "zh": "他（宾格，指对方）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        },
-        "cried": {
-          "zh": "大叫、高声喊冤",
-          "pos": "v.",
-          "ipa": "/kraɪd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "he's": {
-          "zh": "他在（he is 的缩写）",
-          "pos": "pron.",
-          "ipa": "/hiːz/"
-        },
-        "pretending": {
-          "zh": "假扮、冒充我的身份",
-          "pos": "v.",
-          "ipa": "/prɪˈtendɪŋ/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "be": {
-          "zh": "做、充当是谁",
-          "pos": "v.",
-          "ipa": "/biː/"
-        },
-        "me": {
-          "zh": "我（第一人称宾格）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        }
-      },
-      "explanation": "**重点单词**：punish = 惩罚；cried = 大叫；other = 另一个；pretending = 假扮。\n**短语**：Punish him! = 惩罚他！；He's pretending to be me. = 他在假扮我。\n**语法**：Punish him 是命令。cried the other 说明是另一个悟空在叫。\n**文化背景**：另一个悟空也叫着要惩罚对方。两个人的话就像回音一样。\n**整句意思**：“该惩罚他！”另一个悟空大叫，“是他在假扮我！”",
-      "shot": "shots/ep074/030.jpg"
-    },
-    {
-      "en": "\"Stand still, both of you,\" said the Jade Emperor.",
-      "zh": "“你们两个，站好！”玉帝说。",
-      "words": {
-        "stand": {
-          "zh": "站、立定别动",
-          "pos": "v.",
-          "ipa": "/stænd/"
-        },
-        "still": {
-          "zh": "不动、不许再动手",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "both": {
-          "zh": "两个、全都站住",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "of": {
-          "zh": "中、在你们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "said": {
-          "zh": "说、喝令道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        }
-      },
-      "explanation": "**重点单词**：stand still = 站着别动；both = 都；Jade Emperor = 玉帝。\n**短语**：Stand still! = 站好别动！；both of you = 你们两个。\n**语法**：Stand still 是命令对方“站着不动”。said the Jade Emperor 说明说话的是玉帝。\n**文化背景**：玉帝要先让他们停下来，才能仔细看看谁是真的。\n**整句意思**：“你们两个，站好别动，”玉帝说，",
-      "shot": "shots/ep074/031.jpg"
-    },
-    {
-      "en": "\"Let me get a good look at you.\"",
-      "zh": "“我来仔细看一看。”",
-      "words": {
-        "let": {
-          "zh": "让、准许我细看",
-          "pos": "v.",
-          "ipa": "/let/"
-        },
-        "me": {
-          "zh": "我（玉帝自称宾格）",
-          "pos": "pron.",
-          "ipa": "/miː/"
-        },
-        "get": {
-          "zh": "得、作一番查看",
-          "pos": "v.",
-          "ipa": "/ɡet/"
-        },
-        "a": {
-          "zh": "一眼（不定冠词，打量）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "good": {
-          "zh": "仔细的、周详的",
-          "pos": "adj.",
-          "ipa": "/ɡʊd/"
-        },
-        "look": {
-          "zh": "看、端详打量",
-          "pos": "n.",
-          "ipa": "/lʊk/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        }
-      },
-      "explanation": "**重点单词**：look = 看；good = 好好的；let = 让。\n**短语**：Let me... = 让我……；get a good look at = 好好看一看。\n**语法**：Let me 表示“让我做某事”。get a good look at you 说明“好好看看你们”。\n**文化背景**：玉帝要仔细观察两个悟空，想找出他们的不同之处。\n**整句意思**：“让我好好看看你们。”",
-      "shot": "shots/ep074/032.jpg"
-    },
-    {
-      "en": "The two Wukongs stood still as the Jade Emperor looked carefully at them.",
-      "zh": "两个悟空都站得笔直。玉帝仔细观察了他们。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "stood": {
-          "zh": "站着、立定不动",
-          "pos": "v.",
-          "ipa": "/stʊd/"
-        },
-        "still": {
-          "zh": "不动、不许再动手",
-          "pos": "adv.",
-          "ipa": "/stɪl/"
-        },
-        "as": {
-          "zh": "当…的时候、打量之际",
-          "pos": "conj.",
-          "ipa": "/æz/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "looked": {
-          "zh": "查看、端详打量",
-          "pos": "v.",
-          "ipa": "/lʊkt/"
-        },
-        "carefully": {
-          "zh": "仔细地、一个不漏",
-          "pos": "adv.",
-          "ipa": "/ˈkerfəli/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "them": {
-          "zh": "他们（宾格，指两猴）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        }
-      },
-      "explanation": "**重点单词**：stood still = 站着不动；looked = 看；carefully = 仔细地；Jade Emperor = 玉帝。\n**短语**：stand still = 站着不动；look carefully at = 仔细看……。\n**语法**：as the Jade Emperor looked carefully 表示“当玉帝仔细看的时候”。stood 是 stand 的“已经做过”的样子。\n**文化背景**：两个悟空乖乖站好，让玉帝看。他们都不怕，因为都觉得自己是真的。\n**整句意思**：两个悟空都站得笔直，玉帝仔细地看着他们。",
-      "shot": "shots/ep074/033.jpg"
-    },
-    {
-      "en": "Finally the emperor shrugged.",
-      "zh": "最后，玉帝耸了耸肩。",
-      "words": {
-        "finally": {
-          "zh": "最后、端详过后",
-          "pos": "adv.",
-          "ipa": "/ˈfaɪnəli/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        },
-        "shrugged": {
-          "zh": "耸肩、表示没办法",
-          "pos": "v.",
-          "ipa": "/ʃrʌɡd/"
-        }
-      },
-      "explanation": "**重点单词**：finally = 最后；emperor = 皇帝；shrugged = 耸肩。\n**短语**：shrug = 耸耸肩（表示没办法）。\n**语法**：shrugged 是 shrug 的“已经做过”的样子。Finally 说明看了很久。\n**文化背景**：玉帝看了半天，最后耸耸肩——没办法，分不出来。\n**整句意思**：最后，玉帝耸了耸肩。",
-      "shot": "shots/ep074/034.jpg"
-    },
-    {
-      "en": "\"You look exactly alike. I can't tell who is who.\"",
-      "zh": "“你们两个看上去一模一样。我分不出来。”",
-      "words": {
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "look": {
-          "zh": "看起来、长得模样",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "exactly": {
-          "zh": "一模一样、分毫不差",
-          "pos": "adv.",
-          "ipa": "/ɪɡˈzæktli/"
-        },
-        "alike": {
-          "zh": "相像的、看不出分别",
-          "pos": "adj.",
-          "ipa": "/əˈlaɪk/"
-        },
-        "i": {
-          "zh": "我（玉帝自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "can't": {
-          "zh": "不能（can not 的缩写）",
-          "pos": "v.",
-          "ipa": "/kænt/"
-        },
-        "tell": {
-          "zh": "分辨、判别谁是谁",
-          "pos": "v.",
-          "ipa": "/tel/"
-        },
-        "who": {
-          "zh": "谁、哪一个身份",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "is": {
-          "zh": "是（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        }
-      },
-      "explanation": "**重点单词**：exactly = 完全；alike = 相像；can't = 不能；tell = 分辨；who is who = 谁是谁。\n**短语**：look exactly alike = 看起来一模一样；can't tell who is who = 分不出谁是谁。\n**语法**：alike 表示“长得一样”。can't = cannot。\n**文化背景**：连玉帝都分不出真假！这个假悟空和真的太像了，连天庭的皇帝都没辙。\n**整句意思**：“你们两个看上去一模一样。我分不出来。”",
-      "shot": "shots/ep074/035.jpg"
-    },
-    {
-      "en": "One of the Wukongs swung at the other with his iron bar.",
-      "zh": "一个悟空挥起金箍棒，打向另一个悟空。",
-      "words": {
-        "one": {
-          "zh": "一个、其中之一",
-          "pos": "pron.",
-          "ipa": "/wʌn/"
-        },
-        "of": {
-          "zh": "中、在他们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "the": {
-          "zh": "那（定冠词，指两身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "swung": {
-          "zh": "挥、摆棒打过去（swing 过去式）",
-          "pos": "v.",
-          "ipa": "/swʌŋ/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "with": {
-          "zh": "用、凭哪样兵器",
-          "pos": "prep.",
-          "ipa": "/wɪð/"
-        },
-        "his": {
-          "zh": "他的（这一个的）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "iron": {
-          "zh": "铁的、金箍棒材质",
-          "pos": "adj.",
-          "ipa": "/ˈaɪərn/"
-        },
-        "bar": {
-          "zh": "棒、如意金箍棒",
-          "pos": "n.",
-          "ipa": "/bɑːr/"
-        }
-      },
-      "explanation": "**重点单词**：swung = 挥打；iron bar = 铁棒；other = 另一个。\n**短语**：swing at = 朝……挥打；with his iron bar = 用他的金箍棒。\n**语法**：swung 是 swing 的“已经做过”的样子。One of the Wukongs 说明是其中一个。\n**文化背景**：玉帝分不出真假，悟空急了，又动起手来。\n**整句意思**：一个悟空挥起金箍棒，打向另一个悟空。",
-      "shot": "shots/ep074/036.jpg"
-    },
-    {
-      "en": "\"I'm the real Wukong!\"",
-      "zh": "“我才是真悟空！”",
-      "words": {
-        "i'm": {
-          "zh": "我是（i am 的缩写）",
-          "pos": "pron.",
-          "ipa": "/aɪm/"
-        },
-        "the": {
-          "zh": "那（定冠词，指真身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真的、真身在世的",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：real = 真的；Wukong = 悟空；I'm = I am 的简写。\n**短语**：I'm the real Wukong! = 我才是真悟空！\n**语法**：the real one 中 real 表示“真正的”。the 表示“唯一的那个”。\n**文化背景**：一个悟空一边打一边喊“我才是真的”。\n**整句意思**：“我才是真悟空！”",
-      "shot": "shots/ep074/037.jpg"
-    },
-    {
-      "en": "\"No!\" The other Wukong blocked the bar and swung back.",
-      "zh": "“不！”另一个悟空挡住了金箍棒，又打了回去。",
-      "words": {
-        "no": {
-          "zh": "不、断然反驳",
-          "pos": "int.",
-          "ipa": "/noʊ/"
-        },
-        "the": {
-          "zh": "那（定冠词，指另一猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个、对面那只",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "wukong": {
-          "zh": "悟空（名号，指另一身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "blocked": {
-          "zh": "挡住、格开来棒",
-          "pos": "v.",
-          "ipa": "/blɑːkt/"
-        },
-        "bar": {
-          "zh": "棒、如意金箍棒",
-          "pos": "n.",
-          "ipa": "/bɑːr/"
-        },
-        "and": {
-          "zh": "然后、随即还击",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "swung": {
-          "zh": "挥、摆棒打回去（swing 过去式）",
-          "pos": "v.",
-          "ipa": "/swʌŋ/"
-        },
-        "back": {
-          "zh": "回去、反向打还",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        }
-      },
-      "explanation": "**重点单词**：blocked = 挡住；bar = 棒子；swung = 挥打；back = 回去；other = 另一个。\n**短语**：block the bar = 挡住棒子；swing back = 打回去。\n**语法**：and 连接“挡住”和“打回去”两个动作。blocked 是 block 的“已经做过”的样子。\n**文化背景**：另一个悟空挡住一棒又打回去，两人打得难解难分。\n**整句意思**：“不！”另一个悟空挡住了金箍棒，又打了回去。",
-      "shot": "shots/ep074/038.jpg"
-    },
-    {
-      "en": "\"I'm the real Wukong!\"",
-      "zh": "“我才是真悟空！”",
-      "words": {
-        "i'm": {
-          "zh": "我是（i am 的缩写）",
-          "pos": "pron.",
-          "ipa": "/aɪm/"
-        },
-        "the": {
-          "zh": "那（定冠词，指真身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真的、真身在世的",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：real = 真的；Wukong = 悟空；I'm = I am 的简写。\n**短语**：I'm the real Wukong! = 我才是真悟空！\n**语法**：这是和上一句一样的话，表示另一个悟空也说自己才是真的。\n**文化背景**：两个悟空都喊“我才是真悟空”，声音一样，话也一样，谁也分不清。\n**整句意思**：“我才是真悟空！”",
-      "shot": "shots/ep074/039.jpg"
-    },
-    {
-      "en": "\"Both of you, leave at once!\" thundered the Jade Emperor.",
-      "zh": "“你们两个，马上出去！”玉帝大声说。",
-      "words": {
-        "both": {
-          "zh": "两个、全都出去",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "of": {
-          "zh": "中、在你们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "leave": {
-          "zh": "出去、离开天庭",
-          "pos": "v.",
-          "ipa": "/liːv/"
-        },
-        "at": {
-          "zh": "在…之时（at once 固定）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "once": {
-          "zh": "立刻、马上就走",
-          "pos": "adv.",
-          "ipa": "/wʌns/"
-        },
-        "thundered": {
-          "zh": "厉喝、声如雷鸣地说",
-          "pos": "v.",
-          "ipa": "/ˈθʌndərd/"
-        },
-        "the": {
-          "zh": "那（定冠词，指玉帝）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "jade": {
-          "zh": "玉（玉帝名号组成）",
-          "pos": "n.",
-          "ipa": "/dʒeɪd/"
-        },
-        "emperor": {
-          "zh": "帝王、天庭的玉帝",
-          "pos": "n.",
-          "ipa": "/ˈempərər/"
-        }
-      },
-      "explanation": "**重点单词**：both = 都；leave = 离开；at once = 立刻；thundered = 雷鸣般地吼道；Jade Emperor = 玉帝。\n**短语**：at once = 马上、立刻；thunder = 像打雷一样吼。\n**语法**：Both of you, leave at once! 是玉帝的命令。thundered 说明玉帝的声音像打雷。\n**文化背景**：玉帝气坏了，连玉帝的宫殿都打成这样，他下逐客令了。\n**整句意思**：“你们两个，马上出去！”玉帝大声说，",
-      "shot": "shots/ep074/040.jpg"
-    },
-    {
-      "en": "\"One Wukong is bad enough. I don't want two of you around.",
-      "zh": "“一个悟空已经够烦的了。现在，又多了一个。",
-      "words": {
-        "one": {
-          "zh": "一个、其中之一",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "is": {
-          "zh": "已经（be 第三人称单数）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "bad": {
-          "zh": "烦人的、惹是生非的",
-          "pos": "adj.",
-          "ipa": "/bæd/"
-        },
-        "enough": {
-          "zh": "足够、已经够受了",
-          "pos": "adv.",
-          "ipa": "/ɪˈnʌf/"
-        },
-        "i": {
-          "zh": "我（玉帝自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "don't": {
-          "zh": "不（do not 的缩写）",
-          "pos": "v.",
-          "ipa": "/doʊnt/"
-        },
-        "want": {
-          "zh": "想要、乐意留下",
-          "pos": "v.",
-          "ipa": "/wɑːnt/"
-        },
-        "two": {
-          "zh": "两个、多出的分身",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "of": {
-          "zh": "中、在你们里面",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "around": {
-          "zh": "在跟前、留在天庭",
-          "pos": "adv.",
-          "ipa": "/əˈraʊnd/"
-        }
-      },
-      "explanation": "**重点单词**：bad = 糟糕的、烦人的；enough = 足够；want = 想要；around = 在身边。\n**短语**：bad enough = 够烦的了；don't want = 不想要；I don't = I do not 的简写。\n**语法**：One Wukong is bad enough 表示“一个悟空已经够受的了”。around 表示“在附近、在身边”。\n**文化背景**：悟空当年大闹天宫，玉帝到现在还记得。一个悟空就够头疼了，现在来了两个。\n**整句意思**：“一个悟空已经够烦的了。我可不想身边有两个。",
-      "shot": "shots/ep074/041.jpg"
-    },
-    {
-      "en": "You can fight somewhere else!\"",
-      "zh": "你们去别的地方打吧！”",
-      "words": {
-        "you": {
-          "zh": "你们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "can": {
-          "zh": "可以、允许去别处",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "fight": {
-          "zh": "打斗、交手较量",
-          "pos": "v.",
-          "ipa": "/faɪt/"
-        },
-        "somewhere": {
-          "zh": "某处、到别的地方",
-          "pos": "adv.",
-          "ipa": "/ˈsʌmwer/"
-        },
-        "else": {
-          "zh": "别的、另外一处",
-          "pos": "adv.",
-          "ipa": "/els/"
-        }
-      },
-      "explanation": "**重点单词**：fight = 打斗；somewhere else = 别的地方；can = 可以。\n**短语**：somewhere else = 别的什么地方；You can fight somewhere else! = 你们去别处打吧！\n**语法**：else 表示“别的、其他的”，放在 somewhere 后面。\n**文化背景**：玉帝下逐客令：要打去别处打，别在我的宫殿里打。\n**整句意思**：你们去别的地方打吧！”",
-      "shot": "shots/ep074/042.jpg"
-    },
-    {
-      "en": "The two monkeys kept fighting as they headed out of the palace.",
-      "zh": "两个悟空一路打出了宫殿。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "monkeys": {
-          "zh": "猴子（真假两个悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "kept": {
-          "zh": "继续、不停手地",
-          "pos": "v.",
-          "ipa": "/kept/"
-        },
-        "fighting": {
-          "zh": "打斗、两人的交手",
-          "pos": "v.",
-          "ipa": "/ˈfaɪtɪŋ/"
-        },
-        "as": {
-          "zh": "一边、同时做着",
-          "pos": "conj.",
-          "ipa": "/æz/"
-        },
-        "they": {
-          "zh": "他们（两个悟空）",
-          "pos": "pron.",
-          "ipa": "/ðeɪ/"
-        },
-        "headed": {
-          "zh": "前往、往门外走",
-          "pos": "v.",
-          "ipa": "/ˈhedɪd/"
-        },
-        "out": {
-          "zh": "出、离殿而去",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "of": {
-          "zh": "从、自何处出来",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "palace": {
-          "zh": "宫殿、玉帝的宝殿",
-          "pos": "n.",
-          "ipa": "/ˈpæləs/"
-        }
-      },
-      "explanation": "**重点单词**：kept = 继续；fighting = 打斗；headed = 前往；out of = 出去；palace = 宫殿。\n**短语**：keep doing = 一直做某事；head out of = 朝……外走。\n**语法**：kept fighting 表示“一直打个不停”。as they headed 表示“当他们走出去时”。\n**文化背景**：两个悟空被赶出宫殿，还是一边打一边走，谁也不肯停手。\n**整句意思**：两个悟空继续打着，走出了宫殿。",
-      "shot": "shots/ep074/043.jpg"
-    },
-    {
-      "en": "The spirit of the planet Venus followed them.",
-      "zh": "太白金星跟在他们身后。",
-      "words": {
-        "the": {
-          "zh": "那（定冠词，指金星）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "spirit": {
-          "zh": "星仙、天界的星君",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪt/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "planet": {
-          "zh": "星辰、天上的星体",
-          "pos": "n.",
-          "ipa": "/ˈplænɪt/"
-        },
-        "venus": {
-          "zh": "太白金星、天庭老仙",
-          "pos": "n.",
-          "ipa": "/ˈviːnəs/"
-        },
-        "followed": {
-          "zh": "跟随、跟在身后",
-          "pos": "v.",
-          "ipa": "/ˈfɑːloʊd/"
-        },
-        "them": {
-          "zh": "他们（宾格，指两猴）",
-          "pos": "pron.",
-          "ipa": "/ðem/"
-        }
-      },
-      "explanation": "**重点单词**：spirit = 神仙；planet Venus = 金星；followed = 跟着。\n**短语**：the spirit of the planet Venus = 太白金星；follow = 跟随。\n**语法**：followed 是 follow 的“已经做过”的样子。them 指的是两个悟空。\n**文化背景**：太白金星是天庭的老神仙，性格温和，常给玉帝出主意，也常帮悟空。\n**整句意思**：太白金星跟在他们身后。",
-      "shot": "shots/ep074/044.jpg"
-    },
-    {
-      "en": "\"Wukong, wait,\" said the spirit.",
-      "zh": "两个悟空都停下来看着他。",
-      "words": {
-        "wukong": {
-          "zh": "悟空（孙悟空名号）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "wait": {
-          "zh": "停下、站住别走",
-          "pos": "v.",
-          "ipa": "/weɪt/"
-        },
-        "said": {
-          "zh": "说、唤住道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那（定冠词，指金星）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "spirit": {
-          "zh": "星仙、天界的星君",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪt/"
-        }
-      },
-      "explanation": "**重点单词**：wait = 等等；spirit = 神仙，指太白金星。\n**短语**：Wait = 等一等；said the spirit = 神仙说。\n**语法**：Wukong, wait 是叫住对方的话。said the spirit 说明说话的是太白金星。\n**文化背景**：太白金星叫住悟空，一定是想到了什么好主意。\n**整句意思**：“悟空，等等，”太白金星说。",
-      "shot": "shots/ep074/045.jpg"
-    },
-    {
-      "en": "Both monkeys stopped to look at him.",
-      "zh": "两个悟空都停下来看着他。",
-      "words": {
-        "both": {
-          "zh": "两个、全都停下",
-          "pos": "pron.",
-          "ipa": "/boʊθ/"
-        },
-        "monkeys": {
-          "zh": "猴子（真假两个悟空）",
-          "pos": "n.",
-          "ipa": "/ˈmʌŋkiz/"
-        },
-        "stopped": {
-          "zh": "停下、收住脚步",
-          "pos": "v.",
-          "ipa": "/stɑːpt/"
-        },
-        "to": {
-          "zh": "去、来（不定式符号）",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "look": {
-          "zh": "看、抬头打量来人",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "at": {
-          "zh": "朝、对着何人",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "him": {
-          "zh": "他（宾格，指金星）",
-          "pos": "pron.",
-          "ipa": "/hɪm/"
-        }
-      },
-      "explanation": "**重点单词**：both = 都；stopped = 停下；look = 看；him = 他。\n**短语**：stop to do = 停下来去做某事；look at = 看着。\n**语法**：stopped to look 表示“停下来看”。Both 说明两个悟空都停了。\n**文化背景**：两个悟空一听有人叫，都停下来看。太白金星的话，他们还是愿意听的。\n**整句意思**：两个悟空都停下来看着他。",
-      "shot": "shots/ep074/046.jpg"
-    },
-    {
-      "en": "\"Go to the Land of Darkness,\" said Venus.",
-      "zh": "“你们去阎王殿看看。”太白金星说。",
-      "words": {
-        "go": {
-          "zh": "去、动身前往",
-          "pos": "v.",
-          "ipa": "/ɡoʊ/"
-        },
-        "to": {
-          "zh": "到、去往何处",
-          "pos": "prep.",
-          "ipa": "/tuː/"
-        },
-        "the": {
-          "zh": "那（定冠词，指地府）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "land": {
-          "zh": "地界、一处去处",
-          "pos": "n.",
-          "ipa": "/lænd/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "darkness": {
-          "zh": "幽冥、阴曹地府",
-          "pos": "n.",
-          "ipa": "/ˈdɑːrknəs/"
-        },
-        "said": {
-          "zh": "说、指点道（say 过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "venus": {
-          "zh": "太白金星、天庭老仙",
-          "pos": "n.",
-          "ipa": "/ˈviːnəs/"
-        }
-      },
-      "explanation": "**重点单词**：Land of Darkness = 黑暗之地，指阴间；Venus = 金星；said = 说。\n**短语**：the Land of Darkness = 阴间、地府；go to = 去……。\n**语法**：Go to the Land of Darkness 是建议。said Venus 说明说话的是太白金星。\n**文化背景**：阴间是人死后去的地方，由阎王管着。太白金星想：阴间有生死簿，也许能查出真假。\n**整句意思**：“你们去地府看看，”太白金星说，",
-      "shot": "shots/ep074/047.jpg"
-    },
-    {
-      "en": "\"Maybe the Judge of the Dead can tell you apart.\"",
-      "zh": "“也许阎王能分辨出来。”",
-      "words": {
-        "maybe": {
-          "zh": "或许、说不定能成",
-          "pos": "adv.",
-          "ipa": "/ˈmeɪbi/"
-        },
-        "the": {
-          "zh": "那（定冠词，指阎王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "judge": {
-          "zh": "判官、执掌生死的王",
-          "pos": "n.",
-          "ipa": "/dʒʌdʒ/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "dead": {
-          "zh": "亡魂、死去的生灵",
-          "pos": "n.",
-          "ipa": "/ded/"
-        },
-        "can": {
-          "zh": "能、有眼力辨认",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "tell": {
-          "zh": "分辨、判别真假",
-          "pos": "v.",
-          "ipa": "/tel/"
-        },
-        "you": {
-          "zh": "你们（宾格，指两猴）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "apart": {
-          "zh": "分开、辨别开来",
-          "pos": "adv.",
-          "ipa": "/əˈpɑːrt/"
-        }
-      },
-      "explanation": "**重点单词**：maybe = 也许；Judge of the Dead = 阴间的判官，指阎王；tell apart = 分辨。\n**短语**：tell sb. apart = 分辨出某人；the Judge of the Dead = 阎王。\n**语法**：tell you apart 表示“把你们分辨开”。can 表示“能够”。\n**文化背景**：阎王是地府的最高长官，管着所有人的生死簿。太白金星觉得他也许有办法。\n**整句意思**：“也许阎王能分辨出你们。”",
-      "shot": "shots/ep074/048.jpg"
-    },
-    {
-      "en": "Soon the two Wukongs were standing before the Judge of the Dead.",
-      "zh": "很快，两个悟空就站在了阎王面前。",
-      "words": {
-        "soon": {
-          "zh": "不久、很快赶到",
-          "pos": "adv.",
-          "ipa": "/suːn/"
-        },
-        "the": {
-          "zh": "那（定冠词，指两个猴）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "two": {
-          "zh": "两、数目两个",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "wukongs": {
-          "zh": "悟空们、两个假真身",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        },
-        "were": {
-          "zh": "正在（be 过去进行时）",
-          "pos": "v.",
-          "ipa": "/wɜːr/"
-        },
-        "standing": {
-          "zh": "站着、立在身前",
-          "pos": "v.",
-          "ipa": "/ˈstændɪŋ/"
-        },
-        "before": {
-          "zh": "在…前面、立于谁前",
-          "pos": "prep.",
-          "ipa": "/bɪˈfɔːr/"
-        },
-        "judge": {
-          "zh": "判官、执掌生死的王",
-          "pos": "n.",
-          "ipa": "/dʒʌdʒ/"
-        },
-        "of": {
-          "zh": "…的（所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "dead": {
-          "zh": "亡魂、死去的生灵",
-          "pos": "n.",
-          "ipa": "/ded/"
-        }
-      },
-      "explanation": "**重点单词**：soon = 很快；standing = 站；before = 在……面前；Judge of the Dead = 阎王。\n**短语**：stand before = 站在……面前；were standing 表示“那时正站着”。\n**语法**：were standing 表示“当时正站着”。before 表示“在……面前”。\n**文化背景**：地府在地下，两个悟空很快就到了阎王的宫殿。\n**整句意思**：很快，两个悟空就站在了阎王面前。",
-      "shot": "shots/ep074/049.jpg"
-    },
-    {
-      "en": "The judge shook his head. \"You look exactly alike.\"",
-      "zh": "阎王摇了摇头说：“你们俩看上去一模一样。”",
-      "words": {
-        "the": {
-          "zh": "那位（特指地府的阎王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "judge": {
-          "zh": "阎王、执掌生死簿的判官",
-          "pos": "n.",
-          "ipa": "/dʒʌdʒ/"
-        },
-        "shook": {
-          "zh": "摇了摇（shake 的过去式，摇头）",
-          "pos": "v.",
-          "ipa": "/ʃʊk/"
-        },
-        "his": {
-          "zh": "他的（阎王自己的脑袋）",
-          "pos": "pron.",
-          "ipa": "/hɪz/"
-        },
-        "head": {
-          "zh": "头、脑袋（摇头表示分辨不出）",
-          "pos": "n.",
-          "ipa": "/hed/"
-        },
-        "you": {
-          "zh": "你们（指面前两个悟空）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "look": {
-          "zh": "看起来、看上去（外貌呈现出来）",
-          "pos": "v.",
-          "ipa": "/lʊk/"
-        },
-        "exactly": {
-          "zh": "完全地、丝毫不差地（强调一致）",
-          "pos": "adv.",
-          "ipa": "/ɪɡˈzæktli/"
-        },
-        "alike": {
-          "zh": "相像的、相同的（长得一模一样）",
-          "pos": "adj.",
-          "ipa": "/əˈlaɪk/"
-        }
-      },
-      "explanation": "**重点单词**：judge = 阎王；shook = 摇；head = 头；exactly = 完全；alike = 相像。\n**短语**：shake one's head = 摇头；look exactly alike = 看起来一模一样。\n**语法**：shook 是 shake 的“已经做过”的样子。alike 表示“长得一样”。\n**文化背景**：阎王见了无数鬼魂，什么样的脸都见过，可这两个悟空他也分不出。\n**整句意思**：阎王摇了摇头说：“你们俩看上去一模一样。”",
-      "shot": "shots/ep074/050.jpg"
-    },
-    {
-      "en": "\"Check the Directory,\" said one of the Wukongs.",
-      "zh": "“查查生死簿。”一个悟空说。",
-      "words": {
-        "check": {
-          "zh": "查一查、翻检（核对生死簿上名号）",
-          "pos": "v.",
-          "ipa": "/tʃek/"
-        },
-        "the": {
-          "zh": "那本（特指记载名号的册子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "directory": {
-          "zh": "生死簿（地府记载名号的册子）",
-          "pos": "n.",
-          "ipa": "/dəˈrektəri/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "one": {
-          "zh": "其中一个（两个悟空之一开口）",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "of": {
-          "zh": "……之中（one of 即……之一）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "wukongs": {
-          "zh": "悟空们（两个真假悟空分身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        }
-      },
-      "explanation": "**重点单词**：check = 查；Directory = 名册、簿子；one of = 其中一个。\n**短语**：Check the Directory. = 查查生死簿；said one of the Wukongs = 一个悟空说。\n**语法**：Check 是命令“去查”。the Directory 指的是生死簿。\n**文化背景**：生死簿是地府记录所有人寿命的本子，谁什么时候生、什么时候死，上面都写着。\n**整句意思**：“查查生死簿，”一个悟空说，",
-      "shot": "shots/ep074/051.jpg"
-    },
-    {
-      "en": "\"Maybe it will have some information about a fake Sun Wukong.\"",
-      "zh": "“可能上面有关于假悟空的信息。”",
-      "words": {
-        "maybe": {
-          "zh": "也许、说不定（揣测簿上有记载）",
-          "pos": "adv.",
-          "ipa": "/ˈmeɪbi/"
-        },
-        "it": {
-          "zh": "它（指那本生死簿册子）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        },
-        "will": {
-          "zh": "会、将会（表可能存有记载）",
-          "pos": "v.",
-          "ipa": "/wɪl/"
-        },
-        "have": {
-          "zh": "有、载有（簿上记着相关内容）",
-          "pos": "v.",
-          "ipa": "/hæv/"
-        },
-        "some": {
-          "zh": "一些、若干（指部分相关信息）",
-          "pos": "adj.",
-          "ipa": "/sʌm/"
-        },
-        "information": {
-          "zh": "信息、记载（簿中记录的内容）",
-          "pos": "n.",
-          "ipa": "/ˌɪnfərˈmeɪʃn/"
-        },
-        "about": {
-          "zh": "关于、有关（涉及假悟空之事）",
-          "pos": "prep.",
-          "ipa": "/əˈbaʊt/"
-        },
-        "a": {
-          "zh": "一个（不定冠词，指假悟空）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "fake": {
-          "zh": "假冒的、冒充别人的（假悟空）",
-          "pos": "adj.",
-          "ipa": "/feɪk/"
-        },
-        "sun": {
-          "zh": "孙（孙悟空的姓，名号开头）",
-          "pos": "n.",
-          "ipa": "/sʌn/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，真假二身之一）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：maybe = 也许；information = 信息；about = 关于；fake = 假的；Sun Wukong = 孙悟空。\n**短语**：information about = 关于……的信息；it will have = 它会有。\n**语法**：it 指的是生死簿。will have 表示“将会有”。\n**文化背景**：悟空想：如果假悟空也是活物，生死簿上应该有记录。\n**整句意思**：“也许上面有关于假悟空的信息。”",
-      "shot": "shots/ep074/052.jpg"
-    },
-    {
-      "en": "\"Yes,\" said the other Wukong. \"Check the Directory.\"",
-      "zh": "“对。”另一个悟空说，“查查生死簿。”",
-      "words": {
-        "yes": {
-          "zh": "是、对（赞同同伴提出的说法）",
-          "pos": "int.",
-          "ipa": "/jes/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "另一位（特指另一个悟空）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "other": {
-          "zh": "另一个（两人当中的其余一位）",
-          "pos": "pron.",
-          "ipa": "/ˈʌðər/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，另一个分身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "check": {
-          "zh": "查一查、翻检（核对生死簿上名号）",
-          "pos": "v.",
-          "ipa": "/tʃek/"
-        },
-        "directory": {
-          "zh": "生死簿（地府记载名号的册子）",
-          "pos": "n.",
-          "ipa": "/dəˈrektəri/"
-        }
-      },
-      "explanation": "**重点单词**：yes = 对；other = 另一个；check = 查；Directory = 生死簿。\n**短语**：Check the Directory. = 查查生死簿。\n**语法**：said the other Wukong 说明是另一个悟空说的。两个悟空意见一致。\n**文化背景**：两个悟空难得意见一致——都同意查生死簿。\n**整句意思**：“对，”另一个悟空说，“查查生死簿。”",
-      "shot": "shots/ep074/053.jpg"
-    },
-    {
-      "en": "The judge nodded and opened the Directory.",
-      "zh": "阎王点点头，翻开了生死簿，仔细地查找着。",
-      "words": {
-        "the": {
-          "zh": "那位（特指地府的阎王）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "judge": {
-          "zh": "阎王、执掌生死簿的判官",
-          "pos": "n.",
-          "ipa": "/dʒʌdʒ/"
-        },
-        "nodded": {
-          "zh": "点点头（nod 的过去式，表示应允）",
-          "pos": "v.",
-          "ipa": "/ˈnɑːdɪd/"
-        },
-        "and": {
-          "zh": "然后、接着（连接点头与翻簿）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "opened": {
-          "zh": "翻开、打开（open 的过去式）",
-          "pos": "v.",
-          "ipa": "/ˈoʊpənd/"
-        },
-        "directory": {
-          "zh": "生死簿（地府记载名号的册子）",
-          "pos": "n.",
-          "ipa": "/dəˈrektəri/"
-        }
-      },
-      "explanation": "**重点单词**：judge = 阎王；nodded = 点头；opened = 翻开；Directory = 生死簿。\n**短语**：open the Directory = 翻开生死簿；nod = 点头。\n**语法**：and 连接“点头”和“翻开”两个动作。这句话讲过去的事。\n**文化背景**：阎王同意了，翻开生死簿来查。生死簿厚得很，记录着天下所有人的名字。\n**整句意思**：阎王点点头，翻开了生死簿。",
-      "shot": "shots/ep074/054.jpg"
-    },
-    {
-      "en": "He turned the pages of the giant book, reading carefully.",
-      "zh": "阎王点点头，翻开了生死簿，仔细地查找着。",
-      "words": {
-        "he": {
-          "zh": "他（指地府阎王本人）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "turned": {
-          "zh": "翻动、翻页（turn 的过去式）",
-          "pos": "v.",
-          "ipa": "/tɜːrnd/"
-        },
-        "the": {
-          "zh": "那些（特指簿上的纸页）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "pages": {
-          "zh": "书页、册页（page 的复数）",
-          "pos": "n.",
-          "ipa": "/ˈpeɪdʒɪz/"
-        },
-        "of": {
-          "zh": "……的（表册子与书页所属关系）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "giant": {
-          "zh": "巨大的、厚重的（形容书册庞大）",
-          "pos": "adj.",
-          "ipa": "/ˈdʒaɪənt/"
-        },
-        "book": {
-          "zh": "簿册、书本（此指生死簿）",
-          "pos": "n.",
-          "ipa": "/bʊk/"
-        },
-        "reading": {
-          "zh": "翻阅查看（read 的现在分词）",
-          "pos": "v.",
-          "ipa": "/ˈriːdɪŋ/"
-        },
-        "carefully": {
-          "zh": "仔细地、认真地（逐页翻查找寻）",
-          "pos": "adv.",
-          "ipa": "/ˈkerfəli/"
-        }
-      },
-      "explanation": "**重点单词**：turned = 翻；pages = 页；giant = 巨大的；book = 书；reading = 读；carefully = 仔细地。\n**短语**：turn the pages = 翻页；reading carefully = 仔细地读。\n**语法**：reading carefully 表示阎王“一边翻页一边仔细看”。\n**文化背景**：生死簿是一本巨大的书，阎王一页一页地翻，找得很仔细。\n**整句意思**：他翻着这本巨大的书，仔细地读着。",
-      "shot": "shots/ep074/055.jpg"
-    },
-    {
-      "en": "Finally he closed it.",
-      "zh": "最后，他合上了生死簿。",
-      "words": {
-        "finally": {
-          "zh": "最后、终于（翻查完毕之后）",
-          "pos": "adv.",
-          "ipa": "/ˈfaɪnəli/"
-        },
-        "he": {
-          "zh": "他（指地府阎王本人）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "closed": {
-          "zh": "合上、闭拢（close 的过去式）",
-          "pos": "v.",
-          "ipa": "/kloʊzd/"
-        },
-        "it": {
-          "zh": "它（指那本翻完的生死簿）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        }
-      },
-      "explanation": "**重点单词**：finally = 最后；closed = 合上；it = 它。\n**短语**：close the book = 合上书；Finally = 最后。\n**语法**：closed 是 close 的“已经做过”的样子。it 指的是生死簿。\n**文化背景**：阎王合上生死簿，看来没找到线索。\n**整句意思**：最后，他合上了生死簿。",
-      "shot": "shots/ep074/056.jpg"
-    },
-    {
-      "en": "\"There's no 'Fake Sun Wukong' in the Directory,\" said the judge.",
-      "zh": "“生死簿里没有‘假悟空’的信息。”阎王说。",
-      "words": {
-        "there's": {
-          "zh": "有（there is 的缩写，表存在）",
-          "pos": "v.",
-          "ipa": "/ðerz/"
-        },
-        "no": {
-          "zh": "没有、无（否定簿上有此记载）",
-          "pos": "adj.",
-          "ipa": "/noʊ/"
-        },
-        "fake": {
-          "zh": "假冒的、冒充别人的（假悟空）",
-          "pos": "adj.",
-          "ipa": "/feɪk/"
-        },
-        "sun": {
-          "zh": "孙（孙悟空的姓，名号开头）",
-          "pos": "n.",
-          "ipa": "/sʌn/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，真假二身之一）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "in": {
-          "zh": "在……里面（指簿册之中）",
-          "pos": "prep.",
-          "ipa": "/ɪn/"
-        },
-        "the": {
-          "zh": "那本（特指记载名号的册子）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "directory": {
-          "zh": "生死簿（地府记载名号的册子）",
-          "pos": "n.",
-          "ipa": "/dəˈrektəri/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "judge": {
-          "zh": "阎王、执掌生死簿的判官",
-          "pos": "n.",
-          "ipa": "/dʒʌdʒ/"
-        }
-      },
-      "explanation": "**重点单词**：There's = There is 的简写；no = 没有；Fake Sun Wukong = 假悟空；Directory = 生死簿；judge = 阎王。\n**短语**：There's no... in... = ……里没有……；in the Directory = 在生死簿里。\n**语法**：There's no 表示“没有”。said the judge 说明说话的是阎王。\n**文化背景**：生死簿上没有“假悟空”！这假悟空不在生死簿上，说明他来历非同一般。\n**整句意思**：“生死簿里没有‘假悟空’这个名字，”阎王说，",
-      "shot": "shots/ep074/057.jpg"
-    },
-    {
-      "en": "\"I'm sorry. But I have no idea which one of you is the real Wukong.\"",
-      "zh": "“很抱歉。我也不知道你们谁才是真悟空。”",
-      "words": {
-        "i'm": {
-          "zh": "我是（I am 缩写，用来表达歉意）",
-          "pos": "v.",
-          "ipa": "/aɪm/"
-        },
-        "sorry": {
-          "zh": "抱歉的、过意不去的（帮不上忙）",
-          "pos": "adj.",
-          "ipa": "/ˈsɑːri/"
-        },
-        "but": {
-          "zh": "但是、可是（话锋一转说明难处）",
-          "pos": "conj.",
-          "ipa": "/bʌt/"
-        },
-        "i": {
-          "zh": "我（地府阎王自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "have": {
-          "zh": "有、掌握（have idea 即心里知道）",
-          "pos": "v.",
-          "ipa": "/hæv/"
-        },
-        "no": {
-          "zh": "没有、毫无（no idea 即完全不知）",
-          "pos": "adj.",
-          "ipa": "/noʊ/"
-        },
-        "idea": {
-          "zh": "头绪、主意（心里是否明白分辨）",
-          "pos": "n.",
-          "ipa": "/aɪˈdiːə/"
-        },
-        "which": {
-          "zh": "哪一个（疑问代词，指二者之中）",
-          "pos": "pron.",
-          "ipa": "/wɪtʃ/"
-        },
-        "one": {
-          "zh": "一个、其中之一（指两个悟空）",
-          "pos": "num.",
-          "ipa": "/wʌn/"
-        },
-        "of": {
-          "zh": "……当中（one of 即……之一）",
-          "pos": "prep.",
-          "ipa": "/ʌv/"
-        },
-        "you": {
-          "zh": "你们（面前的两个悟空分身）",
-          "pos": "pron.",
-          "ipa": "/juː/"
-        },
-        "is": {
-          "zh": "是（be 动词第三人称现在式）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        },
-        "the": {
-          "zh": "那位（特指真身未变的一个）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "real": {
-          "zh": "真正的、真身未变的（与假身相对）",
-          "pos": "adj.",
-          "ipa": "/ˈriːəl/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，真假二身之一）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        }
-      },
-      "explanation": "**重点单词**：sorry = 抱歉；idea = 主意、头绪；which = 哪一个；real = 真的；Wukong = 悟空。\n**短语**：I'm sorry. = 很抱歉；have no idea = 完全不知道；I'm = I am 的简写。\n**语法**：have no idea 表示“一点儿也不知道”。which one of you is the real Wukong 是“不知道”的内容。\n**文化背景**：阎王也分不出来。连地府都查不出，这个假悟空到底是什么来历？\n**整句意思**：“很抱歉，我也不知道你们哪个才是真悟空。”",
-      "shot": "shots/ep074/058.jpg"
-    },
-    {
-      "en": "A spirit was sitting at a nearby desk.",
-      "zh": "坐在旁边的一个小鬼说：“可以让谛听辨认真假悟空。”",
-      "words": {
-        "a": {
-          "zh": "一个（不定冠词，指地府小鬼）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "spirit": {
-          "zh": "小鬼、地府当差的阴魂仆从",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪt/"
-        },
-        "was": {
-          "zh": "正在（be 动词过去式，后接动作）",
-          "pos": "v.",
-          "ipa": "/wʌz/"
-        },
-        "sitting": {
-          "zh": "坐着（sit 的现在分词，伏案办事）",
-          "pos": "v.",
-          "ipa": "/ˈsɪtɪŋ/"
-        },
-        "at": {
-          "zh": "在、坐在（挨着案几的处所旁）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "nearby": {
-          "zh": "附近的、旁边的（挨着阎王的）",
-          "pos": "adj.",
-          "ipa": "/ˌnɪrˈbaɪ/"
-        },
-        "desk": {
-          "zh": "案几、办公桌（地府办事的桌案）",
-          "pos": "n.",
-          "ipa": "/desk/"
-        }
-      },
-      "explanation": "**重点单词**：spirit = 小鬼、神仙；sitting = 坐；nearby = 附近的；desk = 桌子。\n**短语**：at a nearby desk = 在附近的桌子旁；was sitting = 那时正坐着。\n**语法**：was sitting 表示“那时正坐着”。nearby 表示“附近的”。\n**文化背景**：地府里有很多小鬼在办公。旁边桌前坐着一个小鬼，听到了他们的对话。\n**整句意思**：一个小鬼正坐在旁边的桌子前。",
-      "shot": "shots/ep074/059.jpg"
-    },
-    {
-      "en": "\"I believe my pet beast, Curious Ear, can help,\" said the spirit.",
-      "zh": "坐在旁边的一个小鬼说：“可以让谛听辨认真假悟空。”",
-      "words": {
-        "i": {
-          "zh": "我（这个地府小鬼自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "believe": {
-          "zh": "相信、认为（心里很有把握）",
-          "pos": "v.",
-          "ipa": "/bɪˈliːv/"
-        },
-        "my": {
-          "zh": "我的（小鬼自己驯养的神兽）",
-          "pos": "pron.",
-          "ipa": "/maɪ/"
-        },
-        "pet": {
-          "zh": "驯养的、随身相伴的（宠物般）",
-          "pos": "adj.",
-          "ipa": "/pet/"
-        },
-        "beast": {
-          "zh": "神兽、走兽（此指神兽谛听）",
-          "pos": "n.",
-          "ipa": "/biːst/"
-        },
-        "curious": {
-          "zh": "谛听（神兽名号前半，整体不拆）",
-          "pos": "n."
-        },
-        "ear": {
-          "zh": "谛听（神兽名号后半，整体不拆）",
-          "pos": "n."
-        },
-        "can": {
-          "zh": "能够、可以（表有能力做到）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "help": {
-          "zh": "帮忙、出力（帮忙辨认真假悟空）",
-          "pos": "v.",
-          "ipa": "/help/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "the": {
-          "zh": "那个（特指发言的地府小鬼）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "spirit": {
-          "zh": "小鬼、地府当差的阴魂仆从",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪt/"
-        }
-      },
-      "explanation": "**重点单词**：believe = 相信；pet = 宠物；beast = 野兽；Curious Ear = 谛听；help = 帮助。\n**短语**：I believe = 我相信；pet beast = 宠物野兽；Curious Ear = 谛听（字面意思是“好奇的耳朵”）。\n**语法**：I believe my pet beast can help 表示“我相信我的宠物能帮忙”。can 表示“能够”。\n**文化背景**：谛听是地藏菩萨的坐骑，一只神兽。它趴在地上听一听，就能分辨世间万物，知道真假。\n**整句意思**：“我相信我的宠物神兽谛听能帮忙，”小鬼说。",
-      "shot": "shots/ep074/060.jpg"
-    },
-    {
-      "en": "He took a step back, and a small beast crept out from under the desk.",
-      "zh": "他向后退了一步。谛听从桌子下面出来了。",
-      "words": {
-        "he": {
-          "zh": "他（指发言的地府小鬼）",
-          "pos": "pron.",
-          "ipa": "/hiː/"
-        },
-        "took": {
-          "zh": "迈出、退后一步（take 的过去式）",
-          "pos": "v.",
-          "ipa": "/tʊk/"
-        },
-        "a": {
-          "zh": "一只（不定冠词，指那只小兽）",
-          "pos": "art.",
-          "ipa": "/ə/"
-        },
-        "step": {
-          "zh": "步、脚步（向后退开的那一步）",
-          "pos": "n.",
-          "ipa": "/step/"
-        },
-        "back": {
-          "zh": "向后、往后（step back 即退后面）",
-          "pos": "adv.",
-          "ipa": "/bæk/"
-        },
-        "and": {
-          "zh": "然后、接着（连接退后与神兽出现）",
-          "pos": "conj.",
-          "ipa": "/ænd/"
-        },
-        "small": {
-          "zh": "小小的、个头不大的（形容神兽）",
-          "pos": "adj.",
-          "ipa": "/smɔːl/"
-        },
-        "beast": {
-          "zh": "神兽、走兽（此指神兽谛听）",
-          "pos": "n.",
-          "ipa": "/biːst/"
-        },
-        "crept": {
-          "zh": "悄悄爬出、蹑足而出（creep 过去式）",
-          "pos": "v.",
-          "ipa": "/krept/"
-        },
-        "out": {
-          "zh": "出来、向外（crept out 即钻出来）",
-          "pos": "adv.",
-          "ipa": "/aʊt/"
-        },
-        "from": {
-          "zh": "从、自（处所移动的起点）",
-          "pos": "prep.",
-          "ipa": "/frʌm/"
-        },
-        "under": {
-          "zh": "在……下面（桌子的下方位置）",
-          "pos": "prep.",
-          "ipa": "/ˈʌndər/"
-        },
-        "the": {
-          "zh": "那张（特指旁边的办事案几）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "desk": {
-          "zh": "案几、办公桌（地府办事的桌案）",
-          "pos": "n.",
-          "ipa": "/desk/"
-        }
-      },
-      "explanation": "**重点单词**：took = 迈；step = 步；back = 后退；small = 小的；beast = 野兽；crept = 爬出；under = 在……下面；desk = 桌子。\n**短语**：take a step back = 后退一步；creep out from under = 从……下面爬出来。\n**语法**：and 连接“后退”和“爬出”两个动作。crept 是 creep 的“已经做过”的样子。\n**文化背景**：小鬼退后一步，一只小兽从桌子底下爬出来。这就是谛听。\n**整句意思**：他向后退了一步。",
-      "shot": "shots/ep074/061.jpg"
-    },
-    {
-      "en": "\"Curious Ear can tell the true from the false,\" said the spirit.",
-      "zh": "“谛听可以分辨真假。”小鬼说。",
-      "words": {
-        "curious": {
-          "zh": "谛听（神兽名号前半，整体不拆）",
-          "pos": "n."
-        },
-        "ear": {
-          "zh": "谛听（神兽名号后半，整体不拆）",
-          "pos": "n."
-        },
-        "can": {
-          "zh": "能够、可以（表有分辨的本事）",
-          "pos": "v.",
-          "ipa": "/kæn/"
-        },
-        "tell": {
-          "zh": "辨别、区分（tell A from B 分辨）",
-          "pos": "v.",
-          "ipa": "/tel/"
-        },
-        "the": {
-          "zh": "那个（特指真的那一方）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "true": {
-          "zh": "真的、真身一方（与假相对）",
-          "pos": "adj.",
-          "ipa": "/truː/"
-        },
-        "from": {
-          "zh": "与、跟（true from false 真假对照）",
-          "pos": "prep.",
-          "ipa": "/frʌm/"
-        },
-        "false": {
-          "zh": "假的、冒充的（假悟空那一方）",
-          "pos": "adj.",
-          "ipa": "/fɔːls/"
-        },
-        "said": {
-          "zh": "说道（say 的过去式）",
-          "pos": "v.",
-          "ipa": "/sed/"
-        },
-        "spirit": {
-          "zh": "小鬼、地府当差的阴魂仆从",
-          "pos": "n.",
-          "ipa": "/ˈspɪrɪt/"
-        }
-      },
-      "explanation": "**重点单词**：Curious Ear = 谛听；tell = 分辨；true = 真的；false = 假的；spirit = 小鬼。\n**短语**：tell the true from the false = 分辨真假；said the spirit = 小鬼说。\n**语法**：tell A from B 表示“把 A 和 B 分辨开”。can 表示“能够”。\n**文化背景**：谛听最厉害的本事就是“听”，只要伏在地上听一听，就能听出谁是真、谁是假。\n**整句意思**：“谛听可以分辨真假，”小鬼说。",
-      "shot": "shots/ep074/062.jpg"
-    },
-    {
-      "en": "The beast stared hard at the two Wukongs.",
-      "zh": "谛听仔细看着两个悟空。",
-      "words": {
-        "the": {
-          "zh": "那只（特指辨认真假的神兽）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "beast": {
-          "zh": "神兽、走兽（此指神兽谛听）",
-          "pos": "n.",
-          "ipa": "/biːst/"
-        },
-        "stared": {
-          "zh": "盯着看、凝视（stare 的过去式）",
-          "pos": "v.",
-          "ipa": "/sterd/"
-        },
-        "hard": {
-          "zh": "用力地、目不转睛地（仔细端详）",
-          "pos": "adv.",
-          "ipa": "/hɑːrd/"
-        },
-        "at": {
-          "zh": "朝、对着（视线落在二人身上）",
-          "pos": "prep.",
-          "ipa": "/æt/"
-        },
-        "two": {
-          "zh": "两个、两位（数词二，指真假悟空）",
-          "pos": "num.",
-          "ipa": "/tuː/"
-        },
-        "wukongs": {
-          "zh": "悟空们（两个真假悟空分身）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋz/"
-        }
-      },
-      "explanation": "**重点单词**：beast = 神兽；stared = 盯着；hard = 用力地、目不转睛地；Wukongs = 悟空们。\n**短语**：stare hard at = 目不转睛地盯着……；stared 是 stare 的“已经做过”的样子。\n**语法**：hard 在这里不是“难”，而是“用力地、认真地”。at 说明盯着的目标。\n**文化背景**：谛听盯着两个悟空看，它不用眼睛分辨，而是用耳朵听他们的心声。\n**整句意思**：谛听目不转睛地盯着两个悟空。",
-      "shot": "shots/ep074/063.jpg"
-    },
-    {
-      "en": "Finally it spoke. \"I know who the fake Sun Wukong is.\"",
-      "zh": "最后它说道：“我知道谁是假悟空。”",
-      "words": {
-        "finally": {
-          "zh": "最后、终于（端详过后开口说话）",
-          "pos": "adv.",
-          "ipa": "/ˈfaɪnəli/"
-        },
-        "it": {
-          "zh": "它（指神兽谛听本身）",
-          "pos": "pron.",
-          "ipa": "/ɪt/"
-        },
-        "spoke": {
-          "zh": "开口说道（speak 的过去式）",
-          "pos": "v.",
-          "ipa": "/spoʊk/"
-        },
-        "i": {
-          "zh": "我（神兽谛听开口自称）",
-          "pos": "pron.",
-          "ipa": "/aɪ/"
-        },
-        "know": {
-          "zh": "知道、辨认出（心里已经明辨）",
-          "pos": "v.",
-          "ipa": "/noʊ/"
-        },
-        "who": {
-          "zh": "谁（疑问代词，问假身是哪个）",
-          "pos": "pron.",
-          "ipa": "/huː/"
-        },
-        "the": {
-          "zh": "那个（特指冒充别人的假身）",
-          "pos": "art.",
-          "ipa": "/ðə/"
-        },
-        "fake": {
-          "zh": "假冒的、冒充别人的（假悟空）",
-          "pos": "adj.",
-          "ipa": "/feɪk/"
-        },
-        "sun": {
-          "zh": "孙（孙悟空的姓，名号开头）",
-          "pos": "n.",
-          "ipa": "/sʌn/"
-        },
-        "wukong": {
-          "zh": "悟空（孙悟空，真假二身之一）",
-          "pos": "n.",
-          "ipa": "/ˈwuːkɔːŋ/"
-        },
-        "is": {
-          "zh": "是（be 动词第三人称现在式）",
-          "pos": "v.",
-          "ipa": "/ɪz/"
-        }
-      },
-      "explanation": "**重点单词**：finally = 最后；spoke = 说话；know = 知道；fake = 假的；Sun Wukong = 孙悟空。\n**短语**：speak = 说话；who the fake Sun Wukong is = 谁是假悟空。\n**语法**：spoke 是 speak 的“已经做过”的样子。who the fake Sun Wukong is 是“知道”的内容。\n**文化背景**：谛听终于开口了！它知道谁是假的。可它会不会说出来呢？原著里谛听知道了，却不敢说破。\n**整句意思**：最后它说道：“我知道谁是假悟空。”",
-      "shot": "shots/ep074/064.jpg"
+    "spell": {
+     "zh": "咒语、紧箍的真言",
+     "pos": "n.",
+     "ipa": "/spel/"
     }
-  ]
+   },
+   "explanation": "**重点单词**：recited = 念诵；Tight Headband spell = 紧箍咒；Guanyin = 观音菩萨。\n**短语**：recite the spell = 念咒语；the Tight Headband spell = 紧箍咒。\n**语法**：这句话讲过去的事，recite 变成 recited。\n**文化背景**：紧箍咒是观音菩萨教给唐僧的咒语，一念，悟空头上的金箍就会收紧。菩萨自己当然也会念。\n**整句意思**：观音菩萨念起了紧箍咒。",
+   "shot": "shots/ep074/001.jpg"
+  },
+  {
+   "en": "Both Wukongs fell to the ground, howling in pain.",
+   "zh": "两个悟空都倒在了地上，痛苦地大叫。",
+   "words": {
+    "both": {
+     "zh": "两个、全都倒下",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "fell": {
+     "zh": "倒下、栽落地上（fall 过去式）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "to": {
+     "zh": "到、落到何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指地面）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "ground": {
+     "zh": "地上、脚踩的地面",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "howling": {
+     "zh": "嚎叫、疼得大喊",
+     "pos": "v.",
+     "ipa": "/ˈhaʊlɪŋ/"
+    },
+    "in": {
+     "zh": "处于、带着何种状态",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "pain": {
+     "zh": "疼痛、被箍住的剧痛",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    }
+   },
+   "explanation": "**重点单词**：both = 两个都；fell = 倒下；ground = 地面；howling = 嚎叫；pain = 疼痛。\n**短语**：fall to the ground = 倒在地上；howl in pain = 疼得嚎叫。\n**语法**：Both 说明两个悟空都倒了。howling 表示“一边倒一边嚎叫”。\n**文化背景**：两个悟空都疼得倒地嚎叫！这说明假悟空头上也有一个真的金箍。这下更难分了。\n**整句意思**：两个悟空都倒在了地上，痛苦地大叫。",
+   "shot": "shots/ep074/002.jpg"
+  },
+  {
+   "en": "\"Please stop!\" they cried.",
+   "zh": "“请别念了！”他们叫道。",
+   "words": {
+    "please": {
+     "zh": "求你、千万慈悲",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "stop": {
+     "zh": "停下、别再念咒",
+     "pos": "v.",
+     "ipa": "/stɑːp/"
+    },
+    "they": {
+     "zh": "他们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "cried": {
+     "zh": "叫道、忍痛哀求",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    }
+   },
+   "explanation": "**重点单词**：please = 请；stop = 停下；cried = 叫道；they = 他们。\n**短语**：Please stop! = 请停下！/请别念了！\n**语法**：Please stop 是请求对方“停止”。they 说明是两个悟空一起叫的。\n**文化背景**：两个悟空一起求饶，声音都一模一样。观音菩萨也犯难了。\n**整句意思**：“请别念了！”他们叫道。",
+   "shot": "shots/ep074/003.jpg"
+  },
+  {
+   "en": "Guanyin stopped reciting the spell, and the two monkeys stood back up.",
+   "zh": "观音菩萨停止了念咒。两个悟空站了起来。",
+   "words": {
+    "guanyin": {
+     "zh": "观音菩萨、南海尊者",
+     "pos": "n.",
+     "ipa": "/ˈɡwɑːnjɪn/"
+    },
+    "stopped": {
+     "zh": "停止、收住咒语",
+     "pos": "v.",
+     "ipa": "/stɑːpt/"
+    },
+    "reciting": {
+     "zh": "念诵、口中念咒",
+     "pos": "v.",
+     "ipa": "/rɪˈsaɪtɪŋ/"
+    },
+    "the": {
+     "zh": "那（定冠词，指咒语）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spell": {
+     "zh": "咒语、紧箍的真言",
+     "pos": "n.",
+     "ipa": "/spel/"
+    },
+    "and": {
+     "zh": "然后、随即起身",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "monkeys": {
+     "zh": "猴子（真假两个悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "stood": {
+     "zh": "站起、立直身子",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "back": {
+     "zh": "重新、再站起来",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "up": {
+     "zh": "起、起身离地",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    }
+   },
+   "explanation": "**重点单词**：stopped = 停止；reciting = 念诵；monkeys = 猴子；stood back up = 重新站起来。\n**短语**：stop doing = 停止做某事；stand back up = 重新站起来。\n**语法**：stopped reciting 表示“停止念咒”。stood 是 stand 的“已经做过”的样子。\n**文化背景**：观音菩萨心慈，见两个悟空都疼成那样，就不念了。\n**整句意思**：观音菩萨停止了念咒，两只猴子重新站了起来。",
+   "shot": "shots/ep074/004.jpg"
+  },
+  {
+   "en": "The bodhisattva frowned.",
+   "zh": "观音菩萨皱起了眉头。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指观音）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bodhisattva": {
+     "zh": "菩萨、观音的尊称",
+     "pos": "n.",
+     "ipa": "/ˌbɑːdɪˈsʌtvə/"
+    },
+    "frowned": {
+     "zh": "皱眉、面露难色",
+     "pos": "v.",
+     "ipa": "/fraʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：bodhisattva = 菩萨；frowned = 皱眉。\n**短语**：frown = 皱眉头。\n**语法**：这句话讲过去的事，frown 变成 frowned。很短。\n**文化背景**：连紧箍咒都分不出真假，观音菩萨也皱起了眉头。这可是很少见的事。\n**整句意思**：观音菩萨皱起了眉头。",
+   "shot": "shots/ep074/005.jpg"
+  },
+  {
+   "en": "\"I still don't know which of you is the real Wukong.",
+   "zh": "“我还是不知道你们谁才是真的。",
+   "words": {
+    "i": {
+     "zh": "我（观音菩萨自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "still": {
+     "zh": "仍然、到如今还",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "know": {
+     "zh": "知道、分辨不出来",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "which": {
+     "zh": "哪个、是哪一个",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "the": {
+     "zh": "那（定冠词，指真身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真的、真身在世的",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：still = 仍然；know = 知道；which = 哪一个；real = 真的；Wukong = 悟空。\n**短语**：I still don't know = 我还是不知道；which of you = 你们当中哪个。\n**语法**：don't = do not 的简写。which of you is the real Wukong 是“不知道”的内容。\n**文化背景**：观音菩萨法力无边，可这次也分不出真假。这个假悟空的本事，真是大得吓人。\n**整句意思**：“我还是不知道你们哪个才是真悟空。",
+   "shot": "shots/ep074/006.jpg"
+  },
+  {
+   "en": "You should both go to Heaven. The real Wukong used to live there.",
+   "zh": "你们去天庭看看。真悟空曾经在天庭生活过。",
+   "words": {
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "should": {
+     "zh": "应当、不妨前去",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "both": {
+     "zh": "两个、全都同去",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "go": {
+     "zh": "去、动身前往",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "to": {
+     "zh": "到、去往何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    },
+    "the": {
+     "zh": "那（定冠词，指真身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真的、真身在世的",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "used": {
+     "zh": "曾经（used to 固定）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "live": {
+     "zh": "居住、在何处安身",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "there": {
+     "zh": "那里、天庭所在",
+     "pos": "adv.",
+     "ipa": "/ðer/"
+    }
+   },
+   "explanation": "**重点单词**：should = 应该；both = 都；Heaven = 天庭；used to = 曾经；live = 住；there = 那里。\n**短语**：used to live = 曾经住在；both of you = 你们两个都。\n**语法**：used to 表示“过去常常、曾经”。should 表示建议。\n**文化背景**：悟空当年在天庭当过官，做过弼马温，还自封齐天大圣，天庭里的神仙都认识他。\n**整句意思**：你们应该都去天庭看看。真悟空曾经在那里住过。",
+   "shot": "shots/ep074/007.jpg"
+  },
+  {
+   "en": "Maybe the Jade Emperor can tell who is who.\"",
+   "zh": "“好主意。”一个悟空说。",
+   "words": {
+    "maybe": {
+     "zh": "或许、说不定能成",
+     "pos": "adv.",
+     "ipa": "/ˈmeɪbi/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "can": {
+     "zh": "能、有眼力辨认",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "tell": {
+     "zh": "分辨、判别谁是谁",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "who": {
+     "zh": "谁、哪一个身份",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：maybe = 也许；Jade Emperor = 玉帝；tell = 分辨；who is who = 谁是谁。\n**短语**：tell who is who = 分清谁是谁；Maybe = 也许。\n**语法**：maybe 表示“也许”，是一种希望。can 表示“能够”。\n**文化背景**：玉帝是天庭的皇帝，管着所有神仙。观音菩萨想：玉帝见多识广，也许能分出来。\n**整句意思**：也许玉帝能分出谁是谁。”",
+   "shot": "shots/ep074/008.jpg"
+  },
+  {
+   "en": "\"Good idea,\" said one Wukong. He pointed at the other.",
+   "zh": "“好主意。”一个悟空说。",
+   "words": {
+    "good": {
+     "zh": "好的、可行的",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "idea": {
+     "zh": "主意、想出的办法",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
+    "said": {
+     "zh": "说、赞同道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "one": {
+     "zh": "一个、其中之一",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（名号，指其一）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "he": {
+     "zh": "他（指这一个）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "pointed": {
+     "zh": "指、抬手示意",
+     "pos": "v.",
+     "ipa": "/ˈpɔɪntɪd/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一个）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    }
+   },
+   "explanation": "**重点单词**：good = 好的；idea = 主意；pointed = 指；other = 另一个。\n**短语**：Good idea. = 好主意；point at = 指着。\n**语法**：said one Wukong 说明说话的是其中一个悟空。pointed 是 point 的“已经做过”的样子。\n**文化背景**：一个悟空觉得去天庭是好主意，还指着另一个悟空，好像在说“到了那儿你就露馅了”。\n**整句意思**：“好主意，”一个悟空说。他指着另一个。",
+   "shot": "shots/ep074/009.jpg"
+  },
+  {
+   "en": "\"The Jade Emperor will see that this monkey is a fake!\"",
+   "zh": "“玉帝会看出他是假的！”",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "will": {
+     "zh": "会、必定能够",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "see": {
+     "zh": "看出、辨认真假",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "that": {
+     "zh": "那（引导从句的连接词）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "this": {
+     "zh": "这、眼前这一个",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "monkey": {
+     "zh": "猴子（指对方）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，假身）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fake": {
+     "zh": "假身、冒充的妖怪",
+     "pos": "n.",
+     "ipa": "/feɪk/"
+    }
+   },
+   "explanation": "**重点单词**：Jade Emperor = 玉帝；see = 看出；monkey = 猴子；fake = 假的。\n**短语**：will see that = 会看出……；this monkey is a fake = 这猴子是假的。\n**语法**：that this monkey is a fake 是“看出”的内容。will 表示“将来会”。\n**文化背景**：这个悟空很自信，觉得玉帝一定能认出对面那个是假的。\n**整句意思**：“玉帝会看出这只猴子是假的！”",
+   "shot": "shots/ep074/010.jpg"
+  },
+  {
+   "en": "\"I'm not a fake!\" cried the other monkey. \"You are!\"",
+   "zh": "“我不是假的！”另一个悟空大叫“你才是假的！”",
+   "words": {
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "not": {
+     "zh": "不、并非假的",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，假身）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fake": {
+     "zh": "假身、冒充的妖怪",
+     "pos": "n.",
+     "ipa": "/feɪk/"
+    },
+    "cried": {
+     "zh": "大叫、高声反驳",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "monkey": {
+     "zh": "猴子（指另一身）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "you": {
+     "zh": "你（指对方悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 第二人称）",
+     "pos": "v.",
+     "ipa": "/ɑːr/"
+    }
+   },
+   "explanation": "**重点单词**：fake = 假的；cried = 大叫；other = 另一个；You are = 你才是。\n**短语**：I'm not a fake! = 我不是假的！；You are! = 你才是！\n**语法**：I'm = I am 的简写。You are 是简短的回答，省略了 a fake。\n**文化背景**：另一个悟空立刻反驳。两个悟空你一言我一语，谁都说对方是假的。\n**整句意思**：“我不是假的！”另一个悟空大叫，“你才是假的！”",
+   "shot": "shots/ep074/011.jpg"
+  },
+  {
+   "en": "He tried to strike the other Wukong.",
+   "zh": "他想去打另一个悟空。",
+   "words": {
+    "he": {
+     "zh": "他（指其中一个悟空）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "tried": {
+     "zh": "设法、想要动手",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "strike": {
+     "zh": "打、一棒击过去",
+     "pos": "v.",
+     "ipa": "/straɪk/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一个）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "wukong": {
+     "zh": "悟空（名号，指另一身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：tried = 尝试；strike = 打；other = 另一个。\n**短语**：try to do = 试着做某事；strike = 打过去。\n**语法**：tried to strike 表示“试着去打”。这句话讲过去的事。\n**文化背景**：说不过就动手，悟空的脾气就是这样。可对方和自己一模一样，打起来也分不出高下。\n**整句意思**：他想去打另一个悟空。",
+   "shot": "shots/ep074/012.jpg"
+  },
+  {
+   "en": "But that one dodged the blow and swung back.",
+   "zh": "那个悟空躲开了，然后他又打了回去。",
+   "words": {
+    "but": {
+     "zh": "可是、话锋一转",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "that": {
+     "zh": "那一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "one": {
+     "zh": "人、指另一只猴",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "dodged": {
+     "zh": "躲开、闪身避过",
+     "pos": "v.",
+     "ipa": "/dɑːdʒd/"
+    },
+    "the": {
+     "zh": "这（定冠词，指来棒）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "blow": {
+     "zh": "一击、打来的棒招",
+     "pos": "n.",
+     "ipa": "/bloʊ/"
+    },
+    "and": {
+     "zh": "然后、随即还击",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "swung": {
+     "zh": "挥、摆棒打回去（swing 过去式）",
+     "pos": "v.",
+     "ipa": "/swʌŋ/"
+    },
+    "back": {
+     "zh": "回去、反向打还",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    }
+   },
+   "explanation": "**重点单词**：dodged = 躲开；blow = 打击；swung = 挥打；back = 回去。\n**短语**：dodge the blow = 躲开这一击；swing back = 打回去。\n**语法**：that one 指的是另一个悟空。and 连接“躲开”和“打回去”两个动作。\n**文化背景**：另一个悟空也机灵，一躲一还，两人的动作完全一样。\n**整句意思**：但那个悟空躲开了，然后又打了回去。",
+   "shot": "shots/ep074/013.jpg"
+  },
+  {
+   "en": "The two monkeys were still fighting when they arrived at the southern gate of Heaven.",
+   "zh": "他们到南天门时，两个悟空还在打。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "monkeys": {
+     "zh": "猴子（真假两个悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "were": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wɜːr/"
+    },
+    "still": {
+     "zh": "仍然、一直没有停",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "fighting": {
+     "zh": "打斗、两人的交手",
+     "pos": "v.",
+     "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "when": {
+     "zh": "这时、抵达之时",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "they": {
+     "zh": "他们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "arrived": {
+     "zh": "到达、赶到门前",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "at": {
+     "zh": "在、到哪座门",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "southern": {
+     "zh": "南面的、正南方向的",
+     "pos": "adj.",
+     "ipa": "/ˈsʌðərn/"
+    },
+    "gate": {
+     "zh": "天门、天庭大门",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    }
+   },
+   "explanation": "**重点单词**：still = 仍然；fighting = 打斗；arrived = 到达；southern gate = 南门；Heaven = 天庭。\n**短语**：were still fighting = 还在打；the southern gate of Heaven = 南天门。\n**语法**：when they arrived 表示“当他们到达时”。were fighting 表示“那时正在打”。\n**文化背景**：两个悟空一路打到南天门。南天门是天庭的正门，有守卫把守。\n**整句意思**：两个悟空一直打到了南天门。",
+   "shot": "shots/ep074/014.jpg"
+  },
+  {
+   "en": "The guard narrowed his eyes. \"Wukong? Is that you?\"",
+   "zh": "门将眯起眼睛问道：“悟空？是你吗？”",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指门将）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "guard": {
+     "zh": "门将、守门的天将",
+     "pos": "n.",
+     "ipa": "/ɡɑːrd/"
+    },
+    "narrowed": {
+     "zh": "眯起、眯缝双眼",
+     "pos": "v.",
+     "ipa": "/ˈnæroʊd/"
+    },
+    "his": {
+     "zh": "他的（门将自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "eyes": {
+     "zh": "眼睛、视物的部位",
+     "pos": "n.",
+     "ipa": "/aɪz/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that": {
+     "zh": "那、指眼前来者",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "you": {
+     "zh": "你（指来者）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：guard = 守卫；narrowed = 眯起；eyes = 眼睛；Wukong = 悟空。\n**短语**：narrow one's eyes = 眯起眼睛；Is that you? = 是你吗？\n**语法**：narrowed 是 narrow 的“已经做过”的样子。Is that you? 是问句。\n**文化背景**：守卫认得悟空，可看到两个一模一样的，眯起眼睛也搞不清是哪个。\n**整句意思**：守卫眯起眼睛问道：“悟空？是你吗？”",
+   "shot": "shots/ep074/015.jpg"
+  },
+  {
+   "en": "\"Yes, it's me,\" said both of the Wukongs.",
+   "zh": "“是的，是我。”两个悟空同时回答道。",
+   "words": {
+    "yes": {
+     "zh": "是的、应声作答",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "it's": {
+     "zh": "这是（it is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "said": {
+     "zh": "说、齐声答道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "both": {
+     "zh": "两个、全都应声",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "of": {
+     "zh": "中、在他们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指两身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    }
+   },
+   "explanation": "**重点单词**：yes = 是的；me = 我；both = 两个都；Wukongs = 悟空们。\n**短语**：it's = it is 的简写；both of the Wukongs = 两个悟空。\n**语法**：said both of the Wukongs 说明两个悟空一起回答，声音都一样。\n**文化背景**：两个悟空异口同声，守卫听得一头雾水。\n**整句意思**：“是的，是我，”两个悟空同时回答道。",
+   "shot": "shots/ep074/016.jpg"
+  },
+  {
+   "en": "\"I must speak with the Jade Emperor,\" said one monkey.",
+   "zh": "“我有事要向玉帝求助。”一个悟空说。",
+   "words": {
+    "i": {
+     "zh": "我（其中一个自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "must": {
+     "zh": "必须、有事禀明",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "speak": {
+     "zh": "禀告、当面说清",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "with": {
+     "zh": "跟、对着谁讲",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "said": {
+     "zh": "说、告状道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "one": {
+     "zh": "一个、其中之一",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "monkey": {
+     "zh": "猴子（指其一）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   },
+   "explanation": "**重点单词**：must = 必须；speak = 说话；Jade Emperor = 玉帝；monkey = 猴子。\n**短语**：speak with = 和……说话；I must speak with... = 我必须见……。\n**语法**：must 表示“必须”。said one monkey 说明说话的是一个悟空。\n**文化背景**：悟空要见玉帝，是请玉帝分辨真假。\n**整句意思**：“我要见玉帝，”一个悟空说。",
+   "shot": "shots/ep074/017.jpg"
+  },
+  {
+   "en": "He pointed at the other monkey. \"He's a fake Wukong!\"",
+   "zh": "他指着另一个悟空。“他是假悟空！”",
+   "words": {
+    "he": {
+     "zh": "他（指这一个）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "pointed": {
+     "zh": "指、抬手示意方向",
+     "pos": "v.",
+     "ipa": "/ˈpɔɪntɪd/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一个）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "monkey": {
+     "zh": "猴子（指另一身）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "he's": {
+     "zh": "他是（he is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/hiːz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，假身）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fake": {
+     "zh": "假的、冒充出来的",
+     "pos": "adj.",
+     "ipa": "/feɪk/"
+    },
+    "wukong": {
+     "zh": "悟空（名号，指假身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：pointed = 指着；other = 另一个；fake = 假的；He's = He is 的简写。\n**短语**：point at = 指着；a fake Wukong = 假悟空。\n**语法**：He pointed at the other monkey 说明指着另一个悟空。He's a fake 是他的话。\n**文化背景**：一个悟空指着另一个悟空，说他是假的。另一个肯定不服气。\n**整句意思**：他指着另一个悟空。“他是假悟空！”",
+   "shot": "shots/ep074/018.jpg"
+  },
+  {
+   "en": "\"I'm not a fake Wukong!\" said the other monkey.",
+   "zh": "“我不是假的！”另一个悟空说。",
+   "words": {
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "not": {
+     "zh": "不、并非假的",
+     "pos": "adv.",
+     "ipa": "/nɑːt/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，假身）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fake": {
+     "zh": "假的、冒充出来的",
+     "pos": "adj.",
+     "ipa": "/feɪk/"
+    },
+    "wukong": {
+     "zh": "悟空（名号，指自己）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "said": {
+     "zh": "说、反驳道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "monkey": {
+     "zh": "猴子（指另一身）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    }
+   },
+   "explanation": "**重点单词**：fake = 假的；other = 另一个；monkey = 猴子。\n**短语**：I'm not a fake! = 我不是假的！；I'm = I am 的简写。\n**语法**：not 表示否定。said the other monkey 说明说话的是另一个悟空。\n**文化背景**：另一个悟空立刻反驳，说对方才是假的。\n**整句意思**：“我不是假的！”另一个悟空说，",
+   "shot": "shots/ep074/019.jpg"
+  },
+  {
+   "en": "\"I'm the real one! I must speak with the Jade Emperor!\"",
+   "zh": "“我才是真的！我必须告诉玉帝！”",
+   "words": {
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指真身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真的、真身在世的",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "one": {
+     "zh": "一个人、指自己这一身",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "i": {
+     "zh": "我（这一个自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "must": {
+     "zh": "必须、有事禀明",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "speak": {
+     "zh": "禀告、当面说清",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "with": {
+     "zh": "跟、对着谁讲",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    }
+   },
+   "explanation": "**重点单词**：real = 真的；must = 必须；speak = 说话；Jade Emperor = 玉帝。\n**短语**：the real one = 真的那个；I must speak with the Jade Emperor. = 我必须见玉帝。\n**语法**：I'm = I am 的简写。one 指的是悟空。\n**文化背景**：另一个悟空说自己才是真的，也要见玉帝。两人都抢着见玉帝。\n**整句意思**：“我才是真的！我必须告诉玉帝！”",
+   "shot": "shots/ep074/020.jpg"
+  },
+  {
+   "en": "The guard allowed both Wukongs to enter Heaven.",
+   "zh": "门将让两个悟空进了天庭。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指门将）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "guard": {
+     "zh": "门将、守门的天将",
+     "pos": "n.",
+     "ipa": "/ɡɑːrd/"
+    },
+    "allowed": {
+     "zh": "准许、放行进去",
+     "pos": "v.",
+     "ipa": "/əˈlaʊd/"
+    },
+    "both": {
+     "zh": "两个、全都进去",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "enter": {
+     "zh": "进入、踏进天门",
+     "pos": "v.",
+     "ipa": "/ˈentər/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    }
+   },
+   "explanation": "**重点单词**：allowed = 允许；both = 都；enter = 进入；Heaven = 天庭。\n**短语**：allow sb. to do = 允许某人做某事；enter Heaven = 进入天庭。\n**语法**：allowed both Wukongs to enter 表示“允许两个悟空进入”。\n**文化背景**：守卫分不出真假，干脆两个都放进去，让玉帝来分辨。\n**整句意思**：守卫让两个悟空进了天庭。",
+   "shot": "shots/ep074/021.jpg"
+  },
+  {
+   "en": "Crash! Clang! Bang!",
+   "zh": "咔嚓！哐当！砰！两个悟空激烈地打斗。",
+   "words": {
+    "crash": {
+     "zh": "咔嚓、棒身磕碰声",
+     "pos": "int.",
+     "ipa": "/kræʃ/"
+    },
+    "clang": {
+     "zh": "哐当、铁棒相撞声",
+     "pos": "int.",
+     "ipa": "/klæŋ/"
+    },
+    "bang": {
+     "zh": "砰、重击的声响",
+     "pos": "int.",
+     "ipa": "/bæŋ/"
+    }
+   },
+   "explanation": "**重点单词**：Crash = 咔嚓；Clang = 哐当；Bang = 砰。\n**短语**：这三个词都是模拟撞击、打斗声音的词。\n**语法**：这句话只有三个拟声词，像漫画里的音效，让人“听到”打斗的声音。\n**文化背景**：两个悟空在天庭大打出手，到处都是乒乒乓乓的声音，把天庭搞得鸡飞狗跳。\n**整句意思**：咔嚓！哐当！砰！",
+   "shot": "shots/ep074/022.jpg"
+  },
+  {
+   "en": "Spirits and gods fled as the two Wukongs fought all over Heaven.",
+   "zh": "咔嚓！哐当！砰！两个悟空激烈地打斗。神仙们都四处躲避。",
+   "words": {
+    "spirits": {
+     "zh": "神祇、天庭众仙",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪts/"
+    },
+    "and": {
+     "zh": "与、连同谁一起",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "gods": {
+     "zh": "神仙、天兵天将",
+     "pos": "n.",
+     "ipa": "/ɡɑːdz/"
+    },
+    "fled": {
+     "zh": "躲避、四下逃开（flee 过去式）",
+     "pos": "v.",
+     "ipa": "/fled/"
+    },
+    "as": {
+     "zh": "当…的时候、打斗之际",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "fought": {
+     "zh": "打斗、交起手来（fight 过去式）",
+     "pos": "v.",
+     "ipa": "/fɔːt/"
+    },
+    "all": {
+     "zh": "到处、遍处都是",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "over": {
+     "zh": "遍及、席卷何处",
+     "pos": "prep.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "heaven": {
+     "zh": "天庭、天界神仙处",
+     "pos": "n.",
+     "ipa": "/ˈhevən/"
+    }
+   },
+   "explanation": "**重点单词**：spirits = 神仙；gods = 神仙；fled = 逃跑；fought = 打斗；all over = 到处；Heaven = 天庭。\n**短语**：flee = 逃跑；all over Heaven = 天庭各处；as = 当……的时候。\n**语法**：as the two Wukongs fought 表示“当两个悟空打的时候”。fled 是 flee 的“已经做过”的样子。\n**文化背景**：两个悟空从南天门一路打进天庭，神仙们哪见过这阵势，纷纷躲避。\n**整句意思**：两个悟空在天庭到处打斗，神仙们纷纷逃跑。",
+   "shot": "shots/ep074/023.jpg"
+  },
+  {
+   "en": "The monkeys knocked over statues and trees.",
+   "zh": "两个悟空打倒了雕像和树木。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "monkeys": {
+     "zh": "猴子（真假两个悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "knocked": {
+     "zh": "撞倒、碰翻在地",
+     "pos": "v.",
+     "ipa": "/nɑːkt/"
+    },
+    "over": {
+     "zh": "翻倒、掀翻过来",
+     "pos": "adv.",
+     "ipa": "/ˈoʊvər/"
+    },
+    "statues": {
+     "zh": "雕像、殿中神像",
+     "pos": "n.",
+     "ipa": "/ˈstætʃuːz/"
+    },
+    "and": {
+     "zh": "与、连同何物",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "trees": {
+     "zh": "树木、天庭花木",
+     "pos": "n.",
+     "ipa": "/triːz/"
+    }
+   },
+   "explanation": "**重点单词**：knocked over = 撞倒；statues = 雕像；trees = 树木。\n**短语**：knock over = 撞倒、打翻；statues and trees = 雕像和树木。\n**语法**：knocked 是 knock 的“已经做过”的样子。statues 和 trees 都加了 s，表示不止一个。\n**文化背景**：天庭里有许多雕像和仙树，被两个悟空打得东倒西歪，一片狼藉。\n**整句意思**：两个悟空撞倒了雕像和树木。",
+   "shot": "shots/ep074/024.jpg"
+  },
+  {
+   "en": "Still fighting, they stormed into the Cloud Palace.",
+   "zh": "他们冲进凌霄宝殿，还在不停地打斗。",
+   "words": {
+    "still": {
+     "zh": "仍然、一刻不停",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "fighting": {
+     "zh": "打斗、两人的交手",
+     "pos": "v.",
+     "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "they": {
+     "zh": "他们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "stormed": {
+     "zh": "冲进、气势汹汹闯入",
+     "pos": "v.",
+     "ipa": "/stɔːrmd/"
+    },
+    "into": {
+     "zh": "进入、闯到何处",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指宝殿）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cloud": {
+     "zh": "云（Cloud Palace 凌霄殿）",
+     "pos": "n.",
+     "ipa": "/klaʊd/"
+    },
+    "palace": {
+     "zh": "宫殿、玉帝的宝殿",
+     "pos": "n.",
+     "ipa": "/ˈpæləs/"
+    }
+   },
+   "explanation": "**重点单词**：still = 仍然；fighting = 打斗；stormed = 冲进；Cloud Palace = 凌霄宝殿。\n**短语**：storm into = 冲进；the Cloud Palace = 凌霄宝殿；Still fighting = 一边打一边。\n**语法**：Still fighting 放在句首，说明他们“还在打”的同时冲了进去。\n**文化背景**：凌霄宝殿是玉帝住的地方，是天庭最神圣的宫殿。两个悟空竟然打到玉帝的宫殿里去了。\n**整句意思**：他们一边打，一边冲进了凌霄宝殿。",
+   "shot": "shots/ep074/025.jpg"
+  },
+  {
+   "en": "When the Jade Emperor saw them, he was furious.",
+   "zh": "当玉帝看到他们的时候，非常生气。",
+   "words": {
+    "when": {
+     "zh": "当…的时候、看见之际",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "saw": {
+     "zh": "看见、瞧见两人（see 过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "them": {
+     "zh": "他们（宾格，指两猴）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "he": {
+     "zh": "他（指玉帝）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "变得（be 过去式）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "furious": {
+     "zh": "暴怒的、大为恼火",
+     "pos": "adj.",
+     "ipa": "/ˈfjʊriəs/"
+    }
+   },
+   "explanation": "**重点单词**：Jade Emperor = 玉帝；saw = 看见；furious = 暴怒的；when = 当……的时候。\n**短语**：be furious = 非常生气；When the Jade Emperor saw them = 当玉帝看到他们。\n**语法**：when 说明“看到他们的时候”。was furious 表示“那时非常生气”。\n**文化背景**：玉帝是天庭的皇帝，见两个悟空打到自己宫殿里来，当然气坏了。\n**整句意思**：当玉帝看到他们的时候，非常生气。",
+   "shot": "shots/ep074/026.jpg"
+  },
+  {
+   "en": "\"What's going on?\" he boomed.",
+   "zh": "“这到底是怎么回事？”玉帝大声问。",
+   "words": {
+    "what's": {
+     "zh": "什么（what is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/wʌts/"
+    },
+    "going": {
+     "zh": "发生、闹腾着何事",
+     "pos": "v.",
+     "ipa": "/ˈɡoʊɪŋ/"
+    },
+    "on": {
+     "zh": "（go on 固定，进行中）",
+     "pos": "adv.",
+     "ipa": "/ɑːn/"
+    },
+    "he": {
+     "zh": "他（指玉帝）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "boomed": {
+     "zh": "大声喝问、威严发声",
+     "pos": "v.",
+     "ipa": "/buːmd/"
+    }
+   },
+   "explanation": "**重点单词**：what's = what is 的简写；going on = 发生；boomed = 大声说。\n**短语**：What's going on? = 这是怎么回事？；boom = 用低沉的大嗓门说。\n**语法**：What's going on? 是问“发生了什么”的常用句。boomed 说明玉帝的声音很大。\n**文化背景**：玉帝说话声如洪钟，像打雷一样。他一声喝问，整个大殿都能听见。\n**整句意思**：“这到底是怎么回事？”玉帝大声问。",
+   "shot": "shots/ep074/027.jpg"
+  },
+  {
+   "en": "\"Your Majesty!\" said one of the Wukongs.",
+   "zh": "“玉帝！”一个悟空说。",
+   "words": {
+    "your": {
+     "zh": "您的（玉帝尊称）",
+     "pos": "pron.",
+     "ipa": "/jɔːr/"
+    },
+    "majesty": {
+     "zh": "陛下、帝王的称呼",
+     "pos": "n.",
+     "ipa": "/ˈmædʒəsti/"
+    },
+    "said": {
+     "zh": "说、跪禀道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "one": {
+     "zh": "一个、其中之一",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "中、在他们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指两身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    }
+   },
+   "explanation": "**重点单词**：Your Majesty = 陛下；said = 说；one of = 其中一个。\n**短语**：Your Majesty = 陛下，对皇帝的尊称；one of the Wukongs = 两个悟空中的一个。\n**语法**：Your Majesty 是称呼玉帝的敬语。said one of the Wukongs 说明说话的是一个悟空。\n**文化背景**：见玉帝要称“陛下”，这是规矩。悟空虽然顽皮，但在玉帝面前还是会用敬语。\n**整句意思**：“陛下！”一个悟空说，",
+   "shot": "shots/ep074/028.jpg"
+  },
+  {
+   "en": "\"Please punish this monkey. He's pretending to be me.\"",
+   "zh": "“请惩罚这只猴子。他假扮我。”",
+   "words": {
+    "please": {
+     "zh": "求你、恳请玉帝",
+     "pos": "int.",
+     "ipa": "/pliːz/"
+    },
+    "punish": {
+     "zh": "惩罚、降罪责罚",
+     "pos": "v.",
+     "ipa": "/ˈpʌnɪʃ/"
+    },
+    "this": {
+     "zh": "这、眼前这一只",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "monkey": {
+     "zh": "猴子（指对方）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋki/"
+    },
+    "he's": {
+     "zh": "他在（he is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/hiːz/"
+    },
+    "pretending": {
+     "zh": "假扮、冒充我的身份",
+     "pos": "v.",
+     "ipa": "/prɪˈtendɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "be": {
+     "zh": "做、充当是谁",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：punish = 惩罚；pretending = 假扮；please = 请；monkey = 猴子。\n**短语**：pretend to be = 假装是……；punish this monkey = 惩罚这只猴子。\n**语法**：Please punish 是请求。He's = He is 的简写。\n**文化背景**：悟空请玉帝惩罚假悟空。在他看来，这是最直接的解决办法。\n**整句意思**：“请惩罚这只猴子。他在假扮我。”",
+   "shot": "shots/ep074/029.jpg"
+  },
+  {
+   "en": "\"Punish him!\" cried the other. \"He's pretending to be me!\"",
+   "zh": "“该惩罚他！”另一个悟空大叫“是他在假扮我！”",
+   "words": {
+    "punish": {
+     "zh": "惩罚、降罪责罚",
+     "pos": "v.",
+     "ipa": "/ˈpʌnɪʃ/"
+    },
+    "him": {
+     "zh": "他（宾格，指对方）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "cried": {
+     "zh": "大叫、高声喊冤",
+     "pos": "v.",
+     "ipa": "/kraɪd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "he's": {
+     "zh": "他在（he is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/hiːz/"
+    },
+    "pretending": {
+     "zh": "假扮、冒充我的身份",
+     "pos": "v.",
+     "ipa": "/prɪˈtendɪŋ/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "be": {
+     "zh": "做、充当是谁",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：punish = 惩罚；cried = 大叫；other = 另一个；pretending = 假扮。\n**短语**：Punish him! = 惩罚他！；He's pretending to be me. = 他在假扮我。\n**语法**：Punish him 是命令。cried the other 说明是另一个悟空在叫。\n**文化背景**：另一个悟空也叫着要惩罚对方。两个人的话就像回音一样。\n**整句意思**：“该惩罚他！”另一个悟空大叫，“是他在假扮我！”",
+   "shot": "shots/ep074/030.jpg"
+  },
+  {
+   "en": "\"Stand still, both of you,\" said the Jade Emperor.",
+   "zh": "“你们两个，站好！”玉帝说。",
+   "words": {
+    "stand": {
+     "zh": "站、立定别动",
+     "pos": "v.",
+     "ipa": "/stænd/"
+    },
+    "still": {
+     "zh": "不动、不许再动手",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "both": {
+     "zh": "两个、全都站住",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "of": {
+     "zh": "中、在你们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "said": {
+     "zh": "说、喝令道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    }
+   },
+   "explanation": "**重点单词**：stand still = 站着别动；both = 都；Jade Emperor = 玉帝。\n**短语**：Stand still! = 站好别动！；both of you = 你们两个。\n**语法**：Stand still 是命令对方“站着不动”。said the Jade Emperor 说明说话的是玉帝。\n**文化背景**：玉帝要先让他们停下来，才能仔细看看谁是真的。\n**整句意思**：“你们两个，站好别动，”玉帝说，",
+   "shot": "shots/ep074/031.jpg"
+  },
+  {
+   "en": "\"Let me get a good look at you.\"",
+   "zh": "“我来仔细看一看。”",
+   "words": {
+    "let": {
+     "zh": "让、准许我细看",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（玉帝自称宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "get": {
+     "zh": "得、作一番查看",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "a": {
+     "zh": "一眼（不定冠词，打量）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "good": {
+     "zh": "仔细的、周详的",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "look": {
+     "zh": "看、端详打量",
+     "pos": "n.",
+     "ipa": "/lʊk/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：look = 看；good = 好好的；let = 让。\n**短语**：Let me... = 让我……；get a good look at = 好好看一看。\n**语法**：Let me 表示“让我做某事”。get a good look at you 说明“好好看看你们”。\n**文化背景**：玉帝要仔细观察两个悟空，想找出他们的不同之处。\n**整句意思**：“让我好好看看你们。”",
+   "shot": "shots/ep074/032.jpg"
+  },
+  {
+   "en": "The two Wukongs stood still as the Jade Emperor looked carefully at them.",
+   "zh": "两个悟空都站得笔直。玉帝仔细观察了他们。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "stood": {
+     "zh": "站着、立定不动",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "still": {
+     "zh": "不动、不许再动手",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "as": {
+     "zh": "当…的时候、打量之际",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "looked": {
+     "zh": "查看、端详打量",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "carefully": {
+     "zh": "仔细地、一个不漏",
+     "pos": "adv.",
+     "ipa": "/ˈkerfəli/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "them": {
+     "zh": "他们（宾格，指两猴）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：stood still = 站着不动；looked = 看；carefully = 仔细地；Jade Emperor = 玉帝。\n**短语**：stand still = 站着不动；look carefully at = 仔细看……。\n**语法**：as the Jade Emperor looked carefully 表示“当玉帝仔细看的时候”。stood 是 stand 的“已经做过”的样子。\n**文化背景**：两个悟空乖乖站好，让玉帝看。他们都不怕，因为都觉得自己是真的。\n**整句意思**：两个悟空都站得笔直，玉帝仔细地看着他们。",
+   "shot": "shots/ep074/033.jpg"
+  },
+  {
+   "en": "Finally the emperor shrugged.",
+   "zh": "最后，玉帝耸了耸肩。",
+   "words": {
+    "finally": {
+     "zh": "最后、端详过后",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    },
+    "shrugged": {
+     "zh": "耸肩、表示没办法",
+     "pos": "v.",
+     "ipa": "/ʃrʌɡd/"
+    }
+   },
+   "explanation": "**重点单词**：finally = 最后；emperor = 皇帝；shrugged = 耸肩。\n**短语**：shrug = 耸耸肩（表示没办法）。\n**语法**：shrugged 是 shrug 的“已经做过”的样子。Finally 说明看了很久。\n**文化背景**：玉帝看了半天，最后耸耸肩——没办法，分不出来。\n**整句意思**：最后，玉帝耸了耸肩。",
+   "shot": "shots/ep074/034.jpg"
+  },
+  {
+   "en": "\"You look exactly alike. I can't tell who is who.\"",
+   "zh": "“你们两个看上去一模一样。我分不出来。”",
+   "words": {
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "look": {
+     "zh": "看起来、长得模样",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "exactly": {
+     "zh": "一模一样、分毫不差",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/"
+    },
+    "alike": {
+     "zh": "相像的、看不出分别",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪk/"
+    },
+    "i": {
+     "zh": "我（玉帝自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can't": {
+     "zh": "不能（can not 的缩写）",
+     "pos": "v.",
+     "ipa": "/kænt/"
+    },
+    "tell": {
+     "zh": "分辨、判别谁是谁",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "who": {
+     "zh": "谁、哪一个身份",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "is": {
+     "zh": "是（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：exactly = 完全；alike = 相像；can't = 不能；tell = 分辨；who is who = 谁是谁。\n**短语**：look exactly alike = 看起来一模一样；can't tell who is who = 分不出谁是谁。\n**语法**：alike 表示“长得一样”。can't = cannot。\n**文化背景**：连玉帝都分不出真假！这个假悟空和真的太像了，连天庭的皇帝都没辙。\n**整句意思**：“你们两个看上去一模一样。我分不出来。”",
+   "shot": "shots/ep074/035.jpg"
+  },
+  {
+   "en": "One of the Wukongs swung at the other with his iron bar.",
+   "zh": "一个悟空挥起金箍棒，打向另一个悟空。",
+   "words": {
+    "one": {
+     "zh": "一个、其中之一",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "中、在他们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "the": {
+     "zh": "那（定冠词，指两身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "swung": {
+     "zh": "挥、摆棒打过去（swing 过去式）",
+     "pos": "v.",
+     "ipa": "/swʌŋ/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "with": {
+     "zh": "用、凭哪样兵器",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "his": {
+     "zh": "他的（这一个的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "iron": {
+     "zh": "铁的、金箍棒材质",
+     "pos": "adj.",
+     "ipa": "/ˈaɪərn/"
+    },
+    "bar": {
+     "zh": "棒、如意金箍棒",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    }
+   },
+   "explanation": "**重点单词**：swung = 挥打；iron bar = 铁棒；other = 另一个。\n**短语**：swing at = 朝……挥打；with his iron bar = 用他的金箍棒。\n**语法**：swung 是 swing 的“已经做过”的样子。One of the Wukongs 说明是其中一个。\n**文化背景**：玉帝分不出真假，悟空急了，又动起手来。\n**整句意思**：一个悟空挥起金箍棒，打向另一个悟空。",
+   "shot": "shots/ep074/036.jpg"
+  },
+  {
+   "en": "\"I'm the real Wukong!\"",
+   "zh": "“我才是真悟空！”",
+   "words": {
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指真身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真的、真身在世的",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：real = 真的；Wukong = 悟空；I'm = I am 的简写。\n**短语**：I'm the real Wukong! = 我才是真悟空！\n**语法**：the real one 中 real 表示“真正的”。the 表示“唯一的那个”。\n**文化背景**：一个悟空一边打一边喊“我才是真的”。\n**整句意思**：“我才是真悟空！”",
+   "shot": "shots/ep074/037.jpg"
+  },
+  {
+   "en": "\"No!\" The other Wukong blocked the bar and swung back.",
+   "zh": "“不！”另一个悟空挡住了金箍棒，又打了回去。",
+   "words": {
+    "no": {
+     "zh": "不、断然反驳",
+     "pos": "int.",
+     "ipa": "/noʊ/"
+    },
+    "the": {
+     "zh": "那（定冠词，指另一猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个、对面那只",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "wukong": {
+     "zh": "悟空（名号，指另一身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "blocked": {
+     "zh": "挡住、格开来棒",
+     "pos": "v.",
+     "ipa": "/blɑːkt/"
+    },
+    "bar": {
+     "zh": "棒、如意金箍棒",
+     "pos": "n.",
+     "ipa": "/bɑːr/"
+    },
+    "and": {
+     "zh": "然后、随即还击",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "swung": {
+     "zh": "挥、摆棒打回去（swing 过去式）",
+     "pos": "v.",
+     "ipa": "/swʌŋ/"
+    },
+    "back": {
+     "zh": "回去、反向打还",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    }
+   },
+   "explanation": "**重点单词**：blocked = 挡住；bar = 棒子；swung = 挥打；back = 回去；other = 另一个。\n**短语**：block the bar = 挡住棒子；swing back = 打回去。\n**语法**：and 连接“挡住”和“打回去”两个动作。blocked 是 block 的“已经做过”的样子。\n**文化背景**：另一个悟空挡住一棒又打回去，两人打得难解难分。\n**整句意思**：“不！”另一个悟空挡住了金箍棒，又打了回去。",
+   "shot": "shots/ep074/038.jpg"
+  },
+  {
+   "en": "\"I'm the real Wukong!\"",
+   "zh": "“我才是真悟空！”",
+   "words": {
+    "i'm": {
+     "zh": "我是（i am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "the": {
+     "zh": "那（定冠词，指真身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真的、真身在世的",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：real = 真的；Wukong = 悟空；I'm = I am 的简写。\n**短语**：I'm the real Wukong! = 我才是真悟空！\n**语法**：这是和上一句一样的话，表示另一个悟空也说自己才是真的。\n**文化背景**：两个悟空都喊“我才是真悟空”，声音一样，话也一样，谁也分不清。\n**整句意思**：“我才是真悟空！”",
+   "shot": "shots/ep074/039.jpg"
+  },
+  {
+   "en": "\"Both of you, leave at once!\" thundered the Jade Emperor.",
+   "zh": "“你们两个，马上出去！”玉帝大声说。",
+   "words": {
+    "both": {
+     "zh": "两个、全都出去",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "of": {
+     "zh": "中、在你们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "leave": {
+     "zh": "出去、离开天庭",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "at": {
+     "zh": "在…之时（at once 固定）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "once": {
+     "zh": "立刻、马上就走",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "thundered": {
+     "zh": "厉喝、声如雷鸣地说",
+     "pos": "v.",
+     "ipa": "/ˈθʌndərd/"
+    },
+    "the": {
+     "zh": "那（定冠词，指玉帝）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "jade": {
+     "zh": "玉（玉帝名号组成）",
+     "pos": "n.",
+     "ipa": "/dʒeɪd/"
+    },
+    "emperor": {
+     "zh": "帝王、天庭的玉帝",
+     "pos": "n.",
+     "ipa": "/ˈempərər/"
+    }
+   },
+   "explanation": "**重点单词**：both = 都；leave = 离开；at once = 立刻；thundered = 雷鸣般地吼道；Jade Emperor = 玉帝。\n**短语**：at once = 马上、立刻；thunder = 像打雷一样吼。\n**语法**：Both of you, leave at once! 是玉帝的命令。thundered 说明玉帝的声音像打雷。\n**文化背景**：玉帝气坏了，连玉帝的宫殿都打成这样，他下逐客令了。\n**整句意思**：“你们两个，马上出去！”玉帝大声说，",
+   "shot": "shots/ep074/040.jpg"
+  },
+  {
+   "en": "\"One Wukong is bad enough. I don't want two of you around.",
+   "zh": "“一个悟空已经够烦的了。现在，又多了一个。",
+   "words": {
+    "one": {
+     "zh": "一个、其中之一",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "已经（be 第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "bad": {
+     "zh": "烦人的、惹是生非的",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "enough": {
+     "zh": "足够、已经够受了",
+     "pos": "adv.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "i": {
+     "zh": "我（玉帝自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写）",
+     "pos": "v.",
+     "ipa": "/doʊnt/"
+    },
+    "want": {
+     "zh": "想要、乐意留下",
+     "pos": "v.",
+     "ipa": "/wɑːnt/"
+    },
+    "two": {
+     "zh": "两个、多出的分身",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "of": {
+     "zh": "中、在你们里面",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "around": {
+     "zh": "在跟前、留在天庭",
+     "pos": "adv.",
+     "ipa": "/əˈraʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：bad = 糟糕的、烦人的；enough = 足够；want = 想要；around = 在身边。\n**短语**：bad enough = 够烦的了；don't want = 不想要；I don't = I do not 的简写。\n**语法**：One Wukong is bad enough 表示“一个悟空已经够受的了”。around 表示“在附近、在身边”。\n**文化背景**：悟空当年大闹天宫，玉帝到现在还记得。一个悟空就够头疼了，现在来了两个。\n**整句意思**：“一个悟空已经够烦的了。我可不想身边有两个。",
+   "shot": "shots/ep074/041.jpg"
+  },
+  {
+   "en": "You can fight somewhere else!\"",
+   "zh": "你们去别的地方打吧！”",
+   "words": {
+    "you": {
+     "zh": "你们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "可以、允许去别处",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "fight": {
+     "zh": "打斗、交手较量",
+     "pos": "v.",
+     "ipa": "/faɪt/"
+    },
+    "somewhere": {
+     "zh": "某处、到别的地方",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmwer/"
+    },
+    "else": {
+     "zh": "别的、另外一处",
+     "pos": "adv.",
+     "ipa": "/els/"
+    }
+   },
+   "explanation": "**重点单词**：fight = 打斗；somewhere else = 别的地方；can = 可以。\n**短语**：somewhere else = 别的什么地方；You can fight somewhere else! = 你们去别处打吧！\n**语法**：else 表示“别的、其他的”，放在 somewhere 后面。\n**文化背景**：玉帝下逐客令：要打去别处打，别在我的宫殿里打。\n**整句意思**：你们去别的地方打吧！”",
+   "shot": "shots/ep074/042.jpg"
+  },
+  {
+   "en": "The two monkeys kept fighting as they headed out of the palace.",
+   "zh": "两个悟空一路打出了宫殿。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "monkeys": {
+     "zh": "猴子（真假两个悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "kept": {
+     "zh": "继续、不停手地",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "fighting": {
+     "zh": "打斗、两人的交手",
+     "pos": "v.",
+     "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "as": {
+     "zh": "一边、同时做着",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "they": {
+     "zh": "他们（两个悟空）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "headed": {
+     "zh": "前往、往门外走",
+     "pos": "v.",
+     "ipa": "/ˈhedɪd/"
+    },
+    "out": {
+     "zh": "出、离殿而去",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从、自何处出来",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "palace": {
+     "zh": "宫殿、玉帝的宝殿",
+     "pos": "n.",
+     "ipa": "/ˈpæləs/"
+    }
+   },
+   "explanation": "**重点单词**：kept = 继续；fighting = 打斗；headed = 前往；out of = 出去；palace = 宫殿。\n**短语**：keep doing = 一直做某事；head out of = 朝……外走。\n**语法**：kept fighting 表示“一直打个不停”。as they headed 表示“当他们走出去时”。\n**文化背景**：两个悟空被赶出宫殿，还是一边打一边走，谁也不肯停手。\n**整句意思**：两个悟空继续打着，走出了宫殿。",
+   "shot": "shots/ep074/043.jpg"
+  },
+  {
+   "en": "The spirit of the planet Venus followed them.",
+   "zh": "太白金星跟在他们身后。",
+   "words": {
+    "the": {
+     "zh": "那（定冠词，指金星）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spirit": {
+     "zh": "星仙、天界的星君",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "planet": {
+     "zh": "星辰、天上的星体",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "venus": {
+     "zh": "太白金星、天庭老仙",
+     "pos": "n.",
+     "ipa": "/ˈviːnəs/"
+    },
+    "followed": {
+     "zh": "跟随、跟在身后",
+     "pos": "v.",
+     "ipa": "/ˈfɑːloʊd/"
+    },
+    "them": {
+     "zh": "他们（宾格，指两猴）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：spirit = 神仙；planet Venus = 金星；followed = 跟着。\n**短语**：the spirit of the planet Venus = 太白金星；follow = 跟随。\n**语法**：followed 是 follow 的“已经做过”的样子。them 指的是两个悟空。\n**文化背景**：太白金星是天庭的老神仙，性格温和，常给玉帝出主意，也常帮悟空。\n**整句意思**：太白金星跟在他们身后。",
+   "shot": "shots/ep074/044.jpg"
+  },
+  {
+   "en": "\"Wukong, wait,\" said the spirit.",
+   "zh": "两个悟空都停下来看着他。",
+   "words": {
+    "wukong": {
+     "zh": "悟空（孙悟空名号）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "wait": {
+     "zh": "停下、站住别走",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "said": {
+     "zh": "说、唤住道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那（定冠词，指金星）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spirit": {
+     "zh": "星仙、天界的星君",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    }
+   },
+   "explanation": "**重点单词**：wait = 等等；spirit = 神仙，指太白金星。\n**短语**：Wait = 等一等；said the spirit = 神仙说。\n**语法**：Wukong, wait 是叫住对方的话。said the spirit 说明说话的是太白金星。\n**文化背景**：太白金星叫住悟空，一定是想到了什么好主意。\n**整句意思**：“悟空，等等，”太白金星说。",
+   "shot": "shots/ep074/045.jpg"
+  },
+  {
+   "en": "Both monkeys stopped to look at him.",
+   "zh": "两个悟空都停下来看着他。",
+   "words": {
+    "both": {
+     "zh": "两个、全都停下",
+     "pos": "pron.",
+     "ipa": "/boʊθ/"
+    },
+    "monkeys": {
+     "zh": "猴子（真假两个悟空）",
+     "pos": "n.",
+     "ipa": "/ˈmʌŋkiz/"
+    },
+    "stopped": {
+     "zh": "停下、收住脚步",
+     "pos": "v.",
+     "ipa": "/stɑːpt/"
+    },
+    "to": {
+     "zh": "去、来（不定式符号）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "look": {
+     "zh": "看、抬头打量来人",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "at": {
+     "zh": "朝、对着何人",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "him": {
+     "zh": "他（宾格，指金星）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：both = 都；stopped = 停下；look = 看；him = 他。\n**短语**：stop to do = 停下来去做某事；look at = 看着。\n**语法**：stopped to look 表示“停下来看”。Both 说明两个悟空都停了。\n**文化背景**：两个悟空一听有人叫，都停下来看。太白金星的话，他们还是愿意听的。\n**整句意思**：两个悟空都停下来看着他。",
+   "shot": "shots/ep074/046.jpg"
+  },
+  {
+   "en": "\"Go to the Land of Darkness,\" said Venus.",
+   "zh": "“你们去阎王殿看看。”太白金星说。",
+   "words": {
+    "go": {
+     "zh": "去、动身前往",
+     "pos": "v.",
+     "ipa": "/ɡoʊ/"
+    },
+    "to": {
+     "zh": "到、去往何处",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "那（定冠词，指地府）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "land": {
+     "zh": "地界、一处去处",
+     "pos": "n.",
+     "ipa": "/lænd/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "darkness": {
+     "zh": "幽冥、阴曹地府",
+     "pos": "n.",
+     "ipa": "/ˈdɑːrknəs/"
+    },
+    "said": {
+     "zh": "说、指点道（say 过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "venus": {
+     "zh": "太白金星、天庭老仙",
+     "pos": "n.",
+     "ipa": "/ˈviːnəs/"
+    }
+   },
+   "explanation": "**重点单词**：Land of Darkness = 黑暗之地，指阴间；Venus = 金星；said = 说。\n**短语**：the Land of Darkness = 阴间、地府；go to = 去……。\n**语法**：Go to the Land of Darkness 是建议。said Venus 说明说话的是太白金星。\n**文化背景**：阴间是人死后去的地方，由阎王管着。太白金星想：阴间有生死簿，也许能查出真假。\n**整句意思**：“你们去地府看看，”太白金星说，",
+   "shot": "shots/ep074/047.jpg"
+  },
+  {
+   "en": "\"Maybe the Judge of the Dead can tell you apart.\"",
+   "zh": "“也许阎王能分辨出来。”",
+   "words": {
+    "maybe": {
+     "zh": "或许、说不定能成",
+     "pos": "adv.",
+     "ipa": "/ˈmeɪbi/"
+    },
+    "the": {
+     "zh": "那（定冠词，指阎王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "judge": {
+     "zh": "判官、执掌生死的王",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "dead": {
+     "zh": "亡魂、死去的生灵",
+     "pos": "n.",
+     "ipa": "/ded/"
+    },
+    "can": {
+     "zh": "能、有眼力辨认",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "tell": {
+     "zh": "分辨、判别真假",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "you": {
+     "zh": "你们（宾格，指两猴）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "apart": {
+     "zh": "分开、辨别开来",
+     "pos": "adv.",
+     "ipa": "/əˈpɑːrt/"
+    }
+   },
+   "explanation": "**重点单词**：maybe = 也许；Judge of the Dead = 阴间的判官，指阎王；tell apart = 分辨。\n**短语**：tell sb. apart = 分辨出某人；the Judge of the Dead = 阎王。\n**语法**：tell you apart 表示“把你们分辨开”。can 表示“能够”。\n**文化背景**：阎王是地府的最高长官，管着所有人的生死簿。太白金星觉得他也许有办法。\n**整句意思**：“也许阎王能分辨出你们。”",
+   "shot": "shots/ep074/048.jpg"
+  },
+  {
+   "en": "Soon the two Wukongs were standing before the Judge of the Dead.",
+   "zh": "很快，两个悟空就站在了阎王面前。",
+   "words": {
+    "soon": {
+     "zh": "不久、很快赶到",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "the": {
+     "zh": "那（定冠词，指两个猴）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "two": {
+     "zh": "两、数目两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "wukongs": {
+     "zh": "悟空们、两个假真身",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    },
+    "were": {
+     "zh": "正在（be 过去进行时）",
+     "pos": "v.",
+     "ipa": "/wɜːr/"
+    },
+    "standing": {
+     "zh": "站着、立在身前",
+     "pos": "v.",
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "before": {
+     "zh": "在…前面、立于谁前",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔːr/"
+    },
+    "judge": {
+     "zh": "判官、执掌生死的王",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/"
+    },
+    "of": {
+     "zh": "…的（所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "dead": {
+     "zh": "亡魂、死去的生灵",
+     "pos": "n.",
+     "ipa": "/ded/"
+    }
+   },
+   "explanation": "**重点单词**：soon = 很快；standing = 站；before = 在……面前；Judge of the Dead = 阎王。\n**短语**：stand before = 站在……面前；were standing 表示“那时正站着”。\n**语法**：were standing 表示“当时正站着”。before 表示“在……面前”。\n**文化背景**：地府在地下，两个悟空很快就到了阎王的宫殿。\n**整句意思**：很快，两个悟空就站在了阎王面前。",
+   "shot": "shots/ep074/049.jpg"
+  },
+  {
+   "en": "The judge shook his head. \"You look exactly alike.\"",
+   "zh": "阎王摇了摇头说：“你们俩看上去一模一样。”",
+   "words": {
+    "the": {
+     "zh": "那位（特指地府的阎王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "judge": {
+     "zh": "阎王、执掌生死簿的判官",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/"
+    },
+    "shook": {
+     "zh": "摇了摇（shake 的过去式，摇头）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "his": {
+     "zh": "他的（阎王自己的脑袋）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "head": {
+     "zh": "头、脑袋（摇头表示分辨不出）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "you": {
+     "zh": "你们（指面前两个悟空）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "look": {
+     "zh": "看起来、看上去（外貌呈现出来）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "exactly": {
+     "zh": "完全地、丝毫不差地（强调一致）",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/"
+    },
+    "alike": {
+     "zh": "相像的、相同的（长得一模一样）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪk/"
+    }
+   },
+   "explanation": "**重点单词**：judge = 阎王；shook = 摇；head = 头；exactly = 完全；alike = 相像。\n**短语**：shake one's head = 摇头；look exactly alike = 看起来一模一样。\n**语法**：shook 是 shake 的“已经做过”的样子。alike 表示“长得一样”。\n**文化背景**：阎王见了无数鬼魂，什么样的脸都见过，可这两个悟空他也分不出。\n**整句意思**：阎王摇了摇头说：“你们俩看上去一模一样。”",
+   "shot": "shots/ep074/050.jpg"
+  },
+  {
+   "en": "\"Check the Directory,\" said one of the Wukongs.",
+   "zh": "“查查生死簿。”一个悟空说。",
+   "words": {
+    "check": {
+     "zh": "查一查、翻检（核对生死簿上名号）",
+     "pos": "v.",
+     "ipa": "/tʃek/"
+    },
+    "the": {
+     "zh": "那本（特指记载名号的册子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "directory": {
+     "zh": "生死簿（地府记载名号的册子）",
+     "pos": "n.",
+     "ipa": "/dəˈrektəri/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "one": {
+     "zh": "其中一个（两个悟空之一开口）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "……之中（one of 即……之一）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "wukongs": {
+     "zh": "悟空们（两个真假悟空分身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    }
+   },
+   "explanation": "**重点单词**：check = 查；Directory = 名册、簿子；one of = 其中一个。\n**短语**：Check the Directory. = 查查生死簿；said one of the Wukongs = 一个悟空说。\n**语法**：Check 是命令“去查”。the Directory 指的是生死簿。\n**文化背景**：生死簿是地府记录所有人寿命的本子，谁什么时候生、什么时候死，上面都写着。\n**整句意思**：“查查生死簿，”一个悟空说，",
+   "shot": "shots/ep074/051.jpg"
+  },
+  {
+   "en": "\"Maybe it will have some information about a fake Sun Wukong.\"",
+   "zh": "“可能上面有关于假悟空的信息。”",
+   "words": {
+    "maybe": {
+     "zh": "也许、说不定（揣测簿上有记载）",
+     "pos": "adv.",
+     "ipa": "/ˈmeɪbi/"
+    },
+    "it": {
+     "zh": "它（指那本生死簿册子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "will": {
+     "zh": "会、将会（表可能存有记载）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "have": {
+     "zh": "有、载有（簿上记着相关内容）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "some": {
+     "zh": "一些、若干（指部分相关信息）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "information": {
+     "zh": "信息、记载（簿中记录的内容）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfərˈmeɪʃn/"
+    },
+    "about": {
+     "zh": "关于、有关（涉及假悟空之事）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，指假悟空）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fake": {
+     "zh": "假冒的、冒充别人的（假悟空）",
+     "pos": "adj.",
+     "ipa": "/feɪk/"
+    },
+    "sun": {
+     "zh": "孙（孙悟空的姓，名号开头）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，真假二身之一）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：maybe = 也许；information = 信息；about = 关于；fake = 假的；Sun Wukong = 孙悟空。\n**短语**：information about = 关于……的信息；it will have = 它会有。\n**语法**：it 指的是生死簿。will have 表示“将会有”。\n**文化背景**：悟空想：如果假悟空也是活物，生死簿上应该有记录。\n**整句意思**：“也许上面有关于假悟空的信息。”",
+   "shot": "shots/ep074/052.jpg"
+  },
+  {
+   "en": "\"Yes,\" said the other Wukong. \"Check the Directory.\"",
+   "zh": "“对。”另一个悟空说，“查查生死簿。”",
+   "words": {
+    "yes": {
+     "zh": "是、对（赞同同伴提出的说法）",
+     "pos": "int.",
+     "ipa": "/jes/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "另一位（特指另一个悟空）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "other": {
+     "zh": "另一个（两人当中的其余一位）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðər/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，另一个分身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "check": {
+     "zh": "查一查、翻检（核对生死簿上名号）",
+     "pos": "v.",
+     "ipa": "/tʃek/"
+    },
+    "directory": {
+     "zh": "生死簿（地府记载名号的册子）",
+     "pos": "n.",
+     "ipa": "/dəˈrektəri/"
+    }
+   },
+   "explanation": "**重点单词**：yes = 对；other = 另一个；check = 查；Directory = 生死簿。\n**短语**：Check the Directory. = 查查生死簿。\n**语法**：said the other Wukong 说明是另一个悟空说的。两个悟空意见一致。\n**文化背景**：两个悟空难得意见一致——都同意查生死簿。\n**整句意思**：“对，”另一个悟空说，“查查生死簿。”",
+   "shot": "shots/ep074/053.jpg"
+  },
+  {
+   "en": "The judge nodded and opened the Directory.",
+   "zh": "阎王点点头，翻开了生死簿，仔细地查找着。",
+   "words": {
+    "the": {
+     "zh": "那位（特指地府的阎王）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "judge": {
+     "zh": "阎王、执掌生死簿的判官",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/"
+    },
+    "nodded": {
+     "zh": "点点头（nod 的过去式，表示应允）",
+     "pos": "v.",
+     "ipa": "/ˈnɑːdɪd/"
+    },
+    "and": {
+     "zh": "然后、接着（连接点头与翻簿）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "opened": {
+     "zh": "翻开、打开（open 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈoʊpənd/"
+    },
+    "directory": {
+     "zh": "生死簿（地府记载名号的册子）",
+     "pos": "n.",
+     "ipa": "/dəˈrektəri/"
+    }
+   },
+   "explanation": "**重点单词**：judge = 阎王；nodded = 点头；opened = 翻开；Directory = 生死簿。\n**短语**：open the Directory = 翻开生死簿；nod = 点头。\n**语法**：and 连接“点头”和“翻开”两个动作。这句话讲过去的事。\n**文化背景**：阎王同意了，翻开生死簿来查。生死簿厚得很，记录着天下所有人的名字。\n**整句意思**：阎王点点头，翻开了生死簿。",
+   "shot": "shots/ep074/054.jpg"
+  },
+  {
+   "en": "He turned the pages of the giant book, reading carefully.",
+   "zh": "阎王点点头，翻开了生死簿，仔细地查找着。",
+   "words": {
+    "he": {
+     "zh": "他（指地府阎王本人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "turned": {
+     "zh": "翻动、翻页（turn 的过去式）",
+     "pos": "v.",
+     "ipa": "/tɜːrnd/"
+    },
+    "the": {
+     "zh": "那些（特指簿上的纸页）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pages": {
+     "zh": "书页、册页（page 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪdʒɪz/"
+    },
+    "of": {
+     "zh": "……的（表册子与书页所属关系）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "giant": {
+     "zh": "巨大的、厚重的（形容书册庞大）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒaɪənt/"
+    },
+    "book": {
+     "zh": "簿册、书本（此指生死簿）",
+     "pos": "n.",
+     "ipa": "/bʊk/"
+    },
+    "reading": {
+     "zh": "翻阅查看（read 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "carefully": {
+     "zh": "仔细地、认真地（逐页翻查找寻）",
+     "pos": "adv.",
+     "ipa": "/ˈkerfəli/"
+    }
+   },
+   "explanation": "**重点单词**：turned = 翻；pages = 页；giant = 巨大的；book = 书；reading = 读；carefully = 仔细地。\n**短语**：turn the pages = 翻页；reading carefully = 仔细地读。\n**语法**：reading carefully 表示阎王“一边翻页一边仔细看”。\n**文化背景**：生死簿是一本巨大的书，阎王一页一页地翻，找得很仔细。\n**整句意思**：他翻着这本巨大的书，仔细地读着。",
+   "shot": "shots/ep074/055.jpg"
+  },
+  {
+   "en": "Finally he closed it.",
+   "zh": "最后，他合上了生死簿。",
+   "words": {
+    "finally": {
+     "zh": "最后、终于（翻查完毕之后）",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
+    },
+    "he": {
+     "zh": "他（指地府阎王本人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "closed": {
+     "zh": "合上、闭拢（close 的过去式）",
+     "pos": "v.",
+     "ipa": "/kloʊzd/"
+    },
+    "it": {
+     "zh": "它（指那本翻完的生死簿）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：finally = 最后；closed = 合上；it = 它。\n**短语**：close the book = 合上书；Finally = 最后。\n**语法**：closed 是 close 的“已经做过”的样子。it 指的是生死簿。\n**文化背景**：阎王合上生死簿，看来没找到线索。\n**整句意思**：最后，他合上了生死簿。",
+   "shot": "shots/ep074/056.jpg"
+  },
+  {
+   "en": "\"There's no 'Fake Sun Wukong' in the Directory,\" said the judge.",
+   "zh": "“生死簿里没有‘假悟空’的信息。”阎王说。",
+   "words": {
+    "there's": {
+     "zh": "有（there is 的缩写，表存在）",
+     "pos": "v.",
+     "ipa": "/ðerz/"
+    },
+    "no": {
+     "zh": "没有、无（否定簿上有此记载）",
+     "pos": "adj.",
+     "ipa": "/noʊ/"
+    },
+    "fake": {
+     "zh": "假冒的、冒充别人的（假悟空）",
+     "pos": "adj.",
+     "ipa": "/feɪk/"
+    },
+    "sun": {
+     "zh": "孙（孙悟空的姓，名号开头）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，真假二身之一）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "in": {
+     "zh": "在……里面（指簿册之中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "那本（特指记载名号的册子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "directory": {
+     "zh": "生死簿（地府记载名号的册子）",
+     "pos": "n.",
+     "ipa": "/dəˈrektəri/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "judge": {
+     "zh": "阎王、执掌生死簿的判官",
+     "pos": "n.",
+     "ipa": "/dʒʌdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：There's = There is 的简写；no = 没有；Fake Sun Wukong = 假悟空；Directory = 生死簿；judge = 阎王。\n**短语**：There's no... in... = ……里没有……；in the Directory = 在生死簿里。\n**语法**：There's no 表示“没有”。said the judge 说明说话的是阎王。\n**文化背景**：生死簿上没有“假悟空”！这假悟空不在生死簿上，说明他来历非同一般。\n**整句意思**：“生死簿里没有‘假悟空’这个名字，”阎王说，",
+   "shot": "shots/ep074/057.jpg"
+  },
+  {
+   "en": "\"I'm sorry. But I have no idea which one of you is the real Wukong.\"",
+   "zh": "“很抱歉。我也不知道你们谁才是真悟空。”",
+   "words": {
+    "i'm": {
+     "zh": "我是（I am 缩写，用来表达歉意）",
+     "pos": "v.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉的、过意不去的（帮不上忙）",
+     "pos": "adj.",
+     "ipa": "/ˈsɑːri/"
+    },
+    "but": {
+     "zh": "但是、可是（话锋一转说明难处）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "i": {
+     "zh": "我（地府阎王自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "有、掌握（have idea 即心里知道）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "no": {
+     "zh": "没有、毫无（no idea 即完全不知）",
+     "pos": "adj.",
+     "ipa": "/noʊ/"
+    },
+    "idea": {
+     "zh": "头绪、主意（心里是否明白分辨）",
+     "pos": "n.",
+     "ipa": "/aɪˈdiːə/"
+    },
+    "which": {
+     "zh": "哪一个（疑问代词，指二者之中）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "one": {
+     "zh": "一个、其中之一（指两个悟空）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "……当中（one of 即……之一）",
+     "pos": "prep.",
+     "ipa": "/ʌv/"
+    },
+    "you": {
+     "zh": "你们（面前的两个悟空分身）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "the": {
+     "zh": "那位（特指真身未变的一个）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "real": {
+     "zh": "真正的、真身未变的（与假身相对）",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，真假二身之一）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    }
+   },
+   "explanation": "**重点单词**：sorry = 抱歉；idea = 主意、头绪；which = 哪一个；real = 真的；Wukong = 悟空。\n**短语**：I'm sorry. = 很抱歉；have no idea = 完全不知道；I'm = I am 的简写。\n**语法**：have no idea 表示“一点儿也不知道”。which one of you is the real Wukong 是“不知道”的内容。\n**文化背景**：阎王也分不出来。连地府都查不出，这个假悟空到底是什么来历？\n**整句意思**：“很抱歉，我也不知道你们哪个才是真悟空。”",
+   "shot": "shots/ep074/058.jpg"
+  },
+  {
+   "en": "A spirit was sitting at a nearby desk.",
+   "zh": "坐在旁边的一个小鬼说：“可以让谛听辨认真假悟空。”",
+   "words": {
+    "a": {
+     "zh": "一个（不定冠词，指地府小鬼）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "spirit": {
+     "zh": "小鬼、地府当差的阴魂仆从",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    },
+    "was": {
+     "zh": "正在（be 动词过去式，后接动作）",
+     "pos": "v.",
+     "ipa": "/wʌz/"
+    },
+    "sitting": {
+     "zh": "坐着（sit 的现在分词，伏案办事）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "at": {
+     "zh": "在、坐在（挨着案几的处所旁）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "nearby": {
+     "zh": "附近的、旁边的（挨着阎王的）",
+     "pos": "adj.",
+     "ipa": "/ˌnɪrˈbaɪ/"
+    },
+    "desk": {
+     "zh": "案几、办公桌（地府办事的桌案）",
+     "pos": "n.",
+     "ipa": "/desk/"
+    }
+   },
+   "explanation": "**重点单词**：spirit = 小鬼、神仙；sitting = 坐；nearby = 附近的；desk = 桌子。\n**短语**：at a nearby desk = 在附近的桌子旁；was sitting = 那时正坐着。\n**语法**：was sitting 表示“那时正坐着”。nearby 表示“附近的”。\n**文化背景**：地府里有很多小鬼在办公。旁边桌前坐着一个小鬼，听到了他们的对话。\n**整句意思**：一个小鬼正坐在旁边的桌子前。",
+   "shot": "shots/ep074/059.jpg"
+  },
+  {
+   "en": "\"I believe my pet beast, Curious Ear, can help,\" said the spirit.",
+   "zh": "坐在旁边的一个小鬼说：“可以让谛听辨认真假悟空。”",
+   "words": {
+    "i": {
+     "zh": "我（这个地府小鬼自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "believe": {
+     "zh": "相信、认为（心里很有把握）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːv/"
+    },
+    "my": {
+     "zh": "我的（小鬼自己驯养的神兽）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "pet": {
+     "zh": "驯养的、随身相伴的（宠物般）",
+     "pos": "adj.",
+     "ipa": "/pet/"
+    },
+    "beast": {
+     "zh": "神兽、走兽（此指神兽谛听）",
+     "pos": "n.",
+     "ipa": "/biːst/"
+    },
+    "curious": {
+     "zh": "谛听（神兽名号前半，整体不拆）",
+     "pos": "n."
+    },
+    "ear": {
+     "zh": "谛听（神兽名号后半，整体不拆）",
+     "pos": "n."
+    },
+    "can": {
+     "zh": "能够、可以（表有能力做到）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "help": {
+     "zh": "帮忙、出力（帮忙辨认真假悟空）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "the": {
+     "zh": "那个（特指发言的地府小鬼）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spirit": {
+     "zh": "小鬼、地府当差的阴魂仆从",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    }
+   },
+   "explanation": "**重点单词**：believe = 相信；pet = 宠物；beast = 野兽；Curious Ear = 谛听；help = 帮助。\n**短语**：I believe = 我相信；pet beast = 宠物野兽；Curious Ear = 谛听（字面意思是“好奇的耳朵”）。\n**语法**：I believe my pet beast can help 表示“我相信我的宠物能帮忙”。can 表示“能够”。\n**文化背景**：谛听是地藏菩萨的坐骑，一只神兽。它趴在地上听一听，就能分辨世间万物，知道真假。\n**整句意思**：“我相信我的宠物神兽谛听能帮忙，”小鬼说。",
+   "shot": "shots/ep074/060.jpg"
+  },
+  {
+   "en": "He took a step back, and a small beast crept out from under the desk.",
+   "zh": "他向后退了一步。谛听从桌子下面出来了。",
+   "words": {
+    "he": {
+     "zh": "他（指发言的地府小鬼）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "took": {
+     "zh": "迈出、退后一步（take 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "a": {
+     "zh": "一只（不定冠词，指那只小兽）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "step": {
+     "zh": "步、脚步（向后退开的那一步）",
+     "pos": "n.",
+     "ipa": "/step/"
+    },
+    "back": {
+     "zh": "向后、往后（step back 即退后面）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "and": {
+     "zh": "然后、接着（连接退后与神兽出现）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "small": {
+     "zh": "小小的、个头不大的（形容神兽）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "beast": {
+     "zh": "神兽、走兽（此指神兽谛听）",
+     "pos": "n.",
+     "ipa": "/biːst/"
+    },
+    "crept": {
+     "zh": "悄悄爬出、蹑足而出（creep 过去式）",
+     "pos": "v.",
+     "ipa": "/krept/"
+    },
+    "out": {
+     "zh": "出来、向外（crept out 即钻出来）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "from": {
+     "zh": "从、自（处所移动的起点）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "under": {
+     "zh": "在……下面（桌子的下方位置）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndər/"
+    },
+    "the": {
+     "zh": "那张（特指旁边的办事案几）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "desk": {
+     "zh": "案几、办公桌（地府办事的桌案）",
+     "pos": "n.",
+     "ipa": "/desk/"
+    }
+   },
+   "explanation": "**重点单词**：took = 迈；step = 步；back = 后退；small = 小的；beast = 野兽；crept = 爬出；under = 在……下面；desk = 桌子。\n**短语**：take a step back = 后退一步；creep out from under = 从……下面爬出来。\n**语法**：and 连接“后退”和“爬出”两个动作。crept 是 creep 的“已经做过”的样子。\n**文化背景**：小鬼退后一步，一只小兽从桌子底下爬出来。这就是谛听。\n**整句意思**：他向后退了一步。",
+   "shot": "shots/ep074/061.jpg"
+  },
+  {
+   "en": "\"Curious Ear can tell the true from the false,\" said the spirit.",
+   "zh": "“谛听可以分辨真假。”小鬼说。",
+   "words": {
+    "curious": {
+     "zh": "谛听（神兽名号前半，整体不拆）",
+     "pos": "n."
+    },
+    "ear": {
+     "zh": "谛听（神兽名号后半，整体不拆）",
+     "pos": "n."
+    },
+    "can": {
+     "zh": "能够、可以（表有分辨的本事）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "tell": {
+     "zh": "辨别、区分（tell A from B 分辨）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "the": {
+     "zh": "那个（特指真的那一方）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "true": {
+     "zh": "真的、真身一方（与假相对）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    },
+    "from": {
+     "zh": "与、跟（true from false 真假对照）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "false": {
+     "zh": "假的、冒充的（假悟空那一方）",
+     "pos": "adj.",
+     "ipa": "/fɔːls/"
+    },
+    "said": {
+     "zh": "说道（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "spirit": {
+     "zh": "小鬼、地府当差的阴魂仆从",
+     "pos": "n.",
+     "ipa": "/ˈspɪrɪt/"
+    }
+   },
+   "explanation": "**重点单词**：Curious Ear = 谛听；tell = 分辨；true = 真的；false = 假的；spirit = 小鬼。\n**短语**：tell the true from the false = 分辨真假；said the spirit = 小鬼说。\n**语法**：tell A from B 表示“把 A 和 B 分辨开”。can 表示“能够”。\n**文化背景**：谛听最厉害的本事就是“听”，只要伏在地上听一听，就能听出谁是真、谁是假。\n**整句意思**：“谛听可以分辨真假，”小鬼说。",
+   "shot": "shots/ep074/062.jpg"
+  },
+  {
+   "en": "The beast stared hard at the two Wukongs.",
+   "zh": "谛听仔细看着两个悟空。",
+   "words": {
+    "the": {
+     "zh": "那只（特指辨认真假的神兽）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "beast": {
+     "zh": "神兽、走兽（此指神兽谛听）",
+     "pos": "n.",
+     "ipa": "/biːst/"
+    },
+    "stared": {
+     "zh": "盯着看、凝视（stare 的过去式）",
+     "pos": "v.",
+     "ipa": "/sterd/"
+    },
+    "hard": {
+     "zh": "用力地、目不转睛地（仔细端详）",
+     "pos": "adv.",
+     "ipa": "/hɑːrd/"
+    },
+    "at": {
+     "zh": "朝、对着（视线落在二人身上）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "two": {
+     "zh": "两个、两位（数词二，指真假悟空）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "wukongs": {
+     "zh": "悟空们（两个真假悟空分身）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋz/"
+    }
+   },
+   "explanation": "**重点单词**：beast = 神兽；stared = 盯着；hard = 用力地、目不转睛地；Wukongs = 悟空们。\n**短语**：stare hard at = 目不转睛地盯着……；stared 是 stare 的“已经做过”的样子。\n**语法**：hard 在这里不是“难”，而是“用力地、认真地”。at 说明盯着的目标。\n**文化背景**：谛听盯着两个悟空看，它不用眼睛分辨，而是用耳朵听他们的心声。\n**整句意思**：谛听目不转睛地盯着两个悟空。",
+   "shot": "shots/ep074/063.jpg"
+  },
+  {
+   "en": "Finally it spoke. \"I know who the fake Sun Wukong is.\"",
+   "zh": "最后它说道：“我知道谁是假悟空。”",
+   "words": {
+    "finally": {
+     "zh": "最后、终于（端详过后开口说话）",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
+    },
+    "it": {
+     "zh": "它（指神兽谛听本身）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "spoke": {
+     "zh": "开口说道（speak 的过去式）",
+     "pos": "v.",
+     "ipa": "/spoʊk/"
+    },
+    "i": {
+     "zh": "我（神兽谛听开口自称）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "know": {
+     "zh": "知道、辨认出（心里已经明辨）",
+     "pos": "v.",
+     "ipa": "/noʊ/"
+    },
+    "who": {
+     "zh": "谁（疑问代词，问假身是哪个）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "the": {
+     "zh": "那个（特指冒充别人的假身）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "fake": {
+     "zh": "假冒的、冒充别人的（假悟空）",
+     "pos": "adj.",
+     "ipa": "/feɪk/"
+    },
+    "sun": {
+     "zh": "孙（孙悟空的姓，名号开头）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "wukong": {
+     "zh": "悟空（孙悟空，真假二身之一）",
+     "pos": "n.",
+     "ipa": "/ˈwuːkɔːŋ/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：finally = 最后；spoke = 说话；know = 知道；fake = 假的；Sun Wukong = 孙悟空。\n**短语**：speak = 说话；who the fake Sun Wukong is = 谁是假悟空。\n**语法**：spoke 是 speak 的“已经做过”的样子。who the fake Sun Wukong is 是“知道”的内容。\n**文化背景**：谛听终于开口了！它知道谁是假的。可它会不会说出来呢？原著里谛听知道了，却不敢说破。\n**整句意思**：最后它说道：“我知道谁是假悟空。”",
+   "shot": "shots/ep074/064.jpg"
+  }
+ ]
 }

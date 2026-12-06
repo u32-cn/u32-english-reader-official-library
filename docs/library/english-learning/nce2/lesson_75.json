@@ -4,120 +4,543 @@
   {
    "en": "When a light passenger plane flew off course some time ago, it crashed in the mountains and its pilot was killed.",
    "zh": "不久前，一架轻型客机偏离了航线，在山区坠毁，飞行员丧生。",
-   "words": {},
-   "explanation": "**句型**：When 引导时间状语从句；主句为 and 连接的两个并列分句，was killed 为被动语态。\n**词组**：fly off course「偏离航线」；some time ago「不久前」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **stamp** (v.) 跺，踩\n- **survivor** (n.) 幸存者"
+   "words": {
+    "light": {
+     "zh": "轻型的、小型的（指飞机机身轻巧、载客量小）",
+     "pos": "adj.",
+     "ipa": "/laɪt/"
+    },
+    "passenger": {
+     "zh": "乘客、旅客",
+     "pos": "n.",
+     "ipa": "/ˈpæsɪndʒə/"
+    },
+    "plane": {
+     "zh": "飞机（airplane 的简称）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "flew": {
+     "zh": "飞、飞行（fly 的过去式）",
+     "pos": "v.",
+     "ipa": "/fluː/"
+    },
+    "off course": {
+     "zh": "偏离航线（脱离既定的飞行路线）",
+     "pos": "phr.",
+     "ipa": "/ɒf kɔːs/"
+    },
+    "some time ago": {
+     "zh": "不久前、一段时间以前（指过去某个时候）",
+     "pos": "phr.",
+     "ipa": "/sʌm taɪm əˈɡəʊ/"
+    },
+    "crashed": {
+     "zh": "坠毁、失事坠落（crash 的过去式，指飞机撞地损毁）",
+     "pos": "v.",
+     "ipa": "/kræʃt/"
+    },
+    "pilot": {
+     "zh": "飞行员、飞机驾驶员",
+     "pos": "n.",
+     "ipa": "/ˈpaɪlət/"
+    },
+    "killed": {
+     "zh": "杀死、使丧生（kill 的过去分词，此处被动语态表「遇难」）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
+    }
+   },
+   "explanation": "**重点单词**：crashed：坠毁；pilot：飞行员；light：轻型的；off course：偏离航线。\n**短语**：flew off course = 偏离航线；some time ago = 不久前、一段时间以前；in the mountains = 在山区。\n**语法**：When 引导时间状语从句；主句由 and 连接两个并列谓语：crashed 是主动语态，was killed 是一般过去时被动语态（飞行员是被夺去生命的）。\n**课文背景**：本文讲述一架小型客机在山区失事后，机上母女三人在冰天雪地中绝境求生的故事。\n**整句意思**：不久以前，一架小型客机飞偏了航线，坠毁在山里，飞行员也没能幸存下来。"
   },
   {
    "en": "The only passengers, a young woman and her two baby daughters, were unhurt.",
    "zh": "机上仅有的乘客，一位年轻的妇女和她的两个女婴却平安无事。",
-   "words": {},
-   "explanation": "**句型**：a young woman and her two baby daughters 作 The only passengers 的同位语，用逗号隔开。\n**词组**：unhurt「没有受伤的」，un- 为否定前缀。"
+   "words": {
+    "only": {
+     "zh": "仅有的、唯一的（强调除此之外没有别人）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "passengers": {
+     "zh": "乘客（passenger 的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈpæsɪndʒəz/"
+    },
+    "young": {
+     "zh": "年轻的、年纪小的",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "woman": {
+     "zh": "妇女、女人（复数为 women）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "baby daughters": {
+     "zh": "女婴、还在襁褓中的女儿（baby 修饰 daughters，指婴儿期的孩子）",
+     "pos": "phr.",
+     "ipa": "/ˈbeɪbi ˈdɔːtəz/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "unhurt": {
+     "zh": "没受伤的、安然无恙的（un- 表否定 + hurt）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈhɜːt/"
+    },
+    "her": {
+     "zh": "她的（女性第三人称所有格）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    }
+   },
+   "explanation": "**重点单词**：unhurt：平安无事；only：仅有的；passengers：乘客。\n**短语**：two baby daughters = 两个女婴；be unhurt = 安然无恙、毫发未伤。\n**语法**：a young woman and her two baby daughters 是 passengers 的同位语，具体说明乘客是谁；主语为复数，be 动词用 were；unhurt 由 hurt 加否定前缀 un- 构成，类似的还有 unhappy、unlucky。\n**整句意思**：机上仅有的乘客——一位年轻的妈妈和她两个襁褓中的女儿——一点都没受伤，全都平安。"
   },
   {
    "en": "It was the middle of winter.",
    "zh": "此时正值隆冬季节。",
-   "words": {},
-   "explanation": "**句型**：it 指时间；the middle of winter 作表语。\n**词组**：the middle of winter「隆冬／仲冬」。"
+   "words": {
+    "it": {
+     "zh": "它（此处指时间、时节）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，主语为单数）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "the": {
+     "zh": "定冠词（特指冬季的正中时段）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "middle": {
+     "zh": "中间、正中（指一年中最冷的那段时期）",
+     "pos": "n.",
+     "ipa": "/ˈmɪdl/"
+    },
+    "winter": {
+     "zh": "冬天、冬季（一年中最冷的季节）",
+     "pos": "n.",
+     "ipa": "/ˈwɪntə/"
+    }
+   },
+   "explanation": "**重点单词**：middle：正中；winter：冬天；the middle of winter 合起来就是「隆冬」。\n**短语**：the middle of winter = 隆冬、冬季中段，即一年中最冷的时候；类似说法还有 the middle of the night（半夜）。\n**语法**：It 指代时间/时节；一般过去时 was 描述过去的状态；句型为「It was + 名词短语」，用来交代故事发生的时间背景。\n**整句意思**：那时候正是隆冬时节，天寒地冻。"
   },
   {
    "en": "Snow lay thick on the ground.",
    "zh": "地上积着厚厚的雪。",
    "words": {
+    "snow": {
+     "zh": "雪、积雪",
+     "pos": "n.",
+     "ipa": "/snəʊ/"
+    },
+    "lay": {
+     "zh": "躺、平铺着（lie 的过去式，指雪铺在地上）",
+     "pos": "v.",
+     "ipa": "/leɪ/"
+    },
     "thick": {
-     "zh": "厚的",
+     "zh": "厚的、厚厚的（此处形容词放在 lay 后，描述雪积得厚）",
      "pos": "adj.",
-     "ipa": "/θˈɪk/"
+     "ipa": "/θɪk/"
+    },
+    "on": {
+     "zh": "在……上面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "ground": {
+     "zh": "地面、地",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
     }
    },
-   "explanation": "**句型**：lie 作系动词，thick 作表语，表示主语所处的状态。\n**词组**：lie thick on the ground「在地上积得厚厚的」。"
+   "explanation": "**重点单词**：lay：铺展着、积着；thick：厚的；ground：地面。\n**短语**：lie thick = 积得厚厚的；on the ground = 在地面上。\n**语法**：lay 是 lie（躺、平铺）的过去式，注意不要和「放、放下」的 lay（原形）混淆；thick 是形容词，跟在 lay 之后说明主语 snow 的状态，类似「Snow lay deep on the ground」；全句用一般过去时描绘当时积雪的景象。\n**整句意思**：地上铺了一层厚厚的积雪。"
   },
   {
    "en": "The woman knew that the nearest village was miles away.",
    "zh": "这位妇女知道，即使最近的村庄也有数英里远。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句。\n**词组**：miles away「数英里远」，复数 miles 表约数。"
+   "words": {
+    "knew": {
+     "zh": "知道、明白（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "nearest": {
+     "zh": "最近的（near 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈnɪərɪst/"
+    },
+    "village": {
+     "zh": "村庄、村子",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，1 英里约 1.6 公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "away": {
+     "zh": "远离、在远处（表示距离有多远）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：knew：知道；nearest：最近的；village：村庄。\n**短语**：miles away = 在数英里之外（用复数 miles 夸张地表示很远）。\n**语法**：that 引导宾语从句，作 knew 的宾语；nearest 是 near 的最高级，意为「最近的」；从句谓语用一般过去时 was，与主句时态保持一致。\n**整句意思**：这位妇女心里明白，最近的村子离她们也有好几英里远。"
   },
   {
    "en": "When it grew dark, she turned a suitcase into a bed and put the children inside it, covering them with all the clothes she could find.",
    "zh": "天黑下来的时候，她把提箱当作小床，把两个孩子放了进去，又把所有能找到的衣服都盖在了孩子们身上。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；covering... 为现在分词短语作伴随状语；(that) she could find 为省略关系代词的定语从句，修饰 clothes。\n**词组**：turn... into...「把……变成……」；grow dark「天黑下来」，grow 作系动词；cover... with...「用……盖住……」。"
+   "words": {
+    "grew": {
+     "zh": "变得、渐渐变得（grow 的过去式，后接形容词表变化）",
+     "pos": "v.",
+     "ipa": "/ɡruː/"
+    },
+    "dark": {
+     "zh": "黑暗的、天黑的（it grew dark = 天黑了下来）",
+     "pos": "adj.",
+     "ipa": "/dɑːk/"
+    },
+    "turned": {
+     "zh": "把……变为、改成（turn 的过去式）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "into": {
+     "zh": "成为、变成（与 turn 连用，turn A into B = 把 A 变成 B）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "suitcase": {
+     "zh": "手提箱、行李箱（suit + case，装衣物的箱子）",
+     "pos": "n.",
+     "ipa": "/ˈsuːtkeɪs/"
+    },
+    "inside": {
+     "zh": "在……里面（指把孩子们放进箱子内）",
+     "pos": "prep.",
+     "ipa": "/ɪnˈsaɪd/"
+    },
+    "covering": {
+     "zh": "盖、覆盖（cover 的现在分词，此处表伴随动作）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvərɪŋ/"
+    },
+    "clothes": {
+     "zh": "衣服、衣物（只用复数形式的名词）",
+     "pos": "n.",
+     "ipa": "/kləʊðz/"
+    }
+   },
+   "explanation": "**重点单词**：suitcase：手提箱；grew dark：天黑了；covering：盖上。\n**短语**：turn A into B = 把 A 变成/当作 B；put ... inside = 把……放进里面；cover ... with ... = 用……盖上。\n**语法**：When 引导时间状语从句；主句中 and 连接 turned 和 put 两个并列谓语；covering them with all the clothes 是现在分词短语作伴随状语，表示与 put 同时进行的动作；she could find 是省略了 that/which 的定语从句，修饰 the clothes（她能找到的所有衣服）。\n**课文背景**：坠机后母女三人被困雪山，母亲急中生智，用行李箱给两个婴儿做「小床」御寒，足见处境之艰难与母爱的智慧。\n**整句意思**：天色渐黑时，她把一只手提箱改成了小床，让孩子睡在里面，又把能找到的衣服全都盖在孩子们身上。"
   },
   {
    "en": "During the night, it got terribly cold.",
    "zh": "夜里，天冷得厉害。",
-   "words": {},
-   "explanation": "**语法**：get + 形容词「变得……」，get 作系动词；it 指天气。\n**词组**：during the night「在夜里」；terribly「厉害地」，修饰 cold。"
+   "words": {
+    "during": {
+     "zh": "在……期间（表示某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "night": {
+     "zh": "夜晚、夜里（天黑后的时段）",
+     "pos": "n.",
+     "ipa": "/naɪt/"
+    },
+    "it": {
+     "zh": "它（此处指天气，为虚指主语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "got": {
+     "zh": "变得（get 的过去式，表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "terribly": {
+     "zh": "非常、极其（表示程度深，此处修饰冷）",
+     "pos": "adv.",
+     "ipa": "/ˈterəbli/"
+    },
+    "cold": {
+     "zh": "寒冷的（温度很低）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    }
+   },
+   "explanation": "**重点单词**：got：变得；terribly：非常地；cold：寒冷的。\n**短语**：during the night = 在夜里；get cold = 变冷。\n**语法**：it 在此指天气，英语中谈天气、时间常用 it 作主语，如 It is raining；got 是 get 的过去式，get + 形容词表示「变得……」，如 get dark「天黑起来」。\n**整句意思**：到了夜里，天气变得特别寒冷。"
   },
   {
    "en": "The woman kept as near as she could to the children and even tried to get into the case herself, but it was too small.",
    "zh": "这位妇女尽可能地靠近孩子，甚至自己也想钻进箱子里去，只是箱子太小了。",
-   "words": {},
-   "explanation": "**句型**：as... as one can「尽可能地……」；but 连接表转折的分句；herself 作同位语，加强语气。\n**词组**：keep near to sb.「保持靠近某人」；try to do sth.「设法做某事」。"
+   "words": {
+    "kept": {
+     "zh": "保持、使处于（keep 的过去式，指让自己一直待在）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "near": {
+     "zh": "靠近、在近处（此处作副词，指紧挨着）",
+     "pos": "adv.",
+     "ipa": "/nɪə/"
+    },
+    "even": {
+     "zh": "甚至、连（强调更进一步、出乎意料）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "tried": {
+     "zh": "尝试、设法（try 的过去式，try to do 表示努力做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "get into": {
+     "zh": "进入、钻进（指把身体挤进箱子里）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈɪntuː/"
+    },
+    "case": {
+     "zh": "箱子、盒（指装行李的箱子）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    },
+    "herself": {
+     "zh": "她自己（反身代词，强调亲自、本身）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    },
+    "too": {
+     "zh": "太、过于（超出能接受的程度，常含否定结果）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "small": {
+     "zh": "小的（体积小，装不下）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：kept：保持；near：靠近；case：箱子；herself：她自己。\n**短语**：as near as she could = 尽可能地靠近（as...as one can/could 结构，相当于 as near as possible）；get into = 钻进、进入。\n**语法**：and 连接 kept 和 tried 两个并列谓语；even 修饰 tried，强调她做了超出寻常的尝试；but it was too small 中 too small 暗含否定结果「太小而钻不进去」，句中 it 指代 the case；herself 是反身代词，强调「她自己亲自去」。\n**整句意思**：这位妇女使劲往孩子们身边靠，甚至想自己钻进箱子里，可惜箱子太小装不下她。"
   },
   {
    "en": "Early next morning, she heard planes passing overhead and wondered how she could send a signal.",
    "zh": "第二天一大早，她听到头顶上有飞机飞过，但不知道怎样才能发个信号。",
    "words": {
+    "early": {
+     "zh": "早的、一大早的（时间比平常早）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "heard": {
+     "zh": "听见（hear 的过去式，表示听到声音）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "planes": {
+     "zh": "飞机（plane 的复数，指不止一架）",
+     "pos": "n.",
+     "ipa": "/pleɪnz/"
+    },
+    "passing": {
+     "zh": "飞过、经过（pass 的现在分词，指从上空掠过）",
+     "pos": "v.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "overhead": {
+     "zh": "在头顶上、在上空（指正上方高处）",
+     "pos": "adv.",
+     "ipa": "/ˌəʊvəˈhed/"
+    },
+    "wondered": {
+     "zh": "想知道、纳闷（wonder 的过去式，表示心里琢磨）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndəd/"
+    },
+    "send": {
+     "zh": "发送、发出（指发出信号）",
+     "pos": "v.",
+     "ipa": "/send/"
+    },
     "signal": {
-     "zh": "信号",
+     "zh": "信号（用来传递信息或求救的标志）",
      "pos": "n.",
      "ipa": "/ˈsɪɡnəl/"
     }
    },
-   "explanation": "**句型**：hear + 宾语 + 现在分词「听到……正在……」；how 引导宾语从句，作 wondered 的宾语。\n**词组**：send a signal「发信号」；overhead「在头顶上」。"
+   "explanation": "**重点单词**：heard：听见；overhead：在头顶上；wondered：想知道；signal：信号。\n**短语**：early next morning = 第二天一大早；send a signal = 发信号。\n**语法**：heard planes passing overhead 是「hear + 宾语 + 现在分词」结构，passing overhead 作宾语补足语，强调「正听见飞机飞过」这一正在进行的过程；wondered 后接 how 引导的宾语从句，从句须用陈述语序（she could send）。\n**整句意思**：第二天一大早，她听见飞机从头顶飞过，心里琢磨着怎样才能发个求救信号。"
   },
   {
    "en": "Then she had an idea.",
    "zh": "后来她有了一个主意。",
-   "words": {},
-   "explanation": "**词组**：have an idea「有了一个主意」。"
+   "words": {
+    "then": {
+     "zh": "然后、后来（接着前面的事发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "had": {
+     "zh": "有（have 的过去式，表示拥有）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "idea": {
+     "zh": "主意、想法（脑中想出的办法）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    }
+   },
+   "explanation": "**重点单词**：then：后来；had：有；idea：主意。\n**短语**：have an idea = 想出一个主意（固定搭配，表示突然想到办法）。\n**语法**：一般过去时陈述句，had 是 have 的过去式；an 用在以元音音素开头的 idea 之前；then 起承上启下作用，衔接她思考出办法的过程。\n**整句意思**：这时她灵机一动，想出了一个好办法。"
   },
   {
    "en": "She stamped out the letters 'SOS' in the snow.",
    "zh": "她在雪地上踩出了「SOS」这3个字母。",
    "words": {
     "stamped": {
-     "zh": "跺出了（过去式）",
+     "zh": "踩、踏（stamp 的过去式，指用力踩踏）",
      "pos": "v.",
-     "ipa": "/ˈstæmpt/"
+     "ipa": "/stæmpt/"
+    },
+    "out": {
+     "zh": "出来、弄出（副词，与 stamp 连用表示踩出）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "letters": {
+     "zh": "字母（letter 的复数，此处指文字符号而非信件）",
+     "pos": "n.",
+     "ipa": "/ˈletəz/"
+    },
+    "snow": {
+     "zh": "雪、积雪（覆盖在地上的雪层）",
+     "pos": "n.",
+     "ipa": "/snəʊ/"
+    },
+    "in": {
+     "zh": "在……里、在……上（此处指在雪地上）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "sos": {
+     "zh": "SOS，国际通用的紧急求救信号（常被解释为 Save Our Souls「救救我们」）",
+     "pos": "n.",
+     "ipa": "/ˌes əʊ ˈes/"
     }
    },
-   "explanation": "**词组**：stamp out「踩出」；in the snow「在雪地上」。"
+   "explanation": "**重点单词**：stamped：踩、踏；letters：字母；snow：雪。\n**短语**：stamp out = 踩出、踏出（out 为副词，表示「弄出、形成」）；in the snow = 在雪地上。\n**语法**：stamp out 中 out 是副词；the letters 'SOS' 中 'SOS' 是 letters 的同位语，说明踩出的具体内容；in the snow 是地点状语。\n**课文背景**：SOS 是国际通用的求救信号，在摩尔斯电码中写作「···———···」。把大字踩在雪地上，是为了让空中搜救的飞机一眼看到。\n**整句意思**：她在雪地里踩出了大大的「SOS」求救信号。"
   },
   {
    "en": "Fortunately, a pilot saw the signal and sent a message by radio to the nearest town.",
    "zh": "幸运得很，一位飞行员看到这个信号，用无线电给最近的城镇发了报。",
    "words": {
+    "fortunately": {
+     "zh": "幸运地、幸好（表示结果很走运）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "pilot": {
+     "zh": "飞行员、飞机驾驶员",
+     "pos": "n.",
+     "ipa": "/ˈpaɪlət/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，指用眼睛发现）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
     "signal": {
-     "zh": "信号",
+     "zh": "信号（此指雪地上的求救标志）",
      "pos": "n.",
      "ipa": "/ˈsɪɡnəl/"
+    },
+    "sent": {
+     "zh": "发送、发（send 的过去式，指传出信息）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "message": {
+     "zh": "消息、信息（此处指报告求救的电文）",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/"
+    },
+    "radio": {
+     "zh": "无线电（用电磁波传递信息的方式）",
+     "pos": "n.",
+     "ipa": "/ˈreɪdiəʊ/"
+    },
+    "nearest": {
+     "zh": "最近的（near 的最高级，前面须加 the）",
+     "pos": "adj.",
+     "ipa": "/ˈnɪərɪst/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语。\n**词组**：send a message by radio「用无线电发报」，by 表方式；fortunately「幸运地」，评注性副词。"
+   "explanation": "**重点单词**：fortunately：幸好；pilot：飞行员；sent：发送；nearest：最近的。\n**短语**：by radio = 用无线电（by + 交通/通讯工具表示方式）；send a message to... = 给……发消息；the nearest town = 最近的城镇。\n**语法**：and 连接两个并列谓语 saw 和 sent，说明先后发生的动作；fortunately 是句首评注性副词，修饰整个句子；nearest 是 near 的最高级，the nearest 表示「最近的那个」。\n**整句意思**：真是走运，一位飞行员发现了雪地里的信号，用无线电向最近的镇子报了信。"
   },
   {
    "en": "It was not long before a helicopter arrived on the scene to rescue the survivors of the plane crash.",
    "zh": "不久，一架直升飞机飞抵飞机失事现场，来搭救这几个幸存者。",
    "words": {
     "helicopter": {
-     "zh": "直升飞机",
+     "zh": "直升机（靠顶部旋翼起降的飞行器）",
      "pos": "n.",
-     "ipa": "/ˈhɛlɪkˌɑptɚ/"
+     "ipa": "/ˈhelɪkɒptə/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，接地点时常与 on/at 连用）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
     },
     "scene": {
-     "zh": "现场",
+     "zh": "现场、出事地点（事件发生的场所）",
      "pos": "n.",
-     "ipa": "/ˈsin/"
+     "ipa": "/siːn/"
+    },
+    "rescue": {
+     "zh": "营救、救援（把人从危险中解救出来）",
+     "pos": "v.",
+     "ipa": "/ˈreskjuː/"
     },
     "survivors": {
-     "zh": "幸存者们（复数）",
+     "zh": "幸存者、生还者（survive 的名词形式，此为复数）",
      "pos": "n.",
-     "ipa": "/sɚvˈaɪvɚz/"
+     "ipa": "/səˈvaɪvəz/"
+    },
+    "crash": {
+     "zh": "坠毁、失事（此指飞机坠落的严重事故）",
+     "pos": "n.",
+     "ipa": "/kræʃ/"
+    },
+    "before": {
+     "zh": "在……之前（此处为连词，引导时间从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：It was not long before...「不久就……」，before 引导时间状语从句；to rescue... 为目的状语。\n**词组**：arrive on the scene「到达现场」；survivors of the plane crash「飞机失事的幸存者」。"
+   "explanation": "**重点单词**：helicopter：直升机；scene：现场；rescue：营救；survivors：幸存者。\n**短语**：on the scene = 到达现场；plane crash = 飞机失事、坠机事故。\n**语法**：It was not long before... 是固定句型，意为「不久就……」，其中 it 是形式主语，before 引导的从句是真正的主语；to rescue the survivors 是动词不定式作目的状语，说明直升机抵达现场的目的是救人。\n**整句意思**：没过多久，一架直升机就飞到了出事地点，来救那几个从空难中活下来的人。"
   }
  ]
 }

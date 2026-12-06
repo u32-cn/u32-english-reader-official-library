@@ -4,388 +4,1294 @@
   {
    "en": "People travelling long distances frequently have to decide whether they would prefer to go by land, sea, or air.",
    "zh": "出远门的人常常需要决定是走旱路、水路，还是坐飞机。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 travelling long distances 作后置定语，修饰 people；whether 引导宾语从句。\n**词组**：by land/sea/air「走陆路/水路/坐飞机」；prefer to do sth「更愿意做某事」。"
+   "words": {
+    "travelling": {
+     "zh": "旅行、出行（travel 的现在分词，此处作后置定语修饰 people，指出远门的人）",
+     "pos": "v.",
+     "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "distances": {
+     "zh": "距离（distance 的复数，long distances 指长途）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstənsɪz/"
+    },
+    "frequently": {
+     "zh": "经常、频繁地（多次反复发生）",
+     "pos": "adv.",
+     "ipa": "/ˈfriːkwəntli/"
+    },
+    "have to": {
+     "zh": "必须、不得不（客观情况所迫，别无选择）",
+     "pos": "phr.",
+     "ipa": "/hæv tə/"
+    },
+    "decide": {
+     "zh": "决定、拿定主意（在几个选项中作出选择）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/"
+    },
+    "whether": {
+     "zh": "是否、是……还是（引导表示选择的从句，常与 or 连用）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "prefer": {
+     "zh": "更喜欢、宁愿（在多个选项中更愿意选其一）",
+     "pos": "v.",
+     "ipa": "/prɪˈfɜː/"
+    },
+    "by": {
+     "zh": "乘坐、经由（by + 交通方式，如 by land）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    }
+   },
+   "explanation": "**重点单词**：frequently：经常；decide：决定；whether：是……还是；prefer：更喜欢、宁愿。\n**短语**：have to do = 必须、不得不做；whether ... or ... = 是……还是……；by land, sea, or air = 走陆路、水路或坐飞机（by + 交通方式）。\n**语法**：travelling long distances 是现在分词短语作后置定语，修饰 People，相当于 People who travel long distances「出远门的人」；whether 引导宾语从句，作 decide 的宾语，表示面临三种选择；would prefer to do 表示「宁愿做某事」。\n**整句意思**：要出远门的人常常得拿主意：到底该走陆路、坐船，还是搭飞机。"
   },
   {
    "en": "Hardly anyone can positively enjoy sitting in a train for more than a few hours.",
    "zh": "很少有人能够真正喜欢坐几个小时以上的火车。",
    "words": {
-    "positively": {
-     "zh": "绝对地，完全地",
+    "hardly": {
+     "zh": "几乎不、简直不（半否定副词，带否定意味）",
      "pos": "adv.",
-     "ipa": "/ˈpɑzətɪvli/"
+     "ipa": "/ˈhɑːdli/"
+    },
+    "anyone": {
+     "zh": "任何人（与 hardly 连用表示「几乎没有人」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "positively": {
+     "zh": "真正地、确实地（加强语气，指完完全全地）",
+     "pos": "adv.",
+     "ipa": "/ˈpɒzətɪvli/"
+    },
+    "enjoy": {
+     "zh": "享受、喜爱（后面必须接动名词）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "sitting": {
+     "zh": "坐（sit 的动名词，作 enjoy 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "more than": {
+     "zh": "超过、多于（表示数量超出某数）",
+     "pos": "phr.",
+     "ipa": "/mɔː ðən/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，指较长的时间段）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
     }
    },
-   "explanation": "**句型**：Hardly「几乎不」修饰 anyone，构成半否定。\n**词组**：enjoy doing sth「喜欢做某事」；more than「超过」。"
+   "explanation": "**重点单词**：hardly：几乎不；positively：真正地；enjoy：享受、喜爱。\n**短语**：Hardly anyone = 几乎没有人；more than a few hours = 超过几个小时；for + 时间段表示「持续多久」。\n**语法**：Hardly 是半否定副词，Hardly anyone 相当于 almost no one，全句带否定含义；enjoy 后面必须接动名词，所以是 enjoy sitting 而不能说 enjoy to sit；sitting in a train 整个动名词短语作 enjoy 的宾语。\n**整句意思**：几乎没有人能真心实意地享受连着坐好几个小时的火车。"
   },
   {
    "en": "Train compartments soon get cramped and stuffy.",
    "zh": "车厢很快就变得拥挤、闷热。",
    "words": {
     "compartments": {
-     "zh": "列车客车厢内的分隔间（或单间）",
+     "zh": "车厢、隔间（compartment 的复数，指火车上封闭的座舱）",
      "pos": "n.",
-     "ipa": "/kəmpˈɑɹtmənt/"
+     "ipa": "/kəmˈpɑːtmənts/"
+    },
+    "soon": {
+     "zh": "很快、不久（用不了多长时间就会发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "get": {
+     "zh": "变得（系动词，表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
     },
     "cramped": {
-     "zh": "窄小的",
+     "zh": "狭窄的、拥挤的（空间小得伸展不开）",
      "pos": "adj.",
-     "ipa": "/ˈkɹæmpt/"
+     "ipa": "/kræmpt/"
     },
     "stuffy": {
-     "zh": "憋气的，闷气的",
+     "zh": "闷热的、空气不流通的（通风差令人难受）",
      "pos": "adj.",
      "ipa": "/ˈstʌfi/"
     }
    },
-   "explanation": "**句型**：get + 形容词构成系表结构，表示「变得……」。\n**词组**：cramped「拥挤的」；stuffy「闷热的」。"
+   "explanation": "**重点单词**：compartment：火车车厢；cramped：狭窄局促的；stuffy：闷热、不通风的。\n**语法**：get 在此是系动词，get + 形容词表示「变得……」，如 get cramped「变得拥挤」，同类的还有 get tired、get dark；cramped and stuffy 由 and 连接，是两个并列的表语，共同说明车厢状态的变化。\n**整句意思**：火车车厢很快就会变得又挤又闷。"
   },
   {
    "en": "It is almost impossible to take your mind off the journey.",
    "zh": "想摆脱开旅途的困扰是很难的。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语为不定式 to take your mind off...。\n**词组**：take one's mind off sth「使某人不再想某事」。"
+   "words": {
+    "almost": {
+     "zh": "几乎、差不多（接近但未完全达到）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "impossible": {
+     "zh": "不可能的、办不到的",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "take your mind off": {
+     "zh": "把心思从……移开、不再去想（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/teɪk jɔː maɪnd ɒf/"
+    },
+    "mind": {
+     "zh": "头脑、心思（指人的注意力和念头）",
+     "pos": "n.",
+     "ipa": "/maɪnd/"
+    },
+    "off": {
+     "zh": "离开、脱离（表示从某事物上移开）",
+     "pos": "prep.",
+     "ipa": "/ɒf/"
+    },
+    "journey": {
+     "zh": "旅程、旅途（指一次较长的路程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    }
+   },
+   "explanation": "**重点单词**：impossible：不可能的；mind：心思、注意力；journey：旅途。\n**短语**：take your mind off sth = 把注意力从某事上移开、不再去想某事；off 在这里表示「脱离、撇开」。\n**语法**：It is + adj. + to do 是常见句型，It 是形式主语，真正的主语是后面的不定式短语 to take your mind off the journey，相当于 To take your mind off the journey is almost impossible。\n**整句意思**：你几乎没办法让自己的心思从这段难熬的旅途上挪开。"
   },
   {
    "en": "Reading is only a partial solution, for the monotonous rhythm of the wheels clicking on the rails soon lulls you to sleep.",
    "zh": "看书只能解决部分问题。车轮与铁轨间单调的嘎喳声很快就会送你进入梦乡。",
    "words": {
-    "monotonous": {
-     "zh": "枯燥的，乏味的",
+    "reading": {
+     "zh": "阅读、看书（read 的动名词，作全句主语）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "partial": {
+     "zh": "部分的、不完全的（只能解决一部分问题）",
      "pos": "adj.",
-     "ipa": "/mənˈɑtənəs/"
+     "ipa": "/ˈpɑːʃl/"
+    },
+    "solution": {
+     "zh": "解决办法、应对之策（对问题的处理方案）",
+     "pos": "n.",
+     "ipa": "/səˈluːʃn/"
+    },
+    "monotonous": {
+     "zh": "单调的、一成不变的（乏味得让人犯困）",
+     "pos": "adj.",
+     "ipa": "/məˈnɒtənəs/"
     },
     "rhythm": {
-     "zh": "有节奏的运动",
+     "zh": "节奏、韵律（有规律的重复）",
      "pos": "n.",
-     "ipa": "/ˈɹɪðəm/"
+     "ipa": "/ˈrɪðəm/"
+    },
+    "wheels": {
+     "zh": "车轮（wheel 的复数）",
+     "pos": "n.",
+     "ipa": "/wiːlz/"
     },
     "clicking": {
-     "zh": "发出咔哒声",
+     "zh": "发出咔嗒声（click 的现在分词，作后置定语修饰 wheels）",
      "pos": "v.",
-     "ipa": "/ˈklɪk/"
+     "ipa": "/ˈklɪkɪŋ/"
     },
-    "lulls": {
-     "zh": "催人欲睡",
-     "pos": "v.",
-     "ipa": "/ˈlʌl/"
+    "rails": {
+     "zh": "铁轨、轨道（rail 的复数）",
+     "pos": "n.",
+     "ipa": "/reɪlz/"
+    },
+    "lulls you to sleep": {
+     "zh": "哄你入睡、让你昏昏欲睡（lull 原指哄婴儿睡觉）",
+     "pos": "phr.",
+     "ipa": "/lʌlz juː tə sliːp/"
     }
    },
-   "explanation": "**句型**：动名词 Reading 作主语；for 为并列连词，引出原因分句；现在分词 clicking on the rails 作后置定语，修饰 the wheels。\n**词组**：lull sb to sleep「哄某人入睡」；monotonous rhythm「单调的节奏」。"
+   "explanation": "**重点单词**：partial：部分的；monotonous：单调乏味的；rhythm：节奏；lull：催（人）入睡。\n**短语**：a partial solution = 部分的解决办法；lull you to sleep = 哄你入睡、把你送入梦乡。\n**语法**：Reading 是动名词作主语；for 是并列连词，表示「因为」，用来补充说明原因，语气比 because 弱；clicking on the rails 是现在分词短语作后置定语，修饰 the wheels，相当于 the wheels which click on the rails「在铁轨上咔嗒作响的车轮」。\n**整句意思**：看书也只能顶一时，车轮敲打铁轨那单调的咔嗒声很快就会把你催眠睡着。"
   },
   {
    "en": "During the day, sleep comes in snatches.",
    "zh": "白天是忽睡忽醒。",
    "words": {
-    "snatches": {
-     "zh": "短时，片段",
+    "during": {
+     "zh": "在……期间（贯穿某段时间）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "day": {
+     "zh": "白天、日间（与夜晚相对的时段）",
      "pos": "n.",
-     "ipa": "/ˈsnætʃ/"
+     "ipa": "/deɪ/"
+    },
+    "sleep": {
+     "zh": "睡眠（此处为名词，指睡觉这件事）",
+     "pos": "n.",
+     "ipa": "/sliːp/"
+    },
+    "comes": {
+     "zh": "来到、出现（come 的第三人称单数，拟人化用法）",
+     "pos": "v.",
+     "ipa": "/kʌmz/"
+    },
+    "in snatches": {
+     "zh": "断断续续地、一阵一阵地（固定搭配，指零零碎碎地）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈsnætʃɪz/"
     }
    },
-   "explanation": "**句型**：简单句（主谓 + 状语）。\n**词组**：in snatches「断断续续地」。"
+   "explanation": "**重点单词**：during：在……期间；sleep：睡眠；in snatches：断断续续地。\n**短语**：during the day = 在白天；come in snatches = 一阵一阵地来到、断断续续。\n**语法**：sleep 是名词作主语，comes 作谓语；in snatches 是介词短语作方式状语，in 表示「以……的方式」，snatch 原意「一把抓住」，此处引申为「一小段、片刻」。\n**课文背景**：本句承接上文——车轮单调的响声催人入睡，但白天在火车上睡不踏实，只能睡一阵醒一阵。\n**整句意思**：白天里你只能打个盹儿歇一会儿，睡睡醒醒，断断续续。"
   },
   {
    "en": "At night, when you really wish to go to sleep, you rarely manage to do so.",
    "zh": "到了夜晚，你真想睡了，却很难入睡。",
-   "words": {},
-   "explanation": "**句型**：when 引导非限制性时间状语从句，作插入语；do so 替代前文的 go to sleep，避免重复。\n**词组**：manage to do sth「设法做成某事」；rarely「很少」。"
+   "words": {
+    "at night": {
+     "zh": "在夜晚、夜间（泛指晚上这段时间的固定说法）",
+     "pos": "phr.",
+     "ipa": "/ət naɪt/"
+    },
+    "really": {
+     "zh": "真正地、确实（强调愿望真实而强烈）",
+     "pos": "adv.",
+     "ipa": "/ˈrɪəli/"
+    },
+    "wish": {
+     "zh": "希望、想要（表达愿望，语气比 want 更正式委婉）",
+     "pos": "v.",
+     "ipa": "/wɪʃ/"
+    },
+    "go to sleep": {
+     "zh": "入睡、睡着（强调进入睡眠这一动作）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə sliːp/"
+    },
+    "rarely": {
+     "zh": "很少、难得（频率极低，含否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈreəli/"
+    },
+    "manage": {
+     "zh": "设法做到、成功办成（努力之后终于达成某事）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒ/"
+    },
+    "do so": {
+     "zh": "这样做（so 代指前面提到的 go to sleep，避免重复）",
+     "pos": "phr.",
+     "ipa": "/duː səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：rarely：很少、难得；manage：设法做到；wish：希望、想要。\n**短语**：at night = 在夜间；go to sleep = 入睡；manage to do sth = 设法做成某事；do so = 这样做。\n**语法**：when 引导时间状语从句，交代「真想睡觉」的时间；主句用一般现在时描述普遍情况；do so 中的 so 代替前面的 go to sleep，避免重复。\n**整句意思**：到了晚上，哪怕你特别想睡觉，也很难真正睡着。"
   },
   {
    "en": "If you are lucky enough to get a sleeper, you spend half of the night staring at a small blue light in the ceiling, or fumbling to find you ticket for inspection.",
    "zh": "即使你走运弄到一个卧铺，夜间有一半时间你会盯着车顶那盏小蓝灯而睡不着觉；要不然就为查票摸索你的车票。",
    "words": {
+    "lucky enough": {
+     "zh": "足够幸运（enough 修饰形容词时需后置）",
+     "pos": "phr.",
+     "ipa": "/ˈlʌki ɪˈnʌf/"
+    },
     "sleeper": {
-     "zh": "卧铺",
+     "zh": "卧铺（火车上可供躺卧睡觉的铺位）",
      "pos": "n.",
-     "ipa": "/ˈslipɚ/"
+     "ipa": "/ˈsliːpə/"
+    },
+    "spend": {
+     "zh": "花费、度过（spend time doing sth 花时间做某事）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "staring at": {
+     "zh": "盯着看、凝视（stare at 指长时间注视某物）",
+     "pos": "phr.",
+     "ipa": "/ˈsteərɪŋ ət/"
+    },
+    "ceiling": {
+     "zh": "天花板、顶棚（此指火车车厢的顶篷）",
+     "pos": "n.",
+     "ipa": "/ˈsiːlɪŋ/"
     },
     "fumbling": {
-     "zh": "乱摸，摸索",
+     "zh": "摸索、笨拙地乱摸（fumble 指用手乱翻乱找）",
      "pos": "v.",
-     "ipa": "/ˈfʌmbəl/"
+     "ipa": "/ˈfʌmblɪŋ/"
     },
     "inspection": {
-     "zh": "检查",
+     "zh": "检查、查验（此指列车员查票这一动作）",
      "pos": "n.",
-     "ipa": "/ˌɪnspˈɛkʃən/"
+     "ipa": "/ɪnˈspekʃn/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；spend + 时间 + doing sth，staring 与 fumbling 为并列的动名词短语。\n**词组**：形容词 + enough to do「足够……能做某事」；stare at「盯着看」；fumble「摸索」。\n**注意**：原句 you ticket 应为 your ticket（find your ticket for inspection「摸出车票以备查验」；教材原文如此，属录入笔误）。"
+   "explanation": "**重点单词**：sleeper：卧铺；staring：盯着看；fumbling：摸索；inspection：查票、检查。\n**短语**：lucky enough to do sth = 足够幸运能做某事；stare at = 盯着……看；spend time doing sth = 花时间做某事；for inspection = 供查验。\n**语法**：if 引导条件状语从句；enough 修饰形容词 lucky 时后置；主句中 staring at... 和 fumbling to find... 两个现在分词短语说明这段时间是如何度过的。\n**整句意思**：就算运气好弄到了卧铺，你也会半夜盯着车顶那盏小蓝灯干瞪眼，不然就是为查票在口袋里翻来翻去找车票。"
   },
   {
    "en": "Inevitably you arrive at your destination almost exhausted.",
    "zh": "一旦抵达目的地，你总是疲惫不堪。",
    "words": {
     "inevitably": {
-     "zh": "必然地，不可避免地",
+     "zh": "不可避免地、必然地（每次都难免如此）",
      "pos": "adv.",
-     "ipa": "/ˌɪnˈɛvətəbli/"
+     "ipa": "/ɪnˈevɪtəbli/"
+    },
+    "arrive at": {
+     "zh": "到达、抵达（arrive at 后接车站、目的地等地点）",
+     "pos": "phr.",
+     "ipa": "/əˈraɪv ət/"
     },
     "destination": {
-     "zh": "目的地",
+     "zh": "目的地（一段旅程的终点）",
      "pos": "n.",
-     "ipa": "/ˌdɛstənˈeɪʃən/"
+     "ipa": "/ˌdestɪˈneɪʃn/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（表示程度接近完全）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
     },
     "exhausted": {
-     "zh": "使精疲力尽",
-     "pos": "v.",
-     "ipa": "/ɪɡzˈɔst/"
+     "zh": "精疲力竭的（比 tired 程度更深，指累到极点）",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/"
     }
    },
-   "explanation": "**句型**：形容词短语 almost exhausted 作状语（主语补足语），表示抵达时的状态。\n**词组**：arrive at「到达」；inevitably「不可避免地」。"
+   "explanation": "**重点单词**：inevitably：不可避免地；destination：目的地；exhausted：精疲力竭的。\n**短语**：arrive at + 地点 = 到达某地。\n**语法**：exhausted 是过去分词转化的形容词，作主语补足语，说明 you 到达时的状态，类似 arrive somewhere tired/happy 的结构。\n**整句意思**：等你好不容易到了地方，十有八九已经累得不行了。"
   },
   {
    "en": "Long car journeys are even less pleasant, for it is quite impossible even to read.",
    "zh": "乘汽车作长途旅行则更加不舒服，因为连看书都几乎不可能。",
-   "words": {},
-   "explanation": "**句型**：even 修饰比较级 less pleasant；for 引出原因分句，其中 it 为形式主语，真正主语为 to read。\n**词组**：even + 比较级「甚至更……」。"
+   "words": {
+    "journeys": {
+     "zh": "旅行、行程（journey 指较长的陆上旅行，此处复数泛指这类行程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːniz/"
+    },
+    "even": {
+     "zh": "甚至、更加（even less 表示「更不」的强调比较）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "less pleasant": {
+     "zh": "更不令人愉快的（less + 形容词构成「较不……」的比较级）",
+     "pos": "phr.",
+     "ipa": "/les ˈpleznt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出补充说明的原因分句）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "quite": {
+     "zh": "完全、相当（加强 impossible 的程度）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "impossible": {
+     "zh": "不可能的、做不到的",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    }
+   },
+   "explanation": "**重点单词**：journeys：旅行；pleasant：令人愉快的；impossible：不可能的。\n**短语**：even less pleasant = 更加不舒适；quite impossible = 完全不可能。\n**语法**：for 是并列连词，引出原因分句，语气比 because 委婉，前面通常有逗号；it is quite impossible to read 中 it 作形式主语，真正的主语是后置的不定式 to read。\n**整句意思**：坐汽车跑长途就更让人难受了，因为车上颠簸得连书都几乎没法看。"
   },
   {
    "en": "On motorways you can, at least, travel fairly safely at high speeds, but more often than not, the greater part of the journey is spent on roads with few service stations and too much traffic.",
    "zh": "在公路上还好，你至少能以相当快的速度安全地向前行。但旅行的大部分时间都花在路上，而且只有很少的服务设施，交通也很拥挤。",
    "words": {
     "motorways": {
-     "zh": "快车道",
+     "zh": "（高速）公路（英式英语，指汽车专用快车道，复数泛指）",
      "pos": "n.",
-     "ipa": "/ˈmoʊtərweɪ/"
+     "ipa": "/ˈməʊtəweɪz/"
+    },
+    "at least": {
+     "zh": "至少（表示最低限度，聊以安慰的说法）",
+     "pos": "phr.",
+     "ipa": "/ət liːst/"
+    },
+    "fairly": {
+     "zh": "相当地、还算（程度适中，不如 very 强）",
+     "pos": "adv.",
+     "ipa": "/ˈfeəli/"
+    },
+    "at high speeds": {
+     "zh": "以高速（speed 表「速度」时常与介词 at 搭配）",
+     "pos": "phr.",
+     "ipa": "/ət haɪ spiːdz/"
+    },
+    "more often than not": {
+     "zh": "多半、往往（表示十有八九如此，频率很高）",
+     "pos": "phr.",
+     "ipa": "/mɔːr ˈɒfn ðən nɒt/"
+    },
+    "service stations": {
+     "zh": "服务站、加油站（公路旁提供休息加油等服务的场所）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs ˈsteɪʃnz/"
+    },
+    "traffic": {
+     "zh": "交通、来往车辆（traffic 指路上的车流，此指车多拥挤）",
+     "pos": "n.",
+     "ipa": "/ˈtræfɪk/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；is spent 为被动语态；with 引导的介词短语作后置定语，修饰 roads。\n**词组**：more often than not「多半，通常」；the greater part of「……的大部分」；at high speed「高速」。"
+   "explanation": "**重点单词**：motorway：（高速）公路；fairly：相当；traffic：交通车流。\n**短语**：at least = 至少；at high speeds = 以高速行驶；more often than not = 多半、往往；the greater part of = ……的大部分。\n**语法**：but 连接前后两个分句表转折；主句 the greater part of the journey is spent 用一般现在时被动语态，强调时间「被」耗费在路上；with few service stations and too much traffic 是介词短语作后置定语，修饰 roads，说明这些路的两个缺点。\n**整句意思**：在高速公路上你至少还能开得又快又安全，但大多数时候，一大半行程都耗在服务点稀少、车流拥堵的普通公路上。"
   },
   {
    "en": "By comparison, ferry trips or cruises offer a great variety of civilized comforts.",
    "zh": "相比之下，坐船旅行或环游可以得到文明世界的各种享受。",
    "words": {
-    "ferry": {
-     "zh": "渡船",
-     "pos": "n.",
-     "ipa": "/ˈfɛɹi/"
+    "by comparison": {
+     "zh": "相比之下（引出两事物对照的常用短语）",
+     "pos": "phr.",
+     "ipa": "/baɪ kəmˈpærɪsn/"
+    },
+    "ferry trips": {
+     "zh": "乘渡船的旅行（ferry 指渡轮、摆渡船只）",
+     "pos": "phr.",
+     "ipa": "/ˈferi trɪps/"
     },
     "cruises": {
-     "zh": "巡游船",
+     "zh": "乘船游览、海上巡游（cruise 指以观光休闲为目的的航行）",
      "pos": "n.",
-     "ipa": "/ˈkɹuz/"
+     "ipa": "/ˈkruːzɪz/"
+    },
+    "offer": {
+     "zh": "提供、给予（主动提供某种东西或机会）",
+     "pos": "v.",
+     "ipa": "/ˈɒfə/"
+    },
+    "a great variety of": {
+     "zh": "各种各样的、种类繁多的（variety 指「多样性、种类」）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt vəˈraɪəti əv/"
     },
     "civilized": {
-     "zh": "使文明",
-     "pos": "v.",
-     "ipa": "/ˈsɪvəlˌaɪz/"
+     "zh": "文明的（指现代舒适的、有教养的生活方式）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪvəlaɪzd/"
+    },
+    "comforts": {
+     "zh": "舒适、享受（comfort 表「舒适设施、享受」时常用复数）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfəts/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾）。\n**词组**：by comparison「相比之下」；a great variety of「种类繁多的」。"
+   "explanation": "**重点单词**：ferry：渡船；cruises：乘船游览；comforts：舒适享受。\n**短语**：by comparison = 相比之下；a great variety of = 各种各样的。\n**语法**：一般现在时；ferry trips or cruises 是 or 连接的并列主语，谓语用复数 offer；comforts 用复数表示多种多样的舒适设施。\n**课文背景**：本课比较各种旅行方式的优劣，此处指出海上旅行（坐渡船或游轮）能提供种种文明享受，与前文陆路旅行的辛苦劳累形成鲜明对照。\n**整句意思**：相比之下，坐渡船或乘游轮出行，就能享受到现代文明带来的种种舒适。"
   },
   {
    "en": "You can stretch your legs on the spacious decks, play games, meet interesting people and enjoy good food -- always assuming, of course, that the sea is calm.",
    "zh": "你可以在甲板上伸展四肢、做游戏，还能也很见到各种有趣的人，能享用各种美味佳肴——当然，这一切只有在大海风平浪静的情况下才有可能。",
    "words": {
+    "stretch": {
+     "zh": "伸展、舒展（伸开手脚放松身体）",
+     "pos": "v.",
+     "ipa": "/stretʃ/"
+    },
     "spacious": {
-     "zh": "宽敞的",
+     "zh": "宽敞的、开阔的（面积大而空旷）",
      "pos": "adj.",
      "ipa": "/ˈspeɪʃəs/"
+    },
+    "decks": {
+     "zh": "甲板（deck 的复数，轮船上供人活动的平台）",
+     "pos": "n.",
+     "ipa": "/deks/"
+    },
+    "games": {
+     "zh": "游戏、比赛（game 的复数，指各种消遣活动）",
+     "pos": "n.",
+     "ipa": "/ɡeɪmz/"
+    },
+    "meet": {
+     "zh": "结识、遇见（认识并接触新的人）",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "enjoy": {
+     "zh": "享受、享用（愉快地体验或使用）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "assuming": {
+     "zh": "假定、以……为前提（assume 的现在分词，assuming that... 是固定表达）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmɪŋ/"
+    },
+    "of course": {
+     "zh": "当然、不用说（表示理所当然）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "calm": {
+     "zh": "平静的、风平浪静的（海面没有风浪）",
+     "pos": "adj.",
+     "ipa": "/kɑːm/"
     }
    },
-   "explanation": "**句型**：stretch...，play...，meet... 与 enjoy 为并列谓语；assuming that... 中 that 引导宾语从句，assuming 意为「假定」。\n**词组**：stretch one's legs「（久坐后）活动腿脚、走动走动」；always assuming that「假定」。"
+   "explanation": "**重点单词**：stretch：伸展；spacious：宽敞的；assuming：假定；calm：风平浪静的。\n**短语**：stretch one's legs = 伸展四肢、活动腿脚；play games = 做游戏；of course = 当然；assuming that... = 假定/前提是……。\n**语法**：can 后并列四个动词原形 stretch、play、meet、enjoy，构成排比列举；always assuming that... 中 that 引导 assume 的宾语从句，破折号后是对前文条件的补充说明。\n**整句意思**：只要海面风平浪静，你就能在宽大的甲板上伸伸腿、玩玩游戏、结识有趣的人、享用美食。"
   },
   {
    "en": "If it is not, and you are likely to get seasick, no form of transport could be worse.",
    "zh": "如果大海肆虐起来，你就可能晕船，那种难受劲儿是任何一种别的旅行的方式都不会带来的。",
    "words": {
-    "seasick": {
-     "zh": "晕船的",
+    "if": {
+     "zh": "如果、要是（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "likely": {
+     "zh": "可能的（be likely to do 表示很有可能发生）",
      "pos": "adj.",
-     "ipa": "/ˈsisˌɪk/"
+     "ipa": "/ˈlaɪkli/"
+    },
+    "get": {
+     "zh": "变得（get + 形容词表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "seasick": {
+     "zh": "晕船的（sea 海 + sick 不舒服，指乘船时恶心眩晕）",
+     "pos": "adj.",
+     "ipa": "/ˈsiːsɪk/"
+    },
+    "form": {
+     "zh": "形式、种类（a form of = 一种……）",
+     "pos": "n.",
+     "ipa": "/fɔːm/"
+    },
+    "transport": {
+     "zh": "交通工具、运输方式",
+     "pos": "n.",
+     "ipa": "/ˈtrænspɔːt/"
+    },
+    "worse": {
+     "zh": "更糟的、更差的（bad 的比较级）",
+     "pos": "adj.",
+     "ipa": "/wɜːs/"
     }
    },
-   "explanation": "**句型**：If it is not 为省略形式（= if the sea is not calm）；no...could be worse 用比较级的否定形式表达最高级含义。\n**词组**：be likely to do sth「可能做某事」；get seasick「晕船」。"
+   "explanation": "**重点单词**：likely：可能的；seasick：晕船的；transport：交通工具；worse：更糟的。\n**短语**：be likely to do = 很有可能做某事；get seasick = 晕起船来；a form of transport = 一种交通方式。\n**语法**：if 引导条件状语从句，it is not 是省略结构，指\"海面不平静\"；主句 no form of transport could be worse 用\"否定词 + 比较级\"表达最高级含义，即\"没有比坐船更糟的了\"；could 带虚拟推测语气。\n**整句意思**：可要是海上起了风浪、你又可能晕船的话，那再没有比坐船更难受的出行方式了。"
   },
   {
    "en": "Even if you travel in ideal weather, sea journeys take a long time.",
    "zh": "即使风平浪静，坐船旅行也要占用很长时间。",
-   "words": {},
-   "explanation": "**句型**：Even if 引导让步状语从句。\n**词组**：take a long time「花费很长时间」。"
+   "words": {
+    "even if": {
+     "zh": "即使、纵然（引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "travel": {
+     "zh": "旅行、出行",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "ideal": {
+     "zh": "理想的、极佳的（条件好得不能再好）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɪəl/"
+    },
+    "weather": {
+     "zh": "天气、气象",
+     "pos": "n.",
+     "ipa": "/ˈweðə/"
+    },
+    "sea": {
+     "zh": "海上、海洋（sea journeys 指海上旅行）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    },
+    "journeys": {
+     "zh": "旅程、行程（journey 的复数，指长途旅行）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːniz/"
+    },
+    "take": {
+     "zh": "花费、占用（主语是事件时指耗费时间）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    }
+   },
+   "explanation": "**重点单词**：even if：即使；ideal：理想的；journeys：旅程；take：占用。\n**短语**：in ideal weather = 在最理想的天气下；sea journeys = 海上旅程；take a long time = 花很长时间。\n**语法**：even if 引导让步状语从句，意为\"退一步说、就算如此\"；take + 时间段表示\"花费/占用多少时间\"，此处主语 journeys 是事件而非人。\n**整句意思**：就算赶上了再好的天气，坐船出行照样要花上很长时间。"
   },
   {
    "en": "Relatively few people are prepared to sacrifice holiday time for the pleasure of travelling by sea.",
    "zh": "没有多少人会为享受坐船旅行的乐趣而牺牲假期的时间。",
-   "words": {},
-   "explanation": "**句型**：be prepared to do sth「愿意做某事」；for 引出牺牲所换的对象。\n**词组**：sacrifice A for B「为 B 牺牲 A」；relatively「相对地」。"
+   "words": {
+    "relatively": {
+     "zh": "相对地、比较地（与其他情况相比而言）",
+     "pos": "adv.",
+     "ipa": "/ˈrelətɪvli/"
+    },
+    "few": {
+     "zh": "很少的、几乎没有（修饰可数名词，含否定意味）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "prepared": {
+     "zh": "愿意的、有准备的（be prepared to do = 乐意做某事）",
+     "pos": "adj.",
+     "ipa": "/prɪˈpeəd/"
+    },
+    "sacrifice": {
+     "zh": "牺牲、舍弃（为别的目的而放弃某物）",
+     "pos": "v.",
+     "ipa": "/ˈsækrɪfaɪs/"
+    },
+    "holiday": {
+     "zh": "假期、假日",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪ/"
+    },
+    "pleasure": {
+     "zh": "乐趣、快乐（做某事带来的愉悦）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒə/"
+    },
+    "travelling": {
+     "zh": "旅行（travel 的动名词，作介词宾语时用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈtrævəlɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：relatively：相对而言；few：几乎没有；sacrifice：牺牲；pleasure：乐趣。\n**短语**：be prepared to do = 愿意做某事；sacrifice... for... = 为……而牺牲……；the pleasure of doing = 做某事的乐趣；travel by sea = 乘船旅行。\n**语法**：few 表示\"几乎没有\"，带否定色彩，所以译文说\"没有多少人\"；travelling 是动名词，作介词 of 的宾语，by sea 修饰 travel，说明旅行方式。\n**整句意思**：愿意为了坐船旅行的乐趣而搭上假期时间的人，其实寥寥无几。"
   },
   {
    "en": "Aeroplanes have the reputation of being dangerous and even hardened travellers are intimidated by them.",
    "zh": "飞机以危险而著称，连老资格的旅行者也怕飞机。",
    "words": {
+    "aeroplanes": {
+     "zh": "飞机（aeroplane 的复数，英式拼写，美式为 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪnz/"
+    },
+    "reputation": {
+     "zh": "名声、声誉（have the reputation of = 以……著称）",
+     "pos": "n.",
+     "ipa": "/ˌrepjuˈteɪʃn/"
+    },
+    "dangerous": {
+     "zh": "危险的（可能造成伤害的）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "even": {
+     "zh": "甚至、连（强调出乎意料的情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "hardened": {
+     "zh": "老练的、有经验的（指历练多年、不易动摇的）",
+     "pos": "adj.",
+     "ipa": "/ˈhɑːdnd/"
+    },
+    "travellers": {
+     "zh": "旅行者（traveller 的复数，英式双写 l）",
+     "pos": "n.",
+     "ipa": "/ˈtrævələz/"
+    },
     "intimidated": {
-     "zh": "恐吓，恫吓",
+     "zh": "被吓住、感到畏惧（intimidate 的过去分词，be intimidated by = 被……吓到）",
      "pos": "v.",
-     "ipa": "/ˌɪntˈɪmɪdˌeɪt/"
+     "ipa": "/ɪnˈtɪmɪdeɪtɪd/"
     }
    },
-   "explanation": "**句型**：of + 动名词 being dangerous 作 reputation 的同位语；and 连接的第二个分句为被动语态 are intimidated by。\n**词组**：have the reputation of「有……的名声」；be intimidated by「被……吓住」；hardened「老练的」。"
+   "explanation": "**重点单词**：reputation：名声；hardened：老练的；intimidated：被吓住；even：甚至。\n**短语**：have the reputation of being... = 以……而著称；be intimidated by = 被……吓得畏惧。\n**语法**：being dangerous 是动名词短语作介词 of 的宾语；后半句 are intimidated by them 是被动语态，说明旅行者是\"被飞机吓到\"；even 修饰 travellers，强调\"连老手也怕\"。\n**课文背景**：hardened traveller 指\"老江湖\"式的旅行者，见多识广、胆子大；连他们都害怕，反衬出飞机在人们心中何等危险。\n**整句意思**：飞机的危险是出了名的，哪怕是见多识广的老旅行家，坐飞机心里也发怵。"
   },
   {
    "en": "They also have the disadvantage of being an expensive form of transport.",
    "zh": "飞机另一个缺点是昂贵。",
    "words": {
+    "they": {
+     "zh": "它们（指上文提到的 aeroplanes）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "also": {
+     "zh": "也、还（补充另一点）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
     "disadvantage": {
-     "zh": "短处，缺点",
+     "zh": "缺点、不利之处（dis- 前缀表否定，与 advantage 相对）",
      "pos": "n.",
-     "ipa": "/ˌdɪsədvˈæntɪdʒ/"
+     "ipa": "/ˌdɪsədˈvɑːntɪdʒ/"
+    },
+    "being": {
+     "zh": "是、作为（be 的动名词，介词 of 后用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈbiːɪŋ/"
+    },
+    "expensive": {
+     "zh": "昂贵的、花钱多的",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "form": {
+     "zh": "形式、种类（a form of = 一种……）",
+     "pos": "n.",
+     "ipa": "/fɔːm/"
+    },
+    "transport": {
+     "zh": "交通工具、运输方式",
+     "pos": "n.",
+     "ipa": "/ˈtrænspɔːt/"
     }
    },
-   "explanation": "**句型**：of + 动名词短语作 disadvantage 的同位语，说明缺点的内容。\n**词组**：have the disadvantage of「有……的缺点」，与 have the advantage of 相对。"
+   "explanation": "**重点单词**：disadvantage：缺点；expensive：昂贵的；also：也、还。\n**短语**：the disadvantage of being... = 作为……的缺点；a form of transport = 一种交通方式。\n**语法**：being an expensive form of transport 是动名词短语，作介词 of 的宾语；they 回指上文的 aeroplanes；also 承接上一句，引出飞机的另一个缺点。\n**整句意思**：除此之外，飞机还有个毛病——坐它花钱实在太多。"
   },
   {
    "en": "But nothing can match them for speed and comfort.",
    "zh": "但就速度与舒适而言，飞机是无与伦比的。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾 + 状语）。\n**词组**：match sb/sth for...「在……方面比得上」。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表转折，引出与前文不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "nothing": {
+     "zh": "没有什么、无物（全否定代词，此处指没有任何东西能……）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "match": {
+     "zh": "比得上、与……相匹敌（常用于否定句，表示无人能敌）",
+     "pos": "v.",
+     "ipa": "/mætʃ/"
+    },
+    "them": {
+     "zh": "它们（宾格代词，指上文的飞机）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "for": {
+     "zh": "就……而言、在……方面（说明比较的项目）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "speed": {
+     "zh": "速度（指行驶或飞行的快慢）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "comfort": {
+     "zh": "舒适、舒适感（乘坐时身体舒服惬意）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfət/"
+    }
+   },
+   "explanation": "**重点单词**：match：比得上、匹敌；nothing：没有什么；speed：速度；comfort：舒适。\n**短语**：match...for... = 在……方面比得上；nothing can match them = 没有什么比得上它们。\n**语法**：nothing 是全否定代词，谓语虽用肯定式 can match，整句仍表达否定意义；for speed and comfort 是介词短语，补充说明比较的具体方面。\n**整句意思**：不过要论速度快、坐着舒服，其他交通工具都比不上飞机。"
   },
   {
    "en": "Travelling at a height of 30,000 feet, far above the clouds, and at over 500 miles an hour is an exhilarating experience.",
    "zh": "腾云驾雾，在30，000 英尺高空以500英里的时速旅行，这种经历令人心旷神怡。",
    "words": {
+    "travelling": {
+     "zh": "旅行、乘行（travel 的动名词形式，此处作句子主语）",
+     "pos": "v.",
+     "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "height": {
+     "zh": "高度（指离地面的垂直距离）",
+     "pos": "n.",
+     "ipa": "/haɪt/"
+    },
+    "far above": {
+     "zh": "远在……上方、高出……很多（表示位置远高于某处）",
+     "pos": "phr.",
+     "ipa": "/fɑː əˈbʌv/"
+    },
+    "clouds": {
+     "zh": "云、云层（cloud 的复数，指高空中的云）",
+     "pos": "n.",
+     "ipa": "/klaʊdz/"
+    },
+    "over": {
+     "zh": "超过、多于（表示数量超出某数）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
     "exhilarating": {
-     "zh": "使人高兴的，令人兴奋的",
+     "zh": "令人兴奋的、使人心情振奋的（形容经历让人愉悦激动）",
      "pos": "adj.",
-     "ipa": "/ɪɡzˈɪlɚˌeɪtɪŋ/"
+     "ipa": "/ɪɡˈzɪləreɪtɪŋ/"
+    },
+    "experience": {
+     "zh": "经历、体验（亲身经历过的事情）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
     }
    },
-   "explanation": "**句型**：动名词短语 Travelling... 作主语，谓语用单数 is；at a height of... 与 at over 500 miles an hour 为并列状语；far above the clouds 为插入语。\n**词组**：at a height of「在……的高度」；at over 500 miles an hour「以每小时 500 多英里的速度」。"
+   "explanation": "**重点单词**：height：高度；exhilarating：令人心旷神怡的；experience：经历、体验。\n**短语**：at a height of 30,000 feet = 在三万英尺的高度；at over 500 miles an hour = 以每小时五百多英里的速度；far above the clouds = 远在云层之上。\n**语法**：动名词短语 Travelling at... and at... 作主语，谓语动词用单数 is；两个 at 介词短语分别交代飞行的高度和速度。\n**整句意思**：在云层之上三万英尺的高空、以每小时五百多英里的速度飞行，真是一种让人心旷神怡的体验。"
   },
   {
    "en": "You do not have to devise ways of taking your mind off the journey, for an aeroplane gets you to your destination rapidly.",
    "zh": "你不必想办法去摆脱旅途的困扰，因为飞机会迅速地把你送到目的地。",
    "words": {
-    "destination": {
-     "zh": "目的地",
+    "have to": {
+     "zh": "必须、不得不（do not have to 即'不必'，表示没有义务去做）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    },
+    "devise": {
+     "zh": "想出、设计出（动脑筋制定出办法）",
+     "pos": "v.",
+     "ipa": "/dɪˈvaɪz/"
+    },
+    "journey": {
+     "zh": "旅行、旅程（指从一地到另一地的路途）",
      "pos": "n.",
-     "ipa": "/ˌdɛstənˈeɪʃən/"
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "taking your mind off": {
+     "zh": "转移注意力、使不再想（take one's mind off 的动名词形式，指忘掉旅途的烦闷）",
+     "pos": "phr.",
+     "ipa": "/ˈteɪkɪŋ jɔː maɪnd ɒf/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明前面情况的原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "aeroplane": {
+     "zh": "飞机（英式英语用词，美式多拼作 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪn/"
+    },
+    "destination": {
+     "zh": "目的地、终点（旅程要到达的地方）",
+     "pos": "n.",
+     "ipa": "/ˌdestɪˈneɪʃn/"
+    },
+    "rapidly": {
+     "zh": "迅速地、很快地（强调速度快）",
+     "pos": "adv.",
+     "ipa": "/ˈræpɪdli/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引出原因分句。\n**词组**：devise ways of doing sth「想出做某事的办法」；get sb to...「把某人送到……」。"
+   "explanation": "**重点单词**：devise：想出、设计出；destination：目的地；rapidly：迅速地。\n**短语**：do not have to do sth. = 不必做某事；take one's mind off sth. = 转移注意力、暂时忘掉某事；get sb. to + 地点 = 把某人送到某地。\n**语法**：for 是并列连词，表示'因为'，补充原因；of taking your mind off the journey 是介词 of 后接动名词短语作定语，修饰 ways。\n**整句意思**：你不用费心想办法打发旅途时间、忘掉路途的乏味，因为飞机很快就把你送到目的地了。"
   },
   {
    "en": "For a few hours, you settle back in a deep armchair to enjoy the flight.",
    "zh": "几小时之内，你躺在扶手椅上，享受着旅途的欢乐。",
-   "words": {},
-   "explanation": "**句型**：不定式 to enjoy the flight 作目的状语。\n**词组**：settle back「舒适地靠坐」；in a deep armchair「坐在舒适的扶手椅里」。"
+   "words": {
+    "settle back": {
+     "zh": "靠坐下来、舒舒服服地往后靠（settle back in 表示安顿好姿势坐进某处）",
+     "pos": "phr.",
+     "ipa": "/ˌsetl ˈbæk/"
+    },
+    "deep": {
+     "zh": "深的、宽大的（此指座椅宽深、靠背厚实）",
+     "pos": "adj.",
+     "ipa": "/diːp/"
+    },
+    "armchair": {
+     "zh": "扶手椅、单人沙发椅（两侧有扶手的舒适座椅）",
+     "pos": "n.",
+     "ipa": "/ˈɑːmtʃeə/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词，数量不多但不止一个）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "enjoy": {
+     "zh": "享受、欣赏（从中获得乐趣）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "flight": {
+     "zh": "飞行、航程（乘飞机的这段旅程）",
+     "pos": "n.",
+     "ipa": "/flaɪt/"
+    }
+   },
+   "explanation": "**重点单词**：settle back：舒舒服服地靠坐；armchair：扶手椅；flight：飞行、航程。\n**短语**：settle back in... = 靠坐在……里；for a few hours = 长达几个小时。\n**语法**：句首 For a few hours 作时间状语；to enjoy the flight 是不定式作目的状语，说明靠坐的目的；deep 修饰 armchair，指座位宽大舒适。\n**整句意思**：有这么几个小时，你往宽大的扶手椅里一靠，专心享受飞行就行。"
   },
   {
    "en": "The real escapist can watch a film and sip champagne on some services.",
    "zh": "真正会享受的人还可以在某些航班上看一场电影和喝香槟。",
    "words": {
+    "real": {
+     "zh": "真正的、名副其实的（强调典型性）",
+     "pos": "adj.",
+     "ipa": "/ˈrɪəl/"
+    },
     "escapist": {
-     "zh": "逍遥者",
+     "zh": "逃避现实的人、寻求消遣的人（此处戏称最会享受旅程的旅客）",
      "pos": "n.",
      "ipa": "/ɪˈskeɪpɪst/"
     },
-    "sip": {
-     "zh": "呷，啜",
+    "watch": {
+     "zh": "观看、看（watch a film 即看电影）",
      "pos": "v.",
-     "ipa": "/ˈsɪp/"
+     "ipa": "/wɒtʃ/"
+    },
+    "film": {
+     "zh": "电影（英式英语用词，美式常说 movie）",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    },
+    "sip": {
+     "zh": "小口喝、呷（一小口一小口地啜饮）",
+     "pos": "v.",
+     "ipa": "/sɪp/"
     },
     "champagne": {
-     "zh": "香槟酒",
+     "zh": "香槟酒（法国香槟地区产的起泡葡萄酒，庆祝时常用）",
      "pos": "n.",
-     "ipa": "/ʃæmpˈeɪn/"
+     "ipa": "/ʃæmˈpeɪn/"
+    },
+    "services": {
+     "zh": "班次、航班（service 此指定期的运输航班，不是'服务'）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪsɪz/"
     }
    },
-   "explanation": "**句型**：watch 与 sip 为并列谓语。\n**词组**：on some services「在某些航班上」，service 此处指「航班」；escapist「享乐主义者」。"
+   "explanation": "**重点单词**：escapist：本义'逃避现实者'，此处幽默地指特别会享受的旅客；sip：小口啜饮；champagne：香槟酒。\n**短语**：on some services = 在某些航班上（service 此处指定期航班/运输班次）。\n**语法**：情态动词 can 后接两个并列动词 watch 和 sip，共用一个情态动词；on some services 作地点状语。\n**课文背景**：作者在调侃乘机旅行的享受——真正想'逃离日常'的乘客还能边看电影边喝香槟。\n**整句意思**：真正懂得享受的人，在某些航班上还可以看一场电影、小口喝着香槟。"
   },
   {
    "en": "But even when such refinements are not available, there is plenty to keep you occupied.",
    "zh": "即使没有这些消遣条件，也总是有事可做。",
    "words": {
+    "even": {
+     "zh": "甚至、即使（加强语气，引出极端情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "such": {
+     "zh": "这样的、如此的（指代前文提到的那类东西）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
     "refinements": {
-     "zh": "精心的安排",
+     "zh": "精致的享受、附加的舒适设施（原义'精细、优雅'，此指机上提供的额外消遣）",
      "pos": "n.",
-     "ipa": "/ɹəfˈaɪnmənt/"
+     "ipa": "/rɪˈfaɪnmənts/"
+    },
+    "available": {
+     "zh": "可获得的、可使用的（指能够享受到）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
+    },
+    "plenty": {
+     "zh": "大量、很多（表示绰绰有余）",
+     "pos": "n.",
+     "ipa": "/ˈplenti/"
+    },
+    "keep you occupied": {
+     "zh": "让你有事可做、使你不闲着（keep sb. occupied 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/kiːp juː ˈɒkjupaɪd/"
     }
    },
-   "explanation": "**句型**：even when 引导让步状语从句；there be 句型；不定式 to keep you occupied 作后置定语，修饰 plenty。\n**词组**：keep sb occupied「使某人有事可做」；refinement「精致的享受」。"
+   "explanation": "**重点单词**：refinements：精致的享受、额外设施；available：可获得的；plenty：很多。\n**短语**：keep you occupied = 让你有事可做、不闲着；such refinements = 这些精致的享受。\n**语法**：even when 引导让步性的时间状语从句，从句用被动语态 are not available；主句是 there be 句型，不定式 to keep you occupied 作后置定语修饰 plenty。\n**整句意思**：不过就算没有这些精致的享受，你也照样有很多事情可做，不会觉得无聊。"
   },
   {
    "en": "An aeroplane offers you an unusual and breathtaking view of the world.",
    "zh": "飞机上，你可以观察世界上非同寻常的奇妙的美景。",
    "words": {
-    "breathtaking": {
-     "zh": "激动人心的；不寻常的",
+    "aeroplane": {
+     "zh": "飞机（英式英语用词，美式常用 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪn/"
+    },
+    "offers": {
+     "zh": "提供、给予（offer 的第三人称单数，本句为提供观景体验）",
+     "pos": "v.",
+     "ipa": "/ˈɒfəz/"
+    },
+    "unusual": {
+     "zh": "非同寻常的、少见的（un- 前缀表否定 + usual 平常的）",
      "pos": "adj.",
-     "ipa": "/ˈbɹɛθtˌeɪkɪŋ/"
+     "ipa": "/ʌnˈjuːʒuəl/"
+    },
+    "breathtaking": {
+     "zh": "令人惊叹的、美得惊人的（原义“令人屏住呼吸的”）",
+     "pos": "adj.",
+     "ipa": "/ˈbreθteɪkɪŋ/"
+    },
+    "view": {
+     "zh": "景色、视野（此处指从高空看到的景观）",
+     "pos": "n.",
+     "ipa": "/vjuː/"
+    },
+    "world": {
+     "zh": "世界（此处指世间大地风光）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
     }
    },
-   "explanation": "**句型**：offer sb sth（= offer sth to sb）双宾语结构。\n**词组**：a breathtaking view「壮观的景色」。"
+   "explanation": "**重点单词**：offer：提供；unusual：非同寻常的；breathtaking：令人惊叹的；view：景色。\n**短语**：offer you sth = 向你提供某物（双宾语）；a view of the world = 世界的景观。\n**语法**：offers 后接双宾语，you 是间接宾语，an unusual and breathtaking view 是直接宾语；unusual 和 breathtaking 两个形容词由 and 并列，共同修饰 view。\n**整句意思**：坐上飞机，你就能欣赏到世界上非同寻常的绝美景致。"
   },
   {
    "en": "You soar effortlessly over high mountains and deep valleys.",
    "zh": "你毫不费劲地飞越高山幽谷。",
    "words": {
     "soar": {
-     "zh": "高飞，翱翔",
+     "zh": "翱翔、高飞（指飞机轻快地掠过高空）",
      "pos": "v.",
-     "ipa": "/ˈsɔɹ/"
+     "ipa": "/sɔː/"
     },
     "effortlessly": {
-     "zh": "不费力地",
+     "zh": "毫不费力地（effortless 不费力的 + 副词后缀 -ly）",
      "pos": "adv.",
-     "ipa": "/ˈɛfɚtləsli/"
+     "ipa": "/ˈefətəsli/"
+    },
+    "over": {
+     "zh": "越过、在……上方（指飞越某地上空）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "high": {
+     "zh": "高的（修饰 mountains）",
+     "pos": "adj.",
+     "ipa": "/haɪ/"
+    },
+    "mountains": {
+     "zh": "高山（mountain 的复数，指连绵群山）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntənz/"
+    },
+    "deep": {
+     "zh": "深的（修饰 valleys，指幽深的山谷）",
+     "pos": "adj.",
+     "ipa": "/diːp/"
+    },
+    "valleys": {
+     "zh": "山谷（valley 的复数，y 变 i 加 -es）",
+     "pos": "n.",
+     "ipa": "/ˈvæliz/"
     }
    },
-   "explanation": "**句型**：简单句（主谓 + 状语）。\n**词组**：soar over「翱翔于……之上」；effortlessly「毫不费力地」。"
+   "explanation": "**重点单词**：soar：翱翔；effortlessly：毫不费力地；valleys：山谷。\n**短语**：soar over = 翱翔于……上空、飞越；high mountains and deep valleys = 高山深谷。\n**语法**：一般现在时描绘乘坐飞机时通常能体验到的情景；effortlessly 是副词，修饰动词 soar，强调飞得轻松；over 表示“越过、在上方”。\n**整句意思**：你轻轻松松地就能飞越崇山峻岭和幽深的峡谷。"
   },
   {
    "en": "You really see the shape of the land.",
    "zh": "你确能饱览大地的风貌。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾）。\n**词组**：the shape of the land「大地的风貌」。"
+   "words": {
+    "really": {
+     "zh": "真正地、确实（加强语气，强调“能真切看到”）",
+     "pos": "adv.",
+     "ipa": "/ˈrɪəli/"
+    },
+    "see": {
+     "zh": "看见、看清（强调观察的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "shape": {
+     "zh": "形状、轮廓（指大地地貌的形态）",
+     "pos": "n.",
+     "ipa": "/ʃeɪp/"
+    },
+    "land": {
+     "zh": "陆地、大地（指地面上的地貌）",
+     "pos": "n.",
+     "ipa": "/lænd/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    }
+   },
+   "explanation": "**重点单词**：really：确实；shape：形状、轮廓；land：大地。\n**短语**：the shape of the land = 大地的形态、地貌。\n**语法**：really 是副词，修饰动词 see，起强调作用；一般现在时表示普遍、经常的情况——坐飞机总能真切看清地貌。\n**整句意思**：你能够真切地看清大地的模样。"
   },
   {
    "en": "If the landscape is hidden from view, you can enjoy the extraordinary sight of unbroken cloud plains that stretch out for miles before you, while the sun shines brilliantly in a clear sky.",
    "zh": "如果这种景色被遮住了，你可以观赏一下展现在你面前的、一望数英里的、连绵不断的云海，同时阳光灿烂，天空清澈明朗。",
    "words": {
     "landscape": {
-     "zh": "景色",
+     "zh": "风景、景色（指地面上的自然风光）",
      "pos": "n.",
-     "ipa": "/ˈlændskˌeɪp/"
+     "ipa": "/ˈlændskeɪp/"
+    },
+    "hidden": {
+     "zh": "被遮住、被隐藏（hide 的过去分词，构成被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈhɪdn/"
+    },
+    "extraordinary": {
+     "zh": "非凡的、格外的（extra- 超出 + ordinary 普通的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstrɔːdənri/"
+    },
+    "unbroken": {
+     "zh": "连绵不断的、无间断的（un- 否定前缀 + broken 打断的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈbrəʊkən/"
+    },
+    "plains": {
+     "zh": "平原（plain 的复数，此处比喻连绵的云层，即“云海”）",
+     "pos": "n.",
+     "ipa": "/pleɪnz/"
+    },
+    "stretch": {
+     "zh": "伸展、绵延（指云海铺展开来）",
+     "pos": "v.",
+     "ipa": "/stretʃ/"
+    },
+    "brilliantly": {
+     "zh": "灿烂地、明亮地（形容阳光明媚耀眼）",
+     "pos": "adv.",
+     "ipa": "/ˈbrɪliəntli/"
+    },
+    "while": {
+     "zh": "当……时、与此同时（连接同时发生的情况）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；that 引导定语从句，修饰 cloud plains（that 作从句主语）；while 引导时间状语从句。\n**词组**：be hidden from view「被遮住」；stretch out「延伸」。"
+   "explanation": "**重点单词**：landscape：风景；extraordinary：非凡的；unbroken：连绵不断的；stretch：绵延。\n**短语**：be hidden from view = 被遮住看不见；stretch out for miles = 绵延数英里；cloud plains = 云海。\n**语法**：if 引导条件状语从句，从句用被动语态 is hidden（景色“被”遮住）；that stretch out for miles before you 是定语从句，修饰 cloud plains；while 引导时间状语从句，表示“与此同时”。\n**整句意思**：要是地面的风景被挡住了，你还能欣赏铺展在眼前、绵延数英里的连绵云海，而此刻天上晴空万里，阳光灿烂。"
   },
   {
    "en": "The journey is so smooth that there is nothing to prevent you from reading or sleeping.",
    "zh": "旅途平稳，丝毫不妨碍你阅读或睡眠。",
-   "words": {},
-   "explanation": "**句型**：so...that... 引导结果状语从句；从句为 there be 句型，不定式 to prevent... 作 nothing 的后置定语。\n**词组**：prevent sb from doing sth「阻止某人做某事」。"
+   "words": {
+    "journey": {
+     "zh": "旅程、旅途（指乘飞机的行程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "smooth": {
+     "zh": "平稳的、顺畅的（指飞行没有颠簸）",
+     "pos": "adj.",
+     "ipa": "/smuːð/"
+    },
+    "nothing": {
+     "zh": "没有什么东西（不定代词，此处指没有任何因素）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "prevent": {
+     "zh": "阻止、妨碍（常用于 prevent sb from doing sth 结构）",
+     "pos": "v.",
+     "ipa": "/prɪˈvent/"
+    },
+    "reading": {
+     "zh": "阅读（read 的动名词，作 from 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "sleeping": {
+     "zh": "睡觉（sleep 的动名词，作 from 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈsliːpɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：journey：旅程；smooth：平稳的；prevent：阻止、妨碍。\n**短语**：so...that = 如此……以至于；prevent sb from doing sth = 阻止/妨碍某人做某事。\n**语法**：so smooth that 引导结果状语从句，表示“平稳到……的程度”；from 是介词，后接动名词 reading or sleeping；nothing 是不定式 to prevent... 的逻辑宾语，即“没有什么（颠簸）能妨碍你”。\n**整句意思**：飞机飞得又稳又平，你想看书还是睡觉都不会受到任何干扰。"
   },
   {
    "en": "However you decide to spend your time, one thing is certain: you will arrive at your destination fresh and uncrumpled.",
    "zh": "不管你打算如何消磨时间，有件事是可以肯定的，即当你抵达目的地时，你感到精神焕发，毫无倦意。",
    "words": {
+    "however": {
+     "zh": "无论怎样、不管如何（引导让步状语从句，修饰后面的动词短语）",
+     "pos": "conj.",
+     "ipa": "/haʊˈevə/"
+    },
+    "decide": {
+     "zh": "决定（decide to do sth 决定做某事）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/"
+    },
+    "spend": {
+     "zh": "度过、打发（时间）（spend time 消磨时光）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "certain": {
+     "zh": "确定的、肯定的（one thing is certain 有一点是肯定的）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "arrive": {
+     "zh": "到达（arrive at 后接小地点如机场、目的地）",
+     "pos": "v.",
+     "ipa": "/əˈraɪv/"
+    },
     "destination": {
-     "zh": "目的地",
+     "zh": "目的地（旅行的终点）",
      "pos": "n.",
-     "ipa": "/ˌdɛstənˈeɪʃən/"
+     "ipa": "/ˌdestɪˈneɪʃn/"
     },
     "fresh": {
-     "zh": "精神饱满的",
+     "zh": "精神饱满的、清新有活力的（形容下机时的状态）",
      "pos": "adj.",
-     "ipa": "/ˈfɹɛʃ/"
+     "ipa": "/freʃ/"
     },
     "uncrumpled": {
-     "zh": "没有皱折的",
+     "zh": "没有皱的、未被弄皱的（此处幽默地比喻人毫无倦容、衣冠整齐）",
      "pos": "adj.",
-     "ipa": "/ʌnˈkrʌmpəld/"
+     "ipa": "/ʌnˈkrʌmpld/"
     }
    },
-   "explanation": "**句型**：However 引导让步状语从句（= no matter how）；冒号后内容解释 one thing；fresh and uncrumpled 作状语，表示抵达时的状态。\n**词组**：arrive + 形容词「到达时……」；uncrumpled「毫无倦意的」。"
+   "explanation": "**重点单词**：however：无论怎样；destination：目的地；fresh：精神饱满的；uncrumpled：毫无倦容的。\n**短语**：spend your time = 打发时间、消磨时光；arrive at = 到达（小地点）；one thing is certain = 有一点是肯定的。\n**语法**：However you decide to spend your time 是让步状语从句，however 表示“不管你如何”；冒号后的分句解释 one thing 的具体内容；will arrive 用一般将来时；fresh and uncrumpled 是形容词作状语，描述到达时的状态。\n**课文背景**：uncrumpled 本义是“没被压皱的”，作者幽默地把它用在人身上——乘飞机不像坐其他交通工具那样把人“折腾得皱巴巴”，暗示下飞机时依然精神抖擞、衣着平整。\n**整句意思**：不管你打算怎么度过旅途中的时间，有一点是肯定的——到达目的地时，你会神清气爽、容光焕发。"
   },
   {
    "en": "You will not have to spend the next few days recovering from a long and arduous journey.",
    "zh": "用不着因为漫长的旅途的辛苦而花几天时间休息来恢复精神。",
-   "words": {},
-   "explanation": "**句型**：spend + 时间 + doing sth 结构。\n**词组**：recover from「从……中恢复」；arduous「艰苦的」。"
+   "words": {
+    "will not have to": {
+     "zh": "将不必、无需（will have to 的否定式，表示将来没有义务或必要做某事）",
+     "pos": "phr.",
+     "ipa": "/wɪl nɒt hæv tə/"
+    },
+    "spend": {
+     "zh": "花费、度过（此指花时间做某事）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "the next few days": {
+     "zh": "接下来的几天（指此后短短几天时间）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈnekst fjuː deɪz/"
+    },
+    "recovering": {
+     "zh": "恢复、休养（recover 的现在分词，指身体从劳累中复原）",
+     "pos": "v.",
+     "ipa": "/rɪˈkʌvərɪŋ/"
+    },
+    "from": {
+     "zh": "从……中（表示恢复的来源，即从旅途劳累中缓过来）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "long": {
+     "zh": "漫长的、长时间的（形容旅程持续很久）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "arduous": {
+     "zh": "艰辛的、费力的（正式用词，形容旅程辛苦劳累）",
+     "pos": "adj.",
+     "ipa": "/ˈɑːdjuəs/"
+    },
+    "journey": {
+     "zh": "旅程、旅途（多指长途旅行）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    }
+   },
+   "explanation": "**重点单词**：spend：花费（时间）；recovering：恢复、休养；arduous：艰辛的；journey：旅程。\n**短语**：spend + 时间 + doing sth = 花时间做某事；recover from = 从……中恢复过来；the next few days = 接下来的几天。\n**语法**：will not have to do 是 have to 的将来时否定式，表示「将不必做某事」；spend 后接 the next few days（时间）再接动名词 recovering，构成 spend time doing 固定句型，recovering 逻辑主语与句子主语 you 一致。\n**整句意思**：你无需用接下来的几天时间来休养，缓解长途跋涉带来的疲劳。"
   }
  ]
 }

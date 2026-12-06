@@ -5,173 +5,540 @@
    "en": "\"To end the special news bulletin,\" said the voice of the television announcer, \"we're going over to the macaroni fields of Calabria.",
    "zh": "「作为我们专题新闻节目的结尾，」电视广播员说，「我们现在到克拉布利亚的通心粉田里。",
    "words": {
-    "bulletin": {
-     "zh": "新闻简报",
+    "end": {
+     "zh": "结束、终结（此指作为节目的结尾）",
+     "pos": "v.",
+     "ipa": "/end/"
+    },
+    "special": {
+     "zh": "特别的、专题的（special news 专题新闻）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
+    "news bulletin": {
+     "zh": "新闻简报、新闻公报（电台/电视台播出的简短新闻报道）",
+     "pos": "phr.",
+     "ipa": "/njuːz ˈbʊlətɪn/"
+    },
+    "voice": {
+     "zh": "声音、嗓音（此指电视里传出的播音声音）",
      "pos": "n.",
-     "ipa": "/ˈbʊlɪtən/"
+     "ipa": "/vɔɪs/"
     },
     "announcer": {
-     "zh": "（电视、电台）播音员",
+     "zh": "播音员、广播员（在电台/电视台播报消息的人）",
      "pos": "n.",
-     "ipa": "/ənˈaʊnsɚ/"
+     "ipa": "/əˈnaʊnsə/"
+    },
+    "go over to": {
+     "zh": "转往、切换到（广播电视用语，指节目转到另一现场）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ˈəʊvə tə/"
     },
     "macaroni": {
-     "zh": "通心面，空心面条",
+     "zh": "通心粉（意大利的一种空心面食）",
      "pos": "n.",
-     "ipa": "/ˌmækɚˈoʊni/"
+     "ipa": "/ˌmækəˈrəʊni/"
+    },
+    "fields": {
+     "zh": "田地（field 的复数，指种庄稼的田）",
+     "pos": "n.",
+     "ipa": "/fiːldz/"
+    },
+    "Calabria": {
+     "zh": "克拉布利亚（意大利南部的一个地区，专有名词）",
+     "pos": "n.",
+     "ipa": "/kəˈlæbrɪə/"
     }
    },
-   "explanation": "**句型**：直接引语被 said the voice... 分隔为两部分；To end... 为不定式短语作状语，表目的。\n**词组**：go over to...「转到……」；news bulletin「新闻简报／专题新闻节目」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **fool** (n.) 傻瓜"
+   "explanation": "**重点单词**：special：专题的；news bulletin：新闻简报；announcer：播音员；macaroni：通心粉。\n**短语**：to end the special news bulletin 不定式作目的状语，“作为专题新闻的结尾”；go over to 广播电视用语，“把节目切换到/转到某地现场”。\n**语法**：said the voice of the television announcer 是插入语，把直接引语从中间隔开；To end... 放在句首表目的，相当于 in order to end...。\n**课文背景**：通心粉其实是面粉做成的食品，根本不可能长在田里——这正是课文里那个愚人节电视玩笑的铺垫。\n**整句意思**：电视播音员说道：为了给专题新闻收尾，我们现在把镜头转到克拉布利亚的通心粉田。"
   },
   {
    "en": "Macaroni has been grown in this area for over six hundred years.",
    "zh": "通心粉在这个地区已经种植了600多年了。",
    "words": {
     "macaroni": {
-     "zh": "通心面，空心面条",
+     "zh": "通心粉（不可数名词，指意大利面食）",
      "pos": "n.",
-     "ipa": "/ˌmækɚˈoʊni/"
+     "ipa": "/ˌmækəˈrəʊni/"
+    },
+    "has been grown": {
+     "zh": "一直被种植（现在完成时被动语态）",
+     "pos": "phr.",
+     "ipa": "/həz biːn ɡrəʊn/"
+    },
+    "grown": {
+     "zh": "种植（grow 的过去分词，指庄稼被种出来）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊn/"
+    },
+    "area": {
+     "zh": "地区、区域（指克拉布利亚一带）",
+     "pos": "n.",
+     "ipa": "/ˈeəriə/"
+    },
+    "for": {
+     "zh": "达、历经（表示动作持续了多长时间）",
+     "pos": "prep.",
+     "ipa": "/fə(r)/"
+    },
+    "over": {
+     "zh": "超过、多于（over six hundred years 六百多年）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "hundred": {
+     "zh": "百（数词，与数词连用不加 s）",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrəd/"
     }
    },
-   "explanation": "**语法**：现在完成时的被动语态 has been grown，与 for + 时间段连用，表示持续至今的状态。\n**词组**：for over six hundred years「六百多年」；in this area「在这个地区」。"
+   "explanation": "**重点单词**：grown：种植（grow 的过去分词）；area：地区；over：超过。\n**短语**：for over six hundred years 长达六百多年，for + 时间段表示持续多久；in this area 在这个地区。\n**语法**：has been grown 是现在完成时被动语态，动作从过去持续到现在并影响现在，主动说法是 people have grown macaroni；macaroni 是不可数名词，故用 has 而不是 have。\n**整句意思**：这一带种通心粉已经有六百多年的历史了。"
   },
   {
    "en": "Two of the leading growers, Giuseppe Moldova and Riccardo Brabante, tell me that they have been expecting a splendid crop this year and harvesting has begun earlier than usual.",
    "zh": "两个主要种植者，朱塞皮·莫尔道瓦和里卡多·布拉班特告诉我，他们一直期待着今年获得一个大丰收，收割工作比往年开始要早些。",
    "words": {
     "leading": {
-     "zh": "主要的",
+     "zh": "主要的、最重要的（排在前面的）",
      "pos": "adj.",
-     "ipa": "/ˈlidɪŋ/"
+     "ipa": "/ˈliːdɪŋ/"
     },
     "growers": {
-     "zh": "种植者",
+     "zh": "种植者（grower 的复数，指种庄稼的人）",
      "pos": "n.",
-     "ipa": "/ɡɹˈoʊɚ/"
+     "ipa": "/ˈɡrəʊəz/"
+    },
+    "tell": {
+     "zh": "告诉（tell sb that... 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "expecting": {
+     "zh": "期待、预料（expect 的现在分词，表示一直盼着）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspektɪŋ/"
     },
     "splendid": {
-     "zh": "极好的",
+     "zh": "极好的、辉煌的（形容收成特别好）",
      "pos": "adj.",
-     "ipa": "/ˈsplɛndɪd/"
+     "ipa": "/ˈsplendɪd/"
+    },
+    "crop": {
+     "zh": "庄稼、收成（a splendid crop 大丰收）",
+     "pos": "n.",
+     "ipa": "/krɒp/"
+    },
+    "harvesting": {
+     "zh": "收割、收获（harvest 的动名词，此处作主语）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːvɪstɪŋ/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，has begun 已经开始）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "earlier than usual": {
+     "zh": "比平常早（usual 惯常的、平常的）",
+     "pos": "phr.",
+     "ipa": "/ˈɜːliə ðən ˈjuːʒuəl/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，从句中 and 连接两个并列分句。\n**语法**：have been expecting 为现在完成进行时，表示一直期待。\n**词组**：leading growers「主要种植者」；a splendid crop「大丰收」；earlier than usual「比往常早」。"
+   "explanation": "**重点单词**：leading：主要的；splendid：极好的；crop：收成；harvesting：收割。\n**短语**：two of the leading growers 主要种植者中的两位；a splendid crop 大丰收；earlier than usual 比平时早。\n**语法**：Giuseppe Moldova and Riccardo Brabante 是 Two of the leading growers 的同位语，具体说明是哪两位；tell me that 引导宾语从句；have been expecting 是现在完成进行时，表示“一直盼望着”；harvesting 是动名词，作第二个分句的主语。\n**整句意思**：两位最主要的种植户告诉我，他们一直盼着今年能大丰收，收割也比往年开工得更早。"
   },
   {
    "en": "Here you can see two workers who, between them, have just finished cutting three cartloads of golden brown macaroni stalks.",
    "zh": "这里您可以看到两个工人，他们协力割下了3车金黄色的通心粉秸。",
    "words": {
-    "macaroni": {
-     "zh": "通心面，空心面条",
+    "workers": {
+     "zh": "工人、劳动者（worker 的复数）",
      "pos": "n.",
-     "ipa": "/ˌmækɚˈoʊni/"
+     "ipa": "/ˈwɜːkəz/"
+    },
+    "who": {
+     "zh": "（关系代词）引导定语从句，修饰前面的 workers",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "between them": {
+     "zh": "两人合力、共同（指两人分工协作一起完成）",
+     "pos": "phr.",
+     "ipa": "/bɪˈtwiːn ðem/"
+    },
+    "finished": {
+     "zh": "完成（finish 的过去分词，have just finished 刚刚完成）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "cutting": {
+     "zh": "割、砍（cut 的动名词，作 finished 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈkʌtɪŋ/"
+    },
+    "cartloads": {
+     "zh": "满车之量（cartload 的复数，一车所装的量）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːtləʊdz/"
+    },
+    "golden": {
+     "zh": "金色的、金黄的",
+     "pos": "adj.",
+     "ipa": "/ˈɡəʊldən/"
+    },
+    "brown": {
+     "zh": "棕色的、褐色的（golden brown 金褐色的）",
+     "pos": "adj.",
+     "ipa": "/braʊn/"
     },
     "stalks": {
-     "zh": "梗",
+     "zh": "秸秆、茎秆（stalk 的复数，植物的茎部）",
      "pos": "n.",
-     "ipa": "/ˈstɔk/"
+     "ipa": "/stɔːks/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 workers，between them 为插入语，意为「他们合力」；finish + 动名词「做完……」。\n**词组**：cartloads of「几车……」；between them「他们共同／协力」。"
+   "explanation": "**重点单词**：cartloads：一车之量；golden brown：金褐色；stalks：秸秆。\n**短语**：between them 两人合力、共同；finish doing sth 完成做某事；three cartloads of 三车（的）。\n**语法**：who 引导定语从句修饰 two workers，从句被插入语 between them 隔开；have just finished 是现在完成时，just 强调“刚刚”；cutting 是动名词，作 finished 的宾语（finish 后只能接 doing）。\n**整句意思**：画面上这两个工人刚刚一起割完了整整三车金褐色的通心粉秸秆。"
   },
   {
    "en": "The whole village has been working day and night gathering and threshing this year's crop before the September rains.",
    "zh": "全村的人都日夜奋战，要赶在9月的雨季之前把今年的庄稼收获上来，打完场。",
    "words": {
+    "whole": {
+     "zh": "整个的、全部的（the whole village 全村）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "village": {
+     "zh": "村庄（此处指全村的人，集体名词）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "has been working": {
+     "zh": "一直在干活（现在完成进行时，从过去持续到现在）",
+     "pos": "phr.",
+     "ipa": "/həz biːn ˈwɜːkɪŋ/"
+    },
+    "day and night": {
+     "zh": "日夜、夜以继日（起早贪黑地）",
+     "pos": "phr.",
+     "ipa": "/deɪ ənd naɪt/"
+    },
     "gathering": {
-     "zh": "收庄稼",
+     "zh": "收获、采集（gather 的现在分词）",
      "pos": "v.",
-     "ipa": "/ɡˈæðɚ/"
+     "ipa": "/ˈɡæðərɪŋ/"
     },
     "threshing": {
-     "zh": "打（庄稼）",
+     "zh": "打谷、脱粒（thresh 的现在分词，把谷粒从秸秆上打下来）",
      "pos": "v.",
-     "ipa": "/θɹˈɛʃ/"
+     "ipa": "/ˈθreʃɪŋ/"
+    },
+    "crop": {
+     "zh": "庄稼、收成（this year's crop 今年的收成）",
+     "pos": "n.",
+     "ipa": "/krɒp/"
+    },
+    "rains": {
+     "zh": "雨季、连绵的雨（rain 的复数，指某季节的多雨天气）",
+     "pos": "n.",
+     "ipa": "/reɪnz/"
     }
    },
-   "explanation": "**语法**：现在完成进行时 has been working，表示持续进行的动作。\n**词组**：day and night「日夜不停地」；gathering and threshing 为现在分词短语作伴随状语；before the September rains「赶在 9 月雨季之前」。"
+   "explanation": "**重点单词**：whole：整个的；threshing：打谷、脱粒；rains：雨季。\n**短语**：day and night 日日夜夜、夜以继日；before the September rains 赶在九月雨季来临之前。\n**语法**：has been working 是现在完成进行时，表示全村从过去一直忙到现在还在忙；village 是集体名词，此处指“全体村民”；gathering and threshing 是两个现在分词作伴随状语，说明干活的具体内容。\n**整句意思**：全村老少都在没日没夜地抢收抢打今年的庄稼，好赶在九月的雨季之前干完。"
   },
   {
    "en": "On the right, you can see Mrs. Brabante herself.",
    "zh": "在屏幕的右侧，您可以看到布拉班特太太本人。",
-   "words": {},
-   "explanation": "**词组**：on the right「在右边」；herself 反身代词作 Mrs. Brabante 的同位语，强调「亲自／本人」。"
+   "words": {
+    "right": {
+     "zh": "右边、右侧（on the right 在右边）",
+     "pos": "n.",
+     "ipa": "/raɪt/"
+    },
+    "can": {
+     "zh": "能、可以（情态动词，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/kən/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看到的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "Mrs.": {
+     "zh": "太太、夫人（已婚女性的称谓）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "herself": {
+     "zh": "她本人、亲自（反身代词，用于强调）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    },
+    "Brabante": {
+     "zh": "布拉班特（意大利人姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/brəˈbɑːnteɪ/"
+    }
+   },
+   "explanation": "**重点单词**：right：右边；herself：她本人；Mrs.：太太。\n**短语**：on the right 在右边、在右侧；Mrs. Brabante herself 布拉班特太太本人。\n**语法**：herself 是反身代词，放在名词后面作同位语，起强调作用，意为“本人、亲自”，即出现在镜头里的不是别人，正是她本人；can see 表示“能看到”，see 强调看的结果。\n**整句意思**：屏幕右边出现的这位，就是布拉班特太太本人。"
   },
   {
    "en": "She has been helping her husband for thirty years now.",
    "zh": "她已经帮了她的丈夫30年了。",
-   "words": {},
-   "explanation": "**语法**：现在完成进行时 has been helping，与 for thirty years 连用，表示动作从过去持续到现在。\n**词组**：for + 时间段 + now「到现在已有……之久」。"
+   "words": {
+    "has": {
+     "zh": "有、已经（助动词，与 been helping 一起构成完成进行时）",
+     "pos": "v.",
+     "ipa": "/həz/"
+    },
+    "been": {
+     "zh": "一直、持续（be 的过去分词，构成完成时态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "helping": {
+     "zh": "帮助、协助（help 的现在分词，表示动作持续进行）",
+     "pos": "v.",
+     "ipa": "/ˈhelpɪŋ/"
+    },
+    "husband": {
+     "zh": "丈夫（与妻子相对的婚姻关系称呼）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "thirty": {
+     "zh": "三十（数字30，与 years 连用表示三十年）",
+     "pos": "num.",
+     "ipa": "/ˈθɜːti/"
+    },
+    "for": {
+     "zh": "达、持续（后接时间段，表示动作延续了多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "now": {
+     "zh": "现在、至今（与完成时连用，强调到目前为止）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：husband：丈夫；helping：帮助；thirty：三十；now：至今。\n**短语**：for + 时间段 = 持续……之久；has been doing = 一直在做某事。\n**语法**：现在完成进行时 has been helping 表示动作从三十年前开始，一直持续到现在，且可能继续下去；for thirty years 说明持续的时间长度，句末 now 进一步强调\"到如今\"。\n**整句意思**：到现在为止，她已经帮她丈夫帮了整整30年了。"
   },
   {
    "en": "Mrs. Brabante is talking to the manager of the local factory where the crop is processed.",
    "zh": "布拉班特太太现在正和负责通心粉加工的当地加工厂的经理交谈。",
    "words": {
-    "processed": {
-     "zh": "加工",
+    "mrs.": {
+     "zh": "夫人、太太（用于已婚女性姓氏前的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "talking": {
+     "zh": "交谈、说话（talk 的现在分词，talk to sb. 表示与某人谈话）",
      "pos": "v.",
-     "ipa": "/ˈpɹɑsˌɛs/"
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "manager": {
+     "zh": "经理、管理者（负责管理工厂、商店等的人）",
+     "pos": "n.",
+     "ipa": "/ˈmænɪdʒə/"
+    },
+    "local": {
+     "zh": "当地的、本地的（指就在附近这一带）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "factory": {
+     "zh": "工厂（生产、加工物品的场所）",
+     "pos": "n.",
+     "ipa": "/ˈfæktəri/"
+    },
+    "where": {
+     "zh": "在那里（关系副词，引导修饰地点的从句）",
+     "pos": "conj.",
+     "ipa": "/weə/"
+    },
+    "crop": {
+     "zh": "庄稼、农作物（田间种植并收获的作物，此处指通心粉原料）",
+     "pos": "n.",
+     "ipa": "/krɒp/"
+    },
+    "processed": {
+     "zh": "加工、处理（process 的过去分词，指把原料加工成成品）",
+     "pos": "v.",
+     "ipa": "/ˈprəʊsest/"
     }
    },
-   "explanation": "**句型**：where 引导定语从句修饰 factory（where = in which），从句为被动语态 is processed。\n**词组**：talk to sb.「和某人交谈」；the manager of...「……的经理」。"
+   "explanation": "**重点单词**：manager：经理；local：当地的；crop：庄稼；processed：加工。\n**短语**：talk to sb. = 与某人交谈；the manager of the factory = 工厂的经理。\n**语法**：where the crop is processed 是 where 引导的定语从句，修饰先行词 factory；从句内用被动语态 is processed，表示\"庄稼在那里被加工\"。\n**整句意思**：布拉班特太太此刻正在和当地那家加工庄稼的工厂的经理谈话。"
   },
   {
    "en": "This last scene shows you what will happen at the end of the harvest: the famous Calabrian macaroni-eating competition!",
    "zh": "这最后一个镜头向您展示了收获之后将发生的事情：著名的克拉布利亚人吃通心粉大赛！",
    "words": {
-    "macaroni": {
-     "zh": "通心面，空心面条",
+    "last": {
+     "zh": "最后的、最末的（指一系列中的最后一个）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "scene": {
+     "zh": "镜头、场景（电视节目中依次呈现的画面）",
      "pos": "n.",
-     "ipa": "/ˌmækɚˈoʊni/"
+     "ipa": "/siːn/"
+    },
+    "shows": {
+     "zh": "展示、给……看（show sb. sth. 双宾语结构）",
+     "pos": "v.",
+     "ipa": "/ʃəʊz/"
+    },
+    "happen": {
+     "zh": "发生、出现（多指将要或正在发生的事）",
+     "pos": "v.",
+     "ipa": "/ˈhæpən/"
+    },
+    "end": {
+     "zh": "结尾、结束（at the end of ... = 在……结束时）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "harvest": {
+     "zh": "收获、收割季节（把庄稼收割进来的时节）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːvɪst/"
+    },
+    "famous": {
+     "zh": "著名的、有名的（广为人知的）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "macaroni": {
+     "zh": "通心粉（一种空心面食，本课虚构的\"庄稼\"）",
+     "pos": "n.",
+     "ipa": "/ˌmækəˈrəʊni/"
+    },
+    "competition": {
+     "zh": "比赛、竞赛（为决出优胜者而举办的活动）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
     }
    },
-   "explanation": "**句型**：what 引导宾语从句，作 shows 的直接宾语；冒号后的名词短语解释 what 的具体内容。\n**词组**：at the end of...「在……结束时」；macaroni-eating competition「吃通心粉大赛」，名词 + 动名词构成复合形容词。"
+   "explanation": "**重点单词**：scene：镜头；harvest：收获；famous：著名的；competition：比赛。\n**短语**：at the end of ... = 在……结束时；macaroni-eating competition = 吃通心粉大赛（名词+现在分词构成复合形容词）。\n**语法**：what will happen at the end of the harvest 是 what 引导的宾语从句，作 shows 的直接宾语，you 是间接宾语；will happen 用一般将来时，表示尚未发生的事；冒号后的内容补充说明\"将发生的事\"。\n**课文背景**：吃通心粉大赛是课文虚构的噱头——这是电视台在愚人节精心炮制的\"新闻\"，把通心粉当成庄稼种植来报道，所谓\"收获之后\"的比赛更是无稽之谈。\n**整句意思**：这最后一个画面向您展示收获过后要上演的好戏——大名鼎鼎的克拉布利亚人吃通心粉大赛！"
   },
   {
    "en": "Signor Fratelli, the present champion, has won it every year since 1991.",
    "zh": "目前的冠军弗拉特里先生，自1991年以来，年年获胜。",
    "words": {
     "signor": {
-     "zh": "（意大利语）先生",
+     "zh": "先生（意大利语中对男子的尊称，相当于 Mr.）",
      "pos": "n.",
-     "ipa": "/ˈsinjɔɹ/"
+     "ipa": "/siˈnjɔː/"
     },
     "present": {
-     "zh": "目前的",
+     "zh": "现在的、现任的（指目前拥有该头衔的）",
      "pos": "adj.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/ˈpreznt/"
     },
     "champion": {
-     "zh": "冠军",
+     "zh": "冠军、优胜者（比赛中获得第一名的人）",
      "pos": "n.",
      "ipa": "/ˈtʃæmpiən/"
+    },
+    "won": {
+     "zh": "获胜、赢得（win 的过去分词，构成完成时）",
+     "pos": "v.",
+     "ipa": "/wʌn/"
+    },
+    "every": {
+     "zh": "每一、每个（every year = 每一年，无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "year": {
+     "zh": "年、年份（时间单位）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "since": {
+     "zh": "自从、从……以来（后接过去的时间点，动作延续至今）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
     }
    },
-   "explanation": "**句型**：the present champion 作 Signor Fratelli 的同位语。\n**语法**：现在完成时 has won 与 since 1991 连用，表示从过去某时持续至今的动作。\n**词组**：every year since...「自……以来年年」。"
+   "explanation": "**重点单词**：signor：先生（意大利语尊称）；present：现任的；champion：冠军；since：自从。\n**短语**：the present champion = 现任冠军，作 Signor Fratelli 的同位语；every year = 每年；since 1991 = 自1991年以来。\n**语法**：has won 是现在完成时，与 since 1991 和 every year 连用，表示从过去某一时间开始持续、反复到现在；Signor Fratelli, the present champion 中名词短语作同位语，补充说明人物身份。\n**整句意思**：现任冠军弗拉特里先生，从1991年起年年都拿第一。"
   },
   {
    "en": "And that ends our special bulletin for today, Thursday, April 1st.",
    "zh": "今天 —— 4月1日，星期四 —— 的专题新闻节目到此结束。",
    "words": {
+    "that": {
+     "zh": "那、那个（指代刚播报的整期节目内容）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "ends": {
+     "zh": "结束、终止（及物动词，第三人称单数形式，使……结束）",
+     "pos": "v.",
+     "ipa": "/endz/"
+    },
+    "special": {
+     "zh": "特别的、专题的（区别于常规节目的特别制作）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
     "bulletin": {
-     "zh": "新闻简报",
+     "zh": "新闻简报、专题报道（播报时事消息的节目）",
      "pos": "n.",
-     "ipa": "/ˈbʊlɪtən/"
+     "ipa": "/ˈbʊlətɪn/"
+    },
+    "thursday": {
+     "zh": "星期四（一周中的第四天，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈθɜːzdeɪ/"
+    },
+    "april": {
+     "zh": "四月（一年中的第四个月，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈeɪprəl/"
+    },
+    "1st": {
+     "zh": "一日、1号（first 的序数词缩写形式，表示每月第一天）",
+     "pos": "num.",
+     "ipa": "/fɜːst/"
     }
    },
-   "explanation": "**句型**：that 指代上文内容作主语；Thursday, April 1st 作 today 的同位语。\n**词组**：end「结束」，作及物动词。"
+   "explanation": "**重点单词**：special：专题的；bulletin：新闻节目；ends：结束。\n**短语**：ends our special bulletin = 主谓宾结构，表示\"为节目收尾\"；April 1st = 四月一日（月名+序数词）。\n**语法**：ends 是一般现在时第三人称单数形式，主语 that 指代前面整段报道；Thursday, April 1st 作 today 的同位语，补充具体日期，英语中日期顺序为星期→月→序数词日。\n**课文背景**：4月1日是愚人节，整期\"通心粉丰收\"报道都是电视台编造的愚人节玩笑，这句话正是这场假新闻播报的收场白。\n**整句意思**：我们今天——4月1日星期四——的专题新闻节目就到这里。"
   },
   {
    "en": "We're now going back to the studio.\"",
    "zh": "现在我们回到电视演播室。」",
    "words": {
+    "we're": {
+     "zh": "我们是（we are 的缩写形式）",
+     "pos": "pron.",
+     "ipa": "/wɪə/"
+    },
+    "now": {
+     "zh": "现在、此刻（指当前这个时间点）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "going": {
+     "zh": "去、前往（go 的现在分词，表正在移动）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "back": {
+     "zh": "回、返回（副词，表示回到原来的地方）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
     "studio": {
-     "zh": "播音室",
+     "zh": "演播室、播音室（录制和播出电视节目的房间）",
      "pos": "n.",
-     "ipa": "/ˈstudiˌoʊ/"
+     "ipa": "/ˈstjuːdiəʊ/"
     }
    },
-   "explanation": "**句型**：现在进行时 be going back to...「现在回到……」，表示正在进行的动作。\n**词组**：go back to...「回到……」。"
+   "explanation": "**重点单词**：going back：返回；studio：电视演播室。\n**短语**：go back to ... = 回到某处；be going back to ... 用现在进行时表正在或即将进行的动作。\n**语法**：We're now going back to the studio 用现在进行时表示现场报道即将转场；back 为副词修饰 go，后接 to the studio 说明返回的目的地。\n**整句意思**：现在，我们要回电视演播室去了。"
   }
  ]
 }

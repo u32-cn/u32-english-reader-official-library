@@ -6,250 +6,541 @@
    "zh": "报刊杂志的编辑常常为了向读者提供一些无关紧要的事实和统计数字而走向极端。",
    "words": {
     "editors": {
-     "zh": "编辑",
+     "zh": "编辑（负责审稿、决定稿件是否刊登的人，editor 的复数）",
      "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+     "ipa": "/ˈedɪtəz/"
+    },
+    "magazines": {
+     "zh": "杂志（定期出版的刊物，magazine 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌmæɡəˈziːnz/"
+    },
+    "often": {
+     "zh": "经常、常常（表示频率高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
     },
     "extremes": {
-     "zh": "极端",
+     "zh": "极端、过激的做法（extreme 的复数，指过分出格的行为）",
      "pos": "n.",
-     "ipa": "/ɛkstɹˈim/"
+     "ipa": "/ɪkˈstriːmz/"
+    },
+    "provide": {
+     "zh": "提供、供给（常用于 provide sb. with sth. 结构）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪd/"
+    },
+    "readers": {
+     "zh": "读者（read 加 -er 构成的动作执行者名词）",
+     "pos": "n.",
+     "ipa": "/ˈriːdəz/"
+    },
+    "unimportant": {
+     "zh": "不重要的、无关紧要的（un- 前缀表否定）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnɪmˈpɔːtnt/"
     },
     "statistics": {
-     "zh": "统计数字",
+     "zh": "统计数字、统计数据（此义常作复数形式）",
      "pos": "n.",
-     "ipa": "/stətˈɪstɪks/"
+     "ipa": "/stəˈtɪstɪks/"
     }
    },
-   "explanation": "**句型**：不定式 to provide... 作目的状语。\n**词组**：go to extremes「走极端」；provide sb with sth「向某人提供某物」。"
+   "explanation": "**重点单词**：extremes：极端（做法）；provide：提供；unimportant：无关紧要的；statistics：统计数字。\n**短语**：go to extremes = 走极端、做过头；provide sb. with sth. = 向某人提供某物。\n**语法**：不定式短语 to provide their readers with... 作目的状语，说明编辑“走向极端”的目的。\n**整句意思**：报章杂志的编辑们常常为了给读者提供些鸡毛蒜皮的数据资料，会做出非常出格的事。"
   },
   {
    "en": "Last year a journalist had been instructed by a well-known magazine to write an article on the president's palace in a new African republic.",
    "zh": "去年，一位记者受一家有名的杂志的委托写一篇关于非洲某个新成立共和国总统府的文章。",
    "words": {
     "journalist": {
-     "zh": "新闻记者",
+     "zh": "记者、新闻工作者（从事采访报道的人）",
      "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+     "ipa": "/ˈdʒɜːnəlɪst/"
     },
-    "president's": {
-     "zh": "总统",
+    "instructed": {
+     "zh": "指示、委托（instruct 的过去分词，指正式地吩咐某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈstrʌktɪd/"
+    },
+    "well-known": {
+     "zh": "著名的、有名望的（合成形容词，中间有连字符）",
+     "pos": "adj.",
+     "ipa": "/ˌwel ˈnəʊn/"
+    },
+    "article": {
+     "zh": "文章、报道（报刊上的稿件）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛzədˌɛnt/"
+     "ipa": "/ˈɑːtɪkl/"
     },
     "palace": {
-     "zh": "王宫；宏伟的住宅",
+     "zh": "宫殿、府邸（此指总统官邸）",
      "pos": "n.",
      "ipa": "/ˈpæləs/"
+    },
+    "republic": {
+     "zh": "共和国（一种国家政体）",
+     "pos": "n.",
+     "ipa": "/rɪˈpʌblɪk/"
     }
    },
-   "explanation": "**语法**：had been instructed 为过去完成时的被动语态，by 短语引出动作执行者。\n**词组**：instruct sb to do「指示某人做某事」；an article on...「一篇关于……的文章」。"
+   "explanation": "**重点单词**：journalist：记者；instructed：受委托、受指示；well-known：有名的；palace：府邸、宫殿。\n**短语**：write an article on... = 写一篇关于……的文章。\n**语法**：had been instructed 是过去完成时的被动语态，强调“受委托”发生在文中叙述的事件之前；by a well-known magazine 引出动作的执行者。\n**课文背景**：故事发生在非洲一个新成立的共和国，记者的报道对象是总统府。\n**整句意思**：去年，一家有名望的杂志请一位记者写篇文章，介绍非洲某个新共和国的总统府。"
   },
   {
    "en": "When the article arrived, the editor read the first sentence and then refused to publish it.",
    "zh": "稿子寄来后，编辑看第一句话就拒绝予以发表。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "arrived": {
+     "zh": "寄到、送达（arrive 的过去式，此指稿件寄达）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
     "editor": {
-     "zh": "编辑",
+     "zh": "编辑（审阅稿件、决定是否刊登的人）",
      "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+     "ipa": "/ˈedɪtə/"
+    },
+    "sentence": {
+     "zh": "句子（由词组成的完整表达单位）",
+     "pos": "n.",
+     "ipa": "/ˈsentəns/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，表示不肯做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
     },
     "publish": {
-     "zh": "出版",
+     "zh": "发表、刊登（让作品面世）",
      "pos": "v.",
      "ipa": "/ˈpʌblɪʃ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；and then 连接两个先后动作。\n**词组**：refuse to do「拒绝做某事」。"
+   "explanation": "**重点单词**：arrived：（稿件）寄到；refused：拒绝；publish：发表、刊登。\n**短语**：refuse to do sth. = 拒绝做某事。\n**语法**：When 引导时间状语从句；主句用 and 连接 read 和 refused 两个并列谓语，表示动作先后发生。\n**整句意思**：稿子一到，编辑只看了第一句就再也不肯登了。"
   },
   {
    "en": "The article began: 'Hundreds of steps lead to the high wall which surrounds the president's palace.'",
    "zh": "文章的开头是这样的：「几百级台阶通向环绕总统的高墙。」",
    "words": {
-    "president's": {
-     "zh": "总统",
-     "pos": "n.",
-     "ipa": "/ˈpɹɛzədˌɛnt/"
+    "began": {
+     "zh": "开头、开始（begin 的过去式，指文章这样起头）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
     },
-    "palace": {
-     "zh": "王宫；宏伟的住宅",
+    "hundreds": {
+     "zh": "几百（hundred 的复数，与 of 连用表示大约的数目）",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrədz/"
+    },
+    "steps": {
+     "zh": "台阶、梯级（step 的复数，此指楼梯的级）",
      "pos": "n.",
-     "ipa": "/ˈpæləs/"
+     "ipa": "/steps/"
+    },
+    "lead": {
+     "zh": "通向、通往（lead to 表示通向某处）",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "high": {
+     "zh": "高的（指墙体的高度很大）",
+     "pos": "adj.",
+     "ipa": "/haɪ/"
+    },
+    "wall": {
+     "zh": "墙、围墙（围绕建筑物的墙体）",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "surrounds": {
+     "zh": "环绕、围绕（surround 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/səˈraʊndz/"
     }
    },
-   "explanation": "**句型**：冒号后引用文章内容；which 引导定语从句修饰 wall。\n**词组**：lead to「通向」；hundreds of「几百」。"
+   "explanation": "**重点单词**：hundreds of：好几百；lead：通向；surrounds：环绕。\n**短语**：hundreds of steps = 几百级台阶；lead to... = 通向……。\n**语法**：which surrounds the president's palace 是定语从句，修饰 the high wall；从句谓语用第三人称单数 surrounds，与先行词 wall 保持一致。\n**整句意思**：文章开头写道：好几百级台阶一直通到环绕总统府的那道高墙。"
   },
   {
    "en": "The editor at once sent the journalist a fax instructing him to find out the exact number of steps and the height of the wall.",
    "zh": "编辑立即给那位记者发去传真，要求他核实一下台阶的确切数字和围墙的高度。",
    "words": {
-    "editor": {
-     "zh": "编辑",
-     "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+    "at once": {
+     "zh": "立刻、马上（表示动作毫不耽搁）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
     },
-    "journalist": {
-     "zh": "新闻记者",
-     "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+    "sent": {
+     "zh": "发送、发出（send 的过去式，此指发出传真）",
+     "pos": "v.",
+     "ipa": "/sent/"
     },
     "fax": {
-     "zh": "传真",
+     "zh": "传真、传真件（用电讯方式传送文件）",
      "pos": "n.",
-     "ipa": "/ˈfæks/"
+     "ipa": "/fæks/"
+    },
+    "instructing": {
+     "zh": "指示、吩咐（instruct 的现在分词，指传文中附带的指令）",
+     "pos": "v.",
+     "ipa": "/ɪnˈstrʌktɪŋ/"
+    },
+    "find out": {
+     "zh": "查明、弄清楚（通过调查获得确切信息）",
+     "pos": "phr.",
+     "ipa": "/faɪnd ˈaʊt/"
+    },
+    "exact": {
+     "zh": "确切的、精确的（丝毫不差）",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzækt/"
+    },
+    "height": {
+     "zh": "高度（高矮的具体数值）",
+     "pos": "n.",
+     "ipa": "/haɪt/"
     }
    },
-   "explanation": "**句型**：sent 后接双宾语（the journalist 间接宾语，a fax 直接宾语）；instructing... 为现在分词短语作 fax 的后置定语。\n**词组**：at once「立刻」；find out「查明」。"
+   "explanation": "**重点单词**：at once：立刻；fax：传真；exact：确切的；height：高度。\n**短语**：find out = 查明、弄清；the exact number of steps = 台阶的确切数目。\n**语法**：sent the journalist a fax 是双宾语结构（间接宾语 the journalist + 直接宾语 a fax）；instructing him to... 是现在分词短语作后置定语，说明传真的内容，相当于 which instructed him to...。\n**整句意思**：编辑马上给记者发了份传真，要求他查清台阶到底有几级、围墙究竟有多高。"
   },
   {
    "en": "The journalist immediately set out to obtain these important facts, but he took a long time to send them.",
    "zh": "记者立即出发去核实这些重要的事实，但过了好长时间不见他把数字寄来。",
    "words": {
-    "journalist": {
-     "zh": "新闻记者",
-     "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+    "immediately": {
+     "zh": "立即、马上（表示动作紧接着发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "set out": {
+     "zh": "出发、动身（着手开始一段行程或任务）",
+     "pos": "phr.",
+     "ipa": "/set ˈaʊt/"
+    },
+    "obtain": {
+     "zh": "获得、得到（较正式地取得某物）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪn/"
+    },
+    "important": {
+     "zh": "重要的（指值得重视）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "took": {
+     "zh": "花费（时间）（take 的过去式，用于 take a long time to do 结构）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "send": {
+     "zh": "寄送、发送（把信息等传给对方）",
+     "pos": "v.",
+     "ipa": "/send/"
     }
    },
-   "explanation": "**句型**：but 连接转折分句；take + 时间 + to do「花……时间做某事」。\n**词组**：set out to do「着手做某事」。"
+   "explanation": "**重点单词**：immediately：立即；set out：出发；obtain：获得；took：花了（时间）。\n**短语**：set out to do sth. = 动身去做某事；take a long time to do sth. = 花很长时间才做成某事。\n**语法**：but 连接两个分句形成对比——出发很迅速，寄回数据却拖了很久；took 的逻辑主语是 he，表示“他花费”了很久的时间。\n**整句意思**：记者马上动身去弄到这些重要数据，可却磨蹭了好久才把数字寄回来。"
   },
   {
    "en": "Meanwhile, the editor was getting impatient, for the magazine would soon go to press.",
    "zh": "在此期间，编辑等得不耐烦了，因为杂志马上要付印。",
    "words": {
+    "meanwhile": {
+     "zh": "在此期间、与此同时（用于引出同一时段里发生的另一件事）",
+     "pos": "adv.",
+     "ipa": "/ˌmiːnˈwaɪl/"
+    },
     "editor": {
-     "zh": "编辑",
+     "zh": "编辑（报刊上负责审稿、发稿的人）",
      "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+     "ipa": "/ˈedɪtə(r)/"
     },
     "impatient": {
-     "zh": "不耐烦的",
+     "zh": "不耐烦的、着急的（im- 表否定前缀，patient 意为“有耐心的”）",
      "pos": "adj.",
-     "ipa": "/ˌɪmpˈeɪʃənt/"
+     "ipa": "/ɪmˈpeɪʃnt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，起补充说明原因的作用，比 because 更书面）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "magazine": {
+     "zh": "杂志、期刊",
+     "pos": "n.",
+     "ipa": "/ˌmæɡəˈziːn/"
+    },
+    "would": {
+     "zh": "将要（will 的过去式，构成过去将来时）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "go to press": {
+     "zh": "付印、开印（报刊文稿交付印刷）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə pres/"
+    },
+    "soon": {
+     "zh": "不久、很快（指时间临近）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
     }
    },
-   "explanation": "**语法**：was getting 为过去进行时，表示逐渐变得不耐烦；for 表原因；would go 为过去将来时。\n**词组**：go to press「付印」；meanwhile「在此期间」。"
+   "explanation": "**重点单词**：impatient：不耐烦的（im- 表否定，patient 是“有耐心的”）；editor：编辑；go to press：付印。\n**短语**：get impatient = 变得不耐烦（get + 形容词表状态变化）；go to press = 付印、送去印刷。\n**语法**：for 是并列连词，表示“因为”，引导的分句是对前文情况的补充说明；would soon go to press 用过去将来时（would + 动词原形），表示站在过去的时间点看“将要”发生的事。\n**课文背景**：编辑约记者写一篇介绍总统府的文章，因稿中缺少围墙台阶数等细节，编辑不停传真催问，而杂志的付印日期又近在眼前。\n**整句意思**：与此同时，编辑渐渐沉不住气了，因为杂志眼看就要拿去印刷了。"
   },
   {
    "en": "He sent the journalist two more faxes, but received no reply.",
    "zh": "他给记者先后发去两份传真，但对方毫无反应。",
    "words": {
+    "sent": {
+     "zh": "发送、发出（send 的过去式，此处指发传真）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
     "journalist": {
-     "zh": "新闻记者",
+     "zh": "记者、新闻工作者",
      "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+     "ipa": "/ˈdʒɜːnəlɪst/"
+    },
+    "two more": {
+     "zh": "又两份、再两份（数词 + more 表“又、再”）",
+     "pos": "phr.",
+     "ipa": "/tuː mɔː(r)/"
     },
     "faxes": {
-     "zh": "传真",
+     "zh": "传真件（fax 的复数；fax 也可作动词“发传真”）",
      "pos": "n.",
-     "ipa": "/ˈfæks/"
+     "ipa": "/ˈfæksɪz/"
+    },
+    "received": {
+     "zh": "收到、接到（receive 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "no": {
+     "zh": "没有、毫无（否定限定词，直接修饰名词以加强否定）",
+     "pos": "adj.",
+     "ipa": "/nəʊ/"
+    },
+    "reply": {
+     "zh": "答复、回音（此处作名词）",
+     "pos": "n.",
+     "ipa": "/rɪˈplaɪ/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列谓语，received 前省略了主语 he。\n**词组**：数词 + more「再……」。"
+   "explanation": "**重点单词**：received：收到；reply：回复、回音；two more：又两份。\n**短语**：two more faxes = 再发两份传真（“数词 + more + 名词”表“又、再若干”）；receive no reply = 未收到任何回音。\n**语法**：sent the journalist two more faxes 是双宾语结构（send sb sth：the journalist 为间接宾语，two more faxes 为直接宾语）；but 连接两个并列分句构成转折，一边“连发”，一边“无音”，对比鲜明。\n**整句意思**：他又给记者追发了两份传真，可是一直等不到任何回音。"
   },
   {
    "en": "He sent yet another fax informing the journalist that if he did not reply soon he would be fired.",
    "zh": "于是他又发了一份传真，通知那位记者说，若再不迅速答复，将被解雇。",
    "words": {
-    "fax": {
-     "zh": "传真",
-     "pos": "n.",
-     "ipa": "/ˈfæks/"
+    "yet another": {
+     "zh": "又一个、再一个（yet 加强语气，暗示次数已不少）",
+     "pos": "phr.",
+     "ipa": "/jet əˈnʌðə(r)/"
     },
-    "journalist": {
-     "zh": "新闻记者",
-     "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+    "informing": {
+     "zh": "通知、告知（inform 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmɪŋ/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "if": {
+     "zh": "如果、倘若（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "reply": {
+     "zh": "答复、回复（此处作动词）",
+     "pos": "v.",
+     "ipa": "/rɪˈplaɪ/"
+    },
+    "soon": {
+     "zh": "很快、立即（强调动作马上进行）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
     },
     "fired": {
-     "zh": "解雇",
+     "zh": "解雇、开除（fire 的过去分词，被动用法即“被炒鱿鱼”）",
      "pos": "v.",
-     "ipa": "/ˈfaɪɚ/"
+     "ipa": "/ˈfaɪəd/"
     }
    },
-   "explanation": "**句型**：informing... 为现在分词短语作 fax 的后置定语；that 引导 informing 的宾语从句，其中含有 if 引导的条件状语从句；主句用过去将来时 would be fired。\n**词组**：yet another「又一份」；inform sb that...「通知某人……」。"
+   "explanation": "**重点单词**：informing：通知（inform sb that... 告知某人某事）；fired：被解雇；yet another：又一个。\n**短语**：yet another fax = 又一份传真（yet 加强语气，暗示此前已发过多次）。\n**语法**：informing the journalist that... 是现在分词短语作伴随状语，交代这份传真所传达的内容；that 引导宾语从句，从句内又嵌套 if 引导的条件状语从句；if 从句用一般过去时 did not reply，主句用过去将来时 would be fired（被动语态），体现主从句时态呼应。\n**整句意思**：于是他再发一份传真，警告记者：再不赶紧回复，饭碗就保不住了。"
   },
   {
    "en": "When the journalist again failed to reply, the editor reluctantly published the article as it had originally been written.",
    "zh": "但记者还是没有回复。编辑无奈，勉强按原样发稿了。",
    "words": {
-    "journalist": {
-     "zh": "新闻记者",
-     "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+    "failed": {
+     "zh": "未能、没有做到（fail to do sth 没能做成某事）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
     },
-    "editor": {
-     "zh": "编辑",
-     "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+    "reluctantly": {
+     "zh": "不情愿地、勉强地（心里不乐意但不得不做）",
+     "pos": "adv.",
+     "ipa": "/rɪˈlʌktəntli/"
     },
     "published": {
-     "zh": "出版",
+     "zh": "刊登、发表（publish 的过去式，指把稿件登出来）",
      "pos": "v.",
-     "ipa": "/ˈpʌblɪʃ/"
+     "ipa": "/ˈpʌblɪʃt/"
+    },
+    "article": {
+     "zh": "文章、稿件（报刊上登载的报道）",
+     "pos": "n.",
+     "ipa": "/ˈɑːtɪkl/"
+    },
+    "as": {
+     "zh": "按照、如同（引导方式状语从句，“照……的样子”）",
+     "pos": "conj.",
+     "ipa": "/æz/"
     },
     "originally": {
-     "zh": "起初，原先，从前",
+     "zh": "最初、原本（指文章最初写成时的样子）",
      "pos": "adv.",
-     "ipa": "/ɚˈɪdʒənəli/"
+     "ipa": "/əˈrɪdʒənəli/"
+    },
+    "had been written": {
+     "zh": "已被写好（过去完成时被动语态，written 是 write 的过去分词）",
+     "pos": "v.",
+     "ipa": "/həd biːn ˈrɪtn/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；as 引导方式状语从句「按照」；had been written 为过去完成时的被动语态。\n**词组**：fail to do「未能做某事」。"
+   "explanation": "**重点单词**：reluctantly：不情愿地、勉强地；failed to reply：未能回复；article：稿件。\n**短语**：fail to do sth = 没能做某事；again failed to reply = 又一次没有回复。\n**语法**：when 引导时间状语从句；as 引导方式状语从句，意为“按照、如同”；it had originally been written 用过去完成时被动语态（had been + 过去分词），因为“写稿”发生在“发稿”之前，且稿子是“被写”的。\n**整句意思**：见记者还是没回音，编辑只好把稿子按最初写成的样子勉强登了出去。"
   },
   {
    "en": "A week later, the editor at last received a fax from the journalist.",
    "zh": "一周之后，编辑终于接到记者的传真。",
    "words": {
-    "editor": {
-     "zh": "编辑",
-     "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+    "later": {
+     "zh": "以后、之后（“一段时间 + later”表示“多久之后”）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə(r)/"
+    },
+    "at last": {
+     "zh": "终于、最终（强调经过长时间等待后事情才发生）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːst/"
+    },
+    "received": {
+     "zh": "收到、接到（receive 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
     },
     "fax": {
-     "zh": "传真",
+     "zh": "传真、传真件（也可作动词“发传真”）",
      "pos": "n.",
-     "ipa": "/ˈfæks/"
+     "ipa": "/fæks/"
+    },
+    "from": {
+     "zh": "来自（表示传真由谁发出）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
     },
     "journalist": {
-     "zh": "新闻记者",
+     "zh": "记者、新闻工作者",
      "pos": "n.",
-     "ipa": "/ˈdʒɝnələst/"
+     "ipa": "/ˈdʒɜːnəlɪst/"
     }
    },
-   "explanation": "**语法**：一般过去时，叙述过去发生的事。\n**词组**：at last「终于」。"
+   "explanation": "**重点单词**：at last：终于；received：收到；fax：传真。\n**短语**：a week later = 一周之后（“一段时间 + later”表“多久之后”）；at last = 强调经过漫长等待后终于发生。\n**语法**：全句为一般过去时；at last 置于主语之后起强调作用，突出编辑等待之久；from the journalist 是介词短语作后置定语，说明传真的来源。\n**整句意思**：足足过了一个星期，编辑总算盼来了记者的传真。"
   },
   {
    "en": "Not only had the poor man been arrested, but he had been sent to prison as well.",
    "zh": "那个可怜的记者不仅被捕了，而且还被送进了监狱。",
-   "words": {},
-   "explanation": "**句型**：not only 置于句首，第一个分句用部分倒装 had the poor man been arrested；两个分句均为过去完成时的被动语态。\n**词组**：not only... but... as well「不仅……而且……」；be sent to prison「被送进监狱」。"
+   "words": {
+    "not only": {
+     "zh": "不但、不仅（置于句首时句子须部分倒装）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli/"
+    },
+    "poor": {
+     "zh": "可怜的、倒霉的（此处表同情，并非“贫穷”）",
+     "pos": "adj.",
+     "ipa": "/pɔː(r)/"
+    },
+    "arrested": {
+     "zh": "逮捕、拘捕（arrest 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/əˈrestɪd/"
+    },
+    "been sent": {
+     "zh": "被送去（send 的过去分词，构成被动语态）",
+     "pos": "v.",
+     "ipa": "/biːn ˈsent/"
+    },
+    "prison": {
+     "zh": "监狱（be sent to prison 即“被关进监狱”）",
+     "pos": "n.",
+     "ipa": "/ˈprɪzn/"
+    },
+    "as well": {
+     "zh": "也、同样（相当于 too，常置于句尾）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
+    }
+   },
+   "explanation": "**重点单词**：poor：可怜的（表同情，不是“穷”）；arrested：被逮捕；as well：也。\n**短语**：not only... but... as well = 不但……而且……；be sent to prison = 被送进监狱。\n**语法**：not only 位于句首时句子部分倒装，助动词 had 提到主语 the poor man 之前；两个分句均用过去完成时被动语态（had been + 过去分词），表示被捕和入狱都发生在“收到传真”之前，且主语是动作的承受者。\n**课文背景**：课文结尾揭晓谜底——记者原来是在数总统府围墙的台阶数时被抓的，他迟迟不回传真并非怠工，而是身陷囹圄。\n**整句意思**：这位倒霉的记者不但被抓了起来，还被关进了监狱。"
   },
   {
    "en": "However, he had at last been allowed to send a fax in which he informed the editor that he had been arrested while counting the 1,084 steps leading to the fifteen-foot wall which surrounded the president's palace.",
    "zh": "不过，他终于获准发回了一份传真。在传真中他告诉编辑，就在他数通向15英尺高的总统府围墙的1,084级台阶时，被抓了起来。",
    "words": {
+    "however": {
+     "zh": "然而、不过（用于转折，比 but 更正式，常后接逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "at last": {
+     "zh": "终于、最终（经过长时间等待后事情才发生）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːst/"
+    },
+    "allowed": {
+     "zh": "允许、获准（allow 的过去分词，此处指监狱方允许他做某事）",
+     "pos": "v.",
+     "ipa": "/əˈlaʊd/"
+    },
     "fax": {
-     "zh": "传真",
+     "zh": "传真、传真件（fax 是 facsimile 的缩略形式）",
      "pos": "n.",
-     "ipa": "/ˈfæks/"
+     "ipa": "/fæks/"
+    },
+    "informed": {
+     "zh": "告知、通知（inform 的过去式，比 tell 正式，常搭配 inform sb. that...）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmd/"
     },
     "editor": {
-     "zh": "编辑",
+     "zh": "编辑（报刊杂志负责审稿、决定是否刊发稿件的人）",
      "pos": "n.",
-     "ipa": "/ˈɛdətɚ/"
+     "ipa": "/ˈedɪtə/"
     },
-    "president's": {
-     "zh": "总统",
-     "pos": "n.",
-     "ipa": "/ˈpɹɛzədˌɛnt/"
+    "arrested": {
+     "zh": "逮捕、拘捕（arrest 的过去分词，指被警察抓起来）",
+     "pos": "v.",
+     "ipa": "/əˈrestɪd/"
     },
-    "palace": {
-     "zh": "王宫；宏伟的住宅",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
+    "counting": {
+     "zh": "数、清点（count 的现在分词，指一级一级地点数）",
+     "pos": "v.",
+     "ipa": "/ˈkaʊntɪŋ/"
+    },
+    "leading to": {
+     "zh": "通向、通往（lead to 的现在分词，此处作后置定语修饰 steps）",
+     "pos": "phr.",
+     "ipa": "/ˈliːdɪŋ tə/"
     }
    },
-   "explanation": "**句型**：in which 引导定语从句修饰 fax；that 引导 informed 的宾语从句；while counting 为省略结构（= while he was counting）；leading to... 为现在分词短语作 steps 的后置定语；which 引导定语从句修饰 wall。\n**词组**：allow sb to do「允许某人做某事」；fifteen-foot「十五英尺高的」，作定语时名词用单数。"
+   "explanation": "**重点单词**：allowed：获准；informed：告知；arrested：被捕；counting：清点。\n**短语**：at last = 终于；be allowed to do sth. = 获准做某事；leading to = 通向……的；president's palace = 总统府；fifteen-foot = 15英尺高的（数词+名词构成复合形容词，foot 用单数）。\n**语法**：主干 he had been allowed to send a fax 用过去完成时被动语态，表示\"被允许\"这一动作发生在过去（被捕之后）才得以实现；in which 引导定语从句修饰 fax（= in the fax，在传真中）；that 引导宾语从句作 informed 的宾语，从句内 he had been arrested 又是一个过去完成时被动语态；while counting... 是状语从句的省略形式，完整为 while he was counting...；fifteen-foot wall 和 which surrounded the president's palace 分别是前置定语和定语从句，共同修饰 wall。\n**课文背景**：课文讲述一位记者奉杂志社之命写一篇关于某非洲新共和国总统府的文章。编辑嫌开头\"数百级台阶\"不够精确，发电传要求查明台阶确切数目和围墙高度。记者认真地去实地清点，却被当作可疑人物抓进了监狱，所以迟迟没有回音。\n**整句意思**：不过，这个可怜人最终还是获准发了一份传真，他在传真里告诉编辑：自己是在数总统府那道15英尺高围墙的1,084级台阶时被抓走的。"
   }
  ]
 }

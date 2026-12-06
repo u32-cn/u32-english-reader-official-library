@@ -4,139 +4,544 @@
   {
    "en": "Is my car ready yet?",
    "zh": "我的汽车修好了吗？",
-   "words": {},
-   "explanation": "**句型**：一般现在时的一般疑问句，be 动词 is 提到主语前。\n**词组**：be ready「准备好了、修好了」；yet「已经」，用于疑问句，置于句末。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **attendant** (n.) 接待员\n- **lamp-post** () 灯杆"
+   "words": {
+    "is": {
+     "zh": "是（be 动词，疑问句中提到句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "car": {
+     "zh": "汽车、轿车（此处指送修的私家车）",
+     "pos": "n.",
+     "ipa": "/kɑː(r)/"
+    },
+    "ready": {
+     "zh": "准备好的、就绪的（此指车修好可以取了）",
+     "pos": "adj.",
+     "ipa": "/ˈredi/"
+    },
+    "yet": {
+     "zh": "还、已经（用于疑问句，问事情是否已完成）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    }
+   },
+   "explanation": "**重点单词**：ready：修好的、就绪的；yet：还（用于疑问句）。\n**语法**：be ready + yet 是询问“是否已经好了”的常用句型。一般疑问句把 Is 提到句首，读时用升调。\n**整句意思**：我的车现在修好可以取了吗？"
   },
   {
    "en": "I don't know. sir. What's the number of your car?",
    "zh": "我不知道，先生。您的汽车牌号是多少？",
-   "words": {},
-   "explanation": "**句型**：What's the number of...? 询问「……的号码是多少」。\n**词组**：the number of + 名词「……的号码」，of 表示所属关系；sir 为称呼语，按规范写法应用逗号与前句隔开（I don't know, sir.）。"
+   "words": {
+    "know": {
+     "zh": "知道、了解（表示掌握信息）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "sir": {
+     "zh": "先生（对男顾客的尊称，常用于服务场合）",
+     "pos": "n.",
+     "ipa": "/sɜː(r)/"
+    },
+    "what's": {
+     "zh": "是什么（what is 的缩写，用于提问）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "number": {
+     "zh": "号码、编号（此指汽车牌号）",
+     "pos": "n.",
+     "ipa": "/ˈnʌmbə(r)/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：know：知道；number：号码；sir：先生。\n**短语**：the number of your car = 您汽车的牌号（of 表示所属关系）；I don't know = 我不知道（don't = do not）。\n**语法**：What's the number...? 是 what 引导的特殊疑问句，结构为 What + is + 名词。don't know 是动词 know 的否定形式。\n**整句意思**：我不清楚，先生。请问您的车牌号是多少？"
   },
   {
    "en": "It is LFZ 312G.",
    "zh": "是 LFZ312G。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，it 代替 your car，车牌号作表语。"
+   "words": {
+    "it": {
+     "zh": "它（指代前面提到的汽车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词，表判断）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "LFZ 312G": {
+     "zh": "车牌号（字母加数字组合的汽车牌照代号）",
+     "pos": "n.",
+     "ipa": "/ˌel ef ˈzed ˌθriː ˈtwelv ˈdʒiː/"
+    }
+   },
+   "explanation": "**重点单词**：it：它（指那辆车）；LFZ 312G：车牌号。\n**语法**：It is + 编号，用 it 指代汽车，is 后接车牌号作表语，直接报出号码。\n**整句意思**：车牌号是 LFZ 312G。"
   },
   {
    "en": "When did you bring it to us?",
    "zh": "您什么时候送来的？",
    "words": {
-    "bring": {
-     "zh": "带来，送来",
+    "when": {
+     "zh": "什么时候（提问时间的疑问词）",
+     "pos": "adv.",
+     "ipa": "/wen/"
+    },
+    "did": {
+     "zh": "（do 的过去式，构成过去时疑问句的助动词）",
      "pos": "v.",
-     "ipa": "/ˈbɹɪŋ/"
+     "ipa": "/dɪd/"
+    },
+    "bring": {
+     "zh": "带来、送来（把东西带到说话人所在的地方）",
+     "pos": "v.",
+     "ipa": "/brɪŋ/"
+    },
+    "it": {
+     "zh": "它（指那辆汽车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "to": {
+     "zh": "到、向（表示方向）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，此处指修理厂的人）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
     }
    },
-   "explanation": "**语法**：询问过去发生的动作，用一般过去时：疑问词 + did + 主语 + 动词原形。\n**词组**：bring sth to sb「把某物带给某人」。"
+   "explanation": "**重点单词**：when：什么时候；bring：送来；us：我们（指修理厂）。\n**短语**：bring sth. to sb. = 把某物送到某人处。\n**语法**：过去时特殊疑问句：When + did + 主语 + 动词原形。did 是助动词，后面的 bring 必须用原形，不能用 brought。\n**整句意思**：您是什么时候把车送到我们这儿来的？"
   },
   {
    "en": "I brought it here three days ago.",
    "zh": "3天前。",
    "words": {
     "brought": {
-     "zh": "带来，送来（过去式/过去分词）",
+     "zh": "带来、送来（bring 的过去式，不规则变化）",
      "pos": "v.",
-     "ipa": "/ˈbɹɔt/"
+     "ipa": "/brɔːt/"
+    },
+    "here": {
+     "zh": "这里、这儿（指修理厂这个地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "three": {
+     "zh": "三（数字）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "days": {
+     "zh": "天、日子（day 的复数）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    },
+    "ago": {
+     "zh": "以前（放在时间段后面，表示距今多久之前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
     }
    },
-   "explanation": "**语法**：three days ago 是明确的过去时间，谓语用一般过去时 brought（bring 的过去式）。\n**词组**：时间段 + ago「……以前」；here 为地点副词，作状语。"
+   "explanation": "**重点单词**：brought：带来（bring 的过去式）；ago：以前。\n**短语**：three days ago = 三天前（时间段 + ago）。\n**语法**：一般过去时。brought 是 bring 的不规则过去式；时间段 + ago 是过去时的典型时间标志，如 two years ago、a week ago。\n**整句意思**：我是三天前把车送到这儿来的。"
   },
   {
    "en": "Ah, yes, I remember now.",
    "zh": "啊，是的，我现在记起来了。",
-   "words": {},
-   "explanation": "**语法**：now 表示此刻，与一般现在时 remember 连用。"
+   "words": {
+    "ah": {
+     "zh": "啊、哦（表示恍然大悟的感叹词）",
+     "pos": "interj.",
+     "ipa": "/ɑː/"
+    },
+    "yes": {
+     "zh": "是的（表示肯定的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "remember": {
+     "zh": "记得、想起（事情重新浮现在脑海里）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə(r)/"
+    },
+    "now": {
+     "zh": "现在、此刻（强调现在才想起来）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：remember：想起来；ah：啊（恍然大悟的语气）。\n**语法**：Ah, yes 是表示突然想起某事的感叹语。remember 用一般现在时，表示此刻记起来了；now 放在句末强调“现在才想起”。\n**整句意思**：哦，对，我现在想起来了。"
   },
   {
    "en": "Have your mechanics finished yet?",
    "zh": "你们的机械师修好了吗？",
-   "words": {},
-   "explanation": "**语法**：现在完成时的一般疑问句：Have + 主语 + 过去分词 + yet。\n**词组**：finish 在此作不及物动词，意为「完工、修好」。"
+   "words": {
+    "have": {
+     "zh": "已经（助动词，放在句首与过去分词连用，构成现在完成时疑问句）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "your": {
+     "zh": "你们的（第二人称复数所有格代词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "mechanics": {
+     "zh": "机械师、修理工（mechanic 的复数，指修理机器或汽车的技术工人）",
+     "pos": "n.",
+     "ipa": "/məˈkænɪks/"
+    },
+    "finished": {
+     "zh": "完成、修好（finish 的过去分词，此指修理工作已结束）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "yet": {
+     "zh": "已经、还（用于疑问句或否定句句尾，询问到现在为止某事是否完成）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    }
+   },
+   "explanation": "**重点单词**：mechanics：机械师；finished：完成、修好；yet：已经（问句句尾）。\n**语法**：现在完成时疑问句结构「Have + 主语 + 过去分词」，Have your mechanics finished? 询问修理工作到目前是否完成。yet 常与完成时连用置于句尾，强调「到现在为止」，比一般疑问句更急切。\n**整句意思**：你们的修理工把车弄好了没有？"
   },
   {
    "en": "No, they're still working on it.",
    "zh": "没有，他们还在修呢。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 are working，表示动作正在进行；they're = they are。\n**词组**：work on + 物「修理、处理某物」；still「仍然」。"
+   "words": {
+    "no": {
+     "zh": "不、没有（对疑问句的否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "still": {
+     "zh": "仍然、还在（表示动作持续进行、尚未结束）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "working": {
+     "zh": "干活、修理中（work 的现在分词，此处指动手修车）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "on": {
+     "zh": "在……上（与 work 搭配，work on sth 指着手处理、修理某物）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "it": {
+     "zh": "它（指那辆正在修的车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：still：仍然；working：正在干（修）。\n**短语**：work on = 忙于、修理（某物），are working on it 即「正在修那辆车」；still 常与进行时连用，表示动作还没停。\n**语法**：现在进行时 are working on it，表示修理动作此刻仍在进行、尚未结束，与上句完成时的 finished（已完成）形成一问一答的对照。\n**整句意思**：还没好呢，他们这会儿正修着呢。"
   },
   {
    "en": "Let's go into the garage and have a look at it.",
    "zh": "我们到车库去看一下吧。",
    "words": {
+    "let's": {
+     "zh": "让我们……吧（let us 的缩写，用于向对方提出建议）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "go": {
+     "zh": "去、走（go into 表示走进某处）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "into": {
+     "zh": "到……里面、进入（表示由外向内的动作）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
     "garage": {
-     "zh": "车库，汽车修理厂",
+     "zh": "车库、修车房（存放或修理汽车的建筑）",
      "pos": "n.",
-     "ipa": "/ɡɚˈɑʒ/"
+     "ipa": "/ˈɡærɑːʒ/"
+    },
+    "and": {
+     "zh": "然后、接着（连接 go into 和 have a look 两个先后动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "have a look": {
+     "zh": "看一眼、瞧一瞧（口语固定短语，比 look 更随意自然）",
+     "pos": "phr.",
+     "ipa": "/hæv ə lʊk/"
+    },
+    "at": {
+     "zh": "朝、对（look at 表示看的对象）",
+     "pos": "prep.",
+     "ipa": "/ət/"
     }
    },
-   "explanation": "**句型**：Let's + 动词原形，表示建议；and 连接先后发生的两个动作。\n**词组**：have a look at + 物「看一看」。"
+   "explanation": "**重点单词**：garage：车库；into：进入；look：看。\n**短语**：Let's... = 咱们……吧（提建议）；go into = 走进；have a look at = 看一看……。\n**语法**：Let's + 动词原形构成祈使句，用来提出建议；go into the garage 和 have a look at it 由 and 连接，表示先走进车库、再看看车的两个先后动作。\n**整句意思**：咱们进车库去瞧瞧那车吧。"
   },
   {
    "en": "Isn't that your car?",
    "zh": "这难道不是您的车吗？",
-   "words": {},
-   "explanation": "**句型**：否定疑问句，表示惊讶或质疑：「那难道不是你的车吗？」。"
+   "words": {
+    "isn't": {
+     "zh": "不是（is not 的缩写，此处放在句首构成否定疑问句）",
+     "pos": "v.",
+     "ipa": "/ˈɪznt/"
+    },
+    "isn't that": {
+     "zh": "那难道不是……吗？（否定疑问句，表示惊讶或求证）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt ðæt/"
+    },
+    "that": {
+     "zh": "那、那个（指说话人此刻看到的那辆车）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "your": {
+     "zh": "您的、你的（第二人称所有格代词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "car": {
+     "zh": "汽车、轿车（小型载客机动车辆）",
+     "pos": "n.",
+     "ipa": "/kɑː/"
+    }
+   },
+   "explanation": "**重点单词**：isn't：不是；your：您的；car：小汽车。\n**短语**：Isn't that...? = 那难道不是……吗？\n**语法**：否定疑问句 Isn't that your car? 用来表示惊讶或求证，语气比一般疑问句强烈，中文多译作「难道不是……吗？」。说话人看到车的惨状，用这种问句来确认车的归属。\n**整句意思**：那不是您的车吗？（言外之意：看来还真是您的车。）"
   },
   {
    "en": "Well, it was my car.",
    "zh": "唔，这曾是我的车。",
-   "words": {},
-   "explanation": "**语法**：用过去式 was 暗示「过去是，现在已不是」。\n**词组**：well 为语气词，表示犹豫或缓和语气。"
+   "words": {
+    "well": {
+     "zh": "唔、唉（表示迟疑、感叹的语气词，此处带几分无奈）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "it": {
+     "zh": "它（指前面提到的那辆车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，表示过去的身份或状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "my": {
+     "zh": "我的（第一人称所有格代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "car": {
+     "zh": "汽车、轿车",
+     "pos": "n.",
+     "ipa": "/kɑː/"
+    }
+   },
+   "explanation": "**重点单词**：well：唔（语气词）；was：是（is 的过去式）。\n**语法**：故意选用一般过去时 was：「it was my car」字面是「它过去是我的车」，暗示这辆车现在已经不像样、不敢认了，与上句现在时 Isn't that your car? 形成时态上的对比，含蓄地道出情况已变。\n**课文背景**：本课出自《新概念英语》第一册 A car crash《车祸》一课，车已被撞得面目全非，一句「it was my car」是课文的幽默所在。\n**整句意思**：唉，这车从前是我的（现在可不敢认了）。"
   },
   {
    "en": "Did you have a crash?",
    "zh": "您出了车祸吗？",
    "words": {
+    "did": {
+     "zh": "（助动词，放在句首构成一般过去时的疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处译作「您」表示尊敬）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "have": {
+     "zh": "经历、遭遇（have + 名词表示经历某事，如 have a crash 出车祸）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一（不定冠词，a crash 泛指「一次」车祸）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "crash": {
-     "zh": "碰撞",
+     "zh": "撞车、车祸（车辆猛烈碰撞造成的事故）",
      "pos": "n.",
-     "ipa": "/ˈkɹæʃ/"
+     "ipa": "/kræʃ/"
     }
    },
-   "explanation": "**语法**：一般过去时的一般疑问句：Did + 主语 + 动词原形。\n**词组**：have a crash「出车祸、撞车」。"
+   "explanation": "**重点单词**：crash：车祸、撞车；did：助动词（构成过去时问句）。\n**短语**：have a crash = 出车祸、撞了车（have + 名词表示「经历」某件事，类似 have a cold 感冒）。\n**语法**：一般过去时疑问句结构「Did + 主语 + 动词原形」，Did you have...? 询问过去发生的事；did 是助动词不译出，实义动词须还原为原形 have。\n**整句意思**：您是不是撞车了？"
   },
   {
    "en": "That's right. I drove it into a lamp-post. Can your mechanics repair it?",
    "zh": "是啊。我把汽车撞在电线杆上了。你们的机械师能修好吗？",
    "words": {
-    "repair": {
-     "zh": "修理",
+    "that's right": {
+     "zh": "是的、没错（确认对方所说属实的口语表达）",
+     "pos": "phr.",
+     "ipa": "/ðæts raɪt/"
+    },
+    "drove": {
+     "zh": "驾驶、开（drive 的过去式，此处指开车撞上）",
      "pos": "v.",
-     "ipa": "/ɹɪpˈɛɹ/"
+     "ipa": "/drəʊv/"
+    },
+    "into": {
+     "zh": "撞到、进入（表示朝向并撞上某物）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "lamp-post": {
+     "zh": "灯柱、路灯杆（街道旁装路灯的柱子）",
+     "pos": "n.",
+     "ipa": "/ˈlæmp pəʊst/"
+    },
+    "can": {
+     "zh": "能、可以（情态动词，表能力或可能）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "your": {
+     "zh": "你的、你们的（第二人称所有格，此处指修车厂的）",
+     "pos": "pron.",
+     "ipa": "/jɔː(r)/"
+    },
+    "mechanics": {
+     "zh": "机械师、修理工（mechanic 的复数，指修理厂的技术工人）",
+     "pos": "n.",
+     "ipa": "/məˈkænɪks/"
+    },
+    "repair": {
+     "zh": "修理、修好（把损坏的东西恢复可用）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeə(r)/"
     }
    },
-   "explanation": "**语法**：drove 为 drive 的过去式；Can + 主语 + 动词原形？询问能力「能……吗？」。\n**词组**：That's right「是的、没错」，用于确认；drive into + 物「撞上」。"
+   "explanation": "**重点单词**：drove：驾驶（撞）；lamp-post：路灯柱；mechanics：机械师；repair：修理。\n**短语**：That's right = 是这样的、没错；drove it into a lamp-post = 把车撞到了灯柱上（drive ... into ... 把……撞到……上）。\n**语法**：drove 是 drive 的过去式，描述已经发生的事故；Can your mechanics repair it? 是情态动词 can 引导的一般疑问句，can 后接动词原形 repair。\n**课文背景**：这是修车厂里顾客与接待员的对话，顾客承认自己刚出了车祸。\n**整句意思**：没错，是我开车撞上了路灯柱。你们的修理工能把它修好吗？"
   },
   {
    "en": "Well, they're trying to repair it, sir.",
    "zh": "啊，他们正设法修呢，先生。",
    "words": {
+    "well": {
+     "zh": "嗯、呃（表示犹豫、委婉或转折的语气词）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "they're": {
+     "zh": "他们是（they are 的缩写形式，they 指修理工们）",
+     "pos": "phr.",
+     "ipa": "/ðeə(r)/"
+    },
     "trying": {
-     "zh": "努力，设法",
+     "zh": "设法、努力（try 的现在分词，表示正在尽力）",
      "pos": "v.",
-     "ipa": "/ˈtɹaɪ/"
+     "ipa": "/ˈtraɪɪŋ/"
+    },
+    "to": {
+     "zh": "（不定式符号，接在 try 后引出要做的事）",
+     "pos": "prep.",
+     "ipa": "/tə/"
     },
     "repair": {
-     "zh": "修理",
+     "zh": "修理、修好（把损坏的东西恢复可用）",
      "pos": "v.",
-     "ipa": "/ɹɪpˈɛɹ/"
+     "ipa": "/rɪˈpeə(r)/"
+    },
+    "sir": {
+     "zh": "先生（服务业对男顾客的尊称）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    },
+    "try to": {
+     "zh": "设法做、试图做（try to + 动词原形，努力做成某事）",
+     "pos": "phr.",
+     "ipa": "/traɪ tuː/"
     }
    },
-   "explanation": "**语法**：现在进行时 are trying，表示「正在设法」。\n**词组**：try to do sth「设法、努力做某事」。"
+   "explanation": "**重点单词**：well：嗯（委婉语气词）；trying：设法；repair：修理；sir：先生。\n**短语**：try to repair it = 设法把它修好（try to + 动词原形，表示努力做某事）。\n**语法**：they're trying 是现在进行时（be + doing），强调\"此刻正在\"修车，还没修好。\n**课文背景**：接待员先用 well 缓和语气，又尊称对方 sir，显得客气，但话里已暗示这车不太好修。\n**整句意思**：呃，他们正在想办法修呢，先生。"
   },
   {
    "en": "But to tell you the truth.",
    "zh": "不过说实在的。",
-   "words": {},
-   "explanation": "**词组**：to tell you the truth「说实在的」，固定表达，作插入语，用来引出真实的想法。"
+   "words": {
+    "but": {
+     "zh": "但是、不过（表示语气转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "tell": {
+     "zh": "告诉（动词原形，此处用于不定式 to tell）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，指对话的对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "truth": {
+     "zh": "真相、实话（真实的情况）",
+     "pos": "n.",
+     "ipa": "/truːθ/"
+    },
+    "to tell you the truth": {
+     "zh": "说实在的、跟您说实话（口语中引出真心话的固定说法）",
+     "pos": "phr.",
+     "ipa": "/tə tel ju ðə truːθ/"
+    }
+   },
+   "explanation": "**重点单词**：truth：实话、真相；but：不过、但是（表转折）。\n**短语**：to tell you the truth = 说实在的、实话跟您说（口语中引出心里话的固定插入语）。\n**语法**：to tell you the truth 是不定式短语作插入语，独立于句子之外；but 话锋一转，为下一句\"您需要一辆新车\"做铺垫。\n**课文背景**：接待员说话委婉含蓄，先客气地说\"正在修\"，再\"说实话\"，暗示这车多半修不好。\n**整句意思**：不过跟您说句老实话（这车恐怕修不好了）。"
   },
   {
    "en": "You need a new car.",
    "zh": "您需要一辆新车了。",
-   "words": {},
-   "explanation": "**语法**：need 为实义动词，后面直接接名词作宾语；主语是 you，用一般现在时。\n**词组**：need + 名词「需要……」。"
+   "words": {
+    "you": {
+     "zh": "您、你（第二人称代词，此处礼貌地指对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "need": {
+     "zh": "需要（表示有必要得到或做某事）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "a": {
+     "zh": "一（辆）（不定冠词，泛指一辆车）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "new": {
+     "zh": "新的（全新的、另外买的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "car": {
+     "zh": "汽车、轿车（四个轮子的代步工具）",
+     "pos": "n.",
+     "ipa": "/kɑː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：need：需要；new：新的；car：汽车。\n**短语**：need a new car = 需要一辆新车；a 是不定冠词，泛指\"一辆\"。\n**语法**：You（主语）+ need（谓语动词）+ a new car（宾语）的简单陈述句；need 后直接跟名词作宾语。\n**课文背景**：接待员的回答出人意料又很幽默——与其费劲修这辆撞坏的车，不如干脆买辆新的。\n**整句意思**：您这车呀，还是换辆新的吧。"
   }
  ]
 }

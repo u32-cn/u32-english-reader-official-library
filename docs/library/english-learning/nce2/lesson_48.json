@@ -4,102 +4,400 @@
   {
    "en": "Dentists always ask questions when it is impossible for you to answer.",
    "zh": "牙科医生们总是在你无法作出回答的时候向你提出问题。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；it 作形式主语，真正主语为 to answer。\n**词组**：it is impossible for sb. to do sth.「某人不可能做某事」；ask questions「提问」。"
+   "words": {
+    "dentists": {
+     "zh": "牙科医生（dentist 的复数，此处泛指所有牙医）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪsts/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示动作反复发生，常与一般现在时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "ask": {
+     "zh": "问、询问（提出问题让人回答）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
+    "questions": {
+     "zh": "问题（question 的复数，指需要回答的问话）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃənz/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "it": {
+     "zh": "它（此处作形式主语，真正的主语是后面的 to answer）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "impossible": {
+     "zh": "不可能的、无法做到的（im- 表示否定 + possible）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "answer": {
+     "zh": "回答、答复（此处是不定式，作从句真正的主语）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsə/"
+    }
+   },
+   "explanation": "**重点单词**：dentists：牙医（复数泛指）；always：总是；impossible：不可能的；answer：回答。\n**语法**：when 引导时间状语从句，说明 ask questions 发生的时间。从句中 it 是形式主语，真正的主语是 for you to answer（for sb. to do sth. 不定式复合结构），即「对你来说回答是不可能的」。主句和从句都用一般现在时，表示经常发生的情况。\n**课文背景**：这是全文的开篇调侃：牙医总爱在你满嘴药棉、根本说不出话的时候问东问西，为后面的滑稽场面埋下伏笔。\n**整句意思**：牙医们偏偏总挑你没法开口的时候问你问题。"
   },
   {
    "en": "My dentist had just pulled out one of my teeth and had told me to rest for a while.",
    "zh": "我的牙科医生刚刚给我拔掉了一颗牙，叫我休息一会儿。",
    "words": {
+    "just": {
+     "zh": "刚刚、刚才（常与完成时连用，强调动作刚完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "dentist": {
+     "zh": "牙科医生（dent 牙齿 + -ist 表示「从事某种职业的人」）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪst/"
+    },
     "pulled": {
-     "zh": "拔",
+     "zh": "拔、拉（pull 的过去分词，与 out 连用指拔牙）",
      "pos": "v.",
-     "ipa": "/ˈpʊl/"
+     "ipa": "/pʊld/"
+    },
+    "teeth": {
+     "zh": "牙齿（tooth 的不规则复数，oo 变 ee）",
+     "pos": "n.",
+     "ipa": "/tiːθ/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去分词，tell sb. to do sth. 叫某人做某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "rest": {
+     "zh": "休息（此处是动词，指让身体放松恢复）",
+     "pos": "v.",
+     "ipa": "/rest/"
+    },
+    "while": {
+     "zh": "一会儿、片刻（a while 表示一小段时间，for a while 为固定搭配）",
+     "pos": "n.",
+     "ipa": "/waɪl/"
     }
    },
-   "explanation": "**语法**：had pulled out 与 had told 为并列谓语，均为过去完成时；tell sb. to do sth.「叫某人做某事」。\n**词组**：pull out「拔出」；one of + 复数名词「……之一」；for a while「一会儿」。"
+   "explanation": "**重点单词**：pulled：拔（pull out 拔掉）；teeth：牙齿（tooth 的不规则复数）；told：告诉；rest：休息。\n**短语**：pull out 拔出、拔掉；one of my teeth 我的一颗牙；tell sb. to do sth. 叫某人做某事；rest for a while 休息一会儿。\n**语法**：had pulled 和 had told 都是过去完成时（had + 过去分词），表示这两个动作发生在过去某一时间点之前——先拔牙、再叮嘱，然后才有后文牙医问话的情节。\n**整句意思**：牙医刚给我拔了一颗牙，还让我先歇一小会儿。"
   },
   {
    "en": "I tried to say something, but my mouth was full of cotton wool.",
    "zh": "我想说点什么，但我嘴里塞满了药棉。",
    "words": {
+    "tried": {
+     "zh": "尝试、设法（try 的过去式，try to do sth. 试图做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "say": {
+     "zh": "说、讲（强调说话的内容）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "something": {
+     "zh": "某事、某话（不定代词，用于肯定句）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "mouth": {
+     "zh": "嘴、口腔（-th 结尾，复数为 mouths）",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "full": {
+     "zh": "满的、塞满的（常用搭配 be full of）",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
     "cotton wool": {
-     "zh": "药棉",
-     "pos": "",
-     "ipa": "/ˈkɑtən ˈwʊl/"
+     "zh": "药棉、脱脂棉（英式英语的说法，美式常称 cotton）",
+     "pos": "n.",
+     "ipa": "/ˈkɒtn wʊl/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句，表转折。\n**词组**：try to do sth.「设法做某事」；be full of「充满、塞满」；cotton wool「药棉」。"
+   "explanation": "**重点单词**：tried：尝试；something：某话、某事；full：满的；cotton wool：药棉。\n**短语**：try to do sth. 试图做某事；be full of... 充满、塞满；cotton wool 药棉（英式说法）。\n**语法**：but 连接两个并列分句，构成转折——前半句「想说」，后半句「说不出」。was full of 是「be + full of + 名词」结构，描述嘴被药棉塞满的状态。\n**整句意思**：我张了张嘴想说点什么，可满嘴都是药棉，话根本出不来。"
   },
   {
    "en": "He knew I collected match boxes and asked me whether my collection was growing.",
    "zh": "他知道我收集火柴盒，于是问我收藏的火柴盒是否在增加。",
    "words": {
-    "collected": {
-     "zh": "搜集",
+    "knew": {
+     "zh": "知道（know 的过去式，后接宾语从句，此处省略了 that）",
      "pos": "v.",
-     "ipa": "/kəlˈɛkt/"
+     "ipa": "/njuː/"
+    },
+    "collected": {
+     "zh": "收集、收藏（collect 的过去式，指作为爱好收藏物品）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪd/"
+    },
+    "match boxes": {
+     "zh": "火柴盒（match「火柴」+ box「盒子」，此处为复数，指收藏的火柴盒）",
+     "pos": "n.",
+     "ipa": "/ˈmætʃ ˌbɒksɪz/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式，ask sb. + 从句表示询问某人）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，表示「是不是」）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
     },
     "collection": {
-     "zh": "收藏品，收集品",
+     "zh": "收藏品、收藏（collect 加 -ion 变成的名词，指收集的东西）",
      "pos": "n.",
-     "ipa": "/kəlˈɛkʃən/"
+     "ipa": "/kəˈlekʃn/"
+    },
+    "growing": {
+     "zh": "增加、增多（grow 的现在分词，此处指收藏数量在不断变大）",
+     "pos": "v.",
+     "ipa": "/ˈɡrəʊɪŋ/"
     }
    },
-   "explanation": "**句型**：(that) I collected match boxes 为宾语从句，that 省略；whether 引导宾语从句，「是否」。\n**词组**：collect match boxes「收集火柴盒」。"
+   "explanation": "**重点单词**：knew：知道；collected：收集；whether：是否；collection：收藏品。\n**短语**：match boxes 火柴盒；ask sb. whether... 问某人是否……。\n**语法**：knew 后接宾语从句，引导词 that 被省略：He knew (that) I collected match boxes。asked 后接 whether 引导的宾语从句 whether my collection was growing，用陈述语序；因主句是过去时，从句也用过去进行时 was growing 表示「正在增加」。\n**课文背景**：牙医明知病人满嘴药棉说不出话，还接连打听私人爱好——收集火柴盒正是作者在课文中提到的爱好之一。\n**整句意思**：他知道我有收集火柴盒的爱好，便问我藏品是不是越来越多了。"
   },
   {
    "en": "He then asked me how my brother was and whether I liked my new job in London.",
    "zh": "接着他又问我的兄弟近来如何，问我是否喜欢伦敦的新工作。",
-   "words": {},
-   "explanation": "**句型**：how 与 whether 分别引导两个宾语从句，由 and 并列，作 asked 的直接宾语；宾语从句用陈述语序。\n**词组**：ask sb. + 从句「问某人……」。"
+   "words": {
+    "then": {
+     "zh": "接着、然后（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式，ask sb. + 从句）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "how": {
+     "zh": "怎样、如何（引导宾语从句，询问情况）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "brother": {
+     "zh": "兄弟（哥哥或弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðə/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "liked": {
+     "zh": "喜欢（like 的过去式，间接引语中的时态后移）",
+     "pos": "v.",
+     "ipa": "/laɪkt/"
+    },
+    "job": {
+     "zh": "工作、职业（可数名词，指具体的一份工作）",
+     "pos": "n.",
+     "ipa": "/dʒɒb/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    }
+   },
+   "explanation": "**重点单词**：then：接着；how：怎样；whether：是否；job：工作。\n**短语**：ask sb. how... 问某人……怎么样；new job in London 在伦敦的新工作。\n**语法**：asked 后带两个并列宾语从句。how my brother was 是间接引语，直接问句是 How is your brother?；whether I liked my new job 的直接问句是 Do you like your new job?——变成间接引语时要改为陈述语序，并因主句是过去时而把动词后移成过去式（is→was，like→liked）。\n**整句意思**：接着他又拉起家常：问我兄弟最近怎么样，还问我在伦敦的新工作喜不喜欢。"
   },
   {
    "en": "In answer to these questions I either nodded or made strange noises.",
    "zh": "作为对这些问题的回答，我不是点头，就是发出奇怪的声音。",
    "words": {
+    "in answer to": {
+     "zh": "作为对……的回答（固定短语，引出回应的方式）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈɑːnsə tə/"
+    },
     "nodded": {
-     "zh": "点头",
+     "zh": "点头（nod 的过去式，重读闭音节双写 d 再加 -ed）",
      "pos": "v.",
-     "ipa": "/ˈnɑd/"
+     "ipa": "/ˈnɒdɪd/"
+    },
+    "made": {
+     "zh": "发出、做出（make 的过去式，make noises 表示发出声音）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "strange": {
+     "zh": "奇怪的、怪异的（形容声音不正常、难以听懂）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "noises": {
+     "zh": "声音、响声（noise 的复数，指各种含混不清的声响）",
+     "pos": "n.",
+     "ipa": "/ˈnɔɪzɪz/"
+    },
+    "either... or": {
+     "zh": "不是……就是……（连接两个并列成分，二者选其一）",
+     "pos": "conj.",
+     "ipa": "/ˈaɪðə ɔː/"
     }
    },
-   "explanation": "**句型**：either... or...「不是……就是……」，连接两个并列谓语。\n**词组**：in answer to「作为对……的回答」；make noises「发出声音」。"
+   "explanation": "**重点单词**：nodded：点头（nod 双写 d 加 -ed）；made：发出；strange：奇怪的；noises：声音。\n**短语**：in answer to 作为对……的回答；either... or... 要么……要么……；make noises 发出声音。\n**语法**：either... or... 连接两个并列谓语 nodded 和 made strange noises，表示两种「回答」方式任选其一。全句用一般过去时叙述过去的经历，in answer to these questions 是介词短语作状语。\n**课文背景**：因为满嘴药棉说不出话，点头和哼哼成了作者唯一的「回答」；课文结尾牙医取出药棉后才发现自己拔错了牙，把这个荒诞场面推向高潮。\n**整句意思**：对这些问题，我不是点点头，就是哼出些怪声来应付。"
   },
   {
    "en": "Meanwhile, my tongue was busy searching out the hole where the tooth had been.",
    "zh": "与此同时，我的舌头正在忙着寻找刚拔掉的那颗牙的伤口。",
    "words": {
     "meanwhile": {
-     "zh": "同时",
+     "zh": "与此同时、其间（用于引出同一时间发生的另一情况）",
      "pos": "adv.",
-     "ipa": "/ˈminwˌaɪl/"
+     "ipa": "/ˌmiːnˈwaɪl/"
+    },
+    "tongue": {
+     "zh": "舌头（口腔内帮助说话、品尝的器官）",
+     "pos": "n.",
+     "ipa": "/tʌŋ/"
+    },
+    "busy": {
+     "zh": "忙碌的（be busy doing sth 忙于做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "searching": {
+     "zh": "搜寻、摸索（search 的现在分词，此指用舌头在嘴里探找）",
+     "pos": "v.",
+     "ipa": "/ˈsɜːtʃɪŋ/"
+    },
+    "hole": {
+     "zh": "洞、孔（此指牙齿拔掉后留下的缺口）",
+     "pos": "n.",
+     "ipa": "/həʊl/"
+    },
+    "where": {
+     "zh": "……的地方（关系副词，引导定语从句修饰 hole）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "tooth": {
+     "zh": "牙齿（复数为 teeth，此指刚被拔掉的那颗牙）",
+     "pos": "n.",
+     "ipa": "/tuːθ/"
+    },
+    "had been": {
+     "zh": "原先位于、原本存在（be 的过去完成时，指拔牙之前的状态）",
+     "pos": "v.",
+     "ipa": "/həd biːn/"
     }
    },
-   "explanation": "**句型**：where 引导定语从句，修饰 the hole。\n**语法**：had been 为过去完成时，「（牙）曾在那里」。\n**词组**：be busy doing sth.「忙于做某事」；search out「找出」。"
+   "explanation": "**重点单词**：meanwhile：与此同时；tongue：舌头；hole：洞、缺口；tooth：牙齿。\n**短语**：be busy doing sth = 忙于做某事；search out = 找出、探到。\n**语法**：was busy searching 用过去进行时，表示当时舌头正在不停摸索；where 是关系副词，引导定语从句修饰 the hole，相当于 in which；had been 用过去完成时，表示牙齿被拔掉发生在舌头摸索之前，即「牙齿原先所在的地方」。\n**课文背景**：作者刚拔完牙，嘴里塞满药棉说不出话，只好用舌头在嘴里四处摸索，想确认牙齿拔掉后留下的洞。\n**整句意思**：与此同时，我的舌头正忙着在嘴里摸索，想找到那颗牙被拔掉后留下的缺口。"
   },
   {
    "en": "I suddenly felt very worried, but could not say anything.",
    "zh": "我突然非常着急起来，但却什么也说不出来。",
-   "words": {},
-   "explanation": "**语法**：but 连接两个并列谓语，表转折。\n**词组**：feel worried「感到着急」，feel 作系动词。"
+   "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "felt": {
+     "zh": "感到、觉得（feel 的过去式，此处作系动词）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "worried": {
+     "zh": "担心的、焦急的（此指开始担心牙医是否拔错了牙）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌrid/"
+    },
+    "but": {
+     "zh": "但是、可是（连接两个分句，表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "could": {
+     "zh": "能、可以（can 的过去式，此处指有能力说话）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "say": {
+     "zh": "说、讲（强调说出话的内容）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "anything": {
+     "zh": "任何事情（用于否定句时意为「什么也不」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：suddenly：突然；felt：感到；worried：着急的、担心的。\n**短语**：feel worried = 感到担心；not ... anything = 什么也不（相当于 nothing）。\n**语法**：felt 是 feel 的过去式，作系动词，后接形容词 worried 作表语；but 连接两个并列谓语 felt 和 could not say，构成转折；could 是 can 的过去式，此处表示「能够」。作者着急是因为嘴里塞满药棉，有话说不出口。\n**整句意思**：我心里一下子着急起来，可嘴里塞着药棉，一个字也说不出。"
   },
   {
    "en": "When the dentist at last removed the cotton wool from my mouth, I was able to tell him that he had pulled out the wrong tooth.",
    "zh": "当那位牙医最后将药棉从我嘴中取出时，我总算有可能告诉他，他拔错了牙。",
    "words": {
-    "pulled": {
-     "zh": "拔",
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "dentist": {
+     "zh": "牙医、牙科医生（dent 牙 + -ist 从事者）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪst/"
+    },
+    "at last": {
+     "zh": "最终、终于（经过长时间等待之后）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːst/"
+    },
+    "removed": {
+     "zh": "取出、拿掉（remove 的过去式，此指把药棉从嘴里拿出）",
      "pos": "v.",
-     "ipa": "/ˈpʊl/"
+     "ipa": "/rɪˈmuːvd/"
     },
     "cotton wool": {
-     "zh": "药棉",
-     "pos": "",
-     "ipa": "/ˈkɑtən ˈwʊl/"
+     "zh": "药棉、脱脂棉（牙科用来止血、隔湿的棉团）",
+     "pos": "n.",
+     "ipa": "/ˈkɒtn wʊl/"
+    },
+    "was able to": {
+     "zh": "能够、总算可以（be able to 的过去式，强调经过等待后终于能做到）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈeɪbl tə/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "pulled out": {
+     "zh": "拔出、拔掉（pull out 的过去完成式，特指拔牙）",
+     "pos": "phr.",
+     "ipa": "/pʊld aʊt/"
+    },
+    "wrong": {
+     "zh": "错误的（the wrong tooth 指拔错了牙）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句。\n**语法**：had pulled out 为过去完成时，发生在 was able to tell 之前。\n**词组**：at last「终于」；remove... from...「把……从……取出」；be able to do sth.「能够做某事」。"
+   "explanation": "**重点单词**：dentist：牙医；removed：取出、拿掉；wrong：错的。\n**短语**：at last = 终于、最后；cotton wool = 药棉；pull out = 拔出、拔掉（牙）；be able to do sth = 能够做某事。\n**语法**：when 引导时间状语从句，说明主句动作发生的时间；主句中 that 引导宾语从句，作 tell 的直接宾语，构成 tell sb that...「告诉某人某事」；宾语从句用过去完成时 had pulled out，表示「拔错牙」的动作发生在「能告诉他」之前；was able to 强调药棉取出后终于能够开口。\n**课文背景**：牙医一边给作者拔牙一边闲聊，作者嘴里塞满药棉无法答话；直到药棉被取出，作者才发现牙医拔错了牙，这是全文的包袱所在。\n**整句意思**：等牙医终于把嘴里的药棉取出来，我总算可以告诉他：他把牙给拔错了。"
   }
  ]
 }

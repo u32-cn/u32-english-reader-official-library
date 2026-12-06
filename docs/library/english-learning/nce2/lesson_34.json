@@ -4,86 +4,407 @@
   {
    "en": "Dan Robinson has been worried all week.",
    "zh": "丹·鲁宾逊焦虑了整整一个星期。",
-   "words": {},
-   "explanation": "**语法**：has been 为现在完成时，表示从过去持续到现在的状态。\n**词组**：be worried「担心、焦虑」；all week「整整一星期」。"
+   "words": {
+    "dan robinson": {
+     "zh": "丹·鲁宾逊（人名，本课主人公，因收到警察局的信而焦虑）",
+     "pos": "n.",
+     "ipa": "/ˌdæn ˈrɒbɪnsən/"
+    },
+    "has been worried": {
+     "zh": "（现在完成时结构）一直担心、焦虑至今",
+     "pos": "phr.",
+     "ipa": "/hæz biːn ˈwʌrid/"
+    },
+    "worried": {
+     "zh": "担心的、焦虑的（worry 的过去分词作形容词，描述持续的心理状态）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌrid/"
+    },
+    "all": {
+     "zh": "全部的、整个的（all week＝整整一周，起强调作用）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一周的时间单位）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    }
+   },
+   "explanation": "**重点单词**：worried：担心的、焦虑的；all week：整整一周；Dan Robinson：丹·鲁宾逊，本课主人公。\n**语法**：现在完成时 has been worried 表示「焦虑」这种状态从过去某时开始一直延续到现在，与 all week 连用，强调持续时间之长，说明他整整一星期都放心不下。\n**整句意思**：整整一个星期，丹·鲁宾逊心里都是七上八下的。"
   },
   {
    "en": "Last Tuesday he received a letter from the local police.",
    "zh": "上星期二他收到当地警察局的一封信。",
-   "words": {},
-   "explanation": "**词组**：receive a letter from sb.「收到某人的来信」；the police「警察」，集合名词。"
+   "words": {
+    "last": {
+     "zh": "上一个的、刚过去的（last Tuesday 指刚过去不久的那个星期二）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "tuesday": {
+     "zh": "星期二（一周中排在 Monday 之后的第二天）",
+     "pos": "n.",
+     "ipa": "/ˈtjuːzdeɪ/"
+    },
+    "received": {
+     "zh": "收到、接到（receive 的过去式，指接到信件、礼物等）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "letter": {
+     "zh": "信、书信（通过邮局寄送的书面消息）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "from": {
+     "zh": "来自、从（表示信件的来源出处）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "local": {
+     "zh": "当地的、本地的（指 Dan 所住地区范围内的）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "police": {
+     "zh": "警方、警察（集体名词，the police 指警察部门，此处即当地警察局）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    }
+   },
+   "explanation": "**重点单词**：received：收到；local：当地的；police：警方（集体名词，前面须加 the）。\n**短语**：a letter from...＝一封来自……的信；the local police＝当地警察局。\n**语法**：Last Tuesday 是表示过去的时间状语，故谓语动词用一般过去式 received，说明收信这一动作已经发生。\n**整句意思**：上星期二，当地警察局给他寄来了一封信。"
   },
   {
    "en": "In the letter he was asked to call at the station.",
    "zh": "要他到警察局去一趟。",
    "words": {
-    "station": {
-     "zh": "车站，（警察）局",
+    "in the letter": {
+     "zh": "在信中、信里（指信所写的内容）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈletə/"
+    },
+    "letter": {
+     "zh": "信（指上句提到的警察局寄来的那封信）",
      "pos": "n.",
-     "ipa": "/ˈsteɪʃən/"
+     "ipa": "/ˈletə/"
+    },
+    "he": {
+     "zh": "他（指主人公 Dan Robinson）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was asked": {
+     "zh": "被要求（ask 的过去时被动式，表示别人对他提出要求）",
+     "pos": "v.",
+     "ipa": "/wəz ˈɑːskt/"
+    },
+    "call at": {
+     "zh": "到（某地）去一趟、短暂拜访（call at 后面接地点）",
+     "pos": "phr.",
+     "ipa": "/ˈkɔːl ət/"
+    },
+    "station": {
+     "zh": "站、所、局（此处 the station 指 police station，即警察局）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
     }
    },
-   "explanation": "**语法**：was asked 为被动语态，对应主动语态 ask sb. to do sth.。\n**词组**：call at + 地点「到某处去一趟」（call on + 人「拜访某人」）。"
+   "explanation": "**重点单词**：was asked：被要求（被动语态）；call at：到某处去一趟；station：此处指警察局。\n**短语**：call at＋地点＝到某地去一趟、顺路拜访；in the letter＝在信中。\n**语法**：was asked to do 是被动语态，动作执行者（警方）被省略，只突出 Dan「被要求」做什么；不定式 to call at the station 说明被要求的具体内容，即去一趟警察局。\n**整句意思**：信里让他跑一趟警察局。"
   },
   {
    "en": "Dan wondered why he was wanted by the police, but he went to the station yesterday and now he is not worried anymore.",
    "zh": "丹奇怪警察为什么找他，但昨天还是去了，结果他不再担心了。",
    "words": {
-    "station": {
-     "zh": "车站，（警察）局",
-     "pos": "n.",
-     "ipa": "/ˈsteɪʃən/"
+    "wondered": {
+     "zh": "想知道、纳闷（wonder 的过去式，表示心里疑惑、犯嘀咕）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndəd/"
+    },
+    "why": {
+     "zh": "为什么（引导宾语从句，说明疑惑的内容）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "was wanted": {
+     "zh": "被需要、被找（want 的过去时被动式，指警方要找他）",
+     "pos": "v.",
+     "ipa": "/wəz ˈwɒntɪd/"
+    },
+    "by": {
+     "zh": "被、由（被动语态中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折：虽然疑惑，还是去了）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，指昨天去了一趟警察局）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "yesterday": {
+     "zh": "昨天（表示过去的时间状语，谓语用过去式）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "anymore": {
+     "zh": "再、再也（用于否定式 not...anymore，表示「不再」）",
+     "pos": "adv.",
+     "ipa": "/ˌenɪˈmɔː/"
     }
    },
-   "explanation": "**句型**：why 引导宾语从句，作 wondered 的宾语；从句中 was wanted 为被动语态「被（警方）寻找」。\n**词组**：not... anymore「不再……」。"
+   "explanation": "**重点单词**：wondered：纳闷、想知道；was wanted：被动式「被找」；anymore：不再（与 not 连用）。\n**短语**：be wanted by the police＝被警方找（去协助了解情况）；not...anymore＝不再……。\n**语法**：why he was wanted by the police 是宾语从句，作 wondered 的内容，从句必须用陈述语序（主语 he 在前）；was wanted 是被动语态，执行者由 by 引出；后半句 went（昨天，过去）与 is not worried（现在）形成时间对比，写出他心情由焦虑转为安心的变化。\n**整句意思**：丹本来一直在琢磨警察到底为啥找他，不过昨天还是去了，这下心里总算踏实了。"
   },
   {
    "en": "At the station, he was told by a smiling policeman that his bicycle had been found.",
    "zh": "在警察局里，一位面带笑容的警察告诉他，他的自行车找到了。",
    "words": {
-    "station": {
-     "zh": "车站，（警察）局",
+    "at the station": {
+     "zh": "在警察局（at 表示到达或所在的地点）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈsteɪʃn/"
+    },
+    "was told": {
+     "zh": "被告知（tell 的过去时被动式，指别人把消息告诉了他）",
+     "pos": "v.",
+     "ipa": "/wəz təʊld/"
+    },
+    "smiling": {
+     "zh": "微笑的、面带笑容的（smile 的现在分词作定语，修饰 policeman，暗示是好消息）",
+     "pos": "adj.",
+     "ipa": "/ˈsmaɪlɪŋ/"
+    },
+    "policeman": {
+     "zh": "警察（男警察，复数为 policemen）",
      "pos": "n.",
-     "ipa": "/ˈsteɪʃən/"
+     "ipa": "/pəˈliːsmən/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身无实义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "his": {
+     "zh": "他的（指属于 Dan 的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "bicycle": {
+     "zh": "自行车（指 Dan 之前丢失的那辆脚踏车）",
+     "pos": "n.",
+     "ipa": "/ˈbaɪsɪkl/"
+    },
+    "had been found": {
+     "zh": "已被找到（find 的过去完成时被动式，「找到」发生在「告诉」之前）",
+     "pos": "v.",
+     "ipa": "/həd biːn faʊnd/"
     }
    },
-   "explanation": "**句型**：was told 为被动语态，that 引导宾语从句。\n**语法**：had been found 为过去完成时的被动语态，表示「找到」发生在 told 之前。\n**词组**：a smiling policeman「面带笑容的警察」，现在分词作定语。"
+   "explanation": "**重点单词**：smiling：面带笑容的；was told：被告知；had been found：已被找到。\n**短语**：be told by sb.＝由某人告知、听某人说；at the station＝在警察局。\n**语法**：主句 he was told by a smiling policeman 用被动语态，by 引出动作执行者「警察」；that 引导宾语从句，交代被告知的内容；从句 his bicycle had been found 用过去完成时的被动语态，因为「车被找到」发生在「告诉他」之前，两个过去的动作有先后之分。\n**整句意思**：在警察局，一个笑眯眯的警察告诉他，他那辆自行车已经找回来了。"
   },
   {
    "en": "Five days ago, the policeman told him, the bicycle was picked up in a small village four hundred miles away.",
    "zh": "那位警察对他说，那辆自行车是5天前在400英里外的一个小村里发现的。",
-   "words": {},
-   "explanation": "**句型**：the policeman told him 为插入语，主干是 the bicycle was picked up...。\n**语法**：was picked up 为一般过去时被动语态。\n**词组**：pick up「捡到、发现」；four hundred miles away「400 英里外」，away 表距离。"
+   "words": {
+    "five days ago": {
+     "zh": "五天前（以过去某时为基准往前推五天，用于过去时态）",
+     "pos": "phr.",
+     "ipa": "/faɪv deɪz əˈɡəʊ/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式；the policeman told him 为插入语，交代消息来源）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "him": {
+     "zh": "他（宾格，指 Dan）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "picked up": {
+     "zh": "捡到、收走（pick up 指把捡到的东西收起来，此处指警方发现并取回了自行车）",
+     "pos": "v.",
+     "ipa": "/pɪkt ʌp/"
+    },
+    "village": {
+     "zh": "村庄、村子（比镇更小的居民点）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪʒ/"
+    },
+    "four hundred miles": {
+     "zh": "四百英里（约640公里，强调距离非常远）",
+     "pos": "num.",
+     "ipa": "/fɔː ˈhʌndrəd maɪlz/"
+    },
+    "away": {
+     "zh": "在远处、相距（与距离连用：four hundred miles away＝在四百英里以外）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：picked up：发现并收走、捡到；village：小村庄；away：相距（表距离）。\n**短语**：pick up＝把……捡起／收走（此处指警方发现并取回自行车）；four hundred miles away＝在四百英里以外；five days ago＝五天前。\n**语法**：the policeman told him 是插入语，前后用逗号隔开，交代消息来源；主干 the bicycle was picked up 用一般过去时被动语态，话题围绕「自行车」展开；four hundred miles away 是后置修饰语，说明那个村庄离得非常远。\n**课文背景**：Dan 以为警察找他没好事，结果却是自己失踪的自行车在四百英里外被找回，这个出人意料的结尾正是本课的幽默之处。\n**整句意思**：警察说，那辆车是五天前在一个四百英里外的小村子里被发现的。"
   },
   {
    "en": "It is now being sent to his home by train.",
    "zh": "现在正用火车给他运回家来。",
-   "words": {},
-   "explanation": "**语法**：is being sent 为现在进行时的被动语态「正在被运送」，结构为 am/is/are + being + 过去分词。\n**词组**：by train「乘火车」，by + 交通工具不加冠词。"
+   "words": {
+    "it": {
+     "zh": "它（指前文提到的那辆失而复得的自行车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "now": {
+     "zh": "现在、目前（强调此刻正在发生）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "being sent": {
+     "zh": "正在被送、正在被运（is being sent，现在进行时的被动语态）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ sent/"
+    },
+    "to": {
+     "zh": "到、往（表示运送的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "home": {
+     "zh": "家、住宅（此处指丹的家）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
+    },
+    "by train": {
+     "zh": "用火车、通过火车（by + 交通工具，表示运输方式）",
+     "pos": "phr.",
+     "ipa": "/baɪ treɪn/"
+    }
+   },
+   "explanation": "**重点单词**：now：现在；home：家；by train：用火车。\n**短语**：by train = 用火车（by + 交通工具表方式）；being sent to... = 正被送往……。\n**语法**：is being sent 是现在进行时的被动语态（be + being + 过去分词），表示动作此刻正在进行，而主语 it（自行车）是动作的承受者，不是自己在动。\n**整句意思**：它此刻正在坐火车运回家的路上。"
   },
   {
    "en": "Dan was most surprised when he heard the news.",
    "zh": "丹听到这个消息后，惊奇万分。",
    "words": {
+    "dan": {
+     "zh": "丹（男子名，本课主人公，车被偷的人）",
+     "pos": "n.",
+     "ipa": "/dæn/"
+    },
     "most": {
-     "zh": "相当，非常",
+     "zh": "非常、万分（此处修饰形容词，相当于 very，并非最高级）",
      "pos": "adv.",
-     "ipa": "/ˈmoʊst/"
+     "ipa": "/məʊst/"
+    },
+    "surprised": {
+     "zh": "吃惊的、感到惊讶的（人作主语时常用过去分词形式作形容词）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "heard": {
+     "zh": "听到、听说（hear 的过去式，强调听的结果）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "news": {
+     "zh": "消息、新闻（不可数名词，此处指自行车被找到的消息）",
+     "pos": "n.",
+     "ipa": "/njuːz/"
     }
    },
-   "explanation": "**语法**：most + 形容词「非常……」，此处 most 表程度而非最高级，相当于 very。\n**词组**：be surprised「感到惊奇」。"
+   "explanation": "**重点单词**：surprised：感到吃惊的；news：消息；heard：听到（hear 的过去式）。\n**语法**：when 引导时间状语从句 when he heard the news「当他听到消息时」；most 在此修饰形容词，相当于 very「非常」，不是最高级，所以 surprised 前不加 the。\n**短语**：be most surprised = be very surprised 非常吃惊；hear the news 听到消息。\n**整句意思**：丹一听到这个消息，简直惊讶得不得了。"
   },
   {
    "en": "He was amused too, because he never expected the bicycle to be found.",
    "zh": "但又感到非常好笑，因为他从未指望那辆自行车还能找到。",
-   "words": {},
-   "explanation": "**句型**：expect sth. to be done「指望某事被做」，不定式被动式 to be found 作宾语补足语。\n**词组**：be amused「感到好笑」。"
+   "words": {
+    "amused": {
+     "zh": "感到好笑的、被逗乐的（amuse 的过去分词作形容词，主语是人）",
+     "pos": "adj.",
+     "ipa": "/əˈmjuːzd/"
+    },
+    "too": {
+     "zh": "也、还（表示'同样也'，通常放在句尾）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "never": {
+     "zh": "从未、从不（否定副词，语气比 not 更强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "expected": {
+     "zh": "预料、指望（expect 的过去式，指心里原本想着某事会发生）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspektɪd/"
+    },
+    "bicycle": {
+     "zh": "自行车（即丹20年前被偷的那辆）",
+     "pos": "n.",
+     "ipa": "/ˈbaɪsɪkl/"
+    },
+    "to be found": {
+     "zh": "被找到（不定式的被动式，车是'被找到'的）",
+     "pos": "phr.",
+     "ipa": "/tə bi faʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：amused：觉得好笑的；expected：指望、预料；never：从未。\n**语法**：because 引导原因状语从句，说明他觉得好笑的原因；expect... to be found 中不定式用被动式 to be found，因为自行车是自己'被找到'的，结构为 expect sth. to be done「指望某事被办到」。\n**短语**：be amused 感到有趣、被逗乐；to be found 被找到。\n**整句意思**：他也觉得这事挺逗的，因为他压根儿没指望那辆自行车还能找回来。"
   },
   {
    "en": "It was stolen twenty years ago when Dan was a boy of fifteen!",
    "zh": "这是20年前丹还是一个15岁的孩子时被人偷走的！",
-   "words": {},
-   "explanation": "**语法**：was stolen 为一般过去时被动语态；when 引导时间状语从句。\n**词组**：a boy of fifteen「15 岁的孩子」，of + 年龄。"
+   "words": {
+    "stolen": {
+     "zh": "被偷、被盗（steal 的过去分词，与 was 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈstəʊlən/"
+    },
+    "twenty": {
+     "zh": "二十（与 years 连用表示时间长度）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "years": {
+     "zh": "年（year 的复数，twenty years 即二十年）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间段之后，用于一般过去时）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "when": {
+     "zh": "当……的时候、那时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "boy": {
+     "zh": "男孩（a boy of fifteen 即'一个15岁的男孩'）",
+     "pos": "n.",
+     "ipa": "/bɔɪ/"
+    },
+    "fifteen": {
+     "zh": "十五（指丹当年的年龄）",
+     "pos": "num.",
+     "ipa": "/ˌfɪfˈtiːn/"
+    }
+   },
+   "explanation": "**重点单词**：stolen：被偷（steal 的过去分词）；ago：……以前；fifteen：十五。\n**语法**：was stolen 是一般过去时的被动语态，自行车是'被偷'的，执行者不明故不说出；when 引导时间状语从句，说明被偷时的情形；a boy of fifteen 中 of + 数词表示年龄，即'15岁的男孩'。\n**短语**：twenty years ago 二十年前；a boy of fifteen 一个15岁的男孩。\n**课文背景**：本句点明了自行车失窃的来龙去脉：车是丹少年时被偷的，时隔二十年才失而复得，难怪他又惊又喜。\n**整句意思**：这辆车早在二十年前、丹才15岁的时候就被偷走了！"
   }
  ]
 }

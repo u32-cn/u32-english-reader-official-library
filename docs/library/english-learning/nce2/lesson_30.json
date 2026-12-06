@@ -5,123 +5,396 @@
    "en": "The Wayle is a small river that cuts across the park near my home.",
    "zh": "威伊尔河是横穿过我家附近公园的一条小河。",
    "words": {
-    "wayle": {
-     "zh": "威伊尔（河名）",
+    "Wayle": {
+     "zh": "威伊尔河（英国一条小河的名字，专有名词）",
      "pos": "n.",
      "ipa": "/weɪl/"
     },
+    "river": {
+     "zh": "河、河流（天然的流动水域）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə(r)/"
+    },
     "cuts": {
-     "zh": "穿过",
+     "zh": "穿过、穿行（cut 的第三人称单数形式，此指河道蜿蜒穿流而过）",
      "pos": "v.",
-     "ipa": "/ˈkʌt/"
+     "ipa": "/kʌts/"
+    },
+    "across": {
+     "zh": "横过、穿过（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "park": {
+     "zh": "公园（供人游玩休息的公共绿地）",
+     "pos": "n.",
+     "ipa": "/pɑːk/"
+    },
+    "near": {
+     "zh": "在……附近（距离不远）",
+     "pos": "prep.",
+     "ipa": "/nɪə(r)/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句修饰前面的 river）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "home": {
+     "zh": "家、住所（自己居住的地方）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句修饰 river（that = river，作从句主语）。\n**词组**：cut across「横穿」；near my home「在我家附近」，作 the park 的后置定语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **polo** (n.) 水球\n- **rowed** (v.) 划（船）(过去式和过去分词)\n- **kick** (v.) 踢\n- **strike** (v.) 击打\n- **realize** (v.) 意识到\n- **ran away** () 跑掉(过去式)"
+   "explanation": "**重点单词**：Wayle：威伊尔河（河名）；cuts：穿过；across：横过；park：公园。\n**短语**：cut across = 横穿、穿过；near my home = 在我家附近；a small river = 一条小河。\n**语法**：that cuts across the park 是定语从句，that 指代 river 并在从句中作主语；主语 The Wayle 是第三人称单数，所以从句动词要加 s 变成 cuts。\n**整句意思**：威伊尔河不算大，它从我家附近那座公园中间穿流而过。"
   },
   {
    "en": "I like sitting by the Wayle on fine afternoons.",
    "zh": "我喜欢在天气晴朗的下午到河边坐坐。",
    "words": {
-    "wayle": {
-     "zh": "威伊尔（河名）",
+    "like": {
+     "zh": "喜欢（表示习惯性的爱好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "sitting": {
+     "zh": "坐（sit 的动名词，like 后接 doing 表示喜欢做的事）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "by": {
+     "zh": "在……旁边（紧靠着，此指在河边）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "fine": {
+     "zh": "晴朗的、好的（特指天气好）",
+     "pos": "adj.",
+     "ipa": "/faɪn/"
+    },
+    "on": {
+     "zh": "在（具体某一天的下午用 on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "afternoons": {
+     "zh": "下午（afternoon 的复数，泛指各个下午）",
      "pos": "n.",
-     "ipa": "/weɪl/"
+     "ipa": "/ˌɑːftəˈnuːnz/"
     }
    },
-   "explanation": "**语法**：like doing sth「喜欢做某事」，表示习惯性的喜好。\n**词组**：sit by the river「坐在河边」；on fine afternoons「在天气晴朗的下午」：afternoon 被形容词修饰时用介词 on，不用 in。"
+   "explanation": "**重点单词**：like：喜欢；sitting：坐；fine：晴朗的；by：在……旁边。\n**短语**：by the Wayle = 在威伊尔河边；on fine afternoons = 在晴朗的下午。\n**语法**：like doing sth 表示习惯性喜欢做某事，故用动名词 sitting；afternoons 用复数泛指「每个下午」，具体某天的下午前介词用 on。\n**整句意思**：每逢天气好的下午，我都爱到威伊尔河边坐一坐。"
   },
   {
    "en": "It was warm last Sunday, so I went and sat on the river bank as usual.",
    "zh": "上星期日天气很暖和，于是我和往常一样，又去河边坐着。",
-   "words": {},
-   "explanation": "**句型**：so 连接两个并列分句，表示结果；and 连接并列谓语 went 与 sat。\n**词组**：as usual「像往常一样」；river bank「河岸」。"
+   "words": {
+    "warm": {
+     "zh": "温暖的、暖和的（指天气不冷）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "last": {
+     "zh": "上一个的（last Sunday 上个星期日）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "so": {
+     "zh": "所以、于是（连接原因和结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "went": {
+     "zh": "去（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "sat": {
+     "zh": "坐（sit 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "bank": {
+     "zh": "岸、堤（河流两边的陆地）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    },
+    "as usual": {
+     "zh": "像往常一样（表示习惯性做法的固定说法）",
+     "pos": "phr.",
+     "ipa": "/əz ˈjuːʒuəl/"
+    }
+   },
+   "explanation": "**重点单词**：warm：暖和的；bank：河岸；as usual：像往常一样；so：于是。\n**短语**：the river bank = 河岸；as usual = 照常、和平常一样；last Sunday = 上周日。\n**语法**：全句用一般过去时（was、went、sat）；so 连接前后两个分句，「天气暖和」是「去河边坐」的原因；went and sat 是两个并列的过去式谓语动词。\n**整句意思**：上星期日天气挺暖和，我就照老习惯又到河边坐了坐。"
   },
   {
    "en": "Some children were playing games on the bank and there were some people rowing on the river.",
    "zh": "河岸上有些孩子正在玩耍，河面上有些人正在划船。",
    "words": {
-    "rowing": {
-     "zh": "划（船）",
+    "children": {
+     "zh": "孩子们（child 的复数，不规则变化）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "were playing": {
+     "zh": "正在玩耍（过去进行时，表示当时正在进行的动作）",
      "pos": "v.",
-     "ipa": "/ˈɹoʊ/"
+     "ipa": "/wɜː(r) ˈpleɪɪŋ/"
+    },
+    "games": {
+     "zh": "游戏（game 的复数）",
+     "pos": "n.",
+     "ipa": "/ɡeɪmz/"
+    },
+    "some": {
+     "zh": "一些、若干（表示不确定的数量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "there were": {
+     "zh": "有（there be 结构的过去式，表示「存在有」）",
+     "pos": "phr.",
+     "ipa": "/ðeə(r) wɜː(r)/"
+    },
+    "rowing": {
+     "zh": "划船（row 的现在分词，作后置定语修饰 people）",
+     "pos": "v.",
+     "ipa": "/ˈrəʊɪŋ/"
     }
    },
-   "explanation": "**语法**：过去进行时 were playing，表示过去某时正在进行的动作；there were some people rowing 为 there be 句型，现在分词 rowing 作 people 的后置定语。\n**词组**：play games「玩耍、做游戏」；row on the river「在河上划船」。"
+   "explanation": "**重点单词**：children：孩子们；were playing：正在玩；rowing：划船；there were：有。\n**短语**：play games = 玩游戏；on the bank = 在河岸上；on the river = 在河面上。\n**语法**：were playing 是过去进行时，表示上周日那一刻孩子们正在玩；there were some people rowing 中，rowing 是现在分词作后置定语，相当于 some people who were rowing（一些正在划船的人）。\n**整句意思**：岸边有孩子在做游戏，河上还有人正划着小船。"
   },
   {
    "en": "Suddenly, one of the children kicked a ball very hard and it went towards a passing boat.",
    "zh": "突然，一个孩子狠狠地踢了一脚球，球便向着一只划过来的小船飞去。",
    "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
     "kicked": {
-     "zh": "踢(过去式和过去分词)",
+     "zh": "踢（kick 的过去式，指用脚踢球）",
      "pos": "v.",
-     "ipa": "/ˈkɪkt/"
+     "ipa": "/kɪkt/"
+    },
+    "ball": {
+     "zh": "球（此指孩子们玩的球）",
+     "pos": "n.",
+     "ipa": "/bɔːl/"
+    },
+    "hard": {
+     "zh": "用力地、狠狠地（副词，修饰 kicked；注意 hardly 意为「几乎不」）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
+    },
+    "went": {
+     "zh": "去、飞去（go 的过去式，此指球飞出去）",
+     "pos": "v.",
+     "ipa": "/went/"
     },
     "towards": {
-     "zh": "朝，向",
+     "zh": "朝、向（表示运动的方向）",
      "pos": "prep.",
-     "ipa": "/təwˈɔɹdz/"
+     "ipa": "/təˈwɔːdz/"
+    },
+    "passing": {
+     "zh": "正在驶过的、经过的（pass 的现在分词作定语修饰 boat）",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "boat": {
+     "zh": "小船（此指河上划的小艇）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句；现在分词 passing 作 boat 的前置定语。\n**词组**：kick a ball「踢球」；go towards「朝……去」。"
+   "explanation": "**重点单词**：kicked：踢；hard：用力地；towards：朝向；passing：正在驶过的。\n**短语**：one of the children = 孩子中的一个；kick a ball hard = 用力踢球。\n**语法**：kicked 和 went 是并列的谓语动词，都用一般过去式；hard 在这里是副词修饰 kicked，表示「狠狠地」，不要与 hardly（几乎不）混淆；passing 是现在分词作定语，指「正划过来的小船」。\n**整句意思**：忽然一个孩子使足了劲把球踢飞，球直朝一只划过来的小船飞去。"
   },
   {
    "en": "Some people on the bank called out to the man in the boat, but he did not hear them.",
    "zh": "岸上的一些人对着小船上的人高喊，但他没有听见。",
-   "words": {},
-   "explanation": "**语法**：but 连接两个并列分句；on the bank / in the boat 为介词短语作后置定语，分别修饰 people 与 man。\n**词组**：call out to sb「冲某人大声喊」。"
+   "words": {
+    "called out": {
+     "zh": "大声喊叫、高喊（call out 指喊话以引起注意）",
+     "pos": "phr.",
+     "ipa": "/kɔːld aʊt/"
+    },
+    "man": {
+     "zh": "男人（此指船上的人）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "but": {
+     "zh": "但是（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "did not": {
+     "zh": "没有（did not + 动词原形，构成一般过去时的否定式）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt/"
+    },
+    "hear": {
+     "zh": "听见（强调听到的结果）",
+     "pos": "v.",
+     "ipa": "/hɪə(r)/"
+    },
+    "them": {
+     "zh": "他们（they 的宾格，作 hear 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：called out：高喊；but：但是；did not：没有；hear：听见。\n**短语**：call out to sb = 向某人大声喊叫；in the boat = 在船上；on the bank = 在岸上。\n**语法**：but 连接两个并列分句，前句「喊话」与后句「没听见」形成转折；did not hear 是一般过去时的否定式，助动词 did 后接动词原形 hear；hear 强调「听见」的结果，与只表示「听」这个动作的 listen 不同。\n**课文背景**：岸上的人喊话是想提醒船上的男子当心飞来的球，可他没听见，下一句球就重重地打在了他身上。\n**整句意思**：岸上有人冲着船上那位男子大喊，可惜他压根没听见。"
   },
   {
    "en": "The ball struck him so hard that he nearly fell into the water.",
    "zh": "球重重地打在他身上，使他差点儿落入水中。",
    "words": {
+    "ball": {
+     "zh": "球（此指孩子们踢的足球）",
+     "pos": "n.",
+     "ipa": "/bɔːl/"
+    },
     "struck": {
-     "zh": "击打(过去式和过去分词)",
+     "zh": "打、击中（strike 的过去式，指球重重砸到人身上）",
      "pos": "v.",
-     "ipa": "/ˈstɹʌk/"
+     "ipa": "/strʌk/"
+    },
+    "hard": {
+     "zh": "用力地、重重地（副词，修饰 struck，表示力度大）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
     },
     "nearly": {
-     "zh": "几乎",
+     "zh": "几乎、差点儿（事情差一点就发生但没发生）",
      "pos": "adv.",
-     "ipa": "/ˈnɪɹli/"
+     "ipa": "/ˈnɪəli/"
+    },
+    "fell": {
+     "zh": "落下、掉进（fall 的过去式，指身体向水中倒下）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "into": {
+     "zh": "到……里面（表示从外向内的动作方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "water": {
+     "zh": "水（此指河水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
     }
    },
-   "explanation": "**句型**：so + 副词 + that 从句「如此……以至于……」，that 引导结果状语从句。\n**词组**：strike sb「击中某人」，struck 为 strike 的过去式；fall into「掉进」。"
+   "explanation": "**重点单词**：struck：击中、打中；hard：重重地；nearly：差点儿；fell：掉进。\n**短语**：fall into = 掉进、落入；so...that... = 如此……以至于。\n**语法**：so hard that he nearly fell 是 so + 副词 + that 引导的结果状语从句，表示球打得重到差点把他打进水里；struck 是 strike 的过去式；hard 此处是副词而非形容词。\n**课文背景**：孩子们在河边踢球，球用力过猛飞向河上一条路过的小船，正好砸中了船上的男子。\n**整句意思**：球狠狠地砸在他身上，把他砸得差点儿掉进河里。"
   },
   {
    "en": "I turned to look at the children, but there weren't any in sight: they had all run away!",
    "zh": "我转过头去看那些孩子，但一个也不见，全都跑了！",
    "words": {
-    "sight": {
-     "zh": "眼界，视域",
+    "turned": {
+     "zh": "转身、转头（turn 的过去式，指朝某个方向看）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "look at": {
+     "zh": "看、看向（把目光投向某人某物）",
+     "pos": "phr.",
+     "ipa": "/lʊk æt/"
+    },
+    "children": {
+     "zh": "孩子们（child 的不规则复数）",
      "pos": "n.",
-     "ipa": "/ˈsaɪt/"
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "weren't": {
+     "zh": "没有（were not 的缩写，there be 句型的否定形式）",
+     "pos": "v.",
+     "ipa": "/wɜːnt/"
+    },
+    "any": {
+     "zh": "任何一个（此处指任何一个孩子）",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
+    },
+    "in sight": {
+     "zh": "在视线内、看得见（sight 指视野）",
+     "pos": "phr.",
+     "ipa": "/ɪn saɪt/"
     },
     "run away": {
-     "zh": "跑掉",
-     "pos": "",
-     "ipa": "/ˈɹʌn əwˈeɪ/"
+     "zh": "跑掉、逃走（run 的过去分词 run，指孩子们跑开了）",
+     "pos": "phr.",
+     "ipa": "/rʌn əˈweɪ/"
     }
    },
-   "explanation": "**语法**：turned 作不及物动词「转身、转头」，不定式 to look at the children 作目的状语；they had all run away 用过去完成时，表示在「转头看」之前已发生。\n**词组**：in sight「看得见、在视野内」，not any in sight「一个也看不见」；run away「跑掉、逃跑」。"
+   "explanation": "**重点单词**：turned：转头看；any：任何一个；in sight：看得见；run away：跑掉。\n**短语**：turn to look at = 转头去看；in sight = 在视野之内；run away = 跑开、跑掉。\n**语法**：there weren't any 是 there be 句型的过去否定式，意为\"一个都没有\"；they had all run away 用过去完成时 had run，表示\"跑掉\"这一动作发生在\"看不见\"之前；冒号后的句子是对前半句的解释说明。\n**整句意思**：我回头去找那些孩子，结果一个影儿都没有——原来他们全都跑光了！"
   },
   {
    "en": "The man laughed when he realized what had happened.",
    "zh": "当那个人明白了发生的事情时，笑了起来。",
    "words": {
-    "realized": {
-     "zh": "意识到(过去式和过去分词)",
+    "laughed": {
+     "zh": "笑、笑起来（laugh 的过去式，指出声地笑）",
      "pos": "v.",
-     "ipa": "/ˈɹiəlˌaɪzd/"
+     "ipa": "/lɑːft/"
+    },
+    "realized": {
+     "zh": "明白、意识到（realize 的过去式，指弄清了真相）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式，指刚才发生的事）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "what": {
+     "zh": "……的事情（连接代词，引导宾语从句并在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；what 引导 realized 的宾语从句，用过去完成时 had happened，表示先于 realized 发生。\n**词组**：realize「意识到、明白」。"
+   "explanation": "**重点单词**：realized：意识到、弄明白；happened：发生；laughed：笑了起来。\n**短语**：realize + 从句 = 意识到、弄清楚某事；what had happened = 发生的事情。\n**语法**：when 引导时间状语从句；realized 后面是 what 引导的宾语从句，what 既起连接作用又在从句中作主语；从句用过去完成时 had happened，表示\"事情发生\"在\"明白\"之前，即先发生、后明白。\n**整句意思**：那人一弄清楚刚才是怎么回事，就哈哈大笑起来。"
   },
   {
    "en": "He called out to the children and threw the ball back to the bank.",
    "zh": "他大声叫着那些孩子，把球扔回到岸上。",
-   "words": {},
-   "explanation": "**语法**：and 连接并列谓语 called out 与 threw。\n**词组**：call out to sb「冲某人大声喊」；throw sth back to ...「把某物扔回到……」。"
+   "words": {
+    "called out": {
+     "zh": "大声喊、高声叫（call out to sb. 指朝某人大声喊话）",
+     "pos": "phr.",
+     "ipa": "/kɔːld aʊt/"
+    },
+    "threw": {
+     "zh": "扔、抛（throw 的过去式，指用手把球甩出去）",
+     "pos": "v.",
+     "ipa": "/θruː/"
+    },
+    "back": {
+     "zh": "回原处、向后（表示把球扔回原来的地方）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "bank": {
+     "zh": "岸、河岸（此处指河边，不是\"银行\"）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    },
+    "children": {
+     "zh": "孩子们（child 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    }
+   },
+   "explanation": "**重点单词**：called out：大声喊；threw：扔；bank：河岸。\n**短语**：call out to sb. = 向某人大声喊叫；throw...back to... = 把……扔回到……。\n**语法**：called 和 threw 是由 and 连接的两个并列谓语，都表示过去发生的动作；back 是副词，修饰 threw，表示方向\"回到原处\"；bank 在此指河岸，不可理解成\"银行\"。\n**整句意思**：他朝着孩子们大声喊叫，顺手把球扔回了岸边。"
   }
  ]
 }

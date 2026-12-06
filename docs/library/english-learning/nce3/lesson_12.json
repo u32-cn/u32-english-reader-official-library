@@ -5,220 +5,700 @@
    "en": "Most of us have formed an unrealistic picture of life on a desert island.",
    "zh": "我们许多人对于荒岛生活有一种不切实际的想法。",
    "words": {
+    "most": {
+     "zh": "大多数、绝大部分（most of us 指我们中的多数人）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "formed": {
+     "zh": "形成、养成（form 的过去分词，指看法在脑中形成）",
+     "pos": "v.",
+     "ipa": "/fɔːmd/"
+    },
     "unrealistic": {
-     "zh": "不真实",
+     "zh": "不切实际的、不现实的（想法脱离真实情况）",
      "pos": "adj.",
-     "ipa": "/ənɹˌilˈɪstɪk/"
+     "ipa": "/ˌʌnrɪəˈlɪstɪk/"
+    },
+    "picture": {
+     "zh": "印象、图景（此指脑海中勾勒出的样子）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə(r)/"
+    },
+    "of": {
+     "zh": "……的（表示关于、对……的）",
+     "pos": "prep.",
+     "ipa": "/əv/"
     },
     "desert island": {
-     "zh": "荒岛",
-     "pos": "",
-     "ipa": "/ˈdɛzɚt ˈaɪlənd/"
+     "zh": "荒岛（desert 此处意为“荒芜的、无人居住的”，不是“沙漠”）",
+     "pos": "phr.",
+     "ipa": "/ˈdezət ˌaɪlənd/"
+    },
+    "life": {
+     "zh": "生活（指某种生活方式）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
     }
    },
-   "explanation": "**语法**：现在完成时 have formed。\n**词组**：form a picture of...「对……形成印象」；of life on a desert island 为介词短语，作 picture 的后置定语。"
+   "explanation": "**重点单词**：formed：形成（某种看法）；unrealistic：不切实际的；picture：脑海中的图景、想象。\n**短语**：most of us = 我们中的大多数人；a picture of... = 对……的想象/看法；desert island = 荒岛（desert 在此是“荒芜的”之意，注意与动词 desert「抛弃」/dɪˈzɜːt/ 发音不同）。\n**语法**：have formed 是现在完成时，表示这种想法早已形成并一直留在人们脑中，影响延续到现在。\n**课文背景**：课文开篇点出人们心中普遍存在的“荒岛幻想”，为下文两种截然相反的看法做铺垫。\n**整句意思**：我们大多数人在脑子里把荒岛生活想得过于美好了。"
   },
   {
    "en": "We sometimes imagine a desert island to be a sort of paradise where the sun always shines.",
    "zh": "我们有时想象荒岛是阳光终日普照的天堂。",
    "words": {
-    "paradise": {
-     "zh": "天堂，乐土",
-     "pos": "n.",
-     "ipa": "/ˈpɛɹədˌaɪs/"
+    "sometimes": {
+     "zh": "有时、间或（表示偶尔发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
     },
-    "desert island": {
-     "zh": "荒岛",
-     "pos": "",
-     "ipa": "/ˈdɛzɚt ˈaɪlənd/"
+    "imagine": {
+     "zh": "想象、设想（在脑中勾画情景）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/"
+    },
+    "a sort of": {
+     "zh": "一种、某种（带有“近乎、堪称”的意味）",
+     "pos": "phr.",
+     "ipa": "/ə ˈsɔːt əv/"
+    },
+    "paradise": {
+     "zh": "天堂、乐园（理想中完美幸福的地方）",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    },
+    "where": {
+     "zh": "在……的地方（引导定语从句，修饰地点）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "always": {
+     "zh": "总是、永远（表示一直如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "shines": {
+     "zh": "照耀、发光（shine 的第三人称单数，指太阳照射）",
+     "pos": "v.",
+     "ipa": "/ʃaɪnz/"
     }
    },
-   "explanation": "**句型**：imagine sth to be... 结构，to be a sort of paradise 作宾语补足语；where 引导定语从句，修饰 paradise。\n**词组**：a sort of「一种」。"
+   "explanation": "**重点单词**：imagine：想象；paradise：天堂、乐土；sort：种类。\n**短语**：imagine A to be B = 把 A 想象成 B；a sort of = 一种、近乎……的东西；a sort of paradise = 某种天堂般的地方。\n**语法**：where 引导定语从句修饰 paradise，在从句中作地点状语，相当于 in which；always shines 用一般现在时，描绘想象中“永远如此”的情景。\n**整句意思**：我们有时会幻想荒岛就是个天堂，那里的太阳永远灿烂地照着。"
   },
   {
    "en": "Life there is simple and good.",
    "zh": "在那里，生活简单又美好。",
-   "words": {},
-   "explanation": "**句型**：系表结构，simple 和 good 由 and 连接，共同作表语。\n**词组**：there 为副词，作 life 的后置定语「那里的生活」。"
+   "words": {
+    "life": {
+     "zh": "生活、日子",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "there": {
+     "zh": "在那里（指在荒岛上）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "simple": {
+     "zh": "简单的、朴素的（不复杂、要求少）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    },
+    "good": {
+     "zh": "美好的、令人惬意的",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "and": {
+     "zh": "和、又（连接两个并列的形容词）",
+     "pos": "conj.",
+     "ipa": "/ənd, ænd/"
+    }
+   },
+   "explanation": "**重点单词**：simple：简单的；good：美好的。\n**短语**：simple and good = 又简单又美好，两个形容词并列作表语。\n**语法**：there 是地点副词作后置定语，修饰 life，相当于 life on the island；句子为“主语 + 系动词 + 表语”结构。\n**整句意思**：在这种想象里，岛上的日子过得既简单又舒服。"
   },
   {
    "en": "Ripe fruit falls from the trees and you never have to work.",
    "zh": "成熟的水果从树上掉下来，人们根本无需劳动。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：have to do sth「不得不做某事」，never have to「根本不必」。"
+   "words": {
+    "ripe": {
+     "zh": "成熟的（果实长熟可以吃了）",
+     "pos": "adj.",
+     "ipa": "/raɪp/"
+    },
+    "fruit": {
+     "zh": "水果（此处为集合名词）",
+     "pos": "n.",
+     "ipa": "/fruːt/"
+    },
+    "falls": {
+     "zh": "落下、掉落（fall 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/fɔːlz/"
+    },
+    "trees": {
+     "zh": "树（tree 的复数）",
+     "pos": "n.",
+     "ipa": "/triːz/"
+    },
+    "never": {
+     "zh": "从不、根本不（表示从来不发生）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
+    },
+    "have to": {
+     "zh": "必须、不得不（表示客观上需要做某事）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    }
+   },
+   "explanation": "**重点单词**：ripe：成熟的；falls：落下；never：从不、根本不。\n**短语**：fall from the trees = 从树上掉下来；never have to = 根本不必、完全不用。\n**语法**：and 连接两个并列分句，都用一般现在时，描绘想象中一成不变的画面；never 否定 have to，语气比 don't have to 更强烈。\n**整句意思**：熟透的果子自己会从树上掉下来，你压根儿不用干活。"
   },
   {
    "en": "The other side of the picture is quite the opposite.",
    "zh": "另一种想法恰恰相反。",
-   "words": {},
-   "explanation": "**词组**：the other side of the picture「事情的另一面」；quite the opposite「恰恰相反」。"
+   "words": {
+    "other": {
+     "zh": "另一个的、其余的（the other 指两者中的另一个）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə(r)/"
+    },
+    "side": {
+     "zh": "面、方面（此指同一件事的另一面）",
+     "pos": "n.",
+     "ipa": "/saɪd/"
+    },
+    "picture": {
+     "zh": "情况、图景（呼应上文的“想象”）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə(r)/"
+    },
+    "quite": {
+     "zh": "完全、相当（加强语气）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "opposite": {
+     "zh": "相反的情况、对立面（此处加 the 用作名词）",
+     "pos": "n.",
+     "ipa": "/ˈɒpəzɪt/"
+    }
+   },
+   "explanation": "**重点单词**：picture：情况、想象的图景；opposite：相反的情况（此处名词用法）。\n**短语**：the other side of the picture = 事情的另一面、另一种看法；quite the opposite = 恰恰（完全）相反。\n**语法**：opposite 前加 the 后名词化，指“相反的情形”；quite 加强程度，说明与前面的想象完全相反。\n**整句意思**：可这种想象还有另一面，情况恰恰完全相反。"
   },
   {
    "en": "Life on a desert island is wretched.",
    "zh": "认为荒岛生活很可怕。",
    "words": {
-    "wretched": {
-     "zh": "可怜的，艰苦的",
-     "pos": "adj.",
-     "ipa": "/ˈɹɛtʃɪd/"
+    "life": {
+     "zh": "生活（在岛上的生活状况）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "on": {
+     "zh": "在……上面（表示在岛上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "desert island": {
-     "zh": "荒岛",
-     "pos": "",
-     "ipa": "/ˈdɛzɚt ˈaɪlənd/"
+     "zh": "荒岛（desert 此处指“荒芜的、无人烟的”）",
+     "pos": "phr.",
+     "ipa": "/ˈdezət ˌaɪlənd/"
+    },
+    "wretched": {
+     "zh": "悲惨的、糟糕透顶的（生活困苦、令人难受）",
+     "pos": "adj.",
+     "ipa": "/ˈretʃɪd/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
     }
    },
-   "explanation": "**句型**：系表结构；on a desert island 为介词短语，作 life 的后置定语。\n**词组**：wretched「悲惨的，可怕的」。"
+   "explanation": "**重点单词**：wretched：悲惨的、糟糕透顶的；desert island：荒岛。\n**短语**：on a desert island = 在荒岛上。\n**语法**：主系表结构：Life（主语）+ is（系动词）+ wretched（表语）；介词短语 on a desert island 作后置定语修饰 life。此句与第 3 句 simple and good 形成鲜明对比。\n**整句意思**：而荒岛上的真实生活其实苦得很。"
   },
   {
    "en": "You either starve to death or live like Robinson Crusoe, waiting for a boat which never comes.",
    "zh": "要么饿死，要么像鲁滨孙那样，天天盼船来，却总没见船影。",
    "words": {
-    "starve": {
-     "zh": "挨饿",
-     "pos": "v.",
-     "ipa": "/ˈstɑɹv/"
+    "either": {
+     "zh": "要么、或者（与 or 搭配，表示在两者中选其一）",
+     "pos": "conj.",
+     "ipa": "/ˈaɪðə/"
     },
-    "robinson crusoe": {
-     "zh": "鲁滨逊·克鲁索（小说《鲁滨逊漂流记》主人公）",
-     "pos": "",
-     "ipa": "/ˈɹɑbənsən ˈkɹusoʊ/"
+    "starve": {
+     "zh": "挨饿、饿死（本句中指因没有食物而死）",
+     "pos": "v.",
+     "ipa": "/stɑːv/"
+    },
+    "to death": {
+     "zh": "到死、极度地（跟在动词后表示程度达到极点）",
+     "pos": "phr.",
+     "ipa": "/tə deθ/"
+    },
+    "or": {
+     "zh": "或者（连接两个并列的选择）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "live": {
+     "zh": "生活、过日子",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "Robinson Crusoe": {
+     "zh": "鲁滨孙·克鲁索（小说《鲁滨孙漂流记》主人公，流落荒岛独自求生）",
+     "pos": "n.",
+     "ipa": "/ˈrɒbɪnsən ˈkruːsəʊ/"
+    },
+    "waiting for": {
+     "zh": "等待、等候（wait for 的现在分词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈweɪtɪŋ fɔː/"
+    },
+    "which": {
+     "zh": "那个（关系代词，引导定语从句并指代 boat）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "never": {
+     "zh": "从不、从未（表示永远不会发生）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
     }
    },
-   "explanation": "**句型**：either... or... 连接两个并列谓语；waiting for... 为现在分词短语，作伴随状语；which 引导定语从句，修饰 boat。\n**词组**：starve to death「饿死」。"
+   "explanation": "**重点单词**：starve：挨饿/饿死；either...or：要么……要么；waiting for：等待；never：从不。\n**短语**：starve to death = 饿死；wait for = 等待、等候；live like... = 像……那样生活。\n**语法**：either...or 连接两个并列谓语 starve 和 live，表示非此即彼的选择；waiting for a boat... 是现在分词短语作伴随状语；which never comes 是定语从句修饰 boat，说明这条船永远等不来。\n**课文背景**：Robinson Crusoe 是英国作家笛福小说中的主人公，因海难独自在荒岛上生存多年，西方常用他指代流落荒岛、苦等救援的人。\n**整句意思**：你要么活活饿死，要么就像鲁滨孙那样在荒岛上过日子，天天盼着一条永远盼不来的船。"
   },
   {
    "en": "Perhaps there is an element of truth in both these pictures, but few of us have had the opportunity to find out.",
    "zh": "也许，这两种都像都有可信之处，但很少有人能有机会去弄个究竟。",
    "words": {
+    "perhaps": {
+     "zh": "也许、可能（表示不确定的推测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
     "element": {
-     "zh": "成分",
+     "zh": "成分、要素（an element of 表示“一点、些许”）",
      "pos": "n.",
-     "ipa": "/ˈɛləmənt/"
+     "ipa": "/ˈelɪmənt/"
+    },
+    "truth": {
+     "zh": "真实性、事实（不可数名词）",
+     "pos": "n.",
+     "ipa": "/truːθ/"
+    },
+    "both": {
+     "zh": "两者都（此处指前面提到的两种情形）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "pictures": {
+     "zh": "情形、描绘的画面（picture 在此指课文前面描述的两种想象图景，并非照片）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃəz/"
+    },
+    "few": {
+     "zh": "很少的、几乎没有（含否定意味，修饰可数名词）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
     },
     "opportunity": {
-     "zh": "机会",
+     "zh": "机会（后常接 to do sth）",
      "pos": "n.",
-     "ipa": "/ˌɑpɚtˈunəti/"
+     "ipa": "/ˌɒpəˈtjuːnəti/"
+    },
+    "find out": {
+     "zh": "查明、弄清楚（通过探究获知真相）",
+     "pos": "phr.",
+     "ipa": "/faɪnd aʊt/"
     }
    },
-   "explanation": "**句型**：there be 句型；but 连接两个并列分句；to find out 为不定式作后置定语，修饰 opportunity。\n**词组**：an element of truth「几分可信之处」；few of us「我们中很少有人」，few 含否定意味。"
+   "explanation": "**重点单词**：element：成分/要素；truth：真相；few：几乎没有；opportunity：机会。\n**短语**：an element of truth = 一点真实性；have the opportunity to do sth = 有机会做某事；find out = 查明、弄个明白。\n**语法**：there be 句型表示“存在有”；few of us 中 few 本身带否定意义，意为“几乎没有人”；have had 是现在完成时，强调到目前为止的总体经历。\n**整句意思**：也许这两种说法都有几分道理，可惜我们当中几乎没人有机会去验证一下。"
   },
   {
    "en": "Two men who recently spent five days on a coral island wished they had stayed there longer.",
    "zh": "最近有两个人在一座珊瑚岛上呆了5天，他们真希望在那儿再多呆一些日子。",
    "words": {
+    "recently": {
+     "zh": "最近、近来（常与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "spent": {
+     "zh": "度过（spend 的过去式，指在某地度过一段时间）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
     "coral": {
-     "zh": "珊瑚",
+     "zh": "珊瑚（coral island 即珊瑚岛）",
      "pos": "n.",
-     "ipa": "/ˈkɔɹəl/"
+     "ipa": "/ˈkɒrəl/"
+    },
+    "island": {
+     "zh": "岛、岛屿",
+     "pos": "n.",
+     "ipa": "/ˈaɪlənd/"
+    },
+    "wished": {
+     "zh": "希望、但愿（wish 的过去式，此处表示与现实相反的愿望）",
+     "pos": "v.",
+     "ipa": "/wɪʃt/"
+    },
+    "stayed": {
+     "zh": "呆、停留（stay 的过去分词，用于虚拟语气）",
+     "pos": "v.",
+     "ipa": "/steɪd/"
+    },
+    "longer": {
+     "zh": "更久、更长时间（long 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈlɒŋɡə/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 Two men；wished 后接省略 that 的宾语从句。\n**语法**：had stayed 为过去完成时，wish 后用虚拟语气，表示与过去事实相反的愿望。\n**词组**：spend + 时间 + on + 地点「在……度过……」。"
+   "explanation": "**重点单词**：recently：最近；spent：度过；wished：但愿；longer：更久。\n**短语**：coral island = 珊瑚岛；spend + 时间 + on + 地点 = 在某地度过一段时间。\n**语法**：who recently spent five days... 是定语从句，修饰 Two men；wished 后的宾语从句用过去完成时 had stayed，构成虚拟语气，表示与过去事实相反——他们实际上没能多呆。\n**整句意思**：最近有两个男人在一座珊瑚岛上度过了五天，他们真巴不得当时能在那儿多呆一阵子。"
   },
   {
    "en": "They were taking a badly damaged boat from the Virgin Islands to Miami to have it repaired.",
    "zh": "他们驾着一条严重损坏的小船从维尔京群岛到迈阿密修理。",
    "words": {
-    "miami": {
-     "zh": "迈阿密（美国最南的城市）",
+    "taking": {
+     "zh": "带去、运送（take 的现在分词，此处指驾船把船开往某地）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkɪŋ/"
+    },
+    "badly": {
+     "zh": "严重地、厉害地（修饰 damaged，表示损坏程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈbædli/"
+    },
+    "damaged": {
+     "zh": "损坏的、受损的（damage 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈdæmɪdʒd/"
+    },
+    "Virgin Islands": {
+     "zh": "维尔京群岛（加勒比海的群岛，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈvɜːdʒɪn ˈaɪləndz/"
+    },
+    "Miami": {
+     "zh": "迈阿密（美国佛罗里达州东南部港口城市）",
      "pos": "n.",
      "ipa": "/maɪˈæmi/"
     },
-    "virgin islands": {
-     "zh": "维尔京群岛",
-     "pos": "",
-     "ipa": "/ˈvɝdʒɪn ˈaɪləndz/"
+    "have": {
+     "zh": "让、使（have sth done 结构，表示请/让别人做某事）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "repaired": {
+     "zh": "修理（repair 的过去分词，在 have sth done 结构中表被动）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeəd/"
     }
    },
-   "explanation": "**语法**：过去进行时 were taking，描述当时的经历。\n**词组**：have sth done「请人做某事／使某物被……」；take... from... to...「把……从……送往……」。"
+   "explanation": "**重点单词**：badly：严重地；damaged：损坏的；repaired：修理。\n**短语**：badly damaged = 严重受损的；from...to... = 从……到……。\n**语法**：were taking 是过去进行时，描绘当时正在进行的航程；to have it repaired 是不定式作目的状语；have it repaired 属“have + 宾语 + 过去分词”结构，船是被（请人）修的，故用 repaired 表被动。\n**整句意思**：他们当时正开着一艘破得不成样子的船，从维尔京群岛前往迈阿密，打算在那儿找人把船修好。"
   },
   {
    "en": "During the journey, their boat began to sink.",
    "zh": "途中，船开始下沉。",
-   "words": {},
-   "explanation": "**词组**：during the journey「途中」；begin to do sth「开始做某事」。"
+   "words": {
+    "during": {
+     "zh": "在……期间（后接名词表示一段时间）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "journey": {
+     "zh": "旅程、行程（指从一处到另一处的全程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "boat": {
+     "zh": "小船、船只",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，后接不定式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "sink": {
+     "zh": "下沉、沉没（指船体沉入水中）",
+     "pos": "v.",
+     "ipa": "/sɪŋk/"
+    }
+   },
+   "explanation": "**重点单词**：journey：旅程；began：开始；sink：下沉。\n**短语**：during the journey = 在旅途中；begin to do sth = 开始做某事。\n**语法**：During the journey 是介词短语作时间状语；began 是 begin 的过去式，后接不定式 to sink，表明“下沉”这个动作在过去开始发生。\n**整句意思**：航行到半路，他们那条船开始往下沉了。"
   },
   {
    "en": "They quickly loaded a small rubber dinghy with food, matches, and cans of beer and rowed for a few miles across the Caribbean until they arrived at a tiny coral island.",
    "zh": "他们迅速把食物、火柴、罐装啤酒往一只救生筏上装，然后在加勒比海上划行了几英里，到了一座珊瑚岛上。",
    "words": {
+    "loaded": {
+     "zh": "装、装载（load 的过去式，常与 with 搭配）",
+     "pos": "v.",
+     "ipa": "/ˈləʊdɪd/"
+    },
     "dinghy": {
-     "zh": "救生筏，小船",
+     "zh": "救生筏、小橡皮艇（船上备用的开放式小艇）",
      "pos": "n.",
      "ipa": "/ˈdɪŋi/"
     },
-    "caribbean": {
-     "zh": "加勒比海",
+    "matches": {
+     "zh": "火柴（match 的复数，用来点火）",
      "pos": "n.",
-     "ipa": "/kɚˈɪbiən/"
+     "ipa": "/ˈmætʃɪz/"
     },
-    "coral": {
-     "zh": "珊瑚",
+    "cans of beer": {
+     "zh": "几听/几罐啤酒（can 作名词指罐头、罐子）",
+     "pos": "phr.",
+     "ipa": "/kænz əv bɪə/"
+    },
+    "rowed": {
+     "zh": "划（船）（row 的过去式，指用桨划水行船）",
+     "pos": "v.",
+     "ipa": "/rəʊd/"
+    },
+    "across": {
+     "zh": "横渡、穿过（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "Caribbean": {
+     "zh": "加勒比海（中美洲以东的大海域，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈkɔɹəl/"
+     "ipa": "/ˌkærɪˈbiːən/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "arrived at": {
+     "zh": "到达（arrive at 后接小地点，如岛屿、车站）",
+     "pos": "phr.",
+     "ipa": "/əˈraɪvd ət/"
     }
    },
-   "explanation": "**句型**：loaded 与 rowed 为并列谓语；until 引导时间状语从句「直到……为止」。\n**词组**：load... with...「把……装上……」；arrive at「到达」。"
+   "explanation": "**重点单词**：loaded：装载；dinghy：救生筏；rowed：划船；tiny：极小的。\n**短语**：load...with... = 把……装进/装上……；a few miles = 几英里；row across... = 划船横渡……；arrive at = 到达（小地点）。\n**语法**：loaded 和 rowed 是由 and 连接的两个并列谓语，都用一般过去式叙述过去的连续动作；until 引导时间状语从句，表示“划行”这一动作一直持续到“到达珊瑚岛”为止。\n**整句意思**：他们迅速把食物、火柴和几听啤酒装上一只橡皮救生筏，划了好几英里横渡加勒比海，最后到了一座小小的珊瑚岛上。"
   },
   {
    "en": "There were hardly any trees on the island and there was no water, but this did not prove to be a problem.",
    "zh": "岛上几乎没有一棵树，也没有淡水，但这不算什么问题。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个 there be 句型，but 再引出转折分句。\n**词组**：hardly any「几乎没有」，含否定意味；prove to be「结果证明是」。"
+   "words": {
+    "hardly": {
+     "zh": "几乎不、简直没有（表示程度极低，相当于否定）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "any": {
+     "zh": "任何的（与 hardly 搭配，表示“几乎没有”）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "island": {
+     "zh": "岛、岛屿（注意词中 s 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaɪlənd/"
+    },
+    "trees": {
+     "zh": "树（tree 的复数，指整片树林）",
+     "pos": "n.",
+     "ipa": "/triːz/"
+    },
+    "water": {
+     "zh": "水（此指岛上缺乏的淡水、饮用水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə(r)/"
+    },
+    "no": {
+     "zh": "没有（there was no = 完全没有）",
+     "pos": "adj.",
+     "ipa": "/nəʊ/"
+    },
+    "prove": {
+     "zh": "证明是、结果是（prove to be 表示后来事实表明）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
+    },
+    "problem": {
+     "zh": "问题、难题（指需要解决的困难）",
+     "pos": "n.",
+     "ipa": "/ˈprɒbləm/"
+    }
+   },
+   "explanation": "**重点单词**：hardly：几乎不；island：岛；prove：证明是；problem：问题。\n**短语**：hardly any = 几乎没有；prove to be = 结果证明是；there was no water = 没有水。\n**语法**：There be 句型的一般过去式（were/was）表示“存在有”。hardly any trees 含否定意味“几乎没有一棵树”。but 连接转折，主语 this 指代前面整个情况。\n**整句意思**：岛上几乎连一棵树都没有，也没有水，不过这一点儿也没带来麻烦。"
   },
   {
    "en": "The men collected rainwater in the rubber dinghy.",
    "zh": "他们用橡皮艇蓄积雨水。",
    "words": {
+    "men": {
+     "zh": "男人、这些人（man 的复数，指遇险的船员）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "collected": {
+     "zh": "收集、蓄积（collect 的过去式，指把雨水积存起来）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪd/"
+    },
+    "rainwater": {
+     "zh": "雨水（rain + water 构成的复合名词）",
+     "pos": "n.",
+     "ipa": "/ˈreɪnwɔːtə(r)/"
+    },
+    "rubber": {
+     "zh": "橡胶（此作定语，表示橡胶做的）",
+     "pos": "n.",
+     "ipa": "/ˈrʌbə(r)/"
+    },
     "dinghy": {
-     "zh": "救生筏，小船",
+     "zh": "小艇、敞篷小船（此指随船携带的橡皮艇）",
      "pos": "n.",
      "ipa": "/ˈdɪŋi/"
+    },
+    "in": {
+     "zh": "在……里（表示雨水被积在艇内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**词组**：collect rainwater「收集雨水」；in the rubber dinghy「在橡皮艇里」，作地点状语。"
+   "explanation": "**重点单词**：collected：收集；rainwater：雨水；rubber：橡胶；dinghy：小艇。\n**短语**：rubber dinghy = 橡皮艇；collect rainwater = 蓄积雨水。\n**语法**：一般过去时 collected 叙述过去发生的事。介词短语 in the rubber dinghy 作地点状语，说明雨水积在什么地方，相当于工具兼容器。\n**整句意思**：这些人把雨水积存在橡皮艇里，当作饮用水。"
   },
   {
    "en": "As they had brought a spear gun with them, they had plenty to eat.",
    "zh": "由于他们随身带了一支捕鱼枪，因此，吃饭不愁。",
    "words": {
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "brought": {
+     "zh": "带来、带着（bring 的过去式，had brought 为过去完成时）",
+     "pos": "v.",
+     "ipa": "/brɔːt/"
+    },
     "spear gun": {
-     "zh": "捕鱼枪",
-     "pos": "",
-     "ipa": "/ˈspɪɹ ɡˈʌn/"
+     "zh": "捕鱼枪、鱼叉枪（潜水射鱼用的枪）",
+     "pos": "n.",
+     "ipa": "/ˈspɪə ɡʌn/"
+    },
+    "with": {
+     "zh": "随身带着（brought... with them 表示随身携带）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "plenty": {
+     "zh": "大量、充足（plenty to eat = 足够吃的东西）",
+     "pos": "n.",
+     "ipa": "/ˈplenti/"
+    },
+    "eat": {
+     "zh": "吃（plenty to eat 中不定式作后置定语）",
+     "pos": "v.",
+     "ipa": "/iːt/"
     }
    },
-   "explanation": "**句型**：As 引导原因状语从句；had brought 为过去完成时，表示先于主句动作；to eat 为不定式作后置定语，修饰 plenty。\n**词组**：bring sth with sb「随身携带某物」。"
+   "explanation": "**重点单词**：as：因为；brought：带着；spear gun：捕鱼枪；plenty：充足。\n**短语**：bring... with them = 随身携带；had plenty to eat = 有充足的东西吃。\n**语法**：as 引导原因状语从句“由于……”。从句用过去完成时 had brought，表示“带枪”这一动作发生在“有得吃”之前。plenty to eat 中不定式 to eat 作后置定语修饰 plenty。\n**整句意思**：因为他们随身带了捕鱼枪，所以有的是吃的，完全不愁吃饭。"
   },
   {
    "en": "They caught lobster and fish every day, and, as one of them put it, \"ate like kings\".",
    "zh": "他们天天捕捉龙虾和鱼，正如其中一位所说，吃得「像国王一样好」。",
    "words": {
+    "caught": {
+     "zh": "捕捉、捕获（catch 的过去式，指抓到海产）",
+     "pos": "v.",
+     "ipa": "/kɔːt/"
+    },
     "lobster": {
-     "zh": "龙虾",
+     "zh": "龙虾（海味佳肴）",
      "pos": "n.",
-     "ipa": "/ˈlɑbstɚ/"
+     "ipa": "/ˈlɒbstə(r)/"
+    },
+    "fish": {
+     "zh": "鱼（单复数同形）",
+     "pos": "n.",
+     "ipa": "/fɪʃ/"
+    },
+    "every day": {
+     "zh": "每天（作时间状语，注意与形容词 everyday 区分）",
+     "pos": "phr.",
+     "ipa": "/ˈevri deɪ/"
+    },
+    "put": {
+     "zh": "说、表达（put it 指用某种措辞表述，put it well = 说得好）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "ate": {
+     "zh": "吃（eat 的过去式，与 caught 并列）",
+     "pos": "v.",
+     "ipa": "/eɪt/"
+    },
+    "like": {
+     "zh": "像、如同（引出比喻）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "kings": {
+     "zh": "国王（king 的复数，比喻生活极其奢华）",
+     "pos": "n.",
+     "ipa": "/kɪŋz/"
     }
    },
-   "explanation": "**句型**：caught 与 ate 为并列谓语；as one of them put it 为 as 引导的方式状语从句，作插入语。\n**词组**：as sb put it「正如某人所说」；eat like kings「吃得像国王一样好」。"
+   "explanation": "**重点单词**：caught：捕捉；lobster：龙虾；put：说、措辞；kings：国王。\n**短语**：as one of them put it = 正如其中一人所说；ate like kings = 吃得像国王一样好。\n**语法**：and 连接两个并列谓语 caught 和 ate。as one of them put it 是插入语，put 在此表示“表达、措辞”，用过去式。like kings 介词短语作方式状语，形容吃得好极了。\n**整句意思**：他们每天都能捕到龙虾和鱼，用其中一个人的话说，日子过得跟国王一样阔气。"
   },
   {
    "en": "When a passing tanker rescued them five days later, both men were genuinely sorry that they had to leave.",
    "zh": "5天后，一条油轮从那儿路过，搭救了他们，这二位不得不离开那个荒岛时，还真的感到遗憾呢！",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "passing": {
+     "zh": "路过的、经过的（pass 的现在分词作定语修饰 tanker）",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
     "tanker": {
-     "zh": "油轮",
+     "zh": "油轮、油船（运输石油的大型轮船）",
      "pos": "n.",
-     "ipa": "/ˈtæŋkɚ/"
+     "ipa": "/ˈtæŋkə(r)/"
+    },
+    "rescued": {
+     "zh": "营救、搭救（rescue 的过去式，指把人从险境中救出）",
+     "pos": "v.",
+     "ipa": "/ˈreskjuːd/"
     },
     "genuinely": {
-     "zh": "由衷地",
+     "zh": "真正地、由衷地（发自内心的，不是客套）",
      "pos": "adv.",
-     "ipa": "/ˈdʒɛnjəwənli/"
+     "ipa": "/ˈdʒenjuɪnli/"
+    },
+    "sorry": {
+     "zh": "遗憾的、难过的（were sorry = 感到惋惜）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "had to": {
+     "zh": "不得不（have to 的过去式，表示非做不可）",
+     "pos": "phr.",
+     "ipa": "/ˈhæd tə/"
+    },
+    "leave": {
+     "zh": "离开（指离开荒岛）",
+     "pos": "v.",
+     "ipa": "/liːv/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导从句，跟在形容词 sorry 后，说明遗憾的原因。\n**词组**：be sorry that...「为……感到遗憾」；both men「两人都」。"
+   "explanation": "**重点单词**：passing：路过的；tanker：油轮；rescued：搭救；genuinely：由衷地。\n**短语**：had to leave = 不得不离开；five days later = 五天之后。\n**语法**：when 引导时间状语从句。主句用 were genuinely sorry，后面 that 从句说明“遗憾”的内容；had to 是 have to 的过去式，表示“不得不”。genuinely 修饰 sorry，强调这种遗憾是真心实意的。\n**课文背景**：这两个人乘橡皮艇在海上漂到荒岛，靠捕鱼和蓄雨水过了五天舒服日子，被路过的油轮救起时反而舍不得走，幽默地照应了前文“吃得像国王”的说法。\n**整句意思**：五天后一艘路过的油轮把他们救走时，这两人还真打心底里舍不得离开呢。"
   }
  ]
 }

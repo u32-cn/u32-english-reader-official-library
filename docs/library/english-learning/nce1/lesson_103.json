@@ -5,256 +5,658 @@
    "en": "How was the exam, Richard?",
    "zh": "考试考得怎样，理查德？",
    "words": {
+    "how": {
+     "zh": "怎样、如何（询问情况或方式）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，用于谈论过去的情况）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "the": {
+     "zh": "这个、那次（定冠词，特指刚结束的那场考试）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "exam": {
-     "zh": "考试",
+     "zh": "考试、测验（examination 的口语缩略形式）",
      "pos": "n.",
-     "ipa": "/ɪɡzˈæm/"
+     "ipa": "/ɪɡˈzæm/"
+    },
+    "Richard": {
+     "zh": "理查德（常见男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈrɪtʃəd/"
     }
    },
-   "explanation": "**句型**：疑问词 how 引导的特殊疑问句，询问情况「怎么样」。\n**语法**：exam 已考完，be 动词用过去式 was。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **rest** (n.) 其他的东西"
+   "explanation": "**重点单词**：exam：考试（口语中常用，全称是 examination）；how：怎样。\n**语法**：was 是 be 的过去式，全句为一般过去时；「How was...?」是询问过去某事情况如何的常用句型。\n**整句意思**：理查德，这次考试你考得怎么样？"
   },
   {
    "en": "Not too bad.",
    "zh": "不算太坏。",
-   "words": {},
-   "explanation": "**语法**：省略主语和动词的简略回答（= It was not too bad.）。\n**词组**：not too bad「不算太坏、还不错」。"
+   "words": {
+    "not": {
+     "zh": "不（否定词，缓和语气）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "too": {
+     "zh": "太、过于（表示程度，与 not 连用表「不至于太……」）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "bad": {
+     "zh": "坏的、糟糕的（被 not 否定后语气变委婉）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "not too bad": {
+     "zh": "还不错、还算可以（口语中常用的客套回答）",
+     "pos": "phr.",
+     "ipa": "/nɒt tuː bæd/"
+    }
+   },
+   "explanation": "**短语**：not too bad = 还不算太糟、还过得去，是英语口语中谦虚又客气的常见回答。\n**语法**：省略句，补全为「It was not too bad.」，对话中省去主语和系动词，只保留表语部分。\n**整句意思**：还行吧，不算差。"
   },
   {
    "en": "I think I passed in English and Mathematics.",
    "zh": "我想我的英语和数学及格了。",
    "words": {
-    "passed": {
-     "zh": "及格，通过",
+    "think": {
+     "zh": "认为、觉得（表达个人看法，语气不太肯定）",
      "pos": "v.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/θɪŋk/"
     },
-    "mathematics": {
-     "zh": "数学（maths是缩写）",
+    "passed": {
+     "zh": "及格、通过（pass 的过去式，指考试合格）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "in": {
+     "zh": "在……方面（pass in + 科目，表示某学科考试及格）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "English": {
+     "zh": "英语（学科名）",
      "pos": "n.",
-     "ipa": "/ˌmæθəmˈætɪks/"
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "Mathematics": {
+     "zh": "数学（学科的正式名称，口语中常说 Maths）",
+     "pos": "n.",
+     "ipa": "/ˌmæθəˈmætɪks/"
     }
    },
-   "explanation": "**句型**：(that) I passed... 作 think 的宾语从句，that 省略。\n**词组**：pass in + 科目「……科目及格」。"
+   "explanation": "**重点单词**：think：认为、觉得；passed：及格、通过。\n**短语**：pass in + 科目 = 某学科考试及格，如 passed in English「英语及格了」。\n**语法**：I think 后接宾语从句（省略了连接词 that）；主句用一般现在时表示现在的看法，从句用一般过去时陈述已经公布的考试结果。\n**整句意思**：我觉得我的英语和数学都过关了。"
   },
   {
    "en": "The questions were very easy.",
    "zh": "题目很容易。",
    "words": {
+    "the": {
+     "zh": "这些（定冠词，特指试卷上的那批考题）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "questions": {
-     "zh": "问题",
+     "zh": "问题、题目（question 的复数，指试卷上的考题）",
      "pos": "n.",
-     "ipa": "/ˈkwɛstʃən/"
+     "ipa": "/ˈkwestʃənz/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，主语为复数时使用）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     },
     "easy": {
-     "zh": "容易的",
+     "zh": "容易的、不难的",
      "pos": "adj.",
-     "ipa": "/ˈizi/"
+     "ipa": "/ˈiːzi/"
     }
    },
-   "explanation": "**语法**：主语 the questions 为复数，be 动词用过去式 were。"
+   "explanation": "**重点单词**：questions：考题；easy：容易的；very：非常。\n**语法**：主语 questions 是复数，所以 be 动词用过去式 were；本句是「主语 + 系动词 + 形容词」的系表结构，用来描述题目的难易程度。\n**整句意思**：那些考题都非常简单。"
   },
   {
    "en": "How about you, Gary?",
    "zh": "加里，你怎么样？",
-   "words": {},
-   "explanation": "**词组**：How about...?「……怎么样？」用于询问对方的情况，与 What about 同义。"
+   "words": {
+    "how": {
+     "zh": "怎样（用于反问对方的情况）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "about": {
+     "zh": "关于（与 how 搭配构成 How about...?）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "How about you": {
+     "zh": "你呢？你怎么样？（把同样的问题抛回给对方的固定口语表达）",
+     "pos": "phr.",
+     "ipa": "/haʊ əˈbaʊt juː/"
+    },
+    "Gary": {
+     "zh": "加里（常见男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɡæri/"
+    }
+   },
+   "explanation": "**短语**：How about...? = ……怎么样？/……呢？常用来反问对方同样的问题，接代词时说 How about you?\n**语法**：省略句，相当于「How about your exam?」，口语中把话题转向对方时经常这样省略。\n**整句意思**：那你呢，加里？你考得怎么样？"
   },
   {
    "en": "The English and Maths papers weren't easy enough for me.",
    "zh": "英语和数学试题对我来说不很容易。",
    "words": {
-    "papers": {
-     "zh": "考卷",
+    "Maths": {
+     "zh": "数学（Mathematics 的英式口语说法）",
      "pos": "n.",
-     "ipa": "/ˈpeɪpɚ/"
+     "ipa": "/mæθs/"
+    },
+    "papers": {
+     "zh": "试卷、考卷（paper 表示「试卷」时的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpəz/"
+    },
+    "weren't": {
+     "zh": "不是（were not 的缩写，过去时否定式）",
+     "pos": "v.",
+     "ipa": "/wɜːnt/"
     },
     "easy": {
-     "zh": "容易的",
+     "zh": "容易的（与 not...enough 连用表示「不够容易」）",
      "pos": "adj.",
-     "ipa": "/ˈizi/"
+     "ipa": "/ˈiːzi/"
     },
     "enough": {
-     "zh": "足够地",
+     "zh": "足够地（修饰形容词时必须放在形容词后面）",
      "pos": "adv.",
-     "ipa": "/ɪnˈʌf/"
+     "ipa": "/ɪˈnʌf/"
+    },
+    "for": {
+     "zh": "对、对于（表示对象，for me 即「对我来说」）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**语法**：enough 修饰形容词时要后置：easy enough「够容易」；weren't = were not。\n**词组**：形容词 + enough + for sb.「对某人来说足够……」。"
+   "explanation": "**重点单词**：papers：试卷；enough：足够地（修饰形容词要后置）。\n**短语**：not + adj. + enough for sb. = 对某人来说不够……；easy enough = 足够容易。\n**语法**：weren't 是 were not 的缩写，属一般过去时否定式；enough 修饰形容词时放在其后，即 easy enough；not easy enough for me 意为「对我来说不够容易」，言外之意是题目太难了。\n**整句意思**：那份英语和数学卷子对我来说可不容易（暗示恐怕考得不理想）。"
   },
   {
    "en": "I hope I haven't failed.",
    "zh": "我希望别不及格。",
    "words": {
-    "failed": {
-     "zh": "未及格，失败",
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "hope": {
+     "zh": "希望、盼望（表示心里盼着某事发生）",
      "pos": "v.",
-     "ipa": "/ˈfeɪl/"
+     "ipa": "/həʊp/"
+    },
+    "haven't": {
+     "zh": "还没有、尚未（have not 的缩写，构成现在完成时的否定）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt/"
+    },
+    "failed": {
+     "zh": "不及格、没通过（fail 的过去分词，指考试没达到及格线）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
     }
    },
-   "explanation": "**句型**：(that) I haven't failed 作 hope 的宾语从句。\n**语法**：现在完成时的否定式：haven't + 过去分词 failed。"
+   "explanation": "**重点单词**：hope：希望；failed：不及格（fail 的过去分词）。\n**语法**：haven't failed 是现在完成时的否定式，表示「到说话时为止还没不及格」；hope 后省略了 that，接宾语从句 (that) I haven't failed。\n**课文背景**：本句出自《新概念英语》第一册 The French test（法语考试）一课，哈里刚考完法语试，正忐忑地担心成绩。\n**整句意思**：但愿我这回没考砸。"
   },
   {
    "en": "I think I failed the French paper.",
    "zh": "我想我的法语及不了格。",
    "words": {
-    "failed": {
-     "zh": "未及格，失败",
+    "think": {
+     "zh": "认为、想（表示自己的看法或猜测）",
      "pos": "v.",
-     "ipa": "/ˈfeɪl/"
+     "ipa": "/θɪŋk/"
+    },
+    "failed": {
+     "zh": "不及格、没通过（fail 的过去式，考试已结束）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那份法语试卷）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "french": {
+     "zh": "法语的、法国的（作定语修饰 paper）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
     },
     "paper": {
-     "zh": "考卷",
+     "zh": "试卷、考卷（一门科目的一张考卷）",
      "pos": "n.",
-     "ipa": "/ˈpeɪpɚ/"
+     "ipa": "/ˈpeɪpə/"
     }
    },
-   "explanation": "**句型**：(that) I failed... 作 think 的宾语从句。\n**词组**：fail + 考试/试卷/科目「……不及格」，与 pass 相对。"
+   "explanation": "**重点单词**：think：认为；failed：不及格；paper：试卷。\n**短语**：the French paper = 法语试卷；fail a paper / an exam = 某科考不及格。\n**语法**：I think 后接省略 that 的宾语从句 (that) I failed the French paper；failed 用一般过去时，说明考试已经考完。\n**整句意思**：我估计我法语那份卷子过不了。"
   },
   {
    "en": "I could answer sixteen of the questions.",
    "zh": "我能回答其中的16道题。",
    "words": {
-    "answer": {
-     "zh": "回答",
+    "could": {
+     "zh": "能、会（can 的过去式，表示过去具备的能力）",
      "pos": "v.",
-     "ipa": "/ˈænsɚ/"
+     "ipa": "/kʊd/"
+    },
+    "answer": {
+     "zh": "回答、解答（对问题作出答复）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsə/"
+    },
+    "sixteen": {
+     "zh": "十六（基数词）",
+     "pos": "num.",
+     "ipa": "/ˌsɪksˈtiːn/"
+    },
+    "of": {
+     "zh": "……之中的（表示部分与整体的关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
     },
     "questions": {
-     "zh": "问题",
+     "zh": "问题、题目（question 的复数，指考卷上的题）",
      "pos": "n.",
-     "ipa": "/ˈkwɛstʃən/"
+     "ipa": "/ˈkwestʃənz/"
     }
    },
-   "explanation": "**语法**：could 是 can 的过去式，表示过去的能力。\n**词组**：sixteen of the questions「其中的 16 道题」，of 表示整体中的一部分。"
+   "explanation": "**重点单词**：could：能、会（can 的过去式）；answer：回答；sixteen：十六。\n**短语**：sixteen of the questions = 题目中的十六道，「部分 of 整体」结构。\n**语法**：could 是情态动词 can 的过去式，表示过去有能力「答得出来」，后接动词原形 answer。\n**整句意思**：有16道题我是会答的。"
   },
   {
    "en": "They were very easy.",
    "zh": "这些题很容易。",
    "words": {
+    "they": {
+     "zh": "它们（指代上文提到的那些考题）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "easy": {
-     "zh": "容易的",
+     "zh": "容易的、简单的（做题不费劲）",
      "pos": "adj.",
-     "ipa": "/ˈizi/"
+     "ipa": "/ˈiːzi/"
     }
    },
-   "explanation": "**语法**：they 指代上文提到的 sixteen of the questions；一般过去时。"
+   "explanation": "**重点单词**：were：是（be 的过去式）；easy：容易的。\n**语法**：were 是 be 动词的过去式复数形式，与主语 They 保持一致；全句为一般过去时，They 指代前文会答的那十六道题。\n**整句意思**：那十六道题特别简单。"
   },
   {
    "en": "But I couldn't answer the others.",
    "zh": "但我回答不出其他的题。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "couldn't": {
+     "zh": "不能、做不到（could not 的缩写，表示过去没能力做到）",
+     "pos": "phr.",
+     "ipa": "/ˈkʊdnt/"
+    },
     "answer": {
-     "zh": "回答",
+     "zh": "回答、解答（对问题作出答复）",
      "pos": "v.",
-     "ipa": "/ˈænsɚ/"
+     "ipa": "/ˈɑːnsə/"
+    },
+    "others": {
+     "zh": "其余的、剩下的全部（the others 指除去已提到的以外其余所有）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
     }
    },
-   "explanation": "**语法**：couldn't = could not，过去能力的否定。\n**词组**：the others「其余的（全部）」，表示剩下的所有。"
+   "explanation": "**重点单词**：but：但是；couldn't：不能；others：其余的（题）。\n**短语**：the others = 其余全部，指除会做的16道以外剩下的所有题。\n**语法**：couldn't = could not，could 是 can 的过去式，couldn't answer 表示过去「答不出来」；but 表转折，与上句「很容易」形成鲜明对比。\n**整句意思**：可剩下的题我一道都答不上来。"
   },
   {
    "en": "They were too difficult for me.",
    "zh": "那些题对我来说太难了。",
    "words": {
+    "they": {
+     "zh": "它们（指代那些答不出的题）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "too": {
+     "zh": "太、过于（程度过头，含「以至于做不到」之意）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
     "difficult": {
-     "zh": "困难的",
+     "zh": "困难的、难的（需要费力才能完成）",
      "pos": "adj.",
-     "ipa": "/ˈdɪfəkəlt/"
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "for": {
+     "zh": "对……来说（表示对象、针对某人而言）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词 for 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**语法**：too + 形容词 + for sb.「对某人来说太……」，too 表示程度过分。\n**语法**：they 指代上文的 the others。"
+   "explanation": "**重点单词**：too：太、过于；difficult：困难的；for：对……而言。\n**短语**：too + 形容词 + for sb. = 对某人来说太……，如 too difficult for me。\n**语法**：too difficult 中的 too 表示程度过头，暗含「难得做不出来」，正好呼应上句 couldn't answer；全句为一般过去时的主系表结构。\n**整句意思**：这些题对我来说难过头了。"
   },
   {
    "en": "French tests are awful, aren't they?",
    "zh": "法语太可怕了，你说呢？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句：前句肯定 are，后句否定 aren't they?「不是吗？」"
+   "words": {
+    "French": {
+     "zh": "法语的、法国的（此处修饰 tests，指法语考试）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "tests": {
+     "zh": "考试、测验（test 的复数，指学校里的测验）",
+     "pos": "n.",
+     "ipa": "/tests/"
+    },
+    "awful": {
+     "zh": "糟糕的、可怕的（口语中表示极差、令人讨厌）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːfl/"
+    },
+    "aren't they": {
+     "zh": "是不是呀（反义疑问句的附加部分，aren't = are not，用来寻求对方认同）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt ðeɪ/"
+    },
+    "they": {
+     "zh": "它们（主格代词，指代上文说的法语考试）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：awful：糟糕透顶、可怕的，口语中抱怨时常说；tests：考试；French：法语的。\n**短语**：French tests = 法语考试；aren't they? = 是不是呀。\n**语法**：句末 aren't they? 是反义疑问句（附加疑问句），前面肯定后面就用否定，语气上不是真发问，而是希望对方同意自己的看法，类似中文的“你说呢？”。\n**课文背景**：出自《新概念英语》第一册第103课《The French test》，两名学生刚考完法语，正在互诉苦水。\n**整句意思**：法语考试真是可怕，你说是不是？"
   },
   {
    "en": "I hate them.",
    "zh": "我讨厌法语。",
    "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，英语中永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "hate": {
-     "zh": "讨厌",
+     "zh": "讨厌、憎恨（语气比 dislike 强得多）",
      "pos": "v.",
-     "ipa": "/ˈheɪt/"
+     "ipa": "/heɪt/"
+    },
+    "them": {
+     "zh": "它们、他们（宾格，代替前文提到的法语考试）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
     }
    },
-   "explanation": "**词组**：hate + 名词「讨厌……」；them 指代 French tests。"
+   "explanation": "**重点单词**：hate：讨厌、恨，语气很重，表示强烈反感；them：宾格代词，代替上一句的 French tests。\n**语法**：hate 是及物动词，后面直接跟宾语；them 指代前一句提到的法语考试，避免重复，所以中文译成“讨厌法语”。\n**整句意思**：我讨厌死这些法语考试了。"
   },
   {
    "en": "I'm sure I've got a low mark.",
    "zh": "我的法语成绩肯定很低。",
    "words": {
-    "low": {
-     "zh": "低的",
+    "sure": {
+     "zh": "确信的、肯定的（be sure 表示有把握）",
      "pos": "adj.",
-     "ipa": "/ˈloʊ/"
+     "ipa": "/ʃʊə/"
+    },
+    "I've": {
+     "zh": "I have 的缩写（我已经）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
+    "got": {
+     "zh": "得到、得了（get 的过去分词，have got 表示“得到了”）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "low": {
+     "zh": "低的（此处指分数不高）",
+     "pos": "adj.",
+     "ipa": "/ləʊ/"
     },
     "mark": {
-     "zh": "分数",
+     "zh": "分数、成绩（英式英语里指考试得分）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹk/"
+     "ipa": "/mɑːk/"
     }
    },
-   "explanation": "**句型**：I'm sure (that)...「我确信……」，从句作 sure 的内容，that 省略。\n**语法**：I've got = I have got「我得了」，口语中常用 have got 表示「有」。"
+   "explanation": "**重点单词**：sure：确信、肯定；low：低的；mark：分数，英式说法，美式常用 grade 或 score。\n**短语**：I'm sure = 我确信、我敢肯定；a low mark = 低分。\n**语法**：I'm sure 后面省略了 that，直接接宾语从句 I've got a low mark；I've got 是 I have got 的缩写，此处表示“考得了”某个成绩。\n**整句意思**：我敢肯定这次分数一定很低。"
   },
   {
    "en": "Oh, cheer up!",
    "zh": "啊，别灰心！",
    "words": {
+    "oh": {
+     "zh": "哎呀、哦（感叹词，用来引起注意或表达情绪）",
+     "pos": "interj.",
+     "ipa": "/əʊ/"
+    },
     "cheer": {
-     "zh": "振作，振奋",
+     "zh": "使振奋、鼓舞（与 up 连用构成短语动词）",
      "pos": "v.",
-     "ipa": "/ˈtʃɪɹ/"
+     "ipa": "/tʃɪə/"
+    },
+    "up": {
+     "zh": "向上、起来（副词，与 cheer 构成固定搭配）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "cheer up": {
+     "zh": "振作起来、别灰心（常用来安慰、鼓励别人）",
+     "pos": "phr.",
+     "ipa": "/tʃɪə ʌp/"
     }
    },
-   "explanation": "**词组**：cheer up「别灰心、振作起来」，用于安慰和鼓励对方。"
+   "explanation": "**重点单词**：cheer up：高兴起来、别灰心，安慰别人时的常用语；Oh：哎呀，感叹词，加强安慰的语气。\n**短语**：cheer up = 打起精神来，也可以说 Cheer up! 单独成句。\n**语法**：这是祈使句，省略了主语 you，表示劝告和鼓励；语气由沮丧转为安慰，与上文的抱怨形成对照。\n**整句意思**：哎呀，别垂头丧气的，打起精神来！"
   },
   {
    "en": "Perhaps we didn't do badly.",
    "zh": "或许我们考得还不太糟。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的否定式 didn't + 动词原形 do；badly 是副词，修饰动词 do。\n**词组**：do badly「做得糟糕、考得不好」。"
+   "words": {
+    "we": {
+     "zh": "我们（主格人称代词，指说话人和同伴）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "perhaps": {
+     "zh": "也许、大概（表示不太确定的猜测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，构成过去式的否定）",
+     "pos": "phr.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "do": {
+     "zh": "做、表现（此处指考试中的发挥）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "badly": {
+     "zh": "差劲地、糟糕地（修饰 do，指考得不好）",
+     "pos": "adv.",
+     "ipa": "/ˈbædli/"
+    }
+   },
+   "explanation": "**重点单词**：perhaps：也许、可能，语气比 maybe 稍正式；badly：差劲地，是 good/well 的反义副词。\n**短语**：do badly = 表现得差、考得差；反义说法 do well = 考得好。\n**语法**：didn't do 是一般过去时的否定式，因为考试发生在过去；badly 放在句末修饰动词 do；not...badly 相当于“做得不算差”，是委婉的乐观说法。\n**整句意思**：说不定我们这次考得还没那么差呢。"
   },
   {
    "en": "The guy next to me wrote his name at the top of the paper.",
    "zh": "坐在我旁边的那个人只在试卷顶端写自己的名字。",
    "words": {
     "guy": {
-     "zh": "家伙，人",
+     "zh": "家伙、人（口语中对人的随意称呼，此指男同学）",
      "pos": "n.",
-     "ipa": "/ɡˈaɪ/"
+     "ipa": "/ɡaɪ/"
     },
-    "top": {
-     "zh": "上方，顶部",
+    "next to": {
+     "zh": "紧挨着、在……旁边（介词短语表位置）",
+     "pos": "phr.",
+     "ipa": "/nekst tuː/"
+    },
+    "wrote": {
+     "zh": "写（write 的过去式，动作已经发生）",
+     "pos": "v.",
+     "ipa": "/rəʊt/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "name": {
+     "zh": "名字、姓名",
      "pos": "n.",
-     "ipa": "/ˈtɑp/"
+     "ipa": "/neɪm/"
+    },
+    "at the top of": {
+     "zh": "在……的顶端（介词短语表位置）",
+     "pos": "phr.",
+     "ipa": "/ət ðə tɒp əv/"
     },
     "paper": {
-     "zh": "考卷",
+     "zh": "试卷、考卷（此处指考试用的卷子，不是普通的纸）",
      "pos": "n.",
-     "ipa": "/ˈpeɪpɚ/"
+     "ipa": "/ˈpeɪpə/"
     }
    },
-   "explanation": "**语法**：一般过去时 wrote（write 的过去式）。\n**词组**：next to me「在我旁边的」，作 guy 的后置定语；at the top of...「在……顶端」。"
+   "explanation": "**重点单词**：guy：家伙，口语词；wrote：write 的过去式；paper：此处指试卷，不是“纸张”。\n**短语**：next to me = 在我旁边；at the top of the paper = 在试卷顶端。\n**语法**：wrote 是一般过去时，说明考试已经结束；next to me 是介词短语作定语，紧跟在主语 the guy 后面，相当于“坐在我旁边的那个”；at the top of the paper 是地点状语，说明写名字的位置。\n**整句意思**：坐我旁边的那家伙只在卷子最上面写了个自己的名字。"
   },
   {
    "en": "Yes?",
    "zh": "是吗？",
-   "words": {},
-   "explanation": "**词组**：Yes?「是吗？」用升调，表示感兴趣，请对方继续说下去。"
+   "words": {
+    "yes": {
+     "zh": "是吗？哦？（此处不是回答\"是的\"，而是带疑问语气的应答词，表示惊讶或催促对方往下说）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是吗？这里不是肯定回答，而是带着疑问的语气，相当于\"哦？后来呢？\"\n**语法**：单独一个 Yes? 要读成升调，用来回应对方的话并催促他继续讲下去，相当于 Really? What happened?\n**整句意思**：哦？是吗？快说说，后来怎么样了？"
   },
   {
    "en": "Then he sat there and looked at it for three hours!",
    "zh": "然后他就坐在那里，对着考卷看了3个小时。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列谓语 sat（sit 的过去式）和 looked；for + 时间段表示持续的时间。\n**词组**：look at「看着……」；then「然后」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作按时间先后发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "sat": {
+     "zh": "坐（sit 的过去式，指坐下来）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "there": {
+     "zh": "在那里（指前文提到的地方）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "looked": {
+     "zh": "看、盯着（look 的过去式，强调看的动作持续）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着（与 look 搭配，引出看的东西）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "it": {
+     "zh": "它（指代前文提到的那张考卷）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "for": {
+     "zh": "长达（引出动作持续的时间段）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "three": {
+     "zh": "三（数词）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，指三个小时）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    }
+   },
+   "explanation": "**重点单词**：sat：坐（sit 的过去式）；looked：盯着看；hours：小时。\n**短语**：look at it = 看着它、盯着它；for three hours = 长达三个小时（for 引出持续时间）。\n**语法**：一般过去时叙述已发生的事；sat 和 looked 是用 and 连接的两个并列谓语，表示他先坐下、然后一直看，动作有先后。\n**课文背景**：这是课文里讲的一件让人哭笑不得的事：某人拿到考卷后，就那么干坐着对着卷子看了三个小时，底下的话更出人意料。\n**整句意思**：接着他就坐在那儿，对着那张考卷足足盯了三个钟头！"
   },
   {
    "en": "He didn't write a word!",
    "zh": "一个字也没写！",
-   "words": {},
-   "explanation": "**语法**：一般过去时的否定式 didn't + 动词原形 write。\n**词组**：not write a word「一个字也没写」，not...a word 表示完全否定。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，构成过去时的否定）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "write": {
+     "zh": "写、书写（didn't 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
+    },
+    "a": {
+     "zh": "一（个）（此处与否定连用，加强\"连一个……都没有\"的语气）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "word": {
+     "zh": "字、文字（指考卷上写出的内容）",
+     "pos": "n.",
+     "ipa": "/wɜːd/"
+    }
+   },
+   "explanation": "**重点单词**：didn't：没有（did not 的缩写）；write：写；word：字。\n**短语**：not write a word = 一个字也没写，用 \"not ... a ...\" 把否定强调到极致：连一个字都没有。\n**语法**：一般过去时否定句结构：didn't + 动词原形 write；本句与上句\"看了三个小时\"形成强烈对比——看了那么久却什么都没写，惊叹语气由句末感叹号传达。\n**整句意思**：他愣是一个字都没写！"
   }
  ]
 }

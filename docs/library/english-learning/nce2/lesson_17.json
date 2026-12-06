@@ -5,116 +5,357 @@
    "en": "My aunt Jennifer is an actress.",
    "zh": "我的姑姑詹妮弗是位演员。",
    "words": {
-    "actress": {
-     "zh": "女演员",
+    "my": {
+     "zh": "我的（第一人称所有格代词，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "aunt": {
+     "zh": "姑姑、姑妈（父母的姐妹，也泛指阿姨）",
      "pos": "n.",
-     "ipa": "/ˈæktɹəs/"
+     "ipa": "/ɑːnt/"
+    },
+    "Jennifer": {
+     "zh": "詹妮弗（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒenɪfə/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/æn/"
+    },
+    "actress": {
+     "zh": "女演员（act 表演 + -ress 女性后缀，男演员是 actor）",
+     "pos": "n.",
+     "ipa": "/ˈæktrəs/"
     }
    },
-   "explanation": "**句型**：主系表结构；Jennifer 紧跟 aunt 作同位语。\n**词组**：actress「女演员」，-ess 为表示女性的名词后缀（actor → actress）。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **orange-coloured** (adj.) 橘红色的"
+   "explanation": "**重点单词**：aunt：姑姑；actress：女演员；Jennifer：詹妮弗（人名）。\n**语法**：主系表结构（My aunt Jennifer + is + an actress），表语 an actress 说明主语的职业身份。actress = act（表演）+ -ress（女性后缀），表示女性的职业，如 actor（男演员）→ actress（女演员）。\n**整句意思**：我姑姑詹妮弗是个演戏的，职业就是演员。"
   },
   {
    "en": "She must be at least thirty-five years old.",
    "zh": "她至少也有35岁了。",
    "words": {
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "must": {
+     "zh": "一定、肯定（情态动词，此处不表必须，而表有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
     "at least": {
-     "zh": "至少",
-     "pos": "",
-     "ipa": "/ˈæt ˈlist/"
+     "zh": "至少（固定短语，修饰数量或程度，表示不低于某个数）",
+     "pos": "phr.",
+     "ipa": "/ət liːst/"
+    },
+    "least": {
+     "zh": "最少的、最小的（little 的最高级，at least 中指最小限度）",
+     "pos": "adj.",
+     "ipa": "/liːst/"
+    },
+    "thirty-five": {
+     "zh": "三十五（基数词，由 thirty 和 five 用连字符构成）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːti ˈfaɪv/"
+    },
+    "years old": {
+     "zh": "……岁（表示年龄的固定表达，数字 + years old）",
+     "pos": "phr.",
+     "ipa": "/jɪəz əʊld/"
     }
    },
-   "explanation": "**语法**：must be 表示对现在情况的肯定推测「一定是」。\n**词组**：at least「至少」；thirty-five years old「35 岁」，十位与个位之间加连字符。"
+   "explanation": "**重点单词**：must：一定、肯定；at least：至少。\n**短语**：at least = 至少（修饰数量）；数字 + years old = 表示年龄，如 thirty-five years old「35岁」。\n**语法**：must 在此不表「必须」，而表很有把握的推测：must be = 肯定是。说话人并不确切知道她的年龄，只是推断不会小于35岁，所以加上 at least 留有余地。\n**整句意思**：她怎么也该有35岁了吧。"
   },
   {
    "en": "In spite of this, she often appears on the stage as a young girl.",
    "zh": "尽管如此，她却常在舞台上扮演小姑娘。",
    "words": {
-    "appears": {
-     "zh": "登场，扮演",
-     "pos": "v.",
-     "ipa": "/əpˈɪɹ/"
-    },
-    "stage": {
-     "zh": "舞台",
-     "pos": "n.",
-     "ipa": "/ˈsteɪdʒ/"
+    "this": {
+     "zh": "这一点、这件事（指示代词，此处指代上句她至少35岁的事实）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
     },
     "in spite of": {
-     "zh": "尽管",
-     "pos": "",
-     "ipa": "/ɪn ˈspaɪt ˈʌv/"
+     "zh": "尽管、虽然（介词短语表让步，后面只能接名词或代词，不能接从句）",
+     "pos": "phr.",
+     "ipa": "/ɪn spaɪt əv/"
+    },
+    "often": {
+     "zh": "经常、常常（频率副词，表示动作反复发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "appears": {
+     "zh": "出场、扮演（appear 的第三人称单数，此指在舞台上登台亮相）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəz/"
+    },
+    "on": {
+     "zh": "在……上（介词，on the stage 在舞台上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "stage": {
+     "zh": "舞台（演员表演的台子）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
+    },
+    "as": {
+     "zh": "作为、以……的身份（介词，此指扮演的角色）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "young": {
+     "zh": "年轻的、年幼的（形容年龄小）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "girl": {
+     "zh": "女孩、姑娘（a young girl 小姑娘）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
     }
    },
-   "explanation": "**语法**：in spite of 为介词短语，后接名词或代词，不能直接接从句（接从句用 although）。\n**词组**：appear on the stage「登台演出」；as「作为」。"
+   "explanation": "**重点单词**：appear：登场、扮演；stage：舞台；as：作为。\n**短语**：in spite of this = 尽管如此；on the stage = 在舞台上；appear as... = 以……形象出现、扮演……角色。\n**语法**：in spite of 是介词短语表让步，后面只能接名词或代词（this 指上句「她至少35岁」这件事），不能直接接从句；主语 she 是第三人称单数，一般现在时的动词 appear 要加 -s 变成 appears。\n**整句意思**：虽然都35岁了，她在台上却还常常演小姑娘。"
   },
   {
    "en": "Jennifer will have to take part in a new play soon.",
    "zh": "詹妮弗很快又要参加一个新剧的演出。",
    "words": {
+    "Jennifer": {
+     "zh": "詹妮弗（姑姑的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒenɪfə/"
+    },
+    "will have to": {
+     "zh": "将不得不、将必须（will + have to，表将来不得不做的事）",
+     "pos": "phr.",
+     "ipa": "/wɪl hæv tə/"
+    },
     "take part in": {
-     "zh": "参加",
-     "pos": "",
-     "ipa": "/ˈteɪk ˈpɑɹt ɪn/"
+     "zh": "参加、参与（固定动词短语，后接活动、演出等，介词必须用 in）",
+     "pos": "phr.",
+     "ipa": "/teɪk pɑːt ɪn/"
+    },
+    "new": {
+     "zh": "新的（a new play 一出新戏）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "play": {
+     "zh": "戏剧、话剧（此指舞台上演出的剧，不是动词「玩」）",
+     "pos": "n.",
+     "ipa": "/pleɪ/"
+    },
+    "soon": {
+     "zh": "不久、很快（时间副词，指将来不久发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
     }
    },
-   "explanation": "**语法**：will have to 为 have to 的将来时形式，表示客观上「不得不」。\n**词组**：take part in「参加」。"
+   "explanation": "**重点单词**：play：戏剧、话剧；take part in：参加；soon：很快、不久。\n**短语**：have to = 必须、不得不；take part in = 参加（活动、演出等），注意结尾介词是 in。\n**语法**：will have to 表示将来的义务「到时候将不得不」，have to 强调客观情况的要求，而 must 多指主观上的必须；soon 是时间副词，说明这是即将发生的事。\n**整句意思**：詹妮弗不久又要登台出演一部新戏了。"
   },
   {
    "en": "This time, she will be a girl of seventeen.",
    "zh": "这一次，她将扮演一个17岁的少女。",
-   "words": {},
-   "explanation": "**语法**：will be 表示按计划将要成为。\n**词组**：a girl of seventeen「17 岁的姑娘」，of + 年龄作后置定语；this time「这一次」。"
+   "words": {
+    "this time": {
+     "zh": "这一次、这回（固定搭配，指即将到来的这个场合）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
+    },
+    "time": {
+     "zh": "次、回（计数场合的名词，如 this time 这一次、every time 每一次）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "will be": {
+     "zh": "将成为、将出演（一般将来时，此指她将扮演的角色）",
+     "pos": "phr.",
+     "ipa": "/wɪl biː/"
+    },
+    "girl": {
+     "zh": "少女、姑娘（a girl of seventeen 十七岁的姑娘）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "of": {
+     "zh": "……的（介词，a girl of seventeen 中 of + 数字表示年龄）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "seventeen": {
+     "zh": "十七（基数词，指17岁）",
+     "pos": "num.",
+     "ipa": "/ˌsevənˈtiːn/"
+    }
+   },
+   "explanation": "**重点单词**：time：次、回；seventeen：十七；girl：少女。\n**短语**：this time = 这一次；a girl of seventeen = 一个17岁的女孩，of + 数字可表示年龄。\n**语法**：will be 是一般将来时，这里不是说她本人「将变成」少女，而是说她在新剧里的角色设定——她将出演一个17岁的角色。\n**整句意思**：这一回，她在戏里要演个17岁的姑娘。"
   },
   {
    "en": "In the play, she must appear in a bright red dress and long black stockings.",
    "zh": "演出时她必须穿一条鲜红色的裙子和黑色的长筒袜。",
    "words": {
-    "appear": {
-     "zh": "登场，扮演",
+    "in": {
+     "zh": "在……里、穿着（介词，in + 服装表示「穿着……」，in the play 在剧中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "must": {
+     "zh": "必须（情态动词，后接动词原形，表必要）",
      "pos": "v.",
-     "ipa": "/əpˈɪɹ/"
+     "ipa": "/mʌst/"
+    },
+    "appear": {
+     "zh": "出场、亮相（不及物动词，此指在剧中登场）",
+     "pos": "v.",
+     "ipa": "/əˈpɪə/"
     },
     "bright": {
-     "zh": "鲜艳的",
+     "zh": "鲜艳的、明亮的（bright red 鲜红色）",
      "pos": "adj.",
-     "ipa": "/ˈbɹaɪt/"
+     "ipa": "/braɪt/"
+    },
+    "red": {
+     "zh": "红色的（颜色词，可被 bright 修饰）",
+     "pos": "adj.",
+     "ipa": "/red/"
+    },
+    "dress": {
+     "zh": "连衣裙、裙子（女性穿着的裙装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "long": {
+     "zh": "长的（指长度，long black stockings 长筒袜）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "black": {
+     "zh": "黑色的（颜色词）",
+     "pos": "adj.",
+     "ipa": "/blæk/"
     },
     "stockings": {
-     "zh": "（女用）长筒袜",
+     "zh": "长筒袜（stocking 的复数，女性穿的及膝长袜，常成双）",
      "pos": "n.",
-     "ipa": "/ˈstɑkɪŋ/"
+     "ipa": "/ˈstɒkɪŋz/"
     }
    },
-   "explanation": "**语法**：must 表示规定或要求「必须」。\n**词组**：appear in + 衣物「穿着……出场」，in 表示穿着；长筒袜 stockings 常用复数。"
+   "explanation": "**重点单词**：dress：连衣裙；stockings：长筒袜；bright：鲜艳的。\n**短语**：in the play = 在这出戏里；appear in + 服装 = 穿着……亮相。\n**语法**：must 后接动词原形 appear，表「必须」；多个形容词修饰名词时的排列顺序是长短在前、颜色在后，如 long black stockings；bright 修饰 red 构成「鲜红」。\n**课文背景**：姑姑詹妮弗已经35岁却总扮演少女，这句写的是她新剧中的舞台造型要求——鲜红裙子配黑色长筒袜。\n**整句意思**：演出时，她得穿着一条鲜红的裙子和黑色长筒袜出场。"
   },
   {
    "en": "Last year in another play, she had to wear short socks and a bright, orange-coloured dress.",
    "zh": "去年在演另一个剧时，她不得不穿短袜和一件鲜艳的橘红色的衣服。",
    "words": {
-    "socks": {
-     "zh": "短袜",
+    "last": {
+     "zh": "上一个的、最近的（last year 固定搭配 = 去年）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "another": {
+     "zh": "另一个的（an + other，泛指又一个、不同的一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "play": {
+     "zh": "戏剧、话剧（在舞台上上演的剧目）",
      "pos": "n.",
-     "ipa": "/ˈsɑk/"
+     "ipa": "/pleɪ/"
+    },
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式，表示客观情况迫使）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
+    "wear": {
+     "zh": "穿着、戴着（强调身上穿着的状态）",
+     "pos": "v.",
+     "ipa": "/weə/"
+    },
+    "socks": {
+     "zh": "短袜（sock 的复数，袜子常成双出现）",
+     "pos": "n.",
+     "ipa": "/sɒks/"
     },
     "bright": {
-     "zh": "鲜艳的",
+     "zh": "鲜艳的、明亮的（颜色醒目夺眼）",
      "pos": "adj.",
-     "ipa": "/ˈbɹaɪt/"
+     "ipa": "/braɪt/"
+    },
+    "orange-coloured": {
+     "zh": "橘红色的（名词 + coloured 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈɒrɪndʒˌkʌləd/"
+    },
+    "dress": {
+     "zh": "连衣裙、衣裙（此处指演出穿的衣服）",
+     "pos": "n.",
+     "ipa": "/dres/"
     }
    },
-   "explanation": "**语法**：had to 为 have to 的过去式，表示过去「不得不」。\n**词组**：orange-coloured「橘红色的」，复合形容词用连字符连接；another + 单数名词「另一个」。"
+   "explanation": "**重点单词**：had to：不得不；wear：穿着；bright：鲜艳的；dress：衣裙。\n**短语**：last year = 去年；another play = 另一个剧；orange-coloured dress = 橘红色的衣服。\n**语法**：had to 是 have to 的过去式，后接动词原形 wear，表示过去客观条件使她\"不得不\"穿某物；wear 强调穿着的持续状态，与只表\"穿\"这个动作的 put on 不同。\n**课文背景**：出自《新概念英语》第二册第 17 课 Always young：作者的姑妈 Jennifer 是演员，虽已三十多岁，却常在舞台上扮演少女，短袜和橘红色裙子正是她演少女时的戏服。\n**整句意思**：去年演另一出戏的时候，她必须得穿上短袜和一件颜色鲜亮的橘红色衣裙。"
   },
   {
    "en": "If anyone ever asks her how old she is, she always answers, 'Darling, it must be terrible to be grown up!'",
    "zh": "一旦有人问起她有多大年纪，她总是回答：「亲爱的，长成大人真可怕啊！」",
    "words": {
+    "if": {
+     "zh": "如果、一旦（引导条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "anyone": {
+     "zh": "任何人（用于陈述句/条件句中，不指特定的人）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "ever": {
+     "zh": "曾经、究竟（此处加强语气，配合 if 表示\"哪怕有一次\"）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "how old": {
+     "zh": "多大年纪、几岁（询问年龄的固定疑问词组）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ ˈəʊld/"
+    },
+    "always": {
+     "zh": "总是、一贯（频率副词，表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "darling": {
+     "zh": "亲爱的（对人亲昵的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈdɑːlɪŋ/"
+    },
+    "must": {
+     "zh": "一定、想必（情态动词，表示有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "terrible": {
+     "zh": "可怕的、糟糕的（口语中强调程度深）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
     "grown up": {
-     "zh": "成年的",
-     "pos": "",
-     "ipa": "/ɡɹˈoʊn ˈʌp/"
+     "zh": "长大成人的、成年的（grow up 的过去分词作表语）",
+     "pos": "adj.",
+     "ipa": "/ˌɡrəʊn ˈʌp/"
     }
    },
-   "explanation": "**语法**：if 从句用一般现在时 asks，主句 always + answers 表示习惯；how old she is 为宾语从句，用陈述语序。\n**词组**：must be 表示推测「一定、想必」；it 为形式主语，真正主语是 to be grown up；grow up「长大成人」。"
+   "explanation": "**重点单词**：anyone：任何人；must：一定、想必；terrible：可怕的；grown up：长大成人的。\n**短语**：how old she is = 她有多大年纪；be grown up = 长大成人；it must be... to do sth. = 做某事想必一定……\n**语法**：if 引导条件状语从句；asks 后接宾语从句 how old she is，从句须用陈述语序（she is 而非 is she）；引语中 it 是形式主语，真正的主语是 to be grown up，must 在此表示推测\"想必、肯定\"。\n**课文背景**：仍出自第 17 课 Always young：姑妈 Jennifer 靠扮少女保持\"年轻\"形象，被问年龄时便俏皮地感叹长大成人\"太可怕\"，暗示她不愿承认自己的真实年纪。\n**整句意思**：每当有人问她年龄时，她总会回答：\"亲爱的，长大成人肯定可怕得很哪！\""
   }
  ]
 }

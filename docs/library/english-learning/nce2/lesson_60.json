@@ -5,72 +5,290 @@
    "en": "At a village fair, I decided to visit a fortune-teller called Madam Bellinsky.",
    "zh": "在一个乡村集市上，我决定去拜访一位称作别林斯夫人的算命人。",
    "words": {
-    "fair": {
-     "zh": "集市",
+    "village": {
+     "zh": "乡村、村庄（village fair 指乡村集市、庙会）",
      "pos": "n.",
-     "ipa": "/ˈfɛɹ/"
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "fair": {
+     "zh": "集市、庙会（定期举行的买卖游乐集会）",
+     "pos": "n.",
+     "ipa": "/feə/"
+    },
+    "decided": {
+     "zh": "决定（decide 的过去式，decide to do sth 决定做某事）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "visit": {
+     "zh": "拜访、探访（此处指去找算命人算卦）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/"
+    },
+    "fortune-teller": {
+     "zh": "算命人、占卜师（fortune 命运 + teller，靠水晶球、手相给人算命的人）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːtʃənˌtelə/"
+    },
+    "called": {
+     "zh": "称作、名叫（call 的过去分词，此处作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "Madam Bellinsky": {
+     "zh": "别林斯基夫人（人名；Madam 是对妇女的尊称「夫人、女士」）",
+     "pos": "n.",
+     "ipa": "/ˈmædəm bəˈlɪnski/"
     }
    },
-   "explanation": "**句型**：called Madam Bellinsky 过去分词短语作后置定语，「名叫……的」。\n**词组**：decide to do sth.「决定做某事」；fortune-teller「算命人」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **future** (n.) 未来，前途\n- **fortune-teller** (n.) 算命人"
+   "explanation": "**重点单词**：fair：集市；decided：决定；fortune-teller：算命人；called：名叫。\n**短语**：at a village fair 在乡村集市上；decide to do sth 决定做某事；a fortune-teller called... 一位名叫……的算命人。\n**语法**：called Madam Bellinsky 是过去分词短语作后置定语，修饰 fortune-teller，含被动意味，相当于 who was called Madam Bellinsky（被人称作）。\n**课文背景**：本句出自《新概念英语》第二册第 60 课《The future》，作者在乡村集市上找算命人算卦，由此引出下文一段神奇「应验」的预言。\n**整句意思**：在乡村集市上，我打算去找一位名叫别林斯基夫人的算命人算一卦。"
   },
   {
    "en": "I went into her tent and she told me to sit down.",
    "zh": "我走进她的帐篷，她叫我坐下。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；tell sb. to do sth.「叫某人做某事」。\n**词组**：sit down「坐下」。"
+   "words": {
+    "went": {
+     "zh": "走、进入（go 的过去式，went into 走进）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的动作）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "tent": {
+     "zh": "帐篷（布搭成的棚子，集市上的算命人常在帐篷里给人算卦）",
+     "pos": "n.",
+     "ipa": "/tent/"
+    },
+    "told": {
+     "zh": "告诉、吩咐（tell 的过去式，tell sb to do sth 叫某人做某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "sit down": {
+     "zh": "坐下（动词短语，反义 stand up 站起来）",
+     "pos": "phr.",
+     "ipa": "/sɪt daʊn/"
+    }
+   },
+   "explanation": "**重点单词**：tent：帐篷；told：吩咐、叫。\n**短语**：went into 走进；tell sb to do sth 叫某人做某事；sit down 坐下。\n**语法**：and 连接两个并列的过去动作；told me to sit down 是 tell sb to do sth 结构，不定式 to sit down 作宾语补足语；全句为一般过去时。\n**整句意思**：我走进她的帐篷，她招呼我坐下。"
   },
   {
    "en": "After I had given her some money, she looked into a crystal ball and said: \"A relation of yours is coming to see you. She will be arriving this evening and intends to stay for a few days. The moment you leave this tent, you will get a big surprise. A woman you know well will rush towards you. She will speak to you and then she will lead you away from this place. That is all.\"",
    "zh": "我给了她一些钱后，她便查看着一个水晶球说道：「您的一个亲戚就要来看您了。她将于今天傍晚到达，并准备住上几天。您一走出这个帐篷，就会大吃一惊。一位您很熟悉的女人将向您冲来。她会对您说点什么，然后带您离开这个地方。就是这些。」",
    "words": {
-    "crystal": {
-     "zh": "水晶",
-     "pos": "n.",
-     "ipa": "/ˈkɹɪstəl/"
+    "given": {
+     "zh": "给（give 的过去分词，had given 构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "looked into": {
+     "zh": "往……里看、查看（此处指盯着水晶球看，进行占卜）",
+     "pos": "phr.",
+     "ipa": "/lʊkt ˈɪntuː/"
+    },
+    "crystal ball": {
+     "zh": "水晶球（算命人用来占卜预言的玻璃球）",
+     "pos": "phr.",
+     "ipa": "/ˈkrɪstl bɔːl/"
     },
     "relation": {
-     "zh": "亲属",
+     "zh": "亲戚、亲属（a relation of yours 您的一个亲戚）",
      "pos": "n.",
-     "ipa": "/ɹilˈeɪʃən/"
+     "ipa": "/rɪˈleɪʃn/"
+    },
+    "arriving": {
+     "zh": "到达（arrive 的现在分词，will be arriving 将来进行时，指即将到达）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "intends": {
+     "zh": "打算、想要（intend to do sth 打算做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈtendz/"
+    },
+    "the moment": {
+     "zh": "一……就……（引导时间状语从句，相当于 as soon as）",
+     "pos": "conj.",
+     "ipa": "/ðə ˈməʊmənt/"
+    },
+    "rush": {
+     "zh": "冲、奔（急速地跑向某人）",
+     "pos": "v.",
+     "ipa": "/rʌʃ/"
+    },
+    "surprise": {
+     "zh": "惊讶、意外之事（get a big surprise 大吃一惊）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
     }
    },
-   "explanation": "**句型**：After 引导时间状语从句，用过去完成时 had given，表示先于主句动作发生；A woman you know well 中省略 that / whom，引导定语从句修饰 woman；The moment + 从句「一……就……」，the moment 起连词作用。\n**语法**：is coming、will be arriving 用进行时态表示将来，指近期按安排即将发生的事。\n**词组**：a relation of yours「你的一个亲戚」，of + 名词性物主代词；look into「看着……的内部」；lead sb. away from...「带某人离开……」。"
+   "explanation": "**重点单词**：relation：亲戚；intends：打算；rush：冲；surprise：意外之事。\n**短语**：looked into a crystal ball 看水晶球占卜；a relation of yours 您的一个亲戚（of 短语表示所属关系）；intend to stay for a few days 打算住几天；get a big surprise 大吃一惊；lead you away from this place 带您离开这个地方。\n**语法**：After I had given her some money 用过去完成时，表示「给钱」发生在「看水晶球」之前（过去的过去）。is coming 现在进行时表即将发生；will be arriving 将来进行时，表示按计划即将到达。The moment you leave this tent, you will get... 中 the moment 相当于 as soon as，引导时间状语从句，从句用一般现在时、主句用一般将来时（主将从现）。A woman you know well 中 you know well 是省略了 whom/that 的定语从句，修饰 woman。\n**整句意思**：给了钱以后，她盯着水晶球给我算了一卦：说您有个亲戚今晚就到，还打算住上几天；您一出这个帐篷就会有意外的惊喜，一位您很熟悉的女人会朝您跑来，跟您说几句话后把您带走，就这些。"
   },
   {
    "en": "As soon as I went outside, I forgot all about Madam Bellinsky because my wife hurried towards me.",
    "zh": "我一走出帐篷，就把别林斯基夫人给算卦的事忘得一干二净了，因为我的妻子正匆匆向我跑来。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」；because 引导原因状语从句。\n**词组**：forget all about sb. / sth.「把……忘得一干二净」；hurry towards「匆匆向……走来」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，表示两个动作紧接发生）",
+     "pos": "conj.",
+     "ipa": "/əz suːn əz/"
+    },
+    "outside": {
+     "zh": "外面、到外面（此处指走出帐篷来到外边）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "forgot": {
+     "zh": "忘记（forget 的过去式，forget all about 把……忘得一干二净）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒt/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女子）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "hurried": {
+     "zh": "匆忙赶路、赶快（hurry 的过去式，hurry towards 朝……匆匆走去）",
+     "pos": "v.",
+     "ipa": "/ˈhʌrid/"
+    },
+    "towards": {
+     "zh": "朝、向（表示动作的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    }
+   },
+   "explanation": "**重点单词**：forgot：忘记；hurried：匆匆赶去；towards：朝、向。\n**短语**：as soon as 一……就……；forget all about 把……忘得一干二净；hurry towards me 朝我匆匆跑来。\n**语法**：as soon as 引导时间状语从句，表示「一……就……」，从句 went 与主句 forgot 都用一般过去时；because 引导原因状语从句，说明「忘记」的原因。\n**课文背景**：算命人预言「您一走出帐篷就会大吃一惊，一位您很熟悉的女人会向您冲来」，结果作者刚出去妻子就匆匆跑来，预言巧妙地「应验」了。\n**整句意思**：我刚走出帐篷，妻子就急匆匆地朝我跑来，我顿时把别林斯基夫人算命的事忘得一干二净。"
   },
   {
    "en": "\"Where have you been hiding?\" she asked impatiently.",
    "zh": "「你躲到哪儿去了？」她不耐烦地问。",
    "words": {
-    "impatiently": {
-     "zh": "不耐烦地",
+    "where": {
+     "zh": "哪儿、在哪里（疑问副词，引导问地点的特殊疑问句）",
      "pos": "adv.",
-     "ipa": "/ˌɪmpˈeɪʃəntli/"
+     "ipa": "/weə/"
+    },
+    "been": {
+     "zh": "一直（本身不译，be 的过去分词，与 have、hiding 构成现在完成进行时）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "hiding": {
+     "zh": "躲藏、藏身（hide 的现在分词，指故意待在别人找不到的地方）",
+     "pos": "v.",
+     "ipa": "/ˈhaɪdɪŋ/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式，此处引出直接引语）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "impatiently": {
+     "zh": "不耐烦地、急躁地（修饰 asked，表示说话时的语气）",
+     "pos": "adv.",
+     "ipa": "/ɪmˈpeɪʃntli/"
     }
    },
-   "explanation": "**句型**：直接引语为特殊疑问句，用倒装语序 have you been hiding；主语 she 为代词，置于谓语 asked 之前。\n**语法**：现在完成进行时 have been hiding，表示从过去持续到现在的动作。\n**词组**：impatiently「不耐烦地」，im- 为否定前缀。"
+   "explanation": "**重点单词**：hiding：躲藏；been：（构成完成进行时）；impatiently：不耐烦地。\n**短语**：have been hiding 一直躲着；ask impatiently 不耐烦地问。\n**语法**：Where have you been hiding? 是现在完成进行时（have been doing），表示「躲」这个动作从过去某时一直持续到说话时刻，带有责备语气；直接引语放在句首，后面的 she asked impatiently 交代说话人和语气。\n**整句意思**：她没好气地问我：这一阵子你到底躲哪儿去了？"
   },
   {
    "en": "\"Your sister will be here in less than an hour and we must be at the station to meet her. We are late already.\"",
    "zh": "「再有不到一个小时你姐姐就要到这儿了，我们得去车站接她。现在就已经晚了。」",
-   "words": {},
-   "explanation": "**语法**：in + 时间段「……之后」，与一般将来时连用；in less than an hour「不到一小时后」。\n**词组**：be late「迟到、晚了」；at the station「在车站」。"
+   "words": {
+    "sister": {
+     "zh": "姐姐、妹妹（英文不区分长幼，此处指「你姐姐」）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstə/"
+    },
+    "less than": {
+     "zh": "不到、少于（less 是 little 的比较级，修饰数量）",
+     "pos": "phr.",
+     "ipa": "/les ðæn/"
+    },
+    "hour": {
+     "zh": "小时（h 不发音，故前面用 an：an hour）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə/"
+    },
+    "station": {
+     "zh": "车站（此处指火车站）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "must": {
+     "zh": "必须、一定（情态动词，表示必要性强）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "meet": {
+     "zh": "迎接、接（人）（到车站接某人）",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "late": {
+     "zh": "迟的、晚的（be late 迟到、来不及）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "already": {
+     "zh": "已经（用于加强语气，暗示时间很紧）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    }
+   },
+   "explanation": "**重点单词**：station：车站；meet：接、迎接；late：晚了；already：已经。\n**短语**：in less than an hour 不到一小时之后；at the station 在车站；be late 迟到。\n**语法**：will be here 为一般将来时；in + 时间段表示「多久之后」；to meet her 是不定式作目的状语（去车站是为了接她）；must be 表示「必须待在……」；末句 We are late already 用一般现在时加 already，强调「现在已经晚了」。\n**整句意思**：再有不到一个小时你姐姐就到了，咱们得赶紧去车站接她，时间已经很紧了。"
   },
   {
    "en": "As she walked away, I followed her out of the fair.",
    "zh": "当她走开时，我也跟着她出了集市。",
    "words": {
+    "as": {
+     "zh": "当……时、一边……一边（连词，引导时间状语从句，表示两个动作同时发生）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "walked": {
+     "zh": "走、步行离开（walk 的过去式，指从原地走开）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "away": {
+     "zh": "远离、离开（副词，与动词搭配表示离开原地）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    },
+    "followed": {
+     "zh": "跟随、尾随（follow 的过去式，指跟在某人后面走）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊd/"
+    },
+    "her": {
+     "zh": "她（第三人称女性宾格代词，指被跟随的那位女士）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "out of": {
+     "zh": "从……出来、由内向外（表示从某个地方的里面走到外面）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv/"
+    },
     "fair": {
-     "zh": "集市",
+     "zh": "集市、庙会（定期举办的露天市集，有摊贩卖货和娱乐表演）",
      "pos": "n.",
-     "ipa": "/ˈfɛɹ/"
+     "ipa": "/feə/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「当……时」。\n**词组**：walk away「走开」；follow sb. out of...「跟着某人走出……」。"
+   "explanation": "**重点单词**：as：当……时；walked away：走开了；followed：跟随；fair：集市。\n**短语**：walk away = 走开、离开；follow sb out of... = 跟着某人走出……；out of the fair = 出了集市。\n**语法**：as 引导时间状语从句 As she walked away「当她走开时」，主句是 I followed her out of the fair。两个分句都用一般过去时，叙述过去发生并完成的动作。这里的 as 相当于 when / while，强调『走开』和『跟着出去』两个动作几乎同时进行。out of 表示由里向外的移动方向。\n**课文背景**：fair 指英美等国传统的露天集市或游乐集市，有货摊、杂耍和娱乐设施，人多热闹，是故事中常见的相遇场景。\n**整句意思**：她走开的时候，我也跟着她一起走出了集市。"
   }
  ]
 }

@@ -5,288 +5,1185 @@
    "en": "Recent developments in astronomy have made it possible to detect planets in our own Milky Way and in other galaxies.",
    "zh": "天文学方面最新发展使得我们能够在银河系和其他星系发现行星。",
    "words": {
-    "astronomy": {
-     "zh": "天文学",
+    "recent": {
+     "zh": "最近的、新近的（指不久前发生的）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "developments": {
+     "zh": "发展、进展（develop 的名词，复数形式指多方面的新进展）",
      "pos": "n.",
-     "ipa": "/əstɹˈɑnəmi/"
+     "ipa": "/dɪˈveləpmənts/"
+    },
+    "astronomy": {
+     "zh": "天文学（研究星体的学科）",
+     "pos": "n.",
+     "ipa": "/əˈstrɒnəmi/"
+    },
+    "made": {
+     "zh": "使得、使成为（make 的过去分词，make it possible 固定用法）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "possible": {
+     "zh": "可能的（此处指使某事成为可能）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "detect": {
+     "zh": "探测、察觉（指用仪器发现难以察觉的东西）",
+     "pos": "v.",
+     "ipa": "/dɪˈtekt/"
+    },
+    "planets": {
+     "zh": "行星（planet 的复数，指围绕恒星运行的天体）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪts/"
+    },
+    "Milky Way": {
+     "zh": "银河系（我们所在的星系，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌmɪlki ˈweɪ/"
+    },
+    "galaxies": {
+     "zh": "星系（galaxy 的复数，指由大量恒星组成的天体系统）",
+     "pos": "n.",
+     "ipa": "/ˈɡæləksiz/"
     }
    },
-   "explanation": "**句型**：make it possible to do sth，it 作形式宾语，真正宾语为不定式 to detect planets。\n**词组**：developments in「……方面的进展」；detect planets「探测行星」；in our own Milky Way「在我们自己的银河系里」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **analyse** (v.) 分析\n- **endeavour** (v.) 努力"
+   "explanation": "**重点单词**：developments：进展；detect：探测；Milky Way：银河系；galaxies：星系。\n**短语**：make it possible to do sth = 使做某事成为可能；in our own Milky Way = 在我们自己的银河系里。\n**语法**：现在完成时 have made 表示发展带来的结果影响至今；it 是形式宾语，真正的宾语是不定式 to detect planets...；介词短语 in astronomy 作 developments 的后置定语。\n**整句意思**：天文学上的最新进展，让我们能够探测到银河系乃至其他星系中的行星了。"
   },
   {
    "en": "This is a major achievement because, in relative terms, planets are very small and do not emit light.",
    "zh": "这是一个重要的成就，因为相对来说，行星很小，而且也不发光。",
    "words": {
-    "relative": {
-     "zh": "相对的",
+    "major": {
+     "zh": "重要的、重大的（程度比 big 更正式）",
      "pos": "adj.",
-     "ipa": "/ˈɹɛlətɪv/"
+     "ipa": "/ˈmeɪdʒə/"
+    },
+    "achievement": {
+     "zh": "成就、成绩（achieve 的名词形式，指通过努力取得的成果）",
+     "pos": "n.",
+     "ipa": "/əˈtʃiːvmənt/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "relative": {
+     "zh": "相对的（与绝对相对，需比较而言）",
+     "pos": "adj.",
+     "ipa": "/ˈrelətɪv/"
+    },
+    "terms": {
+     "zh": "说法、角度（in relative terms 为固定搭配，表示'从相对角度来说'）",
+     "pos": "n.",
+     "ipa": "/tɜːmz/"
+    },
+    "emit": {
+     "zh": "发出、放射（指发出光、热、气味等）",
+     "pos": "v.",
+     "ipa": "/iˈmɪt/"
+    },
+    "light": {
+     "zh": "光、光线（此处指行星自身发出的光）",
+     "pos": "n.",
+     "ipa": "/laɪt/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句，从句内 are very small 与 do not emit light 为并列谓语。\n**词组**：in relative terms「相对来说」，插入语；emit light「发光」。"
+   "explanation": "**重点单词**：major：重大的；achievement：成就；emit：发出。\n**短语**：in relative terms = 相对而言；emit light = 发光。\n**语法**：because 引导原因状语从句解释主句；in relative terms 是插入语，用两个逗号隔开；从句中 are very small 和 do not emit light 是并列谓语。\n**整句意思**：这算得上是一项了不起的成就，因为比较起来，行星既小又不发光。"
   },
   {
    "en": "Finding planets is proving hard enough, but finding life on them will prove infinitely more difficult.",
    "zh": "寻找行星证明相当困难，但是要在行星上发现生命会变得无比艰难。",
    "words": {
-    "infinitely": {
-     "zh": "无限地，无穷地",
+    "finding": {
+     "zh": "找到、发现（find 的动名词，此处作句子主语）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "proving": {
+     "zh": "证明是、结果显示（prove 的现在分词，表示过程正在进行）",
+     "pos": "v.",
+     "ipa": "/ˈpruːvɪŋ/"
+    },
+    "hard": {
+     "zh": "困难的（与 difficult 同义，更口语化）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "enough": {
+     "zh": "足够地、相当（修饰形容词时须放在其后）",
      "pos": "adv.",
-     "ipa": "/ˈɪnfənətli/"
+     "ipa": "/ɪˈnʌf/"
+    },
+    "life": {
+     "zh": "生命（指活着的生物）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "infinitely": {
+     "zh": "无限地、极其（修饰比较级，强调差距巨大）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnfɪnətli/"
+    },
+    "prove": {
+     "zh": "证明、被证实（与 proving 同词根，前句用进行时后句用将来时）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
     }
    },
-   "explanation": "**句型**：两个动名词短语 Finding planets / finding life 分别作分句主语；but 连接前后分句，is proving 与 will prove 形成时态对比。\n**词组**：prove + 形容词「证明是……」；infinitely 修饰比较级 more difficult「无比困难」。"
+   "explanation": "**重点单词**：proving/prove：证明；infinitely：无限地；enough：足够。\n**短语**：hard enough = 相当困难；on them = 在它们（指行星）上面。\n**语法**：动名词短语 Finding planets 作主语；前句 is proving 用现在进行时，表示'目前正被证明'；后句 will prove 用一般将来时；infinitely more difficult 中副词 infinitely 修饰比较级，表示'难得多'。\n**整句意思**：光是找行星就已经够难了，可要在行星上找到生命，更是难上无数倍。"
   },
   {
    "en": "The first question to answer is whether a planet can actually support life.",
    "zh": "第一个需要解答的问题是一颗行星是否有能够维持生命的条件。",
-   "words": {},
-   "explanation": "**句型**：不定式 to answer 作 question 的后置定语；whether 引导表语从句。\n**词组**：support life「维持生命」。"
+   "words": {
+    "question": {
+     "zh": "问题（指需要回答的疑问）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/"
+    },
+    "answer": {
+     "zh": "回答、解答（此处为动词）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsə/"
+    },
+    "whether": {
+     "zh": "是否（引导从句，表两种可能性）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "planet": {
+     "zh": "行星（指围绕恒星运行的天体）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "actually": {
+     "zh": "实际上、真正地（强调真实情况）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "support": {
+     "zh": "支撑、供养、维持（此处指提供生命存活的必要条件）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：whether：是否；support：维持；actually：真正地。\n**短语**：the first question to answer = 第一个要解答的问题；support life = 维持生命。\n**语法**：不定式 to answer 作后置定语修饰 question，相当于 the first question that we should answer；whether 引导表语从句 whether a planet can actually support life，说明 question 的具体内容。\n**整句意思**：首先要搞清楚的问题是：一颗行星到底具不具备维持生命的条件。"
   },
   {
    "en": "In our own solar system, for example, Venus is far too hot and Mars is far too cold to support life.",
    "zh": "举例来说，在我们的太阳系里，对于生命来说，金星的温度太高，而火星的温度则太低。",
    "words": {
     "solar": {
-     "zh": "太阳系的",
+     "zh": "太阳的、与太阳有关的（solar system 即太阳系）",
      "pos": "adj.",
-     "ipa": "/ˈsoʊlɚ/"
+     "ipa": "/ˈsəʊlə/"
     },
-    "venus": {
-     "zh": "金星",
+    "system": {
+     "zh": "系统（指相互关联的整体）",
      "pos": "n.",
-     "ipa": "/ˈvinəs/"
+     "ipa": "/ˈsɪstəm/"
     },
-    "mars": {
-     "zh": "火星",
+    "example": {
+     "zh": "例子、实例（for example 为固定搭配，意为'例如'）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹz/"
+     "ipa": "/ɪɡˈzɑːmpl/"
+    },
+    "Venus": {
+     "zh": "金星（太阳系行星，距太阳第二近，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈviːnəs/"
+    },
+    "far": {
+     "zh": "远远地、非常（放在 too 前加强程度，指差距很大）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "Mars": {
+     "zh": "火星（太阳系行星，距太阳第四近，专有名词）",
+     "pos": "n.",
+     "ipa": "/mɑːz/"
+    },
+    "cold": {
+     "zh": "寒冷的、温度低的（指温度过低）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
     }
    },
-   "explanation": "**句型**：too...to do「太……而不能……」，far 修饰 too 加强语气；and 连接 Venus is far too hot / Mars is far too cold to support life 两个并列分句，Venus、Mars 分别作各自分句的主语，不定式 to support life 位于第二个分句末。\n**词组**：for example「例如」，插入语；solar system「太阳系」。"
+   "explanation": "**重点单词**：solar：太阳的；Venus：金星；Mars：火星；far：远远地。\n**短语**：solar system = 太阳系；for example = 例如；far too...to... = 实在太……而不能……。\n**语法**：too hot...to support life 和 too cold...to support life 是 too...to do 结构，表示'太……以至于不能……'；far 放在 too 之前加强语气；Venus is... and Mars is... 是两个并列分句。\n**课文背景**：金星离太阳近、温室效应强，温度极高；火星离太阳远、大气稀薄，温度极低，二者都不具备生命存活的温度条件。\n**整句意思**：比如在我们的太阳系里，金星热得没法让生命存活，火星又冷得不行。"
   },
   {
    "en": "Only the Earth provides ideal conditions, and even here it has taken more than four billion years for plant and animal life to evolve.",
    "zh": "只有地球提供理想的条件，而即使在这里，植物和动物的进化也用了40亿年的时间。",
-   "words": {},
-   "explanation": "**句型**：and 连接并列分句；it takes...for sb/sth to do 中 it 作形式主语，此处用现在完成时。\n**词组**：provide ideal conditions「提供理想条件」；more than four billion years「四十多亿年」。"
+   "words": {
+    "only": {
+     "zh": "只有、仅仅（放在主语前起强调限定作用）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "Earth": {
+     "zh": "地球（我们居住的行星，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɜːθ/"
+    },
+    "provides": {
+     "zh": "提供、供给（provide 的第三人称单数形式，provide sth 结构）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪdz/"
+    },
+    "ideal": {
+     "zh": "理想的、完美的（指最合适、毫无欠缺的）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdiːəl/"
+    },
+    "conditions": {
+     "zh": "条件、环境（常用复数，指影响生存的各种因素）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃənz/"
+    },
+    "billion": {
+     "zh": "十亿（four billion 即四十亿）",
+     "pos": "num.",
+     "ipa": "/ˈbɪljən/"
+    },
+    "taken": {
+     "zh": "花费（时间）（take 的过去分词，it takes time to do 句型）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "evolve": {
+     "zh": "进化、逐渐形成（指生物经漫长演变而来）",
+     "pos": "v.",
+     "ipa": "/iˈvɒlv/"
+    }
+   },
+   "explanation": "**重点单词**：provides：提供；ideal：理想的；evolve：进化。\n**短语**：ideal conditions = 理想条件；more than = 超过；plant and animal life = 动植物生命；It has taken...to do = 做某事花了……时间。\n**语法**：only 位于句首强调主语 the Earth，意为'只有地球'；it has taken...for plant and animal life to evolve 中 it 是形式主语，真正主语是 for sb/sth to do 不定式结构；现在完成时 has taken 强调漫长的过程延续至今；even here 中 even 表让步强调。\n**整句意思**：唯有地球具备理想的条件，而且就算在地球上，动植物生命的演化也整整花了四十多亿年。"
   },
   {
    "en": "Whether a planet can support life depends on the size and brightness of its star, that is its 'sun'.",
    "zh": "一颗行星是否能够维持生命取决于它的恒星——即它的「太阳」——的大小和亮度。",
-   "words": {},
-   "explanation": "**句型**：whether 引导主语从句，谓语用单数 depends。\n**词组**：depend on「取决于」；that is「即，也就是」，用于解释说明。"
+   "words": {
+    "whether": {
+     "zh": "是否（连词，引导从句作主语，表示不确定的两种可能）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "planet": {
+     "zh": "行星（围绕恒星运行、自身不发光的天体）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "support": {
+     "zh": "维持、供养（此指使生命得以存在）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːt/"
+    },
+    "life": {
+     "zh": "生命（不可数名词）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "depend": {
+     "zh": "取决于、依赖（常与 on 连用，主语为从句时用第三人称单数 depends）",
+     "pos": "v.",
+     "ipa": "/dɪˈpend/"
+    },
+    "size": {
+     "zh": "大小、体积（指天体的尺寸）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "brightness": {
+     "zh": "亮度（bright 加 -ness 构成的名词）",
+     "pos": "n.",
+     "ipa": "/ˈbraɪtnəs/"
+    },
+    "star": {
+     "zh": "恒星（自身发光发热的天体，如太阳）",
+     "pos": "n.",
+     "ipa": "/stɑː/"
+    }
+   },
+   "explanation": "**重点单词**：whether：是否；support：维持；depend on：取决于；brightness：亮度。\n**短语**：depend on = 取决于、依赖；that is = 也就是说、即（用来补充说明前面的词）。\n**语法**：Whether a planet can support life 是 whether 引导的主语从句，整个从句作句子主语，谓语动词用第三人称单数 depends；that is its 'sun' 为插入语，进一步解释 star 指的就是这颗行星的「太阳」。\n**整句意思**：一颗行星上能不能有生命，要看它那颗恒星——也就是它的「太阳」——够不够大、够不够亮。"
   },
   {
    "en": "Imagine a star up to twenty times larger, brighter and hotter than our own sun.",
    "zh": "a设想一下，一颗恒星比我们的太阳还要大，还要亮，还要热20倍。",
-   "words": {},
-   "explanation": "**句型**：祈使句；「倍数 + 比较级 + than」表倍数，larger, brighter, hotter 三个比较级并列。\n**词组**：up to「多达」；twenty times larger「大二十倍」。"
+   "words": {
+    "imagine": {
+     "zh": "想象、设想（祈使句开头，请读者在脑中构想画面）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/"
+    },
+    "up to": {
+     "zh": "高达、多达（表示数量最多可达到）",
+     "pos": "phr.",
+     "ipa": "/ʌp tə/"
+    },
+    "twenty": {
+     "zh": "二十（数词，与 times 连用表示倍数）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "times": {
+     "zh": "倍（表示倍数，twenty times 即20倍）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    },
+    "larger": {
+     "zh": "更大的（large 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒə/"
+    },
+    "brighter": {
+     "zh": "更亮的（bright 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈbraɪtə/"
+    },
+    "hotter": {
+     "zh": "更热的（hot 的比较级，双写 t 再加 -er）",
+     "pos": "adj.",
+     "ipa": "/ˈhɒtə/"
+    },
+    "own": {
+     "zh": "自己的（加强所属语气，our own sun 即「我们自己的太阳」）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "sun": {
+     "zh": "太阳（专指我们太阳系的恒星）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    }
+   },
+   "explanation": "**重点单词**：imagine：设想；up to：高达；times：倍；own：自己的。\n**短语**：up to twenty times = 高达20倍；our own sun = 我们自己的太阳。\n**语法**：本句是祈使句，省略了主语 you；larger, brighter and hotter 三个比较级并列，共同说明这颗恒星与太阳的差距；倍数表达法为「倍数 + 比较级 + than」，即 twenty times larger than。\n**整句意思**：设想一下有一颗恒星，它的大小、亮度和热度都可能是我们太阳的20倍。"
   },
   {
    "en": "A planet would have to be a very long way from it to be capable of supporting life.",
    "zh": "那么一颗行星为了维持生命就要离开的它的恒星非常远。",
-   "words": {},
-   "explanation": "**句型**：would have to 表示假设情况下的「不得不」；不定式 to be capable of... 表目的「为了能够维持生命」。\n**词组**：a long way from「离……很远」；be capable of doing sth「能够做某事」。"
+   "words": {
+    "planet": {
+     "zh": "行星（句中指那颗可能存在生命的行星）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "would": {
+     "zh": "就会、将要（表示假设情况下的结果）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "have to": {
+     "zh": "必须、不得不（后接动词原形，表示客观条件的需要）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    },
+    "way": {
+     "zh": "距离、路程（a very long way 指很远的一段距离）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "from": {
+     "zh": "离、距（表示与参照物的间隔）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "capable": {
+     "zh": "能够的、有能力的（常用 be capable of 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈkeɪpəbl/"
+    },
+    "of": {
+     "zh": "（与 capable 搭配，be capable of doing sth. 表示「能够做某事」）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "supporting": {
+     "zh": "维持、供养（support 的 -ing 形式，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：have to：必须；a very long way：很远；capable：能够的。\n**短语**：would have to = 就得、必须（假设条件下不得不如此）；a very long way from = 离……非常远；be capable of doing = 能够做某事。\n**语法**：would have to be 表示假设恒星极热巨大时行星不得不满足的条件；句末 to be capable of supporting life 是不定式作目的状语，说明行星要离得那么远的原因，其中 of 后接动名词 supporting。\n**整句意思**：面对这么一颗巨大炽热的恒星，行星就必须离它非常非常远，才可能让生命存活下去。"
   },
   {
    "en": "Alternatively, if the star were small, the life-supporting planet would have to have a close orbit round it and also provide the perfect conditions for life forms to develop.",
    "zh": "反之，如果恒星很小，维持生命的行星就要在离恒星很近的轨道上运行，而且要有极好的条件才能使生命得以发展。",
    "words": {
+    "alternatively": {
+     "zh": "或者、反之（提出另一种相反的可能性）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈtɜːnətɪvli/"
+    },
+    "were": {
+     "zh": "是（be 的过去式；虚拟语气中对所有人称一律用 were）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "life-supporting": {
+     "zh": "维持生命的（复合形容词，修饰 planet）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪf səˌpɔːtɪŋ/"
+    },
     "orbit": {
-     "zh": "运行轨道",
+     "zh": "轨道（天体环绕运行所走的路径）",
      "pos": "n.",
-     "ipa": "/ˈɔɹbət/"
+     "ipa": "/ˈɔːbɪt/"
+    },
+    "round": {
+     "zh": "环绕、围绕（此处为介词，相当于 around）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
+    "provide": {
+     "zh": "提供（provide sth. for... 为……提供……）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪd/"
+    },
+    "perfect": {
+     "zh": "完美的、极佳的（此处指最适合生命发展的条件）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːfɪkt/"
+    },
+    "conditions": {
+     "zh": "条件（condition 的复数，指环境方面的各种因素）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃnz/"
+    },
+    "develop": {
+     "zh": "发展、演化（此指生命由简单到复杂逐渐形成）",
+     "pos": "v.",
+     "ipa": "/dɪˈveləp/"
     }
    },
-   "explanation": "**句型**：虚拟条件句，if 从句用 were，主句用 would have to；have 与 provide 为并列谓语。\n**词组**：alternatively「或者，反过来」；provide conditions for...to develop「为……的发展提供条件」。"
+   "explanation": "**重点单词**：alternatively：反之；orbit：轨道；provide：提供；develop：演化。\n**短语**：life-supporting planet = 维持生命的行星；a close orbit round it = 环绕它的近距离轨道；the perfect conditions for... = 适合……的绝佳条件。\n**语法**：if the star were small 是虚拟语气，表示与现在事实相反的假设，if 从句用 were，主句用 would have to；have a close orbit 与 provide the perfect conditions 由 and also 并列，是行星必须做到的两件事；to develop 是不定式，说明生命得以发展所需的目的。\n**整句意思**：反过来说，如果恒星很小，那这颗养育生命的行星就得在紧挨着它的轨道上运转，还得具备让生命成长演化的完美条件。"
   },
   {
    "en": "But how would we find such a planet?",
    "zh": "但是，我们如何才能找到这样一颗行星呢？",
-   "words": {},
-   "explanation": "**句型**：how 引导的特殊疑问句，would 表示假设语气。\n**词组**：such a + 单数名词「这样一个……」。"
+   "words": {
+    "but": {
+     "zh": "但是（表示转折，引出新的问题）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "how": {
+     "zh": "如何、怎样（疑问词，询问方式方法）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "would": {
+     "zh": "将、会（比 will 委婉，带设想和推测的意味）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "find": {
+     "zh": "找到、发现（强调寻找的结果）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "such": {
+     "zh": "这样的（such a + 单数可数名词，指前面描述的那种）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "planet": {
+     "zh": "行星（指上文设想的那颗能维持生命的行星）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    }
+   },
+   "explanation": "**重点单词**：how：如何；would：会；such：这样的；find：找到。\n**短语**：such a + 单数可数名词 = 这样一个……；how would we... = 我们要怎样才能……。\n**语法**：特殊疑问句，疑问副词 how 置于句首；would 表示对未来的设想与推测，语气比 will 更委婉；such 修饰 a planet，回指上文设想的那种行星。\n**整句意思**：可是话说回来，我们到底要怎样才能找到这么一颗行星呢？"
   },
   {
    "en": "At present, there is no telescope in existence that is capable of detecting the presence of life.",
    "zh": "现在，没有一台现存的望远镜可以发现生命的存在。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；that 引导定语从句修饰 telescope，先行词被 no 修饰。\n**词组**：at present「目前」；in existence「现存的」，作后置定语；be capable of doing sth「能够……」。"
+   "words": {
+    "at present": {
+     "zh": "目前、现在（时间状语，相当于 now）",
+     "pos": "phr.",
+     "ipa": "/ət ˈpreznt/"
+    },
+    "telescope": {
+     "zh": "望远镜（观测遥远天体的光学仪器）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪskəʊp/"
+    },
+    "in existence": {
+     "zh": "现存的、实际存在的（作后置定语修饰 telescope）",
+     "pos": "phr.",
+     "ipa": "/ɪn ɪɡˈzɪstəns/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句修饰 telescope）",
+     "pos": "pron.",
+     "ipa": "/ðət/"
+    },
+    "capable": {
+     "zh": "有能力的（be capable of doing sth. 能够做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈkeɪpəbl/"
+    },
+    "detecting": {
+     "zh": "探测、察觉（detect 的 -ing 形式，指用仪器发现）",
+     "pos": "v.",
+     "ipa": "/dɪˈtektɪŋ/"
+    },
+    "presence": {
+     "zh": "存在、在场（the presence of life 即生命的存在）",
+     "pos": "n.",
+     "ipa": "/ˈprezns/"
+    }
+   },
+   "explanation": "**重点单词**：at present：目前；telescope：望远镜；detect：探测；presence：存在。\n**短语**：in existence = 现存的、现有的；be capable of doing = 能够做某事；detect the presence of life = 探测生命的存在。\n**语法**：there is no telescope in existence 用 there be 句型加 no 表示完全否定，即「任何现存的望远镜都没有」；that is capable of detecting... 是定语从句，修饰 telescope，that 在从句中作主语；capable of 后必须接动名词 detecting。\n**整句意思**：就眼下来说，世界上还没有哪一台望远镜能探测出生命是否存在。"
   },
   {
    "en": "The development of such a telescope will be one of the great astronomical projects of the twenty-first century.",
    "zh": "而开发这样一台望远镜将会是21世纪天文学的一个重要的研究课题。",
    "words": {
-    "astronomical": {
-     "zh": "天文学的",
+    "development": {
+     "zh": "发展、开发、研制（此指研制望远镜这一过程）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "such": {
+     "zh": "这样的、如此的（修饰名词，强调所指的这类事物）",
      "pos": "adj.",
-     "ipa": "/ˌæstɹənˈɑmɪkəl/"
+     "ipa": "/sʌtʃ/"
+    },
+    "telescope": {
+     "zh": "望远镜（观测遥远天体的仪器）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪskəʊp/"
+    },
+    "great": {
+     "zh": "伟大的、重大的（指规模或意义很大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "astronomical": {
+     "zh": "天文学的、天文的（与研究天体有关）",
+     "pos": "adj.",
+     "ipa": "/ˌæstrəˈnɒmɪkl/"
+    },
+    "projects": {
+     "zh": "项目、研究课题（project 的复数，指大型工程或研究计划）",
+     "pos": "n.",
+     "ipa": "/ˈprɒdʒekts/"
+    },
+    "twenty-first": {
+     "zh": "第二十一的（序数词，twenty-first century 即21世纪）",
+     "pos": "num.",
+     "ipa": "/ˌtwenti ˈfɜːst/"
+    },
+    "century": {
+     "zh": "世纪、百年",
+     "pos": "n.",
+     "ipa": "/ˈsentʃəri/"
     }
    },
-   "explanation": "**句型**：one of + 复数名词「……之一」。\n**词组**：the development of「……的研发」；astronomical projects「天文学研究课题」。"
+   "explanation": "**重点单词**：development：开发、研制；telescope：望远镜；astronomical：天文学的；projects：研究课题。\n**短语**：the development of = ……的开发；such a + 名词 = 这样的一个……；the twenty-first century = 21世纪；one of + 复数名词 = ……之一。\n**语法**：主语 the development of such a telescope 中 development 是不可数名词，故谓语用单数 will be；一般将来时 will be 表示对未来的预测；one of the great... projects 结构表示\"最重要的……项目之一\"。\n**整句意思**：研制这样一台望远镜，将成为21世纪最重要的天文学研究项目之一。"
   },
   {
    "en": "It is impossible to look for life on another planet using earth-based telescopes.",
    "zh": "使用放置在地球上的望远镜是无法观察到其他行星的生命的。",
-   "words": {},
-   "explanation": "**句型**：it 作形式主语，真正主语为 to look for...；现在分词短语 using earth-based telescopes 作方式状语。\n**词组**：look for「寻找」；earth-based「放置在地面上的」。"
+   "words": {
+    "impossible": {
+     "zh": "不可能的（强调完全做不到）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "look for": {
+     "zh": "寻找、搜寻（强调努力去找的过程）",
+     "pos": "phr.",
+     "ipa": "/lʊk fɔː/"
+    },
+    "life": {
+     "zh": "生命、生物（此指其他行星上的生命体）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "planet": {
+     "zh": "行星（围绕恒星运行的天体，如地球、火星）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "using": {
+     "zh": "使用（use 的现在分词，此处作方式状语）",
+     "pos": "v.",
+     "ipa": "/ˈjuːzɪŋ/"
+    },
+    "earth-based": {
+     "zh": "以地球为基地的、放置在地球上的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌɜːθ ˈbeɪst/"
+    },
+    "telescopes": {
+     "zh": "望远镜（telescope 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪskəʊps/"
+    }
+   },
+   "explanation": "**重点单词**：impossible：不可能的；look for：寻找；planet：行星；earth-based：设在地球上的。\n**短语**：look for = 寻找；earth-based telescopes = 以地球为基地的望远镜。\n**语法**：It is impossible to do sth. 是固定句型，it 为形式主语，真正的主语是后面的不定式 to look for life...；using earth-based telescopes 是现在分词短语作方式状语，相当于 when we use earth-based telescopes。\n**整句意思**：想靠架在地球上的望远镜去寻找别的行星上的生命，那是根本办不到的。"
   },
   {
    "en": "Our own warm atmosphere and the heat generated by the telescope would make it impossible to detect objects as small as planets.",
    "zh": "地球周围温暖的大气层和望远镜散出的热量使得我们根本不可能找到比行星更小的物体。",
    "words": {
+    "own": {
+     "zh": "自己的（加强语气，强调属于本身）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "warm": {
+     "zh": "温暖的（此指地球大气层的温度较高）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "atmosphere": {
+     "zh": "大气层、大气（包围地球的气体层）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "heat": {
+     "zh": "热量、热（此指望远镜自身散发的热）",
+     "pos": "n.",
+     "ipa": "/hiːt/"
+    },
     "generated": {
-     "zh": "产生",
+     "zh": "产生、散发（generate 的过去分词，作后置定语）",
      "pos": "v.",
-     "ipa": "/ˈdʒɛnɚˌeɪt/"
+     "ipa": "/ˈdʒenəreɪtɪd/"
+    },
+    "detect": {
+     "zh": "探测、察觉（发现不易察觉的东西）",
+     "pos": "v.",
+     "ipa": "/dɪˈtekt/"
+    },
+    "objects": {
+     "zh": "物体、天体（object 的复数，此指太空中的天体）",
+     "pos": "n.",
+     "ipa": "/ˈɒbdʒɪkts/"
+    },
+    "as small as": {
+     "zh": "像……一样小（as...as 同级比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz smɔːl əz/"
     }
    },
-   "explanation": "**句型**：make it impossible to do sth，it 作形式宾语；generated by the telescope 为过去分词短语作 heat 的后置定语。\n**词组**：as small as「像……一样小」；detect objects「探测到物体」。"
+   "explanation": "**重点单词**：atmosphere：大气层；heat：热量；detect：探测；objects：天体。\n**短语**：generated by = 由……产生的；as small as planets = 像行星那样小；make it impossible to do sth. = 使做某事成为不可能。\n**语法**：make it impossible to detect... 中 it 是形式宾语，真正的宾语是不定式 to detect objects...；generated by the telescope 是过去分词短语作后置定语修饰 heat，相当于 the heat which is generated by the telescope；would 表示委婉的推测。\n**整句意思**：地球温暖的大气层，再加上望远镜自己散发的热量，会让我们根本探测不到行星那么小的天体。"
   },
   {
    "en": "Even a telescope in orbit round the earth, like the very successful Hubble telescope, would not be suitable because of the dust particles in our solar system.",
    "zh": "即使是一台放置在围绕地球的轨道上的望远镜——如非常成功的哈勃望远镜——也因为太阳系中的尘埃微粒而无法胜任。",
    "words": {
+    "even": {
+     "zh": "甚至、即使（加强语气，引出极端情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
     "orbit": {
-     "zh": "运行轨道",
+     "zh": "轨道（天体或航天器运行的路径）",
      "pos": "n.",
-     "ipa": "/ˈɔɹbət/"
+     "ipa": "/ˈɔːbɪt/"
     },
-    "particles": {
-     "zh": "微粒，粒子",
-     "pos": "n.",
-     "ipa": "/ˈpɑɹtəkəl/"
-    },
-    "solar": {
-     "zh": "太阳系的",
+    "successful": {
+     "zh": "成功的（此指哈勃望远镜性能出色）",
      "pos": "adj.",
-     "ipa": "/ˈsoʊlɚ/"
+     "ipa": "/səkˈsesfl/"
+    },
+    "Hubble": {
+     "zh": "哈勃（专有名词，指哈勃太空望远镜）",
+     "pos": "n.",
+     "ipa": "/ˈhʌbl/"
+    },
+    "suitable": {
+     "zh": "适合的、胜任的（此指望远镜能胜任探测任务）",
+     "pos": "adj.",
+     "ipa": "/ˈsuːtəbl/"
+    },
+    "because of": {
+     "zh": "因为、由于（介词短语，后面只接名词或名词短语）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "dust particles": {
+     "zh": "尘埃微粒（dust 尘埃 + particles 微粒，指太空中的细小尘粒）",
+     "pos": "phr.",
+     "ipa": "/dʌst ˈpɑːtɪklz/"
+    },
+    "solar system": {
+     "zh": "太阳系（太阳及围绕它运行的行星等天体构成的系统）",
+     "pos": "phr.",
+     "ipa": "/ˈsəʊlə ˈsɪstəm/"
     }
    },
-   "explanation": "**句型**：in orbit round the earth 作 telescope 的后置定语；like the very successful Hubble telescope 为插入语；because of + 名词短语表原因。\n**词组**：be suitable (for)「适合」；dust particles「尘埃微粒」。"
+   "explanation": "**重点单词**：orbit：轨道；suitable：胜任的；dust particles：尘埃微粒；solar system：太阳系。\n**短语**：in orbit round the earth = 在围绕地球运行的轨道上；because of + 名词 = 因为……；not be suitable = 不合适、无法胜任。\n**语法**：even 置于句首加强语气，表示\"即使是……也……\"；would not be suitable 是委婉的推测；because of 是介词短语，后接名词 the dust particles，不可接从句；like the very successful Hubble telescope 是插入语，举例说明。\n**课文背景**：哈勃望远镜是1990年发射升空的太空望远镜，因脱离地球大气层的干扰而能拍到清晰的天体照片，被认为非常成功。\n**整句意思**：就算把望远镜送上绕地球的轨道——就像很成功的哈勃望远镜那样——它也干不了这活儿，因为太阳系里到处是尘埃微粒。"
   },
   {
    "en": "A telescope would have to be as far away as the planet Jupiter to look for life in outer space, because the dust becomes thinner the further we travel towards the outer edges of our own solar system.",
    "zh": "望远镜要放置在木星那样遥远的行星上才有可能在外层空间搜寻生命。",
    "words": {
-    "jupiter": {
-     "zh": "木星",
-     "pos": "n.",
-     "ipa": "/ˈdʒupətɚ/"
+    "have to": {
+     "zh": "必须、不得不（表示客观情况的必要）",
+     "pos": "phr.",
+     "ipa": "/hæv tə/"
     },
-    "solar": {
-     "zh": "太阳系的",
+    "far away": {
+     "zh": "遥远的、远离的（表示距离很远）",
+     "pos": "phr.",
+     "ipa": "/fɑː əˈweɪ/"
+    },
+    "Jupiter": {
+     "zh": "木星（太阳系最大的行星，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːpɪtə/"
+    },
+    "outer space": {
+     "zh": "外层空间、太空（地球大气层以外的宇宙空间）",
+     "pos": "phr.",
+     "ipa": "/ˌaʊtə ˈspeɪs/"
+    },
+    "thinner": {
+     "zh": "更稀薄的（thin 的比较级，指尘埃密度变小）",
      "pos": "adj.",
-     "ipa": "/ˈsoʊlɚ/"
+     "ipa": "/ˈθɪnə/"
+    },
+    "further": {
+     "zh": "更远地（far 的比较级，指行进距离更大）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːðə/"
+    },
+    "travel": {
+     "zh": "行进、前行（此指向太阳系外飞行）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "edges": {
+     "zh": "边缘、边界（edge 的复数，此指太阳系的外围边界）",
+     "pos": "n.",
+     "ipa": "/ˈedʒɪz/"
     }
    },
-   "explanation": "**句型**：as far away as 同级比较；because 引导原因状语从句；「the + 比较级，the + 比较级」表「越……越……」，此处主句 the dust becomes thinner 在前。\n**词组**：outer space「外层空间」；the outer edges of「……的外缘」。"
+   "explanation": "**重点单词**：Jupiter：木星；outer space：外层空间；thinner：更稀薄；edges：边缘。\n**短语**：as far away as = 像……一样遥远；have to = 必须、不得不；look for = 寻找；the outer edges of = ……的外围边缘。\n**语法**：because 引导原因状语从句；从句内含 \"the + 比较级...，(the + 比较级...)\" 结构，即 the further we travel（我们走得越远），the dust becomes thinner（尘埃就越稀薄）；as far away as the planet Jupiter 是同级比较，说明望远镜须放置的距离。\n**整句意思**：望远镜得放到像木星那么远的地方，才有可能在外太空找到生命，因为越往外飞，尘埃就越稀薄。"
   },
   {
    "en": "Because the dust becomes thinner the further we travel towards the outer edges of our own solar system.",
    "zh": "因为我们越是接近太阳系的边缘，尘埃就越稀薄。",
    "words": {
-    "solar": {
-     "zh": "太阳系的",
+    "dust": {
+     "zh": "尘埃、灰尘（此指散布在太阳系中的细小尘粒）",
+     "pos": "n.",
+     "ipa": "/dʌst/"
+    },
+    "becomes": {
+     "zh": "变得（become 的第三人称单数形式，表示状态变化）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌmz/"
+    },
+    "thinner": {
+     "zh": "更稀薄的（thin 的比较级，指尘埃越来越少）",
      "pos": "adj.",
-     "ipa": "/ˈsoʊlɚ/"
+     "ipa": "/ˈθɪnə/"
+    },
+    "further": {
+     "zh": "更远地（far 的比较级，此处作状语）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːðə/"
+    },
+    "travel": {
+     "zh": "行进、前进（此指向外太空飞行）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "towards": {
+     "zh": "朝、向（表示行进的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "outer edges": {
+     "zh": "外围边缘（outer 外部的 + edges 边缘，指太阳系的最外缘）",
+     "pos": "phr.",
+     "ipa": "/ˌaʊtə ˈedʒɪz/"
+    },
+    "solar system": {
+     "zh": "太阳系（专有名词短语）",
+     "pos": "phr.",
+     "ipa": "/ˈsəʊlə ˈsɪstəm/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句（补充上一句）；「the + 比较级，the + 比较级」表「越……越……」，主句 the dust becomes thinner 在前。\n**词组**：travel towards「朝……行进」；the outer edges of our own solar system「太阳系的外缘」。"
+   "explanation": "**重点单词**：dust：尘埃；thinner：更稀薄；further：更远；towards：朝向。\n**短语**：the outer edges of = ……的外围边缘；our own solar system = 我们自己的太阳系。\n**语法**：本句体现 \"the + 比较级...，the + 比较级...\" 结构，表示\"越……就越……\"：the further we travel（我们走得越远），the dust becomes thinner（尘埃就变得越稀薄）；because 引导原因状语从句，解释上一句望远镜必须放到极远处的理由。\n**整句意思**：因为越往外层空间飞、越接近太阳系的边缘，尘埃就越稀少。"
   },
   {
    "en": "Once we detected a planet, we would have to find a way of blotting out the light from its star, so that we would be able to 'see' the planet properly and analyze its atmosphere.",
    "zh": "一旦我们找到这样一颗行星，我们就要想办法将它的恒星射过来的光线遮暗，这样我们就能彻底「看见」这颗行星，并分析它的大气层。",
    "words": {
-    "blotting": {
-     "zh": "遮暗",
+    "once": {
+     "zh": "一旦、一经（引导条件从句，表示条件一成立就……）",
+     "pos": "conj.",
+     "ipa": "/wʌns/"
+    },
+    "detected": {
+     "zh": "探测到、发现（detect 的过去式，指用仪器或观察发现遥远的目标）",
      "pos": "v.",
-     "ipa": "/ˈblɑt/"
+     "ipa": "/dɪˈtektɪd/"
+    },
+    "planet": {
+     "zh": "行星（围绕恒星运行的天体，此指可能存在生命的类地行星）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "blotting out": {
+     "zh": "遮暗、遮蔽（blot out 的动名词形式，指挡住恒星射来的光线）",
+     "pos": "phr.",
+     "ipa": "/ˈblɒtɪŋ aʊt/"
+    },
+    "so that": {
+     "zh": "以便、这样一来（引导目的或结果状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˌsəʊ ˈðæt/"
+    },
+    "properly": {
+     "zh": "彻底地、真正地（指完整清楚地看见）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒpəli/"
+    },
+    "analyze": {
+     "zh": "分析、检验（指研究大气成分）",
+     "pos": "v.",
+     "ipa": "/ˈænəlaɪz/"
+    },
+    "atmosphere": {
+     "zh": "大气、大气层（行星周围包围的气体层）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
     }
    },
-   "explanation": "**句型**：once 引导条件/时间状语从句（含假设语气）；so that 引导目的状语从句，see 与 analyze 为并列谓语。\n**词组**：find a way of doing sth「找到做某事的办法」；blot out「遮住，遮暗」。"
+   "explanation": "**重点单词**：detected：探测到；blotting out：遮蔽；analyze：分析；atmosphere：大气层。\n**短语**：a way of doing sth. = 做……的方法；blot out = 遮暗、挡住光线；so that = 以便、这样。\n**语法**：全句为虚拟语气，表示对未来的设想：条件部分 once we detected 用过去式，主句相应地用 would have to / would be able to；so that 引导目的状语从句，说明遮光的目的。\n**整句意思**：一旦我们探测到这样一颗行星，就得想办法把它的恒星射来的光遮住，这样才能真正地「看清」这颗行星，并分析它的大气。"
   },
   {
    "en": "In the first instance, we would be looking for plant life, rather than 'little green men'.",
    "zh": "首先我们要寻找植物，而不是那种「小绿人」。",
-   "words": {},
-   "explanation": "**句型**：rather than 连接 plant life 与 'little green men' 两个并列宾语。\n**词组**：in the first instance「首先」；rather than「而不是」。"
+   "words": {
+    "in the first instance": {
+     "zh": "首先、第一步（固定短语，指事情的开头阶段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˌfɜːst ˈɪnstəns/"
+    },
+    "instance": {
+     "zh": "例子、场合（此短语中指「阶段、步骤」）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstəns/"
+    },
+    "looking for": {
+     "zh": "寻找（look for 的进行式，指搜寻目标）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ fɔː/"
+    },
+    "plant life": {
+     "zh": "植物（生命）（指植物这类生命，与动物或智慧生物相对）",
+     "pos": "phr.",
+     "ipa": "/ˈplɑːnt laɪf/"
+    },
+    "rather than": {
+     "zh": "而不是（连接两个并列对象，表示取舍）",
+     "pos": "phr.",
+     "ipa": "/ˈrɑːðə ðæn/"
+    },
+    "little green men": {
+     "zh": "小绿人（西方科幻中对类人外星人的经典想象形象）",
+     "pos": "phr.",
+     "ipa": "/ˈlɪtl ɡriːn men/"
+    }
+   },
+   "explanation": "**重点单词**：instance：事例、场合；plant life：植物生命；rather than：而不是。\n**短语**：in the first instance = 首先、第一步；look for = 寻找；rather than = 而不是。\n**语法**：would be looking for 为过去将来进行时，表示在前文假设的情景下「届时正在寻找」，与上句的虚拟语气保持一致。\n**课文背景**：「小绿人」是西方科幻文化中外星人的经典形象——绿色皮肤的小矮人，常被用来代指有智慧的外星生命。\n**整句意思**：第一步，我们要找的是植物生命，而不是什么「小绿人」。"
   },
   {
    "en": "The life forms most likely to develop on a planet would be bacteria.",
    "zh": "行星上最容易生存下来的是细菌。",
    "words": {
+    "life forms": {
+     "zh": "生命形式、生命体（指某一类生物的存在形态）",
+     "pos": "phr.",
+     "ipa": "/ˈlaɪf fɔːmz/"
+    },
+    "most likely": {
+     "zh": "最有可能的（likely 的最高级，后接 to do 表示「最可能……」）",
+     "pos": "phr.",
+     "ipa": "/ˌməʊst ˈlaɪkli/"
+    },
+    "develop": {
+     "zh": "演化、发展（指生命逐步形成和成长）",
+     "pos": "v.",
+     "ipa": "/dɪˈveləp/"
+    },
     "bacteria": {
-     "zh": "细菌",
+     "zh": "细菌（bacterium 的复数形式，肉眼看不见的微小生物）",
      "pos": "n.",
-     "ipa": "/bæktˈɪɹiə/"
+     "ipa": "/bækˈtɪəriə/"
+    },
+    "planet": {
+     "zh": "行星（泛指围绕恒星运行的星球）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
     }
    },
-   "explanation": "**句型**：most likely to develop on a planet 为形容词短语，作 life forms 的后置定语。\n**词组**：be likely to do sth「有可能……」；life forms「生命形式」。"
+   "explanation": "**重点单词**：life forms：生命形式；bacteria：细菌；develop：演化、发展。\n**短语**：most likely to do sth. = 最有可能……。\n**语法**：most likely to develop on a planet 是形容词短语作后置定语，修饰 life forms，相当于 which are most likely to develop；would be 表有依据的推测，语气比 will 委婉。\n**整句意思**：在一颗行星上最容易演化出来的生命，大概就是细菌。"
   },
   {
    "en": "It is bacteria that have generated the oxygen we breathe on earth.",
    "zh": "正是细菌生产出我们在地球上呼吸的氧气。",
    "words": {
+    "it": {
+     "zh": "它（强调句型 It is...that... 的引导词，本身无实义）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "bacteria": {
-     "zh": "细菌",
+     "zh": "细菌（复数名词，因是复数，后面谓语用 have）",
      "pos": "n.",
-     "ipa": "/bæktˈɪɹiə/"
+     "ipa": "/bækˈtɪəriə/"
     },
     "generated": {
-     "zh": "产生",
+     "zh": "产生、生成（generate 的过去分词，指制造出氧气）",
      "pos": "v.",
-     "ipa": "/ˈdʒɛnɚˌeɪt/"
+     "ipa": "/ˈdʒenəreɪtɪd/"
     },
     "oxygen": {
-     "zh": "氧气",
+     "zh": "氧气（呼吸所必需的气体）",
      "pos": "n.",
-     "ipa": "/ˈɑksədʒən/"
+     "ipa": "/ˈɒksɪdʒən/"
+    },
+    "breathe": {
+     "zh": "呼吸（动词；注意与名词 breath /breθ/ 拼写和读音的区别）",
+     "pos": "v.",
+     "ipa": "/briːð/"
+    },
+    "earth": {
+     "zh": "地球（此处小写，指我们居住的地球）",
+     "pos": "n.",
+     "ipa": "/ɜːθ/"
     }
    },
-   "explanation": "**句型**：it is...that 强调句型，强调主语 bacteria；we breathe on earth 前省略 that/which，作 oxygen 的定语从句。\n**词组**：generate oxygen「产生氧气」。"
+   "explanation": "**重点单词**：generated：产生、生成；oxygen：氧气；breathe：呼吸。\n**语法**：It is bacteria that... 是强调句型（It is/was + 被强调部分 + that...），此处强调主语 bacteria，突出「正是细菌」；the oxygen 后省略了关系词的定语从句 we breathe on earth，修饰 oxygen。\n**课文背景**：科学研究表明，地球早期大气中的氧气主要由海洋里的蓝细菌通过光合作用产生，所以「造氧功臣」其实是细菌而非植物。\n**整句意思**：正是细菌制造出了我们在地球上呼吸的氧气。"
   },
   {
    "en": "For most of the earth's history they have been the only form of life on our planet.",
    "zh": "在地球上发展的大部分进程中，细菌是地球上唯一的生命形式。",
-   "words": {},
-   "explanation": "**句型**：现在完成时 have been，与 for + 时间段连用。\n**词组**：for most of the earth's history「在地球历史的大部分时间里」。"
+   "words": {
+    "history": {
+     "zh": "历史（指地球自形成以来的漫长历程）",
+     "pos": "n.",
+     "ipa": "/ˈhɪstri/"
+    },
+    "they": {
+     "zh": "它们（指前文提到的细菌）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "have been": {
+     "zh": "一直是（be 的现在完成时，表示状态从过去延续至今）",
+     "pos": "v.",
+     "ipa": "/həv biːn/"
+    },
+    "only": {
+     "zh": "唯一的（强调再无其他）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "form of life": {
+     "zh": "生命形式（与上句 life forms 呼应，此处为单数）",
+     "pos": "phr.",
+     "ipa": "/ˌfɔːm əv ˈlaɪf/"
+    },
+    "planet": {
+     "zh": "行星、星球（our planet 此处指地球）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    }
+   },
+   "explanation": "**重点单词**：history：历史；the only form of life：唯一的生命形式；our planet：我们的星球（指地球）。\n**短语**：for most of... = 在……的大部分时间里；form of life = 生命形式。\n**语法**：have been 是现在完成时，表示「细菌是唯一生命形式」这一状态从远古一直延续到今天，与 for most of the earth's history 连用，突出时间跨度之长。\n**整句意思**：在地球历史的绝大部分时间里，细菌一直是我们这颗星球上仅有的生命。"
   },
   {
    "en": "As Earth-dwellers, we always cherish the hope that we will be visited by little green men and that we will be able to communicate with them.",
    "zh": "作为地球上的居民，我们总存有这样的希望：小绿人来拜访我们，而我们可以和他们交流。",
-   "words": {},
-   "explanation": "**句型**：两个 that 引导并列的同位语从句，说明 hope 的内容。\n**词组**：as + 身份「作为……」；cherish the hope that「怀有……的希望」；communicate with「与……交流」。"
+   "words": {
+    "as": {
+     "zh": "作为（表示身份，As Earth-dwellers = 作为地球居民）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "earth-dwellers": {
+     "zh": "地球居民（dweller 居住者，来自动词 dwell「居住」；复合词指住在地球上的人）",
+     "pos": "n.",
+     "ipa": "/ˈɜːθˌdweləz/"
+    },
+    "cherish": {
+     "zh": "怀有、抱有（指心里珍藏并持续抱有某种情感）",
+     "pos": "v.",
+     "ipa": "/ˈtʃerɪʃ/"
+    },
+    "visited": {
+     "zh": "拜访、造访（visit 的过去分词；be visited by 表示「被……造访」）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "communicate": {
+     "zh": "交流、沟通（常与 with 连用，communicate with sb. 与某人交流）",
+     "pos": "v.",
+     "ipa": "/kəˈmjuːnɪkeɪt/"
+    },
+    "them": {
+     "zh": "他们（宾格代词，指「小绿人」）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：Earth-dwellers：地球居民；cherish：怀有、珍惜；communicate：交流。\n**短语**：cherish the hope that... = 怀有……的希望；be visited by = 被……造访；communicate with = 与……交流。\n**语法**：两个 that 从句（that we will be visited by... 和 that we will be able to communicate...）并列作 hope 的同位语，说明希望的具体内容；we will be visited by... 为一般将来时的被动语态，强调「我们被造访」。\n**整句意思**：作为地球居民，我们总是满怀希望，盼着「小绿人」有一天会来造访我们，而我们还能和他们交流。"
   },
   {
    "en": "But this hope is always in the realms of science fiction.",
    "zh": "但是，这种希望总是只在科幻小说中存在。",
    "words": {
-    "realms": {
-     "zh": "领域",
+    "but": {
+     "zh": "但是、然而（表示转折，与前文形成对照）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "hope": {
+     "zh": "希望、愿望（此处指找到外星生命的期盼）",
      "pos": "n.",
-     "ipa": "/ˈɹɛlm/"
+     "ipa": "/həʊp/"
+    },
+    "always": {
+     "zh": "总是、始终（表示一直如此，没有例外）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "realms": {
+     "zh": "领域、天地（realm 的复数，指抽象的范围）",
+     "pos": "n.",
+     "ipa": "/relmz/"
+    },
+    "science fiction": {
+     "zh": "科幻小说（以想象中的科学技术为题材的文学体裁）",
+     "pos": "n.",
+     "ipa": "/ˌsaɪəns ˈfɪkʃn/"
+    },
+    "in": {
+     "zh": "在……之内（表示所处范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**句型**：简单句，主系表结构。\n**词组**：in the realms of「在……的领域中」，此处指「只存在于……之中」；science fiction「科幻小说」。"
+   "explanation": "**重点单词**：hope：希望；realms：领域；science fiction：科幻小说。\n**短语**：in the realms of = 在……的领域里；science fiction = 科幻小说。\n**语法**：一般现在时 is 表示目前的状态；in the realms of science fiction 是介词短语作表语，说明「这种希望」目前还只属于科幻领域，尚未成为现实。\n**课文背景**：本课讨论寻找外星生命的可能性，作者指出这一愿望至今仍只能停留在科幻作品中。\n**整句意思**：不过这个愿望眼下还只存在于科幻小说的天地里。"
   },
   {
    "en": "If we were able to discover lowly forms of life like bacteria on another planet, it would completely change our view of ourselves.",
    "zh": "如果我们能够在另一颗行星上找到诸如细菌的那种低等生命，那么这个发现将彻底改变我们对我们自己的看法。",
    "words": {
+    "were able to": {
+     "zh": "能够、得以（be able to 的过去式，此处用于虚拟语气）",
+     "pos": "phr.",
+     "ipa": "/wɜː(r) ˈeɪbl tu/"
+    },
+    "discover": {
+     "zh": "发现、找到（指第一次找到原本存在但不为人知的事物）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvə(r)/"
+    },
+    "lowly": {
+     "zh": "低等的、低级的（指生物结构简单、进化程度低）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊli/"
+    },
+    "forms of life": {
+     "zh": "生命形态、生命形式（指不同种类的生物）",
+     "pos": "phr.",
+     "ipa": "/fɔːmz əv laɪf/"
+    },
     "bacteria": {
-     "zh": "细菌",
+     "zh": "细菌（bacterium 的复数，最简单的微生物之一）",
      "pos": "n.",
-     "ipa": "/bæktˈɪɹiə/"
+     "ipa": "/bækˈtɪəriə/"
+    },
+    "planet": {
+     "zh": "行星、星球（围绕恒星运行的天体）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "completely": {
+     "zh": "完全地、彻底地（程度非常深）",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/"
+    },
+    "view": {
+     "zh": "看法、观点（对事物的认识与评价）",
+     "pos": "n.",
+     "ipa": "/vjuː/"
+    },
+    "ourselves": {
+     "zh": "我们自己（we 的反身代词，强调自身）",
+     "pos": "pron.",
+     "ipa": "/ˌaʊəˈselvz/"
     }
    },
-   "explanation": "**句型**：虚拟条件句，与现在事实相反：if 从句用 were able to，主句用 would change；it 指代从句所说的整件事。\n**词组**：lowly forms of life「低等生命形式」；change our view of「改变我们对……的看法」。"
+   "explanation": "**重点单词**：discover：发现；lowly：低等的；bacteria：细菌；completely：彻底地。\n**短语**：be able to do sth. = 能够做某事；forms of life = 生命形态；change one's view of... = 改变对……的看法。\n**语法**：if 引导的虚拟条件句：从句用 were able to（过去式），主句用 would + 动词原形，表示与现在事实相反的假设——目前人们尚未在其他星球上发现生命。\n**课文背景**：bacteria 是 bacterium 的复数，属于结构最简单的微生物；课文设想哪怕只在最简单的生命层面上找到外星生命，也足以震撼人类的自我认知。\n**整句意思**：假如我们能在别的星球上找到细菌这类最简单的生命，那将彻底颠覆我们对自己的认识。"
   },
   {
    "en": "As Daniel Goldin of NASA observed, 'Finding life elsewhere would change everything. No human endeavor or thought would be unchanged by it.'",
    "zh": "正如美国国家航空和宇宙航空局的丹尼尔·戈尔丁指出的「在其他地方发现生命会改变一切。任何人类的努力和想法都会发生变化。」",
-   "words": {},
-   "explanation": "**句型**：as 引导非限制性定语从句，位于句首，指代后面整个引语；引语中 would 表示假设。\n**词组**：observe「评论说」；elsewhere「在别处」；endeavor「努力」。"
+   "words": {
+    "observed": {
+     "zh": "说道、评论指出（observe 的过去式，指正式发表看法）",
+     "pos": "v.",
+     "ipa": "/əbˈzɜːvd/"
+    },
+    "NASA": {
+     "zh": "美国国家航空和航天局（National Aeronautics and Space Administration 的缩写）",
+     "pos": "n.",
+     "ipa": "/ˈnæsə/"
+    },
+    "finding": {
+     "zh": "找到、发现（find 的动名词，在此作句子主语）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "elsewhere": {
+     "zh": "在别处、在其他地方（此处指地球以外之处）",
+     "pos": "adv.",
+     "ipa": "/ˌelsˈweə(r)/"
+    },
+    "would": {
+     "zh": "将会、就会（will 的过去式，此处用于虚拟语气）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "everything": {
+     "zh": "一切、所有事物",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "human": {
+     "zh": "人类的（与动物、其他事物相对）",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "endeavor": {
+     "zh": "努力、尝试（也可指艰难的事业）",
+     "pos": "n.",
+     "ipa": "/ɪnˈdevə(r)/"
+    },
+    "unchanged": {
+     "zh": "不变的、毫无变化的（un- 否定前缀 + change 构成）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈtʃeɪndʒd/"
+    }
+   },
+   "explanation": "**重点单词**：observed：指出、评论说；elsewhere：别处；endeavor：努力、事业；unchanged：不变的。\n**短语**：No... or... = 没有任何……或……（否定全部）；be unchanged by... = 不因……而改变。\n**语法**：Finding life elsewhere 是动名词短语作主语；would change 与 would be unchanged 均为虚拟语气（would + 动词原形），表示对尚未发生之事的设想；No human endeavor or thought would be unchanged 用否定形式强调「任何方面都难逃改变」。\n**课文背景**：Daniel Goldin 是 1992–2001 年间任美国航天局（NASA）局长，此话出自他对寻找地外生命计划的评论。\n**整句意思**：正如美国航天局的戈尔丁所说：一旦在别处找到生命，一切都会随之改变，人类的任何努力和想法都逃不过它的影响。"
   }
  ]
 }

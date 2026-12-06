@@ -5,168 +5,389 @@
    "en": "Captain Ben Fawcett has bought an unusual taxi and has begun a new service.",
    "zh": "本·弗西特机长买了一辆不同寻常的出租汽车，并开始了一项新的业务。",
    "words": {
+    "captain": {
+     "zh": "机长、船长（指挥飞机或轮船的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "unusual": {
+     "zh": "不同寻常的、特别的（un-前缀表否定，指不同于普通出租车）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈjuːʒuəl/"
+    },
     "taxi": {
-     "zh": "出租汽车",
+     "zh": "出租汽车（此为幽默说法，实际指载客的飞机）",
      "pos": "n.",
      "ipa": "/ˈtæksi/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去分词，与 has 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，指开始开办新业务）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "service": {
+     "zh": "服务、业务（此处指载客运输业务）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs/"
+    },
+    "new": {
+     "zh": "新的（以前没有过的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语，均用现在完成时（has bought / has begun）。\n**词组**：begin a new service「开创一项新业务」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **plough** (v.) 犁\n- **desert** (v.) 遗弃"
+   "explanation": "**重点单词**：unusual：不同寻常的；bought：buy 的过去分词“买”；begun：begin 的过去分词“开始”；service：业务。\n**短语**：an unusual taxi = 一辆不同寻常的出租车；a new service = 一项新业务。\n**语法**：has bought 和 has begun 都是现在完成时（has + 过去分词），表示过去的动作对现在造成影响——机长现在拥有飞机并经营新业务；and 连接两个并列谓语。\n**整句意思**：本·弗西特机长买了一辆特别的“出租车”，还开办了一项新的载客业务。"
   },
   {
    "en": "The 'taxi' is a small Swiss aeroplane called a 'Pilatus Porter'.",
    "zh": "这辆「出租汽车」是一架小型瑞士飞机，叫「皮勒特斯·波特」号。",
    "words": {
     "taxi": {
-     "zh": "出租汽车",
+     "zh": "出租车（加引号表幽默，实指这架飞机）",
      "pos": "n.",
      "ipa": "/ˈtæksi/"
     },
-    "aeroplane": {
-     "zh": "飞机",
-     "pos": "n.",
-     "ipa": "/ˈɛroʊpleɪn/"
+    "swiss": {
+     "zh": "瑞士的（瑞士制造或来自瑞士的）",
+     "pos": "adj.",
+     "ipa": "/swɪs/"
     },
-    "pilatus porter": {
-     "zh": "皮勒特斯·波特（飞机名）",
-     "pos": "",
-     "ipa": "/pilˈeɪtəs ˈpɔɹtɚ/"
+    "aeroplane": {
+     "zh": "飞机（英式英语拼写，美式常写作 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪn/"
+    },
+    "called": {
+     "zh": "被称为、名叫（call 的过去分词，此处作定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "small": {
+     "zh": "小的、小型的（体积不大的）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
     }
    },
-   "explanation": "**句型**：called a 'Pilatus Porter' 为过去分词短语，作后置定语修饰 aeroplane（= which is called ...）。\n**词组**：be called「被称为、叫做」。"
+   "explanation": "**重点单词**：aeroplane：飞机；Swiss：瑞士的；called：被称为。\n**语法**：called a 'Pilatus Porter' 是过去分词短语作后置定语，相当于 which is called...，修饰 aeroplane，说明这架飞机的名字。\n**课文背景**：taxi（出租车）加引号是作者的幽默笔法——这辆“出租车”其实是飞机；皮勒特斯·波特是瑞士皮勒特斯公司生产的轻型飞机，能在很短的跑道上起降。\n**整句意思**：这辆带引号的“出租车”其实是一架瑞士小飞机，名字叫「皮勒特斯·波特」号。"
   },
   {
    "en": "This wonderful plane can carry seven passengers.",
    "zh": "这架奇妙的飞机可以载7名乘客。",
    "words": {
-    "carry": {
-     "zh": "载",
+    "wonderful": {
+     "zh": "奇妙的、极好的（令人赞叹的）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndəfl/"
+    },
+    "plane": {
+     "zh": "飞机（aeroplane 的口语简说）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "can": {
+     "zh": "能够、可以（情态动词，表示能力）",
      "pos": "v.",
-     "ipa": "/ˈkæɹi/"
+     "ipa": "/kæn/"
+    },
+    "carry": {
+     "zh": "运载、搭载（指飞机载运乘客）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "seven": {
+     "zh": "七（数词，作定语修饰 passengers）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
     },
     "passengers": {
-     "zh": "乘客",
+     "zh": "乘客（passenger 的复数，乘坐交通工具的人）",
      "pos": "n.",
-     "ipa": "/ˈpæsəndʒɚ/"
+     "ipa": "/ˈpæsɪndʒəz/"
     }
    },
-   "explanation": "**语法**：情态动词 can + 动词原形 carry，表示能力。\n**词组**：carry passengers「载客」。"
+   "explanation": "**重点单词**：wonderful：奇妙的；carry：运载；passengers：乘客。\n**语法**：can 是情态动词，后面接动词原形 carry，表示能力“能够”；seven 是数词作定语，修饰 passengers。\n**整句意思**：这架了不起的飞机能够搭载7名乘客。"
   },
   {
    "en": "The most surprising thing about it, however, is that it can land anywhere: on snow, water, or even on a ploughed field.",
    "zh": "然而，最令人惊奇的是它能够在任何地方降落：雪地上，水面上，甚至刚耕过的田里。",
    "words": {
+    "most": {
+     "zh": "最（与形容词连用构成最高级 most surprising）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "surprising": {
+     "zh": "令人惊讶的（指让人感到意外，注意与 surprised“感到惊讶的”区分）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzɪŋ/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，常作插入语并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
     "land": {
-     "zh": "降落",
+     "zh": "着陆、降落（指飞机降到地面或水面）",
      "pos": "v.",
-     "ipa": "/ˈlænd/"
+     "ipa": "/lænd/"
+    },
+    "anywhere": {
+     "zh": "任何地方（无论哪儿都能）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweə/"
+    },
+    "even": {
+     "zh": "甚至（加强语气，递进一层）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
     },
     "ploughed": {
-     "zh": "犁过(过去式和过去分词)",
-     "pos": "v.",
-     "ipa": "/ˈplaʊd/"
+     "zh": "耕过的、犁过的（plough 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/plaʊd/"
+    },
+    "field": {
+     "zh": "田地、田野（种庄稼的开阔土地）",
+     "pos": "n.",
+     "ipa": "/fiːld/"
     }
    },
-   "explanation": "**句型**：that 引导表语从句，作 is 的表语；however 作插入语，表示转折。\n**词组**：the most surprising thing about ...「关于……最令人惊奇的事」；land anywhere「在任何地方降落」；冒号后列举 anywhere 的具体内容。"
+   "explanation": "**重点单词**：surprising：令人惊讶的；land：降落；anywhere：任何地方；ploughed：耕过的。\n**短语**：the most surprising thing = 最令人惊讶的事；or even = 甚至是。\n**语法**：that it can land anywhere 是表语从句，跟在 is 后面说明主语内容；however 是插入语，表转折；冒号后用 on snow, water, or even... 列举三种降落地点；ploughed 是过去分词作定语，修饰 field，表示“被犁过的”。\n**整句意思**：不过，这架飞机最让人吃惊的是随便哪儿都能降落——雪地上、水面上，甚至连刚犁过的田里都行。"
   },
   {
    "en": "Captain Fawcett's first passenger was a doctor who flew from Birmingham to a lonely village in the Welsh mountains.",
    "zh": "弗西特机长的第一名乘客是位医生，他从伯明翰飞往威尔士山区一个偏僻的村庄。",
    "words": {
+    "first": {
+     "zh": "第一的（序数词，指第一名乘客）",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
+    },
     "passenger": {
-     "zh": "乘客",
+     "zh": "乘客（乘坐交通工具的人）",
      "pos": "n.",
-     "ipa": "/ˈpæsəndʒɚ/"
+     "ipa": "/ˈpæsɪndʒə/"
+    },
+    "doctor": {
+     "zh": "医生、大夫（治病的人）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
     },
     "flew": {
-     "zh": "飞(过去式)",
+     "zh": "飞、乘飞机（fly 的过去式，此处指坐飞机前往）",
      "pos": "v.",
-     "ipa": "/ˈflu/"
+     "ipa": "/fluː/"
+    },
+    "birmingham": {
+     "zh": "伯明翰（英国第二大城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːmɪŋəm/"
     },
     "lonely": {
-     "zh": "孤独的",
+     "zh": "偏僻的、荒凉的（人迹罕至、地处偏远）",
      "pos": "adj.",
-     "ipa": "/ˈloʊnli/"
+     "ipa": "/ˈləʊnli/"
+    },
+    "village": {
+     "zh": "村庄、村子（乡村的小居民点）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
     },
     "welsh": {
-     "zh": "威尔士的",
+     "zh": "威尔士的（英国威尔士地区的）",
      "pos": "adj.",
-     "ipa": "/ˈwɛltʃ/"
+     "ipa": "/welʃ/"
+    },
+    "mountains": {
+     "zh": "山区、群山（mountain 的复数，连绵的山地）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntɪnz/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 doctor（who = doctor，作从句主语）。\n**词组**：fly from ... to ...「从……飞往……」。"
+   "explanation": "**重点单词**：flew：fly 的过去式，指“乘飞机前往”；lonely：偏僻的；Welsh：威尔士的。\n**语法**：who flew from Birmingham to a lonely village 是定语从句，修饰 a doctor，who 在从句中作主语；from...to... 表示“从……到……”的路线。\n**课文背景**：伯明翰是英国第二大城市；威尔士位于英国西部，以多山、村落分散著称，普通交通工具很难到达，坐小飞机反而最方便。\n**整句意思**：弗西特机长的头一位乘客是位医生，他坐飞机从伯明翰飞到威尔士山区一个偏僻的小村子。"
   },
   {
    "en": "Since then, Captain Fawcett has flown passengers to many unusual places.",
    "zh": "从那时开始，弗西特机长已经载送乘客到过许多不寻常的地方。",
    "words": {
+    "since": {
+     "zh": "自从（与 then 连用，指从那时起到现在）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "then": {
+     "zh": "那时、当时（指前文提到的首次飞行之时）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "flown": {
-     "zh": "飞(过去分词)",
+     "zh": "飞、运送（fly 的过去分词，指用飞机载送乘客）",
      "pos": "v.",
-     "ipa": "/ˈfloʊn/"
+     "ipa": "/fləʊn/"
     },
     "passengers": {
-     "zh": "乘客",
+     "zh": "乘客（passenger 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpæsəndʒɚ/"
+     "ipa": "/ˈpæsɪndʒəz/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "unusual": {
+     "zh": "不寻常的、奇特的（与众不同的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈjuːʒuəl/"
+    },
+    "places": {
+     "zh": "地方、地点（place 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpleɪsɪz/"
     }
    },
-   "explanation": "**语法**：since then「从那时起」，与现在完成时 has flown 连用。\n**词组**：fly sb to ...「载送某人到……」，fly 在此为及物动词。"
+   "explanation": "**重点单词**：since then：从那时起；flown：fly 的过去分词；unusual：不寻常的。\n**短语**：since then = 从那以后；fly sb. to... = 用飞机把某人送到……。\n**语法**：has flown 是现在完成时（has + 过去分词）；since then 是现在完成时的典型时间状语，强调从第一次飞行到现在的积累结果。\n**整句意思**：打那以后，弗西特机长已经用飞机把乘客送到了好多不寻常的地方。"
   },
   {
    "en": "Once he landed on the roof of a block of flats and on another occasion, he landed in a deserted car park.",
    "zh": "一次，他把飞机降落在了一栋公寓楼的屋顶上；还有一次，降落在了一个废弃的停车场上。",
    "words": {
+    "once": {
+     "zh": "一次、曾经有一回（叙述过去某次经历）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
     "landed": {
-     "zh": "降落(过去式和过去分词)",
+     "zh": "降落、着陆（land 的过去式，指飞机落到地面）",
      "pos": "v.",
-     "ipa": "/ˈlændəd/"
+     "ipa": "/ˈlændɪd/"
     },
     "roof": {
-     "zh": "屋顶",
+     "zh": "屋顶、楼顶（建筑物最上面的部分）",
      "pos": "n.",
-     "ipa": "/ˈɹuf/"
+     "ipa": "/ruːf/"
     },
     "block": {
-     "zh": "街区",
+     "zh": "大楼、街区（a block of flats 指整栋公寓楼）",
      "pos": "n.",
-     "ipa": "/ˈblɑk/"
+     "ipa": "/blɒk/"
     },
     "flats": {
-     "zh": "公寓",
+     "zh": "公寓、单元房（英式说法，flat 的复数，美式叫 apartment）",
      "pos": "n.",
-     "ipa": "/ˈflæt/"
+     "ipa": "/flæts/"
+    },
+    "occasion": {
+     "zh": "场合、时候（指某一次特定的时候）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
     },
     "deserted": {
-     "zh": "废弃的",
+     "zh": "废弃的、无人使用的（desert 的过去分词作形容词）",
      "pos": "adj.",
-     "ipa": "/dɪzˈɝtɪd/"
+     "ipa": "/dɪˈzɜːtɪd/"
+    },
+    "car park": {
+     "zh": "停车场（英式说法，美式叫 parking lot）",
+     "pos": "phr.",
+     "ipa": "/ˈkɑː pɑːk/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，均为一般过去时；once「有一次」与 on another occasion「另一次」相对应。\n**词组**：the roof of a block of flats「公寓楼的楼顶」；deserted「废弃的、无人的」，过去分词作定语。"
+   "explanation": "**重点单词**：once：有一次；landed：降落；deserted：废弃的；occasion：场合。\n**短语**：a block of flats = 一栋公寓楼；on another occasion = 还有一次、另一次；land on/in = 降落在……上/里。\n**语法**：and 连接两个并列分句，都用一般过去时 landed 叙述过去的两次经历；介词选择不同：落在屋顶这个平面上用 landed on，落进停车场这个场地里用 landed in。\n**整句意思**：有一次他干脆把飞机停到了一栋公寓楼的楼顶上，还有一回甚至停在了一个没人用的停车场里。"
   },
   {
    "en": "Captain Fawcett has just refused a strange request from a businessman.",
    "zh": "弗西特机长刚刚拒绝了一位商人的奇怪要求。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has refused，just「刚刚」。\n**词组**：refuse a request「拒绝请求」；a request from sb「来自某人的请求」。"
+   "words": {
+    "Captain": {
+     "zh": "机长、上尉（对飞机驾驶员的尊称，此指弗西特机长）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "just": {
+     "zh": "刚刚、方才（表示动作不久前发生，常与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "refused": {
+     "zh": "拒绝、回绝（refuse 的过去分词，表示不肯答应）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "strange": {
+     "zh": "奇怪的、奇特的（不同寻常、令人意外的）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "request": {
+     "zh": "请求、要求（语气较为正式的请求）",
+     "pos": "n.",
+     "ipa": "/rɪˈkwest/"
+    },
+    "businessman": {
+     "zh": "商人、生意人（从事商业活动的人）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəsmæn/"
+    }
+   },
+   "explanation": "**重点单词**：refused：拒绝；request：请求；strange：奇怪的；businessman：商人。\n**短语**：refuse a request = 拒绝请求；a request from sb. = 来自某人的请求。\n**语法**：现在完成时 has just refused，just 表示\"刚刚\"，强调这一拒绝动作刚发生、和现在情况有关联；refuse 是及物动词，直接接宾语 a strange request。\n**课文背景**：弗西特机长驾驶小型客机载客，飞行地点很随意，因此常收到各种奇奇怪怪的乘机请求。\n**整句意思**：弗西特机长刚刚回绝了一位生意人提出的一个怪要求。"
   },
   {
    "en": "The man wanted to fly to Rockall, a lonely island in the Atlantic Ocean, but Captain Fawcett did not take him because the trip was too dangerous.",
    "zh": "这个人想要飞往大西洋上的一个孤岛 —— 罗卡尔岛，弗西特机长之所以不送他去，是因为那段飞行太危险了。",
    "words": {
-    "fly": {
-     "zh": "飞",
+    "wanted": {
+     "zh": "想要（want 的过去式，表示当时的意愿）",
      "pos": "v.",
-     "ipa": "/ˈflaɪ/"
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "fly": {
+     "zh": "飞往、乘飞机去（此指搭飞机出行）",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "Rockall": {
+     "zh": "罗卡尔岛（北大西洋中的无人小岛，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈrɒkɔːl/"
     },
     "lonely": {
-     "zh": "孤独的",
+     "zh": "孤零零的、荒凉偏僻的（远离人烟、人迹罕至）",
      "pos": "adj.",
-     "ipa": "/ˈloʊnli/"
+     "ipa": "/ˈləʊnli/"
+    },
+    "Atlantic Ocean": {
+     "zh": "大西洋（欧洲与美洲之间的大洋，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ətˌlæntɪk ˈəʊʃn/"
+    },
+    "take": {
+     "zh": "载送、捎带（把人送到某处）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "trip": {
+     "zh": "行程、旅程（一次往返的出行）",
+     "pos": "n.",
+     "ipa": "/trɪp/"
+    },
+    "dangerous": {
+     "zh": "危险的（可能造成伤害的）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；because 引导原因状语从句；a lonely island in the Atlantic Ocean 作 Rockall 的同位语。\n**词组**：want to do「想做某事」；take sb「送某人（前往）」；too + 形容词「太……（以至于不行）」。"
+   "explanation": "**重点单词**：lonely：荒凉孤僻的；take him：送他去；trip：行程；dangerous：危险的。\n**短语**：want to fly to + 地点 = 想飞往某地；take sb. = 载送某人。\n**语法**：but 连接两个并列分句；Rockall 是 a lonely island 的同位语，进一步说明这个岛的名字；because 引导原因状语从句解释 not take 的原因，全句为一般过去时。\n**课文背景**：罗卡尔岛是北大西洋上一座真实存在的无人礁岛，孤悬海中，远离陆地，根本不适合飞机起降。\n**整句意思**：那人想去大西洋上那个孤零零的罗卡尔岛，可机长觉得这趟飞行实在太危险，就没答应载他去。"
   }
  ]
 }

@@ -5,127 +5,477 @@
    "en": "When my husband was going into the dining room this morning.",
    "zh": "今天早晨我丈夫走进饭厅时。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚男子，对应妻子 wife）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "was going": {
+     "zh": "正走向、正要走进（go 的过去进行时，表示当时正在进行）",
+     "pos": "v.",
+     "ipa": "/wəz ˈɡəʊɪŋ/"
+    },
+    "into": {
+     "zh": "进入、到……里面（强调由外向内的动作方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
     "dining room": {
-     "zh": "饭厅",
-     "pos": "",
-     "ipa": "/ˈdaɪnɪŋ ˈɹum/"
+     "zh": "饭厅、餐厅（dine 用餐 + room 房间）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪnɪŋ ruːm/"
+    },
+    "this morning": {
+     "zh": "今天早晨（指说话当天的早上）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ˈmɔːnɪŋ/"
     }
    },
-   "explanation": "**语法**：过去进行时 was going，表示过去某一时刻正在进行的动作，与后句 dropped 搭配，表示「正在……时，突然发生了……」。\n**词组**：go into「走进」；this morning「今天上午」，与过去时连用。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **later** (adv.) 后来"
+   "explanation": "**重点单词**：husband：丈夫；dining room：饭厅；when：当……时。\n**短语**：go into = 走进；this morning = 今天早晨。\n**语法**：when 引导时间状语从句，was going 用过去进行时，描绘“当时正在往里走”的背景画面，为下一句“掉硬币”交代发生时间。本句只是从句，需与后面的主句连起来读才完整。\n**整句意思**：今天早上，就在我丈夫正要走进饭厅的那一刻……"
   },
   {
    "en": "He dropped some coins on the floor.",
    "zh": "把一些硬币掉在地上了。",
    "words": {
+    "dropped": {
+     "zh": "掉落、失手掉下（drop 的过去式，指不小心让东西落下）",
+     "pos": "v.",
+     "ipa": "/drɒpt/"
+    },
+    "some": {
+     "zh": "一些、几个（修饰可数名词复数，数量不确切）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "coins": {
-     "zh": "硬币",
+     "zh": "硬币（coin 的复数，指金属钱币）",
      "pos": "n.",
-     "ipa": "/ˈkɔɪn/"
+     "ipa": "/kɔɪnz/"
+    },
+    "on": {
+     "zh": "在……上面（表示物体表面的位置）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "floor": {
+     "zh": "地板、地面（指房间内的地面）",
+     "pos": "n.",
+     "ipa": "/flɔː(r)/"
     }
    },
-   "explanation": "**语法**：一般过去时 dropped，表示过去发生的短暂动作（drop 双写 p 加 -ed）。\n**词组**：drop sth. on the floor「把某物掉在地板上」；coin「硬币」，可数名词。"
+   "explanation": "**重点单词**：dropped：掉落；coins：硬币；floor：地板。\n**短语**：drop...on the floor = 把……掉在地板上；some coins = 一些硬币。\n**语法**：dropped 是 drop 的过去式，规则变化词尾只加 -ped；on the floor 是地点状语，说明硬币掉落的位置。本句承接上一句的 when 从句，构成完整的主句。\n**整句意思**：他把几枚硬币失手掉在了地板上。"
   },
   {
    "en": "There were coins everywhere.",
    "zh": "到处都是硬币。",
    "words": {
+    "there": {
+     "zh": "那里（与 be 连用构成 there be 句型，表示“有、存在”）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "were": {
+     "zh": "是、有（be 的过去式 are 的过去式，配合复数主语）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "there were": {
+     "zh": "有、存在着（there be 句型的过去式，表示过去某处有某物）",
+     "pos": "phr.",
+     "ipa": "/ðeə wɜː/"
+    },
     "coins": {
-     "zh": "硬币",
+     "zh": "硬币（coin 的复数）",
      "pos": "n.",
-     "ipa": "/ˈkɔɪn/"
+     "ipa": "/kɔɪnz/"
+    },
+    "everywhere": {
+     "zh": "到处、处处（每个地方都是）",
+     "pos": "adv.",
+     "ipa": "/ˈevriweə(r)/"
     }
    },
-   "explanation": "**语法**：there be 句型，主语 coins 为复数，be 动词用 were。\n**词组**：everywhere「到处」，副词，前面不加介词。"
+   "explanation": "**重点单词**：there were：有；coins：硬币；everywhere：到处。\n**语法**：there be 句型表示“有”，此处用过去式 were 并与复数 coins 搭配，说明硬币掉在地上的“存在”状态；everywhere 作状语，夸张地写出硬币散落一地的场面。\n**整句意思**：地上到处都散落着硬币。"
   },
   {
    "en": "We looked for them, but we could not find them all.",
    "zh": "我们虽然找了，但没有把它们全部找到。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句，表示转折。\n**词组**：look for「寻找」，强调找的过程；find「找到」，强调结果；them all「把它们全部……」，all 作 them 的同位语。"
+   "words": {
+    "looked for": {
+     "zh": "寻找、找（look for 的过去式，强调找的动作过程）",
+     "pos": "phr.",
+     "ipa": "/lʊkt fə(r)/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，此处指那些硬币）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "but": {
+     "zh": "但是、可是（连接两个分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "could not": {
+     "zh": "不能、没能（can 的过去式否定形式，口语中常缩写为 couldn't）",
+     "pos": "phr.",
+     "ipa": "/kʊd nɒt/"
+    },
+    "find": {
+     "zh": "找到、发现（强调寻找的结果）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "all": {
+     "zh": "全部、所有（此处指硬币的全部）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：looked for：寻找；find：找到；all：全部。\n**短语**：look for = 寻找，强调过程；find = 找到，强调结果；not...all = 并非全部。\n**语法**：but 连接两个并列分句，前后意思转折；could not 是 can 的过去式否定，表示过去“没能做到”；them all 中 all 作 them 的同位语，指“它们中的全部”。\n**整句意思**：我们找了一遍，可就是没能一枚不落地全找齐。"
   },
   {
    "en": "While we were having breakfast, our little boy, Tommy, found two small coins on the floor.",
    "zh": "正当我们吃早饭时，我们的小男孩汤米在地上找到两枚小硬币。",
    "words": {
-    "coins": {
-     "zh": "硬币",
+    "while": {
+     "zh": "正当……的时候（引导与主句同时进行的时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "were having": {
+     "zh": "正在吃、正在享用（have 的过去进行时，表示当时正在进行）",
+     "pos": "v.",
+     "ipa": "/wə ˈhævɪŋ/"
+    },
+    "breakfast": {
+     "zh": "早餐（break 打断 + fast 禁食，即“打破一夜禁食”的第一餐）",
      "pos": "n.",
-     "ipa": "/ˈkɔɪn/"
+     "ipa": "/ˈbrekfəst/"
+    },
+    "little": {
+     "zh": "小的、年幼的（带亲昵语气，指家里的小儿子）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "Tommy": {
+     "zh": "汤米（小男孩的名字，Thomas 的昵称）",
+     "pos": "n.",
+     "ipa": "/ˈtɒmi/"
+    },
+    "found": {
+     "zh": "找到、捡到（find 的过去式，强调找到了的结果）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "small": {
+     "zh": "小的（描述体积小，此处也暗示硬币面值小）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "coins": {
+     "zh": "硬币（coin 的复数）",
+     "pos": "n.",
+     "ipa": "/kɔɪnz/"
     }
    },
-   "explanation": "**语法**：while 引导时间状语从句，从句用过去进行时，主句用一般过去时，表示「正在做某事时，另一件事发生了」。\n**词组**：have breakfast「吃早饭」；Tommy 作 our little boy 的同位语，用逗号隔开。"
+   "explanation": "**重点单词**：while：正当……时；breakfast：早餐；found：找到；small：小的。\n**短语**：have breakfast = 吃早餐；little boy = 小男孩。\n**语法**：while 引导的时间状语从句用过去进行时 were having，表示持续进行的背景动作；主句 found 用一般过去时，表示这段时间里突然发生的短暂动作——“长动作进行中，短动作插进来”。Tommy 是 our little boy 的同位语，补充说明小男孩的名字。\n**课文背景**：汤米是这篇《汤米的早餐》（Tommy's Breakfast）中的小主角，这句话为下文他把硬币放进嘴里的滑稽一幕做了铺垫。\n**整句意思**：就在我们吃着早饭的当口，我们家的小儿子汤米在地板上捡到了两枚小硬币。"
   },
   {
    "en": "He put them both into his mouth.",
    "zh": "他把这两枚硬币全都放进嘴里。",
    "words": {
+    "put": {
+     "zh": "放、放置（put 的过去式与原形同形）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "them": {
+     "zh": "它们（指刚才找到的那两枚硬币）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "both": {
+     "zh": "两者都（指两枚硬币中的每一枚）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "into": {
+     "zh": "到……里面（表示由外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（he 的所有格，指汤米的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
     "mouth": {
-     "zh": "嘴",
+     "zh": "嘴、口腔（复数 mouths 读 /maʊðz/）",
      "pos": "n.",
-     "ipa": "/ˈmaʊθ/"
+     "ipa": "/maʊθ/"
     }
    },
-   "explanation": "**语法**：both 作 them 的同位语，置于代词之后，意为「两者都」。\n**词组**：put...into...「把……放进……」。"
+   "explanation": "**重点单词**：put：放；both：两者都；mouth：嘴。\n**短语**：put...into... = 把……放进……；them both = 它们两个都。\n**语法**：put 的过去式与原形拼写完全相同，须靠上下文判断时态，本句是一般过去时；both 作 them 的同位语，强调两枚硬币无一例外都被放进了嘴里。\n**整句意思**：他把那两枚硬币一股脑儿全塞进了嘴里。"
   },
   {
    "en": "We both tried to get the coins, but it was too late.",
    "zh": "我们俩都试图把这两枚硬币拿出来，但太迟了。",
    "words": {
+    "both": {
+     "zh": "两者都（此处指“我们俩”这两个人）",
+     "pos": "adv.",
+     "ipa": "/bəʊθ/"
+    },
+    "tried": {
+     "zh": "尝试、设法（try 的过去式，指努力去做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "get": {
+     "zh": "拿到、取出（此处指把硬币取出来）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
     "coins": {
-     "zh": "硬币",
+     "zh": "硬币（coin 的复数，指两枚硬币）",
      "pos": "n.",
-     "ipa": "/ˈkɔɪn/"
+     "ipa": "/kɔɪnz/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "too": {
+     "zh": "太、过于（表示程度过头）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "late": {
+     "zh": "迟的、晚了（指时机已错过）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
     }
    },
-   "explanation": "**语法**：both 作主语 we 的同位语，意为「我们俩都」。\n**词组**：try to do sth.「设法做某事」；too late「太迟了」。"
+   "explanation": "**重点单词**：both 两者都，指“我们”两个人；tried 设法、尝试；coins 硬币；late 迟的。\n**短语**：try to do sth. 设法做某事；too late 太迟了。\n**语法**：but 连接前后两个分句表示转折；it was too late 中的 it 指当时挽救的时机，全句用一般过去时叙述已经发生的事。\n**整句意思**：我们俩都想把硬币弄出来，可惜已经来不及了。"
   },
   {
    "en": "Tommy had already swallowed them!",
    "zh": "汤米已经把硬币咽了下去！",
    "words": {
-    "swallowed": {
-     "zh": "吞下",
+    "Tommy": {
+     "zh": "汤米（小男孩的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtɒmi/"
+    },
+    "had": {
+     "zh": "（助动词，与过去分词连用构成过去完成时 had done）",
      "pos": "v.",
-     "ipa": "/ˈswɑloʊ/"
+     "ipa": "/hæd/"
+    },
+    "already": {
+     "zh": "已经（强调动作早就发生了）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "swallowed": {
+     "zh": "吞下、咽下（swallow 的过去分词，指把东西吞进肚子里）",
+     "pos": "v.",
+     "ipa": "/ˈswɒləʊd/"
+    },
+    "them": {
+     "zh": "它们（宾格，指代前句的两枚硬币）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
     }
    },
-   "explanation": "**语法**：过去完成时 had swallowed，表示在过去的动作 tried 之前已完成。\n**词组**：already「已经」，常与完成时连用；swallow「吞下、咽下」。"
+   "explanation": "**重点单词**：already 已经，强调事情早就发生；swallowed 咽下、吞下；them 指代前句的 coins。\n**语法**：过去完成时 had swallowed，表示“吞硬币”发生在“想取硬币（太迟了）”之前，即“过去的过去”；them 作宾语指两枚硬币。\n**整句意思**：汤米早就把那两枚硬币吞进肚子里了！"
   },
   {
    "en": "Late that morning, when I was doing the housework,",
    "zh": "那天上午的晚些时候，当我正做家务时。",
-   "words": {},
-   "explanation": "**语法**：when 引导时间状语从句，过去进行时 was doing 表示过去正在进行的动作，与后句 phoned 搭配。\n**词组**：late that morning「那天上午晚些时候」；do the housework「做家务」，housework 不可数。"
+   "words": {
+    "late": {
+     "zh": "晚些时候、临近结束（late that morning 指“那天上午较晚的时候”）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
+    },
+    "that": {
+     "zh": "那个（指示代词，that morning 特指“那天上午”）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "morning": {
+     "zh": "上午、早晨（指日出后到中午前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "doing": {
+     "zh": "做（do 的现在分词，与 was 连用构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "housework": {
+     "zh": "家务活（不可数名词，指打扫、洗衣等家务）",
+     "pos": "n.",
+     "ipa": "/ˈhaʊswɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：late 在此不指“迟到”，而指“临近结束时、晚些时候”；housework 家务活。\n**短语**：do the housework 做家务；late that morning 那天上午的晚些时候。\n**语法**：when 引导时间状语从句，用过去进行时 was doing 表示“当时正在做”；本句只是从句，主句是下一句 My husband phoned me from the office。\n**整句意思**：那天上午快过去的时候，我正在家里做家务。"
   },
   {
    "en": "My husband phoned me from the office.",
    "zh": "我丈夫从办公室打来电话。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 phoned，phone 此处为动词「打电话」。\n**词组**：phone sb.「给某人打电话」；from the office「从办公室」。"
+   "words": {
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚女性对配偶的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "phoned": {
+     "zh": "打电话（phone 的过去式，此处作动词用）",
+     "pos": "v.",
+     "ipa": "/fəʊnd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "from": {
+     "zh": "从（表示电话打来的地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "office": {
+     "zh": "办公室、办公地点（指丈夫上班的地方）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    }
+   },
+   "explanation": "**重点单词**：husband 丈夫；phoned 打电话；office 办公室。\n**短语**：phone sb. 给某人打电话（phone 在此作动词，比 make a phone call 简洁）；from the office 从办公室。\n**语法**：一般过去时 phoned 叙述过去发生的动作；from the office 作地点状语，说明电话是从哪里打来的。\n**整句意思**：老公从单位给我打了个电话。"
   },
   {
    "en": "'How's Tommy?' he asked.",
    "zh": "「汤米怎么样？」他问。",
-   "words": {},
-   "explanation": "**句型**：直接引语，引导句 he asked 置于引语之后，asked 用过去式。\n**词组**：How's...?「……怎么样？」询问情况；How's = How is。"
+   "words": {
+    "How's": {
+     "zh": "……怎么样？（How is 的缩写，how 问状况，'s 即 is）",
+     "pos": "phr.",
+     "ipa": "/haʊz/"
+    },
+    "Tommy": {
+     "zh": "汤米（小男孩的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtɒmi/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格，指丈夫）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：How's 是 How is 的缩写，用来询问某人的近况或身体状况；asked 问，引出直接引语。\n**短语**：How's ...? ……怎么样？常用于关心、问候他人。\n**语法**：直接引语 How's Tommy? 放在句首，后面 he asked 点明说话人；引语用一般现在时，问的是汤米现在的情况。\n**整句意思**：他关切地问：“汤米现在怎么样啦？”"
   },
   {
    "en": "'I don't know,' I answered,",
    "zh": "「我不知道，」我回答说。",
-   "words": {},
-   "explanation": "**语法**：I answered 为直接引语的引导句，answered 用过去式；引语内部用一般现在时 don't know。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "know": {
+     "zh": "知道、了解（此处指不清楚汤米的情况）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**重点单词**：don't know 不知道，即 do not know 的缩写；answered 回答，引出直接引语。\n**短语**：I don't know 我不知道，日常口语中表示自己不清楚某事。\n**语法**：直接引语 I don't know 加 I answered 的引用结构；引语用一般现在时，表示说话人此刻确实不了解情况；本句与下一句相连，中间被说话标记隔开。\n**整句意思**：我答道：“这个我也不清楚。”"
   },
   {
    "en": "'Tommy's been to the toilet three times this morning, but I haven't had any change yet!'",
    "zh": "「今天上午汤米去了3次厕所了，但我还没看到硬币！」",
    "words": {
+    "tommy": {
+     "zh": "汤米（男孩人名，Tom 的昵称）",
+     "pos": "n.",
+     "ipa": "/ˈtɒmi/"
+    },
+    "been": {
+     "zh": "去、到过（be 的过去分词；has been to 指“去过某处且人已回来”）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
     "toilet": {
-     "zh": "厕所，盥洗室",
+     "zh": "厕所、卫生间（英式英语常用说法）",
      "pos": "n.",
      "ipa": "/ˈtɔɪlət/"
+    },
+    "times": {
+     "zh": "次、回（time 表“次数”时的复数形式）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    },
+    "morning": {
+     "zh": "早晨、上午（this morning 指今天上午到现在为止）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "had": {
+     "zh": "有、得到、拿到（have 的过去分词，此处指“拿到零钱”）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "any": {
+     "zh": "任何、一点（用于否定句中，代替 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "change": {
+     "zh": "零钱、硬币（本句的幽默点：也暗指吞进肚里的硬币）",
+     "pos": "n.",
+     "ipa": "/tʃeɪndʒ/"
+    },
+    "yet": {
+     "zh": "还、仍然、尚未（常放在否定句句末加强语气）",
+     "pos": "adv.",
+     "ipa": "/jet/"
     }
    },
-   "explanation": "**语法**：Tommy's been = Tommy has been，现在完成时 have been to「去过」，表示到现在的经历；haven't had 也是现在完成时，yet 表示「还（未）」。\n**词组**：three times「三次」；change 一语双关：既指「零钱」（硬币），也指「变化」。"
+   "explanation": "**重点单词**：been：去过（has been to 指去了且已回来）；toilet：厕所；change：零钱、硬币；yet：还（没）。\n**短语**：have been to + 地点 = 去过某地（区别于 have gone to“去了还没回来”）；three times = 三次；this morning = 今天上午；not ... any = 一点也没有。\n**语法**：前后两个分句都用现在完成时：Tommy's been 中 's = has，表示动作已完成且人已回来；I haven't had 是完成时否定式 have not + 过去分词；否定句中用 any 代替 some，yet 置于句末加强“还没”的语气；this morning 是与现在完成时连用的典型时间状语，强调“到目前为止的今天上午”。\n**课文背景**：这句是故事的笑点所在：小男孩汤米把硬币吞进了肚子，妈妈满心期待硬币“物归原主”，于是抱怨他跑了三趟厕所自己却一无所获——change 一词双关（零钱/排出来的硬币），令人忍俊不禁。\n**整句意思**：今天上午汤米都跑了三趟厕所了，可我到现在还没等到那枚硬币呢！"
   }
  ]
 }

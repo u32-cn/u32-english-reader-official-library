@@ -4,286 +4,965 @@
   {
    "en": "One of the most famous sailing ships of the nineteenth century, the Cutty Sark, can still be seen at Greenwich.",
    "zh": "人们在格林威治仍可看到19世纪最有名的帆船之一「卡蒂萨克」号。",
-   "words": {},
-   "explanation": "**句型**：One of the most famous sailing ships of the nineteenth century 作主语，the Cutty Sark 为同位语，补充说明船名。\n**语法**：can still be seen 为含情态动词的被动语态「仍然可以看到」。\n**词组**：one of + 复数名词「……之一」，of the nineteenth century 作后置定语。"
+   "words": {
+    "famous": {
+     "zh": "著名的、出名的（广为人知的）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "sailing": {
+     "zh": "航行的、帆船的（与帆船有关的，源自动词 sail）",
+     "pos": "adj.",
+     "ipa": "/ˈseɪlɪŋ/"
+    },
+    "ships": {
+     "zh": "船、海船（ship 的复数，指大型船只）",
+     "pos": "n.",
+     "ipa": "/ʃɪps/"
+    },
+    "nineteenth": {
+     "zh": "第十九的（序数词，此处指19世纪）",
+     "pos": "num.",
+     "ipa": "/ˌnaɪnˈtiːnθ/"
+    },
+    "century": {
+     "zh": "世纪、百年（一百年为一个世纪）",
+     "pos": "n.",
+     "ipa": "/ˈsentʃəri/"
+    },
+    "still": {
+     "zh": "仍然、至今（情况一直持续到现在）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "seen": {
+     "zh": "被看见、看到（see 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "Greenwich": {
+     "zh": "格林威治（伦敦东南部地名，皇家天文台所在地）",
+     "pos": "n.",
+     "ipa": "/ˈɡrenɪtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：famous：著名的；sailing ships：帆船；century：世纪；still：仍然；seen：看见。\n**短语**：one of the most famous... = 最有名的……之一；at Greenwich = 在格林威治。\n**语法**：can still be seen 是「情态动词 + 被动语态」，船是「被看到」的对象；the Cutty Sark 是同位语，具体说明这艘帆船的名字。\n**课文背景**：「卡蒂萨克」号是19世纪著名的运茶快船，如今作为博物馆船保存在伦敦格林威治。\n**整句意思**：在格林威治，人们至今还能看到19世纪最负盛名的帆船之一——「卡蒂萨克」号。"
   },
   {
    "en": "She stands on dry land and is visited by thousands of people each year.",
    "zh": "它停在陆地上，每年接待成千上万的参观者。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 stands 与 is visited。\n**语法**：is visited by 为一般现在时的被动语态，by 引出动作执行者。\n**词组**：thousands of「成千上万的」；each year「每年」。"
+   "words": {
+    "stands": {
+     "zh": "坐落、停放（stand 的第三人称单数，指船被固定放置在某处）",
+     "pos": "v.",
+     "ipa": "/stændz/"
+    },
+    "dry": {
+     "zh": "干燥的（dry land 合指与水面相对的陆地）",
+     "pos": "adj.",
+     "ipa": "/draɪ/"
+    },
+    "land": {
+     "zh": "陆地（与海洋相对）",
+     "pos": "n.",
+     "ipa": "/lænd/"
+    },
+    "visited": {
+     "zh": "参观、访问（visit 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "thousands": {
+     "zh": "数千、成千上万（thousand 的复数，表示数量极多）",
+     "pos": "n.",
+     "ipa": "/ˈθaʊzndz/"
+    },
+    "people": {
+     "zh": "人们、参观者（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "each year": {
+     "zh": "每年（相当于 every year）",
+     "pos": "phr.",
+     "ipa": "/iːtʃ jɪə/"
+    }
+   },
+   "explanation": "**重点单词**：stands：停放、坐落；dry land：陆地；visited：被参观。\n**短语**：thousands of = 成千上万的；each year = 每年；be visited by = 被……参观。\n**语法**：英语习惯用 she 来称呼船只，属拟人用法；is visited by thousands of people 是一般现在时被动语态，by 引出动作执行者。\n**整句意思**：这艘船停靠在陆地上，每年有成千上万的游客前来参观。"
   },
   {
    "en": "She serves as an impressive reminder of the great ships of past.",
    "zh": "它给人们留下深刻的印象，使人们回忆起历史上的巨型帆船。",
    "words": {
+    "serves": {
+     "zh": "充当、用作（serve 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/sɜːvz/"
+    },
+    "as": {
+     "zh": "作为（serve as 中引出所充当的角色）",
+     "pos": "prep.",
+     "ipa": "/əz/"
+    },
     "impressive": {
-     "zh": "给人深刻印象的",
+     "zh": "令人印象深刻的（给人强烈感受的）",
      "pos": "adj.",
-     "ipa": "/ˌɪmpɹˈɛsɪv/"
+     "ipa": "/ɪmˈpresɪv/"
+    },
+    "reminder": {
+     "zh": "提醒物、引起回忆的东西（由动词 remind 派生）",
+     "pos": "n.",
+     "ipa": "/rɪˈmaɪndə/"
+    },
+    "great": {
+     "zh": "巨大的、宏伟的（指当年帆船体积庞大壮观）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "past": {
+     "zh": "过去、往昔（此处指历史上的时代）",
+     "pos": "n.",
+     "ipa": "/pɑːst/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构），of the great ships of past 作 reminder 的后置定语。\n**词组**：serve as「充当，起……的作用」；a reminder of「令人回忆起……的事物」。"
+   "explanation": "**重点单词**：serve as：充当、用作；impressive：令人印象深刻的；reminder：使人想起某事的东西。\n**短语**：serve as = 充当、作为；a reminder of = 使人回忆起……的凭据。\n**语法**：serve as 后接名词，表示「作为……发挥作用」；of the great ships of past 是介词短语作后置定语，说明 reminder 所指的内容。\n**整句意思**：它让人一看到就想起当年那些壮观的大型帆船。"
   },
   {
    "en": "Before they were replaced by steamships, sailing vessels like the Cutty Sark were used to carry tea from China and wool from Australia.",
    "zh": "在蒸汽船取代帆船之前，「卡蒂萨克」号之类的帆船被用来从中国运回茶叶，从澳大利亚运回羊毛。",
    "words": {
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "replaced": {
+     "zh": "取代、代替（replace 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/rɪˈpleɪst/"
+    },
     "steamships": {
-     "zh": "蒸汽轮船",
+     "zh": "蒸汽船（steamship 的复数，以蒸汽机为动力的船）",
      "pos": "n.",
-     "ipa": "/ˈstimʃˌɪp/"
+     "ipa": "/ˈstiːmʃɪps/"
     },
     "vessels": {
-     "zh": "轮船，大木船",
+     "zh": "船只、舰（vessel 的复数，是 ship 的较正式说法）",
      "pos": "n.",
-     "ipa": "/ˈvɛsəl/"
+     "ipa": "/ˈveslz/"
+    },
+    "carry": {
+     "zh": "运送、运载（把货物从一地送往另一地）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "tea": {
+     "zh": "茶叶（从中国运出的货物）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "wool": {
+     "zh": "羊毛（从澳大利亚运出的货物）",
+     "pos": "n.",
+     "ipa": "/wʊl/"
+    },
+    "Australia": {
+     "zh": "澳大利亚（大洋洲国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɒˈstreɪliə/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句中 tea from China 与 wool from Australia 为 carry 的并列宾语。\n**语法**：were replaced 与 were used 均为一般过去时的被动语态。\n**词组**：be used to do sth「被用来做某事」；like the Cutty Sark 作 vessels 的后置定语，表举例。"
+   "explanation": "**重点单词**：replaced：取代；steamships：蒸汽船；vessels：船只；carry：运送；wool：羊毛。\n**短语**：be used to carry = 被用来运送；sailing vessels like... = 像……之类的帆船；from China / from Australia 表示货物的出发地。\n**语法**：before 引导时间状语从句，从句 were replaced by steamships 是一般过去时被动语态；主句 were used to carry 同样是被动语态，不定式 to carry 表示船只的用途。\n**课文背景**：19世纪帆船把中国的茶叶和澳大利亚的羊毛运回英国，运茶速度的比拼曾是当时航运界的盛事。\n**整句意思**：在蒸汽船把帆船淘汰之前，像「卡蒂萨克」号这样的帆船专门负责从中国运茶叶、从澳大利亚运羊毛回英国。"
   },
   {
    "en": "The Cutty Sark was one of the fastest sailing ships that has ever been built.",
    "zh": "「卡蒂萨克」号是帆船制造史上建造的最快的一艘帆船。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句，修饰 the fastest sailing ships，that 作从句主语。\n**语法**：has ever been built 为现在完成时的被动语态，ever「迄今为止」与完成时连用。\n**词组**：one of the + 最高级 + 复数名词「最……的……之一」。"
+   "words": {
+    "fastest": {
+     "zh": "最快的（fast 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈfɑːstɪst/"
+    },
+    "sailing": {
+     "zh": "航行的、帆船的（修饰 ships）",
+     "pos": "adj.",
+     "ipa": "/ˈseɪlɪŋ/"
+    },
+    "ships": {
+     "zh": "船（ship 的复数，被定语从句修饰）",
+     "pos": "n.",
+     "ipa": "/ʃɪps/"
+    },
+    "built": {
+     "zh": "建造（build 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "ever": {
+     "zh": "迄今、有史以来（用于完成时加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    }
+   },
+   "explanation": "**重点单词**：fastest：最快的（最高级）；built：建造；ever：有史以来。\n**短语**：one of the fastest sailing ships = 最快的帆船之一。\n**语法**：one of + 最高级 + 复数名词，表示「最……的之一」；that has ever been built 是定语从句，修饰 sailing ships，用现在完成时被动语态，强调「迄今为止被建造出来的」。\n**整句意思**：「卡蒂萨克」号是有史以来建造出的最快帆船之一。"
   },
   {
    "en": "The only other ship to match her was the Thermopylae.",
    "zh": "唯一可以与之一比高低的是「塞姆皮雷」号帆船。",
-   "words": {},
-   "explanation": "**句型**：不定式 to match her 作 ship 的后置定语。\n**词组**：match sb/sth「比得上，与……不相上下」，近义 be equal to。"
+   "words": {
+    "only": {
+     "zh": "唯一的（强调没有别的）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "other": {
+     "zh": "另外的、其他的（the only other = 唯一另外一个）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə/"
+    },
+    "match": {
+     "zh": "与……匹敌、比得上（指性能不相上下）",
+     "pos": "v.",
+     "ipa": "/mætʃ/"
+    },
+    "her": {
+     "zh": "她（英语习惯用 she/her 称呼船只）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "Thermopylae": {
+     "zh": "塞姆皮雷号（19世纪著名运茶帆船名，专有名词）",
+     "pos": "n.",
+     "ipa": "/θəˈmɒpɪliː/"
+    }
+   },
+   "explanation": "**重点单词**：match：与……匹敌、比得上；only：唯一的；her：她（指「卡蒂萨克」号）。\n**短语**：the only other ship = 唯一另一艘船；match her = 与她一比高低。\n**语法**：to match her 是动词不定式作后置定语，修饰 ship，相当于 which could match her；主句是主系表结构 was the Thermopylae。\n**课文背景**：「塞姆皮雷」号是与「卡蒂萨克」号齐名的运茶快船，两船曾在1872年的运茶比赛中一较高下。\n**整句意思**：当时唯一能和「卡蒂萨克」号一争高下的，就是「塞姆皮雷」号。"
   },
   {
    "en": "Both these ships set out from Shanghai on June 18th, 1872 on an exciting race to England.",
    "zh": "两船于1872年6月18日同时从上海启航驶往英国，英国。",
-   "words": {},
-   "explanation": "**句型**：简单句；on June 18th, 1872 为时间状语，on an exciting race to England 表示所处的活动。\n**语法**：set out 的 set 为过去式（set - set - set，形同原形）。\n**词组**：both + these + 复数名词「这两个都」；set out「启航，出发」；具体日期前用介词 on。"
+   "words": {
+    "both": {
+     "zh": "两、两者都（放在 these/those/the 前，修饰复数名词）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "ships": {
+     "zh": "船、轮船（ship 的复数，此指两艘运茶帆船）",
+     "pos": "n.",
+     "ipa": "/ʃɪps/"
+    },
+    "set out": {
+     "zh": "出发、启程（不及物动词短语，set out from + 地点表示从某地启航）",
+     "pos": "phr.",
+     "ipa": "/set aʊt/"
+    },
+    "Shanghai": {
+     "zh": "上海（中国城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌʃæŋˈhaɪ/"
+    },
+    "exciting": {
+     "zh": "令人兴奋的、激动人心的（形容事物本身让人激动）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪŋ/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此指船与船之间的航速较量）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "England": {
+     "zh": "英格兰、英国（欧洲国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    }
+   },
+   "explanation": "**重点单词**：set out：启程、出发；race：比赛；exciting：激动人心的。\n**短语**：set out from Shanghai「从上海启航」；on June 18th, 1872 表具体日期；a race to England「驶往英国的比赛」。\n**语法**：both 放在 these 之前构成 both these ships，修饰复数名词，指「这两艘船都」。句中第一个 on 引出日期，第二个 on an exciting race 表示「进行一场……的比赛」。\n**整句意思**：这两艘船在同一天——1872年6月18日——离开上海，开始了一场驶向英国的激动人心的比赛。"
   },
   {
    "en": "This race, which went on for exactly four months, was the last of its kind.",
    "zh": "这场比赛持续了整整4个月，是这类比赛中的最后一次。",
-   "words": {},
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 This race，用两个逗号隔开作补充说明。\n**语法**：从句谓语 went on 用一般过去时，与主句 was 一致。\n**词组**：go on「持续」；the last of its kind「同类中的最后一次」。"
+   "words": {
+    "race": {
+     "zh": "比赛、竞赛（指两船之间的航速比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "which": {
+     "zh": "那个、该（此为关系代词，引导定语从句并指代 this race）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "went on": {
+     "zh": "持续、进行下去（go on 的过去式，指比赛延续了一段时间）",
+     "pos": "phr.",
+     "ipa": "/went ɒn/"
+    },
+    "exactly": {
+     "zh": "恰好、整整（强调不多不少、精确）",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/"
+    },
+    "months": {
+     "zh": "月、月份（month 的复数）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    },
+    "last": {
+     "zh": "最后的（此指同类比赛中的最后一次）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "its": {
+     "zh": "它的（指代 this race 的所有格）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "kind": {
+     "zh": "种类、类型（its kind 即「这种比赛」）",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：go on：持续、进行；exactly：恰好、整整；kind：种类。\n**短语**：go on for + 时间段「持续了……」；the last of its kind「同类中的最后一个」。\n**语法**：which went on for exactly four months 是非限制性定语从句，前后用逗号与主句隔开，which 指代 this race，补充说明比赛持续的时间；主句谓语 was 用一般过去时。\n**课文背景**：帆船载货竞速曾盛行一时，随着蒸汽轮船兴起，这类比赛走向终结。\n**整句意思**：这场比赛整整进行了四个月，是这类比赛中的最后一场。"
   },
   {
    "en": "It marked the end of the great tradition of ships with sails and the beginning of a new era.",
    "zh": "它标志着帆船伟大传统的结束与一个新纪元的开始。",
    "words": {
-    "era": {
-     "zh": "时期，时代",
+    "marked": {
+     "zh": "标志着、表明（mark 的过去式，指某事的发生具有标志意义）",
+     "pos": "v.",
+     "ipa": "/mɑːkt/"
+    },
+    "end": {
+     "zh": "结束、终结（指一个时期的终止）",
      "pos": "n.",
-     "ipa": "/ˈɛɹə/"
+     "ipa": "/end/"
+    },
+    "tradition": {
+     "zh": "传统（此指用帆船航海的悠久传统）",
+     "pos": "n.",
+     "ipa": "/trəˈdɪʃn/"
+    },
+    "sails": {
+     "zh": "帆、船帆（sail 的复数，ships with sails 即帆船）",
+     "pos": "n.",
+     "ipa": "/seɪlz/"
+    },
+    "with": {
+     "zh": "带有、具有（ships with sails 指带帆的船）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "beginning": {
+     "zh": "开始、开端（begin 的名词形式）",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "era": {
+     "zh": "时代、纪元（历史上一个重要时期的统称）",
+     "pos": "n.",
+     "ipa": "/ˈɪərə/"
     }
    },
-   "explanation": "**句型**：the end of... 与 the beginning of... 由 and 连接，作 marked 的并列宾语。\n**词组**：mark the end of...「标志着……的结束」；with sails「带帆的」，作 ships 的后置定语。"
+   "explanation": "**重点单词**：mark：标志；tradition：传统；era：时代、纪元。\n**短语**：ships with sails「带帆的船，即帆船」；the end of...「……的结束」；the beginning of a new era「一个新纪元的开始」。\n**语法**：marked 后接 and 连接的两个并列宾语 the end... 和 the beginning...；介词短语 of the great tradition of ships with sails 层层修饰，其中 with sails 作后置定语修饰 ships。\n**课文背景**：这场比赛之后蒸汽轮船逐渐取代帆船，海上运输翻开新篇章。\n**整句意思**：它既意味着帆船伟大传统的落幕，也宣告了一个新时代的来临。"
   },
   {
    "en": "The first of the two ships to reach Java after the race had begun was the Thermopylae, but on the Indian Ocean, the Cutty Sark took the lead.",
    "zh": "比赛开始后，「赛姆皮雷」号率先抵达爪哇岛。",
    "words": {
-    "java": {
-     "zh": "爪哇（印度尼西亚一岛）",
+    "the first": {
+     "zh": "第一个（后接 of the two ships 与不定式，指两船中最先到达的）",
+     "pos": "pron.",
+     "ipa": "/ðə fɜːst/"
+    },
+    "reach": {
+     "zh": "到达、抵达（及物动词，后面直接接地点）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "Java": {
+     "zh": "爪哇（印度尼西亚的大岛，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈdʒɑvə/"
+     "ipa": "/ˈdʒɑːvə/"
+    },
+    "after": {
+     "zh": "在……之后（此为连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "had begun": {
+     "zh": "已经开始（begin 的过去完成时，表示先于「抵达」发生）",
+     "pos": "phr.",
+     "ipa": "/həd bɪˈɡʌn/"
+    },
+    "Thermopylae": {
+     "zh": "赛姆皮雷号（运茶帆船名，源自希腊温泉关战役地名）",
+     "pos": "n.",
+     "ipa": "/θɜːˈmɒpəliː/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折；不定式 to reach Java 作 the first 的后置定语。\n**语法**：after the race had begun 中 had begun 为过去完成时，表示先于主句动作发生。\n**词组**：take the lead「取得领先地位」。"
+   "explanation": "**重点单词**：reach：抵达；the first：第一个。\n**短语**：the first to do sth.「第一个做某事的（人/物）」。\n**语法**：本句主干是 The first...was the Thermopylae；不定式 to reach Java 作后置定语修饰 the first；after the race had begun 用过去完成时，表示「抵达爪哇」之前「比赛已经开始」。\n**课文背景**：Thermopylae（赛姆皮雷号）与 Cutty Sark（卡萨萨克号）是1872年从上海驶往英国的运茶帆船。\n**整句意思**：比赛开始后，两艘船里头一个开到爪哇岛的是「赛姆皮雷」号。"
   },
   {
    "en": "The first of the two ships to reach Java after the race had begun was the Thermopylae, but on the Indian Ocean, the Cutty Sark took the lead.",
    "zh": "但在印度洋上，「卡萨萨克」号驶到了前面。",
    "words": {
-    "java": {
-     "zh": "爪哇（印度尼西亚一岛）",
+    "but": {
+     "zh": "但是（表转折，前后情况相反）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "Indian Ocean": {
+     "zh": "印度洋（世界大洋之一，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈdʒɑvə/"
+     "ipa": "/ˈɪndiən ˈəʊʃn/"
+    },
+    "Cutty Sark": {
+     "zh": "卡萨萨克号（著名运茶帆船，船名源自苏格兰诗歌，意为「短衬衣」）",
+     "pos": "n.",
+     "ipa": "/ˈkʌti sɑːk/"
+    },
+    "took": {
+     "zh": "取得、占据（take 的过去式，took the lead 即取得领先）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "lead": {
+     "zh": "领先地位、首位（名词，读 /liːd/；作动词「带领」时读 /liːd/ 同形异义）",
+     "pos": "n.",
+     "ipa": "/liːd/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折；不定式 to reach Java 作 the first 的后置定语。\n**语法**：after the race had begun 中 had begun 为过去完成时，表示先于主句动作发生。\n**词组**：take the lead「取得领先地位」。"
+   "explanation": "**重点单词**：lead：领先地位；took：take 的过去式。\n**短语**：take the lead「领先、跑到前面」（固定搭配）；on the Indian Ocean「在印度洋上」。\n**语法**：but 表转折，与前句形成对照：虽然「赛姆皮雷」号先到爪哇，但在茫茫大洋上「卡萨萨克」号反超领先。英语中船名前要加定冠词 the，如 the Cutty Sark。\n**整句意思**：不过在印度洋上，「卡萨萨克」号驶到了前面，处于领先。"
   },
   {
    "en": "It seemed certain that she would be the first ship home, but during the race she had a lot of bad luck.",
    "zh": "看来，它首先返抵英国是确信无疑的了，但它却在比赛中连遭厄运。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；but 连接两个并列分句。\n**语法**：would be 为过去将来时，表示从过去看将来。\n**词组**：seem certain that「看来……确信无疑」；have bad luck「运气不好」。"
+   "words": {
+    "seemed": {
+     "zh": "似乎、看来（seem 的过去式，表根据表象作出的判断）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
+    "certain": {
+     "zh": "确凿的、肯定无疑的（It seemed certain that... 看来……是肯定的）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示从过去看将来的动作）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "home": {
+     "zh": "回家、返抵本国（副词，此指驶回英国）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "during": {
+     "zh": "在……期间（during the race 在比赛期间）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "she": {
+     "zh": "她（英语航海传统中习惯用 she 拟人化地称呼船只）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "a lot of": {
+     "zh": "许多、大量（既可修饰可数也可修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə lɒt əv/"
+    },
+    "bad luck": {
+     "zh": "厄运、倒霉事（luck 运气为不可数名词）",
+     "pos": "phr.",
+     "ipa": "/bæd lʌk/"
+    }
+   },
+   "explanation": "**重点单词**：seem：似乎、看来；certain：确定无疑的；bad luck：厄运。\n**短语**：It seemed certain that...「看来……是肯定的了」；during the race「在比赛途中」；a lot of bad luck「接连倒霉」。\n**语法**：it 是形式主语，真正的主语是 that 引导的从句；would be 是过去将来时，表示站在过去的时点预测将来。but 后为转折：本该稳赢，却遭遇厄运。\n**课文背景**：英语航海传统中常用 she 指代船只，把船拟人化，寄托水手的感情。\n**整句意思**：眼看「卡萨萨克」号肯定能第一个回到英国，谁料比赛途中它却接连碰上倒霉事。"
   },
   {
    "en": "In August, she was struck by a very heavy storm during which her rudder was torn away.",
    "zh": "8月份「卡蒂萨克」号遭到一场特大风暴的袭击，失去了一只舵。",
    "words": {
-    "rudder": {
-     "zh": "舵",
+    "struck": {
+     "zh": "袭击、撞击（strike 的过去式/过去分词，此处指风暴猛烈击打船只）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
+    },
+    "heavy": {
+     "zh": "猛烈的、狂暴的（形容风暴威力极大，而非重量重）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "storm": {
+     "zh": "风暴、暴风雨（海上恶劣天气）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/stɔːm/"
+    },
+    "during": {
+     "zh": "在……期间（引导时间，此处接关系代词构成 during which）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "which": {
+     "zh": "那个、其中（关系代词，指代前文的 storm）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "rudder": {
+     "zh": "舵、船舵（控制船航行方向的装置）",
+     "pos": "n.",
+     "ipa": "/ˈrʌdə/"
+    },
+    "torn": {
+     "zh": "被撕下、扯掉（tear 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/tɔːn/"
+    },
+    "away": {
+     "zh": "掉、离（副词，与 tear 连用表示『剥离脱落』）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
     }
    },
-   "explanation": "**句型**：during which 引导非限制性定语从句，修饰 storm，during which = during the storm。\n**语法**：was struck 与 was torn away 均为一般过去时的被动语态。\n**词组**：be struck by「遭到……袭击」；tear away「撕掉，刮走」。"
+   "explanation": "**重点单词**：struck：袭击（strike 的过去式）；rudder：舵；torn away：被撕掉；heavy：猛烈的（a very heavy storm 特大风暴）。\n**短语**：be struck by = 被……袭击；during which = 在这期间（风暴期间）；tear away = 撕掉、扯脱。\n**语法**：was struck 和 was torn away 都是过去时被动语态，船是『被袭击』『被扯掉舵』的承受者；during which 引导非限制性定语从句，which 指 storm，相当于 and during the storm。\n**整句意思**：8月里，这艘船被一场狂暴的大风暴打了个正着，连船舵都被扯掉了。"
   },
   {
    "en": "The Cutty Sark rolled from side to side and it became impossible to steer her.",
    "zh": "船身左右摇晃，无法操纵。",
    "words": {
     "rolled": {
-     "zh": "颠簸，摇摆",
+     "zh": "摇晃、摇摆（roll 的过去式，指船身左右滚动颠簸）",
      "pos": "v.",
-     "ipa": "/ˈɹoʊl/"
+     "ipa": "/rəʊld/"
+    },
+    "side": {
+     "zh": "边、侧（船的两侧船舷）",
+     "pos": "n.",
+     "ipa": "/saɪd/"
+    },
+    "became": {
+     "zh": "变得、成为（become 的过去式，表示情况转变）",
+     "pos": "v.",
+     "ipa": "/bɪˈkeɪm/"
+    },
+    "impossible": {
+     "zh": "不可能的、办不到的（im-前缀表否定 + possible）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
     },
     "steer": {
-     "zh": "掌握方向",
+     "zh": "驾驶、掌舵（控制船的行进方向）",
      "pos": "v.",
-     "ipa": "/ˈstɪɹ/"
+     "ipa": "/stɪə/"
+    },
+    "her": {
+     "zh": "她（英语习惯用 she/her 拟人化称呼船只）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；第二分句中 it 为形式主语，真正主语是不定式 to steer her。\n**词组**：roll from side to side「左右摇晃」；steer「掌舵，操纵（船的方向）」。"
+   "explanation": "**重点单词**：rolled：左右摇摆；steer：掌舵、操纵方向；impossible：不可能的。\n**短语**：from side to side = 从一边到另一边、左右摇晃；It became impossible to do sth = 做……变得不可能了。\n**语法**：it 是形式主语，真正的主语是 to steer her，用 it 代替可避免句子头重脚轻；英语传统上把船只比作心爱的女性，故用 her 指代 Cutty Sark。\n**整句意思**：船身像不倒翁一样左右摇晃，根本没法再控制方向了。"
   },
   {
    "en": "A temporary rudder was made on board from spare planks and it was fitted with great difficulty.",
    "zh": "船员用备用的木板在船上赶制了一只应急用的舵，并克服重重困难将舵安装就位。",
    "words": {
     "temporary": {
-     "zh": "临时的",
+     "zh": "临时的、应急的（非永久性、暂时顶替用的）",
      "pos": "adj.",
-     "ipa": "/ˈtɛmpɚˌɛɹi/"
+     "ipa": "/ˈtemprəri/"
     },
-    "rudder": {
-     "zh": "舵",
-     "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+    "made": {
+     "zh": "制作、赶制（make 的过去分词，此处表被动『被造出来』）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "on board": {
+     "zh": "在船上（指在船体内，固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɒn bɔːd/"
+    },
+    "spare": {
+     "zh": "备用的、多余存放的（平时留着以防万一的东西）",
+     "pos": "adj.",
+     "ipa": "/speə/"
     },
     "planks": {
-     "zh": "大块木板",
+     "zh": "厚木板、板条（plank 的复数，造船用的厚板材）",
      "pos": "n.",
-     "ipa": "/ˈplæŋk/"
+     "ipa": "/plæŋks/"
     },
     "fitted": {
-     "zh": "安装",
+     "zh": "安装、装配（fit 的过去式，指把部件装到位）",
      "pos": "v.",
-     "ipa": "/ˈfɪt/"
+     "ipa": "/ˈfɪtɪd/"
+    },
+    "difficulty": {
+     "zh": "困难、难处（with great difficulty 意为费了九牛二虎之力）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，谓语均为被动语态。\n**语法**：was made 与 was fitted 为一般过去时的被动语态，from spare planks 表材料。\n**词组**：on board「在船上」；with great difficulty「费了很大劲」，with + 抽象名词表方式。"
+   "explanation": "**重点单词**：temporary：临时应急的；spare：备用的；fitted：安装（fit 的过去式）。\n**短语**：on board = 在船上；with great difficulty = 非常吃力地、历尽艰辛；be made from = 由……制成（原材料看不出来源）。\n**语法**：was made 和 was fitted 均为被动语态，主语 a temporary rudder 是被制作、被安装的对象；and 连接两个并列谓语，说明先造后装两个动作。\n**整句意思**：船员们用备用的厚木板在船上现做了一只应急舵，费了好大劲才把它装到船上。"
   },
   {
    "en": "This greatly reduced the speed of the ship, for there was a danger that if she traveled too quickly, this rudder would be torn away as well.",
    "zh": "这样一来，大大降低了船的航速。",
    "words": {
-    "rudder": {
-     "zh": "舵",
+    "greatly": {
+     "zh": "大大地、极大地（修饰动词，程度很深）",
+     "pos": "adv.",
+     "ipa": "/ˈɡreɪtli/"
+    },
+    "reduced": {
+     "zh": "降低、减慢（reduce 的过去式，指速度变慢）",
+     "pos": "v.",
+     "ipa": "/rɪˈdjuːst/"
+    },
+    "speed": {
+     "zh": "速度、航速（船行进的快慢）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/spiːd/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出补充说明的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "danger": {
+     "zh": "危险（there was a danger that…存在……的危险）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə/"
+    },
+    "that": {
+     "zh": "（引导从句，说明 danger 的具体内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引出原因分句；that 引导同位语从句，说明 danger 的内容；其中又含 if 引导的条件状语从句。\n**语法**：would be torn away 为过去将来时的被动语态，表示从过去看可能发生的事。\n**词组**：as well「也，同样」。"
+   "explanation": "**重点单词**：greatly：大大地；reduced：降低、减慢；speed：航速。\n**短语**：reduce the speed of… = 降低……的速度。\n**语法**：for 是并列连词，表示『因为』，引出后半句来补充说明降速的原因；后半句内 that 从句解释 danger 的内容，其中还套着 if 引导的假设条件句。\n**整句意思**：因为换上了那只临时凑合的舵，这艘船不敢开快，航速一下子慢了很多。"
   },
   {
    "en": "This greatly reduced the speed of the ship, for there was a danger that if she traveled too quickly, this rudder would be torn away as well.",
    "zh": "因为船不能开得太快，否则就有危险，应急舵也会被刮走。",
    "words": {
-    "rudder": {
-     "zh": "舵",
+    "danger": {
+     "zh": "危险（there is a danger that… 表示『有……的危险』）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/ˈdeɪndʒə/"
+    },
+    "traveled": {
+     "zh": "行驶、航行（travel 的过去式，此处指船的前进）",
+     "pos": "v.",
+     "ipa": "/ˈtrævld/"
+    },
+    "would": {
+     "zh": "将会（表示假设条件下的结果，比 will 语气委婉）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "torn away": {
+     "zh": "被刮走、被扯掉（tear away 的被动式，指舵被水冲脱）",
+     "pos": "phr.",
+     "ipa": "/tɔːn əˈweɪ/"
+    },
+    "as well": {
+     "zh": "也、同样（放句尾，表示『同样也』）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
+    },
+    "quickly": {
+     "zh": "快速地（too quickly 开得太快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引出原因分句；that 引导同位语从句，说明 danger 的内容；其中又含 if 引导的条件状语从句。\n**语法**：would be torn away 为过去将来时的被动语态，表示从过去看可能发生的事。\n**词组**：as well「也，同样」。"
+   "explanation": "**重点单词**：traveled：航行、前进；danger：危险；torn away：被刮脱；as well：也、同样地。\n**短语**：there is a danger that… = 存在……的危险；too quickly = 太快；as well = 也（用于句尾）。\n**语法**：if she traveled too quickly 是非真实假设，主句用 would + 动词原形表示想象中的后果；that 从句是 danger 的同位语，具体说明是什么危险；tear away again 用被动语态，因为 rudder 是被扯掉的对象。\n**整句意思**：船要是开得太快，应急舵恐怕也会跟原来那只一样被冲掉，所以只能慢慢走。"
   },
   {
    "en": "Because of this, the Cutty Sark lost her lead.",
    "zh": "因为这个缘故，「卡蒂萨克」号落到了后面。",
-   "words": {},
-   "explanation": "**词组**：because of + 名词／代词「因为」，此处后接 this；lose the lead「失去领先地位」，与 take the lead 相对。"
+   "words": {
+    "because of": {
+     "zh": "因为、由于（后接名词或代词，不可直接接句子）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "this": {
+     "zh": "这件事（指前文舵被扯掉、被迫减速的遭遇）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "lost": {
+     "zh": "丧失、失去（lose 的过去式，指优势不复存在）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
+    },
+    "her": {
+     "zh": "她的（拟人化指代这艘帆船）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "lead": {
+     "zh": "领先地位、领先优势（比赛中的第一名位置，名词读 /liːd/）",
+     "pos": "n.",
+     "ipa": "/liːd/"
+    },
+    "Cutty Sark": {
+     "zh": "『卡蒂萨克』号（19世纪英国著名帆船，现为伦敦著名博物馆船）",
+     "pos": "n.",
+     "ipa": "/ˈkʌti sɑːk/"
+    }
+   },
+   "explanation": "**重点单词**：lead：领先优势、领先地位（此处为名词）；lost：失去（lose 的过去式）。\n**短语**：because of + 名词 = 因为……（区别于 because + 句子）；lose one's lead = 失去领先地位。\n**课文背景**：『卡蒂萨克』号是19世纪英国最快的运茶快船，当年它与对手赛跑似的从中国抢运新茶回英国，谁先到港茶叶就能卖高价，所以『领先』至关重要。\n**整句意思**：正是这场风暴的变故，让原本一路领先的『卡蒂萨克』号把领先位置拱手让了出去。"
   },
   {
    "en": "After crossing the Equator, the captain called in at a port to have a new rudder fitted, but by now the Thermopylae was over five hundred miles ahead.",
    "zh": "跨越赤道后，船长将船停靠在一个港口，在那儿换了一只舵。",
    "words": {
-    "equator": {
-     "zh": "赤道",
+    "crossing": {
+     "zh": "跨越、穿过（cross 的动名词，指从地球一侧越到另一侧）",
+     "pos": "v.",
+     "ipa": "/ˈkrɒsɪŋ/"
+    },
+    "Equator": {
+     "zh": "赤道（环绕地球中部、把地球分成南北两半的假想线）",
      "pos": "n.",
-     "ipa": "/ɪkwˈeɪtɚ/"
+     "ipa": "/ɪˈkweɪtə/"
+    },
+    "captain": {
+     "zh": "船长（指挥船只航行的负责人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "called in at": {
+     "zh": "停靠、顺路访问（call in at + 地点，指船只中途停靠某港）",
+     "pos": "phr.",
+     "ipa": "/kɔːld ɪn æt/"
     },
     "rudder": {
-     "zh": "舵",
+     "zh": "舵（控制船航行方向的装置）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/ˈrʌdə/"
     },
     "fitted": {
-     "zh": "安装",
+     "zh": "安装、装配（fit 的过去分词，指把舵装上船）",
      "pos": "v.",
-     "ipa": "/ˈfɪt/"
+     "ipa": "/ˈfɪtɪd/"
+    },
+    "over": {
+     "zh": "超过、多于（放在数字前表数目超出）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "ahead": {
+     "zh": "在前方、领先（指位置或距离上跑在前面）",
+     "pos": "adv.",
+     "ipa": "/əˈhed/"
     }
    },
-   "explanation": "**句型**：after + 动名词短语作时间状语；to have a new rudder fitted 作目的状语；but 连接转折分句。\n**语法**：have + 宾语 + 过去分词「请人做某事／使某物被……」，rudder 与 fit 为被动关系。\n**词组**：call in at「（船）停靠」；by now「此时」；ahead「在前方，领先」。"
+   "explanation": "**重点单词**：Equator：赤道；captain：船长；rudder：舵；fitted：安装。\n**短语**：called in at = 在……停靠；have sth done = 请人把某事做好；over five hundred miles = 500多英里。\n**语法**：after crossing the Equator 是介词 after + 动名词结构，表示「做完某事之后」。to have a new rudder fitted 是 have + 宾语 + 过去分词的结构，表示「请人把新舵装好」，舵是被人装的所以用过去分词。\n**整句意思**：过了赤道之后，船长让船在某个港口停了下来，请人给它装了一只新舵。"
   },
   {
    "en": "After crossing the Equator, the captain called in at a port to have a new rudder fitted, but by now the Thermopylae was over five hundred miles ahead.",
    "zh": "但此时，「赛姆皮雷」号早已在500多英里之遥了。",
    "words": {
-    "equator": {
-     "zh": "赤道",
+    "Thermopylae": {
+     "zh": "「塞姆皮雷」号（19世纪英国著名飞剪式帆船，专有名词）",
      "pos": "n.",
-     "ipa": "/ɪkwˈeɪtɚ/"
+     "ipa": "/θəˈmɒpɪliː/"
     },
-    "rudder": {
-     "zh": "舵",
+    "by now": {
+     "zh": "到这时、此时（指到叙述的那个过去时刻为止）",
+     "pos": "phr.",
+     "ipa": "/baɪ naʊ/"
+    },
+    "over": {
+     "zh": "超过、多于（修饰数量）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "hundred": {
+     "zh": "百（数字单位）",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrəd/"
+    },
+    "miles": {
+     "zh": "英里（英制长度单位，约合1.6公里）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/maɪlz/"
     },
-    "fitted": {
-     "zh": "安装",
-     "pos": "v.",
-     "ipa": "/ˈfɪt/"
+    "ahead": {
+     "zh": "领先、在前头（指距离上甩开对手很远）",
+     "pos": "adv.",
+     "ipa": "/əˈhed/"
     }
    },
-   "explanation": "**句型**：after + 动名词短语作时间状语；to have a new rudder fitted 作目的状语；but 连接转折分句。\n**语法**：have + 宾语 + 过去分词「请人做某事／使某物被……」，rudder 与 fit 为被动关系。\n**词组**：call in at「（船）停靠」；by now「此时」；ahead「在前方，领先」。"
+   "explanation": "**重点单词**：by now：到这时；ahead：领先。\n**短语**：by now = 到那个时候为止；five hundred miles ahead = 领先500英里。\n**语法**：was 是系动词 be 的过去式，ahead 在此作表语，描述船当时所处的领先状态，用一般过去时交代过去的位置。\n**课文背景**：Thermopylae 与 Cutty Sark 均为19世纪英国运茶叶的飞剪式帆船，两船曾在海上展开著名的航速竞赛。\n**整句意思**：可这时候，「塞姆皮雷」号已经领先了500多英里。"
   },
   {
    "en": "Though the new rudder was fitted at tremendous speed, it was impossible for the Cutty Sark to win.",
    "zh": "尽管换装新舵时分秒必争，但「卡蒂萨克」号已经不可能取胜了。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句的连词）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
     "rudder": {
-     "zh": "舵",
+     "zh": "舵（控制船方向的装置）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/ˈrʌdə/"
     },
     "fitted": {
-     "zh": "安装",
+     "zh": "安装、装好（fit 的过去分词，舵被装上船故用被动）",
      "pos": "v.",
-     "ipa": "/ˈfɪt/"
+     "ipa": "/ˈfɪtɪd/"
+    },
+    "tremendous": {
+     "zh": "极大的、惊人的（形容速度快得不得了）",
+     "pos": "adj.",
+     "ipa": "/trəˈmendəs/"
+    },
+    "speed": {
+     "zh": "速度（做事或移动的快慢程度）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "impossible": {
+     "zh": "不可能的（无法实现或发生）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "win": {
+     "zh": "获胜、赢得（在比赛中取得第一名）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句「尽管」；主句中 it 为形式主语，真正主语是 for the Cutty Sark to win。\n**词组**：at tremendous speed「以极快的速度」，at + 名词表速度。"
+   "explanation": "**重点单词**：though：尽管；tremendous：极大的；impossible：不可能的；win：获胜。\n**短语**：at tremendous speed = 以极快的速度；it is impossible for sb to do sth = 某人不可能做成某事。\n**语法**：Though 引导让步状语从句，从句中 was fitted 是一般过去时被动语态，表示舵「被安装」。主句 it 是形式主语，真正的主语是 for the Cutty Sark to win，真正要说的内容放在不定式里。\n**整句意思**：虽然装新舵的时候大家争分夺秒，可「卡蒂萨克」号这回是赢不了了。"
   },
   {
    "en": "She arrived in England a week after the Thermopylae.",
    "zh": "它抵达英国时比「塞姆皮雷」号晚了1个星期。",
-   "words": {},
-   "explanation": "**句型**：简单句；a week after the Thermopylae 为时间状语，表示「在……之后一周」。\n**词组**：arrive in + 大地点「到达」。"
+   "words": {
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，指抵达目的地）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "England": {
+     "zh": "英格兰（英国的一部分，此处代指英国）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    },
+    "week": {
+     "zh": "星期、周（七天的时间单位）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    },
+    "after": {
+     "zh": "晚于、在……之后（此处表示比某船晚到达）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "Thermopylae": {
+     "zh": "「塞姆皮雷」号（19世纪英国著名运茶帆船）",
+     "pos": "n.",
+     "ipa": "/θəˈmɒpɪliː/"
+    },
+    "she": {
+     "zh": "它（英文习惯用女性代词 she 指代船只）",
+     "pos": "pron.",
+     "ipa": "/ʃi/"
+    }
+   },
+   "explanation": "**重点单词**：arrived：抵达；England：英国；after：晚于。\n**短语**：arrive in + 大地点 = 到达某地；a week after = 比……晚一周。\n**语法**：英文习惯用 she 指代轮船，视为有生命的女性。a week after the Thermopylae 是时间状语，after 后面省略了动词 arrived，完整意思是晚于「塞姆皮雷」号一周到达。\n**整句意思**：「卡蒂萨克」号回到英国港口时，比「塞姆皮雷」号整整慢了一个星期。"
   },
   {
    "en": "Even this was remarkable, considering that she had had so many delays.",
    "zh": "但考虑到路上的多次耽搁，这个成绩也已很不容易了。",
    "words": {
+    "even": {
+     "zh": "甚至、即使（用于强调出乎意料的情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "remarkable": {
+     "zh": "了不起的、非同寻常的（指成绩突出、令人赞叹）",
+     "pos": "adj.",
+     "ipa": "/rɪˈmɑːkəbl/"
+    },
+    "considering": {
+     "zh": "考虑到、鉴于（介词性用法，引出衡量成绩时的参照因素）",
+     "pos": "prep.",
+     "ipa": "/kənˈsɪdərɪŋ/"
+    },
+    "had had": {
+     "zh": "已经有过（过去完成时：第一个 had 是助动词，第二个 had 意为「遭遇到」）",
+     "pos": "v.",
+     "ipa": "/hæd hæd/"
+    },
     "delays": {
-     "zh": "耽误，延迟",
+     "zh": "耽搁、延误（delay 的复数，指航行途中多次误事）",
      "pos": "n.",
-     "ipa": "/dɪlˈeɪ/"
+     "ipa": "/dɪˈleɪz/"
+    },
+    "so many": {
+     "zh": "这么多的（修饰可数名词复数，强调数量之多）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈmeni/"
     }
    },
-   "explanation": "**句型**：considering that... 作状语，表示「考虑到……」。\n**语法**：had had 为过去完成时（had + 过去分词 had），表示在此之前已经多次耽搁。\n**词组**：even「甚至」，加强语气；delays「耽搁」。"
+   "explanation": "**重点单词**：even：甚至；remarkable：了不起的；delays：耽搁。\n**短语**：considering that = 考虑到……；so many + 复数名词 = 这么多……。\n**语法**：considering that 引导原因状语，说明评判「这个成绩」的依据。had had 是过去完成时，第一个 had 是助动词，第二个 had 是实义动词「遭有、经历过」，表示在那次航行结束之前早就发生过多次耽搁。\n**整句意思**：想想路上耽误了这么多回，能取得这样的成绩已经相当了不起了。"
   },
   {
    "en": "There is no doubt that if she had not lost her rudder she would have won the race easily.",
    "zh": "毫无疑问，如果中途没有失去舵，「卡帝萨克」号肯定能在比赛中轻易夺冠。",
    "words": {
-    "rudder": {
-     "zh": "舵",
+    "doubt": {
+     "zh": "怀疑、疑问（指对某事不确定）",
      "pos": "n.",
-     "ipa": "/ˈɹʌdɚ/"
+     "ipa": "/daʊt/"
+    },
+    "lost": {
+     "zh": "丢失、失去（lose 的过去分词，指舵被海浪打掉）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
+    },
+    "rudder": {
+     "zh": "舵（控制船方向的装置）",
+     "pos": "n.",
+     "ipa": "/ˈrʌdə/"
+    },
+    "won": {
+     "zh": "获胜、赢得（win 的过去分词）",
+     "pos": "v.",
+     "ipa": "/wʌn/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此处指两船比拼航速的较量）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "easily": {
+     "zh": "轻易地、毫不费力地（指赢起来轻轻松松）",
+     "pos": "adv.",
+     "ipa": "/ˈiːzəli/"
+    },
+    "would have won": {
+     "zh": "本来会赢（虚拟语气，表示与过去事实相反的假设结果）",
+     "pos": "phr.",
+     "ipa": "/wʊd hæv wʌn/"
     }
    },
-   "explanation": "**句型**：there be 句型；that 引导同位语从句，说明 doubt 的内容；从句中含 if 引导的条件句。\n**语法**：虚拟语气：条件从句 had not lost，主句 would have won（would have + 过去分词），表示与过去事实相反的假设。\n**词组**：there is no doubt that「毫无疑问」。"
+   "explanation": "**重点单词**：doubt：疑问；lost：失去；race：比赛；easily：轻易地。\n**短语**：there is no doubt that = 毫无疑问；lose one's rudder = 舵丢了；win the race = 赢得比赛。\n**语法**：这是对过去情况的虚拟语气：if 从句用过去完成时 had not lost，主句用 would have won，表示「假如当时……，本来就会……」，而事实是舵丢了、比赛输了，两者恰好相反。\n**课文背景**：课文回顾19世纪「卡蒂萨克」号与「塞姆皮雷」号运茶比赛，前者因海上失舵落后，本句是对结局的惋惜总结。\n**整句意思**：要不是半路上把舵弄丢了，「卡帝萨克」号轻轻松松就能拿冠军，这一点毋庸置疑。"
   }
  ]
 }

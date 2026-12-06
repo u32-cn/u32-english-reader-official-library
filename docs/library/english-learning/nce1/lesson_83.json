@@ -4,126 +4,557 @@
   {
    "en": "Hello, Sam. Come in.",
    "zh": "你好，萨姆。进来吧。",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形开头。"
+   "words": {
+    "hello": {
+     "zh": "你好、哈罗（见面时最常用的打招呼用语）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "Sam": {
+     "zh": "萨姆（英文常见男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    },
+    "come": {
+     "zh": "来（朝说话人所在的方向移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "in": {
+     "zh": "进去、入内（此处为副词，表示进入室内）",
+     "pos": "adv.",
+     "ipa": "/ɪn/"
+    },
+    "come in": {
+     "zh": "进来（招待客人进屋的固定说法）",
+     "pos": "phr.",
+     "ipa": "/kʌm ɪn/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好，最常用的打招呼语；come in：进来，招待客人进门的常用语。\n**短语**：come in = 进来，其中 in 是副词，修饰动词 come。\n**语法**：Come in 是祈使句，省略主语 you，直接以动词原形开头，表示邀请或指示。\n**整句意思**：你好呀萨姆，快请进来吧。"
   },
   {
    "en": "Hi, Sam. We're having lunch.",
    "zh": "你好，萨姆。我们正在吃午饭。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 be + doing，表此刻正在进行的动作。"
+   "words": {
+    "hi": {
+     "zh": "嗨、你好（比 hello 更随意亲近的打招呼）",
+     "pos": "interj.",
+     "ipa": "/haɪ/"
+    },
+    "we're": {
+     "zh": "我们是/我们正在（we are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wɪə(r)/"
+    },
+    "having": {
+     "zh": "吃、进行（have 的现在分词，have lunch 表示吃午饭）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ/"
+    },
+    "lunch": {
+     "zh": "午饭（中午吃的一餐）",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
+    }
+   },
+   "explanation": "**重点单词**：having：have 的现在分词，此处指\"吃\"；lunch：午饭。\n**短语**：have lunch = 吃午饭，三餐名词前习惯不加冠词。\n**语法**：We're having lunch 用现在进行时（be + V-ing），表示说话这一刻正在进行的动作。\n**整句意思**：嗨萨姆，我们这会儿正吃着午饭呢。"
   },
   {
    "en": "Do you want to have lunch with us?",
    "zh": "你跟我们一起吃午饭好吗？",
-   "words": {},
-   "explanation": "**句型**：want to do sth.「想做某事」。\n**词组**：with us「和我们一起」，表伴随。"
+   "words": {
+    "do": {
+     "zh": "（助动词，用于构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、愿意（表示希望做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "have lunch": {
+     "zh": "吃午饭（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/hæv lʌntʃ/"
+    },
+    "with": {
+     "zh": "和……一起（表示共同参与）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格形式，作介词宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    }
+   },
+   "explanation": "**重点单词**：want：想要；with：和……一起；us：我们（we 的宾格）。\n**短语**：want to do sth. = 想要做某事；have lunch with sb. = 和某人一起吃午饭。\n**语法**：一般现在时疑问句，主语 you 借助助动词 Do 提前提问，Do you want to...? 是礼貌发出邀请的常用句型。\n**整句意思**：要不要跟我们一块儿吃午饭？"
   },
   {
    "en": "No, thank you. Tom. I've already had lunch. I had at half past twelve.",
    "zh": "不，汤姆，谢谢。我已经吃过饭了。我在12点半吃的。",
    "words": {
+    "no": {
+     "zh": "不（用于否定回答或婉拒）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表示感谢或婉拒时的礼貌用语）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    },
+    "Tom": {
+     "zh": "汤姆（英文常见男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    },
+    "i've": {
+     "zh": "我已经（I have 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
     "already": {
-     "zh": "已经",
+     "zh": "已经（表示动作此前已完成，常与完成时连用）",
      "pos": "adv.",
-     "ipa": "/ɔlɹˈɛdi/"
+     "ipa": "/ɔːlˈredi/"
+    },
+    "had": {
+     "zh": "吃、喝（have 的过去式/过去分词，had lunch 即吃过午饭）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "half": {
+     "zh": "一半（half past twelve 即十二点半）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "past": {
+     "zh": "过、超过（用于\"几点过几分\"的时间表达）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "twelve": {
+     "zh": "十二（数字12）",
+     "pos": "num.",
+     "ipa": "/telv/"
     }
    },
-   "explanation": "**语法**：I've had 为现在完成时，already 常与完成时连用；后句指明过去时间，故用一般过去时 had。\n**词组**：at half past twelve「12 点半」。"
+   "explanation": "**重点单词**：already：已经；had：have 的过去式/过去分词，此指\"吃\"。\n**短语**：thank you = 谢谢；half past twelve = 十二点半，\"过几分\"用介词 past 表达。\n**语法**：I've already had lunch 用现在完成时（have + 过去分词），强调午饭已经吃完、对现在有影响（现在不饿了）；后半句用一般过去时，交代吃午饭的具体时间点。完成时谈结果，过去时谈过去某时刻。\n**整句意思**：不用啦谢谢，我午饭已经吃过了，十二点半就吃了。"
   },
   {
    "en": "Have a cup of coffee then.",
    "zh": "那么喝杯咖啡吧。",
-   "words": {},
-   "explanation": "**句型**：祈使句 have + 名词，表提议「喝杯……吧」。\n**词组**：a cup of coffee「一杯咖啡」。"
+   "words": {
+    "have": {
+     "zh": "喝、吃（此处指喝咖啡）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "cup": {
+     "zh": "杯、一杯的量（cup of coffee 一杯咖啡）",
+     "pos": "n.",
+     "ipa": "/kʌp/"
+    },
+    "of": {
+     "zh": "……的（连接名词，表示数量所属关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "coffee": {
+     "zh": "咖啡（一种提神饮品）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "then": {
+     "zh": "那么、既然这样（顺势提出建议或换个说法）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    }
+   },
+   "explanation": "**重点单词**：Have：喝、吃，此指喝咖啡；then：那么，用于对方婉拒后顺势另提建议。\n**短语**：a cup of coffee = 一杯咖啡，cup 作量词表示\"一杯的量\"。\n**语法**：祈使句，省略主语 you，以动词原形 Have 开头，礼貌地向对方提出建议。\n**整句意思**：那不如来杯咖啡吧。"
   },
   {
    "en": "I've just had a cup, thank you. I had one after my lunch.",
    "zh": "我刚喝了一杯，谢谢。我是在饭后喝的。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 + just「刚刚」；后句一般过去时与 after my lunch 呼应。\n**词组**：one 代指 a cup（of coffee）。"
+   "words": {
+    "just": {
+     "zh": "刚刚、刚才（表示不久前刚发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "had": {
+     "zh": "喝、吃（have 的过去式/过去分词）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "cup": {
+     "zh": "一杯（此处指一杯咖啡）",
+     "pos": "n.",
+     "ipa": "/kʌp/"
+    },
+    "one": {
+     "zh": "一个、一杯（代词，代替前面提到的 a cup of coffee）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "after": {
+     "zh": "在……之后（表示时间先后顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    }
+   },
+   "explanation": "**重点单词**：just：刚刚；one：代词，指代前文提到的一杯咖啡；after：在……之后。\n**短语**：have a cup = 喝一杯；after lunch = 午饭之后。\n**语法**：I've just had 用现在完成时，just 置于 have 与过去分词之间，表示\"刚喝完、不必再喝\"；后半句 I had one 用一般过去时点明具体时间，one 替代 a cup of coffee 避免重复。\n**整句意思**：我刚喝过一杯啦谢谢，是吃完午饭那会儿喝的。"
   },
   {
    "en": "Let's go into the living room, Carol. We can have our coffee there.",
    "zh": "我们到客厅里去吧，卡罗尔。我们可以在那里喝咖啡。",
-   "words": {},
-   "explanation": "**句型**：Let's + 动词原形「让我们……」，表建议。\n**词组**：go into「走进」；living room「客厅」。"
+   "words": {
+    "let's": {
+     "zh": "咱们、让我们（let us 的缩写形式，用于提出建议）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "go into": {
+     "zh": "走进、进入……（进入某个空间）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ˈɪntuː/"
+    },
+    "living room": {
+     "zh": "客厅（家里接待客人、休息的房间）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ ruːm/"
+    },
+    "Carol": {
+     "zh": "卡罗尔（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    },
+    "can": {
+     "zh": "可以、能够（情态动词，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "have": {
+     "zh": "喝、用（咖啡、茶等饮品）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "coffee": {
+     "zh": "咖啡（一种饮品）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "there": {
+     "zh": "那里、在那儿（指代上文的地点）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    }
+   },
+   "explanation": "**重点单词**：living room：客厅；have：喝、用；there：那里。\n**短语**：Let's... = 咱们……吧（用于提出建议）；go into = 走进……；have coffee = 喝咖啡。\n**语法**：Let's 后接动词原形，表示提议“我们做……吧”；can 是情态动词，后接动词原形 have，表示“可以”；there 是地点副词，放在句尾指代前面提到的客厅。\n**整句意思**：卡罗尔，咱们去客厅吧，我们可以在那儿喝咖啡。"
   },
   {
    "en": "Excuse the mess, Sam. This room's very untidy. We're packing our suitcases.",
    "zh": "屋子很乱，请原谅，萨姆。这房间里乱七八糟。我们正在收拾手提箱。",
    "words": {
+    "excuse": {
+     "zh": "原谅、谅解（用于道歉或请求原谅的礼貌用语）",
+     "pos": "v.",
+     "ipa": "/ɪkˈskjuːz/"
+    },
     "mess": {
-     "zh": "杂乱，凌乱",
+     "zh": "凌乱、杂乱（东西乱七八糟的状态）",
      "pos": "n.",
-     "ipa": "/ˈmɛs/"
+     "ipa": "/mes/"
+    },
+    "Sam": {
+     "zh": "萨姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    },
+    "room's": {
+     "zh": "这个房间是……（room is 的缩写，'s = is）",
+     "pos": "phr.",
+     "ipa": "/ruːmz/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "untidy": {
+     "zh": "不整洁的、乱糟糟的（un- + tidy 构成的否定形容词）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈtaɪdi/"
     },
     "packing": {
-     "zh": "包装，打包，装箱",
+     "zh": "打包、收拾（pack 的现在分词，此处构成现在进行时）",
      "pos": "v.",
-     "ipa": "/ˈpæk/"
+     "ipa": "/ˈpækɪŋ/"
     },
     "suitcases": {
-     "zh": "手提箱",
+     "zh": "手提箱、行李箱（suitcase 的复数，指多个箱子）",
      "pos": "n.",
-     "ipa": "/ˈsutkˌeɪs/"
+     "ipa": "/ˈsuːtkeɪsɪz/"
     }
    },
-   "explanation": "**词组**：excuse the mess「屋子乱，请原谅」；pack one's suitcases「收拾行李箱」。\n**语法**：are packing 为现在进行时，表正在进行。"
+   "explanation": "**重点单词**：excuse：原谅；mess：杂乱；untidy：不整洁；packing：收拾。\n**短语**：Excuse the mess = 请原谅屋子乱；pack one's suitcases = 收拾行李箱。\n**语法**：Excuse + 名词是道歉请求原谅的固定句式；room's 是 room is 的缩写，be 动词后接形容词 untidy 作表语；are packing 是现在进行时（be + 现在分词），表示“收拾”这一动作此刻正在进行。\n**整句意思**：抱歉屋子乱糟糟的，萨姆，我们正在收拾行李箱呢。"
   },
   {
    "en": "We're going to leave tomorrow.",
    "zh": "明天我们就要走了。",
    "words": {
-    "leave": {
-     "zh": "离开",
+    "we're": {
+     "zh": "我们是……（we are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wɪə/"
+    },
+    "going": {
+     "zh": "去、前往（go 的现在分词，此处与 are 构成 be going to 结构）",
      "pos": "v.",
-     "ipa": "/ˈliv/"
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "不定式标记，后接动词原形（构成 be going to do 结构）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "leave": {
+     "zh": "离开、动身（离开某个地方）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "tomorrow": {
+     "zh": "明天（时间副词）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形表打算；tomorrow 表将来时间。\n**词组**：leave「离开/动身」。"
+   "explanation": "**重点单词**：leave：离开、动身；tomorrow：明天。\n**短语**：be going to + 动词原形 = 计划、将要（表示已定好的打算）。\n**语法**：be going to 结构表示按计划即将发生的动作；tomorrow 这类时间副词放句尾时，前面不需要加介词。\n**整句意思**：我们打算明天就动身。"
   },
   {
    "en": "Tom and I are going to have a holiday.",
    "zh": "我和汤姆准备去度假。",
-   "words": {},
-   "explanation": "**语法**：be going to + 动词原形，表计划。\n**词组**：have a holiday「度假」。"
+   "words": {
+    "Tom": {
+     "zh": "汤姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列的词或短语）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 结构，表示计划）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "have": {
+     "zh": "度、过（假期、节日等）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，此处修饰 holiday）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "holiday": {
+     "zh": "假期、休假（不上班或不上学的休息时间）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：holiday：假期；have：度过。\n**短语**：have a holiday = 度假、休假；be going to = 打算、准备。\n**语法**：英语中并列的人称里如果包括“我”，习惯把 I 放在最后，即“Tom and I”；主语是两个人，所以 be 动词用 are。\n**整句意思**：我和汤姆打算一起去度个假。"
   },
   {
    "en": "Aren't you lucky!",
    "zh": "你们真幸运！",
-   "words": {},
-   "explanation": "**句型**：否定疑问句的形式作感叹句，加强语气「真幸运！」。"
+   "words": {
+    "aren't": {
+     "zh": "不是吗（are not 的缩写，此处否定疑问句表达感叹）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
+    },
+    "you": {
+     "zh": "你们、你（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "lucky": {
+     "zh": "幸运的、有福气的（运气很好）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    }
+   },
+   "explanation": "**重点单词**：lucky：幸运的、有福气的。\n**短语**：Aren't you lucky! = 你们真幸运！\n**语法**：本句形式上是否定疑问句，实际表达强烈感叹，相当于 How lucky you are!；否定疑问句常用来表示惊讶或赞叹，not 在这里不表示真正的否定。\n**整句意思**：你们可真有福气啊！"
   },
   {
    "en": "When are you going to have a holiday, Sam?",
    "zh": "萨姆，你准备什么时候去度假？",
-   "words": {},
-   "explanation": "**句型**：be going to 的疑问句：疑问词 + be + 主语 + going to + 动词原形。"
+   "words": {
+    "when": {
+     "zh": "什么时候（询问时间的疑问副词）",
+     "pos": "adv.",
+     "ipa": "/wen/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称形式，疑问句中提到主语前）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 结构，表示计划）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "have": {
+     "zh": "度、过",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "holiday": {
+     "zh": "假期、休假",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪ/"
+    },
+    "Sam": {
+     "zh": "萨姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    }
+   },
+   "explanation": "**重点单词**：when：什么时候（专门问时间的疑问词）。\n**短语**：be going to + 动词原形 = 打算、将要；have a holiday = 度假、休假。\n**语法**：这是特殊疑问句：疑问词 when 放句首，后面用一般疑问句语序 are you...，仍保留 be going to 结构，询问对方计划的时间；称呼语 Sam 放在句末，用逗号隔开。\n**整句意思**：萨姆，你打算什么时候去度假呢？"
   },
   {
    "en": "I don't know. I've already had my holiday this year.",
    "zh": "我不知道。今年我已度过假了。",
    "words": {
+    "know": {
+     "zh": "知道、清楚（掌握某信息或情况）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
     "already": {
-     "zh": "已经",
+     "zh": "已经（表示动作在说话之前已完成）",
      "pos": "adv.",
-     "ipa": "/ɔlɹˈɛdi/"
+     "ipa": "/ɔːlˈredi/"
+    },
+    "had": {
+     "zh": "度过、过（have 的过去分词，此指已过了假期）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "holiday": {
+     "zh": "假期、休假（放假休息的日子）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪ/"
+    },
+    "year": {
+     "zh": "年（十二个月的时间单位，this year 即今年）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "don't": {
+     "zh": "不（= do not，助动词 do 的否定缩写）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "I've": {
+     "zh": "我已经（= I have，与过去分词连用构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
     }
    },
-   "explanation": "**语法**：现在完成时与 this year 连用；already 强调「已经」。"
+   "explanation": "**重点单词**：know：知道；already：已经；had：have 的过去分词，此处指「度过」。\n**短语**：have one's holiday = 度假、休假期；this year = 今年。\n**语法**：I've already had my holiday 是现在完成时（have + 过去分词），强调「度假」这件事在说话之前已经完成。already 常放在 have 与过去分词之间加强完成意味；前句 don't know 是一般现在时的否定式，用助动词 do 加 not 构成。\n**整句意思**：我说不好，反正今年我已经休过假了。"
   },
   {
    "en": "Where did you go?",
    "zh": "你去哪儿了？",
-   "words": {},
-   "explanation": "**句型**：一般过去时特殊疑问句：疑问词 + did + 主语 + 动词原形。"
+   "words": {
+    "where": {
+     "zh": "在哪里、去了哪里（询问地点的疑问词）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "did": {
+     "zh": "（do 的过去式，无实义，帮助构成过去时疑问句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "go": {
+     "zh": "去、前往（从一处到另一处）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "where did you go": {
+     "zh": "你（当时）去哪儿了（过去时特殊疑问句常用语）",
+     "pos": "phr.",
+     "ipa": "/weə dɪd ju ɡəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：where：哪里；did：do 的过去式；go：去。\n**语法**：特殊疑问句结构：疑问词 where 置于句首，后接助动词 did + 主语 you + 动词原形 go。did 已标明一般过去时，所以动词用原形 go 而不是 went。\n**整句意思**：那你（这次假期）去哪儿了？"
   },
   {
    "en": "I stayed at home.",
    "zh": "我呆在家里了。",
-   "words": {},
-   "explanation": "**词组**：stay at home「呆在家里」；stayed 为 stay 的过去式。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "stayed": {
+     "zh": "呆、停留（stay 的过去式，指留在某处不动）",
+     "pos": "v.",
+     "ipa": "/steɪd/"
+    },
+    "at": {
+     "zh": "在（表示所处的具体地点）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "home": {
+     "zh": "家（居住的地方）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
+    },
+    "at home": {
+     "zh": "在家（固定搭配，home 前不加 the 或 to）",
+     "pos": "phr.",
+     "ipa": "/ət ˈhəʊm/"
+    }
+   },
+   "explanation": "**重点单词**：stayed：呆、停留；home：家。\n**短语**：at home = 在家里（固定搭配，home 是副词性名词，前面不加 to、the 等词）。\n**语法**：一般过去时，动词 stay 直接加 -ed 构成过去式 stayed，表示过去发生并已结束的动作，回答上一句 Where did you go 的提问。\n**整句意思**：我哪儿也没去，就一直待在家里。"
   }
  ]
 }

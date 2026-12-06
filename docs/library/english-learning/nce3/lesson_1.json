@@ -6,221 +6,576 @@
    "zh": "美洲狮是一种体形似猫的大动物，产于美洲。",
    "words": {
     "pumas": {
-     "zh": "美洲狮",
+     "zh": "美洲狮（一种产于美洲的大型猫科动物，puma 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/ˈpjuːməz/"
+    },
+    "large": {
+     "zh": "大的、巨大的（指体形庞大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "cat-like": {
+     "zh": "像猫的、似猫的（-like 后缀表示“像……的”）",
+     "pos": "adj.",
+     "ipa": "/ˈkætlaɪk/"
+    },
+    "animals": {
+     "zh": "动物（animal 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈænɪmlz/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代前面的 animals）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "found": {
+     "zh": "被发现、存在（find 的过去分词，be found 表示“被发现于某地”）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "America": {
+     "zh": "美洲（包括北美和南美，专有名词）",
+     "pos": "n.",
+     "ipa": "/əˈmerɪkə/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 animals（which = animals，作从句主语），从句用被动语态 are found。\n**词组**：cat-like「似猫的」，名词 + like 构成复合形容词；be found in「产于……」。"
+   "explanation": "**重点单词**：pumas：美洲狮；cat-like：似猫的；found：被发现；America：美洲。\n**短语**：cat-like animals = 似猫的动物；be found in + 地点 = 在某地被发现/出产于。\n**语法**：which are found in America 是定语从句，修饰 animals，which 指代 animals 并在从句中作主语；are found 是一般现在时被动语态，强调美洲狮“在美洲被发现/存在”。\n**课文背景**：这是《新概念英语》第三册第一课，全文围绕英美两地关于野生美洲狮出没的报告展开调查叙述。\n**整句意思**：美洲狮是一种体形像猫的大型动物，在美洲可以看到它们的踪影。"
   },
   {
    "en": "When reports came into London Zoo that a wild puma had been spotted forty-five miles south of London, they were not taken seriously.",
    "zh": "当伦敦动物园接到报告说，在伦敦以南45英里处发现一只美洲狮时，这些报告并没有受到重视。",
    "words": {
-    "puma": {
-     "zh": "美洲狮",
+    "reports": {
+     "zh": "报告、上报的消息（report 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/rɪˈpɔːts/"
+    },
+    "came into": {
+     "zh": "传入、送到（come into 的过去式，指消息到达某处）",
+     "pos": "phr.",
+     "ipa": "/keɪm ˈɪntuː/"
+    },
+    "wild": {
+     "zh": "野生的、未驯化的（指动物非人工饲养）",
+     "pos": "adj.",
+     "ipa": "/waɪld/"
     },
     "spotted": {
-     "zh": "看出，发现",
+     "zh": "发现、看到（spot 的过去分词，指被观察到）",
      "pos": "v.",
-     "ipa": "/ˈspɑt/"
+     "ipa": "/ˈspɒtɪd/"
+    },
+    "forty-five": {
+     "zh": "四十五",
+     "pos": "num.",
+     "ipa": "/ˌfɔːti ˈfaɪv/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，长度单位，1英里约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "south of": {
+     "zh": "在……以南（表示方位）",
+     "pos": "phr.",
+     "ipa": "/saʊθ ɒv/"
+    },
+    "taken seriously": {
+     "zh": "被认真对待（take...seriously 的被动形式）",
+     "pos": "phr.",
+     "ipa": "/ˈteɪkən ˈsɪəriəsli/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that a wild puma had been spotted... 是 reports 的同位语从句，说明报告的内容，被谓语隔开；主句为被动语态 were not taken seriously。\n**语法**：同位语从句用过去完成时 had been spotted，表示「发现」先于「接到报告」发生。\n**词组**：take sth seriously 的被动式 be taken seriously「受到重视」；forty-five miles south of「……以南 45 英里处」。"
+   "explanation": "**重点单词**：reports：报告；wild：野生的；spotted：被发现；seriously：认真地。\n**短语**：come into + 地点 = 传入、送到；take...seriously = 认真对待……；south of London = 伦敦以南。\n**语法**：When 引导时间状语从句；that a wild puma had been spotted... 是同位语从句，说明 reports 的具体内容；had been spotted 是过去完成时被动语态，表示“在报告传来之前就已被发现”；主句 they were not taken seriously 用一般过去时被动语态。\n**整句意思**：这些消息送到伦敦动物园时，大家并没有把它们当回事。"
   },
   {
    "en": "However, as the evidence began to accumulate, experts from the Zoo felt obliged to investigate, for the descriptions given by people who claimed to have seen the puma were extraordinarily similar.",
    "zh": "可是，随着证据越来越多，动物园的专家们感到有必要进行一番调查，因为凡是声称见到过美洲狮的人们所描述的情况竟是出奇地相似。",
    "words": {
+    "however": {
+     "zh": "然而、可是（表示转折，常位于句首并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
     "evidence": {
-     "zh": "证据",
+     "zh": "证据、证明（指能说明真相的材料，不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈɛvədəns/"
+     "ipa": "/ˈevɪdəns/"
     },
     "accumulate": {
-     "zh": "积累，积聚",
+     "zh": "积累、积聚（数量逐渐增多）",
      "pos": "v.",
-     "ipa": "/əkjˈumjəlˌeɪt/"
+     "ipa": "/əˈkjuːmjəleɪt/"
     },
-    "obliged": {
-     "zh": "使……感到必须",
+    "felt obliged to": {
+     "zh": "感到有必要、觉得必须（feel obliged to do 的过去式）",
+     "pos": "phr.",
+     "ipa": "/felt əˈblaɪdʒd tuː/"
+    },
+    "investigate": {
+     "zh": "调查、研究（指查明真相）",
      "pos": "v.",
-     "ipa": "/əblˈaɪdʒ/"
+     "ipa": "/ɪnˈvestɪɡeɪt/"
     },
-    "puma": {
-     "zh": "美洲狮",
+    "descriptions": {
+     "zh": "描述、所述的情况（description 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/dɪˈskrɪpʃnz/"
+    },
+    "claimed": {
+     "zh": "声称、宣称（claim 的过去式）",
+     "pos": "v.",
+     "ipa": "/kleɪmd/"
+    },
+    "extraordinarily": {
+     "zh": "出奇地、格外地（程度副词，强调超出寻常）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstrɔːdənərəli/"
+    },
+    "similar": {
+     "zh": "相似的、相近的（指说法彼此接近）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmələ(r)/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「随着」；for 为并列连词，表原因；given by people who claimed... 为过去分词短语作 descriptions 的后置定语，其中 who claimed to have seen the puma 是修饰 people 的定语从句。\n**词组**：feel obliged to do「感到有必要做某事」；claim to have done「声称做过某事」，不定式完成式表示动作先于 claim 发生。"
+   "explanation": "**重点单词**：evidence：证据；accumulate：积累；investigate：调查；extraordinarily：出奇地。\n**短语**：feel obliged to do sth = 感到有必要做某事；claim to have seen = 声称见过。\n**语法**：as 引导时间状语从句，表示“随着……”；for 是并列连词，表原因，语气比 because 弱；who claimed to have seen the puma 是定语从句修饰 people；given by people 是过去分词短语作后置定语，修饰 descriptions，相当于 which were given by people；to have seen 用完成式不定式，表示“声称已经见过”。\n**整句意思**：可是证据越积越多，专家们不得不去调查，因为那些自称见过美洲狮的人的说法竟然惊人地一致。"
   },
   {
    "en": "The hunt for the puma began in a small village where a woman picking blackberries saw 'a large cat' only five yards away from her.",
    "zh": "搜寻美洲狮的工作是从一座小村庄开始的。那里的一位妇女在采摘黑莓时的看见'一只大猫'，离她仅5码远。",
    "words": {
     "hunt": {
-     "zh": "追猎；寻找",
+     "zh": "搜寻、追捕（名词，指寻找美洲狮的行动）",
      "pos": "n.",
-     "ipa": "/ˈhʌnt/"
+     "ipa": "/hʌnt/"
     },
-    "puma": {
-     "zh": "美洲狮",
+    "village": {
+     "zh": "村庄、村子",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/ˈvɪlɪdʒ/"
     },
-    "blackberries": {
-     "zh": "黑莓",
+    "where": {
+     "zh": "在那里（关系副词，引导定语从句）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "woman": {
+     "zh": "妇女、女子",
      "pos": "n.",
-     "ipa": "/ˈblækbˌɛɹi/"
+     "ipa": "/ˈwʊmən/"
+    },
+    "picking blackberries": {
+     "zh": "采摘黑莓（pick blackberries 的现在分词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈpɪkɪŋ ˈblækbəriz/"
+    },
+    "yards": {
+     "zh": "码（yard 的复数，长度单位，1码约0.9米）",
+     "pos": "n.",
+     "ipa": "/jɑːdz/"
+    },
+    "away from": {
+     "zh": "离……（多远），与……相隔",
+     "pos": "phr.",
+     "ipa": "/əˈweɪ frɒm/"
     }
    },
-   "explanation": "**句型**：where 引导定语从句修饰 village；picking blackberries 为现在分词短语作 woman 的后置定语。\n**词组**：the hunt for「对……的搜寻」；five yards away from her「离她 5 码远」。"
+   "explanation": "**重点单词**：hunt：搜寻、追捕；village：村庄；yards：码。\n**短语**：the hunt for... = 对……的搜寻；five yards away from her = 离她五码远；pick blackberries = 采摘黑莓。\n**语法**：where 引导定语从句，修饰 village，where 在从句中作地点状语；picking blackberries 是现在分词短语作定语，修饰 woman，相当于 who was picking blackberries；only five yards away from her 作状语，强调距离之近。\n**整句意思**：搜寻行动从一个小村庄展开：一位正在摘黑莓的妇女发现“一只大猫”离她只有五码远。"
   },
   {
    "en": "It immediately ran away when she saw it, and experts confirmed that a puma will not attack a human being unless it is cornered.",
    "zh": "她刚看见它，它就立刻逃走了。专家证实，美洲狮非被逼得走投无路，是决不会伤人的。",
    "words": {
-    "puma": {
-     "zh": "美洲狮",
-     "pos": "n.",
-     "ipa": "/ˈpumə/"
+    "immediately": {
+     "zh": "立刻、马上（表示动作紧接着发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
     },
-    "cornered": {
-     "zh": "使走投无路，使陷入困境",
+    "ran away": {
+     "zh": "逃走、跑开（run away 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ræn əˈweɪ/"
+    },
+    "confirmed": {
+     "zh": "证实、确认（confirm 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈkɔɹnɚ/"
+     "ipa": "/kənˈfɜːmd/"
+    },
+    "attack": {
+     "zh": "攻击、袭击（指向人发起进攻）",
+     "pos": "v.",
+     "ipa": "/əˈtæk/"
     },
     "human being": {
-     "zh": "人类",
-     "pos": "",
-     "ipa": "/ˈhjumən ˈbiɪŋ/"
+     "zh": "人类、人（强调作为人的个体）",
+     "pos": "n.",
+     "ipa": "/ˌhjuːmən ˈbiːɪŋ/"
+    },
+    "unless": {
+     "zh": "除非（引导条件状语从句，相当于 if...not）",
+     "pos": "conj.",
+     "ipa": "/ənˈles/"
+    },
+    "cornered": {
+     "zh": "被逼入绝境、走投无路（corner 作动词，指“把……逼入角落”）",
+     "pos": "v.",
+     "ipa": "/ˈkɔːnəd/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导 confirmed 的宾语从句；unless 引导条件状语从句（= if... not）。宾语从句陈述客观习性，用 will + 动词原形。\n**词组**：run away「跑开」；be cornered「被逼得走投无路」。"
+   "explanation": "**重点单词**：immediately：立刻；confirmed：证实；unless：除非；cornered：被逼入绝境。\n**短语**：run away = 逃跑、跑开；a human being = 一个人。\n**语法**：and 连接两个并列分句；that 引导宾语从句，作 confirmed 的宾语；unless 引导条件状语从句，意为“除非”；it is cornered 是一般现在时被动语态，corner 由名词“角落”转作动词，表示“把……逼入绝境”。\n**整句意思**：她一看到它，它马上就跑了；专家证实，美洲狮只要不被逼到走投无路，是不会攻击人的。"
   },
   {
    "en": "The search proved difficult, for the puma was often observed at one place in the morning and at another place twenty miles away in the evening.",
    "zh": "事实上搜寻工作很困难，因为常常是早晨在甲地发现那只美洲狮，晚上却在20英里外的乙地发现它的踪迹。",
    "words": {
-    "puma": {
-     "zh": "美洲狮",
+    "search": {
+     "zh": "搜寻、搜索（名词，指寻找美洲狮的工作）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/sɜːtʃ/"
+    },
+    "proved": {
+     "zh": "证明是、结果是（prove 的过去式，此处作系动词）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "difficult": {
+     "zh": "困难的、艰难的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "observed": {
+     "zh": "被观察到（observe 的过去分词，指被人看见）",
+     "pos": "v.",
+     "ipa": "/əbˈzɜːvd/"
+    },
+    "place": {
+     "zh": "地方、地点",
+     "pos": "n.",
+     "ipa": "/pleɪs/"
+    },
+    "twenty miles away": {
+     "zh": "二十英里之外（表示距离）",
+     "pos": "phr.",
+     "ipa": "/ˈtwenti maɪlz əˈweɪ/"
     }
    },
-   "explanation": "**句型**：prove 作系动词，后接形容词 difficult「结果证明是……」；for 表原因；后一分句为被动语态 was observed。\n**词组**：one... another...「一处……另一处……」；twenty miles away「20 英里外」，作 another place 的后置定语。"
+   "explanation": "**重点单词**：search：搜寻；proved：证明是；observed：被观察到。\n**短语**：prove + adj. = 结果是……、证明是……；at one place...at another place = 在甲地……在乙地；twenty miles away = 二十英里之外。\n**语法**：proved difficult 是“系动词 + 形容词”结构，相当于 was difficult；for 引导的分句补充原因，是并列句而非从句；was observed 是一般过去时被动语态；at one place in the morning 和 at another place twenty miles away in the evening 形成对比，突出美洲狮行踪不定。\n**整句意思**：搜寻工作果然很不容易，因为这只美洲狮行踪飘忽：早上还在一个地方出现，晚上就跑到二十英里外去了。"
   },
   {
    "en": "Wherever it went, it left behind it a trail of dead deer and small animals like rabbits.",
    "zh": "无论它走哪儿，一路上总会留下一串死鹿及死兔子之类的小动物。",
    "words": {
+    "wherever": {
+     "zh": "无论哪里（引导让步状语从句，相当于 no matter where）",
+     "pos": "conj.",
+     "ipa": "/weərˈevə(r)/"
+    },
+    "went": {
+     "zh": "走、去（go 的过去式，指这动物四处走动）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "left": {
+     "zh": "留下（leave 的过去式，指留下后果或痕迹）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "behind": {
+     "zh": "在……后面（left behind 固定搭配「留下、遗下」）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
     "trail": {
-     "zh": "一串，一系列",
+     "zh": "一串、一连串（此处指沿途留下的一串受害动物）",
      "pos": "n.",
-     "ipa": "/ˈtɹeɪl/"
+     "ipa": "/treɪl/"
+    },
+    "deer": {
+     "zh": "鹿（单复数同形，dead deer 泛指死的鹿）",
+     "pos": "n.",
+     "ipa": "/dɪə(r)/"
+    },
+    "rabbits": {
+     "zh": "兔子（rabbit 的复数，作为例子被列举）",
+     "pos": "n.",
+     "ipa": "/ˈræbɪts/"
+    },
+    "like": {
+     "zh": "像、诸如（用于举例说明）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
     }
    },
-   "explanation": "**句型**：wherever 引导让步状语从句「无论走到哪里」；宾语 a trail of... 较长，故把 behind it 提到宾语之前。\n**词组**：leave behind「留下」；a trail of「一串……，一路……」。"
+   "explanation": "**重点单词**：wherever：无论哪里；left：留下；trail：一串、踪迹；deer：鹿（单复数同形）。\n**短语**：leave behind = 留下、遗留下；a trail of = 一连串的、一串的；like rabbits = 像兔子之类的（举例）。\n**语法**：Wherever it went 是让步状语从句「无论它走到哪里」，主句用一般过去时 left 叙述已发生的事实。behind it 中的 it 回指这只动物，正常语序是 left a trail behind it，此处宾语较长而提前。\n**整句意思**：它走到哪儿，哪儿就会留下一串死鹿和兔子这类小动物的尸体。"
   },
   {
    "en": "Paw prints were seen in a number of places and puma fur was found clinging to bushes.",
    "zh": "在许多地方看见爪印，灌木丛中发现了粘在上面的美洲狮毛。",
    "words": {
-    "prints": {
-     "zh": "印痕",
+    "paw": {
+     "zh": "爪子（动物带爪的脚掌）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪnt/"
+     "ipa": "/pɔː/"
     },
-    "puma": {
-     "zh": "美洲狮",
+    "prints": {
+     "zh": "印痕、印记（print 的复数，paw prints = 爪印）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/prɪnts/"
+    },
+    "seen": {
+     "zh": "被看见（see 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "a number of": {
+     "zh": "许多、若干（后接复数名词，表数量多）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə(r) əv/"
+    },
+    "fur": {
+     "zh": "毛皮、软毛（动物身上的毛，此处指粘在灌木上的兽毛）",
+     "pos": "n.",
+     "ipa": "/fɜː(r)/"
+    },
+    "found": {
+     "zh": "被发现（find 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
     },
     "clinging": {
-     "zh": "粘",
+     "zh": "紧贴、粘着（cling 的现在分词，表伴随状态）",
      "pos": "v.",
-     "ipa": "/ˈklɪŋ/"
+     "ipa": "/ˈklɪŋɪŋ/"
+    },
+    "bushes": {
+     "zh": "灌木丛（bush 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbʊʃɪz/"
     }
    },
-   "explanation": "**句型**：and 连接两个被动语态分句；clinging to bushes 为现在分词短语作主语补足语，表示被发现时的状态。\n**词组**：a number of「许多」；cling to「粘附在……上」。"
+   "explanation": "**重点单词**：paw prints：爪印；fur：兽毛；clinging：紧贴、粘附。\n**短语**：a number of = 许多、若干；cling to = 紧贴在……上、粘在……上。\n**语法**：and 连接两个并列分句，都用一般过去时被动语态：were seen「被看见」、was found「被发现」，因为发现者是泛指的人们，不需要说出来。found clinging to bushes 是 find + 宾语 + 现在分词结构：毛是「自己粘上去」的，与 cling 是主动关系，所以用现在分词。\n**整句意思**：好多地方都发现了爪印，灌木丛上还粘着美洲狮的毛。"
   },
   {
    "en": "Several people complained of \"cat-like noises\" at night and a businessman on a fishing trip saw the puma up a tree.",
    "zh": "有人抱怨说夜里听见'像猫一样的叫声'；一位商人去钓鱼，看见那只美洲狮在树上。",
    "words": {
-    "puma": {
-     "zh": "美洲狮",
+    "several": {
+     "zh": "几个、一些（数量不止两三个但不算很多）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "complained": {
+     "zh": "抱怨、诉说（complain 的过去式，complain of 表示诉说自己碰到的情况）",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪnd/"
+    },
+    "noises": {
+     "zh": "响声、怪声（noise 的复数，此处指夜里听到的叫声）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/ˈnɔɪzɪz/"
+    },
+    "cat-like": {
+     "zh": "像猫一样的（名词 + like 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈkætlaɪk/"
+    },
+    "businessman": {
+     "zh": "商人、生意人（business 商业 + man 人）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəsmæn/"
+    },
+    "trip": {
+     "zh": "出行、旅程（此处指外出钓鱼的短途行程）",
+     "pos": "n.",
+     "ipa": "/trɪp/"
+    },
+    "up": {
+     "zh": "在……高处（up a tree = 在树上）",
+     "pos": "prep.",
+     "ipa": "/ʌp/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；on a fishing trip 为介词短语作 businessman 的后置定语。\n**词组**：complain of「抱怨……」；up a tree「在树上」，up 表示「在……的高处」。"
+   "explanation": "**重点单词**：complained：抱怨、诉说；cat-like：像猫一样的；businessman：商人；trip：出行。\n**短语**：complain of = 抱怨、诉说（听见/遭受什么）；on a fishing trip = 在一次钓鱼出行中；up a tree = 在树上。\n**语法**：and 连接两个并列句，均用一般过去时。cat-like 是「名词 + -like」构成的复合形容词，表示「像……的」，修饰 noises，指那叫声听上去像猫叫。\n**整句意思**：好几个人抱怨夜里听见猫叫似的怪声，还有个出去钓鱼的商人亲眼看见那美洲狮待在树上。"
   },
   {
    "en": "The experts were now fully convinced that the animal was a puma, but where had it come from?",
    "zh": "专家们如今已经完全肯定那只动物就是美洲狮，但它是从哪儿来的呢？",
    "words": {
+    "experts": {
+     "zh": "专家（expert 的复数，指研究野生动物的专门人员）",
+     "pos": "n.",
+     "ipa": "/ˈekspɜːts/"
+    },
+    "fully": {
+     "zh": "完全地、彻底地（修饰 convinced，强调程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈfʊli/"
+    },
     "convinced": {
-     "zh": "使……信服",
-     "pos": "v.",
-     "ipa": "/kənvˈɪns/"
+     "zh": "确信的、深信的（convince 的过去分词作表语）",
+     "pos": "adj.",
+     "ipa": "/kənˈvɪnst/"
+    },
+    "animal": {
+     "zh": "动物（此处指那只身份待确认的野兽）",
+     "pos": "n.",
+     "ipa": "/ˈænɪml/"
     },
     "puma": {
-     "zh": "美洲狮",
+     "zh": "美洲狮（产自美洲的野生大型猫科动物）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/ˈpjuːmə/"
+    },
+    "where": {
+     "zh": "在哪里、从哪儿（引导特殊疑问句）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "come from": {
+     "zh": "来自、从……来（询问来历的常用搭配）",
+     "pos": "phr.",
+     "ipa": "/kʌm frɒm/"
     }
    },
-   "explanation": "**句型**：be convinced that...「确信……」，that 从句说明确信的内容；but 后为特殊疑问句，用部分倒装 had it come。\n**词组**：come from「来自」。"
+   "explanation": "**重点单词**：experts：专家；fully：完全地；convinced：确信；puma：美洲狮。\n**短语**：be convinced that = 坚信、确信；come from = 来自。\n**语法**：that the animal was a puma 是补足 convinced 内容的从句，说明专家们确信的具体内容。but 后的疑问句用过去完成时 had it come from，问的是比这更早之前它从哪儿来的；疑问词 where 提到句首，助动词 had 与主语 it 倒装。\n**整句意思**：专家们现在已经完全确信那动物就是美洲狮了，可它到底是从哪儿冒出来的呢？"
   },
   {
    "en": "As no pumas had been reported missing from any zoo in the country, this one must have been in the possession of a private collector and somehow managed to escape.",
    "zh": "由于全国动物园没有一家报告丢了美洲狮，因此那只美洲狮一定是某位私人收藏豢养的，不知怎么设法逃出来了。",
    "words": {
-    "pumas": {
-     "zh": "美洲狮",
+    "reported": {
+     "zh": "报告、上报（report 的过去分词，用于被动结构）",
+     "pos": "v.",
+     "ipa": "/rɪˈpɔːtɪd/"
+    },
+    "missing": {
+     "zh": "丢失的、下落不明的（be reported missing = 被报告失踪）",
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/"
+    },
+    "zoo": {
+     "zh": "动物园（any zoo 用于否定句中，表示「任何一家动物园」）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/zuː/"
+    },
+    "possession": {
+     "zh": "拥有、所有权（in the possession of = 为……所有）",
+     "pos": "n.",
+     "ipa": "/pəˈzeʃn/"
+    },
+    "private": {
+     "zh": "私人的、私有的（private collector = 私人收藏家）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "collector": {
+     "zh": "收藏家、收藏者（collect 收藏 + or 表人）",
+     "pos": "n.",
+     "ipa": "/kəˈlektə(r)/"
     },
     "somehow": {
-     "zh": "不知怎么搞的，不知什么原因",
+     "zh": "不知怎么地、以某种方式（表示方式不明）",
      "pos": "adv.",
-     "ipa": "/ˈsʌmhˌaʊ/"
+     "ipa": "/ˈsʌmhaʊ/"
+    },
+    "escape": {
+     "zh": "逃跑、逃脱（managed to escape = 设法逃了出来）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句；had been reported 为过去完成时的被动语态；must have been 表示对过去的推测「一定是」。\n**词组**：report... missing「报告……丢失」，missing 作补足语；in the possession of「为……所拥有」；manage to do「设法做成某事」。"
+   "explanation": "**重点单词**：missing：下落不明的；possession：拥有；collector：收藏家；somehow：不知怎么地。\n**短语**：be reported missing = 被报告失踪；in the possession of = 为……所拥有；manage to escape = 设法逃走。\n**语法**：As 引导原因状语从句「由于」；从句用过去完成时被动语态 had been reported missing，表示「报失」这一动作发生在推断之前。主句 must have been 表示对过去情况的肯定推测「一定是」；managed to escape 用一般过去时陈述已发生的实事。\n**整句意思**：全国的动物园都没报过丢了美洲狮，所以这只只能是哪个私人收藏家养的，不知怎么让它跑出来了。"
   },
   {
    "en": "The hunt went on for several weeks, but the puma was not caught.",
    "zh": "搜寻工作进行了好几个星期，但始终未能逮住那只美洲狮。",
    "words": {
     "hunt": {
-     "zh": "追猎；寻找",
+     "zh": "搜寻、追捕（此处指人们搜寻美洲狮的行动）",
      "pos": "n.",
-     "ipa": "/ˈhʌnt/"
+     "ipa": "/hʌnt/"
     },
-    "puma": {
-     "zh": "美洲狮",
+    "went on": {
+     "zh": "继续、持续进行（go on 的过去式，指行动延续）",
+     "pos": "phr.",
+     "ipa": "/ˌwent ˈɒn/"
+    },
+    "several": {
+     "zh": "几个的、好几个的（for several weeks = 好几个星期）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "weeks": {
+     "zh": "星期、周（week 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpumə/"
+     "ipa": "/wiːks/"
+    },
+    "caught": {
+     "zh": "抓住、捕获（catch 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kɔːt/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，后一分句为被动语态 was not caught。\n**词组**：go on「持续」，与 for + 时间段连用。"
+   "explanation": "**重点单词**：hunt：搜寻、追捕；went on：继续进行；caught：抓住。\n**短语**：go on = 继续、持续；for several weeks = 持续了好几个星期（for + 时间段表示延续多久）。\n**语法**：主句 went on 用一般过去时；but 后分句是一般过去时的否定被动语态 was not caught，主语 puma 是「被捕捉」的对象，动作没有实现，故加 not。\n**整句意思**：搜寻行动一连持续了好几个星期，可那只美洲狮始终没被抓到。"
   },
   {
    "en": "It is disturbing to think that a dangerous wild animal is still at large in the quiet countryside.",
    "zh": "想到在宁静的乡村里有一头危险的野兽继续逍遥流窜，真令人担心。",
    "words": {
     "disturbing": {
-     "zh": "令人不安",
+     "zh": "令人不安的、令人担忧的（想到野兽还在游荡让人心里不踏实）",
+     "pos": "adj.",
+     "ipa": "/dɪˈstɜːbɪŋ/"
+    },
+    "think": {
+     "zh": "想、想到（此处指头脑中产生某个念头）",
      "pos": "v.",
-     "ipa": "/dɪstˈɝb/"
+     "ipa": "/θɪŋk/"
+    },
+    "dangerous": {
+     "zh": "危险的（可能伤害人或牲畜）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "wild": {
+     "zh": "野生的、未驯化的（非人工饲养的动物）",
+     "pos": "adj.",
+     "ipa": "/waɪld/"
+    },
+    "animal": {
+     "zh": "动物（此指野兽）",
+     "pos": "n.",
+     "ipa": "/ˈænɪml/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态一直持续到现在）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "at large": {
+     "zh": "逍遥流窜、未被捕获（指危险动物或罪犯在逃、自由活动）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːdʒ/"
+    },
+    "quiet": {
+     "zh": "宁静的、安静的（形容乡村偏僻平和）",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/"
+    },
+    "countryside": {
+     "zh": "乡村、农村（城市以外的田野地带）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntrisaɪd/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语是 to think that...；that 引导 think 的宾语从句。\n**词组**：at large「逍遥法外，自由游荡」。"
+   "explanation": "**重点单词**：disturbing：令人不安的；wild：野生的；at large：在逃、逍遥流窜；countryside：乡村。\n**短语**：at large =（危险的人或动物）未被捕获、自由游荡，是本课标题 A Puma at Large 的关键词组；still at large 强调至今仍未被抓住。\n**语法**：It is disturbing to think that... 中 It 是形式主语，真正主语是后面的不定式 to think...；that 引导 think 的宾语从句；从句用一般现在时 is still at large，说明野兽至今仍处于在逃状态。\n**课文背景**：本句出自《新概念英语》第三册第 1 课 A Puma at Large《潜逃的美洲狮》，课文讲述伦敦郊外乡村多处出现美洲狮踪迹，专家已证实确有此兽，但始终没能抓到它。\n**整句意思**：一想到宁静的乡间还有一头危险的野兽没被抓住、四处游荡，心里就很不踏实。"
   }
  ]
 }

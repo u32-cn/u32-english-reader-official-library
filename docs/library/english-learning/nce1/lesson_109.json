@@ -4,169 +4,583 @@
   {
    "en": "Shall I make some coffee, Jane?",
    "zh": "我来煮点咖啡好吗，简？",
-   "words": {},
-   "explanation": "**句型**：Shall I...?「我来……好吗？」用于主动提出帮助、征求对方意见。\n**词组**：make coffee「煮咖啡」，coffee 为不可数名词；some 用于疑问句时期待对方肯定回答。"
+   "words": {
+    "shall": {
+     "zh": "要不要、……好吗（情态动词，用于第一人称疑问句征求意见）",
+     "pos": "v.",
+     "ipa": "/ʃæl/"
+    },
+    "make": {
+     "zh": "做、煮（此处指煮咖啡）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "some": {
+     "zh": "一些（疑问句中用 some 表示期待对方同意的礼貌建议）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词，没有复数）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "Jane": {
+     "zh": "简（英美女名，此处是听话人的名字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪn/"
+    }
+   },
+   "explanation": "**重点单词**：shall：要不要、……好吗（征求意见）；make：煮、做；some：一些；coffee：咖啡。\n**短语**：Shall I...? = 我来……好吗？（礼貌地提出建议）；make coffee = 煮咖啡。\n**语法**：Shall I...? 是向对方征求意见的句型，语气客气。疑问句中本应用 any，但这里用 some，表示说话人希望对方同意，是提建议时的礼貌用法。\n**整句意思**：要不要我来给你煮点咖啡呢，简？"
   },
   {
    "en": "That's a good idea, Charlotte.",
    "zh": "这是个好主意，夏洛特。",
    "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写，用来回应、评价对方的话）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "good": {
+     "zh": "好的、不错的（表示赞成）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
     "idea": {
-     "zh": "主意",
+     "zh": "主意、想法（可数名词，前面常加冠词 a）",
      "pos": "n.",
-     "ipa": "/aɪdˈiə/"
+     "ipa": "/aɪˈdɪə/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，泛指单数可数名词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "Charlotte": {
+     "zh": "夏洛特（英美女名，此处是提出煮咖啡建议的人）",
+     "pos": "n.",
+     "ipa": "/ˈʃɑːlət/"
     }
    },
-   "explanation": "**句型**：That's a good idea.「好主意。」对别人的提议表示赞许的常用应答。\n**词组**：idea 为可数名词，good 以辅音音素开头，用 a；Charlotte 为称呼语。"
+   "explanation": "**重点单词**：idea：主意、想法；good：好的；Charlotte：夏洛特（人名）。\n**短语**：That's a good idea. = 好主意！表示赞成别人提议的常用口语。\n**语法**：That's 是 That is 的缩写，that 指代对方刚提出的建议；idea 是可数名词，前面要加冠词 a。\n**课文背景**：《新概念英语》第一册的这段对话里，夏洛特主动提议煮咖啡，简表示赞同。\n**整句意思**：简高兴地说：这主意不错！"
   },
   {
    "en": "It's ready. Do you want any milk?",
    "zh": "咖啡好了，你要放点奶吗？",
-   "words": {},
-   "explanation": "**语法**：Do you want...? 为一般现在时的一般疑问句，助动词 do 提前，want 用原形。\n**词组**：be ready「准备好了的」；any 用于疑问句和否定句；milk 不可数，不加冠词。"
+   "words": {
+    "it's": {
+     "zh": "它（已）……（it is 的缩写，it 指刚煮好的咖啡）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "ready": {
+     "zh": "准备好的、完成了（指咖啡煮好了可以喝）",
+     "pos": "adj.",
+     "ipa": "/ˈredi/"
+    },
+    "do": {
+     "zh": "（助动词，无实义，用来构成疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "want": {
+     "zh": "想要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "any": {
+     "zh": "一些（用于疑问句和否定句，问数量）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "milk": {
+     "zh": "牛奶（不可数名词，加进咖啡里）",
+     "pos": "n.",
+     "ipa": "/mɪlk/"
+    }
+   },
+   "explanation": "**重点单词**：ready：准备好的；want：想要；any：一些；milk：牛奶。\n**短语**：It's ready. = 做好了；Do you want...? = 你要……吗？；any milk = 一点牛奶。\n**语法**：It's ready 中 it 指刚煮好的咖啡，ready 是形容词放在 be 动词后作表语。Do you want any milk? 是一般疑问句，借助动词 do 提问；陈述句里的 some 到疑问句里通常要换成 any。\n**整句意思**：咖啡煮好了，要不要给你加点牛奶？"
   },
   {
    "en": "Just a little, please.",
    "zh": "请稍加一点。",
    "words": {
+    "just": {
+     "zh": "只是、仅仅（表示一点点就够了）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "a": {
+     "zh": "一（个）（与 little 连用构成 a little）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "little": {
+     "zh": "少的、不多的（单独用表否定“没多少”，加 a 变成 a little 则表“有一点”）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
     "a little": {
-     "zh": "少许（用于不可数名词之前）",
-     "pos": "",
-     "ipa": "/ə ˈlɪtəl/"
+     "zh": "一点儿、稍许（修饰 milk 这类不可数名词，表示少量但肯定）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，放在句尾使语气客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：a little「少量」，与不可数名词连用；此处单独使用，指 a little milk（名词省略），口语中省略主语和动词。\n**词组**：just「只是、仅仅」，起限制作用；please 置于句末，表示客气。"
+   "explanation": "**重点单词**：just：只是、仅仅；please：请（礼貌用语）。\n**短语**：a little = 一点儿、少许（修饰不可数名词）；just a little = 只要一点点。\n**语法**：这是省略句，完整形式是 (I'd like) just a little (milk)。回答 Do you want any...? 这类问句时可省略重复部分。注意 a little（有一点，肯定）和 little（没多少，否定）意思不同。\n**整句意思**：麻烦你，稍微加一点点就够了。"
   },
   {
    "en": "What about some sugar? Two teaspoonfuls?",
    "zh": "加些糖怎么样？两茶匙行吗？",
    "words": {
-    "teaspoonfuls": {
-     "zh": "一满茶匙",
+    "what about": {
+     "zh": "……怎么样？（用来提建议或征求对方意见）",
+     "pos": "phr.",
+     "ipa": "/wɒt əˈbaʊt/"
+    },
+    "some": {
+     "zh": "一些（提建议时疑问句仍用 some，期待肯定回答）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "sugar": {
+     "zh": "糖（不可数名词，加进咖啡里调味）",
      "pos": "n.",
-     "ipa": "/ˈtispˌunfəl/"
+     "ipa": "/ˈʃʊɡə/"
+    },
+    "two": {
+     "zh": "二（数词，修饰 teaspoonfuls）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "teaspoonfuls": {
+     "zh": "几茶匙（的量）（teaspoonful 的复数，指一茶匙的容量）",
+     "pos": "n.",
+     "ipa": "/ˈtiːspuːnflz/"
     }
    },
-   "explanation": "**句型**：What about...?「……怎么样？」用于提出建议，后接名词或动名词。\n**词组**：teaspoonful「一茶匙的量」，可数名词，复数加 -s；提建议的疑问句中用 some 而不用 any。"
+   "explanation": "**重点单词**：sugar：糖；teaspoonfuls：茶匙的量（teaspoonful 的复数）；two：二。\n**短语**：What about...? = ……怎么样？（提建议或征求意见）；Two teaspoonfuls? = 加两茶匙（糖）行吗？\n**语法**：What about 后接名词或动名词，是省略形式的建议句式。Two teaspoonfuls? 承接上文，省略了 Do you want two teaspoonfuls (of sugar)?；teaspoonful 的复数直接在词尾加 s。some 用于疑问句表示期待对方同意的礼貌建议。\n**课文背景**：夏洛特煮好咖啡后，逐项问简要不要加奶、加糖，关心她的口味。\n**整句意思**：那加点糖怎么样？放两茶匙够不够？"
   },
   {
    "en": "No, less than that.",
    "zh": "不，再少一些。",
    "words": {
+    "no": {
+     "zh": "不（表示拒绝或不同意对方的提议）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
     "less": {
-     "zh": "(little 的比较级)较少的，更小的",
+     "zh": "更少的、更小的量（little 的比较级，用于比较不可数的量）",
      "pos": "adj.",
-     "ipa": "/ˈlɛs/"
+     "ipa": "/les/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较的对象）",
+     "pos": "prep.",
+     "ipa": "/ðæn/"
+    },
+    "that": {
+     "zh": "那、那个（此处指上文提到的“两茶匙”）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "less than": {
+     "zh": "少于、不到（比较级 + than 的固定比较结构）",
+     "pos": "phr.",
+     "ipa": "/les ðæn/"
     }
    },
-   "explanation": "**语法**：less 是 little 的比较级「更少的」，与不可数名词连用（此处指 sugar，名词省略），反义为 more。\n**词组**：less than...「比……少」；that 指上文提到的两茶匙。"
+   "explanation": "**重点单词**：less：更少（little 的比较级）；than：比；that：那个（指两茶匙）。\n**短语**：less than = 少于、不到；less than that = 比那个再少点儿。\n**语法**：less 是 little 的比较级，用来比较不可数的量（糖）。less than that 里 that 指代上文的 two teaspoonfuls，完整意思是 (I want) less than that，即比两茶匙少。\n**整句意思**：不用两茶匙那么多，比那再少一点就行。"
   },
   {
    "en": "One and a half teaspoonfuls, please.",
    "zh": "请放一勺儿半。",
    "words": {
-    "teaspoonfuls": {
-     "zh": "一满茶匙",
+    "one": {
+     "zh": "一（基数词，此处与 half 连用表示一又二分之一）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "and": {
+     "zh": "加、又（连接两个数词，表示相加）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "a": {
+     "zh": "一（不定冠词，与 half 连用构成 a half「半个」）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "half": {
+     "zh": "一半、二分之一（此处与 one 连用表示一勺半的量）",
      "pos": "n.",
-     "ipa": "/ˈtispˌunfəl/"
+     "ipa": "/hɑːf/"
+    },
+    "teaspoonfuls": {
+     "zh": "一茶匙的量（teaspoonful 的复数，由 teaspoon 茶匙 + ful 满量构成，常用来量糖、咖啡粉）",
+     "pos": "n.",
+     "ipa": "/ˈtiːspuːnflz/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，用于请求别人做事）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：one and a half + 复数名词「一个半……」，数量超过一，名词用复数。\n**词组**：one and a half「一个半」。"
+   "explanation": "**重点单词**：teaspoonfuls：一茶匙的量；half：一半。\n**短语**：one and a half = 一又二分之一、一个半；one and a half teaspoonfuls = 一勺半。\n**语法**：这是个省略句，完整说法是 Please put one and a half teaspoonfuls (of sugar)。数量大于 1 时名词要用复数，所以 teaspoonful 后加 -s。\n**整句意思**：麻烦帮我放一勺半（糖或咖啡粉）。"
   },
   {
    "en": "That's enough for me.",
    "zh": "那对我已足够了。",
-   "words": {},
-   "explanation": "**句型**：That's enough (for sb.)「（对某人来说）足够了」。\n**词组**：enough「足够的」，可作形容词、副词，此处作表语；for sb.「对某人而言」。"
+   "words": {
+    "that": {
+     "zh": "那、那个（指代前面所说的一勺半糖/咖啡的量）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数现在式，在 That's 中缩写成 's）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "enough": {
+     "zh": "足够的、够了（表示数量已达到需要，不用再多）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "for": {
+     "zh": "对……来说、为（表示对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，用在介词 for 之后）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：enough：足够；That's = That is：那是。\n**短语**：That's enough for me. = 对我来说足够了，日常口语常用来谢绝别人再添。\n**语法**：enough 在句中作表语，表示「量已经够了」；me 是 I 的宾格，只能作介词 for 的宾语，不能说 for I。\n**整句意思**：这些量对我来说已经够用了，不用再放了。"
   },
   {
    "en": "That was very nice.",
    "zh": "太好了。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 was，对刚喝完的咖啡作出评价。\n**词组**：nice 在此表示「令人愉快的、好喝的」。"
+   "words": {
+    "that": {
+     "zh": "那（指刚喝过的那杯咖啡）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，指刚才喝的时候）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词 nice）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "nice": {
+     "zh": "好的、令人愉快的（此处指咖啡味道好喝）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "very nice": {
+     "zh": "非常好、很棒（口语常用褒义表达，夸赞食物好吃、东西很好）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈnaɪs/"
+    }
+   },
+   "explanation": "**重点单词**：nice：好、令人愉快；very：非常。\n**短语**：That was very nice. 是品尝完食物或饮料后夸赞味道好的客套话。\n**语法**：was 是 is 的过去式，因为咖啡已经喝完了，所以用一般过去时回顾刚才的体验。\n**整句意思**：刚才那杯真是太好喝了。"
   },
   {
    "en": "Would you like some more?",
    "zh": "你再来点吗？",
-   "words": {},
-   "explanation": "**句型**：Would you like...?「你想要……吗？」比 Do you want...? 更委婉客气。\n**词组**：some more「再来一些」，more 作代词，指更多的咖啡。"
+   "words": {
+    "would": {
+     "zh": "（情态动词）想、愿意（与 like 连用构成 would like，表示委婉的意愿）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "想要（在 would like 结构中表示「想要」，不译作「喜欢」）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "some": {
+     "zh": "一些（此处用在疑问句中，表示期待对方接受，而非单纯的提问）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "more": {
+     "zh": "更多的、再一些（此处指再来一点咖啡）",
+     "pos": "adj.",
+     "ipa": "/mɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：would like：想要；more：再一些。\n**短语**：Would you like...? = 客气地询问对方「要不要……」；some more = 再来一些。\n**语法**：Would you like...? 比直接问 Do you want...? 更委婉礼貌；一般疑问句本该用 any，这里用 some 是因为说话人希望对方接受。\n**整句意思**：要不要再给你添一点儿？"
   },
   {
    "en": "Yes, please.",
    "zh": "好的，请再来一点。",
-   "words": {},
-   "explanation": "**句型**：对 Would you like...? 的肯定回答「好的，请来一点」，否定回答用 No, thanks.「不用了，谢谢」。\n**词组**：please 单独用于应答，表示「麻烦你了、请给我」。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示同意或接受对方的提议）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、劳驾（礼貌用语，此处表示欣然接受并致谢）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "yes, please": {
+     "zh": "好的，麻烦再来一点（接受别人邀请或提议时的固定礼貌回答）",
+     "pos": "phr.",
+     "ipa": "/jes pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：好的；please：请。\n**短语**：Yes, please. = 接受邀请或提议时的礼貌说法；如果拒绝则要说 No, thank you.\n**语法**：这是一个省略回答，完整可理解为 Yes, I would like some more, please. please 放在句末使语气更客气。\n**整句意思**：好呀，那就麻烦再来一点。"
   },
   {
    "en": "I'd like a cigarette, too. May I have one?",
    "zh": "我还想抽枝烟。可以给我一枝吗？",
-   "words": {},
-   "explanation": "**句型**：I'd like = I would like「我想要」，语气比 I want 委婉；May I...?「我可以……吗？」用于请求许可。\n**词组**：one 代替上文的单数可数名词 cigarette，避免重复；too「也」，置于句末。"
+   "words": {
+    "i'd": {
+     "zh": "I would 的缩写（I'd like = 我想要，语气委婉客气）",
+     "pos": "phr.",
+     "ipa": "/aɪd/"
+    },
+    "like": {
+     "zh": "想要（与 would 连用表示愿望，此处指想抽烟而非喜欢烟）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "a": {
+     "zh": "一枝、一支（不定冠词，修饰 cigarette）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "cigarette": {
+     "zh": "香烟、卷烟（可数名词）",
+     "pos": "n.",
+     "ipa": "/ˌsɪɡəˈret/"
+    },
+    "too": {
+     "zh": "也、还（表示除了咖啡之外另外还想要东西）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "may": {
+     "zh": "可以（情态动词，用于礼貌地请求许可）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "have": {
+     "zh": "拿、要、得到（此处指向对方讨要一支烟）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "one": {
+     "zh": "一枝（代词，代替上文提到的 a cigarette，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：cigarette：香烟；may：可以；one：代指一支烟。\n**短语**：I'd like... = 我想要……（委婉表达愿望）；May I have...? = 我可以要……吗（礼貌请求句式）。\n**语法**：I'd = I would，would like 后接名词表示想要某物；May I have one? 中的 one 是不定代词，代替前面出现过的 a cigarette；对 May I...? 的肯定回答常用 Certainly. / Here you are.\n**整句意思**：我还想来一枝烟，能给我一枝吗？"
   },
   {
    "en": "Of course. I think there are a few in that box.",
    "zh": "当然可以。我想那个盒子里有一些。",
    "words": {
+    "of course": {
+     "zh": "当然、没问题（表示爽快同意对方的请求）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    },
+    "think": {
+     "zh": "认为、想（表达自己的看法，语气不太肯定）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "there are": {
+     "zh": "有（there be 句型，后接复数名词表示存在）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɑː/"
+    },
     "a few": {
-     "zh": "几个（用于可数名词之前）",
-     "pos": "",
-     "ipa": "/ə ˈfju/"
+     "zh": "一些、几个（修饰可数名词复数，表肯定）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "in": {
+     "zh": "在……里（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "that": {
+     "zh": "那个（指离说话人较远的那只盒子）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "box": {
+     "zh": "盒子、箱子（可数名词）",
+     "pos": "n.",
+     "ipa": "/bɒks/"
     }
    },
-   "explanation": "**句型**：(that) there are a few in that box 作 think 的宾语从句，省略 that。\n**词组**：a few「少数几个」，与可数名词复数连用（此处指 cigarettes，名词省略，a few 单独使用，作 there be 的实义主语）；of course「当然」。"
+   "explanation": "**重点单词**：think：认为；a few：一些；box：盒子。\n**短语**：of course = 当然可以；there are = 有（存在）；a few in that box = 那个盒子里有一些。\n**语法**：I think 后接宾语从句「there are a few in that box」，省略了引导词 that。There be 句型表示「某处有某物」；a few 修饰可数名词复数，此处省略了名词（指几块饼干），区别于修饰不可数名词的 a little。\n**整句意思**：当然没问题。我猜那个盒子里还剩几块。"
   },
   {
    "en": "I'm afraid it's empty.",
    "zh": "恐怕盒子是空的。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，委婉表达不佳的消息，that 省略。\n**词组**：be empty「空的」。"
+   "words": {
+    "afraid": {
+     "zh": "害怕的、担心的（I'm afraid 委婉地告知坏消息）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "empty": {
+     "zh": "空的（里面什么都没有）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
+    "it": {
+     "zh": "它（回指上文提到的那只盒子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词，'s 是 is 的缩写形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：担心的；empty：空的。\n**短语**：I'm afraid... = 恐怕……（委婉说出令人失望的事）；it's = it is 的缩写。\n**语法**：I'm afraid 后省略了 that 从句，全意是「我恐怕它是空的」，用委婉语气避免直接让对方失望；it 指代上句说的那个盒子，empty 是形容词作表语，与 be 动词连用。\n**整句意思**：恐怕那盒子已经空空如也了。"
   },
   {
    "en": "What a pity!",
    "zh": "真遗憾！",
    "words": {
+    "what": {
+     "zh": "多么（感叹词，置于感叹句句首）",
+     "pos": "interj.",
+     "ipa": "/wɒt/"
+    },
+    "a": {
+     "zh": "一（不定冠词，感叹句中必须保留）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "pity": {
-     "zh": "遗憾",
+     "zh": "遗憾、可惜（令人惋惜的事情）",
      "pos": "n.",
      "ipa": "/ˈpɪti/"
     }
    },
-   "explanation": "**句型**：What a + 名词！感叹句，中心词为名词 pity，本句未用形容词（完整结构为 What a + 形容词 + 名词，如 What a nice day!）。\n**词组**：pity「遗憾的事」，可数名词。"
+   "explanation": "**重点单词**：pity：遗憾、可惜的事。\n**短语**：What a pity! = 真遗憾！（表示惋惜的固定感叹语）\n**语法**：What 引导的感叹句，结构为 What + a + 名词，补全为 What a pity it is! 用来表达失望或惋惜的心情。\n**整句意思**：哎呀，太可惜了！"
   },
   {
    "en": "It doesn't matter.",
    "zh": "没关系。",
-   "words": {},
-   "explanation": "**语法**：主语 it 为第三人称单数，否定式用 doesn't + 动词原形。\n**词组**：It doesn't matter.「没关系。」对道歉或憾事的应答；matter 作动词「要紧」。"
+   "words": {
+    "matter": {
+     "zh": "要紧、有关系（作动词，多用于否定句和疑问句）",
+     "pos": "v.",
+     "ipa": "/ˈmætə/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，主语为第三人称单数时的否定形式）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "it": {
+     "zh": "它（泛指刚才发生的事或对方说的情况）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：matter：要紧、有关系。\n**短语**：It doesn't matter. = 没关系、不要紧（安慰别人、表示不计较的常用语）。\n**语法**：matter 作动词时常用于否定句和疑问句；it 泛指「这件事/刚才的情况」，主语是第三人称单数，故助动词用 does 并否定为 doesn't。\n**整句意思**：这没什么大不了的，别放在心上。"
   },
   {
    "en": "Have a biscuit instead. Eat more and smoke less!",
    "zh": "那就吃块饼干吧。多吃点，少抽点！",
    "words": {
+    "have": {
+     "zh": "吃、喝（此处 have a biscuit = 吃块饼干）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "biscuit": {
+     "zh": "饼干（英式英语常用，美式英语多说 cookie）",
+     "pos": "n.",
+     "ipa": "/ˈbɪskɪt/"
+    },
     "instead": {
-     "zh": "代替",
+     "zh": "代替、反而（不做前面说的事，改做另一件事）",
      "pos": "adv.",
-     "ipa": "/ˌɪnstˈɛd/"
+     "ipa": "/ɪnˈsted/"
+    },
+    "eat": {
+     "zh": "吃（吃东西的动作）",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "more": {
+     "zh": "更多（much/many 的比较级）",
+     "pos": "adv.",
+     "ipa": "/mɔː/"
+    },
+    "smoke": {
+     "zh": "吸烟、抽烟（此句中作动词）",
+     "pos": "v.",
+     "ipa": "/sməʊk/"
     },
     "less": {
-     "zh": "(little 的比较级)较少的，更小的",
-     "pos": "adj.",
-     "ipa": "/ˈlɛs/"
+     "zh": "更少（little 的比较级）",
+     "pos": "adv.",
+     "ipa": "/les/"
     }
    },
-   "explanation": "**句型**：祈使句，以动词原形开头，表示建议。\n**词组**：instead「代替、作为替代」，置于句末；more 和 less 为副词比较级，分别修饰 eat 和 smoke，形成对比。"
+   "explanation": "**重点单词**：instead：代替；biscuit：饼干；smoke：抽烟。\n**短语**：Have a biscuit = 吃块饼干；eat more = 多吃点；smoke less = 少抽点。\n**语法**：两个句子都是祈使句，省略主语 you，以动词原形开头表示建议或请求。more 是 much/many 的比较级，less 是 little 的比较级，eat more 与 smoke less 形成对照。instead 表示「不做前面说的事，改做这件事」。\n**整句意思**：那就改吃块饼干吧。饭多吃一点，烟少抽一点！"
   },
   {
    "en": "That's very good advice!",
    "zh": "这是极好的忠告啊！",
    "words": {
     "advice": {
-     "zh": "建议，忠告",
+     "zh": "忠告、建议（不可数名词，动词形式为 advise）",
      "pos": "n.",
-     "ipa": "/ædvˈaɪs/"
+     "ipa": "/ədˈvaɪs/"
+    },
+    "good": {
+     "zh": "好的、有益的（修饰 advice）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "that's": {
+     "zh": "那是（that is 的缩写形式）",
+     "pos": "pron.",
+     "ipa": "/ðæts/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词 good）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     }
    },
-   "explanation": "**语法**：advice「忠告」为不可数名词，不能加 a，也没有复数。\n**词组**：very 修饰形容词 good，加强语气。"
+   "explanation": "**重点单词**：advice：忠告、建议（不可数名词）；good：好的。\n**短语**：very good advice = 极好的忠告。\n**语法**：advice 是不可数名词，前面不能加 a，也没有复数形式；That's very good advice! 用感叹语气回应对方「多吃点、少抽点」这条建议，表示赞同。\n**整句意思**：这条建议可真是太棒了！"
   }
  ]
 }

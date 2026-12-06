@@ -5,181 +5,406 @@
    "en": "Jasper White is one of those rare people who believes in ancient myths.",
    "zh": "贾斯珀·怀特是少有的相信古代神话的人之一。",
    "words": {
-    "rare": {
-     "zh": "罕见的",
-     "pos": "adj.",
-     "ipa": "/ˈɹɛɹ/"
+    "Jasper White": {
+     "zh": "贾斯珀·怀特（人名，故事主人公的姓名）",
+     "pos": "n.",
+     "ipa": "/ˈdʒæspə waɪt/"
     },
-    "believes": {
-     "zh": "相信",
-     "pos": "v.",
-     "ipa": "/bɪlˈiv/"
+    "rare": {
+     "zh": "少见的、稀有的（像这样的人非常少）",
+     "pos": "adj.",
+     "ipa": "/reə/"
+    },
+    "one of": {
+     "zh": "……之一（one of + 复数名词，表示其中一员）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰 people）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "believes in": {
+     "zh": "相信、信奉（believe in 指相信某事物的存在或价值）",
+     "pos": "phr.",
+     "ipa": "/bɪˈliːv ɪn/"
     },
     "ancient": {
-     "zh": "古代的，古老的",
+     "zh": "古代的、古老的（年代非常久远的）",
      "pos": "adj.",
-     "ipa": "/ˈeɪntʃənt/"
+     "ipa": "/ˈeɪnʃənt/"
     },
     "myths": {
-     "zh": "神话故事",
+     "zh": "神话（myth 的复数，古人流传下来的关于神的故事）",
      "pos": "n.",
-     "ipa": "/ˈmɪθ/"
+     "ipa": "/mɪθs/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 people，谓语用单数 believes，与 one 保持一致；one of those + 复数名词「那些……之一」。\n**词组**：believe in「相信、信仰」；ancient myths「古代神话」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **believed** (v.) 相信(过去式和过去分词)\n- **buy** (v.) 买\n- **move** (v.) 移动"
+   "explanation": "**重点单词**：rare：少见的；ancient：古代的；myths：神话；believe in：相信、信奉。\n**短语**：one of ... = ……之一，后接复数名词；believe in ancient myths = 相信古代神话。\n**语法**：who 引导定语从句修饰 people。注意从句动词用第三人称单数 believes，因为这里 who 实际指代的是 one（这少数人中的一个），而不是复数的 people。\n**课文背景**：本句出自《新概念英语》第二册第 28 课「No Parking!」。贾斯珀·怀特为了不让别人在自家门口停车，想出了一个与古代神话有关的妙招。\n**整句意思**：像贾斯珀·怀特这样还相信古老神话的人，如今真是少见。"
   },
   {
    "en": "He has just bought a new house in the city, but ever since he moved in, he has had trouble with cars and their owners.",
    "zh": "他刚在城里买下一所新房子，但自从搬进去后，就和汽车及车主们发生了磨擦。",
    "words": {
-    "has": {
-     "zh": "有",
-     "pos": "v.",
-     "ipa": "/ˈhæv/"
+    "just": {
+     "zh": "刚刚、刚才（用在完成时中表示不久前刚发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
     },
     "bought": {
-     "zh": "买(过去式和过去分词)",
+     "zh": "买（buy 的过去分词，buy-bought-bought，与 has 构成现在完成时）",
      "pos": "v.",
-     "ipa": "/ˈbɑt/"
+     "ipa": "/bɔːt/"
     },
-    "moved": {
-     "zh": "移动(过去式和过去分词)",
-     "pos": "v.",
-     "ipa": "/ˈmuvd/"
+    "city": {
+     "zh": "城市（此指城里、市区）",
+     "pos": "n.",
+     "ipa": "/ˈsɪti/"
     },
-    "had": {
-     "zh": "有(过去式和过去分词)",
-     "pos": "v.",
-     "ipa": "/ˈhæd/"
+    "ever since": {
+     "zh": "自从……以来（从那时起一直如此，常与完成时连用）",
+     "pos": "phr.",
+     "ipa": "/ˈevə sɪns/"
+    },
+    "moved in": {
+     "zh": "搬进、入住（move in 指搬进新住所）",
+     "pos": "phr.",
+     "ipa": "/muːvd ɪn/"
     },
     "trouble": {
-     "zh": "麻烦",
+     "zh": "麻烦、纠纷（此指与人发生的不愉快、摩擦）",
      "pos": "n.",
-     "ipa": "/ˈtɹʌbəl/"
+     "ipa": "/ˈtrʌbl/"
+    },
+    "owners": {
+     "zh": "主人、车主（owner 的复数，指汽车的主人）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəz/"
     }
    },
-   "explanation": "**语法**：现在完成时 has bought / has had，just「刚刚」常与完成时连用；ever since「自从……以来」引导时间状语从句，从句用一般过去时，主句用现在完成时。\n**词组**：move in「搬进去」；have trouble with sb/sth「和……有麻烦、与……发生摩擦」。"
+   "explanation": "**重点单词**：trouble：麻烦、摩擦；owners：车主；just：刚刚。\n**短语**：ever since = 自从……以来；move in = 搬进新居；have trouble with = 和……有麻烦/摩擦。\n**语法**：but 连接两个并列分句：前半句 has just bought 用现在完成时表示「刚买好」；ever since 引导时间状语从句，从句用一般过去时 moved，主句 has had 用现在完成时，表示这个麻烦从搬进来起一直持续到现在。\n**整句意思**：他刚在城里买了套新房子，可打从搬进去那天起，就跟汽车和车主们较上劲了。"
   },
   {
    "en": "When he returns home at night, he always finds that someone has parked a car outside his gate.",
    "zh": "当他夜里回到家时，总是发现有人把车停在他家大门外。",
    "words": {
-    "has": {
-     "zh": "有",
+    "returns": {
+     "zh": "返回、回到（第三人称单数，return home 即回到家）",
      "pos": "v.",
-     "ipa": "/ˈhæv/"
+     "ipa": "/rɪˈtɜːnz/"
+    },
+    "at night": {
+     "zh": "在夜里、在晚上（泛指夜间的习惯时间）",
+     "pos": "phr.",
+     "ipa": "/ət naɪt/"
+    },
+    "always": {
+     "zh": "总是、每次都（表示习惯性动作）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "finds": {
+     "zh": "发现、发觉（find 的第三人称单数，指看到某种情况）",
+     "pos": "v.",
+     "ipa": "/faɪndz/"
+    },
+    "someone": {
+     "zh": "某人、有人（不确定是谁的人）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "parked": {
+     "zh": "停放（车辆）（park 作动词指把车停在某个地方）",
+     "pos": "v.",
+     "ipa": "/pɑːkt/"
+    },
+    "outside": {
+     "zh": "在……外面（表示位置在门外的街道边）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "gate": {
+     "zh": "大门、院门（指院子或花园的门，不同于房子的门 door）",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
     }
    },
-   "explanation": "**语法**：when 引导时间状语从句，用一般现在时表示习惯性动作；finds 后接 that 引导的宾语从句，从句用现在完成时 has parked，表示先于 finds 发生。\n**词组**：return home「回家」。"
+   "explanation": "**重点单词**：returns：返回；finds：发现；parked：停车；gate：大门。\n**短语**：at night = 在夜里；outside his gate = 在他家大门外；park a car = 停放汽车（park 作动词是「停车」，作名词才是「公园」）。\n**语法**：When 引导时间状语从句，用一般现在时 returns 表示习惯性动作；that 引导宾语从句作 finds 的宾语，从句用现在完成时 has parked，表示停车动作发生在「发现」之前，并留下了车停在那里的结果。\n**整句意思**：每天夜里他回到家，总会发现又有人把车停在他家门口了。"
   },
   {
    "en": "Because of this, he has not been able to get his own car into his garage even once.",
    "zh": "为此，他甚至一次也没能把自己的车开进车库。",
    "words": {
-    "has": {
-     "zh": "有",
+    "because of": {
+     "zh": "因为、由于（后面接名词或代词说明原因）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "been able to": {
+     "zh": "能够（be able to 的过去分词形式，与 has not 构成完成时否定）",
+     "pos": "phr.",
+     "ipa": "/biːn ˈeɪbl tə/"
+    },
+    "get": {
+     "zh": "把……弄进、使进入（get ... into ... 指设法把车开进去）",
      "pos": "v.",
-     "ipa": "/ˈhæv/"
+     "ipa": "/ɡet/"
+    },
+    "own": {
+     "zh": "自己的（与 his 连用，强调「他自己的」）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "garage": {
+     "zh": "车库（供停放汽车的建筑）",
+     "pos": "n.",
+     "ipa": "/ˈɡærɑːʒ/"
+    },
+    "even": {
+     "zh": "甚至、连……也（加强语气，此处强调一次都没有）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "once": {
+     "zh": "一次（表示次数）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
     }
    },
-   "explanation": "**语法**：现在完成时 has not been able to；be able to「能够」。\n**词组**：because of + 名词/代词「因为」（because 后接从句）；get sth into「把……弄进」；even once「甚至一次」。"
+   "explanation": "**重点单词**：garage：车库；own：自己的；even：甚至。\n**短语**：because of = 因为、由于（后面只能接名词或代词，要接句子得用 because）；even once = 哪怕一次（even 在否定句中加强语气）。\n**语法**：has not been able to 是 be able to（能够）的现在完成时否定式，表示「一直没能」；get ... into ... 意为「把……弄进/开进……」。\n**整句意思**：就因为这个，他自己的车连一次都没能开进车库。"
   },
   {
    "en": "Jasper has put up 'No Parking' signs outside his gate, but these have not had any effect.",
    "zh": "贾斯珀曾把几块「禁止停车」的牌子挂在大门外边，但没有任何效果。",
    "words": {
-    "has": {
-     "zh": "有",
-     "pos": "v.",
-     "ipa": "/ˈhæv/"
+    "put up": {
+     "zh": "挂起、张贴（put up a sign 即挂出告示）",
+     "pos": "phr.",
+     "ipa": "/pʊt ʌp/"
     },
-    "have": {
-     "zh": "有",
-     "pos": "v.",
-     "ipa": "/ˈhæv/"
+    "signs": {
+     "zh": "告示牌、标牌（sign 的复数，写有警示文字的牌子）",
+     "pos": "n.",
+     "ipa": "/saɪnz/"
     },
-    "had": {
-     "zh": "有(过去式和过去分词)",
-     "pos": "v.",
-     "ipa": "/ˈhæd/"
+    "No Parking": {
+     "zh": "禁止停车（公共告示用语，no + 动名词表示「不准做某事」）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈpɑːkɪŋ/"
+    },
+    "these": {
+     "zh": "这些（此处指代前面提到的几块牌子）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "any": {
+     "zh": "任何一点（常用于否定句，not ... any = 一点也没有）",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
     },
     "effect": {
-     "zh": "结果，效果",
+     "zh": "效果、作用（have an effect 指产生影响）",
      "pos": "n.",
-     "ipa": "/ɪfˈɛkt/"
+     "ipa": "/ɪˈfekt/"
     }
    },
-   "explanation": "**语法**：现在完成时 has put up / have not had；but 连接两个并列分句。\n**词组**：put up「挂起、竖起」；have an effect「有效果、起作用」。"
+   "explanation": "**重点单词**：put up：挂起、张贴；signs：告示牌；effect：效果。\n**短语**：No Parking = 禁止停车（告示语，no + 动名词表禁止）；have not had any effect = 没有产生任何效果。\n**语法**：put 的过去式和过去分词都与原形相同，has put up 是现在完成时；but 后 these 指代上文的牌子作主语；any 用在否定句中，加强「全无效果」的语气。\n**整句意思**：贾斯珀在大门外挂了「禁止停车」的牌子，可惜一点用都没有。"
   },
   {
    "en": "Now he has put an ugly stone head over the gate.",
    "zh": "现在他把一个丑陋的石雕头像放在了大门上边，",
    "words": {
-    "has": {
-     "zh": "有",
+    "now": {
+     "zh": "现在、如今（表示眼下最新的情况）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "put": {
+     "zh": "放、安放（put-put-put，过去分词与原形相同，与 has 构成完成时）",
      "pos": "v.",
-     "ipa": "/ˈhæv/"
+     "ipa": "/pʊt/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "ugly": {
+     "zh": "丑陋的、难看的（样子不好看，让人不舒服）",
+     "pos": "adj.",
+     "ipa": "/ˈʌɡli/"
+    },
+    "stone": {
+     "zh": "石头（此处作定语，表示「石制的」）",
+     "pos": "n.",
+     "ipa": "/stəʊn/"
+    },
+    "head": {
+     "zh": "头、头像（此指石头雕成的人头）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "over": {
+     "zh": "在……上方、悬在……上（表示安在门顶的位置）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
     }
    },
-   "explanation": "**语法**：现在完成时 has put，put 的过去分词与原形同形。\n**词组**：over the gate「在大门上方」；stone head「石雕头像」。"
+   "explanation": "**重点单词**：ugly：丑陋的；stone：石头的；head：头像。\n**短语**：stone head = 石雕头像（stone 作定语修饰 head）；put ... over the gate = 把……安放在大门上方。\n**语法**：has put 是现在完成时，强调动作已完成，而且头像现在还留在门上；over 表示「悬在/盖在……正上方」；an 用在以元音音素开头的 ugly 前。\n**课文背景**：这个丑陋的石雕头像影射希腊神话中的蛇发女妖美杜莎（Medusa），传说谁看她一眼就会变成石头；贾斯珀想用它吓走乱停车的人。\n**整句意思**：这回他干脆在大门顶上安了一个丑丑的石头脑袋。"
   },
   {
    "en": "It is one of the ugliest faces I have ever seen.",
    "zh": "这是我见过的最丑陋的头像之一。",
    "words": {
-    "have": {
-     "zh": "有",
+    "one": {
+     "zh": "一、一个（one of + 复数名词表示「……之一」）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "ugliest": {
+     "zh": "最丑的、最丑陋的（ugly 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈʌɡliɪst/"
+    },
+    "faces": {
+     "zh": "脸、面孔（face 的复数，此处指刻出来的头像）",
+     "pos": "n.",
+     "ipa": "/ˈfeɪsɪz/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "ever": {
+     "zh": "曾经、迄今（与完成时连用，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "seen": {
+     "zh": "看见（see 的过去分词，与 have 构成现在完成时）",
      "pos": "v.",
-     "ipa": "/ˈhæv/"
+     "ipa": "/siːn/"
     }
    },
-   "explanation": "**句型**：one of the + 最高级 + 复数名词「最……之一」；(that) I have ever seen 为定语从句修饰 faces，关系词省略。\n**语法**：定语从句用现在完成时，ever「曾经」与完成时搭配。"
+   "explanation": "**重点单词**：ugliest：最丑的；faces：面孔/头像；ever：曾经；seen：看见。\n**短语**：one of the + 最高级 + 复数名词 = 「最……的……之一」；have ever seen = 迄今为止所见过。\n**语法**：I have ever seen 是省略了关系代词 that 的定语从句，修饰 faces；谓语用现在完成时 have seen，表示从过去到现在的经历，ever 加强语气。\n**整句意思**：这可以说是我迄今见过的最难看的一张脸了。"
   },
   {
    "en": "I asked him what it was and he told me that it was Medusa, the Gorgon.",
    "zh": "我问他那是什么？他告诉我那是蛇发女怪美杜莎。",
    "words": {
+    "it": {
+     "zh": "它（指那个挂着的头像）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，ask sb. sth. 问某人某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "what": {
+     "zh": "什么（引导宾语从句，指所问的事物）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb. that... 告诉某人……）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无词义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
     "medusa": {
-     "zh": "美杜莎（古希腊神话中3位蛇发女怪之一）",
+     "zh": "美杜莎（希腊神话中的蛇发女怪，专有名词）",
      "pos": "n.",
-     "ipa": "/mədˈusə/"
+     "ipa": "/məˈdjuːzə/"
     },
     "gorgon": {
-     "zh": "（古希腊神话中的）3位蛇发女怪这一（凡见其貌者都会变成石头）",
+     "zh": "戈耳工、蛇发女怪（希腊神话中的女妖，美杜莎是其中之一）",
      "pos": "n.",
-     "ipa": "/ɡˈɔɹɡən/"
+     "ipa": "/ˈɡɔːɡən/"
     }
    },
-   "explanation": "**句型**：what 引导宾语从句，作 asked 的直接宾语，从句用陈述语序；that 引导 told 的宾语从句；the Gorgon 作 Medusa 的同位语。\n**词组**：ask sb sth / tell sb that ...「问某人……／告诉某人……」。"
+   "explanation": "**重点单词**：asked：问；told：告诉；Medusa：美杜莎；Gorgon：蛇发女怪（戈耳工）。\n**短语**：ask sb. what... = 问某人……；tell sb. that... = 告诉某人……；Medusa, the Gorgon 是同位语，the Gorgon 是美杜莎的头衔。\n**语法**：what it was 是宾语从句，作 asked 的宾语，从句用陈述语序，且因主句是过去时，is 变成了 was；that it was Medusa 是 told 后的另一个宾语从句（me 为间接宾语）。\n**课文背景**：美杜莎是希腊神话中的蛇发女怪，谁直视她的眼睛谁就会立刻变成石头。\n**整句意思**：我问他那是什么，他告诉我那是蛇发女怪美杜莎。"
   },
   {
    "en": "Jasper hopes that she will turn cars and their owners to stone.",
    "zh": "贾斯珀希望她把汽车和车主们都变成石头。",
    "words": {
-    "turn": {
-     "zh": "变成",
+    "jasper": {
+     "zh": "贾斯珀（人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒæspə/"
+    },
+    "hopes": {
+     "zh": "希望、盼望（hope 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ˈtɝn/"
+     "ipa": "/həʊps/"
+    },
+    "she": {
+     "zh": "她（指那个美杜莎头像）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "turn": {
+     "zh": "使变成、把……变成（turn ... to stone）",
+     "pos": "v.",
+     "ipa": "/tɜːn/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    },
+    "owners": {
+     "zh": "主人、拥有者（owner 的复数，此处指车主）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəz/"
+    },
+    "stone": {
+     "zh": "石头（turn to stone 变成石头）",
+     "pos": "n.",
+     "ipa": "/stəʊn/"
     }
    },
-   "explanation": "**句型**：hope 后接 that 引导的宾语从句，that 可省略；从句用 will 表示将来。\n**词组**：turn sb/sth to stone「把……变成石头」。"
+   "explanation": "**重点单词**：Jasper：贾斯珀（人名）；hopes：希望；turn：使变成；owners：主人。\n**短语**：turn ... to stone = 把……变成石头；cars and their owners 是并列宾语，一起承受 turn to stone 这个动作。\n**语法**：that she will turn... 是宾语从句，作 hopes 的宾语；从句用一般将来时 will turn，表示这件事尚未发生，只是主人的愿望。\n**课文背景**：贾斯珀讨厌自家门前停车，便把美杜莎头像放在车库大门上方，想让车主们看了害怕。\n**整句意思**：贾斯珀巴不得这个头像能把汽车连同车主一起变成石头。"
   },
   {
    "en": "But none of them has been turned to stone yet!",
    "zh": "但到目前为止还没有一个变成石头呢！",
    "words": {
-    "has": {
-     "zh": "有",
-     "pos": "v.",
-     "ipa": "/ˈhæv/"
+    "but": {
+     "zh": "但是、可是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
     },
-    "turned": {
-     "zh": "变成(过去式和过去分词)",
-     "pos": "v.",
-     "ipa": "/ˈtɝnd/"
+    "none": {
+     "zh": "一个也没有、毫无（none of + 名词表示全盘否定）",
+     "pos": "pron.",
+     "ipa": "/nʌn/"
+    },
+    "them": {
+     "zh": "他们、它们（宾格，指那些汽车和车主）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "has been turned": {
+     "zh": "已被变成（现在完成时被动语态，has been + 过去分词）",
+     "pos": "phr.",
+     "ipa": "/hæz biːn tɜːnd/"
+    },
+    "yet": {
+     "zh": "还、迄今（用于否定句句末，表示到现在为止仍没发生）",
+     "pos": "adv.",
+     "ipa": "/jet/"
     }
    },
-   "explanation": "**语法**：none of them 作主语，谓语用单数 has been；现在完成时的被动语态 has been turned。\n**词组**：none of「……当中没有一个」；yet「还（没）」，用于否定句，与完成时连用。"
+   "explanation": "**重点单词**：none：一个也没有；them：他们（指那些汽车和车主）；yet：到现在还（没有）。\n**短语**：none of them = 他们当中没有一个；has been turned to stone = 已被变成石头；yet 常用于否定句句末，强调「至今还没……」。\n**语法**：none of + 复数名词作主语时，谓语常用单数，故用 has；has been turned 是现在完成时被动语态，表示到现在为止这个动作还没有发生在他们身上。\n**整句意思**：不过到目前为止，还没有谁真的被变成石头呢！"
   }
  ]
 }

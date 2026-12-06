@@ -6,99 +6,343 @@
    "zh": "飞机正在逐渐把我逼疯。",
    "words": {
     "aeroplanes": {
-     "zh": "飞机",
+     "zh": "飞机（英式英语用词，aeroplane 的复数，美式多写作 airplanes）",
      "pos": "n.",
-     "ipa": "/ˈɛroʊpleɪn/"
+     "ipa": "/ˈeərəpleɪnz/"
+    },
+    "slowly": {
+     "zh": "缓慢地、逐渐地（表示程度一点点加深）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
     },
     "driving": {
-     "zh": "逼，驱使",
+     "zh": "驱使、逼迫（drive 的现在分词，drive sb mad 指不断折磨使某人发疯）",
      "pos": "v.",
-     "ipa": "/ˈdɹaɪv/"
+     "ipa": "/ˈdraɪvɪŋ/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作被逼疯的对象）",
+     "pos": "pron.",
+     "ipa": "/mi/"
     },
     "mad": {
-     "zh": "发疯",
+     "zh": "发疯的、精神失常的（此处指真的变疯，不是「生气」的意思）",
      "pos": "adj.",
-     "ipa": "/ˈmæd/"
+     "ipa": "/mæd/"
     }
    },
-   "explanation": "**语法**：现在进行时 are driving 表示逐渐发生的变化；drive + 宾语 + 形容词，mad 作宾语补足语。\n**词组**：drive sb. mad「把某人逼疯」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **knock down** () 撞倒\n- **come into use** () 开始使用\n- **day and night** () 日夜"
+   "explanation": "**重点单词**：aeroplanes：飞机（英式拼法）；driving：驱赶、逼迫；mad：发疯的；slowly：逐渐地。\n**短语**：drive sb mad = 把某人逼疯（drive + 宾语 + 形容词，表示「使某人进入某种状态」）。\n**语法**：现在进行时 are driving，说明噪音此刻仍在持续折磨「我」；drive me mad 是使役结构，mad 作宾语补足语，补充说明宾语 me 被逼成的状态。\n**课文背景**：本文出自《新概念英语》第二册第 21 课《Mad or not?》，作者住在机场附近，开篇就用夸张口吻抱怨飞机噪音快把自己逼疯了。\n**整句意思**：飞机的吵闹声正一点一点地把我逼得发疯。"
   },
   {
    "en": "I live near an airport and passing planes can be heard night and day.",
    "zh": "我住在一个机场附近，过往飞机日夜不绝于耳。",
-   "words": {},
-   "explanation": "**语法**：can be heard 为情态动词 + 被动语态，主语 passing planes 是动作的承受者。\n**词组**：passing planes「过往飞机」，现在分词作定语；night and day「日夜不断地」。"
+   "words": {
+    "live": {
+     "zh": "居住、住在（表示长期定居，不是临时住）",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "near": {
+     "zh": "在……附近（介词，表示地点距离很近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "airport": {
+     "zh": "机场（air 空中 + port 港口的合成词）",
+     "pos": "n.",
+     "ipa": "/ˈeəpɔːt/"
+    },
+    "passing": {
+     "zh": "经过的、过往的（pass 的现在分词作定语，修饰 planes）",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "heard": {
+     "zh": "被听见（hear 的过去分词，指声音传入耳中）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "night and day": {
+     "zh": "夜以继日、日日夜夜（固定短语，表示连续不断）",
+     "pos": "phr.",
+     "ipa": "/naɪt ənd deɪ/"
+    }
+   },
+   "explanation": "**重点单词**：passing：过往的；heard：听见；night and day：日日夜夜。\n**短语**：night and day = 日日夜夜、不停地；passing planes = 过往的飞机。\n**语法**：and 连接两个并列分句；后半句 can be heard 是「情态动词 + 被动语态」，声音「被听到」，强调的是噪音本身而不是谁在听；passing 为现在分词作定语，修饰 planes。\n**整句意思**：我就住在机场旁边，来往飞机的声音一天到晚响个不停。"
   },
   {
    "en": "The airport was built years ago, but for some reason it could not be used then.",
    "zh": "机场是许多年前建的，但由于某种原因当时未能启用。",
    "words": {
-    "reason": {
-     "zh": "原因",
-     "pos": "n.",
-     "ipa": "/ˈɹizən/"
+    "built": {
+     "zh": "建造、修建（build 的过去式和过去分词）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "ago": {
+     "zh": "以前（用在时间词后面，如 years ago 许多年前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "but": {
+     "zh": "但是（表示转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "for some reason": {
+     "zh": "由于某种原因（固定搭配，指说不清或不想明说的原因）",
+     "pos": "phr.",
+     "ipa": "/fɔː sʌm ˈriːzn/"
+    },
+    "used": {
+     "zh": "使用、启用（use 的过去分词，此指机场投入运营）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "then": {
+     "zh": "当时、那时（指机场刚建成的那段时间）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
     }
    },
-   "explanation": "**语法**：was built 与 could not be used 均为被动语态（一般过去时 / 情态动词被动式）。\n**词组**：for some reason「由于某种原因」；then「当时」。"
+   "explanation": "**重点单词**：built：建造；ago：以前；used：使用；then：当时。\n**短语**：for some reason = 由于某种原因；years ago = 许多年前。\n**语法**：was built 是一般过去时被动语态，机场「被建造」；could not be used 是「情态动词 + 被动语态」，表示当时「不能被投入使用」；but 引出转折——机场虽然建成了，却一直没用上。\n**整句意思**：机场好多年前就建好了，可是不知道为什么，当时一直没能派上用场。"
   },
   {
    "en": "Last year, however, it came into use.",
    "zh": "然而去年机场开始使用了。",
-   "words": {},
-   "explanation": "**语法**：however「然而」，插入句中，前后用逗号隔开。\n**词组**：come into use「开始被使用」。"
+   "words": {
+    "last": {
+     "zh": "上一个的（last year 即去年）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，比 but 更正式，前后常加逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "came": {
+     "zh": "来到、进入（come 的过去式，came into use 为固定搭配）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "into": {
+     "zh": "进入、到……里（表示状态的转变）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "use": {
+     "zh": "使用（此处是名词；注意名词读 /juːs/，动词读 /juːz/）",
+     "pos": "n.",
+     "ipa": "/juːs/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；came into use：投入使用；last year：去年。\n**短语**：come into use = 开始被使用、投入使用（use 是名词，读 /juːs/）；however 与 but 意思相近但更书面化。\n**语法**：however 是插入的转折副词，用逗号与句子其他部分隔开，可与上一句的 but 呼应；came 是 come 的过去式，与 Last year 一起表示「去年」发生的变化。\n**整句意思**：不过到了去年，机场总算启用起来了。"
   },
   {
    "en": "Over a hundred people must have been driven away from their homes by the noise.",
    "zh": "有100多人肯定是被噪音逼得已经弃家远去，",
    "words": {
-    "driven": {
-     "zh": "被逼，被驱使(过去分词)",
+    "over": {
+     "zh": "超过、多于（over a hundred 即一百多）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "a hundred": {
+     "zh": "一百（数词，over a hundred 表示一百多个）",
+     "pos": "num.",
+     "ipa": "/ə ˈhʌndrəd/"
+    },
+    "must": {
+     "zh": "一定、肯定（情态动词，表示对过去情况很有把握的推测）",
      "pos": "v.",
-     "ipa": "/ˈdɹɪvən/"
+     "ipa": "/mʌst/"
+    },
+    "driven away": {
+     "zh": "赶走、逼走（drive sb away 的过去分词，指被迫离开）",
+     "pos": "phr.",
+     "ipa": "/ˈdrɪvn əˈweɪ/"
+    },
+    "homes": {
+     "zh": "家、家园（home 的复数，指人们的住处）",
+     "pos": "n.",
+     "ipa": "/həʊmz/"
+    },
+    "noise": {
+     "zh": "噪音、喧闹声（指飞机发出的持续吵闹声）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
     }
    },
-   "explanation": "**语法**：must have been driven 为 must have done 的被动式，表示对过去已发生之事的肯定推测。\n**词组**：over a hundred「一百多」；drive sb. away from...「把某人从……赶走」；by the noise 中 by 引出动作执行者。"
+   "explanation": "**重点单词**：over：超过；driven away：被赶走；noise：噪音。\n**短语**：over a hundred = 一百多个；drive sb away from... = 把某人从……赶走。\n**语法**：must have been driven away 是「情态动词 + 完成式被动语态」，表示对过去已发生之事的肯定推测：「肯定已经被赶走了」；句末 by the noise 用 by 引出动作执行者（噪音）。\n**整句意思**：估计有一百多号人早被这噪音吵得离家搬走了。"
   },
   {
    "en": "I am one of the few people left.",
    "zh": "我是少数留下来的人中的一个。",
-   "words": {},
-   "explanation": "**语法**：left 为过去分词作后置定语，修饰 people（= who are left）。\n**词组**：one of + 复数名词「……之一」；the few people left「少数留下来的人」。"
+   "words": {
+    "the": {
+     "zh": "这、那（定冠词，the few people left 特指还留下来的少数人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "one of": {
+     "zh": "……中的一个（one of + 复数名词，指群体中的成员）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "few": {
+     "zh": "很少的、不多的（表数量少，the few people 即少数人）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "left": {
+     "zh": "剩下的、留下来的（leave 的过去分词，作后置定语修饰 people）",
+     "pos": "v.",
+     "ipa": "/left/"
+    }
+   },
+   "explanation": "**重点单词**：few：不多的；people：人们；left：剩下的。\n**短语**：one of + 复数名词 = 「……之一」；the few people left = 留下来的少数人。\n**语法**：left 是 leave（离开）的过去分词，放在名词后作后置定语，修饰 people，相当于 who remain（仍留下来的人）；few 前加 the 表示「少数那部分人」，与上句搬走的一百多人形成对比。\n**整句意思**：留下来没搬走的人已经没几个了，我就是其中之一。"
   },
   {
    "en": "Sometimes I think this house will be knocked down by a passing plane.",
    "zh": "有时我觉得这房子就要被一架飞过的飞机撞倒。",
-   "words": {},
-   "explanation": "**语法**：think 后接省略 that 的宾语从句；will be knocked down 为一般将来时的被动语态。\n**词组**：knock down「撞倒，拆毁」。"
+   "words": {
+    "sometimes": {
+     "zh": "有时、偶尔（表示不经常发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "think": {
+     "zh": "认为、觉得（表达个人的想法）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "house": {
+     "zh": "房子、住宅（作者居住的房屋）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "knocked": {
+     "zh": "撞倒、击倒（knock 的过去分词，此指房子被撞塌）",
+     "pos": "v.",
+     "ipa": "/nɒkt/"
+    },
+    "down": {
+     "zh": "倒下、向下（与 knock 搭配表示撞塌）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "by": {
+     "zh": "被、由（被动语态中引出动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "passing": {
+     "zh": "经过的、路过的（正在飞过头顶的）",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "plane": {
+     "zh": "飞机（airplane 的简写）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    }
+   },
+   "explanation": "**重点单词**：knocked：撞倒；passing：飞过的；plane：飞机。\n**短语**：knock down = 撞倒、推倒；a passing plane = 一架飞过的飞机。\n**语法**：will be knocked down 是一般将来时的被动语态，房子是「被」撞倒的，故用被动；by a passing plane 中的 by 引出动作的执行者。\n**课文背景**：课文出自《新概念英语》第二册第 21 课 Mad or not?，作者住在机场附近，飞机日夜起降，他夸张地说房子随时可能被撞倒。\n**整句意思**：我有时候会想，这房子搞不好哪天就被一架路过的飞机给撞塌了。"
   },
   {
    "en": "I have been offered a large sum of money to go away, but I am determined to stay here.",
    "zh": "他们曾向我提供一大笔钱让我搬走，但我决定留在这儿。",
    "words": {
+    "been": {
+     "zh": "be 的过去分词（用于构成完成时被动语态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "offered": {
+     "zh": "提供、主动给予（offer 的过去分词，此指别人出钱给「我」）",
+     "pos": "v.",
+     "ipa": "/ˈɒfəd/"
+    },
+    "large": {
+     "zh": "大的、巨额的（形容钱数很多）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
     "sum": {
-     "zh": "量",
+     "zh": "金额、一笔（钱）",
      "pos": "n.",
-     "ipa": "/ˈsʌm/"
+     "ipa": "/sʌm/"
+    },
+    "money": {
+     "zh": "钱、金钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "go away": {
+     "zh": "走开、离开（此处指从住处搬走）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ əˈweɪ/"
     },
     "determined": {
-     "zh": "坚定的，下决心的",
+     "zh": "坚决的、下定了决心的（be determined to do 决意做某事）",
      "pos": "adj.",
-     "ipa": "/dɪtˈɝmənd/"
+     "ipa": "/dɪˈtɜːmɪnd/"
+    },
+    "stay": {
+     "zh": "留下、停留（继续待在原处）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
     }
    },
-   "explanation": "**语法**：have been offered 现在完成时被动语态；to go away 为目的状语。\n**词组**：a large sum of money「一大笔钱」；be determined to do sth.「决心做某事」。"
+   "explanation": "**重点单词**：offered：提供；sum：一笔（钱）；determined：下定决心。\n**短语**：a large sum of money = 一大笔钱；be determined to do sth = 决心做某事；go away = 离开、搬走。\n**语法**：have been offered 是现在完成时的被动语态；offer sb sth（给某人某物）变被动时可保留间接宾语，即 I have been offered a large sum of money；but 表转折，对比「给钱让我走」和「我偏要留下」。\n**课文背景**：作者住在机场旁，飞机噪音扰人，别人出钱劝他搬走，他却坚持留下，显得与众不同。\n**整句意思**：有人出了一大笔钱请我搬走，可我铁了心要留在这儿。"
   },
   {
    "en": "Everybody says I must be mad and they are probably right.",
    "zh": "大家都说我肯定是疯了，也许他们说的是对的。",
    "words": {
+    "everybody": {
+     "zh": "每个人、大家（人人）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "says": {
+     "zh": "说（say 的第三人称单数形式，注意读音）",
+     "pos": "v.",
+     "ipa": "/sez/"
+    },
+    "must": {
+     "zh": "肯定、一定（情态动词，表示很有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
     "mad": {
-     "zh": "发疯",
+     "zh": "疯的、疯狂的（形容精神不正常）",
      "pos": "adj.",
-     "ipa": "/ˈmæd/"
+     "ipa": "/mæd/"
+    },
+    "and": {
+     "zh": "和、并且（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "probably": {
+     "zh": "大概、很可能（表示可能性很大）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "right": {
+     "zh": "正确的、对的（看法有道理）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
     }
    },
-   "explanation": "**语法**：says 后接省略 that 的宾语从句；must be 表示对现在情况的肯定推测「一定是」。\n**词组**：be right「是对的」；probably「大概，很可能」。"
+   "explanation": "**重点单词**：everybody：大家；mad：疯了；probably：很可能。\n**语法**：says 后面省略了 that，接宾语从句 I must be mad；must 在此表推测，意为「肯定、一定」，must be mad = 肯定疯了；and 连接两个并列分句，they are probably right 是第二个分句。\n**课文背景**：在旁人看来，住在机场旁忍受飞机噪音还不肯搬走，实在是疯子的行为，作者用自嘲的口吻承认大家说得也许没错。\n**整句意思**：人人都说我肯定是疯了，说不定他们还真说对了。"
   }
  ]
 }

@@ -4,200 +4,706 @@
   {
    "en": "Look, Gary!",
    "zh": "瞧，加里！",
-   "words": {},
-   "explanation": "**句型**：祈使句 Look!「瞧」，引起对方注意；Gary 是称呼语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **overtake** (v.) 从后面超越，超车\n- **overtaken** (v.) 从后面超越，超车（过去分词）"
+   "words": {
+    "look": {
+     "zh": "看、瞧（用于提醒对方注意某事物）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "gary": {
+     "zh": "加里（男子名，本课中开快车的人）",
+     "pos": "n.",
+     "ipa": "/ˈɡæri/"
+    }
+   },
+   "explanation": "**重点单词**：look：瞧、看（提醒对方注意）；Gary：加里（人名）。\n**语法**：祈使句，以动词原形 Look 开头，省略了主语 you，句末感叹号加强提醒的语气。\n**整句意思**：喂，快看哪，加里！"
   },
   {
    "en": "That policeman's waving to you.",
    "zh": "那个警察正朝你挥手呢。",
    "words": {
+    "that": {
+     "zh": "那个（指示代词，指距离稍远的人或物）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "policeman": {
+     "zh": "警察（男警察，police+man 复合词，复数为 policemen）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
     "waving": {
-     "zh": "招手",
+     "zh": "挥手、招手（wave 的现在分词，此处示意对方停车）",
      "pos": "v.",
-     "ipa": "/ˈweɪv/"
+     "ipa": "/ˈweɪvɪŋ/"
+    },
+    "to": {
+     "zh": "朝、向（表示挥手的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，作挥手的目标）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**语法**：policeman's = policeman is；is waving 是现在进行时，表示正在发生。\n**词组**：wave to sb.「朝某人挥手」。"
+   "explanation": "**重点单词**：policeman：警察；waving：挥手、招手。\n**短语**：wave to sb. = 朝某人挥手（示意、打招呼）。\n**语法**：policeman's 是 policeman is 的缩写；is waving 为现在进行时，表示此刻正在发生的动作。\n**整句意思**：那个警察正在朝你招手呢。"
   },
   {
    "en": "He wants you to stop.",
    "zh": "他要你停下来。",
-   "words": {},
-   "explanation": "**句型**：want sb. to do sth.「想要某人做某事」。"
+   "words": {
+    "he": {
+     "zh": "他（指前一句提到的那个警察）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "wants": {
+     "zh": "想要、要（want 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/wɒnts/"
+    },
+    "you": {
+     "zh": "你（作 wants 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "to stop": {
+     "zh": "停下来（不定式，作宾语补足语，指把车停下）",
+     "pos": "phr.",
+     "ipa": "/tə ˈstɒp/"
+    },
+    "stop": {
+     "zh": "停止、停下（不及物动词，此处指车辆停驶）",
+     "pos": "v.",
+     "ipa": "/stɒp/"
+    }
+   },
+   "explanation": "**重点单词**：wants：想要；stop：停下（此处指停车）。\n**短语**：want sb. to do sth. = 想要某人做某事。\n**语法**：you 是 wants 的宾语，不定式 to stop 作宾语补足语，说明“要你”做的事是“停下来”。\n**整句意思**：他要你把车停下来。"
   },
   {
    "en": "Where do you think you are?",
    "zh": "你认为你现在是在哪儿？",
-   "words": {},
-   "explanation": "**句型**：do you think 是插入语，放在疑问词之后；句子其余部分用陈述句语序 you are。"
+   "words": {
+    "where": {
+     "zh": "在哪里（疑问副词，询问地点）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "do": {
+     "zh": "（助动词，帮助构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "think": {
+     "zh": "认为、以为（表达自己的看法）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "you": {
+     "zh": "你（从句中的主语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数/第二人称形式）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：where：在哪里；think：认为、以为。\n**语法**：do you think 是插入语，紧跟在疑问词 where 之后，其后的从句 you are 用陈述语序，不再倒装；全句带有责备的口吻。\n**整句意思**：你以为自己现在这是在什么地方呢？"
   },
   {
    "en": "On a race track?",
    "zh": "在赛车道上吗？",
    "words": {
-    "track": {
-     "zh": "跑道",
+    "on": {
+     "zh": "在……上面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，用于辅音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "race": {
+     "zh": "赛跑、速度比赛",
      "pos": "n.",
-     "ipa": "/ˈtɹæk/"
+     "ipa": "/reɪs/"
+    },
+    "track": {
+     "zh": "跑道、车道（供车辆行驶的固定路线）",
+     "pos": "n.",
+     "ipa": "/træk/"
+    },
+    "race track": {
+     "zh": "赛车道（专供赛车比赛用的环形道路）",
+     "pos": "phr.",
+     "ipa": "/ˈreɪs træk/"
     }
    },
-   "explanation": "**句型**：省略句，承接上句，完整形式为 Do you think you are on a race track?\n**词组**：race track「赛车道」。"
+   "explanation": "**重点单词**：race：速度比赛；track：跑道、车道。\n**短语**：race track = 赛车道；on a race track = 在赛车道上。\n**语法**：省略句，补全为 Are you on a race track? 口语反问时常省略主语和 be 动词，只留介词短语，语气更重。\n**整句意思**：难道你以为自己是在赛车道上吗？"
   },
   {
    "en": "You must have been driving at seventy miles an hour.",
    "zh": "你刚才一定是以每小时70英里的速度开车。",
    "words": {
+    "must": {
+     "zh": "一定、肯定（情态动词，表示很有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "have been driving": {
+     "zh": "一直在开车（have been doing 完成进行时，表示动作持续进行到刚才）",
+     "pos": "phr.",
+     "ipa": "/həv biːn ˈdraɪvɪŋ/"
+    },
+    "at": {
+     "zh": "以（表示速度、价格等数字）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "seventy": {
+     "zh": "七十",
+     "pos": "num.",
+     "ipa": "/ˈsevnti/"
+    },
     "miles": {
-     "zh": "英里",
+     "zh": "英里（mile 的复数，英制长度单位，1英里约合1.6公里）",
      "pos": "n.",
-     "ipa": "/ˈmaɪl/"
+     "ipa": "/maɪlz/"
+    },
+    "an hour": {
+     "zh": "一小时（an 用于元音音素前；miles an hour 即“每小时……英里”）",
+     "pos": "phr.",
+     "ipa": "/ən ˈaʊə(r)/"
     }
    },
-   "explanation": "**语法**：must have been doing 对过去正在进行的动作作肯定推测「当时一定正在……」。\n**词组**：at + 速度「以……速度」；seventy miles an hour「每小时 70 英里」，an hour = per hour。"
+   "explanation": "**重点单词**：must have been doing：一定一直在……；seventy：七十；miles：英里。\n**短语**：at seventy miles an hour = 以每小时70英里的速度；…… miles an hour = 每小时……英里。\n**语法**：must have been driving 是“情态动词 + 完成进行时”结构，表示对刚才正在进行的动作作有把握的推测：“你刚才肯定一直开得那么快”。\n**课文背景**：警察朝加里挥手正是因为他超速行驶，同伴由此推断出他刚才的车速。\n**整句意思**：你刚才的车速肯定达到了每小时70英里。"
   },
   {
    "en": "I can't have been.",
    "zh": "我不会开得那么快的。",
-   "words": {},
-   "explanation": "**语法**：can't have been (doing) 对过去的动作作有把握的否定推测，句末省略了 driving，与 must have been 相对。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can't": {
+     "zh": "不可能（can not 的缩写，此处表示对过去情况很有把握的否定推测）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "have": {
+     "zh": "（助动词）与过去分词连用构成完成式",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "been": {
+     "zh": "是、在（be 的过去分词，此处指当时所处的状态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "can't have been": {
+     "zh": "不可能已经/当时不可能那样（对过去强烈的否定推测，句中省略了后面的内容）",
+     "pos": "phr.",
+     "ipa": "/kɑːnt həv biːn/"
+    }
+   },
+   "explanation": "**重点单词**：can't：不可能；have been：当时是/一直处于；been：be 的过去分词。\n**语法**：can't have + 过去分词表示对过去情况的强烈否定推测，意为「不可能已经……」。本句是省略句，been 后面省去了上文提到的内容（如 driving at seventy），用来直接否认对方的指控。\n**课文背景**：本句出自《新概念英语》第一册对话《Seventy miles an hour》（时速七十英里）：司机因超速被警察拦下，开口就断然否认。\n**整句意思**：我当时不可能开到那个速度。"
   },
   {
    "en": "I was doing eighty when I overtook you.",
    "zh": "我是以每小时80英里的速度赶上你的。",
    "words": {
-    "overtook": {
-     "zh": "从后面超越，超车（过去式）",
+    "was": {
+     "zh": "是（be 的过去式，与 doing 一起构成过去进行时）",
      "pos": "v.",
-     "ipa": "/ˌoʊvɚtˈʊk/"
+     "ipa": "/wɒz/"
+    },
+    "doing": {
+     "zh": "做、进行（do 的现在分词；do eighty 指以80英里的时速行驶）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "eighty": {
+     "zh": "八十（此处指车速为每小时80英里）",
+     "pos": "num.",
+     "ipa": "/ˈeɪti/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "overtook": {
+     "zh": "超过、赶过（overtake 的过去式，指从后面超车赶上）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈtʊk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处指对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；主句用过去进行时，从句用一般过去时。\n**词组**：do + 速度「以……速度行驶」；overtake「超过、赶上」，overtook 是过去式。"
+   "explanation": "**重点单词**：doing eighty：以80英里的时速行驶；overtook：超过、赶过。\n**短语**：do + 数字 = 以某速度行驶，do eighty 即「开到80码」；overtook you 超过你/赶上你。\n**语法**：主句用过去进行时 was doing，描述过去某时正在进行的动作；when 引导时间状语从句，用一般过去时 overtook，形成「过去进行时 + when + 一般过去时」结构，表示一个动作正在进行时另一动作发生。\n**整句意思**：我当时正以每小时80英里的速度行驶，就在那个时候赶过了你。"
   },
   {
    "en": "Didn't you see the speed limit?",
    "zh": "难道你没看见限速牌吗？",
    "words": {
+    "didn't": {
+     "zh": "没有（did not 的缩写，此处构成否定疑问句）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看到的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "speed": {
+     "zh": "速度（指车辆行驶的快慢）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "limit": {
+     "zh": "限制、限度（规定的上限）",
+     "pos": "n.",
+     "ipa": "/ˈlɪmɪt/"
+    },
     "speed limit": {
-     "zh": "限速",
-     "pos": "",
-     "ipa": "/ˈspid ˈlɪmət/"
+     "zh": "限速、限速牌（规定车辆行驶的最高速度）",
+     "pos": "phr.",
+     "ipa": "/ˈspiːd ˌlɪmɪt/"
     }
    },
-   "explanation": "**句型**：否定疑问句 Didn't + 主语 + 动词原形？「难道你没看见……吗？」\n**词组**：speed limit「限速、最高时速」。"
+   "explanation": "**重点单词**：speed limit：限速；see：看见；didn't：没有。\n**语法**：否定疑问句 Didn't you see...? 带有惊讶或责备的语气，相当于汉语的「难道你没……吗？」。\n**课文背景**：公路上设有 speed limit（限速）标志，司机必须按标志控制车速，超速会被警察拦停处罚。\n**整句意思**：你难道没注意到路边的限速标志吗？"
   },
   {
    "en": "I'm afraid I didn't, officer.",
    "zh": "恐怕我没有看见，警官。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」；I didn't 后省略了 see the speed limit。\n**词组**：officer「警官」，称呼语。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "afraid": {
+     "zh": "恐怕、害怕的（I'm afraid 是委婉说法，表示「恐怕」）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，此处代替 didn't see，避免重复）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "officer": {
+     "zh": "警官（对警察的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪsə/"
+    },
+    "i'm afraid": {
+     "zh": "恐怕（委婉引出遗憾或抱歉的内容，后接从句）",
+     "pos": "phr.",
+     "ipa": "/aɪm əˈfreɪd/"
+    }
+   },
+   "explanation": "**重点单词**：I'm afraid：恐怕；officer：警官；didn't：没有（看见）。\n**短语**：I'm afraid (that) + 从句，委婉引出令人遗憾或不好意思的内容，that 通常省略。\n**语法**：didn't 在此是代动词用法，代替上文的 didn't see，避免重复动词 see；I'm afraid 后接省略 that 的宾语从句。\n**整句意思**：恐怕我真的没注意到，警官。"
   },
   {
    "en": "I must have been dreaming.",
    "zh": "我一定思想开小差了。",
    "words": {
-    "dreaming": {
-     "zh": "做梦，思想不集中",
+    "must": {
+     "zh": "一定、肯定（此处表示有把握的推测，而不是「必须」）",
      "pos": "v.",
-     "ipa": "/ˈdɹim/"
+     "ipa": "/mʌst/"
+    },
+    "have": {
+     "zh": "（助动词）与过去分词连用构成完成式",
+     "pos": "v.",
+     "ipa": "/həv/"
+    },
+    "been": {
+     "zh": "是、在（be 的过去分词）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "dreaming": {
+     "zh": "做梦；走神、开小差（dream 的现在分词，此处指开车时心不在焉）",
+     "pos": "v.",
+     "ipa": "/ˈdriːmɪŋ/"
+    },
+    "must have been": {
+     "zh": "一定是……了（表示对过去情况很有把握的肯定推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv biːn/"
     }
    },
-   "explanation": "**语法**：must have been dreaming 对过去正在进行的动作作推测。\n**词组**：dream「做梦、走神」，此处指思想开小差。"
+   "explanation": "**重点单词**：must have been：一定是……了；dreaming：走神、开小差。\n**语法**：must have + 过去分词表示对过去情况很有把握的肯定推测；must have been dreaming 是「must have been + 现在分词」，推测过去某个时候正处于某种状态，即「当时一定是走神了」。dream 本义「做梦」，此处引申为心不在焉。\n**整句意思**：我那时候多半是走神了，没有留神路标。"
   },
   {
    "en": "He wasn't dreaming, officer.",
    "zh": "警官，他思想没有开小差。",
    "words": {
-    "dreaming": {
-     "zh": "做梦，思想不集中",
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "wasn't": {
+     "zh": "不是、没有（was not 的缩写，此处构成过去进行时的否定式）",
      "pos": "v.",
-     "ipa": "/ˈdɹim/"
+     "ipa": "/ˈwɒznt/"
+    },
+    "dreaming": {
+     "zh": "走神、开小差（dream 的现在分词，呼应上句的借口）",
+     "pos": "v.",
+     "ipa": "/ˈdriːmɪŋ/"
+    },
+    "officer": {
+     "zh": "警官（对警察的礼貌称呼，此处作呼语）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪsə/"
+    },
+    "wasn't dreaming": {
+     "zh": "没有走神（过去进行时的否定式，强调当时没有心不在焉）",
+     "pos": "phr.",
+     "ipa": "/ˈwɒznt ˈdriːmɪŋ/"
     }
    },
-   "explanation": "**语法**：过去进行时的否定式 wasn't dreaming，直接反驳上句的推测。"
+   "explanation": "**重点单词**：wasn't dreaming：没有走神；officer：警官。\n**语法**：wasn't dreaming 是过去进行时的否定式，强调过去某段时间没有处于「走神」的状态；officer 作呼语放在句末，汉语习惯把它移到句首译作「警官」。\n**课文背景**：说话人正在替司机向警官辩解，直接推翻对方「思想开小差」的借口，与上一句的辩解形成有趣的对照。\n**整句意思**：警官，他当时并没有心不在焉。"
   },
   {
    "en": "I was telling him to drive slowly.",
    "zh": "我刚才正告诉他开慢点。",
-   "words": {},
-   "explanation": "**语法**：过去进行时 was telling，表示刚才正在进行。\n**句型**：tell sb. to do sth.「叫某人做某事」。"
+   "words": {
+    "was telling": {
+     "zh": "正在告诉、正在叮嘱（tell 的过去进行时，表示刚才持续进行的动作）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈtelɪŋ/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 telling 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "drive": {
+     "zh": "驾驶、开车（此处指驾驶车辆）",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "slowly": {
+     "zh": "慢慢地、缓慢地（slow 加 ly 构成的副词，修饰 drive）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    }
+   },
+   "explanation": "**重点单词**：slowly：慢慢地，由 slow + ly 构成的副词；telling：告诉、叮嘱。\n**短语**：tell sb. to do sth. = 叫/吩咐某人做某事；drive slowly = 开慢一点。\n**语法**：was telling 是过去进行时（was + 现在分词），表示过去某一时刻正在进行、尚未结束的动作，相当于「刚才正……」；tell 后接不定式 to drive slowly 作宾语补足语，说明让 him 做的事。\n**整句意思**：我刚才一直在劝他把车开慢点儿呢。"
   },
   {
    "en": "That's why I didn't see the sign.",
    "zh": "所以我才没看见那牌子。",
    "words": {
+    "that's": {
+     "zh": "那就是（that is 的缩写，此处构成 That's why 句型表结果）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "why": {
+     "zh": "为什么、……的原因（此处引导表语从句，表示前句导致的结果）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，did 是助动词 do 的过去式，构成过去时否定）",
+     "pos": "phr.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看到的结果，而非看的动作）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
     "sign": {
-     "zh": "标记，牌子",
+     "zh": "标志、牌子（此处指路边的交通标志牌）",
      "pos": "n.",
-     "ipa": "/ˈsaɪn/"
+     "ipa": "/saɪn/"
     }
    },
-   "explanation": "**句型**：That's why...「这就是……的原因」，why 引导表语从句。\n**语法**：didn't see 是一般过去时的否定式。\n**词组**：sign「标志牌」。"
+   "explanation": "**重点单词**：sign：标志、告示牌（此处指路边交通标志）；see：看见。\n**短语**：That's why... = 那就是为什么……/难怪……，用来承接上文说明结果。\n**语法**：That's why 后接表语从句，点明前一句造成的后果；didn't see 是一般过去时的否定式，did 为助动词，后面的动词用原形 see。\n**整句意思**：就因为这个，我才没留神看到那块标志牌。"
   },
   {
    "en": "Let me see your driving licence.",
    "zh": "让我看一看你的驾驶执照。",
    "words": {
-    "driving licence": {
-     "zh": "驾驶执照",
-     "pos": "",
-     "ipa": "/ˈdɹaɪvɪŋ ˈlaɪsəns/"
+    "let": {
+     "zh": "让、允许（祈使句常用动词，后接宾语+动词原形）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，在 let 后必须用宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称所有格，此处对交警用「您的」更客气）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "driving": {
+     "zh": "驾驶（drive 的动名词，此处作定语修饰 licence）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvɪŋ/"
+    },
+    "licence": {
+     "zh": "执照、许可证（英式拼写，美式写作 license）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪsəns/"
     }
    },
-   "explanation": "**句型**：Let + 宾语 + 动词原形，表示请求。\n**词组**：driving licence「驾驶执照」，driving 作定语修饰 licence。"
+   "explanation": "**重点单词**：licence：执照、许可证；let：让。\n**短语**：driving licence = 驾驶执照；Let me see... = 让我看看……，是交警查验证件的常用语。\n**语法**：本句是祈使句，let 后接宾格代词 me，再用不带 to 的动词原形 see，构成 let sb. do sth. 句型；driving 是动名词作定语，修饰 licence，表示「用于驾驶的」。\n**课文背景**：交警拦下车辆后，通常第一步就是查验司机的驾驶执照以确认身份。\n**整句意思**：把您的驾驶证拿出来给我看看。"
   },
   {
    "en": "I won't charge you this time.",
    "zh": "这次我就不罚你款了。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "won't": {
+     "zh": "将不会（will not 的缩写，表将来时否定）",
+     "pos": "phr.",
+     "ipa": "/wəʊnt/"
+    },
     "charge": {
-     "zh": "罚款",
+     "zh": "收费、罚款（此处指对违章司机处以罚款）",
      "pos": "v.",
-     "ipa": "/ˈtʃɑɹdʒ/"
+     "ipa": "/tʃɑːdʒ/"
+    },
+    "you": {
+     "zh": "你、您（此处作 charge 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "this time": {
+     "zh": "这一次（指本次违章，暗示下次不会这么客气）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ˈtaɪm/"
     }
    },
-   "explanation": "**语法**：won't = will not，will + 动词原形表示将来。\n**词组**：charge sb.「指控、处罚某人」；this time「这次」。"
+   "explanation": "**重点单词**：charge：收费、罚款；won't：将不会。\n**短语**：charge sb. = 罚某人的款、向某人收钱；this time = 这一次。\n**语法**：won't = will not，一般将来时的否定式，表示「这次将不……」；you 是及物动词 charge 的宾语。\n**课文背景**：交警对初犯或认错态度好的司机，常用口头警告代替罚款，这是从宽处理的客气说法。\n**整句意思**：这一回我就免罚你的款了。"
   },
   {
    "en": "But you'd better not do it again!",
    "zh": "但你最好不要再开得这样快。",
-   "words": {},
-   "explanation": "**句型**：had better (not) do sth.「最好（不）要做某事」，you'd better = you had better，后接动词原形。\n**词组**：do it again「再这样做」。"
+   "words": {
+    "but": {
+     "zh": "但是、不过（表转折，警告语气的前奏）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "you'd better": {
+     "zh": "你最好（you had better 的缩写，用于劝告或警告，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/juːd ˈbetə/"
+    },
+    "not": {
+     "zh": "不（在 had better 后构成否定：had better not do）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "do": {
+     "zh": "做、干（此处指再做出开快车这种事）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "it": {
+     "zh": "它（回指上文的超速开车行为）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "again": {
+     "zh": "再一次、又（表示不让同类事情重演）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：again：再一次；do it：干这种事（指再开快车）。\n**短语**：you'd better = you had better，你最好……，用于提出劝告或警告。\n**语法**：had better 后接动词原形 do，不加 to；其否定式是 had better not do sth.，not 紧跟在 better 之后；it 回指上文的超速行为，避免重复。\n**课文背景**：这是交警免罚之后发出的最后警告，语气比前一句更严厉，暗示再犯就不再宽容。\n**整句意思**：不过你最好别再这么干了！"
   },
   {
    "en": "Thank you.",
    "zh": "谢谢您。",
-   "words": {},
-   "explanation": "**词组**：Thank you.「谢谢您」，表示感谢的礼貌用语。"
+   "words": {
+    "thank": {
+     "zh": "感谢、道谢（及物动词，后直接接感谢的对象）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（此处作 thank 的宾语，对警察表示尊敬译作「您」）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你/您（日常最常用的礼貌致谢用语）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；you：您（此处对警察表示客气）。\n**短语**：Thank you. = 谢谢你/您，日常最常用的礼貌用语。\n**语法**：thank 是及物动词，you 作它的宾语，属于省略主语 I 的固定客套表达，独立成句。\n**整句意思**：多谢您宽宏大量啦。"
   },
   {
    "en": "I'll certainly be more careful.",
    "zh": "我以后一定会多加注意。",
-   "words": {},
-   "explanation": "**语法**：I'll = I will，will + 动词原形表示将来的打算。\n**词组**：more careful 是 careful 的比较级；certainly「一定」，修饰整个句子。"
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写，表示将来）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "certainly": {
+     "zh": "肯定地、当然（加强语气，表示毫无疑问）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "be": {
+     "zh": "是、处于（与形容词连用，表示'保持某种状态'）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "more": {
+     "zh": "更加（放在多音节形容词前构成比较级）",
+     "pos": "adv.",
+     "ipa": "/mɔː/"
+    },
+    "careful": {
+     "zh": "小心的、仔细的（多加留意以免出错）",
+     "pos": "adj.",
+     "ipa": "/ˈkeəfl/"
+    }
+   },
+   "explanation": "**重点单词**：certainly：肯定地；careful：小心的。\n**短语**：be careful = 小心、当心；more careful = 更加小心（careful 的比较级）。\n**语法**：I'll = I will，一般将来时，will 后接动词原形 be，表示将来会处于某种状态；more 用于多音节形容词 careful 之前构成比较级，表示'更加……'。\n**整句意思**：往后我肯定得更留神点才行。"
   },
   {
    "en": "I told you to drive slowly, Gary.",
    "zh": "加里，我刚才叫你开慢点吧。",
-   "words": {},
-   "explanation": "**语法**：told 是 tell 的过去式，一般过去时，指刚才。\n**句型**：tell sb. to do sth.「叫某人做某事」。"
+   "words": {
+    "told": {
+     "zh": "告诉、叮嘱（tell 的过去式，此处指事先吩咐过）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，此处作 told 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "to": {
+     "zh": "（不定式符号，引导'去做某事'，弱读）",
+     "pos": "prep.",
+     "ipa": "/tə/"
+    },
+    "drive": {
+     "zh": "驾驶、开车",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "slowly": {
+     "zh": "慢地、缓慢地（修饰 drive，指车速放慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "Gary": {
+     "zh": "加里（男子名，此处是呼语，称呼对方）",
+     "pos": "n.",
+     "ipa": "/ˈɡeəri/"
+    }
+   },
+   "explanation": "**重点单词**：told：告诉、叮嘱（tell 的过去式）；drive：开车；slowly：慢地。\n**短语**：tell sb. to do sth. = 叫/叮嘱某人做某事；drive slowly = 开慢点。\n**语法**：told 后先接宾语 you，再用不定式 to drive slowly 作宾语补足语；told 为一般过去时，表示'刚才已经说过'。\n**整句意思**：加里，我之前不是叮嘱过你，让你开慢点嘛。"
   },
   {
    "en": "You always tell me to drive slowly, darling.",
    "zh": "你总是叫我开慢点，亲爱的。",
    "words": {
+    "always": {
+     "zh": "总是、每次都（频率副词，表示一再发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "tell": {
+     "zh": "告诉、叮嘱（此处带点反复唠叨的意味）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "me": {
+     "zh": "我（宾格，作 tell 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "drive": {
+     "zh": "驾驶、开车",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "slowly": {
+     "zh": "慢地、缓慢地（修饰 drive，指车速放慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
     "darling": {
-     "zh": "亲爱的（用作表示称呼）",
+     "zh": "亲爱的（夫妻、恋人之间的爱称）",
      "pos": "n.",
-     "ipa": "/ˈdɑɹlɪŋ/"
+     "ipa": "/ˈdɑːlɪŋ/"
     }
    },
-   "explanation": "**语法**：always 与一般现在时连用，表示习惯性动作。\n**词组**：tell sb. to do sth.「叫某人做某事」；darling「亲爱的」，称呼语。"
+   "explanation": "**重点单词**：always：总是；darling：亲爱的（夫妻、恋人间的爱称）。\n**短语**：tell sb. to do sth. = 叫某人做某事；drive slowly = 开慢点。\n**语法**：一般现在时搭配 always，表示反复发生的习惯动作，这里透出一丝抱怨的语气；me 是宾格，作 tell 的宾语。\n**课文背景**：这是丈夫加里的回答——上一句妻子刚说过'我叫你开慢点'，他嫌妻子每次开车都要念叨这句，话里带着不耐烦。\n**整句意思**：亲爱的，你回回都让我开慢点。"
   },
   {
    "en": "Well, next time you'd better take my advice!",
    "zh": "好啦，下次你最好还是听从我的劝告！",
-   "words": {},
-   "explanation": "**句型**：you'd better = you had better，后接动词原形 take。\n**词组**：take one's advice「听从某人的劝告」；next time「下次」；Well「好啦」，语气词。"
+   "words": {
+    "well": {
+     "zh": "好啦、嗯（语气词，表示无奈让步或结束话题）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "next time": {
+     "zh": "下一次、下回（指今后再遇到同样情况时）",
+     "pos": "phr.",
+     "ipa": "/nekst taɪm/"
+    },
+    "you'd better": {
+     "zh": "你最好……（you had better 的缩写，提建议或告诫）",
+     "pos": "phr.",
+     "ipa": "/juːd ˈbetə/"
+    },
+    "take": {
+     "zh": "采纳、听取（与 advice 搭配，指接受劝告）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "advice": {
+     "zh": "劝告、建议（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/"
+    }
+   },
+   "explanation": "**重点单词**：advice：劝告、建议（不可数名词）；take：采纳、听取。\n**短语**：you'd better (do sth.) = 你最好……；take one's advice = 听从某人的劝告；next time = 下次。\n**语法**：you'd = you had；had better 后接动词原形 take，用于提出建议或带警告意味的劝告，语气比 should 更强硬；take my advice 是固定搭配。\n**整句意思**：好啦，下回你可要听我的话，把我的劝告放在心上！"
   }
  ]
 }

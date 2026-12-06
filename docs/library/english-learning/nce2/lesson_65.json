@@ -5,111 +5,401 @@
    "en": "Last Christmas, the circus owner, Jimmy Gates, decided to take some presents to a children's hospital.",
    "zh": "去年圣诞节，马戏团老板吉米·盖茨决定送些礼物给儿童医院。",
    "words": {
+    "last": {
+     "zh": "刚过去的、上一个（last Christmas 指刚过去的那个圣诞节）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
     "christmas": {
-     "zh": "圣诞节",
+     "zh": "圣诞节（每年12月25日，西方重要节日）",
      "pos": "n.",
-     "ipa": "/ˈkɹɪsməs/"
+     "ipa": "/ˈkrɪsməs/"
     },
     "circus": {
-     "zh": "马戏团",
+     "zh": "马戏团（有动物和杂技表演的流动演出团体）",
      "pos": "n.",
-     "ipa": "/ˈsɝkəs/"
+     "ipa": "/ˈsɜːkəs/"
+    },
+    "owner": {
+     "zh": "主人、老板（拥有某物或某个团体的人）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnə(r)/"
+    },
+    "decided": {
+     "zh": "决定（decide 的过去式，后常接不定式）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
     },
     "presents": {
-     "zh": "礼物",
+     "zh": "礼物（present 的复数，指送人的东西）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/ˈpreznts/"
+    },
+    "take ... to": {
+     "zh": "把……带到/送给……（take sth. to sb. 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/teɪk tə/"
+    },
+    "children's": {
+     "zh": "儿童的（child 的复数所有格 children's）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrənz/"
     }
    },
-   "explanation": "**句型**：Jimmy Gates 为 the circus owner 的同位语；decide 后接不定式 to take。\n**词组**：decide to do sth「决定做某事」；take sth to...「把某物带到……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **versus** (prep.) 对；对抗"
+   "explanation": "**重点单词**：circus：马戏团；owner：老板；decided：决定；presents：礼物。\n**短语**：take ... to ... = 把……送到/带给……；children's hospital = 儿童医院。\n**语法**：decide to do sth. 表示「决定做某事」，句中 decided to take 接不定式作宾语；Last Christmas 作过去时间状语，因此全句用一般过去时。\n**整句意思**：去年圣诞节的时候，马戏团老板吉米·盖茨打算给一家儿童医院送些礼物。"
   },
   {
    "en": "Dressed up as Father Christmas and accompanied by a 'guard of honour' of six pretty girls, he set off down the main street of the city riding a baby elephant called Jumbo.",
    "zh": "他打扮成圣诞老人，在由6个漂亮姑娘组成的「仪仗队」的陪同下，骑上一头名叫江伯的小象，沿着城里的主要街道出发了。",
    "words": {
-    "christmas": {
-     "zh": "圣诞节",
+    "dressed up as": {
+     "zh": "打扮成、装扮成（dress up as 指化装成某个角色模样）",
+     "pos": "phr.",
+     "ipa": "/drest ʌp əz/"
+    },
+    "father christmas": {
+     "zh": "圣诞老人（英式英语中对圣诞老人的称呼）",
      "pos": "n.",
-     "ipa": "/ˈkɹɪsməs/"
+     "ipa": "/ˌfɑːðə ˈkrɪsməs/"
     },
     "accompanied": {
-     "zh": "陪同",
+     "zh": "陪同、陪伴（accompany 的过去分词，此处表「被……陪同」）",
      "pos": "v.",
-     "ipa": "/əkˈʌmpəni/"
+     "ipa": "/əˈkʌmpənid/"
+    },
+    "guard of honour": {
+     "zh": "仪仗队、荣誉卫队（在重要场合为要人列队的队伍）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɑːd əv ˈɒnə/"
+    },
+    "pretty": {
+     "zh": "漂亮的、好看的（多形容女孩、小孩）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪti/"
+    },
+    "set off": {
+     "zh": "出发、动身（set off down ... 沿着……上路）",
+     "pos": "phr.",
+     "ipa": "/set ɒf/"
+    },
+    "riding": {
+     "zh": "骑、乘（ride 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ˈraɪdɪŋ/"
+    },
+    "baby elephant": {
+     "zh": "小象（幼年大象，baby 修饰表示「幼小的」）",
+     "pos": "n.",
+     "ipa": "/ˈbeɪbi ˈelɪfənt/"
+    },
+    "called": {
+     "zh": "名叫、被称为（call 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
     }
    },
-   "explanation": "**句型**：过去分词短语 Dressed up as... and accompanied by... 作状语，表伴随状态（与主句主语 he 为被动关系）；called Jumbo 为过去分词短语作后置定语，修饰 elephant。\n**语法**：现在分词短语 riding a baby elephant 作伴随状语。\n**词组**：dress up as「装扮成」；set off「出发」；a guard of honour「仪仗队」。"
+   "explanation": "**重点单词**：accompanied：陪同；pretty：漂亮的；riding：骑；called：名叫。\n**短语**：dress up as = 打扮成；be accompanied by = 由……陪同；guard of honour = 仪仗队；set off down ... = 沿着……出发。\n**语法**：Dressed up as 和 accompanied by 都是过去分词短语作状语，逻辑主语是 he，表示状态和被动；riding a baby elephant 是现在分词短语作伴随状语；called Jumbo 是过去分词作后置定语修饰 elephant，相当于 which was called Jumbo。\n**课文背景**：Father Christmas 是英国人对圣诞老人的叫法，圣诞节扮成圣诞老人给孩子送礼物是西方传统习俗。\n**整句意思**：他把自己装扮成圣诞老人，带着六个漂亮姑娘组成的仪仗队，骑着名叫江伯的小象，沿着城里的主要街道出发了。"
   },
   {
    "en": "He should have known that the police would never allow this sort of thing.",
    "zh": "他本该知道警察绝不会允许这类事情发生。",
-   "words": {},
-   "explanation": "**语法**：should have done 表示「本该做而未做」，含责备意味；that 引导宾语从句，从句中 would 表示过去将来。\n**词组**：this sort of thing「这类事情」。"
+   "words": {
+    "should have known": {
+     "zh": "本应知道（should have done 表「本该做而实际没做」，含责备语气）",
+     "pos": "phr.",
+     "ipa": "/ʃʊd əv nəʊn/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，指警察整体而非个人）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "never": {
+     "zh": "从不、绝不（否定语气比 not 更强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
+    },
+    "allow": {
+     "zh": "允许、准许（allow sth. 或 allow sb. to do sth.）",
+     "pos": "v.",
+     "ipa": "/əˈlaʊ/"
+    },
+    "sort": {
+     "zh": "种类、类型（this sort of thing 这类事情）",
+     "pos": "n.",
+     "ipa": "/sɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：police：警方；never：绝不；allow：允许；sort：种类。\n**短语**：should have done = 本该做（却没做）；this sort of thing = 这类事情。\n**语法**：should have known 是「情态动词+have+过去分词」结构，表示过去本应做到而没做到，带有责备的意味；that 引导宾语从句，从句用 would never allow 表达过去将来时的否定。\n**整句意思**：他其实早该想到，这种事情警察是绝对不会放行的。"
   },
   {
    "en": "A policeman approached Jimmy and told him he ought to have gone along a side street as Jumbo was holding up the traffic.",
    "zh": "一个警察走过来告诉吉米，他应该走一条小路，因为江伯阻碍了交通。",
    "words": {
-    "approached": {
-     "zh": "走近",
-     "pos": "v.",
-     "ipa": "/əpɹˈoʊtʃ/"
+    "policeman": {
+     "zh": "警察（指单个警察，复数为 policemen）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
     },
-    "ought": {
-     "zh": "应该",
-     "pos": "modal verb",
-     "ipa": "/ˈɔt/"
+    "approached": {
+     "zh": "走近、靠近（approach 的过去式，指朝某人走过去）",
+     "pos": "v.",
+     "ipa": "/əˈprəʊtʃt/"
+    },
+    "ought to have gone": {
+     "zh": "本应该走（ought to have done 表「本该做而没做」，与 should have done 同义）",
+     "pos": "phr.",
+     "ipa": "/ɔːt tə əv ɡɒn/"
+    },
+    "side street": {
+     "zh": "小街、次要街道（与 main street 相对）",
+     "pos": "n.",
+     "ipa": "/saɪd striːt/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "holding up": {
+     "zh": "阻碍、堵住（hold up 指使车辆行人停顿不前）",
+     "pos": "phr.",
+     "ipa": "/ˌhəʊldɪŋ ˈʌp/"
+    },
+    "traffic": {
+     "zh": "交通、来往车辆（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈtræfɪk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；he ought to... 为省略 that 的宾语从句；as 引导原因状语从句。\n**语法**：ought to have done 表示「本应该做而没做」。\n**词组**：hold up the traffic「阻碍交通」。"
+   "explanation": "**重点单词**：approached：走近；traffic：交通；side street：小街。\n**短语**：hold up = 阻碍、耽搁；hold up the traffic = 堵塞交通；ought to have done = 本该做（却没做）。\n**语法**：told him 后接省略了 that 的宾语从句；ought to have gone 与 should have done 同义，表示「本该走小街却没走」；as 引导原因状语从句，从句用过去进行时 was holding up，描述当时正堵着交通的情景。\n**整句意思**：一名警察走过来告诉吉米，他本该走小街的，因为江伯把交通都堵住了。"
   },
   {
    "en": "Though Jimmy agreed to go at once, Jumbo refused to move.",
    "zh": "虽然吉米同意马上就走，但江伯却拒绝移动。",
-   "words": {},
-   "explanation": "**句型**：though 引导让步状语从句「虽然……」，主句前不可再加 but。\n**词组**：agree to do sth「同意做某事」；refuse to do sth「拒绝做某事」；at once「立刻」。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不能与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "agreed": {
+     "zh": "同意（agree 的过去式，agree to do sth. 同意做某事）",
+     "pos": "v.",
+     "ipa": "/əˈɡriːd/"
+    },
+    "at once": {
+     "zh": "立刻、马上（表时间，相当于 right away）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，refuse to do sth. 拒绝做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "move": {
+     "zh": "移动、挪动（指身体改变位置）",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    }
+   },
+   "explanation": "**重点单词**：though：虽然；agreed：同意；refused：拒绝；move：移动。\n**短语**：agree to do sth. = 同意做某事；refuse to do sth. = 拒绝做某事；at once = 立刻。\n**语法**：Though 引导让步状语从句，与主句形成转折对比；注意英语里 though 不能再和 but 连用，汉语「虽然……但……」要拆开处理；两个动词后都接不定式：agreed to go、refused to move。\n**整句意思**：尽管吉米答应马上就走，江伯却怎么也不肯挪动一步。"
   },
   {
    "en": "Fifteen policemen had to push very hard to get him off the main street.",
    "zh": "15个警察不得不用很大的力气把它推离主要街道。",
-   "words": {},
-   "explanation": "**句型**：had to 表示过去「不得不」；不定式 to get him off... 作目的状语。\n**词组**：get... off...「把……从……弄走」。"
+   "words": {
+    "fifteen": {
+     "zh": "十五（数词，修饰复数名词）",
+     "pos": "num.",
+     "ipa": "/ˌfɪfˈtiːn/"
+    },
+    "policemen": {
+     "zh": "警察们（policeman 的复数形式）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmen/"
+    },
+    "had to": {
+     "zh": "不得不（have to 的过去式，表示客观情况所迫必须做）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
+    "push": {
+     "zh": "推（与 pull「拉」相对）",
+     "pos": "v.",
+     "ipa": "/pʊʃ/"
+    },
+    "hard": {
+     "zh": "用力地、使劲地（此处是副词，修饰 push）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
+    },
+    "get him off": {
+     "zh": "把他弄离、使离开（get sb. off sth. 指把某人从某处弄开）",
+     "pos": "phr.",
+     "ipa": "/ɡet hɪm ɒf/"
+    }
+   },
+   "explanation": "**重点单词**：policemen：警察们；push：推；hard：使劲地。\n**短语**：had to = 不得不；push hard = 使劲推；get him off the main street = 把它弄离大街。\n**语法**：had to 是 have to 的过去式，表示客观条件所迫「不得不」；hard 在这里是副词修饰 push，不要误认成形容词；to get him off ... 是不定式作目的状语，off 用作介词，表示「离开」。\n**整句意思**：15名警察只好使出很大的劲儿，才把江伯从大街上推走。"
   },
   {
    "en": "The police had a difficult time, but they were most amused.",
    "zh": "警察虽然吃了苦头，但他们还是感到很有趣。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句表转折。\n**词组**：have a difficult time「吃尽苦头、日子不好过」；most 在此为副词「非常」；be amused「感到有趣」。"
+   "words": {
+    "police": {
+     "zh": "警察、警方（集合名词，与 the 连用，指警察整体）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "had": {
+     "zh": "经历、度过（have 的过去式，此指经历了艰难的过程）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "difficult": {
+     "zh": "困难的、艰难的（此指事情不好办、很费劲）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "time": {
+     "zh": "时光、时刻（have a difficult time 指度过一段艰难时光）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "but": {
+     "zh": "但是（连接前后意思相反的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "most": {
+     "zh": "非常、很（用于加强语气，相当于 very）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "amused": {
+     "zh": "被逗乐的、觉得有趣的（amuse 的过去分词，形容人被逗笑）",
+     "pos": "adj.",
+     "ipa": "/əˈmjuːzd/"
+    }
+   },
+   "explanation": "**重点单词**：police 警方；difficult 困难的；amused 被逗乐的；most 非常。\n**短语**：have a difficult time = 吃苦头、度过艰难时刻；most amused = 非常觉得有趣（most 此处相当于 very）。\n**语法**：but 连接前后转折：前半句说\"吃了苦头\"，后半句却说\"觉得有趣\"。were amused 是\"be + 过去分词\"的表语结构，表示人的感受\"被逗乐了\"。\n**整句意思**：警察们为了把它弄走可是费了好大劲，不过他们心里觉得这事特别逗。"
   },
   {
    "en": "\"Jumbo must weigh a few tons,\" said a policeman afterwards.",
    "zh": "「江伯一定有好几吨重，」一个警察事后这样说。",
    "words": {
+    "jumbo": {
+     "zh": "江伯（马戏团大象的名字；jumbo 一词在英语中泛指\"庞然大物\"）",
+     "pos": "n.",
+     "ipa": "/ˈdʒʌmbəʊ/"
+    },
+    "must": {
+     "zh": "一定、必定（表示有把握的推测，而非\"必须\"）",
+     "pos": "aux.",
+     "ipa": "/mʌst/"
+    },
     "weigh": {
-     "zh": "称...的重量；重",
+     "zh": "重达、有……重（表示体重或重量是多少）",
      "pos": "v.",
-     "ipa": "/ˈweɪ/"
+     "ipa": "/weɪ/"
+    },
+    "a few": {
+     "zh": "几个、好几（修饰可数名词复数，表\"有一些\"）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "tons": {
+     "zh": "吨（ton 的复数，重量单位，1 吨=1000 公斤）",
+     "pos": "n.",
+     "ipa": "/tʌnz/"
+    },
+    "policeman": {
+     "zh": "（男）警察（police 的个体成员）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "afterwards": {
+     "zh": "事后、后来（指事情发生之后）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːftəwədz/"
     }
    },
-   "explanation": "**句型**：直接引语置于句首，引述部分 said a policeman 用主谓倒装。\n**语法**：must 在此表推测「一定、肯定」；weigh「重……」，直接接重量。\n**词组**：a few tons「好几吨」；afterwards「事后、后来」。"
+   "explanation": "**重点单词**：must 表示有把握的推测\"一定\"；weigh 重达；afterwards 事后。\n**短语**：a few tons = 好几吨；must weigh = 肯定重达。\n**语法**：must + 动词原形 weigh，表示根据大象体型作出的肯定推测（\"肯定有好几吨重\"），不是\"必须\"之意。引语在前、说话人后置时，said a policeman 用主谓倒装语序，是新闻报道和故事引语的常见写法。\n**课文背景**：江伯是马戏团的小象，圣诞前夕驮着装扮成圣诞老人的马戏团老板上街送礼物，因堵住主街交通被警察拦下。jumbo 在英语中也常用来形容\"巨大的东西\"，警察在此拿它的体重打趣。\n**整句意思**：一名警察事后说：\"江伯这大家伙肯定有好几吨重。\""
   },
   {
    "en": "\"So it was fortunate that we didn't have to carry him.",
    "zh": "「值得庆幸的是它没让我们抬它走。",
    "words": {
+    "so": {
+     "zh": "所以、因此（承接上文，引出结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
     "fortunate": {
-     "zh": "幸运的",
+     "zh": "幸运的、庆幸的（指情况侥幸、运气好）",
      "pos": "adj.",
-     "ipa": "/ˈfɔɹtʃənət/"
+     "ipa": "/ˈfɔːtʃənət/"
+    },
+    "carry": {
+     "zh": "抬、搬运（靠人力搬动沉重的物体）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "didn't have to": {
+     "zh": "不必、不用（have to 的过去式否定式，表示没有必要做某事）",
+     "pos": "phr.",
+     "ipa": "/ˈdɪdnt ˈhæv tə/"
+    },
+    "him": {
+     "zh": "他（此处指大象江伯，把它拟人化）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，that 从句为真正主语；so 承接上文「所以」。\n**词组**：have to「不得不」（否定 didn't have to 即「不必」）。"
+   "explanation": "**重点单词**：fortunate 幸运的、庆幸的；carry 抬、搬运。\n**短语**：didn't have to = 不必、不需要（have to 的否定式，强调\"没必要\"，与 mustn't \"禁止\"含义不同）。\n**语法**：It was fortunate that... 中的 it 是形式主语，真正的主语是 that 引导的从句 we didn't have to carry him，等于 That we didn't have to carry him was fortunate，这样写避免头重脚轻。\n**整句意思**：所以说运气真好，我们不用费劲把它抬走。"
   },
   {
    "en": "Of course, we should arrest him, but as he has a good record, we shall let him off this time.\"",
    "zh": "当然，我们应该逮捕它，但由于它一贯表现很好，这次我们饶了它。」",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句表转折；第二个分句中 as 引导原因状语从句。\n**语法**：should「应该」表义务；shall「将会」，构成将来时。\n**词组**：have a good record「表现良好、记录良好」；let sb off「放过某人」；this time「这次」。"
+   "words": {
+    "of course": {
+     "zh": "当然、自然（表示按理说、毫无疑问）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "should": {
+     "zh": "应该（表示按理应当做的事）",
+     "pos": "aux.",
+     "ipa": "/ʃʊd/"
+    },
+    "arrest": {
+     "zh": "逮捕、拘捕（依法抓住并处置）",
+     "pos": "v.",
+     "ipa": "/əˈrest/"
+    },
+    "as": {
+     "zh": "由于、因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "record": {
+     "zh": "记录、履历（a good record 指一贯表现良好的记录）",
+     "pos": "n.",
+     "ipa": "/ˈrekɔːd/"
+    },
+    "shall": {
+     "zh": "将、会（用于第一人称，表示将要或作出的决定）",
+     "pos": "aux.",
+     "ipa": "/ʃæl/"
+    },
+    "let him off": {
+     "zh": "放过他、饶了他（let sb. off 指对某人从轻发落、不予惩罚）",
+     "pos": "phr.",
+     "ipa": "/let hɪm ɒf/"
+    }
+   },
+   "explanation": "**重点单词**：arrest 逮捕；record 表现记录；as 因为；let off 饶恕。\n**短语**：of course = 当然；a good record = 一贯表现良好；let him off = 放过他、饶了他；this time = 这次。\n**语法**：as 引导原因状语从句，解释\"放过它\"的理由。should 表示\"按理应该\"；shall 用于第一人称 we，表示说话人当场作出的决定。but 把\"按理该抓\"和\"实际放过\"形成对比。\n**课文背景**：警察故意套用\"逮捕\"\"良好记录\"\"释放\"等处理违法者的司法口吻来打趣一头大象，一本正经地说要\"从轻发落\"，显得非常幽默。\n**整句意思**：按规矩我们真该把它抓起来，不过看在它平时表现一直不错的份上，这回就放它一马。"
   }
  ]
 }

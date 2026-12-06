@@ -4,185 +4,505 @@
   {
    "en": "After breakfast, I sent the children to school and then I went to the shops.",
    "zh": "早饭后，我送孩子们上学，然后就去了商店。",
-   "words": {},
-   "explanation": "**句型**：and then 连接两个并列分句，表顺承。\n**词组**：send sb. to school「送某人上学」；go to the shops「去商店购物」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **dismay** (v.) 失望，泄气"
+   "words": {
+    "after": {
+     "zh": "在……之后（表示时间上的先后顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "breakfast": {
+     "zh": "早餐、早饭（一天中的第一餐，前通常不加冠词）",
+     "pos": "n.",
+     "ipa": "/ˈbrekfəst/"
+    },
+    "sent": {
+     "zh": "送、打发（send 的过去式，此指送孩子去上学）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "children": {
+     "zh": "孩子们（child 的复数，不规则变化）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "went": {
+     "zh": "去（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "shops": {
+     "zh": "商店（shop 的复数，the shops 泛指要买东西的店铺）",
+     "pos": "n.",
+     "ipa": "/ʃɒps/"
+    }
+   },
+   "explanation": "**重点单词**：sent：送（send 的过去式）；breakfast：早餐；went：去；shops：商店。\n**短语**：send sb. to school = 送某人上学；go to the shops = 去商店买东西；after breakfast = 早饭后。\n**语法**：and 连接 sent 和 went 两个并列动作，均为一般过去时，叙述一天中先后发生的事，then 表示\"然后\"。\n**整句意思**：吃完早饭，我先送孩子去上学，接着自己又去商店采购去了。"
   },
   {
    "en": "It was still early when I returned home.",
    "zh": "我回到家时，时间还早。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句。\n**词组**：return home「回家」，home 为副词，前面不加 to。"
+   "words": {
+    "still": {
+     "zh": "仍然、还（表示状态持续未变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "early": {
+     "zh": "早的、尚早的（时间还很充裕）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "returned": {
+     "zh": "返回、回到（return 的过去式，return home 即回到家）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "home": {
+     "zh": "家、到家（此处是副词，前面不加介词）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：still：仍然；returned：返回；early：早的。\n**短语**：return home = 回到家；still early = 时间还早。\n**语法**：when 引导时间状语从句\"当我回到家时\"，主句 It was still early 用一般过去时；home 在这里是副词，所以 return home 中间不加 to（对比 return to the office）。\n**整句意思**：等我回到家一看，还早着呢。"
   },
   {
    "en": "The children were at school, my husband was at work and the house was quiet.",
    "zh": "孩子们在上学，我丈夫在上班，家里清静得很。",
-   "words": {},
-   "explanation": "**句型**：and 连接三个并列分句。\n**词组**：at school「在上学」；at work「在上班」。"
+   "words": {
+    "husband": {
+     "zh": "丈夫（已婚女性的配偶）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "at school": {
+     "zh": "在上学、在上课（固定搭配，指处于上学的状态而非具体位置）",
+     "pos": "phr.",
+     "ipa": "/ət ˈskuːl/"
+    },
+    "at work": {
+     "zh": "在上班、在工作（固定搭配，指正在工作）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwɜːk/"
+    },
+    "quiet": {
+     "zh": "安静的、清静的（形容没有声响、无人打扰）",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/"
+    }
+   },
+   "explanation": "**重点单词**：husband：丈夫；work：工作；quiet：安静的。\n**短语**：be at school = 在上学；be at work = 在上班；注意 school 和 work 前都不加冠词，表示状态而非地点。\n**语法**：三个分句由两个 and 并列，主语不同（The children / my husband / the house），谓语分别用 were、was、was，均为一般过去时。\n**整句意思**：孩子们在学校上课，丈夫出门上班去了，家里就剩我一个人，静悄悄的。"
   },
   {
    "en": "So I decided to make some meat pies.",
    "zh": "于是我决定做些肉馅饼。",
    "words": {
-    "pies": {
-     "zh": "馅饼",
+    "decided": {
+     "zh": "决定（decide 的过去式，常用于 decide to do sth.）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "make": {
+     "zh": "做、制作（此处指动手烹饪、做点心）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "meat": {
+     "zh": "肉（此处指做馅用的肉馅）",
      "pos": "n.",
-     "ipa": "/ˈpaɪ/"
+     "ipa": "/miːt/"
+    },
+    "pies": {
+     "zh": "馅饼（pie 的复数，外面有面皮、里面有馅的点心）",
+     "pos": "n.",
+     "ipa": "/paɪz/"
     }
    },
-   "explanation": "**语法**：so 承接上文表结果，「于是」。\n**词组**：decide to do sth.「决定做某事」。"
+   "explanation": "**重点单词**：decided：决定；make：制作；pies：馅饼。\n**短语**：decide to do sth. = 决定做某事；make meat pies = 做肉馅饼（meat 作定语修饰 pies）。\n**语法**：decide 后接动词不定式 to make 作宾语；句首的 So 承接上句\"家里清静\"，表示\"于是\"，引出结果。\n**整句意思**：这么清静，正好，我就动手做几个肉馅饼吧。"
   },
   {
    "en": "In a short time I was busy mixing butter and flour and my hands were soon covered with sticky pastry.",
    "zh": "不一会儿我就忙着调拌起了黄油和面粉，很快我的手上就沾满了粘粘的面糊。",
    "words": {
+    "busy": {
+     "zh": "忙于……的（be busy doing sth. 忙着做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
     "mixing": {
-     "zh": "混合，拌和",
+     "zh": "混合、调拌（mix 的现在分词，指把原料和在一起）",
      "pos": "v.",
-     "ipa": "/ˈmɪks/"
+     "ipa": "/ˈmɪksɪŋ/"
+    },
+    "butter": {
+     "zh": "黄油（从牛奶中提炼出的油脂）",
+     "pos": "n.",
+     "ipa": "/ˈbʌtə/"
+    },
+    "flour": {
+     "zh": "面粉（磨碎的谷物粉，注意与 flower 同音）",
+     "pos": "n.",
+     "ipa": "/ˈflaʊə/"
+    },
+    "covered": {
+     "zh": "覆盖、沾满（cover 的过去分词，be covered with 被……覆盖）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
     },
     "sticky": {
-     "zh": "粘的",
+     "zh": "黏的、粘手的（形容有黏性、不好洗掉）",
      "pos": "adj.",
      "ipa": "/ˈstɪki/"
     },
     "pastry": {
-     "zh": "面糊",
+     "zh": "面糊、油酥面团（用黄油和面粉揉成的生面团）",
      "pos": "n.",
-     "ipa": "/ˈpeɪstɹi/"
+     "ipa": "/ˈpeɪstri/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：in a short time「不一会儿」；be busy doing sth.「忙于做某事」；be covered with「沾满、覆盖着」。"
+   "explanation": "**重点单词**：mixing：调拌；butter：黄油；flour：面粉；pastry：面糊。\n**短语**：be busy doing sth. = 忙着做某事；be covered with = 沾满、覆盖着；in a short time = 不一会儿。\n**语法**：was busy mixing 中 mixing 是动名词，说明\"忙\"的具体内容；were covered with 是被动语态，表示手\"被\"面糊盖住了；两个 and 分别连接并列宾语（butter and flour）和并列分句。\n**整句意思**：没过多久我就一头扎进了厨房，搅黄油拌面粉，两只手很快就糊满了黏糊糊的面团。"
   },
   {
    "en": "At exactly that moment, the telephone rang.",
    "zh": "恰恰在此时，电话铃响了。",
-   "words": {},
-   "explanation": "**词组**：at that moment「在那时」，exactly 加强语气「恰恰在此时」。"
+   "words": {
+    "exactly": {
+     "zh": "恰恰、正好（加强语气，强调分毫不差）",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/"
+    },
+    "moment": {
+     "zh": "时刻、瞬间（很短的一段时间）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "telephone": {
+     "zh": "电话（此处指电话机）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "rang": {
+     "zh": "响铃（ring 的过去式，指铃声响起来）",
+     "pos": "v.",
+     "ipa": "/ræŋ/"
+    }
+   },
+   "explanation": "**重点单词**：exactly：恰恰；moment：时刻；rang：响铃。\n**短语**：at that moment = 在那一刻；at exactly that moment = 恰恰就在那个时候（exactly 用来加强语气）。\n**语法**：rang 是 ring 的不规则过去式（ring-rang-rung）；介词短语 At exactly that moment 放在句首作时间状语，起强调作用。\n**课文背景**：正当\"我\"忙得两手沾满面糊、腾不出手时电话偏偏响了，为下文手忙脚乱的小插曲埋下伏笔。\n**整句意思**：偏偏就在这个节骨眼上，电话铃\"铃——\"地响了起来。"
   },
   {
    "en": "Nothing could have been more annoying.",
    "zh": "没有什么能比这更烦人了。",
    "words": {
+    "nothing": {
+     "zh": "没有什么、什么也没有（否定代词，此处作主语）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "could": {
+     "zh": "能、可能（can 的过去式，此处与 have been 连用表推测）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "have been": {
+     "zh": "曾经是、会是（be 的完成形式，与 could 连用推测过去）",
+     "pos": "phr.",
+     "ipa": "/həv biːn/"
+    },
+    "more": {
+     "zh": "更加（构成 annoying 的比较级 more annoying）",
+     "pos": "adv.",
+     "ipa": "/mɔː(r)/"
+    },
     "annoying": {
-     "zh": "恼人的",
+     "zh": "烦人的、恼人的（指让人心烦、恼火）",
      "pos": "adj.",
-     "ipa": "/ənˈɔɪɪŋ/"
+     "ipa": "/əˈnɔɪɪŋ/"
     }
    },
-   "explanation": "**句型**：否定词 + 比较级表最高级含义，「没有什么比这更烦人」。\n**语法**：could have been 为情态动词 + 完成式，表示对已发生事的评价。"
+   "explanation": "**重点单词**：nothing：没有什么；could have been：可能会是；annoying：烦人的。\n**语法**：本句用「否定词 nothing + 比较级 more annoying」表示最高级含义，即「没有比这更烦人的了」，相当于 This was the most annoying thing。could have been 表示对刚刚发生之事的评价与推测。\n**课文背景**：课文《Sticky fingers》（黏糊糊的手指）中，「我」刚在厨房里着手和面做馅饼，电话铃偏偏在这时响起，所以作者说再没有比这更恼人的事了。\n**整句意思**：偏偏挑这个时候来电话，真是气人，再没有比这更烦的了。"
   },
   {
    "en": "I picked up the receiver between two sticky fingers and was dismayed when I recognized the voice of Helen Bates.",
    "zh": "我用两个沾满面糊的手指捏起了话筒。当听出是海伦.贝茨的声音时，非常丧气。",
    "words": {
+    "picked up": {
+     "zh": "拿起、捡起（pick up 的过去式，此处指拿起话筒）",
+     "pos": "phr.",
+     "ipa": "/ˌpɪkt ˈʌp/"
+    },
     "receiver": {
-     "zh": "电话的话筒",
+     "zh": "话筒、听筒（电话机上拿起来对着耳朵说话的部分）",
      "pos": "n.",
-     "ipa": "/ɹəsˈivɚ/"
+     "ipa": "/rɪˈsiːvə(r)/"
+    },
+    "between": {
+     "zh": "在（两者）之间（表示位置处在两根手指中间）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
     },
     "sticky": {
-     "zh": "粘的",
+     "zh": "黏的、黏糊糊的（沾满面糊发黏）",
      "pos": "adj.",
      "ipa": "/ˈstɪki/"
     },
     "fingers": {
-     "zh": "手指",
+     "zh": "手指（finger 的复数，此处指两根手指）",
      "pos": "n.",
-     "ipa": "/ˈfɪŋɡɚ/"
+     "ipa": "/ˈfɪŋɡəz/"
     },
     "dismayed": {
-     "zh": "失望的，泄气的",
+     "zh": "沮丧的、丧气的（be dismayed 感到失望懊恼）",
      "pos": "adj.",
-     "ipa": "/dɪsmˈeɪd/"
+     "ipa": "/dɪsˈmeɪd/"
     },
     "recognized": {
-     "zh": "认出，听出",
+     "zh": "认出、听出（recognize 的过去式，指辨认出熟悉的声音）",
      "pos": "v.",
-     "ipa": "/ˈɹɛkəɡnˌaɪz/"
+     "ipa": "/ˈrekəɡnaɪzd/"
+    },
+    "voice": {
+     "zh": "声音、嗓音（指说话人的声音）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；when 引导时间状语从句。\n**词组**：pick up「拿起」；be dismayed「感到丧气」。"
+   "explanation": "**重点单词**：receiver：话筒；sticky：黏糊糊的；dismayed：丧气的；recognized：听出。\n**短语**：pick up the receiver = 拿起话筒；be dismayed = 感到沮丧、懊恼。\n**语法**：and 连接两个并列谓语 picked up 和 was dismayed；when 引导时间状语从句，说明「丧气」发生的时间——一听出是海伦.贝茨的声音。\n**整句意思**：我用两根黏糊糊的手指捏起话筒，一听是海伦.贝茨的声音，心里顿时凉了半截。"
   },
   {
    "en": "It took me ten minutes to persuade her to ring back later.",
    "zh": "我用了10分钟的时间才说服她过会儿再来电话。",
    "words": {
-    "persuade": {
-     "zh": "说服，劝说",
+    "it": {
+     "zh": "它（形式主语，本身无实义，真正主语是后面的不定式）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "took": {
+     "zh": "花费、耗费（take 的过去式，指花费时间）",
      "pos": "v.",
-     "ipa": "/pɚswˈeɪd/"
+     "ipa": "/tʊk/"
+    },
+    "ten minutes": {
+     "zh": "十分钟（表示一段时间的词组）",
+     "pos": "phr.",
+     "ipa": "/ˌten ˈmɪnɪts/"
+    },
+    "persuade": {
+     "zh": "说服、劝服（用道理或劝说使对方同意）",
+     "pos": "v.",
+     "ipa": "/pəˈsweɪd/"
+    },
+    "ring back": {
+     "zh": "回电话、再打来（指过些时候再打电话过来）",
+     "pos": "phr.",
+     "ipa": "/ˌrɪŋ ˈbæk/"
+    },
+    "later": {
+     "zh": "稍后、过一会儿（指晚些时候）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə(r)/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正的主语是 to persuade...；take sb. some time to do sth.「做某事花费某人多长时间」。\n**词组**：persuade sb. to do sth.「说服某人做某事」；ring back「回头再打来电话」。"
+   "explanation": "**重点单词**：persuade：说服；ring back：回电话；later：过一会儿。\n**短语**：persuade sb. to do sth. = 说服某人做某事；ring back = 再打电话来。\n**语法**：It took me ten minutes to persuade... 是固定句型 It takes/took sb. + 时间 + to do sth.「某人花多少时间做某事」，it 是形式主语，真正的主语是 to persuade her to ring back later，强调花了整整十分钟才劝成。\n**整句意思**：我磨了十分钟嘴皮子，才说服她过一会儿再打过来。"
   },
   {
    "en": "At last I hung up the receiver.",
    "zh": "我终于挂上了话筒。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "at last": {
+     "zh": "终于、最后（经过一番周折或等待之后）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːst/"
+    },
+    "hung": {
+     "zh": "挂（hang 的过去式，此处指把话筒放回电话机上）",
+     "pos": "v.",
+     "ipa": "/hʌŋ/"
+    },
+    "up": {
+     "zh": "起来、完成地（用于短语动词 hang up 中）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
     "receiver": {
-     "zh": "电话的话筒",
+     "zh": "话筒、听筒（接电话用的听筒）",
      "pos": "n.",
-     "ipa": "/ɹəsˈivɚ/"
+     "ipa": "/rɪˈsiːvə(r)/"
     }
    },
-   "explanation": "**语法**：hung 为 hang 的过去式（hang - hung - hung）。\n**词组**：hang up「挂断（电话）」；at last「终于」。"
+   "explanation": "**重点单词**：at last：终于；hung up：挂上；receiver：话筒。\n**短语**：at last = 终于、总算；hang up the receiver = 挂上话筒、挂断电话。\n**语法**：一般过去时 hung up 表示刚刚完成的动作；hang 表示「悬挂」时过去式为 hung，注意与表示「绞死」的过去式 hanged 区分。\n**整句意思**：好不容易，我总算把话筒挂上了。"
   },
   {
    "en": "What a mess!",
    "zh": "真是糟糕透了！",
    "words": {
+    "what": {
+     "zh": "多么、何等（感叹句引导词，强调程度之深）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "a": {
+     "zh": "一（不定冠词，感叹句中与 what 连用）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "mess": {
-     "zh": "乱七八糟",
+     "zh": "脏乱、乱糟糟的状态（指一片凌乱）",
      "pos": "n.",
-     "ipa": "/ˈmɛs/"
+     "ipa": "/mes/"
+    },
+    "a mess": {
+     "zh": "一团糟、乱七八糟（常用搭配，如 in a mess）",
+     "pos": "phr.",
+     "ipa": "/ə ˈmes/"
+    },
+    "what a mess": {
+     "zh": "真是乱成一团！（what 引导的感叹句型）",
+     "pos": "phr.",
+     "ipa": "/ˌwɒt ə ˈmes/"
     }
    },
-   "explanation": "**句型**：what 引导的感叹句：What + a + 名词！（形容词可省略）\n**词组**：a mess「一团糟」。"
+   "explanation": "**重点单词**：mess：乱糟糟、一团糟。\n**短语**：a mess = 一团糟（常说 in a mess 乱七八糟）；What a mess! = 感叹句「真乱啊！」。\n**语法**：what 引导的感叹句，结构为 What + a/an +（形容词）+ 名词！此处省略了形容词，完整说法如 What a terrible mess! 句尾用感叹号表达强烈情绪。\n**课文背景**：接电话的工夫，「我」满手面糊，摸过话筒又摸门把，到处弄得一塌糊涂，作者脱口而出这句感叹。\n**整句意思**：瞧这一团乱，简直没法收拾！"
   },
   {
    "en": "There was pastry on my fingers, on the telephone, and on the doorknobs.",
    "zh": "我的手指上、电话机上以及门的把手上，都沾上了面糊。",
    "words": {
+    "there was": {
+     "zh": "有、存在着（there be 句型的一般过去式）",
+     "pos": "phr.",
+     "ipa": "/ðeə wəz/"
+    },
     "pastry": {
-     "zh": "面糊",
+     "zh": "面糊、油酥面团（用面粉和黄油等和成的黏团）",
      "pos": "n.",
-     "ipa": "/ˈpeɪstɹi/"
+     "ipa": "/ˈpeɪstri/"
+    },
+    "on": {
+     "zh": "在……上面（表示附着在物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     },
     "fingers": {
-     "zh": "手指",
+     "zh": "手指（finger 的复数）",
      "pos": "n.",
-     "ipa": "/ˈfɪŋɡɚ/"
+     "ipa": "/ˈfɪŋɡəz/"
+    },
+    "telephone": {
+     "zh": "电话、电话机（此处指电话机身）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
     },
     "doorknobs": {
-     "zh": "门把手",
+     "zh": "门把手、门上的球形拉手（doorknob 的复数）",
      "pos": "n.",
-     "ipa": "/ˈduɹnɑb/"
+     "ipa": "/ˈdɔːnɒbz/"
     }
    },
-   "explanation": "**句型**：there be 句型；三个 on 短语并列作状语。"
+   "explanation": "**重点单词**：pastry：面糊；doorknobs：门把手；there was：有。\n**短语**：on my fingers / on the telephone / on the doorknobs = 三个并列的地点，说明面糊沾得到处都是。\n**语法**：there was 是 there be 句型的一般过去式，表示「某处有某物」；三个 on 介词短语逐一罗列，最后用 and 连接，强调面糊无处不在。\n**整句意思**：我的手指上、电话上、连门把手上都黏满了面糊。"
   },
   {
    "en": "I had no sooner got back to the kitchen than the doorbell rang loud enough to wake the dead.",
    "zh": "我刚回到厨房，门铃又响了起来，响声足以把死人唤醒。",
-   "words": {},
-   "explanation": "**句型**：no sooner... than...「刚……就……」，no sooner 所在主句用过去完成时，than 从句用一般过去时。\n**词组**：get back to「回到」；enough to do「足以做某事」。"
+   "words": {
+    "no sooner ... than": {
+     "zh": "一……就……（固定句型，表示前事刚发生、后事立刻发生）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈsuːnə ðæn/"
+    },
+    "got back": {
+     "zh": "返回、回到（get back to + 地点，get 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt bæk/"
+    },
+    "kitchen": {
+     "zh": "厨房（家里做饭的房间）",
+     "pos": "n.",
+     "ipa": "/ˈkɪtʃɪn/"
+    },
+    "doorbell": {
+     "zh": "门铃（door 门 + bell 铃，装在门上的铃）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːbel/"
+    },
+    "rang": {
+     "zh": "响、鸣响（ring 的过去式，指铃、电话发出响声）",
+     "pos": "v.",
+     "ipa": "/ræŋ/"
+    },
+    "loud": {
+     "zh": "响亮的、大声的（声音很大）",
+     "pos": "adj.",
+     "ipa": "/laʊd/"
+    },
+    "enough": {
+     "zh": "足够地（修饰形容词/副词时要后置，如 loud enough）",
+     "pos": "adv.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "wake": {
+     "zh": "唤醒、吵醒（把睡着的人叫醒）",
+     "pos": "v.",
+     "ipa": "/weɪk/"
+    },
+    "the dead": {
+     "zh": "死人（the + 形容词表示一类人）",
+     "pos": "n.",
+     "ipa": "/ðə ded/"
+    }
+   },
+   "explanation": "**语法**：no sooner ... than 表示\"刚……就……\"，no sooner 部分用过去完成时 had got back，than 后用一般过去时 rang；若把 no sooner 提到句首则需倒装：No sooner had I got back...。\n**短语**：got back to = 回到；loud enough to do sth = 声音响得足以做某事，enough 修饰形容词时后置；wake the dead = 把死人吵醒，是夸张说法，极言铃声之响。\n**课文背景**：本句出自《新概念英语》第二册第54课《Sticky Fingers（粘糊糊的手指）》，\"我\"刚接完一个冗长的电话回到厨房，手上还沾满黏糊糊的油酥面，门铃偏偏又响了。\n**整句意思**：我刚一回到厨房，门铃就震天响地叫了起来，那动静简直能把死人吵醒。"
   },
   {
    "en": "This time it was the postman and he wanted me to sign for a registered letter!",
    "zh": "这次是邮递员，他要我签收一封挂号信！",
    "words": {
-    "sign": {
-     "zh": "签字",
+    "this time": {
+     "zh": "这次（与上次相对，暗示同样的情况再次发生）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
+    },
+    "postman": {
+     "zh": "邮递员（post 邮政 + man 人，负责投递信件的人）",
+     "pos": "n.",
+     "ipa": "/ˈpəʊstmən/"
+    },
+    "wanted": {
+     "zh": "想要、要求（want 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈsaɪn/"
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "sign for": {
+     "zh": "签收（在单据上签名以确认收到信件、包裹）",
+     "pos": "phr.",
+     "ipa": "/saɪn fɔː/"
     },
     "registered": {
-     "zh": "挂号邮寄",
-     "pos": "v.",
-     "ipa": "/ˈɹɛdʒɪstɚ/"
+     "zh": "挂号的、登记过的（registered letter 即挂号信，需签收）",
+     "pos": "adj.",
+     "ipa": "/ˈredʒɪstəd/"
+    },
+    "letter": {
+     "zh": "信、信件（通过邮局寄送的书面邮件）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；want sb. to do sth.「想要某人做某事」。\n**词组**：sign for「签收」；a registered letter「挂号信」。"
+   "explanation": "**重点单词**：postman：邮递员；sign：签名；registered：挂号的；letter：信。\n**短语**：sign for = 签收（签名确认收到）；a registered letter = 一封挂号信，挂号信需要收件人签名。\n**语法**：it was the postman 是 it 的指人句型，用来回答\"门外是谁\"，相当于\"是邮递员来了\"；wanted me to sign 用一般过去时叙述过去的事，want sb to do sth 意为\"要某人做某事\"。\n**整句意思**：这回门外站的是邮递员，他非要我签个名才能收下一封挂号信。"
   }
  ]
 }

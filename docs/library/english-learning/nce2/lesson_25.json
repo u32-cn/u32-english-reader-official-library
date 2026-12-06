@@ -5,202 +5,590 @@
    "en": "I arrived in London at last.",
    "zh": "我终于到了伦敦。",
    "words": {
+    "I": {
+     "zh": "我（第一人称单数主格）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "arrived": {
-     "zh": "到达(过去式和过去分词)",
+     "zh": "到达、抵达（arrive 的过去式，指旅途后到达某地）",
      "pos": "v.",
-     "ipa": "/ɚˈaɪvd/"
+     "ipa": "/əˈraɪvd/"
+    },
+    "in": {
+     "zh": "在、到（arrive in + 大地点，表示抵达城市、国家等）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
     },
     "at last": {
-     "zh": "终于",
-     "pos": "",
-     "ipa": "/ˈæt ˈlæst/"
+     "zh": "终于、最终（经过等待或一番周折后终于……）",
+     "pos": "phr.",
+     "ipa": "/ət lɑːst/"
     }
    },
-   "explanation": "**语法**：一般过去时 arrived，叙述过去发生的事。\n**词组**：arrive in + 大地点（城市、国家）「到达」，小地点用 arrive at；at last「终于、最终」，相当于 finally。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **arrive** (v.) 到达\n- **spoken** (v.) 说话(过去分词)"
+   "explanation": "**重点单词**：arrived：到达；London：伦敦；at last：终于。\n**短语**：arrive in + 大地点「到达某地」（城市、国家前用 in，小地点用 at）；at last = finally「经过一番周折后终于」。\n**语法**：一般过去时 arrived，叙述已经发生的动作；arrive 是不及物动词，必须先加介词 in 才能接地点。\n**课文背景**：课文开头，一位外国游客长途旅行后抵达英国首都伦敦，人生地不熟，为下文问路埋下伏笔。\n**整句意思**：一路奔波之后，我终于抵达了伦敦。"
   },
   {
    "en": "The railway station was big, black and dark.",
    "zh": "火车站很大，又黑又暗。",
    "words": {
-    "railway": {
-     "zh": "铁路",
+    "was": {
+     "zh": "是（is/am 的过去式，主语为单数时用）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "railway station": {
+     "zh": "火车站（铁路上列车停靠、旅客上下车的场所）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪlwˌeɪ/"
+     "ipa": "/ˈreɪlweɪ ˈsteɪʃn/"
+    },
+    "big": {
+     "zh": "大的（指规模、面积大）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "black": {
+     "zh": "黑的、发黑的（此处指建筑被烟熏得发黑）",
+     "pos": "adj.",
+     "ipa": "/blæk/"
+    },
+    "dark": {
+     "zh": "昏暗的、黑暗的（光线不足）",
+     "pos": "adj.",
+     "ipa": "/dɑːk/"
+    },
+    "and": {
+     "zh": "和、又（连接并列的形容词）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：系动词 was 后接三个并列形容词 big, black and dark 作表语，最后一项前加 and。\n**词组**：railway station「火车站」。"
+   "explanation": "**重点单词**：railway station：火车站；black：黑的；dark：昏暗的。\n**短语**：big, black and dark 三个形容词并列，共用一个 was，译作「又大又黑又暗」。\n**语法**：主系表结构：主语 + was（be 动词过去式）+ 表语；两个以上形容词并列时，最后两项之间用 and 连接，其余用逗号。\n**课文背景**：伦敦老式火车站烧煤时代烟熏火燎，砖石发黑、站内光线昏暗，给初到者留下压抑的印象。\n**整句意思**：这座火车站很大，里面黑乎乎的，光线也十分昏暗。"
   },
   {
    "en": "I did not know the way to my hotel, so I asked a porter.",
    "zh": "我不知道去饭店的路该怎么走，于是向一个搬运工打听。",
    "words": {
-    "porter": {
-     "zh": "搬运工",
+    "know": {
+     "zh": "知道、认得（此处指认识路）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "way": {
+     "zh": "路、路线（the way to + 地点，表示去某地的路）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹtɚ/"
+     "ipa": "/weɪ/"
+    },
+    "hotel": {
+     "zh": "饭店、旅馆（供旅客住宿的地方）",
+     "pos": "n.",
+     "ipa": "/həʊˈtel/"
+    },
+    "so": {
+     "zh": "所以、于是（连接表结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "asked": {
+     "zh": "问、打听（ask 的过去式，指向某人询问信息）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "porter": {
+     "zh": "搬运工、行李员（车站里帮旅客搬运行李的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
     }
    },
-   "explanation": "**句型**：so 连接两个并列分句，表示结果「所以」。\n**词组**：the way to + 地点「去……的路」；ask sb「向某人打听」。"
+   "explanation": "**重点单词**：porter：搬运工；hotel：饭店；way：路。\n**短语**：the way to + 地点「去某地的路」；ask sb.「问某人、向某人打听」。\n**语法**：so 是并列连词，连接\"不知道路\"（原因）和\"问搬运工\"（结果）；did not know 是一般过去时否定式，用助动词 did + not + 动词原形。\n**整句意思**：因为搞不清去饭店怎么走，我只好找了个搬运工打听。"
   },
   {
    "en": "I not only spoke English very carefully, but very clearly as well.",
    "zh": "我的英语讲得不但非常认真，而且咬字也非常清楚。",
    "words": {
     "spoke": {
-     "zh": "说话(过去式)",
+     "zh": "讲、说（speak 的过去式，指说某种语言）",
      "pos": "v.",
-     "ipa": "/ˈspoʊk/"
+     "ipa": "/spəʊk/"
+    },
+    "English": {
+     "zh": "英语（语言名，专有名词，前面不加冠词）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "carefully": {
+     "zh": "认真地、仔细地（指说话用心、注意方式）",
+     "pos": "adv.",
+     "ipa": "/ˈkeəfəli/"
+    },
+    "clearly": {
+     "zh": "清楚地、清晰地（指发音咬字清楚）",
+     "pos": "adv.",
+     "ipa": "/ˈklɪəli/"
+    },
+    "not only": {
+     "zh": "不但（与 but...as well 搭配，引出第一层意思）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli/"
+    },
+    "as well": {
+     "zh": "也、而且（与 not only 呼应，用于句尾补出第二层意思）",
+     "pos": "phr.",
+     "ipa": "/əz wel/"
     }
    },
-   "explanation": "**句型**：not only ... but ... as well「不但……而且……」，此处连接两个副词 carefully 与 clearly；置于句中，不倒装。\n**词组**：as well「也、还」，相当于 too，放在句末。"
+   "explanation": "**重点单词**：spoke：讲、说；carefully：认真地；clearly：清楚地。\n**短语**：not only ... but ... as well「不但……而且……」；speak English「讲英语」（讲某种语言不加冠词）。\n**语法**：not only ... but ... as well 并列两个方式状语 very carefully 和 very clearly，强调说话既用心又清晰；spoke 是 speak 的过去式。\n**课文背景**：作者自认为英语讲得又认真又标准，与下文搬运工竟听不懂形成强烈反差。\n**整句意思**：我讲英语不但特别用心，而且咬字非常清楚。"
   },
   {
    "en": "The porter, however, could not understand me.",
    "zh": "然而搬运工却不明白我的话。",
    "words": {
     "porter": {
-     "zh": "搬运工",
+     "zh": "搬运工、行李员（车站帮旅客搬运行李的工人）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹtɚ/"
+     "ipa": "/ˈpɔːtə/"
+    },
+    "however": {
+     "zh": "然而、可是（插入语，表示与前文意思转折）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "could": {
+     "zh": "能、会（can 的过去式，表示过去的能力）",
+     "pos": "v.",
+     "ipa": "/kəd/"
+    },
+    "understand": {
+     "zh": "听懂、明白（理解对方说的话）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**语法**：however「然而」作插入语，前后用逗号隔开，表示转折，语气比 but 正式。\n**词组**：could not understand sb「听不懂某人的话」，could 为 can 的过去式。"
+   "explanation": "**重点单词**：however：然而；understand：听懂、明白。\n**短语**：could not = can 的过去式否定式「不能」；understand me「听懂我（的话）」。\n**语法**：however 作插入语，前后用逗号与句子隔开，表示转折；could 是情态动词，后接动词原形 understand；me 是 I 的宾格，作 understand 的宾语。\n**课文背景**：我明明讲得认真清楚，本地搬运工却听不懂——暗示英国人日常说的英语和课本上的标准英语差别很大。\n**整句意思**：可是那个搬运工压根儿没听懂我说的话。"
   },
   {
    "en": "I repeated my question several times and at last he understood.",
    "zh": "我把问话重复了很多遍。",
    "words": {
     "repeated": {
-     "zh": "重复",
+     "zh": "重复、再说一遍（repeat 的过去式，指把话重新说一遍）",
      "pos": "v.",
-     "ipa": "/ɹɪpˈit/"
+     "ipa": "/rɪˈpiːtɪd/"
+    },
+    "question": {
+     "zh": "问题、问话（此处指向搬运工提的问话）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/"
     },
     "several": {
-     "zh": "几个",
-     "pos": "quantifier",
-     "ipa": "/ˈsɛvɹəl/"
+     "zh": "几个、好几个（数量不多但多于两个）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "times": {
+     "zh": "次、遍（time 表示\"次数\"时的复数）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
     },
     "at last": {
-     "zh": "终于",
-     "pos": "",
-     "ipa": "/ˈæt ˈlæst/"
+     "zh": "终于、最后（经过多次尝试后终于……）",
+     "pos": "phr.",
+     "ipa": "/ət lɑːst/"
+    },
+    "understood": {
+     "zh": "明白了、听懂了（understand 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstʊd/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，谓语均为一般过去时（repeated, understood）。\n**词组**：repeat one's question「重复问话」；several times「好几遍」。"
+   "explanation": "**重点单词**：repeated：重复；several times：好几次；understood：明白了。\n**短语**：several times「数次、好几遍」；at last「终于、最后」。\n**语法**：and 连接先后发生的两个动作 repeated 和 understood，都用一般过去时；understood 是 understand 的不规则过去式（under- + stood）。\n**课文背景**：连说好几遍才沟通成功，写出双方交流之难，引出下文搬运工那句 \"You'll soon learn English!\"（你很快就会学会英语的）。\n**整句意思**：我把同一个问题翻来覆去问了好几遍，他才终于听懂。"
   },
   {
    "en": "He answered me, but he spoke neither slowly nor clearly.",
    "zh": "他回答了，但他讲得既不慢也不清楚。",
    "words": {
-    "spoke": {
-     "zh": "说话(过去式)",
+    "answered": {
+     "zh": "回答、回应（answer 的过去式，指对我作出答复）",
      "pos": "v.",
-     "ipa": "/ˈspoʊk/"
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作 answered 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "spoke": {
+     "zh": "说、讲（speak 的过去式，指用嘴说话）",
+     "pos": "v.",
+     "ipa": "/spəʊk/"
+    },
+    "neither": {
+     "zh": "两者都不（与 nor 搭配构成 neither...nor）",
+     "pos": "conj.",
+     "ipa": "/ˈnaɪðə/"
+    },
+    "nor": {
+     "zh": "也不（与 neither 连用，否定后一个并列成分）",
+     "pos": "conj.",
+     "ipa": "/nɔː/"
+    },
+    "slowly": {
+     "zh": "慢慢地（形容说话速度慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "clearly": {
+     "zh": "清楚地（形容说话发音清晰可辨）",
+     "pos": "adv.",
+     "ipa": "/ˈklɪəli/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句，表示转折。\n**词组**：neither ... nor ...「既不……也不……」，此处连接两个副词 slowly 与 clearly。"
+   "explanation": "**重点单词**：answered：回答；spoke：说；slowly：慢慢地；clearly：清楚地。\n**短语**：neither...nor...「既不……也不……」，同时否定两个并列成分，此处连接两个副词 slowly 和 clearly。\n**语法**：but 表转折，前后语义对比；neither slowly nor clearly 作方式状语修饰 spoke，说明他讲英语的速度和清晰度都不行。\n**整句意思**：他倒是回答了我，可是他说话又快又含糊，既不慢也不清楚。"
   },
   {
    "en": "'I am a foreigner,' I said.",
    "zh": "「我是个外国人，」我说。",
    "words": {
     "foreigner": {
-     "zh": "外国人",
+     "zh": "外国人（来自外语的 foreigen 加表人的后缀 -er）",
      "pos": "n.",
-     "ipa": "/ˈfɔɹənɚ/"
+     "ipa": "/ˈfɒrənə/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某一类人中的一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
     }
    },
-   "explanation": "**句型**：直接引语置于句首，后接 I said；主语为代词时不倒装。\n**词组**：foreigner「外国人」，foreign + -er 表示人。"
+   "explanation": "**重点单词**：foreigner：外国人；said：说。\n**短语**：a foreigner 一位外国人，不定冠词 a 表泛指，说明属于「外国人」这一类。\n**语法**：本句含直接引语，「I am a foreigner」用引号原样引出，said 引出说话内容；引语内主语 I 配 be 动词 am，构成主系表结构。\n**整句意思**：我对他说：「我是个外国人呀。」"
   },
   {
    "en": "Then he spoke slowly, but I could not understand him.",
    "zh": "于是他说得慢了，可我还是听不懂。",
    "words": {
+    "then": {
+     "zh": "于是、接着（表示事情在这之后发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "spoke": {
-     "zh": "说话(过去式)",
+     "zh": "说（speak 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈspoʊk/"
+     "ipa": "/spəʊk/"
+    },
+    "slowly": {
+     "zh": "慢地（放句末修饰 spoke，指刻意放慢速度）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "could": {
+     "zh": "能、会（can 的过去式，表示过去的能力）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "not": {
+     "zh": "不（否定词，与 could 合成 couldn't）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "understand": {
+     "zh": "听懂、理解（指明白对方话语的意思）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 understand 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句，表示转折。\n**词组**：then「然后、于是」；understand sb「听懂某人的话」。"
+   "explanation": "**重点单词**：then：于是；could not：不能；understand：听懂。\n**语法**：could 是 can 的过去式，表示过去具备的能力；could not understand 即「没能听懂」，him 作宾语故用宾格。\n**短语**：speak slowly「说得慢」；understand sb.「听懂某人的话」。\n**整句意思**：这回他说得慢了，可我还是没能听明白他的意思。"
   },
   {
    "en": "My teacher never spoke English like that!",
    "zh": "我的老师从来不那样讲英语！",
    "words": {
+    "teacher": {
+     "zh": "老师（指教作者英语的学校老师）",
+     "pos": "n.",
+     "ipa": "/ˈtiːtʃə/"
+    },
+    "never": {
+     "zh": "从不、从来不（频度副词，表全否定）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
     "spoke": {
-     "zh": "说话(过去式)",
+     "zh": "讲、说（speak 的过去式，speak English 讲英语）",
      "pos": "v.",
-     "ipa": "/ˈspoʊk/"
+     "ipa": "/spəʊk/"
+    },
+    "English": {
+     "zh": "英语（语言名称，专有名词，首字母须大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "like": {
+     "zh": "像、如同（介词，表示方式相似）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "that": {
+     "zh": "那样（指上文搬运工说话的那种方式）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**语法**：否定副词 never「从不」放在实义动词 spoke 之前。\n**词组**：speak + 语言「讲某种语言」；like that「像那样」。"
+   "explanation": "**重点单词**：never：从不；spoke：讲；English：英语；like that：那样。\n**短语**：speak English「讲英语」，语言名称前不加冠词；like that「像那样」，that 指代搬运工说英语的方式。\n**语法**：频度副词 never 置于实义动词 spoke 之前，表示从未发生过；句末感叹号加强语气，透露出作者惊讶的心理活动。\n**整句意思**：我的老师可从来不会像他这样讲英语！"
   },
   {
    "en": "The porter and I looked at each other and smiled.",
    "zh": "我和搬运工相视一笑。",
    "words": {
     "porter": {
-     "zh": "搬运工",
+     "zh": "搬运工、行李员（火车站帮旅客搬行李的人）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹtɚ/"
+     "ipa": "/ˈpɔːtə/"
+    },
+    "looked": {
+     "zh": "看（look 的过去式，与 at 搭配表注视）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "each other": {
+     "zh": "互相、彼此（指两人相互之间）",
+     "pos": "phr.",
+     "ipa": "/ˌiːtʃ ˈʌðə/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，指露出善意的笑容）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "and": {
+     "zh": "和、然后（连接并列的词或动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 looked at each other 与 smiled。\n**词组**：look at each other「相视、互相对望」。"
+   "explanation": "**重点单词**：porter：搬运工；each other：互相；smiled：微笑。\n**短语**：look at each other「互相看着」；英语习惯把 I 放在并列主语末尾，故说 The porter and I。\n**语法**：两个 and 连接并列成分：The porter and I 为并列主语，looked... and smiled 为并列谓语，共用同一主语；each other 作介词 at 的宾语，指双方互为对象。\n**整句意思**：我和那个搬行李的工人你看看我、我看看你，都笑了。"
   },
   {
    "en": "Then he said something and I understood it.",
    "zh": "接着，他说了点什么，这回我听懂了。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列分句；something「某事、什么东西」，不定代词作宾语，it 指代 something。\n**词组**：understand it「听懂了」。"
+   "words": {
+    "then": {
+     "zh": "接着、然后（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，指说出了内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "something": {
+     "zh": "某事、一些话（不定代词，不具体说明内容）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "understood": {
+     "zh": "听懂、明白（understand 的过去式，指弄清了意思）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstʊd/"
+    },
+    "it": {
+     "zh": "它（指他说的那句话，作宾语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：then：接着；something：一些话；understood：听懂；it：它。\n**语法**：and 连接前后两个动作，表示先后发生；something 是不定代词，用于肯定句中，指没说具体内容的话；it 指代他说的那句话，作 understood 的宾语。\n**课文背景**：搬运工放慢语速后，作者终于听懂了，说明双方语言相通，只是之前语速太快听不清。\n**整句意思**：接着他又说了句什么，这一次我终于听明白了。"
   },
   {
    "en": "'You'll soon learn English!' he said.",
    "zh": "「您会很快学会英语的！」他说。",
-   "words": {},
-   "explanation": "**语法**：You'll = You will，will 表示将来；直接引语后接 he said，主语为代词，不倒装。\n**词组**：learn English「学英语」。"
+   "words": {
+    "you'll": {
+     "zh": "你会（you will 的缩写，will 表示将来）",
+     "pos": "phr.",
+     "ipa": "/juːl/"
+    },
+    "soon": {
+     "zh": "不久、很快（指短时间内就会发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "learn": {
+     "zh": "学会、学习（通过练习掌握）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
+    },
+    "English": {
+     "zh": "英语（语言名，首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：soon：很快；learn：学会；said：说（say 的过去式）。\n**语法**：you'll 是 you will 的缩写，will 后接动词原形 learn，构成一般将来时，表示「很快就会」。\n**课文背景**：刚到伦敦的作者向搬运工问路，双方都听不懂对方，最后搬运工说了这句乐观的安慰话。\n**整句意思**：他安慰作者：「别急，您很快就能把英语学好的！」"
   },
   {
    "en": "I wonder.",
    "zh": "我感到奇怪。",
    "words": {
+    "I": {
+     "zh": "我（第一人称单数主格）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "wonder": {
-     "zh": "感到奇怪",
+     "zh": "感到奇怪、纳闷（心里琢磨却弄不明白，暗含怀疑）",
      "pos": "v.",
-     "ipa": "/ˈwʌndɚ/"
+     "ipa": "/ˈwʌndə/"
     }
    },
-   "explanation": "**语法**：一般现在时；wonder「感到奇怪、纳闷」，此处省略了后面的宾语从句。\n**词组**：I wonder「真奇怪、说不准」。"
+   "explanation": "**重点单词**：wonder：感到纳闷、怀疑，是心里的嘀咕，不是客气提问。\n**语法**：I wonder. 独立成句，省略了所想的内容，句末用句号，表示自言自语式的怀疑。\n**课文背景**：作者在英国连问路都听不懂对方说什么，所以对搬运工「很快学会英语」的说法并不相信。\n**整句意思**：我心里直犯嘀咕：真是这样吗？"
   },
   {
    "en": "In England, each person speaks a different language.",
    "zh": "在英国，人们各自说着一种不同的语言。",
    "words": {
+    "in": {
+     "zh": "在（表示地点范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "England": {
+     "zh": "英格兰、英国（国名，首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    },
+    "each": {
+     "zh": "每个、各自（逐一强调个体）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "person": {
+     "zh": "人、个人（each person 合起来译为「人们各自」）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːsn/"
+    },
     "speaks": {
-     "zh": "说话",
+     "zh": "说、讲（speak 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ˈspik/"
+     "ipa": "/spiːks/"
+    },
+    "different": {
+     "zh": "不同的、有差别的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "language": {
+     "zh": "语言",
+     "pos": "n.",
+     "ipa": "/ˈlæŋɡwɪdʒ/"
     }
    },
-   "explanation": "**语法**：一般现在时表示普遍情况；each + 单数名词，谓语用第三人称单数 speaks。\n**词组**：each person「每个人」；a different language「一种不同的语言」。"
+   "explanation": "**重点单词**：each：每一个，强调个体；different：不同的；language：语言。\n**语法**：each person 作主语是单数，一般现在时中动词 speak 要加 -s 变成 speaks。\n**短语**：each person = 每个人、各人；a different language = 一种不同的语言。\n**课文背景**：这是作者夸张的幽默说法——英国各地口音差异太大，听起来就像每人说的都是另一种语言。\n**整句意思**：在英国，人人腔调各异，简直像各说一种语言。"
   },
   {
    "en": "The English understand each other, but I don't understand them!",
    "zh": "英国人之间相互听得懂，可我却不懂他们的话！",
-   "words": {},
-   "explanation": "**语法**：the + 形容词表示一类人，the English「英国人（整体）」，谓语用复数；but 连接两个并列分句。\n**词组**：understand each other「相互听得懂」。"
+   "words": {
+    "the English": {
+     "zh": "英国人（总称，the + 形容词表示全体国民）",
+     "pos": "n.",
+     "ipa": "/ði ˈɪŋɡlɪʃ/"
+    },
+    "understand": {
+     "zh": "听懂、理解（明白对方说的意思）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "each other": {
+     "zh": "互相、彼此（用于两者或多方之间）",
+     "pos": "phr.",
+     "ipa": "/ˌiːtʃ ˈʌðə/"
+    },
+    "but": {
+     "zh": "但是、可是（连接意思相反的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "them": {
+     "zh": "他们（they 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：the English：英国人（总称）；understand：听懂；each other：互相。\n**语法**：一般现在时的否定句用 don't + 动词原形；but 连接前后两个分句，把「英国人互相听得懂」和「我听不懂他们」作鲜明对比。\n**短语**：understand each other = 相互听得懂；don't understand = 听不懂。\n**整句意思**：英国人自己聊天毫无障碍，可换成我这个外国人，就一句也听不懂了！"
   },
   {
    "en": "Do they speak English?",
    "zh": "他们说的是英语吗？",
    "words": {
-    "speak": {
-     "zh": "说话",
+    "do": {
+     "zh": "（助动词）放在句首帮助构成疑问句，本身不译出",
      "pos": "v.",
-     "ipa": "/ˈspik/"
+     "ipa": "/duː/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格，指英国人）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "speak": {
+     "zh": "说、讲（后直接接语言，如 speak English）",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "English": {
+     "zh": "英语",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
     }
    },
-   "explanation": "**语法**：一般现在时的一般疑问句：Do + 主语 + 动词原形。\n**词组**：speak English「讲英语」。"
+   "explanation": "**重点单词**：do：助动词，本身无实义，帮助构成疑问句；speak：说、讲。\n**语法**：一般现在时的一般疑问句：助动词 Do 提到句首，后接主语 they 和动词原形 speak，朗读时句末语调上扬。\n**短语**：speak English = 说英语（speak 后直接跟语言名，不加介词）。\n**课文背景**：这句话呼应课文标题《Do the English speak English?》——作者被英国各地口音弄得晕头转向，怀疑英国人说的到底算不算英语。\n**整句意思**：他们嘴里说的，到底算不算英语啊？"
   }
  ]
 }

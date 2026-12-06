@@ -5,130 +5,475 @@
    "en": "My friend, Hugh, has always been fat, but things got so bad recently that he decided to go on a diet.",
    "zh": "我的朋友休一直很胖，但是近来情况变得越发糟糕，以致他决定节食。",
    "words": {
-    "diet": {
-     "zh": "节食",
+    "Hugh": {
+     "zh": "休（男子名，作者的朋友，本文主人公）",
      "pos": "n.",
-     "ipa": "/ˈdaɪət/"
+     "ipa": "/hjuː/"
+    },
+    "always": {
+     "zh": "一直、向来（表示状态从过去持续到现在）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "fat": {
+     "zh": "胖的、肥胖的（形容人体形）",
+     "pos": "adj.",
+     "ipa": "/fæt/"
+    },
+    "things": {
+     "zh": "情况、事态（复数形式，不指具体物品）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "got": {
+     "zh": "变得（get 的过去式，此处作系动词，后接形容词）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "recently": {
+     "zh": "最近、近来（指不久前到现在这段时间）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "decided": {
+     "zh": "决定、下定决心（decide 的过去式，常接 to do）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "so...that": {
+     "zh": "如此……以至于（引导结果状语从句的固定结构）",
+     "pos": "phr.",
+     "ipa": "/səʊ ... ðæt/"
+    },
+    "go on a diet": {
+     "zh": "节食、控制饮食（为减肥而限定所吃的食物）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ɒn ə ˈdaɪət/"
     }
    },
-   "explanation": "**句型**：so... that...「如此……以致……」，that 引导结果状语从句；Hugh 作 My friend 的同位语。\n**语法**：has always been 为现在完成时，表示一贯的状态。\n**词组**：go on a diet「节食」；decide to do sth.「决定做某事」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **virtue** (n.) 美德\n- **forbid** (v.) 禁止\n- **embarrass** (v.) 使尴尬"
+   "explanation": "**重点单词**：things：情况、事态（复数形式，不指具体物品）；got：变得（此处作系动词）；decided：决定；always：一直、向来。\n**短语**：go on a diet = 节食、控制饮食；so...that... = 如此……以至于；things get bad = 情况变糟。\n**语法**：has always been 是现在完成时，表示“胖”这一状态从过去一直持续到现在；got so bad 中 got 作系动词，后接形容词 bad；so...that 引导结果状语从句，表示“糟糕到某种程度，以至于……”。\n**课文背景**：本句出自《新概念英语》第二册第51课《Reward for virtue》（美德的报酬），课文幽默地讲述了朋友休节食减肥的经过。\n**整句意思**：我的朋友休一直以来都是个胖子，可最近情况实在糟透了，于是他下决心开始节食。"
   },
   {
    "en": "He began his diet a week ago.",
    "zh": "他是一星期前开始节食的。",
    "words": {
+    "began": {
+     "zh": "开始（begin 的过去式，指着手做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
     "diet": {
-     "zh": "节食",
+     "zh": "节食、规定的饮食（此处指为减肥制定的饮食安排）",
      "pos": "n.",
      "ipa": "/ˈdaɪət/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一个星期）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    },
+    "ago": {
+     "zh": "以前（用于时间段之后，表示距今多久）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
     }
    },
-   "explanation": "**语法**：一般过去时 began，与 a week ago 连用。\n**词组**：a week ago「一周前」，与一般过去时连用。"
+   "explanation": "**重点单词**：began：开始（begin 的过去式）；diet：节食；ago：……以前（必须放在时间段后面）。\n**短语**：a week ago = 一周前；begin one's diet = 开始节食。\n**语法**：一般过去时 began，a week ago 是明确的过去时间状语，说明动作发生在七天之前，与上文的 decided 相呼应。\n**整句意思**：他的节食计划是一星期前就启动的。"
   },
   {
    "en": "First of all, he wrote out a long list of all the foods which were forbidden.",
    "zh": "首先，他开列了一张长长的单子，上面列了所有禁吃的食物。",
    "words": {
+    "first of all": {
+     "zh": "首先、第一（用于列举或说明顺序的开头）",
+     "pos": "phr.",
+     "ipa": "/fɜːst əv ɔːl/"
+    },
+    "wrote out": {
+     "zh": "写出、开列（write out 指把内容逐项完整地写下来）",
+     "pos": "phr.",
+     "ipa": "/rəʊt aʊt/"
+    },
+    "list": {
+     "zh": "单子、清单（逐项写下的名单或目录）",
+     "pos": "n.",
+     "ipa": "/lɪst/"
+    },
+    "foods": {
+     "zh": "食物、食品（food 指多种食物时可用复数）",
+     "pos": "n.",
+     "ipa": "/fuːdz/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代前面的 the foods）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "forbidden": {
-     "zh": "禁止的",
+     "zh": "被禁止的（forbid 的过去分词，此处作表语）",
      "pos": "adj.",
-     "ipa": "/ˈfɔɹbɪdən/"
+     "ipa": "/fəˈbɪdn/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 foods（which = foods，作从句主语），从句为被动语态 were forbidden。\n**词组**：first of all「首先」；write out「写出、开列」；a list of「……的清单」。"
+   "explanation": "**重点单词**：list：清单、单子；foods：食物（此处复数指各类食品）；forbidden：被禁止的。\n**短语**：first of all = 首先；wrote out = 写出、开列；a list of = 一张……的单子。\n**语法**：which were forbidden 是定语从句，修饰 the foods，which 在从句中作主语；从句用一般过去时被动语态 were forbidden，表示这些食物“被（他）禁止”吃。\n**整句意思**：他做的第一件事，就是把所有不许吃的食物一项一项写在一张长长的单子上。"
   },
   {
    "en": "The list included most of the things Hugh loves: butter, potatoes, rice, beer, milk, chocolate; and sweets.",
    "zh": "这张单子上的大多数食物都是休喜欢吃的：黄油、土豆、米饭、啤酒、牛奶、巧克力和糖果。",
-   "words": {},
-   "explanation": "**句型**：Hugh loves 为定语从句修饰 the things，关系词 that 作宾语故省略；冒号后的并列名词是对 the things 的列举。\n**词组**：most of...「大多数……」。"
+   "words": {
+    "included": {
+     "zh": "包括、包含（include 的过去式，指单子上含有这些食物）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːdɪd/"
+    },
+    "most": {
+     "zh": "大部分、大多数（此处指 the things 中的多数）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "things": {
+     "zh": "东西、事物（此处指各种吃的东西）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "butter": {
+     "zh": "黄油（涂抹面包用的油脂，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈbʌtə/"
+    },
+    "potatoes": {
+     "zh": "土豆、马铃薯（potato 的复数）",
+     "pos": "n.",
+     "ipa": "/pəˈteɪtəʊz/"
+    },
+    "rice": {
+     "zh": "米饭、大米（不可数名词，无复数形式）",
+     "pos": "n.",
+     "ipa": "/raɪs/"
+    },
+    "beer": {
+     "zh": "啤酒（不可数名词）",
+     "pos": "n.",
+     "ipa": "/bɪə/"
+    },
+    "chocolate": {
+     "zh": "巧克力（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɒklət/"
+    },
+    "sweets": {
+     "zh": "糖果（sweet 的复数，英式英语常用复数形式指糖果）",
+     "pos": "n.",
+     "ipa": "/swiːts/"
+    }
+   },
+   "explanation": "**重点单词**：included：包括、包含；most：大部分；sweets：糖果（英式英语常用复数）。\n**短语**：most of the things = 大部分东西；冒号后面列举的黄油、土豆等是对 the things 的具体说明。\n**语法**：Hugh loves 是省略了关系代词 that/which 的定语从句，修饰 the things；谓语 included 用一般过去时；rice、beer、milk 等是不可数名词，没有复数形式。\n**整句意思**：单子上列出的几乎全是休爱吃的东西：黄油、土豆、米饭、啤酒、牛奶、巧克力，还有糖果。"
   },
   {
    "en": "Yesterday I paid him a visit.",
    "zh": "昨天我去看望了他。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 paid（pay 的过去式）。\n**词组**：pay sb. a visit「拜访某人」，相当于 visit sb.。"
+   "words": {
+    "yesterday": {
+     "zh": "昨天（说话的前一天）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "paid": {
+     "zh": "付、进行（pay 的过去式，此处不指付钱，而是“进行”拜访）",
+     "pos": "v.",
+     "ipa": "/peɪd/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作间接宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "visit": {
+     "zh": "拜访、探望（此处是名词，被 pay 搭配使用）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪt/"
+    },
+    "paid him a visit": {
+     "zh": "拜访某人、看望某人（= visited him，pay 后接双宾语）",
+     "pos": "phr.",
+     "ipa": "/peɪd hɪm ə ˈvɪzɪt/"
+    }
+   },
+   "explanation": "**重点单词**：paid：pay 的过去式，此处意为“进行”；visit：拜访、探望（这里是名词）。\n**短语**：pay sb. a visit = 拜访某人、看望某人，相当于 visit sb.。\n**语法**：pay 是可带双宾语的动词，him 是间接宾语，a visit 是直接宾语；yesterday 是明确的过去时间状语，所以动词用过去式 paid。\n**整句意思**：昨天我特地登门去看了看他。"
   },
   {
    "en": "I rang the bell and was not surprised to see that Hugh was still as fat as ever.",
    "zh": "我按响了门铃，当看到休仍和往常一样胖时，我并不感到惊奇。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；that 引导宾语从句作 see 的宾语。\n**词组**：ring the bell「按门铃」；be surprised to do sth.「做某事感到惊讶」；as... as ever「和往常一样……」。"
+   "words": {
+    "rang": {
+     "zh": "按响、使……响（ring 的过去式）",
+     "pos": "v.",
+     "ipa": "/ræŋ/"
+    },
+    "bell": {
+     "zh": "铃、门铃（按响以通知屋内人来开门）",
+     "pos": "n.",
+     "ipa": "/bel/"
+    },
+    "surprised": {
+     "zh": "感到惊讶的（-ed 结尾形容词，说明人的感受）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "still": {
+     "zh": "仍然、还是（表示状态保持不变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "as...as": {
+     "zh": "和……一样（同级比较结构，中间用形容词原级）",
+     "pos": "phr.",
+     "ipa": "/əz ... əz/"
+    },
+    "ever": {
+     "zh": "从来、一如既往（as fat as ever 指和以往一样胖）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    }
+   },
+   "explanation": "**重点单词**：rang：按（铃）（ring 的过去式）；surprised：感到惊讶的；still：仍然。\n**短语**：ring the bell = 按门铃；as fat as ever = 还是像原来一样胖；as...as 中间用形容词原级 fat。\n**语法**：ring 的过去式是 rang（ring-rang-rung）；was not surprised 中的 surprised 是形容词，表示“人不感到吃惊”；to see that... 是不定式短语，说明不惊讶的缘由；that 引导宾语从句，作 see 的宾语。\n**整句意思**：我按了门铃，看到休还是老样子胖得没变，一点儿也不觉得意外。"
   },
   {
    "en": "He led me into his room and hurriedly hid a large parcel under his desk.",
    "zh": "他把我领进屋，慌忙把一个大包藏到了桌子下面。",
    "words": {
+    "led": {
+     "zh": "带领、领（lead 的过去式，指把人带到某处）",
+     "pos": "v.",
+     "ipa": "/led/"
+    },
     "hurriedly": {
-     "zh": "匆忙地",
+     "zh": "匆忙地、慌忙地（动作又急又乱）",
      "pos": "adv.",
-     "ipa": "/ˈhɝidli/"
+     "ipa": "/ˈhʌrɪdli/"
+    },
+    "hid": {
+     "zh": "藏、隐藏（hide 的过去式，把东西放到看不见的地方）",
+     "pos": "v.",
+     "ipa": "/hɪd/"
+    },
+    "large": {
+     "zh": "大的、大型的（指包裹个头不小）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "parcel": {
+     "zh": "包裹、包（用纸包好扎起来的一包东西）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːsl/"
+    },
+    "under": {
+     "zh": "在……下面（表示位置在桌子底下）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "desk": {
+     "zh": "书桌、写字台（供读书办公用的桌子）",
+     "pos": "n.",
+     "ipa": "/desk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 led... 与 hid...。\n**词组**：lead sb. into...「把某人领进……」；hide sth. under...「把某物藏在……下面」。"
+   "explanation": "**重点单词**：led：领、带；hid：藏；parcel：包裹；hurriedly：慌忙地。\n**短语**：lead sb. into... = 把某人领进……；under his desk = 在他桌子下面。\n**语法**：and 连接 led 和 hid 两个并列谓语，表示先后发生的两个动作；hurriedly 是副词修饰 hid，生动写出他做贼心虚的慌张模样。\n**整句意思**：他把我带进房间，急急忙忙地把一个大包裹塞到了桌子底下。"
   },
   {
    "en": "It was obvious that he was very embarrassed.",
    "zh": "显然他感到很尴尬。",
    "words": {
-    "embarrassed": {
-     "zh": "尴尬的",
+    "it": {
+     "zh": "它（此处作形式主语，指代后面的 that 从句）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "obvious": {
+     "zh": "显然的、明显的（一眼就能看出来）",
      "pos": "adj.",
-     "ipa": "/ɪmbˈɛɹəst/"
+     "ipa": "/ˈɒbviəs/"
+    },
+    "that": {
+     "zh": "（连词，引导主语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "very": {
+     "zh": "非常、很（加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "embarrassed": {
+     "zh": "尴尬的、难为情的（指人心里不好意思）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正的主语是 that 从句。\n**词组**：be embarrassed「感到尴尬」。"
+   "explanation": "**重点单词**：obvious：显然的、明显的；embarrassed：尴尬的、不好意思的。\n**短语**：It is obvious that... = 显然、很明显……。\n**语法**：it 是形式主语，真正的主语是 that 引导的从句 he was very embarrassed；embarrassed 是形容词化的过去分词，描述人内心的感受，所以用 he was embarrassed 而不是 he embarrassed。\n**整句意思**：一眼就能看出，他这下尴尬坏了。"
   },
   {
    "en": "When I asked him what he was doing, he smiled guiltily and then put the parcel on the desk.",
    "zh": "当我问他正干什么时，他内疚地笑了，然后把那个大包拿到了桌上。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，向别人打听情况）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "what": {
+     "zh": "什么（引出宾语从句，指他所做的事）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，此处笑得不自然）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
     "guiltily": {
-     "zh": "内疚地",
+     "zh": "内疚地、心虚地（做错事后心里过意不去）",
      "pos": "adv.",
-     "ipa": "/ˈɡɪltəli/"
+     "ipa": "/ˈɡɪltɪli/"
+    },
+    "put": {
+     "zh": "放、搁（把东西移到某个位置）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "on": {
+     "zh": "在……上面（表示放到桌面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；what he was doing 为宾语从句作 asked 的直接宾语，用陈述语序。\n**词组**：ask sb. sth.「问某人某事」。"
+   "explanation": "**重点单词**：guiltily：内疚地；smiled：笑；put：放。\n**短语**：put...on... = 把……放到……上；ask sb. what... = 问某人在干什么。\n**语法**：when 引导时间状语从句；其中 what he was doing 是宾语从句，用过去进行时 was doing 表示当时正在进行的动作；主句 and 连接 smiled 和 put 两个过去式动作。\n**整句意思**：我一问他正在忙什么，他就心虚地笑了笑，然后把包裹摆到了桌上。"
   },
   {
    "en": "He explained that his diet was so strict that he had to reward himself occasionally.",
    "zh": "他解释说，他的饮食控制得太严格了，以致不得不偶尔奖赏自己一下。",
    "words": {
+    "explained": {
+     "zh": "解释、说明（explain 的过去式，把原因讲清楚）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪnd/"
+    },
     "diet": {
-     "zh": "节食",
+     "zh": "节食、规定饮食（为减肥或健康而控制吃的东西）",
      "pos": "n.",
      "ipa": "/ˈdaɪət/"
     },
     "strict": {
-     "zh": "严格的",
+     "zh": "严格的（要求很高，不容许违反）",
      "pos": "adj.",
-     "ipa": "/ˈstɹɪkt/"
+     "ipa": "/strɪkt/"
     },
     "reward": {
-     "zh": "报偿",
-     "pos": "n.",
-     "ipa": "/ɹɪwˈɔɹd/"
+     "zh": "奖赏、犒劳（给自己好处作为鼓励）",
+     "pos": "v.",
+     "ipa": "/rɪˈwɔːd/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，动作回到主语自身）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
     },
     "occasionally": {
-     "zh": "偶尔地",
+     "zh": "偶尔、间或（不经常，隔些时候来一次）",
      "pos": "adv.",
-     "ipa": "/əkˈeɪʒənəli/"
+     "ipa": "/əˈkeɪʒnəli/"
+    },
+    "had to": {
+     "zh": "不得不（have to 的过去式，表示客观上必须这样做）",
+     "pos": "phr.",
+     "ipa": "/ˈhæd tə/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句作 explained 的宾语；从句内含 so... that... 结构，that 引导结果状语从句。\n**词组**：have to「不得不」；reward oneself「奖赏自己」。"
+   "explanation": "**重点单词**：diet：节食；strict：严格的；reward：奖赏；occasionally：偶尔。\n**短语**：so...that... = 如此……以至于……；reward oneself = 奖励自己；had to = 不得不。\n**语法**：第一个 that 引导宾语从句，说明解释的内容；从句中 so strict that... 构成结果状语从句，表示饮食控制得如此严格，以致达到了不得不……的程度。\n**课文背景**：课文讲述作者的朋友正在节食减肥，嘴上说不能吃甜食，实际上却在包裹里偷偷藏了巧克力和糖果。\n**整句意思**：他解释说，节食计划管得太严了，总得偶尔犒劳一下自己嘛。"
   },
   {
    "en": "Then he showed me the contents of the parcel.",
    "zh": "接着他给我看了包里的东西。",
-   "words": {},
-   "explanation": "**语法**：show sb. sth. 双宾语结构，me 为间接宾语。\n**词组**：show sb. sth.「给某人看某物」；the contents of「……里面装的东西」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "showed": {
+     "zh": "给……看、出示（show 的过去式，让人看到东西）",
+     "pos": "v.",
+     "ipa": "/ʃəʊd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/mi/"
+    },
+    "contents": {
+     "zh": "内容物、里面装的东西（容器内的物品，常用复数）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntents/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，包里的东西）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "parcel": {
+     "zh": "包裹、包（包好扎紧的一包东西）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːsl/"
+    }
+   },
+   "explanation": "**重点单词**：showed：给……看；contents：里面装的东西；parcel：包裹。\n**短语**：show sb. sth. = 给某人看某物；the contents of the parcel = 包里的东西。\n**语法**：show 带双宾语，me 是间接宾语（人），the contents... 是直接宾语（物）；of the parcel 修饰 contents，表示所属关系。\n**整句意思**：接着，他把包裹里的东西亮出来给我看。"
   },
   {
    "en": "It contained five large bars of chocolate and three bags of sweets!",
    "zh": "里面装了5大块巧克力和3袋糖果！",
-   "words": {},
-   "explanation": "**语法**：一般过去时 contained，叙述过去的事。\n**词组**：a bar of chocolate「一块巧克力」；a bag of sweets「一袋糖果」，量词搭配。"
+   "words": {
+    "contained": {
+     "zh": "装有、包含（contain 的过去式，指里面有什么东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "five": {
+     "zh": "五（基数词，表示数量）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "bars": {
+     "zh": "条、块（bar 的复数，巧克力常用量词）",
+     "pos": "n.",
+     "ipa": "/bɑːz/"
+    },
+    "chocolate": {
+     "zh": "巧克力（可可制成的甜食）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɒklət/"
+    },
+    "bags": {
+     "zh": "袋、包（bag 的复数，此处作糖果的量词）",
+     "pos": "n.",
+     "ipa": "/bæɡz/"
+    },
+    "sweets": {
+     "zh": "糖果（sweet 的复数，英式说法，美式称 candy）",
+     "pos": "n.",
+     "ipa": "/swiːts/"
+    }
+   },
+   "explanation": "**重点单词**：contained：装有；bars of chocolate：一块块巧克力；sweets：糖果（英式英语，美式说 candy）。\n**短语**：a bar of chocolate = 一块巧克力；a bag of sweets = 一袋糖果。\n**语法**：contain 表示\"包含、装有\"，主语通常是容器，此处 it 指上文的包裹；five bars of chocolate 和 three bags of sweets 用\"数词+量词复数+of\"结构表示数量，由 and 连接并列；句末感叹号表达惊讶的语气。\n**整句意思**：没想到里面竟然装着五大块巧克力和三袋糖果！"
   }
  ]
 }

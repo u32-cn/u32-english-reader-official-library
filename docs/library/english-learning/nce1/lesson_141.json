@@ -4,166 +4,564 @@
   {
    "en": "Last week, my four-year-old daughter, Sally, was invited to a children's party.",
    "zh": "上周，我4岁的女儿萨莉被邀请去参加一个儿童聚会。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的被动语态 was invited，主语 daughter 是动作承受者。\n**词组**：four-year-old「四岁的」，复合形容词，year 不加复数；invite sb. to「邀请某人去……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **get on** () 登上\n- **middle-aged** (adj.) 中年的"
+   "words": {
+    "last": {
+     "zh": "上一个、最近的（last week 上周，指刚过去的那个星期）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "week": {
+     "zh": "周、星期（七天为一周期的时间单位）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    },
+    "four-year-old": {
+     "zh": "四岁的（复合形容词，由数词+名词+形容词用连字符构成）",
+     "pos": "adj.",
+     "ipa": "/ˌfɔː jɪər ˈəʊld/"
+    },
+    "daughter": {
+     "zh": "女儿（父母的女性孩子）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːtə/"
+    },
+    "invited": {
+     "zh": "邀请（invite 的过去分词，此处用于被动语态表示“被邀请”）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪtɪd/"
+    },
+    "children's": {
+     "zh": "儿童的（child 的复数 children 加 's 构成复数所有格）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrənz/"
+    },
+    "party": {
+     "zh": "聚会、派对（为庆祝或娱乐而举办的活动）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
+    }
+   },
+   "explanation": "**重点单词**：last：上个的；daughter：女儿；invited：被邀请；party：聚会。\n**短语**：be invited to + 活动 = 被邀请参加……；a children's party = 一个儿童聚会；four-year-old = 四岁的（复合形容词作定语）。\n**语法**：一般过去时被动语态 was invited to「被邀请去……」，Sally 是“被邀请”动作的承受者，故用被动。children's 是复数名词所有格，表示“儿童的”。\n**整句意思**：上个星期，我四岁的女儿萨莉收到了去参加一个儿童聚会的邀请。"
   },
   {
    "en": "I decided to take her by train.",
    "zh": "我决定带她乘火车去。",
-   "words": {},
-   "explanation": "**句型**：decide to do sth.「决定做某事」。\n**词组**：by train「乘火车」，by + 交通工具，不加冠词。"
+   "words": {
+    "decided": {
+     "zh": "决定（decide 的过去式，表示经过考虑后做出选择）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "take": {
+     "zh": "带、带领（带着某人一起前往某处）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "her": {
+     "zh": "她（人称代词宾格，此处指女儿 Sally）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "by": {
+     "zh": "通过、凭借（by train 表示乘火车这种出行方式）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "train": {
+     "zh": "火车（在铁轨上行驶的交通工具）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    }
+   },
+   "explanation": "**重点单词**：decided：决定；take：带；by train：乘火车。\n**短语**：decide to do sth. = 决定做某事；take sb. by train = 带某人乘火车；by + 交通工具 = 乘某种交通工具。\n**语法**：decide 后接不定式 to take 作宾语，构成“决定去做某事”的结构。by train 表交通方式，train 前不加冠词。\n**整句意思**：我打算坐火车带她去。"
   },
   {
    "en": "Sally was very excited because she had never travelled on a train before.",
    "zh": "萨莉非常激动，因为她从未乘过火车。",
    "words": {
     "excited": {
-     "zh": "兴奋的",
+     "zh": "兴奋的、激动的（形容人内心的激动心情）",
      "pos": "adj.",
-     "ipa": "/ɪksˈaɪtəd/"
+     "ipa": "/ɪkˈsaɪtɪd/"
+    },
+    "because": {
+     "zh": "因为（引导表示原因的从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "never": {
+     "zh": "从未、从来不（表示频率为零的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "travelled": {
+     "zh": "乘行、旅行（travel 的过去分词，英式拼写双写 l）",
+     "pos": "v.",
+     "ipa": "/ˈtrævld/"
+    },
+    "before": {
+     "zh": "以前、在此之前（表示早于过去某个时刻）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**语法**：because 引导原因状语从句；从句用过去完成时 had travelled，表示在此之前从未有过。\n**词组**：be excited「感到激动」，修饰人；before「此前」常与完成时连用。"
+   "explanation": "**重点单词**：excited：兴奋的；never：从未；travelled：乘行；before：以前。\n**短语**：travel on a train = 乘火车出行；be excited because... = 因为……而激动。\n**语法**：because 引导原因状语从句；从句用过去完成时 had never travelled，表示“过去动作（激动）发生之前从未有过”的经历。never 置于 had 与 travelled 之间加强否定。\n**整句意思**：萨莉兴奋极了，因为在那之前她一次火车都没坐过。"
   },
   {
    "en": "She sat near the window and asked questions about everything she saw.",
    "zh": "她靠车窗坐着，对她所看到的一切都要问个明白。",
-   "words": {},
-   "explanation": "**语法**：and 连接并列谓语；everything 后为省略 that 的定语从句 (that) she saw。\n**词组**：ask questions about「问关于……的问题」。"
+   "words": {
+    "sat": {
+     "zh": "坐（sit 的过去式，指坐下的姿势或状态）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "near": {
+     "zh": "在……附近、靠近（表示位置接近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "window": {
+     "zh": "窗、窗户（此处指火车的车窗）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，指向别人提出问题）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "questions": {
+     "zh": "问题（question 的复数，指想弄明白而提出的问题）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃənz/"
+    },
+    "everything": {
+     "zh": "一切、每件事（指所有的事物）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，指用眼睛看到）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    }
+   },
+   "explanation": "**重点单词**：sat：坐；asked：问；questions：问题；saw：看见。\n**短语**：ask questions about... = 就……提问；near the window = 靠近车窗。\n**语法**：and 连接两个并列谓语 sat 和 asked，叙述她做的两件事；(that) she saw 是省略了关系代词的定语从句，修饰 everything——先行词为不定代词时关系词须省略。\n**整句意思**：她坐在车窗旁边，看到什么都要问个明白。"
   },
   {
    "en": "Suddenly, a middle-aged lady got on the train and sat opposite Sally.",
    "zh": "突然，一个中年妇女上了火车，坐在萨莉的对面。",
    "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "middle-aged": {
+     "zh": "中年的（复合形容词，指四五十岁上下年纪的人）",
+     "pos": "adj.",
+     "ipa": "/ˌmɪdl ˈeɪdʒd/"
+    },
+    "lady": {
+     "zh": "女士、夫人（对女性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "got on": {
+     "zh": "上（车、船等）（get on 的过去式，指登上交通工具）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɒt ˈɒn/"
+    },
     "opposite": {
-     "zh": "在......对面",
+     "zh": "在……对面（表示正对着的位置关系）",
      "pos": "prep.",
-     "ipa": "/ˈɑpəzət/"
+     "ipa": "/ˈɒpəzɪt/"
     }
    },
-   "explanation": "**语法**：and 连接 got on 与 sat 两个并列谓语。\n**词组**：get on the train「上火车」；middle-aged「中年的」；opposite「在……对面」，介词。"
+   "explanation": "**重点单词**：Suddenly：突然；middle-aged：中年的；opposite：在……对面。\n**短语**：get on the train = 上火车；sit opposite sb. = 坐在某人的对面；middle-aged lady = 中年妇女。\n**语法**：and 连接两个并列的过去式谓语 got on 和 sat，按先后顺序叙述连续发生的动作。opposite 在此作介词，后接宾语 Sally。\n**整句意思**：忽然，一位中年女士登上火车，在萨莉对面坐了下来。"
   },
   {
    "en": "Hello, little girl, she said.",
    "zh": "你好，小姑娘，她说。",
-   "words": {},
-   "explanation": "**语法**：直接引语在前，she said 在后。\n**词组**：little girl 作呼语。"
+   "words": {
+    "hello": {
+     "zh": "你好、喂（见面打招呼的用语）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "little": {
+     "zh": "小的（此指年纪小的，带亲切的语气）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "girl": {
+     "zh": "女孩、姑娘（指女性儿童或年轻女性）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出别人说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好；little girl：小姑娘；said：说。\n**语法**：Hello, little girl 是直接引语，置于句首，后面的 she said 交代说话人；英语中直接引语与 said 之间用逗号隔开。\n**课文背景**：这是那位中年妇女上车落座后主动跟萨莉搭话的开场白，把说话内容直接放在句首，是叙述文中常用的引语写法。\n**整句意思**：这位女士开口说道：你好呀，小姑娘。"
   },
   {
    "en": "Sally did not answer, but looked at her curiously.",
    "zh": "萨莉没回答，却好奇地看着她。",
    "words": {
+    "Sally": {
+     "zh": "萨莉（女子名，专有名词，本课中乘火车的小姑娘）",
+     "pos": "n.",
+     "ipa": "/ˈsæli/"
+    },
+    "answer": {
+     "zh": "回答、答复（此处指开口回话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsə(r)/"
+    },
+    "but": {
+     "zh": "但是、却（表转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "looked at": {
+     "zh": "看着、注视（look at 的过去式，强调注视这一动作）",
+     "pos": "phr.",
+     "ipa": "/lʊk æt/"
+    },
     "curiously": {
-     "zh": "好奇地",
+     "zh": "好奇地（带看新鲜、感兴趣的神情）",
      "pos": "adv.",
-     "ipa": "/ˈkjʊɹiəsli/"
+     "ipa": "/ˈkjʊəriəsli/"
+    },
+    "her": {
+     "zh": "她（人称代词宾格，指那位妇女）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
     }
    },
-   "explanation": "**语法**：but 连接 answer 与 looked，表转折；did not 后接动词原形。\n**词组**：look at「看着」；curiously 修饰 looked。"
+   "explanation": "**重点单词**：answer：回答；curiously：好奇地；looked at：注视。\n**短语**：look at = 看、注视；looked at her curiously = 好奇地看着她。\n**语法**：一般过去时否定式 did not answer；but 表转折「却」，连接 answer 和 looked at 两个并列的过去式谓语，构成「没做……却做了……」的对比。\n**整句意思**：萨莉没有吭声，只是满脸好奇地打量着她。"
   },
   {
    "en": "The lady was dressed in a blue coat and a large, funny hat.",
    "zh": "那位妇女穿着一件蓝色的大衣，戴着一顶大而滑稽的帽子。",
    "words": {
+    "lady": {
+     "zh": "女士、夫人（对成年女性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "dressed": {
+     "zh": "穿好衣服、穿着（dress 的过去分词，此处表穿着状态）",
+     "pos": "v.",
+     "ipa": "/drest/"
+    },
+    "blue": {
+     "zh": "蓝色的",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "coat": {
+     "zh": "大衣、外套",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
+    },
+    "large": {
+     "zh": "大的、大的（强调尺寸大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
     "funny": {
-     "zh": "可笑的，滑稽的",
+     "zh": "滑稽的、古怪好笑的（让人看了想笑）",
      "pos": "adj.",
      "ipa": "/ˈfʌni/"
+    },
+    "hat": {
+     "zh": "帽子",
+     "pos": "n.",
+     "ipa": "/hæt/"
     }
    },
-   "explanation": "**语法**：be dressed in「穿着」，表状态。\n**词组**：a large, funny hat「大而滑稽的帽子」，多个形容词用逗号分隔。"
+   "explanation": "**重点单词**：dressed：穿着；funny：滑稽的；coat：大衣。\n**短语**：be dressed in + 衣服 = 身穿……；a blue coat 一件蓝色大衣；a large, funny hat 一顶又大又滑稽的帽子。\n**语法**：was dressed in 表示穿着的状态（dress 表示「给某人穿衣」，用于人时常用 be dressed in）；and 连接 coat 和 hat 两个并列宾语；两个形容词同时修饰 hat 时用逗号隔开，大的是 large，逗号后是 funny。\n**整句意思**：那位女士身穿蓝色大衣，头上戴着一顶又大又好笑的帽子。"
   },
   {
    "en": "After the train had left the station,",
    "zh": "火车开出车站后。",
-   "words": {},
-   "explanation": "**语法**：after 引导时间状语从句，用过去完成时 had left，先于主句动作发生。"
+   "words": {
+    "after": {
+     "zh": "在……之后（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "train": {
+     "zh": "火车",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "had left": {
+     "zh": "已经驶离、离开（leave 的过去完成时，强调发生在前）",
+     "pos": "phr.",
+     "ipa": "/həd left/"
+    },
+    "station": {
+     "zh": "车站",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：after：在……之后；station：车站；had left：已经驶离。\n**短语**：leave the station = 驶离车站（火车离开用 leave）。\n**语法**：after 引导时间状语从句；had left 是过去完成时（had + 过去分词），表示「离站」发生在后面主句动作之前，即先开车、后发生接下来的事。\n**整句意思**：火车驶出车站之后（后面的事接着发生了）。"
   },
   {
    "en": "The lady opened her handbag and took out her powder compact.",
    "zh": "那位妇女打开了手提包，拿出了粉盒。",
    "words": {
-    "powder": {
-     "zh": "香粉",
+    "opened": {
+     "zh": "打开（open 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "handbag": {
+     "zh": "手提包、手袋（女士随身携带的包）",
      "pos": "n.",
-     "ipa": "/ˈpaʊdɚ/"
+     "ipa": "/ˈhændbæɡ/"
+    },
+    "took out": {
+     "zh": "拿出、取出（take out 的过去式，从里面拿出东西）",
+     "pos": "phr.",
+     "ipa": "/tʊk aʊt/"
+    },
+    "powder": {
+     "zh": "粉、香粉（化妆用的粉末）",
+     "pos": "n.",
+     "ipa": "/ˈpaʊdə/"
     },
     "compact": {
-     "zh": "带镜的化妆盒",
+     "zh": "粉盒（带镜子的便携小化妆盒）",
      "pos": "n.",
-     "ipa": "/ˈkɑmpækt/"
+     "ipa": "/ˈkɒmpækt/"
     }
    },
-   "explanation": "**语法**：and 连接 opened 与 took out，表示先后动作。\n**词组**：take out「取出」；powder compact「粉盒」。"
+   "explanation": "**重点单词**：opened：打开；handbag：手提包；powder compact：粉盒。\n**短语**：took out = 拿出、取出；powder compact = 随身小粉盒。\n**语法**：opened 和 took out 是 and 连接的两个并列谓语，均为一般过去式，表示先后发生的两个动作：先打开包，再拿出粉盒。\n**整句意思**：那位女士拉开手提包，从里面掏出了粉盒。"
   },
   {
    "en": "She then began to make up her face.",
    "zh": "然后她开始打扮起来。",
-   "words": {},
-   "explanation": "**句型**：begin to do sth.「开始做某事」。\n**词组**：make up one's face「化妆」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "make up": {
+     "zh": "化妆、打扮（往脸上涂脂抹粉）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp/"
+    },
+    "face": {
+     "zh": "脸、面部",
+     "pos": "n.",
+     "ipa": "/feɪs/"
+    }
+   },
+   "explanation": "**重点单词**：began：开始；make up：化妆；face：脸。\n**短语**：make up one's face = 给自己的脸化妆；begin to do sth = 开始做某事。\n**语法**：began to make up 用「begin + to do」结构，表示开始进行某个动作；then 放在句中作时间副词，点明这是上一步动作之后紧接着发生的。\n**课文背景**：本课出自《新概念英语》第一册《萨莉第一次乘火车》，讲述火车上一位打扮古怪的妇女当众化妆，引来小姑娘好奇注视的故事。\n**整句意思**：接着她就动手往脸上化妆了。"
   },
   {
    "en": "Why are you doing that? Sally asked.",
    "zh": "「你为什么要那样做呢？」，萨莉问。",
-   "words": {},
-   "explanation": "**语法**：现在进行时的特殊疑问句作直接引语；Sally asked 置于引语之后。\n**词组**：do that「那样做」，that 指代上文动作。"
+   "words": {
+    "why": {
+     "zh": "为什么（疑问词，询问原因）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "that": {
+     "zh": "那样、那么（指示代词，指前文提到的化妆行为）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "doing": {
+     "zh": "正在做（do 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：why：为什么；asked：问。\n**短语**：do that = 那样做、干那种事。\n**语法**：why 开头的特殊疑问句，用现在进行时 are you doing 询问对方此刻正在进行的动作，助动词 are 提到主语 you 之前；引号内为直接引语，句末 Sally asked 注明说话人。\n**整句意思**：萨莉开口问道：「你干嘛要这么做呀？」"
   },
   {
    "en": "To make myself beautiful, the lady answered.",
    "zh": "「为了把自己打扮漂亮啊。」，那位妇女答道。",
-   "words": {},
-   "explanation": "**语法**：不定式短语 To make myself beautiful 单独成句，回答 why，表目的。\n**词组**：make + 宾语 + 形容词「使……变得……」；myself 为反身代词作宾语。"
+   "words": {
+    "make": {
+     "zh": "使、让（make + 某人 + 形容词，表示「使某人变得……」；此指化妆打扮）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "myself": {
+     "zh": "我自己（反身代词，指说话的妇女本人）",
+     "pos": "pron.",
+     "ipa": "/maɪˈself/"
+    },
+    "beautiful": {
+     "zh": "美丽的、漂亮的（指外表好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "lady": {
+     "zh": "女士、夫人（对成年妇女的礼貌称呼，此指火车上补妆的妇女）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，对提问作出答复）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "to make myself beautiful": {
+     "zh": "为了把自己打扮漂亮（不定式短语表目的，是妇女回答的原话）",
+     "pos": "phr.",
+     "ipa": "/tə meɪk maɪˈself ˈbjuːtɪfl/"
+    }
+   },
+   "explanation": "**重点单词**：make：使、让；myself：我自己；beautiful：漂亮的；lady：女士；answered：回答。\n**语法**：句首的 To make myself beautiful 是动词不定式作目的状语，回答「为什么化妆」这个问题，它正是妇女回答的原话，被提前到句首以突出重点。make myself beautiful 属于「make + 宾语 + 形容词」结构，意为「使自己变得……」；myself 是反身代词，指妇女本人。\n**课文背景**：萨莉第一次坐火车，对面座位上的妇女拿出粉盒补妆，四岁的萨莉好奇地问她为什么这样做，妇女便这样回答。\n**整句意思**：那位妇女回答说，她化妆是为了让自己变漂亮。"
   },
   {
    "en": "She put away her compact and smiled kindly.",
    "zh": "她放好了粉盒，慈祥地微笑着。",
    "words": {
+    "she": {
+     "zh": "她（指前文补妆的那位妇女）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "put away": {
+     "zh": "收好、放好（把用完的东西收拾起来放回原处）",
+     "pos": "phr.",
+     "ipa": "/pʊt əˈweɪ/"
+    },
+    "her": {
+     "zh": "她的（she 的所有格，指妇女的粉盒）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
     "compact": {
-     "zh": "带镜的化妆盒",
+     "zh": "粉盒、化妆盒（内附小镜子、随身携带用来补妆的小盒）",
      "pos": "n.",
-     "ipa": "/ˈkɑmpækt/"
+     "ipa": "/ˈkɒmpækt/"
+    },
+    "and": {
+     "zh": "并且、然后（连接「收粉盒」和「微笑」两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     },
     "smiled": {
-     "zh": "微笑",
+     "zh": "微笑（smile 的过去式，指脸上露出笑容）",
      "pos": "v.",
-     "ipa": "/ˈsmaɪl/"
+     "ipa": "/smaɪld/"
     },
     "kindly": {
-     "zh": "和蔼地",
+     "zh": "和蔼地、慈祥地（形容态度友善温和）",
      "pos": "adv.",
      "ipa": "/ˈkaɪndli/"
     }
    },
-   "explanation": "**语法**：and 连接 put away 与 smiled。\n**词组**：put away「放好、收起来」；kindly「慈祥地」修饰 smiled。"
+   "explanation": "**重点单词**：compact：粉盒（带小镜子的随身化妆盒）；put away：收起来；kindly：和蔼地。\n**短语**：put away = 把……收好、放回原处；smile kindly = 慈祥地微笑。\n**语法**：and 连接两个并列谓语 put away 和 smiled，都用一般过去时叙述已经完成的动作；kindly 是副词，修饰 smiled，说明微笑时友善温和的态度。\n**课文背景**：妇女补完妆、收起粉盒，又对孩子露出慈祥的微笑，一副自以为打扮得很漂亮的得意模样。\n**整句意思**：她把粉盒收起来，脸上带着和善的微笑。"
   },
   {
    "en": "But you are still ugly, Sally said.",
    "zh": "「可是你仍然难看呀。」，萨莉说。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表转折，指出与对方想法相反的事实）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，萨莉直接称呼那位妇女）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "still": {
+     "zh": "仍然、还是（表示化了妆情况依旧没变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称形式，构成主系表结构）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
     "ugly": {
-     "zh": "丑陋的",
+     "zh": "丑的、难看的（形容外表不好看）",
      "pos": "adj.",
      "ipa": "/ˈʌɡli/"
+    },
+    "Sally": {
+     "zh": "萨莉（小女孩的名字，讲述者四岁的女儿）",
+     "pos": "n.",
+     "ipa": "/ˈsæli/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
     }
    },
-   "explanation": "**语法**：直接引语在前，Sally said 在后；still「仍然」置于 be 动词之后。"
+   "explanation": "**重点单词**：ugly：难看的；still：仍然；but：可是（表转折）。\n**语法**：直接引语 But you are still ugly 置于句首，Sally said 后置作引述语；but 表转折，与上句妇女「慈祥地微笑」的自得形成强烈对比；still 暗含「化了妆也没变」的意思；you are still ugly 是主系表结构。\n**课文背景**：妇女自以为化妆后变漂亮了，可四岁的萨莉童言无忌，直接说出「你还是丑」的大实话，场面十分滑稽。\n**整句意思**：萨莉直截了当地说：就算化了妆，你还是难看。"
   },
   {
    "en": "Sally was amused, but I was very embarrassed!",
    "zh": "萨莉感到很有趣，而我却很尴尬。",
    "words": {
+    "Sally": {
+     "zh": "萨莉（小女孩的名字，讲述者四岁的女儿）",
+     "pos": "n.",
+     "ipa": "/ˈsæli/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，此处构成「主语 + was + 形容词」的主系表结构）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
     "amused": {
-     "zh": "有趣的",
+     "zh": "感到有趣的、被逗乐的（amuse 的过去分词作形容词，描述人的感受）",
      "pos": "adj.",
-     "ipa": "/əmjˈuzd/"
+     "ipa": "/əˈmjuːzd/"
+    },
+    "but": {
+     "zh": "但是、然而（连接孩子与大人两种截然不同的反应）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格，指讲述者，即萨莉的家长）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "very": {
+     "zh": "非常、很（加强 embarrassed 的程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     },
     "embarrassed": {
-     "zh": "尴尬",
+     "zh": "尴尬的、难为情的（embarrass 的过去分词作形容词，指人感到窘迫）",
      "pos": "adj.",
-     "ipa": "/ɪmbˈɛɹəst/"
+     "ipa": "/ɪmˈbærəst/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句；be + 过去分词表状态。\n**词组**：amused「感到有趣」；embarrassed「尴尬的」，均用于描述人的感受。"
+   "explanation": "**重点单词**：amused：觉得有趣的；embarrassed：尴尬的；but：然而（表对比）。\n**语法**：but 连接两个结构相同的分句（主语 + was + 表语形容词），把孩子和大人的反应作对比；amused 和 embarrassed 都是过去分词作形容词，-ed 形式描述「人内心的感受」，若改成 -ing（amusing/embarrassing）则描述事物本身「令人发笑/令人尴尬」。\n**课文背景**：孩子的「实话」把故事推向高潮：萨莉觉得好玩，家长却羞得脸红。幽默正来自童言无忌与成人社交尴尬之间的反差。\n**整句意思**：萨莉觉得这一幕挺好笑，可我却羞得不得了！"
   }
  ]
 }

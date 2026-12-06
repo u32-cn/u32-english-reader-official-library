@@ -5,133 +5,557 @@
    "en": "Do you like this dress, madam?",
    "zh": "夫人，您喜欢这件衣服吗？",
    "words": {
+    "do": {
+     "zh": "助动词（放在句首构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "like": {
+     "zh": "喜欢（表示对事物的喜爱）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "this": {
+     "zh": "这、这件（指近处的这一个）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "dress": {
+     "zh": "衣服、连衣裙（此处指女装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
     "madam": {
-     "zh": "夫人，女士（对妇女的尊称）",
+     "zh": "夫人、女士（店员对女顾客的尊称）",
      "pos": "n.",
      "ipa": "/ˈmædəm/"
     }
    },
-   "explanation": "**句型**：一般疑问句：Do + 主语 + 动词原形？\n**词组**：madam「夫人、女士」，对女性的礼貌称呼。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **pretty** (adj.) 漂亮的"
+   "explanation": "**重点单词**：like：喜欢；dress：衣服；madam：夫人（对女顾客的礼貌称呼）。\n**语法**：句首用助动词 Do 构成一般疑问句，询问对方是否喜欢某物，肯定回答用 Yes, I do，否定回答用 No, I don't。\n**课文背景**：这是商店里的购物对话，店员正拿着衣服询问女顾客的意见。\n**整句意思**：夫人，这件衣服您喜欢吗？"
   },
   {
    "en": "I like the colour very much.",
    "zh": "我很喜欢这颜色。",
-   "words": {},
-   "explanation": "**词组**：like...very much「非常喜欢……」，very much 修饰动词 like。"
+   "words": {
+    "like": {
+     "zh": "喜欢（表达喜爱之情）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "the": {
+     "zh": "定冠词（特指这件衣服的颜色）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "colour": {
+     "zh": "颜色（英式拼写，美式拼作 color）",
+     "pos": "n.",
+     "ipa": "/ˈkʌlə/"
+    },
+    "very much": {
+     "zh": "非常、很（表示程度深）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈmʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：colour：颜色（英式拼写）；very much：非常。\n**短语**：like ... very much = 非常喜欢……。\n**语法**：very much 修饰动词 like，表示喜欢的程度很深，习惯放在句末。\n**整句意思**：这个颜色我特别喜欢。"
   },
   {
    "en": "It's a lovely dress, but it's too small for me.",
    "zh": "这件漂亮的衣服，可对我来说太小了。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句，表示转折。\n**词组**：too + 形容词 + for sb.「对某人来说太……」。"
+   "words": {
+    "lovely": {
+     "zh": "可爱的、漂亮的（令人喜爱）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
+    "dress": {
+     "zh": "连衣裙、衣服",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "but": {
+     "zh": "但是（连接前后意思相反的部分）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "too": {
+     "zh": "太、过于（超过合适的程度）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "small": {
+     "zh": "小的（指尺寸小）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "for": {
+     "zh": "对、对于（表示所涉及的对象）",
+     "pos": "prep.",
+     "ipa": "/fə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：lovely：漂亮的；too small：太小；but：但是。\n**短语**：too ... for sb. = 对某人来说太……。\n**语法**：but 连接两个转折的分句：先夸衣服可爱，再指出尺寸不合适。It's 是 It is 的缩写；too + 形容词表示「太……（而不合适）」。\n**整句意思**：衣服确实漂亮，可惜我穿尺寸太小了。"
   },
   {
    "en": "What about this one?",
    "zh": "这件怎么样？",
-   "words": {},
-   "explanation": "**词组**：What about...?「……怎么样？」用于提出建议；one 代替单数名词 dress。"
+   "words": {
+    "what about": {
+     "zh": "「……怎么样？」（用来提建议或征询对方意见）",
+     "pos": "phr.",
+     "ipa": "/ˌwɒt əˈbaʊt/"
+    },
+    "this": {
+     "zh": "这、这件（指眼前的这一个）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "one": {
+     "zh": "一件（代替前面提到的 dress，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：one：一件（代替上文说过的 dress）；what about：「……怎么样」。\n**短语**：What about...? = 「……怎么样？」，常用来提出建议或征询看法。\n**语法**：本句是省略句，完整说法是 What about this dress?，about 后接名词或代词。\n**整句意思**：那您再看看这件怎么样？"
   },
   {
    "en": "It's a lovely dress.",
    "zh": "这是件漂亮的衣服。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，说明对事物的评价。"
+   "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一（件）（不定冠词，泛指一件）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "lovely": {
+     "zh": "可爱的、漂亮的",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
+    "dress": {
+     "zh": "连衣裙、衣服",
+     "pos": "n.",
+     "ipa": "/dres/"
+    }
+   },
+   "explanation": "**重点单词**：lovely：漂亮的、可爱的。\n**语法**：It's = It is，属于「主语 + 系动词 + 表语」结构：a lovely dress 作表语说明 It 是什么，不定冠词 a 表示「一件」。\n**整句意思**：这件衣服确实很漂亮。"
   },
   {
    "en": "It's very smart.",
    "zh": "它很时髦。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "smart": {
-     "zh": "漂亮的",
+     "zh": "时髦的、漂亮的（此处指衣着整洁好看，另有「聪明的」意思）",
      "pos": "adj.",
-     "ipa": "/ˈsmɑɹt/"
+     "ipa": "/smɑːt/"
     }
    },
-   "explanation": "**词组**：smart「时髦的、漂亮的」，very 修饰形容词 smart。"
+   "explanation": "**重点单词**：smart：时髦的、漂亮的（在这里形容衣服好看，注意它还有「聪明的」意思）。\n**语法**：It's = It is；very 修饰形容词 smart 加强程度，全句是「主语 + 系动词 + 表语」结构。\n**整句意思**：这件穿上很时髦、很好看。"
   },
   {
    "en": "Short skirts are in fashion now.",
    "zh": "短裙现在很流行。",
-   "words": {},
-   "explanation": "**语法**：主语 short skirts 为复数，be 动词用 are。\n**词组**：be in fashion「正在流行」，反义为 be out of fashion「过时」。"
+   "words": {
+    "short": {
+     "zh": "短的（此指裙子长度短）",
+     "pos": "adj.",
+     "ipa": "/ʃɔːt/"
+    },
+    "skirts": {
+     "zh": "裙子（skirt 的复数，泛指短裙这种款式）",
+     "pos": "n.",
+     "ipa": "/skɜːts/"
+    },
+    "fashion": {
+     "zh": "时尚、流行款式（指当下人们追捧的穿衣风格）",
+     "pos": "n.",
+     "ipa": "/ˈfæʃn/"
+    },
+    "in fashion": {
+     "zh": "流行的、时兴的（指正在流行，反义是 out of fashion 过时）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfæʃn/"
+    },
+    "now": {
+     "zh": "现在、如今（指当前的流行趋势）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：short：短的；skirts：裙子；fashion：时尚；now：现在。\n**短语**：be in fashion = 正流行、时兴（反义 be out of fashion 过时）；short skirts = 短裙。\n**语法**：主语 short skirts 为复数，be 动词用 are；in fashion 是介词短语作表语，说明主语所处的流行状态。\n**课文背景**：这是服装店里顾客与店员的对话，店员用当下流行的短裙来向顾客推荐新款。\n**整句意思**：眼下短裙正流行呢。"
   },
   {
    "en": "Would you like to try it?",
    "zh": "您要试一试吗？",
-   "words": {},
-   "explanation": "**句型**：Would you like to do sth.?「你愿意做某事吗？」发出邀请的委婉句型。"
+   "words": {
+    "would": {
+     "zh": "想、愿意（情态动词，使语气委婉客气）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "like": {
+     "zh": "喜欢；想要（在 would like 中表示“想”）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "would like to": {
+     "zh": "想要做……（委婉地提出请求或邀请）",
+     "pos": "phr.",
+     "ipa": "/wʊd laɪk tə/"
+    },
+    "try": {
+     "zh": "试、尝试（此指试穿衣服）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "it": {
+     "zh": "它（指店员推荐的那件衣服）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：would like：想要；try：试一试。\n**短语**：Would you like to do...? = 您要不要……？（礼貌的提议）；try it = 试一试它（此指试穿）。\n**语法**：Would you like to + 动词原形，是表示邀请或建议的礼貌句型，比 Do you want to... 语气委婉得多。\n**整句意思**：您想不想试穿一下这件呢？"
   },
   {
    "en": "All right.",
    "zh": "好吧。",
-   "words": {},
-   "explanation": "**词组**：All right.「好吧、好的」，表示同意。"
+   "words": {
+    "all": {
+     "zh": "完全、全然（用于加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "right": {
+     "zh": "好的、可以的（表示同意或认可）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "all right": {
+     "zh": "好吧、行（口语中常用来表示答应对方的提议）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    }
+   },
+   "explanation": "**重点单词**：all right：好吧、行，表示同意。\n**短语**：All right. = 行/好吧，相当于 OK，常用来答应别人的建议。\n**语法**：这是口语中的省略句，完整可理解为 (It is) all right / (I'll do it), all right. 日常对话中单独使用即可。\n**整句意思**：行吧，那我就试试看。"
   },
   {
    "en": "I'm afraid this green dress it too small for me as well.",
    "zh": "恐怕这件绿色的我穿着也太小了。",
    "words": {
+    "afraid": {
+     "zh": "害怕的；恐怕（I'm afraid 并非真害怕，而是委婉表达歉意或否定）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "green": {
+     "zh": "绿色的（此指那件绿裙子）",
+     "pos": "adj.",
+     "ipa": "/ɡriːn/"
+    },
+    "dress": {
+     "zh": "连衣裙（女式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "too": {
+     "zh": "太、过于（表示程度超出合适范围）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "small": {
+     "zh": "小的（此指尺码小、穿不下）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
     "as well": {
-     "zh": "同样",
-     "pos": "",
-     "ipa": "/ˈæz ˈwɛl/"
+     "zh": "也、同样（放在句尾，相当于 too）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
     }
    },
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，从句作 afraid 的内容，that 省略。\n**词组**：as well「也」，置于句末。"
+   "explanation": "**重点单词**：afraid：恐怕；dress：连衣裙；small：小；as well：也。\n**短语**：I'm afraid... = 恐怕……（委婉说法，暗示要拒绝或报告不好的消息）；too small for me = 对我来说太小；as well = 也。\n**语法**：I'm afraid 后接从句，使语气委婉；too + 形容词 + for sb. 表示“对某人来说太……”；as well 置于句尾，表示“同样也”。\n**整句意思**：恐怕这件绿色的我穿上也嫌小。"
   },
   {
    "en": "It's smaller than the blue one.",
    "zh": "它比那件蓝色的还要小。",
-   "words": {},
-   "explanation": "**语法**：形容词比较级 smaller（small 直接加 -er）+ than「比……更……」。\n**词组**：the blue one 中的 one 代替 dress。"
+   "words": {
+    "smaller": {
+     "zh": "更小的（small 的比较级，两者比较用）",
+     "pos": "adj.",
+     "ipa": "/ˈsmɔːlə/"
+    },
+    "than": {
+     "zh": "比（引出比较的对象）",
+     "pos": "conj.",
+     "ipa": "/ðən/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指之前提到的那件蓝裙子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "blue": {
+     "zh": "蓝色的（此指那件蓝裙子）",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "one": {
+     "zh": "一件、一个（代词，代替前文出现过的 dress，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：smaller：更小；than：比；one：代指那件连衣裙。\n**短语**：the blue one = 那件蓝色的（one 代替可数名词 dress）。\n**语法**：形容词比较级 + than 的结构：smaller than...，small 以辅音字母加 y 去规律加 -er 变为 smaller？不，small 直接加 -er；表示两者之间的比较。\n**整句意思**：这件比那件蓝的还要更小。"
   },
   {
    "en": "I don't like the colour either.",
    "zh": "我也不喜欢这种颜色。",
-   "words": {},
-   "explanation": "**语法**：否定句中用 either 表示「也」，置于句末。\n**词组**：don't + 动词原形，一般现在时的否定式。"
+   "words": {
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "like": {
+     "zh": "喜欢（表示对事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这件衣服的颜色）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "colour": {
+     "zh": "颜色（英式拼写，美式拼作 color）",
+     "pos": "n.",
+     "ipa": "/ˈkʌlə/"
+    },
+    "either": {
+     "zh": "也（不）（用于否定句句尾，肯定句中要用 too）",
+     "pos": "adv.",
+     "ipa": "/ˈaɪðə/"
+    }
+   },
+   "explanation": "**重点单词**：like：喜欢；colour：颜色；either：也（不）。\n**短语**：not... either = 也不……（否定句中表示“也”的固定用法）。\n**语法**：don't 是 do not 的缩写，构成一般现在时的否定句；注意否定句句尾表示“也”必须用 either，而肯定句才用 too。\n**整句意思**：这种颜色我同样不喜欢。"
   },
   {
    "en": "It doesn't suit me at all.",
    "zh": "这颜色我穿根本不合适。",
    "words": {
-    "suit": {
-     "zh": "适于",
+    "it": {
+     "zh": "它（指刚谈到的这件连衣裙的颜色）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，第三人称单数否定）",
      "pos": "v.",
-     "ipa": "/ˈsut/"
+     "ipa": "/ˈdʌznt/"
+    },
+    "suit": {
+     "zh": "适合、相称（指颜色、款式穿在某人身上好看与否）",
+     "pos": "v.",
+     "ipa": "/suːt/"
+    },
+    "me": {
+     "zh": "我（宾格代词，放在动词后面）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "at all": {
+     "zh": "根本、一点儿（用于否定句，加强否定语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
     }
    },
-   "explanation": "**语法**：主语 it 为第三人称单数，否定式用 doesn't + 动词原形。\n**词组**：suit sb.「适合某人」；not...at all「根本不……」。"
+   "explanation": "**重点单词**：suit：适合、相称；at all：根本、一点儿；me：我。\n**短语**：not ... at all = 根本不、完全不；suit sb. = 适合某人（颜色、款式穿上去好看）。\n**语法**：doesn't 是一般现在时第三人称单数的否定形式（= does not）；suit 在这里是动词「适合」，it 作主语指裙子的颜色，me 作宾语。\n**整句意思**：这个颜色我穿起来实在太难看了。"
   },
   {
    "en": "I think the blue dress is prettier.",
    "zh": "我认为那件蓝色的更漂亮些。",
-   "words": {},
-   "explanation": "**句型**：(that) the blue dress is prettier 作 think 的宾语从句。\n**语法**：prettier 是 pretty 的比较级（变 y 为 i 再加 -er）。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "think": {
+     "zh": "认为、觉得（表达自己的看法或判断）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "blue": {
+     "zh": "蓝色的（颜色词，此处指那条蓝裙子）",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "dress": {
+     "zh": "连衣裙（女装上下连体的一件式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "prettier": {
+     "zh": "更漂亮的（pretty 的比较级，两者之间作比较）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪtiə/"
+    }
+   },
+   "explanation": "**重点单词**：think：认为；dress：连衣裙；prettier：更漂亮。\n**短语**：the blue dress = 那件蓝色的连衣裙（blue 在这里是形容词修饰 dress）。\n**语法**：pretty 的比较级是 prettier（变 y 为 i 再加 -er）；「I think + 从句」是表达个人看法的常用句式，think 后面省略了 that；比较对象是这条蓝裙子和之前看的那条裙子。\n**整句意思**：我看还是那件蓝色的比另一件好看。"
   },
   {
    "en": "Could you show me another blue dress?",
    "zh": "您能再给我看一件蓝色的吗？",
-   "words": {},
-   "explanation": "**句型**：Could you...?「你能……吗？」比 Can you...? 更委婉。\n**词组**：show sb. sth.「给某人看某物」；another + 单数名词「再一件、另一件」。"
+   "words": {
+    "could": {
+     "zh": "能、可以（can 的礼貌说法，用来提出请求，不表过去）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "show": {
+     "zh": "出示、拿给……看（让某人看到某物）",
+     "pos": "v.",
+     "ipa": "/ʃəʊ/"
+    },
+    "me": {
+     "zh": "我（间接宾语，指动作的接受者）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "another": {
+     "zh": "另一个、再一个（同类中的又一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "blue": {
+     "zh": "蓝色的（颜色词，修饰 dress）",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "dress": {
+     "zh": "连衣裙（女装上下连体的一件式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    }
+   },
+   "explanation": "**重点单词**：could：可以（礼貌）；show：给……看；another：另一个。\n**短语**：Could you...? = 礼貌地提出请求；show sb. sth. = 给某人看某物（= show sth. to sb.）；another + 单数名词 = 再来一个。\n**语法**：「Could you show me...?」是购物时礼貌请求的句型，could 不是过去式，而是表示委婉客气；show 后接双宾语，me 是间接宾语（人），another blue dress 是直接宾语（物）。\n**课文背景**：这是英语服装店里顾客与店员的典型对话，服务场合习惯用 Could you...? 这类委婉说法。\n**整句意思**：麻烦您再拿一条蓝色的连衣裙给我看看好吗？"
   },
   {
    "en": "I want a dress like that one, but it must be my size.",
    "zh": "我想要一件和那件一样的，但必须是我的尺寸。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句，表示转折。\n**词组**：a dress like that one「一件像那件一样的衣服」，like「像」；must be my size「必须是合我尺码的」。"
+   "words": {
+    "want": {
+     "zh": "想要（表示愿望或需求）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "like": {
+     "zh": "像、和……一样（此处是介词，表示相像）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "one": {
+     "zh": "一件、一个（代词，代替前文提到的 dress）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "but": {
+     "zh": "但是（表转折关系）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "must": {
+     "zh": "必须、一定要（情态动词，表示必要条件）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "size": {
+     "zh": "尺码（衣服的大小尺寸）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    }
+   },
+   "explanation": "**重点单词**：like：像（介词）；one：一件（代替 dress）；must：必须；size：尺码。\n**短语**：a dress like that one = 一件和那条一样的连衣裙；my size = 我的尺码。\n**语法**：like 在这里是介词，「a dress like that one」意为「样式像那件的一条裙子」；one 是代词，代替前面出现过的可数名词 dress；must 是情态动词，后面直接跟动词原形 be，表示必要条件。\n**整句意思**：我想要一条样式跟那条一模一样的裙子，不过尺寸得合我的身。"
   },
   {
    "en": "I'm afraid I haven't got a larger dress.",
    "zh": "恐怕没有更大的了。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，从句作 afraid 的内容。\n**语法**：haven't got = don't have「没有」；larger 是 large 的比较级。"
+   "words": {
+    "I'm": {
+     "zh": "我是（I am 的缩写形式，口语常用）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "afraid": {
+     "zh": "恐怕、很遗憾（口语中常用来委婉地表示拒绝或坏消息）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "haven't got": {
+     "zh": "没有（英式英语口语的说法，= don't have）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ˈɡɒt/"
+    },
+    "larger": {
+     "zh": "更大的（large 的比较级，和眼前这条裙子相比）",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒə/"
+    },
+    "dress": {
+     "zh": "连衣裙（女装上下连体的一件式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：恐怕（委婉表示遗憾）；haven't got：没有；larger：更大。\n**短语**：I'm afraid... = 恐怕（委婉表示拒绝或遗憾）；have got = 有（英式口语说法）。\n**语法**：large 的比较级是 larger（词尾直接加 -r）；「I'm afraid (that)...」后接省略了 that 的从句，用来说明实际情况、委婉告知坏消息。\n**课文背景**：店员用 I'm afraid 告诉顾客没有更大尺码，这是英语服务场合表达「办不到」时最常用的客套方式，比直接说 No 语气缓和得多。\n**整句意思**：很抱歉，再大一号的裙子恐怕没有了。"
   },
   {
    "en": "This is the largest dress in the shop.",
    "zh": "这是店里最大一件。",
-   "words": {},
-   "explanation": "**语法**：形容词最高级 largest（large 以 e 结尾，直接加 -st），前面加 the。\n**词组**：in the shop 表示比较的范围，与最高级连用。"
+   "words": {
+    "this": {
+     "zh": "这、这件（指眼前的这一件）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，用于最高级前）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "largest": {
+     "zh": "最大的（large 的最高级，三者或以上比较时用）",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒɪst/"
+    },
+    "in": {
+     "zh": "在……里（表示地点/范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "shop": {
+     "zh": "商店（售卖商品的店铺）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    }
+   },
+   "explanation": "**重点单词**：largest：最大的；shop：商店；this：这。\n**短语**：in the shop = 在这家店里；the largest dress = 最大的那件连衣裙。\n**语法**：large 的最高级是 largest，形容词最高级前必须加 the；「in the shop」是介词短语作后置定语，同时也划定了比较的范围（全店所有裙子当中最大的那件）。\n**整句意思**：全店上下就数这件最大了。"
   }
  ]
 }

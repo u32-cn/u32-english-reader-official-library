@@ -6,165 +6,427 @@
    "zh": "啊哟！",
    "words": {
     "ow": {
-     "zh": "哎哟",
-     "pos": "int.",
-     "ipa": "/ˈoʊ/"
+     "zh": "啊哟、哎哟（突然感到疼痛时脱口而出的叫声）",
+     "pos": "interj.",
+     "ipa": "/aʊ/"
     }
    },
-   "explanation": "**词组**：Ow!「啊哟！」突然感到疼痛时发出的感叹语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **fall** (v.) 落下，跌倒\n- **fallen** (v.) 落下，跌倒(fall的过去分词)\n- **x-ray** (n.) X光透视"
+   "explanation": "**重点单词**：ow：感叹词，突然疼痛时喊出的「哎哟」，和汉语的「啊哟」几乎一一对应。\n**语法**：这是由感叹词构成的独词句，省略了主语和谓语，完整意思相当于 Ouch, it hurts!（哎哟，好疼！）。\n**课文背景**：《新概念英语》第一册第99课就以 Ow! 为题，本句是安迪从楼梯上摔下后发出的痛叫。\n**整句意思**：哎哟（疼死我了）！"
   },
   {
    "en": "What's the matter, Andy?",
    "zh": "怎么了，安迪？",
-   "words": {},
-   "explanation": "**词组**：What's the matter?「怎么了？」询问对方情况的常用口语句型；Andy 为称呼语。"
+   "words": {
+    "what's": {
+     "zh": "……怎么了（what is 的缩写，用来询问出了什么事）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这个（定冠词，与 the matter 组成固定搭配）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "matter": {
+     "zh": "麻烦事、毛病（指出了问题、不正常的情况）",
+     "pos": "n.",
+     "ipa": "/ˈmætə/"
+    },
+    "andy": {
+     "zh": "安迪（男子名，此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈændi/"
+    }
+   },
+   "explanation": "**重点单词**：matter：毛病、麻烦事；Andy：安迪（人名）。\n**短语**：What's the matter? = 怎么了？出什么事了？是关心询问别人的常用语；要说得更具体可用 What's the matter with you?\n**语法**：What's 是 what is 的缩写；句末的 Andy 是称呼语，须用逗号与句子主体隔开。\n**整句意思**：安迪，你是不是出什么事了？"
   },
   {
    "en": "I slipped and fell downstairs.",
    "zh": "我滑了一跤，从楼梯上摔下来了。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "slipped": {
-     "zh": "滑倒，滑了一脚",
+     "zh": "滑了一下、滑倒（slip 的过去式，指脚底打滑站不稳）",
      "pos": "v.",
-     "ipa": "/ˈslɪp/"
+     "ipa": "/slɪpt/"
+    },
+    "and": {
+     "zh": "和、接着（连接两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     },
     "fell": {
-     "zh": "落下，跌倒(fall的过去式)",
+     "zh": "摔倒、跌落（fall 的过去式，不规则变化）",
      "pos": "v.",
-     "ipa": "/ˈfɛl/"
+     "ipa": "/fel/"
     },
     "downstairs": {
-     "zh": "下楼",
+     "zh": "往楼下、顺楼梯而下（指摔到楼下去）",
      "pos": "adv.",
-     "ipa": "/ˈdaʊnstˈɛɹz/"
+     "ipa": "/ˌdaʊnˈsteəz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语 slipped 和 fell（fall 的过去式），表示先后发生的动作。\n**词组**：fall downstairs「从楼梯上摔下来」，downstairs 是副词，作状语。"
+   "explanation": "**重点单词**：slipped：滑了一下；fell：摔倒了；downstairs：往楼下。\n**短语**：slip and fall = 滑了一跤摔倒了；fall downstairs = 从楼梯上摔下去。\n**语法**：一般过去时。slipped 是规则变化（slip 结尾双写 p 加 -ed）；fell 是 fall 的不规则过去式；and 把「滑倒」和「摔下」两个连续动作连接起来。\n**整句意思**：我脚下一滑，整个人从楼梯上摔了下去。"
   },
   {
    "en": "Have you hurt yourself?",
    "zh": "你摔伤了没有？",
    "words": {
-    "hurt": {
-     "zh": "伤，伤害，疼痛",
+    "have": {
+     "zh": "（助动词）已经、……过（构成现在完成时并提到句首组成疑问句）",
      "pos": "v.",
-     "ipa": "/ˈhɝt/"
+     "ipa": "/həv/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "hurt": {
+     "zh": "使受伤、伤到（hurt 的过去分词，其原形、过去式、过去分词三态同形）",
+     "pos": "v.",
+     "ipa": "/hɜːt/"
+    },
+    "yourself": {
+     "zh": "你自己（you 的反身代词，表示动作落回自己身上）",
+     "pos": "pron.",
+     "ipa": "/jɔːˈself/"
     }
    },
-   "explanation": "**句型**：现在完成时的一般疑问句：Have + 主语 + 过去分词。\n**词组**：hurt oneself「伤到自己」，反身代词 yourself 作宾语。"
+   "explanation": "**重点单词**：hurt：伤到（hurt-hurt-hurt 三态同形）；yourself：你自己。\n**短语**：hurt oneself = 伤到自己；Have you hurt yourself? 是别人受伤后表示关切的常用问句。\n**语法**：现在完成时疑问句：Have + 主语 + 过去分词（hurt）。用完成时是因为强调摔伤的结果一直影响到现在（还在疼）；yourself 是反身代词，作 hurt 的宾语，说明施动者和承受者是同一人。\n**整句意思**：你有没有把自己摔伤？"
   },
   {
    "en": "Yes, I have.",
    "zh": "是啊，摔伤了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时疑问句的肯定简答：Yes, I have。"
+   "words": {
+    "yes": {
+     "zh": "是的、是啊（表示肯定回答的应答语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "（助动词）此处代替上句问话中的 have hurt，避免重复",
+     "pos": "v.",
+     "ipa": "/həv/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；have：助动词，此处代表问句里的 have hurt。\n**语法**：现在完成时的肯定简略回答：Yes, 主语 + have。句末的过去分词 hurt 被省略掉，以免重复。\n**整句意思**：是啊，我伤着了。"
   },
   {
    "en": "I think that I've hurt my back.",
    "zh": "我想我把背摔坏了。",
    "words": {
-    "hurt": {
-     "zh": "伤，伤害，疼痛",
+    "think": {
+     "zh": "认为、觉得（表达自己的判断，语气不太肯定）",
      "pos": "v.",
-     "ipa": "/ˈhɝt/"
+     "ipa": "/θɪŋk/"
+    },
+    "that": {
+     "zh": "（连词）引导后面的宾语从句，口语中常可省略",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "i've": {
+     "zh": "我已经……了（I have 的缩写，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
+    "hurt": {
+     "zh": "伤着、摔坏（hurt 的过去分词，三态同形）",
+     "pos": "v.",
+     "ipa": "/hɜːt/"
+    },
+    "my": {
+     "zh": "我的（I 的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     },
     "back": {
-     "zh": "背",
+     "zh": "背、背部（躯干的后半部分）",
      "pos": "n.",
-     "ipa": "/ˈbæk/"
+     "ipa": "/bæk/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 think 的宾语（口语中 that 可省略）。\n**词组**：hurt one's back「伤了背」。"
+   "explanation": "**重点单词**：think：我想、我估计；back：后背；hurt：伤着。\n**短语**：hurt one's back = 伤了某人的背；I think (that)... = 我想……，用来表达没有把握的看法。\n**语法**：that 引导宾语从句，作 think 的宾语，口语中常省略为 I think I've hurt my back.；从句用现在完成时 I've hurt，表示摔伤的结果留到了现在——背还在疼。\n**整句意思**：我觉得自己的后背给摔坏了。"
   },
   {
    "en": "Try and stand up.",
    "zh": "试试站起来。",
    "words": {
-    "stand up": {
-     "zh": "起立，站起来",
-     "pos": "",
-     "ipa": "/ˈstænd ˈʌp/"
+    "try": {
+     "zh": "尝试、试着（努力去做某事）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "and": {
+     "zh": "（连接两个动词，try and do 是口语搭配，相当于 try to do）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "stand": {
+     "zh": "站、站立（身体保持直立）",
+     "pos": "v.",
+     "ipa": "/stænd/"
+    },
+    "up": {
+     "zh": "起来、向上（与动词连用表示起身的动作）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
     }
    },
-   "explanation": "**句型**：祈使句，以动词原形开头。\n**词组**：try and do sth. = try to do sth.「设法做某事」；stand up「站起来」。"
+   "explanation": "**重点单词**：try：尝试；stand：站立；up：起来。\n**短语**：try and do sth = 试着做某事（口语说法，相当于 try to do sth）；stand up = 站起来。\n**语法**：祈使句，省略了主语 you，用来鼓励或指示对方做某事。\n**整句意思**：试着站起来一下吧。"
   },
   {
    "en": "Can you stand up?",
    "zh": "你能站起来吗？",
    "words": {
-    "stand up": {
-     "zh": "起立，站起来",
-     "pos": "",
-     "ipa": "/ˈstænd ˈʌp/"
+    "can": {
+     "zh": "能、会（情态动词，表示具备某种能力）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处作主语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "stand": {
+     "zh": "站、站立（身体直立）",
+     "pos": "v.",
+     "ipa": "/stænd/"
+    },
+    "up": {
+     "zh": "起来（表示由坐、躺变为站立的向上动作）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
     }
    },
-   "explanation": "**句型**：Can + 主语 + 动词原形？询问对方「能不能做某事」。"
+   "explanation": "**重点单词**：can：能、会，表示能力；stand：站。\n**短语**：stand up = 站起身。\n**语法**：情态动词 can 构成的一般疑问句，把 can 提到句首提问；can 后必须接动词原形 stand，此处询问对方有没有能力做某事。\n**整句意思**：你能不能站起来？"
   },
   {
    "en": "Here.",
    "zh": "来。",
-   "words": {},
-   "explanation": "**词组**：Here.「来。」口语中伸手扶人或递东西时说的话。"
+   "words": {
+    "here": {
+     "zh": "这里、这儿（此处用于招呼对方，相当于 Come here「到这儿来」）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    }
+   },
+   "explanation": "**重点单词**：here：这里、这儿。\n**语法**：省略句（单词句），口语中一个词也能成句，这里相当于 Come here「过来」或 Here I am「我在这儿」，用来招呼或应答对方。\n**整句意思**：来这儿（我在这儿呢）。"
   },
   {
    "en": "Let me help you.",
    "zh": "让我帮你。",
    "words": {
-    "help": {
-     "zh": "帮助",
+    "let": {
+     "zh": "让、让……（使役动词，表示允许或主动提议）",
      "pos": "v.",
-     "ipa": "/ˈhɛlp/"
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "help": {
+     "zh": "帮助、帮忙（为对方出力做事）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你（此处作 help 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**句型**：Let + 宾语 + 动词原形，构成祈使句，表示主动提供帮助。"
+   "explanation": "**重点单词**：let：让；help：帮助。\n**短语**：let sb do sth = 让某人做某事；help sb = 帮助某人。\n**语法**：let 是使役动词，后面接「宾语 + 动词原形」，help 前不能加 to；「Let me...」是主动提出帮忙的常用口语句型。\n**整句意思**：让我来扶你一把。"
   },
   {
    "en": "I'm sorry, Lucy.",
    "zh": "对不起，露西。",
-   "words": {},
-   "explanation": "**词组**：I'm sorry「对不起、抱歉」，道歉用语。"
+   "words": {
+    "i'm": {
+     "zh": "我是／我……（I am 的缩写，撇号代替省略的字母 a）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉的、对不起的（口语中最常用的道歉用语）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "lucy": {
+     "zh": "露西（英文女子名，专有名词，此处作呼语）",
+     "pos": "n.",
+     "ipa": "/ˈluːsi/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：对不起、抱歉，表示歉意的常用词。\n**语法**：I'm 是 I am 的缩写形式；句末的 Lucy 是呼语，说话时直接称呼对方的名字，要用逗号与句子隔开。\n**整句意思**：真不好意思，露西。"
   },
   {
    "en": "I'm afraid that I can't get up.",
    "zh": "恐怕我站不起来。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，委婉地说出不好的消息。\n**词组**：get up「起身、站起来」。"
+   "words": {
+    "afraid": {
+     "zh": "害怕的；（I'm afraid 中）恐怕（委婉表达坏消息的客套说法）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "that": {
+     "zh": "（连接词，引导后面的从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "can't": {
+     "zh": "不能（can not 的缩写，表示没有能力做某事）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "get up": {
+     "zh": "起身、站起来（从躺着或坐着的姿势站起来）",
+     "pos": "phr.",
+     "ipa": "/ɡet ʌp/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：恐怕，I'm afraid 是委婉说法；can't：不能。\n**短语**：I'm afraid (that)... = 恐怕……；get up = 起身、站起来。\n**语法**：that 引导的从句说明 afraid 的内容（宾语从句），口语中 that 常可省略；can't 是 can not 的缩写，表示做不到。\n**课文背景**：对方再三鼓励并伸手搀扶，露西用 I'm afraid 委婉地表示自己实在站不起来。\n**整句意思**：恐怕我起不来呀。"
   },
   {
    "en": "I think that the doctor had better see you.",
    "zh": "我想最好请医生来给你看一下。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 think 的宾语。\n**词组**：had better + 动词原形「最好做某事」，提出建议。"
+   "words": {
+    "think": {
+     "zh": "认为、觉得（表达个人的看法或判断）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身无词义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "doctor": {
+     "zh": "医生（给人看病治疗的人）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    },
+    "had better": {
+     "zh": "最好、应当（提建议的固定说法，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/hæd ˈbetə/"
+    },
+    "see": {
+     "zh": "看、诊看（此指医生给病人检查看病）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：think：认为；had better：最好；see：诊看；doctor：医生。\n**短语**：had better + 动词原形 = 最好做某事（给别人提建议的常用说法）；see you = 给你看病。\n**语法**：that 引导宾语从句，作 think 的宾语，说明「认为」的具体内容；had better 是固定搭配，后面必须接动词原形 see，不能说 to see。\n**整句意思**：我觉得你最好让医生给你瞧瞧。"
   },
   {
    "en": "I'll phone Dr. Carter.",
    "zh": "我去给卡特医生打电话。",
-   "words": {},
-   "explanation": "**语法**：I'll = I will，will + 动词原形构成一般将来时，表示临时的决定。\n**词组**：phone + 人「给某人打电话」，phone 在此作动词；Dr. = doctor「医生」。"
+   "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写，表示马上要做某事）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "phone": {
+     "zh": "打电话（此处作动词，给某人打电话）",
+     "pos": "v.",
+     "ipa": "/fəʊn/"
+    },
+    "dr. carter": {
+     "zh": "卡特医生（Dr. 是 Doctor 的缩写，放在姓氏前表示「医生」）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə ˈkɑːtə/"
+    }
+   },
+   "explanation": "**短语**：phone sb. = 给某人打电话（phone 在此作动词用）；Dr. Carter = 卡特医生，Dr. 是 Doctor 的缩写。\n**语法**：I'll = I will，一般将来时 will + 动词原形，表示说话时当即决定要做的事，语气干脆。\n**整句意思**：我这就给卡特医生打电话。"
   },
   {
    "en": "The doctor says that he will come at once.",
    "zh": "医生说他马上就来。",
    "words": {
+    "says": {
+     "zh": "说（say 的第三人称单数形式，主语 he/she/it 后要加 -es）",
+     "pos": "v.",
+     "ipa": "/sez/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，引出所说的内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性代词，此处指医生）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "will": {
+     "zh": "将、会（助动词，构成一般将来时）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "come": {
+     "zh": "来、过来（朝说话人所在的地方移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
     "at once": {
-     "zh": "立即",
-     "pos": "",
-     "ipa": "/ˈæt ˈwʌns/"
+     "zh": "立刻、马上（表示毫不耽搁地行动）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 says 的宾语；主句 says 为一般现在时，从句时态不必变化。\n**词组**：at once「立刻、马上」。"
+   "explanation": "**重点单词**：says：说；come：来；at once：马上。\n**短语**：at once = 立刻、马上；will come = 就要来。\n**语法**：says 是 say 的第三人称单数形式；that 引导宾语从句，作 says 的宾语，转述医生的话；主句用一般现在时，从句用 will come 一般将来时，表示动作马上就会发生。\n**整句意思**：医生说了，他这就过来。"
   },
   {
    "en": "I'm sure that you need an X-ray, Andy.",
    "zh": "我看你需要做一次X光透视。",
    "words": {
     "sure": {
-     "zh": "一定的，确信的",
+     "zh": "确信的、有把握的（be sure that... 表示「确信……」）",
      "pos": "adj.",
-     "ipa": "/ˈʃʊɹ/"
+     "ipa": "/ʃʊə/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，连接 sure 和后面的内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "need": {
+     "zh": "需要（表示有必要做某事或得到某物）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "an": {
+     "zh": "一（不定冠词，用在以元音音素开头的单词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "x-ray": {
+     "zh": "X光、X射线检查（此指用X光透视身体、查看是否伤到骨头）",
+     "pos": "n.",
+     "ipa": "/ˈeks reɪ/"
+    },
+    "andy": {
+     "zh": "安迪（人名，放在句末作称呼语，点名对方）",
+     "pos": "n.",
+     "ipa": "/ˈændi/"
     }
    },
-   "explanation": "**句型**：I'm sure (that)...「我确信……」，that 引导的从句说明 sure 的内容。\n**词组**：need an X-ray「需要做 X 光检查」。"
+   "explanation": "**重点单词**：sure：确信；need：需要；X-ray：X光检查。\n**短语**：I'm sure that... = 我确信……；need an X-ray = 需要做X光检查。\n**语法**：I'm sure 后接 that 引导的宾语从句；X 读作 /eks/，以元音音素开头，所以前面用 an 而不用 a；Andy 在句末作称呼语，用逗号与句子隔开。\n**课文背景**：安迪从楼梯上摔下来受了伤，说话人劝他拍X光片，看看有没有伤到骨头。\n**整句意思**：安迪，我敢肯定你得去拍张X光片检查一下。"
   }
  ]
 }

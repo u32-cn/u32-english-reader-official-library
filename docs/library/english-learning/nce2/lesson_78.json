@@ -5,147 +5,497 @@
    "en": "After reading an article entitled 'Cigarette Smoking and Your Health' I lit a cigarette to calm my nerves.",
    "zh": "读完一篇题为《吸烟与健康》的文章之后，我点上了一枝香烟，来镇定一下自己紧张的神经。",
    "words": {
+    "after": {
+     "zh": "在……之后（介词，后接动名词表示'做完……后'）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
     "entitled": {
-     "zh": "以...为名",
+     "zh": "题为、名为（过去分词作后置定语，修饰 article）",
      "pos": "v.",
-     "ipa": "/ɛntˈaɪtəl/"
+     "ipa": "/ɪnˈtaɪtld/"
+    },
+    "article": {
+     "zh": "文章（指报刊上的文章）",
+     "pos": "n.",
+     "ipa": "/ˈɑːtɪkl/"
+    },
+    "lit": {
+     "zh": "点燃、点着（light 的过去式，此处指点烟）",
+     "pos": "v.",
+     "ipa": "/lɪt/"
+    },
+    "cigarette": {
+     "zh": "香烟、卷烟",
+     "pos": "n.",
+     "ipa": "/ˌsɪɡəˈret/"
     },
     "calm": {
-     "zh": "使镇定",
+     "zh": "使平静、镇定（动词，安抚紧张的情绪）",
      "pos": "v.",
-     "ipa": "/ˈkɑm/"
+     "ipa": "/kɑːm/"
     },
     "nerves": {
-     "zh": "神经",
+     "zh": "神经（nerve 的复数，calm one's nerves 指镇定情绪）",
      "pos": "n.",
-     "ipa": "/ˈnɝv/"
+     "ipa": "/nɜːvz/"
     }
    },
-   "explanation": "**句型**：After + 动名词短语作时间状语；entitled... 为过去分词短语作后置定语，修饰 article；to calm my nerves 为目的状语。\n**词组**：be entitled...「题为……」；calm one's nerves「镇定神经」。"
+   "explanation": "**重点单词**：entitled：题为；lit：点燃；calm：镇定；nerves：神经。\n**短语**：light a cigarette = 点烟；calm one's nerves = 镇定某人的神经、平复情绪。\n**语法**：entitled 是过去分词作后置定语，相当于 an article which was entitled...；After reading... 中介词 after 后接动名词 reading，表示'读完……之后'；to calm my nerves 是动词不定式作目的状语。\n**整句意思**：我读完一篇谈吸烟与健康问题的文章后，点了支烟来让自己绷紧的神经放松一下。"
   },
   {
    "en": "I smoked with concentration and pleasure as I was sure that this would be my last cigarette.",
    "zh": "我聚精会神而又愉快地吸着这枝烟，因为我确信这是我最后一枝烟了。",
    "words": {
+    "smoked": {
+     "zh": "吸、抽（烟）（smoke 的过去式，指抽烟的动作）",
+     "pos": "v.",
+     "ipa": "/sməʊkt/"
+    },
     "concentration": {
-     "zh": "集中，专心",
+     "zh": "专心、专注（聚精会神的状态）",
      "pos": "n.",
-     "ipa": "/ˌkɑnsəntɹˈeɪʃən/"
+     "ipa": "/ˌkɒnsənˈtreɪʃn/"
+    },
+    "pleasure": {
+     "zh": "愉快、乐趣（心里高兴、享受）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒə/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（be sure that... 确信……）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示从过去角度看将来）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "last": {
+     "zh": "最后的（指一系列中的最后一个）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句；that 引导宾语从句，作 sure 的宾语。\n**词组**：with + 名词「……地」，表方式；be sure that...「确信……」。"
+   "explanation": "**重点单词**：concentration：专心；pleasure：愉快；sure：确信。\n**短语**：with concentration = 聚精会神地；be sure that... = 确信……；one's last cigarette = 某人最后一枝烟。\n**语法**：as 引导原因状语从句，意为'因为'；that this would be my last cigarette 中 that 引导宾语从句，作 sure 后补足说明的内容；would 表示过去将来，即从'当时'看将要发生的事。\n**整句意思**：我聚精会神、津津有味地抽着这枝烟，因为我很清楚这将是我这辈子最后一枝烟了。"
   },
   {
    "en": "For a whole week I did not smoke at all and during this time, my wife suffered terribly.",
    "zh": "整整一个星期我根本没有吸烟，在此期间，我妻子吃尽了苦头。",
    "words": {
+    "for": {
+     "zh": "达、持续（介词，表示一段时间）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "whole": {
+     "zh": "整个的、全部的（强调时间从头到尾）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "at all": {
+     "zh": "根本（不）、一点也不（用于否定句加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    },
+    "during": {
+     "zh": "在……期间（介词）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
     "suffered": {
-     "zh": "受苦，受害",
+     "zh": "受苦、吃苦头（suffer 的过去式，此指妻子因作者戒烟而遭罪）",
      "pos": "v.",
-     "ipa": "/ˈsʌfɚ/"
+     "ipa": "/ˈsʌfəd/"
+    },
+    "terribly": {
+     "zh": "厉害地、非常痛苦地（副词，强调程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈterəbli/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；For a whole week 为时间状语。\n**词组**：not... at all「根本没有」；suffer terribly「吃尽苦头」。"
+   "explanation": "**重点单词**：whole：整个的；suffered：受苦；terribly：厉害地。\n**短语**：for a whole week = 整整一个星期；not... at all = 根本不、完全不；during this time = 在此期间。\n**语法**：for + 时间段表示动作持续多久；did not smoke at all 中 not...at all 加强否定语气；and 连接两个并列分句，前一分句说'我'，后一分句转到'妻子'。\n**整句意思**：整整一星期我一根烟都没抽，这一周里我可把我老婆折腾得够呛。"
   },
   {
    "en": "I had all the usual symptoms of someone giving up smoking: a bad temper and an enormous appetite.",
    "zh": "我具备了戒烟者通常表现出来的所有症状：脾气暴躁和食欲旺盛。",
    "words": {
+    "usual": {
+     "zh": "通常的、常见的（指一般人都会有的）",
+     "pos": "adj.",
+     "ipa": "/ˈjuːʒuəl/"
+    },
     "symptoms": {
-     "zh": "症状",
+     "zh": "症状（symptom 的复数，指身体或情绪上的表现）",
      "pos": "n.",
-     "ipa": "/ˈsɪmptəm/"
+     "ipa": "/ˈsɪmptəmz/"
+    },
+    "giving up": {
+     "zh": "戒除、放弃（give up 的现在分词，此处作后置定语修饰 someone）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɪvɪŋ ˈʌp/"
+    },
+    "bad": {
+     "zh": "坏的、糟糕的（a bad temper 指脾气暴躁）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
     },
     "temper": {
-     "zh": "脾气",
+     "zh": "脾气、情绪",
      "pos": "n.",
-     "ipa": "/ˈtɛmpɚ/"
+     "ipa": "/ˈtempə/"
+    },
+    "enormous": {
+     "zh": "巨大的、极大的（夸张地形容胃口大）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːməs/"
     },
     "appetite": {
-     "zh": "胃口，食欲",
+     "zh": "食欲、胃口",
      "pos": "n.",
-     "ipa": "/ˈæpətˌaɪt/"
+     "ipa": "/ˈæpɪtaɪt/"
     }
    },
-   "explanation": "**句型**：冒号后的两个名词短语作 symptoms 的同位语；giving up smoking 为现在分词短语作 someone 的后置定语。\n**词组**：give up smoking「戒烟」；a bad temper「坏脾气」；an enormous appetite「极大的食欲」。"
+   "explanation": "**重点单词**：symptoms：症状；temper：脾气；enormous：巨大的；appetite：食欲。\n**短语**：give up smoking = 戒烟；a bad temper = 坏脾气、脾气暴躁；an enormous appetite = 极大的胃口。\n**语法**：someone giving up smoking 中 giving up smoking 是现在分词短语作后置定语，修饰 someone，相当于 someone who gives up smoking；冒号后用两个并列名词短语列举具体症状。\n**整句意思**：戒烟的人常有的那些毛病我一样不落全占了：动不动就发火，饭量大得吓人。"
   },
   {
    "en": "My friends kept on offering me cigarettes and cigars.",
    "zh": "我的朋友们不断地向我递香烟和雪茄。",
-   "words": {},
-   "explanation": "**语法**：keep on + 动名词「不断地做……」。\n**词组**：offer sb. sth.「递给／给某人某物」。"
+   "words": {
+    "friends": {
+     "zh": "朋友们（friend 的复数）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "kept on": {
+     "zh": "不停地、不断做（keep on doing sth. 反复做某事）",
+     "pos": "phr.",
+     "ipa": "/ˌkept ˈɒn/"
+    },
+    "offering": {
+     "zh": "主动递给、提供（offer 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈɒfərɪŋ/"
+    },
+    "cigarettes": {
+     "zh": "香烟（cigarette 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌsɪɡəˈrets/"
+    },
+    "cigars": {
+     "zh": "雪茄烟（cigar 的复数）",
+     "pos": "n.",
+     "ipa": "/sɪˈɡɑːz/"
+    }
+   },
+   "explanation": "**重点单词**：kept on：不停地；offering：递给；cigars：雪茄。\n**短语**：keep on doing sth. = 不停地做某事；offer sb. sth. = 主动把某物递给某人（也可说 offer sth. to sb.）。\n**语法**：offering me cigarettes 是动名词短语作 keep on 的宾语；offer 后接双宾语，me 是间接宾语，cigarettes 是直接宾语；kept on 表示朋友们一而再、再而三地递烟。\n**整句意思**：朋友们一个劲儿地给我递烟，又是香烟又是雪茄，没完没了。"
   },
   {
    "en": "They made no effort to hide their amusement whenever I produced a packet of sweets from my pocket.",
    "zh": "每当我从口袋里掏出一包糖果时，他们都毫不掩饰地表现出他们对此感到非常好笑。",
    "words": {
-    "produced": {
-     "zh": "拿出",
+    "effort": {
+     "zh": "努力（make no effort to do 指毫不费心、毫不掩饰）",
+     "pos": "n.",
+     "ipa": "/ˈefət/"
+    },
+    "hide": {
+     "zh": "隐藏、掩饰（把情绪藏起来不让别人看见）",
      "pos": "v.",
-     "ipa": "/pɹədˈus/"
+     "ipa": "/haɪd/"
+    },
+    "amusement": {
+     "zh": "乐趣、好笑（此处指他们觉得好笑的神情）",
+     "pos": "n.",
+     "ipa": "/əˈmjuːzmənt/"
+    },
+    "whenever": {
+     "zh": "每当、无论何时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wenˈevə/"
+    },
+    "produced": {
+     "zh": "拿出、掏出（produce 的过去式，此指从口袋里取出来）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːst/"
+    },
+    "packet": {
+     "zh": "小包、一包（a packet of... 一包……）",
+     "pos": "n.",
+     "ipa": "/ˈpækɪt/"
+    },
+    "sweets": {
+     "zh": "糖果（sweet 的复数，英式用法指糖）",
+     "pos": "n.",
+     "ipa": "/swiːts/"
+    },
+    "pocket": {
+     "zh": "口袋、衣袋",
+     "pos": "n.",
+     "ipa": "/ˈpɒkɪt/"
     }
    },
-   "explanation": "**句型**：to hide... 为不定式短语作 effort 的后置定语；whenever 引导时间状语从句「每当……」。\n**词组**：make no effort to do sth.「不努力去……／毫不……」；a packet of「一包……」。"
+   "explanation": "**重点单词**：amusement：好笑、取乐；produced：掏出；whenever：每当。\n**短语**：make no effort to do sth. = 毫不费心去做、毫不掩饰地……；a packet of sweets = 一包糖果。\n**语法**：whenever 引导时间状语从句，表示'每当……的时候'；to hide their amusement 是不定式作 effort 的后置定语，构成 make no effort to hide... 的固定结构。\n**整句意思**：每次我从口袋里摸出一包糖来，他们就明摆着笑话我，一点都不掩饰。"
   },
   {
    "en": "After seven days of this I went to a party.",
    "zh": "这样过了7天以后，我去参加一次聚会。",
-   "words": {},
-   "explanation": "**句型**：After seven days of this 中 this 指代上文「戒烟」一事。\n**词组**：go to a party「去参加聚会」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（表示时间先后顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "seven": {
+     "zh": "七（基数词，修饰 days）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
+    },
+    "days": {
+     "zh": "天、日子（day 的复数，表时间段）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    },
+    "of": {
+     "zh": "……的（of this 指这样熬过的七天）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，went to a party 去参加聚会）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "party": {
+     "zh": "聚会、派对（社交娱乐活动）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
+    }
+   },
+   "explanation": "**重点单词**：went：去（go 的过去式）；party：聚会；after：在……之后。\n**短语**：go to a party = 参加聚会；after + 时间段 = ……之后。\n**语法**：一般过去时 went，叙述过去发生的事；after seven days of this 中的 this 指代前文提到的戒烟经历。\n**整句意思**：熬过了这样的七天之后，我去参加了一场聚会。"
   },
   {
    "en": "Everybody around me was smoking and I felt extremely uncomfortable.",
    "zh": "我周围的每个人都在吸烟，我感到非常不自在。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；around me 作 Everybody 的后置定语。\n**词组**：feel + 形容词「感到……」，feel 作系动词。"
+   "words": {
+    "everybody": {
+     "zh": "每个人、人人（指周围所有的人）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "around": {
+     "zh": "在……周围、环绕（around me 在我身边四周）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "smoking": {
+     "zh": "吸烟、抽烟（smoke 的现在分词，表正在进行的动作）",
+     "pos": "v.",
+     "ipa": "/ˈsməʊkɪŋ/"
+    },
+    "felt": {
+     "zh": "感觉、觉得（feel 的过去式，表心理感受）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "extremely": {
+     "zh": "极其、非常（程度很深）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "uncomfortable": {
+     "zh": "不自在的、难受的（un- 否定前缀 + comfortable 舒适的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkʌmftəbl/"
+    }
+   },
+   "explanation": "**重点单词**：everybody：每个人；felt：感觉（feel 的过去式）；uncomfortable：不自在的。\n**短语**：around me = 在我周围；feel uncomfortable = 感到不自在。\n**语法**：was smoking 为过去进行时，表示过去那段时间里持续进行的动作；and 连接前后两个并列分句。\n**整句意思**：我身边的每个人都在吞云吐雾，让我特别不自在。"
   },
   {
    "en": "When my old friend Brian urged me to accept a cigarette, it was more than I could bear.",
    "zh": "当我的老朋友布赖恩极力劝我接受一枝香烟时，我再也忍不住了。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "old": {
+     "zh": "老的、相识已久的（old friend 老朋友）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
     "urged": {
-     "zh": "力劝，怂恿",
+     "zh": "极力劝说、催促（urge 的过去式，urge sb to do sth 劝某人做某事）",
      "pos": "v.",
-     "ipa": "/ˈɝdʒ/"
+     "ipa": "/ɜːdʒd/"
+    },
+    "accept": {
+     "zh": "接受、收下（accept a cigarette 接过一支烟）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
+    },
+    "cigarette": {
+     "zh": "香烟、卷烟（可数名词）",
+     "pos": "n.",
+     "ipa": "/ˌsɪɡəˈret/"
+    },
+    "bear": {
+     "zh": "忍受、容忍（can't bear 忍受不了）",
+     "pos": "v.",
+     "ipa": "/beə(r)/"
     }
    },
-   "explanation": "**句型**：When 引导时间状语从句；more than I could bear「超出我所能忍受的」，than 后为省略 what 的从句。\n**词组**：urge sb. to do sth.「极力劝说某人做某事」。"
+   "explanation": "**重点单词**：urged：极力劝说；accept：接受；bear：忍受。\n**短语**：urge sb to do sth = 极力劝某人做某事；more than ... could bear = 超出……能忍受的限度。\n**语法**：when 引导时间状语从句；more than I could bear 意为「超过了我所能忍受的程度」，could 表示过去的能力；it 指代「被迫面对香烟诱惑」这件事。\n**整句意思**：老朋友布赖恩一个劲儿地劝我拿一支烟，我实在绷不住了。"
   },
   {
    "en": "I took one guiltily, lit it and smoked with satisfaction.",
    "zh": "我内疚地接过一枝点上，心满意足地抽起来。",
    "words": {
+    "took": {
+     "zh": "拿、接过（take 的过去式，took one 接过一支烟）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "guiltily": {
+     "zh": "内疚地、愧疚地（带着负罪感地）",
+     "pos": "adv.",
+     "ipa": "/ˈɡɪltɪli/"
+    },
+    "lit": {
+     "zh": "点燃（light 的过去式，lit it 把烟点着）",
+     "pos": "v.",
+     "ipa": "/lɪt/"
+    },
+    "smoked": {
+     "zh": "抽烟、吸（烟）（smoke 的过去式）",
+     "pos": "v.",
+     "ipa": "/sməʊkt/"
+    },
+    "with": {
+     "zh": "带着、以（with satisfaction 带着满足感）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
     "satisfaction": {
-     "zh": "满意，满足",
+     "zh": "满足、满意（心愿达成后的痛快）",
      "pos": "n.",
-     "ipa": "/ˌsætəsfˈækʃən/"
+     "ipa": "/ˌsætɪsˈfækʃn/"
     }
    },
-   "explanation": "**句型**：三个并列谓语 took、lit 和 smoked，共用主语 I。\n**词组**：with satisfaction「心满意足地」，with + 名词表方式；guiltily「内疚地」。"
+   "explanation": "**重点单词**：guiltily：内疚地；lit：点燃；satisfaction：满足。\n**短语**：with satisfaction = 心满意足地；take one = 接过一支（烟）。\n**语法**：took, lit and smoked 三个并列谓语动词，都是过去式，按先后顺序描绘一连串动作；with + 名词作方式状语，说明抽烟时的心情。\n**整句意思**：我带着愧疚接过一支烟点上，抽得那叫一个痛快。"
   },
   {
    "en": "My wife was delighted that things had returned to normal once more.",
    "zh": "一切又都恢复了正常，为此我妻子十分高兴。",
    "words": {
     "delighted": {
-     "zh": "欣喜的",
+     "zh": "高兴的、欣喜的（be delighted that... 为某事而高兴）",
      "pos": "adj.",
-     "ipa": "/dɪlˈaɪtəd/"
+     "ipa": "/dɪˈlaɪtɪd/"
+    },
+    "things": {
+     "zh": "情况、事情（复数形式，泛指整体状况）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "returned": {
+     "zh": "恢复、回归（return to normal 恢复正常）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "normal": {
+     "zh": "正常的、常态的（指从前的日常状态）",
+     "pos": "adj.",
+     "ipa": "/ˈnɔːml/"
+    },
+    "once more": {
+     "zh": "再一次、又（表状态重新出现）",
+     "pos": "phr.",
+     "ipa": "/ˌwʌns ˈmɔː(r)/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句（也可看作 delighted 的原因）。\n**语法**：从句用过去完成时 had returned，表示在 was delighted 之前已发生。\n**词组**：be delighted that...「对……感到高兴」；return to normal「恢复正常」；once more「再一次」。"
+   "explanation": "**重点单词**：delighted：高兴的；returned：恢复；normal：正常。\n**短语**：return to normal = 恢复正常；once more = 再一次。\n**语法**：had returned 为过去完成时，表示「恢复正常」发生在「高兴」之前；that 引导从句，说明妻子高兴的原因。\n**课文背景**：作者戒烟期间脾气暴躁、家中不得安宁；复吸后性情恢复如常，妻子反而高兴，这是作者的幽默自嘲。\n**整句意思**：家里一切又跟从前一样了，我妻子为此乐开了花。"
   },
   {
    "en": "Anyway, as Brian pointed out, it is the easiest thing in the world to give up smoking.",
    "zh": "不管怎么说，正如布赖恩指出的那样，戒烟是世界上最容易的事情。",
-   "words": {},
-   "explanation": "**句型**：as 引导非限制性定语从句，指代整个主句（as Brian pointed out「正如布赖恩指出的」）；it 作形式主语，真正主语为 to give up smoking。\n**词组**：point out「指出」；give up + 名词／动名词「放弃……」。"
+   "words": {
+    "anyway": {
+     "zh": "不管怎么说、无论如何（口语中用来转换话题或总结）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweɪ/"
+    },
+    "as": {
+     "zh": "正如、如同（as Brian pointed out 正如布赖恩指出的）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "pointed out": {
+     "zh": "指出（point out 的过去式，点明某个事实或观点）",
+     "pos": "phr.",
+     "ipa": "/ˌpɔɪntɪd ˈaʊt/"
+    },
+    "easiest": {
+     "zh": "最容易的（easy 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈiːziɪst/"
+    },
+    "world": {
+     "zh": "世界（in the world 在世界上，用于强调）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "give up": {
+     "zh": "放弃、戒掉（give up smoking 戒烟）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɪv ˈʌp/"
+    }
+   },
+   "explanation": "**重点单词**：pointed out：指出；easiest：最容易的；give up：放弃、戒掉。\n**短语**：give up smoking = 戒烟；in the world = 世界上（与最高级连用加强语气）；as ... pointed out = 正如……所指出的。\n**语法**：it 作形式主语，真正的主语是 to give up smoking；the easiest thing in the world 用形容词最高级，表示「世界上最容易的事」；as 引导方式状语从句。\n**课文背景**：布赖恩说「戒烟最容易」是句调侃的反话，作者戒烟七天就复吸了，正好印证戒烟其实很难。\n**整句意思**：不管怎样，照布赖恩的说法，戒烟简直是世上最轻松的事。"
   },
   {
    "en": "He himself has done it lots of times!",
    "zh": "他自己就已戒了很多次了！",
-   "words": {},
-   "explanation": "**句型**：has done 为现在完成时，表示过去的动作对现在的影响；himself 作 He 的同位语，加强语气。\n**词组**：lots of times「许多次」。"
+   "words": {
+    "himself": {
+     "zh": "他自己（反身代词，紧跟主语起强调作用，指劝人戒烟的人本人）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "has": {
+     "zh": "已经（助动词，与过去分词 done 连用构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/həz/"
+    },
+    "done": {
+     "zh": "做、干（do 的过去分词，此处指做过“戒烟”这件事）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
+    },
+    "it": {
+     "zh": "它（代词，指代上文的“戒烟”这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "lots of": {
+     "zh": "许多、大量（固定词组，修饰可数名词复数，此处修饰 times）",
+     "pos": "phr.",
+     "ipa": "/lɒts əv/"
+    },
+    "times": {
+     "zh": "次、回（time 表“次数”时常用复数）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    }
+   },
+   "explanation": "**重点单词**：himself：他自己（表强调）；done：做（do 的过去分词）；times：次数。\n**短语**：lots of times = 许多次、很多回；has done it = 已经做过了（it 指代“戒烟”）。\n**语法**：himself 是反身代词作主语 He 的同位语，紧跟主语后强调“是他本人”；has done 是现在完成时（has + 过去分词），表示“戒过很多次”这种经历一直延续到现在、仍未真正戒成；lots of 修饰复数名词 times，说明次数之多。\n**课文背景**：此句出自戒烟话题的对话——对方劝人戒烟，说话人却反驳说劝的人自己就“戒”过很多回，言下之意是他每次都复吸，这种劝说毫无说服力，幽默正来自“戒了多次”等于“一直没戒掉”。\n**整句意思**：劝别人戒烟的他自己就戒过好多回了（可回回都又抽起来）！"
   }
  ]
 }

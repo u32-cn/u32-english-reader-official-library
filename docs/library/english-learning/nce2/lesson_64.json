@@ -5,166 +5,463 @@
    "en": "In 1858, a French engineer, Aime Thome de Gamond, arrived in England with a plan for a twenty-one-mile tunnel under the English Channel.",
    "zh": "1858年，一位名叫埃梅.托梅.德.干蒙的法国工程师籍着建造一条长21英里，穿越英吉利海峡的隧道计划到了英国。",
    "words": {
-    "tunnel": {
-     "zh": "隧道",
+    "french": {
+     "zh": "法国的（France 的形容词形式，首字母须大写）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "engineer": {
+     "zh": "工程师（设计工程、建筑的技术专家）",
      "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+     "ipa": "/ˌendʒɪˈnɪə/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，接大地点时用 in）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "with": {
+     "zh": "带着、怀有（表示随身带着某种东西或想法）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "plan": {
+     "zh": "计划、方案（一套做某事的打算）",
+     "pos": "n.",
+     "ipa": "/plæn/"
+    },
+    "twenty-one-mile": {
+     "zh": "21英里长的（数词+名词构成复合形容词，mile 须用单数）",
+     "pos": "adj.",
+     "ipa": "/ˌtwenti wʌn ˈmaɪl/"
+    },
+    "tunnel": {
+     "zh": "隧道、地道（在地下开凿出来的通道）",
+     "pos": "n.",
+     "ipa": "/ˈtʌnl/"
+    },
+    "under": {
+     "zh": "在……下面（此处指从海底下面穿过）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "english channel": {
+     "zh": "英吉利海峡（英国与法国之间的海域，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ ˈtʃænl/"
     }
    },
-   "explanation": "**句型**：Aime Thome de Gamond 为 a French engineer 的同位语；with a plan... 作伴随状语。\n**语法**：twenty-one-mile 为复合形容词，修饰 tunnel，名词 mile 用单数。\n**词组**：arrive in「到达（大地点）」；a plan for...「……的计划」。"
+   "explanation": "**重点单词**：engineer：工程师；arrived：到达；plan：计划；tunnel：隧道。\n**短语**：arrive in + 大地点「到达某地」；with a plan for...「带着一项……的计划」；twenty-one-mile tunnel「21英里长的隧道」。\n**语法**：arrived 是一般过去时，动作发生在1858年；a French engineer 与 Aime Thome de Gamond 是同位语；for a twenty-one-mile tunnel 与 under the English Channel 都是介词短语作后置定语。\n**课文背景**：英吉利海峡位于英法两国之间，最窄处约34公里宽，连接两国的海峡隧道于1994年正式通车。\n**整句意思**：早在1858年，法国工程师埃梅·托梅·德·干蒙就带着一套修建海底隧道、横穿英吉利海峡的方案来到了英国。"
   },
   {
    "en": "He said that it would be possible to build a platform in the centre of the Channel.",
    "zh": "他说，可以在隧道中央建造一座平台。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句；从句中 it 为形式主语，真正主语为不定式 to build a platform。\n**词组**：in the centre of...「在……中央」。"
+   "words": {
+    "said": {
+     "zh": "说、讲（say 的过去式，用来引出别人说过的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "it": {
+     "zh": "它（此处作形式主语，真正的主语是后面的不定式短语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示从过去时间看的将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "possible": {
+     "zh": "可能的、可行的（有办法做到的）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "build": {
+     "zh": "建造、修建（把东西造起来）",
+     "pos": "v.",
+     "ipa": "/bɪld/"
+    },
+    "platform": {
+     "zh": "平台、平台岛（高出周围水面的平整构筑物）",
+     "pos": "n.",
+     "ipa": "/ˈplætfɔːm/"
+    },
+    "centre": {
+     "zh": "中心、中央（英式拼写，美式拼作 center）",
+     "pos": "n.",
+     "ipa": "/ˈsentə/"
+    }
+   },
+   "explanation": "**重点单词**：said：说；possible：可能的；platform：平台；centre：中心。\n**短语**：in the centre of...「在……的正中央」；it would be possible to do sth「做某事将是可行的」。\n**语法**：that 引导宾语从句，作 said 的宾语；主句是一般过去时，从句用 would 表示过去将来；it 是形式主语，真正的主语是不定式 to build a platform。\n**整句意思**：他说，将来完全可以在海峡正中间修出一座平台来。"
   },
   {
    "en": "This platform would serve as a port and a railway station.",
    "zh": "这座平台将用作码头和火车站。",
    "words": {
-    "port": {
-     "zh": "港口",
+    "platform": {
+     "zh": "平台（指上句中建于海峡中央的人工平台）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹt/"
+     "ipa": "/ˈplætfɔːm/"
+    },
+    "would": {
+     "zh": "将会（情态动词，表示过去将来时）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "serve": {
+     "zh": "用作、充当；服务（此处指平台可作某用途）",
+     "pos": "v.",
+     "ipa": "/sɜːv/"
+    },
+    "as": {
+     "zh": "作为、当作（serve as 是固定搭配）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "port": {
+     "zh": "港口、码头（船只停靠、装卸货物的地方）",
+     "pos": "n.",
+     "ipa": "/pɔːt/"
+    },
+    "railway": {
+     "zh": "铁路、铁道（火车行驶的轨道系统）",
+     "pos": "n.",
+     "ipa": "/ˈreɪlweɪ/"
+    },
+    "station": {
+     "zh": "车站（火车停靠上客的地方）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
     }
    },
-   "explanation": "**语法**：would 表示过去将来的情况。\n**词组**：serve as「用作、充当」。"
+   "explanation": "**重点单词**：serve：充当、用作；port：港口、码头；railway station：火车站。\n**短语**：serve as...「被用作、充当……」；a port and a railway station「码头和火车站」。\n**语法**：would + 动词原形构成过去将来时，即站在1858年那个时间点谈将来；serve as 中 as 是介词，后面接并列的两个名词。\n**整句意思**：这座平台将一物两用，既是码头，又是火车站。"
   },
   {
    "en": "The tunnel would be well-ventilated if tall chimneys were built above sea level.",
    "zh": "如果再建些伸出海面的高大的烟囱状通风管，隧道就具备了良好的通风条件。",
    "words": {
-    "tunnel": {
-     "zh": "隧道",
-     "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+    "well-ventilated": {
+     "zh": "通风良好的（well + ventilate 的过去分词构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌwel ˈventɪleɪtɪd/"
     },
-    "ventilated": {
-     "zh": "通风",
-     "pos": "v.",
-     "ipa": "/ˈvɛntəlˌeɪt/"
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "tall": {
+     "zh": "高的（多指细高的物体，如烟囱、树木）",
+     "pos": "adj.",
+     "ipa": "/tɔːl/"
     },
     "chimneys": {
-     "zh": "烟囱",
+     "zh": "烟囱（chimney 的复数，此处指伸出海面的通风管道）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪmni/"
+     "ipa": "/ˈtʃɪmniz/"
+    },
+    "built": {
+     "zh": "被建造（build 的过去分词，were built 是被动语态）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "above": {
+     "zh": "在……上方、高出（高于某一水平面）",
+     "pos": "prep.",
+     "ipa": "/əˈbʌv/"
     },
     "sea level": {
-     "zh": "海平面",
-     "pos": "",
-     "ipa": "/ˈsi ˈlɛvəl/"
+     "zh": "海平面（海水表面的平均高度，是海拔的零点）",
+     "pos": "n.",
+     "ipa": "/ˌsiː ˈlevl/"
     }
    },
-   "explanation": "**语法**：虚拟语气，表示与事实相反的假设：if 从句用过去式（被动语态 were built），主句用 would + 动词原形（would be）。\n**词组**：above sea level「海平面以上」。"
+   "explanation": "**重点单词**：well-ventilated：通风良好的；chimneys：烟囱；above sea level：高出海平面。\n**短语**：above sea level「高于海平面、伸出海面」；well-ventilated「通风良好」。\n**语法**：if 引导非真实条件句（虚拟语气）：烟囱当年并未真的建成，只是设想，故主句用 would be，从句用过去式 were built（被动语态），表示纯属假设。\n**整句意思**：假如在海上竖起几根高高的烟囱直通隧道，里面的空气就能流通了。"
   },
   {
    "en": "In 1860, a better plan was put forward by an Englishman, William Low.",
    "zh": "1860年，一位名叫威廉.洛的英国人提出了一项更好的计划。",
-   "words": {},
-   "explanation": "**句型**：一般过去时被动语态 was put forward by...；William Low 为 an Englishman 的同位语。\n**词组**：put forward「提出」。"
+   "words": {
+    "better": {
+     "zh": "更好的（good/well 的比较级，与此前方案相比）",
+     "pos": "adj.",
+     "ipa": "/ˈbetə/"
+    },
+    "plan": {
+     "zh": "计划、方案（解决某个问题的一套办法）",
+     "pos": "n.",
+     "ipa": "/plæn/"
+    },
+    "put forward": {
+     "zh": "提出（put 的过去分词 + forward，固定短语；put 的过去式与过去分词同形）",
+     "pos": "phr.",
+     "ipa": "/ˌpʊt ˈfɔːwəd/"
+    },
+    "englishman": {
+     "zh": "英国人（对英格兰男子的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃmən/"
+    },
+    "by": {
+     "zh": "由、被（被动语态中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "william low": {
+     "zh": "威廉·洛（英国人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪljəm ˈləʊ/"
+    }
+   },
+   "explanation": "**重点单词**：better：更好的；put forward：提出；Englishman：英国人。\n**短语**：put forward a plan「提出一项计划」；be put forward by...「由……提出」。\n**语法**：一般过去时被动语态 was put forward，plan 是被提出的对象，由 by an Englishman 点明动作执行者；better 是比较级，暗含与干蒙1858年方案的对比；William Low 作 an Englishman 的同位语。\n**整句意思**：到了1860年，一个叫威廉·洛的英国人拿出了一个更高明的主意。"
   },
   {
    "en": "He suggested that a double railway-tunnel should be built.",
    "zh": "他提议建一条双轨隧道，这样就解决了通风问题。",
    "words": {
-    "double": {
-     "zh": "双的",
-     "pos": "adj.",
-     "ipa": "/ˈdʌbəl/"
+    "suggested": {
+     "zh": "建议、提议（suggest 的过去式，后接 that 虚拟语气从句）",
+     "pos": "v.",
+     "ipa": "/səˈdʒestɪd/"
     },
-    "tunnel": {
-     "zh": "隧道",
+    "that": {
+     "zh": "（连接词，引导宾语从句）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "double": {
+     "zh": "双的、两层的（指两条并行的隧道）",
+     "pos": "adj.",
+     "ipa": "/ˈdʌbl/"
+    },
+    "railway-tunnel": {
+     "zh": "铁路隧道（railway + tunnel 构成的复合名词）",
      "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+     "ipa": "/ˈreɪlweɪ ˈtʌnl/"
+    },
+    "should": {
+     "zh": "应当、应该（情态动词，此处是 suggest 后虚拟语气的标志）",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "be built": {
+     "zh": "被建造（被动语态，隧道是被人修建的对象）",
+     "pos": "v.",
+     "ipa": "/biː bɪlt/"
     }
    },
-   "explanation": "**语法**：suggest 后的宾语从句用虚拟语气 (should) do，should 可省略；从句为被动语态 should be built。\n**词组**：suggest that...「提议……」。"
+   "explanation": "**重点单词**：suggested：建议；double：双的；railway-tunnel：铁路隧道。\n**短语**：double railway-tunnel「双线铁路隧道（两条并行的隧道）」；be built「被建造」。\n**语法**：suggest 表示建议时，其 that 宾语从句须用虚拟语气 (should) + 动词原形，本句保留了 should；should be built 是含情态动词的被动语态，因为隧道是被建的。\n**课文背景**：修两条并行的隧道既能双向通车，又便于彼此连通、改善通风，后来实际建成的海峡隧道正是采用了这一思路。\n**整句意思**：他提议应当挖出两条并行的铁路隧道，这样一来通风的难题也就迎刃而解了。"
   },
   {
    "en": "This would solve the problem of ventilation, for if a train entered this tunnel, it would draw in fresh air behind it.",
    "zh": "因为如果有列火车开进隧道，它就把新鲜空气随之抽进了隧道。",
    "words": {
-    "ventilation": {
-     "zh": "通风",
-     "pos": "n.",
-     "ipa": "/ˌvɛntəlˈeɪʃən/"
+    "solve": {
+     "zh": "解决、解答（想办法处理难题）",
+     "pos": "v.",
+     "ipa": "/sɒlv/"
     },
-    "tunnel": {
-     "zh": "隧道",
+    "problem": {
+     "zh": "问题、难题（需要设法解决的困难）",
      "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+     "ipa": "/ˈprɒbləm/"
+    },
+    "ventilation": {
+     "zh": "通风、换气（让空气流通、排出浊气）",
+     "pos": "n.",
+     "ipa": "/ˌventɪˈleɪʃn/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出表原因的分句）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "train": {
+     "zh": "火车、列车",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "entered": {
+     "zh": "进入、开进（enter 的过去式，指火车驶入隧道）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "draw in": {
+     "zh": "吸入、带进（固定搭配，指火车把空气带进来）",
+     "pos": "phr.",
+     "ipa": "/drɔː ɪn/"
+    },
+    "fresh": {
+     "zh": "新鲜的（形容洁净、流动的空气）",
+     "pos": "adj.",
+     "ipa": "/freʃ/"
+    },
+    "behind": {
+     "zh": "在……后面（指火车车身后方的位置）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表原因；if 引导虚拟条件句（对当时尚未实现的情况作假设）：从句用过去式 entered，主句用 would + 动词原形。\n**词组**：draw in「吸入、抽入」。"
+   "explanation": "**重点单词**：solve：解决；ventilation：通风；draw in：吸进、带入；fresh：新鲜的。\n**短语**：solve the problem of... = 解决……的问题；draw in = 吸入、带进；fresh air = 新鲜空气。\n**语法**：would solve 和 would draw 都是 would+动词原形，表示设想方案中『将会』发生的情景；for 是并列连词，引出原因分句；if a train entered..., it would draw... 为条件句，意思是『如果火车开进来，就会把空气带进去』。\n**课文背景**：1860年英国人威廉·洛提出修建『双轨隧道』的改进方案，火车通过隧道时可自然带入新鲜空气，无需另建通风设施。\n**整句意思**：这样一来通风问题就解决了，火车一开进隧道，就会把新鲜空气带进去。"
   },
   {
    "en": "Forty-two years later a tunnel was actually begun.",
    "zh": "42年以后，隧道实际已经开始建了。",
    "words": {
+    "forty-two": {
+     "zh": "四十二（数字42，此处表年数）",
+     "pos": "num.",
+     "ipa": "/ˌfɔːti ˈtuː/"
+    },
+    "later": {
+     "zh": "以后、后来（在某个时间点之后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
     "tunnel": {
-     "zh": "隧道",
+     "zh": "隧道（穿过海峡或山体的地下通道）",
      "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+     "ipa": "/ˈtʌnl/"
+    },
+    "actually": {
+     "zh": "实际上、真正地（强调事情确实发生了）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，与 was 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 was begun（begin - began - begun）。\n**词组**：... years later「……年之后」。"
+   "explanation": "**重点单词**：tunnel：隧道；actually：实际上；begun：开始（begin 的过去分词）。\n**短语**：Forty-two years later = 42年以后；a tunnel was begun = 隧道开工了。\n**语法**：was begun 是一般过去时的被动语态（was+过去分词 begun），隧道是『被开工修建』的；Forty-two years later 作时间状语置于句首，强调时间的推移。\n**课文背景**：德·加蒙德的方案提出后，英法双方确实启动了海峡隧道工程，但后来因英国担心敌人借隧道入侵而中途放弃。\n**整句意思**：又过了42年，隧道总算真正动工了。"
   },
   {
    "en": "If, at the time, the British had not feared invasion, it would have been completed.",
    "zh": "如果不是因为那时英国人害怕入侵，隧道早已建成了。",
    "words": {
+    "if": {
+     "zh": "如果、假如（引导条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "at the time": {
+     "zh": "在当时、那时候（指过去提到的那个时间）",
+     "pos": "phr.",
+     "ipa": "/ət ðə taɪm/"
+    },
+    "british": {
+     "zh": "英国人（the British 总称英国人民）",
+     "pos": "n.",
+     "ipa": "/ˈbrɪtɪʃ/"
+    },
     "feared": {
-     "zh": "害怕",
+     "zh": "害怕、畏惧（fear 的过去式，担心坏事发生）",
      "pos": "v.",
-     "ipa": "/ˈfɪɹ/"
+     "ipa": "/fɪəd/"
     },
     "invasion": {
-     "zh": "入侵，侵略",
+     "zh": "入侵、侵略（敌军武力打进国境）",
      "pos": "n.",
-     "ipa": "/ˌɪnvˈeɪʒən/"
+     "ipa": "/ɪnˈveɪʒn/"
+    },
+    "completed": {
+     "zh": "完成、建成（complete 的过去分词，此处用于被动结构）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
     }
    },
-   "explanation": "**语法**：虚拟语气，表示与过去事实相反：if 从句用 had + 过去分词（had not feared），主句用 would have + 过去分词（would have been completed，被动）。\n**词组**：at the time「在当时」。"
+   "explanation": "**重点单词**：feared：害怕；invasion：入侵；completed：建成、完成。\n**短语**：at the time = 当时；the British = 英国人（总称）；fear invasion = 害怕被入侵。\n**语法**：本句是表示与过去事实相反的虚拟语气：if 从句用 had not feared（过去完成时），主句用 would have been completed（would have been+过去分词，被动语态），意思是『本来能够建成』，而事实是当年并未建成。\n**整句意思**：要是当时英国人不是那么害怕敌人打进来，隧道早就完工了。"
   },
   {
    "en": "The world had to wait almost another 100 years for the Channel Tunnel.",
    "zh": "世界不得不再等将近100年才看到海峡隧道竣工。",
    "words": {
-    "tunnel": {
-     "zh": "隧道",
+    "world": {
+     "zh": "世界（此处借指全世界的人们）",
      "pos": "n.",
-     "ipa": "/ˈtʌnəl/"
+     "ipa": "/wɜːld/"
+    },
+    "had to": {
+     "zh": "不得不、只得（have to 的过去式，表示客观上必须）",
+     "pos": "phr.",
+     "ipa": "/hæd tuː/"
+    },
+    "wait": {
+     "zh": "等待、等候（一直等到某事发生）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "almost": {
+     "zh": "几乎、将近（接近某个数量但略少一点）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "another": {
+     "zh": "再、又（与数字连用，表示在原有基础上额外增加）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "channel tunnel": {
+     "zh": "海峡隧道（指英法海底隧道，穿过英吉利海峡的铁路隧道，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtʃænl ˈtʌnl/"
+    },
+    "for": {
+     "zh": "等……（与 wait 搭配，引出等待的对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**句型**：had to 表示过去「不得不」。\n**词组**：wait for...「等待……」；another 100 years「再一百年」。"
+   "explanation": "**重点单词**：had to：不得不；wait：等待；almost：将近；another：又、再。\n**短语**：wait...for... = 等待……；another 100 years = 再等100年。\n**语法**：had to 是 have to 的过去式，表示客观条件所迫的『不得不』；wait for 是固定搭配，wait almost another 100 years for the Channel Tunnel 意为『为等到海峡隧道又等了将近100年』；another 与数词连用表示在原有时间上追加的数量。\n**课文背景**：19世纪的隧道工程动工后即告停摆，直到1994年英法海底隧道才通车，前后相隔近一个世纪。\n**整句意思**：人们只好又苦苦等了差不多一百年，才等来英法海底隧道建成。"
   },
   {
    "en": "It was officially opened on March 7, 1994, finally connecting Britain to the European continent.",
    "zh": "它于1994年3月7日正式开通，将英国与欧洲大陆连到了一起。",
    "words": {
     "officially": {
-     "zh": "正式地",
+     "zh": "正式地、官方地（经官方仪式或宣布）",
      "pos": "adv.",
-     "ipa": "/əfˈɪʃəli/"
+     "ipa": "/əˈfɪʃəli/"
+    },
+    "opened": {
+     "zh": "开通、启用（open 的过去式，此处指隧道正式通车）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "finally": {
+     "zh": "终于、最终（经过长久等待后达成）",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
     },
     "connecting": {
-     "zh": "连接",
+     "zh": "连接、连通（connect 的现在分词，此处作状语）",
      "pos": "v.",
-     "ipa": "/kənˈɛkt/"
+     "ipa": "/kəˈnektɪŋ/"
+    },
+    "britain": {
+     "zh": "英国、不列颠（专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈbrɪtn/"
     },
     "european": {
-     "zh": "欧洲的",
+     "zh": "欧洲的（形容词，修饰 continent）",
      "pos": "adj.",
-     "ipa": "/ˌjʊɹəpˈiən/"
+     "ipa": "/ˌjʊərəˈpiːən/"
     },
     "continent": {
-     "zh": "大陆",
+     "zh": "大陆、洲（此处特指欧洲大陆）",
      "pos": "n.",
-     "ipa": "/ˈkɑntənənt/"
+     "ipa": "/ˈkɒntɪnənt/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 was opened；现在分词短语 connecting... 作结果状语。\n**词组**：connect... to...「把……与……连接起来」。"
+   "explanation": "**重点单词**：officially：正式地；opened：开通；connecting：连接；continent：大陆。\n**短语**：be opened = 被开通、正式启用；connect...to... = 把……与……连接起来；the European continent = 欧洲大陆。\n**语法**：was opened 为一般过去时被动语态，表示隧道『被正式开通』；finally connecting Britain to the European continent 是现在分词短语作结果状语，逻辑主语是前面的 it（隧道），补充说明开通带来的结果。\n**课文背景**：1994年3月7日，英法两国合建的英吉利海峡隧道正式通车，英国从此与欧洲大陆陆地相连，结束了孤悬海上的历史。\n**整句意思**：隧道于1994年3月7日正式通车，终于把英国和欧洲大陆连成了一片。"
   }
  ]
 }

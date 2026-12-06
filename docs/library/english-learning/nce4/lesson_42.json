@@ -6,361 +6,1373 @@
    "zh": "地震就像夜间的小偷，不打招呼就来了。",
    "words": {
     "earthquake": {
-     "zh": "地震",
+     "zh": "地震（earth「地」+ quake「震动」的合成词）",
      "pos": "n.",
-     "ipa": "/ˈɝθkwˌeɪk/"
+     "ipa": "/ˈɜːθkweɪk/"
     },
-    "like a thief in the night": {
-     "zh": "像夜间的小偷",
-     "pos": "",
-     "ipa": "/ˈlaɪk ə θˈif ɪn ðə ˈnaɪt/"
+    "comes": {
+     "zh": "来、来临（come 的第三人称单数，表示经常发生的情况）",
+     "pos": "v.",
+     "ipa": "/kʌmz/"
+    },
+    "like": {
+     "zh": "像、如同（介词，引出比喻）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "thief": {
+     "zh": "小偷、贼（复数为 thieves）",
+     "pos": "n.",
+     "ipa": "/θiːf/"
+    },
+    "night": {
+     "zh": "夜晚、夜间",
+     "pos": "n.",
+     "ipa": "/naɪt/"
+    },
+    "without": {
+     "zh": "没有、不（介词，后接名词，表示缺少某物）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "warning": {
+     "zh": "警告、预警（warn「警告」的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːnɪŋ/"
     }
    },
-   "explanation": "**句型**：like a thief in the night 为介词短语作方式状语；without warning 为介词短语作状语。\n**词组**：like a thief in the night「像夜间的小偷一样」；without warning「不打招呼，毫无预警」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **ninepin** (n.) 九柱戏中的木柱\n- **seismometer** (n.) 地震仪\n- **graph** (n.) 图表\n- **recording an earthquake** () 记录地震"
+   "explanation": "**重点单词**：earthquake：地震；thief：小偷；warning：警告、预警。\n**短语**：like a thief in the night = 像夜间的小偷（比喻来得悄无声息）；without warning = 毫无预兆、不打招呼。\n**语法**：comes 用一般现在时，陈述地震发生的普遍规律；like 是介词引出比喻；without 是介词，后接名词 warning，构成介词短语作状语，表示「没有……」。\n**整句意思**：地震来之前一点动静都没有，就跟半夜溜进屋的小偷一样，事先不打任何招呼。"
   },
   {
    "en": "It was necessary, therefore, to invent instruments that neither slumbered nor slept.",
    "zh": "因此，有必要发明一种仪器，既不打盹儿，也不睡觉。",
    "words": {
-    "slumbered": {
-     "zh": "睡眠",
+    "necessary": {
+     "zh": "必要的、必需的",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "therefore": {
+     "zh": "因此、所以（承接上文的推论）",
+     "pos": "adv.",
+     "ipa": "/ˈðeəfɔː/"
+    },
+    "invent": {
+     "zh": "发明、创造（指从无到有地设计出新东西）",
      "pos": "v.",
-     "ipa": "/ˈslʌmbɚ/"
+     "ipa": "/ɪnˈvent/"
+    },
+    "instruments": {
+     "zh": "仪器、仪表（instrument 的复数，指科学观测装置）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstrəmənts/"
+    },
+    "neither": {
+     "zh": "既不（与 nor 搭配成 neither...nor...，连接两个都否定的成分）",
+     "pos": "conj.",
+     "ipa": "/ˈnaɪðə/"
+    },
+    "slumbered": {
+     "zh": "打盹、小睡（slumber 的过去式，指睡得浅）",
+     "pos": "v.",
+     "ipa": "/ˈslʌmbəd/"
+    },
+    "slept": {
+     "zh": "睡觉、熟睡（sleep 的过去式）",
+     "pos": "v.",
+     "ipa": "/slept/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，真正主语为不定式 to invent instruments...；that 引导定语从句，修饰 instruments（that 作从句主语）；neither... nor... 连接两个并列谓语。\n**词组**：neither... nor...「既不……也不……」。"
+   "explanation": "**重点单词**：necessary：必要的；invent：发明；slumbered：打盹；slept：熟睡。\n**短语**：It is necessary to do sth. = 有必要做某事；neither...nor... = 既不……也不……。\n**语法**：It 是形式主语，真正的主语是不定式 to invent instruments；that 引导定语从句修饰 instruments；从句里 neither slumbered nor slept 把两个并列谓语一起否定，都用过去式。\n**课文背景**：上文把地震比作夜间的小偷，因此观测地震的仪器必须像警觉的守夜人，连打个盹（slumber）或熟睡（sleep）都不行，形象强调仪器须时刻保持警戒。\n**整句意思**：所以人们必须造出一种始终保持警觉、连打个盹儿都不行的仪器来。"
   },
   {
    "en": "Some devices were quite simple.",
    "zh": "有些装置非常简单。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，一般过去时。\n**词组**：quite + 形容词「相当……」。"
+   "words": {
+    "some": {
+     "zh": "一些、有些（此处指装置中的一部分）",
+     "pos": "det.",
+     "ipa": "/sʌm/"
+    },
+    "devices": {
+     "zh": "装置、设备（device 的复数，指为特定用途设计的器械）",
+     "pos": "n.",
+     "ipa": "/dɪˈvaɪsɪz/"
+    },
+    "were": {
+     "zh": "是（be 动词的过去式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "quite": {
+     "zh": "相当、颇为（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "simple": {
+     "zh": "简单的、构造不复杂的",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    }
+   },
+   "explanation": "**重点单词**：devices：装置；quite：相当；simple：简单。\n**语法**：were 是 be 动词的过去式，与复数主语 devices 搭配，构成「主系表」结构；quite 修饰形容词 simple，加强程度，意为「相当简单」。\n**整句意思**：这些装置里头，有些设计得还挺简单。"
   },
   {
    "en": "One, for instance, consisted of rods of various lengths and thicknesses which would stand up on end like ninepins.",
    "zh": "例如，有一种装置是由一些长短、粗细不同的木棒组成，就像九柱戏的木棒一样竖立着。",
    "words": {
+    "one": {
+     "zh": "一个、其中之一（代词，指上文的 devices 中的一种）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "for instance": {
+     "zh": "例如、比如（用来举例说明）",
+     "pos": "phr.",
+     "ipa": "/fɔː ˈɪnstəns/"
+    },
+    "consisted": {
+     "zh": "由……组成、包含（consist 的过去式，与 of 搭配）",
+     "pos": "v.",
+     "ipa": "/kənˈsɪstɪd/"
+    },
+    "rods": {
+     "zh": "杆、棒（rod 的复数，此处指细长的木棒）",
+     "pos": "n.",
+     "ipa": "/rɒdz/"
+    },
+    "various": {
+     "zh": "各种不同的、各种各样的",
+     "pos": "adj.",
+     "ipa": "/ˈveəriəs/"
+    },
+    "lengths": {
+     "zh": "长度（length 的复数，指长短不一）",
+     "pos": "n.",
+     "ipa": "/leŋθs/"
+    },
+    "thicknesses": {
+     "zh": "粗细、厚度（thickness 的复数，指粗细各异）",
+     "pos": "n.",
+     "ipa": "/ˈθɪknəsɪz/"
+    },
+    "on end": {
+     "zh": "竖着、直立（end 表示「端、头」，on end 即一端朝下竖立）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈend/"
+    },
     "ninepins": {
-     "zh": "九柱戏中的木柱",
+     "zh": "九柱戏、九柱戏的木柱（欧洲传统游戏，竖九根木柱用球撞倒）",
      "pos": "n.",
      "ipa": "/ˈnaɪnpɪnz/"
-    },
-    "rods of various lengths and thicknesses": {
-     "zh": "长短、粗细不同的木棒",
-     "pos": "",
-     "ipa": "/ˈɹɑdz ˈʌv ˈvɛɹiəs ˈlɛŋkθs ənd/"
-    },
-    "stand up on end like ninepins": {
-     "zh": "像九柱戏的木棒一样竖立着",
-     "pos": "",
-     "ipa": "/ˈstænd ˈʌp ˈɑn ˈɛnd ˈlaɪk/"
     }
    },
-   "explanation": "**句型**：for instance 为插入语「例如」；which 引导定语从句，修饰 rods（which 作从句主语），would 表示过去的一般情况。\n**词组**：consist of「由……组成」；of various lengths and thicknesses「长短粗细不同的」；stand up on end「竖立着」。"
+   "explanation": "**重点单词**：consisted of：由……组成；various：各种各样的；ninepins：九柱戏木柱。\n**短语**：for instance = 例如；consist of = 由……构成（不能用于被动语态）；stand up on end = 直立起来、竖着立住；like ninepins = 像九柱戏的木柱一样。\n**语法**：One 指上文的 devices 中的一种；of various lengths and thicknesses 是介词短语作后置定语，说明 rods 长短粗细不一；which 引导定语从句修饰 rods；would 表示过去的倾向或经常出现的状态。\n**课文背景**：ninepins（九柱戏）是欧洲传统游戏，将九根木柱竖立在地上，用球把它们撞倒，此处用来形容装置中的木棒一根根直立的样子。\n**整句意思**：比如说，有一种装置就是由几根长短粗细各不相同的木棒组成的，它们一根根竖立着，活像九柱戏里的木柱。"
   },
   {
    "en": "When a shock came, it shook the rigid table upon which these stood.",
    "zh": "一旦有地震，就会震动竖立在坚硬的桌子上的木棒。",
    "words": {
+    "when": {
+     "zh": "当……的时候、一旦（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "shock": {
+     "zh": "震动、冲击（指地震传来的晃动）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "shook": {
+     "zh": "使摇晃、震动（shake 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
     "rigid": {
-     "zh": "坚硬的",
+     "zh": "坚硬的、刚性的（不易弯曲变形的）",
      "pos": "adj.",
-     "ipa": "/ˈɹɪdʒəd/"
+     "ipa": "/ˈrɪdʒɪd/"
+    },
+    "table": {
+     "zh": "桌子（此处指安放仪器的台子）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    },
+    "upon": {
+     "zh": "在……之上（on 的较正式说法，此处与 which 搭配）",
+     "pos": "prep.",
+     "ipa": "/əˈpɒn/"
+    },
+    "stood": {
+     "zh": "竖立、立放（stand 的过去式）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；upon which these stood 为「介词 + 关系代词」引导的定语从句，修饰 table；these 代替 the rods。\n**词组**：upon which「在……上面」，upon 为正式用法。"
+   "explanation": "**重点单词**：shock：震动、冲击；shook：使摇晃（shake 的过去式）；rigid：坚硬的；stood：竖立（stand 的过去式）。\n**短语**：upon which these stood = 竖立在它上面的那些（介词 upon + 关系代词 which 引导定语从句）。\n**语法**：When 引导时间状语从句，说明震动发生的时机；upon which these stood 是「介词 + which」的定语从句，修饰 table，相当于 which these stood on；these 指前文的木棒 rods；主句谓语 shook 用过去式，it 指代 shock（震动）。\n**整句意思**：震动一来，那张结实的桌子就被撼得晃动，竖在上面的木棒自然也跟着摇。"
   },
   {
    "en": "If it were gentle, only the more unstable rods fell.",
    "zh": "如果地震轻微，只有不稳定的木棒倒下。",
-   "words": {},
-   "explanation": "**语法**：if 从句用 were（虚拟语气，表示假设的情况），主句用一般过去时 fell，描述该装置的一般工作原理。\n**词组**：the more unstable rods「较不稳定的木棒」，the + 比较级修饰复数名词。"
+   "words": {
+    "gentle": {
+     "zh": "轻微的、和缓的（指震动幅度不大）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentl/"
+    },
+    "only": {
+     "zh": "只有、仅仅（强调范围之小）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "more": {
+     "zh": "更（与 unstable 连用构成比较级 more unstable「更不稳定的」）",
+     "pos": "adv.",
+     "ipa": "/mɔː/"
+    },
+    "unstable": {
+     "zh": "不稳固的、容易倒的（un- 否定前缀 + stable「稳定的」）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈsteɪbl/"
+    },
+    "rods": {
+     "zh": "木棒、杆（rod 的复数，承上文所述装置中的木棒）",
+     "pos": "n.",
+     "ipa": "/rɒdz/"
+    },
+    "fell": {
+     "zh": "倒下、倒落（fall 的过去式）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    }
+   },
+   "explanation": "**重点单词**：gentle：轻微的；unstable：不稳固的；fell：倒下（fall 的过去式）。\n**短语**：the more unstable rods = 比较不稳固的那些木棒（the + 比较级 + 名词，特指其中立得最不稳的那部分）。\n**语法**：If it were gentle 用虚拟语气，be 动词不分人称一律用 were，表示对情况的假设；it 指上文的 shock（震动）；only 放在主语前，强调倒下的只是少数。\n**整句意思**：如果震动比较轻，就只有那些立得不太稳的木棒才会倒下来。"
   },
   {
    "en": "If it were severe, they all fell.",
    "zh": "如果地震剧烈，所有的木棒都会倒下。",
-   "words": {},
-   "explanation": "**句型**：与上句并列的 if 条件句，结构相同；they 代替 the rods。\n**词组**：severe「剧烈的」。"
+   "words": {
+    "if": {
+     "zh": "如果、假如（引出假设条件）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "severe": {
+     "zh": "剧烈的、严重的（形容地震很强烈）",
+     "pos": "adj.",
+     "ipa": "/sɪˈvɪə/"
+    },
+    "were": {
+     "zh": "是（be 的过去式虚拟形式，表示假设情况）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "they": {
+     "zh": "它们（指文中用来测震的木棒）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "all": {
+     "zh": "全部、都（表示范围内无一例外）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "fell": {
+     "zh": "倒下、倒落（fall 的过去式，指木棒倒伏）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    }
+   },
+   "explanation": "**重点单词**：severe：剧烈的；fell：倒下；all：全都。\n**语法**：if 从句中用 were，是 be 的过去虚拟形式，表示假设条件“如果地震很剧烈”；fell 是 fall 的过去式，指木棒倒下这一已发生的结果。\n**课文背景**：课文介绍早期测震装置——细木棒竖立放置，地震越剧烈，倒下的木棒越多。\n**整句意思**：要是地震够剧烈，这些木棒就会统统倒下来。"
   },
   {
    "en": "Thus the rods, by falling, and by the direction in which they fell, recorded for the slumbering scientist the strength of a shock that was too weak to waken him, and the direction from which it came.",
    "zh": "由于地震太弱而未惊醒科学家时，木棒倒下的多少和倒下的方向就为科学家记录下了地震的强度和地震方向。",
    "words": {
-    "slumbering": {
-     "zh": "睡眠",
+    "thus": {
+     "zh": "这样、从而（表示以某种方式达到结果）",
+     "pos": "adv.",
+     "ipa": "/ðʌs/"
+    },
+    "rods": {
+     "zh": "杆、木棒（rod 的复数，指文中测震用的细杆）",
+     "pos": "n.",
+     "ipa": "/rɒdz/"
+    },
+    "falling": {
+     "zh": "倒下、倒落（fall 的动名词，指倒下的方式）",
      "pos": "v.",
-     "ipa": "/ˈslʌmbɚ/"
+     "ipa": "/ˈfɔːlɪŋ/"
+    },
+    "direction": {
+     "zh": "方向（指木棒倒下的方位）",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃn/"
+    },
+    "recorded": {
+     "zh": "记录、记下（record 的过去式，指间接记下数据）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːdɪd/"
+    },
+    "slumbering": {
+     "zh": "酣睡的、沉睡的（slumber 的现在分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈslʌmbərɪŋ/"
+    },
+    "strength": {
+     "zh": "强度、力量（指震动的强弱程度）",
+     "pos": "n.",
+     "ipa": "/streŋθ/"
+    },
+    "shock": {
+     "zh": "震动、震动波（指地震的摇晃）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "waken": {
+     "zh": "唤醒、弄醒（叫醒睡着的人）",
+     "pos": "v.",
+     "ipa": "/ˈweɪkən/"
     }
    },
-   "explanation": "**句型**：主语 the rods 与谓语 recorded 之间插入两个 by 引导的方式状语；in which they fell 为定语从句，修饰 direction；谓语 recorded 后接两个并列宾语 the strength... 与 the direction...；for the slumbering scientist 为介词短语作状语，表示「为谁而记录」；that was too weak to waken him 为定语从句，修饰 shock，含 too... to... 结构；from which it came 为「介词 + 关系代词」引导的定语从句，修饰 direction。\n**词组**：too... to...「太……而不能……」；record sth for sb「为某人记录下……」。"
+   "explanation": "**重点单词**：recorded：记录；slumbering：沉睡的；strength：强度；shock：震动。\n**短语**：too weak to waken him = 太弱以至于没把他弄醒；the direction from which it came = 震动传来的方向。\n**语法**：主干为 the rods recorded the strength...and the direction...；by falling 是介词+动名词作方式状语；in which they fell 和 from which it came 是“介词+which”定语从句，修饰 direction；that was too weak to waken him 是修饰 shock 的定语从句。\n**整句意思**：震动虽然微弱得没能吵醒熟睡的科学家，但木棒倒下的多少和方向替他把地震的强度和来源方向都记了下来。"
   },
   {
    "en": "But instruments far more delicate than that were needed if any really serious advance was to be made.",
    "zh": "但是，如果要取得真正重大的进展，需要有比这种装置精细得多的仪器。",
    "words": {
+    "instruments": {
+     "zh": "仪器、器械（instrument 的复数，指精密装置）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstrəmənts/"
+    },
     "delicate": {
-     "zh": "灵敏的",
+     "zh": "精密的、精巧的、灵敏的（形容仪器做工精细）",
      "pos": "adj.",
-     "ipa": "/ˈdɛləkət/"
+     "ipa": "/ˈdelɪkət/"
+    },
+    "far": {
+     "zh": "……得多（修饰比较级，强调程度大）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "needed": {
+     "zh": "需要、需求（need 的过去分词，用于被动）",
+     "pos": "v.",
+     "ipa": "/ˈniːdɪd/"
+    },
+    "advance": {
+     "zh": "进展、进步（指技术上的发展突破）",
+     "pos": "n.",
+     "ipa": "/ədˈvɑːns/"
+    },
+    "serious": {
+     "zh": "重大的、重要的（形容意义重大的进展）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪəriəs/"
     }
    },
-   "explanation": "**句型**：far more delicate than that 为比较级短语作后置定语，修饰 instruments，far 修饰比较级表程度；were needed 为被动语态；if 引导条件状语从句，was to be made 为「be to do」结构，表示可能发生的事。\n**词组**：far + 比较级「……得多」；make an advance「取得进展」。"
+   "explanation": "**重点单词**：delicate：精密的；far：……得多；advance：进展。\n**短语**：far more...than... = 比…………得多；any really serious advance = 任何真正重大的进展。\n**语法**：主句是被动语态 instruments were needed「需要仪器」，强调需求而非施动者；if 从句用 was to be made，be to do 表示“将要、必须实现”，即“若要取得真正重大进展”。\n**整句意思**：但要想取得真正重大的进展，就得有比这种装置精密得多的仪器才行。"
   },
   {
    "en": "The ideal to be aimed at was to devise an instrument that could record with a pen on paper, the movements of the ground or of the table as the quake passed by.",
    "zh": "理想的目标是设计出这样一种仪器：当地震发生时，它能用笔在纸上记录下大地和桌子运动情况。",
    "words": {
-    "record with a pen on paper": {
-     "zh": "用笔在纸上记录",
-     "pos": "",
-     "ipa": "/ɹəkˈɔɹd ˈwɪð ə ˈpɛn ˈɑn ˈpeɪpɚ/"
+    "ideal": {
+     "zh": "理想、完美目标（希望达到的最佳目标）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪəl/"
+    },
+    "aimed": {
+     "zh": "力求、以……为目标（aim 的过去分词，to be aimed at 意为“所要追求的”）",
+     "pos": "v.",
+     "ipa": "/eɪmd/"
+    },
+    "devise": {
+     "zh": "设计、发明（想出并制作新装置）",
+     "pos": "v.",
+     "ipa": "/dɪˈvaɪz/"
+    },
+    "record": {
+     "zh": "记录、记下（指用笔描画下来）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːd/"
+    },
+    "movements": {
+     "zh": "运动、移动（movement 的复数，指地面和桌子的晃动）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənts/"
+    },
+    "ground": {
+     "zh": "地面、大地（地球的表面）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "quake": {
+     "zh": "地震（earthquake 的简称，指震动）",
+     "pos": "n.",
+     "ipa": "/kweɪk/"
+    },
+    "passed": {
+     "zh": "经过、掠过（passed by 指震动经过）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
     }
    },
-   "explanation": "**句型**：to be aimed at 为不定式被动式，作 ideal 的后置定语；不定式短语 to devise... 作表语；that 引导定语从句，修饰 instrument；as 引导时间状语从句「当……时」。\n**词组**：aim at「以……为目标」；pass by「经过」。"
+   "explanation": "**重点单词**：ideal：理想；devise：设计；record：记录；quake：地震。\n**短语**：be aimed at = 以……为目标；pass by = 经过、掠过；with a pen = 用笔（with 表工具）。\n**语法**：to be aimed at 是被动不定式作后置定语，修饰 the ideal；主句谓语为 was to devise（表语是不定式短语）；that 引导定语从句修饰 an instrument；as the quake passed by 是时间状语从句。\n**整句意思**：最理想的做法，是设计出这样一种仪器：地震波经过时，它能用笔把地面或桌面的晃动描画在纸上。"
   },
   {
    "en": "While I write my pen moves, but the paper keeps still.",
    "zh": "我写字时，笔是移动的，纸是静止的。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句；but 连接并列分句；keep 为系动词，后接形容词 still 作表语。\n**词组**：keep still「保持不动」。"
+   "words": {
+    "while": {
+     "zh": "当……时（引出时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "write": {
+     "zh": "写字、书写（用笔写字）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
+    },
+    "pen": {
+     "zh": "钢笔、笔（书写工具）",
+     "pos": "n.",
+     "ipa": "/pen/"
+    },
+    "moves": {
+     "zh": "移动（move 的第三人称单数，指笔在行走）",
+     "pos": "v.",
+     "ipa": "/muːvz/"
+    },
+    "paper": {
+     "zh": "纸（用来书写的材料）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə/"
+    },
+    "keeps": {
+     "zh": "保持、维持（keep 的第三人称单数，后接形容词）",
+     "pos": "v.",
+     "ipa": "/kiːps/"
+    },
+    "still": {
+     "zh": "静止的、不动的（形容纸不动）",
+     "pos": "adj.",
+     "ipa": "/stɪl/"
+    }
+   },
+   "explanation": "**重点单词**：moves：移动；keeps：保持；still：静止的。\n**短语**：keep still = 保持不动。\n**语法**：while 引导时间状语从句；主句是 but 连接的并列句，形成“动”与“静”的对比；keep+形容词是系表结构，表示“保持某种状态”。\n**整句意思**：我写字的时候，手里的笔在动，纸却一动不动地待着。"
   },
   {
    "en": "With practice, no doubt, I could in time learn to write by holding the pen still while the paper moved.",
    "zh": "毫无疑问，经过练习，我最终能够学会笔不动而纸动来写字。",
-   "words": {},
-   "explanation": "**句型**：with practice 与 no doubt 为状语、插入语；by holding... 为「by + 动名词」表方式；hold + 宾语 + 形容词「使……保持……」；while 引导时间状语从句。\n**词组**：with practice「经过练习」；in time「最终，迟早」；no doubt「毫无疑问」。"
+   "words": {
+    "practice": {
+     "zh": "练习、实践（通过反复训练掌握技能）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    },
+    "no doubt": {
+     "zh": "毫无疑问、肯定无疑（表示十分确定）",
+     "pos": "phr.",
+     "ipa": "/nəʊ daʊt/"
+    },
+    "in time": {
+     "zh": "迟早、经过一段时间后（表示最终会实现）",
+     "pos": "phr.",
+     "ipa": "/ɪn taɪm/"
+    },
+    "holding": {
+     "zh": "握住、拿住（hold 的动名词，指把笔稳稳拿住）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊldɪŋ/"
+    },
+    "still": {
+     "zh": "静止的、不动的（形容笔保持不动）",
+     "pos": "adj.",
+     "ipa": "/stɪl/"
+    },
+    "by": {
+     "zh": "通过、凭借（by+动名词表示方式方法）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "moved": {
+     "zh": "移动（move 的过去式，指纸的滑动）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    }
+   },
+   "explanation": "**重点单词**：practice：练习；in time：迟早；holding：握住。\n**短语**：with practice = 通过练习；no doubt = 毫无疑问；learn to do = 学会做某事；by holding...still = 让……保持不动来（做某事）。\n**语法**：by holding the pen still 是“介词+动名词短语”作方式状语，意为“通过让笔不动”；while the paper moved 是时间状语从句；could 表示过去具备的能力。\n**整句意思**：毫无疑问，只要多加练习，我迟早能学会让笔停着不动、光靠纸动来写字。"
   },
   {
    "en": "That sounds a silly suggestion, but that was precisely the idea adopted in some of the early instruments (seismometers) for recording earthquake waves.",
    "zh": "这听起来似乎是一种愚蠢的想法，但是早期记录地震波的仪器（地震仪）正是采用了这种思路。",
    "words": {
-    "seismometers": {
-     "zh": "地震仪",
-     "pos": "n.",
-     "ipa": "/saɪzˈmɑːmətərz/"
+    "sounds": {
+     "zh": "听起来（sound 作系动词的第三人称单数形式，后接名词表语）",
+     "pos": "v.",
+     "ipa": "/saʊndz/"
     },
-    "earthquake": {
-     "zh": "地震",
+    "silly": {
+     "zh": "愚蠢的、荒唐的（指想法不合常理、可笑）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪli/"
+    },
+    "suggestion": {
+     "zh": "建议、想法（此处指文中提出的设想）",
      "pos": "n.",
-     "ipa": "/ˈɝθkwˌeɪk/"
+     "ipa": "/səˈdʒestʃən/"
+    },
+    "precisely": {
+     "zh": "恰恰、正是（强调完全准确、一点不差）",
+     "pos": "adv.",
+     "ipa": "/prɪˈsaɪsli/"
+    },
+    "adopted": {
+     "zh": "采用、采纳（adopt 的过去分词，此指仪器采用了这种思路）",
+     "pos": "v.",
+     "ipa": "/əˈdɒptɪd/"
+    },
+    "instruments": {
+     "zh": "仪器、器械（instrument 的复数，指科学设备）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstrəmənts/"
+    },
+    "seismometers": {
+     "zh": "地震仪（seismometer 的复数，记录地震波的专用仪器）",
+     "pos": "n.",
+     "ipa": "/ˈsaɪzmɒmɪtəz/"
+    },
+    "recording": {
+     "zh": "记录（record 的现在分词，作介词 for 的宾语）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːdɪŋ/"
     }
    },
-   "explanation": "**句型**：but 连接并列分句；sound 为系动词，后接名词 a silly suggestion 作表语；adopted in... 为过去分词短语，作 the idea 的后置定语；for recording... 表目的。\n**词组**：sound + 名词/形容词「听起来……」。"
+   "explanation": "**重点单词**：suggestion：想法、主意；precisely：恰恰、正是；adopted：采用；instruments：仪器。\n**短语**：sound a silly suggestion = 听起来是个愚蠢的想法；be adopted in... = 被……所采用；for recording earthquake waves = 用来记录地震波。\n**语法**：sounds 是系动词，直接后接名词短语 a silly suggestion 作表语；adopted in... 是过去分词短语作后置定语，修饰 the idea，相当于 which was adopted...；precisely 强调「恰恰正是这种思路」，与 but 形成转折呼应。\n**课文背景**：seismometer（地震仪）是记录地震波的专用仪器，课文先抛出一个看似荒唐的设想，再指出早期仪器确实采用了这种思路，欲扬先抑。\n**整句意思**：这主意听着挺傻，可早期那些地震仪偏偏就是照这个思路造出来的。"
   },
   {
    "en": "But when table, penholder and paper are all moving, how is it possible to write legibly?",
    "zh": "可是，当桌子、夹笔装置、纸都在移动时，怎么能书写得清楚呢？",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "penholder": {
-     "zh": "笔杆",
+     "zh": "笔杆、夹笔装置（pen 笔 + holder 支撑物的合成词）",
      "pos": "n.",
-     "ipa": "/ˈpɛnhoʊldər/"
+     "ipa": "/ˈpenhəʊldə/"
+    },
+    "moving": {
+     "zh": "移动、晃动（move 的现在分词，进行时态）",
+     "pos": "v.",
+     "ipa": "/ˈmuːvɪŋ/"
+    },
+    "possible": {
+     "zh": "可能的（常用于 it is possible to do 句型）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "write": {
+     "zh": "写、书写（此处指在移动的纸上写字）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
     },
     "legibly": {
-     "zh": "字迹清楚地",
+     "zh": "字迹清楚地、清晰可辨地（修饰 write）",
      "pos": "adv.",
-     "ipa": "/ˈlɛdʒəbli/"
+     "ipa": "/ˈledʒəbli/"
+    },
+    "all": {
+     "zh": "全都、都（强调三者一起移动）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，用现在进行时 are moving；主句为 how 引导的特殊疑问句，it 为形式主语，真正主语为 to write legibly。\n**词组**：it is possible to do「有可能做某事」。"
+   "explanation": "**重点单词**：penholder：夹笔装置、笔架；legibly：字迹清楚地；possible：可能的。\n**短语**：write legibly = 把字写得清楚易认；how is it possible to... = 怎么可能……呢？\n**语法**：when 引导时间状语从句，用现在进行时 are moving 表示「正在移动」的状态；主句 how is it possible to write legibly 中，it 是形式主语，真正主语是不定式 to write legibly。\n**整句意思**：可要是桌子、笔架和纸全都跟着晃动，字怎么可能写得工整清楚呢？"
   },
   {
    "en": "The key to a solution of that problem lay in an everyday observation.",
    "zh": "可以从我们的日常生活观察中找到这个问题的答案。",
-   "words": {},
-   "explanation": "**句型**：主谓状结构，lay 为 lie 的过去式「在于」。\n**词组**：the key to「……的关键」，to 为介词；lie in「在于」。"
+   "words": {
+    "key": {
+     "zh": "关键、答案（比喻用法，常与 to 搭配）",
+     "pos": "n.",
+     "ipa": "/kiː/"
+    },
+    "solution": {
+     "zh": "解决办法、答案（常与 of/to 搭配）",
+     "pos": "n.",
+     "ipa": "/səˈluːʃn/"
+    },
+    "lay": {
+     "zh": "在于、位于（lie 的过去式，此处指答案藏于观察之中）",
+     "pos": "v.",
+     "ipa": "/leɪ/"
+    },
+    "everyday": {
+     "zh": "日常的、每天的（形容词，直接修饰名词）",
+     "pos": "adj.",
+     "ipa": "/ˈevrideɪ/"
+    },
+    "observation": {
+     "zh": "观察、观察所得（指对日常现象的留意）",
+     "pos": "n.",
+     "ipa": "/ˌɒbzəˈveɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：key：关键、线索；solution：解决办法；lay：在于；observation：观察。\n**短语**：the key to... = ……的关键；a solution of that problem = 那个问题的解决办法；lie in = 在于、藏于。\n**语法**：lay 是 lie（在于、位于）的过去式，整句为一般过去时，注意与表示「放置」的动词原形 lay 相区分；everyday 是形容词「日常的」，而 every day 是副词短语「每天」，拼写不同用法也不同。\n**整句意思**：解决这个问题的钥匙，其实就藏在日常生活里一个再普通不过的观察之中。"
   },
   {
    "en": "Why does a person standing in a bus or train tend to fall when a sudden start is made?",
    "zh": "一个站在公共汽车或火车上的人，当车突然开动时，他为什么会倾倒呢？",
-   "words": {},
-   "explanation": "**句型**：why 引导的特殊疑问句；standing in a bus or train 为现在分词短语，作 person 的后置定语；when 引导时间状语从句，从句为被动语态 is made。\n**词组**：tend to do「倾向于，往往会」；make a sudden start「突然启动」。"
+   "words": {
+    "standing": {
+     "zh": "站立（stand 的现在分词，作后置定语修饰 a person）",
+     "pos": "v.",
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "tend": {
+     "zh": "往往会、易于（tend to do sth 指常见的倾向）",
+     "pos": "v.",
+     "ipa": "/tend/"
+    },
+    "fall": {
+     "zh": "倒下、倾倒（指身体失去平衡而摔倒）",
+     "pos": "v.",
+     "ipa": "/fɔːl/"
+    },
+    "sudden": {
+     "zh": "突然的（修饰 start，指车猛然开动）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌdn/"
+    },
+    "start": {
+     "zh": "启动、开动（此处作名词，指车的启动动作）",
+     "pos": "n.",
+     "ipa": "/stɑːt/"
+    },
+    "made": {
+     "zh": "作出、发生（make 的过去分词，与 is 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    }
+   },
+   "explanation": "**重点单词**：tend：往往会、容易；fall：倾倒、摔倒；start：此处作名词，指（车的）启动。\n**短语**：tend to do sth = 往往会做某事；a sudden start = 突然启动；make a start = 启动。\n**语法**：standing in a bus or train 是现在分词短语作后置定语，修饰 a person，相当于 who is standing...；when a sudden start is made 用被动语态，意为「突然启动这个动作被作出」，即车突然开动；does...tend 是一般现在时的特殊疑问句。\n**整句意思**：站在公交车或火车上的人，车猛一开动，为什么常常会站不稳往前倒呢？"
   },
   {
    "en": "It is because his feet move on, but his head stays still.",
    "zh": "这是因为他的脚动了，而他的头保持着静止。",
-   "words": {},
-   "explanation": "**句型**：It is because... 句型，说明原因；but 连接两个并列分句；stay 为系动词，后接形容词 still。\n**词组**：move on「继续向前移动」；stay still「保持静止」。"
+   "words": {
+    "because": {
+     "zh": "因为（引导表语从句，回答 why 的提问）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "feet": {
+     "zh": "脚（foot 的不规则复数，指两只脚）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "move on": {
+     "zh": "继续往前移动（指脚跟着车不停向前）",
+     "pos": "phr.",
+     "ipa": "/muːv ɒn/"
+    },
+    "head": {
+     "zh": "头（与 feet 形成动与不动的对比）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "stays": {
+     "zh": "保持（stay 的第三人称单数，stay still 即保持不动）",
+     "pos": "v.",
+     "ipa": "/steɪz/"
+    },
+    "still": {
+     "zh": "静止的、不动的（形容词作表语）",
+     "pos": "adj.",
+     "ipa": "/stɪl/"
+    }
+   },
+   "explanation": "**重点单词**：feet：脚（foot 的不规则复数）；stays：保持；still：静止的、不动的。\n**短语**：move on = 继续往前移动；stay still = 保持不动。\n**语法**：It is because... 中 because 引导表语从句，直接回答上句的 why 提问；his feet 是复数，动词用 move；his head 是单数，动词用 stays；but 连接前后两个分句，突出「脚在动、头不动」的对比。\n**整句意思**：原因就是：他的脚跟着车往前走了，头却还留在原地没动。"
   },
   {
    "en": "A simple experiment will help us a little further.",
    "zh": "再做一个简单的实验可以帮助我们进一步理解这个问题。",
-   "words": {},
-   "explanation": "**句型**：主谓宾结构，will 表示「将会」。\n**词组**：help sb further「帮助某人进一步理解」。"
+   "words": {
+    "simple": {
+     "zh": "简单的（指操作容易的实验）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    },
+    "experiment": {
+     "zh": "实验（科学课上动手做的试验）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsperɪmənt/"
+    },
+    "help": {
+     "zh": "帮助（help sb 帮助某人）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "a little": {
+     "zh": "稍微、一点儿（表示程度轻微）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
+    },
+    "further": {
+     "zh": "进一步地、更远地（far 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːðə/"
+    }
+   },
+   "explanation": "**重点单词**：experiment：实验；help：帮助；further：进一步地（far 的比较级）。\n**短语**：a little = 稍微、一点儿；help sb a little further = 帮某人更进一步。\n**语法**：will help 是一般将来时，表示接下来要做的事；a little further 是程度状语，修饰 help，意为「在原有理解上再深入一步」。\n**整句意思**：接下来做个简单的实验，能让我们把这个问题理解得更深一层。"
   },
   {
    "en": "Tie a heavy weight at the end of a long piece of string.",
    "zh": "把一个重物拴在一根长绳子的一端。",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形 Tie 开头；at the end of... 为地点状语。\n**词组**：at the end of「在……的末端」；a piece of string「一根绳子」。"
+   "words": {
+    "tie": {
+     "zh": "拴、系、绑（用绳把东西固定住）",
+     "pos": "v.",
+     "ipa": "/taɪ/"
+    },
+    "heavy": {
+     "zh": "重的、沉的（重量大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "weight": {
+     "zh": "重物、重块（此指拴在绳末端的坠物）",
+     "pos": "n.",
+     "ipa": "/weɪt/"
+    },
+    "at the end of": {
+     "zh": "在……的末端、尽头（表示位置）",
+     "pos": "phr.",
+     "ipa": "/ət ði end əv/"
+    },
+    "long": {
+     "zh": "长的（长度大）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "piece": {
+     "zh": "一段、一根（a piece of 表示计量）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "string": {
+     "zh": "绳子、细绳（较细的线绳）",
+     "pos": "n.",
+     "ipa": "/strɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：tie：拴、系；weight：重物；string：绳子。\n**短语**：at the end of = 在……的末端；a piece of string = 一根绳子；a heavy weight = 一个重物。\n**语法**：祈使句，省略主语 you，以动词原形 tie 开头，用于说明实验操作的第一步。\n**整句意思**：拿一根长绳子，把重物系在绳子的一头上。"
   },
   {
    "en": "With the hand held high in the air, hold the string so that the weight nearly touches the ground.",
    "zh": "把手高高举在空中握住绳子，让重物几乎接触地面。",
-   "words": {},
-   "explanation": "**句型**：with the hand held high in the air 为「with + 名词 + 过去分词」独立主格结构，作方式状语；so that 引导目的状语从句。\n**词组**：with + 名词 + 过去分词「（某人）被……」，表伴随情况；so that「以便，使得」。"
+   "words": {
+    "held": {
+     "zh": "举着、使保持（hold 的过去分词，with 结构中表被动）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "high": {
+     "zh": "高高地（副词，表示位置高）",
+     "pos": "adv.",
+     "ipa": "/haɪ/"
+    },
+    "air": {
+     "zh": "空中、空气（in the air 在空中）",
+     "pos": "n.",
+     "ipa": "/eə/"
+    },
+    "hold": {
+     "zh": "握住、抓住（用手拿着）",
+     "pos": "v.",
+     "ipa": "/həʊld/"
+    },
+    "so that": {
+     "zh": "以便、使得（引导目的/结果从句）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（接近但还没达到）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "touch": {
+     "zh": "接触、碰到（轻轻挨上）",
+     "pos": "v.",
+     "ipa": "/tʌtʃ/"
+    },
+    "ground": {
+     "zh": "地面、地（脚下的地面）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：hold：握住；nearly：几乎；touch：碰到。\n**短语**：in the air = 在空中；so that = 以便、使得。\n**语法**：句首 With the hand held high in the air 是 with 复合结构（with＋名词＋过去分词）作伴随状语，held 是 hold 的过去分词，表被动「手被举着」；so that 引导目的状语从句，说明握绳要达到的效果。\n**整句意思**：把手高高举在空中抓住绳子，让重物差不多快挨着地面就行。"
   },
   {
    "en": "Now move the hand to and fro and around but not up and down.",
    "zh": "然后把手前后左右以及旋转摆动，但不要上下摆动。",
-   "words": {},
-   "explanation": "**句型**：祈使句；to and fro、around、up and down 为副词短语作状语，由 and... but not 连接。\n**词组**：to and fro「来回地」；up and down「上下地」。"
+   "words": {
+    "now": {
+     "zh": "现在、然后（用于引出下一步操作）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "move": {
+     "zh": "移动、摆动（使位置发生变化）",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "to and fro": {
+     "zh": "来回地、前后地（反复往返运动）",
+     "pos": "phr.",
+     "ipa": "/tʊ ənd frəʊ/"
+    },
+    "around": {
+     "zh": "四周、绕圈（转着圈活动）",
+     "pos": "adv.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "up and down": {
+     "zh": "上下地（沿垂直方向反复）",
+     "pos": "phr.",
+     "ipa": "/ʌp ənd daʊn/"
+    }
+   },
+   "explanation": "**重点单词**：to and fro：来回地；around：绕圈、四处。\n**短语**：to and fro = 来回地；up and down = 上下地。\n**语法**：祈使句省略主语，动词 move 开头；to and fro 与 around 用 and 并列为要做的动作，but 转折引出 not up and down，明确排除上下方向，指令对比清晰。\n**整句意思**：现在让手前后晃、绕着圈动，就是别上下动。"
   },
   {
    "en": "It will be found that the weight moves but slightly or not at all.",
    "zh": "结果会发现，重物几乎没有动，或者只动了一点点。",
-   "words": {},
-   "explanation": "**句型**：it 为形式主语，that 引导主语从句；will be found 为被动语态。\n**词组**：but slightly「只稍微」，but 作副词「仅仅」；not at all「根本不」。"
+   "words": {
+    "found": {
+     "zh": "发现（find 的过去分词，此句用于被动语态）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "weight": {
+     "zh": "重物（拴在绳末端的坠物）",
+     "pos": "n.",
+     "ipa": "/weɪt/"
+    },
+    "moves": {
+     "zh": "移动、晃动（move 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/muːvz/"
+    },
+    "slightly": {
+     "zh": "轻微地、稍微（程度很小）",
+     "pos": "adv.",
+     "ipa": "/ˈslaɪtli/"
+    },
+    "not at all": {
+     "zh": "一点也不、根本不（加强否定的固定短语）",
+     "pos": "phr.",
+     "ipa": "/nɒt ət ɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：found：发现（find 的过去分词）；slightly：轻微地。\n**短语**：not at all = 一点儿也不；but slightly = 只略微（but 此处相当于 only「仅仅」）。\n**语法**：It will be found that... 中 it 是形式主语，真正主语是 that 从句，will be found 为一般将来时被动语态，相当于「人们会发现」。\n**整句意思**：你会发现重物只动那么一丁点儿，甚至压根不动。"
   },
   {
    "en": "Imagine an earthquake shock shaking the floor, the paper, you and your hand.",
    "zh": "假定地震发生了，地板、纸、你和你的手都会动。",
    "words": {
+    "imagine": {
+     "zh": "设想、想象（在脑中构造一个情景）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/"
+    },
     "earthquake": {
-     "zh": "地震",
+     "zh": "地震（earth 土地＋quake 震动）",
      "pos": "n.",
-     "ipa": "/ˈɝθkwˌeɪk/"
+     "ipa": "/ˈɜːθkweɪk/"
+    },
+    "shock": {
+     "zh": "震动、冲击（此指地震引起的晃动）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "shaking": {
+     "zh": "使晃动（shake 的现在分词，此处作宾语补足语）",
+     "pos": "v.",
+     "ipa": "/ˈʃeɪkɪŋ/"
+    },
+    "floor": {
+     "zh": "地板（室内的地面）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
+    },
+    "paper": {
+     "zh": "纸（此指记录震动用的纸张）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə/"
     }
    },
-   "explanation": "**句型**：祈使句；imagine 后接「名词 + 现在分词」复合结构 an earthquake shock shaking...；the floor、the paper、you and your hand 为 shaking 的并列宾语。\n**词组**：imagine... doing「想象……正在做」。"
+   "explanation": "**重点单词**：imagine：设想；shock：震动；shaking：使晃动。\n**短语**：earthquake shock = 地震引起的震动。\n**语法**：祈使句 Imagine 开头；shaking the floor... 是现在分词短语作宾语补足语，构成 imagine＋宾语＋doing「想象某物正在晃动」的结构，宾语为 the floor, the paper, you and your hand 四个名词并列。\n**课文背景**：这段用假想地震的情景来解释地震仪的原理：地震时地面万物都在晃，而悬挂的重物和笔却保持相对静止，于是笔就能在纸上记下地面的震动。\n**整句意思**：你就设想一下地震来了，地板、纸张、你本人连你的手全都跟着晃。"
   },
   {
    "en": "In the midst of all this movement, the weight and the pen would be still.",
    "zh": "在所有这些运动中，重物和笔却保持静止。",
-   "words": {},
-   "explanation": "**句型**：in the midst of... 作状语；would be still 表示设想中的情况。\n**词组**：in the midst of「在……之中」。"
+   "words": {
+    "in the midst of": {
+     "zh": "在……之中、正处于……当中（书面语，强调置身于众多事物中间）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə mɪdst əv/"
+    },
+    "movement": {
+     "zh": "运动、晃动（move 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənt/"
+    },
+    "pen": {
+     "zh": "笔（此指记录震动用的笔尖）",
+     "pos": "n.",
+     "ipa": "/pen/"
+    },
+    "would": {
+     "zh": "会、将会（情态动词，表示假想情况下的结果）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "still": {
+     "zh": "静止的、不动的（形容词，与 moving 相对）",
+     "pos": "adj.",
+     "ipa": "/stɪl/"
+    }
+   },
+   "explanation": "**重点单词**：in the midst of：在……之中；still：静止的。\n**短语**：in the midst of = 在……中间；would be still = 会保持不动。\n**语法**：would 表示对假设情况的推测（假想地震发生时会出现的结果）；主语 the weight and the pen 并列，still 是形容词作表语「静止的」，不是副词「还」；句首介词短语作状语，周围的「运动」与主语的「静止」形成鲜明对比。\n**整句意思**：可在这一片晃动当中，重物和笔却纹丝不动。"
   },
   {
    "en": "But as the paper moved from side to side under the pen point, its movement would be recorded in ink upon its surface.",
    "zh": "由于纸在笔下来回运动，纸的表面就会用墨水记录下地板运动的情况。",
-   "words": {},
-   "explanation": "**句型**：as 引导时间状语从句；主句为被动语态 would be recorded；its 代替 the paper's。\n**词组**：from side to side「左右来回」；in ink「用墨水」。"
+   "words": {
+    "as": {
+     "zh": "当……时、由于（引导时间兼原因的连词）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "moved": {
+     "zh": "移动、运动（move 的过去式，指纸来回移动）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "from side to side": {
+     "zh": "从一边到另一边、左右来回（表示反复横移）",
+     "pos": "phr.",
+     "ipa": "/frɒm saɪd tə saɪd/"
+    },
+    "pen point": {
+     "zh": "笔尖（记录仪上画线的针尖部分）",
+     "pos": "phr.",
+     "ipa": "/pen pɔɪnt/"
+    },
+    "movement": {
+     "zh": "运动、移动（指纸移动这一动作本身）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənt/"
+    },
+    "recorded": {
+     "zh": "记录、记下（record 的过去分词，与 would be 构成被动）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːdɪd/"
+    },
+    "ink": {
+     "zh": "墨水（笔尖蘸取用来描线的液体）",
+     "pos": "n.",
+     "ipa": "/ɪŋk/"
+    },
+    "surface": {
+     "zh": "表面（指纸的正面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    }
+   },
+   "explanation": "**重点单词**：movement：运动；recorded：被记录；ink：墨水；surface：表面。\n**短语**：from side to side = 左右来回地；under the pen point = 在笔尖下方；be recorded in ink = 用墨水记录下来。\n**语法**：as 引导时间（兼含原因）状语从句“当纸来回移动时”；主句 would be recorded 为过去将来时被动语态，表示“就会被记录”，因为纸自己不会记录，是被记录的对象。\n**整句意思**：纸在笔尖下来回移动时，它的运动情况就会被墨水描画在纸面上。"
   },
   {
    "en": "It was upon this principle that the first instruments were made, but while the drum was being shaken, the line that the pen was drawing wriggled from side to side.",
    "zh": "根据这一原理，制造出了最初的地震仪器，但是纸是卷在慢慢旋转的圆筒上的。当圆筒受到震动时，笔所画出的线就会左右摆动。",
    "words": {
-    "drum": {
-     "zh": "鼓状物",
+    "upon": {
+     "zh": "在……之上、依据（正式用词，相当于 on）",
+     "pos": "prep.",
+     "ipa": "/əˈpɒn/"
+    },
+    "principle": {
+     "zh": "原理、原则（指仪器设计所依据的科学道理）",
      "pos": "n.",
-     "ipa": "/ˈdɹʌm/"
+     "ipa": "/ˈprɪnsəpl/"
+    },
+    "the first": {
+     "zh": "最初的、第一批（此处指最早的地震仪器）",
+     "pos": "num.",
+     "ipa": "/ðə fɜːst/"
+    },
+    "instruments": {
+     "zh": "仪器、器械（instrument 的复数，指地震观测设备）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstrəmənts/"
+    },
+    "drum": {
+     "zh": "圆筒、滚筒（原义“鼓”，此指卷纸用的旋转圆筒）",
+     "pos": "n.",
+     "ipa": "/drʌm/"
+    },
+    "was being shaken": {
+     "zh": "正在被摇动、正受到震动（过去进行时被动语态）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈbiːɪŋ ˈʃeɪkən/"
+    },
+    "drawing": {
+     "zh": "画、描绘（draw 的现在分词，指笔画线）",
+     "pos": "v.",
+     "ipa": "/ˈdrɔːɪŋ/"
     },
     "wriggled": {
-     "zh": "扭动",
+     "zh": "扭动、蜿蜒摆动（指线条弯弯曲曲地晃动）",
      "pos": "v.",
-     "ipa": "/ˈɹɪɡəl/"
+     "ipa": "/ˈrɪɡld/"
     }
    },
-   "explanation": "**句型**：It was upon this principle that... 为强调句型，强调状语 upon this principle；but 连接并列分句；while 引导时间状语从句，从句为过去进行时被动语态 was being shaken；that the pen was drawing 为定语从句，修饰 the line，that 作 drawing 的宾语。\n**词组**：wriggle from side to side「左右扭动」。"
+   "explanation": "**重点单词**：principle：原理；instruments：仪器；drum：圆筒；wriggled：扭动摆动。\n**短语**：upon this principle = 根据这一原理；from side to side = 左右来回。\n**语法**：It was upon this principle that... 是强调句型，被强调的是状语 upon this principle；while 从句用过去进行时被动语态 was being shaken，强调圆筒“正在被震动”；the line that the pen was drawing 中 that 引导定语从句修饰 line。\n**整句意思**：最早的地震仪正是依据这个原理制造的；圆筒受到震动时，笔画出的线就会左右扭动。"
   },
   {
    "en": "The apparatus thus described, however, records only the horizontal component of the wave movement, which is, in fact, much more complicated.",
    "zh": "然而，这里所说的仪器记录下来的只是地震波运动中的水平部分，地震波的运动实际比这要复杂得多。",
    "words": {
-    "horizontal component": {
-     "zh": "水平部分",
-     "pos": "",
-     "ipa": "/ˌhɔɹəzˈɑntəl kəmpˈoʊnənt/"
+    "apparatus": {
+     "zh": "仪器、装置（指整套地震记录设备）",
+     "pos": "n.",
+     "ipa": "/ˌæpəˈrætəs/"
+    },
+    "thus described": {
+     "zh": "如此描述的、如上所述的（过去分词短语作后置定语）",
+     "pos": "phr.",
+     "ipa": "/ðʌs dɪˈskraɪbd/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，可插入句中）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "horizontal": {
+     "zh": "水平的（与垂直相对的方向）",
+     "pos": "adj.",
+     "ipa": "/ˌhɒrɪˈzɒntl/"
+    },
+    "component": {
+     "zh": "组成部分、分量（物理上指运动的一个方向分量）",
+     "pos": "n.",
+     "ipa": "/kəmˈpəʊnənt/"
     },
     "wave movement": {
-     "zh": "地震波运动",
-     "pos": "",
-     "ipa": "/ˈweɪv ˈmuvmənt/"
+     "zh": "波动、波的运动（指地震波的运动）",
+     "pos": "phr.",
+     "ipa": "/weɪv ˈmuːvmənt/"
+    },
+    "in fact": {
+     "zh": "实际上、事实上（用来补充真实情况）",
+     "pos": "phr.",
+     "ipa": "/ɪn fækt/"
+    },
+    "complicated": {
+     "zh": "复杂的（指实际运动远比记录的复杂）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmplɪkeɪtɪd/"
     }
    },
-   "explanation": "**句型**：thus described 为过去分词短语作后置定语，修饰 apparatus；however 为插入语；which 引导非限制性定语从句，which 指代 the wave movement；in fact 为插入语。\n**词组**：thus described「如上所述的」；in fact「实际上」。"
+   "explanation": "**重点单词**：apparatus：仪器装置；horizontal：水平的；component：分量、组成部分；complicated：复杂的。\n**短语**：thus described = 如此描述的；in fact = 实际上。\n**语法**：thus described 是过去分词短语作后置定语，修饰 apparatus（= the apparatus which has been thus described）；however 作插入语表转折；which 引导非限定性定语从句，指代 the wave movement。\n**整句意思**：不过，这样描述的仪器只能记录下地震波运动中的水平分量，而地震波的运动实际上比这复杂得多。"
   },
   {
    "en": "If we could actually see the path described by a particle, such as a sand grain in the rock, it would be more like that of a bluebottle.",
    "zh": "假如我们真能看到诸如岩石中一个沙粒子的运动轨迹，那就像一只嗡嗡叫的绿头苍蝇在屋内飞行的轨迹。",
    "words": {
-    "bluebottle": {
-     "zh": "绿头苍蝇",
+    "actually": {
+     "zh": "真正地、确实地（强调真的能做到）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "path": {
+     "zh": "路径、轨迹（指微粒运动走过的路线）",
      "pos": "n.",
-     "ipa": "/ˈblubˌɔtəl/"
+     "ipa": "/pɑːθ/"
+    },
+    "described": {
+     "zh": "描绘、描画（describe 的过去分词，指轨迹被勾画出来）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "particle": {
+     "zh": "微粒、粒子（指岩石中的微小颗粒）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːtɪkl/"
+    },
+    "such as": {
+     "zh": "诸如、例如（用来举例）",
+     "pos": "phr.",
+     "ipa": "/sʌtʃ əz/"
+    },
+    "sand grain": {
+     "zh": "沙粒（一粒沙子）",
+     "pos": "phr.",
+     "ipa": "/sænd ɡreɪn/"
+    },
+    "bluebottle": {
+     "zh": "绿头苍蝇（一种腹部发蓝光、嗡嗡乱飞的大苍蝇）",
+     "pos": "n.",
+     "ipa": "/ˈbluːbɒtl/"
     }
    },
-   "explanation": "**语法**：虚拟语气：if 从句用 could see，主句用 would be，表示与现在事实相反的假设。\n**句型**：described by a particle 为过去分词短语，作 path 的后置定语；such as a sand grain... 作 a particle 的同位语；that 代替 the path。\n**词组**：such as「例如」；be like「像」；that of...「……的」，that 代替名词避免重复。"
+   "explanation": "**重点单词**：path：轨迹；particle：微粒；sand grain：沙粒；bluebottle：绿头苍蝇。\n**短语**：such as = 诸如、例如；described by... = 由……所描绘的。\n**语法**：虚拟语气：If we could see..., it would be...，表示与事实相反的假设（实际上看不到）；described by a particle 为过去分词短语作后置定语修饰 path；that of a bluebottle 中的 that 替代 the path，避免重复。\n**课文背景**：作者用绿头苍蝇飞进屋里嗡嗡乱撞的飞行路线，形象比喻岩石中沙粒真实运动轨迹的杂乱复杂。\n**整句意思**：假如我们真能看到岩石中一粒沙子的运动轨迹，它更像一只绿头苍蝇乱飞的路线。"
   },
   {
    "en": "When the instrument is situated at more than 700 miles from the earthquake centre, the graphic record shows three waves arriving one after another at short intervals.",
    "zh": "如果把这种仪器安装在距震源700多英里远的地方，曲线记录就能显示出前后相继的这3种地震波。",
    "words": {
-    "earthquake": {
-     "zh": "地震",
-     "pos": "n.",
-     "ipa": "/ˈɝθkwˌeɪk/"
+    "situated": {
+     "zh": "位于、安置于（situate 的过去分词，指仪器安放的位置）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtʃueɪtɪd/"
+    },
+    "earthquake centre": {
+     "zh": "震中、震源中心（地震发生的源头位置）",
+     "pos": "phr.",
+     "ipa": "/ˈɜːθkweɪk ˈsentə/"
     },
     "graphic": {
-     "zh": "图示的",
+     "zh": "曲线图的、图示的（指以图形方式呈现的）",
      "pos": "adj.",
-     "ipa": "/ɡɹˈæfɪk/"
+     "ipa": "/ˈɡræfɪk/"
     },
-    "graphic record": {
-     "zh": "曲线记录",
-     "pos": "",
-     "ipa": "/ɡɹˈæfɪk ɹəkˈɔɹd/"
+    "record": {
+     "zh": "记录、记录曲线（此处为名词，重音在第一音节）",
+     "pos": "n.",
+     "ipa": "/ˈrekɔːd/"
+    },
+    "waves": {
+     "zh": "波（wave 的复数，指三种地震波）",
+     "pos": "n.",
+     "ipa": "/weɪvz/"
+    },
+    "arriving": {
+     "zh": "到达、抵达（arrive 的现在分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "one after another": {
+     "zh": "一个接一个、相继（表示先后顺序）",
+     "pos": "phr.",
+     "ipa": "/wʌn ˈɑːftə əˈnʌðə/"
+    },
+    "at short intervals": {
+     "zh": "以很短的间隔（指到达时间间隔很近）",
+     "pos": "phr.",
+     "ipa": "/ət ʃɔːt ˈɪntəvlz/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，从句为被动语态 is situated；arriving one after another... 为现在分词短语，作 three waves 的后置定语。\n**词组**：be situated at... from...「位于距…………处」；one after another「一个接一个地」；at short intervals「间隔很短地」。"
+   "explanation": "**重点单词**：situated：位于、安置于；graphic：曲线图的；intervals：间隔。\n**短语**：one after another = 一个接一个、相继；at short intervals = 以很短的间隔；be situated at... = 位于/安装在……。\n**语法**：when 引导时间状语从句；arriving one after another 是现在分词短语作后置定语，修饰 three waves，相当于 waves which arrive one after another。\n**整句意思**：当这种仪器安放在距震中700多英里处时，曲线记录会显示出三种波以很短的时间间隔先后到达。"
   },
   {
    "en": "The first records the arrival of longitudinal vibrations.",
    "zh": "首先记录下的是纵向波的到达。",
    "words": {
-    "longitudinal": {
-     "zh": "纵向的",
-     "pos": "adj.",
-     "ipa": "/ˌlɑndʒətˈudənəl/"
+    "the first": {
+     "zh": "第一个、第一种（此处指三种地震波中最先到达的那种）",
+     "pos": "num.",
+     "ipa": "/ðə fɜːst/"
     },
-    "longitudinal vibrations": {
-     "zh": "纵向波",
-     "pos": "",
-     "ipa": "/ˌlɑndʒətˈudənəl vaɪbɹˈeɪʃənz/"
+    "records": {
+     "zh": "记录（此处是动词，第三人称单数，重音在第二音节）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːdz/"
+    },
+    "arrival": {
+     "zh": "到达、到来（arrive 的名词形式，指波传到观测点）",
+     "pos": "n.",
+     "ipa": "/əˈraɪvl/"
+    },
+    "longitudinal": {
+     "zh": "纵向的、纵的（指振动方向与传播方向一致的波）",
+     "pos": "adj.",
+     "ipa": "/ˌlɒŋɡɪˈtjuːdɪnl/"
+    },
+    "vibrations": {
+     "zh": "振动、震动（vibration 的复数，指波的机械振动）",
+     "pos": "n.",
+     "ipa": "/vaɪˈbreɪʃənz/"
     }
    },
-   "explanation": "**句型**：The first 后省略了 wave，作主语；records 为谓语动词「记录下」。\n**词组**：the arrival of「……的到达」。"
+   "explanation": "**重点单词**：the first：第一种（波）；records：记录（动词）；arrival：到达；longitudinal：纵向的；vibrations：振动。\n**语法**：The first 作主语，指上句三种波中的第一种；records 在此是谓语动词（第三人称单数），注意名词 record 重音在第一音节 /ˈrekɔːd/，动词 record 重音在第二音节 /rɪˈkɔːd/。\n**课文背景**：地震纵波（P波）传播速度最快，总是最先抵达观测点，因此在记录曲线上第一个被记下。\n**整句意思**：最先被记录下来的，是纵向振动波（纵波）到达的时刻。"
   },
   {
    "en": "The second marks the arrival of transverse vibrations which travel more slowly and arrive several minutes after the first.",
    "zh": "然后记录下的是横向波的到达，横向波比纵向波传播得慢，在纵向波到达几分钟后才能到达。",
    "words": {
-    "transverse": {
-     "zh": "横向的",
-     "pos": "adj.",
-     "ipa": "/tɹænzvˈɝs/"
+    "second": {
+     "zh": "第二（种/个）（序数词此处名词化，指第二种波）",
+     "pos": "num.",
+     "ipa": "/ˈsekənd/"
     },
-    "transverse vibrations": {
-     "zh": "横向波",
-     "pos": "",
-     "ipa": "/tɹænzvˈɝs vaɪbɹˈeɪʃənz/"
+    "marks": {
+     "zh": "标记、记录（mark 的第三人称单数，指仪器记录下波的到达）",
+     "pos": "v.",
+     "ipa": "/mɑːks/"
+    },
+    "arrival": {
+     "zh": "到达、到来（arrive 的名词形式）",
+     "pos": "n.",
+     "ipa": "/əˈraɪvl/"
+    },
+    "transverse": {
+     "zh": "横向的、横切的（振动方向与传播方向垂直，即横波）",
+     "pos": "adj.",
+     "ipa": "/ˈtrænzvɜːs/"
+    },
+    "vibrations": {
+     "zh": "振动、震动（vibration 的复数，指传来的震荡）",
+     "pos": "n.",
+     "ipa": "/vaɪˈbreɪʃnz/"
+    },
+    "travel": {
+     "zh": "传播、行进（指波在介质中移动）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "slowly": {
+     "zh": "缓慢地（slow 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "several": {
+     "zh": "几个、数个（通常指三个以上）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 vibrations（which 作从句主语），从句中 travel 与 arrive 为并列谓语；the first 后省略 wave。\n**词组**：mark「标志着」；several minutes after...「在……之后几分钟」。"
+   "explanation": "**重点单词**：marks：记录；arrival：到达；transverse：横向的；vibrations：振动。\n**短语**：the arrival of...「……的到达」；several minutes after...「在……之后几分钟」；the first = 第一种波（纵波）。\n**语法**：which travel more slowly and arrive several minutes after the first 是定语从句，修饰 transverse vibrations；从句中 travel 与 arrive 两个谓语并列，共用主语 which；more slowly 是副词比较级。\n**课文背景**：地震波中纵波（longitudinal wave）传播最快、最先到达，横波（transverse wave）较慢，所以仪器先记录到第一种波，几分钟后才记录到第二种波。\n**整句意思**：仪器随后记录下第二种波（横波）的到达，它传得慢，要比第一种波晚好几分钟才到。"
   },
   {
    "en": "These two have travelled through the earth.",
    "zh": "这两种波都是穿过地球而来的。",
-   "words": {},
-   "explanation": "**句型**：现在完成时 have travelled，表示动作已完成；These two 后省略 waves。\n**词组**：travel through「穿过」。"
+   "words": {
+    "these": {
+     "zh": "这些（指代上文提到的两种地震波）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "two": {
+     "zh": "两个、两种（此处名词化，指两种波）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "travelled": {
+     "zh": "传播、行进（travel 的过去分词，英式拼写）",
+     "pos": "v.",
+     "ipa": "/ˈtrævld/"
+    },
+    "through": {
+     "zh": "穿过、透过（从物体内部通过）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "earth": {
+     "zh": "地球、大地（作「地球」解时常加 the）",
+     "pos": "n.",
+     "ipa": "/ɜːθ/"
+    }
+   },
+   "explanation": "**重点单词**：travelled：传播、行进；through：穿过；earth：地球。\n**短语**：travel through + 地点「穿过某地（内部）传播」；these two = 这两种波。\n**语法**：现在完成时 have travelled，表示波「已经」穿过地球到达，强调动作已完成且结果与现在相关。These two 指上文的第一种和第二种波。\n**整句意思**：这两种波（纵波和横波）都是穿过地球内部传过来的。"
   },
   {
    "en": "It was from the study of these that so much was learnt about the interior of the earth.",
    "zh": "正是从对这两种波的研究中，我们可以了解到地球内部的许多情况。",
-   "words": {},
-   "explanation": "**句型**：It was... that... 强调句型，强调状语 from the study of these；that 从句中 was learnt 为被动语态。\n**词组**：learn about「了解关于……」；so much「这么多」。"
+   "words": {
+    "these": {
+     "zh": "这些（指代前文的两种地震波）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "study": {
+     "zh": "研究（指科学研究活动，此处作名词）",
+     "pos": "n.",
+     "ipa": "/ˈstʌdi/"
+    },
+    "learnt": {
+     "zh": "学到、获知（learn 的过去分词，英式拼写，美式为 learned）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "about": {
+     "zh": "关于（表示所涉及的内容范围）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "interior": {
+     "zh": "内部、内部构造（指地表以下的地球结构）",
+     "pos": "n.",
+     "ipa": "/ɪnˈtɪəriə/"
+    },
+    "much": {
+     "zh": "许多、大量（此处指大量情况/信息）",
+     "pos": "pron.",
+     "ipa": "/mʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：study：研究；learnt：了解到；interior：内部。\n**语法**：It was... that... 是强调句型，强调状语 from the study of these「正是从对这两种波的研究中」；so much was learnt 是一般过去时的被动语态，much 指大量情况，动作执行者（科学家）不重要故用被动。\n**短语**：from the study of...「从对……的研究中」；the interior of the earth「地球内部」。\n**整句意思**：人们正是通过研究这两种波，才搞清了地球内部的许多情况。"
   },
   {
    "en": "The third, or main wave, is the slowest and has travelled round the earth through the surface rocks.",
    "zh": "第三种波，即主波，是最慢的，是围绕地球通过表面岩石传来的。",
    "words": {
-    "surface rocks": {
-     "zh": "表面岩石",
-     "pos": "",
-     "ipa": "/ˈsɝfəs ˈɹɑks/"
+    "third": {
+     "zh": "第三（种）（序数词此处名词化，指第三种波）",
+     "pos": "num.",
+     "ipa": "/θɜːd/"
+    },
+    "main": {
+     "zh": "主要的、最重要的",
+     "pos": "adj.",
+     "ipa": "/meɪn/"
+    },
+    "slowest": {
+     "zh": "最慢的（slow 的最高级，三者以上比较用 the + 最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈsləʊɪst/"
+    },
+    "round": {
+     "zh": "围绕、环绕（英式英语介词用法，相当于 around）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
+    "surface": {
+     "zh": "表面、地表层",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "rocks": {
+     "zh": "岩石（rock 的复数，指地壳表层的岩层）",
+     "pos": "n.",
+     "ipa": "/rɒks/"
     }
    },
-   "explanation": "**句型**：or main wave 为 the third 的同位语；is 与 has travelled 为并列谓语。\n**词组**：round the earth「环绕地球」；through the surface rocks「通过表面岩石」。"
+   "explanation": "**重点单词**：main：主要的；slowest：最慢的；surface：表面；rocks：岩石。\n**短语**：the main wave「主波」；round the earth「绕地球一圈」（英式 round = around）；surface rocks「地表岩石」。\n**语法**：or main wave 是同位语，补充说明 the third 就是主波；the slowest 用形容词最高级，表示三种波中最慢；has travelled 用现在完成时，强调波已经沿地表绕行到达。\n**课文背景**：第三种波沿地球表面传播，又称面波（surface wave），速度最慢，但振幅大、破坏力最强。\n**整句意思**：第三种波也叫主波，速度最慢，是贴着地表穿过岩石绕地球一大圈才传到的。"
   }
  ]
 }

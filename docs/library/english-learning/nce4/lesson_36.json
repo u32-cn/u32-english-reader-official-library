@@ -5,241 +5,725 @@
    "en": "If a nation is essentially disunited, it is left to the government to hold it together.",
    "zh": "如果一个国家实际上处于分裂状态，使之联合起来就是政府的事了。",
    "words": {
+    "nation": {
+     "zh": "国家、民族（此指作为一个整体的国家）",
+     "pos": "n.",
+     "ipa": "/ˈneɪʃn/"
+    },
+    "essentially": {
+     "zh": "本质上、实际上（指从根本上、实质上如此）",
+     "pos": "adv.",
+     "ipa": "/ɪˈsenʃəli/"
+    },
     "disunited": {
-     "zh": "分裂的",
+     "zh": "分裂的、不团结的（dis- 前缀表否定，与 united 相对）",
      "pos": "adj.",
-     "ipa": "/ˌdɪsjuˈnaɪtɪd/"
+     "ipa": "/ˌdɪsjuːˈnaɪtɪd/"
+    },
+    "left": {
+     "zh": "留给、交由（leave 的过去分词，指责任落到某人身上）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "government": {
+     "zh": "政府（管理国家事务的机构）",
+     "pos": "n.",
+     "ipa": "/ˈɡʌvənmənt/"
+    },
+    "hold together": {
+     "zh": "使保持团结、维系在一起（固定短语）",
+     "pos": "phr.",
+     "ipa": "/həʊld təˈɡeðə/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 to hold it together；it is left to sb. to do「把……留给某人去做」为被动结构。\n**词组**：hold together「使团结，使联合」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **foreman** (n.) 监工"
+   "explanation": "**重点单词**：essentially：实际上、本质上；disunited：分裂的（dis- 表否定）；hold together：使团结在一起。\n**短语**：be left to sb. = 留给某人去做、由某人负责；hold...together = 使……保持团结/完整。\n**语法**：if 引导条件状语从句；主句是 it is left to sb. to do sth. 句型，it 为形式主语，真正主语是不定式 to hold it together，意为「做某事成了某人的责任」。\n**整句意思**：要是国家内部四分五裂，那把大家拧成一团的任务就只能落在政府肩上了。"
   },
   {
    "en": "This increases the expense of government, and reduces correspondingly the amount of economic resources that could be used for developing the country.",
    "zh": "这样的一来就增加了政府的开支，从而相应地减少了可以用来发展国家的那部分经济资源。",
    "words": {
+    "increases": {
+     "zh": "增加、增大（increase 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkriːs/"
+    },
+    "expense": {
+     "zh": "开支、费用（多指经常性花费）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/"
+    },
+    "reduces": {
+     "zh": "减少、缩减（与 increase 相对）",
+     "pos": "v.",
+     "ipa": "/rɪˈdjuːs/"
+    },
     "correspondingly": {
-     "zh": "相应地",
+     "zh": "相应地、随之（指随另一变化而相应变化）",
      "pos": "adv.",
-     "ipa": "/ˌkɔɹəspˈɑndɪŋli/"
+     "ipa": "/ˌkɒrəˈspɒndɪŋli/"
+    },
+    "amount": {
+     "zh": "数量、总额（后接不可数名词）",
+     "pos": "n.",
+     "ipa": "/əˈmaʊnt/"
+    },
+    "economic": {
+     "zh": "经济的、经济上的（名词是 economy）",
+     "pos": "adj.",
+     "ipa": "/ˌiːkəˈnɒmɪk/"
+    },
+    "resources": {
+     "zh": "资源、财力（resource 的复数）",
+     "pos": "n.",
+     "ipa": "/rɪˈsɔːsɪz/"
+    },
+    "developing": {
+     "zh": "发展、开发（develop 的现在分词）",
+     "pos": "v.",
+     "ipa": "/dɪˈveləpɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；that 引导定语从句修饰 resources，that 在从句中作主语。\n**词组**：be used for doing「被用来做……」。"
+   "explanation": "**重点单词**：increases：增加；expense：开支；reduces：减少；correspondingly：相应地。\n**短语**：the amount of... = ……的数量；economic resources = 经济资源；be used for doing sth. = 被用来做某事。\n**语法**：and 连接两个并列谓语 increases 和 reduces，主语都是 this；that could be used for developing the country 是定语从句修饰 resources，从句中含被动语态 could be used，could 表可能性。\n**整句意思**：政府开销一大，能拿来搞国家建设的钱自然也就跟着变少了。"
   },
   {
    "en": "And it should not be forgotten how small those resources are in a poor and backward country.",
    "zh": "不应忘记，在一个贫穷落后的国家里，那部分财力是很有限的。",
    "words": {
-    "backward": {
-     "zh": "落后的",
+    "forgotten": {
+     "zh": "忘记（forget 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
+    },
+    "resources": {
+     "zh": "资源、财力（此指可用于建设的财力）",
+     "pos": "n.",
+     "ipa": "/rɪˈsɔːsɪz/"
+    },
+    "poor": {
+     "zh": "贫穷的（指国家财力匮乏）",
      "pos": "adj.",
-     "ipa": "/ˈbækwɚd/"
+     "ipa": "/pɔː/"
+    },
+    "backward": {
+     "zh": "落后的、发展迟缓的（指经济或技术落后）",
+     "pos": "adj.",
+     "ipa": "/ˈbækwəd/"
+    },
+    "how": {
+     "zh": "多么、何等（引导从句，强调程度）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 how 引导的主语从句；主句为被动语态 should not be forgotten。\n**词组**：It should not be forgotten that/how...「不应忘记……」。"
+   "explanation": "**重点单词**：forgotten：被忘记；poor：贫穷的；backward：落后的；how：多么。\n**短语**：should not be forgotten = 不应被忘记；poor and backward country = 贫穷落后的国家。\n**语法**：should not be forgotten 是「情态动词 + 被动语态」；it 是形式主语，真正主语是 how 引导的从句 how small those resources are，从句用「how + 形容词 + 主语 + 动词」的语序强调程度之低。\n**整句意思**：别忘了，穷国本来家底就薄，这点财力更是少得可怜。"
   },
   {
    "en": "Where the cost of government is high, resources for development are correspondingly low.",
    "zh": "凡是政府管理费用高的地方，用于发展国家经济的资金就会相应地减少。",
    "words": {
+    "where": {
+     "zh": "在……的地方（引导地点状语从句）",
+     "pos": "conj.",
+     "ipa": "/weə(r)/"
+    },
+    "cost": {
+     "zh": "费用、成本（此指政府管理的开销）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "high": {
+     "zh": "高的、高的（指费用数额大）",
+     "pos": "adj.",
+     "ipa": "/haɪ/"
+    },
+    "development": {
+     "zh": "发展、开发（动词是 develop）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "low": {
+     "zh": "低的、少的（与 high 相对）",
+     "pos": "adj.",
+     "ipa": "/ləʊ/"
+    },
     "correspondingly": {
-     "zh": "相应地",
+     "zh": "相应地、随之（指一变另一也跟着变）",
      "pos": "adv.",
-     "ipa": "/ˌkɔɹəspˈɑndɪŋli/"
+     "ipa": "/ˌkɒrəˈspɒndɪŋli/"
     }
    },
-   "explanation": "**句型**：Where 引导状语从句，意为「凡是……的地方」，相当于 if。\n**词组**：correspondingly「相应地」，副词作状语。"
+   "explanation": "**重点单词**：cost：费用；development：发展；low：少的；correspondingly：相应地。\n**短语**：cost of government = 政府管理费用；resources for development = 用于发展的资源。\n**语法**：where 引导地点状语从句，表示「在……的地方」，相当于 whenever/wherever 的泛指用法；主从句均为「主语 + 系动词 + 表语」结构，high 与 low 形成鲜明对比，说明此消彼长的关系。\n**整句意思**：哪儿政府花钱花得多，哪儿能用来搞建设的钱就相应地少。"
   },
   {
    "en": "This may be illustrated by comparing the position of a nation with that of a private business enterprise.",
    "zh": "把国家的状况同私人企业的状况加以比较，就可以看清这个问题。",
-   "words": {},
-   "explanation": "**语法**：被动语态 may be illustrated；that 替代 the position，避免重复。\n**词组**：by + 动名词「通过……」；compare ... with ...「把……与……比较」。"
+   "words": {
+    "illustrated": {
+     "zh": "说明、阐明（illustrate 的过去分词，指用例子讲清楚）",
+     "pos": "v.",
+     "ipa": "/ˈɪləstreɪtɪd/"
+    },
+    "comparing": {
+     "zh": "比较、对比（compare 的现在分词）",
+     "pos": "v.",
+     "ipa": "/kəmˈpeərɪŋ/"
+    },
+    "position": {
+     "zh": "状况、处境（此指国家或企业的处境）",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃn/"
+    },
+    "that": {
+     "zh": "那个（代替前面出现过的 the position，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "private": {
+     "zh": "私人的、私营的（与 public「公有的」相对）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "enterprise": {
+     "zh": "企业、事业单位（此指经营性企业）",
+     "pos": "n.",
+     "ipa": "/ˈentəpraɪz/"
+    }
+   },
+   "explanation": "**重点单词**：illustrated：举例说明；position：状况、处境；enterprise：企业。\n**短语**：compare A with B = 把 A 和 B 加以比较；private business enterprise = 私营企业。\n**语法**：may be illustrated 是「情态动词 + 被动语态」；by comparing... 是介词短语作方式状语；that of a private business enterprise 中的 that 代替前文出现过的 the position，是正式文体中避免重复的常见代词用法。\n**整句意思**：拿一个国家的情况和一家私营企业对比一下，这个问题就一目了然了。"
   },
   {
    "en": "An enterprise has to incur certain costs and expenses in order to stay in business.",
    "zh": "一个企业为了继续经营，不得不支出一定的费用和开销。",
    "words": {
+    "has to": {
+     "zh": "不得不、必须（have to 的第三人称单数，表客观必需）",
+     "pos": "phr.",
+     "ipa": "/hæz tə/"
+    },
     "incur": {
-     "zh": "承担",
+     "zh": "招致、承担（多指承担费用、损失等不好的东西）",
      "pos": "v.",
-     "ipa": "/ˌɪnkˈɝ/"
+     "ipa": "/ɪnˈkɜː/"
+    },
+    "certain": {
+     "zh": " certain、一定的（指虽未明说但确实存在的）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "costs": {
+     "zh": "成本、费用（cost 的复数，指经营成本）",
+     "pos": "n.",
+     "ipa": "/kɒsts/"
+    },
+    "expenses": {
+     "zh": "开销、支出（expense 的复数，指各项开支）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspensɪz/"
+    },
+    "in order to": {
+     "zh": "为了（后接动词原形，表目的）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈɔːdə tuː/"
+    },
+    "stay": {
+     "zh": "保持、维持（stay in business 即继续营业）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
     }
    },
-   "explanation": "**句型**：不定式短语 in order to stay in business 作目的状语。\n**词组**：incur costs「承担费用」；stay in business「继续经营」。"
+   "explanation": "**重点单词**：incur：承担、招致（费用）；certain：一定的；stay：保持、维持。\n**短语**：in order to do sth. = 为了做某事；stay in business = 维持经营、继续营业；costs and expenses = 成本与各项开销。\n**语法**：has to + 动词原形表示「不得不」，强调客观情况的必要性，与 must 的主观义务不同；in order to stay in business 是不定式短语作目的状语，说明支出费用的目的。\n**整句意思**：企业要想继续开下去，就免不了要花这样那样的成本和开销。"
   },
   {
    "en": "For our purposes, we are concerned only with one kind of cost -- the cost of managing and administering the business.",
    "zh": "就我们的目的而言，我们只关心一种费用 —— 企业行政管理费。",
    "words": {
-    "administering": {
-     "zh": "管理",
+    "purposes": {
+     "zh": "目的、用途（purpose 的复数，指此处讨论所针对的目标）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːpəsɪz/"
+    },
+    "concerned": {
+     "zh": "关心的、有关的（be concerned with 表示「关心、涉及」）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɜːnd/"
+    },
+    "only": {
+     "zh": "仅仅、只（强调范围上的限定）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "kind": {
+     "zh": "种类（one kind of cost 一种费用）",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    },
+    "cost": {
+     "zh": "费用、成本（指企业经营所需的支出）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "managing": {
+     "zh": "管理、经营（manage 的动名词形式）",
      "pos": "v.",
-     "ipa": "/ədmˈɪnəstɚ/"
+     "ipa": "/ˈmænɪdʒɪŋ/"
+    },
+    "administering": {
+     "zh": "管理、料理（administer 的动名词，指事务性管理）",
+     "pos": "v.",
+     "ipa": "/ədˈmɪnɪstərɪŋ/"
+    },
+    "business": {
+     "zh": "企业、商行（此指经营中的公司）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
     }
    },
-   "explanation": "**语法**：be concerned with 为「系动词 + 形容词」结构（非被动语态）；破折号后 the cost of... 为同位语，of 后接两个并列动名词。\n**词组**：be concerned with「关心，涉及」。"
+   "explanation": "**重点单词**：purposes：目的；concerned：关心的；cost：费用；administering：经营管理。\n**短语**：for our purposes = 就我们的目的而言；be concerned with = 关心、涉及；one kind of = 一种。\n**语法**：are concerned only with 中，only 插在固定搭配 be concerned with 之间，强调「只关心」；破折号后的 the cost of managing and administering the business 作 one kind of cost 的同位语，具体说明是哪一种费用，介词 of 后接两个并列的动名词。\n**整句意思**：就我们要讨论的问题而言，只需要关注一种开销——也就是经营管理企业所要花的钱。"
   },
   {
    "en": "Such administrative overheads in a business are analogous to the cost of government in a nation.",
    "zh": "一家企业的行政管理开支类似于一个国家的政府管理所用的开支。",
    "words": {
-    "administrative": {
-     "zh": "行政管理的",
+    "such": {
+     "zh": "这样的、这种的（承接上句所提到的那种费用）",
      "pos": "adj.",
-     "ipa": "/ədmˈɪnəstɹˌeɪtɪv/"
+     "ipa": "/sʌtʃ/"
+    },
+    "administrative": {
+     "zh": "行政的、管理的（与经营管理事务有关）",
+     "pos": "adj.",
+     "ipa": "/ədˈmɪnɪstrətɪv/"
     },
     "overheads": {
-     "zh": "一般费用",
+     "zh": "管理费用、日常开支（overhead 的复数，指企业间接的经常性支出）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚhˌɛdz/"
+     "ipa": "/ˈəʊvəhedz/"
     },
     "analogous": {
-     "zh": "类似的",
+     "zh": "类似的、可类比的（指性质相似、可作比较）",
      "pos": "adj.",
-     "ipa": "/ənˈæləɡəs/"
+     "ipa": "/əˈnæləɡəs/"
+    },
+    "cost": {
+     "zh": "费用、开支（此处指政府运转的花费）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "government": {
+     "zh": "政府、治理（指国家机构的运作）",
+     "pos": "n.",
+     "ipa": "/ˈɡʌvənmənt/"
+    },
+    "nation": {
+     "zh": "国家（指一个国家整体）",
+     "pos": "n.",
+     "ipa": "/ˈneɪʃn/"
     }
    },
-   "explanation": "**语法**：such 修饰名词短语 administrative overheads。\n**词组**：be analogous to「与……类似」。"
+   "explanation": "**重点单词**：overheads：管理费用；analogous：类似的；government：政府；nation：国家。\n**短语**：be analogous to = 与……类似、可与……类比。\n**语法**：主系表结构：Such administrative overheads 是主语，analogous 是形容词作表语，介词 to 引出类比对象；such 承接上文，指前句所说的那种费用。\n**课文背景**：本文用类比手法展开论证：企业的行政管理费好比国家的政府开支，都是维持「管理机器」运转所必需的花销。\n**整句意思**：企业里这类行政管理开销，就像一个国家养政府要花的钱。"
   },
   {
    "en": "The administrative overheads of a business are low to the extent that everyone working in the business can be trusted to behave in a way that best promotes the interests of the firm.",
    "zh": "如果企业中的每个人都在真诚地为提高企业利润而工作，那么企业的管理费用就会降低到相应的程度。",
    "words": {
-    "administrative": {
-     "zh": "行政管理的",
+    "low": {
+     "zh": "低的、少的（指费用水平不高）",
      "pos": "adj.",
-     "ipa": "/ədmˈɪnəstɹˌeɪtɪv/"
+     "ipa": "/ləʊ/"
     },
-    "overheads": {
-     "zh": "一般费用",
+    "extent": {
+     "zh": "程度、范围（to the extent that 到……的程度）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚhˌɛdz/"
+     "ipa": "/ɪkˈstent/"
+    },
+    "trusted": {
+     "zh": "被信任（trust 的过去分词，can be trusted 值得信赖）",
+     "pos": "v.",
+     "ipa": "/ˈtrʌstɪd/"
+    },
+    "behave": {
+     "zh": "表现、行事（指为人处世的方式）",
+     "pos": "v.",
+     "ipa": "/bɪˈheɪv/"
+    },
+    "promotes": {
+     "zh": "促进、增进（promote 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/prəˈməʊts/"
+    },
+    "interests": {
+     "zh": "利益（interest 的复数，指公司的好处）",
+     "pos": "n.",
+     "ipa": "/ˈɪntrəsts/"
+    },
+    "firm": {
+     "zh": "公司、商行（与 business 同义，为避免重复而换词）",
+     "pos": "n.",
+     "ipa": "/fɜːm/"
     }
    },
-   "explanation": "**句型**：to the extent that 引导程度状语从句「达到……的程度」；working in the business 为现在分词作后置定语修饰 everyone；that best promotes... 为定语从句修饰 way。\n**词组**：be trusted to do「被信任去做……」。"
+   "explanation": "**重点单词**：extent：程度；behave：表现；promotes：促进；interests：利益；firm：公司。\n**短语**：to the extent that = 到……的程度；in a way that = 以……的方式；the interests of the firm = 公司的利益。\n**语法**：to the extent that 引导程度状语，说明费用「低到什么程度」；everyone 后的 working in the business 是现在分词短语作后置定语；can be trusted 是含情态动词的被动语态；that best promotes the interests of the firm 是定语从句，修饰 a way。\n**整句意思**：只有当企业里每个人都可信、行事都能最大程度维护公司利益时，这家企业的管理费用才算得上低。"
   },
   {
    "en": "If they can each be trusted to take such responsibilities, and to exercise such initiative as falls within their sphere, then administrative overheads will be low.",
    "zh": "如果企业的每个人都信得过，人人都认真负责，在各自的工作范围内发挥主动性，行政管理费用就会降低。",
    "words": {
+    "each": {
+     "zh": "各自、每一个（强调个体的逐一）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "take": {
+     "zh": "承担、担任（take responsibilities 承担职责）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "responsibilities": {
+     "zh": "职责、责任（responsibility 的复数）",
+     "pos": "n.",
+     "ipa": "/rɪˌspɒnsəˈbɪlətiz/"
+    },
+    "exercise": {
+     "zh": "行使、运用（此指发挥主动性，不是「锻炼」）",
+     "pos": "v.",
+     "ipa": "/ˈeksəsaɪz/"
+    },
     "initiative": {
-     "zh": "主动，积极性",
+     "zh": "主动性、积极性（指自己主动做事的精神）",
      "pos": "n.",
-     "ipa": "/ˌɪnˈɪʃətɪv/"
+     "ipa": "/ɪˈnɪʃətɪv/"
     },
-    "administrative": {
-     "zh": "行政管理的",
-     "pos": "adj.",
-     "ipa": "/ədmˈɪnəstɹˌeɪtɪv/"
+    "falls": {
+     "zh": "落在、属于（fall 的第三人称单数，falls within 属于……范围）",
+     "pos": "v.",
+     "ipa": "/fɔːlz/"
     },
-    "overheads": {
-     "zh": "一般费用",
+    "sphere": {
+     "zh": "范围、领域（指职责权限的范围）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚhˌɛdz/"
+     "ipa": "/sfɪə/"
+    },
+    "within": {
+     "zh": "在……范围之内",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
     }
    },
-   "explanation": "**句型**：if... then... 条件句；such... as 结构中 as 引导定语从句修饰 initiative。\n**词组**：exercise initiative「发挥主动性」；fall within「属于……的范围」。"
+   "explanation": "**重点单词**：responsibilities：职责；exercise：行使、发挥；initiative：主动性；sphere：范围。\n**短语**：take such responsibilities = 承担这些职责；exercise initiative = 发挥主动性；fall within their sphere = 属于他们的职权范围；such... as... = 像……这样的。\n**语法**：if 引导条件状语从句；can each be trusted 是被动语态，each 强调「每一个人都」；as falls within their sphere 是定语从句，与 such initiative 构成 such... as 结构；then 引出结果，主句用一般将来时 will be low。\n**整句意思**：要是每个人都能被放心地托付职责，并在自己的职权范围内发挥主动性，那么管理费用就会很低。"
   },
   {
    "en": "It will be low because it will be necessary to have only one man looking after each job, without having another man to check on what he is doing, keep him in line, or report on him to someone else.",
    "zh": "行政管理费用的降低的原因是：每项工作只需要一个人去完成，用不着另外再有一个人检查工作、督促他遵守章程，或向有关人士汇报他的工作。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句；从句内 it 作形式主语，真正主语为 to have only one man looking after...；have + 宾语 + 现在分词「让某人做某事」。\n**词组**：check on「检查」；keep sb. in line「使某人守规矩」；report on sb. to sb.「向某人汇报某人的情况」。"
+   "words": {
+    "necessary": {
+     "zh": "必要的、必需的（it is necessary to do 做某事是必要的）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "looking after": {
+     "zh": "照管、负责（look after 的现在分词，指负责完成每项工作）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ ɑːftə/"
+    },
+    "without": {
+     "zh": "没有、无需（此处指「用不着」再派人）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "check on": {
+     "zh": "检查、核查（指监督他人的工作情况）",
+     "pos": "phr.",
+     "ipa": "/tʃek ɒn/"
+    },
+    "in line": {
+     "zh": "守规矩、循规蹈矩（keep him in line 使他守规矩）",
+     "pos": "phr.",
+     "ipa": "/ɪn laɪn/"
+    },
+    "report on": {
+     "zh": "汇报、报告……的情况",
+     "pos": "phr.",
+     "ipa": "/rɪˈpɔːt ɒn/"
+    },
+    "someone else": {
+     "zh": "别人、另外某个人",
+     "pos": "phr.",
+     "ipa": "/ˈsʌmwʌn els/"
+    }
+   },
+   "explanation": "**短语**：look after = 照管、负责；check on = 检查、督促；keep sb. in line = 使某人守规矩；report on sb. to sb. = 向某人汇报某人的情况；it is necessary to do = 有必要做某事。\n**语法**：because 引导原因状语从句；从句中 it 是形式主语，真正主语是不定式 to have only one man looking after each job，have sb. doing 表示「让某人持续做某事」；what he is doing 是介词 on 后的宾语从句；without having another man 后并列三个动作 check on..., keep him in line, or report on him，由 or 连接。\n**整句意思**：费用之所以低，是因为每件事只需一个人管就够了，不必再派第二个人盯着他干活、催他守规矩，或向上头打报告。"
   },
   {
    "en": "But if it cannot be assumed that everyone will be so trustworthy, then the business will require armies of administrators, checkers, and foremen and administrative overheads will rise correspondingly.",
    "zh": "但是，如果企业中谁也不可信赖会对工作尽忠守职，那么企业就会需要大批的管理人员、检查人员和带班人员，管理费用就会相应地增加。",
    "words": {
-    "checkers": {
-     "zh": "检查人员",
-     "pos": "n.",
-     "ipa": "/ˈtʃɛkɚ/"
+    "assumed": {
+     "zh": "假定、认为（assume 的过去分词，cannot be assumed 不能想当然地认为）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmd/"
     },
-    "administrative": {
-     "zh": "行政管理的",
+    "trustworthy": {
+     "zh": "值得信赖的、可靠的（由 trust + worthy 构成）",
      "pos": "adj.",
-     "ipa": "/ədmˈɪnəstɹˌeɪtɪv/"
+     "ipa": "/ˈtrʌstwɜːði/"
     },
-    "overheads": {
-     "zh": "一般费用",
+    "require": {
+     "zh": "需要、要求（指企业需要雇用这些人员）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪə/"
+    },
+    "armies": {
+     "zh": "大批、大群（army 的复数，原义「军队」，此处比喻数量极多）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚhˌɛdz/"
+     "ipa": "/ˈɑːmiz/"
+    },
+    "administrators": {
+     "zh": "管理人员、行政人员（administrator 的复数）",
+     "pos": "n.",
+     "ipa": "/ədˈmɪnɪstreɪtəz/"
+    },
+    "checkers": {
+     "zh": "检查员、核查员（checker 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃekəz/"
+    },
+    "foremen": {
+     "zh": "领班、工头（foreman 的复数，指监督工人干活的人）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːmen/"
+    },
+    "rise": {
+     "zh": "上升、增加（指费用上涨）",
+     "pos": "v.",
+     "ipa": "/raɪz/"
     },
     "correspondingly": {
-     "zh": "相应地",
+     "zh": "相应地、随之（指随前面情况对应地变化）",
      "pos": "adv.",
-     "ipa": "/ˌkɔɹəspˈɑndɪŋli/"
+     "ipa": "/ˌkɒrɪˈspɒndɪŋli/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 that 引导的从句；主句为 and 连接的并列句。\n**词组**：armies of「大批的」。"
+   "explanation": "**重点单词**：assumed：假定；trustworthy：值得信赖的；require：需要；correspondingly：相应地。\n**短语**：armies of = 大批的、成群的（army 原义「军队」，此处作比喻）；armies of administrators, checkers, and foremen = 大批的管理人员、检查员和领班。\n**语法**：if 引导条件状语从句；it cannot be assumed that... 中 it 是形式主语，that 从句是真正主语，谓语用被动语态表示「无法假定」；then 引出结果，主句 will require 与 and 后分句 will rise 并列，均用一般将来时。\n**整句意思**：但如果不能假定人人都会尽职可靠，企业就得养一大群管理员、检查员和领班，管理开销也就随之涨上去。"
   },
   {
    "en": "As administrative overheads rise, so the earnings of the business after meeting the expense of administration, will fall; and the business will have less money to distribute as dividends or invest directly in its future progress and development.",
    "zh": "管理费用增加了，那么在扣除管理费用后，企业的收入就降低了。因此用于分红的金额和用于将来开拓和发展的投资就相应地减少了。",
    "words": {
     "administrative": {
-     "zh": "行政管理的",
+     "zh": "管理的、行政的（与机构运营管理相关）",
      "pos": "adj.",
-     "ipa": "/ədmˈɪnəstɹˌeɪtɪv/"
+     "ipa": "/ədˈmɪnɪstrətɪv/"
     },
     "overheads": {
-     "zh": "一般费用",
+     "zh": "管理费用、日常开支（企业正常运转所需的经常性花销，常用复数）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚhˌɛdz/"
+     "ipa": "/ˈəʊvəhedz/"
+    },
+    "earnings": {
+     "zh": "收益、收入（企业赚到的钱，常用复数）",
+     "pos": "n.",
+     "ipa": "/ˈɜːnɪŋz/"
+    },
+    "expense": {
+     "zh": "费用、开支（此处指管理方面的开销）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/"
+    },
+    "distribute": {
+     "zh": "分配、分发（把钱分给股东等）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɪbjuːt/"
     },
     "dividends": {
-     "zh": "红利",
+     "zh": "红利、股息（公司利润中分给股东的部分，常用复数）",
      "pos": "n.",
-     "ipa": "/ˈdɪvɪdˌɛnd/"
+     "ipa": "/ˈdɪvɪdəndz/"
+    },
+    "invest": {
+     "zh": "投资（把资金投入某个项目以求回报）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvest/"
     }
    },
-   "explanation": "**句型**：As..., so...「随着……，……也……」；to distribute... or invest... 为并列不定式作 money 的后置定语。\n**词组**：meet the expense「支付费用」。"
+   "explanation": "**重点单词**：overheads：管理费用；earnings：收益；distribute：分配；dividends：红利、股息。\n**短语**：administrative overheads = 管理费用；meeting the expense of = 支付、承担……的费用；distribute as dividends = 作为红利分发；invest in = 投资于。\n**语法**：As 引导时间状语从句「随着管理费用上升」，主句用 so 与之呼应，构成 as...so...「随着……也……」的对应结构；will fall 用一般将来时表示必然结果；to distribute... or (to) invest... 是两个并列的不定式作后置定语，共同修饰 less money。\n**整句意思**：管理费用一涨，企业扣除管理开销后的收益就会下滑，能拿来分红或者投到未来发展上的钱也就跟着变少了。"
   },
   {
    "en": "It is precisely the same with a nation.",
    "zh": "一个国家的情况也完全相同。",
-   "words": {},
-   "explanation": "**词组**：It is the same with...「……的情况也相同」；precisely「正好，恰恰」，副词修饰 the same。"
+   "words": {
+    "it": {
+     "zh": "它（指代前文所说的企业的情况）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，构成 it is the same with 句型）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "precisely": {
+     "zh": "恰恰、完全地（加强语气，相当于 exactly）",
+     "pos": "adv.",
+     "ipa": "/prɪˈsaɪsli/"
+    },
+    "same": {
+     "zh": "相同的、同样的（常与 the 连用）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "with": {
+     "zh": "对于、就……而言（引出类比的对象）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "nation": {
+     "zh": "国家、民族（由共同历史文化凝聚而成的整体）",
+     "pos": "n.",
+     "ipa": "/ˈneɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：precisely：恰恰、完全地；nation：国家、民族。\n**短语**：the same with... = ……的情况也是这样。\n**语法**：It is the same with... 是固定句型，it 指代上文所说的企业的规律，with 引出类比对象，表示「同样的道理也适用于……」。\n**课文背景**：上文讲企业中管理费用增加会挤占分红与投资，此句把话题从企业转向国家，起承上启下的类比过渡作用，引出后文对政府开支的论述。\n**整句意思**：同样的道理放到国家身上也一点不差。"
   },
   {
    "en": "To the extent that the people can be relied upon to behave in a loyal and responsible manner, the government does not require armies of police and civil servants to keep them in order.",
    "zh": "如果人民忠于职守，举止规矩，能受到政府的信赖，那么政府就不需要大批的警察和文职人员去促使人民遵纪守法。",
-   "words": {},
-   "explanation": "**句型**：To the extent that 引导程度状语从句「达到……的程度」。\n**词组**：be relied upon to do「被信赖去做……」；in a ... manner「以……的方式」；keep ... in order「维持秩序」。"
+   "words": {
+    "extent": {
+     "zh": "程度、范围（to the extent that 表示「在……的程度上」）",
+     "pos": "n.",
+     "ipa": "/ɪkˈstent/"
+    },
+    "relied": {
+     "zh": "信赖、依靠（rely 的过去分词，be relied upon 即「受到信赖」）",
+     "pos": "v.",
+     "ipa": "/rɪˈlaɪd/"
+    },
+    "behave": {
+     "zh": "举止、表现（指人的言行表现如何）",
+     "pos": "v.",
+     "ipa": "/bɪˈheɪv/"
+    },
+    "loyal": {
+     "zh": "忠诚的、尽职的（对国家或组织忠心）",
+     "pos": "adj.",
+     "ipa": "/ˈlɔɪəl/"
+    },
+    "responsible": {
+     "zh": "有责任感的、尽责的（做事可靠、懂分寸）",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɒnsəbl/"
+    },
+    "manner": {
+     "zh": "方式、态度（in a... manner 即「以……的方式」）",
+     "pos": "n.",
+     "ipa": "/ˈmænə/"
+    },
+    "require": {
+     "zh": "需要、要求（此处指政府需要动用人力）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪə/"
+    },
+    "armies": {
+     "zh": "大批、大群（army 的复数，本义「军队」，此处为比喻用法，指数量庞大的队伍）",
+     "pos": "n.",
+     "ipa": "/ˈɑːmiz/"
+    },
+    "civil servants": {
+     "zh": "文职人员、公务员（在政府部门任职的非军事人员）",
+     "pos": "phr.",
+     "ipa": "/ˌsɪvl ˈsɜːvənts/"
+    }
+   },
+   "explanation": "**重点单词**：extent：程度；loyal：忠诚的；responsible：尽责的；behave：举止、表现。\n**短语**：to the extent that = 在……的程度上／如果……；rely upon = 信赖、依靠（相当于 rely on）；armies of = 大批的、成群的；in a ... manner = 以……的方式；keep...in order = 使……守秩序、安分守己。\n**语法**：To the extent that 引导带有条件意味的状语，可理解为「在人民可以被信赖的程度上（＝如果人民可靠）」；can be relied upon 是含情态动词的被动语态；armies of police 此处是比喻，指「大批警力」而非真正的军队。\n**整句意思**：只要老百姓忠诚可靠、循规蹈矩，政府就不必养一大帮警察和公务员来盯着他们、维持秩序。"
   },
   {
    "en": "But if a nation is disunited, the government cannot be sure that the actions of the people will be in the interests of the nation; and it will have to watch, check, and control the people accordingly.",
    "zh": "但是，如果一个国家处于分裂状态，政府不能相信人民的行动有利于国家，那么政府就不得不对人民进行监督、检查和控制。",
    "words": {
     "disunited": {
-     "zh": "分裂的",
+     "zh": "分裂的、不团结的（dis- 否定前缀 + united「团结的」）",
      "pos": "adj.",
-     "ipa": "/ˌdɪsjuˈnaɪtɪd/"
+     "ipa": "/ˌdɪsjuːˈnaɪtɪd/"
+    },
+    "government": {
+     "zh": "政府（管理国家的机构）",
+     "pos": "n.",
+     "ipa": "/ˈɡʌvənmənt/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（be sure that... 即「确信……」）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "actions": {
+     "zh": "行动、行为（action 的复数，指人民所作的种种事情）",
+     "pos": "n.",
+     "ipa": "/ˈækʃnz/"
+    },
+    "interests": {
+     "zh": "利益（interest 的复数，此处指国家利益，而非「兴趣」）",
+     "pos": "n.",
+     "ipa": "/ˈɪntrəsts/"
+    },
+    "watch": {
+     "zh": "监视、密切注意（暗中盯住动向）",
+     "pos": "v.",
+     "ipa": "/wɒtʃ/"
+    },
+    "check": {
+     "zh": "检查、核查（逐项核实）",
+     "pos": "v.",
+     "ipa": "/tʃek/"
+    },
+    "control": {
+     "zh": "控制、管制（直接干预约束）",
+     "pos": "v.",
+     "ipa": "/kənˈtrəʊl/"
+    },
+    "accordingly": {
+     "zh": "相应地、据此（根据前面所述情况采取相应行动）",
+     "pos": "adv.",
+     "ipa": "/əˈkɔːdɪŋli/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；be sure that 后接宾语从句；分号后 and 连接并列分句，it 指代 the government。\n**词组**：in the interests of「为了……的利益」。"
+   "explanation": "**重点单词**：disunited：分裂的、不团结的；interests：利益；accordingly：相应地。\n**短语**：be sure that = 确信……；in the interests of = 符合……的利益；have to = 不得不、必须。\n**语法**：if 引导条件状语从句「如果国家分裂」；that 引导宾语从句，作 be sure 的宾语；主句连用 watch, check, control 三个并列动词，由观察到核查再到管制，层层递进，强调政府管束力度之大。\n**整句意思**：可要是国家四分五裂，政府就没法相信老百姓的所作所为都对国家有利，只好相应地去监视、审查、控制他们。"
   },
   {
    "en": "A disunited nation therefore has to incur unduly high costs of government.",
    "zh": "因此，一个处于分裂的国家必须要支付过高的行政管理费用。",
    "words": {
     "disunited": {
-     "zh": "分裂的",
+     "zh": "分裂的、不团结的（呼应上句，作全文总结）",
      "pos": "adj.",
-     "ipa": "/ˌdɪsjuˈnaɪtɪd/"
+     "ipa": "/ˌdɪsjuːˈnaɪtɪd/"
+    },
+    "therefore": {
+     "zh": "因此、所以（承接上文，引出结论）",
+     "pos": "adv.",
+     "ipa": "/ˈðeəfɔː/"
     },
     "incur": {
-     "zh": "承担",
+     "zh": "招致、承担（多与费用、损失、债务等名词搭配）",
      "pos": "v.",
-     "ipa": "/ˌɪnkˈɝ/"
+     "ipa": "/ɪnˈkɜː/"
     },
     "unduly": {
-     "zh": "过度地",
+     "zh": "过度地、过分地（un-「不」+ due「适当的」，即「不恰当地、过了头」）",
      "pos": "adv.",
-     "ipa": "/əndˈuli/"
+     "ipa": "/ʌnˈdjuːli/"
+    },
+    "high": {
+     "zh": "高的、高额的（修饰费用，指金额大）",
+     "pos": "adj.",
+     "ipa": "/haɪ/"
+    },
+    "costs": {
+     "zh": "费用、开支（cost 的复数，指政府运转所需的各项花销）",
+     "pos": "n.",
+     "ipa": "/kɒsts/"
     }
    },
-   "explanation": "**词组**：have to incur「不得不承担」；unduly「过度地」，副词修饰 high。"
+   "explanation": "**重点单词**：incur：招致、承担（费用）；unduly：过度地；costs：费用、开支。\n**短语**：therefore = 因此；have to = 不得不；costs of government = 政府的行政管理开支。\n**语法**：本句是这一段的总结句；therefore 作连接副词，标明前文所有论述推出的因果结论；has to 表示「不得不」，强调这是客观形势所迫；unduly high 两个词共同修饰 costs，突出费用高得超出正常水平。\n**整句意思**：所以说，国家一旦分裂，政府在管理上就得掏出多得离谱的冤枉钱。"
   }
  ]
 }

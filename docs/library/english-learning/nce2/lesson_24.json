@@ -6,142 +6,370 @@
    "zh": "我走进饭店经理的办公室，坐了下来。",
    "words": {
     "entered": {
-     "zh": "进入",
+     "zh": "走进、进入（enter 的过去式，指走进某房间/场所）",
      "pos": "v.",
-     "ipa": "/ˈɛntɚ/"
+     "ipa": "/ˈentəd/"
     },
-    "manager's": {
-     "zh": "经理",
+    "hotel": {
+     "zh": "饭店、旅馆（供旅客住宿的地方）",
      "pos": "n.",
-     "ipa": "/ˈmænədʒɚ/"
+     "ipa": "/həʊˈtel/"
+    },
+    "manager": {
+     "zh": "经理（负责管理饭店/公司的人）",
+     "pos": "n.",
+     "ipa": "/ˈmænɪdʒə/"
+    },
+    "office": {
+     "zh": "办公室（经理办公的房间）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    },
+    "sat": {
+     "zh": "坐（sit 的过去式，sat down 即坐下）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "down": {
+     "zh": "向下（sat down 固定搭配，指坐下这一动作）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语 entered 与 sat，时态一致（一般过去时）。\n**词组**：enter + 地点「走进……」（及物动词，不加 into）；sit down「坐下」；名词所有格 manager's office「经理的办公室」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **feel** (v.) 感觉"
+   "explanation": "**重点单词**：entered：走进；manager：经理；office：办公室；sat down：坐下。\n**语法**：and 连接两个并列谓语 entered 和 sat down，两个动作相继发生，都用一般过去时叙述。\n**整句意思**：我走进饭店经理的办公室，然后坐了下来。"
   },
   {
    "en": "I had just lost $50 and I felt very upset.",
    "zh": "我刚刚丢了50英镑，感到非常烦恼。",
    "words": {
-    "lost": {
-     "zh": "丢失(过去式和过去分词)",
+    "had": {
+     "zh": "已、曾经（此处与 lost 构成过去完成时 had lost，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈlɔst/"
+     "ipa": "/hæd/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调事情发生不久）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "lost": {
+     "zh": "丢失、遗失（lose 的过去分词，指钱不见了）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
     },
     "felt": {
-     "zh": "感觉(过去式和过去分词)",
+     "zh": "感觉、觉得（feel 的过去式，后接形容词表状态）",
      "pos": "v.",
-     "ipa": "/ˈfɛlt/"
+     "ipa": "/felt/"
     },
     "upset": {
-     "zh": "不安",
+     "zh": "心烦的、苦恼的（形容心里难受、不安）",
      "pos": "adj.",
-     "ipa": "/əpsˈɛt/"
+     "ipa": "/ˌʌpˈset/"
     }
    },
-   "explanation": "**语法**：had lost 过去完成时，表示在 felt 之前已发生；just 常与完成时连用「刚刚」。\n**词组**：feel upset「感到烦恼不安」，upset 作表语。"
+   "explanation": "**重点单词**：lost：丢失；felt：感到；upset：心烦意乱的。\n**语法**：had just lost 是过去完成时（had + 过去分词），表示「丢钱」发生在「走进办公室」这个过去动作之前；felt 是 feel 的过去式，后面接形容词 upset 作表语，描述「我」的心情状态。\n**整句意思**：我刚刚丢了50英镑，心里特别烦恼。"
   },
   {
    "en": "\"I left the money in my room,\" I said, \"and it's not there now.\"",
    "zh": "「我把钱放在房间里，」我说，「可现在没有了。」",
-   "words": {},
-   "explanation": "**语法**：直接引语被 I said 分成前后两半，and 连接引语内的两个分句；left 此处意为「留在、放在」（leave sth. + 地点，并非「遗忘」）；it 指代 the money。\n**词组**：leave sth. + 地点「把某物留在某处」。"
+   "words": {
+    "left": {
+     "zh": "放置、留在（leave 的过去式，指把东西留在某处）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "money": {
+     "zh": "钱（指丢失的那笔钱）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "room": {
+     "zh": "房间（指「我」住的客房）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "there": {
+     "zh": "那里（指「我」的房间里那个地方）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "now": {
+     "zh": "现在（与过去对比，强调眼下钱已不在）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：left：放在、留在；there：那里；now：现在。\n**短语**：leave sth. + 地点 = 把某物放在/落在某处；it's = it is 的缩写形式。\n**语法**：left 是 leave 的过去式，本句意为「把……留在某处」；引号内是直接引语，由 said 引出；it 指代 the money。\n**整句意思**：我把钱放在房间里了，可现在钱不在那儿了。"
   },
   {
    "en": "The manager was sympathetic, but he could do nothing.",
    "zh": "经理深表同情，但却无能为力。",
    "words": {
     "manager": {
-     "zh": "经理",
+     "zh": "经理（即上文饭店的经理）",
      "pos": "n.",
-     "ipa": "/ˈmænədʒɚ/"
+     "ipa": "/ˈmænɪdʒə/"
     },
     "sympathetic": {
-     "zh": "表示同情的",
+     "zh": "有同情心的、表示同情的（指对别人的遭遇表示理解和怜悯）",
      "pos": "adj.",
-     "ipa": "/ˌsɪmpəθˈɛtɪk/"
+     "ipa": "/ˌsɪmpəˈθetɪk/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，指过去没有能力做成某事）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "nothing": {
+     "zh": "什么也没有、毫无（此处指毫无办法可想）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
     }
    },
-   "explanation": "**语法**：but 连接两个分句，表转折。\n**词组**：do nothing「无能为力」；sympathetic「表示同情的」。"
+   "explanation": "**重点单词**：sympathetic：深表同情；could：能；nothing：什么也（不）。\n**短语**：do nothing = 什么也做不了、无能为力。\n**语法**：but 连接两个分句表示转折；could 是 can 的过去式；could do nothing 字面意思是「不能做任何事」，即「毫无办法」。\n**整句意思**：经理很同情我，可他一点忙也帮不上。"
   },
   {
    "en": "\"Everyone's losing money these days,\" he said.",
    "zh": "「现在大家都在丢钱，」他说。",
    "words": {
-    "losing": {
-     "zh": "丢失",
+    "everyone": {
+     "zh": "每个人、人人（不定代词，作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "'s": {
+     "zh": "is 的缩写（Everyone's = Everyone is，此处与 losing 构成现在进行时）",
      "pos": "v.",
-     "ipa": "/ˈluz/"
+     "ipa": "/əz/"
+    },
+    "losing": {
+     "zh": "丢失、遗失（lose 的现在分词，指近期不断发生丢钱的事）",
+     "pos": "v.",
+     "ipa": "/ˈluːzɪŋ/"
+    },
+    "money": {
+     "zh": "钱（泛指各家丢的钱）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     },
     "these days": {
-     "zh": "这些天",
-     "pos": "",
-     "ipa": "/ðˈiz ˈdeɪz/"
+     "zh": "如今、近来（指最近这段时间，常与进行时连用）",
+     "pos": "phr.",
+     "ipa": "/ðiːz deɪz/"
     }
    },
-   "explanation": "**语法**：Everyone's = Everyone is，现在进行时与 these days 连用，表示现阶段反复发生的事；everyone 作主语视为单数。\n**词组**：these days「如今，近来」。"
+   "explanation": "**重点单词**：everyone：每个人；losing：正在丢；these days：如今、近来。\n**语法**：Everyone's losing = Everyone is losing，是现在进行时；these days 常与进行时连用，表示「近来」这一段时期反复发生的情况；everyone 是不定代词，谓语动词用单数 is。\n**课文背景**：经理说这话是想暗示：如今丢钱很平常，不是饭店的问题，想把责任推给「世道」。\n**整句意思**：他叹着气说，这年头人人都在丢钱啊。"
   },
   {
    "en": "He started to complain about this wicked world but was interrupted by a knock at the door.",
    "zh": "他开始抱怨起这个邪恶的世道来，却被一阵敲门声打断了。",
    "words": {
-    "complain": {
-     "zh": "抱怨",
+    "started": {
+     "zh": "开始（start 的过去式，start to do sth. 即开始做某事）",
      "pos": "v.",
-     "ipa": "/kəmplˈeɪn/"
+     "ipa": "/ˈstɑːtɪd/"
+    },
+    "complain": {
+     "zh": "抱怨、发牢骚（表示不满、诉苦）",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/"
+    },
+    "about": {
+     "zh": "关于（complain about 是固定搭配，抱怨某事）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
     },
     "wicked": {
-     "zh": "很坏的，邪恶的",
+     "zh": "邪恶的、缺德的（形容世道不好、人心坏）",
      "pos": "adj.",
-     "ipa": "/ˈwɪkəd/"
+     "ipa": "/ˈwɪkɪd/"
+    },
+    "world": {
+     "zh": "世界、世道（此指社会风气、世事）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
     },
     "interrupted": {
-     "zh": "打断",
+     "zh": "打断（interrupt 的过去式，此处用于被动语态，意为「被打断」）",
      "pos": "v.",
-     "ipa": "/ˌɪntɚˈʌpt/"
+     "ipa": "/ˌɪntəˈrʌptɪd/"
+    },
+    "knock": {
+     "zh": "敲击（声）、敲门（a knock at the door 即一阵敲门声）",
+     "pos": "n.",
+     "ipa": "/nɒk/"
     }
    },
-   "explanation": "**语法**：but 连接两个谓语；was interrupted 为一般过去时被动语态，he 是「被打断」的对象。\n**词组**：start to do sth.「开始做某事」；complain about sth.「抱怨某事」；a knock at the door「一阵敲门声」。"
+   "explanation": "**重点单词**：complain：抱怨；wicked：邪恶的；interrupted：被打断；knock：敲门声。\n**短语**：complain about = 抱怨……；a knock at the door = 一阵敲门声；start to do sth. = 开始做某事。\n**语法**：but was interrupted by 是一般过去时的被动语态（be + 过去分词），介词 by 引出「打断」他的东西——敲门声；主语 he 同时是 started 和 was interrupted 两个谓语的逻辑主语。\n**课文背景**：经理正想把丢钱的事归咎于「世道不好」，一阵敲门声打断了他的抱怨，下文进来的人将揭示这笔钱的下落。\n**整句意思**：他刚要开始抱怨这个缺德的世道，一阵敲门声把他打断了。"
   },
   {
    "en": "A girl came in and put an envelope on his desk.",
    "zh": "一个姑娘走了进来，把一个信封放在了他桌上。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列谓语，主语同为 a girl。\n**词组**：come in「进来」；put...on...「把……放在……上」。"
+   "words": {
+    "girl": {
+     "zh": "姑娘、女孩（年轻女子）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "came": {
+     "zh": "来、走进（come 的过去式，came in 指走进房间）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "put": {
+     "zh": "放、放置（put 的过去式与原形拼写相同）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "an": {
+     "zh": "一个（用在以元音音素开头的单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "envelope": {
+     "zh": "信封（装信纸或物品的纸袋）",
+     "pos": "n.",
+     "ipa": "/ˈenvələʊp/"
+    },
+    "on": {
+     "zh": "在……上面（表示接触物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "desk": {
+     "zh": "书桌、办公桌（此指经理办公用的桌子）",
+     "pos": "n.",
+     "ipa": "/desk/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    }
+   },
+   "explanation": "**重点单词**：envelope：信封；came：来（come 的过去式）；put：放、摆。\n**短语**：came in = 走进来；put ... on ... = 把……放在……上面。\n**语法**：and 连接 came in 和 put 两个并列谓语，表示姑娘先后做的两个动作；put 的过去式与原形同形。\n**整句意思**：一位姑娘走了进来，把一个信封放到了他的桌子上。"
   },
   {
    "en": "It contained $50.",
    "zh": "它里面装着50英镑。",
    "words": {
+    "it": {
+     "zh": "它（指上文提到的那个信封）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "contained": {
-     "zh": "包含，内装",
+     "zh": "装着、内含（contain 的过去式，指容器里面装有东西）",
      "pos": "v.",
-     "ipa": "/kəntˈeɪn/"
+     "ipa": "/kənˈteɪnd/"
+    },
+    "$50": {
+     "zh": "50英镑（信封里装的钱数；货币符号后接数字表示一笔金额）",
+     "pos": "num.",
+     "ipa": "/ˈfɪfti/"
     }
    },
-   "explanation": "**语法**：it 指代上文 envelope；contained 为 contain 的一般过去时。\n**词组**：contain「（里面）装有」，及物动词。"
+   "explanation": "**重点单词**：contained：装着、内含（过去式表示信封当时装有这笔钱）。\n**语法**：contain 意为「容器里装有……」，本身已含「里面有」的意思，不再另加 in；主语 It 指上一句的信封。\n**整句意思**：信封里面装着50英镑钱。"
   },
   {
    "en": "\"I found this outside this gentleman's room,\" she said.",
    "zh": "「这是我在这位先生的房门外捡到的，」她说。",
-   "words": {},
-   "explanation": "**语法**：found 为 find 的过去式；this 指代捡到的钱。\n**词组**：outside + 地点「在……外面」；名词所有格 gentleman's room「这位先生的房间」。"
+   "words": {
+    "found": {
+     "zh": "找到、捡到（find 的过去式，此指捡到信封）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "this": {
+     "zh": "这个、这件事物（指刚捡到的信封）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "outside": {
+     "zh": "在……外面（指房门外面的位置）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "gentleman's": {
+     "zh": "先生的（gentleman 的名词所有格；gentleman 也指有礼貌的男士、绅士）",
+     "pos": "n.",
+     "ipa": "/ˈdʒentlmənz/"
+    },
+    "room": {
+     "zh": "房间（此指旅馆的客房）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出她讲的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：found：捡到、找到；gentleman：先生、绅士；outside：在……外面。\n**短语**：outside this gentleman's room = 在这位先生的房门外；直接引语用引号原样引出她的话。\n**语法**：this 作 found 的宾语，指信封；gentleman's 是名词所有格，表示「这位先生的」房间。\n**整句意思**：她说，这是她在这位先生房门外捡到的。"
   },
   {
    "en": "\"Well,\" I said to the manager, \"there is still some honesty in this world!\"",
    "zh": "「是啊，」我对那位经理说，「这世界上还是有诚实可言的！」",
    "words": {
+    "well": {
+     "zh": "嗯、是啊（感叹词，用于接续话头或表示感慨）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，said to sb. 指对某人说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
     "manager": {
-     "zh": "经理",
+     "zh": "经理（旅馆、公司等的主管人）",
      "pos": "n.",
-     "ipa": "/ˈmænədʒɚ/"
+     "ipa": "/ˈmænɪdʒə/"
+    },
+    "there is": {
+     "zh": "有、存在（there be 句型，表示某处存在某事物）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɪz/"
+    },
+    "still": {
+     "zh": "仍然、还（表示某种情况继续存在）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "some": {
+     "zh": "一些、一点（此处带有「总算还有」的意味）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
     },
     "honesty": {
-     "zh": "诚实",
+     "zh": "诚实、诚信（形容词 honest 的名词形式）",
      "pos": "n.",
-     "ipa": "/ˈɑnəsti/"
+     "ipa": "/ˈɒnɪsti/"
+    },
+    "world": {
+     "zh": "世界、世间（此指人世、世人）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
     }
    },
-   "explanation": "**句型**：there be 句型，there is still some honesty「仍然有诚实」；some 用于肯定句。\n**词组**：say to sb.「对某人说」；Well 此处为感叹词「哎呀，好啊」。"
+   "explanation": "**重点单词**：honesty：诚实；manager：经理；still：仍然。\n**短语**：say to sb. = 对某人说；there is still some ... = 还是存在着一些……；in this world = 在这个世界上。\n**语法**：there be 句型表示「有、存在」，真正的主语是 some honesty；still 强调情况至今依然如此，配合感叹号传达欣慰和感慨。\n**课文背景**：作者在旅馆丢了钱，经理表示无能为力，还抱怨如今人人都丢钱；这时一位姑娘把捡到的信封送了回来，作者由衷感叹世上还是有诚实的人。\n**整句意思**：看来这世上毕竟还是有诚实的人啊！"
   }
  ]
 }

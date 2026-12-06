@@ -4,80 +4,473 @@
   {
    "en": "\"Do you call that a hat?\" I said to my wife.",
    "zh": "「你把那个叫帽子吗？」我对妻子说。",
-   "words": {},
-   "explanation": "**句型**：call + 宾语 + 名词「把……称作……」，名词作宾语补足语；Do you...? 一般疑问句，此处是带责备口吻的反问。\n**词组**：say to sb.「对某人说」。"
+   "words": {
+    "call": {
+     "zh": "称呼、把……叫做（call + 宾语 + 名词，给事物下名称）",
+     "pos": "v.",
+     "ipa": "/kɔːl/"
+    },
+    "that": {
+     "zh": "那个（指示代词，此处带不满语气，指妻子试戴的帽子）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "hat": {
+     "zh": "帽子（戴在头上的服饰）",
+     "pos": "n.",
+     "ipa": "/hæt/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "to": {
+     "zh": "对、向（say to sb 表示说话的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性，与丈夫 husband 相对）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    }
+   },
+   "explanation": "**重点单词**：call：把……叫做；that：那个（带着轻蔑口气）；hat：帽子；wife：妻子。\n**短语**：call + 宾语 + 名词 = 把……叫做……，如 call that a hat 把那个叫做帽子；say to sb = 对某人说。\n**语法**：引号内是一般疑问句，助动词 do 提到主语 you 之前；that a hat 是 call 的宾语和补足语，意为「把那个叫做帽子」；引号部分为直接引语，是丈夫的原话。\n**课文背景**：这是课文的开场白，丈夫陪妻子在帽店买帽子，嫌那顶帽子样子难看，忍不住出言挖苦，由此引出夫妻俩的一场斗嘴。\n**整句意思**：我没好气地问妻子：「你也管那玩意儿叫帽子？」"
   },
   {
    "en": "\"You needn't be so rude about it,\" my wife answered as she looked at herself in the mirror.",
    "zh": "「你说话没必要这样不客气，」我的妻子边回答边照着镜子。",
-   "words": {},
-   "explanation": "**语法**：needn't + 动词原形「没必要……」，表示不必要；as 引导时间状语从句「一边……一边……」。\n**词组**：be rude about...「对……粗鲁、不客气」；look at oneself in the mirror「照镜子」。"
+   "words": {
+    "needn't": {
+     "zh": "不必、没必要（need not 的缩写，情态动词否定式）",
+     "pos": "v.",
+     "ipa": "/ˈniːdnt/"
+    },
+    "rude": {
+     "zh": "粗鲁的、不客气的（指说话不礼貌、刻薄）",
+     "pos": "adj.",
+     "ipa": "/ruːd/"
+    },
+    "answered": {
+     "zh": "回答、回敬道（answer 的过去式，指回应对方的话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "as": {
+     "zh": "当……时、一边……一边（引导时间状语从句，两动作同时进行）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "looked at": {
+     "zh": "看、注视（look at 的过去式，此处指对着镜子端详自己）",
+     "pos": "phr.",
+     "ipa": "/lʊkt ət/"
+    },
+    "herself": {
+     "zh": "她自己（反身代词，she 的反身形式）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    },
+    "mirror": {
+     "zh": "镜子（能照出人影像的镜面）",
+     "pos": "n.",
+     "ipa": "/ˈmɪrə/"
+    }
+   },
+   "explanation": "**重点单词**：needn't：不必；rude：不客气的；herself：她自己；mirror：镜子。\n**短语**：be rude about sth = 对某事出言不逊；look at oneself in the mirror = 照镜子。\n**语法**：needn't 后接动词原形 be，表示「没必要」；as 引导时间状语从句，表示「边……边……」，妻子嘴上回应的同时仍照着镜子，两个动作同时发生。\n**整句意思**：妻子一边照着镜子一边回敬道：「你说话用不着这么刻薄吧。」"
   },
   {
    "en": "I sat down on one of those modern chairs with holes in it and waited.",
    "zh": "我坐在一个新式的满是网眼儿的椅子上，等待着。",
-   "words": {},
-   "explanation": "**句型**：sat down 与 waited 为并列谓语；with holes in it 为介词短语，作 chairs 的后置定语。\n**词组**：one of + 复数名词「……之一」；sit down「坐下」。"
+   "words": {
+    "sat down": {
+     "zh": "坐下（sit down 的过去式，从站着到坐下的动作）",
+     "pos": "phr.",
+     "ipa": "/sæt daʊn/"
+    },
+    "one of": {
+     "zh": "……中的一个（one of + 复数名词，指其中的一个）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "modern": {
+     "zh": "新式的、现代的（款式新潮，此处带调侃意味）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "chairs": {
+     "zh": "椅子（chair 的复数，指店里的座椅）",
+     "pos": "n.",
+     "ipa": "/tʃeəz/"
+    },
+    "holes": {
+     "zh": "洞、孔（hole 的复数，此指椅子上的网眼）",
+     "pos": "n.",
+     "ipa": "/həʊlz/"
+    },
+    "with": {
+     "zh": "带有、有着（表示事物具有的特征）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "waited": {
+     "zh": "等待、等候（wait 的过去式，指干等某人）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：modern：新式的；holes：网眼；waited：等候。\n**短语**：sat down = 坐下；one of those chairs = 那些椅子中的一把。\n**语法**：with holes in it 是 with 引导的介词短语作后置定语，修饰 chairs，说明椅子上带网眼这一特征；全句为一般过去时，sat down 和 waited 是两个并列谓语动作。\n**整句意思**：我只好在一把满是网眼的新式椅子上坐下，干等着妻子。"
   },
   {
    "en": "We had been in the hat shop for half an hour and my wife was still in front of the mirror.",
    "zh": "我们在这家帽店已经呆了半个小时了，而我的妻子仍在镜子面前。",
-   "words": {},
-   "explanation": "**语法**：had been 为过去完成时，表示到过去某时为止已持续的状态，与 for half an hour 连用；and 连接两个并列分句。\n**词组**：for half an hour「半个小时」；in front of...「在……前面」；still「仍然」。"
+   "words": {
+    "had been": {
+     "zh": "一直待在（过去完成时，表示到过去某时为止已持续的状态）",
+     "pos": "v.",
+     "ipa": "/həd biːn/"
+    },
+    "shop": {
+     "zh": "商店、店铺（hat shop 即卖帽子的帽店）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "for": {
+     "zh": "达、长达（后接时间段，表示持续多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "half an hour": {
+     "zh": "半小时（三十分钟的时间段）",
+     "pos": "phr.",
+     "ipa": "/hɑːf ən ˈaʊə/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态持续未变，常含不耐烦意味）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "in front of": {
+     "zh": "在……前面（指在某物正前方的位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt əv/"
+    }
+   },
+   "explanation": "**重点单词**：had been：一直待在；still：仍然；in front of：在……前面。\n**短语**：for + 时间段 = 长达……，如 for half an hour 呆了半小时；in front of the mirror = 在镜子前。\n**语法**：had been 是过去完成时，表示到那时为止「已经」在店里待了半小时，与 for half an hour 连用强调时间长；and 后半句用 was still 与之对比，突出妻子还在照镜子、丈夫的耐心已被耗尽。\n**整句意思**：我在这家帽店足足熬了半个小时，妻子却还站在镜子前面照个没完。"
   },
   {
    "en": "\"We mustn't buy things we don't need,\" I remarked suddenly.",
    "zh": "「我们不应该买我们不需要的东西，」我突然发表意见说。",
-   "words": {},
-   "explanation": "**语法**：mustn't + 动词原形「不应该……」，语气比 needn't 强；we don't need 为定语从句，修饰 things，关系代词作宾语，故省略。\n**词组**：remark「评说，发表意见」；suddenly「突然」。"
+   "words": {
+    "mustn't": {
+     "zh": "不应该、千万别（must not 的缩写，表示禁止或强烈劝阻）",
+     "pos": "v.",
+     "ipa": "/ˈmʌsnt/"
+    },
+    "buy": {
+     "zh": "买、购买（用钱换取商品）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "things": {
+     "zh": "东西、物品（thing 的复数，泛指各种物件）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "need": {
+     "zh": "需要（指有必要拥有或使用）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "remarked": {
+     "zh": "评论、发表意见（remark 的过去式，指随口说出自己的看法）",
+     "pos": "v.",
+     "ipa": "/rɪˈmɑːkt/"
+    },
+    "suddenly": {
+     "zh": "突然、冷不丁地（事先没有征兆地）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    }
+   },
+   "explanation": "**重点单词**：mustn't：不应该；need：需要；remarked：发表意见。\n**短语**：remark suddenly = 冷不丁地插话；buy things = 买东西。\n**语法**：mustn't 后接动词原形 buy，语气强烈，表示劝阻或禁止；things we don't need 中 we don't need 是省略了关系词 that/which 的定语从句，修饰 things，即「我们不需要的东西」。\n**整句意思**：我冷不丁冒出一句：「用不着的东西咱可千万别买。」"
   },
   {
    "en": "I regretted saying it almost at once.",
    "zh": "但马上又后悔说了这话。",
-   "words": {},
-   "explanation": "**语法**：regret doing sth.「后悔做过某事」，动名词表示已经发生的事；对比 regret to do「遗憾地要做某事」。\n**词组**：at once「立刻，马上」。"
+   "words": {
+    "regretted": {
+     "zh": "后悔、懊悔（regret 的过去式，指为说过的话感到懊恼）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡretɪd/"
+    },
+    "saying": {
+     "zh": "说（say 的动名词形式，指「说那句话」这个行为）",
+     "pos": "v.",
+     "ipa": "/ˈseɪɪŋ/"
+    },
+    "it": {
+     "zh": "它（代词，指上文「我们不应该买不需要的东西」这句话）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（程度接近，只差一点点）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "at once": {
+     "zh": "立刻、马上（强调时间之快）",
+     "pos": "phr.",
+     "ipa": "/ət wʌns/"
+    }
+   },
+   "explanation": "**重点单词**：regretted：后悔；almost：几乎；at once：立刻。\n**短语**：regret doing sth = 后悔做过某事（regret 后接动名词）；at once = 马上、立刻。\n**语法**：regret 后接动名词 saying，表示后悔「已经做过」的事；it 回指上句「We mustn't buy things we don't need」这句话本身；almost at once 说明后悔来得极快，全句为一般过去时。\n**整句意思**：话音刚落，我几乎马上就后悔说了这句话。"
   },
   {
    "en": "\"You needn't have said that,\" my wife answered.",
    "zh": "「你没必要这么说，」我妻子回答说。",
-   "words": {},
-   "explanation": "**语法**：needn't have + 过去分词「本不必做……（但已经做了）」，表示对已发生动作的委婉责备；对比 needn't do「（现在）不必做」。\n**词组**：that 指上文「我」刚说的那句话。"
+   "words": {
+    "needn't": {
+     "zh": "不必、没必要（need not 的缩写，后接 have done 表示“本来不必做却做了”）",
+     "pos": "v.",
+     "ipa": "/ˈniːdnt/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，指刚才说出口的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "that": {
+     "zh": "那件事、那个（指代刚说过的话）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女子，与 husband 相对）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，引出说话内容）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**语法**：needn't have done 是固定结构，表示“本来不必做（但事实上已经做了）”，带责备或抱怨的语气，这里的动作已经发生，说话人认为不该发生。\n**重点单词**：needn't：没必要；said：说；wife：妻子；answered：回答。\n**整句意思**：「你原本用不着说那句话的，」我妻子回了一句。"
   },
   {
    "en": "\"I needn't remind you of that terrible tie you bought yesterday.\"",
    "zh": "「我也不必提醒你昨天买的那条糟糕透了的领带。」",
-   "words": {},
-   "explanation": "**语法**：needn't + 动词原形「不必……」；you bought yesterday 为定语从句，修饰 tie，关系代词作宾语，故省略。\n**词组**：remind sb. of...「提醒某人某事」（此处指提起对方本已知道的事，而非「使想起」义）。"
+   "words": {
+    "needn't": {
+     "zh": "不必（need not 的缩写，此处是通常用法：needn't + 动词原形）",
+     "pos": "v.",
+     "ipa": "/ˈniːdnt/"
+    },
+    "remind": {
+     "zh": "提醒、使想起（常用于 remind sb. of sth. 结构）",
+     "pos": "v.",
+     "ipa": "/rɪˈmaɪnd/"
+    },
+    "terrible": {
+     "zh": "糟糕透了的、可怕的（此处形容领带难看极了）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
+    "tie": {
+     "zh": "领带（系在衬衫领口下的装饰品）",
+     "pos": "n.",
+     "ipa": "/taɪ/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "yesterday": {
+     "zh": "昨天（表示过去的时间状语）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    }
+   },
+   "explanation": "**短语**：remind sb. of sth. = 提醒某人想起某事；that terrible tie = 那条糟糕的领带。\n**语法**：you bought yesterday 是省略了关系代词 which/that 的定语从句，修饰 tie，因为 tie 在从句中作宾语，关系代词可省略；此处 needn't 后接动词原形 remind，表示“没必要提醒”。\n**重点单词**：remind：提醒；terrible：难看极了；tie：领带。\n**整句意思**：「我本来也不用跟你提那条你昨天买回来的难看领带。」"
   },
   {
    "en": "\"I find it beautiful,\" I said.",
    "zh": "「我觉得它好看，」我说。",
-   "words": {},
-   "explanation": "**句型**：find + 宾语 + 形容词「觉得……怎么样」，形容词作宾语补足语；it 指那顶帽子。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "find": {
+     "zh": "觉得、认为（find + 宾语 + 形容词，表示“觉得某物怎么样”）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "it": {
+     "zh": "它（指代那条领带）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "beautiful": {
+     "zh": "漂亮的、好看的（作宾语补足语，说明 it 的状态）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**语法**：find it beautiful 是“动词 + 宾语 + 形容词作宾补”结构，相当于 I think it is beautiful；it 指代上文那条领带，不能说 find it is beautiful。\n**重点单词**：find：觉得；beautiful：好看。\n**整句意思**：我倒觉得它挺好看的，我说。"
   },
   {
    "en": "\"A man can never have too many ties.\"",
    "zh": "「男人有多少领带也不会嫌多。」",
-   "words": {},
-   "explanation": "**句型**：can never... too many...「再多也不嫌多」，属 cannot...too... 句型，表示「越……越好」。\n**词组**：too many + 复数名词「太多……」。"
+   "words": {
+    "man": {
+     "zh": "男人（a man 单数泛指所有男性）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "never": {
+     "zh": "从不、绝不（加强否定，与 can 连用构成 can never...too 句型）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "too": {
+     "zh": "太、过于（与 many 连用，在 can never...too 结构中表示“再多也不为过”）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "ties": {
+     "zh": "领带（tie 的复数形式）",
+     "pos": "n.",
+     "ipa": "/taɪz/"
+    }
+   },
+   "explanation": "**语法**：can never have too many 属于“can't/can never...too...”句型，意思是“无论怎样都不为过、多多益善”，never 在此加强否定语气，并非表示“从不”。\n**重点单词**：never：绝不；too many：再多也……；ties：领带。\n**课文背景**：妻子嫌丈夫领带太多，丈夫便用这句经典辩解为自己买领带找理由。\n**整句意思**：男人的领带再多都不过分。"
   },
   {
    "en": "\"And a woman can't have too many hats,\" she answered.",
    "zh": "「女人有多少帽子也不嫌多。」她回答。",
-   "words": {},
-   "explanation": "**句型**：can't have too many hats 与上句 can never have too many ties 结构相同，「帽子再多也不嫌多」。\n**词组**：句首 And 表示接过对方的话头，用同样的理由回敬。"
+   "words": {
+    "and": {
+     "zh": "而且、同样地（口语中承接上句，表示“女人也一样”）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "woman": {
+     "zh": "女人（a woman 单数泛指所有女性，与上句 a man 对应）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "can't": {
+     "zh": "不能（cannot 的缩写，构成 can't...too 句型）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "hats": {
+     "zh": "帽子（hat 的复数，此处指女士礼帽）",
+     "pos": "n.",
+     "ipa": "/hæts/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**短语**：can't have too many = 再多也不嫌多，与上句 can never have too many 意思相同。\n**语法**：本句套用上句的“can't...too...”句式，妻子把领带换成帽子回敬丈夫，a woman 泛指全体女性，与 a man 形成对仗。\n**重点单词**：hats：帽子；woman：女人；answered：回答。\n**整句意思**：「女人帽子再多也照样不嫌多，」她回答说。"
   },
   {
    "en": "Ten minutes later we walked out of the shop together.",
    "zh": "10分钟以后，我们一道走出了商店。",
-   "words": {},
-   "explanation": "**语法**：时间段 + later「……之后」，作时间状语。\n**词组**：walk out of...「走出……」；together「一起」。"
+   "words": {
+    "minutes": {
+     "zh": "分钟（minute 的复数，ten minutes 十分钟）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "later": {
+     "zh": "以后、之后（用于时间段之后，表示“过了……之后”）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "walked": {
+     "zh": "走、步行（walk 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "out of": {
+     "zh": "从……里面出来（表示由内向外的方向）",
+     "pos": "phr.",
+     "ipa": "/aʊt ɒv/"
+    },
+    "shop": {
+     "zh": "商店（英式说法，美式英语常说 store）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "together": {
+     "zh": "一起、一同（表示两人共同行动）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə/"
+    }
+   },
+   "explanation": "**短语**：walk out of the shop = 走出商店；ten minutes later = 十分钟以后。\n**语法**：walked 用一般过去时叙述已经发生的事；“时间段 + later”是常用的过去时间表达；together 作方式状语，修饰 walked out。\n**重点单词**：later：之后；together：一道；shop：商店。\n**整句意思**：过了十分钟，我们俩一块儿离开了那家店。"
   },
   {
    "en": "My wife was wearing a hat that looked like a lighthouse!",
    "zh": "我妻子戴着一顶像灯塔一样的帽子！",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句，修饰 hat（that = hat，作从句主语）；was wearing 为过去进行时，表示当时的穿戴。\n**词组**：look like...「看上去像……」；wear「戴着，穿着」。"
+   "words": {
+    "wife": {
+     "zh": "妻子、太太（指说话者自己的妻子）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "wearing": {
+     "zh": "戴着、穿着（wear 的现在分词，此指头上戴着帽子这一状态）",
+     "pos": "v.",
+     "ipa": "/ˈweərɪŋ/"
+    },
+    "hat": {
+     "zh": "帽子（戴在头上的服饰）",
+     "pos": "n.",
+     "ipa": "/hæt/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句，修饰前面的 hat）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "looked": {
+     "zh": "看起来像（look 的过去式，look like = 看起来像）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "like": {
+     "zh": "像、如同（用于表示两者之间的相似）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "lighthouse": {
+     "zh": "灯塔（发出强光为船只导航的高塔）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪthaʊs/"
+    }
+   },
+   "explanation": "**重点单词**：wearing：戴着（wear 表\"穿着、戴着\"的状态）；hat：帽子；looked like：看起来像；lighthouse：灯塔。\n**短语**：look like = 看上去像……；wear a hat = 戴着帽子（wear 强调穿戴的状态，区别于 put on 的动作）。\n**语法**：was wearing 是过去进行时，表示过去某一时刻正在进行的动作或状态；\"that looked like a lighthouse\" 是 that 引导的定语从句，修饰先行词 hat，说明这是什么样的帽子。\n**课文背景**：本句出自幽默故事《Do you call that a hat?（那也算帽子？）》，丈夫对妻子新买的怪帽子十分不满，用\"像灯塔\"这种夸张的比喻来讽刺帽子又高又怪。\n**整句意思**：我妻子头上那顶帽子夸张得离谱，活像一座高高的灯塔！"
   }
  ]
 }

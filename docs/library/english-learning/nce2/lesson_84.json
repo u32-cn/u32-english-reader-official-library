@@ -5,157 +5,522 @@
    "en": "Busmen have decided to go on strike next week.",
    "zh": "公共汽车司机决定下星期罢工。",
    "words": {
-    "strike": {
-     "zh": "罢工",
+    "busmen": {
+     "zh": "公共汽车司机（bus+man 合成的复合名词，busmen 是复数）",
      "pos": "n.",
-     "ipa": "/ˈstɹaɪk/"
+     "ipa": "/ˈbʌsmən/"
+    },
+    "decided": {
+     "zh": "决定（decide 的过去分词，decide to do sth. 表示决定做某事）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "go on strike": {
+     "zh": "举行罢工、开始罢工（固定搭配，指工人集体停止工作以示抗议）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ɒn straɪk/"
+    },
+    "next": {
+     "zh": "下一个的（next week/next Tuesday 这类时间短语前不加介词）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "week": {
+     "zh": "星期、周（this/last/next week 修饰时前面不用介词）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
     }
    },
-   "explanation": "**语法**：现在完成时 have decided，表示已经做出的决定；decide 后接不定式 to go。\n**词组**：go on strike「举行罢工」；busman 的复数 busmen「公共汽车司机」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **busman** (n.) 公共汽车司机"
+   "explanation": "**重点单词**：busmen：公共汽车司机；decided：决定；go on strike：举行罢工。\n**短语**：go on strike = 举行罢工、开始罢工（be on strike 则表示处于罢工状态）；next week = 下星期，前面不加介词。\n**语法**：have decided 是现在完成时（have + 过去分词），强调决定已经做出并影响现在；decide to do sth. 用不定式表示决定去做的事。\n**课文背景**：本文选自《新概念英语》第二册第 84 课 On strike《罢工》，讲述公共汽车司机罢工期间，私家车主义务接送乘客的故事。\n**整句意思**：公共汽车司机们已经拿定主意，下个星期就要罢工了。"
   },
   {
    "en": "The strike is due to begin on Tuesday.",
    "zh": "罢工定于星期二开始，谁也不知道会持续多久。",
    "words": {
     "strike": {
-     "zh": "罢工",
+     "zh": "罢工（工人集体停止工作以示抗议，也可作动词）",
      "pos": "n.",
-     "ipa": "/ˈstɹaɪk/"
+     "ipa": "/straɪk/"
+    },
+    "due": {
+     "zh": "预定的、到期的（be due to do sth. 表示按计划将做某事）",
+     "pos": "adj.",
+     "ipa": "/djuː/"
+    },
+    "begin": {
+     "zh": "开始（与 start 意思相近，语气稍正式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪn/"
+    },
+    "on": {
+     "zh": "在（具体某一天、星期几之前必须用 on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "Tuesday": {
+     "zh": "星期二（英语星期名称首字母要大写）",
+     "pos": "n.",
+     "ipa": "/ˈtjuːzdeɪ/"
     }
    },
-   "explanation": "**句型**：be due to do sth.「定于/预计做某事」，表示按计划安排要发生的事。\n**词组**：on Tuesday「在星期二」，星期前用介词 on。"
+   "explanation": "**重点单词**：strike：罢工；due：预定的；begin：开始。\n**短语**：be due to do sth. = 定于/预期做某事（注意与表示「由于」的介词短语 due to 区分开）；on Tuesday = 在星期二。\n**语法**：due 是形容词，is due to begin 表示「按计划将开始」，用一般现在时说明既定安排；主语 The strike 中的 the 特指上句提到的那场罢工。\n**整句意思**：这场罢工安排在星期二正式开始。"
   },
   {
    "en": "No one knows how long it will last.",
    "zh": "谁也不知道会持续多久。",
-   "words": {},
-   "explanation": "**句型**：how long 引导宾语从句，作 knows 的宾语；No one 为不定代词，作主语时谓语用单数。\n**词组**：last（动词）「持续」。"
+   "words": {
+    "no one": {
+     "zh": "没有人（= nobody，作主语时谓语动词用单数）",
+     "pos": "pron.",
+     "ipa": "/nəʊ wʌn/"
+    },
+    "knows": {
+     "zh": "知道（know 的第三人称单数形式，词尾 -s 读 /z/）",
+     "pos": "v.",
+     "ipa": "/nəʊz/"
+    },
+    "how long": {
+     "zh": "多久、多长时间（引导从句时询问或说明持续时间）",
+     "pos": "phr.",
+     "ipa": "/haʊ lɒŋ/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的那场罢工）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "last": {
+     "zh": "持续、延续（指某事延续一段时间，如 last for a week）",
+     "pos": "v.",
+     "ipa": "/lɑːst/"
+    }
+   },
+   "explanation": "**重点单词**：no one：没有人；last：持续；knows：知道。\n**短语**：how long = 多长时间，用来询问或说明持续的时间长度。\n**语法**：how long it will last 是宾语从句，作 knows 的宾语；宾语从句必须用陈述语序（连接词 + 主语 + 谓语），不能写成疑问句的倒装语序；will last 用一般将来时表示对将来情况的推测。\n**整句意思**：谁也说不准这场罢工会拖多久。"
   },
   {
    "en": "The busmen have stated that the strike will continue until general agreement is reached about pay and working conditions.",
    "zh": "司机们声称此次罢工将一直持续到就工资和工作条件问题达成全面协议的时候为止。",
    "words": {
     "stated": {
-     "zh": "正式提出，宣布",
+     "zh": "声明、宣称（state 的过去分词，正式用词，与 have 构成现在完成时）",
      "pos": "v.",
-     "ipa": "/ˈsteɪt/"
+     "ipa": "/ˈsteɪtɪd/"
     },
-    "strike": {
-     "zh": "罢工",
-     "pos": "n.",
-     "ipa": "/ˈstɹaɪk/"
+    "continue": {
+     "zh": "持续、继续（continue to do 或 continue doing 均可）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuː/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "general": {
+     "zh": "全面的、总体的（general agreement = 全面协议）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenrəl/"
     },
     "agreement": {
-     "zh": "协议",
+     "zh": "协议、一致（agree 的名词形式，reach an agreement 达成协议）",
      "pos": "n.",
-     "ipa": "/əɡɹˈimənt/"
+     "ipa": "/əˈɡriːmənt/"
+    },
+    "reached": {
+     "zh": "达成、达到（reach 的过去分词，此处与 is 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "pay": {
+     "zh": "工资、报酬（不可数名词，泛指劳动所得）",
+     "pos": "n.",
+     "ipa": "/peɪ/"
+    },
+    "working conditions": {
+     "zh": "工作条件、劳动条件（劳资谈判中的常用说法）",
+     "pos": "phr.",
+     "ipa": "/ˈwɜːkɪŋ kənˈdɪʃnz/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 stated 的宾语；until 引导时间状语从句。\n**语法**：is reached 为一般现在时的被动语态，时间状语从句中用一般现在时表示将来。\n**词组**：reach agreement「达成协议」；about pay and working conditions「关于工资和工作条件」，作 agreement 的后置定语。"
+   "explanation": "**重点单词**：stated：声明、声称；agreement：协议；pay：工资；working conditions：工作条件。\n**短语**：general agreement = 全面协议；reach an agreement（about/on sth.）=（就某事）达成协议。\n**语法**：that 引导宾语从句，作 stated 的宾语；从句中 until 又引导时间状语从句，意为「直到……为止」；until 从句用一般现在时 is reached 表示将来（时间、条件从句中不用 will）；is reached 是一般现在时被动语态，因为协议是「被达成」的，重点在结果而非谁去达成。\n**整句意思**：司机们声明，罢工会一直进行下去，直到工资和工作条件问题谈妥、达成全面协议为止。"
   },
   {
    "en": "Most people believe that the strike will last for at least a week.",
    "zh": "多数人认为此次罢工至少会持续一个星期。",
    "words": {
-    "strike": {
-     "zh": "罢工",
+    "most": {
+     "zh": "大多数的（most + 复数名词泛指多数人/物，通常不加 the）",
+     "pos": "adj.",
+     "ipa": "/məʊst/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身表示复数概念）",
      "pos": "n.",
-     "ipa": "/ˈstɹaɪk/"
+     "ipa": "/ˈpiːpl/"
+    },
+    "believe": {
+     "zh": "相信、认为（= think，后常接 that 引导的宾语从句）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːv/"
+    },
+    "last": {
+     "zh": "持续、延续（last for + 时间段，表示延续多长时间）",
+     "pos": "v.",
+     "ipa": "/lɑːst/"
+    },
+    "for": {
+     "zh": "达、共（for + 时间段，表示动作或状态延续的时长）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "at least": {
+     "zh": "至少（表示最低限度，实际可能更多）",
+     "pos": "phr.",
+     "ipa": "/ət liːst/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 believe 的宾语。\n**词组**：at least「至少」；last for + 时间段「持续……」。"
+   "explanation": "**重点单词**：believe：认为、相信；last：持续；at least：至少。\n**短语**：at least = 至少；last for + 时间段 = 持续（某段时间）。\n**语法**：that 引导宾语从句，作 believe 的宾语；主句 most people believe 用一般现在时陈述看法，从句 will last 用一般将来时表示预测；for at least a week 中 for 引出持续的时间段。\n**整句意思**：大多数人估计，这次罢工至少也得拖上一个星期。"
   },
   {
    "en": "Many owners of private cars are going to offer 'free rides' to people on their way to work.",
    "zh": "很多私人汽车的车主正准备为乘车上班的人们提供「免费乘车」的服务，这将在某种程度上减轻对火车的压力。",
-   "words": {},
-   "explanation": "**句型**：be going to do「打算，准备做某事」；offer sth. to sb.「向某人提供某物」。\n**词组**：on one's way to...「在去……的路上」；free rides「免费搭车」。"
+   "words": {
+    "many": {
+     "zh": "许多的（修饰可数名词复数，如 many owners）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "owners": {
+     "zh": "车主、主人（owner 的复数，指拥有某物的人；own 是动词「拥有」）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəz/"
+    },
+    "private": {
+     "zh": "私人的、私有的（private cars = 私家车，与 public 相对）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "are going to": {
+     "zh": "打算、将要（be going to + 动词原形，表示计划或打算做某事）",
+     "pos": "phr.",
+     "ipa": "/ə ˈɡəʊɪŋ tə/"
+    },
+    "offer": {
+     "zh": "提供、主动给予（offer sth. to sb. 或 offer sb. sth.）",
+     "pos": "v.",
+     "ipa": "/ˈɒfə/"
+    },
+    "free rides": {
+     "zh": "免费乘车（free 此处指「免费的」；ride 指一段乘车出行）",
+     "pos": "phr.",
+     "ipa": "/friː raɪdz/"
+    },
+    "on their way to": {
+     "zh": "在去……的路上（on one's way to + 地点，固定表达）",
+     "pos": "phr.",
+     "ipa": "/ɒn ðeə weɪ tə/"
+    }
+   },
+   "explanation": "**重点单词**：owners：车主；offer：提供；private：私人的。\n**短语**：are going to = 打算、将要；free rides = 免费搭车；on one's way to... = 在去……的路上；offer sth. to sb. = 向某人提供某物。\n**语法**：are going to + 动词原形，表示已经打算好要做的事；offer 可接双宾语，本句 offer 「free rides」 to people 也可写作 offer people 「free rides」；on their way to work 是介词短语作后置定语，修饰 people，意为「正在上班路上的人们」。\n**整句意思**：许多私家车车主打算给正赶着去上班的人提供免费搭车。"
   },
   {
    "en": "This will relieve pressure on the trains to some extent.",
    "zh": "这将在某种程度上减轻对火车的压力。",
    "words": {
-    "relieve": {
-     "zh": "减轻",
+    "this": {
+     "zh": "这、这件事（代词，指代上文提到的那项措施）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "will": {
+     "zh": "将、将会（助动词，表示将要发生的动作）",
      "pos": "v.",
-     "ipa": "/ɹɪlˈiv/"
+     "ipa": "/wɪl/"
+    },
+    "relieve": {
+     "zh": "减轻、缓解（使压力、痛苦变小）",
+     "pos": "v.",
+     "ipa": "/rɪˈliːv/"
     },
     "pressure": {
-     "zh": "压力，麻烦",
+     "zh": "压力、负担（此指火车承受的客运压力）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛʃɚ/"
+     "ipa": "/ˈpreʃə/"
     },
-    "extent": {
-     "zh": "程度",
+    "on": {
+     "zh": "对、加于（表示压力作用的对象）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "trains": {
+     "zh": "火车（train 的复数，指铁路列车）",
      "pos": "n.",
-     "ipa": "/ɪkstˈɛnt/"
+     "ipa": "/treɪnz/"
+    },
+    "to some extent": {
+     "zh": "在某种程度上、一定程度上（固定短语，表程度）",
+     "pos": "phr.",
+     "ipa": "/tə sʌm ɪkˈstent/"
     }
    },
-   "explanation": "**词组**：relieve pressure on...「减轻对……的压力」；to some extent「在某种程度上」。"
+   "explanation": "**重点单词**：relieve：减轻、缓解；pressure：压力；to some extent：在某种程度上。\n**短语**：relieve pressure on... = 减轻对……的压力；to some extent = 一定程度上，相当于 to a certain degree。\n**语法**：will + 动词原形表示一般将来时；pressure on the trains 中介词 on 引出压力的对象，即火车所承受的压力。\n**整句意思**：这项措施会在一定程度上让火车承受的压力变轻一些。"
   },
   {
    "en": "Meanwhile, a number of university students have volunteered to drive buses while the strike lasts.",
    "zh": "与此同时，有一部分大学生自愿在罢工期间驾驶公共汽车。",
    "words": {
+    "meanwhile": {
+     "zh": "同时、在此期间（引出同一时间发生的另一情况）",
+     "pos": "adv.",
+     "ipa": "/ˈmiːnwaɪl/"
+    },
+    "a number of": {
+     "zh": "一部分、若干（修饰复数名词，表示不确定数量）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə əv/"
+    },
+    "university": {
+     "zh": "大学（高等学府）",
+     "pos": "n.",
+     "ipa": "/ˌjuːnɪˈvɜːsəti/"
+    },
     "volunteered": {
-     "zh": "自动提出，自愿",
+     "zh": "自愿、主动提出（volunteer 的过去式，指不经要求主动去做）",
      "pos": "v.",
-     "ipa": "/ˌvɑləntˈɪɹ/"
+     "ipa": "/ˌvɒlənˈtɪəd/"
+    },
+    "drive": {
+     "zh": "驾驶、开（车）（操纵车辆行驶）",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "while": {
+     "zh": "在……期间（连词，引出时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
     },
     "strike": {
-     "zh": "罢工",
+     "zh": "罢工（工人为争取待遇而集体停工）",
      "pos": "n.",
-     "ipa": "/ˈstɹaɪk/"
+     "ipa": "/straɪk/"
+    },
+    "lasts": {
+     "zh": "持续、延续（last 的第三人称单数，指罢工持续的时间）",
+     "pos": "v.",
+     "ipa": "/lɑːsts/"
     }
    },
-   "explanation": "**句型**：volunteer to do sth.「自愿做某事」；while 引导时间状语从句，罢工尚未开始，从句中用一般现在时 lasts 表示将来（时间状语从句中不用 will）。\n**词组**：a number of「许多」，后接复数名词，谓语用复数；meanwhile「与此同时」。"
+   "explanation": "**重点单词**：meanwhile：同时；volunteered：自愿做；strike：罢工；lasts：持续。\n**短语**：a number of = 若干、一部分；volunteer to do sth = 自愿做某事。\n**语法**：have volunteered 是现在完成时，表示「已经主动提出」且与现在情况相关；while the strike lasts 是时间状语从句，while 意为「在……期间」，主语 the strike 是第三人称单数，故 lasts 加 s。\n**课文背景**：公共交通工人罢工期间汽车停开，交通陷入瘫痪，大学生们才主动出来代开公共汽车。\n**整句意思**：与此同时，一些大学生主动站出来，愿意在罢工持续的这段时间里开车。"
   },
   {
    "en": "All the students are expert drivers, but before they drive any of the buses, they will have to pass a special test.",
    "zh": "所有的学生都是开车的能手，但在驾驶公共汽车之前，他们必须通过一项专门测验。",
-   "words": {},
-   "explanation": "**句型**：but 连接表转折的并列分句；before 引导时间状语从句，用一般现在时表示将来。\n**词组**：have to do sth.「不得不做某事」；pass a test「通过测验」。"
+   "words": {
+    "expert": {
+     "zh": "熟练的、内行的（有专门技能，此处作形容词修饰名词）",
+     "pos": "adj.",
+     "ipa": "/ˈekspɜːt/"
+    },
+    "drivers": {
+     "zh": "司机、驾驶者（driver 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvəz/"
+    },
+    "before": {
+     "zh": "在……之前（连词，引出时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "any": {
+     "zh": "任何、随便哪一辆（此处指公共汽车中的任何一辆）",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
+    },
+    "pass": {
+     "zh": "通过、及格（在测验中达到合格标准）",
+     "pos": "v.",
+     "ipa": "/pɑːs/"
+    },
+    "special": {
+     "zh": "专门的、特别的（特设的，非普通）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
+    "test": {
+     "zh": "测验、考试（对知识或技能的考核）",
+     "pos": "n.",
+     "ipa": "/test/"
+    },
+    "will have to": {
+     "zh": "将必须、得（表示将来的义务或必要性）",
+     "pos": "phr.",
+     "ipa": "/wɪl hæv tə/"
+    }
+   },
+   "explanation": "**重点单词**：expert：熟练的、内行的；pass：通过（考试）；special：专门的。\n**短语**：expert drivers = 开车能手（expert 作形容词修饰名词）；have to pass = 必须通过；a special test = 一项专门测验。\n**语法**：before they drive any of the buses 是 before 引导的时间状语从句；will have to 表示「将来不得不」，体现未来的义务；any of the buses 指那些公共汽车中的任何一辆。\n**整句意思**：这些学生个个车技娴熟，不过真要开那些公共汽车，还得先通过一场专门考核。"
   },
   {
    "en": "The students are going to take the test in two days' time.",
    "zh": "学生们准备在两天后就接受测验。",
-   "words": {},
-   "explanation": "**语法**：in + 时间段「……之后」，与将来时连用；two days' 为复数名词所有格。\n**词组**：take a test「参加测验」。"
+   "words": {
+    "students": {
+     "zh": "学生（student 的复数，指课文中那些大学生）",
+     "pos": "n.",
+     "ipa": "/ˈstjuːdnts/"
+    },
+    "are going to": {
+     "zh": "打算、将要（表示已作出的计划或打算）",
+     "pos": "phr.",
+     "ipa": "/ɑː ˈɡəʊɪŋ tə/"
+    },
+    "take": {
+     "zh": "参加、进行（此处指参加测验）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "test": {
+     "zh": "测验、考试（指那项专门的驾驶测验）",
+     "pos": "n.",
+     "ipa": "/test/"
+    },
+    "in two days' time": {
+     "zh": "两天后（days' 为复数所有格，表示未来的时间间隔）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈtuː deɪz taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：take：参加、进行；test：测验。\n**短语**：take the test = 参加测验；in two days' time = 两天之后。\n**语法**：「be going to + 动词原形」表示计划好的将来动作，are going to take 即「准备参加」；days' 是复数名词的所有格，撇号加在 s 之后，in two days' time 相当于 in two days。\n**整句意思**：两天以后，学生们就要去参加这场测验了。"
   },
   {
    "en": "Even so, people are going to find it difficult to get to work.",
    "zh": "即使这样，人们仍会感到上班有困难。",
-   "words": {},
-   "explanation": "**句型**：find it + 形容词 + to do，it 为形式宾语，真正的宾语是不定式 to get to work。\n**词组**：even so「即便如此」；get to work「去上班」。"
+   "words": {
+    "even so": {
+     "zh": "即便如此、即使这样（表示让步，承认前述情况但转折）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn səʊ/"
+    },
+    "people": {
+     "zh": "人们、大家（集体名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "find": {
+     "zh": "发现、觉得（此处指经体会而产生的感受）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "it": {
+     "zh": "它（形式宾语，代替后面的 to get to work）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "difficult": {
+     "zh": "困难的、不容易的（形容做起来费劲）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "get to work": {
+     "zh": "去上班、到达工作地点（get to 表示到达某地）",
+     "pos": "phr.",
+     "ipa": "/ɡet tə wɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：even so：即便如此；find：觉得、发现；difficult：困难。\n**短语**：get to work = 去上班，get to 意为「到达」；find it difficult to do sth = 觉得做某事很困难。\n**语法**：it 是 find 的形式宾语，真正的宾语是 to get to work；「find + it + 形容词 + to do」是英语常用句型；are going to find 用 be going to 表示将来的情况。\n**整句意思**：话说回来，就算有学生帮忙开车，大家要去上班照样不容易。"
   },
   {
    "en": "But so far, the public has expressed its gratitude to the students in letters to the Press.",
    "zh": "但到目前为止，公众已经向新闻界写信表达他们对学生们的感激之情了。",
    "words": {
-    "gratitude": {
-     "zh": "感激",
+    "so far": {
+     "zh": "到目前为止、迄今（常与现在完成时连用）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈfɑː/"
+    },
+    "public": {
+     "zh": "公众、大众（集体名词，此处接第三人称单数动词）",
      "pos": "n.",
-     "ipa": "/ɡɹˈætətˌud/"
+     "ipa": "/ˈpʌblɪk/"
+    },
+    "expressed": {
+     "zh": "表达、表示（express 的过去分词，与 has 构成完成时）",
+     "pos": "v.",
+     "ipa": "/ɪkˈsprest/"
+    },
+    "gratitude": {
+     "zh": "感激、感谢（thanks 的正式说法）",
+     "pos": "n.",
+     "ipa": "/ˈɡrætɪtjuːd/"
+    },
+    "letters": {
+     "zh": "信、书信（letter 的复数，此处指写给报社的信件）",
+     "pos": "n.",
+     "ipa": "/ˈletəz/"
     },
     "press": {
-     "zh": "新闻界",
+     "zh": "新闻界、报刊（对报纸杂志媒体的统称，指整个新闻机构时常大写）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛs/"
+     "ipa": "/pres/"
+    },
+    "in": {
+     "zh": "以、用（表示方式，指通过写信这一途径）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：so far「到目前为止」，与现在完成时 has expressed 连用；the public 为集合名词，此处作单数（has / its）。\n**词组**：express one's gratitude to sb.「向某人表达感谢」；the Press「新闻界，报界」。"
+   "explanation": "**重点单词**：so far：到目前为止；gratitude：感激之情；press：新闻界、报界。\n**短语**：express one's gratitude to sb = 向某人表达感激；in letters to... = 以写给……的信（in 表方式）。\n**语法**：so far 是现在完成时的典型标志，故用 has expressed；the public 是集体名词，此处视作整体按单数处理，代词用 its；Press 大写指新闻界这一整体机构。\n**整句意思**：不过到现在为止，大家纷纷写信给报社，向学生们表示谢意。"
   },
   {
    "en": "Only one or two people have objected that the students will drive too fast!",
    "zh": "只有一两个人提出反对意见，说学生们会把车开得太快！",
    "words": {
+    "only": {
+     "zh": "只、仅仅（强调数量少得出人意料）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "one or two": {
+     "zh": "一两个（表示数量很少的约数）",
+     "pos": "num.",
+     "ipa": "/wʌn ɔː tuː/"
+    },
+    "people": {
+     "zh": "人、人们（集合名词，本身即复数含义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
     "objected": {
-     "zh": "不赞成，反对",
+     "zh": "反对、提出异议（object 的过去分词，指口头表达不赞成）",
      "pos": "v.",
-     "ipa": "/ˈɑbdʒɛkt/"
+     "ipa": "/əbˈdʒektɪd/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，说明反对的具体内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "students": {
+     "zh": "学生们（student 的复数，指正在学开车的人）",
+     "pos": "n.",
+     "ipa": "/ˈstjuːdnts/"
+    },
+    "drive": {
+     "zh": "驾驶、开车（宾语从句中与 will 连用表将来动作）",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "too": {
+     "zh": "太、过于（修饰形容词或副词，含程度过头的意味）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "fast": {
+     "zh": "快地（副词，修饰动词 drive，本身无 -ly 形式变化）",
+     "pos": "adv.",
+     "ipa": "/fɑːst/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 objected 的宾语；one or two people 为复数，谓语用 have objected。\n**词组**：object that...「反对说……，提出……表示反对」。"
+   "explanation": "**重点单词**：objected：反对、提出异议（注意重音在第二音节，是动词而非名词 objection）；only：只有；drive：开车；fast：快。\n**短语**：one or two people = 一两个人；object that... = 提出反对意见说……；drive too fast = 车开得太快。\n**语法**：主句用现在完成时 have objected，强调到现在为止已经有人提出了反对意见；that 引导宾语从句，具体说明反对的内容是什么；从句中 will drive too fast 用一般将来时，表示对未来情况的预测和担忧。\n**整句意思**：反对的人少得很，只有那么一两个，他们担心学生们将来开车会开得太快！"
   }
  ]
 }

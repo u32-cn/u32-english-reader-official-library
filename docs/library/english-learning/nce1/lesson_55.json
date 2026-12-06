@@ -5,144 +5,391 @@
    "en": "The Sawyer live at 87 King Street.",
    "zh": "索耶一家住在国王街87号。",
    "words": {
+    "the": {
+     "zh": "定冠词（the + 姓氏表示「一家人」）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sawyer": {
+     "zh": "索耶（英文姓氏，the Sawyer 指索耶这一家人）",
+     "pos": "n.",
+     "ipa": "/ˈsɔːjə/"
+    },
     "live": {
-     "zh": "住，生活",
+     "zh": "居住、住（表示长期住在某处）",
      "pos": "v.",
-     "ipa": "/ˈlaɪv/"
+     "ipa": "/lɪv/"
+    },
+    "at": {
+     "zh": "在（用于门牌号等具体地址前）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "king street": {
+     "zh": "国王街（街道名，专有名词，首字母大写）",
+     "pos": "n.",
+     "ipa": "/kɪŋ striːt/"
+    },
+    "87": {
+     "zh": "八十七（此处指门牌号码）",
+     "pos": "num.",
+     "ipa": "/ˌeɪti ˈsevn/"
     }
    },
-   "explanation": "**语法**：the + 姓氏复数表示「……一家人」，作主语时谓语用复数（标准写法为 the Sawyers live）。\n**词组**：live at + 门牌号 + 街名「住在……街……号」；live in + 城市/国家。"
+   "explanation": "**重点单词**：the Sawyer：索耶一家（the + 姓氏表示一家人，谓语按复数处理）；live：居住；at：在（某地址）。\n**语法**：一般现在时，表示长期居住的状态。英语中具体门牌地址前用 at，即 at 87 King Street「在国王街87号」。\n**课文背景**：本句出自描述索耶一家日常生活的课文，是全文的开头，先交代住址，后面几句再讲一家人一天各时段的安排。\n**整句意思**：索耶一家人住在国王街87号。"
   },
   {
    "en": "In the morning, Mr. Sawyer goes to work and the children go to school.",
    "zh": "早上，索耶先生去上班，孩子们去上学。",
-   "words": {},
-   "explanation": "**语法**：一般现在时表示日常习惯；and 连接两个并列分句；Mr. Sawyer 为第三人称单数，go 加 -es，the children 为复数，go 用原形。\n**词组**：in the morning「在早上」；go to work「去上班」；go to school「去上学」。"
+   "words": {
+    "in the morning": {
+     "zh": "在早上、在上午（固定时间短语，泛指每天早晨）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɔːnɪŋ/"
+    },
+    "mr.": {
+     "zh": "先生（Mister 的缩写，用于男性姓氏前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "goes": {
+     "zh": "去（go 的第三人称单数形式，主语是 he/she 等时用）",
+     "pos": "v.",
+     "ipa": "/ɡəʊz/"
+    },
+    "to work": {
+     "zh": "去上班（go to work 中 to 表示「到某地去」）",
+     "pos": "phr.",
+     "ipa": "/tə wɜːk/"
+    },
+    "and": {
+     "zh": "和、并且（连接两个并列的分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "children": {
+     "zh": "孩子们（child 的不规则复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "go to school": {
+     "zh": "去上学（固定搭配，school 前不加冠词，表示「上学」这件事）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə skuːl/"
+    }
+   },
+   "explanation": "**重点单词**：goes：去；children：孩子们；and：并且。\n**短语**：in the morning 在早上；go to work 去上班；go to school 去上学。\n**语法**：一般现在时表示每天的习惯性动作；主语 Mr. Sawyer 是第三人称单数，动词 go 要加 -es 变成 goes；and 连接两个并列分句。\n**整句意思**：早晨，索耶先生上班去，孩子们上学去。"
   },
   {
    "en": "Mrs. Sawyer stays at home every day. She does the housework.",
    "zh": "索耶夫人每天呆在家里。她料理家务。",
    "words": {
-    "stays": {
-     "zh": "呆在，停留",
-     "pos": "v.",
-     "ipa": "/ˈsteɪ/"
-    },
-    "home": {
-     "zh": "家",
+    "mrs.": {
+     "zh": "夫人、太太（已婚女性的称谓，用于姓氏前）",
      "pos": "n.",
-     "ipa": "/ˈhoʊm/"
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "stays": {
+     "zh": "呆、停留（stay 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/steɪz/"
+    },
+    "at home": {
+     "zh": "在家（固定短语，home 前不加 to）",
+     "pos": "phr.",
+     "ipa": "/æt həʊm/"
+    },
+    "every day": {
+     "zh": "每天（时间状语，表示频率，必须分开写）",
+     "pos": "phr.",
+     "ipa": "/ˈevri deɪ/"
+    },
+    "does": {
+     "zh": "做、干（do 的第三人称单数形式，此处指做家务）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
     },
     "housework": {
-     "zh": "家务",
+     "zh": "家务活、家务劳动（不可数名词，没有复数形式）",
      "pos": "n.",
-     "ipa": "/ˈhaʊswˌɝk/"
+     "ipa": "/ˈhaʊswɜːk/"
     }
    },
-   "explanation": "**语法**：一般现在时；Mrs. Sawyer 为第三人称单数，stay 加 -s；does 是实义动词 do「做」的第三人称单数形式。\n**词组**：stay at home「待在家里」；do the housework「做家务」，housework 不可数。"
+   "explanation": "**重点单词**：stays：呆、停留；does：做；housework：家务活。\n**短语**：stay at home 呆在家里；every day 每天；do the housework 料理家务。\n**语法**：两个句子都是一般现在时，主语是第三人称单数（Mrs. Sawyer / She），动词要加 -s / -es：stays、does。housework 是不可数名词。\n**整句意思**：索耶太太天天待在家里，负责做家务。"
   },
   {
    "en": "She always eats her lunch at noon.",
    "zh": "她总是在正午吃午饭。",
    "words": {
+    "always": {
+     "zh": "总是、一直（表示频率最高的频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "she": {
+     "zh": "她（主格人称代词，指索耶夫人）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "eats": {
+     "zh": "吃（eat 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/iːts/"
+    },
+    "her": {
+     "zh": "她的（she 对应的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
     "lunch": {
-     "zh": "午饭",
+     "zh": "午饭、午餐",
      "pos": "n.",
-     "ipa": "/ˈlʌntʃ/"
+     "ipa": "/lʌntʃ/"
+    },
+    "at noon": {
+     "zh": "在正午（大约中午十二点）",
+     "pos": "phr.",
+     "ipa": "/æt nuːn/"
     }
    },
-   "explanation": "**语法**：频率副词 always 位于实义动词 eats 之前；主语 she 为第三人称单数，eat 加 -s。\n**词组**：at noon「在正午」；eat / have lunch「吃午饭」。"
+   "explanation": "**重点单词**：always：总是；eats：吃；lunch：午饭。\n**短语**：at noon 在正午；eat one's lunch 吃午饭。\n**语法**：一般现在时表示每天的习惯；频率副词 always 放在实义动词 eats 之前；eats 是 eat 的第三人称单数形式，与主语 She 一致。\n**整句意思**：她每天中午十二点准时吃午饭。"
   },
   {
    "en": "In the afternoon, she usually sees her friends. They often drink tea together.",
    "zh": "下午，她总是会见她的朋友。她们经常在一起喝茶。",
    "words": {
-    "afternoon": {
-     "zh": "下午",
-     "pos": "n.",
-     "ipa": "/ˌæftɚnˈun/"
+    "in the afternoon": {
+     "zh": "在下午（泛指每天的下午时段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ˌɑːftəˈnuːn/"
     },
     "usually": {
-     "zh": "通常",
+     "zh": "通常（频率副词，指大多数时候如此）",
      "pos": "adv.",
-     "ipa": "/ˈjuʒəwəli/"
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "sees": {
+     "zh": "会见、探望（see 的第三人称单数形式，此指看望朋友）",
+     "pos": "v.",
+     "ipa": "/siːz/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数形式）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "often": {
+     "zh": "经常、常常（频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "drink tea": {
+     "zh": "喝茶（drink 是喝，tea 是茶）",
+     "pos": "phr.",
+     "ipa": "/drɪŋk tiː/"
     },
     "together": {
-     "zh": "一起",
+     "zh": "一起、共同（表示多人同时做某事）",
      "pos": "adv.",
-     "ipa": "/təɡˈɛðɚ/"
+     "ipa": "/təˈɡeðə/"
     }
    },
-   "explanation": "**语法**：一般现在时；she 为第三人称单数，see 变为 sees；they 为复数，drink 用原形；频率副词 usually / often 位于实义动词之前。\n**词组**：in the afternoon「在下午」；see one's friends「会见朋友」；drink tea「喝茶」。"
+   "explanation": "**重点单词**：usually：通常；sees：会见、看望；together：一起。\n**短语**：in the afternoon 在下午；see her friends 见朋友；drink tea together 一起喝茶。\n**语法**：usually 和 often 都是频率副词，放在实义动词前面；sees 是 see 的第三人称单数形式；第二句的 They 指她和她的朋友们，故译文用「她们」。\n**整句意思**：下午她通常会去看看朋友们，她们经常聚在一起喝茶。"
   },
   {
    "en": "In the evening, the children come home from school. They arrive home early.",
    "zh": "傍晚，孩子们放学回家。他们到家很早。",
    "words": {
-    "evening": {
-     "zh": "晚上",
-     "pos": "n.",
-     "ipa": "/ˈivnɪŋ/"
+    "in the evening": {
+     "zh": "在傍晚、在晚上（泛指每天的傍晚时段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ˈiːvnɪŋ/"
+    },
+    "come": {
+     "zh": "来、回到（come home 即回家）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
     },
     "home": {
-     "zh": "家",
-     "pos": "n.",
-     "ipa": "/ˈhoʊm/"
+     "zh": "家、到家（此处是副词，前面不加 to）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "from school": {
+     "zh": "从学校（指放学后从学校回来）",
+     "pos": "phr.",
+     "ipa": "/frɒm skuːl/"
     },
     "arrive": {
-     "zh": "到达",
+     "zh": "到达、抵达（arrive home 即到家）",
      "pos": "v.",
-     "ipa": "/ɚˈaɪv/"
+     "ipa": "/əˈraɪv/"
+    },
+    "early": {
+     "zh": "早、提早（副词，修饰动词）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
     }
    },
-   "explanation": "**语法**：一般现在时；the children / they 为复数，come / arrive 用原形；home 是副词，前面不加 to。\n**词组**：in the evening「在傍晚」；come home from school「放学回家」；arrive home「到家」。"
+   "explanation": "**重点单词**：come：来、回到；arrive：到达；early：早。\n**短语**：in the evening 在傍晚；come home from school 放学回家；arrive home 到家。\n**语法**：home 在这里是副词，表示「到家」，所以 come home / arrive home 中间不加 to；early 也是副词，修饰 arrive，放在动词后面。\n**整句意思**：傍晚孩子们从学校回到家里，很早就到家了。"
   },
   {
    "en": "Mr. Sawyer comes home from work. He arrives home late.",
    "zh": "索耶先生下班回家。他到家很晚。",
    "words": {
-    "home": {
-     "zh": "家",
+    "Mr.": {
+     "zh": "先生（冠于男子姓名前的尊称，Mr. Sawyer 即索耶先生）",
      "pos": "n.",
-     "ipa": "/ˈhoʊm/"
+     "ipa": "/ˈmɪstə/"
+    },
+    "comes": {
+     "zh": "来、回到（come 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/kʌmz/"
+    },
+    "home": {
+     "zh": "家、到家（此处为副词，表示回到家里）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "from": {
+     "zh": "从（表示来源、出处）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "work": {
+     "zh": "工作、上班（此处指工作场所/上班这件事）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
     },
     "arrives": {
-     "zh": "到达",
+     "zh": "到达、抵达（arrive 的第三人称单数，指到达某地）",
      "pos": "v.",
-     "ipa": "/ɚˈaɪv/"
+     "ipa": "/əˈraɪvz/"
+    },
+    "late": {
+     "zh": "晚、迟（指时间上比通常晚）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
     }
    },
-   "explanation": "**语法**：一般现在时；Mr. Sawyer / he 为第三人称单数，come 加 -s，arrive 加 -s。\n**词组**：come home from work「下班回家」；arrive home late「很晚才到家」。"
+   "explanation": "**重点单词**：comes：来；arrives：到达；late：晚、迟；work：工作。\n**短语**：come home from work = 下班回家；arrive home = 到家（home 是副词，前面不加 to）。\n**语法**：一般现在时描述日常习惯性动作；主语 Mr. Sawyer / He 是第三人称单数，动词须加 -s，故用 comes、arrives。\n**整句意思**：索耶先生下了班才回家，而且到家的时间比较晚。"
   },
   {
    "en": "At night, the children always do their homework.",
    "zh": "晚上，孩子们总是做作业。",
    "words": {
     "night": {
-     "zh": "夜间",
+     "zh": "夜晚、夜间（at night 为固定说法，指在晚上）",
      "pos": "n.",
-     "ipa": "/ˈnaɪt/"
+     "ipa": "/naɪt/"
+    },
+    "children": {
+     "zh": "孩子们（child 的不规则复数，指多个小孩）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "always": {
+     "zh": "总是、一直（频度最高的频度副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "do": {
+     "zh": "做、干（此处与 homework 搭配，指做作业）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "their": {
+     "zh": "他们的（第三人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "homework": {
+     "zh": "作业、功课（不可数名词，指学生的家庭作业）",
+     "pos": "n.",
+     "ipa": "/ˈhəʊmwɜːk/"
     }
    },
-   "explanation": "**语法**：一般现在时；always 位于实义动词 do 之前；the children 为复数，do 用原形。\n**词组**：at night「在夜里」（介词用 at，与 in the morning 不同）；do one's homework「做作业」，homework 不可数。"
+   "explanation": "**重点单词**：children：孩子们；always：总是；homework：作业。\n**短语**：at night = 在晚上；do one's homework = 做作业（固定搭配，homework 前须带 their 等限定词）。\n**语法**：always 是频度副词，放在实义动词 do 之前；children 是 child 的不规则复数，不加 -s。\n**整句意思**：每天晚上，孩子们都要写作业。"
   },
   {
    "en": "Then they go to bed.",
    "zh": "然后去睡觉。",
-   "words": {},
-   "explanation": "**语法**：then「然后」置于句首，表示动作的先后顺序；主语 they 为复数，go 用原形。\n**词组**：go to bed「上床睡觉」，bed 前不加冠词。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格，指孩子们）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "go": {
+     "zh": "去、前往（动词原形，主语为复数时用原形）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "to": {
+     "zh": "到、向（介词，表示方向或目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "bed": {
+     "zh": "床（go to bed 中 bed 表示睡觉这件事，不加冠词）",
+     "pos": "n.",
+     "ipa": "/bed/"
+    }
+   },
+   "explanation": "**重点单词**：then：然后；go to bed：上床睡觉。\n**短语**：go to bed = 上床睡觉（固定搭配，bed 前不加 the）；go to + 地点 = 去某处。\n**语法**：一般现在时；主语 they 是复数，动词用原形 go；then 承接上句，表示「做完作业之后」的先后顺序。\n**整句意思**：写完作业以后，他们就上床睡觉去了。"
   },
   {
    "en": "Mr. Sawyer usually reads his newspaper, but sometimes he and his wife watch television.",
    "zh": "索耶先生总是读报纸，但有时和他的妻子一起看电视。",
    "words": {
     "usually": {
-     "zh": "通常",
+     "zh": "通常、平常（频度副词，表示大多数时候如此）",
      "pos": "adv.",
-     "ipa": "/ˈjuʒəwəli/"
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "reads": {
+     "zh": "读、阅读（read 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/riːdz/"
+    },
+    "newspaper": {
+     "zh": "报纸（读报纸用 read 而不用 look 或 see）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːzpeɪpə/"
+    },
+    "sometimes": {
+     "zh": "有时、偶尔（频度副词，表示偶尔发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "wife": {
+     "zh": "妻子（复数为 wives）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "watch": {
+     "zh": "观看、注视（看电视、看比赛等动态画面用 watch）",
+     "pos": "v.",
+     "ipa": "/wɒtʃ/"
+    },
+    "television": {
+     "zh": "电视（watch television 为固定搭配，不加冠词）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    },
+    "but": {
+     "zh": "但是（并列连词，连接两种不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
     }
    },
-   "explanation": "**语法**：but 连接转折并列分句；前一分句主语为第三人称单数，read 加 -s；后一分句主语 he and his wife 为复数，watch 用原形。\n**词组**：read one's newspaper「看报」；watch television「看电视」。"
+   "explanation": "**重点单词**：usually：通常；newspaper：报纸；wife：妻子；television：电视。\n**短语**：read one's newspaper = 读报纸；watch television = 看电视；he and his wife = 他和妻子。\n**语法**：but 连接两个并列分句，对比两种习惯；usually、sometimes 均为频度副词，置于实义动词之前；主语 he and his wife 视作复数，故动词用原形 watch。\n**课文背景**：本句出自《新概念英语》第一册介绍索耶一家日常生活的课文，描述这家人每晚的固定安排：孩子们睡觉后，大人才有自己的消遣。\n**整句意思**：索耶先生平时喜欢翻翻报纸，不过有时候也会和妻子一起看看电视。"
   }
  ]
 }

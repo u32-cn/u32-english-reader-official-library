@@ -4,247 +4,830 @@
   {
    "en": "How it came about that snakes manufactured poison is a mystery.",
    "zh": "蛇是怎样产生毒液的，这是一个谜。",
-   "words": {},
-   "explanation": "**句型**：how 引导主语从句，从句内 it 为形式主语，that 从句为真正主语；主句谓语用单数 is。\n**词组**：come about「发生，产生」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **snake poison** () 蛇毒"
+   "words": {
+    "how": {
+     "zh": "怎样、如何（疑问词，此处引导主语从句）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "came about": {
+     "zh": "发生、产生（came about 指某事是如何形成的）",
+     "pos": "phr.",
+     "ipa": "/keɪm əˈbaʊt/"
+    },
+    "manufactured": {
+     "zh": "制造、产生（manufacture 的过去式，指蛇产生毒液）",
+     "pos": "v.",
+     "ipa": "/ˌmænjʊˈfæktʃəd/"
+    },
+    "poison": {
+     "zh": "毒液、毒（蛇分泌的毒性物质）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "mystery": {
+     "zh": "谜、谜团（真相难以知晓的事物）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstəri/"
+    },
+    "that": {
+     "zh": "（连词，引导从句作真正主语，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "snakes": {
+     "zh": "蛇（snake 的复数）",
+     "pos": "n.",
+     "ipa": "/sneɪks/"
+    }
+   },
+   "explanation": "**语法**：全句主语是主语从句「How it came about that snakes manufactured poison」，主句谓语是 is a mystery。句中 it 是形式主语（先行词），真正的主体是后面 that 引导的从句「snakes manufactured poison」。\n**重点单词**：mystery：未解之谜；manufactured：制造、产生；poison：毒液。\n**短语**：come about = 发生、形成，常用于询问某事「是怎么来的」。\n**整句意思**：蛇究竟是怎么弄出毒液来的？这至今仍是个没人解开的谜。"
   },
   {
    "en": "Over the periods their saliva, a mild, digestive juice like our own, was converted into a poison that defies analysis even today.",
    "zh": "蛇的唾液本来和我们人的消化液一样柔和，但经过漫长的时间，演变成了今天仍无法分析清楚的毒液。",
    "words": {
     "saliva": {
-     "zh": "唾液",
+     "zh": "唾液、口水（口腔分泌的液体）",
      "pos": "n.",
-     "ipa": "/səlˈaɪvə/"
+     "ipa": "/səˈlaɪvə/"
+    },
+    "mild": {
+     "zh": "温和的、不烈的（指性质无害、刺激性弱）",
+     "pos": "adj.",
+     "ipa": "/maɪld/"
     },
     "digestive": {
-     "zh": "助消化的",
+     "zh": "消化的（与帮助身体分解食物有关）",
      "pos": "adj.",
-     "ipa": "/daɪdʒˈɛstɪv/"
+     "ipa": "/daɪˈdʒestɪv/"
+    },
+    "juice": {
+     "zh": "液、汁（此处指体内的消化液）",
+     "pos": "n.",
+     "ipa": "/dʒuːs/"
+    },
+    "periods": {
+     "zh": "时期、漫长阶段（指漫长的地质时间）",
+     "pos": "n.",
+     "ipa": "/ˈpɪəriədz/"
+    },
+    "converted": {
+     "zh": "转变、转化（convert 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kənˈvɜːtɪd/"
     },
     "defies": {
-     "zh": "使不可能",
+     "zh": "抗拒、使成为不可能（使某事无法做到）",
      "pos": "v.",
-     "ipa": "/dɪfˈaɪ/"
+     "ipa": "/dɪˈfaɪz/"
     },
     "analysis": {
-     "zh": "分析",
+     "zh": "分析、化验（对成分的分解研究）",
      "pos": "n.",
-     "ipa": "/ənˈæləsəs/"
+     "ipa": "/əˈnæləsɪs/"
     }
    },
-   "explanation": "**句型**：a mild, digestive juice like our own 为 saliva 的同位语；that 引导定语从句，修饰 poison。\n**语法**：was converted into 为被动语态。\n**词组**：over the periods「经过漫长的时间」；be converted into「被转变成」；defy analysis「无法分析」；like our own「像我们自己的（唾液）一样」。"
+   "explanation": "**语法**：was converted into 是一般过去时的被动语态，表示唾液「被转变成了」毒液。「a mild, digestive juice like our own」是 saliva 的同位语，补充说明其性质；「that defies analysis even today」是定语从句，修饰 poison。\n**重点单词**：defies：抗拒、使不可能；converted：转化；mild：温和。\n**短语**：be converted into = 被转化成；over the periods = 经过漫长的时期；defy analysis = 无法分析。\n**整句意思**：蛇的唾液原本和人的消化液一样温和，经过漫长的岁月，竟演变成了连今天的科学也分析不透的毒液。"
   },
   {
    "en": "It was not forced upon them by the survival competition; they could have caught and lived on prey without using poison, just as the thousands of non-poisonous snakes still do.",
    "zh": "毒液不是生存竞争强加给它们的，它们也可以不用毒液捕捉动物而生存，就像今天成千上万的无毒蛇那样。",
    "words": {
-    "prey": {
-     "zh": "被捕食的动物",
+    "forced upon": {
+     "zh": "强加、强使（force upon 指把某物硬加到某人身上）",
+     "pos": "phr.",
+     "ipa": "/fɔːst əˈpɒn/"
+    },
+    "survival": {
+     "zh": "生存、存活（指继续活下去）",
      "pos": "n.",
-     "ipa": "/ˈpɹeɪ/"
+     "ipa": "/səˈvaɪvl/"
+    },
+    "competition": {
+     "zh": "竞争（生物之间争夺生存的较量）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "prey": {
+     "zh": "猎物、捕获的动物（被其他动物捕食的对象）",
+     "pos": "n.",
+     "ipa": "/preɪ/"
+    },
+    "could have caught": {
+     "zh": "本可以捕捉到（虚拟语气，表示过去也有能力做到）",
+     "pos": "v.",
+     "ipa": "/kʊd əv kɔːt/"
+    },
+    "lived on": {
+     "zh": "以……为食、靠……生存（live on 指靠某种食物维持生命）",
+     "pos": "phr.",
+     "ipa": "/lɪvd ɒn/"
+    },
+    "non-poisonous": {
+     "zh": "无毒的（指不分泌毒液的蛇）",
+     "pos": "adj.",
+     "ipa": "/ˌnɒn ˈpɔɪzənəs/"
+    },
+    "thousands": {
+     "zh": "数千、成千上万（thousands of 表示数量极多）",
+     "pos": "num.",
+     "ipa": "/ˈθaʊznz/"
     }
    },
-   "explanation": "**句型**：just as 引导方式状语从句「正如」，do 代指 catch and live on prey。\n**语法**：could have caught 为「could + have + 过去分词」，表示过去本可以做而未做的事；was not forced 为被动语态。\n**词组**：force... upon sb「把……强加给某人」；live on「以……为食，靠……生存」；without + 动名词「不用……」。"
+   "explanation": "**语法**：分号连接两个并列分句；「could have caught and lived on」是表示过去情况的虚拟形式，说明蛇「本来也能」不靠毒液捕食生存；「just as...still do」为方式状语从句，用无毒蛇作对照。\n**短语**：force...upon = 把……强加于；live on = 以……为食；survival competition = 生存竞争。\n**重点单词**：prey：猎物；survival：生存；competition：竞争。\n**整句意思**：毒液并不是生存竞争逼着蛇接受的，就算没有它，蛇也照样能捕到猎物活下去，就像如今千千万万条无毒蛇那样。"
   },
   {
    "en": "Poison to a snake is merely a luxury; it enables it to get its food with very little effort, no more effort than one bite.",
    "zh": "毒液对毒蛇来说只不过是一种舒适生存的优越手段，它使蛇不用费多大力气就能捕获到食物，轻咬一口即可。",
-   "words": {},
-   "explanation": "**句型**：to a snake 为介词短语，作状语「对蛇来说」；it enables it to... 中第一个 it 指 poison，第二个 it 指 snake；no more effort than one bite 补充说明 very little effort。\n**词组**：enable sb to do sth「使某人能够做某事」；no more... than...「不过……，仅仅……」；with (very little) effort「（毫不）费力地」。"
+   "words": {
+    "poison": {
+     "zh": "毒液（毒蛇携带的毒质）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "snake": {
+     "zh": "蛇、毒蛇",
+     "pos": "n.",
+     "ipa": "/sneɪk/"
+    },
+    "merely": {
+     "zh": "仅仅、只不过（表示程度不过如此）",
+     "pos": "adv.",
+     "ipa": "/ˈmɪəli/"
+    },
+    "luxury": {
+     "zh": "奢侈品、享受之物（非必需却让生活更舒服的东西）",
+     "pos": "n.",
+     "ipa": "/ˈlʌkʃəri/"
+    },
+    "enables": {
+     "zh": "使能够（enable...to do = 使某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪblz/"
+    },
+    "effort": {
+     "zh": "力气、努力（花费的体力功夫）",
+     "pos": "n.",
+     "ipa": "/ˈefət/"
+    },
+    "bite": {
+     "zh": "咬一口（牙齿的一次攻击）",
+     "pos": "n.",
+     "ipa": "/baɪt/"
+    }
+   },
+   "explanation": "**语法**：分号连接两个并列分句；后半句用「enable sth to do sth」结构，说明毒液的作用。「no more effort than one bite」是省略形式的比较，补充说明前面的 with very little effort，意思是「只需一口咬下去的功夫」。\n**重点单词**：luxury：非必需的享受；enables：使能够；merely：仅仅。\n**短语**：with very little effort = 几乎不费力气；no more than = 只不过。\n**整句意思**：对毒蛇来说，毒液不过是一样让日子过得舒服的「奢侈品」——有了它，捕食几乎不费吹灰之力，一口咬下去就够了。"
   },
   {
    "en": "And why only snakes?",
    "zh": "为什么只有蛇才有毒液呢？",
-   "words": {},
-   "explanation": "**句型**：省略句，承接上文，只保留疑问词 why 和名词短语 only snakes（= And why are only snakes poisonous?）。\n**词组**：only「仅仅，只有」，起限定作用。"
+   "words": {
+    "and": {
+     "zh": "那么、而且（引出补充的疑问，语气上承上启下）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "why": {
+     "zh": "为什么（疑问词，询问原因）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "only": {
+     "zh": "只有、唯独（表示仅此一类）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "snakes": {
+     "zh": "蛇（snake 的复数）",
+     "pos": "n.",
+     "ipa": "/sneɪks/"
+    }
+   },
+   "explanation": "**语法**：本句是省略式疑问句，完整形式应为「Why do only snakes have poison?」，因承接上文而省略后半部分，显得短促有力。\n**重点单词**：only：只有、唯独；why：为什么。\n**整句意思**：可话又说回来，为什么偏偏只有蛇才有毒液呢？"
   },
   {
    "en": "Cats, for instance, would be greatly helped; no running fights with large, fierce rats or tussles with grown rabbits -- just a bite and no more effort needed.",
    "zh": "譬如说，如果猫有毒液，那对猫会大有帮助，它就不必再和又大又凶的老鼠边跑边搏斗了，也不必再和大兔子扭斗了，只要咬一口，就不必再费大力气。",
    "words": {
+    "for instance": {
+     "zh": "例如、比如说（用于举出具体事例）",
+     "pos": "phr.",
+     "ipa": "/fə ˈɪnstəns/"
+    },
+    "greatly": {
+     "zh": "大大地、非常（程度很深）",
+     "pos": "adv.",
+     "ipa": "/ˈɡreɪtli/"
+    },
     "fierce": {
-     "zh": "凶猛的",
+     "zh": "凶猛的、凶恶的（性情极为凶狠）",
      "pos": "adj.",
-     "ipa": "/ˈfɪɹs/"
+     "ipa": "/fɪəs/"
+    },
+    "rats": {
+     "zh": "老鼠（rat 的复数，指又大又凶的鼠类）",
+     "pos": "n.",
+     "ipa": "/ræts/"
     },
     "tussles": {
-     "zh": "扭打",
+     "zh": "扭斗、搏斗（短促而激烈的打斗）",
      "pos": "n.",
-     "ipa": "/ˈtʌsəl/"
+     "ipa": "/ˈtʌslz/"
+    },
+    "grown": {
+     "zh": "长大的、成年的（已长成熟的）",
+     "pos": "adj.",
+     "ipa": "/ɡrəʊn/"
+    },
+    "rabbits": {
+     "zh": "兔子（rabbit 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈræbɪts/"
+    },
+    "bite": {
+     "zh": "咬一口（牙齿的一次攻击）",
+     "pos": "n.",
+     "ipa": "/baɪt/"
     }
    },
-   "explanation": "**句型**：for instance 为插入语；分号后为省略句，用名词短语列举具体情景（= there would be no running fights...），-- 后进一步省略。\n**语法**：would be greatly helped 为虚拟语气，表示与事实相反的假设（猫并无毒液）。\n**词组**：running fights「边追边斗」；tussles with「与……扭斗」；grown「成年的」。"
+   "explanation": "**语法**：「would be greatly helped」是虚拟语气，假设「猫若有了毒液」的情形；后面连用省略：「(there would be) no running fights... or tussles...」与「(and) no more effort (would be) needed」，语气轻快利落。\n**重点单词**：tussles：扭斗；fierce：凶猛；grown：成年的。\n**短语**：for instance = 例如；running fights = 追着打斗；no more effort needed = 无需再费力气。\n**整句意思**：就拿猫来说吧——要是它有毒液可就省事多了：不用再追着又大又凶的老鼠边跑边打，也不用跟大兔子扭成一团，一口下去就完事。"
   },
   {
    "en": "In fact, it would be an assistance to all carnivores though it would be a two-edged weapon when they fought each other.",
    "zh": "因此，任何食肉动物有了毒液，都能从中获益，不过，当它们相互撕打时，毒液就成了利弊参半的武器，可以杀死对方，也可以被对方的毒液杀死。",
    "words": {
-    "carnivores": {
-     "zh": "食肉动物",
+    "in fact": {
+     "zh": "事实上、其实（用于引出真实情况，加强语气）",
+     "pos": "phr.",
+     "ipa": "/ɪn fækt/"
+    },
+    "assistance": {
+     "zh": "帮助、益处（正式用语，指对某人有利的好处）",
      "pos": "n.",
-     "ipa": "/ˈkɑɹnɪvˌɔɹ/"
+     "ipa": "/əˈsɪstəns/"
+    },
+    "carnivores": {
+     "zh": "食肉动物（以捕食其他动物为生的动物，carnivore 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnɪvɔːz/"
+    },
+    "though": {
+     "zh": "虽然、不过（引导让步，表示转折）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "two-edged": {
+     "zh": "双刃的、利弊参半的（比喻既能伤敌也会伤己）",
+     "pos": "adj.",
+     "ipa": "/ˌtuːˈedʒd/"
+    },
+    "weapon": {
+     "zh": "武器（用于攻击或杀伤的工具）",
+     "pos": "n.",
+     "ipa": "/ˈwepən/"
+    },
+    "fought": {
+     "zh": "打斗、厮打（fight 的过去式，指相互搏斗）",
+     "pos": "v.",
+     "ipa": "/fɔːt/"
+    },
+    "each other": {
+     "zh": "互相、彼此（表示动作在双方之间相互进行）",
+     "pos": "phr.",
+     "ipa": "/iːtʃ ˈʌðə(r)/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句；when 引导时间状语从句。\n**语法**：would be、fought 均为虚拟语气，延续上文的假设。\n**词组**：an assistance to「对……的一种帮助」；a two-edged weapon「双刃武器」，喻指利弊并存。"
+   "explanation": "**重点单词**：assistance：帮助、益处；carnivores：食肉动物；two-edged：双刃的；weapon：武器。\n**短语**：in fact = 事实上；an assistance to... = 对……有帮助；a two-edged weapon = 双刃武器（即利弊参半的东西）；fought each other = 相互打斗。\n**语法**：句中两处 would be 是委婉的推测语气，表示「（假如有毒液的话）将会对……有帮助」，并非单纯过去将来；though 引导让步从句「不过……」，其中 when they fought each other 又是嵌在让步从句里的时间状语从句，fought 是 fight 的不规则过去式。\n**课文背景**：本句出自《新概念英语》第四册讨论蛇毒功能的课文，作者设想毒液如果为所有食肉动物所具备，对捕猎固然有利，但同类相斗时也会造成自相残杀的危险。\n**整句意思**：其实，毒液对任何食肉动物都有好处；可一旦它们互相打起来，这东西就成了双刃剑，既能毒死对方，也可能害了自己。"
   },
   {
    "en": "But, of the vertebrates, unpredictable Nature selected only snakes (and one lizard).",
    "zh": "然而，在脊椎动物中，大自然神秘莫测地只选择了蛇（还有一种蜥蜴）。",
    "words": {
+    "but": {
+     "zh": "但是、然而（表示转折，引出与上文不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "of": {
+     "zh": "在……之中（此处表范围，of the vertebrates 即'在脊椎动物当中'）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
     "vertebrates": {
-     "zh": "脊椎动物",
+     "zh": "脊椎动物（体内有脊柱的动物，如鱼、鸟、哺乳动物、爬行动物）",
      "pos": "n.",
-     "ipa": "/ˈvɝtəbɹˌeɪt/"
+     "ipa": "/ˈvɜːtɪbrəts/"
+    },
+    "unpredictable": {
+     "zh": "不可预测的、变幻莫测的（无法提前料到其举动，修饰 Nature 显出造化的随意）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnprɪˈdɪktəbl/"
+    },
+    "Nature": {
+     "zh": "大自然、自然界（大写 N 且拟人化，仿佛像人一样会做选择）",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "selected": {
+     "zh": "挑选、选定（select 的过去式，指经筛选后只留下某类）",
+     "pos": "v.",
+     "ipa": "/sɪˈlektɪd/"
+    },
+    "only": {
+     "zh": "仅仅、只（强调被选中的范围之窄）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "snakes": {
+     "zh": "蛇（snake 的复数，此处指蛇这一类动物）",
+     "pos": "n.",
+     "ipa": "/sneɪks/"
     },
     "lizard": {
-     "zh": "蜥蜴",
+     "zh": "蜥蜴（爬行动物，与蛇外形相近，此处指某一种蜥蜴）",
      "pos": "n.",
-     "ipa": "/ˈlɪzɚd/"
+     "ipa": "/ˈlɪzəd/"
     }
    },
-   "explanation": "**句型**：of the vertebrates 为介词短语，表示范围「在脊椎动物中」，置于句首以突出对比；主谓为 Nature selected...。\n**词组**：of + 名词复数「在……之中」；unpredictable「神秘莫测的」。"
+   "explanation": "**重点单词**：vertebrates：脊椎动物；unpredictable：变幻莫测的；Nature：大自然；selected：挑选。\n**短语**：of the vertebrates = 在脊椎动物之中（of 引出选择范围）；selected only snakes = 只选中了蛇；one lizard = 一种蜥蜴。\n**语法**：But 表转折；介词短语 of the vertebrates 提到句首作范围状语；unpredictable 形容词前置修饰拟人化的 Nature（大自然被当成能'做选择'的主语）；谓语 selected 为一般过去时；only 紧贴宾语 snakes，强调'唯有'；括号 (and one lizard) 是补充说明，表示例外还包括一种蜥蜴。\n**课文背景**：本句出自一篇谈动物演化的课文：作者把大自然拟人化，说它像育种者一样'挑选'物种——在所有有脊椎的动物中，偏偏只有蛇（外加一种蜥蜴）被'选中'，暗示它们退化了四肢、以蜿蜒滑行的方式移动，凸显演化结果的难以预料。\n**整句意思**：不过，在所有脊椎动物里面，捉摸不定的大自然偏偏只挑中了蛇（外加一种蜥蜴）。"
   },
   {
    "en": "One wonders why Nature, with respect to saliva, should have departed so differently from that of others, as it acts on the blood.",
    "zh": "人们弄不清楚大自然为什么在某些蛇的身上调制出如此高效的毒液来。",
    "words": {
-    "saliva": {
-     "zh": "唾液",
+    "one": {
+     "zh": "人、人们（代词，泛指任何一个人，此处指“人们”）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "wonders": {
+     "zh": "想知道、纳闷（wonder 的第三人称单数，表示对某事感到费解）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndəz/"
+    },
+    "nature": {
+     "zh": "大自然（本句大写并拟人化，指创造万物的“大自然”）",
      "pos": "n.",
-     "ipa": "/səlˈaɪvə/"
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "with respect to": {
+     "zh": "关于、就……而言（正式的固定搭配，此处作插入语）",
+     "pos": "phr.",
+     "ipa": "/wɪð rɪˈspekt tə/"
+    },
+    "saliva": {
+     "zh": "唾液、口水（文中指蛇的唾液，蛇毒正是由唾液演变而来）",
+     "pos": "n.",
+     "ipa": "/səˈlaɪvə/"
+    },
+    "departed": {
+     "zh": "偏离、背离（depart 的过去式，此处指偏离常规做法）",
+     "pos": "v.",
+     "ipa": "/dɪˈpɑːtɪd/"
+    },
+    "differently": {
+     "zh": "不同地、有别于寻常（修饰 departed，表示“如此不一样”）",
+     "pos": "adv.",
+     "ipa": "/ˈdɪfrəntli/"
+    },
+    "acts on": {
+     "zh": "作用于、对……起作用（指毒液进入血液后发挥效力）",
+     "pos": "phr.",
+     "ipa": "/ˈækts ɒn/"
+    },
+    "blood": {
+     "zh": "血液（指毒液对血液的破坏作用）",
+     "pos": "n.",
+     "ipa": "/blʌd/"
     }
    },
-   "explanation": "**句型**：why 引导 wonders 的宾语从句；with respect to saliva 为插入的介词短语，表示「就唾液而言」；that of others 中 that 代指 saliva；as 引导状语从句。\n**语法**：should have departed 为「should + have + 过去分词」，表示对已发生之事的惊讶「竟然」。\n**词组**：depart from「偏离，不同于」；with respect to「就……而言」；act on「作用于」。"
+   "explanation": "**重点单词**：one：泛指“人们、任何人”；Nature：大自然（拟人化的造物者）；saliva：唾液（蛇毒即由唾液演变而来）；departed：偏离、背离常规。\n**短语**：with respect to = 关于、就……而言；depart from = 偏离、背离；act on = 作用于、对……起效；that of others 中 that 代替前文提到的 saliva，即“其他（动物/蛇）的唾液”。\n**语法**：One 泛指“人们”，作主语；why 引导宾语从句，作 wonders 的宾语；从句谓语 should have departed 用情态动词 should 表惊讶、不解的语气（“竟然”），并非“应该做而未做”；with respect to saliva 是插入语，把主语 Nature 与谓语隔开；so differently 中 so 加强程度；句末 as 引导方式状语从句，it 指代唾液（毒液）。\n**课文背景**：本句出自新概念英语第四册《蛇毒》一文：蛇毒本是普通消化唾液一步步演化而成，成分复杂到今天仍难分析；蛇毒分破坏血液和麻痹神经两大类，此句感叹大自然让蛇的唾液偏离常规、竟起破坏血液的作用，令人费解。\n**整句意思**：真让人想不通：大自然竟然把蛇的唾液造得如此与众不同，这种液体一碰到血液就能发挥强烈的破坏作用。"
   },
   {
    "en": "In the conversion of saliva into poison, one might suppose that a fixed process took place.",
    "zh": "人们可能认为，唾液转变成毒液，其中有固定的程序。",
    "words": {
-    "saliva": {
-     "zh": "唾液",
+    "conversion": {
+     "zh": "转化、转变（指唾液变成毒液这一变化过程）",
      "pos": "n.",
-     "ipa": "/səlˈaɪvə/"
+     "ipa": "/kənˈvɜːʃn/"
+    },
+    "saliva": {
+     "zh": "唾液、口水（口腔内分泌的液体）",
+     "pos": "n.",
+     "ipa": "/səˈlaɪvə/"
+    },
+    "poison": {
+     "zh": "毒液、毒药（能伤害或毒死生物的物质）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "one": {
+     "zh": "人们、一个人（正式文体中泛指任何人的人称代词）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "might": {
+     "zh": "可能、也许（may 的过去式，表示委婉的推测）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "suppose": {
+     "zh": "认为、猜想（表达没有十足把握的看法）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊz/"
+    },
+    "fixed": {
+     "zh": "固定的、一成不变的（预先定好、不会变动的）",
+     "pos": "adj.",
+     "ipa": "/fɪkst/"
+    },
+    "process": {
+     "zh": "过程、程序（事情分步骤逐步进行的过程）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊses/"
+    },
+    "took place": {
+     "zh": "发生、进行（take place 的过去式，指变化按步骤发生）",
+     "pos": "phr.",
+     "ipa": "/tʊk pleɪs/"
     }
    },
-   "explanation": "**句型**：that 引导 suppose 的宾语从句。\n**语法**：might 表委婉推测「可能」。\n**词组**：the conversion of A into B「A 到 B 的转化」；take place「发生」。"
+   "explanation": "**重点单词**：conversion：转化；saliva：唾液；suppose：猜想；fixed：固定的；process：过程。\n**短语**：the conversion of A into B = 把A转变成B（A变为B的过程）；take place = 发生、进行；might suppose = 或许会认为。\n**语法**：In the conversion of saliva into poison 是介词短语作状语；one 是泛指代词，相当于 people，意为“人们”；might 表委婉推测；that 引导宾语从句，作 suppose 的宾语；从句中 took place 为一般过去时，描述过去发生的变化过程。\n**课文背景**：本句出自讨论蛇毒来源的科普课文。科学家认为蛇毒由唾液演变而来，作者用 might suppose（或许会认为）表明这只是一种推测性说法，为后文的讨论留出余地。\n**整句意思**：人们也许会这样想：唾液变成毒液，是按照一套固定不变的程序一步步完成的。"
   },
   {
    "en": "It did not; some snakes manufacture a poison different in every respect from that of others, as different as arsenic is from strychnine, and having different effects.",
    "zh": "其实没有。有些蛇产生的毒液也在各方面与另外一些毒蛇产生的毒液不同，就像砒霜不同于马钱子碱一样，不同毒蛇产生的毒液产生的效果不同。",
    "words": {
-    "arsenic": {
-     "zh": "砒霜",
+    "manufacture": {
+     "zh": "制造、生成（此处指蛇体内产生毒液，并非工厂生产）",
+     "pos": "v.",
+     "ipa": "/ˌmænjuˈfæktʃə/"
+    },
+    "poison": {
+     "zh": "毒液、毒药（此指蛇分泌的毒素）",
      "pos": "n.",
-     "ipa": "/ˈɑɹsənɪk/"
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "different": {
+     "zh": "不同的、有差异的（常与 from 搭配使用）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "respect": {
+     "zh": "方面（in every respect 意为“在各个方面”）",
+     "pos": "n.",
+     "ipa": "/rɪˈspekt/"
+    },
+    "that": {
+     "zh": "那个（此处代替前面提到的 poison，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "arsenic": {
+     "zh": "砒霜、砷（一种剧毒物质）",
+     "pos": "n.",
+     "ipa": "/ˈɑːsənɪk/"
     },
     "strychnine": {
-     "zh": "马钱子碱",
+     "zh": "马钱子碱、士的宁（另一种剧毒物质）",
      "pos": "n.",
-     "ipa": "/ˈstɹɪknˌaɪn/"
+     "ipa": "/ˈstrɪkniːn/"
+    },
+    "effects": {
+     "zh": "效果、作用（effect 的复数，指毒液引起的中毒反应）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekts/"
     }
    },
-   "explanation": "**句型**：It did not 为省略句（= a fixed process did not take place），did 代指 took place；different in every respect from... 为形容词短语，作后置定语，修饰 a poison；having different effects 为现在分词短语，补充说明 a poison。\n**语法**：as different as arsenic is from strychnine 为「as + 原级 + as」比较结构。\n**词组**：in every respect「在各方面」；that of others 中 that 代指 the poison。"
+   "explanation": "**重点单词**：manufacture：生成、制造；poison：毒液；arsenic：砒霜；strychnine：马钱子碱；effects：效果、作用。\n**短语**：in every respect = 在各个方面；be different from = 与……不同；that of others = that 代替 others' poison，避免重复名词。\n**语法**：It did not 是省略句，承接上文，补全后意为“蛇毒并非（与食物成分）相应”；a poison 后的形容词短语 different in every respect from that of others 作后置定语，修饰 poison；as different as arsenic is from strychnine 是 as...as 同级比较结构，强调差异之大；having different effects 为现在分词短语作状语，补充说明毒液功效各异。\n**课文背景**：本句出自一篇关于蛇毒的科普说明文，作者以砒霜与马钱子碱这两种性质迥异的毒物作类比，纠正“蛇毒都差不多”的误解，说明不同蛇类的毒液在成分与功效上差别极大。\n**整句意思**：情况并非如此。有些蛇分泌的毒液与其他蛇的毒液在各方面都不一样，正如砒霜不同于马钱子碱那样，两者产生的效果也各不相同。"
   },
   {
    "en": "One poison acts on the nerves, the other on the blood.",
    "zh": "一种毒液作用于神经，另一种毒液作用于血液。",
-   "words": {},
-   "explanation": "**句型**：并列句的省略，the other 后省略与前面相同的谓语 acts（= the other acts on the blood）。\n**词组**：act on「作用于」；one..., the other...「一种……另一种……」。"
+   "words": {
+    "one": {
+     "zh": "一、一个（此指两种毒液中的一种）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "poison": {
+     "zh": "毒液、毒物（此指蛇毒）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "acts": {
+     "zh": "起作用、产生影响（act 的第三人称单数，指毒液对人体发生作用）",
+     "pos": "v.",
+     "ipa": "/ækts/"
+    },
+    "on": {
+     "zh": "对、作用于（表示作用的对象）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "nerves": {
+     "zh": "神经（nerve 的复数，指神经系统）",
+     "pos": "n.",
+     "ipa": "/nɜːvz/"
+    },
+    "the other": {
+     "zh": "另一个（两者中的另一个，与前文 one 相对）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈʌðə(r)/"
+    },
+    "blood": {
+     "zh": "血液（指毒液随血液循环起作用）",
+     "pos": "n.",
+     "ipa": "/blʌd/"
+    }
+   },
+   "explanation": "**重点单词**：poison：毒液；acts：起作用；nerves：神经；blood：血液。\n**短语**：act on = 对……起作用、作用于；one... the other... = 一个……另一个……（用于两者）。\n**语法**：并列句中省略了重复的谓语：\"the other (acts) on the blood\"，补全后与分句一结构完全相同，省略使句子简洁有力。\n**课文背景**：蛇毒按作用方式主要分为两类——神经毒（破坏神经系统）和血液毒（破坏血液循环），本句正是对这两类毒液的对比说明。\n**整句意思**：有一种毒液是通过神经系统起作用的，而另一种则是通过血液循环发挥作用。"
   },
   {
    "en": "The makers of the nerve poison include the mambas and the cobras and their venom is called neurotoxic.",
    "zh": "产生神经毒液的蛇有一种非洲树眼镜蛇和眼镜蛇，它们的毒液称为神经毒素。",
    "words": {
-    "mambas": {
-     "zh": "树眼镜蛇",
+    "makers": {
+     "zh": "制造者、产生者（make 的复数，此处拟人化指产生毒液的蛇）",
      "pos": "n.",
-     "ipa": "/ˈmɑmbə/"
+     "ipa": "/ˈmeɪkəz/"
+    },
+    "nerve": {
+     "zh": "神经（动物体内传递感觉和指令的组织）",
+     "pos": "n.",
+     "ipa": "/nɜːv/"
+    },
+    "poison": {
+     "zh": "毒液、毒药（本句指蛇分泌的毒）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "include": {
+     "zh": "包括、包含（列举属于某类的成员）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/"
+    },
+    "mambas": {
+     "zh": "树眼镜蛇（非洲一种行动敏捷的剧毒蛇，mamba 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈmæmbəz/"
     },
     "cobras": {
-     "zh": "眼镜蛇",
+     "zh": "眼镜蛇（颈部能扩张的剧毒蛇，cobra 的复数）",
      "pos": "n.",
-     "ipa": "/ˈkoʊbɹə/"
+     "ipa": "/ˈkəʊbrəz/"
     },
     "venom": {
-     "zh": "毒液",
+     "zh": "毒液（毒蛇毒牙分泌的液体，比 poison 更专指动物毒）",
      "pos": "n.",
-     "ipa": "/ˈvɛnəm/"
+     "ipa": "/ˈvenəm/"
     },
     "neurotoxic": {
-     "zh": "毒害神经的",
+     "zh": "神经毒素的（侵害神经系统的）",
      "pos": "adj.",
-     "ipa": "/ˌnʊroʊˈtɑːksɪk/"
+     "ipa": "/ˌnjʊərəʊˈtɒksɪk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；is called 为被动语态。\n**词组**：be called「被称为」。"
+   "explanation": "**重点单词**：makers：产生者；venom：毒液；include：包括；neurotoxic：神经毒素的。\n**短语**：nerve poison = 神经毒液；be called... = 被称为……。\n**语法**：and 连接两个并列分句。前一分句主语为 The makers of the nerve poison，谓语 include；后一分句 their venom is called neurotoxic 用一般现在时被动语态。\n**整句意思**：产生神经毒液的蛇包括非洲树眼镜蛇和眼镜蛇，它们分泌的毒液被称为神经毒素。"
   },
   {
    "en": "Vipers (adders) and rattlesnakes manufacture the blood poison, which is known as haemolytic.",
    "zh": "蝰蛇（蝮蛇）和响尾蛇产生血液毒素，称为溶血性毒液。",
    "words": {
     "vipers": {
-     "zh": "蝰蛇",
+     "zh": "蝰蛇（毒性强烈的一类蛇，viper 的复数）",
      "pos": "n.",
-     "ipa": "/ˈvaɪpɚ/"
+     "ipa": "/ˈvaɪpəz/"
     },
     "adders": {
-     "zh": "蝮蛇",
+     "zh": "蝮蛇（欧洲常见的蝰蛇，adder 的复数）",
      "pos": "n.",
-     "ipa": "/ˈædɚ/"
+     "ipa": "/ˈædəz/"
     },
     "rattlesnakes": {
-     "zh": "响尾蛇",
+     "zh": "响尾蛇（尾部角质环能发出响声的美洲毒蛇）",
      "pos": "n.",
-     "ipa": "/ˈɹætəlsnˌeɪk/"
+     "ipa": "/ˈrætlsneɪks/"
+    },
+    "manufacture": {
+     "zh": "生产、制造（本指工厂制造，此处生动地把蛇产生毒液比作生产产品）",
+     "pos": "v.",
+     "ipa": "/ˌmænjuˈfæktʃə/"
+    },
+    "blood": {
+     "zh": "血液（此处作定语修饰 poison，指攻击血液的毒）",
+     "pos": "n.",
+     "ipa": "/blʌd/"
+    },
+    "which": {
+     "zh": "它、这一点（关系代词，引导非限制性定语从句）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "is known as": {
+     "zh": "被称为、被叫做（be known as 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɪz nəʊn əz/"
     },
     "haemolytic": {
-     "zh": "溶血性的",
+     "zh": "溶血性的（能破坏红细胞的）",
      "pos": "adj.",
      "ipa": "/ˌhiːməˈlɪtɪk/"
     }
    },
-   "explanation": "**句型**：Vipers 与 rattlesnakes 为并列主语；括号内 adders 是 vipers 的同义词；which 引导非限制性定语从句，修饰 the blood poison。\n**词组**：be known as「被称为」。"
+   "explanation": "**重点单词**：manufacture：制造、产生；which：它（指代血液毒素）；haemolytic：溶血性的。\n**短语**：blood poison = 血液毒素；be known as... = 被称为……。\n**语法**：which 引导非限制性定语从句，指代整个先行词 the blood poison；从句中 is known as 为被动语态。\n**课文背景**：蝰蛇类与响尾蛇的毒液主要破坏血液和红细胞，造成溶血，故称溶血性毒液。\n**整句意思**：蝰蛇（蝮蛇）和响尾蛇制造的是血液毒素，这种毒素被称为溶血性毒液。"
   },
   {
    "en": "Both poisons are unpleasant, but by far the more unpleasant is the blood poison.",
    "zh": "这两种毒液都很可怕，但溶血性毒液尤其厉害。",
-   "words": {},
-   "explanation": "**句型**：but 后的分句倒装，表语 by far the more unpleasant 提前，主语 the blood poison 置于 is 之后。\n**语法**：the more unpleasant 为「the + 比较级」，两者相比时比较级前加 the；by far 修饰比较级，强调差距之大。\n**词组**：by far「……得多，显然」。"
+   "words": {
+    "both": {
+     "zh": "两者都（指两种毒液）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "poisons": {
+     "zh": "毒液（poison 的复数，指两种毒）",
+     "pos": "n.",
+     "ipa": "/ˈpɔɪznz/"
+    },
+    "unpleasant": {
+     "zh": "令人不快的、糟糕的（此处指毒液危害大）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpleznt/"
+    },
+    "by far": {
+     "zh": "显然、……得多（放在比较级前加强程度）",
+     "pos": "phr.",
+     "ipa": "/baɪ fɑː/"
+    },
+    "the more unpleasant": {
+     "zh": "较可怕的那一种（比较级前加 the，特指两者中更糟的）",
+     "pos": "adj.",
+     "ipa": "/ðə mɔː ʌnˈpleznt/"
+    }
+   },
+   "explanation": "**重点单词**：both：两者都；unpleasant：令人不快的；by far：……得多。\n**短语**：by far + 比较级 = 显然更……；the more unpleasant of the two = 两者中较糟的那一个（本句省略了 of the two）。\n**语法**：but 连接两个并列分句；第二个分句为倒装强调结构，把表语 the more unpleasant 提到句首，正常语序是 the blood poison is by far the more unpleasant。\n**整句意思**：这两种毒液都很可怕，但相比之下血液毒素要可怕得多。"
   },
   {
    "en": "It is said that the nerve poison is the more primitive of the two, that the blood poison is, so to speak, a newer product from an improved formula.",
    "zh": "据说，神经毒液在两种毒液中是较为原始的一种，而溶血性毒液，打个比方说，是根据改良配方生产的一种较新的产品。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是两个并列的 that 从句；of the two 修饰比较级 the more primitive。\n**词组**：it is said that「据说」；so to speak「打个比方说」，作插入语；the more... of the two「两者中较……的」。"
+   "words": {
+    "it is said": {
+     "zh": "据说（It is said that... 固定句型，it 是形式主语）",
+     "pos": "phr.",
+     "ipa": "/ɪt ɪz sed/"
+    },
+    "primitive": {
+     "zh": "原始的、古老的（指在进化中出现得较早）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "so to speak": {
+     "zh": "可以说、打个比方（插入语，提示下面用了比喻）",
+     "pos": "phr.",
+     "ipa": "/səʊ tə spiːk/"
+    },
+    "newer": {
+     "zh": "较新的（new 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈnjuːə/"
+    },
+    "product": {
+     "zh": "产品（此处把毒液比作工厂生产的产品）",
+     "pos": "n.",
+     "ipa": "/ˈprɒdʌkt/"
+    },
+    "improved": {
+     "zh": "改良的、改进的（improve 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpruːvd/"
+    },
+    "formula": {
+     "zh": "配方、处方（此处比喻毒液的构成方式）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːmjʊlə/"
+    }
+   },
+   "explanation": "**重点单词**：primitive：原始的；so to speak：打个比方；improved：改良的；formula：配方。\n**短语**：the more primitive of the two = 两者中较原始的那一个；a newer product from an improved formula = 按改良配方生产的较新产品。\n**语法**：It 是形式主语，真正的主语是两个并列的 that 从句；比较级 + of the two 表示\"两者中较……的\"；so to speak 为插入语，用逗号与句子隔开。\n**课文背景**：作者把毒液比作工业产品，说血液毒素像按改良配方推出的新产品，暗示它在演化上更\"先进\"。\n**整句意思**：据说神经毒液是两种毒液中较原始的一种，而血液毒素可以说是按改良配方生产出来的更新式产品。"
   },
   {
    "en": "Be that as it may, the nerve poison does its business with man far more quickly than the blood poison.",
    "zh": "不过，神经毒液比溶血性毒液在人身上起作用快得多。",
-   "words": {},
-   "explanation": "**句型**：Be that as it may 为固定的让步表达，动词原形 be 置于句首，属虚拟语气（= however that may be）「尽管如此」。\n**语法**：far 修饰比较级 more quickly「……得多」。\n**词组**：do its business「起作用，奏效」。"
+   "words": {
+    "be that as it may": {
+     "zh": "尽管如此、即便如此（让步短语，相当于 in spite of that）",
+     "pos": "phr.",
+     "ipa": "/biː ðæt əz ɪt meɪ/"
+    },
+    "does its business": {
+     "zh": "起作用、达到目的（do its business 此处指毒液发挥效力）",
+     "pos": "phr.",
+     "ipa": "/dʌz ɪts ˈbɪznəs/"
+    },
+    "with": {
+     "zh": "对、对于（表示毒液作用的对象）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "man": {
+     "zh": "人类（此处泛指人，不加冠词）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "far more quickly": {
+     "zh": "快得多（far 加强比较级，强调差距大）",
+     "pos": "adv.",
+     "ipa": "/fɑː mɔː ˈkwɪkli/"
+    },
+    "than": {
+     "zh": "比（用于引出比较的对象）",
+     "pos": "conj.",
+     "ipa": "/ðən/"
+    }
+   },
+   "explanation": "**重点单词**：be that as it may：尽管如此；does its business：起作用；man：人类。\n**短语**：do its business with... = 对……起作用；far more quickly than... = 比……快得多。\n**语法**：Be that as it may 是固定的让步插入语，意为\"虽然如此\"，承上启下；does 为强调用法，does its business 指\"发挥作用\"；far 放在比较级 more quickly 前加强程度。\n**整句意思**：尽管如此，神经毒液对人体起作用还是比血液毒素快得多。"
   },
   {
    "en": "This, however, means nothing.",
    "zh": "但是，这没有什么关系。",
-   "words": {},
-   "explanation": "**句型**：简单句；however 为插入语，表转折。\n**词组**：mean nothing「无关紧要，毫无意义」。"
+   "words": {
+    "this": {
+     "zh": "这、这一点（指代上句\"神经毒液起效更快\"的事实）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "however": {
+     "zh": "然而、不过（插入语，表转折）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "means": {
+     "zh": "意味着、有关系（mean 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/miːnz/"
+    },
+    "nothing": {
+     "zh": "没有什么、无关紧要（此处指\"算不了什么\"）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：however：不过；means：意味着；nothing：无关紧要。\n**短语**：mean nothing = 无关紧要、算不了什么；与之相对的 mean everything 则是\"至关重要\"。\n**语法**：however 为插入语，前后用逗号隔开，表示转折；this 作主语，指代上文提到的\"神经毒液起效更快\"这件事；句子很短，短句本身起到强调作用。\n**整句意思**：不过，起效快慢这一点其实并不重要。"
   },
   {
    "en": "Snakes did not acquire their poison for use against man but for use against prey such as rats and mice, and the effects on these of viperine poison is almost immediate.",
    "zh": "因为蛇有毒液不是用来对付人的，而是对付它的猎物，诸如鼠类，毒液对这些猎物会立刻起作用。",
    "words": {
-    "prey": {
-     "zh": "被捕食的动物",
+    "acquire": {
+     "zh": "获得、具有（指生物在演化中逐渐形成某种特性）",
+     "pos": "v.",
+     "ipa": "/əˈkwaɪə/"
+    },
+    "poison": {
+     "zh": "毒液、毒质（蛇用来捕杀猎物的有毒物质）",
      "pos": "n.",
-     "ipa": "/ˈpɹeɪ/"
+     "ipa": "/ˈpɔɪzn/"
+    },
+    "against": {
+     "zh": "对付、针对（表示攻击或防御的对象）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "prey": {
+     "zh": "猎物、被捕食的动物（捕食者的攻击目标）",
+     "pos": "n.",
+     "ipa": "/preɪ/"
+    },
+    "rats": {
+     "zh": "大鼠、老鼠（rat 的复数，指体型较大的鼠）",
+     "pos": "n.",
+     "ipa": "/ræts/"
+    },
+    "mice": {
+     "zh": "小鼠、耗子（mouse 的复数，指体型较小的鼠）",
+     "pos": "n.",
+     "ipa": "/maɪs/"
+    },
+    "effects": {
+     "zh": "作用、效果（effect 的复数，指毒液对肌体产生的影响）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekts/"
     },
     "viperine": {
-     "zh": "毒蛇",
+     "zh": "毒蛇的、蝰蛇似的（与蝰蛇一类毒蛇相关的）",
      "pos": "adj.",
-     "ipa": "/ˈvaɪpəraɪn/"
+     "ipa": "/ˈvɪpəraɪn/"
+    },
+    "immediate": {
+     "zh": "立即的、即刻的（不耽搁、马上发生）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmiːdiət/"
     }
    },
-   "explanation": "**句型**：not... but... 连接两个并列的介词短语；the effects on these of viperine poison 中 on these 与 of viperine poison 均为 effects 的后置定语，these 代指 prey。\n**词组**：for use against「用来对付」；such as「诸如」。"
+   "explanation": "**重点单词**：acquire：获得、具有；poison：毒液；prey：猎物；viperine：毒蛇的。\n**短语**：for use against = 用来对付……；such as = 例如、诸如；not ... but ... = 不是……而是……。\n**语法**：did not acquire ... for use against man but for use against prey 是\"否定前者、肯定后者\"的结构，两个 for use against 短语并列对比，说明蛇毒的目的不在人而在猎物。后半句主语是 the effects，of viperine poison 是后置定语修饰 effects，these 指代前文的 rats and mice，谓语 is almost immediate 表示毒液几乎立刻见效。\n**课文背景**：本句出自关于蛇毒的课文，意在说明毒蛇咬人多为误踩或自卫，因为蛇毒本是捕食鼠类等小动物的生存工具，对人类并非\"专属武器\"。\n**整句意思**：蛇的毒液本来就不是冲着人去的，而是用来对付老鼠这类猎物的，所以毒液对它们几乎马上就能起作用。"
   }
  ]
 }

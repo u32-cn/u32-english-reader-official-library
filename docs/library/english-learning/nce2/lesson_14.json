@@ -5,95 +5,364 @@
    "en": "I had an amusing experience last year.",
    "zh": "去年我有过一次有趣的经历。",
    "words": {
+    "had": {
+     "zh": "有、经历（have 的过去式，表示过去拥有/遇到过）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
     "amusing": {
-     "zh": "好笑的，有趣的",
+     "zh": "有趣的、逗人笑的（让人发笑的经历）",
      "pos": "adj.",
-     "ipa": "/əmjˈuzɪŋ/"
+     "ipa": "/əˈmjuːzɪŋ/"
     },
     "experience": {
-     "zh": "经历",
+     "zh": "经历、体验（亲身碰到的一件事）",
      "pos": "n.",
-     "ipa": "/ɪkspˈɪɹiəns/"
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "last year": {
+     "zh": "去年（过去的一年里）",
+     "pos": "phr.",
+     "ipa": "/lɑːst jɪə/"
     }
    },
-   "explanation": "**语法**：一般过去时 had（have 的过去式）；last year 为过去时间状语。\n**词组**：have an experience「有一次经历」；amusing「有趣的、逗人发笑的」，-ing 形容词多修饰事物。"
+   "explanation": "**重点单词**：amusing：有趣的、逗人笑的；experience：经历；had：have 的过去式，表示'有过'。\n**短语**：have an experience = 有一段经历；last year = 去年。\n**语法**：一般过去时 had 表明事情发生在过去；an amusing experience 中 amusing 修饰 experience，冠词 an 用于 amusing 的元音开头之前。\n**整句意思**：去年我碰上了一件挺有意思的事。"
   },
   {
    "en": "After I had left a small village in the south of France, I drove on to the next town.",
    "zh": "在离开法国南部的一个小村庄后，我继续驶往下一个城镇。",
-   "words": {},
-   "explanation": "**语法**：after 引导时间状语从句，从句用过去完成时 had left，表示先于主句动作 drove 发生。\n**词组**：drive on to「继续驶往」，on 表示「继续」；in the south of France「在法国南部」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "had left": {
+     "zh": "离开（leave 的过去完成时，指在继续开车之前已经离开）",
+     "pos": "phr.",
+     "ipa": "/hæd left/"
+    },
+    "village": {
+     "zh": "村庄、村子（比城镇小的聚居地）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "south": {
+     "zh": "南部、南方（某地区的南边）",
+     "pos": "n.",
+     "ipa": "/saʊθ/"
+    },
+    "drove": {
+     "zh": "驾驶、开车（drive 的过去式）",
+     "pos": "v.",
+     "ipa": "/drəʊv/"
+    },
+    "on": {
+     "zh": "继续（副词，表示动作不停顿地持续）",
+     "pos": "adv.",
+     "ipa": "/ɒn/"
+    },
+    "the next": {
+     "zh": "下一个的（紧接在后面的）",
+     "pos": "adj.",
+     "ipa": "/ðə nekst/"
+    },
+    "town": {
+     "zh": "城镇、市镇（比 village 大的居民点）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    }
+   },
+   "explanation": "**重点单词**：after：在……之后；drove：drive 的过去式，开车；on：继续。\n**短语**：drive on = 继续开车；the south of France = 法国南部；the next town = 下一个城镇。\n**语法**：after 引导时间状语从句，从句用过去完成时 had left，因为'离开'发生在'继续开车'之前；主句用一般过去时 drove，体现'过去的过去'与'过去'的先后关系。\n**整句意思**：驶离法国南部一个小村子之后，我接着朝下一个镇子开去。"
   },
   {
    "en": "On the way, a young man waved to me.",
    "zh": "途中，一个青年人向我招手。",
    "words": {
+    "on the way": {
+     "zh": "在路上、途中（在前往某地的路途当中）",
+     "pos": "phr.",
+     "ipa": "/ɒn ðə weɪ/"
+    },
+    "young": {
+     "zh": "年轻的、年幼的（年纪不大的）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "man": {
+     "zh": "男人、男子（成年男性）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
     "waved": {
-     "zh": "招手",
+     "zh": "挥手、招手（wave 的过去式，摆手示意）",
      "pos": "v.",
-     "ipa": "/ˈweɪv/"
+     "ipa": "/weɪvd/"
+    },
+    "to": {
+     "zh": "向、朝（表示动作的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**语法**：一般过去时 waved，wave 以不发音的 e 结尾，直接加 -d。\n**词组**：on the way「在路上、途中」；wave to sb「向某人招手」。"
+   "explanation": "**重点单词**：waved：挥手示意；young：年轻的；on the way：在路上。\n**短语**：on the way = 在途中；wave to sb. = 向某人招手。\n**语法**：一般过去时 waved 叙述过去发生的动作；waved to me 中介词 to 引出招手的对象 me。\n**整句意思**：半道上，有个小伙子朝我招手。"
   },
   {
    "en": "I stopped and he asked me for a lift.",
    "zh": "我把车停下，他向我提出要求搭车。",
    "words": {
+    "stopped": {
+     "zh": "停下、停止（stop 的过去式，此指把车停下来）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "and": {
+     "zh": "和、然后（连接前后两个动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "asked": {
+     "zh": "请求、要求（ask 的过去式，ask sb. for sth. 向某人讨要某物）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "for": {
+     "zh": "要、为了（ask for 表示'请求得到'）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
     "lift": {
-     "zh": "搭便车",
+     "zh": "搭便车、免费搭车（搭别人的车赶路）",
      "pos": "n.",
-     "ipa": "/ˈlɪft/"
+     "ipa": "/lɪft/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，均为一般过去时。\n**词组**：ask sb for sth「请求某人给自己某物」；a lift「搭车」，give sb a lift「让某人搭车」。"
+   "explanation": "**重点单词**：stopped：停下；lift：搭便车；asked：请求。\n**短语**：ask sb. for sth. = 向某人要求某物；give sb. a lift = 让某人搭车。\n**语法**：and 连接两个并列的过去动作 stopped 和 asked；ask me for a lift 中 me 是请求的对象，for a lift 是所求之物，即'请求我让他搭车'。\n**整句意思**：我停下车，他请求我让他搭个便车。"
   },
   {
    "en": "As soon as he had got into the car, I said good morning to him in French and he replied in the same language.",
    "zh": "他一上车，我就用法语向他问早上好，他也同样用法语回答我。",
    "words": {
-    "replied": {
-     "zh": "回答",
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，两个动作紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "had got into": {
+     "zh": "上了、进入（get into 的过去完成时，指坐进车里）",
+     "pos": "phr.",
+     "ipa": "/hæd ɡɒt ˈɪntuː/"
+    },
+    "said": {
+     "zh": "说、讲（say 的过去式）",
      "pos": "v.",
-     "ipa": "/ɹɪplˈaɪ/"
+     "ipa": "/sed/"
+    },
+    "good morning": {
+     "zh": "早上好（上午见面时的问候语）",
+     "pos": "phr.",
+     "ipa": "/ɡʊd ˈmɔːnɪŋ/"
+    },
+    "in French": {
+     "zh": "用法语（in + 语言表示'用某种语言'）",
+     "pos": "phr.",
+     "ipa": "/ɪn frentʃ/"
+    },
+    "replied": {
+     "zh": "回答、回复（reply 的过去式，比 answer 略正式）",
+     "pos": "v.",
+     "ipa": "/rɪˈplaɪd/"
+    },
+    "the same": {
+     "zh": "同样的、一样的（同一个）",
+     "pos": "adj.",
+     "ipa": "/ðə seɪm/"
     },
     "language": {
-     "zh": "语言",
+     "zh": "语言（说话所用的语言）",
      "pos": "n.",
-     "ipa": "/ˈlæŋɡwədʒ/"
+     "ipa": "/ˈlæŋɡwɪdʒ/"
     }
    },
-   "explanation": "**语法**：as soon as「一……就……」引导时间状语从句，从句用过去完成时 had got，主句用一般过去时；and 连接两个并列分句。\n**词组**：get into the car「上车」；say good morning to sb「向某人问早上好」；in + 语言「用某种语言」。"
+   "explanation": "**重点单词**：as soon as：一……就；replied：回答；language：语言。\n**短语**：get into the car = 上车；say good morning to sb. = 向某人道早安；in French / in the same language = 用法语 / 用同样的语言。\n**语法**：as soon as 引导时间状语从句，从句用过去完成时 had got into（'上车'先于'打招呼'），主句用一般过去时 said 和 replied；in + 语言名词表示'用某种语言'。\n**整句意思**：他刚一坐进车里，我就用法语道了声早上好，他也用同样的语言回了我一句。"
   },
   {
    "en": "Apart from a few words, I do not know any French at all.",
    "zh": "除了个别几个单词外，我根本不会法语。",
-   "words": {},
-   "explanation": "**语法**：否定句用 any 代替 some；not ... at all「根本不、一点也不」加强否定语气。\n**词组**：apart from「除……之外」；a few + 可数名词复数「几个」。"
+   "words": {
+    "apart from": {
+     "zh": "除……之外（撇开……不谈，此处指除了会的几个词之外）",
+     "pos": "phr.",
+     "ipa": "/əˈpɑːt frɒm/"
+    },
+    "a few": {
+     "zh": "少数几个、一些（修饰可数名词，数量不多）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "words": {
+     "zh": "单词、词语（word 的复数）",
+     "pos": "n.",
+     "ipa": "/wɜːdz/"
+    },
+    "know": {
+     "zh": "知道、会（掌握某种语言或知识）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "any": {
+     "zh": "任何一点（用于否定句，意为'一点也没有'）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（用于否定句加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：apart from：除……之外；know：会、懂；at all：根本。\n**短语**：apart from = 除……以外；a few words = 几个单词；not ... at all = 根本不。\n**语法**：do not know any French at all 构成强调否定，'一点儿也不懂'；a few 后接可数名词复数 words；一般现在时 do not know 说明现在具备（不具备）的语言能力。\n**整句意思**：除了零星几个单词，我压根儿不懂法语。"
   },
   {
    "en": "Neither of us spoke during the journey.",
    "zh": "旅途中我们谁也没讲话。",
    "words": {
+    "neither": {
+     "zh": "两者都不、谁也不（用于否定两个人或物中的任何一个，本身含否定意义）",
+     "pos": "pron.",
+     "ipa": "/ˈniːðə/"
+    },
+    "of": {
+     "zh": "……之中的（表示部分与整体的关系，neither of us 即「我们俩之中没人」）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格形式，此处作介词 of 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "spoke": {
+     "zh": "说话、开口讲话（speak 的过去式，指途中未交谈）",
+     "pos": "v.",
+     "ipa": "/spəʊk/"
+    },
+    "during": {
+     "zh": "在……期间（表示某段时间内动作持续或发生）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
     "journey": {
-     "zh": "旅行",
+     "zh": "旅程、旅途（指一段较长时间的乘车/旅行过程）",
      "pos": "n.",
-     "ipa": "/ˈdʒɝni/"
+     "ipa": "/ˈdʒɜːni/"
     }
    },
-   "explanation": "**语法**：neither of + 代词/复数名词「（两者）都不」，作主语时谓语用第三人称单数。\n**词组**：neither of us「我们俩都不」；during the journey「在旅途中」。"
+   "explanation": "**重点单词**：neither：两者都不；spoke：说话；journey：旅途。\n**短语**：neither of us = 我们俩谁也不；during the journey = 在旅途中。\n**语法**：neither of + 宾格代词（us/you/them）构成主语，表示「（两者中）没有一个」；neither 本身已含否定意义，谓语动词用肯定形式，不再加 not。spoke 是 speak 的过去式，全句为一般过去时，叙述过去发生的事。\n**整句意思**：一路上，我们两个人谁都没有开口说过一句话。"
   },
   {
    "en": "I had nearly reached the town, when the young man suddenly said, very slowly, \"Do you speak English?\"",
    "zh": "就要到达那个镇时，那青年突然开了口，慢慢地说道：「你会讲英语吗？」",
-   "words": {},
-   "explanation": "**语法**：had nearly reached 过去完成时，表示「就要到达」；when 此处为并列连词，表示「就在这时」。\n**词组**：speak + 语言「讲某种语言」，用 speak 而不用 say。"
+   "words": {
+    "nearly": {
+     "zh": "几乎、差不多、快要（表示距离某结果很近）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "reached": {
+     "zh": "到达、抵达（reach 的过去式，reach 是及物动词，后面直接接地点）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "town": {
+     "zh": "城镇、镇（比 village 大、比 city 小的聚居地）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    },
+    "when": {
+     "zh": "当……的时候（此处还有「就在这时」的意味）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "young": {
+     "zh": "年轻的、年幼的（修饰 man，指年纪不大的男子）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "said": {
+     "zh": "说、说道（say 的过去式，用于引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "slowly": {
+     "zh": "缓慢地、慢吞吞地（修饰 said，形容说话的速度很慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "speak": {
+     "zh": "讲、说（某种语言），speak English 即「讲英语」",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    }
+   },
+   "explanation": "**重点单词**：nearly：几乎、就要；reached：到达；suddenly：突然；slowly：缓慢地。\n**短语**：reach + 地点 = 到达某地（不加介词）；speak + 语言 = 讲某种语言；very slowly 为插入语，修饰说话方式。\n**语法**：主句 I had nearly reached the town 用过去完成时 had reached，表示「到达」发生在从句动作 said 之前（过去的过去）；when 引导时间状语从句，此处译作「就要……时，就在这时」。直接引语 Do you speak English? 用一般现在时，询问说某种语言的能力。\n**课文背景**：本句出自课文《Do you speak English?》：作者在法国自驾游，搭载了一名搭便车的青年，因只会几句法语，两人一路无话。\n**整句意思**：我快要开到那个镇的时候，那年轻人突然慢吞吞地开口问：你会说英语吗？"
   },
   {
    "en": "As I soon learnt, he was English himself!",
    "zh": "我很快了解到，他自己就是个英国人！",
-   "words": {},
-   "explanation": "**句型**：as 引导非限制性定语从句，指代整个主句的内容，可置于句首。\n**词组**：learnt 为 learn 的过去式（英式拼写）；be English「是英国人」；himself 反身代词，加强语气「他自己」。"
+   "words": {
+    "as": {
+     "zh": "正如、如同（引导从句，指代主句所述内容）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "soon": {
+     "zh": "很快、不久（表示事情在短时间内发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "learnt": {
+     "zh": "了解到、得知（learn 的过去式，英式拼法，美式常写作 learned）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处为系动词，说明身份）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "English": {
+     "zh": "英国（人）的（此处作表语，表示「英国人的、英国籍的」）",
+     "pos": "adj.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "himself": {
+     "zh": "他自己、他本人（反身代词，置于句尾起强调作用）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    }
+   },
+   "explanation": "**重点单词**：as：正如；learnt：了解到；English：英国（人）的；himself：他自己。\n**短语**：as I soon learnt = 正如我很快了解到的那样；be English = 是英国人（English 作表语指国籍）。\n**语法**：as 引导非限制性定语从句，指代后面整个主句的内容，意为「正如……」，类似 As we know（正如我们所知）。learnt 是 learn 的过去式；himself 放在句末用来强调「他自己本人也是英国人」，与全文形成呼应。\n**课文背景**：作者和搭车的青年一路上用法语交谈，快到镇上时青年才用英语问「你会讲英语吗？」——原来这位青年本身就是英国人，之前用法语应答纯属配合，令人忍俊不禁。\n**整句意思**：我很快就弄明白了——这家伙原来自己就是个英国人！"
   }
  ]
 }

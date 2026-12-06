@@ -5,153 +5,619 @@
    "en": "It is animals and plants which lived in or near water whose remains are most likely to be preserved, for one of the necessary conditions of preservation is quick burial, and it is only in the seas and rivers, and sometimes lakes, where mud and silt have been continuously deposited, that bodies and the like can be rapidly covered over and preserved.",
    "zh": "只有生活在水中或水边的动植物尸体最有可能被保存下来，因为保存的必要条件之一是迅速掩埋，所以只有在泥沙不停淤积的海洋和江河里，有时在湖泊里，尸体之类的东西才能被迅速地覆盖而保存下来。",
    "words": {
-    "preservation": {
-     "zh": "保存",
+    "remains": {
+     "zh": "遗体、残骸（动植物死后留下的残余部分）",
      "pos": "n.",
-     "ipa": "/ˌpɹɛzɚvˈeɪʃən/"
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "preserved": {
+     "zh": "保存、使不腐烂（preserve 的过去分词，此处为被动：遗体被保存下来）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
+    },
+    "necessary": {
+     "zh": "必需的、必不可少的（不可缺少的条件）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "conditions": {
+     "zh": "条件（condition 的复数，指保存所需的前提）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃnz/"
+    },
+    "preservation": {
+     "zh": "保存、防腐（preserve 的名词形式，指遗体不腐烂）",
+     "pos": "n.",
+     "ipa": "/ˌprezəˈveɪʃn/"
+    },
+    "burial": {
+     "zh": "掩埋、埋葬（动词 bury 的名词，指被泥土盖住）",
+     "pos": "n.",
+     "ipa": "/ˈberiəl/"
     },
     "silt": {
-     "zh": "淤泥",
+     "zh": "淤泥、泥沙（水中沉积下来的细泥）",
      "pos": "n.",
-     "ipa": "/ˈsɪlt/"
+     "ipa": "/sɪlt/"
+    },
+    "deposited": {
+     "zh": "沉积、淤积（deposit 的过去分词，指泥沙一层层堆积）",
+     "pos": "v.",
+     "ipa": "/dɪˈpɒzɪtɪd/"
+    },
+    "the like": {
+     "zh": "诸如此类、……之类的东西（bodies and the like = 尸体之类）",
+     "pos": "phr.",
+     "ipa": "/ðə laɪk/"
     }
    },
-   "explanation": "**句型**：It is ... whose ... 为强调句型，强调 animals and plants which lived in or near water，其中 which 引导定语从句，修饰 animals and plants；whose 引导的从句为强调句的分句，whose 在从句中作 remains 的定语；for 为并列连词，表原因；句末 it is only ... that ... 也是强调句型，强调地点状语，其中 where 引导定语从句，修饰 the seas and rivers, and sometimes lakes。\n**词组**：be likely to do sth「很可能……」；and the like「诸如此类」；cover over「覆盖」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **vole** (n.) 野鼠，鼹鼠\n- **palaeontological** (adj.) 古生物学的\n- **sabre-toothed** (adj.) 长着锐利的长牙"
+   "explanation": "**重点单词**：remains：遗体、残骸；preserved：被保存下来；burial：掩埋；deposited：（泥沙）淤积。\n**短语**：most likely to be preserved = 最有可能被保存下来；one of the necessary conditions of preservation = 保存的必要条件之一；the like = 诸如此类的东西；covered over = 被覆盖起来。\n**语法**：本句包含两个强调句：It is animals and plants whose remains... 强调「正是水生或水边的动植物」；it is only in the seas and rivers... that... 强调「只有在海洋江河里」才办得到。for 引导并列分句表原因，意为「因为」；mud and silt have been continuously deposited 是现在完成时被动语态，表示泥沙一直在不停淤积。\n**整句意思**：只有生活在水里或水边的动植物，尸体才最容易被保存下来。因为保存的头号条件就是快速掩埋，而只有泥沙不断淤积的海、河（偶尔还有湖泊）才能把尸体之类的东西迅速盖住、保存好。"
   },
   {
    "en": "But even in the most favourable circumstances only a small fraction of the creatures that die are preserved in this way before decay sets in or, even more likely, before scavengers eat them.",
    "zh": "即使是在最有利的环境中，死去的生物中也只有一小部分能在开始腐烂前，或更可能在被食腐动物吃掉之前，被这样保存下来。",
    "words": {
-    "scavengers": {
-     "zh": "食腐动物",
+    "favourable": {
+     "zh": "有利的、适宜的（环境条件对保存遗体有利）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərəbl/"
+    },
+    "circumstances": {
+     "zh": "环境、情况（circumstance 的复数，指周围的客观条件）",
      "pos": "n.",
-     "ipa": "/ˈskævəndʒɚ/"
+     "ipa": "/ˈsɜːkəmstənsɪz/"
+    },
+    "fraction": {
+     "zh": "一小部分、微量（a small fraction = 很小的一部分）",
+     "pos": "n.",
+     "ipa": "/ˈfrækʃn/"
+    },
+    "creatures": {
+     "zh": "生物、动物（creature 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃəz/"
+    },
+    "decay": {
+     "zh": "腐烂、腐坏（尸体逐渐分解变质）",
+     "pos": "n.",
+     "ipa": "/dɪˈkeɪ/"
+    },
+    "sets in": {
+     "zh": "开始、来临（多指不愉快的事情开始发生，如腐烂开始）",
+     "pos": "phr.",
+     "ipa": "/sets ɪn/"
+    },
+    "scavengers": {
+     "zh": "食腐动物（靠吃腐烂尸体为生的动物，如秃鹫、鬣狗）",
+     "pos": "n.",
+     "ipa": "/ˈskævɪndʒəz/"
     }
    },
-   "explanation": "**句型**：that die 为定语从句，修饰 the creatures；主句谓语为被动语态 are preserved；两个 before 引导的时间状语从句由 or 并列，even more likely 为插入语。\n**词组**：a fraction of「……的一小部分」；set in「开始，到来」。"
+   "explanation": "**重点单词**：favourable：有利的；fraction：一小部分；decay：腐烂；scavengers：食腐动物。\n**短语**：a small fraction of = ……中的一小部分；set in = （某种不好的事）开始、来临；in this way = 用这种方式；even more likely = 更有可能的是。\n**语法**：that die 是定语从句修饰 creatures，即「死去的那些生物」；主语 a small fraction 与谓语 are preserved 之间是被动语态；两个 before 引导时间状语从句，说明保存必须抢在腐烂开始或被吃掉之前；even more likely 是插入语，补充说明第二种结局更常见。\n**整句意思**：但就算条件再理想，死掉的动物也只有极少数能在腐烂开始之前——或者更常见的是在被食腐动物吃掉之前——被这样保存下来。"
   },
   {
    "en": "After all, all living creatures live by feeding on something else, whether it be plant or animal, dead or alive, and it is only by chance that such a fate is avoided.",
    "zh": "因为一切生物都是靠吃别的东西来活命的，不管这种东西是植物还是动物，死的还是活的，因此，生物偶尔才能避免被吃掉的命运。",
-   "words": {},
-   "explanation": "**句型**：by + 动名词 feeding on... 作方式状语；whether it be plant or animal, dead or alive 为让步状语从句，用虚拟语气（be 为原形）；it is only by chance that ... 为强调句型，强调方式状语 only by chance。\n**词组**：after all「毕竟」；feed on「以……为食」；by chance「偶然」。"
+   "words": {
+    "after all": {
+     "zh": "毕竟、要知道（用来引出显而易见的道理）",
+     "pos": "phr.",
+     "ipa": "/ˈɑːftər ɔːl/"
+    },
+    "feeding on": {
+     "zh": "以……为食、靠吃……过活（feed on 的动名词形式，表生存方式）",
+     "pos": "phr.",
+     "ipa": "/ˈfiːdɪŋ ɒn/"
+    },
+    "whether": {
+     "zh": "不管、无论（引导让步从句，whether it be = 不论它是）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "alive": {
+     "zh": "活着的（表语形容词，dead or alive = 死的还是活的）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "by chance": {
+     "zh": "偶然、碰巧（不是刻意安排，全凭运气）",
+     "pos": "phr.",
+     "ipa": "/baɪ tʃɑːns/"
+    },
+    "fate": {
+     "zh": "命运、结局（此处特指被吃掉的下场）",
+     "pos": "n.",
+     "ipa": "/feɪt/"
+    },
+    "avoided": {
+     "zh": "避免、躲开（avoid 的过去分词，此处被动：命运被躲过）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪdɪd/"
+    }
+   },
+   "explanation": "**重点单词**：after all：毕竟；alive：活着的；fate：命运；avoided：被避免。\n**短语**：feed on = 以……为食；whether... or... = 不管是……还是……；by chance = 偶然、碰巧；dead or alive = 死是活都一样。\n**语法**：whether it be plant or animal, dead or alive 是让步状语从句，用了虚拟语气 whether + 动词原形 be，表示「不论它是什么」；it is only by chance that... 是强调句型 it is... that...，强调「只有靠偶然」才能躲过被吃的命运；such a fate is avoided 是被动语态。\n**整句意思**：要知道，所有生物都得靠吃别的东西才能活下去——不管是植物还是动物，也不管死活——所以能逃过被吃掉的结局，纯属侥幸。"
   },
   {
    "en": "The remains of plants and animals that lived on land are much more rarely preserved, for there is seldom anything to cover them over.",
    "zh": "曾在陆地上生活过的动植物的遗体被保存下来的更为罕见，因为陆地上几乎没有什么东西覆盖它们。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句，修饰 plants and animals；for 为并列连词，表原因，后接 there be 句型。\n**词组**：cover over「覆盖」。"
+   "words": {
+    "remains": {
+     "zh": "遗体、残骸（动植物死后留下的残余）",
+     "pos": "n.",
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "land": {
+     "zh": "陆地（与海洋、江河相对）",
+     "pos": "n.",
+     "ipa": "/lænd/"
+    },
+    "rarely": {
+     "zh": "罕见地、很少（频率副词，much more rarely = 更为罕见）",
+     "pos": "adv.",
+     "ipa": "/ˈreəli/"
+    },
+    "preserved": {
+     "zh": "保存下来（preserve 的过去分词，被动语态）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "seldom": {
+     "zh": "很少、几乎不（频度极低，含否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈseldəm/"
+    },
+    "cover": {
+     "zh": "覆盖、盖住（cover them over = 把它们盖住）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvə/"
+    },
+    "over": {
+     "zh": "（覆盖）住、完（cover... over 中的 over 加强 cover 的语气，表示完全盖住）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊvə/"
+    }
+   },
+   "explanation": "**重点单词**：remains：遗体；rarely：罕见地；seldom：几乎不；cover... over：把……盖住。\n**短语**：much more rarely = 更为罕见（much 修饰比较级，加强程度）；on land = 在陆地上；cover... over = 完全覆盖住。\n**语法**：that lived on land 是定语从句修饰 plants and animals；are preserved 是被动语态；for 是并列连词，表示「因为」，用来补充原因说明；there is seldom anything 是 there be 句型，seldom 使句子带上否定意味，即「陆地上几乎没有任何东西」。\n**整句意思**：陆生动植物的遗骸更难保存下来，因为陆地上几乎没有东西能把它们盖住掩埋。"
   },
   {
    "en": "When you think of the innumerable birds that one sees flying about, not to mention the equally numerous small animals like field mice and voles which you do not see, it is very rarely that one comes across a dead body, except, of course, on the roads.",
    "zh": "你可以想象出天上有看得见的飞来飞去、数不清的鸟，地上有不显眼的无数的老鼠和田鼠之类的小动物，但是，除非在路上，很少有人遇到这些动物的尸体。",
    "words": {
-    "voles": {
-     "zh": "野鼠，鼹鼠",
+    "innumerable": {
+     "zh": "数不清的、无数的（in- 否定前缀 + numerable 可数的，即多得数不过来）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnjuːmərəbl/"
+    },
+    "flying about": {
+     "zh": "四处飞、飞来飞去（fly about 指到处乱飞）",
+     "pos": "phr.",
+     "ipa": "/ˈflaɪɪŋ əˈbaʊt/"
+    },
+    "not to mention": {
+     "zh": "更不用说、更别提（用来补充同样甚至更甚的情况）",
+     "pos": "phr.",
+     "ipa": "/nɒt tə ˈmenʃn/"
+    },
+    "equally": {
+     "zh": "同样地、相等地（equally numerous = 同样众多）",
+     "pos": "adv.",
+     "ipa": "/ˈiːkwəli/"
+    },
+    "field mice": {
+     "zh": "田鼠（field mouse 的复数，mouse 的不规则复数是 mice）",
      "pos": "n.",
-     "ipa": "/voʊlz/"
+     "ipa": "/ˌfiːld ˈmaɪs/"
+    },
+    "voles": {
+     "zh": "田鼠、鼠类（vole 的复数，一种体形短胖的野外小鼠）",
+     "pos": "n.",
+     "ipa": "/vəʊlz/"
+    },
+    "comes across": {
+     "zh": "偶然遇到、碰见（come across 指无意中遇上，come 的第三人称单数形式）",
+     "pos": "phr.",
+     "ipa": "/kʌmz əˈkrɒs/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that one sees flying about 为定语从句，修饰 birds（see + 宾语 + 现在分词）；not to mention... 为插入语；which 引导定语从句，修饰 small animals；主句 it is very rarely that ... 为强调句型，强调频度状语。\n**词组**：not to mention「更不用说」；come across「偶然发现」；flying about「飞来飞去」。"
+   "explanation": "**重点单词**：innumerable：数不清的；not to mention：更不用说；comes across：偶然碰见。\n**短语**：think of = 想到、想象；flying about = 四处乱飞；not to mention = 更别提；come across = 无意中遇到；except on the roads = 除了在路上。\n**语法**：When you think of... 是时间状语从句，意为「当你想到……时」；that one sees flying about 和 which you do not see 都是定语从句，分别修饰 birds 和 small animals；主句 it is very rarely that one comes across a dead body 是强调句型，强调 very rarely「极为少见」；field mice 是 mouse 的不规则复数。\n**课文背景**：作者用「天上看得见的飞鸟」和「地上看不见的田鼠」作对比：活着的动物随处可见，尸体却几乎见不到，反衬出动物死后迅速消失、极难留下遗骸的事实。\n**整句意思**：想想天空中飞来飞去、多得数不清的鸟，再想想那些你看不见的、同样数不胜数的小动物（比如田鼠和田鼠类），你几乎从没碰见过它们的尸体——当然，横死在马路上的除外。"
   },
   {
    "en": "They decompose and are quickly destroyed by the weather or eaten by some other creature.",
    "zh": "因为它们腐败之后很快就被风化掉，或被别的动物吃掉了。",
    "words": {
     "decompose": {
-     "zh": "腐烂",
+     "zh": "分解、腐败（尸体逐渐腐烂分解掉）",
      "pos": "v.",
-     "ipa": "/ˌdikəmpˈoʊz/"
+     "ipa": "/ˌdiːkəmˈpəʊz/"
+    },
+    "quickly": {
+     "zh": "迅速地、很快（表示时间短、速度快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "destroyed": {
+     "zh": "毁坏、毁掉（destroy 的过去分词，此处被动：被风化掉）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪd/"
+    },
+    "weather": {
+     "zh": "天气、风霜雨雪（此处指风吹日晒雨淋等自然侵蚀作用）",
+     "pos": "n.",
+     "ipa": "/ˈweðə/"
+    },
+    "eaten": {
+     "zh": "吃掉（eat 的过去分词，be eaten by = 被……吃掉）",
+     "pos": "v.",
+     "ipa": "/ˈiːtn/"
+    },
+    "creature": {
+     "zh": "生物、动物（泛指任何动物）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃə/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 decompose 和 are ... destroyed ... or eaten；后者为被动语态，or 连接两个过去分词，共用助动词 are。\n**词组**：decompose「腐烂，分解」。"
+   "explanation": "**重点单词**：decompose：腐败分解；destroyed：被毁坏；eaten：被吃掉。\n**短语**：be destroyed by = 被……毁掉；be eaten by = 被……吃掉。\n**语法**：本句是并列谓语结构：decompose 是主动语态（尸体自行腐败）；are destroyed 和 eaten 共用 are，都是被动语态，分别由 by the weather 和 by some other creature 引出动作执行者。\n**课文背景**：这句承接上文，解释陆地上动物尸体罕见的原因——尸体不是自己腐烂分解，就是被风雨侵蚀或被其他动物吃掉，很快消失得无影无踪。\n**整句意思**：尸体腐烂之后，很快就风化殆尽，或者干脆成了别的动物的美餐。"
   },
   {
    "en": "It is almost always due to some very special circumstances that traces of land animals survive, as by falling into inaccessible caves, or into an ice crevasse, like the Siberian mammoths, when the whole animal is sometimes preserved, as in a refrigerator.",
    "zh": "几乎总是由于某些特殊的条件，陆地动物的遗体才被保存下来，如掉进难以到达的洞穴，或掉进冰河裂缝里，或者像西伯利亚长毛象那样掉进冰窟中，有时整个动物像被放在冰箱里一样被保存下来。",
    "words": {
-    "inaccessible": {
-     "zh": "不能到达的",
-     "pos": "adj.",
-     "ipa": "/ˌɪnəksˈɛsəbəl/"
+    "due to": {
+     "zh": "由于、因为（介词短语，表示原因）",
+     "pos": "phr.",
+     "ipa": "/djuː tə/"
     },
-    "crevasse": {
-     "zh": "缝隙",
+    "circumstances": {
+     "zh": "情况、条件、环境（常用复数，指事情发生的客观条件）",
      "pos": "n.",
-     "ipa": "/kɹəvˈæs/"
+     "ipa": "/ˈsɜːkəmstənsɪz/"
     },
-    "siberian": {
-     "zh": "西伯利亚的",
+    "traces": {
+     "zh": "痕迹、遗迹（trace 的复数，指动物残存下来的遗骸痕迹）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪsɪz/"
+    },
+    "survive": {
+     "zh": "幸存、保存下来（此处指遗体残存至今而不腐烂）",
+     "pos": "v.",
+     "ipa": "/səˈvaɪv/"
+    },
+    "inaccessible": {
+     "zh": "难以到达的、进不去的（in- 否定前缀 + accessible 可进入的）",
      "pos": "adj.",
-     "ipa": "/saɪbˈɪɹiən/"
+     "ipa": "/ˌɪnəkˈsesəbl/"
+    },
+    "ice crevasse": {
+     "zh": "冰缝、冰河裂缝（冰川表面或内部的深裂隙）",
+     "pos": "n.",
+     "ipa": "/aɪs krɪˈvæs/"
+    },
+    "mammoths": {
+     "zh": "长毛象、猛犸象（mammoth 的复数，浑身覆毛的史前大象）",
+     "pos": "n.",
+     "ipa": "/ˈmæməθs/"
+    },
+    "preserved": {
+     "zh": "保存、保全（preserve 的过去分词，此处表被动「被保存下来」）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
+    },
+    "refrigerator": {
+     "zh": "冰箱、冷藏箱（低温保存食物的设备）",
+     "pos": "n.",
+     "ipa": "/rɪˈfrɪdʒəreɪtə/"
     }
    },
-   "explanation": "**句型**：It is ... that ... 为强调句型，强调表语 almost always due to some very special circumstances；as by falling... 为方式状语「如通过……」；when 引导时间状语从句；as in a refrigerator 为方式状语。\n**词组**：due to「由于」；fall into「掉进」。"
+   "explanation": "**重点单词**：due to：由于；circumstances：情况、条件；traces：痕迹、遗迹；survive：保存下来。\n**短语**：falling into = 掉进；inaccessible caves = 难以进入的洞穴；as in a refrigerator = 就像在冰箱里一样。\n**语法**：本句是 It is...that... 强调句型，强调原因状语 due to some very special circumstances；as 引导举例（如 by falling into...，by + 动名词表方式）；when 引导时间状语从句，说明整只动物有时像被冷藏一样完好保存。\n**整句意思**：陆地动物留下的遗迹能保存下来，几乎总是因为碰上了非常特殊的情况，比如掉进进不去的洞穴或冰缝里——像西伯利亚的长毛象，有时整只动物就像被放进冰箱一样完好无损。"
   },
   {
    "en": "This is what happened to the famous Beresovka mammoth which was found preserved and in good condition.",
    "zh": "著名的那林索夫卡长毛象就是这样被保存下来的，而且保存得很好。",
-   "words": {},
-   "explanation": "**句型**：what 引导表语从句；which 引导定语从句，修饰 mammoth；preserved and in good condition 作主语补足语，说明被发现时的状态。\n**词组**：happen to sb/sth「发生在……身上」；in good condition「状况良好」。"
+   "words": {
+    "happened": {
+     "zh": "发生（happen 的过去式，指事情出现）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "famous": {
+     "zh": "著名的、出名的",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "Beresovka": {
+     "zh": "别列佐夫卡（西伯利亚地名，这具长毛象标本的发现地，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌberəˈsɒvkə/"
+    },
+    "mammoth": {
+     "zh": "长毛象、猛犸象（史前巨兽）",
+     "pos": "n.",
+     "ipa": "/ˈmæməθ/"
+    },
+    "found": {
+     "zh": "发现、找到（find 的过去分词）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "preserved": {
+     "zh": "保存完好的（此处作主语补足语，描述被发现时的状态）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
+    },
+    "condition": {
+     "zh": "状态、状况（in good condition 指保存得完好无损）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：happened：发生；mammoth：长毛象；preserved：被保存的；condition：状态。\n**短语**：in good condition = 状态良好、完好无损；what happened to... = 发生在……身上的事。\n**语法**：what happened to the famous Beresovka mammoth 是表语从句；which was found preserved and in good condition 是定语从句修饰 mammoth，was found + 形容词/分词 结构表示「被发现时处于……状态」，属被动语态。\n**课文背景**：别列佐夫卡长毛象是20世纪初在西伯利亚发现的一具保存极完整的猛犸象标本，连胃里的食物都清晰可见。\n**整句意思**：著名的那头别列佐夫卡长毛象就是这样被发现的，而且保存得相当完好。"
   },
   {
    "en": "In his mouth were the remains of fir trees -- the last meal that he had before he fell into the crevasse and broke his back.",
    "zh": "它嘴里还留着冷杉——它掉进冰河裂隙折断脊椎骨之前的最后一顿饭。",
    "words": {
-    "crevasse": {
-     "zh": "缝隙",
+    "mouth": {
+     "zh": "嘴、口腔",
      "pos": "n.",
-     "ipa": "/kɹəvˈæs/"
+     "ipa": "/maʊθ/"
+    },
+    "remains": {
+     "zh": "残余物、遗骸（remain 的复数形式，指留下的残渣）",
+     "pos": "n.",
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "fir trees": {
+     "zh": "冷杉（一种常绿针叶树，此处是长毛象吃的食物）",
+     "pos": "n.",
+     "ipa": "/fɜː triːz/"
+    },
+    "meal": {
+     "zh": "一餐、一顿饭（the last meal 最后一餐）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "crevasse": {
+     "zh": "冰缝、冰河裂隙（冰川上的深裂缝）",
+     "pos": "n.",
+     "ipa": "/krɪˈvæs/"
+    },
+    "broke": {
+     "zh": "折断、摔断（break 的过去式）",
+     "pos": "v.",
+     "ipa": "/brəʊk/"
+    },
+    "back": {
+     "zh": "背、背部（broke his back 指摔断了脊椎骨）",
+     "pos": "n.",
+     "ipa": "/bæk/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：介词短语 In his mouth 置于句首，引起全部倒装（主语为 the remains of fir trees）；破折号后 the last meal... 为同位语；that 引导定语从句；before 引导时间状语从句。\n**词组**：break one's back「折断脊背」。"
+   "explanation": "**重点单词**：remains：残余物；fir trees：冷杉；broke：折断；back：背部、脊椎。\n**短语**：fell into = 掉进；broke his back = 摔断了脊椎骨；the last meal = 最后一餐。\n**语法**：In his mouth were the remains of fir trees 是完全倒装句：地点状语 In his mouth 提到句首，真正的主语 the remains of fir trees 后置；that he had 是定语从句修饰 the last meal；before 引导时间状语从句，说明摔断脊椎之前吃下的东西。\n**整句意思**：它嘴里还留着冷杉的残渣——那是它掉进冰缝、摔断脊椎之前吃的最后一顿饭。"
   },
   {
    "en": "The mammoth has now been restored in St. Petersburg Museum of Palaeontology.",
    "zh": "这头长毛象已被修复，现存于圣彼得堡古生物学博物馆。",
    "words": {
-    "st. petersburg": {
-     "zh": "圣彼得堡",
+    "mammoth": {
+     "zh": "长毛象、猛犸象（此处指那具史前动物标本）",
      "pos": "n.",
-     "ipa": "/ˈstɹit ˈpitɚzbɚɡ/"
+     "ipa": "/ˈmæməθ/"
+    },
+    "restored": {
+     "zh": "修复、复原（restore 的过去分词，指把标本整理修复完好）",
+     "pos": "v.",
+     "ipa": "/rɪˈstɔːd/"
+    },
+    "St. Petersburg": {
+     "zh": "圣彼得堡（俄罗斯第二大城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/seɪnt ˈpiːtəzbɜːɡ/"
+    },
+    "museum": {
+     "zh": "博物馆（收藏、展示文物的场所）",
+     "pos": "n.",
+     "ipa": "/mjuˈziːəm/"
+    },
+    "palaeontology": {
+     "zh": "古生物学（研究史前动植物化石的学科）",
+     "pos": "n.",
+     "ipa": "/ˌpæliɒnˈtɒlədʒi/"
+    },
+    "now": {
+     "zh": "现在、如今（表示当前的状态）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**语法**：has been restored 为现在完成时的被动语态。\n**词组**：restore「修复」。"
+   "explanation": "**重点单词**：restored：被修复；museum：博物馆；palaeontology：古生物学。\n**短语**：Museum of Palaeontology = 古生物学博物馆；St. Petersburg = 圣彼得堡（俄罗斯城市）。\n**语法**：has now been restored 是现在完成时的被动语态（has been + 过去分词），强调「修复」动作已完成并对现在产生影响——标本至今陈列在博物馆中，now 正呼应这一现状。\n**课文背景**：这具长毛象标本经修复后存放于俄罗斯圣彼得堡的古生物学博物馆，是研究猛犸象的重要实物资料。\n**整句意思**：这头长毛象如今已经被修复好，就陈列在圣彼得堡的古生物学博物馆里。"
   },
   {
    "en": "Other animals were preserved by falling into natural tar pits, such as the elephants, sabre-toothed cats and many other beasts found at Rancho La Brea -- which is now just a suburb of Los Angeles.",
    "zh": "有的动物掉进天然沥青坑里被保存下来，如在兰桥·拉·布里——现在是洛杉矶的郊区发现的大象、剑齿虎和许多其他动物。",
-   "words": {},
-   "explanation": "**句型**：by + 动名词 falling into... 作方式状语；found at Rancho La Brea 为过去分词短语，作后置定语；which 引导非限制性定语从句，修饰 Rancho La Brea。\n**词组**：such as「例如」；tar pit「沥青坑」。"
+   "words": {
+    "preserved": {
+     "zh": "保存（被动语态，指遗体被完整地保存下来）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
+    },
+    "natural": {
+     "zh": "天然的、自然形成的（非人工造成的）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
+    },
+    "tar pits": {
+     "zh": "沥青坑（地下渗出天然沥青形成的坑，能困住并保存动物遗体）",
+     "pos": "n.",
+     "ipa": "/tɑː pɪts/"
+    },
+    "elephants": {
+     "zh": "大象（elephant 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənts/"
+    },
+    "sabre-toothed cats": {
+     "zh": "剑齿虎（长有弯刀状长牙的史前猫科猛兽）",
+     "pos": "n.",
+     "ipa": "/ˈseɪbə tuːθt kæts/"
+    },
+    "beasts": {
+     "zh": "野兽（beast 的复数，指大型野生动物）",
+     "pos": "n.",
+     "ipa": "/biːsts/"
+    },
+    "suburb": {
+     "zh": "郊区、市郊（城市外围地带）",
+     "pos": "n.",
+     "ipa": "/ˈsʌbɜːb/"
+    },
+    "Los Angeles": {
+     "zh": "洛杉矶（美国加利福尼亚州大城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/lɒs ˈændʒəliːz/"
+    }
+   },
+   "explanation": "**重点单词**：tar pits：沥青坑；sabre-toothed cats：剑齿虎；beasts：野兽；suburb：郊区。\n**短语**：by falling into = 因掉进……而（by + 动名词表方式）；such as = 例如。\n**语法**：were preserved 是一般过去时被动语态；found at Rancho La Brea 是过去分词短语作后置定语，修饰 elephants、cats、beasts；破折号后 which is now just a suburb of Los Angeles 是非限制性定语从句，补充说明 Rancho La Brea 的今貌。\n**课文背景**：Rancho La Brea（兰乔·拉·布雷）位于洛杉矶，是世界著名的天然沥青坑化石遗址，出土了大量更新世动物化石。\n**整句意思**：还有一些动物是掉进天然沥青坑里被保存下来的，比如在兰乔·拉·布雷——如今只是洛杉矶的一个郊区——发现的大象、剑齿虎和许多其他野兽。"
   },
   {
    "en": "Apparently what happened was that water collected on these tar pits, and the bigger animals like the elephants ventured out on to the apparently firm surface to drink, and were promptly bogged in the tar.",
    "zh": "显然，事情的经过是这样：沥青坑里积存了水，大象那样的大动物冒险到似乎坚固的水面上去饮水，立即掉进了沥青坑。",
    "words": {
-    "ventured": {
-     "zh": "冒险",
+    "apparently": {
+     "zh": "显然、看来（根据表面迹象作出的推断）",
+     "pos": "adv.",
+     "ipa": "/əˈpærəntli/"
+    },
+    "collected": {
+     "zh": "积聚、汇集（collect 的过去式，此处指水积存起来）",
      "pos": "v.",
-     "ipa": "/ˈvɛntʃɚ/"
+     "ipa": "/kəˈlektɪd/"
+    },
+    "ventured": {
+     "zh": "冒险、大胆前往（venture 的过去式，指冒着风险行动）",
+     "pos": "v.",
+     "ipa": "/ˈventʃəd/"
+    },
+    "firm": {
+     "zh": "坚固的、坚实的（表面看似结实，实则不然）",
+     "pos": "adj.",
+     "ipa": "/fɜːm/"
+    },
+    "surface": {
+     "zh": "表面、水面",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "promptly": {
+     "zh": "立即、马上（毫不耽搁地）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒmptli/"
     },
     "bogged": {
-     "zh": "陷入泥沼的，陷入困境的",
-     "pos": "adj.",
-     "ipa": "/ˈbɑɡd/"
+     "zh": "陷入、困住（bog 的过去分词，be bogged 指陷进泥沼或沥青中难以脱身）",
+     "pos": "v.",
+     "ipa": "/bɒɡd/"
     }
    },
-   "explanation": "**句型**：what 引导主语从句；that 引导表语从句，从句内由 and 连接两个并列分句：water collected... 和 the bigger animals... ventured out...；第二个分句里 like the elephants 为插入语，to drink 为目的状语，ventured out 与 were promptly bogged 由 and 连接，为并列谓语，共用主语 the bigger animals。\n**语法**：were bogged 为被动语态。\n**词组**：venture out「冒险外出」；be bogged in「陷入……」。"
+   "explanation": "**重点单词**：apparently：显然；ventured：冒险；firm：坚固的；bogged：陷入。\n**短语**：venture out on to = 冒险走上；to drink = 去喝水（不定式作目的状语）；be bogged in = 陷入……动弹不得。\n**语法**：what happened 是主语从句，that water collected on these tar pits 是表语从句；分句间由 and 并列，依次交代积水、冒险饮水、陷入沥青的过程；were bogged 是被动语态；apparently firm 中的 apparently 修饰 firm，暗示表面看似结实实则暗藏危险。\n**整句意思**：显然事情是这样发生的：水积在沥青坑上面，大象之类的大动物冒险走上看似坚硬的水面去喝水，结果一下子就陷进了沥青里。"
   },
   {
    "en": "And then, when they were dead, the carnivores, like the sabre-toothed cats and the giant wolves, came out to feed and suffered exactly the same fate.",
    "zh": "大象死后，一些食肉动物，如剑齿虎和大灰狼就来吃大象，结果遭到了同样的命运。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；like the sabre-toothed cats and the giant wolves 为插入语，举例说明 the carnivores；came out to feed 与 suffered 由 and 连接。\n**词组**：suffer the same fate「遭到同样的命运」。"
+   "words": {
+    "dead": {
+     "zh": "死的、已死的（指大象在沥青坑中死去之后）",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "carnivores": {
+     "zh": "食肉动物（以其他动物为食的动物，carnivore 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːnɪvɔːz/"
+    },
+    "sabre-toothed": {
+     "zh": "长剑齿的（sabre-toothed cats 即剑齿虎，史前猛兽）",
+     "pos": "adj.",
+     "ipa": "/ˈseɪbəˌtuːθt/"
+    },
+    "giant": {
+     "zh": "巨大的（giant wolves 指体型巨大的史前狼）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒaɪənt/"
+    },
+    "wolves": {
+     "zh": "狼（wolf 的复数，-ves 为不规则复数变化）",
+     "pos": "n.",
+     "ipa": "/wʊlvz/"
+    },
+    "came out": {
+     "zh": "出来、现身（come out 的过去式，指从藏身处出来活动）",
+     "pos": "phr.",
+     "ipa": "/keɪm aʊt/"
+    },
+    "feed": {
+     "zh": "进食、觅食（此处指前来啃食死去大象的尸体）",
+     "pos": "v.",
+     "ipa": "/fiːd/"
+    },
+    "suffered": {
+     "zh": "遭受、蒙受（suffer 的过去式，指遭受同样不幸的结局）",
+     "pos": "v.",
+     "ipa": "/ˈsʌfəd/"
+    },
+    "fate": {
+     "zh": "命运、下场（此处指像大象一样被困死在沥青坑里的结局）",
+     "pos": "n.",
+     "ipa": "/feɪt/"
+    }
+   },
+   "explanation": "**重点单词**：carnivores：食肉动物；feed：进食、觅食；suffered：遭受；fate：命运、下场。\n**短语**：sabre-toothed cats = 剑齿虎；came out to feed = 出来觅食/进食；suffer the same fate = 遭到同样的下场（固定表达）。\n**语法**：when they were dead 是时间状语从句，说明食肉动物出来的时机；主语 the carnivores 后接两个并列谓语 came out 和 suffered，用 and 连接；like the sabre-toothed cats and the giant wolves 是插入语，举例说明是哪些食肉动物；全句用一般过去时叙述史前发生的事。\n**课文背景**：本文讲的是美国洛杉矶的兰乔莱布雷（Rancho La Brea）天然沥青坑：大象等食草动物掉进坑里被困死，剑齿虎、巨狼等食肉动物闻讯前来吃尸体，结果自己也被粘稠的沥青粘住而丧命。\n**整句意思**：等大象死掉之后，剑齿虎、大灰狼这些食肉动物就出来啃食象尸，结果自己也落了个一模一样的下场。"
   },
   {
    "en": "There are also endless numbers of birds in the tar as well.",
    "zh": "沥青坑里还有无数只鸟的尸体。",
-   "words": {},
-   "explanation": "**句型**：there be 句型。\n**词组**：endless numbers of「无数的」；as well「也」，与 also 连用加强语气。"
+   "words": {
+    "endless": {
+     "zh": "无尽的、数不清的（强调数量多得没有尽头）",
+     "pos": "adj.",
+     "ipa": "/ˈendləs/"
+    },
+    "numbers": {
+     "zh": "数量（number 的复数；endless numbers of 即\"无数的\"）",
+     "pos": "n.",
+     "ipa": "/ˈnʌmbəz/"
+    },
+    "birds": {
+     "zh": "鸟（bird 的复数，此处指陷入沥青坑而死的鸟的遗骸）",
+     "pos": "n.",
+     "ipa": "/bɜːdz/"
+    },
+    "tar": {
+     "zh": "沥青、焦油（指天然沥青坑中粘稠的沥青）",
+     "pos": "n.",
+     "ipa": "/tɑː/"
+    },
+    "also": {
+     "zh": "也、还（说明除大动物之外鸟也一样多）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "as well": {
+     "zh": "也、同样（放句尾，与 also 呼应起强调作用）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
+    }
+   },
+   "explanation": "**重点单词**：endless：数不清的；tar：沥青；birds：鸟。\n**短语**：endless numbers of = 无数的、多得数不清的；as well = 也、还（常置于句尾，与 also 连用加强语气）。\n**语法**：There be 句型表示\"某处存在某物\"，真正的主语是复数名词 birds，故用 are；句中 also 与 as well 前后呼应，双重强调\"同样也有\"；一般现在时说明坑中至今仍保存着大量鸟的遗骸。\n**整句意思**：不光是大动物，沥青坑里连鸟的尸体也是多得数不清。"
   }
  ]
 }

@@ -5,192 +5,470 @@
    "en": "Late in the afternoon, the boys put up their tent in the middle of a field.",
    "zh": "傍晚时分，孩子们在田野中央搭起了帐篷。",
    "words": {
-    "tent": {
-     "zh": "帐篷",
-     "pos": "n.",
-     "ipa": "/ˈtɛnt/"
+    "late": {
+     "zh": "晚的、临近末尾的（late in the afternoon 指傍晚时分）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
     },
-    "field": {
-     "zh": "田地，田野",
+    "afternoon": {
+     "zh": "下午（从中午到傍晚之间的时段）",
      "pos": "n.",
-     "ipa": "/ˈfild/"
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
+    "boys": {
+     "zh": "男孩们（boy 的复数，指这群孩子）",
+     "pos": "n.",
+     "ipa": "/bɔɪz/"
     },
     "put up": {
-     "zh": "搭起",
-     "pos": "",
-     "ipa": "/ˈpʊt ˈʌp/"
+     "zh": "搭起、支起（put 的过去式仍为 put，此处指搭帐篷）",
+     "pos": "phr.",
+     "ipa": "/pʊt ʌp/"
+    },
+    "tent": {
+     "zh": "帐篷（露营时用布和杆子撑起的遮蔽物）",
+     "pos": "n.",
+     "ipa": "/tent/"
+    },
+    "middle": {
+     "zh": "中间、中央（in the middle of 在……正当中）",
+     "pos": "n.",
+     "ipa": "/ˈmɪdl/"
+    },
+    "field": {
+     "zh": "田野、空地（指开阔的野外场地）",
+     "pos": "n.",
+     "ipa": "/fiːld/"
     }
    },
-   "explanation": "**语法**：一般过去时；late in the afternoon「傍晚时分」作时间状语，置于句首。\n**词组**：put up「搭起、支起」；in the middle of「在……中央」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **smelt** (v.) 闻起来(过去式和过去分词)\n- **creep** (v.) 爬行\n- **sleeping bag** () 睡袋\n- **leap** (v.) 跳跃，跳起\n- **wind** (v.) 蜿蜒"
+   "explanation": "**重点单词**：late：晚的、临近末尾的；put up：搭起；tent：帐篷；field：田野。\n**短语**：put up a tent = 搭帐篷；in the middle of = 在……中央；late in the afternoon = 傍晚时分。\n**语法**：put 的过去式还是 put（put up their tent 中 put up 是过去式）；late in the afternoon 作时间状语放句首，in the middle of a field 作地点状语。\n**整句意思**：快到傍晚的时候，孩子们在一片田野的正中央支起了帐篷。"
   },
   {
    "en": "As soon as this was done, they cooked a meal over an open fire.",
    "zh": "这件事刚刚做完，他们就在篝火上烧起了饭。",
-   "words": {},
-   "explanation": "**句型**：as soon as「一……就……」引导时间状语从句；从句用被动语态 was done。\n**词组**：cook a meal「做饭」；over an open fire「在篝火上」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，表示两件事紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "done": {
+     "zh": "做完、完成（do 的过去分词，此处用于被动语态 was done）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
+    },
+    "cooked": {
+     "zh": "做饭、烹煮（cook 的过去式）",
+     "pos": "v.",
+     "ipa": "/kʊkt/"
+    },
+    "meal": {
+     "zh": "一餐、一顿饭（指正餐的一顿饭食）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "over": {
+     "zh": "在……上方（表示火在锅底下烧，饭架在火上）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "open fire": {
+     "zh": "明火、篝火（露天烧起的火堆，非炉灶）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊpən ˈfaɪə/"
+    }
+   },
+   "explanation": "**重点单词**：as soon as：一……就……；cooked：做饭；meal：一顿饭；open fire：篝火。\n**短语**：cook a meal = 做一顿饭；over an open fire = 在篝火上（架着锅烧）。\n**语法**：this was done 是一般过去时被动语态，意为\"这件事被做完\"，因为不需要说明谁做的；As soon as 引导时间状语从句，表示主句动作紧接从句动作发生。\n**整句意思**：帐篷一搭好，他们就架在篝火上做起了饭。"
   },
   {
    "en": "They were all hungry and the food smelled good.",
    "zh": "他们全都饿了，饭菜散发出阵阵香味。",
    "words": {
+    "all": {
+     "zh": "全都、个个（指他们每一个人都）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "hungry": {
+     "zh": "饥饿的（肚子饿，想吃东西）",
+     "pos": "adj.",
+     "ipa": "/ˈhʌŋɡri/"
+    },
+    "food": {
+     "zh": "食物、饭菜（指做好的吃食）",
+     "pos": "n.",
+     "ipa": "/fuːd/"
+    },
     "smelled": {
-     "zh": "闻起来",
+     "zh": "闻起来（smell 的过去式，系动词）",
      "pos": "v.",
-     "ipa": "/ˈsmɛl/"
+     "ipa": "/smeld/"
+    },
+    "good": {
+     "zh": "好的、香的（此处指气味好闻、诱人）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句；smell 为系动词，后接形容词 good 作表语。\n**词组**：be hungry「饿了」；smell good「闻起来很香」。"
+   "explanation": "**重点单词**：hungry：饿的；smelled：闻起来；all：全都；good：好、香。\n**短语**：smell good = 闻起来很香（smell 是系动词，后面直接跟形容词）。\n**语法**：smell 是系动词，后接形容词 good 作表语，构成\"主系表\"结构，表示\"闻起来……\"；and 连接两个并列分句，分别说人和食物。\n**整句意思**：他们每个人都饿了，饭菜的香味闻起来特别诱人。"
   },
   {
    "en": "After a wonderful meal, they told stories and sang songs by the campfire.",
    "zh": "他们美美地吃了一顿饭后，就围在营火旁讲起了故事，唱起了歌。",
    "words": {
     "wonderful": {
-     "zh": "极好的",
+     "zh": "极好的、美妙的（此处指这顿饭吃得非常满足）",
      "pos": "adj.",
-     "ipa": "/ˈwʌndɚfəl/"
+     "ipa": "/ˈwʌndəfl/"
+    },
+    "meal": {
+     "zh": "一餐、一顿饭（此指刚才吃的那顿美餐）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "told": {
+     "zh": "讲述（tell 的过去式，told stories 讲故事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "stories": {
+     "zh": "故事（story 的复数，指一个个故事）",
+     "pos": "n.",
+     "ipa": "/ˈstɔːriz/"
+    },
+    "sang": {
+     "zh": "唱（sing 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæŋ/"
     },
     "campfire": {
-     "zh": "营火，篝火",
+     "zh": "营火、篝火（露营时点燃的火堆）",
      "pos": "n.",
-     "ipa": "/ˈkæmpfˌaɪɚ/"
+     "ipa": "/ˈkæmpfaɪə/"
+    },
+    "by": {
+     "zh": "在……旁边（表示位置紧靠营火）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 told stories 与 sang songs。\n**词组**：tell stories「讲故事」；sing songs「唱歌」；by the campfire「在营火旁」。"
+   "explanation": "**重点单词**：wonderful：美妙的、极好的；told：讲（tell 的过去式）；sang：唱（sing 的过去式）；campfire：营火。\n**短语**：tell stories = 讲故事；sing songs = 唱歌；by the campfire = 在营火旁。\n**语法**：told 和 sang 是不规则动词过去式（tell→told，sing→sang），用 and 连接两个并列谓语；After a wonderful meal 是介词短语作时间状语。\n**整句意思**：饱餐一顿美餐之后，他们就围坐在篝火旁，一边讲故事一边唱歌。"
   },
   {
    "en": "But some time later it began to rain.",
    "zh": "但过了一阵子，天下起雨来，",
-   "words": {},
-   "explanation": "**语法**：begin to do「开始做某事」；it 指天气。\n**词组**：some time later「过了一阵子」。"
+   "words": {
+    "some time": {
+     "zh": "一段时间（some time later 指过了一阵子，注意与 sometime「某时」区分）",
+     "pos": "phr.",
+     "ipa": "/sʌm taɪm/"
+    },
+    "later": {
+     "zh": "后来、之后（表示在那一刻以后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "it": {
+     "zh": "它（此处虚指天气，不指具体东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "rain": {
+     "zh": "下雨（此句中作动词，指天上落雨）",
+     "pos": "v.",
+     "ipa": "/reɪn/"
+    }
+   },
+   "explanation": "**重点单词**：later：后来；began：开始（begin 的过去式）；rain：下雨；it：虚指天气。\n**短语**：some time later = 过了一段时间；begin to do sth. = 开始做某事。\n**语法**：it began to rain 中的 it 是虚指主语，专门用来谈天气；begin 后接不定式 to rain 表示\"开始下雨\"；But 表转折，与前面欢乐的气氛形成对比。\n**整句意思**：可是过了一阵子，天就开始下起雨来了。"
   },
   {
    "en": "The boys felt tired so they put out the fire and crept into their tent.",
    "zh": "于是他们扑灭了篝火，钻进了帐篷。",
    "words": {
-    "crept": {
-     "zh": "爬行(过去式和过去分词)",
+    "felt": {
+     "zh": "感觉、觉得（feel 的过去式，系动词）",
      "pos": "v.",
-     "ipa": "/ˈkɹɛpt/"
+     "ipa": "/felt/"
     },
-    "tent": {
-     "zh": "帐篷",
-     "pos": "n.",
-     "ipa": "/ˈtɛnt/"
+    "tired": {
+     "zh": "疲倦的、累的（身体困乏，想要休息）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪəd/"
+    },
+    "so": {
+     "zh": "所以、于是（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
     },
     "put out": {
-     "zh": "扑灭",
-     "pos": "",
-     "ipa": "/ˈpʊt ˈaʊt/"
+     "zh": "扑灭、熄灭（指把火弄灭）",
+     "pos": "phr.",
+     "ipa": "/pʊt aʊt/"
+    },
+    "fire": {
+     "zh": "火（此处指他们烧饭取暖的营火）",
+     "pos": "n.",
+     "ipa": "/ˈfaɪə/"
+    },
+    "crept": {
+     "zh": "悄悄爬进、钻进（creep 的过去式）",
+     "pos": "v.",
+     "ipa": "/krept/"
+    },
+    "tent": {
+     "zh": "帐篷（前面搭起的那顶帐篷）",
+     "pos": "n.",
+     "ipa": "/tent/"
     }
    },
-   "explanation": "**句型**：so 连接两个并列分句，表示结果。\n**词组**：feel tired「感到累了」；put out「扑灭」；creep into「爬进、钻进」。"
+   "explanation": "**重点单词**：felt：感觉（feel 的过去式）；tired：累的；put out：扑灭；crept：钻进（creep 的过去式）。\n**短语**：feel tired = 感到疲惫；put out the fire = 扑灭火；creep into = 钻进、爬进。\n**语法**：felt 是系动词，后接形容词 tired 作表语，构成\"主系表\"结构；so 连接两个分句，表示前因后果；put out 和 crept 都是不规则动词过去式（put→put，creep→crept）。\n**整句意思**：孩子们觉得累了，于是他们熄灭了火，钻进了帐篷里。"
   },
   {
    "en": "Their sleeping bags were warm and comfortable, so they all slept soundly.",
    "zh": "睡袋既暖和又舒服，所以，他们都睡得很香。",
    "words": {
-    "comfortable": {
-     "zh": "舒适的，安逸的",
+    "their": {
+     "zh": "他们的（they 的所有格形式）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "sleeping bags": {
+     "zh": "睡袋（露营时用来睡觉的保温袋）",
+     "pos": "n.",
+     "ipa": "/ˈsliːpɪŋ bæɡz/"
+    },
+    "warm": {
+     "zh": "温暖的、暖和的",
      "pos": "adj.",
-     "ipa": "/ˈkʌmfɚtəbəl/"
+     "ipa": "/wɔːm/"
+    },
+    "comfortable": {
+     "zh": "舒适的、舒服的",
+     "pos": "adj.",
+     "ipa": "/ˈkʌmftəbl/"
+    },
+    "so": {
+     "zh": "所以（引出结果的连词）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "slept": {
+     "zh": "睡觉（sleep 的过去式）",
+     "pos": "v.",
+     "ipa": "/slept/"
     },
     "soundly": {
-     "zh": "香甜地",
+     "zh": "香甜地、酣畅地（形容睡得又沉又好）",
      "pos": "adv.",
      "ipa": "/ˈsaʊndli/"
     }
    },
-   "explanation": "**语法**：so 连接两个并列分句，表示结果；soundly 为副词，修饰 slept。\n**词组**：sleeping bag「睡袋」；sleep soundly「睡得香」。"
+   "explanation": "**重点单词**：sleeping bags：睡袋；comfortable：舒服的；slept：睡（sleep 的过去式）；soundly：香甜地。\n**短语**：sleep soundly = 睡得很香、睡得很沉；warm and comfortable = 又暖和又舒服。\n**语法**：全句为一般过去时，were 是 are 的过去式，描述露营当晚的状态；so 是并列连词，连接「原因（睡袋舒适）→结果（睡得香）」。\n**整句意思**：睡袋又暖和又舒服，所以大家那一晚都睡得特别香。"
   },
   {
    "en": "In the middle of the night, two boys woke up and began shouting.",
    "zh": "午夜前后，有两个孩子醒了，大声叫了起来。",
-   "words": {},
-   "explanation": "**语法**：and 连接并列谓语 woke up 与 began shouting。\n**词组**：in the middle of the night「半夜、午夜前后」；wake up「醒来」；begin doing「开始做某事」。"
+   "words": {
+    "in the middle of": {
+     "zh": "在……的中间（引申为「正值……时分」）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɪdl əv/"
+    },
+    "night": {
+     "zh": "夜晚、夜里",
+     "pos": "n.",
+     "ipa": "/naɪt/"
+    },
+    "two": {
+     "zh": "二、两个（数字）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "boys": {
+     "zh": "男孩（boy 的复数，指孩子们）",
+     "pos": "n.",
+     "ipa": "/bɔɪz/"
+    },
+    "woke up": {
+     "zh": "醒来（wake up 的过去式）",
+     "pos": "v.",
+     "ipa": "/wəʊk ʌp/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "shouting": {
+     "zh": "大喊大叫（shout 的 -ing 形式，作 began 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：woke up：醒来；began：开始；shouting：喊叫。\n**短语**：in the middle of the night = 半夜三更；wake up = 醒来；begin doing sth. = 开始做某事。\n**语法**：woke 和 began 是不规则动词过去式（wake→woke，begin→began）；began shouting 中 shouting 是动名词作宾语，表示「开始大喊大叫」这一持续进行的动作。\n**整句意思**：到了半夜，两个男孩醒了过来，扯着嗓子大声喊叫起来。"
   },
   {
    "en": "The tent was full of water!",
    "zh": "原来帐篷里到处都是水！",
    "words": {
+    "the": {
+     "zh": "这个（定冠词，特指他们的那顶帐篷）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "tent": {
-     "zh": "帐篷",
+     "zh": "帐篷（露营时搭起的帆布棚子）",
      "pos": "n.",
-     "ipa": "/ˈtɛnt/"
+     "ipa": "/tent/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，作系动词）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "full": {
+     "zh": "满的、装满的",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
+    "of": {
+     "zh": "……的（与 full 搭配，表示「充满」）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "water": {
+     "zh": "水（此指涌进帐篷的雨水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
     }
    },
-   "explanation": "**语法**：一般过去时的系表结构。\n**词组**：be full of「充满、全是」。"
+   "explanation": "**重点单词**：tent：帐篷；full：满的；water：水。\n**短语**：be full of = 充满、满是，如 The tent was full of water「帐篷里全是水」。\n**语法**：was full of water 是「系动词 was + 形容词 full + 介词短语」的表语结构，用一般过去时描述当时的状态；句末感叹号传达发现灾情时的惊讶语气。\n**整句意思**：整个帐篷里全是水！"
   },
   {
    "en": "They all leapt out of their sleeping bags and hurried outside.",
    "zh": "他们全都跳出睡袋，跑到外面。",
    "words": {
+    "their": {
+     "zh": "他们的（they 的所有格形式）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "all": {
+     "zh": "全部、都（此处强调「每个人无一例外」）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
     "leapt": {
-     "zh": "跳跃，跳起(过去式和过去分词)",
+     "zh": "跳、跃（leap 的过去式，也可写作 leaped）",
      "pos": "v.",
-     "ipa": "/ˈlɛpt/"
+     "ipa": "/lept/"
+    },
+    "out of": {
+     "zh": "从……里出来（表示由内向外）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv/"
+    },
+    "hurried": {
+     "zh": "匆忙赶去（hurry 的过去式，表示急急忙忙做某事）",
+     "pos": "v.",
+     "ipa": "/ˈhʌrid/"
+    },
+    "outside": {
+     "zh": "到外面去（此处是副词，修饰 hurried）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 leapt out of 与 hurried。\n**词组**：leap out of「跳出来」，leapt 为 leap 的过去式；hurry outside「赶快跑到外面」。"
+   "explanation": "**重点单词**：leapt：跳、跃；hurried：急忙赶去；outside：到外面。\n**短语**：leap out of = 从……一跃而出；hurry outside = 急忙跑到外面。\n**语法**：leapt 和 hurried 是并列谓语，都用过去式（leap→leapt，hurry→hurried），由 and 连接表示「跳出→跑出」两个连续发生的动作。\n**整句意思**：大家纷纷从睡袋里一跃而出，急匆匆地冲到了外面。"
   },
   {
    "en": "It was raining heavily and they found that a stream had formed in the field.",
    "zh": "雨下得很大，他们发现地上已经形成了一条小溪。",
    "words": {
+    "raining": {
+     "zh": "下雨（rain 的现在分词，用于过去进行时 was raining）",
+     "pos": "v.",
+     "ipa": "/ˈreɪnɪŋ/"
+    },
     "heavily": {
-     "zh": "大量地",
+     "zh": "猛烈地、大量地（形容雨下得很大）",
      "pos": "adv.",
-     "ipa": "/ˈhɛvəli/"
+     "ipa": "/ˈhevɪli/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "that": {
+     "zh": "（连接词，引导 found 后的宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
     },
     "stream": {
-     "zh": "小溪",
+     "zh": "小溪、小河",
      "pos": "n.",
-     "ipa": "/ˈstɹim/"
+     "ipa": "/striːm/"
     },
     "formed": {
-     "zh": "形成",
+     "zh": "形成、出现（form 的过去分词，与 had 一起构成过去完成时）",
      "pos": "v.",
-     "ipa": "/ˈfɔɹm/"
+     "ipa": "/fɔːmd/"
     },
     "field": {
-     "zh": "田地，田野",
+     "zh": "田野、田地",
      "pos": "n.",
-     "ipa": "/ˈfild/"
+     "ipa": "/fiːld/"
     }
    },
-   "explanation": "**语法**：过去进行时 was raining 表示雨正下着；found 后接 that 引导的宾语从句，从句用过去完成时 had formed，表示先于 found 发生。\n**词组**：rain heavily「雨下得很大」。"
+   "explanation": "**重点单词**：heavily：（雨）下得大；stream：小溪；formed：形成；found：发现。\n**短语**：rain heavily = 雨下得很大；a stream had formed = 已经形成了一条小溪。\n**语法**：was raining 是过去进行时，描绘当时雨正下个不停；found 后 that 引导宾语从句；从句用过去完成时 had formed，表示小溪在「发现」之前就已经形成（即「过去的过去」）。\n**整句意思**：当时雨下得正猛，他们这才发觉田野里已经被雨水冲出了一条小溪。"
   },
   {
    "en": "The stream wound its way across the field and then flowed right under their tent!",
    "zh": "那小溪弯弯曲曲穿过田野，然后正好从他们的帐篷底下流过去。",
    "words": {
-    "stream": {
-     "zh": "小溪",
-     "pos": "n.",
-     "ipa": "/ˈstɹim/"
-    },
     "wound": {
-     "zh": "蜿蜒(过去式和过去分词)",
+     "zh": "蜿蜒前进、曲折穿行（动词 wind 的过去式，读 /waʊnd/，与名词 wound「伤口」/wuːnd/ 同形不同音）",
      "pos": "v.",
-     "ipa": "/ˈwaʊnd/"
+     "ipa": "/waʊnd/"
     },
-    "field": {
-     "zh": "田地，田野",
-     "pos": "n.",
-     "ipa": "/ˈfild/"
+    "across": {
+     "zh": "穿过、横过（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "then": {
+     "zh": "然后、接着（表示动作先后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "flowed": {
+     "zh": "流动、流淌（flow 的过去式，专指水的流动）",
+     "pos": "v.",
+     "ipa": "/fləʊd/"
     },
     "right": {
-     "zh": "正好",
+     "zh": "正好、恰恰（副词，起强调作用）",
      "pos": "adv.",
-     "ipa": "/ˈɹaɪt/"
+     "ipa": "/raɪt/"
+    },
+    "under": {
+     "zh": "在……下面",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
     },
     "tent": {
-     "zh": "帐篷",
+     "zh": "帐篷（露营时搭起的帆布棚子）",
      "pos": "n.",
-     "ipa": "/ˈtɛnt/"
+     "ipa": "/tent/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 wound 与 flowed；wound 为 wind 的过去式。\n**词组**：wind one's way「蜿蜒前进」；right under「正好在……下面」，right 为副词，加强语气。"
+   "explanation": "**重点单词**：wound：蜿蜒前进；flowed：流；right：正好；under：在……下面。\n**短语**：wind its way = 蜿蜒前进（wound its way 即「弯弯曲曲地流过」，way 指「路径」）；right under = 正好在……底下。\n**语法**：wound 是动词 wind（蜿蜒）的过去式，读 /waʊnd/，不要与名词 wound（伤口）/wuːnd/ 混淆；wound...and then flowed... 两个过去式谓语用 and then 连接，表示「先蜿蜒穿过田野、再直冲帐篷底下」的连续过程。\n**课文背景**：本段是孩子们露营遇暴雨的结局——雨水在田野汇成小溪，竟从帐篷底下流过，场面狼狈又滑稽。\n**整句意思**：小溪弯弯曲曲地淌过田野，最后正好从他们的帐篷底下流了过去！"
   }
  ]
 }

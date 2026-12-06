@@ -5,238 +5,764 @@
    "en": "Modern sculpture rarely surprises us any more.",
    "zh": "现代雕塑不再使我们感到惊讶了。",
    "words": {
+    "modern": {
+     "zh": "现代的、新式的（指当代的风格）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
     "sculpture": {
-     "zh": "雕塑",
+     "zh": "雕塑、雕刻（立体的艺术作品）",
      "pos": "n.",
-     "ipa": "/ˈskʌlptʃɚ/"
+     "ipa": "/ˈskʌlptʃə(r)/"
+    },
+    "rarely": {
+     "zh": "很少、难得（频率极低，含否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈreəli/"
+    },
+    "surprises": {
+     "zh": "使惊讶、使意外（surprise 的第三人称单数，作及物动词）",
+     "pos": "v.",
+     "ipa": "/səˈpraɪzɪz/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "any more": {
+     "zh": "再、还（用于否定句，not/rarely...any more 表示\"不再\"）",
+     "pos": "phr.",
+     "ipa": "/ˈeni mɔː(r)/"
     }
    },
-   "explanation": "**语法**：rarely「很少」，含否定意味；any more「再也不」，常与 not／rarely 等否定词连用。\n**词组**：surprise sb「使某人惊讶」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **current** (n.) 电流\n- **magnetize** (v.) 使磁化"
+   "explanation": "**重点单词**：sculpture：雕塑；rarely：很少、难得；surprises：使惊讶；any more：再。\n**短语**：not...any more = 不再……；modern sculpture = 现代雕塑。\n**语法**：rarely 本身带否定意味，与 any more 连用相当于 not...any more「不再」。一般现在时陈述普遍现象；surprise 在此是及物动词，us 作它的宾语。\n**整句意思**：如今的雕塑已经很少让我们感到意外了。"
   },
   {
    "en": "The idea that modern art can only be seen in museums is mistaken.",
    "zh": "那种认为现代艺术只能在博物馆里才能看到的观点是错误的。",
    "words": {
+    "idea": {
+     "zh": "观点、想法（此处指一种普遍的看法）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
+    "that": {
+     "zh": "（引导同位语从句，说明 idea 的具体内容，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "only": {
+     "zh": "只、仅仅（限定范围）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "seen": {
+     "zh": "看见、被看到（see 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "museums": {
+     "zh": "博物馆（museum 的复数）",
+     "pos": "n.",
+     "ipa": "/mjuˈziːəmz/"
+    },
     "mistaken": {
-     "zh": "错误的",
+     "zh": "错误的、搞错的（指看法不正确）",
      "pos": "adj.",
-     "ipa": "/mɪstˈeɪkən/"
+     "ipa": "/mɪˈsteɪkən/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，说明 The idea 的内容；主句谓语为 is mistaken。\n**语法**：can only be seen 为被动语态。\n**词组**：be mistaken「错误的」，mistaken 为形容词。"
+   "explanation": "**重点单词**：idea：观点；museums：博物馆；mistaken：错误的。\n**短语**：modern art = 现代艺术；be mistaken = 是错误的。\n**语法**：that 引导同位语从句，具体说明 idea 的内容；从句中是含情态动词的被动语态 can only be seen「只能被看到」；主句主干是 The idea is mistaken。\n**整句意思**：有人觉得现代艺术只能在博物馆里看到，这种看法其实不对。"
   },
   {
    "en": "Even people who take no interest in art cannot have failed to notice examples of modern sculpture on display in public places.",
    "zh": "即使是对艺术不感兴趣的人也不会注意到在公共场所展示的现代艺术品。",
    "words": {
-    "sculpture": {
-     "zh": "雕塑",
+    "even": {
+     "zh": "甚至、连（用于强调极端情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "take no interest in": {
+     "zh": "对……毫无兴趣（固定搭配，相当于 be not interested in）",
+     "pos": "phr.",
+     "ipa": "/teɪk nəʊ ˈɪntrəst ɪn/"
+    },
+    "failed": {
+     "zh": "没能、未能做到（fail to do sth. 未能做某事）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "notice": {
+     "zh": "注意到、看到（常指无意间察觉）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪs/"
+    },
+    "examples": {
+     "zh": "实例、例子（此处指具体的雕塑作品）",
      "pos": "n.",
-     "ipa": "/ˈskʌlptʃɚ/"
+     "ipa": "/ɪɡˈzɑːmpəlz/"
+    },
+    "on display": {
+     "zh": "在展出、陈列着（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɒn dɪˈspleɪ/"
+    },
+    "public": {
+     "zh": "公共的、公众的（大家共用的）",
+     "pos": "adj.",
+     "ipa": "/ˈpʌblɪk/"
+    },
+    "places": {
+     "zh": "地方、场所（place 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpleɪsɪz/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 people；on display in public places 作 examples 的后置定语。\n**语法**：cannot have failed to notice 为对过去的肯定推测「不可能没注意到」（否定之否定）。\n**词组**：take an interest in...「对……感兴趣」，take no interest in「对……不感兴趣」；fail to do sth「没能做某事」；on display「展出」。"
+   "explanation": "**重点单词**：notice：注意到；on display：展出；public places：公共场所。\n**短语**：take no interest in = 对……不感兴趣；fail to do = 未能做某事；cannot fail to notice = 必然会注意到。\n**语法**：who 引导定语从句修饰 people；cannot have failed 是\"情态动词+完成式\"的否定推测，双重否定加强语气，意为\"不可能没见过\"。\n**课文背景**：作者用双重否定强调现代雕塑随处可见，连不关心艺术的人都躲不开它。\n**整句意思**：就连对艺术毫无兴趣的人，也一定见过陈列在公共场所的那些现代雕塑作品。"
   },
   {
    "en": "Strange forms stand in gardens, and outside buildings and shops.",
    "zh": "公园里、大楼和商店外竖立着的奇形怪状的雕塑，对这些，我们已经司空见惯了。",
-   "words": {},
-   "explanation": "**句型**：简单的主谓结构，stand 为不及物动词「竖立着」；in gardens 与 outside buildings and shops 为并列的地点状语。\n**词组**：outside「在……外面」，此处作介词。"
+   "words": {
+    "strange": {
+     "zh": "奇怪的、奇形怪状的（样子不寻常）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "forms": {
+     "zh": "形状、造型（此处指雕塑的外形）",
+     "pos": "n.",
+     "ipa": "/fɔːmz/"
+    },
+    "stand": {
+     "zh": "竖立、矗立（不及物动词，指物体立在某处）",
+     "pos": "v.",
+     "ipa": "/stænd/"
+    },
+    "gardens": {
+     "zh": "花园、园子（garden 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdnz/"
+    },
+    "outside": {
+     "zh": "在……外面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "buildings": {
+     "zh": "楼房、建筑物（building 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbɪldɪŋz/"
+    },
+    "shops": {
+     "zh": "商店（shop 的复数）",
+     "pos": "n.",
+     "ipa": "/ʃɒps/"
+    }
+   },
+   "explanation": "**重点单词**：strange：奇形怪状的；forms：造型；stand：竖立。\n**短语**：outside buildings and shops = 在大楼和商店外面。\n**语法**：stand 在此是不及物动词，表示\"矗立着\"；in gardens 与 outside buildings and shops 并列作地点状语，一般现在时描绘雕塑所处的静态位置。\n**整句意思**：花园里、大楼和商店门口都立着一些造型古怪的雕塑。"
   },
   {
    "en": "We have got quite used to them.",
    "zh": "我们已经司空见惯了。",
-   "words": {},
-   "explanation": "**句型**：have got 为现在完成时，get used to 表示「变得习惯于」这一变化。\n**词组**：get/be used to + 名词／动名词「习惯于……」，注意与 used to do（过去常常）的区别。"
+   "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "have got": {
+     "zh": "已经变得、已经（get 的现在完成式，此处 get 表示\"变得\"）",
+     "pos": "phr.",
+     "ipa": "/həv ɡɒt/"
+    },
+    "quite": {
+     "zh": "相当、颇为（加强程度）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "used": {
+     "zh": "习惯了的（与 to 连用，be/get used to 习惯于）",
+     "pos": "adj.",
+     "ipa": "/juːst/"
+    },
+    "to": {
+     "zh": "对、对于（介词，与 used 构成固定搭配）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，指上文提到的那些雕塑）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：quite：相当；used：习惯了；them：它们（指那些雕塑）。\n**短语**：be/get used to = 习惯于；have got used to = 已经习惯了。\n**语法**：have got used to 中 get 表示\"变得\"，用现在完成时强调\"已经变得习惯\"这一变化；to 是介词，后面的 them 是它的宾语。\n**整句意思**：我们对这些东西早就见怪不怪、习以为常了。"
   },
   {
    "en": "Some so-called \"modern\" pieces have been on display for nearly eighty years.",
    "zh": "有些所谓的「现代」艺术品在那里已经陈列了近80年了。",
-   "words": {},
-   "explanation": "**语法**：have been on display 为现在完成时，与 for nearly eighty years 连用，表示持续至今的状态。\n**词组**：so-called「所谓的」；on display「展出中」。"
+   "words": {
+    "so-called": {
+     "zh": "所谓的（常含质疑、讽刺意味，暗示名不副实）",
+     "pos": "adj.",
+     "ipa": "/ˌsəʊˈkɔːld/"
+    },
+    "pieces": {
+     "zh": "件、作品（此处指艺术作品，a piece of art）",
+     "pos": "n.",
+     "ipa": "/piːsɪz/"
+    },
+    "been": {
+     "zh": "一直处于（be 的过去分词，用于完成时）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "display": {
+     "zh": "展览、陈列（on display 陈列展出）",
+     "pos": "n.",
+     "ipa": "/dɪˈspleɪ/"
+    },
+    "nearly": {
+     "zh": "差不多、将近（表示接近某个数字）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "eighty": {
+     "zh": "八十（数字）",
+     "pos": "num.",
+     "ipa": "/ˈeɪti/"
+    },
+    "years": {
+     "zh": "年（year 的复数）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "for": {
+     "zh": "达、历时（表示动作或状态持续的时间段）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：so-called：所谓的；pieces：作品；nearly：将近。\n**短语**：on display = 在展出、陈列着；for + 时间段 = 持续了……之久。\n**语法**：现在完成时 have been on display 表示\"一直陈列着\"的状态从过去延续到现在，并与时间段 for nearly eighty years 连用；so-called 配合引号含讽刺意味，暗示这些作品早已不\"现代\"。\n**课文背景**：作者幽默指出许多\"现代\"雕塑其实已陈列几十年，呼应首句\"现代雕塑不再使我们惊讶\"。\n**整句意思**：有些所谓的\"现代\"作品，其实已经展出差不多八十年了。"
   },
   {
    "en": "In spite of this, some people -- including myself -- were surprised by a recent exhibition of modern sculpture.",
    "zh": "尽管如此，最近举办的一次现代雕塑展览还是使一些人（包括我在内）大吃了一惊。",
    "words": {
-    "sculpture": {
-     "zh": "雕塑",
+    "in spite of": {
+     "zh": "尽管、虽然（复合介词，后接名词或代词，表让步）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈspaɪt əv/"
+    },
+    "surprised": {
+     "zh": "使吃惊、使感到意外（surprise 的过去分词，be surprised by 被……吓了一跳）",
+     "pos": "v.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "including": {
+     "zh": "包括、包含（引出补充说明的一部分）",
+     "pos": "prep.",
+     "ipa": "/ɪnˈkluːdɪŋ/"
+    },
+    "myself": {
+     "zh": "我自己（第一人称反身代词，作同位语强调「我本人」）",
+     "pos": "pron.",
+     "ipa": "/maɪˈself/"
+    },
+    "recent": {
+     "zh": "最近的、新近的",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "exhibition": {
+     "zh": "展览、展览会",
      "pos": "n.",
-     "ipa": "/ˈskʌlptʃɚ/"
+     "ipa": "/ˌeksɪˈbɪʃn/"
+    },
+    "modern": {
+     "zh": "现代的、当代的",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "sculpture": {
+     "zh": "雕塑、雕刻（既指这门艺术，也指作品）",
+     "pos": "n.",
+     "ipa": "/ˈskʌlptʃə/"
     }
    },
-   "explanation": "**句型**：were surprised by... 为被动语态；including myself 为插入语，补充说明 some people。\n**词组**：in spite of「尽管」，后接名词／代词；be surprised by/at...「对……感到惊讶」。"
+   "explanation": "**重点单词**：sculpture：雕塑；exhibition：展览会；surprised：感到吃惊的；recent：最近的。\n**短语**：in spite of this = 尽管如此；be surprised by = 被……吓了一跳；including myself = 包括我在内。\n**语法**：谓语用被动语态 were surprised by，表示「被展览吓了一跳」；including myself 是插入语，前后用破折号与主句隔开，起补充说明作用。\n**课文背景**：这场现代雕塑展的展品其实是靠电流驱动而动的，作者对这类「现代艺术」并不欣赏，全篇都用幽默调侃的口吻叙述观展经历。\n**整句意思**：话虽这么说，可最近那场现代雕塑展还是让我和其他一些参观者吓了一跳。"
   },
   {
    "en": "The first thing I saw when I entered the art gallery was a notice which said: \"Do not touch the exhibits.",
    "zh": "走进展厅首先看到的是一张告示，上面写着「切勿触摸展品，",
    "words": {
-    "gallery": {
-     "zh": "美术馆",
+    "entered": {
+     "zh": "进入（enter 的过去式，指走进展厅）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "art gallery": {
+     "zh": "美术馆、艺术展厅",
+     "pos": "phr.",
+     "ipa": "/ɑːt ˈɡæləri/"
+    },
+    "notice": {
+     "zh": "告示、布告、通知",
      "pos": "n.",
-     "ipa": "/ɡˈælɚi/"
+     "ipa": "/ˈnəʊtɪs/"
+    },
+    "which": {
+     "zh": "（关系代词）那个、它，引导定语从句修饰 notice",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "said": {
+     "zh": "写道、写着（say 的过去式，此指告示上印的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "touch": {
+     "zh": "触摸、碰",
+     "pos": "v.",
+     "ipa": "/tʌtʃ/"
     },
     "exhibits": {
-     "zh": "展品，陈列品",
+     "zh": "展品、陈列品（exhibit 的复数）",
      "pos": "n.",
-     "ipa": "/ɪɡzˈɪbɪt/"
+     "ipa": "/ɪɡˈzɪbɪts/"
     }
    },
-   "explanation": "**句型**：(that) I saw 为定语从句，修饰 The first thing，关系词省略；when 引导时间状语从句；which 引导定语从句，修饰 a notice。\n**词组**：art gallery「美术馆，展厅」；Do not touch...「切勿触摸……」，否定祈使句。"
+   "explanation": "**重点单词**：notice：告示；gallery：展厅、美术馆；touch：触摸；exhibits：展品。\n**短语**：art gallery = 美术馆、艺术展厅；a notice which said... = 一张写着……的告示；Do not touch... = 切勿触摸……（祈使句的否定式）。\n**语法**：主句是 The first thing ... was a notice；I saw 是省略了关系代词 that 的定语从句，修饰 thing；when I entered the art gallery 是时间状语从句；which said 引导定语从句修饰 notice。\n**整句意思**：我一走进美术馆，头一眼看到的就是一张告示，上面写着：请勿触摸展品。"
   },
   {
    "en": "Some of them are dangerous!\"",
    "zh": "某些展品有危险！」",
-   "words": {},
-   "explanation": "**句型**：Some of + 复数代词作主语，谓语用复数 are。\n**词组**：some of them「其中一些」。"
+   "words": {
+    "some": {
+     "zh": "一些、某些（整体中的一部分）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "of": {
+     "zh": "……之中的（表示部分与整体的关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "them": {
+     "zh": "它们、他们（宾格，指代上文的展品 exhibits）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "are": {
+     "zh": "是（be 的一般现在时复数形式，作系动词）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "dangerous": {
+     "zh": "危险的（有造成伤害的可能）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    }
+   },
+   "explanation": "**重点单词**：dangerous：危险的；them：它们（指代上一句告示里的展品 exhibits）。\n**短语**：some of them = 其中一些（of 后接代词宾格，表示整体中的一部分）。\n**语法**：主系表结构：主语 Some of them + 系动词 are + 表语 dangerous，形容词 dangerous 直接说明展品的性质；感叹号加重了警告的语气，是告示后半句。\n**整句意思**：有些展品碰不得，是有危险的！"
   },
   {
    "en": "The objects on display were pieces of moving sculpture.",
    "zh": "展品都是些活动的雕像。",
    "words": {
-    "sculpture": {
-     "zh": "雕塑",
+    "were": {
+     "zh": "是（be 的过去式，主语为复数时用）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
+    "objects": {
+     "zh": "物体、物品（object 的复数，此指展品）",
      "pos": "n.",
-     "ipa": "/ˈskʌlptʃɚ/"
+     "ipa": "/ˈɒbdʒɪkts/"
+    },
+    "on display": {
+     "zh": "在展出、陈列中（固定搭配，display 此处为名词）",
+     "pos": "phr.",
+     "ipa": "/ɒn dɪˈspleɪ/"
+    },
+    "pieces": {
+     "zh": "件、件作品（piece 的复数，量词性名词，a piece of... 一件……）",
+     "pos": "n.",
+     "ipa": "/ˈpiːsɪz/"
+    },
+    "moving": {
+     "zh": "活动的、会动的（move 的现在分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈmuːvɪŋ/"
+    },
+    "sculpture": {
+     "zh": "雕塑、雕刻作品",
+     "pos": "n.",
+     "ipa": "/ˈskʌlptʃə/"
     }
    },
-   "explanation": "**句型**：系表结构；on display 作 The objects 的后置定语。\n**词组**：on display「展出中的」；moving sculpture「活动的雕塑」。"
+   "explanation": "**重点单词**：display：陈列、展出；objects：物品、物件；moving：活动的、会动的；pieces：件、件作品。\n**短语**：on display = 在展出中、陈列着；pieces of moving sculpture = 一件件活动雕塑。\n**语法**：主系表结构，were 是 be 的过去式，表过去的状态；moving 是现在分词作定语修饰 sculpture，表示「会动的」，与普通静止的雕塑相对。\n**整句意思**：这次摆出来展览的，全都是会动来动去的雕塑作品。"
   },
   {
    "en": "Oddly shaped forms that are suspended from the ceiling and move in response to a gust of wind are quite familiar to everybody.",
    "zh": "人们所熟悉的是悬挂在天花板上、造型奇特、随风飘荡的雕塑品。",
    "words": {
     "oddly": {
-     "zh": "古怪的",
+     "zh": "古怪地、奇特地（odd 的副词，修饰 shaped）",
      "pos": "adv.",
-     "ipa": "/ˈɑdli/"
+     "ipa": "/ˈɒdli/"
+    },
+    "shaped": {
+     "zh": "成某种形状的（shape 的过去分词，oddly shaped 造型奇特的）",
+     "pos": "adj.",
+     "ipa": "/ʃeɪpt/"
+    },
+    "forms": {
+     "zh": "形状、形态（form 的复数，此指雕塑的造型）",
+     "pos": "n.",
+     "ipa": "/fɔːmz/"
+    },
+    "suspended": {
+     "zh": "悬挂、吊（suspend 的过去分词，be suspended from 被吊挂在……上）",
+     "pos": "v.",
+     "ipa": "/səˈspendɪd/"
+    },
+    "ceiling": {
+     "zh": "天花板、顶棚",
+     "pos": "n.",
+     "ipa": "/ˈsiːlɪŋ/"
+    },
+    "in response to": {
+     "zh": "随着……而动、对……作出反应",
+     "pos": "phr.",
+     "ipa": "/ɪn rɪˈspɒns tuː/"
+    },
+    "gust": {
+     "zh": "一阵狂风、一阵（风）",
+     "pos": "n.",
+     "ipa": "/ɡʌst/"
+    },
+    "familiar": {
+     "zh": "熟悉的、常见的（be familiar to sb. 为某人所熟悉）",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪliə(r)/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 Oddly shaped forms，从句中 are suspended 与 move 为并列谓语；主句谓语为 are familiar to。\n**语法**：Oddly shaped「造型奇特的」，过去分词短语作前置定语。\n**词组**：be suspended from「悬挂在……上」；in response to...「响应……，随……」；a gust of wind「一阵风」；be familiar to sb「为某人所熟悉」。"
+   "explanation": "**重点单词**：suspended：悬挂；ceiling：天花板；gust：一阵风；familiar：熟悉的。\n**短语**：oddly shaped = 造型奇特的；suspended from = 悬挂在……上；in response to = 随着……而动；a gust of wind = 一阵风；be familiar to sb. = 为某人所熟悉。\n**语法**：that are suspended from the ceiling and move in response to a gust of wind 是定语从句修饰 forms，从句里有两个并列谓语：are suspended（被动，被吊着）和 move（主动，会动）；去掉从句后的主干是 Forms are quite familiar to everybody。\n**课文背景**：课文标题为《现代艺术中的电流》，这类吊着的活动雕塑大家本已熟悉（多是随风摆动），而这次展览里的雕塑却是靠电流驱动的，这正是作者觉得意外的关键。\n**整句意思**：吊在天花板下、样子怪怪的、风一吹就晃来晃去的雕塑，大家早就见得多了。"
   },
   {
    "en": "These objects, however, were different.",
    "zh": "这些展品却使人大开眼界。",
-   "words": {},
-   "explanation": "**句型**：系表结构，however 为插入语，表转折。\n**词组**：be different「不同的，与众不同」。"
+   "words": {
+    "these": {
+     "zh": "这些（this 的复数，指代前文的展品）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "objects": {
+     "zh": "物品、展品（object 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɒbdʒɪkts/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，多作插入语，前后加逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "were": {
+     "zh": "是（be 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
+    "different": {
+     "zh": "不同的、有差别的（常与 from 搭配，be different from 与……不同）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而、不过；different：不同的；objects：物品、展品。\n**短语**：these objects = 这些展品；be different (from...) = 与众不同、与……不同。\n**语法**：however 是插入语，前后用逗号与句子隔开，表转折；were 是系动词过去式，different 作表语，说明主语的性质；句子虽短，却承上启下，引出下文这些展品的特别之处。\n**整句意思**：不过，眼前这些展品跟上面说的那种可大不一样。"
   },
   {
    "en": "Lined up against the wall, there were long thin wires attached to metal spheres.",
    "zh": "靠墙排列着许多细长的电线，而电线又连着金属球。",
    "words": {
+    "lined up": {
+     "zh": "排成行、排列（line up 的过去分词，表示电线被摆成一排）",
+     "pos": "phr.",
+     "ipa": "/laɪnd ʌp/"
+    },
+    "against": {
+     "zh": "倚着、靠着（紧贴在墙面上）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "wall": {
+     "zh": "墙、墙壁（展厅的墙面）",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "wires": {
+     "zh": "电线、金属线（wire 的复数，细长的导线）",
+     "pos": "n.",
+     "ipa": "/ˈwaɪəz/"
+    },
     "attached": {
-     "zh": "连，系",
+     "zh": "连接、系在（attach 的过去分词，attached to 表示连在……上）",
      "pos": "v.",
-     "ipa": "/ətˈætʃ/"
+     "ipa": "/əˈtætʃt/"
+    },
+    "metal": {
+     "zh": "金属（坚硬、有光泽的材料）",
+     "pos": "n.",
+     "ipa": "/ˈmetl/"
     },
     "spheres": {
-     "zh": "球体",
+     "zh": "球体、圆球（sphere 的复数，指金属圆球）",
      "pos": "n.",
-     "ipa": "/ˈsfɪɹ/"
+     "ipa": "/sfɪəz/"
     }
    },
-   "explanation": "**句型**：Lined up against the wall 为过去分词短语，作地点状语；there be 句型；attached to metal spheres 为过去分词短语，作 wires 的后置定语。\n**词组**：line up「排列」；be attached to「被连接到……上」。"
+   "explanation": "**语法**：Lined up against the wall 是过去分词短语作状语，说明 wires 的位置状态；there were 是存在句型；attached to metal spheres 是过去分词短语作后置定语，相当于 which were attached to。\n**短语**：line up 排成一行；against the wall 靠墙；be attached to 连接在……上。\n**课文背景**：本句出自《新概念英语》第三册第18课，作者参观一个现代雕塑展，展品用电线、金属球和灯光来表现电流效果。\n**整句意思**：一排细长的电线靠着墙摆开，每根电线上都连着金属球。"
   },
   {
    "en": "The spheres had been magnetized and attracted or repelled each other all the time.",
    "zh": "金属球经过磁化，互相之间不停地相互吸引或相互排斥。",
    "words": {
     "spheres": {
-     "zh": "球体",
+     "zh": "球体、圆球（sphere 的复数，指上句中的金属球）",
      "pos": "n.",
-     "ipa": "/ˈsfɪɹ/"
+     "ipa": "/sfɪəz/"
     },
     "magnetized": {
-     "zh": "使磁化",
+     "zh": "被磁化（magnetize 的过去分词，使物体带上磁性）",
      "pos": "v.",
      "ipa": "/ˈmæɡnətaɪzd/"
     },
-    "repelled": {
-     "zh": "排斥",
+    "attracted": {
+     "zh": "吸引（attract 的过去式，把对方拉向自己）",
      "pos": "v.",
-     "ipa": "/ɹɪpˈɛl/"
+     "ipa": "/əˈtræktɪd/"
+    },
+    "repelled": {
+     "zh": "排斥、推开（repel 的过去式，把对方推离自己）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeld/"
+    },
+    "each other": {
+     "zh": "互相、彼此（表示两者之间的相互作用）",
+     "pos": "phr.",
+     "ipa": "/iːtʃ ˈʌðə/"
+    },
+    "all the time": {
+     "zh": "一直、不停地（表示动作持续发生）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ðə taɪm/"
     }
    },
-   "explanation": "**句型**：had been magnetized 为过去完成时的被动语态；attracted 与 repelled 由 or 连接，为并列谓语。\n**词组**：each other「互相」；all the time「一直，不停地」。"
+   "explanation": "**语法**：had been magnetized 是过去完成时被动语态，表示“磁化”发生在吸引、排斥之前；and 连接两个并列谓语 attracted or repelled，共用主语 The spheres；all the time 作时间状语。\n**短语**：attract or repel 吸引或排斥；each other 互相；all the time 一直、始终。\n**课文背景**：磁化后的金属球同极相斥、异极相吸，不停运动，这正是这件“动态雕塑”的设计效果。\n**整句意思**：这些金属球事先被磁化了，所以彼此之间一刻不停地互相吸引或排斥。"
   },
   {
    "en": "In the centre of the hall, there were a number of tall structures which contained coloured lights.",
    "zh": "展厅中央是装有彩色灯泡的许多高高的构件。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；which 引导定语从句，修饰 tall structures。\n**词组**：in the centre of「在……中央」；a number of「许多」，后接复数名词。"
+   "words": {
+    "centre": {
+     "zh": "中心、中央（hall 的中心位置）",
+     "pos": "n.",
+     "ipa": "/ˈsentə/"
+    },
+    "hall": {
+     "zh": "大厅、展厅（展览所在的大房间）",
+     "pos": "n.",
+     "ipa": "/hɔːl/"
+    },
+    "a number of": {
+     "zh": "许多、若干（后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə əv/"
+    },
+    "structures": {
+     "zh": "构件、结构物（structure 的复数，指高大的装置）",
+     "pos": "n.",
+     "ipa": "/ˈstrʌktʃəz/"
+    },
+    "contained": {
+     "zh": "装有、包含（contain 的过去式，里面放着……）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "coloured": {
+     "zh": "彩色的、着了色的（colour 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈkʌləd/"
+    },
+    "lights": {
+     "zh": "灯、灯泡（light 的复数）",
+     "pos": "n.",
+     "ipa": "/laɪts/"
+    }
+   },
+   "explanation": "**重点单词**：structures 构件；contained 装有；coloured 彩色的。\n**短语**：in the centre of 在……的中央；a number of 许多；coloured lights 彩灯。\n**语法**：there were 是存在句型；which contained coloured lights 是定语从句，修饰 structures，which 在从句中作主语。\n**整句意思**：展厅正中间立着好几座高大的构件，里面装着五颜六色的灯泡。"
   },
   {
    "en": "These lights flickered continuously like traffic lights which have gone mad.",
    "zh": "灯泡一刻不停地闪烁着，就像失去了控制的红绿灯。",
    "words": {
     "flickered": {
-     "zh": "闪烁",
+     "zh": "闪烁、忽明忽暗（flicker 的过去式，灯光快速地一亮一灭）",
      "pos": "v.",
-     "ipa": "/ˈflɪkɚ/"
+     "ipa": "/ˈflɪkəd/"
+    },
+    "continuously": {
+     "zh": "连续不断地（中间不停顿地持续）",
+     "pos": "adv.",
+     "ipa": "/kənˈtɪnjuəsli/"
+    },
+    "like": {
+     "zh": "像、如同（表示比喻，后接名词）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "traffic lights": {
+     "zh": "红绿灯、交通信号灯（指挥交通的信号装置）",
+     "pos": "n.",
+     "ipa": "/ˈtræfɪk laɪts/"
+    },
+    "which": {
+     "zh": "（关系代词）那些……的，引导定语从句修饰 traffic lights",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "gone mad": {
+     "zh": "发疯了、失去控制（go mad 的完成式，gone 是 go 的过去分词）",
+     "pos": "phr.",
+     "ipa": "/ɡɒn mæd/"
     }
    },
-   "explanation": "**句型**：like traffic lights 为介词短语，作方式状语；which 引导定语从句，修饰 traffic lights。\n**语法**：have gone mad 为现在完成时，表示已处于的状态。\n**词组**：go mad「发疯，失控」。"
+   "explanation": "**重点单词**：flickered 闪烁；continuously 不停地；traffic lights 红绿灯。\n**短语**：like... 像……一样；go mad 发疯、失控。\n**语法**：like traffic lights 是介词短语作方式状语，表示比喻；which have gone mad 是定语从句修饰 traffic lights，从句用现在完成时，泛指红绿灯“疯了”这种一般状态，与主句的过去时形成对比。\n**课文背景**：作者用“发疯的红绿灯”打比方，夸张地形容展品彩灯胡乱闪烁的样子。\n**整句意思**：这些灯一刻不停地乱闪，看上去就像疯掉了一样的红绿灯。"
   },
   {
    "en": "Sparks were emitted from small black boxes and red lamps flashed on and off angrily.",
    "zh": "小黑盒子里迸出火花，红色灯泡发怒似地忽明忽暗。",
    "words": {
+    "sparks": {
+     "zh": "火花、火星（spark 的复数，迸射出的光点）",
+     "pos": "n.",
+     "ipa": "/spɑːks/"
+    },
     "emitted": {
-     "zh": "放射",
+     "zh": "发出、射出（emit 的过去分词，were emitted 为被动语态）",
      "pos": "v.",
-     "ipa": "/ɪmˈɪt/"
+     "ipa": "/iˈmɪtɪd/"
+    },
+    "boxes": {
+     "zh": "盒子（box 的复数，指展品中的黑色小箱）",
+     "pos": "n.",
+     "ipa": "/ˈbɒksɪz/"
+    },
+    "lamps": {
+     "zh": "灯（lamp 的复数，指红色灯泡）",
+     "pos": "n.",
+     "ipa": "/læmps/"
     },
     "flashed": {
-     "zh": "闪光",
+     "zh": "闪动、闪光（flash 的过去式，灯快速一亮一灭）",
      "pos": "v.",
-     "ipa": "/ˈflæʃ/"
+     "ipa": "/flæʃt/"
+    },
+    "on and off": {
+     "zh": "一开一关、忽明忽暗（表示交替开闭）",
+     "pos": "phr.",
+     "ipa": "/ɒn ənd ˈɒf/"
+    },
+    "angrily": {
+     "zh": "愤怒地、发怒似地（angry 的副词形式，此处为拟人用法）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋɡrɪli/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；were emitted 为被动语态。\n**词组**：emit... from...「从……迸出……」；flash on and off「忽明忽暗地闪烁」。"
+   "explanation": "**重点单词**：emitted 发出；flashed 闪动；angrily 发怒似地。\n**短语**：be emitted from 从……发出；flash on and off 忽亮忽灭、一闪一闪。\n**语法**：这是 and 连接的并列句：前一分句 Sparks were emitted from... 是一般过去时被动语态，强调火花“被迸出”；后一分句 red lamps flashed... 是主动语态；angrily 把灯拟人化，仿佛在生气。\n**整句意思**：黑色小盒子噼啪地迸出火花，红灯像发怒似的一闪一闪。"
   },
   {
    "en": "It was rather like an exhibition of prehistoric electronic equipment.",
    "zh": "这儿倒像是在展览古老的电子设备。",
    "words": {
+    "rather": {
+     "zh": "相当、颇（与 like 连用表示“很像”，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈrɑːðə/"
+    },
+    "exhibition": {
+     "zh": "展览、展览会（展出物品供人观看的活动）",
+     "pos": "n.",
+     "ipa": "/ˌeksɪˈbɪʃn/"
+    },
     "prehistoric": {
-     "zh": "史前的，老掉牙的",
+     "zh": "史前的、非常古老的（此处夸张地说设备老得可笑）",
      "pos": "adj.",
-     "ipa": "/ˌpɹihɪstˈɔɹɪk/"
+     "ipa": "/ˌpriːhɪˈstɒrɪk/"
     },
     "electronic": {
-     "zh": "电子的",
+     "zh": "电子的（与电流、电子器件有关的）",
      "pos": "adj.",
-     "ipa": "/ˌɪlˌɛktɹˈɑnɪk/"
+     "ipa": "/ɪˌlekˈtrɒnɪk/"
+    },
+    "equipment": {
+     "zh": "设备、装置（不可数名词，器械的总称）",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪpmənt/"
     }
    },
-   "explanation": "**句型**：系表结构，rather 修饰 like「颇像」。\n**词组**：rather like「很像」；prehistoric「史前的，古老的」。"
+   "explanation": "**重点单词**：rather 相当、很像；prehistoric 史前的（此为夸张用法）；electronic 电子的。\n**短语**：be rather like... 颇像……；an exhibition of ……的展览。\n**语法**：It was rather like... 是主系表结构，like an exhibition... 是介词短语作表语；It 指代前面描述的整个展厅景象。\n**课文背景**：作者本以为是高科技的现代艺术展，看到的却尽是火花和乱闪的彩灯，于是调侃这里更像老式电子设备的展览，语带幽默。\n**整句意思**：眼前这一幕看上去简直就是一场古老电子设备的展览会。"
   },
   {
    "en": "These peculiar forms not only seemed designed to shock people emotionally, but to give them electric shocks as well!",
    "zh": "好像设计这些奇形怪状的展品不仅是为了给人感情上的强烈刺激，而且还想给人以电击似的！",
    "words": {
     "peculiar": {
-     "zh": "奇异的",
+     "zh": "奇特的、怪异的（不同寻常、令人感到奇怪）",
      "pos": "adj.",
-     "ipa": "/pəkjˈuljɚ/"
+     "ipa": "/pɪˈkjuːliə/"
     },
-    "shock": {
-     "zh": "令人震惊，刺激人",
+    "forms": {
+     "zh": "形状、造型（form 的复数，指雕塑作品的外形）",
+     "pos": "n.",
+     "ipa": "/fɔːmz/"
+    },
+    "seemed": {
+     "zh": "似乎、看起来（seem 的过去式，后接过去分词可表被动含义）",
      "pos": "v.",
-     "ipa": "/ˈʃɑk/"
+     "ipa": "/siːmd/"
+    },
+    "designed": {
+     "zh": "设计（design 的过去分词，此处表被动：被设计成）",
+     "pos": "v.",
+     "ipa": "/dɪˈzaɪnd/"
     },
     "emotionally": {
-     "zh": "情感上",
+     "zh": "在感情上、情绪上（指给人的心理上的强烈触动）",
      "pos": "adv.",
-     "ipa": "/ɪmˈoʊʃnəli/"
+     "ipa": "/ɪˈməʊʃənəli/"
+    },
+    "electric": {
+     "zh": "电的、带电的（修饰 shocks，指电流的冲击）",
+     "pos": "adj.",
+     "ipa": "/ɪˈlektrɪk/"
     },
     "shocks": {
-     "zh": "令人震惊，刺激人",
-     "pos": "v.",
-     "ipa": "/ˈʃɑk/"
+     "zh": "电击、电击刺激（shock 的复数；shock 亦可作动词“使震惊”，本句一词两用）",
+     "pos": "n.",
+     "ipa": "/ʃɒks/"
+    },
+    "as well": {
+     "zh": "也、还（用于句末作补充，相当于 too）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
     }
    },
-   "explanation": "**句型**：not only... but... as well「不仅……而且……」，连接两个并列的不定式 to shock... 与 to give...。\n**语法**：seemed designed「似乎旨在……」，designed 为过去分词，相当于 be designed to do「旨在做某事」。\n**词组**：electric shock「电击」。"
+   "explanation": "**重点单词**：peculiar：奇特的、怪异的；seemed designed：看起来像是被设计成；shock：既可作动词“使震惊”，又可作名词“电击”，本句巧妙地用了一词两义；as well：也、还。\n**短语**：not only ... but ... as well “不仅……而且……”；seem designed to do “看上去像是特意设计来……的”；electric shocks “电击”。\n**语法**：not only ... but ... 为并列结构，连接两个不定式短语 to shock people emotionally 和 to give them electric shocks；seemed designed 中省略了 to be，即 seemed (to be) designed，用过去分词表被动含义——这些造型“被人设计出来”。\n**课文背景**：作者参观现代雕塑展，展品造型古怪，入口处还贴着“请勿触摸展品，其中有些很危险”的警告，作者用幽默的口吻调侃：这些作品不但从感情上“震”人，居然还会真的放电电人。\n**整句意思**：这些怪模怪样的造型看起来不光是特意设计出来震撼人们心灵的，甚至还打算真的给人们来上一记电击呢！"
   }
  ]
 }

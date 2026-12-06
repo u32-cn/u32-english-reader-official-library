@@ -4,120 +4,408 @@
   {
    "en": "On Wednesday evening, we went to the Town Hall.",
    "zh": "星期三的晚上，我们去了市政厅。",
-   "words": {},
-   "explanation": "**语法**：on + 具体某天的晚上（on Wednesday evening）；一般过去时 went。\n**词组**：go to the Town Hall「去市政厅」。"
+   "words": {
+    "on": {
+     "zh": "在（用于具体某一天的上午、下午、晚上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "wednesday": {
+     "zh": "星期三（一周的第四天，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈwenzdeɪ/"
+    },
+    "evening": {
+     "zh": "晚上、傍晚（从日落到就寝前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式，表示已发生的动作）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、往（表示动作的方向或目的地）",
+     "pos": "prep.",
+     "ipa": "/tə/"
+    },
+    "town hall": {
+     "zh": "市政厅（镇政府/市政府办公大楼，专有名词）",
+     "pos": "n.",
+     "ipa": "/taʊn hɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：Wednesday：星期三；evening：晚上；went：去（go 的过去式）；Town Hall：市政厅。\n**短语**：on Wednesday evening = 在星期三晚上；go to... = 去……某地。\n**语法**：went 是一般过去时，叙述过去发生的事；表达\"在具体某一天的早上/晚上\"必须用介词 on，如 on Monday morning。\n**整句意思**：星期三那天晚上，我们去了市政厅。"
   },
   {
    "en": "It was the last day of the year and a large crowd of people had gathered under the Town Hall clock.",
    "zh": "那是一年的最后一天，一大群人聚集在市政厅的大钟下面。",
    "words": {
-    "crowd": {
-     "zh": "人群",
-     "pos": "n.",
-     "ipa": "/ˈkɹaʊd/"
+    "last": {
+     "zh": "最后的（指一年中最后的一天，即除夕）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
     },
-    "gathered": {
-     "zh": "聚集",
+    "year": {
+     "zh": "年、年份",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "a large crowd of": {
+     "zh": "一大群（crowd 指聚集的人群，强调人多）",
+     "pos": "phr.",
+     "ipa": "/ə lɑːdʒ kraʊd əv/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "had gathered": {
+     "zh": "已经聚集（gather 的过去完成时，表示此前早已聚齐）",
      "pos": "v.",
-     "ipa": "/ɡˈæðɚ/"
+     "ipa": "/hæd ˈɡæðəd/"
+    },
+    "under": {
+     "zh": "在……下面（表示位置在大钟下方）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "clock": {
+     "zh": "钟、时钟（此处指市政厅楼外的大钟）",
+     "pos": "n.",
+     "ipa": "/klɒk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：过去完成时 had gathered，表示在此之前已聚集完毕。\n**词组**：a large crowd of people「一大群人」。"
+   "explanation": "**重点单词**：last：最后的；crowd：人群；gathered：聚集；clock：钟。\n**短语**：the last day of the year = 一年的最后一天；a large crowd of people = 一大群人；under the clock = 在大钟下面。\n**语法**：had gathered 是过去完成时（had + 过去分词），表示\"聚集\"发生在过去某个动作或时间之前，即人们早已等在那里。\n**课文背景**：这天是除夕（New Year's Eve），人们习惯聚集在大钟下等待午夜钟声敲响十二下，迎接新年到来。\n**整句意思**：那天正好是一年的最后一天，一大群人早就聚在市政厅的大钟底下等着了。"
   },
   {
    "en": "It would strike twelve in twenty minutes' time.",
    "zh": "再过20分钟，大钟将敲响12下。",
-   "words": {},
-   "explanation": "**语法**：would strike 为过去将来时，表示从过去看将要发生的事。\n**词组**：in twenty minutes' time「20 分钟后」，in + 时间段表将来；strike twelve「敲响 12 下」。"
+   "words": {
+    "would": {
+     "zh": "将会（will 的过去式，表示站在过去看将要发生的事）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "strike": {
+     "zh": "敲响、报时（指钟敲击发声报出时间）",
+     "pos": "v.",
+     "ipa": "/straɪk/"
+    },
+    "twelve": {
+     "zh": "十二（此处指敲十二下，即午夜十二点）",
+     "pos": "num.",
+     "ipa": "/twelv/"
+    },
+    "in twenty minutes' time": {
+     "zh": "在20分钟之后（从当时算起一段时间之后）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈtwenti ˈmɪnɪts taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：strike：敲响报时；twelve：十二下；would：将会。\n**短语**：strike twelve = 敲十二下；in + 一段时间 + 's time = 在……之后，如 in an hour's time（一小时之后）。\n**语法**：would strike 是过去将来时，指从过去的某个时间点（当晚）看\"将要\"发生的事；minutes' 是复数名词所有格，以 s 结尾的复数只加撇号。\n**整句意思**：再过20分钟，这座大钟就要敲十二下了。"
   },
   {
    "en": "Fifteen minutes passed and then, at five to twelve, the clock stopped.",
    "zh": "15分钟过去了，而就在11点55分时，大钟停了。",
-   "words": {},
-   "explanation": "**语法**：and then 表顺承；一般过去时 passed、stopped。\n**词组**：at five to twelve「11 点 55 分」，to 表「差……分」。"
+   "words": {
+    "fifteen": {
+     "zh": "十五（数词，指15分钟）",
+     "pos": "num.",
+     "ipa": "/ˌfɪfˈtiːn/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间过去）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "then": {
+     "zh": "然后、接着（表示时间的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "at five to twelve": {
+     "zh": "在十一点五十五分（差五分到十二点）",
+     "pos": "phr.",
+     "ipa": "/ət ˌfaɪv tə ˈtwelv/"
+    },
+    "stopped": {
+     "zh": "停止、停住（stop 的过去式，指钟不再走动）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    }
+   },
+   "explanation": "**重点单词**：passed：（时间）过去了；stopped：停了；five to twelve：十一点五十五分。\n**短语**：at five to twelve = 差五分十二点（即11:55）；时间表达法\"分钟 + to + 整点\"表示差几分到下一个整点，如 ten to six（五点五十分）。\n**语法**：passed 和 stopped 都是一般过去时；at 用于具体时刻之前；and then 连接两个先后发生的动作。\n**整句意思**：15分钟过去了，可到11点55分的时候，大钟竟然停住了。"
   },
   {
    "en": "The big minute hand did not move.",
    "zh": "那根巨大的分针不动了。",
    "words": {
-    "hand": {
-     "zh": "（表或机器的）指针",
-     "pos": "n.",
-     "ipa": "/ˈhænd/"
+    "big": {
+     "zh": "大的、巨大的（形容分针粗大显眼）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "minute hand": {
+     "zh": "分针（钟表上指示\"分\"的长针，hand 此处指指针而非\"手\"）",
+     "pos": "phr.",
+     "ipa": "/ˈmɪnɪt hænd/"
+    },
+    "did not": {
+     "zh": "没有（助动词 did 的否定形式，构成过去时否定句）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt/"
+    },
+    "move": {
+     "zh": "移动、走动（此处指指针正常走动）",
+     "pos": "v.",
+     "ipa": "/muːv/"
     }
    },
-   "explanation": "**词组**：minute hand「分针」。\n**语法**：did not + 动词原形，构成一般过去时的否定。"
+   "explanation": "**重点单词**：hand：指针（这里不是\"手\"，而是钟表的针）；minute hand：分针；move：走动。\n**短语**：minute hand = 分针；类似表达还有 hour hand（时针）、second hand（秒针）。\n**语法**：did not move 是一般过去时的否定结构：did not + 动词原形（move 用原形，不变形），表示过去没有发生某个动作。\n**整句意思**：那根粗大的分针一动也不动了。"
   },
   {
    "en": "We waited and waited, but nothing happened.",
    "zh": "我们等啊等啊，可情况没有变化。",
-   "words": {},
-   "explanation": "**语法**：waited and waited，动词重复表动作持续；but 表转折。\n**词组**：happen 为不及物动词，「发生」。"
+   "words": {
+    "waited": {
+     "zh": "等待（wait 的过去式；连用两次表示\"等了又等\"）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪd/"
+    },
+    "but": {
+     "zh": "但是（连词，表示前后意思转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "nothing": {
+     "zh": "什么也没有、毫无动静（不定代词，本身表示否定）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式，指出现某种情况）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    }
+   },
+   "explanation": "**重点单词**：waited：等了；nothing：什么都没有；happened：发生。\n**短语**：waited and waited = 等了又等（重复动词强调等的时间很长、很不耐烦）；nothing happened = 什么也没发生。\n**语法**：waited and waited 用动词重复来加强语气，表示等待持续了很久；nothing 作主语时是不定代词，本身含否定意义，谓语动词用单数形式 happened；but 引出与期待相反的结果。\n**整句意思**：我们等啊等啊，可是什么事儿也没发生。"
   },
   {
    "en": "Suddenly someone shouted.",
    "zh": "突然有人喊道。",
    "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "someone": {
+     "zh": "某人、有人（说不清具体是谁）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
     "shouted": {
-     "zh": "喊叫",
+     "zh": "喊、大声叫（shout 的过去式，指突然高声说话）",
      "pos": "v.",
-     "ipa": "/ˈʃaʊt/"
+     "ipa": "/ˈʃaʊtɪd/"
     }
    },
-   "explanation": "**语法**：Suddenly 置于句首修饰全句；someone 作主语，谓语用单数。"
+   "explanation": "**重点单词**：suddenly：突然；someone：有人；shouted：喊道。\n**语法**：一般过去时叙事，shouted 是 shout 的过去式；someone 是复合不定代词，指“某个人”，意义含糊，但作主语时仍按第三人称单数对待。\n**整句意思**：就在大家等候的时候，人群里突然有人大喊了一声。"
   },
   {
    "en": "\"It's two minutes past twelve!",
    "zh": "「已经12点零2分了！",
-   "words": {},
-   "explanation": "**语法**：It's + 时间，表示「现在是几点」。\n**词组**：two minutes past twelve「12 点零 2 分」，past 表「过……分」。"
+   "words": {
+    "it's": {
+     "zh": "是、现在是（it is 的缩写，此处 it 指时间）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "two": {
+     "zh": "二（数字，此处指两分钟）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，时间计量单位，60分钟为一小时）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "past": {
+     "zh": "过、超过（介词，表示时间已过某个整点）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "twelve": {
+     "zh": "十二（此处指12点钟这个整点）",
+     "pos": "num.",
+     "ipa": "/twelv/"
+    }
+   },
+   "explanation": "**短语**：two minutes past twelve = 12点过2分；“分钟数 + past + 整点”可表示“几点过几分”，如 ten past six（6点10分）。\n**语法**：It's 是 It is 的缩写，it 在这里指时间（现在几点）；past 是介词，表示“已过”某个整点。\n**整句意思**：都已经12点零2分啦！"
   },
   {
    "en": "The clock has stopped!\"",
    "zh": "那钟已经停了！」",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has stopped，表示动作已完成且结果持续。"
+   "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指众人正在等的那座钟）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "clock": {
+     "zh": "钟、时钟（指墙上或钟楼里的大钟，区别于手表 watch）",
+     "pos": "n.",
+     "ipa": "/klɒk/"
+    },
+    "has": {
+     "zh": "（助动词）已经（与 stopped 一起构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/həz/"
+    },
+    "stopped": {
+     "zh": "停止、停摆（stop 的过去分词，指钟不再走动报时）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    }
+   },
+   "explanation": "**重点单词**：clock：钟；stopped：停了、不走了。\n**语法**：has stopped 是现在完成时（has + 过去分词），表示“停”这一动作已经发生并影响现在——所以此刻报时出了问题。stop 以重读闭音节结尾，加 -ed 要双写 p：stopped，词尾 -ed 读 /t/。\n**整句意思**：那座大钟竟然停摆了！"
   },
   {
    "en": "I looked at my watch.",
    "zh": "我看了一下我的手表。",
-   "words": {},
-   "explanation": "**词组**：look at「看……」。\n**语法**：一般过去时 looked。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "looked": {
+     "zh": "看、瞧（look 的过去式，强调“看”这个动作）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "向、朝着（与 look 搭配，引出看的东西）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "watch": {
+     "zh": "手表（戴在手腕上的表；作动词时则是“观看”）",
+     "pos": "n.",
+     "ipa": "/wɒtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：looked：看；watch：手表（名词指手表，动词则是“观看”；clock 则指钟）。\n**短语**：look at = 看、注视，后接看的具体对象，如 look at the picture（看这张图画）。\n**语法**：一般过去时，looked 是 look 的过去式；at 是介词，引出看的对象 my watch。\n**整句意思**：我瞄了一眼自己手腕上的表。"
   },
   {
    "en": "It was true.",
    "zh": "果真如此。",
-   "words": {},
-   "explanation": "**语法**：It 指上文所说的情况；true 作表语。"
+   "words": {
+    "it": {
+     "zh": "它（此处指上文提到的情况，即“钟停了”这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "true": {
+     "zh": "真的、属实（与事实相符，不是假的）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    }
+   },
+   "explanation": "**重点单词**：true：真的、属实；was：是（is 的过去式）。\n**语法**：主系表结构：It（主语）+ was（系动词）+ true（形容词作表语）。it 指代上文“钟停了”这件事；因在叙述过去，be 动词用过去式 was。\n**整句意思**：那人没喊错，表上显示的果真是这个时间。"
   },
   {
    "en": "The big clock refused to welcome the New Year.",
    "zh": "那座大钟不愿意迎接新年。",
    "words": {
+    "big": {
+     "zh": "大的（形容钟体积庞大）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "clock": {
+     "zh": "钟（此处指报时用的大钟）",
+     "pos": "n.",
+     "ipa": "/klɒk/"
+    },
     "refused": {
-     "zh": "拒绝",
+     "zh": "拒绝、不肯（refuse 的过去式，此处把钟当作人来写）",
      "pos": "v.",
-     "ipa": "/ɹəfjˈuz/"
+     "ipa": "/rɪˈfjuːzd/"
     },
     "welcome": {
-     "zh": "欢迎",
+     "zh": "迎接、欢迎（此处指敲响钟声迎接新年到来）",
+     "pos": "v.",
+     "ipa": "/ˈwelkəm/"
+    },
+    "new year": {
+     "zh": "新年（专有名词，指即将到来的新的一年，首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈwɛlkəm/"
+     "ipa": "/ˌnjuː ˈjɪə/"
     }
    },
-   "explanation": "**语法**：refuse to do sth.「拒绝做某事」；此处为拟人手法。\n**词组**：welcome the New Year「迎接新年」。"
+   "explanation": "**重点单词**：refused：拒绝、不肯；welcome：迎接；New Year：新年。\n**短语**：refuse to do sth = 拒绝/不肯做某事；welcome the New Year = 迎接新年。\n**语法**：refuse 后接带 to 的不定式 to welcome 作宾语，说明“不肯”去做的事。全句用拟人手法，把大钟写成有脾气的“人”，其实是钟停摆没能报时，说法含蓄幽默。\n**课文背景**：课文标题 A Cold Welcome 一语双关——人们冒着严寒等待午夜钟声迎新年，大钟却偏偏“拒绝”迎接，结果大家只好又笑又唱地跨进了新年。\n**整句意思**：这座大钟竟“罢工”了，不肯为新的一年敲响迎宾钟。"
   },
   {
    "en": "At that moment, everybody began to laugh and sing.",
    "zh": "此时，大家已经笑了起来，同时唱起了歌。",
    "words": {
-    "laugh": {
-     "zh": "笑",
+    "at that moment": {
+     "zh": "在那一刻、此时（固定搭配，指某个特定的时间点）",
+     "pos": "phr.",
+     "ipa": "/ət ðæt ˈməʊmənt/"
+    },
+    "everybody": {
+     "zh": "每个人、大家（强调整体，谓语动词用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，指动作着手发生）",
      "pos": "v.",
-     "ipa": "/ˈlæf/"
+     "ipa": "/bɪˈɡæn/"
+    },
+    "to laugh": {
+     "zh": "笑起来（不定式，作 began 的宾语）",
+     "pos": "phr.",
+     "ipa": "/tə lɑːf/"
+    },
+    "sing": {
+     "zh": "唱歌、歌唱（与 laugh 并列，共用 to）",
+     "pos": "v.",
+     "ipa": "/sɪŋ/"
+    },
+    "and": {
+     "zh": "和、并且（连接 laugh 和 sing 两个并列动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "moment": {
+     "zh": "时刻、瞬间（指某一具体时间点）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
     }
    },
-   "explanation": "**词组**：at that moment「在那一刻」；begin to do sth.「开始做某事」。\n**语法**：laugh and sing 为并列不定式，共用一个 to。"
+   "explanation": "**重点单词**：moment：时刻；everybody：大家；began：开始；laugh：笑；sing：唱歌。\n**短语**：at that moment = 在那一刻、就在这时；begin to do sth = 开始做某事。\n**语法**：began 是 begin 的过去式，全句为一般过去时，叙述过去发生的动作；to laugh and sing 是动词不定式作宾语，laugh 和 sing 两个动词并列，共用一个 to。everybody 是不定代词作主语，视作单数。\n**课文背景**：本句出自《新概念英语》第一册，描写聚会上气氛热烈的场景，大家同时欢笑、唱歌，情绪高涨。\n**整句意思**：就在那个时候，所有人都笑着唱起歌来。"
   }
  ]
 }

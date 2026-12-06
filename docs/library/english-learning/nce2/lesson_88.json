@@ -5,153 +5,450 @@
    "en": "Six men have been trapped in a mine for seventeen hours.",
    "zh": "6个人被困在矿井里已有17个小时了。",
    "words": {
+    "six": {
+     "zh": "六（数词，此处指六名男子）",
+     "pos": "num.",
+     "ipa": "/sɪks/"
+    },
+    "men": {
+     "zh": "男人（man 的复数，此处指六名被困矿工）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
     "trapped": {
-     "zh": "陷入，使陷于困境",
+     "zh": "被困住、困在（trap 的过去分词，指困在封闭空间无法逃出）",
      "pos": "v.",
-     "ipa": "/ˈtɹæp/"
+     "ipa": "/træpt/"
+    },
+    "mine": {
+     "zh": "矿井（开采煤、矿石等的地下坑道）",
+     "pos": "n.",
+     "ipa": "/maɪn/"
+    },
+    "seventeen": {
+     "zh": "十七（数词）",
+     "pos": "num.",
+     "ipa": "/ˌsevənˈtiːn/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，表示时间长度）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
     }
    },
-   "explanation": "**语法**：have been trapped 现在完成时被动语态，表示被困状态从过去持续到现在；for seventeen hours「长达十七小时」，与完成时连用。\n**词组**：be trapped in...「被困在……」。"
+   "explanation": "**重点单词**：trapped：被困；mine：矿井；hours：小时。\n**短语**：be trapped in = 被困在……里；for seventeen hours = 长达17小时（for + 时间段表示持续多久）。\n**语法**：have been trapped 是现在完成时的被动语态，表示“被困”这一状态从过去一直持续到现在；for seventeen hours 与完成时连用，强调持续时间之长。\n**整句意思**：这6个人困在矿井里已经有17个小时了。"
   },
   {
    "en": "If they are not brought to the surface soon they may lose their lives.",
    "zh": "如果不把他们尽快救到地面上来，他们就有可能丧生。",
    "words": {
+    "brought": {
+     "zh": "带到、送到（bring 的过去分词，此处指把人从井下救上来）",
+     "pos": "v.",
+     "ipa": "/brɔːt/"
+    },
     "surface": {
-     "zh": "地面，表面",
+     "zh": "表面、地面（此处指矿井外的地表面）",
      "pos": "n.",
-     "ipa": "/ˈsɝfəs/"
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "soon": {
+     "zh": "很快、尽早（指时间上不拖延）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "may": {
+     "zh": "可能、也许（表示有可能发生的推测）",
+     "pos": "aux.",
+     "ipa": "/meɪ/"
+    },
+    "lose": {
+     "zh": "失去、丧失",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "lives": {
+     "zh": "生命（life 的复数，lose their lives 即丧生）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句，从句用一般现在时表将来，主句用 may + 动词原形表可能性。\n**语法**：are not brought 一般现在时被动语态「被救上来」。\n**词组**：bring... to the surface「把……弄到地面」；lose one's life「丧生」。"
+   "explanation": "**重点单词**：brought：送到；surface：地面；lose their lives：丧生。\n**短语**：bring...to the surface = 把……救到地面上来；lose one's lives = 丧命、丧生。\n**语法**：if 引导真实条件句，从句用一般现在时的被动语态 are not brought（人是“被救”上来），表示将来可能的条件；主句用 may + 动词原形，表示一种可能性而非 certainty。\n**整句意思**：要是不快点把他们救上来，他们可能就没命了。"
   },
   {
    "en": "However, rescue operations are proving difficult.",
    "zh": "然而，事实证明营救工作非常困难。",
-   "words": {},
-   "explanation": "**句型**：However 表转折；prove 此处作系动词「证明是、结果是」，后接形容词 difficult 作表语。\n**语法**：are proving 现在进行时，表示「正逐渐证明」。\n**词组**：rescue operation「营救行动」。"
+   "words": {
+    "however": {
+     "zh": "然而、但是（表转折，常位于句首并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "rescue": {
+     "zh": "营救、救援（此处作名词，修饰 operations）",
+     "pos": "n.",
+     "ipa": "/ˈreskjuː/"
+    },
+    "operations": {
+     "zh": "行动、作业（operation 的复数，指有组织的救援行动）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃnz/"
+    },
+    "proving": {
+     "zh": "证明是、结果显示（prove 的现在分词，此处作系动词）",
+     "pos": "v.",
+     "ipa": "/ˈpruːvɪŋ/"
+    },
+    "difficult": {
+     "zh": "困难的、难办的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；rescue operations：营救行动；proving：证明是。\n**语法**：prove 在此作系动词，prove + 形容词 = “结果是……、事实证明是……”；现在进行时 are proving 强调“目前来看、眼下正显得”困难，而不是永远困难。However 放句首表转折，后加逗号。\n**整句意思**：不过，营救行动眼下看来越来越棘手。"
   },
   {
    "en": "If explosives are used, vibrations will cause the roof of the mine to collapse.",
    "zh": "如果用炸药爆破，震动会引起矿顶塌落。",
    "words": {
     "explosives": {
-     "zh": "炸药",
+     "zh": "炸药（explosive 的复数，指爆破用的爆炸物）",
      "pos": "n.",
-     "ipa": "/ɪksplˈoʊsɪv/"
+     "ipa": "/ɪkˈspləʊsɪvz/"
+    },
+    "used": {
+     "zh": "使用（use 的过去分词，此处构成被动语态）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
     },
     "vibrations": {
-     "zh": "震动",
+     "zh": "震动、颤动（vibration 的复数，指爆破产生的摇晃）",
      "pos": "n.",
-     "ipa": "/vaɪbɹˈeɪʃən/"
+     "ipa": "/vaɪˈbreɪʃnz/"
+    },
+    "cause": {
+     "zh": "引起、导致（常用于 cause sth. to do 结构）",
+     "pos": "v.",
+     "ipa": "/kɔːz/"
+    },
+    "roof": {
+     "zh": "顶、顶部（此处指矿井的顶板）",
+     "pos": "n.",
+     "ipa": "/ruːf/"
     },
     "collapse": {
-     "zh": "坍塌",
+     "zh": "倒塌、塌落（指顶部塌陷下来）",
      "pos": "v.",
-     "ipa": "/kəlˈæps/"
+     "ipa": "/kəˈlæps/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句（一般现在时），主句用 will + 动词原形，即「主将从现」。\n**语法**：are used 一般现在时被动语态。\n**词组**：cause sb./sth. to do sth.「导致……做某事」。"
+   "explanation": "**重点单词**：explosives：炸药；vibrations：震动；collapse：塌落。\n**短语**：cause...to collapse = 导致……塌落；the roof of the mine = 矿井顶部。\n**语法**：if 条件句中，从句用被动语态 are used（炸药“被使用”），主句用 will 表示将产生的后果；cause + 宾语 + to do 是固定结构，表示“引起某人/某物做某事”。\n**整句意思**：如果用炸药爆破，震动会把矿井顶震塌。"
   },
   {
    "en": "Rescue workers are therefore drilling a hole on the north side of the mine.",
    "zh": "因此，营救人员在矿井的北侧钻了一个洞。",
    "words": {
+    "rescue workers": {
+     "zh": "营救人员、救援队员（rescue 作名词修饰 workers）",
+     "pos": "phr.",
+     "ipa": "/ˈreskjuː ˈwɜːkəz/"
+    },
+    "therefore": {
+     "zh": "因此、所以（承接上文表示结果）",
+     "pos": "adv.",
+     "ipa": "/ˈðeəfɔː/"
+    },
     "drilling": {
-     "zh": "钻孔",
+     "zh": "钻孔、打眼（drill 的现在分词，指用钻机打洞）",
      "pos": "v.",
-     "ipa": "/ˈdɹɪl/"
+     "ipa": "/ˈdrɪlɪŋ/"
+    },
+    "hole": {
+     "zh": "洞、孔（此处指钻出的救援通道）",
+     "pos": "n.",
+     "ipa": "/həʊl/"
+    },
+    "north side": {
+     "zh": "北侧、北面（of 短语说明洞的具体位置）",
+     "pos": "phr.",
+     "ipa": "/nɔːθ saɪd/"
     }
    },
-   "explanation": "**句型**：therefore 为插入语，表结果「因此」；on the north side... 为地点状语。\n**语法**：are drilling 现在进行时，表示正在进行。\n**词组**：drill a hole「钻一个洞」；on the north side of...「在……的北侧」。"
+   "explanation": "**重点单词**：therefore：因此；drilling：钻孔；hole：洞。\n**短语**：on the north side of = 在……的北侧；drill a hole = 钻一个洞。\n**语法**：现在进行时 are drilling 表示营救行动正在进行中；therefore 承接上句，点明放弃炸药后改用钻孔的因果逻辑。\n**课文背景**：由于用炸药爆破可能导致矿井塌方、危及被困者，营救队改用钻机从矿井北侧打洞，另辟救援通道。\n**整句意思**：所以营救人员正在矿井北侧打一个洞。"
   },
   {
    "en": "They intend to bring the men up in a special capsule.",
    "zh": "他们准备用一种特制的容器把这6个人救上来。",
    "words": {
+    "intend": {
+     "zh": "打算、准备（intend to do 表示计划做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈtend/"
+    },
+    "bring...up": {
+     "zh": "把……带上来、救上来（bring up 此指把人从井下送到地面）",
+     "pos": "phr.",
+     "ipa": "/brɪŋ ʌp/"
+    },
+    "special": {
+     "zh": "特别的、特制的（指专门为救援设计的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
     "capsule": {
-     "zh": "容器",
+     "zh": "密闭容器、救生舱（此指把人从井里吊上地面的特制罐状容器）",
      "pos": "n.",
-     "ipa": "/ˈkæpsəl/"
+     "ipa": "/ˈkæpsjuːl/"
+    },
+    "in": {
+     "zh": "在……里、借助（表示让人待在容器中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：intend 后接不定式 to bring。\n**词组**：intend to do sth.「打算做某事」；bring... up「把……带上来」；in a special capsule「用特制的容器」，in 表方式。"
+   "explanation": "**重点单词**：intend：打算；capsule：特制容器；special：特制的。\n**短语**：intend to do = 打算做某事；bring the men up = 把这些人救上来。\n**语法**：intend to + 动词原形表示计划、打算；介词 in a special capsule 表示方式，即让人坐在特制容器里被吊上来；up 是副词，修饰 bring 表方向。\n**整句意思**：他们计划用一个特制的封闭容器把这些人吊上来。"
   },
   {
    "en": "If there had not been a hard layer of rock beneath the soil, they would have completed the job in a few hours.",
    "zh": "如果不是因为土壤下面有一层坚硬的岩石，他们的营救工作仅用几个小时就可以完成了。",
    "words": {
+    "hard": {
+     "zh": "坚硬的、硬的（形容岩石不易钻透）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
     "layer": {
-     "zh": "层",
+     "zh": "层、地层（指叠在其他物质之间的一层东西）",
      "pos": "n.",
-     "ipa": "/ˈleɪɚ/"
+     "ipa": "/ˈleɪə/"
+    },
+    "rock": {
+     "zh": "岩石、岩层（此处指地下的坚硬石层）",
+     "pos": "n.",
+     "ipa": "/rɒk/"
     },
     "beneath": {
-     "zh": "在......之下",
+     "zh": "在……下方、在……底下（较正式的介词，相当于 under）",
      "pos": "prep.",
-     "ipa": "/bɪnˈiθ/"
+     "ipa": "/bɪˈniːθ/"
+    },
+    "soil": {
+     "zh": "土壤、泥土（地面上可供植物生长的土层）",
+     "pos": "n.",
+     "ipa": "/sɔɪl/"
+    },
+    "completed": {
+     "zh": "完成、结束（complete 的过去分词，指把工作干完）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "job": {
+     "zh": "工作、活儿（此处指营救作业这项任务）",
+     "pos": "n.",
+     "ipa": "/dʒɒb/"
+    },
+    "in a few hours": {
+     "zh": "在几个小时之内（in + 时间段表示完成某事所需的时间）",
+     "pos": "phr.",
+     "ipa": "/ɪn ə fjuː ˈaʊəz/"
     }
    },
-   "explanation": "**句型**：虚拟语气，与过去事实相反：if 从句用 had + 过去分词，主句用 would have + 过去分词。\n**词组**：there had not been「（如果当时）没有」，there be 句型的虚拟形式；a layer of「一层……」；beneath the soil「在土壤之下」。"
+   "explanation": "**重点单词**：layer：层；rock：岩石；beneath：在……下面；completed：完成。\n**短语**：a layer of rock = 一层岩石；in a few hours = 几小时之内。\n**语法**：这是与过去事实相反的虚拟条件句：if 从句用过去完成时 had not been，主句用 would have completed，表示「本来可以完成，实际却没有完成」。\n**整句意思**：要不是土层底下横着一层硬岩石，他们本来几个小时就能把这活儿干完。"
   },
   {
    "en": "As it is, they have been drilling for sixteen hours and they still have a long way to go.",
    "zh": "实际情况是，他们已连续钻了16个小时了，但离钻透还早着呢。",
    "words": {
+    "as it is": {
+     "zh": "实际情况是、照现在这样（用来引出与前面假设相反的现实状况）",
+     "pos": "phr.",
+     "ipa": "/æz ɪt ɪz/"
+    },
     "drilling": {
-     "zh": "钻孔",
+     "zh": "钻孔、钻探（drill 的现在分词，指往地下打钻）",
      "pos": "v.",
-     "ipa": "/ˈdɹɪl/"
+     "ipa": "/ˈdrɪlɪŋ/"
+    },
+    "sixteen": {
+     "zh": "十六（数字，此处指连续钻探16个小时）",
+     "pos": "num.",
+     "ipa": "/ˌsɪkˈstiːn/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态持续未变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "a long way to go": {
+     "zh": "还有很长的路要走、离完成还早（习惯表达，指离目标还很远）",
+     "pos": "phr.",
+     "ipa": "/ə lɒŋ weɪ tə ɡəʊ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；to go 为不定式作 way 的后置定语。\n**语法**：have been drilling 现在完成进行时，表示动作从过去持续到现在；for sixteen hours 与完成时连用。\n**词组**：as it is「实际上、照目前情况看」；have a long way to go「还有很长的路要走」。"
+   "explanation": "**短语**：as it is = 实际情况是、事实上（与上句虚拟假设形成对照）；a long way to go = 还有很长一段路、离成功还早。\n**语法**：have been drilling 是现在完成进行时（have been + doing），强调「钻」这一动作从16小时前一直持续到现在，并且还在继续。\n**整句意思**：可实际上呢，他们已经一个钻头连续打了16个小时，离钻透还远着呢。"
   },
   {
    "en": "Meanwhile, a microphone, which was lowered into the mine two hours ago, has enabled the men to keep in touch with their closest relatives.",
    "zh": "与此同时，两个小时以前放下井去的一只麦克风使井下的人可以与其亲属保持联系。",
    "words": {
+    "meanwhile": {
+     "zh": "与此同时、其间（用于引出同一时间段内发生的另一件事）",
+     "pos": "adv.",
+     "ipa": "/ˌmiːnˈwaɪl/"
+    },
+    "microphone": {
+     "zh": "麦克风、扩音器（用来传声的设备）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkrəfəʊn/"
+    },
     "lowered": {
-     "zh": "放下，降低",
+     "zh": "放下、降下（lower 的过去式，指把东西往低处送）",
      "pos": "v.",
-     "ipa": "/ˈloʊɚ/"
+     "ipa": "/ˈləʊəd/"
+    },
+    "mine": {
+     "zh": "矿井、矿坑（注意：此处是名词「矿」，不是「我的」）",
+     "pos": "n.",
+     "ipa": "/maɪn/"
+    },
+    "enabled": {
+     "zh": "使能够、使可以（enable 的过去分词，enable sb. to do sth. 使某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbld/"
+    },
+    "keep in touch with": {
+     "zh": "与……保持联系、保持联络（固定短语）",
+     "pos": "phr.",
+     "ipa": "/kiːp ɪn tʌtʃ wɪð/"
+    },
+    "closest": {
+     "zh": "最亲近的（close 的最高级，指关系最近的家人）",
+     "pos": "adj.",
+     "ipa": "/ˈkləʊsɪst/"
+    },
+    "relatives": {
+     "zh": "亲属、亲戚（relative 的复数，指有血缘或婚姻关系的人）",
+     "pos": "n.",
+     "ipa": "/ˈrelətɪvz/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 microphone，用两个逗号隔开作插入成分；to keep... 作宾语 the men 的补足语。\n**语法**：was lowered 一般过去时被动语态；has enabled 现在完成时。\n**词组**：enable sb. to do sth.「使某人能够做某事」；keep in touch with...「与……保持联系」。"
+   "explanation": "**重点单词**：meanwhile：与此同时；lowered：放下；enabled：使能够；relatives：亲属。\n**短语**：keep in touch with... = 与……保持联系；enable sb. to do sth. = 使某人能够做某事。\n**语法**：which was lowered into the mine two hours ago 是非限制性定语从句，插入修饰 a microphone，从句内用了一般过去时的被动语态 was lowered；主句谓语 has enabled 用现在完成时，强调麦克风对现在产生的效果。\n**整句意思**：与此同时，两小时前被放进矿井的那只麦克风，让井下的人能同最亲的家人保持联系了。"
   },
   {
    "en": "Though they are running out of food and drink, the men are cheerful and confident that they will get out soon.",
    "zh": "虽然他们的食物和饮料都快消耗尽了，但这些人的心情很好，坚信他们很快就会出去。",
-   "words": {},
-   "explanation": "**句型**：Though 引导让步状语从句；that 引导从句，说明 confident 的内容。\n**语法**：are running out of 现在进行时，表示「即将用完」。\n**词组**：run out of...「用完、耗尽……」；be confident that...「确信……」；get out「出去」。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不能和 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "running out of": {
+     "zh": "用完、快耗尽（run out of 的现在分词，指存的东西快没有了）",
+     "pos": "phr.",
+     "ipa": "/ˈrʌnɪŋ aʊt ɒv/"
+    },
+    "food": {
+     "zh": "食物、食品",
+     "pos": "n.",
+     "ipa": "/fuːd/"
+    },
+    "cheerful": {
+     "zh": "高兴的、情绪好的（形容人心情愉快）",
+     "pos": "adj.",
+     "ipa": "/ˈtʃɪəfl/"
+    },
+    "confident": {
+     "zh": "确信的、有信心的（后面常接 that 从句说明确信的内容）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒnfɪdənt/"
+    },
+    "get out": {
+     "zh": "出去、脱身出来（此处指逃出矿井脱困）",
+     "pos": "phr.",
+     "ipa": "/ɡet aʊt/"
+    },
+    "soon": {
+     "zh": "很快、不久",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    }
+   },
+   "explanation": "**重点单词**：though：虽然；cheerful：情绪好的；confident：坚信的。\n**短语**：run out of... = 用完、耗尽（此处 are running out of 表示「正日渐耗尽」）；get out = 出去、脱困。\n**语法**：though 引导让步状语从句，与主句形成转折；confident 后的 that 从句进一步说明「自信」的具体内容；be running out of 用现在进行时强调「快用完了」这一正在发生的变化。\n**整句意思**：尽管吃的喝的都快见底了，这些人还是乐呵呵的，坚信自己很快就能出去。"
   },
   {
    "en": "They have been told that rescue operations are progressing smoothly.",
    "zh": "他们一直被告知营救工作进行得非常顺利。",
    "words": {
-    "progressing": {
-     "zh": "进展，进行",
+    "told": {
+     "zh": "告知、告诉（tell 的过去分词，此处用于被动语态）",
      "pos": "v.",
-     "ipa": "/ˈpɹɑɡɹˌɛs/"
+     "ipa": "/təʊld/"
+    },
+    "rescue": {
+     "zh": "营救、救援（此处作名词，修饰 operations）",
+     "pos": "n.",
+     "ipa": "/ˈreskjuː/"
+    },
+    "operations": {
+     "zh": "行动、作业（operation 的复数，rescue operations 即营救行动）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃnz/"
+    },
+    "progressing": {
+     "zh": "进行、进展（progress 的现在分词，指工作正在向前推进）",
+     "pos": "v.",
+     "ipa": "/prəˈɡresɪŋ/"
     },
     "smoothly": {
-     "zh": "顺利地",
+     "zh": "顺利地、平稳地（形容进展没有波折）",
      "pos": "adv.",
-     "ipa": "/ˈsmuðli/"
+     "ipa": "/ˈsmuːðli/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，主句为被动语态，即「被告知……」。\n**语法**：have been told 现在完成时被动语态；are progressing 现在进行时。\n**词组**：progress smoothly「进展顺利」。"
+   "explanation": "**重点单词**：told：告知；rescue：营救；progressing：进展；smoothly：顺利地。\n**语法**：have been told 是现在完成时的被动语态（have been + 过去分词），表示「一直被告知」；that 引导宾语从句，说明被告知的内容，从句用现在进行时 are progressing，表示营救工作正在进行之中。\n**整句意思**：一直有人告诉他们，营救工作进展得非常顺利。"
   },
   {
    "en": "If they knew how difficult it was to drill through the hard rock, they would lose heart.",
    "zh": "如果他们知道了钻透那坚硬的岩石有多么困难，他们会丧失信心的。",
    "words": {
-    "drill": {
-     "zh": "钻孔",
+    "knew": {
+     "zh": "知道、了解（know 的过去式，用于虚拟语气）",
      "pos": "v.",
-     "ipa": "/ˈdɹɪl/"
+     "ipa": "/njuː/"
+    },
+    "how": {
+     "zh": "多么（引导感叹式从句，修饰 difficult 表示程度）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "difficult": {
+     "zh": "困难的、不容易的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "drill through": {
+     "zh": "钻透、钻穿（drill + through 表示钻孔穿过某物）",
+     "pos": "phr.",
+     "ipa": "/drɪl θruː/"
+    },
+    "hard": {
+     "zh": "坚硬的（形容岩石非常硬）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "rock": {
+     "zh": "岩石、岩层",
+     "pos": "n.",
+     "ipa": "/rɒk/"
+    },
+    "lose heart": {
+     "zh": "丧失信心、灰心泄气（固定短语，注意 heart 前不加冠词）",
+     "pos": "phr.",
+     "ipa": "/luːz hɑːt/"
     }
    },
-   "explanation": "**句型**：虚拟语气，与现在事实相反：if 从句用一般过去时，主句用 would + 动词原形；how 引导宾语从句，从句中 it 作形式主语，真正主语为 to drill through the hard rock。\n**词组**：lose heart「丧失信心」；drill through...「钻透……」。"
+   "explanation": "**重点单词**：knew：知道；difficult：困难；drill through：钻透；lose heart：丧失信心。\n**短语**：drill through the hard rock = 钻透坚硬的岩石；lose heart = 灰心、泄气。\n**语法**：这是与现在事实相反的虚拟语气：if 从句用一般过去式 knew，主句用 would + 动词原形 lose；从句中 how difficult it was to drill through the hard rock 是感叹结构，it 作形式主语，真正的主语是不定式 to drill through the hard rock。\n**整句意思**：要是他们知道钻穿这层硬石头有多难，恐怕早就泄气了。"
   }
  ]
 }

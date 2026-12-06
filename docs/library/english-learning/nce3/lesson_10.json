@@ -5,218 +5,604 @@
    "en": "The great ship, Titanic, sailed for New York from Southampton on April 10th, 1912.",
    "zh": "巨轮「泰坦尼克」号1912年4月10日从南安普敦起锚驶向纽约。",
    "words": {
-    "southampton": {
-     "zh": "南安普敦（英国港市）",
+    "great": {
+     "zh": "巨大的、庞大的（形容船体规模惊人）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "ship": {
+     "zh": "轮船、大船（海上交通工具）",
      "pos": "n.",
-     "ipa": "/ˌsaʊθhˈæmptən/"
+     "ipa": "/ʃɪp/"
+    },
+    "Titanic": {
+     "zh": "「泰坦尼克」号（1912年首航即沉没的英国豪华邮轮，专有名词）",
+     "pos": "n.",
+     "ipa": "/taɪˈtænɪk/"
+    },
+    "sailed": {
+     "zh": "启航、航行（sail 的过去式，指船只起程出海行驶）",
+     "pos": "v.",
+     "ipa": "/seɪld/"
+    },
+    "for": {
+     "zh": "往、开往（sail for 表示航行的目的地）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "Southampton": {
+     "zh": "南安普敦（英国南部著名港口城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/saʊθˈæmptən/"
+    },
+    "on": {
+     "zh": "在（用于具体日期之前，如 on April 10th）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "April": {
+     "zh": "四月（一年中的第四个月）",
+     "pos": "n.",
+     "ipa": "/ˈeɪprəl/"
     }
    },
-   "explanation": "**句型**：Titanic 为 The great ship 的同位语。\n**词组**：sail for + 目的地「驶向……」；sail from + 出发地「从……起航」。"
+   "explanation": "**重点单词**：sailed：启航；great：巨大的；Titanic：「泰坦尼克」号；from……for……：从某地驶往某地。\n**短语**：sail for + 地点「启航前往某地」；from Southampton「从南安普敦出发」；on April 10th, 1912「在1912年4月10日」，具体日期前必须用 on。\n**语法**：一般过去时 sailed 陈述历史事实；Titanic 是 ship 的同位语，用两个逗号隔开补充说明船名；from Southampton 与 for New York 分别交代出发港和目的地，时间状语 on April 10th, 1912 置于句末。\n**课文背景**：「泰坦尼克」号是当时世界上最大的豪华邮轮，1912年4月从英国南安普敦港开始首航，目的地是美国纽约，途中不幸撞上冰山沉没。\n**整句意思**：1912年4月10日，「泰坦尼克」号巨轮驶离南安普敦港，启程开往纽约。"
   },
   {
    "en": "She was carrying 1,316 passengers and crew of 891.",
    "zh": "船上载有1,316名乘客与891名船员。",
-   "words": {},
-   "explanation": "**语法**：过去进行时 was carrying，描述当时船上的载客状态；She 指代轮船，船只常用 she 称代。\n**词组**：crew of 891「891 名船员」（原句 crew 前无冠词），与 1,316 passengers 并列作 carrying 的宾语。"
+   "words": {
+    "she": {
+     "zh": "她（此指「泰坦尼克」号，英语习惯用 she 称呼轮船、国家等，带有喜爱色彩）",
+     "pos": "pron.",
+     "ipa": "/ʃi/"
+    },
+    "carrying": {
+     "zh": "载有、装载（carry 的过去进行时形式，指船上搭载着）",
+     "pos": "v.",
+     "ipa": "/ˈkæriɪŋ/"
+    },
+    "passengers": {
+     "zh": "乘客（passenger 的复数，指乘船出行的人）",
+     "pos": "n.",
+     "ipa": "/ˈpæsɪndʒəz/"
+    },
+    "crew": {
+     "zh": "全体船员（集合名词，本身指整个团队，不加复数）",
+     "pos": "n.",
+     "ipa": "/kruː/"
+    },
+    "and": {
+     "zh": "和、与（连接并列的两组人数）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "of": {
+     "zh": "共、总数为（crew of 891 即船员共891人）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    }
+   },
+   "explanation": "**重点单词**：carrying：载有；passengers：乘客；crew：全体船员。\n**语法**：过去进行时 was carrying 表示首航当时船上正搭载着这些人；she 指代「泰坦尼克」号，英语中轮船常被称为 she；crew 是集合名词，of 891 说明船员总数，1,316 与 891 是两组并列数字。\n**整句意思**：这艘船当时载着1316名乘客和891名船员。"
   },
   {
    "en": "Even by modern standards, the 46,000 ton Titanic was a colossal ship.",
    "zh": "即使按现代标准来衡量，46,000吨的「泰坦尼克」号也算得上一艘巨轮了。",
    "words": {
-    "colossal": {
-     "zh": "庞大的",
+    "even": {
+     "zh": "即使、甚至（加强语气，表示退一步说也……）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "by": {
+     "zh": "按照、依据（by modern standards 按现代的标准）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "modern": {
+     "zh": "现代的、当代的（指我们如今这个时代）",
      "pos": "adj.",
-     "ipa": "/kəlˈɑsəl/"
+     "ipa": "/ˈmɒdn/"
+    },
+    "standards": {
+     "zh": "标准（standard 的复数，衡量事物的尺度）",
+     "pos": "n.",
+     "ipa": "/ˈstændədz/"
+    },
+    "ton": {
+     "zh": "吨（重量单位，数词后作定语时用单数形式）",
+     "pos": "n.",
+     "ipa": "/tʌn/"
+    },
+    "colossal": {
+     "zh": "巨大的、庞然的（形容体积大得惊人，比 big/ large 程度更强）",
+     "pos": "adj.",
+     "ipa": "/kəˈlɒsl/"
     }
    },
-   "explanation": "**词组**：by modern standards「按现代标准衡量」；even「即使」，用于强调。"
+   "explanation": "**重点单词**：colossal：巨大的；by modern standards：按现代标准；even：即使。\n**短语**：by … standards「按……的标准衡量」；46,000 ton「四万六千吨的」，数词 + ton 作定语修饰名词时 ton 用单数。\n**语法**：Even by modern standards 是介词短语作让步状语，置于句首并用逗号隔开，语气上是「退一步说」；主句是一般过去时 was；colossal 作定语修饰 ship。\n**课文背景**：「泰坦尼克」号排水量约4.6万吨，在1912年是世界之最，即使放在今天也属于超大型船舶。\n**整句意思**：就算拿现在的标准来衡量，四万六千吨的「泰坦尼克」号也是一艘不折不扣的庞然大物。"
   },
   {
    "en": "At the time, however, she was not only the largest ship that had ever been built, but was regarded as unsinkable, for she had sixteen watertight compartments.",
    "zh": "当时，这艘轮船不仅是造船史上建造的最大的一艘船，而且也被认为是不会沉没的，因为船由16个密封舱组成。",
    "words": {
-    "watertight": {
-     "zh": "不漏水的",
+    "however": {
+     "zh": "然而、可是（表示转折，常被逗号包围插入句中）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "largest": {
+     "zh": "最大的（large 的最高级，指有史以来体积最大）",
      "pos": "adj.",
-     "ipa": "/ˈwɔtɚtˌaɪt/"
+     "ipa": "/ˈlɑːdʒɪst/"
+    },
+    "built": {
+     "zh": "建造（build 的过去分词，与 had been 连用构成被动语态）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "regarded": {
+     "zh": "被认为、被看作（be regarded as 认为……是……）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːdɪd/"
+    },
+    "unsinkable": {
+     "zh": "不会沉没的（un-「不」+ sink「沉」+ -able「能……的」构成）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈsɪŋkəbl/"
+    },
+    "watertight": {
+     "zh": "水密的、不漏水的（water「水」+ tight「封紧的」复合而成）",
+     "pos": "adj.",
+     "ipa": "/ˈwɔːtətaɪt/"
     },
     "compartments": {
-     "zh": "（轮船的）密封舱",
+     "zh": "隔舱、密封舱（compartment 的复数，指船体分隔出的密闭空间）",
      "pos": "n.",
-     "ipa": "/kəmpˈɑɹtmənt/"
+     "ipa": "/kəmˈpɑːtmənts/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**句型**：not only... but (also)... 连接两个并列谓语；that had ever been built 为定语从句修饰 ship；for 为并列连词，表原因。\n**语法**：had ever been built 为过去完成时的被动语态，表示「在此之前曾被建造的」。\n**词组**：be regarded as「被认为是」；at the time「当时」。"
+   "explanation": "**重点单词**：unsinkable：不会沉没的；watertight：水密的；compartments：密封舱；regarded：被认为。\n**短语**：not only … but …「不但……而且……」连接两个并列谓语；be regarded as「被认为是……」；at the time「在当时」。\n**语法**：that had ever been built 是定语从句修饰 ship，用过去完成时被动语态（had been built），强调「在此以前的造船史上」；第二个分句省略主语 she（but [she] was regarded as…）；for 是并列连词，连接表示原因的分句，全句共用主语 she。\n**课文背景**：船底被分隔成16个水密舱，舱壁很高且舱门可自动关闭，设计者据此宣称它「永不沉没」，这一说法当时广为流传。\n**整句意思**：在当时，这艘船不只是造船史上最大的一艘，人们还认定它根本不会沉，理由是船体由16个水密隔舱构成。"
   },
   {
    "en": "Even if two of these were flooded, she would still be able to float.",
    "zh": "即使有两个舱进水，仍可漂浮在水面上。",
    "words": {
+    "even if": {
+     "zh": "即使、纵然（引导让步状语从句，表示假设发生也……）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "two": {
+     "zh": "两个（two of these 即这16个舱中的两个）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
     "flooded": {
-     "zh": "充满水",
+     "zh": "进水、被灌满水（flood 的过去式被动，指海水涌入船舱）",
      "pos": "v.",
-     "ipa": "/ˈflʌd/"
+     "ipa": "/ˈflʌdɪd/"
+    },
+    "still": {
+     "zh": "仍然、依旧（强调条件成立时结果不变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，与从句配合表示假设结果）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be able to": {
+     "zh": "能够、可以（表示能力，相当于 can）",
+     "pos": "phr.",
+     "ipa": "/biː ˈeɪbl tu/"
     },
     "float": {
-     "zh": "漂浮，飘浮",
+     "zh": "漂浮、浮在水面（指船不下沉而浮于海上）",
      "pos": "v.",
-     "ipa": "/ˈfloʊt/"
+     "ipa": "/fləʊt/"
     }
    },
-   "explanation": "**语法**：虚拟语气：从句用过去式 were flooded，主句用 would + 动词原形，表示对将来情况的假设。\n**词组**：even if「即使」，引导让步状语从句；be able to do sth「能够做某事」。"
+   "explanation": "**重点单词**：even if：即使；flooded：进水；float：漂浮。\n**短语**：even if「就算、即使」引导让步从句；be able to do sth.「能够做某事」；two of these「其中两个」。\n**语法**：这是典型的条件假设句型：从句用 if + 过去式（被动 were flooded），主句用 would + 动词原形，表示对将来不太可能情况的假设——「即便假设成真，船也依然会……」。\n**课文背景**：设计者声称即使多个水密舱进水，船体仍可保持漂浮，但实际冰山划破的舱室数量超出了设计承受的极限。\n**整句意思**：就算有两个密封舱灌进了水，这艘船照样能浮在水面上。"
   },
   {
    "en": "The tragic sinking of this great liner will always be remembered, for she went down on her first voyage with heavy loss of life.",
    "zh": "然而，这艘巨轮首航就下沉，造成大批人员死亡。人们将永远记着这艘巨轮的沉没惨剧。",
    "words": {
     "tragic": {
-     "zh": "悲惨的",
+     "zh": "悲惨的、悲剧性的（形容结局令人痛心）",
      "pos": "adj.",
-     "ipa": "/ˈtɹædʒɪk/"
+     "ipa": "/ˈtrædʒɪk/"
+    },
+    "sinking": {
+     "zh": "沉没（sink 的动名词名词化，指船下沉这件事）",
+     "pos": "n.",
+     "ipa": "/ˈsɪŋkɪŋ/"
     },
     "liner": {
-     "zh": "班船",
+     "zh": "邮轮、班轮（按航线定期航行的大型客船）",
      "pos": "n.",
-     "ipa": "/ˈlaɪnɚ/"
+     "ipa": "/ˈlaɪnə/"
+    },
+    "remembered": {
+     "zh": "被铭记、被记住（remember 的被动形式，主语是「沉没」这件事）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembəd/"
+    },
+    "went down": {
+     "zh": "沉没、下沉（go down 的过去式，专指船只沉入海中）",
+     "pos": "phr.",
+     "ipa": "/went daʊn/"
     },
     "voyage": {
-     "zh": "航行",
+     "zh": "航行、航程（尤指长途海上旅程，first voyage 即首航）",
      "pos": "n.",
-     "ipa": "/ˈvɔɪədʒ/"
+     "ipa": "/ˈvɔɪɪdʒ/"
+    },
+    "loss": {
+     "zh": "丧失、损失（loss of life 指人员死亡）",
+     "pos": "n.",
+     "ipa": "/lɒs/"
+    },
+    "first": {
+     "zh": "第一次的、首次的（序数词作定语）",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表原因。\n**语法**：will always be remembered 为一般将来时的被动语态。\n**词组**：go down「下沉」；with heavy loss of life「造成大批人员死亡」。"
+   "explanation": "**重点单词**：sinking：沉没；liner：邮轮；voyage：航程；loss of life：人员死亡。\n**短语**：go down「（船）沉没」；first voyage「首航、处女航」；heavy loss of life「重大人员伤亡」。\n**语法**：will always be remembered 是一般将来时被动语态，「将永远被铭记」，执行者（人们）不必说出；主语 the tragic sinking of this great liner 以动名词 sinking 作中心名词；for 引导原因分句，说明它被永远铭记的原因。\n**课文背景**：1912年4月14日深夜，「泰坦尼克」号在首航中撞上冰山，约两个多小时后沉入大西洋，1500多人罹难，成为历史上最著名的海难之一。\n**整句意思**：这艘巨轮首航便沉入海底，夺去了那么多人的生命，它的悲惨沉没人们永远不会忘记。"
   },
   {
    "en": "Four days after setting out, while the Titanic was sailing across the icy water of the North Atlantic, a huge iceberg was suddenly spotted by a lookout.",
    "zh": "「泰坦尼克」号起航后的第4天，当它正行驶在北大西洋冰冷的海面上时，突然，瞭望员发现一座冰山。",
    "words": {
+    "setting out": {
+     "zh": "出发、启航（set out 的动名词形式，指船只启程出发）",
+     "pos": "phr.",
+     "ipa": "/ˈsetɪŋ aʊt/"
+    },
+    "icy": {
+     "zh": "冰冷刺骨的、结冰的（形容海水的低温）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪsi/"
+    },
+    "sailing": {
+     "zh": "航行、行驶（sail 的现在分词，指船正在海上行进）",
+     "pos": "v.",
+     "ipa": "/ˈseɪlɪŋ/"
+    },
+    "across": {
+     "zh": "横越、穿过（表示横跨整片海域）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（形容冰山体积之大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
     "iceberg": {
-     "zh": "冰山",
+     "zh": "冰山（从冰川脱落漂浮在海中的巨大冰块）",
      "pos": "n.",
-     "ipa": "/ˈaɪsbɚɡ/"
+     "ipa": "/ˈaɪsbɜːɡ/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "spotted": {
+     "zh": "发现、察觉（spot 的过去分词，指从远处认出、看到）",
+     "pos": "v.",
+     "ipa": "/ˈspɒtɪd/"
     },
     "lookout": {
-     "zh": "瞭望员",
+     "zh": "瞭望员（船上专门负责观察瞭望海面情况的人）",
      "pos": "n.",
-     "ipa": "/ˈlʊkˌaʊt/"
+     "ipa": "/ˈlʊkaʊt/"
     }
    },
-   "explanation": "**句型**：while 引导时间状语从句，用过去进行时表背景；主句 was spotted 为被动语态，by a lookout 为动作执行者。\n**词组**：set out「启程」，after 为介词，后接动名词 setting out；Four days after...「……之后四天」。"
+   "explanation": "**语法**：Four days after setting out 中 after 是介词，后接动名词 setting out；while 引导时间状语从句，用过去进行时 was sailing 表示当时正在进行的动作；主句 a huge iceberg was suddenly spotted 是一般过去时被动语态，发现者 lookout 由 by 引出。\n**短语**：set out = 出发、启航；sail across = 航行穿过；the North Atlantic = 北大西洋。\n**课文背景**：1912年4月「泰坦尼克」号从英国南安普敦首航纽约，号称“永不沉没”，却在北大西洋撞上冰山沉没。\n**整句意思**：起航才四天，泰坦尼克号正穿越北大西洋冰冷的海面，就在这时，瞭望员突然发现了一座巨大的冰山。"
   },
   {
    "en": "After the alarm had been given, the great ship turned sharply to avoid a direct collision.",
    "zh": "警报响过不久，巨轮急转弯，以避免与冰山正面相撞。",
    "words": {
-    "collision": {
-     "zh": "碰撞",
+    "alarm": {
+     "zh": "警报、警报声（遇到危险时发出的警示信号）",
      "pos": "n.",
-     "ipa": "/kəlˈɪʒən/"
+     "ipa": "/əˈlɑːm/"
+    },
+    "great": {
+     "zh": "巨大的、庞大的（形容船体之大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "turned": {
+     "zh": "转向、转弯（turn 的过去式，指改变航行方向）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "sharply": {
+     "zh": "急剧地、猛烈地（形容转弯幅度大、动作急）",
+     "pos": "adv.",
+     "ipa": "/ˈʃɑːpli/"
+    },
+    "avoid": {
+     "zh": "避免、避开（设法不发生某事，后接名词或动名词）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "direct": {
+     "zh": "正面的、直接的（指迎头相对的撞击）",
+     "pos": "adj.",
+     "ipa": "/dəˈrekt/"
+    },
+    "collision": {
+     "zh": "碰撞、相撞（两物相撞，动词为 collide）",
+     "pos": "n.",
+     "ipa": "/kəˈlɪʒn/"
     }
    },
-   "explanation": "**语法**：从句 had been given 为过去完成时的被动语态，表示先于主句动作发生。\n**词组**：give the alarm「发出警报」；to avoid... 为不定式作目的状语；a direct collision「正面相撞」。"
+   "explanation": "**语法**：after 引导时间状语从句，用过去完成时被动语态 had been given，表示“发警报”发生在“转弯”之前，即“过去的过去”。\n**短语**：turn sharply = 急转弯；to avoid... 不定式作目的状语；avoid a direct collision = 避免正面相撞。\n**重点单词**：avoid 后接名词或动名词；collision 的动词形式是 collide with（与……相撞）。\n**整句意思**：警报一响，这艘巨轮就猛地拐了个大弯，免得跟冰山迎头相撞。"
   },
   {
    "en": "The Titanic turned just in time, narrowly missing the immense wall of ice which rose over 100 feet out of the water beside her.",
    "zh": "「泰坦尼克」号这个弯拐得及时，紧贴着高出海面100英尺的巨大的冰墙擦过去。",
    "words": {
+    "just in time": {
+     "zh": "正好及时、恰到好处（赶在危难发生之前）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst ɪn taɪm/"
+    },
     "narrowly": {
-     "zh": "刚刚，勉强地",
+     "zh": "勉强地、险些（差一点点就发生坏结果）",
      "pos": "adv.",
-     "ipa": "/ˈnɛɹoʊli/"
+     "ipa": "/ˈnærəʊli/"
     },
     "missing": {
-     "zh": "避开",
+     "zh": "错过、避开（miss 的现在分词，指差一点撞上而未撞上）",
      "pos": "v.",
-     "ipa": "/ˈmɪs/"
+     "ipa": "/ˈmɪsɪŋ/"
+    },
+    "immense": {
+     "zh": "巨大的、浩大的（强调体积超乎寻常）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmens/"
+    },
+    "rose": {
+     "zh": "耸立、升起（rise 的过去式，指冰墙从水中立起）",
+     "pos": "v.",
+     "ipa": "/rəʊz/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位，约30厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，修饰前面的冰墙）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "beside": {
+     "zh": "在……旁边、紧挨着（指冰墙位于船侧）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪd/"
     }
    },
-   "explanation": "**句型**：narrowly missing... 为现在分词短语，作结果状语（逻辑主语是 The Titanic）；which 引导定语从句修饰 the immense wall of ice。\n**词组**：just in time「正及时」；narrowly「勉强地，差一点就……」；rise out of the water「高出水面」。"
+   "explanation": "**语法**：narrowly missing... 是现在分词短语作结果状语，补充说明转弯带来的结果；which rose over 100 feet out of the water 是定语从句，修饰 the immense wall of ice；rose 是 rise（耸立）的过去式，勿与 raise（举起）混淆。\n**短语**：just in time = 恰好来得及、正是时候；narrowly miss = 险些撞上、差一点碰着。\n**整句意思**：泰坦尼克号这一转弯转得正是时候，堪堪擦着那堵从海里立起、高出水面100多英尺的巨大冰墙滑了过去。"
   },
   {
    "en": "Suddenly, there was a slight trembling sound from below, and the captain went down to see what had happened.",
    "zh": "突然，从船舱下部传来一声微颤音，船长走下船舱去查看究竟。",
    "words": {
     "slight": {
-     "zh": "轻微的",
+     "zh": "轻微的、细小的（形容声响很弱）",
      "pos": "adj.",
-     "ipa": "/ˈslaɪt/"
+     "ipa": "/slaɪt/"
     },
     "trembling": {
-     "zh": "震颤",
+     "zh": "颤动的、颤抖的（tremble 的现在分词作定语，形容声音带有颤动）",
+     "pos": "adj.",
+     "ipa": "/ˈtremblɪŋ/"
+    },
+    "sound": {
+     "zh": "声音、声响（指听到的动静）",
+     "pos": "n.",
+     "ipa": "/saʊnd/"
+    },
+    "below": {
+     "zh": "在下方、在下面（指船的下层舱位）",
+     "pos": "adv.",
+     "ipa": "/bɪˈləʊ/"
+    },
+    "captain": {
+     "zh": "船长（负责指挥整艘船的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "went down": {
+     "zh": "走下去、下到（go down 的过去式，指前往船的下层）",
+     "pos": "phr.",
+     "ipa": "/ˌwent ˈdaʊn/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式，what had happened = 出了什么事）",
      "pos": "v.",
-     "ipa": "/ˈtɹɛmbəl/"
+     "ipa": "/ˈhæpənd/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；to see... 为不定式作目的状语；what had happened 为宾语从句，作 see 的宾语。\n**词组**：from below「从下面」；go down「走下去」。"
+   "explanation": "**语法**：there was 是 there be 句型，表示“传来一声……”；and 连接两个并列分句；what had happened 是宾语从句，作 see 的宾语，用过去完成时表示船长下去查看之前事情已经发生。\n**短语**：go down = 走下去、下到底层；trembling sound = 颤动的声响；from below = 从下面（底舱）传来。\n**整句意思**：突然，底舱那边传来一阵轻微的颤动声，船长便下到底下去看看出了什么事。"
   },
   {
    "en": "The noise had been so faint that no one thought that the ship had been damaged.",
    "zh": "由于这个声音非常轻，没人会想到船身已遭损坏。",
    "words": {
+    "noise": {
+     "zh": "响声、声响（不大的声音或杂音）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
+    },
     "faint": {
-     "zh": "微弱的",
+     "zh": "微弱的、模糊的（形容声音小得难以察觉）",
      "pos": "adj.",
-     "ipa": "/ˈfeɪnt/"
+     "ipa": "/feɪnt/"
+    },
+    "so...that": {
+     "zh": "如此……以至于……（引导结果状语从句的固定结构）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "no one": {
+     "zh": "没有任何人（作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈnəʊ wʌn/"
+    },
+    "thought": {
+     "zh": "想到、认为（think 的过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "damaged": {
+     "zh": "被损坏、受损（damage 的过去分词，指船体遭到破坏）",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒd/"
     }
    },
-   "explanation": "**句型**：so... that... 引导结果状语从句「如此……以至于……」；thought 后接 that 宾语从句。\n**语法**：had been damaged 为过去完成时的被动语态；no one 作主语，谓语用单数 thought。"
+   "explanation": "**语法**：so faint that... 是 so...that 结构，引导结果状语从句，“如此……以至于”；had been faint 和 had been damaged 都用过去完成时，表示声音轻微和船体受损都发生在人们的想法之前，后者还是被动语态。\n**短语**：so + adj. + that = 如此……以至于；be damaged = 遭到损坏。\n**重点单词**：faint 强调声音微弱得难以察觉；damage 指物体受到破坏、损坏。\n**整句意思**：那声音小得几乎听不见，所以谁也没想到船身其实已经被撞坏了。"
   },
   {
    "en": "Below, the captain realized to his horror that the Titanic was sinking rapidly, for five of her sixteen watertight compartments had already been flooded!",
    "zh": "在下面，船长惊恐地发现「泰坦尼克」号正在急速下沉，16个密封舱已有5个进水。",
    "words": {
+    "realized": {
+     "zh": "意识到、发现（realize 的过去式，指明白真相）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
     "horror": {
-     "zh": "恐惧",
+     "zh": "恐惧、惊恐（指极度害怕的心情）",
      "pos": "n.",
-     "ipa": "/ˈhɔɹɚ/"
+     "ipa": "/ˈhɒrə(r)/"
+    },
+    "sinking": {
+     "zh": "下沉、沉没（sink 的现在分词，表示正在沉入水中）",
+     "pos": "v.",
+     "ipa": "/ˈsɪŋkɪŋ/"
+    },
+    "rapidly": {
+     "zh": "迅速地、急速地（形容速度快）",
+     "pos": "adv.",
+     "ipa": "/ˈræpɪdli/"
     },
     "watertight": {
-     "zh": "不漏水的",
+     "zh": "不漏水的、水密的（指舱室可完全封闭隔水）",
      "pos": "adj.",
-     "ipa": "/ˈwɔtɚtˌaɪt/"
+     "ipa": "/ˈwɔːtətaɪt/"
     },
     "compartments": {
-     "zh": "（轮船的）密封舱",
+     "zh": "隔间、密封舱（compartment 的复数，指船上分隔出的舱室）",
      "pos": "n.",
-     "ipa": "/kəmpˈɑɹtmənt/"
+     "ipa": "/kəmˈpɑːtmənts/"
     },
     "flooded": {
-     "zh": "充满水",
+     "zh": "被水淹没、进水（flood 的过去分词，被动语态）",
      "pos": "v.",
-     "ipa": "/ˈflʌd/"
+     "ipa": "/ˈflʌdɪd/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 realized 的宾语；for 为并列连词，表原因。\n**词组**：to his horror「令他惊恐的是」；be flooded「进水」，此处为过去完成时的被动语态。"
+   "explanation": "**语法**：realized 后接 that 引导的宾语从句，was sinking 用过去进行时表示当时正在下沉；for 是并列连词，引出原因分句；had already been flooded 是过去完成时被动语态，表示进水发生在船长发现之前。\n**短语**：to one's horror = 令某人惊恐的是；five of her sixteen watertight compartments = 16个水密舱中的5个。\n**课文背景**：泰坦尼克号设有16个水密舱，设计上被认为即使4个进水也能继续漂浮，而5个同时进水就意味着必沉无疑。\n**整句意思**：船长在下面惊恐地发现船正在飞快下沉——因为16个水密舱里已经有5个进水了！"
   },
   {
    "en": "The order to abandon ship was given and hundreds of people plunged into the icy water.",
    "zh": "于是，他发出弃船的命令，几百人跳进了冰冷刺骨的海水里。",
    "words": {
+    "order": {
+     "zh": "命令、指令（此指船长下达的弃船指令）",
+     "pos": "n.",
+     "ipa": "/ˈɔːdə(r)/"
+    },
     "abandon": {
-     "zh": "抛弃",
+     "zh": "放弃、抛弃（abandon ship 是航海固定用语，指「弃船」逃生）",
      "pos": "v.",
-     "ipa": "/əbˈændən/"
+     "ipa": "/əˈbændən/"
+    },
+    "given": {
+     "zh": "下达、发出（give 的过去分词，此处构成被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "hundreds": {
+     "zh": "几百、数以百计（hundred 的复数，hundreds of 表示「成百上千的」）",
+     "pos": "n.",
+     "ipa": "/ˈhʌndrədz/"
     },
     "plunged": {
-     "zh": "投入，跳入",
+     "zh": "跳入、一头扎进（plunge 的过去式，指猛地跳进水中）",
      "pos": "v.",
-     "ipa": "/ˈplʌndʒ/"
+     "ipa": "/plʌndʒd/"
+    },
+    "icy": {
+     "zh": "冰冷的、刺骨的（指水温极低，冷得像冰一样）",
+     "pos": "adj.",
+     "ipa": "/ˈaɪsi/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示动作的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
     }
    },
-   "explanation": "**句型**：was given 为被动语态；to abandon ship 为不定式作后置定语，修饰 order；and 连接两个并列分句。\n**词组**：plunge into「跳入」。"
+   "explanation": "**重点单词**：order：命令；abandon：放弃、抛弃；plunged：跳入、扎进；icy：冰冷刺骨的。\n**短语**：the order to abandon ship = 弃船的命令；hundreds of = 成百上千的；plunge into = 跳入、一头扎进。\n**语法**：was given 是一般过去时被动语态，命令是「被下达」的；to abandon ship 是动词不定式作后置定语，交代命令的具体内容；and 连接「下达命令」和「人们跳水」两个并列分句。\n**课文背景**：本句描写泰坦尼克号1912年首航撞上冰山后的场面，船长下令弃船，乘客纷纷跳海逃生。\n**整句意思**：弃船命令一下达，几百号人纷纷跳进了冰冷的海水里。"
   },
   {
    "en": "As there were not enough lifeboats for everybody, 1,500 lives were lost.",
    "zh": "由于没有足够的救生艇运载所有乘客，结果，1,500人丧生。",
    "words": {
+    "as": {
+     "zh": "由于、因为（引导原因，语气比 because 稍弱）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "enough": {
+     "zh": "足够的（修饰名词时放在名词前，如 enough lifeboats）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
     "lifeboats": {
-     "zh": "救生船",
+     "zh": "救生艇（lifeboat 的复数，船上备用的逃生小艇）",
      "pos": "n.",
-     "ipa": "/ˈlaɪfbˌoʊt/"
+     "ipa": "/ˈlaɪfbəʊts/"
+    },
+    "everybody": {
+     "zh": "每个人、所有人（此处指船上的全部乘客）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "lives": {
+     "zh": "生命、人命（life 的复数，此处指人的性命）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
+    },
+    "lost": {
+     "zh": "失去、丧失（lose 的过去分词，此处表被动「丧生」）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
     }
    },
-   "explanation": "**句型**：As 引导原因状语从句；were lost 为被动语态。\n**词组**：not enough + 名词「没有足够的……」；lose one's life「丧生」，此处用被动 lives were lost。"
+   "explanation": "**重点单词**：as：由于；enough：足够的；lifeboats：救生艇；lives：生命；lost：失去。\n**短语**：not enough ... for everybody = 没有足够的……给所有人；lives were lost = 有人丧生（委婉说法）。\n**语法**：As 引导原因状语从句，点出伤亡惨重的原因；There were not enough ... 是 there be 存在句的否定式；主句 1,500 lives were lost 是一般过去时被动语态——性命是「被失去」的，比直接说 die 更客观含蓄。\n**课文背景**：这段出自讲述泰坦尼克号沉没的课文。1912年这艘号称「永不沉没」的巨轮首航撞上冰山沉没，因救生艇数量严重不足，约1500人遇难。\n**整句意思**：因为救生艇不够所有人坐，结果1500条人命就这样没了。"
   }
  ]
 }

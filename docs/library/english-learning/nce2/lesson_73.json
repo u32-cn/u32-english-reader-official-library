@@ -5,124 +5,473 @@
    "en": "Children who play truant from school are unimaginative.",
    "zh": "逃学的孩子们都缺乏想像力。",
    "words": {
-    "truant": {
-     "zh": "逃学的孩子",
+    "children": {
+     "zh": "孩子们（child 的复数，此处泛指逃学的孩子们）",
      "pos": "n.",
-     "ipa": "/ˈtɹuənt/"
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "who": {
+     "zh": "……的（关系代词，引导定语从句修饰 children）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "play truant": {
+     "zh": "逃学、旷课（固定搭配，指学生该上课时故意不去）",
+     "pos": "phr.",
+     "ipa": "/pleɪ ˈtruːənt/"
+    },
+    "from": {
+     "zh": "从、离开（表示脱离学校这个地点）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "school": {
+     "zh": "学校（此处指上课、学业）",
+     "pos": "n.",
+     "ipa": "/skuːl/"
     },
     "unimaginative": {
-     "zh": "缺乏想像力的",
+     "zh": "缺乏想象力的、无创意的（un- 否定前缀 + imaginative）",
      "pos": "adj.",
-     "ipa": "/ənɪmˈædʒˌɪnətɪv/"
+     "ipa": "/ˌʌnɪˈmædʒɪnətɪv/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 children（who = children，作从句主语）。\n**词组**：play truant（from school）「逃学」，固定搭配。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **record-holder** () 纪录保持者"
+   "explanation": "**重点单词**：play truant：逃学；unimaginative：缺乏想象力的；children：孩子们。\n**短语**：play truant from school = 逃学、逃课。\n**语法**：who play truant from school 是定语从句，修饰先行词 children，who 在从句中作主语。主句结构为 Children are unimaginative（主系表）。\n**整句意思**：凡是逃学的孩子，想象力都不怎么样。"
   },
   {
    "en": "A quiet day's fishing, or eight hours in a cinema seeing the same film over and over again, is usually as far as they get.",
    "zh": "他们通常能够做到的，至多也就是安静地钓上一天鱼，或在电影院里坐上8个小时，一遍遍地看同一部电影。",
-   "words": {},
-   "explanation": "**句型**：or 连接两个并列主语，整体视为一件事，谓语用单数 is；现在分词短语 seeing the same film... 作伴随状语。\n**词组**：over and over again「一遍又一遍」；as far as they get「他们所能达到的程度」，此处意为「至多能做到的事」。"
+   "words": {
+    "quiet": {
+     "zh": "安静的、不作声的（形容钓鱼时安安静静的状态）",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/"
+    },
+    "fishing": {
+     "zh": "钓鱼、垂钓（动名词作名词用）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃɪŋ/"
+    },
+    "cinema": {
+     "zh": "电影院（英式英语常用说法）",
+     "pos": "n.",
+     "ipa": "/ˈsɪnəmə/"
+    },
+    "seeing": {
+     "zh": "看、观看（see 的现在分词，指看电影）",
+     "pos": "v.",
+     "ipa": "/ˈsiːɪŋ/"
+    },
+    "film": {
+     "zh": "电影（英式说法，美式多用 movie）",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    },
+    "over and over again": {
+     "zh": "一遍又一遍地、反复地（强调重复次数多）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊvər ənd ˈəʊvər əˈɡen/"
+    },
+    "usually": {
+     "zh": "通常、一般（表示大多数情况如此）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "as far as": {
+     "zh": "至多、最多到……的程度（此处指他们能做的极限）",
+     "pos": "phr.",
+     "ipa": "/əz fɑː æz/"
+    }
+   },
+   "explanation": "**重点单词**：fishing：钓鱼；cinema：电影院；over and over again：一遍又一遍。\n**短语**：over and over again = 反复地；as far as they get = 他们至多能做到的程度；a day's fishing = 钓上一天鱼（名词所有格表时间段）。\n**语法**：主语是由 or 连接的两件事 A quiet day's fishing, or eight hours...，被看作一个整体概念，故谓语用单数 is。seeing the same film over and over again 是现在分词短语，补充说明 eight hours 在干什么。\n**整句意思**：他们顶多就是安安静静钓一天鱼，或者在电影院坐上八个小时，反反复复看同一部电影。"
   },
   {
    "en": "They have all been put to shame by a boy who, while playing truant, travelled 1,600 miles.",
    "zh": "而有那么一个小男孩，他在逃学期间旅行了1,600英里，从而使上述所有逃学的孩子们都相形见绌了。",
    "words": {
-    "shame": {
-     "zh": "惭愧，羞耻",
-     "pos": "n.",
-     "ipa": "/ˈʃeɪm/"
+    "put to shame": {
+     "zh": "使相形见绌、使羞愧（固定搭配，指让人一比就比下去了）",
+     "pos": "phr.",
+     "ipa": "/pʊt tə ʃeɪm/"
     },
-    "truant": {
-     "zh": "逃学的孩子",
+    "boy": {
+     "zh": "男孩（指课文里那位逃学旅行的小男孩）",
      "pos": "n.",
-     "ipa": "/ˈtɹuənt/"
+     "ipa": "/bɔɪ/"
+    },
+    "while": {
+     "zh": "当……的时候（引导时间状语，此处后接现在分词表省略）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "playing truant": {
+     "zh": "逃学（play truant 的现在分词形式）",
+     "pos": "phr.",
+     "ipa": "/ˌpleɪɪŋ ˈtruːənt/"
+    },
+    "travelled": {
+     "zh": "旅行、走了（travel 的过去式，英式拼写双写 l）",
+     "pos": "v.",
+     "ipa": "/ˈtrævld/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，1英里约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
     }
    },
-   "explanation": "**语法**：现在完成时的被动语态 have been put to shame，all 置于助动词之后；while playing truant 为省略主语和 be 动词的时间状语从句（= while he was playing truant），作插入语。\n**词组**：put sb. to shame「使某人相形见绌」。"
+   "explanation": "**重点单词**：put to shame：使相形见绌；travelled：旅行；miles：英里。\n**短语**：be put to shame by... = 被……比得黯然失色；while playing truant = 在逃学期间。\n**语法**：have all been put to shame 是现在完成时被动语态，强调结果——他们全都被比下去了。who 引导定语从句修饰 a boy。while playing truant 是状语从句的省略形式，完整说法是 while he was playing truant（主从句主语一致时可省略）。\n**整句意思**：他们全都被一个男孩比下去了——那孩子在逃学期间竟然跑出了1600英里。"
   },
   {
    "en": "He hitchhiked to Dover and, towards evening, went into a boat to find somewhere to sleep.",
    "zh": "他搭便车到了多佛，天快黑时钻进了一条船，想找个地方睡觉。",
    "words": {
     "hitchhiked": {
-     "zh": "搭便车旅行",
+     "zh": "搭便车旅行（hitchhike 的过去式，指免费搭别人的车）",
      "pos": "v.",
-     "ipa": "/ˈhɪtʃhˌaɪk/"
+     "ipa": "/ˈhɪtʃhaɪkt/"
+    },
+    "Dover": {
+     "zh": "多佛（英国东南部港口城市，隔海与法国相望）",
+     "pos": "n.",
+     "ipa": "/ˈdəʊvə/"
+    },
+    "towards": {
+     "zh": "接近、将近（用于时间，表示快到某个时刻）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "evening": {
+     "zh": "傍晚、黄昏",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "went into": {
+     "zh": "进入、钻进（go into 的过去式）",
+     "pos": "phr.",
+     "ipa": "/went ˈɪntuː/"
+    },
+    "boat": {
+     "zh": "船、小船（此处指停在港口的船）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "somewhere": {
+     "zh": "某个地方（不定代词，后接不定式修饰）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmweə/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 hitchhiked 和 went；to find somewhere to sleep 为目的状语。\n**词组**：hitchhike to + 地点「搭便车到……」；towards evening「临近傍晚」。"
+   "explanation": "**重点单词**：hitchhiked：搭便车；Dover：多佛（英国港口）；somewhere：某个地方。\n**短语**：towards evening = 天快黑时、临近傍晚；go into = 进入。\n**语法**：and 连接两个并列谓语 hitchhiked 和 went into，均为一般过去时叙事。to find somewhere to sleep 是不定式作目的状语，说明钻进船里的目的是找地方睡觉。\n**课文背景**：多佛是英国距法国最近的港口，从那里坐船横渡英吉利海峡就能到法国，是偷渡或旅行者的常见路线。\n**整句意思**：他一路搭便车到了多佛港，天快黑时钻进一条船，想找个地方睡一觉。"
   },
   {
    "en": "When he woke up next morning, he discovered that the boat had, in the meantime, travelled to Calais.",
    "zh": "第二天早上他醒来时，发现船在这段时间已经到了加来。",
    "words": {
-    "meantime": {
-     "zh": "其间",
+    "woke up": {
+     "zh": "醒来（wake up 的过去式）",
+     "pos": "phr.",
+     "ipa": "/wəʊkt ʌp/"
+    },
+    "discovered": {
+     "zh": "发现、发觉（discover 的过去式，指意外得知某事）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "that": {
+     "zh": "（引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "in the meantime": {
+     "zh": "在这期间、与此同时（插入语，指他睡觉的这段时间）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmiːntaɪm/"
+    },
+    "travelled": {
+     "zh": "行驶、移动了（指船航行了一段路程）",
+     "pos": "v.",
+     "ipa": "/ˈtrævld/"
+    },
+    "Calais": {
+     "zh": "加来（法国北部港口城市，与多佛隔海相望）",
      "pos": "n.",
-     "ipa": "/ˈmintˌaɪm/"
+     "ipa": "/ˈkæleɪ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句，in the meantime 为插入语。\n**语法**：宾语从句用过去完成时 had travelled，表示在 discovered 之前已发生。\n**词组**：wake up「醒来」；in the meantime「在此期间」。"
+   "explanation": "**重点单词**：woke up：醒来；discovered：发现；Calais：加来（法国港口）。\n**短语**：wake up = 醒来；in the meantime = 在此期间。\n**语法**：when 引导时间状语从句；that 引导宾语从句作 discovered 的宾语。宾语从句用过去完成时 had travelled，因为\"船到达加来\"发生在\"他醒来\"之前，即\"过去的过去\"。in the meantime 是插入语，用两个逗号隔开。\n**课文背景**：加来是法国北部离英国最近的海港，与多佛隔英吉利海峡相望，船在夜里不知不觉就横渡了海峡。\n**整句意思**：第二天早上他一睁眼，才发现睡了一觉的工夫，船已经开到法国的加来了。"
   },
   {
    "en": "No one noticed the boy as he crept off.",
    "zh": "当男孩从船里爬出来时，谁也没有发现他。",
-   "words": {},
-   "explanation": "**句型**：as 引导时间状语从句，表示「当……时」。\n**词组**：creep off「悄悄爬走／溜走」。"
+   "words": {
+    "no one": {
+     "zh": "没有人、谁也不（作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/nəʊ wʌn/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（notice 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "boy": {
+     "zh": "男孩（即课文中的主人公）",
+     "pos": "n.",
+     "ipa": "/bɔɪ/"
+    },
+    "as": {
+     "zh": "当……的时候（引导时间状语从句，强调两动作同时发生）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "crept off": {
+     "zh": "悄悄离开、偷偷溜走（creep off 的过去式，creep 指蹑手蹑脚地移动）",
+     "pos": "phr.",
+     "ipa": "/krept ɒf/"
+    }
+   },
+   "explanation": "**重点单词**：noticed：察觉；crept off：悄悄溜走。\n**短语**：creep off = 蹑手蹑脚地离开；no one = 没有一个人。\n**语法**：as 引导时间状语从句，表示\"正当……时\"，强调男孩溜走与无人察觉同时发生。crept 是 creep 的过去式，注意与 kept、slept 同属不规则变化。\n**整句意思**：他蹑手蹑脚地爬下船溜走时，压根儿没人发现。"
   },
   {
    "en": "From there, he hitchhiked to Paris in a lorry.",
    "zh": "从那里他又搭上卡车到了巴黎。",
    "words": {
+    "from": {
+     "zh": "从、自（表示出发的地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "there": {
+     "zh": "那里（指上文中男孩先前到达的地方）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
     "hitchhiked": {
-     "zh": "搭便车旅行",
+     "zh": "搭便车、免费搭车旅行（hitchhike 的过去式，向过路司机伸手拦车搭座）",
      "pos": "v.",
-     "ipa": "/ˈhɪtʃhˌaɪk/"
+     "ipa": "/ˈhɪtʃhaɪkt/"
+    },
+    "to": {
+     "zh": "到、向（表示此行的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "Paris": {
+     "zh": "巴黎（法国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpærɪs/"
+    },
+    "in": {
+     "zh": "乘坐、在……里（此处表示交通方式）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     },
     "lorry": {
-     "zh": "卡车",
+     "zh": "卡车、货车（英式说法，美式英语称 truck）",
      "pos": "n.",
-     "ipa": "/ˈlɔɹi/"
+     "ipa": "/ˈlɒri/"
     }
    },
-   "explanation": "**句型**：From there 为地点状语，承接上文。\n**词组**：hitchhike to + 地点「搭便车到……」；in a lorry「乘卡车」，in + 交通工具表乘坐方式。"
+   "explanation": "**重点单词**：hitchhiked：搭便车；lorry：卡车（英式用词）；Paris：巴黎。\n**短语**：hitchhike to + 地点「搭便车去某地」；in a lorry「搭一辆卡车」。\n**语法**：一般过去时 hitchhiked 叙述男孩过去的一段经历；From there 是介词短语放句首作地点状语，指他从前一站出发。\n**整句意思**：他从那儿免费搭上了一辆卡车，一路去了巴黎。"
   },
   {
    "en": "The driver gave him a few biscuits and a cup of coffee and left him just outside the city.",
    "zh": "司机给了他几块饼干和一杯咖啡，就把他丢在了城外。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 gave 和 left。\n**词组**：give sb. sth.「给某人某物」；a few + 可数名词复数「几个……」。"
+   "words": {
+    "driver": {
+     "zh": "司机（drive「开车」+ er 表人）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvə/"
+    },
+    "gave": {
+     "zh": "给（give 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "biscuits": {
+     "zh": "饼干（biscuit 的复数，英式常用词）",
+     "pos": "n.",
+     "ipa": "/ˈbɪskɪts/"
+    },
+    "a cup of": {
+     "zh": "一杯（ cup 指带柄的杯子，作量词）",
+     "pos": "phr.",
+     "ipa": "/ə kʌp əv/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词，一杯要说 a cup of coffee）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "left": {
+     "zh": "留下、丢下（leave 的过去式，此指把人丢在某处不管）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "just": {
+     "zh": "就、恰恰（加强语气，指地点就在那儿）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "outside": {
+     "zh": "在……外面",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    }
+   },
+   "explanation": "**重点单词**：biscuits：饼干（英式常用词）；left：丢下、把……留在（leave 的过去式）。\n**短语**：a few + 可数名词复数「几个」；a cup of coffee「一杯咖啡」；outside the city「在城外」。\n**语法**：gave 和 left 是两个并列的谓语动词，由 and 连接，按先后顺序叙述动作；leave sb. + 地点表示「把某人留在/丢在某处」，just 加强语气，即「就在城外」。\n**整句意思**：司机给了他几块饼干和一杯咖啡，然后就把他丢在城外不管了。"
   },
   {
    "en": "The next car the boy stopped did not take him into the centre of Paris as he hoped it would, but to Perpignan on the French-Spanish border.",
    "zh": "男孩截住的下一辆车，没有像他希望的那样把他带到巴黎市中心，而是把他带到了法国和西班牙边界上的佩皮尼昂。",
    "words": {
-    "border": {
-     "zh": "边界",
+    "stopped": {
+     "zh": "拦住、截住（stop 的过去式，此指伸手拦车）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "take": {
+     "zh": "带、送（take sb. to 指用车把人送到某地）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "centre": {
+     "zh": "中心、市中心（英式拼写，美式拼作 center）",
      "pos": "n.",
-     "ipa": "/ˈbɔɹdɚ/"
+     "ipa": "/ˈsentə/"
+    },
+    "hoped": {
+     "zh": "希望、盼望（hope 的过去式）",
+     "pos": "v.",
+     "ipa": "/həʊpt/"
+    },
+    "as": {
+     "zh": "像、如同（引导方式状语从句，表示「按照……的方式」）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "would": {
+     "zh": "会、将会（will 的过去式，表示当时的期待）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "Perpignan": {
+     "zh": "佩皮尼昂（法国南部城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːpɪnjɒn/"
+    },
+    "French-Spanish": {
+     "zh": "法国和西班牙之间的（两个国名合成形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌfrentʃ ˈspænɪʃ/"
+    },
+    "border": {
+     "zh": "边界、国境线",
+     "pos": "n.",
+     "ipa": "/ˈbɔːdə/"
     }
    },
-   "explanation": "**句型**：the boy stopped 为省略关系代词 that/which 的定语从句，修饰 car；as 引导方式状语从句；not... but...「不是……而是……」，连接两个地点。\n**词组**：on the French-Spanish border「在法国和西班牙的边界上」。"
+   "explanation": "**重点单词**：stopped：拦住（车）；centre：市中心；border：边界、国境。\n**短语**：not...but...「不是……而是……」；take sb. to + 地点「把某人带到某地」；the French-Spanish border「法西边境」。\n**语法**：the boy stopped 是定语从句修饰 the next car，省略了关系代词 that/which；as he hoped it would 是方式状语从句，would 后省略了 take him，意为「如他所愿」；but 后的 to Perpignan 与 into the centre of Paris 并列，构成 not A but B 的对比结构。\n**整句意思**：男孩后来又拦了一辆车，这辆车没按他的心愿把他送到巴黎市中心，反而把他带到了法西交界处的佩皮尼昂。"
   },
   {
    "en": "There he was picked up by a policeman and sent back to England by the local authorities.",
    "zh": "他在那儿被一个警察抓住了，之后被当局送回了英国。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个被动结构，第二个省略 was。\n**词组**：pick up「（警察）逮住」；send back「送回」；the local authorities「当地当局」。"
+   "words": {
+    "picked up": {
+     "zh": "抓住、截获（pick up 的过去式，此指警察把人逮住带走）",
+     "pos": "phr.",
+     "ipa": "/pɪkt ʌp/"
+    },
+    "policeman": {
+     "zh": "警察、警员（police + man）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "sent": {
+     "zh": "送、遣送（send 的过去式/过去分词）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "back": {
+     "zh": "回、返回（送回原处）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "local": {
+     "zh": "当地的、地方上的",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "authorities": {
+     "zh": "当局、官方（authority 的复数，指政府管理机构）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrɪtiz/"
+    },
+    "by": {
+     "zh": "由、被（被动语态中引出动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    }
+   },
+   "explanation": "**重点单词**：picked up：逮住、截获；authorities：当局、官方；local：当地的。\n**短语**：pick up sb.「抓住、逮捕某人」；send sb. back to...「把某人送回……」；local authorities「地方当局」。\n**语法**：全句为并列的被动语态 was picked up 和 (was) sent back，第二个 was 承前省略；两个 by 短语分别引出执行者「警察」和「当局」，突出男孩完全是被动、身不由己的遭遇。\n**整句意思**：他在那儿让一名警察逮了个正着，随后又被地方当局遣送回了英国。"
   },
   {
    "en": "He has surely set up a record for the thousands of children who dream of evading school.",
    "zh": "他无疑为成千上万梦想逃避上学的孩子们创造了一项纪录。",
    "words": {
-    "evading": {
-     "zh": "逃避，逃离",
+    "surely": {
+     "zh": "无疑、肯定（表示很有把握的判断）",
+     "pos": "adv.",
+     "ipa": "/ˈʃʊəli/"
+    },
+    "set up": {
+     "zh": "创造、设立（此指创下纪录）",
+     "pos": "phr.",
+     "ipa": "/set ʌp/"
+    },
+    "record": {
+     "zh": "纪录（此处读重音在前，动词「记录」读 /rɪˈkɔːd/）",
+     "pos": "n.",
+     "ipa": "/ˈrekɔːd/"
+    },
+    "for": {
+     "zh": "为、对于（表示纪录是「为谁」而设）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "thousands of": {
+     "zh": "成千上万的（数词复数+of 表约数）",
+     "pos": "phr.",
+     "ipa": "/ˈθaʊzndz əv/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "dream": {
+     "zh": "梦想、渴望（常与 of 连用）",
      "pos": "v.",
-     "ipa": "/ɪvˈeɪd/"
+     "ipa": "/driːm/"
+    },
+    "evading": {
+     "zh": "逃避、躲避（evade 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ɪˈveɪdɪŋ/"
+    },
+    "school": {
+     "zh": "学校、上学（此处指上学这件事，不加冠词）",
+     "pos": "n.",
+     "ipa": "/skuːl/"
     }
    },
-   "explanation": "**语法**：现在完成时 has set up，表示已完成的动作及其对现在的影响。\n**词组**：set up a record「创造纪录」；dream of + 动名词「梦想做……」。"
+   "explanation": "**重点单词**：surely：无疑；set up：创造（纪录）；evading：逃避。\n**短语**：set up a record「创造一项纪录」；thousands of「成千上万的」；dream of doing sth.「梦想做某事」；evade school「逃学、逃避上学」。\n**语法**：has set up 是现在完成时，强调「创纪录」这一行为至今仍有影响；who dream of evading school 是定语从句修饰 children，who 在从句中作主语；dream of 是介词搭配，后面必须接动名词 evading，不能接不定式。\n**整句意思**：对成千上万梦想逃学的孩子来说，他毫无疑问创下了一项纪录。"
   }
  ]
 }

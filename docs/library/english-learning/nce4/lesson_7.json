@@ -5,178 +5,515 @@
    "en": "Not all sounds made by animals serve as language, and we have only to turn to that extraordinary discovery of echo-location in bats to see a case in which the voice plays a strictly utilitarian role.",
    "zh": "动物发出的声音不都是用作语言交际,我们只要看一看蝙蝠回声定位这一极不寻常的发现,就可以探究一下声音在什么情况下有绝对的实用价值。",
    "words": {
-    "bats": {
-     "zh": "蝙蝠",
+    "sounds": {
+     "zh": "声音（sound 的复数，指动物发出的各种声响）",
      "pos": "n.",
-     "ipa": "/ˈbæt/"
+     "ipa": "/saʊndz/"
+    },
+    "made": {
+     "zh": "发出、产生（make 的过去分词，此处作后置定语'被发出的'）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "serve as": {
+     "zh": "充当、用作（固定搭配，表示'作为……来使用'）",
+     "pos": "phr.",
+     "ipa": "/sɜːv əz/"
+    },
+    "extraordinary": {
+     "zh": "非凡的、极不寻常的（超出一般的、令人惊叹的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstrɔːdənri/"
+    },
+    "discovery": {
+     "zh": "发现（指被揭示出来的新事实或新现象）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
+    },
+    "echo-location": {
+     "zh": "回声定位（利用反射声波确定位置的技术，蝙蝠即靠此探路）",
+     "pos": "n.",
+     "ipa": "/ˈekəʊ ləʊˈkeɪʃn/"
+    },
+    "bats": {
+     "zh": "蝙蝠（bat 的复数，夜间靠声波探路的动物）",
+     "pos": "n.",
+     "ipa": "/bæts/"
     },
     "strictly": {
-     "zh": "明确地",
+     "zh": "严格地、绝对地（此处强调'纯粹地、不折不扣地'）",
      "pos": "adv.",
-     "ipa": "/ˈstɹɪktli/"
+     "ipa": "/ˈstrɪktli/"
     },
     "utilitarian": {
-     "zh": "实用的",
+     "zh": "实用的、功利的（只讲实际用途而无其他价值）",
      "pos": "adj.",
-     "ipa": "/jutˌɪlətˈɛɹiən/"
+     "ipa": "/juːˌtɪlɪˈteəriən/"
     }
    },
-   "explanation": "**句型**：made by animals 为过去分词短语，作 sounds 的后置定语；and 连接两个并列分句；in which 引导定语从句修饰 case（in which = where）。\n**语法**：Not all... 为部分否定「并非所有……都」。\n**词组**：serve as「充当，用作」；have only to do「只需做……」；turn to「转向，着眼于」；play a ... role「起……的作用」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **echo-location** (n.) 回声定位"
+   "explanation": "**重点单词**：extraordinary：极不寻常的；utilitarian：实用的、功利的；echo-location：回声定位。\n**短语**：serve as = 充当、用作；turn to = 转向、借助来看；play a role = 起……作用；have only to do = 只需……即可。\n**语法**：Not all 构成部分否定，意为'并非全部'；made by animals 是过去分词短语作后置定语，修饰 sounds；in which the voice plays a strictly utilitarian role 是'介词 + which'引导的定语从句，修饰 a case。\n**课文背景**：蝙蝠夜间飞行时靠发出超声波并接收反射回声来定位避障，这种声音纯粹是实用工具，并不传递'语言'信息。\n**整句意思**：动物发出的声音并不全都当语言用；只要看看蝙蝠回声定位这个极不寻常的发现，就能明白声音有时纯粹是在派实用用场。"
   },
   {
    "en": "To get a full appreciation of what this means we must turn first to some recent human inventions.",
    "zh": "要透彻理解这句话的意义,我们应先回顾一下人类最近的几项发明。",
    "words": {
+    "full": {
+     "zh": "完全的、充分的（此处修饰 appreciation，指透彻的理解）",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
     "appreciation": {
-     "zh": "理解",
+     "zh": "理解、领会（本义'欣赏'，此处指对意义的充分把握）",
      "pos": "n.",
-     "ipa": "/əpɹˌiʃiˈeɪʃən/"
+     "ipa": "/əˌpriːʃiˈeɪʃn/"
+    },
+    "means": {
+     "zh": "意味着、意指（mean 的第三人称单数，what this means = 这话的意思）",
+     "pos": "v.",
+     "ipa": "/miːnz/"
+    },
+    "turn to": {
+     "zh": "转向、转而去看（固定搭配，指把注意力转到某事物上）",
+     "pos": "phr.",
+     "ipa": "/tɜːn tuː/"
+    },
+    "recent": {
+     "zh": "最近的、新近的（不久前发生的）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "inventions": {
+     "zh": "发明、发明物（invention 的复数，指人造的装置或技术）",
+     "pos": "n.",
+     "ipa": "/ɪnˈvenʃnz/"
     }
    },
-   "explanation": "**句型**：To get... 为不定式短语，作目的状语；what 引导宾语从句，作 appreciation of 的宾语。\n**词组**：a full appreciation of「对……的透彻理解」；turn to「转向，回顾」。"
+   "explanation": "**重点单词**：appreciation：理解、领会；recent：最近的；inventions：发明（物）。\n**短语**：get a full appreciation of = 充分理解……；turn to = 转到、来看；what this means = 这话的意思（名词性从句）。\n**语法**：句首不定式 To get... 作目的状语，表'为了……'；of what this means 中 what 引导从句作介词 of 的宾语；first 是副词'首先'，修饰 turn to。\n**整句意思**：要想完全弄懂这句话的意思，我们得先来看看人类最近的一些发明。"
   },
   {
    "en": "Everyone knows that if he shouts in the vicinity of a wall or a mountainside, an echo will come back.",
    "zh": "大家都知道,在墙壁或山腰附近发出的喊声,就会听到回声。",
-   "words": {},
-   "explanation": "**句型**：that 引导 knows 的宾语从句，从句内含 if 引导的条件状语从句；he 在此泛指「任何人」。\n**词组**：in the vicinity of「在……附近」；come back「返回」。"
+   "words": {
+    "everyone": {
+     "zh": "每个人、人人（代词，谓语用第三人称单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "shouts": {
+     "zh": "喊叫、大声喊（shout 的第三人称单数，指朝某处发声）",
+     "pos": "v.",
+     "ipa": "/ʃaʊts/"
+    },
+    "vicinity": {
+     "zh": "附近、周围（较正式的说法，in the vicinity of = 在……附近）",
+     "pos": "n.",
+     "ipa": "/vɪˈsɪnəti/"
+    },
+    "mountainside": {
+     "zh": "山腰、山坡（山的侧面斜坡）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntənsaɪd/"
+    },
+    "echo": {
+     "zh": "回声、回音（声音遇障碍物反射回来的声响）",
+     "pos": "n.",
+     "ipa": "/ˈekəʊ/"
+    },
+    "come back": {
+     "zh": "返回、传回来（此处指回声反射回到发声者处）",
+     "pos": "phr.",
+     "ipa": "/kʌm bæk/"
+    }
+   },
+   "explanation": "**重点单词**：vicinity：附近、周围；mountainside：山腰、山坡；echo：回声。\n**短语**：in the vicinity of = 在……附近；come back = 传回来、返回。\n**语法**：that 引导宾语从句，作 knows 的宾语；从句内 if 引导条件状语从句，遵循'主将从现'：if 从句用一般现在时 shouts，主句用 will come back 表将来。\n**整句意思**：人人都知道，要是朝着墙壁或山坡附近大喊一声，就会听到回声。"
   },
   {
    "en": "The further off this solid obstruction, the longer time will elapse for the return of the echo.",
    "zh": "固体障碍物越远,回声返回所用时间就越长。",
    "words": {
+    "further": {
+     "zh": "更远的（far 的比较级，此处指距离更远）",
+     "pos": "adj.",
+     "ipa": "/ˈfɜːðə/"
+    },
+    "off": {
+     "zh": "离、距离（further off = 离得更远）",
+     "pos": "adv.",
+     "ipa": "/ɒf/"
+    },
+    "solid": {
+     "zh": "固体的、坚实的（指坚硬不能穿透的物体）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒlɪd/"
+    },
+    "obstruction": {
+     "zh": "障碍物（阻挡声音通过的物体）",
+     "pos": "n.",
+     "ipa": "/əbˈstrʌkʃn/"
+    },
     "elapse": {
-     "zh": "消逝",
+     "zh": "（时间）流逝、经过（正式用词，主语通常是时间）",
      "pos": "v.",
-     "ipa": "/ɪlˈæps/"
+     "ipa": "/ɪˈlæps/"
+    },
+    "return": {
+     "zh": "返回、折回（此处指回声反射回来这一过程）",
+     "pos": "n.",
+     "ipa": "/rɪˈtɜːn/"
+    },
+    "echo": {
+     "zh": "回声（遇障碍反射回来的声音）",
+     "pos": "n.",
+     "ipa": "/ˈekəʊ/"
     }
    },
-   "explanation": "**句型**：「the + 比较级..., the + 比较级...」结构「越……越……」；前半句 the further off this solid obstruction 后省略系动词 is，后半句 the longer 作定语修饰 time，the longer time 作主语，谓语为 will elapse。\n**词组**：elapse「（时间）过去，消逝」；the return of「……的返回」。"
+   "explanation": "**重点单词**：obstruction：障碍物；elapse：（时间）消逝；solid：坚实的。\n**短语**：further off = 离得更远；the return of the echo = 回声的返回。\n**语法**：The further..., the longer... 是'the + 比较级..., the + 比较级...'结构，表示'越……就越……'；原句正常语序为 the longer time will elapse，主语是 time，谓语是 elapse；this solid obstruction 是比较的对象。\n**整句意思**：这个坚硬的障碍物离得越远，回声返回所花的时间就越长。"
   },
   {
    "en": "A sound made by tapping on the hull of a ship will be reflected from the sea bottom, and by measuring the time interval between the taps and the receipt of the echoes, the depth of the sea at that point can be calculated.",
    "zh": "敲打船体所发出的声音会从海底传回来,测出回声间隔的时间,便可算出该处海洋的深度。",
    "words": {
+    "tapping": {
+     "zh": "轻敲、敲击（tap 的动名词，指连续轻叩发出的声响）",
+     "pos": "v.",
+     "ipa": "/ˈtæpɪŋ/"
+    },
     "hull": {
-     "zh": "船体",
+     "zh": "船体、船壳（船身的外壳部分）",
      "pos": "n.",
-     "ipa": "/ˈhʌl/"
+     "ipa": "/hʌl/"
+    },
+    "reflected": {
+     "zh": "反射（reflect 的过去分词，指声波被弹回来）",
+     "pos": "v.",
+     "ipa": "/rɪˈflektɪd/"
+    },
+    "sea bottom": {
+     "zh": "海底、海床（海洋的底部）",
+     "pos": "phr.",
+     "ipa": "/siː ˈbɒtəm/"
+    },
+    "measuring": {
+     "zh": "测量、量取（measure 的动名词，指测算数值）",
+     "pos": "v.",
+     "ipa": "/ˈmeʒərɪŋ/"
     },
     "interval": {
-     "zh": "间隔",
+     "zh": "间隔、间隙（两件事之间相隔的时间）",
      "pos": "n.",
-     "ipa": "/ˈɪntɚvəl/"
+     "ipa": "/ˈɪntəvl/"
     },
     "receipt": {
-     "zh": "收到",
+     "zh": "收到、接收（正式用词，此处指接收到回声）",
      "pos": "n.",
-     "ipa": "/ɹɪsˈit/"
+     "ipa": "/rɪˈsiːt/"
+    },
+    "depth": {
+     "zh": "深度（从水面向下到海底的距离）",
+     "pos": "n.",
+     "ipa": "/depθ/"
+    },
+    "calculated": {
+     "zh": "计算、推算出（calculate 的过去分词，指通过数据算出结果）",
+     "pos": "v.",
+     "ipa": "/ˈkælkjuleɪtɪd/"
     }
    },
-   "explanation": "**句型**：made by tapping on the hull of a ship 为过去分词短语，作 a sound 的后置定语；and 连接两个并列分句，后一分句中 by measuring... 为方式状语，主语为 the depth of the sea at that point。\n**语法**：will be reflected 与 can be calculated 均为被动语态。\n**词组**：tap on「敲击」；time interval「时间间隔」；between A and B「在 A 与 B 之间」。"
+   "explanation": "**重点单词**：hull：船体、船壳；interval：间隔；depth：深度；receipt：收到。\n**短语**：tap on = 敲击；be reflected from = 从……反射回来；time interval = 时间间隔；at that point = 在该处。\n**语法**：两个并列分句均用被动语态（will be reflected / can be calculated），因为声音是被反射、深度是被算出的；made by tapping on the hull 是过去分词短语作后置定语，修饰 sound；by measuring... 是介词短语作方式状语，measuring 为动名词，其后 between the taps and the receipt of the echoes 说明间隔的起止。\n**整句意思**：敲船壳发出的声音会从海底反射回来；只要量出敲击与收到回声之间的时间差，就能算出那儿的海有多深。"
   },
   {
    "en": "So was born the echo-sounding apparatus, now in general use in ships.",
    "zh": "这样就产生了目前各种船舶上普遍应用的回声探测仪。",
    "words": {
-    "apparatus": {
-     "zh": "仪器",
-     "pos": "n.",
-     "ipa": "/ˌæpɚˈætəs/"
+    "so": {
+     "zh": "这样、如此（此处置于句首引起倒装，指'就这样'）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
     },
-    "echo-sounding apparatus": {
-     "zh": "回声探测仪",
+    "born": {
+     "zh": "诞生、问世（bear 的过去分词，be born 指出现、产生）",
+     "pos": "v.",
+     "ipa": "/bɔːn/"
+    },
+    "echo-sounding": {
+     "zh": "回声探测的（复合形容词，指利用回声测量水深的）",
+     "pos": "adj.",
+     "ipa": "/ˈekəʊ ˈsaʊndɪŋ/"
+    },
+    "apparatus": {
+     "zh": "仪器、装置（指成套的技术设备，正式用词）",
      "pos": "n.",
-     "ipa": "/ˈɛkoʊ ˈsaʊndɪŋ ˌæpɚˈætəs/"
+     "ipa": "/ˌæpəˈrætəs/"
+    },
+    "in general use": {
+     "zh": "普遍使用（固定短语，指被广泛采用）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈdʒenrəl juːs/"
+    },
+    "ships": {
+     "zh": "船舶、船只（ship 的复数，指各类海轮）",
+     "pos": "n.",
+     "ipa": "/ʃɪps/"
     }
    },
-   "explanation": "**句型**：so 置于句首引起完全倒装，was born 提到主语 the echo-sounding apparatus 之前（正常语序为 the echo-sounding apparatus was born so）。\n**词组**：in general use「被普遍使用」，作 apparatus 的后置定语。"
+   "explanation": "**重点单词**：apparatus：仪器、装置；born：诞生、问世；general：普遍的。\n**短语**：in general use = 普遍使用；echo-sounding apparatus = 回声探测仪。\n**语法**：So was born the echo-sounding apparatus 是倒装句，正常语序为 The echo-sounding apparatus was born so；把 so 提前倒装是为了强调'就这样'诞生；now in general use in ships 是形容词短语作后置定语，修饰 apparatus，相当于定语从句 which is now in general use in ships。\n**整句意思**：就这样，回声探测仪问世了，如今它已在各类船只上广泛使用。"
   },
   {
    "en": "Every solid object will reflect a sound, varying according to the size and nature of the object.",
    "zh": "任何固体都会反射声音,反射的声音因物体的大小和性质的不同而不同。",
-   "words": {},
-   "explanation": "**句型**：varying according to... 为现在分词短语，作伴随状语（反射情况随物体不同而不同）。\n**词组**：vary according to「因……而异」。"
+   "words": {
+    "solid": {
+     "zh": "固体的、坚实的（指有固定形状的坚硬物体）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒlɪd/"
+    },
+    "object": {
+     "zh": "物体、东西（看得见摸得着的具体事物）",
+     "pos": "n.",
+     "ipa": "/ˈɒbdʒɪkt/"
+    },
+    "reflect": {
+     "zh": "反射（把声波、光等弹射回去）",
+     "pos": "v.",
+     "ipa": "/rɪˈflekt/"
+    },
+    "sound": {
+     "zh": "声音（此处指声波）",
+     "pos": "n.",
+     "ipa": "/saʊnd/"
+    },
+    "varying": {
+     "zh": "变化、不同（vary 的现在分词，指随条件改变而改变）",
+     "pos": "v.",
+     "ipa": "/ˈveəriɪŋ/"
+    },
+    "according to": {
+     "zh": "根据、按照（表示依据某个标准）",
+     "pos": "phr.",
+     "ipa": "/əˈkɔːdɪŋ tuː/"
+    },
+    "size": {
+     "zh": "大小、尺寸",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "nature": {
+     "zh": "性质、本性（此处指物体本身的属性特点）",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    }
+   },
+   "explanation": "**重点单词**：reflect：反射；solid：固体的；varying：变化；nature：性质。\n**短语**：according to = 根据、按照；varying according to... = 随……不同而不同。\n**语法**：varying... 是现在分词短语作状语，补充说明 a sound，意为\"反射回来的声音随物体的大小和性质而变化\"，相当于 and it varies according to...\n**整句意思**：每一种固体都会反射声音，而反射的情况随物体的大小和性质不同而不同。"
   },
   {
    "en": "A shoal of fish will do this.",
    "zh": "鱼群也反射声音。",
    "words": {
     "shoal": {
-     "zh": "鱼群",
+     "zh": "鱼群（大量聚集在一起游动的鱼）",
      "pos": "n.",
-     "ipa": "/ʃoʊl/"
+     "ipa": "/ʃəʊl/"
+    },
+    "a shoal of": {
+     "zh": "一群（鱼），表示数量众多的集合",
+     "pos": "phr.",
+     "ipa": "/ə ʃəʊl əv/"
+    },
+    "fish": {
+     "zh": "鱼（单复数同形）",
+     "pos": "n.",
+     "ipa": "/fɪʃ/"
+    },
+    "will": {
+     "zh": "会、将会（表示将要发生或总会发生的情况）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "do": {
+     "zh": "做、进行（此处指代上文提到的\"反射声音\"这件事）",
+     "pos": "v.",
+     "ipa": "/duː/"
     }
    },
-   "explanation": "**句型**：do this 替代上文的 reflect a sound，避免重复；will 表示经常性的情况。\n**词组**：a shoal of fish「一群鱼」。"
+   "explanation": "**重点单词**：shoal：鱼群；do：做；will：会。\n**短语**：a shoal of fish = 一群鱼、鱼群。\n**语法**：do this 中的 do 指代上一句说的\"反射声音\"这一动作，避免重复；will 表示鱼类总会如此，是一种普遍情况。\n**整句意思**：鱼群也会这样反射声音。"
   },
   {
    "en": "So it is a comparatively simple step from locating the sea bottom to locating a shoal of fish.",
    "zh": "从测定海深到测定鱼群,这一进展比较容易。",
    "words": {
-    "shoal": {
-     "zh": "鱼群",
+    "comparatively": {
+     "zh": "相对地、比较地（与其他事物相比而言）",
+     "pos": "adv.",
+     "ipa": "/kəmˈpærətɪvli/"
+    },
+    "simple": {
+     "zh": "简单的、容易的",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    },
+    "step": {
+     "zh": "一步、步骤（前进过程中的一个环节）",
      "pos": "n.",
-     "ipa": "/ʃoʊl/"
+     "ipa": "/step/"
+    },
+    "locating": {
+     "zh": "确定……的位置（locate 的动名词，指测出目标所在）",
+     "pos": "v.",
+     "ipa": "/ləʊˈkeɪtɪŋ/"
+    },
+    "sea bottom": {
+     "zh": "海底、洋底",
+     "pos": "n.",
+     "ipa": "/siː ˈbɒtəm/"
+    },
+    "from... to...": {
+     "zh": "从……到……（表示由一件事过渡到另一件事）",
+     "pos": "phr.",
+     "ipa": "/frɒm tuː/"
     }
    },
-   "explanation": "**句型**：from... to... 连接两个动名词短语 locating...，作 step 的后置定语；it 指上文「鱼群也能反射声音」这一情况。\n**词组**：a step from A to B「从 A 到 B 的一步进展」；locate「测定……的位置」。"
+   "explanation": "**重点单词**：comparatively：相对地、比较地；step：一步；locating：测定位置。\n**短语**：from... to... = 从……到……；the sea bottom = 海底。\n**语法**：两个 locating 都是动名词；from locating... to locating... 结构把\"测海深\"与\"测鱼群\"并列对比，说明只是往前迈了一步；it 是形式主语，指这一转变过程。\n**整句意思**：所以，从测出海深到测出鱼群的位置，只是相对容易跨出的一步。"
   },
   {
    "en": "With experience, and with improved apparatus, it is now possible not only to locate a shoal but to tell if it is herring, cod, or other well-known fish, by the pattern of its echo.",
    "zh": "根据经验和改进了的仪器,不仅能够确定鱼群的位置,而且可以根据鱼群回声的特点分辨出是鲱鱼、鳕鱼或其他人们熟悉的鱼。",
    "words": {
-    "apparatus": {
-     "zh": "仪器",
+    "experience": {
+     "zh": "经验（由实践中积累得来的知识）",
      "pos": "n.",
-     "ipa": "/ˌæpɚˈætəs/"
+     "ipa": "/ɪkˈspɪəriəns/"
     },
-    "shoal": {
-     "zh": "鱼群",
+    "improved": {
+     "zh": "改进的、改良的（improve 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpruːvd/"
+    },
+    "apparatus": {
+     "zh": "仪器、设备（为特定用途配备的一套装置）",
      "pos": "n.",
-     "ipa": "/ʃoʊl/"
+     "ipa": "/ˌæpəˈrætəs/"
+    },
+    "possible": {
+     "zh": "可能的、做得到的",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "tell": {
+     "zh": "分辨、判断（通过观察识别出来）",
+     "pos": "v.",
+     "ipa": "/tel/"
     },
     "herring": {
-     "zh": "鲱鱼",
+     "zh": "鲱鱼（一种常见海鱼）",
      "pos": "n.",
-     "ipa": "/ˈhɛɹɪŋ/"
+     "ipa": "/ˈherɪŋ/"
     },
     "cod": {
-     "zh": "鳕鱼",
+     "zh": "鳕鱼（一种常见海鱼）",
      "pos": "n.",
-     "ipa": "/ˈkɑd/"
+     "ipa": "/kɒd/"
+    },
+    "pattern": {
+     "zh": "模式、特征（此处指回声呈现出的不同样式）",
+     "pos": "n.",
+     "ipa": "/ˈpætn/"
+    },
+    "echo": {
+     "zh": "回声、回响（声音被反射回来）",
+     "pos": "n.",
+     "ipa": "/ˈekəʊ/"
     }
    },
-   "explanation": "**句型**：两个 with 短语作状语，表示凭借的条件；it 作形式主语，真正主语为 not only to locate... but to tell...；if 引导 tell 的宾语从句「是否」。\n**词组**：not only... but (also)...「不仅……而且……」；tell「分辨，辨别」；by the pattern of「根据……的特征」。"
+   "explanation": "**重点单词**：apparatus：仪器；tell：分辨、判断；pattern：特征、模式；echo：回声。\n**短语**：not only... but (also)... = 不仅……而且……；by the pattern of its echo = 根据其回声的特征。\n**语法**：it is possible to do... 句型中 it 是形式主语；to locate 与 to tell 两个不定式由 not only... but 连接；if 引导宾语从句，表示\"是不是\"，作 tell 的宾语；with experience, and with improved apparatus 两个介词短语表示条件。\n**整句意思**：有了经验，再加上改进的仪器，现在不仅能够确定鱼群的位置，还能根据回声的特征判断出那是鲱鱼、鳕鱼还是其他熟悉的鱼。"
   },
   {
    "en": "It has been found that certain bats emit squeaks and by receiving the echoes, they can locate and steer clear of obstacles -- or locate flying insects on which they feed.",
    "zh": "人们发现,某些蝙蝠能发出尖叫声,并能通过回声来确定并躲开障碍物,或找到它们赖以为生的昆虫。",
    "words": {
+    "certain": {
+     "zh": "某些、某个（不具体指明是哪些）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
     "bats": {
-     "zh": "蝙蝠",
+     "zh": "蝙蝠（bat 的复数，夜间飞行的小型哺乳动物）",
      "pos": "n.",
-     "ipa": "/ˈbæt/"
+     "ipa": "/bæts/"
+    },
+    "emit": {
+     "zh": "发出、发射（发出声音、光、气味等）",
+     "pos": "v.",
+     "ipa": "/iˈmɪt/"
     },
     "squeaks": {
-     "zh": "尖叫声",
+     "zh": "尖叫声、吱吱声（squeak 的复数，短促而尖锐的声音）",
      "pos": "n.",
-     "ipa": "/ˈskwik/"
+     "ipa": "/skwiːks/"
+    },
+    "receiving": {
+     "zh": "接收、收到（receive 的动名词）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvɪŋ/"
+    },
+    "steer clear of": {
+     "zh": "避开、绕开（小心地躲开某物以免碰撞）",
+     "pos": "phr.",
+     "ipa": "/stɪə klɪə ɒv/"
+    },
+    "obstacles": {
+     "zh": "障碍物（obstacle 的复数，挡住去路的东西）",
+     "pos": "n.",
+     "ipa": "/ˈɒbstəklz/"
+    },
+    "insects": {
+     "zh": "昆虫（insect 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɪnekts/"
+    },
+    "feed": {
+     "zh": "以……为食、觅食（feed on sth. 意为以某物为食物）",
+     "pos": "v.",
+     "ipa": "/fiːd/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，that 引导主语从句；从句内 and 连接两个并列分句；on which they feed 为「介词 + 关系代词」引导的定语从句，修饰 flying insects。\n**语法**：It has been found 为现在完成时的被动语态「人们已经发现」。\n**词组**：steer clear of「避开」；feed on「以……为食」。"
+   "explanation": "**重点单词**：emit：发出；squeaks：尖叫声；obstacles：障碍物；feed：以……为食。\n**短语**：steer clear of = 避开、绕开；on which they feed = 它们赖以为食的（相当于 which they feed on）。\n**语法**：It has been found that... 是现在完成时被动语态，it 为形式主语，真正的主语是 that 引导的从句；on which they feed 是介词提前的定语从句，修饰 flying insects，介词 on 来自 feed on 的搭配。\n**课文背景**：蝙蝠在黑暗中飞行时会发出人耳听不见的尖叫声，靠接收回声来判断方向、躲避障碍并捕捉猎物，这种本领就是\"回声定位\"。\n**整句意思**：人们发现某些蝙蝠会发出尖叫声，通过接收回声，它们能确定并躲开障碍物，或者找到自己赖以为食的飞虫。"
   },
   {
    "en": "This echo-location in bats is often compared with radar, the principle of which is similar.",
    "zh": "蝙蝠这种回声定位常常可与雷达相比较,其原理是相似的。",
    "words": {
-    "bats": {
-     "zh": "蝙蝠",
+    "echo-location": {
+     "zh": "回声定位（靠反射回来的声音判断物体位置的方法）",
      "pos": "n.",
-     "ipa": "/ˈbæt/"
+     "ipa": "/ˈekəʊ ləʊˌkeɪʃn/"
+    },
+    "compared": {
+     "zh": "比较、比拟（compare 的过去分词，用于 be compared with 结构）",
+     "pos": "v.",
+     "ipa": "/kəmˈpeəd/"
+    },
+    "radar": {
+     "zh": "雷达（利用无线电波探测目标的装置）",
+     "pos": "n.",
+     "ipa": "/ˈreɪdɑː/"
+    },
+    "principle": {
+     "zh": "原理、原则（工作所依据的基本道理）",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəpl/"
+    },
+    "similar": {
+     "zh": "相似的、类似的",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmələ/"
+    },
+    "often": {
+     "zh": "经常、常常（表示动作频繁发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
     }
    },
-   "explanation": "**句型**：「名词 + of which」引导非限制性定语从句，修饰 radar（the principle of which = whose principle）。\n**词组**：be compared with「与……相比」；be similar「相似的」。"
+   "explanation": "**重点单词**：echo-location：回声定位；radar：雷达；principle：原理；similar：相似的。\n**短语**：be compared with = 与……相比较；the principle of which = 其（雷达的）原理。\n**语法**：is often compared with 是一般现在时被动语态；the principle of which is similar 是\"名词 + of + which\"引导的非限制性定语从句，which 指 radar，相当于 and its principle is similar，意为\"雷达的原理与之相似\"。\n**整句意思**：蝙蝠的这种回声定位常常被拿来与雷达相比较，因为两者的原理是相似的。"
   }
  ]
 }

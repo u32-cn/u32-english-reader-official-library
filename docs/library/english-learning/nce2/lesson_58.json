@@ -6,131 +6,363 @@
    "zh": "据说弗林利这个小村里有一棵「该诅咒的树」。",
    "words": {
     "tiny": {
-     "zh": "极小的",
+     "zh": "极小的、微小的（形容村庄很小，带有“小得不起眼”的意味）",
      "pos": "adj.",
      "ipa": "/ˈtaɪni/"
     },
+    "village": {
+     "zh": "村庄、村子（比 town 更小的聚居地）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "Frinley": {
+     "zh": "弗林利（英国一个小村庄的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈfrɪnli/"
+    },
+    "is said": {
+     "zh": "据说（be said to do 结构，表示“人们说……”，不点明是谁说的）",
+     "pos": "phr.",
+     "ipa": "/ɪz sed/"
+    },
     "possess": {
-     "zh": "拥有",
+     "zh": "拥有、具有（比 have 正式的书面用词，指持有某物）",
      "pos": "v.",
-     "ipa": "/pəzˈɛs/"
+     "ipa": "/pəˈzes/"
     },
     "cursed": {
-     "zh": "可恨的",
+     "zh": "被诅咒的（受了诅咒、会带来灾祸的）",
      "pos": "adj.",
-     "ipa": "/ˈkɝst/"
+     "ipa": "/ˈkɜːsɪd/"
+    },
+    "tree": {
+     "zh": "树（此处指村里那棵被认为不吉利的树）",
+     "pos": "n.",
+     "ipa": "/triː/"
     }
    },
-   "explanation": "**句型**：sth. is said to do...「据说……」，被动语态，相当于 It is said that...；of Frinley 作 village 的后置定语。\n**词组**：possess「拥有」，比 have 正式；cursed「该诅咒的、不吉利的」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **blessing** (n.) 福分，福气\n- **disguise** (n.) 伪装"
+   "explanation": "**重点单词**：tiny：极小的；possess：拥有；cursed：被诅咒的。\n**短语**：be said to do = 据说……；the tiny village of Frinley = 弗林利这个小小的村庄，of Frinley 说明村庄的名字。\n**语法**：is said to possess 是被动说法，“（人们）据说它拥有”，动作执行者泛指不明确，故用被动；真正拥有树的是村里，而非村子本身，这是英语中“某地据说有某物”的常见表达。\n**整句意思**：人们传说，弗林利这个小小的村子里有一棵受了诅咒的树。"
   },
   {
    "en": "Because the tree was mentioned in a newspaper, the number of visitors to Frinley has now increased.",
    "zh": "就因为报上提到过这棵树，所以现在来弗林利参观的人越来越多。",
    "words": {
-    "increased": {
-     "zh": "增加",
+    "because": {
+     "zh": "因为（引导原因状语从句，说明主句动作的缘由）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "mentioned": {
+     "zh": "提到、提及（mention 的过去分词，此处为被动，树是“被提到”的）",
      "pos": "v.",
-     "ipa": "/ˌɪnkɹˈis/"
+     "ipa": "/ˈmenʃənd/"
+    },
+    "newspaper": {
+     "zh": "报纸（in a newspaper 即“在一份报纸上”）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːzpeɪpə(r)/"
+    },
+    "number": {
+     "zh": "数量、数目（the number of 指“……的数量”，作主语时视为单数）",
+     "pos": "n.",
+     "ipa": "/ˈnʌmbə(r)/"
+    },
+    "visitors": {
+     "zh": "参观者、游客（visitor 的复数，visitors to Frinley 即“到弗林利来的人”）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtəz/"
+    },
+    "increased": {
+     "zh": "增加、增多（increase 的过去分词，此处与 has 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkriːst/"
     }
    },
-   "explanation": "**句型**：Because 引导原因状语从句；主句用现在完成时，表示已发生并对现在有影响。\n**词组**：the number of + 复数名词「……的数量」，谓语用单数；increase「增加」，反义 decrease。"
+   "explanation": "**重点单词**：mentioned：提到；visitors：参观者；increased：增加。\n**短语**：the number of = ……的数量；visitors to Frinley = 到弗林利的游客，to 表方向。\n**语法**：Because 引导原因状语从句，从句用一般过去时被动语态 was mentioned，树是“被报纸提到”的；主句用现在完成时 has increased，强调从报纸报道到现在游客数量已经增多这一结果，now 进一步点明变化延续到了当前。\n**整句意思**：就因为报纸上登过这棵树，如今来弗林利看树的游客越来越多。"
   },
   {
    "en": "The tree was planted near the church fifty years ago, but it is only in recent years that it has gained an evil reputation.",
    "zh": "该树是50年前栽在教堂附近的，但只是近几年才得到了一个坏名声。",
    "words": {
     "planted": {
-     "zh": "种植",
+     "zh": "栽种、种植（plant 的过去分词，此处为被动，树是“被栽下的”）",
      "pos": "v.",
-     "ipa": "/ˈplænt/"
+     "ipa": "/ˈplɑːntɪd/"
     },
     "church": {
-     "zh": "教堂",
+     "zh": "教堂（基督教徒做礼拜的场所，near the church 即“在教堂附近”）",
      "pos": "n.",
-     "ipa": "/ˈtʃɝtʃ/"
+     "ipa": "/tʃɜːtʃ/"
+    },
+    "recent": {
+     "zh": "最近的、近来的（in recent years 即“在近几年里”）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "gained": {
+     "zh": "获得、得到（gain 的过去分词，此处与 has 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/ɡeɪnd/"
     },
     "evil": {
-     "zh": "坏的",
+     "zh": "邪恶的、坏的（指会带来灾祸、不吉利的）",
      "pos": "adj.",
-     "ipa": "/ˈivəl/"
+     "ipa": "/ˈiːvl/"
     },
     "reputation": {
-     "zh": "名声",
+     "zh": "名声、声誉（an evil reputation 即“坏名声”）",
      "pos": "n.",
-     "ipa": "/ˌɹɛpjətˈeɪʃən/"
+     "ipa": "/ˌrepjuˈteɪʃn/"
     }
    },
-   "explanation": "**句型**：it is + 被强调部分 + that... 强调句型，此处强调时间状语 only in recent years；but 连接两个并列分句。\n**词组**：gain a reputation「获得名声」；evil「坏的、邪恶的」。"
+   "explanation": "**重点单词**：planted：栽种；gained：获得；evil reputation：坏名声。\n**短语**：fifty years ago = 五十年前；in recent years = 近年来；gain an evil reputation = 落下坏名声。\n**语法**：前半句用一般过去时被动语态 was planted，树是“被人栽种”的，动作发生在五十年前；后半句 it is ... that ... 是强调句型，强调时间状语 only in recent years，突出“直到近几年才”这一对比；被强调句内用现在完成时 has gained，表示坏名声从过去持续影响到现在。\n**整句意思**：这棵树五十年前就栽在教堂旁边了，可直到最近这几年才背上了个坏名声。"
   },
   {
    "en": "It is said that if anyone touches the tree, he will have bad luck; if he picks a leaf, he will die.",
    "zh": "据说，谁要是触摸了这棵树，谁就会交上恶运；如果谁摘了一片树叶，谁就会死去。",
-   "words": {},
-   "explanation": "**句型**：It is said that...「据说……」，it 作形式主语；两个 if 引导条件状语从句，遵循「主将从现」。\n**词组**：have bad luck「交恶运」，反义 have good luck；pick a leaf「摘一片树叶」。"
+   "words": {
+    "anyone": {
+     "zh": "任何人（用于条件句中，指“随便哪一个人”）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "touches": {
+     "zh": "触摸、碰（touch 的第三人称单数形式，条件句中用一般现在时表假设）",
+     "pos": "v.",
+     "ipa": "/ˈtʌtʃɪz/"
+    },
+    "bad luck": {
+     "zh": "恶运、倒霉（指运气不好、遭遇不测）",
+     "pos": "phr.",
+     "ipa": "/bæd lʌk/"
+    },
+    "picks": {
+     "zh": "摘、采（pick 的第三人称单数形式，指用手摘下树叶）",
+     "pos": "v.",
+     "ipa": "/pɪks/"
+    },
+    "leaf": {
+     "zh": "叶子（单数形式，复数为 leaves）",
+     "pos": "n.",
+     "ipa": "/liːf/"
+    },
+    "die": {
+     "zh": "死、死亡（will die 表示将会死去）",
+     "pos": "v.",
+     "ipa": "/daɪ/"
+    }
+   },
+   "explanation": "**重点单词**：touches：触摸；picks：摘；leaf：叶子；bad luck：恶运。\n**短语**：It is said that ... = 据说……；have bad luck = 交恶运、倒霉。\n**语法**：It is said that 是“据说”句型，it 为形式主语，真正的主语是 that 引导的从句；从句内部含 if 引导的真实条件句，条件从句用一般现在时表将来假设，主句用 will 表结果；分号连接两个并列条件句，“触摸→倒霉”到“摘叶→死亡”，后果层层加重。\n**整句意思**：传说谁碰一下这棵树就会倒霉，谁摘下一片树叶就会丧命。"
   },
   {
    "en": "Many villagers believe that the tree has already claimed a number of victims.",
    "zh": "很多村民相信此树已经害了不少人。",
    "words": {
-    "claimed": {
-     "zh": "以......为其后果",
+    "villagers": {
+     "zh": "村民（villager 的复数，指住在村里的人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒəz/"
+    },
+    "believe": {
+     "zh": "相信、认为（后接 that 引导的宾语从句）",
      "pos": "v.",
-     "ipa": "/ˈkleɪm/"
+     "ipa": "/bɪˈliːv/"
+    },
+    "claimed": {
+     "zh": "夺去、索走（claim 的过去分词，本义“索要”，此语境指“夺去人命”）",
+     "pos": "v.",
+     "ipa": "/klɔːmd/"
     },
     "victims": {
-     "zh": "受害者，牺牲品",
+     "zh": "受害者、牺牲品（victim 的复数，此处指被树害死的人）",
      "pos": "n.",
-     "ipa": "/ˈvɪktəm/"
+     "ipa": "/ˈvɪktɪmz/"
+    },
+    "already": {
+     "zh": "已经（放在完成时中间，加强“早就……”的语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "a number of": {
+     "zh": "许多、不少（后接复数名词，a number of victims 即“不少受害者”）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə(r) əv/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，从句用现在完成时。\n**词组**：claim a victim「夺去性命、使……成为受害者」；a number of + 复数名词「许多」。"
+   "explanation": "**重点单词**：claimed：夺去；victims：受害者；already：已经。\n**短语**：claim victims = 夺去人命；a number of = 不少、许多，注意与 the number of（……的数量）不同。\n**语法**：believe 后接 that 宾语从句；从句用现在完成时 has claimed，already 置于其中加强语气，表示“害人”这件事从过去发生并一直影响到现在的说法；主语是 the tree，把树写成能“索命”的对象，是民间传说的拟人手法。\n**整句意思**：许多村民都认定，这棵树早就害死过好些人了。"
   },
   {
    "en": "The vicar has been asked to have the tree cut down, but so far he has refused.",
    "zh": "人们曾请求教区的牧师叫人把树砍掉，但他直到现在也没有同意。",
    "words": {
     "vicar": {
-     "zh": "教区牧师",
+     "zh": "教区牧师（负责管理一个教区、主持教堂事务的牧师）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/ˈvɪkə(r)/"
+    },
+    "asked": {
+     "zh": "请求、要求（ask 的过去分词，此处为被动，牧师是“被人请求”的）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "have ... cut down": {
+     "zh": "叫人把……砍掉（have sth. done 结构，自己不动手而是安排别人做）",
+     "pos": "phr.",
+     "ipa": "/həv kʌt daʊn/"
+    },
+    "cut down": {
+     "zh": "砍倒、砍掉（cut down a tree 即“把树砍倒”，cut 的过去分词与原形同形）",
+     "pos": "phr.",
+     "ipa": "/kʌt daʊn/"
+    },
+    "so far": {
+     "zh": "到目前为止、至今（常与现在完成时连用，强调一直持续到说话时刻）",
+     "pos": "phr.",
+     "ipa": "/səʊ fɑː(r)/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去分词，此处与 has 构成现在完成时，表示一直拒绝到现在）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
     }
    },
-   "explanation": "**句型**：has been asked 为现在完成时的被动语态；have the tree cut down 为 have + 宾语 + 过去分词，表示「请/让人做某事」；but 连接两个并列分句。\n**词组**：cut down「砍倒」；so far「到目前为止」，与完成时连用。"
+   "explanation": "**重点单词**：vicar：教区牧师；refused：拒绝。\n**短语**：ask sb. to do sth. = 请求某人做某事；have sth. done = 叫人把某事办好；cut down = 砍倒；so far = 至今。\n**语法**：has been asked 是现在完成时被动语态，牧师是“被请求”的一方，说明请求早已发生；have the tree cut down 是 have + 宾语 + 过去分词的使役结构，牧师自己不挥斧砍树，而是要“派人把树砍掉”；but 后用 so far 与现在完成时 has refused 呼应，表明他一次次拒绝、至今态度未变。\n**整句意思**：曾经有人请求牧师派人把这棵树砍掉，可直到今天他都一直不肯答应。"
   },
   {
    "en": "He has pointed out that the tree is a useful source of income, as tourists have been coming from all parts of the country to see it.",
    "zh": "他指出，由于人们从全国各地纷纷前来参观这棵树，它成了一个有用的财源。",
    "words": {
+    "pointed out": {
+     "zh": "指出（point out 的现在完成时，指把事实或观点明确讲出来）",
+     "pos": "phr.",
+     "ipa": "/ˈpɔɪntɪd aʊt/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，无实际意义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "useful": {
+     "zh": "有用的、有益的（此指能带来实际好处）",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfl/"
+    },
     "source": {
-     "zh": "来源",
+     "zh": "来源、源头（income source 指钱财的出处）",
      "pos": "n.",
-     "ipa": "/ˈsɔɹs/"
+     "ipa": "/sɔːs/"
     },
     "income": {
-     "zh": "收入",
+     "zh": "收入、进账（指定期获得的钱）",
      "pos": "n.",
-     "ipa": "/ˈɪnkˌʌm/"
+     "ipa": "/ˈɪnkʌm/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "tourists": {
+     "zh": "游客、观光者（tourist 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʊərɪsts/"
+    },
+    "coming": {
+     "zh": "来（come 的现在分词，与 have been 构成现在完成进行时）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "parts": {
+     "zh": "地区、地方（part 的复数，all parts of the country 指全国各地）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；as 引导原因状语从句「由于」；have been coming 为现在完成进行时，表示动作持续发生。\n**词组**：point out「指出」；a source of income「收入来源、财源」；from all parts of the country「从全国各地」。"
+   "explanation": "**重点单词**：pointed out：指出；source：来源；income：收入；tourists：游客。\n**短语**：a source of income = 收入来源；all parts of the country = 全国各地；point out + that 从句 = 指出某事。\n**语法**：has pointed out 是现在完成时，强调「他已指出过」且此观点仍然有效；that 引导宾语从句作 pointed out 的内容；as 引导原因状语从句「由于」；have been coming 是现在完成进行时，表示游客从过去到现在一直持续不断地前来。\n**课文背景**：课文讲村里一棵被认为「摸了会倒霉、摘叶会死人」的凶树，村民请求牧师砍掉它，牧师却以它能吸引游客、带来收入为由拒绝。\n**整句意思**：他指出，全国各地的游客纷纷跑来看这棵树，所以这棵树其实是一条不错的生财之道。"
   },
   {
    "en": "In spite of all that has been said, the tourists have been picking leaves and cutting their names on the tree-trunk.",
    "zh": "尽管有上述种种说法，但游客们还是照常摘树叶和把他们的名字刻在树干上。",
    "words": {
-    "trunk": {
-     "zh": "树干",
+    "in spite of": {
+     "zh": "尽管、不顾（后接名词或名词短语，表示让步）",
+     "pos": "phr.",
+     "ipa": "/ɪn spaɪt əv/"
+    },
+    "said": {
+     "zh": "说（say 的过去分词，has been said 指人们已经说过的那些话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "picking": {
+     "zh": "摘、采（pick 的现在分词，指用手摘下）",
+     "pos": "v.",
+     "ipa": "/ˈpɪkɪŋ/"
+    },
+    "leaves": {
+     "zh": "叶子（leaf 的复数）",
      "pos": "n.",
-     "ipa": "/ˈtɹʌŋk/"
+     "ipa": "/liːvz/"
+    },
+    "cutting": {
+     "zh": "刻、切（cut 的现在分词，此处指把字刻上去）",
+     "pos": "v.",
+     "ipa": "/ˈkʌtɪŋ/"
+    },
+    "names": {
+     "zh": "名字（name 的复数，指各位游客自己的名字）",
+     "pos": "n.",
+     "ipa": "/neɪmz/"
+    },
+    "tree-trunk": {
+     "zh": "树干（复合名词，tree 树 + trunk 主干）",
+     "pos": "n.",
+     "ipa": "/ˈtriː trʌŋk/"
     }
    },
-   "explanation": "**句型**：that has been said 为定语从句修饰 all；have been picking... and cutting... 为现在完成进行时，表示一直在做某事。\n**词组**：in spite of「尽管」，后接名词或代词；cut one's name on...「把名字刻在……上」。"
+   "explanation": "**重点单词**：picking：摘；leaves：树叶；cutting：刻；tree-trunk：树干。\n**短语**：in spite of = 尽管、不顾；cut ... on ... = 把……刻在……上。\n**语法**：all that has been said 中 that 引导定语从句修饰 all，意为「所说的一切」，从句用现在完成时被动语态 has been said；主句谓语 have been picking 和 cutting 用现在完成进行时，表示游客从过去一直到现在还在持续摘叶、刻字，并且未见停止。\n**整句意思**：虽然大家都说碰这棵树会招来不祥，游客们还是照样摘叶子、把名字刻在树干上。"
   },
   {
    "en": "So far, not one of them has been struck down by sudden death!",
    "zh": "然而到目前为止，还没有一个人暴死呢！",
-   "words": {},
-   "explanation": "**语法**：not one of them 作主语，谓语用单数；has been struck down 为现在完成时的被动语态。\n**词组**：so far「到目前为止」，与完成时连用；strike down「击倒、使丧命」（strike - struck - struck）；sudden death「暴死、猝死」。"
+   "words": {
+    "so far": {
+     "zh": "到目前为止（常与现在完成时连用，表示截至现在）",
+     "pos": "phr.",
+     "ipa": "/səʊ fɑː/"
+    },
+    "them": {
+     "zh": "他们（宾格代词，指上文的游客们）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "one": {
+     "zh": "一个（not one of them 指他们当中连一个也没有）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "struck down": {
+     "zh": "击倒、夺去性命（strike down 的过去分词，指被暴病等突然击倒）",
+     "pos": "phr.",
+     "ipa": "/strʌk daʊn/"
+    },
+    "by": {
+     "zh": "被、由（引出被动语态中的动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "sudden": {
+     "zh": "突然的、突如其来的（多指意外发生）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌdn/"
+    },
+    "death": {
+     "zh": "死亡（sudden death 暴死、猝死）",
+     "pos": "n.",
+     "ipa": "/deθ/"
+    }
+   },
+   "explanation": "**重点单词**：so far：到目前为止；struck down：击倒、夺去性命；sudden：突然的；death：死亡。\n**短语**：not one of them = 他们当中连一个也没有；be struck down by = 被……夺去生命。\n**语法**：主语 not one of them 由 one 决定，谓语用第三人称单数；has been struck down 是现在完成时被动语态（strike 的过去分词为 struck），表示「被击倒」；so far 是完成时的典型时间标志，意为「至今为止」。\n**课文背景**：村民声称摸树会倒霉、摘叶会死人，作者在此用反讽：照这种说法游客早该死光了，可至今一个暴死的都没有，暗示诅咒并不灵验。\n**整句意思**：可到今天为止，这些游客里连一个突然暴死的都没有呢！"
   }
  ]
 }

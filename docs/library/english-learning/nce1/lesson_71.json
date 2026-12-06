@@ -4,207 +4,485 @@
   {
    "en": "What's Ron Marston like, Pauline?",
    "zh": "波淋，朗.马顿是怎样一个人？",
-   "words": {},
-   "explanation": "**句型**：What + be + 人 + like?「某人是个怎样的人？」询问性格或外貌；like 是介词「像」。\n**词组**：be like「像……的样子」。"
+   "words": {
+    "what's": {
+     "zh": "是什么（What is 的缩写，用于提问）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "ron": {
+     "zh": "朗（男子的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/rɒn/"
+    },
+    "marston": {
+     "zh": "马顿（姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːstən/"
+    },
+    "like": {
+     "zh": "像、……的样子（介词，be like 用来问人的性格为人）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "pauline": {
+     "zh": "波琳（女子的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːliːn/"
+    }
+   },
+   "explanation": "**重点单词**：like：此处是介词「像」，不是动词「喜欢」；Pauline：女子名波琳，是说话的对象。\n**短语**：What's sb. like? = 某人是怎样的人？（专门用来问性格、人品）。\n**语法**：What's 是 What is 的缩写；like 作介词，全句实际问的是「他像什么样的人」。\n**课文背景**：出自《新概念英语》第一册第 71 课 \"He's awful!\"，本课讲述波琳向朋友抱怨朗·马顿频繁打电话骚扰她的故事。\n**整句意思**：波琳，朗·马顿这个人到底怎么样呀？"
   },
   {
    "en": "He's awful! He telephoned me four times Yesterday, and three times the day before yesterday.",
    "zh": "他讨厌透了！他昨天给我打了4次电话，前天打了3次。",
    "words": {
     "awful": {
-     "zh": "让人讨厌的，坏的",
+     "zh": "讨厌的、糟糕的（形容人令人厌烦，语气很强）",
      "pos": "adj.",
-     "ipa": "/ˈɑfəl/"
+     "ipa": "/ˈɔːfl/"
     },
     "telephoned": {
-     "zh": "打电话",
+     "zh": "打电话给（telephone 的过去式，动词用法）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/ˈtelɪfəʊnd/"
     },
-    "times": {
-     "zh": "次（数）",
-     "pos": "n.",
-     "ipa": "/ˈtaɪm/"
+    "four times": {
+     "zh": "四次（times 表次数，一次用 once，两次用 twice）",
+     "pos": "phr.",
+     "ipa": "/fɔː taɪmz/"
+    },
+    "yesterday": {
+     "zh": "昨天（过去时间词，常与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "three times": {
+     "zh": "三次（次数短语放在句末表频率）",
+     "pos": "phr.",
+     "ipa": "/θriː taɪmz/"
+    },
+    "the day before yesterday": {
+     "zh": "前天（固定时间短语，即昨天的前一天）",
+     "pos": "phr.",
+     "ipa": "/ðə deɪ bɪˈfɔː ˈjestədeɪ/"
     }
    },
-   "explanation": "**语法**：telephoned 为规则动词过去式，叙述过去发生的事；and 连接两个并列结构。\n**词组**：telephone sb.「给某人打电话」；four times「四次」，次数用数词 + times；the day before yesterday「前天」。"
+   "explanation": "**重点单词**：awful：讨厌透了的，形容这人很烦人；telephoned：打电话，注意动词后直接跟人。\n**短语**：four times 四次；three times 三次；the day before yesterday 前天。\n**语法**：telephoned 用一般过去时，因为 yesterday 和 the day before yesterday 都是明确的过去时间；me 是 I 的宾格，作 telephoned 的宾语。\n**整句意思**：他烦死了！他昨天给我打了四个电话，前天还打了三个。"
   },
   {
    "en": "He telephoned the office yesterday morning and yesterday afternoon. My boss answered the telephone.",
    "zh": "他昨天上午和下午把电话打到了我的办公室，是我的老板接的。",
    "words": {
-    "telephoned": {
-     "zh": "打电话",
-     "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+    "office": {
+     "zh": "办公室（工作、办公的场所）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    },
+    "yesterday morning": {
+     "zh": "昨天上午（时间段与过去时间结合的短语）",
+     "pos": "phr.",
+     "ipa": "/ˈjestədeɪ ˈmɔːnɪŋ/"
+    },
+    "yesterday afternoon": {
+     "zh": "昨天下午",
+     "pos": "phr.",
+     "ipa": "/ˈjestədeɪ ˌɑːftəˈnuːn/"
+    },
+    "boss": {
+     "zh": "老板、上司（单位里管事的人）",
+     "pos": "n.",
+     "ipa": "/bɒs/"
     },
     "answered": {
-     "zh": "接（电话）",
+     "zh": "接听、应答（answer 的过去式，接电话固定用 answer）",
      "pos": "v.",
-     "ipa": "/ˈænsɚ/"
+     "ipa": "/ˈɑːnsəd/"
     },
     "telephone": {
-     "zh": "打电话",
-     "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "zh": "电话（此作名词，answer the telephone 接电话）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
     }
    },
-   "explanation": "**语法**：一般过去时，动词用过去式 telephoned、answered。\n**词组**：yesterday morning / afternoon「昨天上午 / 下午」，前不加介词；answer the telephone「接电话」。"
+   "explanation": "**重点单词**：boss：老板；answered：这里指「接（电话）」，不是「回答问题」。\n**短语**：answer the telephone 接电话；telephoned the office 把电话打到办公室。\n**语法**：两个并列句都用一般过去时（telephoned / answered），叙述昨天上午和下午发生的事。\n**整句意思**：他昨天早上和下午都往我办公室打电话，接电话的是我的老板。"
   },
   {
    "en": "What did your boss say to him?",
    "zh": "你老板是怎么对他说的？",
    "words": {
-    "say": {
-     "zh": "说",
+    "did": {
+     "zh": "（do 的过去式，此处作助动词帮助构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈseɪ/"
+     "ipa": "/dɪd/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "boss": {
+     "zh": "老板、上司",
+     "pos": "n.",
+     "ipa": "/bɒs/"
+    },
+    "say": {
+     "zh": "说、讲（强调说话的内容）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "to": {
+     "zh": "对、向（引出说话的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，用在介词 to 后面）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**句型**：特殊疑问句：疑问词 + did + 主语 + 动词原形，say 用原形。\n**词组**：say sth. to sb.「对某人说」。"
+   "explanation": "**重点单词**：say：说，后面常接说话内容；him：宾格，只能放在介词或动词后，不能作主语。\n**短语**：say to sb. 对某人说。\n**语法**：特殊疑问句结构是「疑问词 + did + 主语 + 动词原形」；因为问的是过去的事，助动词用 did，say 保持原形。\n**整句意思**：你的老板对他怎么说的？"
   },
   {
    "en": "He said, \"Pauline is typing typing letters. She can't speak to you now!\"",
    "zh": "他说：「波淋正在打信，她现在不能同你讲话！」",
    "words": {
     "said": {
-     "zh": "说（过去式/过去分词）",
+     "zh": "说（say 的过去式，用来引出引语的内容）",
      "pos": "v.",
-     "ipa": "/ˈsɛd/"
+     "ipa": "/sed/"
+    },
+    "typing": {
+     "zh": "打字（type 的现在分词，type 指用打字机/键盘打字）",
+     "pos": "v.",
+     "ipa": "/ˈtaɪpɪŋ/"
+    },
+    "letters": {
+     "zh": "信件、信函（letter 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈletəz/"
+    },
+    "can't": {
+     "zh": "不能（cannot 的缩写，表示做不到或不被允许）",
+     "pos": "phr.",
+     "ipa": "/kɑːnt/"
+    },
+    "speak": {
+     "zh": "说话、讲话（不及物动词，常与 to 连用表示对某人讲话）",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "now": {
+     "zh": "现在、此刻",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**句型**：直接引语，主句 He said 用过去式，引号内为所说的内容。\n**语法**：现在进行时 is typing「正在打字」（原句 typing 重复，按 is typing letters 理解）；can't + 动词原形。\n**词组**：type letters「打信件」；speak to sb.「和某人讲话」。"
+   "explanation": "**重点单词**：typing：打字；speak：讲话；can't：不能，语气坚决。\n**短语**：speak to sb. 与某人说话；type letters 打信件。\n**语法**：is typing 是现在进行时（be + 现在分词），表示「正在打字」，即说话那一刻正在进行的动作；said 后引号内是直接引语，原话照搬。\n**整句意思**：他说：「波琳正在打信件，她这会儿没法跟你讲话！」"
   },
   {
    "en": "Then I arrived home at six o'clock yesterday evening.",
    "zh": "后来，我昨晚6点钟回到家里。",
-   "words": {},
-   "explanation": "**语法**：一般过去时，arrived 为过去式。\n**词组**：then「然后、后来」；arrive home「到家」，home 是副词，前不加 at；at six o'clock「在六点钟」；yesterday evening「昨天晚上」。"
+   "words": {
+    "then": {
+     "zh": "然后、后来（引出接下来发生的事）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "home": {
+     "zh": "家（此处作副词，意为到家、回家）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻前，如 at six o'clock）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "six o'clock": {
+     "zh": "六点钟（o'clock 只用于整点时间）",
+     "pos": "phr.",
+     "ipa": "/sɪks əˈklɒk/"
+    },
+    "yesterday evening": {
+     "zh": "昨天傍晚、昨晚（时间短语）",
+     "pos": "phr.",
+     "ipa": "/ˈjestədeɪ ˈiːvnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：then：后来，把故事往下推进；arrived：到达。\n**短语**：arrive home 到家；at six o'clock 在六点钟（具体时刻前用 at）。\n**语法**：arrived 是一般过去时；home 在这里是副词，前面不能加 to，要说 arrived home，不能说 arrived to home。\n**整句意思**：后来，我昨天傍晚六点钟才回到家。"
   },
   {
    "en": "He telephoned again.",
    "zh": "他又打来电话。",
    "words": {
+    "he": {
+     "zh": "他（主格人称代词，指那位常打电话来的男士）",
+     "pos": "pron.",
+     "ipa": "/hi/"
+    },
     "telephoned": {
-     "zh": "打电话",
+     "zh": "打了电话（telephone 的过去式，telephone 可作动词表示「打电话」）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/ˈtelɪfəʊnd/"
     },
     "again": {
-     "zh": "又一次地",
+     "zh": "又、再（表示动作重复发生，暗示之前已经打过一次）",
      "pos": "adv.",
-     "ipa": "/əɡˈɛn/"
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**语法**：一般过去时 telephoned；此处 telephone 作不及物动词。\n**词组**：again「又一次」，置于句末。"
+   "explanation": "**重点单词**：telephoned：打了电话；again：又、再。\n**语法**：telephoned 是 telephone 的过去式，一般过去时说明这个动作发生在过去；again 暗示这不是第一次打，之前已经打过电话了。\n**整句意思**：他之前打过一次，这次又打来了。"
   },
   {
    "en": "But I didn't answer the phone!",
    "zh": "但我没接。",
    "words": {
-    "answer": {
-     "zh": "接（电话）",
+    "but": {
+     "zh": "但是、可是（表示转折，话锋一转）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，did 是助动词 do 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈænsɚ/"
+     "ipa": "/ˈdɪdnt/"
+    },
+    "answer": {
+     "zh": "接、应答（此处特指接听电话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsə(r)/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那个打来的电话）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "phone": {
-     "zh": "电话（=telephone）",
+     "zh": "电话（telephone 的简写形式）",
      "pos": "n.",
-     "ipa": "/ˈfoʊn/"
+     "ipa": "/fəʊn/"
     }
    },
-   "explanation": "**语法**：一般过去时否定句：didn't + 动词原形，answer 用原形。\n**词组**：answer the phone「接电话」。"
+   "explanation": "**重点单词**：didn't：没有；answer：接（电话）；phone：电话。\n**短语**：answer the phone = 接电话（固定搭配）。\n**语法**：didn't 是 did not 的缩写，助动词 did 表过去时，后面接动词原形 answer；本句是过去时的否定句，句末感叹号表示妈妈的反驳语气。\n**整句意思**：可是我根本没有接那个电话呀！"
   },
   {
    "en": "Did he telephone again last night?",
    "zh": "他昨夜里又打电话了吗？",
    "words": {
-    "telephone": {
-     "zh": "打电话",
+    "did": {
+     "zh": "（助动词 do 的过去式，放在句首构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/dɪd/"
+    },
+    "telephone": {
+     "zh": "打电话（因句首已有 did，此处用动词原形）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊn/"
     },
     "again": {
-     "zh": "又一次地",
+     "zh": "又、再（表示重复做某事）",
      "pos": "adv.",
-     "ipa": "/əɡˈɛn/"
+     "ipa": "/əˈɡen/"
     },
     "last": {
-     "zh": "最后的，前一次的",
+     "zh": "刚过去的、上一个（last night = 上个夜晚）",
      "pos": "adj.",
-     "ipa": "/ˈlæst/"
+     "ipa": "/lɑːst/"
+    },
+    "night": {
+     "zh": "夜晚、夜里",
+     "pos": "n.",
+     "ipa": "/naɪt/"
     }
    },
-   "explanation": "**句型**：一般过去时一般疑问句：Did + 主语 + 动词原形。\n**词组**：last night「昨天夜里」，前不加介词。"
+   "explanation": "**重点单词**：Did：构成疑问的助动词；telephone：打电话；last night：昨晚。\n**短语**：last night = 昨晚（表过去的时间状语，前面不加介词）。\n**语法**：一般过去时的一般疑问句结构：Did + 主语 + 动词原形？句首用 did 提问，所以 telephone 用原形而非过去式；这类问句常用 Yes, he did. / No, he didn't. 来回答。\n**整句意思**：昨天晚上他是不是又打电话来了？"
   },
   {
    "en": "Yes, he did. He telephoned at nine o'clock.",
    "zh": "是的，打了。他在9点钟又打电话。",
    "words": {
-    "telephoned": {
-     "zh": "打电话",
+    "yes": {
+     "zh": "是的、对（肯定回答用语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "did": {
+     "zh": "（代动词，代替上文的 telephone 这个动作，避免重复）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/dɪd/"
+    },
+    "telephoned": {
+     "zh": "打了电话（一般过去式，陈述过去发生的事实）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻之前）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "nine": {
+     "zh": "九（基数词，此处表钟点）",
+     "pos": "num.",
+     "ipa": "/naɪn/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩写，只用于整点时间）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
     }
    },
-   "explanation": "**语法**：简短回答 Yes, he did.，助动词 did 与问句一致。\n**词组**：at nine o'clock「在九点钟」。"
+   "explanation": "**重点单词**：Yes, he did：是的，他打了；o'clock：……点钟。\n**短语**：at nine o'clock = 在九点整（具体钟点用介词 at，不用 in 或 on）。\n**语法**：Yes, he did 是对 Did...? 疑问句的简短肯定回答，这里的 did 代替动词 telephone，回答时不必重复；后一句再用一般过去时 telephoned 补充打电话的具体时间。\n**整句意思**：嗯，打了。他是九点整打来的。"
   },
   {
    "en": "What did you say to him?",
    "zh": "你对他怎么说的？",
    "words": {
-    "say": {
-     "zh": "说",
+    "what": {
+     "zh": "什么（疑问代词，此处作 say 的宾语）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "did": {
+     "zh": "（助动词 do 的过去式，构成特殊疑问句）",
      "pos": "v.",
-     "ipa": "/ˈseɪ/"
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你（主格人称代词，此处指波琳的妈妈）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "say": {
+     "zh": "说、讲（强调说话的内容，过去式为 said）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "to": {
+     "zh": "对、向（引出说话的对象）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，只能用在介词或动词后面）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**句型**：特殊疑问句：疑问词 + did + 主语 + 动词原形。\n**词组**：say sth. to sb.「对某人说」，疑问词 what 作 say 的宾语。"
+   "explanation": "**重点单词**：what：什么；say：说；to him：对他。\n**短语**：say to sb. = 对某人说（固定搭配，say 后用 to 引出说话对象）。\n**语法**：特殊疑问句结构：疑问词 what + did + 主语 + 动词原形；did 已承担过去时，所以动词用原形 say；him 是宾格代词，作介词 to 的宾语。\n**整句意思**：你跟那位打电话的男士说了什么呀？"
   },
   {
    "en": "I said, 'This is Pauline's mother. Please don't telephone my daughter again!'",
    "zh": "我说：「我是波淋的母亲。请不要再给我女儿打电话了！」",
    "words": {
     "said": {
-     "zh": "说（过去式/过去分词）",
+     "zh": "说（say 的过去式，引出原话内容）",
      "pos": "v.",
-     "ipa": "/ˈsɛd/"
+     "ipa": "/sed/"
+    },
+    "Pauline's": {
+     "zh": "波琳的（人名 Pauline 的所有格，'s 表示「……的」）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːliːnz/"
+    },
+    "mother": {
+     "zh": "母亲、妈妈",
+     "pos": "n.",
+     "ipa": "/ˈmʌðə(r)/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，此处表面客气实为警告）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "don't": {
+     "zh": "不要（do not 的缩写，用于构成否定祈使句）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
     },
     "telephone": {
-     "zh": "打电话",
+     "zh": "打电话（don't 后接动词原形）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "daughter": {
+     "zh": "女儿（对女性子女的称呼，与 son 相对）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːtə(r)/"
     },
     "again": {
-     "zh": "又一次地",
+     "zh": "再（与否定连用时意为「不要再……了」）",
      "pos": "adv.",
-     "ipa": "/əɡˈɛn/"
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**句型**：直接引语；引号内 This is... 是打电话时自报身份的用法；Please don't + 动词原形，否定祈使句。\n**词组**：Pauline's mother 名词所有格「波淋的母亲」；telephone sb.「给某人打电话」。"
+   "explanation": "**重点单词**：said：说；mother：母亲；daughter：女儿。\n**短语**：This is ... = 我是……（电话用语，自报身份习惯说 This is 而不说 I am）；Please don't + 动词原形 = 请不要做某事。\n**语法**：引号内是直接引语，一字不改地引出妈妈的原话；don't telephone 是否定祈使句，don't 后接动词原形；again 与否定连用表示「不要再……」；Pauline's 是名词所有格，表示「波琳的」。\n**课文背景**：波琳总接到一位男士打来的电话，这次妈妈接了电话，先表明自己的身份，再警告对方别再骚扰。\n**整句意思**：我告诉他：「我是波琳的妈妈，请你别再打给我女儿了！」"
   },
   {
    "en": "Did he telephone again?",
    "zh": "他又打了没有？",
    "words": {
-    "telephone": {
-     "zh": "打电话",
+    "did": {
+     "zh": "做、干（do 的过去式，疑问句中放句首起助动词作用）",
      "pos": "v.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+     "ipa": "/dɪd/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "telephone": {
+     "zh": "打电话（此处作动词，指拨打电话联系某人）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊn/"
     },
     "again": {
-     "zh": "又一次地",
+     "zh": "再一次、又（表示重复之前做过的动作）",
      "pos": "adv.",
-     "ipa": "/əɡˈɛn/"
+     "ipa": "/əˈɡen/"
+    },
+    "telephone again": {
+     "zh": "再打一次电话（动词 telephone 与 again 搭配，表示把打电话这个动作再做一遍）",
+     "pos": "phr.",
+     "ipa": "/ˈtelɪfəʊn əˈɡen/"
     }
    },
-   "explanation": "**句型**：一般过去时一般疑问句：Did + 主语 + 动词原形。"
+   "explanation": "**重点单词**：did：do 的过去式，放在句首帮助构成疑问句；telephone：打电话（此处作动词）；again：再一次、又。\n**短语**：telephone again = 再打一次电话；Did he...? 是询问过去是否发生某动作的常用问法。\n**语法**：一般过去时的一般疑问句：Did + 主语 + 动词原形？句首已用 did 表示过去，后面的动词 telephone 必须用原形，不能再加 -ed。\n**整句意思**：那他后来有没有再打一次电话呢？"
   },
   {
    "en": "No, he didn't!",
    "zh": "没有！",
-   "words": {},
-   "explanation": "**语法**：简短否定回答，didn't 与问句助动词 did 一致。"
+   "words": {
+    "no": {
+     "zh": "不、没有（用于简短否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词，作句子主语）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "didn't": {
+     "zh": "没有做（did not 的缩写，表示过去没做某事）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "not": {
+     "zh": "不（否定词，didn't 就是 did 和 not 缩合而成）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不、没有；didn't：did not 的缩写，表示过去没有做某事。\n**语法**：对上一句 Did he...? 的简短否定回答：No, he didn't. 回答中的 did 代替了 telephone 这个动作，避免重复；若做肯定回答则说 Yes, he did.\n**整句意思**：没有，他没再打！"
   }
  ]
 }

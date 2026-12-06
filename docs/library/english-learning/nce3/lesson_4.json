@@ -5,165 +5,584 @@
    "en": "These days, people who do manual work often receive far more money than people who work in offices.",
    "zh": "如今，从事体力劳动的人的收入一般要比坐办公室的人高出许多。",
    "words": {
+    "these days": {
+     "zh": "如今、现在（指当今时代，暗含与过去对比）",
+     "pos": "phr.",
+     "ipa": "/ðiːz deɪz/"
+    },
     "manual": {
-     "zh": "体力的",
+     "zh": "体力的、用手的（manual work 即体力劳动）",
      "pos": "adj.",
      "ipa": "/ˈmænjuəl/"
+    },
+    "receive": {
+     "zh": "得到、领取（此指挣得收入）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːv/"
+    },
+    "far": {
+     "zh": "……得多（用在比较级前加强程度）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "often": {
+     "zh": "经常、常常（表示动作频繁发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰 people）",
+     "pos": "pron.",
+     "ipa": "/huː/"
     }
    },
-   "explanation": "**句型**：两个 who 均引导定语从句，分别修饰两个 people；than 引导比较结构。\n**词组**：manual work「体力劳动」；far + 比较级「……得多」。"
+   "explanation": "**重点单词**：manual：体力的；receive：得到；far：……得多。\n**短语**：these days = 如今；far more...than = 比……多得多；do manual work = 干体力活。\n**语法**：who do manual work 和 who work in offices 是两个定语从句，分别修饰前面的 people；far 放在比较级 more 之前加强语气，意思是「多得多」。\n**整句意思**：如今干体力活的人挣的钱，往往比坐办公室的多得多。"
   },
   {
    "en": "People who work in offices are frequently referred to as 'white-collar workers' for the simple reason that they usually wear a collar and tie to go to work.",
    "zh": "坐办公室的之所以常常被称作「白领工人」，就是因为他们通常是穿着硬领白衬衫，系着领带去上班。",
    "words": {
+    "frequently": {
+     "zh": "时常、频繁地（比 often 稍正式）",
+     "pos": "adv.",
+     "ipa": "/ˈfriːkwəntli/"
+    },
+    "referred to as": {
+     "zh": "被称为、被叫作（refer to sb as sth 的被动形式）",
+     "pos": "phr.",
+     "ipa": "/rɪˈfɜːd tə əz/"
+    },
+    "white-collar workers": {
+     "zh": "白领工人（指坐办公室的脑力劳动者）",
+     "pos": "phr.",
+     "ipa": "/ˌwaɪt ˌkɒlə ˈwɜːkəz/"
+    },
+    "for the simple reason that": {
+     "zh": "原因很简单，就是因为……（直接点明原因）",
+     "pos": "phr.",
+     "ipa": "/fə ðə ˈsɪmpl ˈriːzn ðæt/"
+    },
+    "usually": {
+     "zh": "通常（表示一般情况下如此）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "wear": {
+     "zh": "穿、戴（强调穿着的状态）",
+     "pos": "v.",
+     "ipa": "/weə/"
+    },
     "collar": {
-     "zh": "衣领",
+     "zh": "衣领、硬领（此指白衬衫的领子）",
      "pos": "n.",
-     "ipa": "/ˈkɑlɚ/"
+     "ipa": "/ˈkɒlə/"
+    },
+    "tie": {
+     "zh": "领带（正式着装的一部分）",
+     "pos": "n.",
+     "ipa": "/taɪ/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 people；that 引导的从句作 reason 的同位语，说明 reason 的具体内容。\n**词组**：be referred to as「被称为」；for the simple reason that「原因很简单……」。"
+   "explanation": "**重点单词**：frequently：经常；collar：衣领；tie：领带。\n**短语**：be referred to as = 被称为；for the simple reason that = 原因很简单，就是因为……。\n**语法**：are referred to as 是一般现在时被动语态；that they usually wear... 是同位语从句，具体说明 reason 的内容。\n**课文背景**：white-collar（白领）指坐办公室的脑力劳动者，与干体力活的 blue-collar（蓝领）相对，因他们上班要穿硬领衬衫、系领带而得名。\n**整句意思**：坐办公室的人常被叫作「白领工人」，原因很简单——他们上班时通常穿硬领衬衫、打领带。"
   },
   {
    "en": "Such is human nature, that a great many people are often willing to sacrifice higher pay for the privilege of becoming white-collar workers.",
    "zh": "许多人常常情愿放弃较高的薪水以换取做白领工人的殊荣，此乃人之常情。",
    "words": {
+    "such": {
+     "zh": "这样的、如此（此处倒装提前，指「人性就是如此」）",
+     "pos": "pron.",
+     "ipa": "/sʌtʃ/"
+    },
+    "human nature": {
+     "zh": "人性（人天生的本性）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈneɪtʃə/"
+    },
+    "a great many": {
+     "zh": "许多、大量（后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
+    "willing": {
+     "zh": "愿意的、乐意的（常用于 be willing to do sth）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪlɪŋ/"
+    },
     "sacrifice": {
-     "zh": "牺牲，献出",
+     "zh": "牺牲、舍弃（为得到某物而放弃另一物）",
      "pos": "v.",
-     "ipa": "/ˈsækɹəfˌaɪs/"
+     "ipa": "/ˈsækrɪfaɪs/"
+    },
+    "pay": {
+     "zh": "薪水、工资（不可数名词）",
+     "pos": "n.",
+     "ipa": "/peɪ/"
     },
     "privilege": {
-     "zh": "好处",
+     "zh": "殊荣、特权（令人羡慕的特殊地位）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪvlədʒ/"
-    },
-    "collar": {
-     "zh": "衣领",
-     "pos": "n.",
-     "ipa": "/ˈkɑlɚ/"
+     "ipa": "/ˈprɪvəlɪdʒ/"
     }
    },
-   "explanation": "**句型**：such 置于句首，句子倒装（正常语序为 Human nature is such that...）；that 从句说明 such 的具体内容。\n**词组**：be willing to do「情愿做某事」；sacrifice A for B「为了 B 牺牲 A」；a great many「许许多多」。"
+   "explanation": "**重点单词**：sacrifice：牺牲、舍弃；privilege：殊荣；willing：愿意的。\n**短语**：human nature = 人性；a great many = 许许多多；be willing to do = 愿意做某事；sacrifice A for B = 为得到 B 而舍弃 A。\n**语法**：Such is human nature 是表语提前的倒装句，正常语序为 Human nature is such（人性就是如此），such...that 呼应，that 从句表示「如此……以至于」的结果。\n**整句意思**：人性就是这样——很多人宁愿少拿薪水，也要争个白领的名分。"
   },
   {
    "en": "This can give rise to curious situations, as it did in the case of Alfred Bloggs who worked as a dustman for the Ellesmere Corporation.",
    "zh": "而这常常会引起种种奇怪的现象，在埃尔斯米尔公司当清洁工的艾尔弗雷德·布洛格斯就是一个例子。",
    "words": {
+    "give rise to": {
+     "zh": "引起、导致（使某种情况出现）",
+     "pos": "phr.",
+     "ipa": "/ɡɪv raɪz tə/"
+    },
+    "curious": {
+     "zh": "奇怪的、古怪的（此指情况反常）",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊəriəs/"
+    },
+    "situation": {
+     "zh": "情况、局面（指所处的境况）",
+     "pos": "n.",
+     "ipa": "/ˌsɪtʃuˈeɪʃn/"
+    },
+    "in the case of": {
+     "zh": "就……而言、以……为例（引出具体事例）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə keɪs əv/"
+    },
     "dustman": {
-     "zh": "清洁工",
+     "zh": "垃圾清运工、清洁工（英国英语，复数 dustmen）",
      "pos": "n.",
      "ipa": "/ˈdʌstmən/"
     },
+    "work as": {
+     "zh": "担任、从事（某种职业）",
+     "pos": "phr.",
+     "ipa": "/wɜːk əz/"
+    },
     "corporation": {
-     "zh": "公司",
+     "zh": "公司、大企业（此处为埃尔斯米尔公司名称的一部分）",
      "pos": "n.",
-     "ipa": "/ˌkɔɹpɚˈeɪʃən/"
+     "ipa": "/ˌkɔːpəˈreɪʃn/"
     }
    },
-   "explanation": "**句型**：as 引导非限制性定语从句，指代主句内容（as = this）；did 代替 give rise to；who 引导定语从句修饰 Alfred Bloggs。\n**词组**：give rise to「引起，导致」；in the case of「就……来说」；work as「担任……工作」。"
+   "explanation": "**重点单词**：curious：奇怪的；dustman：清洁工；corporation：公司。\n**短语**：give rise to = 引起、导致；in the case of = 在……这个例子中；work as = 担任……工作。\n**语法**：as it did 中的 did 代替前文 gives rise to curious situations，避免重复，意为「正如它确实引起过的那样」；who worked as a dustman 是定语从句，修饰 Alfred Bloggs。\n**整句意思**：这就可能引发奇怪的局面——艾尔弗雷德·布洛格斯就是一例，他在埃尔斯米尔公司当清洁工。"
   },
   {
    "en": "When he got married, Alf was too embarrassed to say anything to his wife about his job.",
    "zh": "艾尔弗结婚时，感到非常难为情，而没有将自己的职业告诉妻子。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；too + 形容词 + to do「太……而不……」。\n**词组**：get married「结婚」；be embarrassed to do「不好意思做某事」。"
+   "words": {
+    "get married": {
+     "zh": "结婚（get + married 表示进入已婚状态）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈmærid/"
+    },
+    "embarrassed": {
+     "zh": "尴尬的、难为情的（因羞怯而不好意思）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈbærəst/"
+    },
+    "too...to": {
+     "zh": "太……以至于不能……（形式肯定、含义否定的结构）",
+     "pos": "phr.",
+     "ipa": "/tuː tə/"
+    },
+    "anything": {
+     "zh": "任何事（此处与 too...to 搭配，指「什么也不说」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "wife": {
+     "zh": "妻子（复数为 wives）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    }
+   },
+   "explanation": "**重点单词**：embarrassed：难为情的；anything：任何事；wife：妻子。\n**短语**：get married = 结婚；too...to... = 太……以至于不能……。\n**语法**：too embarrassed to say anything 意为「难为情得什么也说不出口」，too + 形容词 + to do 表示否定含义「太……而不能」；句首 when 引导时间状语从句。\n**整句意思**：结婚那会儿，阿尔夫觉得难为情得很，关于自己的工作对妻子只字未提。"
   },
   {
    "en": "He simply told her that he worked for the Corporation.",
    "zh": "他只说在埃尔斯米尔公司上班。",
    "words": {
-    "corporation": {
-     "zh": "公司",
-     "pos": "n.",
-     "ipa": "/ˌkɔɹpɚˈeɪʃən/"
+    "simply": {
+     "zh": "仅仅、只是（强调没有多说什么）",
+     "pos": "adv.",
+     "ipa": "/ˈsəmpli/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb sth 双宾语结构）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，作 told 的间接宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "worked for": {
+     "zh": "为……工作、就职于（指过去在那家公司上班）",
+     "pos": "phr.",
+     "ipa": "/wɜːkt fə/"
     }
    },
-   "explanation": "**句型**：that 引导 told 的宾语从句；主句为过去时 told，从句用过去式 worked，时态前后一致。\n**词组**：work for「就职于」。"
+   "explanation": "**重点单词**：simply：只是、仅仅；told：告诉；her：她（宾格）。\n**短语**：work for = 为……工作、就职于。\n**语法**：told 后接间接宾语 her 和 that 引导的宾语从句；从句用一般过去时 worked，表示过去一直在该公司工作。\n**整句意思**：他只是跟妻子说自己在那家公司上班，没说具体干什么活。"
   },
   {
    "en": "Every morning, he left home dressed in a smart black suit.",
    "zh": "每天早晨，他穿上一身漂亮的黑色西装离家上班。",
-   "words": {},
-   "explanation": "**句型**：dressed in a smart black suit 为过去分词短语作伴随状语，表示他离家时的状态。\n**词组**：be dressed in「穿着」。"
+   "words": {
+    "every": {
+     "zh": "每一、每个（强调无一例外，后接单数名词）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "morning": {
+     "zh": "早晨、上午（日出至中午的时段）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "left": {
+     "zh": "离开（leave 的过去式，指离家出门）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "dressed": {
+     "zh": "穿着、穿戴（dress 的过去分词，作状语描述衣着状态）",
+     "pos": "v.",
+     "ipa": "/drest/"
+    },
+    "in": {
+     "zh": "穿着、戴着（in + 服装/颜色表示穿衣）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "smart": {
+     "zh": "漂亮的、整洁时髦的（此指西装体面好看）",
+     "pos": "adj.",
+     "ipa": "/smɑːt/"
+    },
+    "suit": {
+     "zh": "西装、套装（上衣与裤子配套的一套衣服）",
+     "pos": "n.",
+     "ipa": "/suːt/"
+    }
+   },
+   "explanation": "**重点单词**：left：离开；dressed：穿着；smart：漂亮的、体面的；suit：西装。\n**短语**：leave home = 离家出门；dressed in a smart black suit = 身穿一套漂亮的黑色西装。\n**语法**：dressed in... 是过去分词短语作伴随状语，说明 he 离家时的穿着，相当于 while he was dressed in...；in + 颜色/服装 表示\"穿着\"。\n**整句意思**：每天早上他都西装革履、漂漂亮亮地出门上班。"
   },
   {
    "en": "He then changed into overalls and spent the next eight hours as a dustman.",
    "zh": "然后换上工作服，当8个小时清洁工。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示接下来发生的动作）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "changed into": {
+     "zh": "换上、换成（change into + 服装表示换穿某衣服）",
+     "pos": "phr.",
+     "ipa": "/tʃeɪndʒd ˈɪntuː/"
+    },
     "overalls": {
-     "zh": "工作服",
+     "zh": "工作服、工装裤（干体力活时穿的耐磨衣服）",
      "pos": "n.",
-     "ipa": "/ˈoʊvɚˌɔlz/"
+     "ipa": "/ˈəʊvərɔːlz/"
+    },
+    "spent": {
+     "zh": "度过、花（时间）（spend 的过去式，此处指度过一段时间）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
+    "eight": {
+     "zh": "八（数字，修饰复数名词 hours）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    },
+    "as": {
+     "zh": "作为、以……身份（指他充当清洁工这一角色）",
+     "pos": "prep.",
+     "ipa": "/æz/"
     },
     "dustman": {
-     "zh": "清洁工",
+     "zh": "清洁工、垃圾清运工（英国英语用语，复数为 dustmen）",
      "pos": "n.",
      "ipa": "/ˈdʌstmən/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；spend + 时间段 + as...「以……身份度过……时间」。\n**词组**：change into「换上（衣服）」。"
+   "explanation": "**重点单词**：overalls：工作服；spent：度过；dustman：清洁工。\n**短语**：change into overalls = 换上工作服；spend + 时间段 = 度过某段时间；as a dustman = 以清洁工的身份。\n**语法**：and 连接两个并列谓语 changed 和 spent，均为一般过去时；the next eight hours（接下来的八个小时）作 spent 的宾语，说明时间长度。\n**整句意思**：接着他换上工装，接下来的八个钟头就当起了清洁工。"
   },
   {
    "en": "Before returning home at night, he took a shower and changed back into his suit.",
    "zh": "晚上回家前，他洗个淋浴，重新换上那身黑色西服。",
    "words": {
+    "before": {
+     "zh": "在……之前（此处作介词，后接动名词）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "returning": {
+     "zh": "返回、回来（return 的动名词，作 before 的宾语）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnɪŋ/"
+    },
+    "at night": {
+     "zh": "在夜晚、夜里（固定时间短语，中间不加冠词）",
+     "pos": "phr.",
+     "ipa": "/ət naɪt/"
+    },
+    "took": {
+     "zh": "洗、进行（take 的过去式，take a shower 为固定搭配）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
     "shower": {
-     "zh": "淋浴",
+     "zh": "淋浴（此指冲澡这件事）",
      "pos": "n.",
-     "ipa": "/ˈʃaʊɚ/"
+     "ipa": "/ˈʃaʊə/"
+    },
+    "changed back into": {
+     "zh": "换回、重新换上（back 表示\"回到\"原来的衣服）",
+     "pos": "phr.",
+     "ipa": "/tʃeɪndʒd bæk ˈɪntuː/"
     }
    },
-   "explanation": "**语法**：before 为介词，后接动名词 returning，表示「在做某事之前」。\n**词组**：take a shower「洗淋浴」；change back into「重新换上」。"
+   "explanation": "**重点单词**：returning：返回；took：洗；shower：淋浴。\n**短语**：before doing sth. = 在做某事之前；take a shower = 洗淋浴；change back into = 换回（原来的衣服）。\n**语法**：before 是介词，后接动名词 returning，不能用 returned；took 和 changed 是 and 连接的两个并列过去式谓语，动作按先后顺序发生。\n**整句意思**：晚上进家门之前，他先冲个澡，再换回那身西装。"
   },
   {
    "en": "Alf did this for over two years and his fellow dustmen kept his secret.",
    "zh": "两年多以来，艾尔弗一直这样，他的同事也为他保守秘密。",
    "words": {
-    "secret": {
-     "zh": "秘密",
+    "Alf": {
+     "zh": "艾尔弗（男子名 Alfred 的昵称，课文主人公）",
      "pos": "n.",
-     "ipa": "/ˈsikɹət/"
+     "ipa": "/ælf/"
+    },
+    "did": {
+     "zh": "做、干（do 的过去式，this 指代上文的换装做法）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "over": {
+     "zh": "超过、多于（over two years = 两年多）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "fellow": {
+     "zh": "同伴的、同事的（fellow + 名词表示\"同……的伙伴\"）",
+     "pos": "adj.",
+     "ipa": "/ˈfeləʊ/"
+    },
+    "dustmen": {
+     "zh": "清洁工们（dustman 的复数，-man 变为 -men）",
+     "pos": "n.",
+     "ipa": "/ˈdʌstmɪn/"
+    },
+    "kept": {
+     "zh": "保守、守住（keep 的过去式，keep one's secret 为固定搭配）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "secret": {
+     "zh": "秘密、内情（不为人知的事）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，都用一般过去时叙述过去的事。\n**词组**：keep a secret「保守秘密」；over two years「两年多」。"
+   "explanation": "**重点单词**：fellow：同事的；kept：保守；secret：秘密。\n**短语**：for over two years = 两年多以来；keep one's secret = 为某人保守秘密；fellow dustmen = 清洁工同行。\n**语法**：and 连接两个并列分句；did this 中 this 指代上文\"每天换两次衣服\"的做法，避免重复；did 和 kept 均为一般过去时，叙述已发生的事。\n**课文背景**：艾尔弗觉得清洁工的工作会被人瞧不起，婚后一直对妻子谎称自己是公司职员，同事们心照不宣地帮他隐瞒。\n**整句意思**：艾尔弗这样偷偷摸摸干了两年多，他的清洁工同事们也都替他保密。"
   },
   {
    "en": "Alf's wife has never discovered that she married a dustman and she never will, for Alf has just found another job.",
    "zh": "艾尔弗的妻子一直不知道她嫁给了一个清洁工，而且她永远也不会知道了，因为艾尔弗已找到薪职。",
    "words": {
-    "dustman": {
-     "zh": "清洁工",
+    "discovered": {
+     "zh": "发现、察觉（discover 的过去分词，指得知真相）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "married": {
+     "zh": "嫁、娶、与……结婚（marry 的过去式，直接接宾语，不加介词）",
+     "pos": "v.",
+     "ipa": "/ˈmærid/"
+    },
+    "never": {
+     "zh": "从不、从未（否定副词，加强否定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "will": {
+     "zh": "将会（此处 will 后省略了 discover，指将来也绝不会发现）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "just": {
+     "zh": "刚刚（与现在完成时连用，表示动作不久前发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "found": {
+     "zh": "找到（find 的过去分词，强调找到了的结果）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "another": {
+     "zh": "另一个、又一（another + 单数名词）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "job": {
+     "zh": "工作、职业（可数名词）",
      "pos": "n.",
-     "ipa": "/ˈdʌstmən/"
+     "ipa": "/dʒɒb/"
     }
    },
-   "explanation": "**句型**：that 引导 discovered 的宾语从句；she never will 后省略了动词 discover，避免重复；for 表原因。\n**语法**：has never discovered 与 has just found 均为现在完成时。\n**词组**：find a job「找到工作」。"
+   "explanation": "**重点单词**：discovered：发现；married：嫁给；for：因为；found：找到。\n**短语**：never will = (she) will never discover 的省略，避免重复；find another job = 另找一份工作。\n**语法**：has never discovered 是现在完成时，表示\"至今从未\"；she never will 后省略动词 discover；for 是并列连词，引出原因分句；has just found 为现在完成时，just 表\"刚刚\"。\n**课文背景**：艾尔弗即将得到一份真正的办公室工作，不必再靠换装隐瞒职业，所以妻子\"永远\"不会知道真相了。\n**整句意思**：艾尔弗的妻子始终不知道自己嫁的是个清洁工，而且以后也永远不会知道了——因为他刚找到了一份新差事。"
   },
   {
    "en": "He will soon be working in an office.",
    "zh": "不久就要坐办公室里工作了。",
-   "words": {},
-   "explanation": "**语法**：将来进行时 will be working，表示按预计不久后将处于的状态。\n**词组**：soon「不久」。"
+   "words": {
+    "will": {
+     "zh": "将、会（助动词，构成将来时态）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "soon": {
+     "zh": "不久、很快（指距现在不长的时间之后）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "be working": {
+     "zh": "将正在工作（will be + doing 构成将来进行时）",
+     "pos": "phr.",
+     "ipa": "/bi ˈwɜːkɪŋ/"
+    },
+    "in": {
+     "zh": "在……里面（表示地点）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "office": {
+     "zh": "办公室、写字楼（白领坐班工作的地方）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    }
+   },
+   "explanation": "**重点单词**：soon：不久；office：办公室。\n**短语**：work in an office = 在办公室上班（指坐办公室的体面工作）。\n**语法**：will be working 是将来进行时，表示\"不久之后将处于工作状态\"，比一般将来时更强调届时正在进行的情形。\n**整句意思**：过不了多久，他就要坐进办公室上班了。"
   },
   {
    "en": "He will be earning only half as much as he used to, but he feels that his rise in status is well worth the loss of money.",
    "zh": "他将来挣的钱只有他现在的一半。不过他觉得，地位升高了，损失点儿钱也值得。",
    "words": {
-    "status": {
-     "zh": "地位",
+    "earning": {
+     "zh": "挣钱、赚取（earn 的现在分词，用于将来进行时，表将来持续的状态）",
+     "pos": "v.",
+     "ipa": "/ˈɜːnɪŋ/"
+    },
+    "half": {
+     "zh": "一半、二分之一（此指收入只有以前的一半）",
+     "pos": "num.",
+     "ipa": "/hɑːf/"
+    },
+    "as much as": {
+     "zh": "和……一样多（用于数量的比较）",
+     "pos": "phr.",
+     "ipa": "/əz ˈmʌtʃ əz/"
+    },
+    "used to": {
+     "zh": "过去常常、曾经（表示过去的习惯，此处后面省略了动词 earn）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tə/"
+    },
+    "rise": {
+     "zh": "升高、提升（此指地位的上升，作名词用）",
      "pos": "n.",
-     "ipa": "/ˈstætəs/"
+     "ipa": "/raɪz/"
+    },
+    "status": {
+     "zh": "地位、身份（指人在社会或单位中的层级）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪtəs/"
+    },
+    "well worth": {
+     "zh": "非常值得（worth 值得……的，well 加强语气）",
+     "pos": "phr.",
+     "ipa": "/ˌwel ˈwɜːθ/"
+    },
+    "loss": {
+     "zh": "损失、丧失（lose 的名词形式，此指钱上的损失）",
+     "pos": "n.",
+     "ipa": "/lɒs/"
     }
    },
-   "explanation": "**句型**：将来进行时 will be earning；half as much as「是……的一半」，as he used to 后省略 earn；that 引导 feels 的宾语从句。\n**词组**：used to do「过去常常」；be worth + 名词「值得……」。"
+   "explanation": "**重点单词**：status：地位；rise：上升；worth：值得；loss：损失。\n**短语**：half as much as = 只有……的一半；used to（do）= 过去常常；be well worth + 名词 = 非常值得。\n**语法**：will be earning 是将来进行时，表示将来会持续的状态。as much as he used to 是比较结构，used to 后省略了动词 earn，即「和他过去挣的一样多」。he feels 后接 that 引导的宾语从句，从句主语 his rise in status「他的地位上升」对应谓语 is well worth「很值得」。\n**整句意思**：他往后挣的钱只有从前的一半，不过他认为地位升上去了，少挣点钱也值。"
   },
   {
    "en": "From now on, he will wear a suit all day and others will call him 'Mr. Bloggs', not 'Alf'.",
    "zh": "从此，艾尔弗可以一天到晚穿西服了。别人将称呼他为「布洛格斯先生」，而不再叫他「艾尔弗」了。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；call + 宾语 + 名词「称呼某人为……」。\n**词组**：from now on「从现在起」；all day「整天」。"
+   "words": {
+    "from now on": {
+     "zh": "从现在起、今后（指从此时开始并持续下去）",
+     "pos": "phr.",
+     "ipa": "/frɒm ˈnaʊ ɒn/"
+    },
+    "wear": {
+     "zh": "穿着、戴着（强调穿着的状态，而非穿的动作）",
+     "pos": "v.",
+     "ipa": "/weə/"
+    },
+    "suit": {
+     "zh": "西装、套装（上装与裤子成套的正装）",
+     "pos": "n.",
+     "ipa": "/suːt/"
+    },
+    "all day": {
+     "zh": "一整天、全天（从早到晚）",
+     "pos": "phr.",
+     "ipa": "/ɔːl deɪ/"
+    },
+    "others": {
+     "zh": "别人、其他人（other 的复数代词形式，泛指别的人）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
+    },
+    "call": {
+     "zh": "称呼、把……叫做（call sb. + 称谓）",
+     "pos": "v.",
+     "ipa": "/kɔːl/"
+    },
+    "Bloggs": {
+     "zh": "布洛格斯（英文常见姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/blɒɡz/"
+    },
+    "Alf": {
+     "zh": "艾尔弗（Alfred 的昵称，男子名，直呼昵称显得随便亲近）",
+     "pos": "n.",
+     "ipa": "/ælf/"
+    }
+   },
+   "explanation": "**重点单词**：wear：穿着；suit：西服；call：称呼；others：别人。\n**短语**：from now on = 从今以后；all day = 一整天；call sb. + 称谓 = 称呼某人……。\n**语法**：and 连接两个并列的将来时句子 will wear... and... will call...，表示升职后即将出现的变化。not 'Alf' 是对 'Mr. Bloggs' 的补充否定，相当于 instead of 'Alf'「而不是艾尔弗」。\n**课文背景**：艾尔弗原是清洁工，因怕人笑话一直瞒着妻子、穿便装去上班；升为办公室职员后，他终于可以全天穿西服，别人也会用更体面的「先生」称呼他。\n**整句意思**：从今往后，他将整天穿着西服，别人也会尊称他「布洛格斯先生」，而不再直呼「艾尔弗」。"
   }
  ]
 }

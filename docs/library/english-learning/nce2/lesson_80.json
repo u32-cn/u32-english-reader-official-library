@@ -5,161 +5,463 @@
    "en": "Perhaps```most extraordinary building of```nineteenth century was```Crystal Palace, which was built in Hyde Park for```Great Exhibition of 1851.",
    "zh": "19世纪最不寻常的建筑也许要数水晶宫了，它是为1851年的「世界博览会」而建在海德公园的。",
    "words": {
+    "perhaps": {
+     "zh": "也许、可能（表示不太确定的推测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
     "extraordinary": {
-     "zh": "不平常的，非凡的",
+     "zh": "非凡的、不寻常的（特别出众、超出一般）",
      "pos": "adj.",
-     "ipa": "/ˌɛkstɹəˈɔɹdənˌɛɹi/"
+     "ipa": "/ɪkˈstrɔːdənri/"
     },
-    "palace": {
-     "zh": "宫殿",
+    "building": {
+     "zh": "建筑物、大楼（供人使用的房屋建筑）",
      "pos": "n.",
-     "ipa": "/ˈpæləs/"
+     "ipa": "/ˈbɪldɪŋ/"
     },
-    "exhibition": {
-     "zh": "展览",
+    "nineteenth": {
+     "zh": "第十九的（序数词，nineteenth century 即19世纪）",
+     "pos": "num.",
+     "ipa": "/ˌnaɪnˈtiːnθ/"
+    },
+    "century": {
+     "zh": "世纪、百年（一百年为一个世纪）",
      "pos": "n.",
-     "ipa": "/ˌɛksəbˈɪʃən/"
+     "ipa": "/ˈsentʃəri/"
+    },
+    "which": {
+     "zh": "它、那个（关系代词，引导定语从句指代前面的水晶宫）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "built": {
+     "zh": "建造、修建（build 的过去式/过去分词，指把建筑盖起来）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "Crystal Palace": {
+     "zh": "水晶宫（1851年伦敦世博会场馆，以铁和玻璃建成，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌkrɪstl ˈpæləs/"
+    },
+    "Great Exhibition": {
+     "zh": "世界博览会（1851年伦敦举办的首届世博会，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɡreɪt ˌeksɪˈbɪʃn/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 the Crystal Palace（which 作从句主语）；主句为「主系表」结构，Perhaps 为评注性副词。\n**语法**：形容词最高级 most extraordinary 前加 the；was built 为一般过去时的被动语态。\n**词组**：be built in... for...「为……建于……」；the Great Exhibition「（1851 年）世界博览会」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **college** (n.) 学院"
+   "explanation": "**重点单词**：extraordinary：非同寻常的；building：建筑物；built：建造（build 的过去分词）；century：世纪。\n**语法**：最高级 most extraordinary building 前须加定冠词 the；which was built in Hyde Park 是非限定性定语从句，which 指代 the Crystal Palace；was built 为一般过去时被动语态，强调「宫殿被建造」。\n**课文背景**：水晶宫是为1851年伦敦首届世界博览会而建，坐落在海德公园内，以铁架和玻璃为主体，是工业革命时期建筑史上的奇迹。\n**整句意思**：也许19世纪最不寻常的一座建筑就是水晶宫了，它是专为1851年的世界博览会在海德公园里盖起来的。"
   },
   {
    "en": "The Crystal Palace was different from all other buildings in```world, for it was made of iron and glass.",
    "zh": "这座水晶宫不同于世界上所有的其他建筑，因为它是用钢和玻璃建成的。",
    "words": {
-    "palace": {
-     "zh": "宫殿",
+    "different": {
+     "zh": "不同的、有差别的（be different from「与……不同」是固定搭配）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "all": {
+     "zh": "所有的、全部的（用于名词前强调整体）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "buildings": {
+     "zh": "建筑物（building 的复数，指各类房屋）",
      "pos": "n.",
-     "ipa": "/ˈpæləs/"
+     "ipa": "/ˈbɪldɪŋz/"
+    },
+    "world": {
+     "zh": "世界（指全世界、世间）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "made": {
+     "zh": "制成、建造（make 的过去分词，be made of 表示「由……制成」）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
     },
     "iron": {
-     "zh": "铁",
+     "zh": "铁（一种坚硬的金属，此指建筑材料的铁架）",
      "pos": "n.",
-     "ipa": "/ˈaɪɚn/"
+     "ipa": "/ˈaɪən/"
+    },
+    "glass": {
+     "zh": "玻璃（透明材质，此指用作墙壁的玻璃）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːs/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引导并列分句补充原因，前面常用逗号。\n**词组**：be different from「与……不同」；be made of...「由……制成」（看得出原材料）；all other...「所有其他的……」。"
+   "explanation": "**重点单词**：different：不同的；for：因为；made：制成；iron：铁；glass：玻璃。\n**短语**：be different from = 与……不同；be made of = 由……（材料）制成；all other buildings = 其他所有的建筑。\n**语法**：for 是并列连词，连接两个分句并补充原因，比 because 语气弱；it was made of iron and glass 为一般过去时被动语态，突出「宫殿由铁和玻璃建成」这一事实。\n**整句意思**：水晶宫和世界上其他所有建筑都不一样，因为它是由铁和玻璃造出来的。"
   },
   {
    "en": "It was one of```biggest buildings of all time and a lot of people from many countries came to see it.",
    "zh": "它是有史以来最高大的建筑物之一，因此，人们从各个国家纷纷前来参观。",
-   "words": {},
-   "explanation": "**句型**：one of + 最高级 + 复数名词「最……的……之一」；and 连接两个并列分句。\n**词组**：of all time「有史以来」；a lot of「许多」；come to do sth.「来做某事」。"
+   "words": {
+    "one of": {
+     "zh": "……之一（one of + 最高级 + 复数名词，表示「最……之一」）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "biggest": {
+     "zh": "最高大的、最大的（big 的最高级，指体积规模极大）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪɡɪst/"
+    },
+    "of all time": {
+     "zh": "有史以来（强调从古至今整个时间段）",
+     "pos": "phr.",
+     "ipa": "/əv ɔːl taɪm/"
+    },
+    "a lot of": {
+     "zh": "大量的、许多（可修饰可数或不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身即为复数概念）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "countries": {
+     "zh": "国家（country 的复数，指各个国家）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntriz/"
+    },
+    "came": {
+     "zh": "来（come 的过去式，指人们来到某处）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "see": {
+     "zh": "参观、观看（此指亲眼去看、一睹为快）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：biggest：最高大的；a lot of：许多；came：来（come 的过去式）；see：参观。\n**短语**：one of the biggest buildings = 最高大的建筑之一（one of + the + 最高级 + 复数名词）；of all time = 有史以来。\n**语法**：one of 后必须接复数名词 buildings；全句由 and 连接两个并列分句，a lot of people from many countries 是第二个分句的主语，两个分句均用一般过去时。\n**整句意思**：它是古往今来最庞大的建筑之一，于是许许多多来自各国的人们都跑来一睹它的风采。"
   },
   {
    "en": "A great many goods were sent to```exhibition from various parts of```world.",
    "zh": "大量的商品从世界各地运送到了博览会。",
    "words": {
-    "exhibition": {
-     "zh": "展览",
+    "a great many": {
+     "zh": "大量的、非常多的（修饰可数名词复数，比 many 语气更强）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
+    "goods": {
+     "zh": "商品、货物（只用复数形式，指待售或运输的物品）",
      "pos": "n.",
-     "ipa": "/ˌɛksəbˈɪʃən/"
+     "ipa": "/ɡʊdz/"
+    },
+    "sent": {
+     "zh": "被运送（send 的过去分词，此含被动意义）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "exhibition": {
+     "zh": "博览会、展览（展示物品供人参观的大型活动）",
+     "pos": "n.",
+     "ipa": "/ˌeksɪˈbɪʃn/"
     },
     "various": {
-     "zh": "各种各样的",
+     "zh": "各种各样的、不同地方的（强调种类繁多）",
      "pos": "adj.",
-     "ipa": "/ˈvɛɹiəs/"
+     "ipa": "/ˈveəriəs/"
+    },
+    "parts": {
+     "zh": "地区、部分（part 的复数，various parts of the world 即「世界各地」）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
+    },
+    "from": {
+     "zh": "从、来自（表示商品运来的起点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
     }
    },
-   "explanation": "**语法**：一般过去时的被动语态 were sent。\n**词组**：a great many「许多」，直接接复数可数名词；goods「商品，货物」，只有复数形式；be sent to... from...「从……被运往……」。"
+   "explanation": "**重点单词**：a great many：大量的；goods：商品；sent：运送（send 的过去分词）；various：各种各样的。\n**短语**：a great many + 复数名词 = 大量的……；various parts of the world = 世界各地。\n**语法**：were sent 是一般过去时被动语态，主语 goods 为复数，故助动词用 were；动作执行者不明确，重点突出「商品被运送到博览会」。\n**整句意思**：许许多多的商品从世界各个角落被运送到了博览会。"
   },
   {
    "en": "There was also a great deal of machinery on display.",
    "zh": "参展的还有很多机器。",
    "words": {
-    "machinery": {
-     "zh": "机器",
-     "pos": "n.",
-     "ipa": "/məʃˈinɚi/"
+    "also": {
+     "zh": "也、还（补充说明另一项内容）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
     },
-    "display": {
-     "zh": "展览",
+    "there was": {
+     "zh": "有、存在有（there be 句型的过去式单数形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə wɒz/"
+    },
+    "a great deal of": {
+     "zh": "大量的、许多（只能修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt diːl əv/"
+    },
+    "machinery": {
+     "zh": "机器、机械（机器的总称，不可数名词）",
      "pos": "n.",
-     "ipa": "/dɪsplˈeɪ/"
+     "ipa": "/məˈʃiːnəri/"
+    },
+    "on display": {
+     "zh": "展出中、陈列着（介词短语作后置定语）",
+     "pos": "phr.",
+     "ipa": "/ɒn dɪˈspleɪ/"
     }
    },
-   "explanation": "**句型**：there be 句型；machinery 为不可数名词，故用 was。\n**词组**：a great deal of「大量的」，接不可数名词；on display「展出中」。"
+   "explanation": "**重点单词**：machinery：机器（总称，不可数）；on display：展出；a great deal of：大量的；also：还有。\n**短语**：a great deal of + 不可数名词 = 大量的……（区别于修饰可数名词的 a great many）；on display = 在展出、陈列出来。\n**语法**：there be 句型表示「某处存在某物」，主语 machinery 是不可数名词，故用 there was；on display 作介词短语后置定语，修饰 machinery。\n**整句意思**：博览会上还陈列着大量的机器。"
   },
   {
    "en": "The most wonderful piece of machinery on show was Nasmyth's steam hammer.",
    "zh": "其中最奇妙的是内史密斯的蒸汽锤。",
    "words": {
-    "machinery": {
-     "zh": "机器",
-     "pos": "n.",
-     "ipa": "/məʃˈinɚi/"
+    "wonderful": {
+     "zh": "奇妙的、令人惊叹的（特别好、让人赞叹不已）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndəfl/"
     },
-    "steam": {
-     "zh": "蒸汽",
+    "piece": {
+     "zh": "件、一台（量词，a piece of machinery 即「一件机械」）",
      "pos": "n.",
-     "ipa": "/ˈstim/"
+     "ipa": "/piːs/"
+    },
+    "on show": {
+     "zh": "展出、陈列（与 on display 同义）",
+     "pos": "phr.",
+     "ipa": "/ɒn ʃəʊ/"
+    },
+    "Nasmyth's": {
+     "zh": "内史密斯的（名词所有格，指英国工程师内史密斯制造/发明的）",
+     "pos": "n.",
+     "ipa": "/ˈneɪsmɪθs/"
+    },
+    "steam hammer": {
+     "zh": "蒸汽锤（用蒸汽驱动的大型锻打机械）",
+     "pos": "n.",
+     "ipa": "/ˈstiːm ˌhæmə/"
     }
    },
-   "explanation": "**句型**：on show 介词短语作后置定语，修饰 piece of machinery；Nasmyth's 为名词所有格。\n**词组**：a piece of machinery「一台机器」（machinery 不可数，用 piece 计量）；on show「展出中」（= on display）。"
+   "explanation": "**重点单词**：wonderful：奇妙的；piece：一件；on show：展出；steam hammer：蒸汽锤。\n**短语**：on show = 在展出（= on display）；a piece of machinery = 一件机械；the most wonderful = 最奇妙的（wonderful 的最高级）。\n**语法**：the most wonderful 是最高级作定语；句子主语核心词是 piece，of machinery 与 on show 均作后置定语层层修饰；Nasmyth's 为名词所有格，表示所属关系；全句为一般过去时的主系表结构。\n**课文背景**：内史密斯是19世纪英国工程师，他发明的蒸汽锤能锻打巨型金属部件，是当时工业革命尖端技术的代表展品。\n**整句意思**：参展的机器当中最让人惊叹的，要数内史密斯造的那台蒸汽锤了。"
   },
   {
    "en": "Though in those days, traveling was not as easy as it is today, steam boats carried thousands of visitors across```Channel from Europe.",
    "zh": "尽管在当时旅行不像现在这么容易，但汽船还是把成千上万的参观者从欧洲大陆送过了英吉利海峡。",
    "words": {
-    "steam": {
-     "zh": "蒸汽",
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "in those days": {
+     "zh": "在那个年代、当时（指过去某段时间）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðəʊz deɪz/"
+    },
+    "traveling": {
+     "zh": "旅行、出行（travel 的动名词，在从句中作主语）",
      "pos": "n.",
-     "ipa": "/ˈstim/"
+     "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "steam boats": {
+     "zh": "汽船、蒸汽船（以蒸汽机为动力的船）",
+     "pos": "phr.",
+     "ipa": "/ˈstiːm bəʊts/"
+    },
+    "thousands of": {
+     "zh": "成千上万的（thousand 加 s 再接 of，表示数量极多）",
+     "pos": "phr.",
+     "ipa": "/ˈθaʊzndz əv/"
+    },
+    "visitors": {
+     "zh": "参观者、游客（visitor 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtəz/"
+    },
+    "across": {
+     "zh": "横越、穿过（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "the channel": {
+     "zh": "英吉利海峡（the English Channel 的简称，隔开英国与欧洲大陆）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈtʃænl/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句；not as...as...「不如……」，第二个 as 后为比较从句 it is (easy) today。\n**语法**：从句用过去时 was、对比从句用现在时 is，形成今昔对比；traveling 为动名词作主语。\n**词组**：in those days「在当时」；thousands of「成千上万的」。"
+   "explanation": "**重点单词**：though：虽然；traveling：旅行；across：横越；visitors：参观者。\n**短语**：in those days = 在那个年代；not as easy as = 不如……那么容易（as...as 同级比较的否定式）；thousands of = 成千上万的；the Channel = 英吉利海峡；from Europe = 从欧洲（大陆）。\n**语法**：Though 引导让步状语从句，主句是 steam boats carried thousands of visitors；从句里 not as easy as it is today 用 as...as 结构比较过去与现在的旅行难易；carry 意为「运送、载送」。\n**课文背景**：the Channel 指英吉利海峡，19世纪汽船往来于欧洲大陆与英国之间，把各国游客渡海运往伦敦参观博览会。\n**整句意思**：虽然那时候出门旅行远没有现在方便，汽船还是载着数不清的欧洲游客渡过了英吉利海峡。"
   },
   {
    "en": "On arriving in England, they were taken to```Crystal Palace by train.",
    "zh": "一到英国，火车就把他们送到了水晶宫。",
    "words": {
-    "palace": {
-     "zh": "宫殿",
+    "on": {
+     "zh": "一……就……（on + 动名词，表示前一动作刚发生，后一动作随即发生）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "arriving": {
+     "zh": "到达、抵达（arrive 的动名词；arrive in 后接大地点）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "england": {
+     "zh": "英格兰（英国的主体部分，此处代指英国）",
      "pos": "n.",
-     "ipa": "/ˈpæləs/"
+     "ipa": "/ˈɪŋɡlənd/"
+    },
+    "taken": {
+     "zh": "带、送往（take 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "crystal palace": {
+     "zh": "水晶宫（1851年伦敦博览会展馆，铁架玻璃建筑，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˈkrɪstl ˈpæləs/"
+    },
+    "by train": {
+     "zh": "乘火车（by + 交通工具，中间不加冠词）",
+     "pos": "phr.",
+     "ipa": "/baɪ treɪn/"
     }
    },
-   "explanation": "**句型**：On + 动名词「一……就……」，作时间状语（= as soon as they arrived）。\n**语法**：主句 were taken 为被动语态。\n**词组**：arrive in「到达（国家、大城市）」；by train「乘火车」。"
+   "explanation": "**重点单词**：arriving：到达；taken：被送到；England：英格兰（英国）。\n**短语**：On arriving in... = 一到……就……（on + 动名词）；arrive in + 大地点；by train = 乘火车（by 后的交通工具不加冠词）。\n**语法**：On arriving in England 相当于 As soon as they arrived in England，表示「一……就……」；主句 they were taken to... 是一般过去时被动语态，游客是「被」火车送往水晶宫的。\n**课文背景**：水晶宫是1851年伦敦首届世界博览会的展馆，由铁架和玻璃搭成，游客下船后再坐火车前往参观。\n**整句意思**：他们一踏上英国的土地，就被火车径直送到了水晶宫。"
   },
   {
    "en": "There were six million visitors in all, and```profits from```exhibition were used to build museums and colleges.",
    "zh": "参观的人数总共是600万，博览会的赢利用来建造博物馆和高等学校。",
    "words": {
+    "million": {
+     "zh": "百万（数字单位，six million 即六百万）",
+     "pos": "num.",
+     "ipa": "/ˈmɪljən/"
+    },
+    "in all": {
+     "zh": "总共、合计（常放在句尾表示总数）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈɔːl/"
+    },
     "profits": {
-     "zh": "利润",
+     "zh": "利润、赢利（profit 的复数，此处指博览会的收入）",
      "pos": "n.",
-     "ipa": "/ˈpɹɑfət/"
+     "ipa": "/ˈprɒfɪts/"
     },
     "exhibition": {
-     "zh": "展览",
+     "zh": "博览会、展览（此处指1851年伦敦世博会）",
      "pos": "n.",
-     "ipa": "/ˌɛksəbˈɪʃən/"
+     "ipa": "/ˌeksɪˈbɪʃn/"
+    },
+    "used": {
+     "zh": "使用（use 的过去分词，were used 为被动语态）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "museums": {
+     "zh": "博物馆（museum 的复数）",
+     "pos": "n.",
+     "ipa": "/mjuˈziːəmz/"
     },
     "colleges": {
-     "zh": "学院（复数）",
+     "zh": "学院、高等学校（college 的复数）",
      "pos": "n.",
-     "ipa": "/ˈkɑlɪdʒɪz/"
+     "ipa": "/ˈkɒlɪdʒɪz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；from the exhibition 作 profits 的后置定语。\n**语法**：were used to build 为被动语态，to build 表目的。\n**词组**：in all「总共」（= altogether）；be used to do sth.「被用来做某事」。"
+   "explanation": "**重点单词**：in all：总共；profits：赢利；exhibition：博览会；used：被用来。\n**短语**：six million visitors = 六百万参观者；in all = 总共、合计；profits from the exhibition = 博览会的收益；be used to do sth. = 被用来做某事。\n**语法**：前半句 There were six million visitors in all 是 there be 句型的一般过去时；and 连接的并列句中 were used to build 是被动语态（注意 be used to do 表「被用来做」，不同于 be used to doing「习惯于做」）。\n**整句意思**：前来参观的总共达六百万人，博览会赚来的钱后来都用来修博物馆和办学校了。"
   },
   {
    "en": "Later,```Crystal Palace was moved to South London.",
    "zh": "后来，「水晶宫」被移到了伦敦南部。",
    "words": {
-    "palace": {
-     "zh": "宫殿",
-     "pos": "n.",
-     "ipa": "/ˈpæləs/"
+    "later": {
+     "zh": "后来、过后（指在此事之后的一段时间）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "crystal palace": {
+     "zh": "水晶宫（原世博会展馆，后整体迁建，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˈkrɪstl ˈpæləs/"
+    },
+    "was": {
+     "zh": "be 的过去式（此处与 moved 构成被动语态 was moved「被搬迁」）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "moved": {
+     "zh": "搬迁、移走（move 的过去分词，指整座建筑被移往别处）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "to": {
+     "zh": "到、往（表示迁移的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "south london": {
+     "zh": "伦敦南部（伦敦南边的城区）",
+     "pos": "phr.",
+     "ipa": "/ˌsaʊθ ˈlʌndən/"
     }
    },
-   "explanation": "**语法**：一般过去时的被动语态 was moved。\n**词组**：be moved to...「被搬迁到……」。"
+   "explanation": "**重点单词**：later：后来；moved：被搬迁；South London：伦敦南部。\n**短语**：be moved to + 地点 = 被搬到某地。\n**语法**：was moved to South London 是一般过去时被动语态，强调水晶宫「被」搬迁这一结果，不必说出是谁搬的。\n**课文背景**：世博会结束后，水晶宫被整体拆解，迁到伦敦南部的锡德纳姆重建，继续用作展览和游乐场所。\n**整句意思**：再后来，整座水晶宫又被搬到了伦敦南边。"
   },
   {
    "en": "It remained one of```most famous buildings in```world until it was burnt down in 1936.",
    "zh": "在1936年被焚毁之前，它一直是世界上最著名的建筑物之一。",
-   "words": {},
-   "explanation": "**句型**：remain 为系动词，后接名词短语 one of... 作表语「依然是……」；until 引导时间状语从句。\n**词组**：burn down「烧毁」，此处用被动 was burnt down；one of the most famous...「最著名的……之一」。"
+   "words": {
+    "it": {
+     "zh": "它（指代上文的水晶宫）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "remained": {
+     "zh": "仍然是、保持（remain 的过去式，后接名词表示持续的状态）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
+    },
+    "one of": {
+     "zh": "……之一（后接复数名词，表示若干同类中的一个）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "famous": {
+     "zh": "著名的、出名的（the most famous 为最高级「最著名的」）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "buildings": {
+     "zh": "建筑物（building 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbɪldɪŋz/"
+    },
+    "world": {
+     "zh": "世界（in the world 固定搭配「在世界上」）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "burnt down": {
+     "zh": "烧毁、焚毁（burn down 专指建筑物被烧毁，burnt 为英式过去分词）",
+     "pos": "phr.",
+     "ipa": "/bɜːnt daʊn/"
+    }
+   },
+   "explanation": "**重点单词**：remained：一直是；famous：著名的；until：直到；burnt down：焚毁。\n**短语**：one of the most famous buildings = 最著名的建筑之一（one of 后接复数名词）；in the world = 在世界上；burn down = （建筑物）被烧毁。\n**语法**：until 引导时间状语从句，主句的 remained 一直延续到从句动作发生为止；it was burnt down 是一般过去时被动语态，burnt 为英式过去分词；the most famous 是形容词最高级。\n**课文背景**：水晶宫迁到伦敦南部后矗立了八十多年，1936年毁于一场大火，这座传奇建筑从此消失。\n**整句意思**：在1936年那场大火把它烧成灰烬之前，它一直都是世界上最出名的建筑之一。"
   }
  ]
 }

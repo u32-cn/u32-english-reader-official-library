@@ -6,126 +6,704 @@
    "zh": "1908年，诺斯克利夫勋爵拿出1,000英镑，作为对第一个飞越英吉利海峡的人的奖励。",
    "words": {
     "lord": {
-     "zh": "对（英国）贵族的尊称；勋爵",
+     "zh": "勋爵（英国贵族头衔，置于姓名前）",
      "pos": "n.",
-     "ipa": "/ˈlɔɹd/"
+     "ipa": "/lɔːd/"
+    },
+    "offered": {
+     "zh": "提供、拿出（offer 的过去式，指主动给出奖励）",
+     "pos": "v.",
+     "ipa": "/ˈɒfəd/"
+    },
+    "prize": {
+     "zh": "奖品、奖金（因成就或竞赛而获得）",
+     "pos": "n.",
+     "ipa": "/praɪz/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示从过去看的将来）",
+     "pos": "mod.",
+     "ipa": "/wʊd/"
+    },
+    "fly": {
+     "zh": "驾驶飞机飞行、飞越",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "across": {
+     "zh": "越过、横越（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "Channel": {
+     "zh": "海峡（大写时专指英吉利海峡）",
+     "pos": "n.",
+     "ipa": "/ˈtʃænl/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 the first man；would fly 为过去将来时，表示从过去看将要发生的事。\n**词组**：offer a prize to sb「向某人提供奖金」；a prize of + 金额「……的奖金」；fly across「飞越」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **pioneer** (n.) 先驱"
+   "explanation": "**重点单词**：offered：提供；prize：奖金；fly：飞行；across：越过。\n**短语**：a prize of $1,000 = 一笔1000英镑的奖金；fly across = 飞越；the English Channel = 英吉利海峡。\n**语法**：who would fly across the English Channel 是定语从句，修饰 the first man；从句用 would 表示过去将来时（站在1908年看将来的飞行）。\n**课文背景**：英吉利海峡位于英法之间，20世纪初驾驶飞机飞越它被视为航空界的巨大挑战。\n**整句意思**：1908年，诺斯克利夫勋爵悬赏1000英镑，奖给第一个驾机飞越英吉利海峡的人。"
   },
   {
    "en": "Over a year passed before the first attempt was made.",
    "zh": "然而一年多过去了才有人出来尝试。",
-   "words": {},
-   "explanation": "**句型**：before 引导时间状语从句「过了……才……」；was made 为被动语态。\n**词组**：over a year「一年多」，over「超过」；make an attempt「进行尝试」。"
+   "words": {
+    "over": {
+     "zh": "超过、多于（表示数量超出某数）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间消逝）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句，常译「过了……才……」）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "first": {
+     "zh": "第一次的、首次的",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
+    },
+    "attempt": {
+     "zh": "尝试、试图（指做某事的努力）",
+     "pos": "n.",
+     "ipa": "/əˈtempt/"
+    }
+   },
+   "explanation": "**重点单词**：passed：过去；attempt：尝试；over：超过。\n**短语**：over a year = 一年多；make an attempt = 做尝试、进行尝试。\n**语法**：before 引导时间状语从句，主句+before 从句常译为「过了……才……」；从句 was made 是一般过去时被动语态，强调「尝试」这件事而非尝试者本人。\n**整句意思**：一年多过去了，才有人第一次尝试飞越海峡。"
   },
   {
    "en": "On July 19th, 1909, in the early morning, Hubert Latham took off from the French coast in his plane \"Antoinette IV.\"",
    "zh": "1909年7月19日凌晨，休伯特·莱瑟姆驾驶「安特瓦特4号」飞机从法国海岸起飞。",
-   "words": {},
-   "explanation": "**语法**：On July 19th, 1909 与 in the early morning 为两个并列的时间状语，具体日期用 on，时段用 in。\n**词组**：take off「起飞」；in his plane「驾驶他的飞机」，in 表乘坐。"
+   "words": {
+    "early": {
+     "zh": "早的、清晨的（early morning 指天刚亮的凌晨）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "morning": {
+     "zh": "早晨、上午",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "took off": {
+     "zh": "起飞（take off 的过去式，指飞机离开地面升空）",
+     "pos": "phr.",
+     "ipa": "/tʊk ɒf/"
+    },
+    "French": {
+     "zh": "法国的、法兰西的",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "coast": {
+     "zh": "海岸、海滨（陆地靠海的地带）",
+     "pos": "n.",
+     "ipa": "/kəʊst/"
+    },
+    "plane": {
+     "zh": "飞机（airplane 的简称）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    }
+   },
+   "explanation": "**重点单词**：took off：起飞；coast：海岸；plane：飞机。\n**短语**：take off from... = 从……起飞；in his plane = 驾驶他的飞机（乘坐交通工具内用 in）；in the early morning = 在凌晨。\n**语法**：took 是 take 的过去式，全句为一般过去时；引号中的 \"Antoinette IV\" 是飞机的名字。\n**课文背景**：「安特瓦特4号」是当时法国制造的单翼飞机，莱瑟姆是挑战飞越海峡的法国飞行员。\n**整句意思**：1909年7月19日凌晨，莱瑟姆开着他的「安特瓦特4号」飞机从法国海岸起飞了。"
   },
   {
    "en": "He had travelled only seven miles across the Channel when his engine failed and he was forced to land on sea.",
    "zh": "但他只在海峡上空飞行7英里，引擎就发生了故障，他只好降落在海面上。",
-   "words": {},
-   "explanation": "**句型**：had done... when...「刚……就……」，过去完成时与 when 从句搭配，前一动作进行中时后一动作突然发生。\n**语法**：was forced 为被动语态。\n**词组**：engine failed「引擎出故障」；be forced to do sth「被迫做某事」；land on (the) sea「降落在海面上」。"
+   "words": {
+    "had travelled": {
+     "zh": "已经飞行了（travel 的过去完成时，指此前已完成的飞行）",
+     "pos": "phr.",
+     "ipa": "/hæd ˈtrævld/"
+    },
+    "only": {
+     "zh": "仅仅、只（强调数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，长度单位，1英里约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "engine": {
+     "zh": "引擎、发动机（给飞机提供动力的机器）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪn/"
+    },
+    "failed": {
+     "zh": "出故障、失灵（fail 的过去式，指机器停止正常工作）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "forced": {
+     "zh": "强迫、迫使（force 的过去式，be forced to 被迫做某事）",
+     "pos": "v.",
+     "ipa": "/fɔːst/"
+    },
+    "land": {
+     "zh": "降落、着陆（指飞机落到地面或水面）",
+     "pos": "v.",
+     "ipa": "/lænd/"
+    }
+   },
+   "explanation": "**重点单词**：travelled：飞行、行进；engine：引擎；failed：出故障；forced：被迫。\n**短语**：be forced to do sth = 被迫做某事；land on sea = 降落在海面上。\n**语法**：had travelled 是过去完成时，表示在引擎出故障（过去动作）之前已完成的飞行；when 引导时间状语从句「当……时」；he was forced to land 是被动语态，说明他是「不得不」降落。\n**整句意思**：他刚飞过海峡7英里，引擎就坏了，只好迫降在海面上。"
   },
   {
    "en": "The \"Antoinette\" floated on the water until Latham was picked up by a ship.",
    "zh": "「安特瓦特」号飞机在海上漂浮，后来有船经过，莱瑟姆方才获救。",
-   "words": {},
-   "explanation": "**句型**：until 引导时间状语从句「直到……为止」；was picked up 为被动语态。\n**词组**：float on the water「漂浮在水面上」；pick up「（船）接走，救起」。"
+   "words": {
+    "floated": {
+     "zh": "漂浮、浮动（float 的过去式，指浮在水面上）",
+     "pos": "v.",
+     "ipa": "/ˈfləʊtɪd/"
+    },
+    "water": {
+     "zh": "水、水面",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "picked up": {
+     "zh": "救起、捞起（pick up 的过去式被动，指用船把人接走救出）",
+     "pos": "phr.",
+     "ipa": "/pɪkt ʌp/"
+    },
+    "ship": {
+     "zh": "船、轮船（海上大型船只）",
+     "pos": "n.",
+     "ipa": "/ʃɪp/"
+    }
+   },
+   "explanation": "**重点单词**：floated：漂浮；picked up：救起；ship：船。\n**短语**：pick up = （开车/开船）接走、救起；on the water = 在水面上。\n**语法**：until 引导时间状语从句，「一直……直到……才」；was picked up by a ship 是一般过去时被动语态，by 引出动作执行者（船），即「被船救起」。\n**整句意思**：「安特瓦特」号一直在海面上漂着，直到一艘船把莱瑟姆救了上来。"
   },
   {
    "en": "Two days later, Louis Bleriot arrived near Calais with a plane called \"No. XI\".",
    "zh": "两天之后，路易斯·布莱里奥驾驶一名为「11号」的飞机来到加来附近。",
    "words": {
-    "calais": {
-     "zh": "加来（法国港市）",
+    "later": {
+     "zh": "之后、后来（用于时间段后，如 two days later 两天后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，不及物动词）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "near": {
+     "zh": "在……附近（表示接近某地）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "Calais": {
+     "zh": "加来（法国北部海港城市，与英国隔海峡相望）",
      "pos": "n.",
-     "ipa": "/kəlˈeɪ/"
+     "ipa": "/ˈkæleɪ/"
+    },
+    "with": {
+     "zh": "带着、乘坐（表示随身带有某物/交通工具）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "called": {
+     "zh": "名叫、被称为（call 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
     }
    },
-   "explanation": "**语法**：called \"No. XI\" 为过去分词短语，作 a plane 的后置定语。\n**词组**：two days later「两天后」；with a plane「带着／驾驶一架飞机」，with 表伴随。"
+   "explanation": "**重点单词**：arrived：到达；near：附近；called：名为。\n**短语**：two days later = 两天后；arrive near... = 到达……附近；a plane called \"No. XI\" = 一架名叫「11号」的飞机。\n**语法**：called \"No. XI\" 是过去分词短语作后置定语，修饰 plane，相当于 which was called \"No. XI\"；arrive 是不及物动词，后接 near Calais 表示到达的地点。\n**课文背景**：No. XI 中的 XI 是罗马数字11，是布莱里奥设计的单翼飞机；加来是法国距离英国最近的海港，是飞越海峡的理想出发点。\n**整句意思**：两天后，布莱里奥开着一架叫「11号」的飞机来到了加来附近。"
   },
   {
    "en": "Bleriot had been making planes since 1905 and this was his latest model.",
    "zh": "布莱里奥从1905年起便开始研制飞机，「11号」飞机是他制作的最新型号。",
-   "words": {},
-   "explanation": "**语法**：had been making 为过去完成进行时，与 since 1905 连用，表示从过去某一时刻之前一直持续到该时刻的动作。\n**句型**：and 连接两个并列分句。\n**词组**：the latest model「最新型号」，latest 为 late 的最高级。"
+   "words": {
+    "Bleriot": {
+     "zh": "布莱里奥（法国飞行家，人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈbleəriɒt/"
+    },
+    "making": {
+     "zh": "制作、研制（make 的现在分词，此指持续不断地造飞机）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "planes": {
+     "zh": "飞机（plane 的复数）",
+     "pos": "n.",
+     "ipa": "/pleɪnz/"
+    },
+    "since": {
+     "zh": "自从、从……起（表示从过去某一时点开始一直延续）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "latest": {
+     "zh": "最新的（late 的最高级，指刚刚造出的型号）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtɪst/"
+    },
+    "model": {
+     "zh": "型号、样式（此指飞机构造型号）",
+     "pos": "n.",
+     "ipa": "/ˈmɒdl/"
+    }
+   },
+   "explanation": "**重点单词**：making：研制、制造；since：自从；latest：最新的；model：型号。\n**语法**：had been making 是过去完成进行时，表示动作从过去某一点（1905年）开始，一直持续到过去另一时刻（他造出「11号」之前）；since + 年份是完成时态的典型搭配，点明起点。\n**课文背景**：「11号」飞机是布莱里奥当时最新研制的机型，后来正是驾驶它完成了人类首次飞越英吉利海峡的壮举。\n**整句意思**：布莱里奥从1905年就开始造飞机了，眼前这架是他最新款的型号。"
   },
   {
    "en": "A week before, he had completed a successful overland flight during which he covered twenty-six miles.",
    "zh": "一周以前，他曾成功地进行了一次26英里的陆上飞行。",
    "words": {
-    "overland": {
-     "zh": "陆上的",
+    "completed": {
+     "zh": "完成（complete 的过去式，指飞完了全程）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "successful": {
+     "zh": "成功的、顺利的（指飞行圆满完成）",
      "pos": "adj.",
-     "ipa": "/ˈoʊvɚlˌænd/"
+     "ipa": "/səkˈsesfl/"
+    },
+    "overland": {
+     "zh": "陆上的、经陆路的（over + land 沿着陆地）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊvəlænd/"
+    },
+    "flight": {
+     "zh": "飞行、航程（此指一次驾机飞行）",
+     "pos": "n.",
+     "ipa": "/flaɪt/"
+    },
+    "during": {
+     "zh": "在……期间（表示在整个飞行过程中）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "covered": {
+     "zh": "行完、飞过（cover 的过去式，后接距离表示走完/飞完这段路）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，1英里约合1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
     }
    },
-   "explanation": "**句型**：during which 引导定语从句，修饰 flight（介词 + 关系代词）。\n**语法**：had completed 为过去完成时，表示「完成飞行」发生在叙述的过去时间（他来到加来）之前；a week before「一周以前」点明具体时间，before 作副词，以过去某时刻为基准（区别于以现在为基准的 a week ago）。\n**词组**：overland flight「陆上飞行」；cover + 距离「飞越／行驶……距离」。"
+   "explanation": "**重点单词**：completed：完成；overland：陆上的；covered：飞过、行完（某段距离）。\n**短语**：a successful overland flight 一次成功的陆上飞行；cover twenty-six miles 飞行26英里（cover + 距离 = 走完这段距离）。\n**语法**：had completed 是过去完成时，表示这次飞行发生在另一过去动作之前，即「过去的过去」；during which he covered... 是定语从句，修饰 flight，相当于 and during the flight。\n**整句意思**：就在一周前，他还顺利地飞完了一次26英里的陆上航程。"
   },
   {
    "en": "Latham, however, did not give up easily.",
    "zh": "但是莱瑟姆不肯轻易罢休。",
-   "words": {},
-   "explanation": "**语法**：however 为插入语，表转折。\n**词组**：give up「放弃」。"
+   "words": {
+    "Latham": {
+     "zh": "莱瑟姆（英国飞行员，人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlæθəm/"
+    },
+    "however": {
+     "zh": "然而、但是（表转折，语气比 but 委婉）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "did": {
+     "zh": "（助动词 do 的过去式，与 not 连用构成否定句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "not": {
+     "zh": "不（否定词，表示拒绝、不肯）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "give up": {
+     "zh": "放弃、罢休（固定短语动词，表示不再尝试）",
+     "pos": "phr.",
+     "ipa": "/ɡɪv ʌp/"
+    },
+    "easily": {
+     "zh": "轻易地、容易地（修饰动词表示毫不费力）",
+     "pos": "adv.",
+     "ipa": "/ˈiːzəli/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；give up：放弃、罢休；easily：轻易地。\n**短语**：give up = 放弃；not give up easily 不轻易罢休、不肯轻易认输。\n**语法**：however 作插入语放在主语后、前后用逗号隔开，起承上转折作用；did not + 动词原形构成一般过去时的否定式。\n**整句意思**：可莱瑟姆这个人，是绝不会轻易认输的。"
   },
   {
    "en": "He, too, arrived near Calais on same day with a new \"Antoinette\".",
    "zh": "同一天，他驾驶一架新的「安特瓦特」号飞机来到了加来附近。",
    "words": {
-    "calais": {
-     "zh": "加来（法国港市）",
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，不及物动词，后接介词短语说明地点）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "too": {
+     "zh": "也（插入语，用逗号隔开，表示他和别人一样）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "near": {
+     "zh": "在……附近（表示到达的位置）",
+     "pos": "prep.",
+     "ipa": "/nɪə(r)/"
+    },
+    "Calais": {
+     "zh": "加来（法国北部港口城市，与英国隔海峡相望）",
      "pos": "n.",
-     "ipa": "/kəlˈeɪ/"
+     "ipa": "/ˈkæleɪ/"
+    },
+    "same": {
+     "zh": "同一的、相同的（通常与 the 连用：the same day 同一天）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "with": {
+     "zh": "带着、用（表示他驾驶/使用的工具）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "new": {
+     "zh": "新的、崭新的（指刚造好的飞机）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "Antoinette": {
+     "zh": "安特瓦特（当时法国著名单翼飞机的型号名）",
+     "pos": "n.",
+     "ipa": "/ˌæntwəˈnet/"
     }
    },
-   "explanation": "**语法**：too「也」作插入语，用逗号隔开。\n**词组**：with a new \"Antoinette\"「驾驶一架新的……」，with 表携带；on same day「在同一天」，原句 same 前未加 the，规范写法为 on the same day。"
+   "explanation": "**重点单词**：arrived：到达；too：也；same：同一的；new：新的。\n**短语**：arrive near Calais 到达加来附近；on the same day 同一天；with a new「Antoinette」驾驶一架新的「安特瓦特」号（same 一般与 the 连用构成 the same day）。\n**语法**：He, too 中的 too 是插入语，前后逗号隔开，强调「他也一样」来了加来，与上文布莱里奥形成对照；with 短语说明他驾驶的飞机。\n**课文背景**：「安特瓦特」是当时法国有名的单翼飞机，由莱瑟姆驾驶，与布莱里奥的「11号」一较高下。\n**整句意思**：同一天，他也开着一架崭新的「安特瓦特」号飞到了加来附近。"
   },
   {
    "en": "It looked as if there would be an exciting race across the Channel.",
    "zh": "看来会有一场激烈的飞越英吉利海峡的竞争。",
-   "words": {},
-   "explanation": "**句型**：It looked as if...「看来好像……」，as if 引导表语从句；从句用 would be，表示从过去推测将来的事。\n**词组**：an exciting race「一场激烈的竞争」；across the Channel「飞越海峡」。"
+   "words": {
+    "looked": {
+     "zh": "看起来、似乎（look 的过去式，作系动词）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "as if": {
+     "zh": "好像、仿佛（引导表语从句）",
+     "pos": "conj.",
+     "ipa": "/əz ɪf/"
+    },
+    "there": {
+     "zh": "（引导词，与 be 连用构成 there be 句型，表示「有」）",
+     "pos": "pron.",
+     "ipa": "/ðeə(r)/"
+    },
+    "would": {
+     "zh": "将、会（will 的过去式，表示过去将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "exciting": {
+     "zh": "令人兴奋的、激动人心的（形容比赛吸引人）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪŋ/"
+    },
+    "race": {
+     "zh": "竞赛、较量（指两人争夺第一的比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "across": {
+     "zh": "横越、飞过（从一岸到另一岸）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "Channel": {
+     "zh": "海峡（the Channel 专指英吉利海峡）",
+     "pos": "n.",
+     "ipa": "/ˈtʃænl/"
+    }
+   },
+   "explanation": "**重点单词**：looked：看起来；exciting：激动人心的；race：竞赛；Channel：海峡。\n**短语**：as if 好像、似乎；a race across the Channel 一场横越英吉利海峡的比赛；the Channel 专指英吉利海峡（the + Channel 为固定用法）。\n**语法**：It looked as if... 是主系表结构加 as if 引导的表语从句；从句用 would be 表示过去将来——站在过去的时间点看将要发生的事；there would be 是 there be 句型的过去将来式，即「将会有一场……」。\n**课文背景**：英吉利海峡是英法之间的天然屏障，1909年前后谁能率先飞越它，谁就能一举成名，两人同抵加来，大战一触即发。\n**整句意思**：看样子，一场激动人心的飞越海峡大赛马上就要上演了。"
   },
   {
    "en": "Both planes were going to take off on July 25th, but Latham failed to get up early enough.",
    "zh": "两天飞机都打算在7月25日起飞，但莱瑟姆那天起床晚了。",
-   "words": {},
-   "explanation": "**语法**：were going to 为 be going to 的过去式，表示过去计划中的动作。\n**句型**：but 连接两个并列分句，表转折。\n**词组**：fail to do sth「未能做某事」；get up「起床」；early enough「够早」，enough 置于所修饰的副词之后。"
+   "words": {
+    "both": {
+     "zh": "两个都、两架都（指两架飞机双方）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "were going to": {
+     "zh": "打算、将要（be going to 的过去式，表示过去将来的计划）",
+     "pos": "phr.",
+     "ipa": "/wə ˈɡəʊɪŋ tə/"
+    },
+    "take off": {
+     "zh": "起飞（固定短语动词，指飞机离地升空）",
+     "pos": "phr.",
+     "ipa": "/teɪk ɒf/"
+    },
+    "on": {
+     "zh": "在（用于具体日期前：on July 25th）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "July": {
+     "zh": "七月（月份名，专有名词）",
+     "pos": "n.",
+     "ipa": "/dʒuˈlaɪ/"
+    },
+    "failed": {
+     "zh": "未能、没能（fail 的过去式；fail to do sth 没能做成某事）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "get up": {
+     "zh": "起床（固定短语动词）",
+     "pos": "phr.",
+     "ipa": "/ɡet ʌp/"
+    },
+    "enough": {
+     "zh": "足够地（修饰形容词、副词时须后置：early enough 起得足够早）",
+     "pos": "adv.",
+     "ipa": "/ɪˈnʌf/"
+    }
+   },
+   "explanation": "**重点单词**：both：两架都；failed：未能、没成功；enough：足够。\n**短语**：take off（飞机）起飞；be going to 打算做……；fail to do sth 未能做成某事；get up 起床；early enough 起得足够早（enough 修饰副词要放在后面）。\n**语法**：were going to take off 用过去将来时表示「当时双方的计划」；but 后的分句用一般过去时 failed to get up，交代计划落空的原因。\n**课文背景**：1909年7月25日凌晨布莱里奥抢先起飞，约37分钟飞越海峡成功；起晚的莱瑟姆随后追赶，中途引擎故障迫降海面，惜败于这场竞争。\n**整句意思**：两架飞机原定都在7月25日起飞，可惜莱瑟姆那天没能起得那么早。"
   },
   {
    "en": "After making a short test flight at 4:15 a.m., Bleriot set off half an hour later.",
    "zh": "布莱里奥凌晨4点15分作了一次短距离试飞，半小时后便正式出发了。",
-   "words": {},
-   "explanation": "**语法**：After making... 为「介词 + 动名词」短语，作时间状语，逻辑主语与主句主语 Bleriot 一致。\n**词组**：test flight「试飞」；set off「出发」；half an hour later「半小时后」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（表示动作先后发生）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "making": {
+     "zh": "做、进行（make 的动名词形式，此指进行试飞）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "short": {
+     "zh": "短的、短距离的（时间或距离不长）",
+     "pos": "adj.",
+     "ipa": "/ʃɔːt/"
+    },
+    "test flight": {
+     "zh": "试飞（正式飞行前检验飞机性能的飞行）",
+     "pos": "phr.",
+     "ipa": "/test flaɪt/"
+    },
+    "set off": {
+     "zh": "出发、启程（动身开始一段旅程）",
+     "pos": "phr.",
+     "ipa": "/ˌset ˈɒf/"
+    },
+    "half an hour": {
+     "zh": "半小时（三十分钟）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːf ən ˈaʊə/"
+    },
+    "later": {
+     "zh": "之后、后来（用在时间词后，表示某时刻之后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "Bleriot": {
+     "zh": "布莱里奥（法国早期飞行家，人名）",
+     "pos": "n.",
+     "ipa": "/ˈbleəriəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：after：在……之后；test flight：试飞；set off：出发、动身；later：之后。\n**短语**：After making... = 做完……之后（after 后接动名词）；set off = 出发、启程；half an hour later = 半小时后；4:15 a.m. = 凌晨4点15分。\n**语法**：After making a short test flight 是介词短语作时间状语，介词 after 后的动词要用 -ing 形式；set off 用一般过去时叙述过去发生的事。\n**课文背景**：布莱里奥是法国飞行家。1909年英国报业老板悬赏1000英镑奖励第一个飞越英吉利海峡的人，布莱里奥最终成功获胜。\n**整句意思**：布莱里奥先在凌晨4点15分试飞了一小段，过了半小时才正式启程飞越海峡。"
   },
   {
    "en": "His great flight lasted thirty-seven minutes.",
    "zh": "他这次伟大的飞行持续37分钟。",
-   "words": {},
-   "explanation": "**词组**：last + 时间段「持续……」；thirty-seven minutes「37 分钟」。"
+   "words": {
+    "his": {
+     "zh": "他的（he 的所有格，修饰 flight）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "great": {
+     "zh": "伟大的、了不起的（形容成就非凡）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "flight": {
+     "zh": "飞行、航程（指乘飞机进行的一次飞行）",
+     "pos": "n.",
+     "ipa": "/flaɪt/"
+    },
+    "lasted": {
+     "zh": "持续、历时（last 的过去式，指延续了某段时间）",
+     "pos": "v.",
+     "ipa": "/ˈlɑːstɪd/"
+    },
+    "thirty-seven": {
+     "zh": "三十七（基数词37）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːti ˈsevn/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    }
+   },
+   "explanation": "**重点单词**：great：伟大的；flight：飞行；lasted：持续；minutes：分钟。\n**语法**：last 在此是实义动词，表示「持续（多长时间）」，后面直接接时间段 thirty-seven minutes 作状语（也可说 lasted for thirty-seven minutes）；全句为一般过去时。\n**整句意思**：他这次了不起的飞行一共飞了37分钟。"
   },
   {
    "en": "When he landed near Dover, first person to greet him was a local policeman.",
    "zh": "当他在多佛着陆后，第一个迎接他的是当地一名警察。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；to greet him 为不定式短语，作 first person 的后置定语（序数词 + 名词 + to do）。\n**词组**：greet sb「迎接某人」；local「当地的」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "landed": {
+     "zh": "着陆、降落（land 的过去式，指飞机落地）",
+     "pos": "v.",
+     "ipa": "/ˈlændɪd/"
+    },
+    "near": {
+     "zh": "在……附近（表示地点接近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "Dover": {
+     "zh": "多佛（英国东南部海港城市，地名）",
+     "pos": "n.",
+     "ipa": "/ˈdəʊvə/"
+    },
+    "first": {
+     "zh": "第一、首个（序数词，此处修饰 person）",
+     "pos": "num.",
+     "ipa": "/fɜːst/"
+    },
+    "greet": {
+     "zh": "迎接、问候（向人打招呼表示欢迎）",
+     "pos": "v.",
+     "ipa": "/ɡriːt/"
+    },
+    "local": {
+     "zh": "当地的、本地的",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "policeman": {
+     "zh": "警察（男警察，police 加 -man 构成）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    }
+   },
+   "explanation": "**重点单词**：landed：着陆；Dover：多佛；greet：迎接；local：当地的。\n**短语**：the first person to do sth = 第一个做某事的人（原句 first 前省略了 the）；a local policeman = 当地一名警察。\n**语法**：When 引导时间状语从句，交代主句动作发生的背景；不定式 to greet him 作后置定语修饰 person，相当于 who greeted him；主句是「主语 + 系动词 + 表语」结构。\n**课文背景**：多佛是英国离法国最近的海港城市，1909年7月25日布莱里奥飞越英吉利海峡后就在此降落，迎接他的竟是一名普通警察。\n**整句意思**：他在多佛附近落地时，第一个跑来迎接他的是当地的一名警察。"
   },
   {
    "en": "Latham made another attempt a week later and got within half a mile of Dover, but he was unlucky again.",
    "zh": "莱瑟姆一周以后也作了一次尝试，飞到离多佛不到半英里的地方。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 made... 与 got...；but 再引出转折分句。\n**词组**：make another attempt「再次尝试」；get within half a mile of...「到达离……不到半英里的地方」，within「在……范围之内」。"
+   "words": {
+    "Latham": {
+     "zh": "莱瑟姆（另一位想飞越海峡的法国飞行家，人名）",
+     "pos": "n.",
+     "ipa": "/ˈlætəm/"
+    },
+    "another": {
+     "zh": "另一个、再一次的（泛指又有一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "attempt": {
+     "zh": "尝试、努力（此指为飞越海峡所作的一次尝试）",
+     "pos": "n.",
+     "ipa": "/əˈtempt/"
+    },
+    "a week later": {
+     "zh": "一周之后（时间段 + later 表示某时之后）",
+     "pos": "phr.",
+     "ipa": "/ə wiːk ˈleɪtə/"
+    },
+    "got": {
+     "zh": "到达、抵达（get 的过去式，got within... 表示到达某范围）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "within": {
+     "zh": "在……之内（指距离不超过某范围）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
+    },
+    "half a mile": {
+     "zh": "半英里（约800米，英制长度单位）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːf ə ˈmaɪl/"
+    },
+    "unlucky": {
+     "zh": "不走运的、倒霉的（luck 加否定前缀 un- 构成）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈlʌki/"
+    },
+    "again": {
+     "zh": "再、又（表示同样的情况重复出现）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：another：再一次；attempt：尝试；within：在……之内；unlucky：不走运的。\n**短语**：make an attempt = 作一次尝试（made another attempt = 又作了一次尝试）；get within half a mile of... = 到达距……不到半英里处；a week later = 一周后。\n**语法**：and 连接 made 和 got 两个并列谓语；but 表转折，引出不如意的结果。unlucky 由 luck（运气）加否定前缀 un- 构成；again 呼应他此前那次失败，说明这是他第二次倒霉。\n**整句意思**：一周后莱瑟姆也又试了一次，飞到离多佛只剩不到半英里的地方，可他再一次运气不好。"
   },
   {
    "en": "His engine failed and he landed on the sea for the second time.",
    "zh": "这次他又遭厄运，因引擎故障第二次降落在海面上。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：engine failed「引擎出故障」；land on the sea「降落在海面上」；for the second time「第二次」。"
+   "words": {
+    "engine": {
+     "zh": "引擎、发动机（给飞机提供动力的机器）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪn/"
+    },
+    "failed": {
+     "zh": "出故障、失灵（fail 的过去式，指机器停止正常工作）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "landed": {
+     "zh": "降落、迫降（此指飞机被迫落在海面上）",
+     "pos": "v.",
+     "ipa": "/ˈlændɪd/"
+    },
+    "on": {
+     "zh": "在……上面（接触某物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "sea": {
+     "zh": "海、海面（大片的盐水水域）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    },
+    "for the second time": {
+     "zh": "第二次（强调同一件事重复发生）",
+     "pos": "phr.",
+     "ipa": "/fə ðə ˈsekənd taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：engine：引擎；failed：出故障；landed：降落；sea：海面。\n**短语**：fail（指机器）= 出故障、失灵；for the second time = 第二次（强调重复发生）；land on the sea = 降落在海面上。\n**语法**：and 连接两个并列分句。fail 在此不是「失败」，而是指发动机「停止正常运转」；for + the + 序数词 + time 是表示「第几次做某事」的固定结构。\n**课文背景**：这是莱瑟姆第二次因发动机故障迫降海面——一周前他的引擎也出过同样的问题，与成功飞抵多佛的布莱里奥形成鲜明对比。\n**整句意思**：他的发动机又坏了，只好第二次降落在海面上。"
   }
  ]
 }

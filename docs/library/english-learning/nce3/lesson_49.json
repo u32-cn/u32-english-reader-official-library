@@ -4,267 +4,1178 @@
   {
    "en": "It is a good thing my aunt Harriet died years ago.",
    "zh": "我的姑妈哈丽特好多年前就去世了，这倒是件好事。",
-   "words": {},
-   "explanation": "**句型**：It is a good thing 后接省略 that 的从句，it 为形式主语。\n**词组**：a good thing「一件好事」；years ago「多年前」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **gleamed** (v.) 发亮，闪光(过去式/过去分词)\n- **preside** (v.) 指挥\n- **scrub** (v.) 擦拭，刷洗\n- **disillusion** (v.) 使幻想破灭\n- **stack** (v.) 整齐地堆放"
+   "words": {
+    "good": {
+     "zh": "好的、有益的（此处指某事是好事）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "thing": {
+     "zh": "事情、情况（此处指一种局面而非具体物品）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
+    },
+    "aunt": {
+     "zh": "姑妈、姨妈（父母一方的姐妹）",
+     "pos": "n.",
+     "ipa": "/ɑːnt/"
+    },
+    "Harriet": {
+     "zh": "哈丽特（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈhæriət/"
+    },
+    "died": {
+     "zh": "去世、死亡（die 的过去式，表示人已亡故）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    },
+    "years": {
+     "zh": "年、年头（year 的复数，指好多年）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "ago": {
+     "zh": "以前（放在时间词之后，从现在往回算）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：thing：事情；died：去世；years ago：多年以前；aunt：姑妈。\n**短语**：years ago = 多年以前；It is a good thing (that)... = ……倒是件好事/幸好……。\n**语法**：It is a good thing 后接省略 that 的从句 my aunt Harriet died years ago 作真正的主语，It 为形式主语；died 是一般过去时，说明去世发生在过去。\n**整句意思**：幸好我的姑妈哈丽特好多年以前就去世了。"
   },
   {
    "en": "If she were alive today she would not be able to air her views on her favourite topic of conversation: domestic servants.",
    "zh": "如果她活到今天，她将不能就她热衷的话题「佣人」发表意见了。",
-   "words": {},
-   "explanation": "**语法**：虚拟语气，与现在事实相反：if 从句用 were，主句用 would + 动词原形。\n**词组**：air one's views on「就……发表意见」；topic of conversation「话题」，冒号后 domestic servants 为其同位语。"
+   "words": {
+    "alive": {
+     "zh": "活着的、在世的（常用作表语，指人还活着）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "air": {
+     "zh": "发表、宣扬（本义为空气，此处作动词指公开说出观点）",
+     "pos": "v.",
+     "ipa": "/eə/"
+    },
+    "views": {
+     "zh": "观点、见解（view 的复数，指对事情的看法）",
+     "pos": "n.",
+     "ipa": "/vjuːz/"
+    },
+    "favourite": {
+     "zh": "最喜爱的、热衷的（比其他都更喜欢）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/"
+    },
+    "topic": {
+     "zh": "话题、论题（谈论或讨论的内容）",
+     "pos": "n.",
+     "ipa": "/ˈtɒpɪk/"
+    },
+    "conversation": {
+     "zh": "谈话、聊天（人与人之间的交谈）",
+     "pos": "n.",
+     "ipa": "/ˌkɒnvəˈseɪʃn/"
+    },
+    "domestic": {
+     "zh": "家用的、家庭的（指家宅内部的）",
+     "pos": "adj.",
+     "ipa": "/dəˈmestɪk/"
+    },
+    "servants": {
+     "zh": "佣人、仆人（servant 的复数，受雇为别人干活的人）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvənts/"
+    }
+   },
+   "explanation": "**重点单词**：alive：活着的；air：发表；views：观点；domestic servants：家佣。\n**短语**：air one's views on = 就……发表意见；be able to = 能够；favourite topic of conversation = 爱聊的话题；even though = 即使、尽管（见下一句详解）。\n**语法**：本句为虚拟条件句：If she were alive today 表示与现在事实相反的假设，be 动词一律用 were（而不用 was）；主句用 would + 动词原形 would not be able to，表示由此推想出的结果。\n**课文背景**：冒号后的 domestic servants 是对 topic 的补充说明，点出她最爱议论的话题就是「佣人」。\n**整句意思**：要是她活到现在，就再也没法对佣人这个她最爱聊的话题大发议论了。"
   },
   {
    "en": "Aunt Harriet lived in that leisurely age when servants were employed to do housework.",
    "zh": "哈丽特生活在一个悠闲的年代，家务事都由雇来的佣人代劳。",
-   "words": {},
-   "explanation": "**句型**：when 引导定语从句，修饰 age（when 作从句时间状语）。\n**词组**：be employed to do sth「被雇来做某事」；leisurely age「悠闲的年代」。"
+   "words": {
+    "lived": {
+     "zh": "居住、生活（live 的过去式）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "leisurely": {
+     "zh": "悠闲的、从容不迫的（节奏慢、不匆忙）",
+     "pos": "adj.",
+     "ipa": "/ˈleʒəli/"
+    },
+    "age": {
+     "zh": "时代、年代（指历史上的某个时期，而非年龄）",
+     "pos": "n.",
+     "ipa": "/eɪdʒ/"
+    },
+    "servants": {
+     "zh": "佣人、仆人（servant 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvənts/"
+    },
+    "employed": {
+     "zh": "雇佣（employ 的过去分词，指出钱请人干活）",
+     "pos": "v.",
+     "ipa": "/ɪmˈplɔɪd/"
+    },
+    "housework": {
+     "zh": "家务活（指打扫、做饭等家庭杂务）",
+     "pos": "n.",
+     "ipa": "/ˈhaʊswɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：leisurely：悠闲的；age：时代；employed：雇佣；housework：家务。\n**短语**：be employed to do = 被雇来做……；do housework = 做家务。\n**语法**：when servants were employed to do housework 是 when 引导的定语从句，修饰先行词 age；从句用一般过去时被动语态 were employed，说明佣人是「被」雇主请来干活的，动作承受者是主语。\n**课文背景**：指旧时欧洲中上层家庭普遍雇佣仆人操持家务的时代背景，与今天形成对比。\n**整句意思**：哈丽特姑妈生活的那个年代很悠闲，家务活都是雇佣人来干的。"
   },
   {
    "en": "She had a huge, rambling country house called 'The Gables'.",
    "zh": "她在乡下有一幢巨大杂乱的房子，叫作「山墙庄园」。",
    "words": {
-    "rambling": {
-     "zh": "杂乱无章的",
+    "huge": {
+     "zh": "巨大的、庞大的（体积或规模非常大）",
      "pos": "adj.",
-     "ipa": "/ˈɹæmblɪŋ/"
+     "ipa": "/hjuːdʒ/"
+    },
+    "rambling": {
+     "zh": "布局散乱庞大的、杂乱蔓延的（形容房子又大又不成格局）",
+     "pos": "adj.",
+     "ipa": "/ˈræmblɪŋ/"
+    },
+    "country": {
+     "zh": "乡下的、乡村的（此处作形容词，指位于农村）",
+     "pos": "adj.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "house": {
+     "zh": "房子、宅邸（此处指较大的住宅）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "called": {
+     "zh": "名为、称作（call 的过去分词，表示被起的名字）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "Gables": {
+     "zh": "山墙（gable 指屋顶三角形的山墙，此处为宅名「山墙庄园」）",
+     "pos": "n.",
+     "ipa": "/ˈɡeɪblz/"
     }
    },
-   "explanation": "**句型**：过去分词短语 called 'The Gables' 作后置定语，修饰 house。\n**词组**：rambling「宽敞而杂乱的」；country house「乡间宅邸」。"
+   "explanation": "**重点单词**：huge：巨大的；rambling：杂乱蔓延的；called：名为。\n**短语**：country house = 乡间宅邸；be called / called... = 名叫……。\n**语法**：called 'The Gables' 是过去分词短语作后置定语，修饰 country house，相当于 which was called 'The Gables'，说明房子的名字；huge 与 rambling 两个形容词并列修饰 house。\n**整句意思**：她在乡下有一座又大又散乱的大宅子，名字叫「山墙庄园」。"
   },
   {
    "en": "She was sentimentally attached to this house, for even though it was far too big for her needs, she persisted in living there long after her husband's death.",
    "zh": "她对这幢房子在感情上难舍难分。",
    "words": {
     "sentimentally": {
-     "zh": "感情上，多情地",
+     "zh": "感伤地、重感情地（凭感情而非理智行事）",
      "pos": "adv.",
-     "ipa": "/ˌsɛntəˈmɛntəli/"
+     "ipa": "/ˌsentɪˈmentəli/"
+    },
+    "attached": {
+     "zh": "依恋的、深爱的（be attached to 表示感情上离不开）",
+     "pos": "adj.",
+     "ipa": "/əˈtætʃt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "far": {
+     "zh": "……得多（用于 far too 结构加强程度）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "persisted": {
+     "zh": "坚持、执意（persist 的过去式，指不顾情况照样做）",
+     "pos": "v.",
+     "ipa": "/pəˈsɪstɪd/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚女性的配偶）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "death": {
+     "zh": "死亡（die 的名词形式）",
+     "pos": "n.",
+     "ipa": "/deθ/"
     }
    },
-   "explanation": "**句型**：for 并列连词表原因；even though 引导让步状语从句。\n**词组**：be attached to「依恋」；persist in doing sth「坚持做某事」；far too...「实在太……」。"
+   "explanation": "**重点单词**：attached：依恋的；persisted：坚持；far：……得多；death：去世。\n**短语**：be sentimentally attached to = 对……感情上难舍难分；far too big = 实在太大；persist in doing = 坚持做……；even though = 即使、尽管；long after = 在……之后很久。\n**语法**：for 是并列连词，引出后半句补充原因；even though it was far too big for her needs 是 even though 引导的让步状语从句，插在 for 分句中间；注意 zh 只译出了前半句的主要意思。\n**整句意思**：她打心底里舍不得这幢房子——房子对她来说实在太大，可丈夫去世多年后她仍执意住在那里。"
   },
   {
    "en": "Before she grew old, Aunt Harriet used to entertain lavishly.",
    "zh": "哈丽特姑妈年轻时，喜欢大摆宴席，招待宾客。",
    "words": {
+    "grew": {
+     "zh": "变得、渐渐成为（grow 的过去式，后接形容词表示变化）",
+     "pos": "v.",
+     "ipa": "/ɡruː/"
+    },
+    "old": {
+     "zh": "年老的、上了年纪的",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "used to": {
+     "zh": "过去常常、从前总是（表示过去的习惯，现已不复存在）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tə/"
+    },
+    "entertain": {
+     "zh": "款待、招待（请客人吃饭玩乐）",
+     "pos": "v.",
+     "ipa": "/ˌentəˈteɪn/"
+    },
     "lavishly": {
-     "zh": "慷慨地，大方地",
+     "zh": "慷慨地、铺张地（花钱大方甚至讲究排场）",
      "pos": "adv.",
      "ipa": "/ˈlævɪʃli/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；used to do 表示过去的习惯。\n**词组**：used to do「过去常常」；entertain lavishly「大手笔地宴客」。"
+   "explanation": "**重点单词**：grew：变得；used to：过去常常；entertain：款待；lavishly：铺张地。\n**短语**：used to do = 从前常做……（现在不做了）；grow old = 变老。\n**语法**：used to + 动词原形表示过去的习惯动作，暗含与现在对比，注意与 be used to doing「习惯于」区分；grew 是系动词，后接形容词 old 作表语，表示「变老」这一渐变过程；Before she grew old 是时间状语从句。\n**整句意思**：在还没上年纪的那些年里，哈丽特姑妈经常大手大脚地设宴款待宾客。"
   },
   {
    "en": "I often visited The Gables when I was a boy.",
    "zh": "我小时候常去「山墙庄园」作客。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；一般过去时 + often 表示过去经常发生的动作。\n**词组**：when I was a boy「我小时候」。"
+   "words": {
+    "often": {
+     "zh": "经常、常常（表示动作反复发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "visited": {
+     "zh": "拜访、作客（visit 的过去式，指到别人家做客）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "The Gables": {
+     "zh": "山墙庄园（姑妈家宅子的名字，gable 指屋顶两侧的山墙）",
+     "pos": "n.",
+     "ipa": "/ˈɡeɪblz/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "boy": {
+     "zh": "男孩（此处指作者小时候）",
+     "pos": "n.",
+     "ipa": "/bɔɪ/"
+    }
+   },
+   "explanation": "**重点单词**：visited：拜访、作客；often：经常；when：当……的时候；boy：男孩。\n**语法**：when 引导时间状语从句 when I was a boy「我小时候」，主句和从句都用一般过去时；often 是频率副词，说明去作客是过去反复发生的习惯性动作。\n**课文背景**：The Gables（山墙庄园）是哈丽特姑妈家的宅子，gable 本义是「山墙」，即屋顶两侧的三角形墙体，是英式老宅常见的名字。\n**整句意思**：我小时候经常去山墙庄园看望姑妈一家。"
   },
   {
    "en": "No matter how many guests were present, the great house was always immaculate.",
    "zh": "不管去多少宾客，大房子里总是收拾得干干净净。",
    "words": {
-    "immaculate": {
-     "zh": "清洁的，无污点的",
+    "no matter": {
+     "zh": "不管、无论（后接 how/what/who 等引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə/"
+    },
+    "how": {
+     "zh": "多么、多少（修饰 many，谈数量多少）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
      "pos": "adj.",
-     "ipa": "/ˌɪmˈækjulɪt/"
+     "ipa": "/ˈmeni/"
+    },
+    "guests": {
+     "zh": "宾客、客人（guest 的复数）",
+     "pos": "n.",
+     "ipa": "/ɡests/"
+    },
+    "present": {
+     "zh": "在场的、出席的（注意：形容词读 /ˈpreznt/，与动词 /prɪˈzent/ 读音不同）",
+     "pos": "adj.",
+     "ipa": "/ˈpreznt/"
+    },
+    "always": {
+     "zh": "总是、一贯（频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "immaculate": {
+     "zh": "一尘不染的、极其整洁的（本文形容房子收拾得非常干净）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmækjələt/"
     }
    },
-   "explanation": "**句型**：no matter how many 引导让步状语从句（= however many）。\n**词组**：be present「到场，在场」；immaculate「一尘不染的」。"
+   "explanation": "**重点单词**：guests：宾客；present：在场的；immaculate：一尘不染的。\n**短语**：no matter how many = 无论有多少（引导让步状语从句）；be present = 在场、出席。\n**语法**：No matter how many guests were present 是让步状语从句，意思是「无论有多少客人在场」；主句 the great house was always immaculate 用一般过去时，强调房子始终保持洁净的状态。\n**整句意思**：不管来了多少客人，这座大宅子总是收拾得一尘不染。"
   },
   {
    "en": "The parquet floors shone like mirrors; highly polished silver was displayed in gleaming glass cabinets; even my uncle's huge collection of books was kept miraculously free from dust.",
    "zh": "镶木地板洁如明镜，擦得发亮的银器陈列在明亮的玻璃柜里，连姑夫的大量藏书也保存得很好，奇迹般地一尘不染。",
    "words": {
     "parquet": {
-     "zh": "镶木地板",
+     "zh": "镶木地板（木块拼花铺成的地板）",
      "pos": "n.",
-     "ipa": "/pɑɹkˈeɪ/"
+     "ipa": "/ˈpɑːkeɪ/"
+    },
+    "shone": {
+     "zh": "发光、闪亮（shine 的过去式，指地板亮得反光）",
+     "pos": "v.",
+     "ipa": "/ʃɒn/"
+    },
+    "mirrors": {
+     "zh": "镜子（mirror 的复数，like mirrors 是明喻的修辞手法）",
+     "pos": "n.",
+     "ipa": "/ˈmɪrəz/"
+    },
+    "polished": {
+     "zh": "擦亮的、打磨光滑的（polish 的过去分词，含被动意味）",
+     "pos": "v.",
+     "ipa": "/ˈpɒlɪʃt/"
+    },
+    "displayed": {
+     "zh": "陈列、展示（display 的过去分词，指银器被摆出来供人看）",
+     "pos": "v.",
+     "ipa": "/dɪˈspleɪd/"
     },
     "gleaming": {
-     "zh": "发亮，闪光",
-     "pos": "v.",
-     "ipa": "/ɡlˈim/"
+     "zh": "闪亮的、晶莹发亮的（现在分词作定语修饰 cabinets）",
+     "pos": "adj.",
+     "ipa": "/ˈɡliːmɪŋ/"
+    },
+    "cabinets": {
+     "zh": "陈列柜、橱柜（cabinet 的复数，指带玻璃门的柜子）",
+     "pos": "n.",
+     "ipa": "/ˈkæbɪnəts/"
+    },
+    "collection": {
+     "zh": "收藏品、一批收藏物（a collection of books 即藏书）",
+     "pos": "n.",
+     "ipa": "/kəˈlekʃn/"
+    },
+    "miraculously": {
+     "zh": "奇迹般地、不可思议地（形容干净得出奇）",
+     "pos": "adv.",
+     "ipa": "/mɪˈrækjələsli/"
     }
    },
-   "explanation": "**句型**：三个分句用分号并列，后两句为被动语态（was displayed / was kept）。\n**词组**：highly polished「擦得锃亮的」；keep sth free from dust「使……不沾灰尘」；a collection of「一批收藏」。"
+   "explanation": "**重点单词**：parquet：镶木地板；polished：擦亮的；collection：收藏品；miraculously：奇迹般地。\n**短语**：highly polished = 擦得锃亮的；free from dust = 不沾灰尘、免于灰尘；a collection of books = 藏书。\n**语法**：本句由分号连接三个并列分句：第一分句 shone 是主动语态（shine 的过去式），写地板自己发光；后两个分句用被动语态 was displayed「被陈列」、was kept「被保存」，突出佣人们精心打理出来的结果；even 加强语气，强调连藏书都一尘不染。\n**整句意思**：地板亮得像镜子，银器擦得闪闪发光陈列在玻璃柜里，就连姑夫的大量藏书也神奇地连一点灰都没有。"
   },
   {
    "en": "Aunt Harriet presided over an invisible army of servants that continuously scrubbed, cleaned, and polished.",
    "zh": "哈丽特姑妈统率着一支看不见的佣人大军，他们不停地擦拭、清扫、刷洗。",
    "words": {
-    "presided": {
-     "zh": "指挥(过去式/过去分词)",
-     "pos": "v.",
-     "ipa": "/pɹɪzˈaɪdɪd/"
+    "presided over": {
+     "zh": "统率、掌管、主持（preside over，原指主持会议，此处指指挥管理佣人）",
+     "pos": "phr.",
+     "ipa": "/prɪˌzaɪdɪd ˈəʊvə/"
     },
     "invisible": {
-     "zh": "看不见的，无形的",
+     "zh": "看不见的、隐形的（佣人在幕后干活，客人见不到）",
      "pos": "adj.",
-     "ipa": "/ˌɪnvˈɪzəbəl/"
+     "ipa": "/ɪnˈvɪzəbl/"
+    },
+    "army": {
+     "zh": "军队、大军（此处比喻佣人数量之多、分工之严密）",
+     "pos": "n.",
+     "ipa": "/ˈɑːmi/"
+    },
+    "servants": {
+     "zh": "佣人、仆人（servant 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvənts/"
+    },
+    "that": {
+     "zh": "（关系代词）引导定语从句，修饰 servants",
+     "pos": "pron.",
+     "ipa": "/ðət/"
+    },
+    "continuously": {
+     "zh": "不停地、连续不断地",
+     "pos": "adv.",
+     "ipa": "/kənˈtɪnjuəsli/"
     },
     "scrubbed": {
-     "zh": "擦拭，刷洗(过去式/过去分词)",
+     "zh": "用力擦洗、刷洗（scrub 的过去式，多指刷洗地板）",
      "pos": "v.",
-     "ipa": "/ˈskɹʌbd/"
+     "ipa": "/skrʌbd/"
+    },
+    "cleaned": {
+     "zh": "打扫、清洁（clean 的过去式）",
+     "pos": "v.",
+     "ipa": "/kliːnd/"
+    },
+    "polished": {
+     "zh": "擦亮、上光（polish 的过去式，指把银器、家具擦得发亮）",
+     "pos": "v.",
+     "ipa": "/ˈpɒlɪʃt/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 army of servants；scrubbed, cleaned, polished 为三个并列谓语。\n**词组**：preside over「掌管，统管」；an army of「一支……大军」。"
+   "explanation": "**重点单词**：presided over：统率；invisible：看不见的；scrubbed：擦洗。\n**短语**：an army of = 一大群（把佣人比作「大军」，形象地说明人数众多、干活如作战）；preside over = 统率、负责管理。\n**语法**：that continuously scrubbed, cleaned, and polished 是定语从句，修饰先行词 servants；从句中三个动词并列，加上 continuously，生动刻画出佣人们一刻不停地干活的情景。\n**整句意思**：哈丽特姑妈指挥着一支藏在幕后、不停地擦擦洗洗的佣人大军。"
   },
   {
    "en": "She always referred to them as 'the shifting population', for they came and went with such frequency that I never even got a chance to learn their names.",
    "zh": "她称这些佣人叫「流动人口」，因为他们来匆匆，所以我甚至都没有机会知道他们的姓名。",
-   "words": {},
-   "explanation": "**句型**：for 表原因；such...that 引导结果状语从句，such 修饰名词 frequency。\n**词组**：refer to sb as「把……称作」；come and go「来来去去」；get a chance to do「得到做……的机会」。"
+   "words": {
+    "referred to": {
+     "zh": "把……称作、称……为（refer to...as，与 as 搭配使用）",
+     "pos": "phr.",
+     "ipa": "/rɪˈfɜːd tu/"
+    },
+    "shifting": {
+     "zh": "流动的、经常变动的（shift 的现在分词作定语，指换人频繁）",
+     "pos": "adj.",
+     "ipa": "/ˈʃɪftɪŋ/"
+    },
+    "population": {
+     "zh": "人口（把佣人群体戏称为「人口」，是幽默的说法）",
+     "pos": "n.",
+     "ipa": "/ˌpɒpjuˈleɪʃn/"
+    },
+    "for": {
+     "zh": "因为（书面语并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "frequency": {
+     "zh": "频繁、频率（with such frequency 即「如此频繁地」）",
+     "pos": "n.",
+     "ipa": "/ˈfriːkwənsi/"
+    },
+    "came and went": {
+     "zh": "来了又走、来来去去（come and go 的过去式，指佣人换得很勤）",
+     "pos": "phr.",
+     "ipa": "/keɪm ənd ˈwent/"
+    },
+    "such...that": {
+     "zh": "如此……以致于（such 修饰名词 frequency，that 引导结果状语从句）",
+     "pos": "phr.",
+     "ipa": "/sʌtʃ ðæt/"
+    },
+    "learn": {
+     "zh": "知道、记住（此处指得知佣人的姓名）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
+    }
+   },
+   "explanation": "**重点单词**：shifting：流动的；population：人口；frequency：频繁。\n**短语**：refer to...as = 把……称作；came and went = 来来去去；such...that = 如此……以致于。\n**语法**：for 是并列连词，引导表示原因的分句，语气比 because 更正式；with such frequency that... 使用了 such...that 结构，「来去如此频繁，以致于……」；never even 连用，强调「连一次机会都没有」。\n**课文背景**：把佣人叫作「流动人口」（the shifting population）是一种幽默的讽刺，说明姑妈家佣人更换极快，谁也待不长。\n**整句意思**：她把佣人们叫作「流动人口」，因为换人换得太勤，我连他们的名字都没来得及知道。"
   },
   {
    "en": "Though my aunt pursued what was, in those days, an enlightened policy, in that she never allowed her domestic staff to work more than eight hours a day, she was extremely difficult to please.",
    "zh": "姑妈待佣人在当时算是开明的，从来不让佣人每天工作超过8小时，但他们很难使她称心如意。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "pursued": {
+     "zh": "奉行、实行（pursue 的过去式，此处指推行某种做法）",
+     "pos": "v.",
+     "ipa": "/pəˈsjuːd/"
+    },
     "enlightened": {
-     "zh": "开明的",
+     "zh": "开明的、通情达理的（形容对佣人的态度进步）",
      "pos": "adj.",
-     "ipa": "/ˌɛnlˈaɪtənd/"
+     "ipa": "/ɪnˈlaɪtnd/"
+    },
+    "policy": {
+     "zh": "政策、方针（此处指对待佣人的做法）",
+     "pos": "n.",
+     "ipa": "/ˈpɒləsi/"
+    },
+    "in that": {
+     "zh": "因为、体现在（书面语，引导原因，解释前面所说的内容）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðæt/"
+    },
+    "allowed": {
+     "zh": "允许（allow 的过去式，allow sb to do sth 允许某人做某事）",
+     "pos": "v.",
+     "ipa": "/əˈlaʊd/"
+    },
+    "domestic staff": {
+     "zh": "家中的佣人、家仆（domestic 指家庭的，staff 指全体用人）",
+     "pos": "phr.",
+     "ipa": "/dəˌmestɪk ˈstɑːf/"
+    },
+    "extremely": {
+     "zh": "极其、非常（程度副词）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "difficult to please": {
+     "zh": "难以取悦的、很难满意的（please 在此是「使高兴、使满意」）",
+     "pos": "phr.",
+     "ipa": "/ˈdɪfɪkəlt tə pliːz/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句，其中 what 引导宾语从句作 pursued 的宾语；in that 引导原因状语从句「因为，在于」。\n**词组**：allow sb to do sth「允许某人做某事」；be difficult to please「难以取悦」，主动形式表被动含义。"
+   "explanation": "**重点单词**：pursued：奉行；enlightened：开明的；domestic staff：家中佣人。\n**短语**：in that = 因为、表现在于（书面语，引出具体原因）；allow sb to do sth = 允许某人做某事；more than eight hours a day = 每天超过八小时；difficult to please = 难以取悦。\n**语法**：Though 引导让步状语从句；从句中 what was...an enlightened policy 是 pursued 的宾语从句，what 相当于 the policy that；in that 引导的成分说明「开明」的具体内容——每天工作不超过八小时；主句 she was extremely difficult to please 用不定式 to please 作状语，结构是「主语 + be + adj. + to do」。\n**整句意思**：虽然姑妈当时的用人政策相当开明——从不让佣人每天干活超过八小时，但想让她称心如意却非常难。"
   },
   {
    "en": "While she always criticized the fickleness of human nature, she carried on an unrelenting search for the ideal servant to the end of her days, even after she had been sadly disillusioned by Bessie.",
    "zh": "她一方面总是批评人的本性变化无常，另一方面她又方面又持之以恒地寻找一个理想的佣人。",
    "words": {
+    "while": {
+     "zh": "虽然、尽管（此处引导让步状语从句，表示对比转折）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "criticized": {
+     "zh": "批评、指责（criticize 的过去式，指对某事不满并评论）",
+     "pos": "v.",
+     "ipa": "/ˈkrɪtɪsaɪzd/"
+    },
     "fickleness": {
-     "zh": "变化无常",
+     "zh": "变化无常、反复无常（fickle 的名词形式，指人性易变）",
      "pos": "n.",
-     "ipa": "/ˈfɪkəlnəs/"
+     "ipa": "/ˈfɪklnəs/"
+    },
+    "human nature": {
+     "zh": "人性、人的本性（fickleness of human nature 即人性的无常）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈneɪtʃə(r)/"
+    },
+    "carried on": {
+     "zh": "继续、坚持进行（carry on 的过去式，指不中断地做某事）",
+     "pos": "phr.",
+     "ipa": "/ˌkærid ˈɒn/"
     },
     "unrelenting": {
-     "zh": "不屈不挠的，不松懈的",
+     "zh": "不懈的、不屈不挠的（形容态度坚决、从不松懈）",
      "pos": "adj.",
-     "ipa": "/ˌʌnɹilˈɛntɪŋ/"
+     "ipa": "/ˌʌnrɪˈlentɪŋ/"
+    },
+    "search": {
+     "zh": "寻找、搜求（此处作名词，an unrelenting search 即不懈的寻找）",
+     "pos": "n.",
+     "ipa": "/sɜːtʃ/"
+    },
+    "ideal": {
+     "zh": "理想的、完美的（指心中最满意的）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɪəl/"
     },
     "disillusioned": {
-     "zh": "使幻想破灭(过去式/过去分词)",
+     "zh": "使幻想破灭、使大失所望（disillusion 的过去分词，此处用于被动语态）",
      "pos": "v.",
-     "ipa": "/ˌdɪsɪlˈuʒənd/"
+     "ipa": "/ˌdɪsɪˈluːʒənd/"
     }
    },
-   "explanation": "**句型**：While 表对比「虽然……却」；after 从句用过去完成时被动语态 had been disillusioned，表示更早发生的事。\n**词组**：carry on「继续进行」；a search for「对……的寻找」；to the end of her days「直到去世，直到生命的尽头」。"
+   "explanation": "**重点单词**：fickleness：变化无常；unrelenting：不懈的；disillusioned：幻想破灭的；ideal：理想的。\n**短语**：carry on + 名词 = 继续进行；search for = 寻找；to the end of her days = 直到她去世；even after = 即使在……之后。\n**语法**：While 在此引导让步状语从句，意为「尽管、虽然」；even after 后接过去完成时被动语态 had been disillusioned by Bessie，表示她在坚持寻找之前早已被贝西弄得幻想破灭。\n**课文背景**：本文出自《新概念英语》第三册，讲哈丽特姑妈一生追求「理想佣人」；连她最信任的贝西后来也暴露出缺点令她失望，但她始终不肯放弃寻找。\n**整句意思**：尽管她总抱怨人性善变，却直到去世都在坚持不懈地物色理想的佣人，哪怕早已被贝西伤透了心。"
   },
   {
    "en": "Bessie worked for Aunt Harriet for three years.",
    "zh": "贝西在哈丽特家干了3年。",
-   "words": {},
-   "explanation": "**句型**：简单句，for + 时间段表示持续。\n**词组**：work for sb「为某人工作」。"
+   "words": {
+    "worked": {
+     "zh": "干活、做工（work 的过去式，指受雇做事）",
+     "pos": "v.",
+     "ipa": "/wɜːkt/"
+    },
+    "for": {
+     "zh": "为、给（work for 表受雇于某人；（接时间）长达，如 for three years）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "Aunt": {
+     "zh": "姑妈、姨妈、婶婶（对父母辈女性亲属的称呼，文中指哈丽特姑妈）",
+     "pos": "n.",
+     "ipa": "/ɑːnt/"
+    },
+    "Harriet": {
+     "zh": "哈丽特（女子名，文中姑妈的名字）",
+     "pos": "n.",
+     "ipa": "/ˈhæriət/"
+    },
+    "three": {
+     "zh": "三（基数词）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "years": {
+     "zh": "年（year 的复数，指三个年头）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：worked：干活、做工；Aunt：姑妈。\n**短语**：work for + 人 = 受雇于某人、为某人打工；for three years = 长达三年，for 引出时间段。\n**语法**：一般过去时 worked，叙述过去发生的事；句中两个 for 用法不同：work for Aunt Harriet 表服务对象，for three years 表持续时间。\n**整句意思**：贝西在哈丽特姑妈家当佣人，一干就是三年。"
   },
   {
    "en": "During that time she so gained my aunt's confidence that she was put in charge of the domestic staff.",
    "zh": "在此期间，她赢得了姑母的赏识，甚至当上了大管家。",
-   "words": {},
-   "explanation": "**句型**：so...that 引导结果状语从句，so 修饰动词 gained。\n**词组**：gain one's confidence「赢得某人信任」；put sb in charge of「让某人掌管」。"
+   "words": {
+    "during": {
+     "zh": "在……期间（表示某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "gained": {
+     "zh": "获得、赢得（gain 的过去式，指逐渐取得信任）",
+     "pos": "v.",
+     "ipa": "/ɡeɪnd/"
+    },
+    "confidence": {
+     "zh": "信任、信心（gain one's confidence 即赢得某人的信任）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnfɪdəns/"
+    },
+    "so...that": {
+     "zh": "如此……以至于（引导结果状语从句的关联结构）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "put in charge of": {
+     "zh": "让……负责、委派……管理（be put in charge of 即被安排掌管）",
+     "pos": "phr.",
+     "ipa": "/pʊt ɪn tʃɑːdʒ əv/"
+    },
+    "domestic": {
+     "zh": "家事的、家庭的（domestic staff 即家中的佣人们）",
+     "pos": "adj.",
+     "ipa": "/dəˈmestɪk/"
+    },
+    "staff": {
+     "zh": "全体工作人员（此处指家中全体佣人，集合名词）",
+     "pos": "n.",
+     "ipa": "/stɑːf/"
+    }
+   },
+   "explanation": "**重点单词**：gained：赢得；confidence：信任；domestic：家事的；staff：全体佣人。\n**短语**：gain one's confidence = 赢得某人的信任；be put in charge of... = 被委派负责……；domestic staff = 家中全体佣人。\n**语法**：so...that 引导结果状语从句「如此……以至于」；that 从句中 she was put in charge of... 是一般过去时被动语态，突出她「被提拔委以重任」这一结果。\n**整句意思**：在那段时间里，她深得姑妈信任，后来干脆当上了统管全家佣人的大管家。"
   },
   {
    "en": "Aunt Harriet could not find words to praise Bessie's industriousness and efficiency.",
    "zh": "哈丽特不知该用什么言辞来赞扬贝西的勤奋与高效。",
-   "words": {},
-   "explanation": "**句型**：不定式 to praise... 作后置定语，修饰 words。\n**词组**：find words to do sth「找到言辞做某事」；industriousness「勤奋」。"
+   "words": {
+    "could": {
+     "zh": "能、可以（can 的过去式，与 not 连用表示「无法」）",
+     "pos": "modal v.",
+     "ipa": "/kəd/"
+    },
+    "find": {
+     "zh": "找到、想出（此处指想出合适的说法）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "words": {
+     "zh": "言辞、话语（word 的复数，指夸奖的话）",
+     "pos": "n.",
+     "ipa": "/wɜːdz/"
+    },
+    "praise": {
+     "zh": "赞扬、称赞（用言语表达欣赏）",
+     "pos": "v.",
+     "ipa": "/preɪz/"
+    },
+    "industriousness": {
+     "zh": "勤奋、勤勉（industrious 的名词形式，指干活卖力）",
+     "pos": "n.",
+     "ipa": "/ɪnˈdʌstriəsnəs/"
+    },
+    "efficiency": {
+     "zh": "效率、高效（指做事又快又好）",
+     "pos": "n.",
+     "ipa": "/ɪˈfɪʃnsi/"
+    }
+   },
+   "explanation": "**重点单词**：praise：赞扬；industriousness：勤奋；efficiency：高效。\n**短语**：can not find words to do sth. = 找不到言辞来做某事，即「不知该如何形容」。\n**语法**：could 是 can 的过去式，could not find 表示「无法找到」；不定式 to praise... 说明这些 words 的用途；Bessie's 是名词所有格，同时修饰 industriousness and efficiency 两个并列名词。\n**整句意思**：哈丽特姑妈简直想不出足够的词来夸贝西又勤快又能干。"
   },
   {
    "en": "In addition to all her other qualifications, Bessie was an expert cook.",
    "zh": "贝西除了有各种本领以外，还是一个烹饪大师。",
    "words": {
+    "in addition to": {
+     "zh": "除……之外（还）（介词短语，相当于 besides，表示在已有基础上再加）",
+     "pos": "phr.",
+     "ipa": "/ɪn əˈdɪʃn tə/"
+    },
+    "other": {
+     "zh": "其他的、别的（all her other qualifications 指她其余的各种本领）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə(r)/"
+    },
     "qualifications": {
-     "zh": "资格，能力",
+     "zh": "资格、本领、才能（qualification 的复数，此处泛指她的各种能耐）",
      "pos": "n.",
-     "ipa": "/ˌkwɑləfəkˈeɪʃən/"
+     "ipa": "/ˌkwɒlɪfɪˈkeɪʃnz/"
+    },
+    "expert": {
+     "zh": "熟练的、内行的（形容技艺高超，也可作名词指专家）",
+     "pos": "adj.",
+     "ipa": "/ˈekspɜːt/"
+    },
+    "cook": {
+     "zh": "厨师、做饭的人（此处作名词，an expert cook 即做饭高手）",
+     "pos": "n.",
+     "ipa": "/kʊk/"
     }
    },
-   "explanation": "**句型**：介词短语 In addition to... 置于句首作状语，主句为系表结构。\n**词组**：in addition to「除……之外（还）」，to 为介词，后接名词/动名词。"
+   "explanation": "**重点单词**：qualifications：本领、资历；expert：技艺高超的；cook：厨师。\n**短语**：in addition to + 名词 = 除……之外还有，相当于 besides；an expert cook = 一位做饭高手。\n**语法**：in addition to 是介词短语，后接名词 qualifications；主句为主系表结构 was an expert cook，expert 作定语修饰 cook。\n**整句意思**：除了那一身本领之外，贝西还烧得一手好菜，堪比大厨。"
   },
   {
    "en": "She acted the role of the perfect servant for three years before Aunt Harriet discovered her 'little weakness'.",
    "zh": "她担任「理想仆人」角色3年之后，哈丽特终于发现她有「小小的弱点」。",
-   "words": {},
-   "explanation": "**句型**：before 引导时间状语从句，表示「在……之前（一直）」。\n**词组**：act the role of「扮演……的角色」。"
+   "words": {
+    "acted": {
+     "zh": "扮演、充当（act 的过去式，此处指装出某种样子）",
+     "pos": "v.",
+     "ipa": "/ˈæktɪd/"
+    },
+    "role": {
+     "zh": "角色（act the role of... 即扮演……的角色）",
+     "pos": "n.",
+     "ipa": "/rəʊl/"
+    },
+    "perfect": {
+     "zh": "完美的、无可挑剔的（the perfect servant 即理想仆人）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːfɪkt/"
+    },
+    "servant": {
+     "zh": "仆人、佣人（在别人家帮工的人）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvənt/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句，暗含「过了很久才」）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "discovered": {
+     "zh": "发现、察觉（discover 的过去式，指无意间看破真相）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "weakness": {
+     "zh": "弱点、缺点（little weakness 加引号是委婉说法）",
+     "pos": "n.",
+     "ipa": "/ˈwiːknəs/"
+    }
+   },
+   "explanation": "**重点单词**：acted：扮演；perfect：完美的；discovered：发现；weakness：弱点。\n**短语**：act the role of... = 扮演……的角色；little weakness = 「小毛病」（加引号表委婉，实际未必小）。\n**语法**：before 引导时间状语从句，意为「直到……才」，主句用一般过去时 discovered；for three years 表示持续了三年之久。\n**课文背景**：贝西把完美仆人装了三年才露出「小毛病」，课文后文写她在重要场合出了岔子，让哈丽特姑妈的「理想佣人」梦彻底破灭。\n**整句意思**：她把完美佣人这出戏足足演了三年，哈丽特这才撞破她的「小毛病」。"
   },
   {
    "en": "After being absent from the Gables for a week, my aunt unexpectedly returned one afternoon with a party of guests and instructed Bessie to prepare dinner.",
    "zh": "一次，姑妈有一个星期没在「山墙庄园」住。一天下午，她出其不意地回来了，带来一大批客人，吩咐贝西准备晚饭。",
-   "words": {},
-   "explanation": "**句型**：after + 动名词短语作时间状语；returned 与 instructed 为并列谓语。\n**词组**：be absent from「离开，不在」；a party of「一行，一批（人）」；instruct sb to do sth「吩咐某人做某事」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（介词，后接动名词短语 being absent）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "absent": {
+     "zh": "缺席的、不在的（be absent from 表示离开某处、不在某处）",
+     "pos": "adj.",
+     "ipa": "/ˈæbsənt/"
+    },
+    "the gables": {
+     "zh": "「山墙庄园」（课文中作者姑妈宅邸的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɡeɪblz/"
+    },
+    "unexpectedly": {
+     "zh": "出其不意地、意外地（事先没有料到地）",
+     "pos": "adv.",
+     "ipa": "/ˌʌnɪkˈspektɪdli/"
+    },
+    "returned": {
+     "zh": "返回、回来（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "a party of": {
+     "zh": "一群、一伙（修饰 guests，指一大批客人）",
+     "pos": "phr.",
+     "ipa": "/ə ˈpɑːti əv/"
+    },
+    "instructed": {
+     "zh": "吩咐、指示（instruct 的过去式，较正式的命令用语）",
+     "pos": "v.",
+     "ipa": "/ɪnˈstrʌktɪd/"
+    },
+    "prepare": {
+     "zh": "准备、置办（prepare dinner 准备晚饭）",
+     "pos": "v.",
+     "ipa": "/prɪˈpeə/"
+    }
+   },
+   "explanation": "**重点单词**：absent：不在、缺席；unexpectedly：出其不意地；instructed：吩咐（正式用语）。\n**短语**：be absent from + 地点「不在某处、离开某处」；a party of guests「一大批客人」；instruct sb. to do sth.「吩咐某人做某事」。\n**语法**：After being absent... 中 after 是介词，后接动名词短语 being absent，其逻辑主语与主句主语 my aunt 一致；instructed Bessie to prepare dinner 用了 instruct sb. to do sth. 结构。\n**整句意思**：姑妈有一个星期没在山墙庄园住，一天下午她突然带着一群客人回来了，还叫贝西去做晚饭。"
   },
   {
    "en": "Not only was the meal well below the usual standard, but Bessie seemed unable to walk steadily.",
    "zh": "结果，不仅饭菜远不如平时做得好，而且贝西走起路来似乎东倒西歪。",
-   "words": {},
-   "explanation": "**语法**：not only 置于句首，句子部分倒装（was 提到主语 the meal 之前）；but 后的分句不倒装。\n**词组**：below the standard「低于标准」，well 修饰 below 表程度；seem unable to do「似乎不能……」。"
+   "words": {
+    "not only": {
+     "zh": "不仅……而且……（置于句首时句子要部分倒装）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli/"
+    },
+    "meal": {
+     "zh": "一餐饭、饭菜（此处指姑妈带来的那顿晚饭）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "well below": {
+     "zh": "远低于、大大逊色于（well 修饰 below，加强程度）",
+     "pos": "phr.",
+     "ipa": "/wel bɪˈləʊ/"
+    },
+    "usual": {
+     "zh": "平常的、通常的（the usual standard 平时的水准）",
+     "pos": "adj.",
+     "ipa": "/ˈjuːʒuəl/"
+    },
+    "standard": {
+     "zh": "标准、水准（指饭菜通常的质量水平）",
+     "pos": "n.",
+     "ipa": "/ˈstændəd/"
+    },
+    "seemed": {
+     "zh": "似乎、好像（seem 的过去式，后接形容词 unable）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
+    "unable": {
+     "zh": "不能的、无法的（be unable to do sth. 不能做某事）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈeɪbl/"
+    },
+    "steadily": {
+     "zh": "平稳地、稳当地（walk steadily 走路稳当）",
+     "pos": "adv.",
+     "ipa": "/ˈstedəli/"
+    }
+   },
+   "explanation": "**重点单词**：well below：远低于；standard：水准；unable：不能的；steadily：平稳地。\n**短语**：not only...but...「不仅……而且……」；below the usual standard「低于平时的水准」；be unable to do sth.「不能做某事」。\n**语法**：Not only 置于句首时第一个分句要部分倒装，助动词 was 提到主语 the meal 之前，正常语序为 The meal was not only well below...；but 后的分句保持正常语序。\n**整句意思**：这顿饭不但比平时的水准差得多，而且贝西走路看起来摇摇晃晃的。"
   },
   {
    "en": "She bumped into the furniture and kept mumbling about the guests.",
    "zh": "她撞到了家具上，嘴里还不断咕咕哝哝议论客人。",
-   "words": {},
-   "explanation": "**句型**：bumped into 与 kept 为并列谓语；keep doing sth 表示动作持续。\n**词组**：bump into「撞上」；keep doing sth「不停地做某事」；mumble about「咕哝着议论……」。"
+   "words": {
+    "bumped into": {
+     "zh": "撞到……上（bump 的过去式加介词 into，指身体碰到物体）",
+     "pos": "phr.",
+     "ipa": "/bʌmpt ˈɪntə/"
+    },
+    "furniture": {
+     "zh": "家具（不可数名词，不加 a 也没有复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɜːnɪtʃə/"
+    },
+    "kept": {
+     "zh": "持续、不断（keep 的过去式，kept doing sth. 不停地做某事）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "mumbling": {
+     "zh": "咕哝、含糊不清地说（mumble 的现在分词，指嘴里嘟嘟囔囔）",
+     "pos": "v.",
+     "ipa": "/ˈmʌmblɪŋ/"
+    },
+    "about": {
+     "zh": "关于（mumble about 咕哝着说有关……的事）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：bumped into：撞上；furniture：家具；kept：不断；mumbling：咕哝。\n**短语**：bump into「撞到……上」（另可指「偶然碰见某人」）；keep doing sth.「不停地做某事」；mumble about「嘟嘟囔囔地说有关……的事」。\n**语法**：kept mumbling 用了 keep + 现在分词结构，表示动作持续不断；and 连接 bumped 和 kept 两个并列谓语。\n**整句意思**：她撞到了家具，嘴里还一直嘟嘟囔囔地念叨着客人们。"
   },
   {
    "en": "When she came in with the last course -- a huge pudding -- she tripped on the carpet and the pudding went flying through the air, narrowly missed my aunt, and crashed on the dining table with considerable force.",
    "zh": "当她端着最后一道菜——一大盘布丁——走进屋来时，在地毯上绊了一跤。布丁飞到半空，从姑母身边擦过，然后狠狠地砸在餐桌上。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；主句为两个并列分句，第二个分句中 went flying, missed, crashed 为三个并列谓语；两个破折号之间为同位语。\n**词组**：go flying「飞出去」，此处 go + doing 表示以某种方式移动（类似 go crashing / go running）；trip on「被……绊倒」；with considerable force「猛地，用很大的力气」。"
+   "words": {
+    "course": {
+     "zh": "（正餐中按顺序上的一道）菜（the last course 最后一道菜）",
+     "pos": "n.",
+     "ipa": "/kɔːs/"
+    },
+    "huge": {
+     "zh": "巨大的（形容这份布丁分量很大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "pudding": {
+     "zh": "布丁（西方餐后常见的一种甜点）",
+     "pos": "n.",
+     "ipa": "/ˈpʊdɪŋ/"
+    },
+    "tripped": {
+     "zh": "绊倒（trip 的过去式，trip on sth. 被某物绊了一下）",
+     "pos": "v.",
+     "ipa": "/trɪpt/"
+    },
+    "carpet": {
+     "zh": "地毯（铺在室内的厚地毯）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːpɪt/"
+    },
+    "went flying": {
+     "zh": "飞了出去（go + 现在分词，表示突然进入某种动作状态）",
+     "pos": "phr.",
+     "ipa": "/went ˈflaɪɪŋ/"
+    },
+    "narrowly": {
+     "zh": "勉强地、险些（narrowly missed 差一点就撞上）",
+     "pos": "adv.",
+     "ipa": "/ˈnærəʊli/"
+    },
+    "crashed": {
+     "zh": "猛撞、坠落（crash 的过去式，指重重地砸落）",
+     "pos": "v.",
+     "ipa": "/kræʃt/"
+    },
+    "considerable": {
+     "zh": "相当大的（considerable force 相当大的力量）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪdərəbl/"
+    }
+   },
+   "explanation": "**重点单词**：course：（正餐中的一）道菜；tripped：绊倒；narrowly：险些；crashed：猛撞。\n**短语**：the last course「最后一道菜」；go flying「飞出去」（go + 现在分词表示突然进入某状态）；with considerable force「以相当大的力气」。\n**语法**：When 引导时间状语从句；a huge pudding 是 the last course 的同位语，起补充说明作用；主句中 went flying、narrowly missed、crashed 三个动作并列，生动描绘布丁飞出、擦过、砸落的连续过程。\n**整句意思**：她端着最后那道菜——一个超大的布丁——进来时被地毯绊了一下，布丁飞上半空，差点砸中我姑妈，最后重重地摔在餐桌上。"
   },
   {
    "en": "Though this caused great mirth among the guests, Aunt Harriet was horrified.",
    "zh": "这件事引起了客人们的欢笑，但哈丽特却着实吓了一跳。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，与主句形成对比）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "caused": {
+     "zh": "引起、导致（cause 的过去式，cause great mirth 引起大笑）",
+     "pos": "v.",
+     "ipa": "/kɔːzd/"
+    },
     "mirth": {
-     "zh": "欢笑，高兴",
+     "zh": "欢笑、欢乐（书面用语，指哄笑的气氛）",
      "pos": "n.",
-     "ipa": "/ˈmɝθ/"
+     "ipa": "/mɜːθ/"
+    },
+    "among": {
+     "zh": "在……之中（用于三者或以上的人之间）",
+     "pos": "prep.",
+     "ipa": "/əˈmʌŋ/"
+    },
+    "guests": {
+     "zh": "客人（guest 的复数，指姑妈请来的那批客人）",
+     "pos": "n.",
+     "ipa": "/ɡests/"
+    },
+    "horrified": {
+     "zh": "惊骇的、吓坏的（be horrified 感到惊恐）",
+     "pos": "adj.",
+     "ipa": "/ˈhɒrɪfaɪd/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句，this 指代上文布丁事件。\n**词组**：cause mirth「引起欢笑」；be horrified「大为震惊」。"
+   "explanation": "**重点单词**：mirth：欢笑（书面用语）；among：在……中间；horrified：惊骇的。\n**短语**：cause great mirth「引起哄堂大笑」；among the guests「在客人中间」；be horrified「吓坏了」。\n**语法**：Though 引导让步状语从句，与主句 was horrified 形成强烈对比——客人们笑作一团，姑妈却吓得不轻，相当于汉语「虽然……却……」。\n**整句意思**：客人们被逗得哈哈大笑，可哈丽特姑妈却吓得不轻。"
   },
   {
    "en": "She reluctantly came to the conclusion that Bessie was drunk.",
    "zh": "她不得不认定贝西是喝醉了。",
-   "words": {},
-   "explanation": "**句型**：that 引导同位语从句，说明 conclusion 的内容。\n**词组**：come to the conclusion that「得出……的结论」。"
+   "words": {
+    "reluctantly": {
+     "zh": "不情愿地、勉强地（说明她是被迫下结论的）",
+     "pos": "adv.",
+     "ipa": "/rɪˈlʌktəntli/"
+    },
+    "came to the conclusion": {
+     "zh": "得出结论、认定（come to the conclusion that...认定……）",
+     "pos": "phr.",
+     "ipa": "/keɪm tə ðə kənˈkluːʒn/"
+    },
+    "conclusion": {
+     "zh": "结论（come to a conclusion 得出结论）",
+     "pos": "n.",
+     "ipa": "/kənˈkluːʒn/"
+    },
+    "that": {
+     "zh": "（引导同位语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "drunk": {
+     "zh": "喝醉的（形容词，也可是 drink 的过去分词）",
+     "pos": "adj.",
+     "ipa": "/drʌŋk/"
+    }
+   },
+   "explanation": "**重点单词**：reluctantly：不情愿地；conclusion：结论；drunk：喝醉的。\n**短语**：come to the conclusion that...「得出……的结论、认定……」。\n**语法**：that 引导同位语从句，具体说明 conclusion 的内容（即 Bessie was drunk）；reluctantly 修饰 came，表明姑妈是不得已才接受这个结论的。\n**整句意思**：她只好勉勉强强地认定：贝西这是喝醉了。"
   },
   {
    "en": "The guests had, of course, realized this from the moment Bessie opened the door for them and, long before the final catastrophe, had had a difficult time trying to conceal their amusement.",
    "zh": "客人们自然从贝西为他们开门那一刻起就看出来了，在好长一段时间里，即最后这个乱子发生前，他们努力克制才没笑出声来。",
-   "words": {},
-   "explanation": "**语法**：过去完成时 had realized 与 had had 并列，表示发生在「姑妈发现」之前的动作。\n**句型**：from the moment + 从句（the moment 作介词 from 的宾语，从句可视为其同位语从句，省略 that/when），意为「从……那一刻起」；trying... 为现在分词短语作状语，即 have a difficult time (in) doing sth。\n**词组**：have a difficult time doing sth「做某事很费劲」；conceal one's amusement「忍住笑意」。"
+   "words": {
+    "guests": {
+     "zh": "客人、宾客（guest 的复数，指应邀来赴宴的人）",
+     "pos": "n.",
+     "ipa": "/ɡests/"
+    },
+    "of course": {
+     "zh": "当然、自然（表示事情显而易见、不言自明）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "realized": {
+     "zh": "意识到、看出（realize 的过去式，指心里明白了真相）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
+    "from the moment": {
+     "zh": "从……那一刻起（引出动作发生的时间起点）",
+     "pos": "phr.",
+     "ipa": "/frɒm ðə ˈməʊmənt/"
+    },
+    "long before": {
+     "zh": "早在……之前、老早（强调远远早于某个时刻）",
+     "pos": "phr.",
+     "ipa": "/lɒŋ bɪˈfɔː(r)/"
+    },
+    "final": {
+     "zh": "最后的、最终的",
+     "pos": "adj.",
+     "ipa": "/ˈfaɪnl/"
+    },
+    "catastrophe": {
+     "zh": "大祸、乱子（原指严重灾难，此处幽默地指贝西醉酒闯的祸）",
+     "pos": "n.",
+     "ipa": "/kəˈtæstrəfi/"
+    },
+    "conceal": {
+     "zh": "掩饰、克制（指努力不表露情绪、不露出马脚）",
+     "pos": "v.",
+     "ipa": "/kənˈsiːl/"
+    },
+    "amusement": {
+     "zh": "好笑、逗乐（觉得滑稽、想笑的心情）",
+     "pos": "n.",
+     "ipa": "/əˈmjuːzmənt/"
+    }
+   },
+   "explanation": "**重点单词**：realized：看出、意识到；catastrophe：乱子、大祸；conceal：掩饰、克制；amusement：好笑的心情。\n**短语**：of course 当然；from the moment... 从……那一刻起；long before 在……之前很久；have a difficult time (in) doing sth. 做某事费了很大劲、很不容易。\n**语法**：had realized 与 had had 均为过去完成时，表示在「贝西开门」「最后闯祸」这些过去动作之前早已发生；had had 中第一个 had 是助动词，第二个 had 是动词 have（经受、度过）的过去分词；trying to conceal their amusement 是现在分词短语，补充说明 a difficult time 的具体内容（have a difficult time in trying...，介词 in 常省略）；全句由 and 连接两个并列谓语，共用主语 The guests。\n**课文背景**：本句出自《新概念英语》第三册第 49 课 The ideal servant：姑妈哈丽特一直夸耀仆人贝西是「理想仆人」，实则贝西嗜酒；宴会当天她一露面，客人们就看出她醉了。\n**整句意思**：不用说，客人们打从贝西开门迎客那一刻就心里有数了；离她最后闯祸还早着呢，大家早就开始憋笑，憋得相当辛苦。"
   },
   {
    "en": "The poor girl was dismissed instantly.",
    "zh": "贝西当即被解雇了。",
-   "words": {},
-   "explanation": "**句型**：一般过去时被动语态 was dismissed。\n**词组**：dismiss sb「解雇某人」。"
+   "words": {
+    "was": {
+     "zh": "是（be 的过去式，此处与 dismissed 一起构成被动语态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "poor": {
+     "zh": "可怜的（此处表示同情，并非「贫穷」）",
+     "pos": "adj.",
+     "ipa": "/pɔː(r)/"
+    },
+    "girl": {
+     "zh": "姑娘、女孩（此处指女仆贝西）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "dismissed": {
+     "zh": "解雇、辞退（dismiss 的过去分词，此处表被动「被解雇」）",
+     "pos": "v.",
+     "ipa": "/dɪsˈmɪst/"
+    },
+    "instantly": {
+     "zh": "立即、当即（强调动作马上发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    }
+   },
+   "explanation": "**重点单词**：dismissed：被解雇；instantly：当即、立刻；poor：可怜的（表同情）。\n**短语**：be dismissed 被解雇、被辞退；poor girl 可怜的姑娘。\n**语法**：一般过去时被动语态 was dismissed：主语 the poor girl 是「被解雇」这一动作的承受者，解雇她的人（哈丽特姑妈）不必点明，故用被动；instantly 作时间状语，强调「当场就办，毫不拖延」。\n**课文背景**：贝西醉后闯了大祸，姑妈一改平日对「理想仆人」的夸耀，当场把她辞退，多年的体面瞬间破灭。\n**整句意思**：这个可怜的姑娘当场就被炒了鱿鱼。"
   },
   {
    "en": "After her departure, Aunt Harriet discovered that there were piles of empty wine bottles of all shapes and sizes neatly stacked in what had once been Bessie's wardrobe.",
    "zh": "贝西走后，哈丽特姑妈发现在贝西以前用过的衣柜里整整齐齐地放着一堆堆形状各异、大小不一的酒瓶子。",
    "words": {
-    "stacked": {
-     "zh": "整齐地堆放(过去式/过去分词)",
+    "departure": {
+     "zh": "离开、离去（指贝西被辞退后走人）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːtʃə(r)/"
+    },
+    "discovered": {
+     "zh": "发现（discover 的过去式，指开柜时意外看到）",
      "pos": "v.",
-     "ipa": "/ˈstækt/"
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "piles": {
+     "zh": "堆、一堆堆（pile 的复数，指叠成堆的东西）",
+     "pos": "n.",
+     "ipa": "/paɪlz/"
+    },
+    "empty": {
+     "zh": "空的（指酒已被喝光、只剩空瓶）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
+    "stacked": {
+     "zh": "堆放、码放（stack 的过去分词，此处表被动「被堆着」）",
+     "pos": "v.",
+     "ipa": "/stækt/"
+    },
+    "neatly": {
+     "zh": "整齐地、利落地（形容摆放得有条不紊）",
+     "pos": "adv.",
+     "ipa": "/ˈniːtli/"
+    },
+    "wardrobe": {
+     "zh": "衣柜、衣橱（存放衣物的立柜）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːdrəʊb/"
+    },
+    "of all shapes and sizes": {
+     "zh": "形状各异、大小不一（all 与复数名词连用，表示「各种各样」）",
+     "pos": "phr.",
+     "ipa": "/əv ɔːl ˈʃeɪps ənd ˈsaɪzɪz/"
+    },
+    "what had once been": {
+     "zh": "曾经是……的地方（what 引导名词性从句，相当于 the place that had once been）",
+     "pos": "phr.",
+     "ipa": "/wɒt həd wʌns biːn/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，从句为 there be 句型；过去分词短语 neatly stacked... 作后置定语修饰 bottles；what 引导宾语从句作介词 in 的宾语。\n**词组**：piles of「成堆的」；of all shapes and sizes「形状大小各异」；had once been「曾经是」。"
+   "explanation": "**重点单词**：discovered：发现；stacked：被码放；wardrobe：衣柜；departure：离开。\n**短语**：after one's departure 某人离开之后；piles of 成堆的；of all shapes and sizes 形状各异、大小不一；neatly stacked 被码放得整整齐齐。\n**语法**：that 引导宾语从句，作 discovered 的宾语；从句用 there were... 句型陈述她开柜所见；stacked 是过去分词作后置定语，表被动，说明瓶子是「被堆放」在那里的；in what had once been Bessie's wardrobe 中，what 引导名词性从句作介词 in 的宾语，what 相当于 the place that，从句内的过去完成时 had once been 强调「贝西在时曾是衣柜，如今成了酒瓶堆」；of all shapes and sizes 是介词短语作后置定语，修饰 bottles。\n**课文背景**：这一发现揭开了谜底：贝西常年偷喝主人家酒窖里的酒，还把空瓶一一藏进衣柜，足见她把「理想仆人」的假象维持得多么周密。\n**整句意思**：贝西一走，哈丽特姑妈打开她那个旧衣柜才发现：里面齐齐整整码着一堆堆空酒瓶，什么样的形状和尺寸都有。"
   },
   {
    "en": "They had mysteriously found their way there from the wine cellar!",
    "zh": "这些酒瓶神不知鬼不觉地从酒窖来到了这里。",
    "words": {
-    "cellar": {
-     "zh": "地窖",
-     "pos": "n.",
-     "ipa": "/ˈsɛlɚ/"
+    "mysteriously": {
+     "zh": "神秘地、不可思议地（幽默说法，仿佛瓶子自己会走）",
+     "pos": "adv.",
+     "ipa": "/ˈmɪstɪəriəsli/"
+    },
+    "found their way": {
+     "zh": "辗转到了、不知不觉到了（find one's way 指自行设法到达某处）",
+     "pos": "phr.",
+     "ipa": "/faʊnd ðeə(r) weɪ/"
+    },
+    "there": {
+     "zh": "那里、那儿（指贝西的衣柜里）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "from": {
+     "zh": "从、自（表示来源出处）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "wine cellar": {
+     "zh": "酒窖（储存葡萄酒的地下窖室）",
+     "pos": "phr.",
+     "ipa": "/waɪn ˈselə(r)/"
     }
    },
-   "explanation": "**语法**：过去完成时，表示在「发现」之前已经发生。\n**词组**：find one's way (to)「不知怎的来到了……」；wine cellar「酒窖」。"
+   "explanation": "**重点单词**：mysteriously：神秘地、不可思议地；found their way：辗转「溜」到了；wine cellar：酒窖。\n**短语**：find one's way (to)... 设法到达、不知不觉到了；from the wine cellar 从酒窖来。\n**语法**：过去完成时 had found，表示在姑妈发现之前，瓶子早已「到了」衣柜；find one's way there 中 there 是副词，前面省略 to；作者把空瓶写成自己「认路」跑上来的拟人说法，实际暗指贝西一次次偷带；句末感叹号加强惊讶和调侃的语气。\n**课文背景**：全文以这句俏皮话收尾：姑妈始终不明白酒瓶怎么进的衣柜，作者故意说瓶子「神不知鬼不觉自己找上门」，暗讽贝西藏酒藏得滴水不漏。\n**整句意思**：这些空酒瓶就像长了腿一样，神不知鬼不觉地从酒窖一路「跑」进了衣柜！"
   }
  ]
 }

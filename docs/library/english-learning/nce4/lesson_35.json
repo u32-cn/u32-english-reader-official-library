@@ -5,177 +5,779 @@
    "en": "The Moon is likely to become the industrial hub of the Solar System, supplying the rocket fuels for its ships, easily obtainable from the lunar rocks in the from of liquid oxygen.",
    "zh": "月球很可能成为太阳系的工业中心。从月球上的岩石中很容易提炼出液态氧，作为航天飞船的燃料。",
    "words": {
+    "likely": {
+     "zh": "很可能的（be likely to do 表示有较大可能发生）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "industrial": {
+     "zh": "工业的、产业的（与工厂生产制造相关）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdʌstriəl/"
+    },
     "hub": {
-     "zh": "（活动的）中心",
+     "zh": "中心、枢纽（交通运输或活动的核心地点）",
      "pos": "n.",
-     "ipa": "/ˈhʌb/"
+     "ipa": "/hʌb/"
+    },
+    "solar system": {
+     "zh": "太阳系（太阳及围绕它运行的行星等天体构成的整体）",
+     "pos": "n.",
+     "ipa": "/ˈsəʊlə ˈsɪstəm/"
+    },
+    "supplying": {
+     "zh": "供应、提供（supply 的现在分词，作伴随状语）",
+     "pos": "v.",
+     "ipa": "/səˈplaɪɪŋ/"
+    },
+    "obtainable": {
+     "zh": "可获得的、可取得的（obtain 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/əbˈteɪnəbl/"
     },
     "lunar": {
-     "zh": "月球的",
+     "zh": "月球的、月亮的（与月球有关的事物，如 lunar rocks 月岩）",
      "pos": "adj.",
-     "ipa": "/ˈlunɚ/"
+     "ipa": "/ˈluːnə(r)/"
+    },
+    "liquid": {
+     "zh": "液态的、液体的（与 gas 气体相对）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪkwɪd/"
     },
     "oxygen": {
-     "zh": "氧气",
+     "zh": "氧气（支持呼吸和燃烧的气体，液态后可作火箭燃料）",
      "pos": "n.",
-     "ipa": "/ˈɑksədʒən/"
+     "ipa": "/ˈɒksɪdʒən/"
     }
    },
-   "explanation": "**句型**：现在分词短语 supplying... 作伴随状语，逻辑主语为 the Moon，对主句作补充说明；easily obtainable from the lunar rocks in the form of liquid oxygen 为形容词短语作后置定语，修饰 the rocket fuels（燃料很容易从月球岩石中以液氧形式获得）。\n**词组**：be likely to do「很可能……」；in the form of「以……的形式」（课文 from 应为 form）。"
+   "explanation": "**重点单词**：hub：中心、枢纽；supplying：供应；obtainable：可获得的；lunar：月球的。\n**短语**：be likely to do sth. = 很可能做某事；in the form of = 以……的形式（原文 from 应为 form 之误）；liquid oxygen = 液态氧。\n**语法**：is likely to become 中不定式 to become 与 likely 搭配表推测；supplying the rocket fuels... 是现在分词短语作伴随状语，补充说明月球作为工业中心的职能；easily obtainable from the lunar rocks 是形容词短语作后置定语，修饰 rocket fuels。\n**整句意思**：月球很有希望变成整个太阳系的工业基地，给往来飞船提供燃料——这些燃料从月岩里就能轻松提炼出来，以液态氧的形式存在。"
   },
   {
    "en": "The reason lies in its gravity.",
    "zh": "其原因在于月球的重力。",
-   "words": {},
-   "explanation": "**语法**：主谓状结构，lies 为第三人称单数一般现在时。\n**词组**：lie in「在于」，主语 reason 与介词 in 搭配。"
+   "words": {
+    "reason": {
+     "zh": "原因、理由（解释事情为何如此）",
+     "pos": "n.",
+     "ipa": "/ˈriːzn/"
+    },
+    "lies": {
+     "zh": "在于、存在于（lie in 的第三人称单数形式，指原因所在之处）",
+     "pos": "v.",
+     "ipa": "/laɪz/"
+    },
+    "in": {
+     "zh": "在……里（与 lie 搭配表示“原因在于”）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "its": {
+     "zh": "它的（指代月球的）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "gravity": {
+     "zh": "重力、引力（天体把物体拉向自身的力）",
+     "pos": "n.",
+     "ipa": "/ˈɡrævəti/"
+    }
+   },
+   "explanation": "**重点单词**：reason：原因；lies：在于；gravity：重力。\n**短语**：lie in = 原因是、在于（常见句式 The reason lies in...）。\n**语法**：一般现在时陈述客观事实；主语 The reason + 谓语 lies in + 宾语 its gravity，its 回指上句的 the Moon。\n**整句意思**：为什么月球能担此重任？答案就藏在它的引力里。"
   },
   {
    "en": "Because the Moon has only an eightieth of the Earth's mass, it requires 97 per cent less energy to travel the quarter of a million miles from the Moon to Earth-orbit than the 200 mile-journey from Earth's surface into orbit!",
    "zh": "因为月球的重力只有地球的1/8，因此，从月球到地球的25万英里所消耗的能量要比从地球表面进入地球轨道的200英里所耗能量少97%。",
-   "words": {},
-   "explanation": "**语法**：it 作形式主语，真正主语为 to travel...；97 per cent less energy ... than「比……少 97%」为比较结构。\n**词组**：an eightieth of「……的八十分之一」，分数用序数词表达；require ... to do「做……需要……」。"
+   "words": {
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "eightieth": {
+     "zh": "第八十（an eightieth of 表示八十分之一）",
+     "pos": "num.",
+     "ipa": "/ˈeɪtiəθ/"
+    },
+    "mass": {
+     "zh": "质量（物体所含物质的量，决定了引力大小）",
+     "pos": "n.",
+     "ipa": "/mæs/"
+    },
+    "requires": {
+     "zh": "需要、要求（require 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪəz/"
+    },
+    "per cent": {
+     "zh": "百分之……（97 per cent 即 97%）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "energy": {
+     "zh": "能量（此处指火箭飞行所消耗的能量）",
+     "pos": "n.",
+     "ipa": "/ˈenədʒi/"
+    },
+    "travel": {
+     "zh": "行进、走完（某段路程）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "quarter": {
+     "zh": "四分之一（a quarter of a million = 25万）",
+     "pos": "n.",
+     "ipa": "/ˈkwɔːtə(r)/"
+    },
+    "orbit": {
+     "zh": "轨道（飞船或天体环绕运行所走的路径）",
+     "pos": "n.",
+     "ipa": "/ˈɔːbɪt/"
+    }
+   },
+   "explanation": "**重点单词**：eightieth：八十分之一；mass：质量；requires：需要；orbit：轨道。\n**短语**：an eightieth of = ……的1/80；a quarter of a million miles = 25万英里；97 per cent less = 少97%；Earth-orbit = 地球轨道。\n**语法**：Because 引导原因状语从句；主句中 it 是形式主语，真正的主语是不定式短语 to travel the quarter of a million miles...；less...than 构成比较结构，比较两段路程的耗能。\n**课文背景**：月球质量远小于地球，引力因此弱得多，飞船摆脱它就容易得多——这正是能量消耗差距悬殊的根源。\n**整句意思**：正因为月球质量只有地球的八十分之一，从月球飞25万英里到地球轨道所耗的能量，反而比从地球表面爬200英里进轨道省得多——足足省下97%！"
   },
   {
    "en": "This may sound fantastic, but it is easily calculated.",
    "zh": "这点听起来令人难以置信，但却很容易计算出来。",
-   "words": {},
-   "explanation": "**语法**：sound 为系动词，后接形容词 fantastic 作表语；后半句为被动语态 is calculated。\n**词组**：sound + adj.「听起来……」。"
+   "words": {
+    "this": {
+     "zh": "这、这一点（指前文提到的说法）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "sound": {
+     "zh": "听起来（系动词，后接形容词作表语）",
+     "pos": "v.",
+     "ipa": "/saʊnd/"
+    },
+    "fantastic": {
+     "zh": "难以置信的、异想天开的（指说法令人惊讶）",
+     "pos": "adj.",
+     "ipa": "/fænˈtæstɪk/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "easily": {
+     "zh": "容易地、轻而易举地",
+     "pos": "adv.",
+     "ipa": "/ˈiːzəli/"
+    },
+    "calculated": {
+     "zh": "计算、推算（calculate 的过去分词，此处构成被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈkælkjuleɪtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：fantastic：难以置信的；sound：听起来；calculated：计算。\n**短语**：sound fantastic = 听起来不可思议。\n**语法**：may sound 中 may 表委婉推测，sound 为系动词后接形容词 fantastic 作表语；but 连接转折分句；it is easily calculated 是一般现在时被动语态，it 指代前述结论，被动语态强调“可被算出”这一客观属性。\n**整句意思**：这话听着像天方夜谭，其实动笔一算就能验证。"
   },
   {
    "en": "To escape from the Earth in a rocket, one must travel at seven miles per second.",
    "zh": "要乘坐一枚火箭飞离地球，火箭的速度要达到每秒7英里。",
-   "words": {},
-   "explanation": "**句型**：不定式短语 To escape... 作目的状语；one 泛指「人们」。\n**词组**：at + 速度「以……速度」；per second「每秒」。"
+   "words": {
+    "escape": {
+     "zh": "逃离、挣脱（escape from 指摆脱天体引力飞离）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/"
+    },
+    "rocket": {
+     "zh": "火箭（靠喷射燃烧气体推进的飞行器）",
+     "pos": "n.",
+     "ipa": "/ˈrɒkɪt/"
+    },
+    "one": {
+     "zh": "人们、任何人（泛指代词，泛指一般情况）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "must": {
+     "zh": "必须（情态动词，表示必要，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "travel": {
+     "zh": "行进、移动（travel at + 速度，指以某速度飞行）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "at": {
+     "zh": "以（介词，用于表示速度）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "seven": {
+     "zh": "七（数字，此处修饰 miles per second）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
+    },
+    "per second": {
+     "zh": "每秒（per 表示“每”，用于速率单位）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsekənd/"
+    }
+   },
+   "explanation": "**重点单词**：escape：逃离、挣脱；rocket：火箭；must：必须。\n**短语**：escape from = 从……逃脱/飞离；travel at + 速度 = 以某速度行进；per second = 每秒。\n**语法**：句首的 To escape from the Earth in a rocket 是不定式短语作目的状语；one 是泛指代词，相当于 anyone；must 后接动词原形 travel，表达“必须达到”的必要性。\n**整句意思**：想乘火箭挣脱地球引力的束缚，速度至少得达到每秒7英里。"
   },
   {
    "en": "The comparable speed from the Moon is only 1.5 miles per second.",
    "zh": "而从月球出发的相应速度只是每秒1.5英里。",
-   "words": {},
-   "explanation": "**语法**：形容词 comparable 作定语修饰 speed；from the Moon 为介词短语作后置定语，同样修饰 speed（从月球出发的相应速度）。\n**词组**：comparable「类似的，相应的」。"
+   "words": {
+    "comparable": {
+     "zh": "可比较的、相应的（指与前者情形相当的）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmpərəbl/"
+    },
+    "speed": {
+     "zh": "速度（物体运动的快慢）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "from": {
+     "zh": "从（表示出发地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "moon": {
+     "zh": "月球（地球的天然卫星，专有名词）",
+     "pos": "n.",
+     "ipa": "/muːn/"
+    },
+    "only": {
+     "zh": "仅仅、只有（强调数量之少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "per second": {
+     "zh": "每秒（速率单位）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsekənd/"
+    }
+   },
+   "explanation": "**重点单词**：comparable：相应的、可类比的；only：仅仅；speed：速度。\n**短语**：per second = 每秒；comparable speed = 相应的（可与之相比的）速度。\n**语法**：主系表结构：The comparable speed from the Moon（主语）+ is（系动词）+ 1.5 miles per second（表语）；only 作状语强调速度之低，与上句的 seven miles per second 形成鲜明对比。\n**课文背景**：月球逃逸速度小，意味着从月球发射飞船又省燃料又省力气，这正是月球有望成为太空“燃料补给站”的关键。\n**整句意思**：同样的逃逸要求，从月球出发每秒只要1.5英里就够了。"
   },
   {
    "en": "Because the gravity on the Moon's surface is only a sixth of Earth's (remember how easily the Apollo astronauts bounded along), it takes much less energy to accelerate to that 1.5 miles per second than it does on Earth.",
    "zh": "由于月球表面的重力仅是地球表面的1/6 —— 还记得阿波罗飞船中的宇航员轻松地跳跃 —— 在月球上加速到每秒1.5英里比在地球上所用能源要少得多。",
    "words": {
-    "apollo": {
-     "zh": "阿波罗",
+    "gravity": {
+     "zh": "重力、引力（使物体被拉向地面的自然力）",
      "pos": "n.",
-     "ipa": "/əpˈɑloʊ/"
+     "ipa": "/ˈɡrævəti/"
+    },
+    "surface": {
+     "zh": "表面（物体的外层或外部平面，此处指月球表层）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "sixth": {
+     "zh": "六分之一（分数表达法：a sixth of = 六分之一）",
+     "pos": "num.",
+     "ipa": "/sɪksθ/"
+    },
+    "astronauts": {
+     "zh": "宇航员（乘宇宙飞船进入太空的人员，astronaut 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈæstrənɔːts/"
+    },
+    "bounded": {
+     "zh": "跳跃、蹦跳（bound 的过去式，指轻快地连蹦带跳地前进）",
+     "pos": "v.",
+     "ipa": "/ˈbaʊndɪd/"
     },
     "accelerate": {
-     "zh": "加速",
+     "zh": "加速（使运动速度变快）",
      "pos": "v.",
-     "ipa": "/æksˈɛlɚˌeɪt/"
+     "ipa": "/əkˈseləreɪt/"
+    },
+    "energy": {
+     "zh": "能量、能源（做事所需的动力，此处指发射所需的燃料能量）",
+     "pos": "n.",
+     "ipa": "/ˈenədʒi/"
+    },
+    "takes": {
+     "zh": "需要、耗费（take 的第三人称单数，指完成某事所需花费）",
+     "pos": "v.",
+     "ipa": "/teɪks/"
     }
    },
-   "explanation": "**语法**：it takes energy to do 句型，真正主语为 to accelerate...；句末 it does 替代 takes energy，与 than 构成比较。\n**词组**：a sixth of「……的六分之一」；括号内祈使句 remember... 为插入语。"
+   "explanation": "**重点单词**：gravity：重力；accelerate：加速；energy：能源；bounded：蹦跳。\n**短语**：a sixth of = ……的六分之一；per second = 每秒；it takes... to do sth. = 做某事需要耗费……。\n**语法**：Because 引导原因状语从句；括号内 remember how easily... 是插入语，how 引导宾语从句；主句用 it takes much less energy to do 结构，it 为形式主语，真正主语是不定式短语；than it does on Earth 是比较状语从句，does 替代 takes energy，避免重复。\n**整句意思**：月球引力只有地球的六分之一（想想阿波罗宇航员轻轻松松就能蹦来蹦去），所以在月球上加速到每秒1.5英里所需能源比地球上少得多。"
   },
   {
    "en": "Moon-dwellers will be able to fly in space at only three per cent of the cost of similar journeys by their terrestrial cousins.",
    "zh": "月球居民在太空遨游的费用仅是地球上朋友飞越同样路所需费用的3%。",
    "words": {
-    "terrestrial": {
-     "zh": "地球的",
+    "dwellers": {
+     "zh": "居民、居住者（住在某地的人，dweller 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdweləz/"
+    },
+    "space": {
+     "zh": "太空（地球大气层以外的宇宙空间）",
+     "pos": "n.",
+     "ipa": "/speɪs/"
+    },
+    "per cent": {
+     "zh": "百分之……（百分比表达法，three per cent 即 3%）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "cost": {
+     "zh": "费用、成本（做某事所需花费的钱）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "similar": {
+     "zh": "相似的、类似的（性质或情形差不多的）",
      "pos": "adj.",
-     "ipa": "/tɚˈɛstɹiəl/"
+     "ipa": "/ˈsɪmələ/"
+    },
+    "journeys": {
+     "zh": "旅行、行程（从一地到另一地的旅程，journey 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːniz/"
+    },
+    "terrestrial": {
+     "zh": "地球的、地球上的（与月球相对而言）",
+     "pos": "adj.",
+     "ipa": "/təˈrestriəl/"
+    },
+    "cousins": {
+     "zh": "堂（表）兄弟（此处幽默地把地球人称作月球居民的表亲）",
+     "pos": "n.",
+     "ipa": "/ˈkʌzənz/"
     }
    },
-   "explanation": "**语法**：at only three per cent of the cost「以仅 3% 的费用」，at 表示比率；by their terrestrial cousins 为后置定语修饰 journeys。\n**词组**：be able to do「能够……」。"
+   "explanation": "**重点单词**：dwellers：居民；cost：费用；terrestrial：地球的；cousins：表亲（戏指地球人）。\n**短语**：at ... of the cost = 以……的费用；three per cent = 百分之三；similar journeys = 同类的旅程。\n**语法**：will be able to 表示将来的能力；the cost of similar journeys by their terrestrial cousins 中 by 表示动作执行者，即「由地球人完成的同类旅程的费用」。\n**课文背景**：作者展望月球移民的未来，称地球人为月球居民的「表亲」，笔调幽默，暗示月球或将成为太空飞行的理想基地。\n**整句意思**：将来月球居民飞上太空，只需花地球表亲们跑同样一趟旅程所需费用的百分之三。"
   },
   {
    "en": "Arthur C. Clark once suggested a revolutionary idea passes through three phases:",
    "zh": "亚瑟·C·克拉克曾提议，一种创新的想法要经过以下3个阶段：",
-   "words": {},
-   "explanation": "**句型**：suggested 后接省略 that 的宾语从句。\n**词组**：pass through「经历，经过」。"
+   "words": {
+    "arthur c. clark": {
+     "zh": "亚瑟·C·克拉克（英国著名科幻作家，提出关于新思想的「三阶段」论）",
+     "pos": "n.",
+     "ipa": "/ˈɑːθə siː klɑːk/"
+    },
+    "once": {
+     "zh": "曾经、一度（表示过去某个时候发生过）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "suggested": {
+     "zh": "提出、指出（suggest 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/səˈdʒestɪd/"
+    },
+    "revolutionary": {
+     "zh": "创新的、革命性的（彻底新颖、打破传统的）",
+     "pos": "adj.",
+     "ipa": "/ˌrevəˈluːʃənəri/"
+    },
+    "idea": {
+     "zh": "想法、观点（头脑中的见解或主张）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
+    "passes": {
+     "zh": "经过、通过（pass 的第三人称单数形式，此处指经历几个阶段）",
+     "pos": "v.",
+     "ipa": "/ˈpɑːsɪz/"
+    },
+    "phases": {
+     "zh": "阶段、时期（事物发展过程中的不同时期，phase 的复数）",
+     "pos": "n.",
+     "ipa": "/feɪzɪz/"
+    }
+   },
+   "explanation": "**重点单词**：suggested：提出；revolutionary：革命性的；passes through：经过、经历；phases：阶段。\n**语法**：suggested 后的宾语从句省略了 that，即 (that) a revolutionary idea passes through three phases；主语 idea 是单数，故谓语用第三人称单数形式 passes；句末冒号引出下面三个阶段的具体内容。\n**课文背景**：亚瑟·C·克拉克是英国著名科幻作家，他总结出人们对新想法的态度演变规律，即著名的「三阶段论」。\n**整句意思**：克拉克曾指出，一个革命性的新想法要经历三个阶段。"
   },
   {
    "en": "'It's impossible -- don't waste my time.'",
    "zh": "「根本不可能，不要浪费我的时间。」",
-   "words": {},
-   "explanation": "**句型**：前半句为系表结构 It's impossible，后半句为否定祈使句 don't waste...。\n**词组**：waste one's time「浪费某人的时间」。"
+   "words": {
+    "it's": {
+     "zh": "它是……（it is 的缩写，it 指那个新想法）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "impossible": {
+     "zh": "不可能的、办不到的（无法实现或发生的事情）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "don't": {
+     "zh": "不要、别（do not 的缩写，用于否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "waste": {
+     "zh": "浪费（白白消耗、不珍惜地使用）",
+     "pos": "v.",
+     "ipa": "/weɪst/"
+    },
+    "time": {
+     "zh": "时间（此处指说话者本人的时间）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：impossible：不可能；waste：浪费；time：时间。\n**语法**：It's impossible 是「主语 + 系动词 + 表语」结构，it 指所讨论的新想法；don't waste... 是否定祈使句，don't + 动词原形表示禁止或告诫。\n**整句意思**：这是人们面对新想法的第一阶段反应：根本不可能，别拿这种事耽误我的工夫。"
   },
   {
    "en": "'It's possible, but not worth doing.'",
    "zh": "「可能，但不值得做。」",
-   "words": {},
-   "explanation": "**语法**：but 后省略 it is；worth 后接动名词 doing，主动形式表被动含义。\n**词组**：be worth doing「值得做」。"
+   "words": {
+    "it's": {
+     "zh": "它是……（it is 的缩写，it 指那个新想法）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "possible": {
+     "zh": "可能的、行得通的（可以实现的）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "but": {
+     "zh": "但是（表示转折关系的连词）",
+     "pos": "conj.",
+     "ipa": "/bət/"
+    },
+    "not": {
+     "zh": "不（否定词，修饰 worth）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "worth": {
+     "zh": "值得的（形容词，后面接名词或动名词）",
+     "pos": "adj.",
+     "ipa": "/wɜːθ/"
+    },
+    "doing": {
+     "zh": "做（do 的动名词，作 worth 的宾语，形式主动含义被动）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：possible：可能；worth：值得；doing：做。\n**短语**：be worth doing = 值得做；not worth doing = 不值得做。\n**语法**：but 连接前后转折，后半句省略了 it is，补全为 but (it is) not worth doing；worth 后接动名词，动名词形式主动而含义被动，doing 实际指「被做」。\n**整句意思**：这是人们面对新想法的第二阶段反应：或许行得通，但不值得费那个劲。"
   },
   {
    "en": "'I said it was a good idea all along.'",
    "zh": "「我一直说这是个好想法。」",
-   "words": {},
-   "explanation": "**语法**：said 后接省略 that 的宾语从句，从句用过去式 was 与主句时态保持一致。\n**词组**：all along「一直，始终」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "said": {
+     "zh": "说、讲（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "it": {
+     "zh": "它（指那个新想法）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（is 的过去式，因宾语从句时态一致而变化）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "good": {
+     "zh": "好的、不错的（质量令人满意的）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "all along": {
+     "zh": "自始至终、一直（强调从开始到现在看法从未改变）",
+     "pos": "phr.",
+     "ipa": "/ɔːl əˈlɒŋ/"
+    }
+   },
+   "explanation": "**重点单词**：said：说；all along：一直、始终；good idea：好主意。\n**语法**：it was a good idea 是省略了 that 的宾语从句，作 said 的宾语；主句谓语 said 是过去时，从句时态随之用过去时 was（时态一致）；all along 是时间状语置于句末，强调自己从头到尾都持同一看法。\n**整句意思**：这是人们面对新想法的第三阶段反应：我打一开始就说这是个好主意。"
   },
   {
    "en": "The idea of colonising Mars -- a world 160 times more distant than the Moon -- will move decisively from the second phase to the third, when a significant number of people are living permanently in space.",
    "zh": "如果有相当数量的人永久性地住在太空，征服火星的计划 —— 一个比月球远160倍的星球 —— 就可以明确地从第2阶段进入第3阶段。",
    "words": {
-    "permanently": {
-     "zh": "永远地",
+    "colonising": {
+     "zh": "殖民、开拓定居（colonise 的现在分词，此指人类移居开发火星）",
+     "pos": "v.",
+     "ipa": "/ˈkɒlənaɪzɪŋ/"
+    },
+    "distant": {
+     "zh": "遥远的（指距离很远）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪstənt/"
+    },
+    "decisively": {
+     "zh": "果断地、明确地（形容毫无悬念地发生转变）",
      "pos": "adv.",
-     "ipa": "/ˈpɝmənəntli/"
+     "ipa": "/dɪˈsaɪsɪvli/"
+    },
+    "phase": {
+     "zh": "阶段、时期（指太空开发计划中的一个进程）",
+     "pos": "n.",
+     "ipa": "/feɪz/"
+    },
+    "significant": {
+     "zh": "相当数量的、可观的（a significant number of 指数目不少）",
+     "pos": "adj.",
+     "ipa": "/sɪɡˈnɪfɪkənt/"
+    },
+    "permanently": {
+     "zh": "永久地、长期地（一直住下去不再返回）",
+     "pos": "adv.",
+     "ipa": "/ˈpɜːmənəntli/"
+    },
+    "Moon": {
+     "zh": "月球（地球的天然卫星，专有名词）",
+     "pos": "n.",
+     "ipa": "/muːn/"
+    },
+    "when": {
+     "zh": "当……时（引导从句，说明进入第三阶段的时机）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     }
    },
-   "explanation": "**句型**：破折号之间 a world... 为 Mars 的同位语，内含 160 times more distant than「比……远 160 倍」的倍数比较；when 引导时间状语从句。\n**词组**：move from ... to ...「从……进入……」；a significant number of「相当多的」。"
+   "explanation": "**重点单词**：colonising：殖民、开发定居；decisively：明确地；phase：阶段；permanently：永久地。\n**短语**：a significant number of = 相当数量的；from the second phase to the third = 从第二阶段进入第三阶段；160 times more distant than = 比……远160倍。\n**语法**：主语是 The idea of colonising Mars，谓语 will move 用一般将来时；两个破折号之间 a world 160 times more distant than the Moon 是 Mars 的同位语，补充说明火星；倍数比较用「倍数 + 比较级 + than」结构；when 引导的从句说明进入第三阶段的时机（条件），相当于「一旦……就……」。\n**整句意思**：一旦有相当多的人长期定居太空，人类殖民火星的计划就会明确地从第二阶段迈入第三阶段。"
   },
   {
    "en": "Mars has an extraordinary fascination for would-be voyagers.",
    "zh": "火星对未来的星际旅客来说有着特殊的魅力。",
    "words": {
-    "fascination": {
-     "zh": "魅力",
+    "Mars": {
+     "zh": "火星（太阳系第四颗行星，专有名词）",
      "pos": "n.",
-     "ipa": "/ˌfæsənˈeɪʃən/"
+     "ipa": "/mɑːz/"
+    },
+    "extraordinary": {
+     "zh": "非凡的、特别的（超出寻常的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstrɔːdənri/"
+    },
+    "fascination": {
+     "zh": "魅力、吸引力（使人着迷的力量）",
+     "pos": "n.",
+     "ipa": "/ˌfæsɪˈneɪʃn/"
+    },
+    "would-be": {
+     "zh": "未来的、想要成为……的（尚未实现但心怀向往）",
+     "pos": "adj.",
+     "ipa": "/ˈwʊdbiː/"
+    },
+    "voyagers": {
+     "zh": "航行者、旅客（voyager 的复数，此指想去火星的星际旅客）",
+     "pos": "n.",
+     "ipa": "/ˈvɔɪɪdʒəz/"
+    },
+    "for": {
+     "zh": "对、对于（表示吸引的对象）",
+     "pos": "prep.",
+     "ipa": "/fə(r)/"
     }
    },
-   "explanation": "**语法**：would-be 为复合形容词，作定语修饰 voyagers。\n**词组**：have fascination for「对……有吸引力」；would-be「未来的，有志成为……的」。"
+   "explanation": "**重点单词**：extraordinary：非凡的；fascination：魅力；would-be：想要成为……的；voyagers：航行者。\n**短语**：have a fascination for sb. = 对某人有吸引力；would-be voyagers = 未来的、准星际旅客。\n**语法**：简单句：Mars（主语）+ has（谓语）+ an extraordinary fascination（宾语）；介词短语 for would-be voyagers 说明魅力的对象。would-be 是复合形容词，表示「想要成为而尚未成为的」，如 a would-be writer（未来的作家）。\n**整句意思**：对那些一心想去火星旅行的人来说，火星有着非同寻常的吸引力。"
   },
   {
    "en": "America, Russia and Europe are filled with enthusiasts -- many of them serious and senior scientists -- who dream of sending people to it.",
    "zh": "美国、俄罗斯和欧洲都有许多热心此项事业的人 —— 其中的不少是认真和资深的科学家，他们一直梦想着把人送上火星。",
    "words": {
-    "senior": {
-     "zh": "资历深的，年长的",
+    "filled": {
+     "zh": "充满、挤满（fill 的过去分词，be filled with 表示充满）",
+     "pos": "v.",
+     "ipa": "/fɪld/"
+    },
+    "enthusiasts": {
+     "zh": "热心者、热衷者（enthusiast 的复数，指对某事充满热情的人）",
+     "pos": "n.",
+     "ipa": "/ɪnˈθjuːziæsts/"
+    },
+    "serious": {
+     "zh": "认真的、严肃的（指态度认真、不是说说而已）",
      "pos": "adj.",
-     "ipa": "/ˈsinjɚ/"
+     "ipa": "/ˈsɪəriəs/"
+    },
+    "senior": {
+     "zh": "资深的、级别高的（指经验丰富、地位较高）",
+     "pos": "adj.",
+     "ipa": "/ˈsiːniə(r)/"
+    },
+    "scientists": {
+     "zh": "科学家（scientist 的复数，从事科学研究的人）",
+     "pos": "n.",
+     "ipa": "/ˈsaɪəntɪsts/"
+    },
+    "dream": {
+     "zh": "梦想、渴望（dream of doing sth. 梦想做某事）",
+     "pos": "v.",
+     "ipa": "/driːm/"
+    },
+    "sending": {
+     "zh": "送、派遣（send 的现在分词，此指把人送上火星）",
+     "pos": "v.",
+     "ipa": "/ˈsendɪŋ/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 enthusiasts；破折号间 many of them (being) serious and senior scientists 为独立主格结构，作补充说明。\n**词组**：be filled with「充满」；dream of doing「梦想做……」。"
+   "explanation": "**重点单词**：enthusiasts：热心者；senior：资深的；dream：梦想；sending：送、派遣。\n**短语**：be filled with = 充满；dream of doing sth. = 梦想做某事；send people to it = 把人送上火星。\n**语法**：who 引导定语从句修饰 enthusiasts，说明这些人在做什么；破折号之间 many of them serious and senior scientists 是插入语，补充说明热心者的身份（相当于 many of whom are serious and senior scientists）；dream of 后接动名词 sending；句末 it 指代上文提到的 Mars。\n**整句意思**：美国、俄罗斯和欧洲到处都是热衷此事的人，其中不少是态度认真、经验丰富的科学家，他们一直梦想着把人送上火星。"
   },
   {
    "en": "Their aim is understandable.",
    "zh": "他们的目标是可以理解的。",
-   "words": {},
-   "explanation": "**语法**：形容词 understandable 作表语，-able 后缀表「可……的」。"
+   "words": {
+    "their": {
+     "zh": "他们的（they 的所有格，指上文那些梦想登上火星的科学家）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "aim": {
+     "zh": "目标、目的（想要达到的目的）",
+     "pos": "n.",
+     "ipa": "/eɪm/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "understandable": {
+     "zh": "可以理解的、情理之中的（understand + able，能被人理解的）",
+     "pos": "adj.",
+     "ipa": "/ˌʌndəˈstændəbl/"
+    }
+   },
+   "explanation": "**重点单词**：aim：目标；understandable：可以理解的。\n**语法**：典型的主系表结构：Their aim（主语）+ is（系动词）+ understandable（形容词作表语）。understandable 由 understand（理解）+ able（能够……的）构成，表示「可以被理解的」，类似的构词还有 readable（可读的）、acceptable（可接受的）。\n**整句意思**：他们抱有这样一个目标，是完全可以理解的。"
   },
   {
    "en": "It is the one world in the Solar System that is most like the Earth.",
    "zh": "火星是太阳系里与地球最接近的一颗行星。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句修饰 the one world；先行词被 the one 限定，关系代词用 that。\n**词组**：be like「像……」，like 为介词。"
+   "words": {
+    "one": {
+     "zh": "一个（the one world 强调「那一个、唯一一个」星球）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "world": {
+     "zh": "世界、星球（此指太阳系中的行星世界）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "Solar System": {
+     "zh": "太阳系（太阳和围绕它运行的行星等天体构成的天体系统，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈsəʊlə ˈsɪstəm/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句并在从句中作主语，指代 world）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "most": {
+     "zh": "最（与 like 连用构成最高级含义，most like = 最像）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "like": {
+     "zh": "像、与……相似（介词，表示类似）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "Earth": {
+     "zh": "地球（人类居住的行星，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɜːθ/"
+    }
+   },
+   "explanation": "**重点单词**：Solar System：太阳系；world：星球、世界；like：像。\n**短语**：be like... = 像……；the one world... that is most like the Earth = 太阳系中最像地球的那颗星球。\n**语法**：It 指代上文所说的火星；that 引导定语从句修饰 world，that 在从句中作主语；most like the Earth 用「most + 介词 like」表达「最像地球」的最高级含义。\n**课文背景**：火星的自转周期、昼夜长短和季节变化都与地球相近，还可能有水的痕迹，因此被科学家视为太阳系里最接近地球的行星，这也是人们想去火星的主要原因。\n**整句意思**：在太阳系的众多星球当中，火星是和地球最相像的那一个。"
   },
   {
    "en": "It is a world of red sandy deserts (hence its name -- the Red Planet), cloudless skies, savage sandstorms, chasms wider than the Grand Canyon and at least one mountain more than twice as tall as Everest.",
    "zh": "这是一个红色沙漠的世界（因而得名：红色行星），无云的天空，凶猛的沙暴，比大峡谷还宽的裂缝，起码有一座山有珠穆朗玛峰的近两倍高。",
    "words": {
-    "chasms": {
-     "zh": "断层，裂口",
-     "pos": "n.",
-     "ipa": "/ˈkæzəm/"
+    "sandy": {
+     "zh": "沙质的、多沙的（由沙子构成的）",
+     "pos": "adj.",
+     "ipa": "/ˈsændi/"
     },
-    "canyon": {
-     "zh": "峡谷",
+    "deserts": {
+     "zh": "沙漠（desert 的复数，干旱少雨的荒芜地区）",
      "pos": "n.",
-     "ipa": "/ˈkænjən/"
+     "ipa": "/ˈdezəts/"
+    },
+    "hence": {
+     "zh": "因此、由此（表示因果关系，多用于书面语）",
+     "pos": "adv.",
+     "ipa": "/hens/"
+    },
+    "cloudless": {
+     "zh": "无云的、晴朗的（cloud + less 构成，一点云都没有的）",
+     "pos": "adj.",
+     "ipa": "/ˈklaʊdləs/"
+    },
+    "savage": {
+     "zh": "凶猛的、狂暴的（形容沙暴破坏力极强）",
+     "pos": "adj.",
+     "ipa": "/ˈsævɪdʒ/"
+    },
+    "sandstorms": {
+     "zh": "沙暴（sandstorm 的复数，夹带大量沙尘的强风暴）",
+     "pos": "n.",
+     "ipa": "/ˈsændstɔːmz/"
+    },
+    "chasms": {
+     "zh": "裂缝、深谷（chasm 的复数，地面上深长的裂口）",
+     "pos": "n.",
+     "ipa": "/ˈkæzəmz/"
+    },
+    "at least": {
+     "zh": "至少（表示最小的数量或程度）",
+     "pos": "phr.",
+     "ipa": "/ət ˈliːst/"
+    },
+    "twice": {
+     "zh": "两倍（twice as tall as = 是……的两倍高）",
+     "pos": "adv.",
+     "ipa": "/twaɪs/"
     }
    },
-   "explanation": "**句型**：of 后并列多个名词短语，作 world 的后置定语；chasms wider than the Grand Canyon 与 one mountain ... twice as tall as Everest 均含后置比较修饰。\n**词组**：hence + 名词「因此有……」；twice as tall as「是……高度的两倍」；at least「至少」。"
+   "explanation": "**重点单词**：savage：凶猛的；chasms：裂缝、深谷；hence：因此；twice：两倍。\n**短语**：hence its name = 因此得名；at least = 至少；twice as tall as = 是……的两倍高；wider than = 比……更宽。\n**语法**：a world of 后接一串并列名词（deserts、skies、sandstorms、chasms、mountain），列举火星世界的种种特征；括号里 hence its name -- the Red Planet 解释「红色行星」名称的由来；twice as tall as Everest 用「倍数 + as + 形容词原级 + as」结构表示倍数比较。\n**课文背景**：火星表面土壤富含氧化铁（铁锈成分），整体呈红色，故称「红色行星」；火星上的奥林帕斯山高约22公里，超过珠穆朗玛峰高度的两倍，而水手谷的规模也远超美国大峡谷。\n**整句意思**：那是一个有着红色沙漠、万里无云的天空和狂暴沙暴的世界，那里的裂谷比大峡谷还宽，至少有一座山峰几乎是珠穆朗玛峰的两倍高。"
   },
   {
    "en": "It seems ideal for settlement.",
    "zh": "看起来，它很适合居住。",
-   "words": {},
-   "explanation": "**语法**：seem 为系动词，后接形容词 ideal 作表语。\n**词组**：be ideal for「非常适合……」。"
+   "words": {
+    "it": {
+     "zh": "它（指上文提到的某块地方/土地）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "seems": {
+     "zh": "似乎、看起来（seem 的第三人称单数形式，表示根据表象得出的判断）",
+     "pos": "v.",
+     "ipa": "/siːmz/"
+    },
+    "ideal": {
+     "zh": "理想的、完美合适的（形容条件好到几乎无可挑剔）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɪəl/"
+    },
+    "for": {
+     "zh": "对于、适合（表示用途或目的）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "settlement": {
+     "zh": "定居、定居地（settle「定居」的名词形式，指人在某地安家落户）",
+     "pos": "n.",
+     "ipa": "/ˈsetlmənt/"
+    }
+   },
+   "explanation": "**重点单词**：seems：看起来、似乎；ideal：理想的；settlement：定居、定居地。\n**短语**：seem + 形容词「看起来……」；ideal for + 名词「对……来说很理想、非常适合……」。\n**语法**：seems 是系动词，后面直接跟形容词 ideal 作表语，构成「主系表」结构，表达主观判断而非确定事实。介词短语 for settlement 作状语修饰 ideal，说明「在哪方面」理想。\n**课文背景**：settlement 源自动词 settle（定居），常用于描述人们迁往新地方安家落户，课文中多与考察新居所、新土地的情境相关。\n**整句意思**：这地方给人感觉特别理想，正适合安家定居。"
   }
  ]
 }

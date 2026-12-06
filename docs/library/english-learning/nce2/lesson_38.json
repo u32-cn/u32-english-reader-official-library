@@ -5,95 +5,401 @@
    "en": "My old friend, Harrison, had lived in the Mediterranean for many years before he returned to England.",
    "zh": "我的老朋友哈里森在回到英国以前曾多年居住在地中海地区。",
    "words": {
-    "mediterranean": {
-     "zh": "地中海",
+    "old": {
+     "zh": "老的、相识已久的（old friend 指相识多年的朋友）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "friend": {
+     "zh": "朋友（彼此结识交好的人）",
      "pos": "n.",
-     "ipa": "/ˌmɛdətɚˈeɪniən/"
+     "ipa": "/frend/"
+    },
+    "harrison": {
+     "zh": "哈里森（人名，作者的老朋友）",
+     "pos": "n.",
+     "ipa": "/ˈhærɪsn/"
+    },
+    "had lived": {
+     "zh": "曾居住（live 的过去完成时，表示在回国之前就已住了多年）",
+     "pos": "v.",
+     "ipa": "/hæd lɪvd/"
+    },
+    "mediterranean": {
+     "zh": "地中海（欧洲南部的海域及周边地区，气候晴热）",
+     "pos": "n.",
+     "ipa": "/ˌmedɪtəˈreɪniən/"
+    },
+    "for": {
+     "zh": "长达、历时（for + 时间段，表示持续多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "returned": {
+     "zh": "返回、回国（return 的过去式，return to + 地点）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**语法**：had lived 为过去完成时，表示在 returned 这一过去动作之前已持续多年的状态；Harrison 作 My old friend 的同位语。\n**词组**：return to...「回到……」；for many years「多年」，与完成时连用。"
+   "explanation": "**重点单词**：had lived：曾居住；Mediterranean：地中海地区；returned：返回。\n**短语**：for many years = 长达多年；return to + 地点 = 返回某地。\n**语法**：had lived 是过去完成时，表示居住发生在「回国」这一过去动作之前；before 引导时间状语从句，交代先后顺序；Harrison 是同位语，补充说明 my old friend 是谁。\n**整句意思**：哈里森是我的老朋友，他在搬回英国之前，已经在地中海一带住了好多年。"
   },
   {
    "en": "He had often dreamed of retiring in England and had planned to settle down in the country.",
    "zh": "过去他常幻想退休后到英国，并计划在乡间安顿下来。",
-   "words": {},
-   "explanation": "**语法**：had dreamed of 与 had planned 为并列的过去完成时；dream of 中 of 是介词，后接动名词 retiring。\n**词组**：dream of doing sth.「梦想做某事」；plan to do sth.「计划做某事」；settle down「安顿下来」；in the country「在乡间」。"
+   "words": {
+    "dreamed": {
+     "zh": "梦想、幻想（dream 的过去分词，dream of doing sth. 梦想做某事）",
+     "pos": "v.",
+     "ipa": "/driːmd/"
+    },
+    "retiring": {
+     "zh": "退休（retire 的动名词，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪərɪŋ/"
+    },
+    "planned": {
+     "zh": "计划、打算（plan 的过去分词，plan to do sth. 计划做某事）",
+     "pos": "v.",
+     "ipa": "/plænd/"
+    },
+    "settle down": {
+     "zh": "定居、安顿下来（指在某个地方安定地住下）",
+     "pos": "phr.",
+     "ipa": "/ˈsetl daʊn/"
+    },
+    "country": {
+     "zh": "乡村、乡间（the country 特指农村地区，此处不作「国家」解）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "often": {
+     "zh": "经常、常常（表示频率很高）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "england": {
+     "zh": "英格兰（英国的主体部分，常用来代指英国）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    }
+   },
+   "explanation": "**重点单词**：dreamed of：梦想；settle down：安顿定居；country：此处指乡间而非国家。\n**短语**：dream of doing sth. = 梦想做某事；plan to do sth. = 计划做某事；in the country = 在乡间。\n**语法**：had dreamed 和 had planned 是并列的两个过去完成时，强调这些想法在回国之前早已存在；of 是介词，后接动名词 retiring，不能改用不定式。\n**课文背景**：地中海阳光充足，英国却多雨湿冷，梦想与现实的反差为下文哈里森的失望埋下伏笔。\n**整句意思**：他早就梦想退休后回英国生活，还计划好在乡下安家。"
   },
   {
    "en": "He had no sooner returned than he bought a house and went to live there.",
    "zh": "他刚一回到英国便买下了一幢房子住了进去。",
-   "words": {},
-   "explanation": "**句型**：no sooner...than...「刚一……就……」，主句用过去完成时 had returned，than 从句用一般过去时。\n**词组**：no sooner...than... 相当于 hardly...when...，注意搭配不同；go to live there 中 go + 不定式表示去做的动作。"
+   "words": {
+    "no sooner...than": {
+     "zh": "刚一……就……（no sooner 后用过去完成时，than 后用一般过去时，表示动作紧接发生）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈsuːnə ðæn/"
+    },
+    "returned": {
+     "zh": "返回、回国（return 的过去分词）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "bought": {
+     "zh": "买下（buy 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "house": {
+     "zh": "房子、住宅（供人居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，went to live there 即搬去那里住）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "live": {
+     "zh": "居住、生活",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "there": {
+     "zh": "那里（指他刚买下的那幢房子）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    }
+   },
+   "explanation": "**重点单词**：no sooner...than：刚一……就……；bought：买下。\n**短语**：no sooner...than = 一……就……；go to live there = 搬过去住。\n**语法**：no sooner 后的分句用过去完成时 had returned，than 后用一般过去时 bought 和 went，突出前后两个动作几乎紧接着发生；若把 No sooner 提到句首，则须倒装为 No sooner had he returned than...\n**整句意思**：他刚一回国，就买了栋房子搬进去住了。"
   },
   {
    "en": "Almost immediately he began to complain about the weather, for even though it was still summer, it rained continually and it was often bitterly cold.",
    "zh": "但紧接着他就开始抱怨那里的天气了。因为即使那时仍为夏季，但雨总是下个不停，而且常常冷得厉害。",
    "words": {
-    "complain": {
-     "zh": "抱怨",
+    "almost": {
+     "zh": "几乎、差不多",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "immediately": {
+     "zh": "立刻、马上（指紧接着前面的事发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do sth. 开始做某事）",
      "pos": "v.",
-     "ipa": "/kəmplˈeɪn/"
+     "ipa": "/bɪˈɡæn/"
+    },
+    "complain": {
+     "zh": "抱怨、发牢骚（complain about sth. 抱怨某事）",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/"
+    },
+    "weather": {
+     "zh": "天气（不可数名词，前面不加 a）",
+     "pos": "n.",
+     "ipa": "/ˈweðə/"
+    },
+    "even though": {
+     "zh": "即使、尽管（引导让步状语从句，语气比 though 更强）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ðəʊ/"
+    },
+    "rained": {
+     "zh": "下雨（rain 的过去式，it rained 中 it 指天气）",
+     "pos": "v.",
+     "ipa": "/reɪnd/"
     },
     "continually": {
-     "zh": "不断地",
+     "zh": "不停地、频频地（强调反复发生，中间可有短暂间歇）",
      "pos": "adv.",
-     "ipa": "/kəntˈɪnjuəli/"
+     "ipa": "/kənˈtɪnjuəli/"
     },
     "bitterly": {
-     "zh": "刺骨地",
+     "zh": "刺骨地、严寒地（bitterly cold = 冷得刺骨，固定搭配）",
      "pos": "adv.",
-     "ipa": "/ˈbɪtɚli/"
+     "ipa": "/ˈbɪtəli/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表示补充说明的原因「因为」；even though 引导让步状语从句「虽然，即使」。\n**词组**：begin to do sth.「开始做某事」；complain about...「抱怨……」；continually「不停地」；bitterly cold「冷得厉害」，bitterly 修饰 cold。"
+   "explanation": "**重点单词**：immediately：立刻；complain：抱怨；continually：下个不停；bitterly：刺骨般地。\n**短语**：complain about = 抱怨……；even though = 即使、尽管；bitterly cold = 冷得厉害。\n**语法**：for 是并列连词，表示原因「因为」；even though 引导让步状语从句「即使还是夏天」，主句中 it rained continually 和 it was bitterly cold 由 and 并列，共同描述英国夏天糟糕的天气。\n**整句意思**：他几乎马上就开始抱怨天气了——明明还是夏天，雨却下个没完，而且常常冷得要命。"
   },
   {
    "en": "After so many years of sunshine, Harrison got a shock.",
    "zh": "在阳光下生活了那么多年的哈里森对此感到惊奇。",
    "words": {
-    "sunshine": {
-     "zh": "阳光",
+    "after": {
+     "zh": "在……之后（此处接名词短语作时间状语）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "so many": {
+     "zh": "这么多的（so 加强语气，强调年数之久）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈmeni/"
+    },
+    "years": {
+     "zh": "年、年头（year 的复数）",
      "pos": "n.",
-     "ipa": "/ˈsʌnʃˌaɪn/"
+     "ipa": "/jɪəz/"
+    },
+    "sunshine": {
+     "zh": "阳光、日照（不可数名词，指地中海终年的晴朗天气）",
+     "pos": "n.",
+     "ipa": "/ˈsʌnʃaɪn/"
+    },
+    "got": {
+     "zh": "得到、受到（get 的过去式，get a shock 即受到打击）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "shock": {
+     "zh": "震惊、打击（get/have a shock 大吃一惊、深受打击）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
     }
    },
-   "explanation": "**语法**：After so many years of sunshine 为介词短语，作时间状语。\n**词组**：get a shock「大吃一惊」，相当于 get a surprise；sunshine「阳光」。"
+   "explanation": "**重点单词**：sunshine：阳光；got a shock：大吃一惊、深受打击。\n**短语**：get a shock = 受到震惊；so many years = 那么多年。\n**语法**：After so many years of sunshine 是介词短语作时间状语，相当于从句 After he had enjoyed so many years of sunshine；主句用一般过去时 got，叙述事情的发生。\n**课文背景**：哈里森习惯了地中海终年阳光明媚，回到阴雨连绵的英国，巨大反差令他深受打击。\n**整句意思**：晒了那么多年地中海的阳光，英国的天气让哈里森大吃一惊。"
   },
   {
    "en": "He acted as if he had never lived in England before.",
    "zh": "他的举动就好像他从未在英国生活过一样。",
-   "words": {},
-   "explanation": "**语法**：as if 引导方式状语从句「仿佛……似的」；从句用过去完成时 had lived，表示与过去事实相反的虚拟语气。\n**词组**：act as if...「表现得好像……」。"
+   "words": {
+    "acted": {
+     "zh": "举止、表现（act 的过去式，指人的行为举动）",
+     "pos": "v.",
+     "ipa": "/ˈæktɪd/"
+    },
+    "as if": {
+     "zh": "好像、仿佛（引导方式状语从句）",
+     "pos": "phr.",
+     "ipa": "/əz ɪf/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，语气比 not 强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "lived": {
+     "zh": "居住（live 的过去分词）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "before": {
+     "zh": "以前（副词，置于句末，指在此之前）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
+    }
+   },
+   "explanation": "**重点单词**：acted：举止、表现；as if：仿佛；never：从未。\n**短语**：act as if = 举动好像……；lived in England before = 以前在英国住过。\n**语法**：as if 引导方式状语从句；「从未住过英国」发生在 acted 之前，故从句用过去完成时 had never lived，构成与事实相反的虚拟语气——他明明在英国住过多年，表现却像初来乍到。\n**整句意思**：他的一举一动，倒好像从来没在英国生活过似的。"
   },
   {
    "en": "In the end, it was more than he could bear.",
    "zh": "最后，他再也忍受不住。",
-   "words": {},
-   "explanation": "**句型**：more than he could bear「超过他所能忍受的程度」，than 引导比较从句。\n**词组**：in the end「最后，终于」；bear「忍受」。"
+   "words": {
+    "in the end": {
+     "zh": "最后、终于（强调经过一系列事情之后的最终结果）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði end/"
+    },
+    "it": {
+     "zh": "它（代词，指代当时阴雨湿冷、令人难熬的处境）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "more than": {
+     "zh": "超出、多于（引出超过某人承受限度的情况）",
+     "pos": "phr.",
+     "ipa": "/mɔː ðæn/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，用于过去语境）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "bear": {
+     "zh": "忍受、容忍（承受痛苦或令人不快的事情）",
+     "pos": "v.",
+     "ipa": "/beə/"
+    }
+   },
+   "explanation": "**重点单词**：bear：忍受；more than：超出；in the end：最后。\n**短语**：in the end = 最后，终于；more than...could bear = 超出某人能忍受的限度。\n**语法**：more than he could bear 中 than 引导比较从句，字面是「多于他能忍受的量」，实际表示「他忍无可忍」；could 是 can 的过去式，因为全句是过去时态；主语 it 指代前文所述的糟糕处境。\n**课文背景**：哈里森在地中海生活多年后回到英国定居，却碰上连日阴雨、天气湿冷，这份煎熬最终让他无法承受。\n**整句意思**：到了最后，这种境况实在超出了他能忍受的极限。"
   },
   {
    "en": "He had hardly had time to settle down when he sold the house and left the country.",
    "zh": "还没等安顿下来就卖掉了房子，离开了这个国家。",
-   "words": {},
-   "explanation": "**句型**：hardly...when...「还没……就……」，主句用过去完成时 had hardly had，when 从句用一般过去时。\n**词组**：have time to do sth.「有时间做某事」；settle down「安顿下来」；leave the country「离开这个国家」。"
+   "words": {
+    "hardly": {
+     "zh": "几乎不、简直没有（表示程度极低，接近否定）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "time": {
+     "zh": "时间、工夫（此指安顿下来所需的空余时间）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "settle down": {
+     "zh": "安顿下来、定居（安定地住下生活）",
+     "pos": "phr.",
+     "ipa": "/ˈsetl daʊn/"
+    },
+    "when": {
+     "zh": "当……时、就在这时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "sold": {
+     "zh": "卖掉、出售（sell 的过去式）",
+     "pos": "v.",
+     "ipa": "/səʊld/"
+    },
+    "left": {
+     "zh": "离开（leave 的过去式）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "country": {
+     "zh": "国家（此指他所居住的那个国家）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：hardly：几乎不；settle down：安顿下来；sold：卖掉；left：离开。\n**短语**：settle down = 安顿、安定下来；have time to do sth. = 有时间做某事；leave the country = 离开该国。\n**语法**：hardly...when... 是「还没……就……/刚一……就……」的固定结构；主句用过去完成时 had hardly had（第一个 had 是助动词，第二个 had 是实义动词「有时间」），when 从句用一般过去时 sold 和 left，表示「安顿」这一动作在卖房离开之前几乎没来得及发生。\n**整句意思**：他连安顿下来的工夫都没怎么有，就把房子一卖，离开了那个国家。"
   },
   {
    "en": "The dream he had had for so many years ended there.",
    "zh": "他多年来的幻想从此破灭。",
-   "words": {},
-   "explanation": "**句型**：he had had for so many years 为定语从句，修饰 dream，关系代词 that/which 作宾语，故省略。\n**语法**：had had 中第一个 had 是过去完成时的助动词，第二个 had 是实义动词 have「有」。\n**词组**：end there「就此结束」。"
+   "words": {
+    "dream": {
+     "zh": "梦想、幻想（心中长久怀有的愿望）",
+     "pos": "n.",
+     "ipa": "/driːm/"
+    },
+    "had had": {
+     "zh": "一直怀有、拥有（have 的过去完成时，第一个 had 是助动词，第二个 had 是实义动词）",
+     "pos": "v.",
+     "ipa": "/hæd hæd/"
+    },
+    "for": {
+     "zh": "长达、达（后接时间段，表示持续多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "so many": {
+     "zh": "这么多、如此多的（强调年数之多）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈmeni/"
+    },
+    "years": {
+     "zh": "年、岁月（year 的复数）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "ended": {
+     "zh": "结束、终结（end 的过去式，此指梦想破灭）",
+     "pos": "v.",
+     "ipa": "/ˈendɪd/"
+    },
+    "there": {
+     "zh": "在那里、到那里（指在那个地方、那一步）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    }
+   },
+   "explanation": "**重点单词**：dream：梦想、幻想；ended：结束、破灭；there：在那里。\n**短语**：for so many years = 长达这么多年；end there = 到此终结、就此了结。\n**语法**：he had had for so many years 是修饰 dream 的定语从句，省略了关系代词 that/which；从句中 had had 是 have 的过去完成时，表示「多年来一直怀有」；主句谓语 ended 用一般过去时，陈述梦想破灭这一结果。\n**整句意思**：他怀揣了这么多年的一场美梦，就在那里彻底破灭了。"
   },
   {
    "en": "Harrison had thought of everything except the weather.",
    "zh": "哈里森把每件事情都考虑到了，唯独没想到天气。",
    "words": {
+    "Harrison": {
+     "zh": "哈里森（人名，本课主人公）",
+     "pos": "n.",
+     "ipa": "/ˈhærɪsən/"
+    },
+    "thought of": {
+     "zh": "考虑、想到（think of 的过去分词，与 had 构成过去完成时）",
+     "pos": "phr.",
+     "ipa": "/θɔːt ɒv/"
+    },
+    "everything": {
+     "zh": "每件事、一切（指所有该考虑周全的事项）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
     "except": {
-     "zh": "除了",
+     "zh": "除……之外（所除去的内容不包括在内）",
      "pos": "prep.",
-     "ipa": "/ɪksˈɛpt/"
+     "ipa": "/ɪkˈsept/"
+    },
+    "weather": {
+     "zh": "天气（此指英国多雨湿冷的气候）",
+     "pos": "n.",
+     "ipa": "/ˈweðə/"
     }
    },
-   "explanation": "**语法**：had thought of 为过去完成时，表示在过去的结果之前早已有的想法。\n**词组**：think of...「考虑到……」；except...「除了……之外」，表示不包括在内。"
+   "explanation": "**重点单词**：thought of：考虑到了；everything：每件事；except：除了……之外；weather：天气。\n**短语**：think of = 考虑、想到；except + 名词 = 除……之外（不包括在内），everything except the weather = 什么都想到了，唯独没想天气。\n**语法**：had thought 是 think 的过去完成时，表示「考虑」在此之前已经完成；everything 是不定代词，作 thought of 的宾语；except the weather 为介词短语作补充说明。\n**课文背景**：哈里森曾幻想退休后回英国定居养老，他真的回来了，却因英国连绵的阴雨和湿冷难以忍受，最终卖房离开——可见他唯独漏算了英国糟糕的天气。\n**整句意思**：哈里森样样都盘算周全了，偏偏把天气这一茬给漏了。"
   }
  ]
 }

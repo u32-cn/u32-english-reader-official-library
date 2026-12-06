@@ -5,179 +5,744 @@
    "en": "Cats never fail to fascinate human beings.",
    "zh": "猫总能引起人们的极大兴趣。",
    "words": {
-    "fascinate": {
-     "zh": "迷住，吸引住",
+    "cats": {
+     "zh": "猫（cat 的复数，此处泛指猫这种动物）",
+     "pos": "n.",
+     "ipa": "/kæts/"
+    },
+    "never": {
+     "zh": "从不、决不（表示一次也没有发生过）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "fail": {
+     "zh": "失败、未能做到（fail to do sth 表示「没能做成某事」）",
      "pos": "v.",
-     "ipa": "/ˈfæsənˌeɪt/"
+     "ipa": "/feɪl/"
+    },
+    "fascinate": {
+     "zh": "使着迷、强烈吸引（让人产生极大兴趣）",
+     "pos": "v.",
+     "ipa": "/ˈfæsɪneɪt/"
+    },
+    "human": {
+     "zh": "人的、人类的（此处作定语修饰 beings）",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "beings": {
+     "zh": "生命、生灵（being 的复数，human being 意为「人」）",
+     "pos": "n.",
+     "ipa": "/ˈbiːɪŋz/"
     }
    },
-   "explanation": "**句型**：never fail to do sth 为双重否定，表肯定「总能做某事」。\n**词组**：fail to do sth「未能做某事」；fascinate「使着迷」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **high-rise** (adj) 高层的\n- **windowsill** (n.) 窗槛\n- **air-resistance** (n.) 空气阻力"
+   "explanation": "**重点单词**：fail：未能做到；fascinate：使着迷；human beings：人类。\n**短语**：never fail to do sth = 双重否定，字面「从不失手」，实为强烈肯定「总能做到」，语气比 always 更重。\n**语法**：never（否定）+ fail（否定）构成双重否定表肯定，强调猫无一例外地吸引人；fascinate 是及物动词，直接带宾语 human beings；cats 用复数表示泛指整个类别。\n**课文背景**：本句出自《新概念英语》第三册第 9 课 Flying Cats（飞猫），全文将讲述猫从高处坠落也常能安然无恙的奇特本领。\n**整句意思**：猫这种动物总能把人深深地迷住。"
   },
   {
    "en": "They can be friendly and affectionate towards humans, but they lead mysterious lives of their own as well.",
    "zh": "它们可以对人友好，充满柔情。但是，它们又有自己神秘的生活方式。",
    "words": {
-    "affectionate": {
-     "zh": "充满深情，柔情的",
+    "friendly": {
+     "zh": "友好的、和善的（待人亲切）",
      "pos": "adj.",
-     "ipa": "/əfˈɛkʃənət/"
+     "ipa": "/ˈfrendli/"
+    },
+    "affectionate": {
+     "zh": "充满深情的、温存亲昵的（表示喜爱、爱抚）",
+     "pos": "adj.",
+     "ipa": "/əˈfekʃənət/"
+    },
+    "towards": {
+     "zh": "对、对于（表示对某人的态度）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "humans": {
+     "zh": "人类（human being 的简略说法）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmənz/"
+    },
+    "lead": {
+     "zh": "过（某种生活）、引领（lead a ... life 意为「过着……的生活」）",
+     "pos": "v.",
+     "ipa": "/liːd/"
     },
     "mysterious": {
-     "zh": "神秘的，难以理解的",
+     "zh": "神秘的、难以捉摸的（让人看不透）",
      "pos": "adj.",
-     "ipa": "/mɪstˈɪɹiəs/"
+     "ipa": "/mɪˈstɪəriəs/"
+    },
+    "of their own": {
+     "zh": "属于自己的（强调「自己特有的」，别家没有）",
+     "pos": "phr.",
+     "ipa": "/ɒv ðeə əʊn/"
+    },
+    "as well": {
+     "zh": "也、又、同样（补充另一面，常放在句尾）",
+     "pos": "phr.",
+     "ipa": "/əz wel/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折。\n**词组**：be friendly towards sb「对某人友好」；lead a ... life「过着……的生活」；of one's own「属于自己的」；as well「也」。"
+   "explanation": "**重点单词**：affectionate：充满深情的；lead：过着（生活）；mysterious：神秘的。\n**短语**：be friendly and affectionate towards sb = 对某人友好亲昵；lead a ... life = 过着……的生活；of one's own = 自己的、特有的；as well = 也、又。\n**语法**：but 连接两个并列分句形成对比：前半句讲猫对人温情友好，后半句用 as well 补充它们还有神秘的一面；lead mysterious lives 用复数 lives；of their own 作后置定语修饰 lives，强调「自成一格」。\n**整句意思**：猫对人可以又亲又友善，可与此同时，它们还过着一种让人捉摸不透的生活。"
   },
   {
    "en": "They never become submissive like dogs and horses.",
    "zh": "它们从不像狗和马一样变得那么顺从。",
    "words": {
+    "never": {
+     "zh": "从不、绝不（从未发生过）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "become": {
+     "zh": "变得、成为（后接形容词，表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
+    },
     "submissive": {
-     "zh": "服从的，顺从的",
+     "zh": "顺从的、听话的（乖乖服从别人）",
      "pos": "adj.",
-     "ipa": "/səbmˈɪsɪv/"
+     "ipa": "/səbˈmɪsɪv/"
+    },
+    "like": {
+     "zh": "像、如同（介词，用于比较）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "dogs": {
+     "zh": "狗（dog 的复数）",
+     "pos": "n.",
+     "ipa": "/dɒɡz/"
+    },
+    "horses": {
+     "zh": "马（horse 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈhɔːsɪz/"
     }
    },
-   "explanation": "**句型**：become 为系动词，后接形容词 submissive 作表语。\n**词组**：like dogs and horses「像狗和马一样」，like 为介词，表比较。"
+   "explanation": "**重点单词**：submissive：顺从的；become：变得；like：像……一样。\n**短语**：become submissive = 变得顺从；like dogs and horses = 像狗和马那样。\n**语法**：become 是系动词，后接形容词 submissive 作表语，表示从「不听话」到「听话」的状态变化（但 never 否定了这种变化）；never 位于实义动词前加强否定；like 是介词，引出比较对象 dogs and horses。\n**整句意思**：猫永远不会像狗和马那样乖乖听人的话。"
   },
   {
    "en": "As a result, humans have learned to respect feline independence.",
    "zh": "结果是人们已经学会尊重猫的独立性。",
    "words": {
+    "as a result": {
+     "zh": "结果、因此（引出前面情况造成的后果）",
+     "pos": "phr.",
+     "ipa": "/əz ə rɪˈzʌlt/"
+    },
+    "humans": {
+     "zh": "人类（human being 的简略说法）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmənz/"
+    },
+    "learned": {
+     "zh": "学会、习得（learn 的过去分词，此处与 have 连用）",
+     "pos": "v.",
+     "ipa": "/lɜːnd/"
+    },
+    "respect": {
+     "zh": "尊重、敬重（认可并重视对方）",
+     "pos": "v.",
+     "ipa": "/rɪˈspekt/"
+    },
     "feline": {
-     "zh": "猫的",
+     "zh": "猫的、猫科的（与猫有关的形容词）",
      "pos": "adj.",
-     "ipa": "/ˈfilˌaɪn/"
+     "ipa": "/ˈfiːlaɪn/"
     },
     "independence": {
-     "zh": "独立，独立性",
+     "zh": "独立、自主（不依赖、不受支配）",
      "pos": "n.",
-     "ipa": "/ˌɪndɪpˈɛndəns/"
+     "ipa": "/ˌɪndɪˈpendəns/"
     }
    },
-   "explanation": "**语法**：现在完成时 have learned，表示学会的状态延续至今。\n**词组**：as a result「结果是；因此」；learn to do sth「学会做某事」。"
+   "explanation": "**重点单词**：respect：尊重；feline：猫的；independence：独立性。\n**短语**：as a result = 结果、因此；learn to do sth = 学会做某事。\n**语法**：have learned 是现在完成时，强调「学会」带来的结果一直影响到现在；respect 是及物动词，后接名词短语 feline independence 作宾语；feline 作定语修饰 independence；as a result 在句首承上启下，引出结论。\n**课文背景**：前文说猫不像狗和马那样顺从，本句顺势给出结论——既然驯不服猫，人们只好尊重它我行我素的脾气。\n**整句意思**：所以人类已经学会了认可并尊重猫那份独立的个性。"
   },
   {
    "en": "Most cats remain suspicious of humans all their lives.",
    "zh": "在它们的一生中，大多数猫都对人存有戒心。",
-   "words": {},
-   "explanation": "**句型**：remain 为系动词，后接形容词 suspicious 作表语，表「保持某种状态」。\n**词组**：be suspicious of「对……存有戒心」；all their lives「终生」。"
+   "words": {
+    "most": {
+     "zh": "大多数的、绝大部分的（修饰名词，指总量中的多数）",
+     "pos": "adj.",
+     "ipa": "/məʊst/"
+    },
+    "cats": {
+     "zh": "猫（cat 的复数）",
+     "pos": "n.",
+     "ipa": "/kæts/"
+    },
+    "remain": {
+     "zh": "保持、依然是（表示状态持续不变）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪn/"
+    },
+    "suspicious": {
+     "zh": "猜疑的、有戒心的（对……放心不下）",
+     "pos": "adj.",
+     "ipa": "/səˈspɪʃəs/"
+    },
+    "humans": {
+     "zh": "人类（human being 的简略说法）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmənz/"
+    },
+    "all their lives": {
+     "zh": "终其一生、一辈子（生命从头到尾的全程）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ðeə laɪvz/"
+    }
+   },
+   "explanation": "**重点单词**：remain：保持；suspicious：有戒心的；all their lives：一辈子。\n**短语**：remain suspicious of = 对……始终保持警惕；(be/remain) suspicious of sb 是固定搭配。\n**语法**：remain 是系动词，后接形容词 suspicious 作表语，强调「戒心」这种状态从头到尾没有改变；suspicious 后接介词 of 引出对象 humans；all their lives 作时间状语，用复数 lives 表示「各自的一生」。\n**整句意思**：大多数猫一辈子都对人类提防着，不肯完全信任人。"
   },
   {
    "en": "One of the things that fascinates us most about cats is the popular belief that they have nine lives.",
    "zh": "最使我们感兴趣的一件事情就是一种通俗的信念——猫有九条命。",
    "words": {
+    "one of": {
+     "zh": "……之一（后接复数名词，谓语动词随 one 用单数）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
     "fascinates": {
-     "zh": "迷住，吸引住",
+     "zh": "使着迷、强烈吸引（fascinate 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ˈfæsənˌeɪt/"
+     "ipa": "/ˈfæsɪneɪts/"
+    },
+    "most": {
+     "zh": "最（副词，修饰 fascinates，表示程度最高）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "about": {
+     "zh": "关于、在……方面（指与猫有关的方面）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "popular": {
+     "zh": "流行的、广为流传的（被大众普遍接受的）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒpjələ/"
+    },
+    "belief": {
+     "zh": "信念、看法（believe 的名词形式）",
+     "pos": "n.",
+     "ipa": "/bɪˈliːf/"
+    },
+    "nine": {
+     "zh": "九（数字）",
+     "pos": "num.",
+     "ipa": "/naɪn/"
+    },
+    "lives": {
+     "zh": "性命、生命（life 的复数，因前有 nine 用复数）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
     }
    },
-   "explanation": "**句型**：主语 One of the things 为单数，系动词用 is；that fascinates us most 为定语从句，先行词为 One（of the things），故谓语用单数 fascinates；that they have nine lives 为同位语从句，说明 belief 的内容。\n**词组**：the belief that...「……的说法／信念」。"
+   "explanation": "**重点单词**：fascinate：使着迷；popular：广为流传的；belief：信念；lives：性命（life 的复数）。\n**短语**：one of the things = ……的事情之一；the popular belief = 流行的说法；nine lives = 九条命。\n**语法**：句子主干是 One of the things ... is the popular belief ...；that fascinates us most 是定语从句修饰 things，因先行概念是 one（之一），从句谓语用单数 fascinates；句末 that they have nine lives 是同位语从句，具体解释 belief 的内容，that 在此不可省略。\n**课文背景**：西方民间流传「猫有九条命」的说法，因为猫身手敏捷、屡屡死里逃生，古人便认为猫的生命力异乎寻常——本文正是要借「飞猫」从高处坠落仍能生还的现象来解释这一传说。\n**整句意思**：说到猫，最让我们着迷的一点，就是民间普遍相信猫有九条命。"
   },
   {
    "en": "Apparently, there is a good deal of truth in this idea.",
    "zh": "显然，这种说法里面包含着许多真实性。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；Apparently 为评注性副词「显然」，修饰全句。\n**词组**：a good deal of + 不可数名词「大量的」。"
+   "words": {
+    "apparently": {
+     "zh": "显然、看来（根据表面迹象推断出的）",
+     "pos": "adv.",
+     "ipa": "/əˈpærəntli/"
+    },
+    "a good deal of": {
+     "zh": "大量的、许多（只能修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ɡʊd diːl əv/"
+    },
+    "truth": {
+     "zh": "真实性、事实（true 的名词形式）",
+     "pos": "n.",
+     "ipa": "/truːθ/"
+    },
+    "in": {
+     "zh": "在……里面（表示说法之中包含的内容）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "idea": {
+     "zh": "想法、说法（此处指一种流传的观点）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    }
+   },
+   "explanation": "**重点单词**：apparently：显然；truth：真实性；idea：说法。\n**短语**：a good deal of = 大量的（后接不可数名词 truth）；in this idea = 在这种说法之中。\n**语法**：there be 句型表示\"存在有\"，真正的主语是 truth，由 a good deal of 修饰；apparently 位于句首修饰全句，表示\"看来、显然\"。\n**整句意思**：看来，这种说法里确实有不少真实的成分。"
   },
   {
    "en": "A cat's ability to survive falls is based on fact.",
    "zh": "猫在跌落时能够大难不死是有事实作为依据的。",
-   "words": {},
-   "explanation": "**句型**：to survive falls 为不定式短语作后置定语，修饰 ability；is based on 为被动语态。\n**词组**：be based on「以……为依据」；survive + 名词「从……中幸存」。"
+   "words": {
+    "ability": {
+     "zh": "能力（能够做某事的本领）",
+     "pos": "n.",
+     "ipa": "/əˈbɪləti/"
+    },
+    "survive": {
+     "zh": "幸存、活下来（经历危险后仍活着）",
+     "pos": "v.",
+     "ipa": "/səˈvaɪv/"
+    },
+    "falls": {
+     "zh": "跌落、坠落（fall 的复数，指从高处掉下这件事）",
+     "pos": "n.",
+     "ipa": "/fɔːlz/"
+    },
+    "is based on": {
+     "zh": "基于、以……为依据（be based on 的固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɪz beɪst ɒn/"
+    },
+    "fact": {
+     "zh": "事实（真实发生的事情）",
+     "pos": "n.",
+     "ipa": "/fækt/"
+    }
+   },
+   "explanation": "**重点单词**：ability：能力；survive：幸存；fact：事实。\n**短语**：be based on = 以……为依据、建立在……基础上。\n**语法**：不定式 to survive falls 作后置定语，修饰 ability，即\"幸存于坠落的能力\"；is based on 是一般现在时被动语态，说明\"这一能力有事实依据\"。\n**整句意思**：猫从高处摔下来还能活命，这可是有事实依据的。"
   },
   {
    "en": "Recently, New York Animal Medical Center made a study of 132 cats over a period of five months.",
    "zh": "最近，纽约动物医疗中心对132只猫进行了为期5个月的综合研究。",
-   "words": {},
-   "explanation": "**语法**：一般过去时，与 Recently 连用。\n**词组**：make a study of「对……进行研究」；over a period of「在……期间」。"
+   "words": {
+    "recently": {
+     "zh": "最近、近来（不久前发生）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "New York Animal Medical Center": {
+     "zh": "纽约动物医疗中心（一家专门给动物看病的机构）",
+     "pos": "n.",
+     "ipa": "/njuː jɔːk ˈænɪml ˈmedɪkl ˈsentə/"
+    },
+    "made a study of": {
+     "zh": "对……进行了研究（make a study of 的固定搭配）",
+     "pos": "phr.",
+     "ipa": "/meɪd ə ˈstʌdi ɒv/"
+    },
+    "over a period of": {
+     "zh": "为期……、历经……（表示一段时间）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊvə ə ˈpɪəriəd ɒv/"
+    }
+   },
+   "explanation": "**重点单词**：recently：最近；medical：医疗的；period：时期。\n**短语**：made a study of = 对……作了研究；over a period of five months = 为期五个月。\n**语法**：made 是 make 的过去式，用一般过去时叙述已完成的调查研究；over a period of + 时间段，表示研究持续的时间长度。\n**整句意思**：前不久，纽约动物医疗中心花了整整五个月的时间，研究了132只猫。"
   },
   {
    "en": "All these cats had one experience in common: they had fallen off high buildings, yet only eight of them died from shock or injuries.",
    "zh": "所有这些猫有一个共同的经历：它们都曾从高层建筑上摔下来过，但只有其中的8只猫死于震荡或跌伤。",
-   "words": {},
-   "explanation": "**句型**：冒号后是对 one experience 的具体说明；yet 连接两个分句，表转折。\n**语法**：had fallen 为过去完成时，表示先于 died 发生的动作。\n**词组**：have sth in common「有共同之处」；fall off「从……掉下」；die from「死于」。"
+   "words": {
+    "experience": {
+     "zh": "经历（亲身遭遇过的事情）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "in common": {
+     "zh": "共同的（have ... in common 表示\"有共同之处\"）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈkɒmən/"
+    },
+    "fallen": {
+     "zh": "落下、摔下（fall 的过去分词，指从高处掉落）",
+     "pos": "v.",
+     "ipa": "/ˈfɔːlən/"
+    },
+    "off": {
+     "zh": "从……掉离（表示脱离、脱离某处）",
+     "pos": "prep.",
+     "ipa": "/ɒf/"
+    },
+    "yet": {
+     "zh": "然而、可是（表转折，语气比 but 略正式）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "died from": {
+     "zh": "死于（因某种原因而死亡）",
+     "pos": "phr.",
+     "ipa": "/daɪd frɒm/"
+    },
+    "shock": {
+     "zh": "震荡、休克（身体遭猛烈撞击后的反应）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "injuries": {
+     "zh": "受伤、损伤（injury 的复数，指身体上的伤）",
+     "pos": "n.",
+     "ipa": "/ˈɪndʒəriz/"
+    }
+   },
+   "explanation": "**重点单词**：experience：经历；shock：震荡；injuries：跌伤。\n**短语**：have ... in common = 有共同之处；fall off = 从……摔下来；died from = 死于。\n**语法**：had fallen 是过去完成时（had + 过去分词），表示摔落发生在研究开始之前；冒号后的内容具体说明\"共同经历\"；yet 连接前后两个分句，构成\"都摔下来过，但只有8只死了\"的对比。\n**整句意思**：这些猫都有一段相同的经历：全都从高楼摔下去过，可其中只有8只死于震荡或摔伤。"
   },
   {
    "en": "Of course, New York is ideal place for such an interesting study, because there is no shortage of tall buildings.",
    "zh": "当然，纽约是进行这种有趣的试验的一个理想的地方，因为那里根本不缺乏高楼大厦。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句。\n**词组**：no shortage of「不缺乏……」（a shortage of「……的短缺」）；ideal place for「做……的理想场所」。"
+   "words": {
+    "of course": {
+     "zh": "当然、不用说（表示理所当然）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    },
+    "ideal": {
+     "zh": "理想的、最合适的（最符合需要的）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɪəl/"
+    },
+    "such": {
+     "zh": "这样的、此种（修饰名词，强调程度）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "study": {
+     "zh": "研究（此处为名词，指调查研究）",
+     "pos": "n.",
+     "ipa": "/ˈstʌdi/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "shortage": {
+     "zh": "缺乏、不足（数量不够）",
+     "pos": "n.",
+     "ipa": "/ˈʃɔːtɪdʒ/"
+    },
+    "tall": {
+     "zh": "高的（形容建筑的高度）",
+     "pos": "adj.",
+     "ipa": "/tɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：ideal：理想的；study：研究；shortage：缺乏。\n**短语**：such an interesting study = 这样一项有趣的研究（such + a + adj. + n.）；no shortage of = 不缺乏、有的是。\n**语法**：because 引导原因状语从句，解释纽约为什么是理想的研究地点；there is no shortage of 是 there be 句型的否定式，意为\"不缺……\"。\n**整句意思**：不用说，纽约做这种有趣的研究再合适不过了，因为那里高楼多得是。"
   },
   {
    "en": "There are plenty of high-rise windowsills to fall from!",
    "zh": "有的是高层的窗槛可供坠落。",
    "words": {
+    "there are": {
+     "zh": "有、存在（there be 句型的复数形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɑː/"
+    },
+    "plenty of": {
+     "zh": "大量的、足够的（表示数量非常充足）",
+     "pos": "phr.",
+     "ipa": "/ˈplenti əv/"
+    },
+    "high-rise": {
+     "zh": "高层的（形容非常高的建筑）",
+     "pos": "adj.",
+     "ipa": "/ˌhaɪˈraɪz/"
+    },
     "windowsills": {
-     "zh": "窗槛",
+     "zh": "窗槛、窗台（windowsill 的复数，窗户底部凸出的平台）",
      "pos": "n.",
-     "ipa": "/ˈwɪndoʊsɪlz/"
+     "ipa": "/ˈwɪndəʊsɪlz/"
+    },
+    "fall from": {
+     "zh": "从……坠落（此处为不定式，作后置定语）",
+     "pos": "phr.",
+     "ipa": "/fɔːl frɒm/"
     }
    },
-   "explanation": "**句型**：there be 句型；to fall from 为不定式短语作后置定语，修饰 windowsills（from 的宾语就是 windowsills）。\n**词组**：plenty of「大量的」；high-rise「高层的」。"
+   "explanation": "**重点单词**：plenty of：充足的；high-rise：高层的；windowsills：窗台。\n**短语**：plenty of = 大量的、有的是；fall from = 从……掉下来。\n**语法**：there are 为复数存在句；不定式 to fall from 作后置定语修饰 windowsills，意思是\"可供坠落的窗台\"。\n**课文背景**：作者幽默地调侃纽约高楼林立，猫不愁找不到\"跳楼\"的地方，这也正是研究能顺利进行的原因。\n**整句意思**：高处的窗台多的是，猫随时都有地方往下掉！"
   },
   {
    "en": "One cat, Sabrina, fell 32 storeys, yet only suffered from a broken tooth.",
    "zh": "有一只叫萨伯瑞的猫从32层楼上掉下来，但只摔断一颗牙。",
-   "words": {},
-   "explanation": "**句型**：Sabrina 为 One cat 的同位语；yet 连接谓语 fell 与 suffered，表转折。\n**词组**：suffer from「遭受……之苦」。"
+   "words": {
+    "Sabrina": {
+     "zh": "萨伯瑞（这只猫的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/səˈbriːnə/"
+    },
+    "fell": {
+     "zh": "掉落、跌落（fall 的过去式，指从高处摔下）",
+     "pos": "v.",
+     "ipa": "/fel/"
+    },
+    "storeys": {
+     "zh": "楼层、层（storey 的复数，指建筑物的层数，美式拼法为 story）",
+     "pos": "n.",
+     "ipa": "/ˈstɔːriz/"
+    },
+    "yet": {
+     "zh": "然而、却（表示转折，带出乎意料之意）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调受伤之轻微）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "suffered from": {
+     "zh": "遭受、蒙受（某种伤病，suffer 的过去式加介词 from）",
+     "pos": "phr.",
+     "ipa": "/ˈsʌfəd frɒm/"
+    },
+    "broken": {
+     "zh": "折断的、断裂的（break 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈbrəʊkən/"
+    },
+    "tooth": {
+     "zh": "牙齿（单数，复数为 teeth）",
+     "pos": "n.",
+     "ipa": "/tuːθ/"
+    }
+   },
+   "explanation": "**重点单词**：storeys：楼层；yet：然而、却；suffered from：遭受；broken：折断的。\n**短语**：suffered from a broken tooth = 遭受断牙之伤；32 storeys = 32层楼。\n**语法**：yet 作并列连词连接前后两个分句，表转折且含意外语气；Sabrina 是同位语，补充说明 One cat 的名字；broken 是 break 的过去分词作定语修饰 tooth。\n**课文背景**：本句出自《新概念英语》第三册第9课《飞猫》，课文讲猫从纽约摩天大楼坠落却大多安然生还的奇特现象。\n**整句意思**：有一只名叫萨伯瑞的猫从32层高楼摔了下去，竟然只摔断了一颗牙。"
   },
   {
    "en": "'Cats behave like well-trained paratroopers.' a doctor said.",
    "zh": "「猫就像训练有素的跳伞队员，」一位医生说。",
    "words": {
+    "behave": {
+     "zh": "举动、表现（指行为举止的方式）",
+     "pos": "v.",
+     "ipa": "/bɪˈheɪv/"
+    },
+    "like": {
+     "zh": "像、如同（表示比拟）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "well-trained": {
+     "zh": "训练有素的、受过良好训练的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌwel ˈtreɪnd/"
+    },
     "paratroopers": {
-     "zh": "伞兵",
+     "zh": "伞兵、跳伞队员（parachute 降落伞 + trooper 士兵构成的合成词）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹətɹˌupɚ/"
+     "ipa": "/ˈpærətruːpəz/"
+    },
+    "doctor": {
+     "zh": "医生（此处指研究猫坠落的医生）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引述别人的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
     }
    },
-   "explanation": "**句型**：直接引语置于句首，叙述部分 a doctor said 放在后面。\n**词组**：behave like「举止像……」；well-trained「训练有素的」，副词 + 过去分词构成复合形容词。"
+   "explanation": "**重点单词**：behave：举动、表现；well-trained：训练有素的；paratroopers：伞兵。\n**短语**：behave like... = 表现得像……一样；well-trained 由副词 well + 过去分词 trained 构成复合形容词。\n**语法**：直接引语置于句首，引述部分 a doctor said 放在引语之后，这是英语中引述句的常见安排；said 用一般过去时。\n**整句意思**：一位医生说，猫的举动就像受过严格训练的伞兵一样。"
   },
   {
    "en": "It seems that the further cats fall, the less they are likely to injure themselves.",
    "zh": "看起来，猫跌落的距离越长，它们就越不会伤害自己。",
-   "words": {},
-   "explanation": "**句型**：It seems that... 中 it 为形式主语，that 从句为真正主语；the further..., the less... 为「越……越……」结构。\n**词组**：be likely to do sth「有可能做某事」。"
+   "words": {
+    "seems": {
+     "zh": "似乎、看起来（It seems that... 是常用句型）",
+     "pos": "v.",
+     "ipa": "/siːmz/"
+    },
+    "further": {
+     "zh": "更远地（far 的比较级，指跌落的距离更远）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːðə/"
+    },
+    "fall": {
+     "zh": "跌落、坠落",
+     "pos": "v.",
+     "ipa": "/fɔːl/"
+    },
+    "less": {
+     "zh": "更少、更不（little 的比较级，指可能性更小）",
+     "pos": "adv.",
+     "ipa": "/les/"
+    },
+    "likely": {
+     "zh": "很可能的（常用于 be likely to do 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "injure": {
+     "zh": "伤害、使受伤（较 hurt 正式，常指事故中受伤）",
+     "pos": "v.",
+     "ipa": "/ˈɪndʒə/"
+    },
+    "themselves": {
+     "zh": "它们自己（反身代词，指猫自身）",
+     "pos": "pron.",
+     "ipa": "/ðəmˈselvz/"
+    }
+   },
+   "explanation": "**重点单词**：seems：似乎；further：更远地；likely：很可能的；injure：伤害。\n**短语**：It seems that + 从句 = 看起来……；be likely to do = 很可能做某事。\n**语法**：“the + 比较级……，the + 比较级……”结构表示“越……就越……”：the further cats fall（猫跌落得越远），the less they are likely to injure themselves（它们越不可能受伤）；themselves 是反身代词，强调伤害的是它们自己。\n**整句意思**：看起来猫摔得越远、越久，反而越不容易受伤。"
   },
   {
    "en": "In a long drop, they reach speeds of 60 miles an hour and more.",
    "zh": "在一个长长的跌落过程中，它们可以达到每小时60里甚至更快的速度。",
-   "words": {},
-   "explanation": "**词组**：reach speeds of「达到……的速度」；miles an hour「英里／小时」，an hour = per hour；and more「甚至更多」。"
+   "words": {
+    "long": {
+     "zh": "长的（此处指下落的距离长、过程久）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "drop": {
+     "zh": "下落、坠落（此处为名词，指一段跌落过程）",
+     "pos": "n.",
+     "ipa": "/drɒp/"
+    },
+    "reach": {
+     "zh": "达到、达到（某速度、数量等）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "speeds": {
+     "zh": "速度（speed 的复数，泛指各种速度）",
+     "pos": "n.",
+     "ipa": "/spiːdz/"
+    },
+    "miles": {
+     "zh": "英里（长度单位，1英里约合1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "an hour": {
+     "zh": "一小时（a/an 用于表示“每”，如 miles an hour = 每小时……英里）",
+     "pos": "phr.",
+     "ipa": "/ən ˈaʊə/"
+    },
+    "and more": {
+     "zh": "甚至更多（表示不止此数、还有超过的）",
+     "pos": "phr.",
+     "ipa": "/ənd mɔː/"
+    }
+   },
+   "explanation": "**重点单词**：drop：坠落、下落；reach：达到；speeds：速度；miles：英里。\n**短语**：speeds of 60 miles an hour = 每小时60英里的速度；and more = 甚至更多。\n**语法**：reach + 数值名词表示“达到”某数值；a/an 可表示“每”，如 an hour 此处意为“每小时”；hour 的 h 不发音，以元音音素开头，故用 an。\n**整句意思**：下落距离很长时，猫的速度能达到每小时60英里甚至更快。"
   },
   {
    "en": "At high speeds, falling cats have time to relax.",
    "zh": "在高速下落中，猫有时间放松自己。",
-   "words": {},
-   "explanation": "**句型**：falling 为现在分词作前置定语，修饰 cats；to relax 为不定式作后置定语，修饰 time。\n**词组**：at high speeds「在高速下」；have time to do sth「有时间做某事」。"
+   "words": {
+    "high": {
+     "zh": "高的（此处与 speed 搭配，指速度快）",
+     "pos": "adj.",
+     "ipa": "/haɪ/"
+    },
+    "speeds": {
+     "zh": "速度（speed 的复数）",
+     "pos": "n.",
+     "ipa": "/spiːdz/"
+    },
+    "falling": {
+     "zh": "正在下落的（fall 的现在分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːlɪŋ/"
+    },
+    "cats": {
+     "zh": "猫（cat 的复数）",
+     "pos": "n.",
+     "ipa": "/kæts/"
+    },
+    "have time to": {
+     "zh": "有时间去做……（have time + 不定式）",
+     "pos": "phr.",
+     "ipa": "/hæv ˈtaɪm tə/"
+    },
+    "relax": {
+     "zh": "放松、松弛（指身体舒展、不紧张）",
+     "pos": "v.",
+     "ipa": "/rɪˈlæks/"
+    }
+   },
+   "explanation": "**重点单词**：speeds：速度；falling：正在下落的；relax：放松。\n**短语**：at high speeds = 以高速；have time to do = 有时间做某事。\n**语法**：falling 是现在分词作定语修饰 cats，表示“正在下落的”；to relax 是不定式作后置定语，说明 time 的用途（有时间去放松）。\n**整句意思**：高速坠落的时候，猫来得及把身体放松下来。"
   },
   {
    "en": "They stretch out their legs like flying squirrels.",
    "zh": "它们伸展四肢，就像飞行中的松鼠一样。",
    "words": {
-    "squirrels": {
-     "zh": "松鼠",
+    "they": {
+     "zh": "它们（指上文提到的猫）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "stretch out": {
+     "zh": "伸展、张开（短语动词，指把肢体舒展开）",
+     "pos": "phr.",
+     "ipa": "/ˌstretʃ ˈaʊt/"
+    },
+    "legs": {
+     "zh": "腿、四肢（leg 的复数，此处指猫的四条腿）",
      "pos": "n.",
-     "ipa": "/ˈskwɝəl/"
+     "ipa": "/leɡz/"
+    },
+    "like": {
+     "zh": "像……一样（介词，引出比较对象）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "flying": {
+     "zh": "会滑翔的、飞行的（fly 的现在分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈflaɪɪŋ/"
+    },
+    "squirrels": {
+     "zh": "松鼠（squirrel 的复数；flying squirrel 指会滑翔的鼯鼠）",
+     "pos": "n.",
+     "ipa": "/ˈskwɪrəlz/"
     }
    },
-   "explanation": "**词组**：stretch out「伸展」；like flying squirrels「像飞鼠一样」，like 为介词，表方式。"
+   "explanation": "**重点单词**：stretch out：伸展、张开；flying：滑翔飞行的；squirrels：松鼠。\n**短语**：stretch out their legs = 张开四肢；flying squirrel = 鼯鼠（会滑翔的松鼠）。\n**语法**：like 是介词，后接名词构成方式状语，意为“像……一样”；flying 是现在分词作定语修饰 squirrels，表示“会飞/滑翔的”。\n**课文背景**：鼯鼠滑翔时张开四肢撑开皮膜，猫下落时张开四肢同样能增大空气阻力、减慢下落速度并缓冲落地。\n**整句意思**：它们把四肢张开，活像一只只滑翔的鼯鼠。"
   },
   {
    "en": "This increases their air-resistance and reduces the shock of impact when they hit the ground.",
    "zh": "这样就加大了空气阻力，并减少了它们着地时冲击力带来的震动。",
    "words": {
-    "impact": {
-     "zh": "冲击力",
+    "increases": {
+     "zh": "增大、增加（increase 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkriːsɪz/"
+    },
+    "air-resistance": {
+     "zh": "空气阻力（空气对运动物体的阻碍作用）",
      "pos": "n.",
-     "ipa": "/ˌɪmpˈækt/"
+     "ipa": "/eə rɪˈzɪstəns/"
+    },
+    "reduces": {
+     "zh": "减小、降低（reduce 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/rɪˈdjuːsɪz/"
+    },
+    "shock": {
+     "zh": "震动、震荡（猛烈碰撞造成的剧烈晃动）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "impact": {
+     "zh": "冲击力、撞击（物体相撞时产生的巨大力量）",
+     "pos": "n.",
+     "ipa": "/ˈɪmpækt/"
+    },
+    "hit": {
+     "zh": "撞上、碰撞（此处指落到地上并与之相撞）",
+     "pos": "v.",
+     "ipa": "/hɪt/"
+    },
+    "ground": {
+     "zh": "地面（物体坠落时接触的地方）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     }
    },
-   "explanation": "**句型**：increases 与 reduces 为并列谓语；when 引导时间状语从句。\n**词组**：the shock of impact「撞击带来的震动」；hit the ground「落地」。"
+   "explanation": "**重点单词**：increases：增大；reduces：减小；shock：震动；impact：冲击力。increase 与 reduce 是一对反义动词，一个“加”一个“减”。\n**短语**：air-resistance = 空气阻力；the shock of impact = 冲击力带来的震动；hit the ground = 撞到地面、着地。\n**语法**：本句是并列谓语结构，increases 与 reduces 由 and 连接，共用主语 This；主语 This 是第三人称单数，故两个动词都以 -es 结尾（一般现在时）。when they hit the ground 是 when 引导的时间状语从句，说明“着地”这一时刻，从句中的 hit 也用一般现在时。\n**课文背景**：本句出自《新概念英语》第三册第 9 课 Flying Cats《会飞的猫》：猫从高处坠落时反而更不易受伤，因为下落时会像鼯鼠一样伸展四肢，增大空气阻力、减慢下落速度，从而减弱着地时的冲击。\n**整句意思**：这样一来，空气阻力变大了，它们撞到地面时的震动也就跟着变小了。"
   }
  ]
 }

@@ -5,136 +5,534 @@
    "en": "\"At that time the murder was committed, I was travelling on the 8 o'clock train to London,\" said the man.",
    "zh": "「在凶杀发生的时候，我正坐在8点钟开往伦敦的火车上。」那人说。",
    "words": {
+    "at that time": {
+     "zh": "在那时、那个时候（指凶案发生的那一时刻）",
+     "pos": "phr.",
+     "ipa": "/ət ðæt taɪm/"
+    },
+    "murder": {
+     "zh": "凶杀、谋杀案（指有人被蓄意杀死的案件）",
+     "pos": "n.",
+     "ipa": "/ˈmɜːdə(r)/"
+    },
     "committed": {
-     "zh": "犯（罪、错）",
+     "zh": "犯（罪）、实施（commit 的过去式被动式，指案件发生）",
      "pos": "v.",
-     "ipa": "/kəmˈɪt/"
+     "ipa": "/kəˈmɪtɪd/"
+    },
+    "travelling": {
+     "zh": "乘车出行（travel 的现在分词，英式拼写双写 l，指坐火车赶路）",
+     "pos": "v.",
+     "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩略，用于整点时间）",
+     "pos": "phr.",
+     "ipa": "/əˈklɒk/"
+    },
+    "train": {
+     "zh": "火车、列车（此指按时刻表开行的班次）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    },
+    "said": {
+     "zh": "说、说道（say 的过去式，引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
     }
    },
-   "explanation": "**句型**：直接引语，引述语 said the man 主谓倒装；At that time the murder was committed 为时间状语「凶案发生时」，相当于 when the murder was committed。\n**语法**：was committed 一般过去时被动语态；was travelling 过去进行时，表示当时正在进行的动作。\n**词组**：on the... train to...「乘开往……的……点火车」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **alibi** (n.) 不在犯罪现场"
+   "explanation": "**重点单词**：murder：凶杀案；committed：被实施、发生；travelling：正在乘车。\n**短语**：at that time = 在那个时候；the 8 o'clock train = 8点钟那班火车；on the train to London = 在开往伦敦的火车上。\n**语法**：was committed 是过去时被动语态，凶案\"被实施\"即案件发生；I was travelling 是过去进行时，表示凶案发生那一刻\"我正在火车上\"；said the man 是引语倒装，说话人后置。\n**课文背景**：这是探案故事里嫌疑人的开场白，他主动报出行踪，为自己的不在场证明铺垫。\n**整句意思**：那人声称，凶案发生时他正坐在8点开往伦敦的火车上。"
   },
   {
    "en": "\"Do you always catch such an early train?\" asked the inspector.",
    "zh": "「您总是赶这样早的火车？」探长问。",
    "words": {
+    "always": {
+     "zh": "总是、一向（表示频率极高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "catch": {
+     "zh": "赶上、搭乘（车、船等交通工具）",
+     "pos": "v.",
+     "ipa": "/kætʃ/"
+    },
+    "such": {
+     "zh": "这样的、如此……的（修饰后面的名词短语）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "early": {
+     "zh": "早的（指发车时间很早）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
     "inspector": {
-     "zh": "探长",
+     "zh": "探长、警督（负责调查案件的警官）",
      "pos": "n.",
-     "ipa": "/ˌɪnspˈɛktɚ/"
+     "ipa": "/ɪnˈspektə(r)/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，引出问句）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
     }
    },
-   "explanation": "**句型**：一般疑问句；引述语 asked the inspector 主谓倒装。\n**语法**：always 与一般现在时连用，表示习惯性动作。\n**词组**：catch a train「赶火车」；such a/an + 形容词 + 单数名词「如此……的」。"
+   "explanation": "**重点单词**：catch：赶上（车）；early：早的；inspector：探长。\n**短语**：catch a train = 赶火车；such an early train = 这样早的一班车（such 后接 a/an + 形容词 + 名词）。\n**语法**：Do you always... 是一般现在时疑问句，询问经常性、习惯性的行为；频率副词 always 置于实义动词 catch 之前；asked the inspector 同样是说话人后置的引语结构。\n**整句意思**：探长问他是不是每次都赶这么早的一班车。"
   },
   {
    "en": "\"Of course I do,\" answered the man.",
    "zh": "「当然是的，」那人回答。",
-   "words": {},
-   "explanation": "**句型**：引述语 answered the man 主谓倒装。\n**语法**：do 代替上句的 catch such an early train，避免重复；一般现在时表习惯。\n**词组**：of course「当然」。"
+   "words": {
+    "of course": {
+     "zh": "当然、自然（表示毫无疑问的肯定）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "do": {
+     "zh": "做、干（此为助动词，代替上文\"赶早班车\"这件事）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "man": {
+     "zh": "男人、那个人（此指接受询问的男子）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    }
+   },
+   "explanation": "**重点单词**：do：此处代替上文问句中的动作，避免重复；answered：回答。\n**短语**：Of course = 当然、没错；Of course I do = 我当然总是（赶这班车）。\n**语法**：do 是代动词，代替 catch such an early train，呼应问句中的 Do you...，仍属一般现在时；Of course I do 是省略回答，完整意思为\"我当然总是坐这趟车\"。\n**整句意思**：那人回答说，那当然，他向来都坐这班车。"
   },
   {
    "en": "\"I must be at work at 10 o'clock. My employer will confirm that I was there on time.\"",
    "zh": "「我必须在10点钟上班，我的雇主会证明我是按时到了那儿的。」",
    "words": {
-    "employer": {
-     "zh": "雇主",
+    "must": {
+     "zh": "必须、一定（情态动词，表示义务，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "work": {
+     "zh": "工作、上班（此指工作地点）",
      "pos": "n.",
-     "ipa": "/ɛmplˈɔɪɚ/"
+     "ipa": "/wɜːk/"
+    },
+    "o'clock": {
+     "zh": "……点钟（整点时间表达）",
+     "pos": "phr.",
+     "ipa": "/əˈklɒk/"
+    },
+    "employer": {
+     "zh": "雇主、老板（动词 employ 加后缀 -er，指雇佣员工的人）",
+     "pos": "n.",
+     "ipa": "/ɪmˈplɔɪə(r)/"
     },
     "confirm": {
-     "zh": "确认，证实",
+     "zh": "证实、确认（证明某事确实属实）",
      "pos": "v.",
-     "ipa": "/kənfˈɝm/"
+     "ipa": "/kənˈfɜːm/"
+    },
+    "on time": {
+     "zh": "按时、准时（不早不晚正好按时刻）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈtaɪm/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 confirm 的宾语；there 指代 at work。\n**语法**：must「必须」，情态动词后接动词原形；will confirm 一般将来时；was there 为一般过去时，指已发生的事。\n**词组**：be at work「上班、在工作」；on time「按时」。"
+   "explanation": "**重点单词**：confirm：证实、证明（某事属实）；employer：雇主；on time：按时。\n**短语**：at work = 在上班；at 10 o'clock = 在10点钟；be at work = 到岗上班。\n**语法**：must 是情态动词，后接动词原形 be，表示\"必须\"；will confirm 是一般将来时；that 引导宾语从句作 confirm 的宾语，从句用一般过去时 was there 陈述过去的事实。\n**整句意思**：他强调自己十点钟必须到岗，还说老板能证明他当天是准时到的。"
   },
   {
    "en": "\"Would a later train get you to work on time?\" asked the inspector.",
    "zh": "「晚一点儿的车也能送您按时上班吗？」探长问。",
    "words": {
-    "inspector": {
-     "zh": "探长",
+    "would": {
+     "zh": "会、能（will 的过去式，此处表委婉的假设）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "later": {
+     "zh": "更晚的、迟一些的（late 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtə(r)/"
+    },
+    "get": {
+     "zh": "送、使到达（get sb. to + 地点：把某人送到某处）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "work": {
+     "zh": "工作、上班（此指上班的地点）",
      "pos": "n.",
-     "ipa": "/ˌɪnspˈɛktɚ/"
+     "ipa": "/wɜːk/"
+    },
+    "on time": {
+     "zh": "按时、准时",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈtaɪm/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
     }
    },
-   "explanation": "**句型**：一般疑问句；引述语 asked the inspector 主谓倒装。\n**语法**：Would 比 Will 语气委婉，带推测意味。\n**词组**：get sb. to + 地点「把某人送到……」；a later train「晚一班车」。"
+   "explanation": "**重点单词**：later：更晚的、迟一点的；get...to...：把某人送到某处；on time：准时。\n**短语**：a later train = 稍晚一点的班次；get you to work = 送你到上班的地方。\n**语法**：Would a later train get...? 是委婉的假设问句，would 比 will 更客气，意为\"（要是坐晚班车）能不能\"；get sb. to + 地点表示\"把某人送到某地\"。\n**整句意思**：探长试探地问：改坐晚一点的车，你还能准时赶到单位吗？"
   },
   {
    "en": "\"I suppose it would, but I never catch a later train.\"",
    "zh": "「我认为可以，但我从来不乘晚一点儿的车。」",
-   "words": {},
-   "explanation": "**句型**：I suppose 后省略 that；it would 后承前省略了 get me to work on time；but 连接转折分句。\n**语法**：never 与一般现在时连用，表示「从不」。\n**词组**：I suppose (that)...「我认为……」。"
+   "words": {
+    "suppose": {
+     "zh": "猜想、认为（表示不太确定的看法）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊz/"
+    },
+    "would": {
+     "zh": "会（代替上文的 get you to work on time，避免重复）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "never": {
+     "zh": "从不、从来不（表示频率为零的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
+    },
+    "catch": {
+     "zh": "搭乘、赶（火车）",
+     "pos": "v.",
+     "ipa": "/kætʃ/"
+    },
+    "later": {
+     "zh": "更晚的（late 的比较级，指稍晚的班次）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtə(r)/"
+    },
+    "train": {
+     "zh": "火车、班次",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "but": {
+     "zh": "但是（连接前后两个意思相对的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   },
+   "explanation": "**重点单词**：suppose：认为、估计（语气较委婉）；never：从不；catch：搭乘。\n**短语**：I suppose = 我想、我认为；a later train = 稍晚的班车。\n**语法**：it would 中 would 代替上句的 get you to work on time，完整形式是 it would get me to work on time；never 是表全盘否定的频率副词，句中没有 not 却表否定，置于实义动词 catch 之前；but 连接前后转折。\n**课文背景**：探长的问题暗藏玄机——既然晚班车也能准时到，却偏要天天赶早班，说明他坐早班车另有原因。\n**整句意思**：他承认坐晚班车应该也能按时到，可他偏偏从来不坐晚班车。"
   },
   {
    "en": "\"At what time did you arrive at the station?\"",
    "zh": "「您几点钟到的火车站？」",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句，介词 at 与 what time 一起置于句首；did 后接动词原形 arrive。\n**词组**：at what time「几点钟」（= when）；arrive at + 较小地点「到达」。"
+   "words": {
+    "at": {
+     "zh": "在（用于询问或说明具体时间点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "what time": {
+     "zh": "几点钟、什么时间（用于询问具体时刻）",
+     "pos": "phr.",
+     "ipa": "/wɒt taɪm/"
+    },
+    "did": {
+     "zh": "（助动词 do 的过去式，用于构成过去时疑问句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "arrive": {
+     "zh": "到达、抵达（不及物动词，后接小地点用 at）",
+     "pos": "v.",
+     "ipa": "/əˈraɪv/"
+    },
+    "station": {
+     "zh": "车站（本句指火车站）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处为礼貌称呼）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：arrive：到达；station：车站；what time：几点钟。\n**短语**：arrive at + 地点 = 到达某地（车站等小地点用 at，大地方用 in）；at what time = 在几点、什么时间。\n**语法**：过去时的特殊疑问句由助动词 did 提问，后面接动词原形 arrive；句尾的 at the station 表示到达的地点。\n**整句意思**：请问您是几点钟到火车站的？"
   },
   {
    "en": "\"At ten to eight. I bought a paper and waited for the train.\"",
    "zh": "「7点50分。我买了张报纸，等着车来。」",
-   "words": {},
-   "explanation": "**句型**：At ten to eight 为省略句，补全为 I arrived at the station at ten to eight；and 连接两个并列谓语 bought 与 waited。\n**词组**：ten to eight「八点差十分，即 7 点 50 分」，to 表「差（几分）」；wait for...「等待……」；a paper 此处指「一份报纸」。"
+   "words": {
+    "at": {
+     "zh": "在（回答具体时间点时介词用 at）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "ten to eight": {
+     "zh": "七点五十、差十分八点（to 表示「差几分到下一个整点」）",
+     "pos": "phr.",
+     "ipa": "/ten tə eɪt/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "paper": {
+     "zh": "报纸（口语中 paper 常代替 newspaper）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə/"
+    },
+    "waited for": {
+     "zh": "等待、等候（wait for + 人或物；waited 为过去式）",
+     "pos": "phr.",
+     "ipa": "/ˈweɪtɪd fɔː/"
+    },
+    "train": {
+     "zh": "火车、列车",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    }
+   },
+   "explanation": "**重点单词**：bought：buy 的过去式「买」；paper：此处指报纸；train：火车。\n**短语**：ten to eight = 差十分到八点，即 7:50；wait for = 等候。\n**语法**：bought 和 waited 都是一般过去式，两个动作由 and 并列，按先后顺序叙述过去发生的事。\n**整句意思**：7点50分。我买了份报纸，就在那儿等火车进站。"
   },
   {
    "en": "\"And you didn't notice anything unusual?\"",
    "zh": "「您没有注意到有什么异常情况发生吗？」",
-   "words": {},
-   "explanation": "**句型**：陈述句语序加问号，表示追问或反问；And 开头承接上文。\n**语法**：didn't 为 did not 的缩写，一般过去时否定。\n**词组**：anything unusual「任何异常的事」，形容词修饰不定代词时后置。"
+   "words": {
+    "and": {
+     "zh": "那么、而且（此处作语气词，承接对方的话发问）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "didn't": {
+     "zh": "没有（did not 的缩写，构成过去时否定）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "notice": {
+     "zh": "注意到、察觉（强调无意间发现）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪs/"
+    },
+    "anything": {
+     "zh": "任何事物（用于否定句和疑问句，代替 something）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "unusual": {
+     "zh": "不寻常的、异常的（un- 前缀表否定）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈjuːʒuəl/"
+    },
+    "anything unusual": {
+     "zh": "任何异常的事情（修饰不定代词的形容词要后置）",
+     "pos": "phr.",
+     "ipa": "/ˈeniθɪŋ ʌnˈjuːʒuəl/"
+    }
+   },
+   "explanation": "**重点单词**：notice：注意到；unusual：异常的；anything：任何事物。\n**短语**：anything unusual = 任何异常之事（修饰 something/anything 等不定代词的形容词需后置）。\n**语法**：didn't you...? 是否定疑问句，不只是单纯提问，还带有怀疑、求证的语气；否定句和疑问句中要用 anything，不用 something。\n**整句意思**：那您就没注意到任何反常的情况吗？"
   },
   {
    "en": "\"Of course not.\"",
    "zh": "「当然没有。」",
-   "words": {},
-   "explanation": "**句型**：省略句，补全为 Of course I didn't notice anything unusual，承接上句作答。\n**词组**：Of course not「当然没有」。"
+   "words": {
+    "of course": {
+     "zh": "当然、自然（表示理所当然的语气）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    },
+    "not": {
+     "zh": "不、没有（此处用于省略式否定回答）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "of course not": {
+     "zh": "当然没有、当然不是（否定问句的固定简短回答）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs nɒt/"
+    }
+   },
+   "explanation": "**短语**：Of course not = 当然没有，是回答否定疑问句的固定说法，相当于 Of course I didn't。\n**语法**：省略句，补全后为 Of course I didn't notice anything unusual；口语中常用 not 代替整个否定内容。\n**整句意思**：那当然啦，我什么异常情况都没看到。"
   },
   {
    "en": "\"I suggest,\" said the inspector, \"that you are not telling the truth.",
    "zh": "「我提醒您，」探长说，「您讲的不是实话。",
    "words": {
     "suggest": {
-     "zh": "提醒",
+     "zh": "指出、暗示、提出（委婉地表达自己的看法）",
      "pos": "v.",
-     "ipa": "/sədʒˈɛst/"
+     "ipa": "/səˈdʒest/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出说话人）",
+     "pos": "v.",
+     "ipa": "/sed/"
     },
     "inspector": {
-     "zh": "探长",
+     "zh": "探长、督察员（负责调查案件的警官）",
      "pos": "n.",
-     "ipa": "/ˌɪnspˈɛktɚ/"
+     "ipa": "/ɪnˈspektə/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，口语中常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "telling": {
+     "zh": "说（tell 的现在分词，与 are 构成进行时）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪŋ/"
     },
     "truth": {
-     "zh": "真相",
+     "zh": "实话、真相（tell the truth 说真话）",
      "pos": "n.",
-     "ipa": "/ˈtɹuθ/"
+     "ipa": "/truːθ/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 suggest 的宾语，被插入语 said the inspector 与主句隔开。\n**语法**：suggest 此处意为「提醒、暗示」，从句用陈述语气；are not telling 现在进行时，指当前的状况。\n**词组**：tell the truth「说实话」。"
+   "explanation": "**重点单词**：suggest：指出、暗示；inspector：探长；truth：实话。\n**短语**：tell the truth = 说真话，反义说法是 tell a lie「说谎」。\n**语法**：said the inspector 是插入语，插在直接引语中间表示说话人；suggest 后接 that 引导的宾语从句；are telling 是现在进行时，强调您「正在说的这番话」不属实。\n**整句意思**：「我看呀，」探长说，「您现在讲的这番话可不是实话。」"
   },
   {
    "en": "I suggest that you did not catch the 8 o'clock train, but that you caught the 8.25 which would still get you to work on time.",
    "zh": "您乘的不是8点钟的火车，而是8点25分的，这次车同样能使您按时上班。",
    "words": {
-    "suggest": {
-     "zh": "提醒",
+    "catch": {
+     "zh": "赶上（火车、公共汽车等交通工具）",
      "pos": "v.",
-     "ipa": "/sədʒˈɛst/"
+     "ipa": "/kætʃ/"
+    },
+    "caught": {
+     "zh": "赶上了（catch 的过去式）",
+     "pos": "v.",
+     "ipa": "/kɔːt/"
+    },
+    "which": {
+     "zh": "（关系代词，指代前面提到的 the 8.25 这班车）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "still": {
+     "zh": "仍然、照样（表示换一种方式结果不变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "get": {
+     "zh": "使、让（get sb. to + 地点 把某人送到某处）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "work": {
+     "zh": "上班的地方、工作单位",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
+    },
+    "on time": {
+     "zh": "准时、按时（正点，不早不晚）",
+     "pos": "phr.",
+     "ipa": "/ɒn taɪm/"
     }
    },
-   "explanation": "**句型**：not... but... 连接两个 that 宾语从句，同为 suggest 的宾语；which 引导定语从句，修饰 the 8.25。\n**语法**：did not catch / caught 一般过去时；would get 过去将来时，指从过去角度看将要发生的事。\n**词组**：the 8.25「8 点 25 分的那班车」；get sb. to work「送某人上班」。"
+   "explanation": "**重点单词**：catch：赶上（车）；still：照样、仍然；on time：准时。\n**短语**：catch the train = 赶火车；get you to work = 把您送到上班地点；on time = 按时、正点。\n**语法**：两个 that 从句由 but 并列，都作 suggest 的宾语；which would still get you to work on time 是定语从句，修饰 the 8.25（8点25分这班车）；would 表示委婉的推断「该能、就会」。\n**课文背景**：探长在审查嫌疑人的不在场证明，抓住班次时间上的漏洞戳穿谎言，这是侦探问询的常用手法。\n**整句意思**：我看您没赶上8点的车，而是坐了8点25分那班，坐那班车照样能准点赶到单位上班。"
   },
   {
    "en": "You see, on the morning of the murder, the 8 o'clock train did not run at all.",
    "zh": "您看，在凶杀发生的那天早晨，8点钟的那次车根本没有发。",
-   "words": {},
-   "explanation": "**句型**：You see 为插入语「你瞧、要知道」；on the morning of the murder 为时间状语。\n**语法**：did not run 一般过去时否定，did 后接动词原形。\n**词组**：on the morning of...「在……的当天早上」（特指某天上午用 on）；not at all「根本没有」；run「（火车）行驶、发车」。"
+   "words": {
+    "see": {
+     "zh": "看、要知道（此处是口语插入语，提醒对方注意、引出解释，并非单纯\"看见\"）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "morning": {
+     "zh": "早晨、上午（日出后到中午之间的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "murder": {
+     "zh": "谋杀、凶杀（蓄意杀人的罪行或案件）",
+     "pos": "n.",
+     "ipa": "/ˈmɜːdə/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩略，只用于整点报时）",
+     "pos": "phr.",
+     "ipa": "/əˈklɒk/"
+    },
+    "train": {
+     "zh": "火车、列车（按时刻表运行的铁路交通工具）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "did": {
+     "zh": "助动词 do 的过去式（此处用于构成否定 did not run）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "run": {
+     "zh": "行驶、开出（指火车按班次运行发出）",
+     "pos": "v.",
+     "ipa": "/rʌn/"
+    },
+    "at all": {
+     "zh": "根本（不）、丝毫（不）（常与 not 连用，加强否定语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：murder：谋杀；train：火车；run：（火车）行驶、发出；at all：根本。\n**短语**：You see = 您看/要知道（口语中引出解释说明）；on the morning of... = 在……的那天早晨；the 8 o'clock train = 8点钟的那班车；not ... at all = 根本不。\n**语法**：did not run 是一般过去时的否定式，did 为助动词，后接动词原形 run；on the morning of the murder 是时间状语，交代事情发生的具体时间；You see 是口语插入语，用来提醒对方。\n**整句意思**：您想啊，凶案发生的那天早上，八点钟那趟车压根儿就没开。"
   },
   {
    "en": "It broke down at Ferngreen station and was taken off the line.\"",
    "zh": "它在芬格林车站出了故障而被取消了。」",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语，共用主语 It（指 the 8 o'clock train）。\n**语法**：broke down 一般过去时；was taken off 一般过去时被动语态。\n**词组**：break down「出故障、抛锚」；take... off the line「取消……的运行」，此处为被动。"
+   "words": {
+    "it": {
+     "zh": "它（指上文的8点钟那班火车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "broke down": {
+     "zh": "出了故障、抛锚（break down 的过去式，指车辆或机器失灵停止运转）",
+     "pos": "phr.",
+     "ipa": "/brəʊk ˈdaʊn/"
+    },
+    "at": {
+     "zh": "在（表示地点，指故障发生的位置）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "Ferngreen": {
+     "zh": "芬格林（车站名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈfɜːnɡriːn/"
+    },
+    "station": {
+     "zh": "车站（火车停靠上下客的地点）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "was taken off": {
+     "zh": "被取消、被撤下（take off 的被动形式，指车次从运行班次中撤销）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈteɪkən ɒf/"
+    },
+    "line": {
+     "zh": "线路、铁道线（火车运行的轨道线路）",
+     "pos": "n.",
+     "ipa": "/laɪn/"
+    },
+    "and": {
+     "zh": "并且、于是（连接两个先后发生的谓语）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    }
+   },
+   "explanation": "**重点单词**：broke down：出了故障；was taken off：被取消；line：线路。\n**短语**：break down = （车辆、机器）出故障、抛锚；take off the line = 把车次从线路上撤下，即取消班车。\n**语法**：and 连接两个并列谓语：broke down 是一般过去时的主动语态；was taken off 是 was + 过去分词构成的一般过去时被动语态，因为火车不是自己取消、而是「被」取消的。\n**整句意思**：它半路在芬格林站趴了窝，于是整趟车就被取消了。」"
   }
  ]
 }

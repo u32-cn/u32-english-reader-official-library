@@ -4,136 +4,483 @@
   {
    "en": "Fishing is my favourite sport.",
    "zh": "钓鱼是我特别喜爱的一项运动。",
-   "words": {},
-   "explanation": "**语法**：动名词 Fishing 作主语，谓语用单数 is。\n**词组**：favourite sport「最喜爱的运动」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **caught** (v.) 抓到(过去式和过去分词)\n- **fisherman** (n.) 钓鱼人，渔民"
+   "words": {
+    "fishing": {
+     "zh": "钓鱼、垂钓（fish 的动名词，此处作主语，指钓鱼这项活动）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃɪŋ/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "favourite": {
+     "zh": "最喜爱的、特别喜欢的（英式拼写，美式拼作 favorite）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/"
+    },
+    "sport": {
+     "zh": "运动、体育活动（可数名词）",
+     "pos": "n.",
+     "ipa": "/spɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：fishing：钓鱼；favourite：最喜爱的；sport：运动。\n**语法**：动名词 fishing 作主语，指“钓鱼”这项活动；全句是主系表结构（fishing + is + 表语），favourite sport 为名词短语作表语。\n**课文背景**：这是《新概念英语》第二册一篇幽默短文的开头，作者自称痴迷钓鱼，为下文的自嘲埋下伏笔。\n**整句意思**：钓鱼这项运动，我特别喜欢。"
   },
   {
    "en": "I often fish for hours without catching anything.",
    "zh": "我经常一钓数小时却一无所获，",
    "words": {
-    "catching": {
-     "zh": "抓到",
+    "often": {
+     "zh": "经常、常常（表示动作频繁发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "fish": {
+     "zh": "钓鱼、捕鱼（此句中作动词使用）",
      "pos": "v.",
-     "ipa": "/ˈkætʃ/"
+     "ipa": "/fɪʃ/"
+    },
+    "for": {
+     "zh": "达、长达（for hours 表示时间持续之久）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，字母 h 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "without": {
+     "zh": "没有、不（介词，后接动名词，表示“没做某事”）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "catching": {
+     "zh": "捕捉、钓到（catch 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ˈkætʃɪŋ/"
+    },
+    "anything": {
+     "zh": "任何东西（用于否定意味的句中，意为“什么也……”）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
     }
    },
-   "explanation": "**语法**：介词 without 后接动名词 catching；否定意义后用 anything。\n**词组**：fish for hours「钓上几个小时」；without doing sth.「没有……」。"
+   "explanation": "**重点单词**：often：经常；without：没有；catching：钓到；anything：任何东西。\n**短语**：fish for hours = 一钓好几个小时；without doing sth = 没有做某事；without catching anything = 什么也没钓到。\n**语法**：without 是介词，后面必须接动名词 catching，构成“介词 + 动名词”结构，表示“在什么都没钓到的情况下”。\n**整句意思**：我常常一钓就是好几个钟头，结果一条鱼也没钓着。"
   },
   {
    "en": "But this does not worry me.",
    "zh": "但我从不为此烦恼。",
-   "words": {},
-   "explanation": "**语法**：this 指代上文「钓不到鱼」一事；worry 为及物动词，否定借助于 does not。\n**词组**：worry sb.「使某人烦恼」。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折关系）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "this": {
+     "zh": "这、此事（指代上句“一无所获”这件事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "does": {
+     "zh": "（助动词）do 的第三人称单数形式，与 not 连用构成否定",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "worry": {
+     "zh": "使烦恼、使担忧（此句中是及物动词，“让某人烦恼”）",
+     "pos": "v.",
+     "ipa": "/ˈwʌri/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：worry：使烦恼；this：这件事。\n**语法**：一般现在时的否定句，用助动词 does not 构成；worry 在此是及物动词，意为“使……烦恼”，主语 this 指代上句“钓不到东西”的情况。\n**整句意思**：不过，这并不会让我烦恼。"
   },
   {
    "en": "Some fishermen are unlucky.",
    "zh": "有些垂钓者就是不走运，",
-   "words": {},
-   "explanation": "**词组**：fisherman 的复数为 fishermen；un- 前缀表否定，unlucky「不走运的」。"
+   "words": {
+    "some": {
+     "zh": "一些、某些（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "fishermen": {
+     "zh": "钓鱼的人、垂钓者（fisherman 的复数，由 fish + er + men 构成）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃəmən/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "unlucky": {
+     "zh": "不走运的、运气差的（un- 表否定，是 lucky 的反义词）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈlʌki/"
+    }
+   },
+   "explanation": "**重点单词**：fishermen：垂钓者；unlucky：不走运的。\n**语法**：un- 是常见的否定前缀，unlucky = not lucky；some 修饰复数名词 fishermen，表示“一些、某些”。\n**整句意思**：有些钓鱼的人运气天生就不好。"
   },
   {
    "en": "Instead of catching fish, they catch old boots and rubbish.",
    "zh": "他们往往鱼钓不到，却钓上来些旧靴子和垃圾。",
    "words": {
+    "instead of": {
+     "zh": "而不是、代替（介词短语，后接名词或动名词）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈsted əv/"
+    },
     "catching": {
-     "zh": "抓到",
+     "zh": "捕捉、钓（catch 的动名词，因前面是介词 of）",
      "pos": "v.",
-     "ipa": "/ˈkætʃ/"
+     "ipa": "/ˈkætʃɪŋ/"
+    },
+    "fish": {
+     "zh": "鱼（此处作名词，单复数同形）",
+     "pos": "n.",
+     "ipa": "/fɪʃ/"
     },
     "catch": {
-     "zh": "抓到",
+     "zh": "捕捉、捞到（主语 they 后用动词原形，一般现在时）",
      "pos": "v.",
-     "ipa": "/ˈkætʃ/"
+     "ipa": "/kætʃ/"
+    },
+    "old": {
+     "zh": "旧的、破旧的（形容用旧了的物品）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
     },
     "boots": {
-     "zh": "靴子",
+     "zh": "靴子（boot 的复数）",
      "pos": "n.",
-     "ipa": "/ˈbut/"
+     "ipa": "/buːts/"
     },
     "rubbish": {
-     "zh": "垃圾",
+     "zh": "垃圾、废物（不可数名词，英式英语常用）",
      "pos": "n.",
-     "ipa": "/ˈɹʌbɪʃ/"
+     "ipa": "/ˈrʌbɪʃ/"
     }
    },
-   "explanation": "**语法**：instead of 为复合介词，后接动名词 catching。\n**词组**：instead of「而不是……」；old boots and rubbish「旧靴子和垃圾」。"
+   "explanation": "**重点单词**：instead of：而不是；catch：捞到、钓到；boots：靴子；rubbish：垃圾。\n**短语**：instead of doing sth = 而不是做某事；old boots and rubbish = 旧靴子和垃圾。\n**语法**：instead of 是介词短语，后接动名词 catching fish；主句主语 they 后用动词原形 catch，前后形成“钓不到鱼，反而捞到杂物”的对比。\n**课文背景**：英语笑话里常说最倒霉的渔夫也总能捞上旧靴子，作者拿这一点作铺垫，引出下句“我更倒霉”。\n**整句意思**：他们钓不着鱼，捞上来的净是些旧靴子和破烂垃圾。"
   },
   {
    "en": "I am even less lucky.",
    "zh": "我的运气甚至还不及他们。",
-   "words": {},
-   "explanation": "**语法**：less + 形容词原形构成比较级「较不……」，even 修饰比较级加强语气。\n**词组**：even less lucky「运气更差」，与上句 unlucky 相对照。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，任何时候都要大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称单数形式）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "even": {
+     "zh": "甚至、还要（放在比较级前加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "less": {
+     "zh": "更不、更少（little 的比较级，此处修饰 lucky）",
+     "pos": "adv.",
+     "ipa": "/les/"
+    },
+    "lucky": {
+     "zh": "幸运的、走运的（unlucky 的原形）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    }
+   },
+   "explanation": "**重点单词**：even：甚至；less：更不；lucky：幸运的。\n**语法**：less 是 little 的比较级，“less + 形容词”构成否定比较，less lucky = “更不幸运”；even 置于比较级前加强程度，相当于“甚至还要更……”。\n**课文背景**：这句话是全文笑点的铺垫——下文作者说自己连旧靴子都钓不到，所以他的运气比那些捞杂物的倒霉蛋还要差。\n**整句意思**：可我的运气比他们还要差。"
   },
   {
    "en": "I never catch anything -- not even old boots.",
    "zh": "我什么东西也未钓到过 -- 就连旧靴子也没有。",
    "words": {
+    "never": {
+     "zh": "从不、从未（表示到目前为止一次也没有发生过）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
     "catch": {
-     "zh": "抓到",
+     "zh": "抓住、捕获（此语境特指钓到鱼）",
      "pos": "v.",
-     "ipa": "/ˈkætʃ/"
+     "ipa": "/kætʃ/"
+    },
+    "anything": {
+     "zh": "任何东西（用于否定句，表示「什么都没有」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "even": {
+     "zh": "甚至、连……都（用来强调更极端的情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "old": {
+     "zh": "旧的、用旧的（被人丢弃不要的东西）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
     },
     "boots": {
-     "zh": "靴子",
+     "zh": "靴子（boot 的复数，指被扔进河里的旧靴子）",
      "pos": "n.",
-     "ipa": "/ˈbut/"
+     "ipa": "/buːts/"
     }
    },
-   "explanation": "**语法**：never 含否定意义，后接 anything；破折号引出补充说明。\n**词组**：not even「甚至连……都没有」。"
+   "explanation": "**重点单词**：never：从不；catch：钓到；anything：任何东西；even：甚至。\n**短语**：not even = 连……也不；catch anything = 钓到任何东西。\n**语法**：never 本身是否定副词，句中直接用 never + catch，不再加 not；anything 用于此类否定语境，指「什么都没钓到」。\n**整句意思**：我钓鱼从来没钓到过任何东西，就连一只旧靴子都钓不上来。"
   },
   {
    "en": "After having spent whole mornings on the river, I always go home with an empty bag.",
    "zh": "我总是在河上呆上整整一上午，然后空着袋子回家。",
-   "words": {},
-   "explanation": "**语法**：介词 after 后接动名词完成式 having spent，表示动作先于主句谓语发生。\n**词组**：spend...on...「在……上花费（时间）」；with an empty bag「带着空袋子」，表伴随。"
+   "words": {
+    "after": {
+     "zh": "在……之后（介词，此处后接动名词）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "having spent": {
+     "zh": "度过、花费（完）（have spent 的动名词完成式，强调动作先于主句发生）",
+     "pos": "phr.",
+     "ipa": "/ˈhævɪŋ spent/"
+    },
+    "whole": {
+     "zh": "整个的、完整的（强调时间从头到尾）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "mornings": {
+     "zh": "上午（morning 的复数，此处泛指一个个上午）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋz/"
+    },
+    "always": {
+     "zh": "总是、一向（表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "go home": {
+     "zh": "回家（home 是地点副词，前面不加 to）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈhəʊm/"
+    },
+    "empty": {
+     "zh": "空的（袋子里什么都没有）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
+    "bag": {
+     "zh": "袋子（此处指装鱼用的鱼袋）",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    }
+   },
+   "explanation": "**重点单词**：whole：整个的；always：总是；empty：空的；bag：袋子。\n**短语**：spend time on... = 把时间花在……上；go home with an empty bag = 空着袋子回家。\n**语法**：After having spent 用动名词完成式（having + 过去分词），表示「度过上午」这一动作先于主句动作 go home 发生；spend 的过去分词是 spent。\n**整句意思**：我每次都在河边耗上一整个上午，最后总是拎着空空如也的袋子回家。"
   },
   {
    "en": "\"You must give up fishing!\" my friends say.",
    "zh": "「你可别再钓鱼了！」我的朋友们说，",
    "words": {
+    "must": {
+     "zh": "必须、一定要（情态动词，后接动词原形，此处表劝告）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
     "give up": {
-     "zh": "放弃",
-     "pos": "",
-     "ipa": "/ɡˈɪv ˈʌp/"
+     "zh": "放弃、不再做（后接动名词表示放弃做某事）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɪv ˈʌp/"
+    },
+    "fishing": {
+     "zh": "钓鱼（fish 的动名词，作 give up 的宾语）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃɪŋ/"
+    },
+    "friends": {
+     "zh": "朋友们（friend 的复数）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "say": {
+     "zh": "说（引述别人讲的话）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
     }
    },
-   "explanation": "**语法**：must 表示劝告「一定要」；give up 后接动名词作宾语。\n**词组**：give up doing sth.「放弃做某事」。"
+   "explanation": "**重点单词**：must：必须；give up：放弃；fishing：钓鱼；say：说。\n**短语**：give up doing sth. = 放弃做某事；give up fishing = 不再钓鱼。\n**语法**：情态动词 must 后接动词原形，此处表示劝告或要求；引语放在句首时，引述部分 my friends say 置于引号之后。\n**课文背景**：「我」钓鱼常常空手而归，朋友们因此好心劝「我」别再白费力气了。\n**整句意思**：朋友们劝我：「你还是别再钓鱼了！」"
   },
   {
    "en": "\"It's a waste of time.\"",
    "zh": "「这是浪费时间。」",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指钓鱼这件事）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一（不定冠词，表示泛指某类东西）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "waste": {
-     "zh": "浪费",
+     "zh": "浪费（名词，指白白消耗时间）",
      "pos": "n.",
-     "ipa": "/ˈweɪst/"
+     "ipa": "/weɪst/"
+    },
+    "of": {
+     "zh": "……的（表示所属，waste of time 即「时间的浪费」）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "time": {
+     "zh": "时间（不可数名词）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
     }
    },
-   "explanation": "**词组**：a waste of time「浪费时间」；It 指代钓鱼一事。"
+   "explanation": "**重点单词**：waste：浪费；time：时间。\n**短语**：a waste of time = 浪费时间（固定表达）；It's a waste of time (doing sth.) = 做……纯属浪费时间。\n**语法**：It is + 名词短语作表语；it 指代上文提到的钓鱼这件事，说明朋友们对钓鱼的看法。\n**整句意思**：钓鱼这种事纯粹是白费功夫。"
   },
   {
    "en": "But they don't realize one important thing.",
    "zh": "然而他们没有认识到重要的一点，",
    "words": {
+    "but": {
+     "zh": "但是、然而（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数代词，指朋友们）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成一般现在时否定句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
     "realize": {
-     "zh": "意识到",
+     "zh": "意识到、认识到（明白某个事实或道理）",
      "pos": "v.",
-     "ipa": "/ˈɹiəlˌaɪz/"
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "one": {
+     "zh": "一（数词，此处强调「一个」）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "important": {
+     "zh": "重要的",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "thing": {
+     "zh": "事情、情况（此处指一个重要的事实）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
     }
    },
-   "explanation": "**语法**：realize 为及物动词，直接接宾语。\n**词组**：realize sth.「认识到某事」。"
+   "explanation": "**重点单词**：realize：意识到；important：重要的；thing：事情；but：但是。\n**短语**：realize sth. = 意识到某事。\n**语法**：一般现在时的否定用 don't + 动词原形 realize；宾语 one important thing 中数词 one 置于形容词 important 之前，强调「只有一点没被认识到」。\n**整句意思**：不过，他们都忽略了一件很重要的事情。"
   },
   {
    "en": "I'm not really interested in fishing.",
    "zh": "我并不是真的对钓鱼有兴趣，",
-   "words": {},
-   "explanation": "**语法**：be interested in 中 in 为介词，后接动名词 fishing。\n**词组**：be interested in sth./doing sth.「对……感兴趣」。"
+   "words": {
+    "I'm": {
+     "zh": "我是（I am 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "not": {
+     "zh": "不（否定词，此处与 really 连用表部分否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "really": {
+     "zh": "真正地、确实地（强调程度）",
+     "pos": "adv.",
+     "ipa": "/ˈriːəli/"
+    },
+    "interested": {
+     "zh": "感兴趣的（形容词，常用于 be interested in 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪd/"
+    },
+    "in": {
+     "zh": "对、在……方面（与 interested 固定搭配）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "fishing": {
+     "zh": "钓鱼（动名词，作介词 in 的宾语）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：really：真正地；interested：感兴趣的；fishing：钓鱼。\n**短语**：be interested in (doing) sth. = 对（做）某事感兴趣；not really = 并不真的、不完全是。\n**语法**：interested 是形容词，必须与 be 动词连用；介词 in 后接动名词 fishing 作宾语；not 修饰 really，构成部分否定，意为「并非真的」。\n**课文背景**：这是全文点题的一句——「我」钓鱼并不是为了鱼，而是为了坐在船上享受无所事事的时光。\n**整句意思**：其实我对钓鱼这件事本身并没有多大兴趣。"
   },
   {
    "en": "I am only interested in sitting in a boat and doing nothing at all!",
    "zh": "我感兴趣的只是独坐孤舟，无所事事！",
-   "words": {},
-   "explanation": "**语法**：介词 in 后接两个由 and 并列的动名词 sitting 与 doing。\n**词组**：do nothing at all「什么都不做」，at all 加强语气。"
+   "words": {
+    "only": {
+     "zh": "只、仅仅（强调唯一性，别无其他）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "interested": {
+     "zh": "感兴趣的（常用于 be interested in 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪd/"
+    },
+    "in": {
+     "zh": "在……方面（介词，后接动名词作宾语）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "sitting": {
+     "zh": "坐（sit 的动名词形式，此处作介词宾语）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
+    "boat": {
+     "zh": "小船、小艇（指钓鱼用的船）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "doing": {
+     "zh": "做（do 的动名词形式，指从事某事）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "nothing": {
+     "zh": "什么也没有、什么都不（不定代词）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（用于加强语气，常与否定词连用）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：interested：感兴趣的；nothing：什么都不；at all：根本、丝毫（加强否定语气）。\n**短语**：be interested in (doing) sth = 对（做）某事感兴趣；sit in a boat = 坐在船里；do nothing at all = 什么也不干、彻底闲着。\n**语法**：主系表结构（I am interested），be interested in 中的 in 是介词，后面必须接动名词 sitting、doing 作宾语；and 并列两个动名词短语，表示说话人感兴趣的两种内容。only 放在 interested 前，强调“唯一感兴趣的”。\n**课文背景**：课文里“我”钓鱼常常一坐几个小时却什么也钓不到，朋友劝他放弃、说钓鱼是浪费时间；句末他道出真心话——自己根本不是真想钓鱼，享受的只是坐在船上无所事事的悠闲。\n**整句意思**：我唯一感兴趣的，就是坐在小船里发呆，啥也不干！"
   }
  ]
 }

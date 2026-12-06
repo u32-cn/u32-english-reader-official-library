@@ -4,283 +4,1146 @@
   {
    "en": "Insurance companies are normally willing to insure anything.",
    "zh": "保险公司一般说来愿意承保一切东西。",
-   "words": {},
-   "explanation": "**句型**：主谓宾结构，be willing to do「愿意做某事」作谓语部分。\n**词组**：be willing to do sth「愿意做某事」；insure「承保，投保」（名词 insurance）。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **hawser** (n.) 粗缆绳\n- **overbalance** (v.) 失去平衡"
+   "words": {
+    "insurance": {
+     "zh": "保险、保险业（指通过缴费转移风险的商业行为）",
+     "pos": "n.",
+     "ipa": "/ɪnˈʃʊərəns/"
+    },
+    "companies": {
+     "zh": "公司（company 的复数，指商业机构）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmpəniz/"
+    },
+    "normally": {
+     "zh": "通常、一般情况下（指常规状态）",
+     "pos": "adv.",
+     "ipa": "/ˈnɔːməli/"
+    },
+    "willing": {
+     "zh": "愿意的、乐意的（表示不拒绝、愿意去做）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪlɪŋ/"
+    },
+    "insure": {
+     "zh": "承保、给……保险（指保险公司接受保险业务）",
+     "pos": "v.",
+     "ipa": "/ɪnˈʃʊə/"
+    },
+    "anything": {
+     "zh": "任何东西（用于肯定句中强调范围之广）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：insurance：保险；normally：通常；willing：愿意的；insure：承保。\n**短语**：be willing to do sth = 愿意做某事；insure anything = 承保任何东西。\n**语法**：一般现在时陈述普遍事实；主语 insurance companies 为复数，谓语用 are；willing 后接不定式 to insure 作表语补足成分。\n**整句意思**：一般来说，保险公司是什么都愿意保的。"
   },
   {
    "en": "Insuring public or private property is a standard practice in most countries in the world.",
    "zh": "承办公共财产或私人财产保险是世界上大部分国家的正常业务。",
-   "words": {},
-   "explanation": "**句型**：动名词短语 Insuring... 作主语，谓语用单数 is。\n**词组**：a standard practice「常规做法」；public/private property「公共/私人财产」。"
+   "words": {
+    "insuring": {
+     "zh": "承保、给……保险（insure 的动名词形式，此处作主语）",
+     "pos": "v.",
+     "ipa": "/ɪnˈʃʊərɪŋ/"
+    },
+    "public": {
+     "zh": "公共的、公众的（与 private 相对）",
+     "pos": "adj.",
+     "ipa": "/ˈpʌblɪk/"
+    },
+    "private": {
+     "zh": "私人的、私有的（个人所有的）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "property": {
+     "zh": "财产、资产（指房屋、物品等有价值的东西）",
+     "pos": "n.",
+     "ipa": "/ˈprɒpəti/"
+    },
+    "standard": {
+     "zh": "标准的、常规的（指普遍通行的）",
+     "pos": "adj.",
+     "ipa": "/ˈstændəd/"
+    },
+    "practice": {
+     "zh": "惯例、惯常做法（不是\"练习\"，此指常规业务）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    },
+    "countries": {
+     "zh": "国家（country 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntriz/"
+    }
+   },
+   "explanation": "**重点单词**：property：财产；practice：惯例、常规做法；standard：标准的；insuring：承保。\n**短语**：standard practice = 惯常做法、通行惯例；public or private property = 公共或私人财产；in most countries = 在大多数国家。\n**语法**：动名词短语 Insuring public or private property 作主语，动名词作主语时谓语动词用单数 is。\n**整句意思**：给公共财产或私人财产承保，是世界上多数国家都有的常规业务。"
   },
   {
    "en": "If, however, you were holding an open air garden party or a fete it would be equally possible to insure yourself in the event of bad weather.",
    "zh": "如果你要举办一次露天游园会或盛宴，为避免碰上不好的天气而遭受损失也同样可以保险。",
-   "words": {},
-   "explanation": "**句型**：虚拟语气，与现在事实相反：if 从句用过去式 were holding，主句用 would + 动词原形；主句中 it 为形式主语，真正主语为 to insure yourself...。\n**词组**：in the event of「万一，如果发生」；open air「露天的」。"
+   "words": {
+    "however": {
+     "zh": "然而、不过（插入语，表转折）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "holding": {
+     "zh": "举办、举行（hold 的现在分词，指组织活动）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊldɪŋ/"
+    },
+    "open air": {
+     "zh": "露天的、户外的（修饰 garden party）",
+     "pos": "adj.",
+     "ipa": "/ˌəʊpən ˈeə(r)/"
+    },
+    "garden party": {
+     "zh": "游园会（在花园里举办的社交聚会）",
+     "pos": "phr.",
+     "ipa": "/ˈɡɑːdn ˈpɑːti/"
+    },
+    "fete": {
+     "zh": "游乐会、义卖游园会（户外娱乐集市活动）",
+     "pos": "n.",
+     "ipa": "/feɪt/"
+    },
+    "equally": {
+     "zh": "同样地、相等地（指可能性相同）",
+     "pos": "adv.",
+     "ipa": "/ˈiːkwəli/"
+    },
+    "in the event of": {
+     "zh": "万一、倘若发生（后接名词，表假设情况）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ɪˈvent əv/"
+    }
+   },
+   "explanation": "**重点单词**：fete：游乐会；equally：同样地；holding：举办。\n**短语**：open air garden party = 露天游园会；in the event of + 名词 = 万一、倘若发生（如 in the event of bad weather 万一天气不好）。\n**语法**：虚拟语气：if 从句用 were holding（过去进行式表与现在事实相反的假设），主句用 would be；however 为插入语，前后用逗号隔开。\n**整句意思**：不过，如果你要办一场露天游园会或游乐会，万一碰上坏天气，你同样可以给自己投保。"
   },
   {
    "en": "Needless to say, the bigger the risk an insurance company takes, the higher the premium you will have to pay.",
    "zh": "不用说，保险公司承担风险越大，你付的保险费也就越高。",
-   "words": {},
-   "explanation": "**句型**：「the + 比较级..., the + 比较级...」句型，表示「越……越……」；an insurance company takes 与 you will have to pay 均为省略关系词的定语从句，分别修饰 risk 和 premium。\n**词组**：take a risk「承担风险」；premium「保险费」。"
+   "words": {
+    "needless to say": {
+     "zh": "不用说、不言而喻（插入语，指道理显而易见）",
+     "pos": "phr.",
+     "ipa": "/ˈniːdləs tə ˈseɪ/"
+    },
+    "risk": {
+     "zh": "风险、危险（指可能造成损失的不确定因素）",
+     "pos": "n.",
+     "ipa": "/rɪsk/"
+    },
+    "takes": {
+     "zh": "承担、承受（take a risk 承担风险，take 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/teɪks/"
+    },
+    "premium": {
+     "zh": "保险费（投保人定期付给保险公司的费用）",
+     "pos": "n.",
+     "ipa": "/ˈpriːmiəm/"
+    },
+    "have to": {
+     "zh": "必须、不得不（表示客观上的必要）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    },
+    "pay": {
+     "zh": "支付、交纳（付钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    }
+   },
+   "explanation": "**重点单词**：risk：风险；premium：保险费；takes：承担。\n**短语**：needless to say = 不用说、不言而喻；take a risk = 承担风险；have to pay = 必须支付。\n**语法**：\"the + 比较级…，the + 比较级…\"结构，表示\"越……就越……\"；两个分句均省略了系动词，完整的结构是 the bigger the risk...is, the higher the premium...will be；an insurance company takes 是省略关系代词 that/which 的定语从句，修饰 the risk。\n**整句意思**：不用多说，保险公司担的风险越大，你要交的保险费就越高。"
   },
   {
    "en": "It is not uncommon to hear that a shipping company has made a claim for the cost of salvaging a sunken ship.",
    "zh": "航运公司为打捞沉船而提出索赔，这是常有的事。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语为不定式 to hear...；that 引导宾语从句；not uncommon 为双重否定，意为「并不少见」。\n**词组**：make a claim for「就……提出索赔」；the cost of doing sth「做某事的费用」；salvage「打捞」。"
+   "words": {
+    "uncommon": {
+     "zh": "不常见的、少见的（un- 否定前缀 + common）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkɒmən/"
+    },
+    "shipping company": {
+     "zh": "航运公司（经营船舶运输的公司）",
+     "pos": "phr.",
+     "ipa": "/ˈʃɪpɪŋ ˈkʌmpəni/"
+    },
+    "claim": {
+     "zh": "索赔、理赔要求（向保险公司要求赔偿）",
+     "pos": "n.",
+     "ipa": "/kleɪm/"
+    },
+    "cost": {
+     "zh": "费用、成本（指打捞所需的花费）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "salvaging": {
+     "zh": "打捞、救助（打捞沉船货物等，动名词）",
+     "pos": "v.",
+     "ipa": "/ˈsælvɪdʒɪŋ/"
+    },
+    "sunken": {
+     "zh": "沉没的、沉入水底的（sink 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌŋkən/"
+    }
+   },
+   "explanation": "**重点单词**：claim：索赔；salvaging：打捞；sunken：沉没的；uncommon：不常见。\n**短语**：make a claim for = 就……提出索赔；not uncommon = 并非罕见；a sunken ship = 一艘沉船。\n**语法**：It is not uncommon to hear that... 中 it 是形式主语，真正主语是不定式 to hear...；that 引导的从句作 hear 的宾语，从句用现在完成时 has made 表示已发生的动作；not uncommon 是双重否定，实际意思是\"相当常见\"。\n**整句意思**：航运公司为打捞沉船的费用提出索赔，这样的事常有所闻，一点也不稀奇。"
   },
   {
    "en": "But a claim made by a local authority to recover the cost of salvaging a sunken pie dish must surely be unique.",
    "zh": "但某地当局为打捞一只焙制馅饼的盘子提出索赔，倒是件新鲜的事儿。",
-   "words": {},
-   "explanation": "**句型**：过去分词短语 made by a local authority 作后置定语，修饰 claim；不定式 to recover... 作后置定语，说明 claim 的目的。\n**词组**：recover the cost「收回成本」；local authority「地方当局」。"
+   "words": {
+    "claim": {
+     "zh": "索赔、理赔要求（向保险公司提出赔偿申请）",
+     "pos": "n.",
+     "ipa": "/kleɪm/"
+    },
+    "made": {
+     "zh": "提出（make 的过去分词，made by... 意为\"由……提出的\"）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "local authority": {
+     "zh": "地方当局、地方政府（管理本地事务的官方机构）",
+     "pos": "phr.",
+     "ipa": "/ˈləʊkl ɔːˈθɒrəti/"
+    },
+    "recover": {
+     "zh": "收回、挽回（指把花掉的钱重新要回来）",
+     "pos": "v.",
+     "ipa": "/rɪˈkʌvə(r)/"
+    },
+    "pie dish": {
+     "zh": "馅饼盘（烤制馅饼用的浅盘）",
+     "pos": "phr.",
+     "ipa": "/ˈpaɪ dɪʃ/"
+    },
+    "surely": {
+     "zh": "肯定、无疑（表示推断很有把握）",
+     "pos": "adv.",
+     "ipa": "/ˈʃʊəli/"
+    },
+    "unique": {
+     "zh": "独一无二的、绝无仅有的（强调没有第二个）",
+     "pos": "adj.",
+     "ipa": "/juˈniːk/"
+    }
+   },
+   "explanation": "**重点单词**：claim：索赔；recover：收回；unique：独一无二的。\n**短语**：local authority = 地方当局；recover the cost of = 收回……的费用；made by a local authority = 由地方当局提出的。\n**语法**：made by a local authority 是过去分词短语作后置定语，修饰 claim，相当于 which was made...；不定式 to recover... 表目的；must surely be 表示语气肯定的推测：\"肯定是\"。\n**课文背景**：本文讲述某地方当局打捞掉入湖中的一只馅饼烤盘后竟为此向保险公司索赔，与上文航运公司打捞沉船索赔的常见情形形成强烈对比，突出其荒唐可笑。\n**整句意思**：可地方政府为了捞回一只烤馅饼的盘子居然提出索赔，这可真是闻所未闻、绝无仅有的事了。"
   },
   {
    "en": "Admittedly it was an unusual pie dish, for it was eighteen feet long and six feet wide.",
    "zh": "这个馅饼盘子确实少见，有18英尺长，6英尺宽。",
    "words": {
     "admittedly": {
-     "zh": "公认地",
+     "zh": "无可否认地、确实（承认所说属实，常置于句首）",
      "pos": "adv.",
-     "ipa": "/ædmˈɪtɪdli/"
+     "ipa": "/ədˈmɪtɪdli/"
+    },
+    "unusual": {
+     "zh": "少见的、不寻常的（un- 否定前缀 + usual 通常的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈjuːʒuəl/"
+    },
+    "pie": {
+     "zh": "馅饼（烤制的点心，有面皮和馅）",
+     "pos": "n.",
+     "ipa": "/paɪ/"
+    },
+    "dish": {
+     "zh": "盘、碟（此处指特大号的盛馅饼的盘子）",
+     "pos": "n.",
+     "ipa": "/dɪʃ/"
+    },
+    "for": {
+     "zh": "因为（书面语连词，补充说明理由，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位，1英尺约30厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "wide": {
+     "zh": "宽的（与数词连用表宽度，如 six feet wide）",
+     "pos": "adj.",
+     "ipa": "/waɪd/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引出原因分句。\n**词组**：数词 + 单位 + long/wide「长/宽……」；admittedly「诚然」。"
+   "explanation": "**重点单词**：admittedly：确实、不可否认；unusual：少见的；dish：盘子；feet：英尺（foot 的复数）。\n**短语**：eighteen feet long = 18英尺长；six feet wide = 6英尺宽（\"数词+长度单位+形容词\"表尺寸）。\n**语法**：for 是并列连词，表示\"因为\"，用来补充说明理由，比 because 更正式，不能放在句首；主句和从句均为一般过去时（was）。\n**整句意思**：不可否认，这个馅饼盘很不一般——它足足长18英尺、宽6英尺。"
   },
   {
    "en": "It had been purchased by a local authority so that an enormous pie could be baked for an annual fair.",
    "zh": "某地方当局买下它用来焙制一个巨大的馅饼为一年一度交易会助兴。",
    "words": {
     "purchased": {
-     "zh": "买",
+     "zh": "购买（purchase 的过去分词，比 buy 正式的说法）",
      "pos": "v.",
-     "ipa": "/ˈpɝtʃəs/"
+     "ipa": "/ˈpɜːtʃəst/"
+    },
+    "local": {
+     "zh": "当地的、地方的（指同一地区范围内的）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "authority": {
+     "zh": "当局、官方机构（local authority 常指地方政府）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrəti/"
+    },
+    "so that": {
+     "zh": "以便、为了（引导目的状语从句的连词短语）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "enormous": {
+     "zh": "巨大的、庞大的（程度远超一般的 big）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːməs/"
+    },
+    "baked": {
+     "zh": "烤、焙制（bake 的过去分词，指用炉子烘烤）",
+     "pos": "v.",
+     "ipa": "/beɪkt/"
     },
     "annual": {
-     "zh": "一年一度的",
+     "zh": "一年一度的、每年的（同 yearly）",
      "pos": "adj.",
      "ipa": "/ˈænjuəl/"
+    },
+    "fair": {
+     "zh": "交易会、集市（定期举办的大型市集）",
+     "pos": "n.",
+     "ipa": "/feə(r)/"
     }
    },
-   "explanation": "**句型**：had been purchased 为过去完成时的被动语态；so that 引导目的状语从句，从句用 could be baked（被动）。\n**词组**：so that「以便」；an annual fair「一年一度的集市」。"
+   "explanation": "**重点单词**：purchased：购买（正式用词）；authority：当局；enormous：巨大的；annual：一年一度的；fair：交易会。\n**短语**：local authority = 地方当局；so that = 以便、为了；annual fair = 年度交易会。\n**语法**：had been purchased 是过去完成时的被动语态，表示\"买盘子\"发生在焙制馅饼之前；so that 引导目的状语从句，从句中的 could be baked 也是被动语态（馅饼是\"被焙制\"的）。\n**整句意思**：这个盘子是当地政府买下来的，为的是烤一个超大馅饼，供一年一度的交易会使用。"
   },
   {
    "en": "The pie committee decided that the best way to transport the dish would be by canal, so they insured it for the trip.",
    "zh": "馅饼委员会确认运输这只盘子的最佳方案是通过运河水运。于是，他们对这只盘子的运输安全投了保。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句；不定式 to transport the dish 作 way 的后置定语；so 为并列连词，表结果。\n**词组**：by canal「经运河，走水路」；insure sth for the trip「为……的运输投保」。"
+   "words": {
+    "committee": {
+     "zh": "委员会（负责某项事务的一群人）",
+     "pos": "n.",
+     "ipa": "/kəˈmɪti/"
+    },
+    "decided": {
+     "zh": "决定、认定（decide 的过去式，后可接 that 从句）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "transport": {
+     "zh": "运输、运送（把东西从一个地方送到另一个地方）",
+     "pos": "v.",
+     "ipa": "/trænˈspɔːt/"
+    },
+    "canal": {
+     "zh": "运河、水道（人工开凿的通航水路）",
+     "pos": "n.",
+     "ipa": "/kəˈnæl/"
+    },
+    "by": {
+     "zh": "通过、经由（表示方式手段，如 by canal 走水路）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "insured": {
+     "zh": "投保、给……上保险（insure 的过去式，就损失风险签保险合同）",
+     "pos": "v.",
+     "ipa": "/ɪnˈʃʊəd/"
+    },
+    "trip": {
+     "zh": "旅程、行程（指一次往返的运输或旅行）",
+     "pos": "n.",
+     "ipa": "/trɪp/"
+    }
+   },
+   "explanation": "**重点单词**：committee：委员会；canal：运河；insured：投了保；trip：行程。\n**短语**：the best way to do sth = 做某事的最佳方法；by canal = 走运河（水路）；insure... for the trip = 为这次运输投保。\n**语法**：decided 后接 that 引导的宾语从句；因主句是过去时，从句用 would be（过去将来时）；to transport the dish 是不定式作后置定语，修饰 the best way。\n**整句意思**：馅饼委员会认定，运送这只盘子的最好办法是走运河水路，于是他们就为这趟行程给盘子上了保险。"
   },
   {
    "en": "Shortly after it was launched, the pie committee went to a local inn to celebrate.",
    "zh": "盘子下水后不久，馅饼委员会成员们来到当地一家小酒店庆贺。",
-   "words": {},
-   "explanation": "**句型**：Shortly after 引导时间状语从句，谓语为被动语态 was launched；不定式 to celebrate 作目的状语。\n**词组**：launch「使下水」；shortly after「……之后不久」。"
+   "words": {
+    "shortly": {
+     "zh": "不久、很快（shortly after... 意为\"……之后不久\"）",
+     "pos": "adv.",
+     "ipa": "/ˈʃɔːtli/"
+    },
+    "launched": {
+     "zh": "使下水（launch 的过去式，指把船或大物件放入水中）",
+     "pos": "v.",
+     "ipa": "/lɔːntʃt/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，不规则变化）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "inn": {
+     "zh": "小酒店、客栈（英国乡村常见的供酒食住宿的小店）",
+     "pos": "n.",
+     "ipa": "/ɪn/"
+    },
+    "celebrate": {
+     "zh": "庆祝、庆贺（为高兴的事举行活动）",
+     "pos": "v.",
+     "ipa": "/ˈselɪbreɪt/"
+    }
+   },
+   "explanation": "**重点单词**：shortly：不久；launched：（使）下水；inn：小酒店；celebrate：庆祝。\n**短语**：shortly after... = ……之后不久；go to an inn = 去小酒店。\n**语法**：was launched 是一般过去时被动语态，盘子是\"被放入水中\"的；句首的 Shortly after it was launched 是时间状语从句；句末 to celebrate 是不定式作目的状语，说明去酒店的目的。\n**课文背景**：launch 通常专指轮船\"下水\"，作者把它用在一只馅饼盘子上，暗示盘子大得像艘船，带有幽默色彩。\n**整句意思**：盘子下水没多久，馅饼委员会的成员们就跑到当地一家小酒店去庆祝了。"
   },
   {
    "en": "At the same time, a number of teenagers climbed on to the dish and held a little party of their own.",
    "zh": "就在这个时候，许多十几岁的孩子爬盘子举行他们自己的集会。",
    "words": {
+    "a number of": {
+     "zh": "许多、若干（修饰可数名词复数，谓语用复数）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə(r) əv/"
+    },
     "teenagers": {
-     "zh": "（13至19岁的）青少年",
+     "zh": "青少年、十几岁的孩子（teenager 的复数，指13至19岁的人）",
      "pos": "n.",
-     "ipa": "/ˈtinˌeɪdʒɚ/"
+     "ipa": "/ˈtiːneɪdʒəz/"
+    },
+    "climbed": {
+     "zh": "爬、攀爬（climb 的过去式）",
+     "pos": "v.",
+     "ipa": "/klaɪmd/"
+    },
+    "on to": {
+     "zh": "到……上面（介词短语，英式英语常分开写，美式多写作 onto）",
+     "pos": "phr.",
+     "ipa": "/ˈɒn tuː/"
+    },
+    "held": {
+     "zh": "举行、举办（hold 的过去式，hold a party 即开聚会）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "of their own": {
+     "zh": "属于自己的（强调独立于他人、自己单独拥有的）",
+     "pos": "phr.",
+     "ipa": "/əv ðeə(r) əʊn/"
     }
    },
-   "explanation": "**句型**：climbed 与 held 为并列谓语。\n**词组**：a number of「许多」；hold a party「举行聚会」；of one's own「属于自己的」。"
+   "explanation": "**重点单词**：a number of：许多；teenagers：青少年；held：举行；of their own：自己的。\n**短语**：climb on to... = 爬上……；hold a party = 举行聚会；a little party of their own = 他们自己的小型聚会。\n**语法**：and 连接两个并列谓语 climbed 和 held，都用过去式；of their own 置于名词后表示\"属于自己的\"，比 their own 单独使用更强调独立性。\n**整句意思**：与此同时，一群十几岁的孩子爬到了盘子上，开了个属于他们自己的小派对。"
   },
   {
    "en": "Dancing proved to be more than the dish could bear, for during the party it capsized and sank in seven feet of water.",
    "zh": "他们跳起了舞，盘子难以承受。舞会进行过程中，盘子倾覆，沉入了7英尺深的水中。",
    "words": {
-    "capsized": {
-     "zh": "（船）翻",
+    "proved": {
+     "zh": "证明是、结果是（prove 的过去式，常用 prove to be 结构）",
      "pos": "v.",
-     "ipa": "/ˈkæpsˌaɪz/"
+     "ipa": "/pruːvd/"
+    },
+    "bear": {
+     "zh": "承受、经受住（此处指盘子承受不住跳舞的重量和震动）",
+     "pos": "v.",
+     "ipa": "/beə(r)/"
+    },
+    "during": {
+     "zh": "在……期间（介词，后接名词）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "capsized": {
+     "zh": "倾覆、翻掉（capsize 的过去式，特指船翻）",
+     "pos": "v.",
+     "ipa": "/kæpˈsaɪzd/"
+    },
+    "sank": {
+     "zh": "沉没（sink 的过去式，不规则变化，原形/过去分词为 sunk）",
+     "pos": "v.",
+     "ipa": "/sæŋk/"
+    },
+    "more than": {
+     "zh": "超出、多于（此处指跳舞的动静超出了盘子能承受的限度）",
+     "pos": "phr.",
+     "ipa": "/mɔː(r) ðæn/"
     }
    },
-   "explanation": "**句型**：动名词 Dancing 作主语；more than 后接从句 the dish could bear，than 作关系代词；for 引出原因分句。\n**词组**：prove to be「证明是」；more than...can bear「超出……的承受能力」；capsize「倾覆」。"
+   "explanation": "**重点单词**：proved to be：证明是、结果是；bear：承受；capsized：倾覆；sank：沉没。\n**短语**：more than... could bear = 超出……的承受能力；during the party = 在聚会进行期间；in seven feet of water = 在7英尺深的水中。\n**语法**：prove to be 后接比较结构 more than the dish could bear，could 表示过去的能力；for 引导并列分句补充原因；capsized 和 sank 是并列谓语，sank 是 sink 的不规则过去式。\n**课文背景**：作者用 capsize（船只倾覆）和 sink（沉没）这类航海词来描写一只馅饼盘子，仿佛它真是一艘船，制造出滑稽的效果。\n**整句意思**：跳舞的动静超出了盘子的承受极限——聚会进行到一半，它就翻了个底朝天，沉进了7英尺深的水里。"
   },
   {
    "en": "The pie committee telephoned a local garage owner who arrived in a recovery truck to salvage the pie dish.",
    "zh": "馅饼委员会给当地汽车修理库老板打电话，他闻讯后开着一辆急修车前来打捞盘子。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句，修饰 owner（who = owner，作从句主语）。\n**词组**：a recovery truck「救援车」；arrive in「乘……到达」。"
+   "words": {
+    "committee": {
+     "zh": "委员会（由多人组成、负责管理事务的团体）",
+     "pos": "n.",
+     "ipa": "/kəˈmɪti/"
+    },
+    "telephoned": {
+     "zh": "打电话（telephone 的过去式，指给人打电话联系）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    },
+    "local": {
+     "zh": "当地的（指就在附近、本地区的）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "garage": {
+     "zh": "汽车修理库、修车行（此指修车厂而非家用车库）",
+     "pos": "n.",
+     "ipa": "/ˈɡærɑːʒ/"
+    },
+    "owner": {
+     "zh": "主人、老板（拥有某物或某企业的人）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnə/"
+    },
+    "recovery": {
+     "zh": "救援、抢修（recovery truck 即急修车/救援拖车）",
+     "pos": "n.",
+     "ipa": "/rɪˈkʌvəri/"
+    },
+    "truck": {
+     "zh": "卡车、货车（大型运载车辆）",
+     "pos": "n.",
+     "ipa": "/trʌk/"
+    },
+    "salvage": {
+     "zh": "打捞、抢救（指从水中救出沉没的物品）",
+     "pos": "v.",
+     "ipa": "/ˈsælvɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：committee：委员会；garage owner：修车行老板；recovery truck：急修车；salvage：打捞。\n**短语**：arrive in + 交通工具「乘……到达」；recovery truck = 救援拖车。\n**语法**：who 引导定语从句，修饰 a local garage owner，说明他怎么来的。to salvage the pie dish 是动词不定式表目的，即「前来是为了打捞盘子」。\n**整句意思**：馅饼委员会打电话叫来了当地一位修车行老板，他开着救援拖车赶来打捞那只馅饼盘。"
   },
   {
    "en": "Shivering in their wet clothes, the teenagers looked on while three men dived repeatedly into the water to locate the dish.",
    "zh": "那些孩子们穿着湿衣服哆嗦，看着3个工人轮潜入水中以确定盘子的位置。",
    "words": {
     "shivering": {
-     "zh": "打颤，发抖",
+     "zh": "发抖、哆嗦（shiver 的现在分词，因冷或害怕而颤抖）",
      "pos": "v.",
-     "ipa": "/ˈʃɪvɚ/"
+     "ipa": "/ˈʃɪvərɪŋ/"
+    },
+    "wet": {
+     "zh": "湿的（被水浸湿的状态）",
+     "pos": "adj.",
+     "ipa": "/wet/"
+    },
+    "clothes": {
+     "zh": "衣服（clothe 的复数形式，泛指穿着的衣物）",
+     "pos": "n.",
+     "ipa": "/kləʊðz/"
     },
     "teenagers": {
-     "zh": "（13至19岁的）青少年",
+     "zh": "青少年（teenager 的复数，指十三至十九岁的年轻人）",
      "pos": "n.",
-     "ipa": "/ˈtinˌeɪdʒɚ/"
+     "ipa": "/ˈtiːneɪdʒəz/"
+    },
+    "looked on": {
+     "zh": "旁观、在一旁观看（look on 指不参与、只是看着）",
+     "pos": "phr.",
+     "ipa": "/lʊkt ɒn/"
+    },
+    "while": {
+     "zh": "当……的时候（连接两个同时进行的动作）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
     },
     "dived": {
-     "zh": "（头向下）跳水",
+     "zh": "跳水、下潜（dive 的过去式，指头朝下潜入水中）",
      "pos": "v.",
-     "ipa": "/ˈdaɪv/"
+     "ipa": "/daɪvd/"
+    },
+    "repeatedly": {
+     "zh": "反复地、一次又一次地（动作多次重复发生）",
+     "pos": "adv.",
+     "ipa": "/rɪˈpiːtɪdli/"
+    },
+    "locate": {
+     "zh": "找出……的位置、确定位置（正式用语）",
+     "pos": "v.",
+     "ipa": "/ləʊˈkeɪt/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Shivering... 作伴随状语，逻辑主语为 the teenagers；while 引导时间状语从句。\n**词组**：look on「旁观」；dive into「潜入」；locate「确定……的位置」。"
+   "explanation": "**重点单词**：shivering：发抖；teenagers：青少年；dived：潜入；locate：定位。\n**短语**：look on = 旁观；dive into... = 潜入……；in one's wet clothes = 穿着湿衣服。\n**语法**：句首 Shivering in their wet clothes 是现在分词短语作状语，表示伴随状态，其逻辑主语就是后面的 the teenagers。while 引导时间状语从句，孩子们观看与工人潜水两个动作同时进行。\n**整句意思**：孩子们穿着湿衣服瑟瑟发抖，站在一旁看着三个人一次次潜入水里寻找盘子。"
   },
   {
    "en": "They had little difficulty in finding it, but hauling it out of the water proved to be a serious problem.",
    "zh": "他们没费多大事儿就找到了盘子。可是把盘子捞出却是一个很大的难题。",
    "words": {
-    "hauling": {
-     "zh": "拖曳",
+    "little": {
+     "zh": "几乎没有的（表示否定意味的\"少\"，注意与 a little 的区别）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "difficulty": {
+     "zh": "困难、费力的事（have difficulty in doing 是常用搭配）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
+    },
+    "finding": {
+     "zh": "找到（find 的动名词形式，指通过寻找而发现）",
      "pos": "v.",
-     "ipa": "/ˈhɔl/"
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "hauling": {
+     "zh": "拖拽、拖运（haul 的动名词，指费力地把重物拉出）",
+     "pos": "v.",
+     "ipa": "/ˈhɔːlɪŋ/"
+    },
+    "out of": {
+     "zh": "从……里面出来（表示由内向外移动）",
+     "pos": "prep.",
+     "ipa": "/aʊt əv/"
+    },
+    "proved": {
+     "zh": "证明是、结果是（prove 的过去式，后接 to be）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "serious": {
+     "zh": "严重的、重大的（指问题棘手、非同小可）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪəriəs/"
+    },
+    "problem": {
+     "zh": "难题、问题（需要解决的困难）",
+     "pos": "n.",
+     "ipa": "/ˈprɒbləm/"
     }
    },
-   "explanation": "**句型**：动名词短语 hauling it out of the water 作主语；but 连接两个并列分句。\n**词组**：have difficulty (in) doing sth「做某事有困难」，little 表否定「没什么困难」；haul out of「从……拖出」。"
+   "explanation": "**重点单词**：little：几乎没有；haul：拖拽；prove：证明是；serious problem：大难题。\n**短语**：have little difficulty in doing sth = 做某事没什么困难；haul...out of... = 把……从……里拖出来；prove to be = 结果是、证明是。\n**语法**：little 表示否定意义的\"少\"，即\"几乎没费事\"。hauling it out of the water 是动名词短语作主语，谓语动词用单数 proved；but 连接前后两个对比：找容易，拖难。\n**整句意思**：找到盘子倒没费什么劲，可要把盘子从水里拖上岸就是个大麻烦了。"
   },
   {
    "en": "The sides of the dish were so smooth that it was almost impossible to attach hawsers and chains to the rim without damaging it.",
    "zh": "盘子四边十分光滑，要在盘边拴上绳索或链条而同时又不损坏它是很难办到的。",
    "words": {
-    "hawsers": {
-     "zh": "粗缆绳",
+    "sides": {
+     "zh": "边、侧面（side 的复数，指盘子的四边）",
      "pos": "n.",
-     "ipa": "/ˈhɑːzərz/"
+     "ipa": "/saɪdz/"
+    },
+    "smooth": {
+     "zh": "光滑的（表面平整、没有凹凸，难以抓挂）",
+     "pos": "adj.",
+     "ipa": "/smuːð/"
+    },
+    "impossible": {
+     "zh": "不可能的（几乎无法做到）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "attach": {
+     "zh": "拴上、系上、固定（把东西连接到另一物上）",
+     "pos": "v.",
+     "ipa": "/əˈtætʃ/"
+    },
+    "hawsers": {
+     "zh": "缆索、粗绳（hawser 的复数，指系船用的粗缆绳）",
+     "pos": "n.",
+     "ipa": "/ˈhɔːzəz/"
+    },
+    "chains": {
+     "zh": "链条（chain 的复数，金属环连成的锁链）",
+     "pos": "n.",
+     "ipa": "/tʃeɪnz/"
     },
     "rim": {
-     "zh": "（圆形物品的）外沿，边",
+     "zh": "边缘、边沿（指圆形物体的外边，此处指盘边）",
      "pos": "n.",
-     "ipa": "/ˈɹɪm/"
+     "ipa": "/rɪm/"
+    },
+    "damaging": {
+     "zh": "损坏（damage 的动名词，指造成破坏）",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒɪŋ/"
     }
    },
-   "explanation": "**句型**：so...that... 引导结果状语从句；从句中 it 为形式主语，真正主语为 to attach...；without 为介词，后接动名词 damaging。\n**词组**：attach sth to sth「把……固定到……上」；without doing sth「而没有……」。"
+   "explanation": "**重点单词**：smooth：光滑的；attach：拴、系；hawser：缆索；rim：边缘。\n**短语**：so...that... = 如此……以至于……；attach...to... = 把……拴/固定在……上；without doing sth = 不做某事。\n**语法**：so smooth that 引导结果状语从句，说明\"太光滑\"造成的后果。it was almost impossible 中 it 是形式主语，真正的主语是不定式 to attach hawsers and chains to the rim，without damaging it 是介词短语作状语，表条件。\n**整句意思**：盘边太光滑了，想在不弄坏它的前提下把缆索和链条拴上去，几乎是不可能的事。"
   },
   {
    "en": "Eventually chains were fixed to one end of the dish and a powerful winch was put into operation.",
    "zh": "不过，他们终于将链条固定在盘子的一端，一台大功率的绞车开动起来。",
    "words": {
-    "winch": {
-     "zh": "绞车",
+    "eventually": {
+     "zh": "最终、终于（经过一番周折后终于发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "chains": {
+     "zh": "链条（chain 的复数，用于吊起重物）",
      "pos": "n.",
-     "ipa": "/ˈwɪntʃ/"
+     "ipa": "/tʃeɪnz/"
+    },
+    "fixed": {
+     "zh": "固定、安装（fix 的过去分词，指牢牢系住）",
+     "pos": "v.",
+     "ipa": "/fɪkst/"
+    },
+    "end": {
+     "zh": "端、一头（物体的末端部分）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "powerful": {
+     "zh": "大功率的、强劲的（力量很大的）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊəfl/"
+    },
+    "winch": {
+     "zh": "绞车、卷扬机（用绳索或链条起吊重物的机器）",
+     "pos": "n.",
+     "ipa": "/wɪntʃ/"
+    },
+    "put into operation": {
+     "zh": "投入运转、开动（使机器开始工作的固定搭配）",
+     "pos": "phr.",
+     "ipa": "/pʊt ˈɪntə ˌɒpəˈreɪʃn/"
     }
    },
-   "explanation": "**句型**：两个被动语态 were fixed 与 was put into operation 并列。\n**词组**：fix...to...「把……固定在……」；put into operation「投入使用」。"
+   "explanation": "**重点单词**：eventually：终于；fix：固定；winch：绞车；operation：运转。\n**短语**：be fixed to = 被固定在……上；one end of... = ……的一端；put into operation = 使投入运转、开动。\n**语法**：本句包含两个并列的被动语态：chains were fixed 和 a powerful winch was put into operation，用被动是因为重点在动作结果，不强调谁做的。Eventually 修饰全句，表示经过多次尝试后的成功。\n**整句意思**：最后他们终于把链条固定在盘子的一头，开动了一台大功率绞车。"
   },
   {
    "en": "The dish rose to the surface and was gently drawn towards the canal bank.",
    "zh": "盘子慢慢浮出水面，被轻轻地拽向运河岸边。",
-   "words": {},
-   "explanation": "**句型**：rose（主动）与 was drawn（被动）为并列谓语。\n**词组**：rise to the surface「浮出水面」；draw...towards...「把……拽向……」。"
+   "words": {
+    "rose": {
+     "zh": "升起、浮起（rise 的过去式，指自行上升）",
+     "pos": "v.",
+     "ipa": "/rəʊz/"
+    },
+    "surface": {
+     "zh": "水面、表面（液体的最上层）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "gently": {
+     "zh": "轻轻地、缓慢地（动作轻柔、不猛）",
+     "pos": "adv.",
+     "ipa": "/ˈdʒentli/"
+    },
+    "drawn": {
+     "zh": "拖、拉（draw 的过去分词，指被外力拉向某处）",
+     "pos": "v.",
+     "ipa": "/drɔːn/"
+    },
+    "towards": {
+     "zh": "朝、向（表示移动的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "canal": {
+     "zh": "运河（人工开凿的水道）",
+     "pos": "n.",
+     "ipa": "/kəˈnæl/"
+    },
+    "bank": {
+     "zh": "岸、堤（河流或运河两侧的陆地边缘）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    }
+   },
+   "explanation": "**重点单词**：rose：浮起；surface：水面；gently：轻轻地；drawn：被拖。\n**短语**：rise to the surface = 浮出水面；draw...towards... = 把……拖向……；canal bank = 运河岸。\n**语法**：rose 是不及物动词，表示盘子靠自己浮上来，用主动语态；was drawn 是被动语态，draw 的过去分词为 drawn，表示盘子被绞车的绳索拉向岸边。and 连接\"自己浮起\"和\"被拖动\"两个先后动作。\n**整句意思**：盘子浮上了水面，然后被轻轻地拖向运河岸边。"
   },
   {
    "en": "For one agonizing moment, the dish was perched precariously on the bank of the canal, but it suddenly overbalanced and slid back into the water.",
    "zh": "在令人忐忑不安的瞬间，盘子晃晃悠悠地上了岸，但它突然失去了平衡，又跌回水中。",
    "words": {
     "agonizing": {
-     "zh": "精神紧张的，提心吊胆的",
+     "zh": "令人极度痛苦的、折磨人的（形容时间格外难熬）",
      "pos": "adj.",
      "ipa": "/ˈæɡənaɪzɪŋ/"
     },
+    "moment": {
+     "zh": "时刻、瞬间（指很短的一段时间）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "dish": {
+     "zh": "盘子、碟（此指打捞上来的大圆盘）",
+     "pos": "n.",
+     "ipa": "/dɪʃ/"
+    },
     "perched": {
-     "zh": "处于（高处）",
+     "zh": "被放置、暂搁（perch 的过去式，指物体不稳地停在某处）",
      "pos": "v.",
-     "ipa": "/ˈpɝtʃ/"
+     "ipa": "/pɜːtʃt/"
     },
     "precariously": {
-     "zh": "危险地，不稳固地",
+     "zh": "不稳地、摇摇欲坠地（形容随时可能掉落）",
      "pos": "adv.",
-     "ipa": "/pɹɪkˈɛɹiəsli/"
+     "ipa": "/prɪˈkeəriəsli/"
+    },
+    "bank": {
+     "zh": "河岸、堤岸（指运河两侧的岸）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    },
+    "canal": {
+     "zh": "运河（人工开凿的水道）",
+     "pos": "n.",
+     "ipa": "/kəˈnæl/"
     },
     "overbalanced": {
-     "zh": "失去平衡",
+     "zh": "失去平衡（over- 前缀表'过度'，balance 是'平衡'）",
      "pos": "v.",
-     "ipa": "/ˌoʊvərˈbælənst/"
+     "ipa": "/ˌəʊvəˈbælənst/"
+    },
+    "slid": {
+     "zh": "滑、滑落（slide 的过去式，指顺着面滑回去）",
+     "pos": "v.",
+     "ipa": "/slɪd/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；overbalanced 与 slid 为并列谓语。\n**词组**：be perched on「悬在……上」；precariously「摇摇欲坠地」；overbalance「失去平衡」。"
+   "explanation": "**重点单词**：agonizing：令人煎熬的；perched：被搁住；precariously：摇摇晃晃地；overbalanced：失去平衡；slid：滑落。\n**短语**：for one agonizing moment = 在难熬的一瞬间；on the bank of the canal = 在运河岸边；slide back into = 滑回。\n**语法**：was perched 是被动语态，盘子「被搁」在岸边；but 连接转折；overbalanced 和 slid 是并列谓语，共用主语 it，均为过去式。\n**整句意思**：那让人揪心的一瞬间，盘子在运河边上摇摇晃晃，可它突然一歪，又滑回了水里。"
   },
   {
    "en": "The men were now obliged to try once more.",
    "zh": "工人们只得再来一次。",
-   "words": {},
-   "explanation": "**词组**：be obliged to do sth「被迫，不得不做」；once more「再一次」。"
+   "words": {
+    "men": {
+     "zh": "男人、工人们（man 的复数，此处指干活的工人们）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "now": {
+     "zh": "此刻、这时（叙述当时的处境）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "obliged": {
+     "zh": "被迫、不得不（oblige 的过去分词，用于 be obliged to do 结构）",
+     "pos": "v.",
+     "ipa": "/əˈblaɪdʒd/"
+    },
+    "try": {
+     "zh": "尝试、设法（再次努力做某事）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "once more": {
+     "zh": "再一次（固定短语，= one more time）",
+     "pos": "phr.",
+     "ipa": "/wʌns mɔː/"
+    }
+   },
+   "explanation": "**重点单词**：obliged：被迫；try：尝试；once more：再一次。\n**短语**：be obliged to do sth = 被迫/不得不做某事；try once more = 再试一次。\n**语法**：were obliged to do 是固定结构，表示「不得不」；now 在叙述中指「当时」，中文译作「只得」更自然。\n**整句意思**：工人们没有办法，只好再试一回。"
   },
   {
    "en": "This time they fixed heavy metal clamps to both sides of the dish so that they could fasten the chains.",
    "zh": "这次，他们用沉重的金属夹子把盘子夹住，以便往盘子上安装铁链。",
    "words": {
-    "clamps": {
-     "zh": "夹钳，夹板",
+    "fixed": {
+     "zh": "固定、安装（fix 的过去式，指牢牢装上）",
+     "pos": "v.",
+     "ipa": "/fɪkst/"
+    },
+    "heavy": {
+     "zh": "沉重的、笨重的（指分量大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "metal": {
+     "zh": "金属（作定语修饰 clamps）",
      "pos": "n.",
-     "ipa": "/ˈklæmp/"
+     "ipa": "/ˈmetl/"
+    },
+    "clamps": {
+     "zh": "夹钳、夹子（clamp 的复数，起夹紧固定作用）",
+     "pos": "n.",
+     "ipa": "/klæmps/"
+    },
+    "sides": {
+     "zh": "边、侧面（side 的复数，指盘子的两边）",
+     "pos": "n.",
+     "ipa": "/saɪdz/"
+    },
+    "so that": {
+     "zh": "以便、为的是（引导目的状语从句）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "fasten": {
+     "zh": "拴牢、系紧（指把链子固定住）",
+     "pos": "v.",
+     "ipa": "/ˈfɑːsn/"
+    },
+    "chains": {
+     "zh": "链条、铁链（chain 的复数，用于起吊）",
+     "pos": "n.",
+     "ipa": "/tʃeɪnz/"
     }
    },
-   "explanation": "**句型**：so that 引导目的状语从句。\n**词组**：fix...to...「把……固定到……」；fasten「系紧，拴牢」。"
+   "explanation": "**重点单词**：fixed：固定住；clamps：夹钳；fasten：拴牢；chains：铁链。\n**短语**：fix ... to ... = 把……固定在……上；both sides of = ……的两边；so that = 以便。\n**语法**：so that 引导目的状语从句，从句用 could 表示「以便能够」；主句 fixed 是及物动词过去式。\n**整句意思**：这一次，他们把沉重的金属夹钳装在盘子两边，好用来拴上铁链。"
   },
   {
    "en": "The dish now had to be lifted vertically because one edge was resting against the side of the canal.",
    "zh": "这次，盘子必须垂直吊出水面，因为盘子的一边紧靠着运河河岸。",
    "words": {
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
+    "lifted": {
+     "zh": "被吊起、举起（lift 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/ˈlɪftɪd/"
+    },
     "vertically": {
-     "zh": "垂直地",
+     "zh": "垂直地、竖直地（与水平面成直角）",
      "pos": "adv.",
-     "ipa": "/ˈvɝtɪkli/"
+     "ipa": "/ˈvɜːtɪkli/"
+    },
+    "edge": {
+     "zh": "边缘、边（指盘子的边沿）",
+     "pos": "n.",
+     "ipa": "/edʒ/"
+    },
+    "resting": {
+     "zh": "靠、倚（rest 的现在分词，指贴靠在某物上）",
+     "pos": "v.",
+     "ipa": "/ˈrestɪŋ/"
+    },
+    "against": {
+     "zh": "靠着、顶着（表示物体接触倚靠）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
     }
    },
-   "explanation": "**句型**：had to be lifted 为带情态动词的被动语态；because 引导原因状语从句。\n**词组**：rest against「搁在，紧靠」。"
+   "explanation": "**重点单词**：lifted：被吊起；vertically：垂直地；edge：边缘；resting：紧靠着。\n**短语**：had to be done = 必须被……；rest against = 靠在/顶着……。\n**语法**：had to be lifted 是「have to + 被动语态」，表示「必须被吊起」；because 引导原因状语从句，从句 was resting 用过去进行时，强调当时正顶着岸壁。\n**整句意思**：现在盘子必须竖着往上吊，因为它的一边已经顶在了运河的岸壁上。"
   },
   {
    "en": "The winch was again put into operation and one of the men started up the truck.",
    "zh": "绞盘机再次启动，一位工人发动了急修车的引擎。",
    "words": {
     "winch": {
-     "zh": "绞车",
+     "zh": "绞盘、绞车（用缆绳拉起重物的机械）",
      "pos": "n.",
-     "ipa": "/ˈwɪntʃ/"
+     "ipa": "/wɪntʃ/"
+    },
+    "again": {
+     "zh": "再次、又（表示重复之前的动作）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "operation": {
+     "zh": "运转、操作（指机器的工作状态）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
+    },
+    "put into operation": {
+     "zh": "使投入运转、启动（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/pʊt ˈɪntə ˌɒpəˈreɪʃn/"
+    },
+    "started up": {
+     "zh": "发动、启动（start up 的过去式，多指引擎）",
+     "pos": "phr.",
+     "ipa": "/ˈstɑːtɪd ʌp/"
+    },
+    "truck": {
+     "zh": "卡车、货车（此处指救援用的急修车）",
+     "pos": "n.",
+     "ipa": "/trʌk/"
     }
    },
-   "explanation": "**句型**：被动语态 was put into operation 与主动语态 started up 并列。\n**词组**：put into operation「投入使用，启动」；start up「发动（引擎）」。"
+   "explanation": "**重点单词**：winch：绞盘机；operation：运转；started up：发动；truck：卡车。\n**短语**：put into operation = 使投入运转、启动；start up = 发动（引擎等）；one of the men = 其中一名工人。\n**语法**：was put into operation 是被动语态，绞盘机「被启动」；and 连接两个并列分句；全句为一般过去时。\n**整句意思**：绞盘机又开动了，与此同时一名工人发动了卡车。"
   },
   {
    "en": "Several minutes later, the dish was again lifted clear of the water.",
    "zh": "几分钟后，盘子被成功地拽出了水面。",
-   "words": {},
-   "explanation": "**句型**：被动语态 was lifted；clear of the water 为主语补足语，说明盘子被吊起后的状态。\n**词组**：clear of「离开，脱离」。"
+   "words": {
+    "several": {
+     "zh": "几个的、数个的（指三以上不确切的数目）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "later": {
+     "zh": "之后、以后（表示时间在后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "lifted": {
+     "zh": "被吊起、拽起（lift 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/ˈlɪftɪd/"
+    },
+    "clear": {
+     "zh": "完全离开的、不接触的（clear of = 脱离）",
+     "pos": "adj.",
+     "ipa": "/klɪə/"
+    },
+    "again": {
+     "zh": "再次（呼应上一次失败的尝试）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：several：几个；lifted：被吊起；clear：脱离。\n**短语**：several minutes later = 几分钟后；lift ... clear of ... = 把……吊离……。\n**语法**：was lifted 是一般过去时被动语态；clear of the water 是形容词短语作补语，说明盘子完全脱离水面；again 暗示前一次失败后这次成功了。\n**整句意思**：过了几分钟，盘子总算被整个吊出了水面。"
   },
   {
    "en": "Water streamed in torrents over its sides with such force that it set up a huge wave in the canal.",
    "zh": "波浪从盘子两侧急涌而出，在运河里掀起一股大浪。",
    "words": {
+    "streamed": {
+     "zh": "奔流、涌流（stream 的过去式，指水大量而急速地流动）",
+     "pos": "v.",
+     "ipa": "/striːmd/"
+    },
     "torrents": {
-     "zh": "激流，洪流",
+     "zh": "激流、湍流（torrent 的复数，in torrents 指倾泻般的急流）",
      "pos": "n.",
-     "ipa": "/ˈtɔɹənt/"
+     "ipa": "/ˈtɒrənts/"
+    },
+    "over": {
+     "zh": "越过、从……边缘流过（指水漫过盘子两侧）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "force": {
+     "zh": "力量、冲击力（指水流冲出的力度）",
+     "pos": "n.",
+     "ipa": "/fɔːs/"
+    },
+    "such...that": {
+     "zh": "如此……以至于（such + 名词 + that 引导结果状语从句的固定结构）",
+     "pos": "phr.",
+     "ipa": "/sʌtʃ ðæt/"
+    },
+    "set up": {
+     "zh": "掀起、激起（本句指引起波浪，而非「建立」之意）",
+     "pos": "phr.",
+     "ipa": "/set ʌp/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（形容波浪很大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "wave": {
+     "zh": "波浪（水面上起伏的浪）",
+     "pos": "n.",
+     "ipa": "/weɪv/"
+    },
+    "canal": {
+     "zh": "运河（人工开凿的水道）",
+     "pos": "n.",
+     "ipa": "/kəˈnæl/"
     }
    },
-   "explanation": "**句型**：such...that... 引导结果状语从句（such 修饰名词 force）。\n**词组**：in torrents「倾泻般地」；set up「掀起，引起」。"
+   "explanation": "**重点单词**：streamed：涌流；torrents：激流；force：冲击力；canal：运河。\n**短语**：in torrents = 汹涌奔流；over its sides = 从它的边沿涌出；with such force that... = 力量大到以至于……；set up a huge wave = 掀起巨浪。\n**语法**：with such force that it set up... 是 such + 名词 + that 结构，引导结果状语从句，强调水流冲击力之大；that 从句中的 it 指代流出的水。\n**整句意思**：水从盘子边上汹涌奔流而出，冲击力大得在运河里掀起了一股巨浪。"
   },
   {
    "en": "There was danger that the wave would rebound off the other side of the bank and send the dish plunging into the water again.",
    "zh": "但是当波浪从河对岸折回来时，就有再次把盘子拖进水里的危险。",
    "words": {
+    "danger": {
+     "zh": "危险、风险（指可能发生的坏事）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə/"
+    },
     "rebound": {
-     "zh": "弹回",
+     "zh": "反弹、弹回（指波浪撞到对岸后折返回来）",
      "pos": "v.",
-     "ipa": "/ɹibˈaʊnd/"
+     "ipa": "/rɪˈbaʊnd/"
+    },
+    "off": {
+     "zh": "从……弹开（表示波浪从对岸反弹出去）",
+     "pos": "prep.",
+     "ipa": "/ɒf/"
+    },
+    "the other side of": {
+     "zh": "……的另一侧（此处指运河的对岸）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈʌðə saɪd ɒv/"
+    },
+    "bank": {
+     "zh": "堤岸、河岸（运河两侧的岸）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    },
+    "send": {
+     "zh": "使、把（send sth doing 结构，让某物突然进入某种状态）",
+     "pos": "v.",
+     "ipa": "/send/"
+    },
+    "plunging": {
+     "zh": "猛然落下、一头栽入（plunge 的现在分词，形容盘子突然掉进水里）",
+     "pos": "v.",
+     "ipa": "/ˈplʌndʒɪŋ/"
+    },
+    "again": {
+     "zh": "又一次、再次（指盘子再次落水）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，说明 danger 的内容；从句中 would rebound 与 send 为并列谓语。\n**词组**：rebound off「从……反弹回来」；send sth doing「使某物……」；plunge into「坠入」。"
+   "explanation": "**重点单词**：danger：危险；rebound：反弹、折回；bank：堤岸；plunging：骤然落水。\n**短语**：rebound off... = 从……弹回；the other side of the bank = 对岸；send sb/sth doing = 使某人/某物突然进入某状态；plunge into = 猛地扎入。\n**语法**：that the wave would rebound... 是 danger 的同位语从句，说明危险的具体内容；从句用 would + 动词原形（过去将来时），表示当时可能发生的情况；send the dish plunging 是「send + 宾语 + 现在分词」结构。\n**课文背景**：这是打捞运河中大盘子过程中的紧张情节——浪若反弹回来，盘子会被再次拖入水中，前功尽弃。\n**整句意思**：要是浪从对岸弹回来，盘子就有可能再一次被拖进水里。"
   },
   {
    "en": "By working at tremendous speed, the men managed to get the dish on to dry land before the wave returned.",
    "zh": "工人们动作迅速，终于赶在那股大倒返回之前把盘子拽到了岸上。",
-   "words": {},
-   "explanation": "**句型**：by + 动名词短语作方式状语；before 引导时间状语从句。\n**词组**：at tremendous speed「以极快的速度」；manage to do sth「设法做成某事」；get...on to...「把……弄到……上」。"
+   "words": {
+    "tremendous": {
+     "zh": "极大的、惊人的（形容速度快得不得了）",
+     "pos": "adj.",
+     "ipa": "/trəˈmendəs/"
+    },
+    "speed": {
+     "zh": "速度（at...speed 表示以某种速度）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "working": {
+     "zh": "干活、工作（work 的现在分词，指工人们卖力拉拽）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "managed": {
+     "zh": "设法做到、终于完成（manage 的过去式，manage to do 强调最终成功了）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒd/"
+    },
+    "get...on to": {
+     "zh": "把……弄到……上面（指把盘子拖上岸）",
+     "pos": "phr.",
+     "ipa": "/ɡet ɒn tuː/"
+    },
+    "dry land": {
+     "zh": "陆地、干燥的地面（相对水中而言的岸上）",
+     "pos": "phr.",
+     "ipa": "/draɪ lænd/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "returned": {
+     "zh": "返回、折回（return 的过去式，指大浪反弹回来）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    }
+   },
+   "explanation": "**重点单词**：tremendous：惊人的；managed：设法做到；dry land：陆地。\n**短语**：at tremendous speed = 以惊人的速度；manage to do sth = 设法（成功）做成某事；get ... on to dry land = 把……弄上岸。\n**语法**：By working at tremendous speed 是 by + 动名词作方式状语，表示「通过……方式」；before the wave returned 是时间状语从句，主从句都用一般过去时；managed to get 强调最终成功做到。\n**课文背景**：为了抢在大浪折回之前，工人们争分夺秒地拉拽，终于保住了打捞成果。\n**整句意思**：工人们拼尽全力加快速度，赶在大浪折回来之前，终于把盘子拽上了干燥的岸边。"
   }
  ]
 }

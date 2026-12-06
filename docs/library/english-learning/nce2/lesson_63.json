@@ -6,106 +6,437 @@
    "zh": "杰里米.汉普登交际甚广，是各种聚会上深受大家欢迎的人。",
    "words": {
     "circle": {
-     "zh": "圈子",
+     "zh": "圈子、界（a circle of friends 指朋友圈子）",
      "pos": "n.",
-     "ipa": "/ˈsɝkəl/"
+     "ipa": "/ˈsɜːkl/"
+    },
+    "large": {
+     "zh": "大的、广泛的（此指朋友圈子很大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数，指很多朋友）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "popular": {
+     "zh": "受欢迎的、招人喜欢的（指大家都喜欢他）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒpjələ/"
+    },
+    "has": {
+     "zh": "有（have 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "at": {
+     "zh": "在（表示场合、地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "parties": {
+     "zh": "聚会、派对（party 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːtiz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 has... 与 is...，共用主语。\n**词组**：a large circle of friends「一大群朋友、交际很广」；be popular at...「在……受欢迎」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **close** (adj.) 亲密的"
+   "explanation": "**重点单词**：circle：圈子；popular：受欢迎的；parties：聚会。\n**短语**：a large circle of friends = 朋友圈子很大、交际甚广；be popular at... = 在……很受欢迎。\n**语法**：and 连接 has 和 is 两个并列谓语，均用一般现在时表示长期的状态；主语为第三人称单数，动词作相应变化。\n**整句意思**：杰里米·汉普登人缘极好、朋友遍天下，是聚会上的红人。"
   },
   {
    "en": "Everybody admires him for his great sense of humour -- everybody, that is, except his six-year-old daughter, Jenny.",
    "zh": "人人都钦佩他那绝妙的幽默感 -- 人人，就是说，除他6岁的女儿珍妮之外的每一个人。",
    "words": {
+    "everybody": {
+     "zh": "每个人、人人（指所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
     "admires": {
-     "zh": "赞美，钦佩",
+     "zh": "钦佩、赞赏（admire 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ædmˈaɪɹ/"
+     "ipa": "/ədˈmaɪəz/"
+    },
+    "for": {
+     "zh": "因为（表示钦佩的原因）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "sense": {
+     "zh": "感受力、……感（a sense of humour 幽默感）",
+     "pos": "n.",
+     "ipa": "/sens/"
     },
     "humour": {
-     "zh": "幽默感",
+     "zh": "幽默、诙谐（英式拼写，美式写作 humor）",
      "pos": "n.",
-     "ipa": "/ˈhjumɚ/"
+     "ipa": "/ˈhjuːmə/"
+    },
+    "except": {
+     "zh": "除……之外（把某人排除在外）",
+     "pos": "prep.",
+     "ipa": "/ɪkˈsept/"
+    },
+    "six-year-old": {
+     "zh": "六岁的（复合形容词，作定语修饰名词）",
+     "pos": "adj.",
+     "ipa": "/ˌsɪks jɪə ˈəʊld/"
+    },
+    "daughter": {
+     "zh": "女儿",
+     "pos": "n.",
+     "ipa": "/ˈdɔːtə/"
     }
    },
-   "explanation": "**句型**：破折号后的 everybody 为插入成分，对主语补充说明；that is「也就是说」；except「除……之外」。\n**语法**：six-year-old 为复合形容词，名词用单数并加连字符，修饰 daughter。\n**词组**：admire sb for sth「因……而钦佩某人」；sense of humour「幽默感」。"
+   "explanation": "**重点单词**：admires：钦佩；humour：幽默；except：除……之外。\n**短语**：admire sb. for sth. = 因某事而钦佩某人；a sense of humour = 幽默感；everybody...except... = 除了……以外人人都……。\n**语法**：that is 为插入语，意为「就是说」，起补充说明作用；破折号后重复 everybody 是为了强调；six-year-old 是复合形容词，中间用连字符连接且名词 year 用单数。\n**整句意思**：人人都佩服他那绝妙的幽默感——不过他六岁的女儿珍妮可不在其列。"
   },
   {
    "en": "Recently, one of Jeremy's closest friends asked him to make a speech at a wedding reception.",
    "zh": "最近，杰里米的一个最亲密的朋友请他在一个婚礼上祝词。",
    "words": {
+    "recently": {
+     "zh": "最近、近来（常与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "closest": {
+     "zh": "最亲密的、最要好的（close 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈkləʊsɪst/"
+    },
+    "asked": {
+     "zh": "请求、请（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "make a speech": {
+     "zh": "发表演讲、致祝词（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/meɪk ə spiːtʃ/"
+    },
     "wedding": {
-     "zh": "婚礼",
+     "zh": "婚礼、结婚庆典",
      "pos": "n.",
-     "ipa": "/ˈwɛdɪŋ/"
+     "ipa": "/ˈwedɪŋ/"
     },
     "reception": {
-     "zh": "招待会",
+     "zh": "招待会、婚宴（此指婚礼后的宴会）",
      "pos": "n.",
-     "ipa": "/ɹɪsˈɛpʃən/"
+     "ipa": "/rɪˈsepʃn/"
     }
    },
-   "explanation": "**句型**：one of + 最高级形容词 + 复数名词「最……的之一」。\n**词组**：ask sb to do sth「请某人做某事」；make a speech「发表讲话、致辞」；wedding reception「婚宴」。"
+   "explanation": "**重点单词**：recently：最近；closest：最亲密的；speech：演讲；reception：婚宴。\n**短语**：ask sb. to do sth. = 请某人做某事；make a speech = 发表演讲、致祝词；wedding reception = 婚宴。\n**语法**：asked 后接宾语 him，再接不定式 to make，构成 ask sb. to do sth. 结构；全句用一般过去时叙述已发生的事情。\n**整句意思**：前不久，杰里米最铁的一个朋友请他在婚宴上讲几句话。"
   },
   {
    "en": "This is the sort of thing that Jeremy loves.",
    "zh": "这正是杰里米喜欢做的事情。",
    "words": {
+    "this": {
+     "zh": "这、这件事（指代下面所说的事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
     "sort": {
-     "zh": "种类",
+     "zh": "种类、类型（the sort of... ……一类的）",
      "pos": "n.",
-     "ipa": "/ˈsɔɹt/"
+     "ipa": "/sɔːt/"
+    },
+    "thing": {
+     "zh": "事情、事物（此指当众讲话这类事）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
+    },
+    "that": {
+     "zh": "（关系代词）引导定语从句，修饰前面的 thing",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "loves": {
+     "zh": "喜爱、热衷（love 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/lʌvz/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句修饰 thing（先行词被 the sort of 修饰，关系代词用 that，在从句中作宾语）。\n**词组**：the sort of thing「这类事情」。"
+   "explanation": "**重点单词**：sort：种类；thing：事情；loves：喜爱。\n**短语**：the sort of thing = 这一类的事情。\n**语法**：that 引导定语从句修饰 thing，并在从句中作 loves 的宾语；is 与 loves 均用一般现在时，表示一贯的喜好。\n**整句意思**：这种当众露一手的场面，正是杰里米最喜欢做的事。"
   },
   {
    "en": "He prepared the speech carefully and went to the wedding with Jenny.",
    "zh": "他认真准备了讲稿，带着珍妮一道去参加了婚礼。",
    "words": {
+    "prepared": {
+     "zh": "准备（prepare 的过去式，指事先写好讲稿）",
+     "pos": "v.",
+     "ipa": "/prɪˈpeəd/"
+    },
+    "speech": {
+     "zh": "演讲、讲稿（此指婚礼上的祝词）",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/"
+    },
+    "carefully": {
+     "zh": "认真地、仔细地（修饰 prepared）",
+     "pos": "adv.",
+     "ipa": "/ˈkeəfəli/"
+    },
+    "went": {
+     "zh": "去（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
     "wedding": {
      "zh": "婚礼",
      "pos": "n.",
-     "ipa": "/ˈwɛdɪŋ/"
+     "ipa": "/ˈwedɪŋ/"
+    },
+    "with": {
+     "zh": "和……一起、带着（表示伴随）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语，叙述先后的动作。\n**词组**：with + 人「和……一起」，表伴随。"
+   "explanation": "**重点单词**：prepared：准备；carefully：认真地；went：去。\n**短语**：prepare the speech = 准备讲稿；go to the wedding = 去参加婚礼；with Jenny = 带着珍妮（一起）。\n**语法**：and 连接 prepared 和 went 两个并列谓语，均为一般过去式；carefully 是副词，放在动词后修饰 prepared，说明准备的态度。\n**整句意思**：他认认真真把讲稿准备好，然后领着珍妮一块儿去了婚礼。"
   },
   {
    "en": "He had included a large number of funny stories in the speech and, of course, it was a great success.",
    "zh": "他的祝词里面加进了大量逗人的故事，自然大获成功。",
-   "words": {},
-   "explanation": "**语法**：过去完成时 had included，表示在婚礼之前已完成；of course 为插入语。\n**词组**：a large number of + 复数名词「大量的」；a great success「大获成功」（success 在此作可数名词）。"
+   "words": {
+    "included": {
+     "zh": "包含、把……加进去（include 的过去分词，与 had 构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːdɪd/"
+    },
+    "a large number of": {
+     "zh": "大量的、许多（后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɑːdʒ ˈnʌmbə əv/"
+    },
+    "funny": {
+     "zh": "逗乐的、滑稽有趣的（引人发笑的）",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/"
+    },
+    "stories": {
+     "zh": "故事（story 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈstɔːriz/"
+    },
+    "of course": {
+     "zh": "当然、自然（表示理所当然、不出所料）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "great": {
+     "zh": "巨大的、了不起的（修饰 success 表示非常成功）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "success": {
+     "zh": "成功（a great success 指祝词大获成功）",
+     "pos": "n.",
+     "ipa": "/səkˈses/"
+    }
+   },
+   "explanation": "**重点单词**：included：包含、加进；funny：逗乐的；success：成功。\n**短语**：a large number of = 大量的（修饰可数名词复数）；of course = 当然、不用说；a great success = 一大成功。\n**语法**：had included 是过去完成时，表示「加入故事」发生在婚礼祝词大获成功之前；it 指代 his speech（他的祝词），and 连接两个并列分句。\n**整句意思**：他在祝词里塞了一大堆逗乐的小故事，不用说，效果非常成功。"
   },
   {
    "en": "As soon as he had finished, Jenny told him she wanted to go home.",
    "zh": "他刚一讲完，珍妮就对他说她要回家。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」，从句用过去完成时 had finished，先于主句 told；she wanted... 为省略 that 的宾语从句。\n**词组**：tell sb (that)...「告诉某人……」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（表示一件事紧接着另一件事发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "finished": {
+     "zh": "完成、结束（finish 的过去式，此指讲完话）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "Jenny": {
+     "zh": "珍妮（人名，杰里米的女儿）",
+     "pos": "n.",
+     "ipa": "/ˈdʒeni/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb. sth. 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 told 的间接宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "wanted": {
+     "zh": "想要（want 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "go home": {
+     "zh": "回家（home 此处为副词，前面不加 to）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：as soon as：一……就……；finished：讲完；told：告诉；wanted：想要。\n**语法**：as soon as 引导时间状语从句，表示\"刚一……就……\"；从句用过去完成时 had finished，说明\"讲完\"发生在\"告诉\"之前；told him (that) she wanted... 中宾语从句省略了连词 that；go home 中 home 是副词，故不说 go to home。\n**整句意思**：他话音刚落，珍妮马上就说她想回家了。"
   },
   {
    "en": "Jeremy was a little disappointed by this but he did as his daughter asked.",
    "zh": "这不免使杰里米有点扫兴，但他还是按照女儿的要求做了。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句表转折；as 引导方式状语从句「按照……」。\n**词组**：be disappointed by...「对……感到失望」；do as sb asks「按某人要求的去做」。"
+   "words": {
+    "Jeremy": {
+     "zh": "杰里米（人名，下文的父亲）",
+     "pos": "n.",
+     "ipa": "/ˈdʒerəmi/"
+    },
+    "a little": {
+     "zh": "有点儿（修饰形容词，表示程度轻微）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
+    },
+    "disappointed": {
+     "zh": "失望的、扫兴的（形容人的心情）",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪd/"
+    },
+    "by": {
+     "zh": "因、由于（引出使某人失望的原因）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "did": {
+     "zh": "做（do 的过去式，指照着做）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "as": {
+     "zh": "按照、如同（引导方式状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "daughter": {
+     "zh": "女儿（指珍妮）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːtə/"
+    },
+    "asked": {
+     "zh": "要求、请求（ask 的过去式，此指女儿提出的要求）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：disappointed：失望、扫兴；a little：有点儿；as：按照；daughter：女儿。\n**短语**：a little disappointed 有点扫兴；be disappointed by... 因……而失望。\n**语法**：was disappointed 为\"be + 形容词\"结构表状态；by this 中的 this 指上一句珍妮要回家这件事；did as his daughter asked 中 as 引导方式状语从句，意思是\"按照……的要求去做\"。\n**整句意思**：这让杰里米有点扫兴，不过他还是照女儿说的做了。"
   },
   {
    "en": "On the way home, he asked Jenny if she had enjoyed the speech.",
    "zh": "在回家的路上，他问珍妮是否喜欢他的祝词。",
-   "words": {},
-   "explanation": "**句型**：if 引导宾语从句「是否」，相当于 whether；从句用过去完成时，表示动作先于 asked。\n**词组**：on the way home「在回家的路上」。"
+   "words": {
+    "on the way home": {
+     "zh": "在回家的路上（固定说法，home 为副词）",
+     "pos": "phr.",
+     "ipa": "/ɒn ðə weɪ həʊm/"
+    },
+    "way": {
+     "zh": "路、路程（指回家的这段路）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式，ask sb. sth. 问某人某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "enjoyed": {
+     "zh": "喜欢、欣赏（enjoy 的过去式，表示从中得到乐趣）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪd/"
+    },
+    "speech": {
+     "zh": "演讲、发言（此指杰里米在婚礼上讲的祝词）",
+     "pos": "n.",
+     "ipa": "/spiːtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：if：是否；enjoyed：喜欢；speech：演讲、祝词；way：路。\n**短语**：on the way home 在回家的路上；ask sb. if... 问某人是否……。\n**语法**：if 引导宾语从句作 asked 的内容，可用 whether 替换；从句用过去完成时 had enjoyed，呼应前文 had finished，表示讲话已经结束之后才问感受；主句 asked 为一般过去时。\n**整句意思**：回家路上，他问珍妮觉得他那段讲话怎么样。"
   },
   {
    "en": "To his surprise, she said she hadn't.",
    "zh": "使他吃惊的是，她说她不喜欢。",
-   "words": {},
-   "explanation": "**句型**：said 后为省略 that 的宾语从句；she hadn't 后省略了 enjoyed it，避免重复。\n**词组**：to one's surprise「令某人吃惊的是」。"
+   "words": {
+    "to his surprise": {
+     "zh": "令他吃惊的是（to one's surprise 固定搭配，表示结果出乎意料）",
+     "pos": "phr.",
+     "ipa": "/tu hɪz səˈpraɪz/"
+    },
+    "surprise": {
+     "zh": "惊讶、意外（名词，指没想到的事）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
+    "she": {
+     "zh": "她（主格，指珍妮）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，指回答的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "hadn't": {
+     "zh": "没有（had not 的缩写，过去完成时的否定式，指她不喜欢这场讲话）",
+     "pos": "phr.",
+     "ipa": "/ˈhædnt/"
+    }
+   },
+   "explanation": "**重点单词**：to his surprise：令他吃惊的是；said：说；hadn't：没有。\n**语法**：she said (that) she hadn't，宾语从句省略了连词 that；hadn't 后省略了 enjoyed the speech，用过去完成时的否定式直接呼应上句 he asked Jenny if she had enjoyed the speech 的问话；to his surprise 是介词短语作状语，表达说话人对结果的意外感。\n**整句意思**：让他没想到的是，珍妮回答说不喜欢。"
   },
   {
    "en": "Jeremy asked her why this was so and she told him that she did not like to see so many people laughing at him!",
    "zh": "杰里米问他为何不喜欢，她说她不愿意看到那么多的人嘲笑他！",
-   "words": {},
-   "explanation": "**句型**：why 引导宾语从句，作 asked 的宾语；that 引导宾语从句，作 told 的直接宾语；and 连接两个并列分句。\n**语法**：see sb doing sth「看见某人在做某事」，现在分词 laughing 作宾语补足语。\n**词组**：laugh at...「嘲笑……」。"
+   "words": {
+    "asked": {
+     "zh": "问（ask 的过去式，ask sb. why 问某人为什么）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "why": {
+     "zh": "为什么（引导宾语从句，说明原因）",
+     "pos": "conj.",
+     "ipa": "/waɪ/"
+    },
+    "so": {
+     "zh": "这样、如此（指代珍妮不喜欢这件事）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "so many": {
+     "zh": "这么多的（修饰可数名词复数，如 so many people）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈmeni/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身表示复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "laughing at": {
+     "zh": "嘲笑（laugh at sb. 的现在分词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈlɑːfɪŋ ət/"
+    }
+   },
+   "explanation": "**重点单词**：why：为什么；so many：这么多；laughing at：嘲笑；people：人们。\n**短语**：laugh at sb. 嘲笑某人；so many + 可数名词复数\"如此多的……\"。\n**语法**：why this was so 为宾语从句，疑问词 why 后用陈述语序，且因主句是过去时而用 was；that she did not like to see... 也是宾语从句；see sb. doing sth. 表示\"看见某人正在做某事\"，laughing 强调嘲笑的动作在进行。\n**课文背景**：杰里米是出了名的幽默家，他在婚礼上的祝词把大家都逗笑了，可女儿珍妮却因此不高兴——她不愿看到父亲被大家当笑话看。\n**整句意思**：杰里米问她为什么不喜欢，她说她看不惯那么多人拿他开玩笑、笑话他！"
   }
  ]
 }

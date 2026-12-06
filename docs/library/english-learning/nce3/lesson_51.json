@@ -5,238 +5,900 @@
    "en": "Predicting the future is notoriously difficult.",
    "zh": "众所周知，预测未来是非常困难的。",
    "words": {
+    "predicting": {
+     "zh": "预测、预言（predict 的动名词，指提前判断将要发生的事）",
+     "pos": "v.",
+     "ipa": "/prɪˈdɪktɪŋ/"
+    },
+    "future": {
+     "zh": "未来、将来（尚未到来的时间）",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃə(r)/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数形式，此处主语是动名词短语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "notoriously": {
-     "zh": "(尤指因坏事)众所周知地",
+     "zh": "众所周知地、出了名地（原指「臭名昭著地」，此处形容难得出名）",
      "pos": "adv.",
-     "ipa": "/noʊtˈɔɹiəsli/"
+     "ipa": "/nəʊˈtɔːriəsli/"
+    },
+    "difficult": {
+     "zh": "困难的、不容易的（做起来费劲）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
     }
    },
-   "explanation": "**句型**：动名词短语 Predicting the future 作主语，谓语用单数。\n**词组**：notoriously difficult「出了名地难」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **full-time** (adj.) 专职的\n- **user-friendly** (adj.) 容易操作的，好用的"
+   "explanation": "**重点单词**：predicting：预测；notoriously：众所周知地、出了名地；difficult：困难的。\n**语法**：动名词短语 Predicting the future 整体作主语，谓语动词用单数 is；notoriously 本义「臭名昭著地」，修饰 difficult 意为「难得出名、公认地难」。\n**整句意思**：大家都知道，想预测未来可不是件容易的事。"
   },
   {
    "en": "Who could have imagined, in the mid 1970s, for example, that by the end of the 20th century, computers would be as common in people's homes as TV sets?",
    "zh": "举个例子吧，在20世纪70年代中叶又有谁能想得到在20世纪末的时候，家庭用的计算机会像电视机一样普遍？",
-   "words": {},
-   "explanation": "**句型**：could have imagined 表示「当时谁能料到」；that 引导宾语从句，从句用过去将来时 would be；as...as 同级比较。\n**词组**：by the end of「到……末」；as common as「和……一样普遍」；in the mid 1970s「20 世纪 70 年代中叶」。"
+   "words": {
+    "imagined": {
+     "zh": "想象、料想（imagine 的过去分词，此处指事先想到某事会发生）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪnd/"
+    },
+    "mid": {
+     "zh": "中间的、中期的（mid 1970s 即70年代中期）",
+     "pos": "adj.",
+     "ipa": "/mɪd/"
+    },
+    "century": {
+     "zh": "世纪、百年（the 20th century 指20世纪）",
+     "pos": "n.",
+     "ipa": "/ˈsentʃəri/"
+    },
+    "computers": {
+     "zh": "计算机、电脑（computer 的复数，泛指各类电脑）",
+     "pos": "n.",
+     "ipa": "/kəmˈpjuːtəz/"
+    },
+    "common": {
+     "zh": "普遍的、常见的（到处都有的）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmən/"
+    },
+    "homes": {
+     "zh": "家、住宅（home 的复数，指千家万户）",
+     "pos": "n.",
+     "ipa": "/həʊmz/"
+    },
+    "tv sets": {
+     "zh": "电视机（set 指「一台电器设备」，一套电视接收装置）",
+     "pos": "phr.",
+     "ipa": "/ˌtiːˈviː sets/"
+    }
+   },
+   "explanation": "**重点单词**：imagined：料想；common：普遍的；century：世纪；TV sets：电视机。\n**短语**：could have imagined「（当时）能料想到吗」；by the end of...「到……末为止」；as...as「和……一样」。\n**语法**：could have done 表示对过去情况的推测；that 引导 imagined 的宾语从句，从句用 would be 表示「从过去看将来」的预测；as common in people's homes as TV sets 是同级比较结构，意为「在家里像电视机一样普遍」。\n**整句意思**：比如说，70年代中期的时候，谁能料到到了20世纪末，电脑会像电视机一样走进千家万户呢？"
   },
   {
    "en": "In the 1970s, computers were common enough, but only in big business, government departments, and large organizations.",
    "zh": "在70年代，计算机已经相当普及了，但只用在大公司，政府部门和大的组织之中。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句，后一分句省略谓语，仅保留 only + 地点状语。\n**词组**：in the 1970s「在 20 世纪 70 年代」；big business「大企业」。"
+   "words": {
+    "computers": {
+     "zh": "计算机、电脑（computer 的复数）",
+     "pos": "n.",
+     "ipa": "/kəmˈpjuːtəz/"
+    },
+    "common": {
+     "zh": "普遍的、常见的（用的人已经不少）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmən/"
+    },
+    "enough": {
+     "zh": "足够地、相当（修饰形容词时须后置，common enough 即「相当普遍」）",
+     "pos": "adv.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "business": {
+     "zh": "商业、企业（big business 指大公司、大企业）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
+    },
+    "government": {
+     "zh": "政府（管理国家的机构）",
+     "pos": "n.",
+     "ipa": "/ˈɡʌvənmənt/"
+    },
+    "departments": {
+     "zh": "部门、司局（department 的复数，指政府下属机构）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːtmənts/"
+    },
+    "organizations": {
+     "zh": "组织、机构（organization 的复数，指大型团体单位）",
+     "pos": "n.",
+     "ipa": "/ˌɔːɡənaɪˈzeɪʃnz/"
+    }
+   },
+   "explanation": "**重点单词**：common：普遍的；enough：相当；business：企业；departments：部门。\n**短语**：common enough「相当普遍」；big business「大企业、大公司」；government departments「政府部门」。\n**语法**：enough 修饰形容词 common 时必须后置；but 引出转折，说明当时计算机虽已普及，使用范围却仅限于大机构；in big business, government departments, and large organizations 为三个并列介词短语。\n**整句意思**：70年代电脑已经不算稀罕了，不过只在大企业、政府部门和大型机构里才用得上。"
   },
   {
    "en": "These were the so-called mainframe machines.",
    "zh": "它们被称为主机。",
    "words": {
+    "these": {
+     "zh": "这些（this 的复数形式，指代上文提到的大型计算机）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "were": {
+     "zh": "是（be 动词的过去式，主语为复数时用 were）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "so-called": {
+     "zh": "所谓的、号称的（常暗示这个叫法只是大家习惯的说法）",
+     "pos": "adj.",
+     "ipa": "/ˌsəʊˈkɔːld/"
+    },
     "mainframe": {
-     "zh": "主机，中央处理机",
+     "zh": "主机、大型机（早期装在大机房里的中央处理计算机）",
      "pos": "n.",
-     "ipa": "/ˈmeɪnfɹˌeɪm/"
+     "ipa": "/ˈmeɪnfreɪm/"
+    },
+    "machines": {
+     "zh": "机器（machine 的复数，此处指计算机设备）",
+     "pos": "n.",
+     "ipa": "/məˈʃiːnz/"
     }
    },
-   "explanation": "**句型**：简单句，so-called 作定语。\n**词组**：so-called「所谓的」；mainframe「主机」。"
+   "explanation": "**重点单词**：so-called：所谓的；mainframe：主机；machines：机器。\n**语法**：These were... 为「主系表」结构的过去时句子，were 是 be 的过去式；so-called 作定语修饰 mainframe machines，意为「人们所称的」。\n**整句意思**：这些就是人们常说的「主机」。"
   },
   {
    "en": "Mainframe computers were very large indeed, often occupying whole air-conditioned rooms, employing full-time technicians and run on specially-written software.",
    "zh": "计算机主机确实很大，常常占据了装有空调的多间房间，雇用专职的技师，而且得用专门编写的软件才能运行。",
    "words": {
     "mainframe": {
-     "zh": "主机，中央处理机",
+     "zh": "主机、大型机（早期的大型中央计算机）",
      "pos": "n.",
-     "ipa": "/ˈmeɪnfɹˌeɪm/"
+     "ipa": "/ˈmeɪnfreɪm/"
+    },
+    "indeed": {
+     "zh": "确实、实在（用来加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
+    },
+    "occupying": {
+     "zh": "占据、占用（occupy 的现在分词，指占满整个空间）",
+     "pos": "v.",
+     "ipa": "/ˈɒkjupaɪɪŋ/"
+    },
+    "air-conditioned": {
+     "zh": "装有空调的（复合形容词，用连字符连接）",
+     "pos": "adj.",
+     "ipa": "/ˈeə kənˌdɪʃənd/"
+    },
+    "employing": {
+     "zh": "雇用（employ 的现在分词，指聘用人员）",
+     "pos": "v.",
+     "ipa": "/ɪmˈplɔɪɪŋ/"
+    },
+    "full-time": {
+     "zh": "专职的、全职的（区别于兼职 part-time）",
+     "pos": "adj.",
+     "ipa": "/ˌfʊlˈtaɪm/"
     },
     "technicians": {
-     "zh": "技师",
+     "zh": "技术员、技师（technician 的复数，负责维护机器的人）",
      "pos": "n.",
-     "ipa": "/tɛknˈɪʃən/"
+     "ipa": "/tekˈnɪʃnz/"
     },
     "software": {
-     "zh": "软件",
+     "zh": "软件（计算机程序的总称，不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈsɔftwˌɛɹ/"
+     "ipa": "/ˈsɒftweə(r)/"
     }
    },
-   "explanation": "**句型**：现在分词短语 occupying... 与 employing... 作伴随状语；and run on... 为过去分词，与 were very large 并列、共用 were（即 were run on，一般过去时被动语态），而非与前两个分词短语并列。\n**词组**：run on「靠……运行」；full-time「全职的」；air-conditioned「装有空调的」。"
+   "explanation": "**重点单词**：indeed：确实；occupying：占据；employing：雇用；full-time：专职的。\n**短语**：air-conditioned rooms「装有空调的房间」；run on...「靠……运行」；specially-written「专门编写的」。\n**语法**：often occupying...、employing... and run on... 是三个并列成分，补充说明主机的特点；air-conditioned、full-time、specially-written 都是带连字符的复合形容词，作定语；run 用原形是因为前有 and，与 occupying、employing 保持并列一致。\n**整句意思**：主机可真够大的，往往要占满整间装着空调的机房，得配备专职技师，还必须用专门编写的软件才能运行。"
   },
   {
    "en": "Though these large machines still exist, many of their functions have been taken over by small powerful personal computers, commonly known as PCs.",
    "zh": "虽然这种大计算机仍然存在，但它们的许多功能已被体积小但功能齐全的个人电脑——即我们常说的PC机——所代替了。",
-   "words": {},
-   "explanation": "**句型**：Though 引导让步状语从句；主句为现在完成时被动语态 have been taken over；commonly known as PCs 作后置定语。\n**词组**：take over「接管，取代」；be known as「被称为」。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不能与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "exist": {
+     "zh": "存在、仍然有（指至今还在使用）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzɪst/"
+    },
+    "functions": {
+     "zh": "功能、用途（function 的复数，指机器能完成的各项工作）",
+     "pos": "n.",
+     "ipa": "/ˈfʌŋkʃnz/"
+    },
+    "taken over": {
+     "zh": "接管、取代（take over 的过去分词，此处指功能被个人电脑接替）",
+     "pos": "phr.",
+     "ipa": "/ˌteɪkən ˈəʊvə/"
+    },
+    "powerful": {
+     "zh": "功能强大的、强有力的（指性能强劲）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfl/"
+    },
+    "personal": {
+     "zh": "个人的、私人的（personal computers 即个人电脑）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːsənl/"
+    },
+    "commonly": {
+     "zh": "通常、一般地（表示大家普遍这样叫）",
+     "pos": "adv.",
+     "ipa": "/ˈkɒmənli/"
+    },
+    "known as": {
+     "zh": "被称为、以……之名为人所知（be known as 的省略形式）",
+     "pos": "phr.",
+     "ipa": "/ˌnəʊn əz/"
+    }
+   },
+   "explanation": "**重点单词**：though：虽然；functions：功能；taken over：取代；personal：个人的。\n**短语**：take over「接管、取代」；be known as「被称为」；personal computers「个人电脑」。\n**语法**：Though 引导让步状语从句；主句谓语 have been taken over 是现在完成时的被动语态，强调过去发生的变化对现在造成的影响；commonly known as PCs 是过去分词短语，作补充说明成分，相当于 which are commonly known as PCs。\n**课文背景**：PC 即 Personal Computer（个人电脑），20世纪70年代末随微处理器技术兴起，体积小、价格低，逐渐走进普通家庭，取代了只供大机构使用的大型主机。\n**整句意思**：虽然那些大型计算机至今还在，但它们的好多功能早被小巧而强劲的个人电脑，也就是我们常说的 PC 机，给接管了。"
   },
   {
    "en": "In 1975, a primitive machine called the Altair, was launched in the USA.",
    "zh": "1975年，美国推出了一台被称为「牛郎星」的原始机型。",
-   "words": {},
-   "explanation": "**句型**：过去分词短语 called the Altair 作后置定语；谓语为被动语态 was launched。\n**词组**：be launched「被推出，上市」；primitive「原始的」。"
+   "words": {
+    "primitive": {
+     "zh": "原始的、简陋的（指设备结构简单、功能很有限）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "machine": {
+     "zh": "机器、机械装置（此指早期的计算机）",
+     "pos": "n.",
+     "ipa": "/məˈʃiːn/"
+    },
+    "called": {
+     "zh": "被称为、名叫（call 的过去分词，此处作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "Altair": {
+     "zh": "牛郎星（世界第一台微型计算机的名字，取自恒星名）",
+     "pos": "n.",
+     "ipa": "/ælˈteə/"
+    },
+    "launched": {
+     "zh": "推出、发布（launch 的过去式被动，指产品投放市场）",
+     "pos": "v.",
+     "ipa": "/lɔːntʃt/"
+    },
+    "USA": {
+     "zh": "美国（United States of America 的缩写）",
+     "pos": "n.",
+     "ipa": "/ˌjuː es ˈeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：primitive：原始的、简陋的；launched：推出、发布；Altair：「牛郎星」（电脑的名字）。\n**短语**：be launched 被推出上市；called the Altair 被称为「牛郎星」；in the USA 在美国。\n**语法**：was launched 是一般过去时的被动语态，机器是「被推出」的；called the Altair 是过去分词短语作后置定语，修饰 machine，相当于 which was called the Altair。\n**课文背景**：Altair 是1975年美国推出的世界上第一台微型计算机，名字取自「牛郎星」这颗恒星。\n**整句意思**：1975年，一台名叫「牛郎星」的简陋机器在美国问世了。"
   },
   {
    "en": "It can properly be described as the first 'home computer' and it pointed the way to the future.",
    "zh": "严格地说起来，它可以被称为第一台「家用电脑」，而且它也指了今后的方向。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；前一分句为含情态动词的被动语态 can be described as。\n**词组**：be described as「被描述为」；point the way to「指明方向」。"
+   "words": {
+    "properly": {
+     "zh": "恰当地、严格地说（表示按真正的标准来看）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒpəli/"
+    },
+    "described": {
+     "zh": "描述、称为（describe 的过去分词，用于被动结构）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "home computer": {
+     "zh": "家用电脑（供家庭使用的个人计算机）",
+     "pos": "phr.",
+     "ipa": "/ˌhəʊm kəmˈpjuːtə/"
+    },
+    "pointed": {
+     "zh": "指、指向（point 的过去式，此处指指明方向）",
+     "pos": "v.",
+     "ipa": "/ˈpɔɪntɪd/"
+    },
+    "way": {
+     "zh": "道路、路线（此处比喻发展方向）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "future": {
+     "zh": "未来、将来",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃə/"
+    }
+   },
+   "explanation": "**重点单词**：properly：严格地说、恰当地；described：描述、称为；pointed：指明；future：未来。\n**短语**：be described as... 被描述为/被称作……；point the way to... 为……指明方向。\n**语法**：情态动词 can 后接被动结构 be described，表示「可以被称作」；全句由 and 连接两个并列分句，前一分句评价它的地位，后一分句说明它的影响。\n**整句意思**：严格来说，它可以算得上第一台「家用电脑」，而且为计算机未来的发展指明了方向。"
   },
   {
    "en": "This was followed, at the end of the 1970s, by a machine called an Apple.",
    "zh": "70年代末，在牛郎星之后又出现了一种被称为「苹果」的机型。",
-   "words": {},
-   "explanation": "**句型**：被动语态 was followed by「随后出现的是」；called an Apple 作后置定语。\n**词组**：be followed by「紧接着是」。"
+   "words": {
+    "followed": {
+     "zh": "紧随其后、接着出现（follow 的过去式被动）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊd/"
+    },
+    "end": {
+     "zh": "末尾、末期（the end of the 1970s 即70年代末）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "machine": {
+     "zh": "机器、机型",
+     "pos": "n.",
+     "ipa": "/məˈʃiːn/"
+    },
+    "called": {
+     "zh": "被称为、名叫（call 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "Apple": {
+     "zh": "苹果（此处指苹果公司推出的计算机）",
+     "pos": "n.",
+     "ipa": "/ˈæpl/"
+    }
+   },
+   "explanation": "**重点单词**：followed：紧随其后出现；end：末期；Apple：「苹果」。\n**短语**：be followed by... 随后出现了……；at the end of the 1970s 在20世纪70年代末。\n**语法**：被动语态 was followed by 表示「在……之后接着发生/出现」；at the end of the 1970s 是插入的时间状语，前后用逗号隔开；called an Apple 是过去分词短语作后置定语，修饰 machine。\n**整句意思**：到了70年代末，「牛郎星」之后又紧接着出现了一种叫「苹果」的机器。"
   },
   {
    "en": "In the early 1980s, the computer giant, IBM produced the world's first Personal Computer.",
    "zh": "80年代初，计算机行业的王牌公司美国国际商用机器公司（IBM）生产出了世界上第一台个人电脑。",
    "words": {
-    "ibm": {
-     "zh": "(美国)国际商用机器公司（International Business Machines）",
-     "pos": "",
-     "ipa": "/ˈaɪbˌiˌɛm/"
+    "early": {
+     "zh": "早期的、初期的（the early 1980s 指80年代初）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "giant": {
+     "zh": "巨头、大公司（指行业内规模和地位领先的企业）",
+     "pos": "n.",
+     "ipa": "/ˈdʒaɪənt/"
+    },
+    "IBM": {
+     "zh": "美国国际商用机器公司（International Business Machines 的缩写）",
+     "pos": "n.",
+     "ipa": "/ˌaɪ biː ˈem/"
+    },
+    "produced": {
+     "zh": "生产、制造（produce 的过去式）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːst/"
+    },
+    "world's": {
+     "zh": "世界的（world 的名词所有格形式，修饰 first）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːldz/"
+    },
+    "Personal Computer": {
+     "zh": "个人电脑（简称 PC，供个人使用的计算机）",
+     "pos": "phr.",
+     "ipa": "/ˌpɜːsənl kəmˈpjuːtə/"
     }
    },
-   "explanation": "**句型**：the computer giant 与 IBM 为同位关系；主句为「主谓宾」。\n**词组**：in the early 1980s「20 世纪 80 年代初」。"
+   "explanation": "**重点单词**：early：初期的；giant：巨头、王牌企业；produced：生产、推出；Personal Computer：个人电脑。\n**短语**：computer giant 计算机行业巨头；the world's first 世界上第一台；the early 1980s 20世纪80年代初。\n**语法**：produced 用一般过去时叙述历史事实；the computer giant, IBM 中 IBM 是 giant 的同位语，进一步说明这家公司是谁；world's 是名词所有格，修饰 first，构成「世界上第一台」。\n**课文背景**：IBM 是美国老牌计算机公司，它推出的 PC（Personal Computer）后来成了「个人电脑」的代名词。\n**整句意思**：80年代初，计算机巨头 IBM 生产出了世界上第一台个人电脑。"
   },
   {
    "en": "This ran on an 'operating system' called DOS, produced by a then small company named Microsoft.",
    "zh": "这种电脑采用了一种被称为磁盘操作系统（DOS）的工作程序，而这种程序是由当时规模不大的微软公司生产的。",
    "words": {
-    "dos": {
-     "zh": "磁盘操作系统（Disk Operating System）",
-     "pos": "",
-     "ipa": "/ˈdɔs/"
+    "ran on": {
+     "zh": "运行、采用（run on 的过去式，指电脑以某系统驱动运行）",
+     "pos": "phr.",
+     "ipa": "/ræn ɒn/"
     },
-    "microsoft": {
-     "zh": "(美国)微软公司",
+    "operating system": {
+     "zh": "操作系统（管理电脑软硬件的核心程序）",
+     "pos": "phr.",
+     "ipa": "/ˈɒpəreɪtɪŋ ˈsɪstəm/"
+    },
+    "DOS": {
+     "zh": "磁盘操作系统（Disk Operating System 的缩写）",
      "pos": "n.",
-     "ipa": "/ˈmaɪkɹˌoʊsˈɔft/"
+     "ipa": "/dɒs/"
+    },
+    "produced": {
+     "zh": "生产、开发（produce 的过去分词，此处作后置定语）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːst/"
+    },
+    "then": {
+     "zh": "当时的（此处作形容词修饰 company，指「那时还」）",
+     "pos": "adj.",
+     "ipa": "/ðen/"
+    },
+    "named": {
+     "zh": "名叫……的（name 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/neɪmd/"
+    },
+    "Microsoft": {
+     "zh": "微软（美国软件公司，后来成为软件业巨头）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkrəʊsɒft/"
     }
    },
-   "explanation": "**句型**：called DOS 作 operating system 的后置定语；produced by... 与 named Microsoft 均为过去分词短语作定语。\n**词组**：run on「在……上运行」；then small company「当时还小的一家公司」。"
+   "explanation": "**重点单词**：ran on：采用……运行；operating system：操作系统；then：当时的；named：名叫……的。\n**短语**：run on an operating system 用某种操作系统运行；called DOS 名叫 DOS 的；named Microsoft 名叫微软的。\n**语法**：ran 是 run 的过去式；produced by a then small company 与 named Microsoft 都是过去分词短语作后置定语，分别修饰 DOS 和 company；then 在此作形容词用，表示「当时的」，a then small company 即「当时还规模不大的公司」。\n**整句意思**：这台电脑运行的是一套叫 DOS 的操作系统，它出自当时规模还很小的一家名叫微软的公司。"
   },
   {
    "en": "The IBM Personal Computer was widely copied.",
    "zh": "IBM的个人电脑被大规模地模仿。",
    "words": {
-    "ibm": {
-     "zh": "(美国)国际商用机器公司（International Business Machines）",
-     "pos": "",
-     "ipa": "/ˈaɪbˌiˌɛm/"
+    "IBM": {
+     "zh": "美国国际商用机器公司（缩写，著名计算机巨头）",
+     "pos": "n.",
+     "ipa": "/ˌaɪ biː ˈem/"
+    },
+    "Personal Computer": {
+     "zh": "个人电脑（简称 PC）",
+     "pos": "phr.",
+     "ipa": "/ˌpɜːsənl kəmˈpjuːtə/"
+    },
+    "widely": {
+     "zh": "广泛地、大规模地（表示模仿的范围极大）",
+     "pos": "adv.",
+     "ipa": "/ˈwaɪdli/"
+    },
+    "copied": {
+     "zh": "复制、仿制（copy 的过去分词，指其他厂商照搬其设计）",
+     "pos": "v.",
+     "ipa": "/ˈkɒpid/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 was copied，widely 修饰 copied。\n**词组**：be widely copied「被广泛仿制」。"
+   "explanation": "**重点单词**：widely：大规模地、广泛地；copied：被仿制、模仿。\n**短语**：be widely copied 被大规模仿制。\n**语法**：一般过去时被动语态 was copied，电脑是「被模仿」的对象；模仿者是其他厂商，施动者不重要，故用被动且不写出来；widely 是副词，修饰 copied，说明模仿范围之广。\n**整句意思**：IBM 的个人电脑被其他厂商大量地照搬仿制。"
   },
   {
    "en": "From those humble beginnings, we have seen the development of the user-friendly home computers and multimedia machines which are in common use today.",
    "zh": "从那些简陋的初级阶段，我们看到了现在都已普及的、使用简便的家用电脑和多媒体的微机的发展。",
    "words": {
-    "multimedia": {
-     "zh": "多媒体的",
+    "from": {
+     "zh": "从、自（表示起点，与 from those beginnings 搭配）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "humble": {
+     "zh": "简陋的、不起眼的（此指起点低、条件简单）",
      "pos": "adj.",
-     "ipa": "/ˌmʌltimˈidiə/"
+     "ipa": "/ˈhʌmbl/"
+    },
+    "beginnings": {
+     "zh": "起点、初期阶段（beginning 的复数，指事物发展的开端）",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɪŋz/"
+    },
+    "development": {
+     "zh": "发展、开发（指技术不断进步的过程）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "user-friendly": {
+     "zh": "使用方便的、易于操作的（为使用者着想的设计）",
+     "pos": "adj.",
+     "ipa": "/ˌjuːzəˈfrendli/"
+    },
+    "multimedia": {
+     "zh": "多媒体的、多媒体（指综合文字、声音、图像的技术）",
+     "pos": "adj.",
+     "ipa": "/ˌmʌltiˈmiːdiə/"
+    },
+    "machines": {
+     "zh": "机器（machine 的复数，此指计算机类设备）",
+     "pos": "n.",
+     "ipa": "/məˈʃiːnz/"
+    },
+    "in common use": {
+     "zh": "普遍使用、通用（被大家广泛使用的状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈkɒmən juːz/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 home computers and multimedia machines；主句为现在完成时。\n**词组**：in common use「被普遍使用」；user-friendly「使用简便的」。"
+   "explanation": "**重点单词**：humble：简陋的、不起眼的；beginnings：起点、初期；user-friendly：使用方便的；in common use：普遍使用的。\n**短语**：humble beginnings = 简陋的初级阶段；user-friendly home computers = 使用简便的家用电脑；in common use = 被普遍使用。\n**语法**：we have seen 用现在完成时，强调从过去持续到今天的发展过程；which are in common use today 是定语从句，同时修饰 home computers 和 multimedia machines。\n**整句意思**：从最初那些不起眼的起点出发，我们见证了如今已普及、操作简便的家用电脑和多媒体机器的发展历程。"
   },
   {
    "en": "Considering how recent these developments are, it is even more remarkable that as long ago as the 1960s, an Englishman, Leon Bagrit, was able to predict some of the uses of computers which we know today.",
    "zh": "想一想这些发展的时间多么短，就更觉得英国人莱昂·巴格瑞特有着非凡的能力，他在60年代就能预言我们今天知道的计算机的一些用途。",
-   "words": {},
-   "explanation": "**句型**：Considering + 从句作状语「考虑到……」；it 为形式主语，that 从句为真正主语；an Englishman 与 Leon Bagrit 同位；which 引导定语从句修饰 uses。\n**词组**：as long ago as「早在」；be able to do sth「能够做某事」。"
+   "words": {
+    "considering": {
+     "zh": "考虑到、鉴于（介词用法，后接从句表示前提）",
+     "pos": "prep.",
+     "ipa": "/kənˈsɪdərɪŋ/"
+    },
+    "recent": {
+     "zh": "最近的、新近的（指时间上离现在很近）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "remarkable": {
+     "zh": "非凡的、令人惊叹的（值得称奇的）",
+     "pos": "adj.",
+     "ipa": "/rɪˈmɑːkəbl/"
+    },
+    "as long ago as": {
+     "zh": "早在（强调时间早得超出预期）",
+     "pos": "phr.",
+     "ipa": "/əz lɒŋ əˈɡəʊ æz/"
+    },
+    "Englishman": {
+     "zh": "英国人（男性，English 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃmən/"
+    },
+    "Leon Bagrit": {
+     "zh": "莱昂·巴格瑞特（英国计算机制造业先驱，人名）",
+     "pos": "n.",
+     "ipa": "/ˈliːɒn ˈbæɡrɪt/"
+    },
+    "was able to": {
+     "zh": "能够、得以（be able to 的过去式，表示具备了能力）",
+     "pos": "phr.",
+     "ipa": "/wɒz ˈeɪbl tuː/"
+    },
+    "predict": {
+     "zh": "预言、预测（提前说出尚未发生的事）",
+     "pos": "v.",
+     "ipa": "/prɪˈdɪkt/"
+    },
+    "uses": {
+     "zh": "用途、用法（use 作名词的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈjuːsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：considering：考虑到；remarkable：非凡的、令人惊叹的；as long ago as：早在；predict：预言。\n**短语**：as long ago as the 1960s = 早在20世纪60年代；be able to do = 能够做某事。\n**语法**：Considering how recent these developments are 中 considering 作介词「考虑到」，后接 how 引导的从句；it is remarkable that... 中 it 是形式主语，真正的主语是 that 从句；an Englishman, Leon Bagrit 是同位语结构；which we know today 是定语从句，修饰 uses of computers。\n**课文背景**：莱昂·巴格瑞特是英国计算机公司 ICL 的负责人，在60年代就对计算机的未来作出了惊人的预言，而个人电脑当时尚未问世。\n**整句意思**：想想这些发展才出现没多久，那就更令人惊叹了：早在60年代，英国人莱昂·巴格瑞特就已经预言了我们今天所知道的计算机的一些用途。"
   },
   {
    "en": "Bagrit dismissed the idea that computers would learn to 'think' for themselves and would 'rule the world', which people liked to believe in those days.",
    "zh": "巴格瑞特根本不接受计算机可以学会自己去「思考」和计算可以「统治世界」这种想法，而这种想法是当时的人们都愿意相信的。",
-   "words": {},
-   "explanation": "**句型**：that 引导同位语从句，说明 idea 的内容，从句中两个 would 并列；which 引导非限制性定语从句，指代 the idea。\n**词组**：dismiss the idea「拒绝接受这种想法」；for themselves「独立地」；in those days「在那时」。"
+   "words": {
+    "dismissed": {
+     "zh": "不予理会、拒绝接受（dismiss 的过去式，指认为某想法不值得考虑）",
+     "pos": "v.",
+     "ipa": "/dɪsˈmɪst/"
+    },
+    "idea": {
+     "zh": "想法、观念（指一种看法或主张）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
+    "learn": {
+     "zh": "学会、学习（逐步掌握某种能力）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
+    },
+    "think": {
+     "zh": "思考、思索（引号中指机器像人一样思维）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "rule": {
+     "zh": "统治、支配（指控制一切、当家作主）",
+     "pos": "v.",
+     "ipa": "/ruːl/"
+    },
+    "believe in": {
+     "zh": "相信、信奉（相信某观念存在或可行）",
+     "pos": "phr.",
+     "ipa": "/bɪˈliːv ɪn/"
+    },
+    "in those days": {
+     "zh": "在那个年代、当时（指过去某段时期）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðəʊz deɪz/"
+    }
+   },
+   "explanation": "**重点单词**：dismissed：不接受、摒弃；rule：统治；believe in：相信、信奉。\n**短语**：learn to think for themselves = 学会独立思考；rule the world = 统治世界；in those days = 在当时。\n**语法**：that computers would learn to 'think'... and would 'rule the world' 是同位语从句，说明 idea 的具体内容；两个 would 并列表达从过去角度看的将来；which people liked to believe in those days 是非限定性定语从句，which 指代前面整个 idea。\n**整句意思**：巴格瑞特对「计算机能学会自己思考、统治世界」这种当时人们乐于相信的说法，完全不买账。"
   },
   {
    "en": "Bagrit foresaw a time when computers would be small enough to hold in the hand, when they would be capable of providing information about traffic jams and suggesting alternative routes, when they would be used in hospitals to help doctors to diagnose illnesses, when they would relieve office workers and accountants of dull, repetitive clerical work.",
    "zh": "巴格瑞特预示有一天计算机可以小到拿在手上，计算机可以使办公室人员和会计免除那些枯燥、重复的劳动。",
    "words": {
+    "foresaw": {
+     "zh": "预见、预知（foresee 的过去式，指提前看到未来的情况）",
+     "pos": "v.",
+     "ipa": "/fɔːˈsɔː/"
+    },
+    "capable of": {
+     "zh": "有能力的、能够（be capable of doing 能够做某事）",
+     "pos": "phr.",
+     "ipa": "/ˈkeɪpəbl əv/"
+    },
+    "traffic jams": {
+     "zh": "交通堵塞、堵车（traffic 交通 + jam 堵塞）",
+     "pos": "phr.",
+     "ipa": "/ˈtræfɪk dʒæmz/"
+    },
     "alternative": {
-     "zh": "选择的",
+     "zh": "可替代的、其他的（alternative routes 指别的可选路线）",
      "pos": "adj.",
-     "ipa": "/ɔltˈɝnətɪv/"
+     "ipa": "/ɔːlˈtɜːnətɪv/"
     },
     "diagnose": {
-     "zh": "诊断",
+     "zh": "诊断（指医生判断疾病）",
      "pos": "v.",
-     "ipa": "/ˌdaɪəɡnˈoʊs/"
+     "ipa": "/ˈdaɪəɡnəʊz/"
+    },
+    "illnesses": {
+     "zh": "疾病（illness 的复数，指各种病症）",
+     "pos": "n.",
+     "ipa": "/ˈɪlnəsɪz/"
     },
     "relieve": {
-     "zh": "减轻",
+     "zh": "解除、使免除（relieve sb. of sth. 使某人摆脱某事）",
      "pos": "v.",
-     "ipa": "/ɹɪlˈiv/"
+     "ipa": "/rɪˈliːv/"
     },
-    "accountants": {
-     "zh": "会计",
-     "pos": "n.",
-     "ipa": "/əkˈaʊntənt/"
+    "dull": {
+     "zh": "枯燥的、单调乏味的（形容工作没有趣味）",
+     "pos": "adj.",
+     "ipa": "/dʌl/"
     },
     "repetitive": {
-     "zh": "重复的",
+     "zh": "重复的、反复的（指同样动作一再重复）",
      "pos": "adj.",
-     "ipa": "/ɹɪpˈɛtɪtɪv/"
+     "ipa": "/rɪˈpetətɪv/"
     },
-    "clerical": {
-     "zh": "办公室工作的",
-     "pos": "adj.",
-     "ipa": "/ˈklɛɹəkəl/"
+    "clerical work": {
+     "zh": "文书工作、案头工作（办公室里抄抄写写的杂务）",
+     "pos": "phr.",
+     "ipa": "/ˈklerɪkl wɜːk/"
     }
    },
-   "explanation": "**句型**：四个并列的 when 引导定语从句，同修饰 a time；从句中均用过去将来时 would。\n**词组**：be capable of doing sth「能够做某事」；relieve sb of sth「使某人摆脱某事」；enough to do「足以……」。"
+   "explanation": "**重点单词**：foresaw：预见；alternative：可供替代的；diagnose：诊断；relieve：使免除。\n**短语**：be capable of doing = 有能力做某事；traffic jams = 交通堵塞；relieve sb. of sth. = 使某人免除某事；clerical work = 文书工作。\n**语法**：本句用四个 when 引导的定语从句并列修饰 a time，构成排比，铺陈对未来的种种设想；would 表示从过去设想的将来；small enough to hold in the hand 是「形容词 + enough + 不定式」结构，意为「小到足以拿在手里」。\n**整句意思**：巴格瑞特预见到这样一个时代：电脑小到能握在手里，能报告堵车路况并推荐别的路线，能进医院帮医生诊断疾病，还能把上班族和会计从枯燥重复的案头劳动中解放出来。"
   },
   {
    "en": "All these computer uses have become commonplace.",
    "zh": "计算机的所有这些功能现在都变得很平常。",
-   "words": {},
-   "explanation": "**句型**：现在完成时 have become，表示已成为的状态。\n**词组**：become commonplace「变得司空见惯」。"
+   "words": {
+    "all": {
+     "zh": "所有的、全部的（修饰 these computer uses）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "computer": {
+     "zh": "计算机、电脑（本课核心话题词）",
+     "pos": "n.",
+     "ipa": "/kəmˈpjuːtə/"
+    },
+    "uses": {
+     "zh": "用途、功能（use 作名词的复数，指计算机的各项功能）",
+     "pos": "n.",
+     "ipa": "/ˈjuːsɪz/"
+    },
+    "have become": {
+     "zh": "已经变得（become 的现在完成时，强调变化已发生）",
+     "pos": "phr.",
+     "ipa": "/həv bɪˈkʌm/"
+    },
+    "commonplace": {
+     "zh": "平常的、司空见惯的（常见到不再令人惊奇）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmənpleɪs/"
+    }
+   },
+   "explanation": "**重点单词**：uses：用途、功能；have become：已经变得；commonplace：司空见惯的、不足为奇的。\n**语法**：have become 是现在完成时，表示「已经变成」并且这种状态延续至今；本句为主系表结构，commonplace 作表语。\n**整句意思**：如今，电脑的这些用途全都已经习以为常了。"
   },
   {
    "en": "Of course, Leon Bagrit could not possibly have foreseen the development of the Internet, the worldwide system that enables us to communicate instantly with anyone in any part of the world by using computers linked to telephone networks.",
    "zh": "当然了，莱昂·巴格瑞特根本没有可能预测到国际交互网——就是把计算机连结到电话线路上，以便和世界上任何一个地方的人立即进行联系的一个世界范围的通讯系统——的发展。",
    "words": {
-    "internet": {
-     "zh": "国际交互网",
-     "pos": "n.",
-     "ipa": "/ˈɪntɚnˌɛt/"
+    "of course": {
+     "zh": "当然、不用说（表示理所当然的语气）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "possibly": {
+     "zh": "可能、或许（not possibly = 绝不可能，加强否定）",
+     "pos": "adv.",
+     "ipa": "/ˈpɒsəbli/"
+    },
+    "foreseen": {
+     "zh": "预见（foresee 的过去分词，与 could have 连用）",
+     "pos": "v.",
+     "ipa": "/fɔːˈsiːn/"
+    },
+    "worldwide": {
+     "zh": "全世界的、遍及全球的（修饰 system，强调范围之大）",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːldwaɪd/"
+    },
+    "enables": {
+     "zh": "使能够（enable 的第三人称单数，enable sb. to do 使某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪblz/"
+    },
+    "communicate": {
+     "zh": "交流、通讯（communicate with sb. 与某人联系）",
+     "pos": "v.",
+     "ipa": "/kəˈmjuːnɪkeɪt/"
+    },
+    "instantly": {
+     "zh": "立即、瞬间地（强调几乎零延迟）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    },
+    "linked": {
+     "zh": "连接、联结（link 的过去分词，be linked to 与……相连）",
+     "pos": "v.",
+     "ipa": "/lɪŋkt/"
     },
     "networks": {
-     "zh": "网络",
+     "zh": "网络、网状系统（network 的复数，此处指电话网络）",
      "pos": "n.",
-     "ipa": "/ˈnɛtwˌɝk/"
+     "ipa": "/ˈnetwɜːks/"
     }
    },
-   "explanation": "**句型**：could not possibly have done 表示对过去的推测「根本不可能……」；the worldwide system 作 the Internet 的同位语；that 引导定语从句；linked to... 为过去分词短语作后置定语。\n**词组**：enable sb to do sth「使某人能够做某事」；communicate with「与……交流」；be linked to「连接到」。"
+   "explanation": "**重点单词**：foreseen：预见；enables：使能够；worldwide：全球的；linked：连接的。\n**短语**：could not possibly have foreseen = 绝不可能预见到；communicate with sb. = 与某人交流；be linked to = 与……相连接。\n**语法**：could not possibly have foreseen 是情态动词 + 完成式，表示对过去情况的推断「根本不可能已经预见到」；the worldwide system 是 the Internet 的同位语；that enables us to communicate... 是定语从句修饰 system；linked to telephone networks 是过去分词短语作后置定语，修饰 computers。\n**整句意思**：当然，巴格瑞特无论如何也料不到互联网的发展——那种把电脑接到电话网络上、让我们能瞬间与世界任何角落任何人取得联系的全球性通讯系统。"
   },
   {
    "en": "Nor could he have foreseen how we could use the Internet to obtain information on every known subject, so we can read it on a screen in our homes and even print it as well if we want to.",
    "zh": "他也无法预测到我们可以利用国际交互网获取有关任何已知专题的信息，以便在家里的屏幕上阅读，如果愿意的话甚至可以将其打印出来。",
    "words": {
+    "nor": {
+     "zh": "也不（用于句首引出倒装，承接上文的否定，表示同样不）",
+     "pos": "adv.",
+     "ipa": "/nɔː/"
+    },
+    "foreseen": {
+     "zh": "预见、预知（foresee 的过去分词，指事先料想到）",
+     "pos": "v.",
+     "ipa": "/fɔːˈsiːn/"
+    },
     "internet": {
-     "zh": "国际交互网",
+     "zh": "国际互联网（即因特网，通常与 the 连用）",
      "pos": "n.",
-     "ipa": "/ˈɪntɚnˌɛt/"
+     "ipa": "/ˈɪntənet/"
+    },
+    "obtain": {
+     "zh": "获得、得到（正式用语，指通过一定方式获取）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪn/"
+    },
+    "information": {
+     "zh": "信息、资料（不可数名词，常与 on/about 连用表示“关于……的信息”）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfəˈmeɪʃən/"
+    },
+    "subject": {
+     "zh": "主题、专题（指谈论或研究的题目）",
+     "pos": "n.",
+     "ipa": "/ˈsʌbdʒɪkt/"
+    },
+    "screen": {
+     "zh": "屏幕（指计算机等的显示面）",
+     "pos": "n.",
+     "ipa": "/skriːn/"
+    },
+    "print": {
+     "zh": "打印、印刷（指把资料打到纸上）",
+     "pos": "v.",
+     "ipa": "/prɪnt/"
+    },
+    "as well": {
+     "zh": "也、还（置于句末，补充说明另一件事）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
     }
    },
-   "explanation": "**语法**：否定词 Nor 置于句首，句子部分倒装（could 提到主语 he 前）；could have foreseen 表示对过去的推测。\n**句型**：how 引导宾语从句；so 引导目的状语从句（相当于 so that，也可理解为结果）；if 引导条件状语从句，want to 后省略了 print it。\n**词组**：obtain information on「获取关于……的信息」；as well「也」。"
+   "explanation": "**重点单词**：foreseen：预见；obtain：获取；subject：专题；screen：屏幕。\n**短语**：obtain information on...「获取有关……的信息」；on a screen「在屏幕上」；as well「也、还」；if we want to 中 to 后省略了 print it，补全为 if we want to print it。\n**语法**：Nor 置于句首引起部分倒装，could he have foreseen 相当于 he could not have foreseen，承接上文的否定，意为“他也不能预料到”。could + have + 过去分词表示对过去情况的推测；how we could use the Internet... 是宾语从句，作 foreseen 的宾语；so 引导结果分句；句末 if we want to 为条件状语从句。\n**整句意思**：他同样料不到我们能靠互联网查到任何已知专题的信息，在家里的屏幕上就能阅读，愿意的话还能打印出来。"
   },
   {
    "en": "Computers have become smaller and smaller, more and more powerful and cheaper and cheaper.",
    "zh": "计算机已经变得体积越来越小，功能越来越多，价格越来越低。",
-   "words": {},
-   "explanation": "**语法**：「比较级 + and + 比较级」表示「越来越……」，三组并列。\n**词组**：more and more powerful「功能越来越强」。"
+   "words": {
+    "computers": {
+     "zh": "计算机、电脑（computer 的复数，指电子计算机）",
+     "pos": "n.",
+     "ipa": "/kəmˈpjuːtəz/"
+    },
+    "become": {
+     "zh": "变得、成为（系动词，后接形容词表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
+    },
+    "smaller": {
+     "zh": "更小的（small 的比较级，指体积变小）",
+     "pos": "adj.",
+     "ipa": "/ˈsmɔːlə/"
+    },
+    "more and more powerful": {
+     "zh": "越来越强大（more and more + 多音节形容词，表程度递增）",
+     "pos": "phr.",
+     "ipa": "/mɔː ənd mɔː ˈpaʊəfl/"
+    },
+    "cheaper and cheaper": {
+     "zh": "越来越便宜（cheaper 是 cheap 的比较级）",
+     "pos": "phr.",
+     "ipa": "/ˈtʃiːpə ənd ˈtʃiːpə/"
+    }
+   },
+   "explanation": "**重点单词**：become：变得；smaller：更小；cheaper：更便宜。\n**短语**：smaller and smaller「越来越小」；more and more powerful「越来越强大」；cheaper and cheaper「越来越便宜」。\n**语法**：本句连用三个“比较级 + and + 比较级”结构，表示“越来越……”；powerful 是多音节词，其比较级须借 more 构成，即 more and more powerful。have become 为现在完成时，强调这种变化从过去发生并延续到现在。\n**整句意思**：电脑如今越做越小，本领越来越大，价钱却越来越便宜。"
   },
   {
    "en": "This is what makes Leon Bagrit's predictions particularly remarkable.",
    "zh": "这就是莱昂·巴格瑞特的预测非凡的地方。",
-   "words": {},
-   "explanation": "**句型**：what 引导表语从句，what 在从句中作主语；make + 宾语 + 形容词（remarkable）作宾补。\n**词组**：make sth + adj.「使……变得……」。"
+   "words": {
+    "what": {
+     "zh": "……的事物（引导表语从句，相当于 the thing that）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "makes": {
+     "zh": "使得、使成为（make 的第三人称单数形式，用于 make + 宾语 + 形容词）",
+     "pos": "v.",
+     "ipa": "/meɪks/"
+    },
+    "Leon Bagrit": {
+     "zh": "莱昂·巴格瑞特（英国无线电与电视制造商，人名）",
+     "pos": "n.",
+     "ipa": "/ˈliːɒn ˈbæɡrɪt/"
+    },
+    "predictions": {
+     "zh": "预测、预言（prediction 的复数，指对未来事情的推断）",
+     "pos": "n.",
+     "ipa": "/prɪˈdɪkʃənz/"
+    },
+    "particularly": {
+     "zh": "尤其、特别地（强调程度比一般更深）",
+     "pos": "adv.",
+     "ipa": "/pəˈtɪkjələli/"
+    },
+    "remarkable": {
+     "zh": "非凡的、了不起的（指好得出人意料、值得注意）",
+     "pos": "adj.",
+     "ipa": "/rɪˈmɑːkəbl/"
+    }
+   },
+   "explanation": "**重点单词**：predictions：预测；remarkable：非凡的；particularly：尤其、格外。\n**语法**：what 引导表语从句，what = the thing that，并在从句中作主语，全句相当于 This is the thing that makes Leon Bagrit's predictions particularly remarkable。makes 后接“宾语 + 形容词”结构，即 makes...remarkable，表示“使……显得非凡”。\n**课文背景**：Leon Bagrit（莱昂·巴格瑞特）是英国无线电和电视制造商，20世纪50年代曾对计算机将变小、变便宜并进入普通家庭做出准确预测。\n**整句意思**：正是这一点让巴格瑞特的预言显得格外了不起。"
   },
   {
    "en": "If he, or someone like him, were alive today, he might be able to tell us what to expect in the next fifty years.",
    "zh": "如果他或是像他的什么人今天还活着的话，他大概可以告诉我们下一个50年后会发生什么事情。",
-   "words": {},
-   "explanation": "**语法**：虚拟语气，与现在事实相反：if 从句用 were，主句用 might + 动词原形。\n**词组**：tell sb what to expect「告诉某人会遇到什么」；in the next fifty years「在以后的 50 年里」。"
+   "words": {
+    "were": {
+     "zh": "是（be 的过去式；此为虚拟语气用法，表示与现在事实相反）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "alive": {
+     "zh": "活着的、在世的（表语形容词，只能作表语，不能放在名词前）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "someone like him": {
+     "zh": "像他这样的人（不定代词 someone 后接介词短语 like him 作后置定语）",
+     "pos": "phr.",
+     "ipa": "/ˈsʌmwʌn laɪk hɪm/"
+    },
+    "might": {
+     "zh": "可能、也许（may 的过去式，语气委婉，用于虚拟语气主句）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "be able to": {
+     "zh": "能够、会（相当于 can，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/biː ˈeɪbl tə/"
+    },
+    "expect": {
+     "zh": "预料、预期（指认为某事将会发生）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspekt/"
+    },
+    "in the next fifty years": {
+     "zh": "在今后的五十年里（in + 时间段表示未来期限）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə nekst ˈfɪfti jɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：alive：活着的；might：可能；expect：预料。\n**短语**：be able to do sth「能够做某事」；what to expect「会发生什么」（疑问词 + 不定式）；in the next fifty years「在今后五十年里」。\n**语法**：本句为与现在事实相反的虚拟语气：if 从句用过去式，be 动词一律用 were（If he...were alive today），主句用 might + 动词原形（he might be able to tell us），因为说话人知道他今天已不在人世。what to expect 是“疑问词 + 不定式”结构，作 tell 的直接宾语，相当于 what we should expect。or someone like him 为插入语，用逗号隔开，补充说明主语。\n**整句意思**：假如他和跟他一样有远见的人今天还健在，说不定就能告诉我们未来五十年会有哪些变化。"
   }
  ]
 }

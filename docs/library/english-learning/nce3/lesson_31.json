@@ -5,222 +5,863 @@
    "en": "True eccentrics never deliberately set out to draw attention to themselves.",
    "zh": "真正古怪的人从不有意引人注意。",
    "words": {
+    "true": {
+     "zh": "真正的、名副其实的（强调名副其实地符合某种特质）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    },
     "eccentrics": {
-     "zh": "行为古怪的人",
+     "zh": "古怪的人、行为怪异者（eccentric 的复数，指性格举止与众不同的人）",
      "pos": "n.",
-     "ipa": "/ɪksˈɛntɹɪk/"
+     "ipa": "/ɪˈsentrɪks/"
+    },
+    "never": {
+     "zh": "从不、决不（表示从来没有发生过）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "deliberately": {
+     "zh": "有意地、故意地（经过考虑后刻意去做）",
+     "pos": "adv.",
+     "ipa": "/dɪˈlɪbərətli/"
+    },
+    "set out": {
+     "zh": "打算、有意（set out to do sth 表示带着目的去做某事）",
+     "pos": "phr.",
+     "ipa": "/set aʊt/"
+    },
+    "draw": {
+     "zh": "吸引、引来（draw attention 引起别人的注意）",
+     "pos": "v.",
+     "ipa": "/drɔː/"
+    },
+    "attention": {
+     "zh": "注意、关注（别人把目光投向你的状态）",
+     "pos": "n.",
+     "ipa": "/əˈtenʃn/"
+    },
+    "themselves": {
+     "zh": "他们自己（反身代词，指主语 They 本身）",
+     "pos": "pron.",
+     "ipa": "/ðəmˈselvz/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）；不定式短语 to draw attention to themselves 作 set out 的宾语。\n**词组**：set out to do sth「打算，有意做某事」；draw attention to oneself「引人注意」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **lovable** (adj.) 可爱的"
+   "explanation": "**重点单词**：eccentrics：古怪的人；deliberately：有意地；draw：吸引；attention：注意。\n**短语**：set out to do sth = 有意做某事、存心做某事；draw attention to oneself = 吸引别人对自己的注意。\n**语法**：never 位于实义动词 set 前，表示全否定\"从不\"；to draw attention to themselves 是不定式作目的状语，说明\"做某事\"的目的。\n**整句意思**：真正行为古怪的人从来不会故意去引起别人对自己的注意。"
   },
   {
    "en": "They disregard social conventions without being conscious that they are doing anything extraordinary.",
    "zh": "他们不顾社会习俗，意识不到自己所作所为有什么特殊之处。",
    "words": {
     "disregard": {
-     "zh": "不顾，漠视",
+     "zh": "不顾、无视（不把……当回事，漠视规则）",
      "pos": "v.",
-     "ipa": "/ˌdɪsɹɪɡˈɑɹd/"
+     "ipa": "/ˌdɪsrɪˈɡɑːd/"
+    },
+    "social": {
+     "zh": "社会的（与人们共同生活相关的）",
+     "pos": "adj.",
+     "ipa": "/ˈsəʊʃl/"
     },
     "conventions": {
-     "zh": "习俗，风俗",
+     "zh": "习俗、惯例（convention 的复数，社会上约定俗成的规矩）",
      "pos": "n.",
-     "ipa": "/kənvˈɛnʃən/"
+     "ipa": "/kənˈvenʃnz/"
+    },
+    "without": {
+     "zh": "没有、不（介词，后接动名词表示\"未做某事\"）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
     },
     "conscious": {
-     "zh": "感觉到的，意识到的",
+     "zh": "意识到的、察觉到的（be conscious that... 表示\"意识到……\"）",
      "pos": "adj.",
-     "ipa": "/ˈkɑnʃəs/"
+     "ipa": "/ˈkɒnʃəs/"
+    },
+    "extraordinary": {
+     "zh": "不寻常的、特别的（超出普通水平、与众不同的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstrɔːdənri/"
     }
    },
-   "explanation": "**句型**：介词 without + 动名词短语作方式状语；that 引导宾语从句，作 conscious 的宾语。\n**语法**：anything extraordinary，形容词 extraordinary 后置修饰复合不定代词 anything。\n**词组**：be conscious that「意识到……」；social conventions「社会习俗」。"
+   "explanation": "**重点单词**：disregard：不顾、无视；conventions：习俗；conscious：意识到的；extraordinary：非同寻常的。\n**短语**：social conventions = 社会习俗；be conscious that... = 意识到……。\n**语法**：without 是介词，后面必须接动名词形式 being conscious，不能接从句或原形动词；that 引导宾语从句，具体说明\"意识到\"的内容；从句用现在进行时 are doing，强调此时此刻正在做的事。\n**整句意思**：他们无视社会习俗，而且自己根本没有察觉到自己的所作所为有什么与众不同。"
   },
   {
    "en": "This invariably wins them the love and respect of others, for they add colour to the dull routine of everyday life.",
    "zh": "他们总能赢得别人的喜爱与尊敬，因为他们给平淡单一的日常生活增添了色彩。",
    "words": {
     "invariably": {
-     "zh": "总是，经常地",
+     "zh": "总是、 invariably 一贯地（每次都如此，没有例外）",
      "pos": "adv.",
-     "ipa": "/ˌɪnvˈɛɹiəbli/"
+     "ipa": "/ɪnˈveərəbli/"
+    },
+    "wins": {
+     "zh": "赢得、获得（win 的第三人称单数，win sb sth 为某人赢得某物）",
+     "pos": "v.",
+     "ipa": "/wɪnz/"
+    },
+    "respect": {
+     "zh": "尊敬、尊重（对他人品行的敬重）",
+     "pos": "n.",
+     "ipa": "/rɪˈspekt/"
+    },
+    "others": {
+     "zh": "别人、其他人（other 的复数代词用法）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
+    },
+    "add": {
+     "zh": "添加、增添（add A to B 把 A 加到 B 上）",
+     "pos": "v.",
+     "ipa": "/æd/"
+    },
+    "dull": {
+     "zh": "单调的、乏味的（缺少变化、令人厌倦的）",
+     "pos": "adj.",
+     "ipa": "/dʌl/"
     },
     "routine": {
-     "zh": "常规，惯例",
+     "zh": "例行公事、日常琐事（每天都重复做的事情）",
      "pos": "n.",
-     "ipa": "/ɹutˈin/"
+     "ipa": "/ruːˈtiːn/"
+    },
+    "everyday": {
+     "zh": "日常的、每天的（作定语的形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈevrideɪ/"
     }
    },
-   "explanation": "**句型**：win sb sth 双宾语结构；for 为并列连词，引出原因分句。\n**词组**：add colour to「给……增添色彩」；the routine of everyday life「日常生活的惯例」。"
+   "explanation": "**重点单词**：invariably：总是；wins：赢得；dull：单调的；routine：日常琐事。\n**短语**：add colour to = 给……增添色彩；the routine of everyday life = 日常生活的常规琐事。\n**语法**：wins them the love and respect 是双宾语结构（win sb sth），them 是间接宾语，the love and respect 是直接宾语；for 是并列连词，引导表示原因的分句，语气比 because 弱，常用来补充说明理由。\n**整句意思**：这种态度总能让他们赢得别人的喜爱和尊重，因为他们给平淡无奇的日常生活平添了一抹亮色。"
   },
   {
    "en": "Up to the time of his death, Richard Colson was one of the most notable figures in our town.",
    "zh": "理查德·科尔森生前是我们镇上最有名望的人之一。",
-   "words": {},
-   "explanation": "**句型**：one of + 最高级 + 复数名词「最……的……之一」。\n**词组**：up to the time of「直到……的时候」；notable figures「名人，显要人物」。"
+   "words": {
+    "up to": {
+     "zh": "直到（up to the time of... 表示\"直到……的时候\"）",
+     "pos": "phr.",
+     "ipa": "/ˈʌp tə/"
+    },
+    "death": {
+     "zh": "死亡、去世（die 的名词形式）",
+     "pos": "n.",
+     "ipa": "/deθ/"
+    },
+    "richard colson": {
+     "zh": "理查德·科尔森（人名，本课主人公）",
+     "pos": "n.",
+     "ipa": "/ˈrɪtʃəd ˈkɒlsn/"
+    },
+    "notable": {
+     "zh": "著名的、显赫的（值得注意、有名望的）",
+     "pos": "adj.",
+     "ipa": "/ˈnəʊtəbl/"
+    },
+    "figures": {
+     "zh": "人物（figure 的复数，指有影响的重要人物）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡəz/"
+    },
+    "town": {
+     "zh": "城镇、镇子（比村庄大、比城市小的居民区）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    }
+   },
+   "explanation": "**重点单词**：death：去世；notable：显赫的；figures：人物。\n**短语**：up to the time of his death = 直到他去世为止；one of the most + adj. + 复数名词 = 最……的人/物之一。\n**语法**：one of 后接复数名词 figures，但中心词是 one，故谓语动词用单数 was；most notable 是形容词最高级形式，表示\"最著名的\"。\n**整句意思**：直到去世之前，理查德·科尔森一直是我们镇上最有名望的人物之一。"
   },
   {
    "en": "He was a shrewd and wealthy businessman, but most people in the town hardly knew anything about this side of his life.",
    "zh": "他是个精明能干、有钱的商人，但镇上大部分人对他生活中的这一个方面几乎一无所知。",
    "words": {
     "shrewd": {
-     "zh": "精明的",
+     "zh": "精明的、狡黠的（善于判断、精于算计的）",
      "pos": "adj.",
-     "ipa": "/ˈʃɹud/"
+     "ipa": "/ʃruːd/"
+    },
+    "wealthy": {
+     "zh": "富有的、有钱的（比 rich 更正式的说法）",
+     "pos": "adj.",
+     "ipa": "/ˈwelθi/"
+    },
+    "businessman": {
+     "zh": "商人、生意人（从事商业活动的人）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəsmæn/"
+    },
+    "hardly": {
+     "zh": "几乎不（半否定词，相当于 almost not）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "knew": {
+     "zh": "知道、了解（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "anything": {
+     "zh": "任何事情（常用在否定句中，hardly knew anything 即\"几乎什么都不知道\"）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "side": {
+     "zh": "方面、一面（指性格或生活的某个侧面）",
+     "pos": "n.",
+     "ipa": "/saɪd/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折。\n**语法**：hardly「几乎不」，半否定词，因含否定意味而与 anything 搭配。\n**词组**：know about「了解……」；this side of his life「他生活的这一面」。"
+   "explanation": "**重点单词**：shrewd：精明的；wealthy：富有的；hardly：几乎不。\n**短语**：know anything about... = 对……有所了解；this side of his life = 他生活中的这一面。\n**语法**：but 连接前后两个分句，表示转折对比；hardly 是半否定副词，hardly knew anything 相当于 knew almost nothing，即\"几乎一无所知\"，注意句中不能再与其他否定词连用。\n**整句意思**：他是个精明而富有的商人，不过镇上大多数人对他生活中的这一面几乎完全不了解。"
   },
   {
    "en": "He was known to us all as Dickie and his eccentricity had become legendary long before he died.",
    "zh": "大家都管他叫迪基。早在他去世前很久，他的古怪行为就成了传奇故事了。",
    "words": {
-    "eccentricity": {
-     "zh": "怪癖",
+    "known": {
+     "zh": "被称为、被认为（know 的过去分词，be known as 表示\"以……之名为人所知\"）",
+     "pos": "v.",
+     "ipa": "/nəʊn/"
+    },
+    "dickie": {
+     "zh": "迪基（人名，Richard 的昵称）",
      "pos": "n.",
-     "ipa": "/ˌɛksəntɹˈɪsəti/"
+     "ipa": "/ˈdɪki/"
+    },
+    "eccentricity": {
+     "zh": "古怪、怪癖（eccentric 的名词形式，指古怪的言行）",
+     "pos": "n.",
+     "ipa": "/ˌeksenˈtrɪsəti/"
+    },
+    "become": {
+     "zh": "变成、成为（由一种状态转变为另一种状态）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
     },
     "legendary": {
-     "zh": "传奇般的",
+     "zh": "传奇般的、大名鼎鼎的（像传说故事一样广为流传）",
      "pos": "adj.",
-     "ipa": "/ˈlɛdʒəndˌɛɹi/"
+     "ipa": "/ˈledʒəndri/"
+    },
+    "long before": {
+     "zh": "早在……之前很久（long 修饰 before，强调时间早得多）",
+     "pos": "phr.",
+     "ipa": "/lɒŋ bɪˈfɔː/"
+    },
+    "died": {
+     "zh": "去世、死亡（die 的过去式）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；long before 引导时间状语从句。\n**语法**：was known 为被动语态；had become 为过去完成时，表示「成为传奇」早于「去世」。\n**词组**：be known to sb as「被称作……，以……闻名」；long before「早在……之前」。"
+   "explanation": "**重点单词**：known：被称为；eccentricity：怪癖；legendary：传奇般的。\n**短语**：be known to sb as... = 被某人称为……；long before = 早在……之前很久。\n**语法**：was known 是被动语态，\"被称为迪基\"；had become 是过去完成时，表示\"成为传奇\"这一变化发生在\"他去世\"（过去时 died）之前，即\"过去的过去\"，突出其怪癖早就出了名。\n**课文背景**：Dickie 是 Richard 的昵称，镇上人这样亲切地称呼他，可见他与大家关系很熟，而他的种种怪异举止早已变成镇上传颂的奇闻。\n**整句意思**：我们大家都管他叫迪基，而且早在很久以前、他还没去世的时候，他的那些怪癖就已经成了镇上传颂的传奇故事了。"
   },
   {
    "en": "Dickie disliked snobs intensely.",
    "zh": "迪基痛恨势利小人。",
    "words": {
-    "snobs": {
-     "zh": "势利小人，谄上欺下的人",
+    "Dickie": {
+     "zh": "迪基（人名，课文中作者那位古怪的老朋友）",
      "pos": "n.",
-     "ipa": "/ˈsnɑb/"
+     "ipa": "/ˈdɪki/"
+    },
+    "disliked": {
+     "zh": "讨厌、憎恶（dislike 的过去式，语气强烈，此处即“痛恨”）",
+     "pos": "v.",
+     "ipa": "/dɪsˈlaɪkt/"
+    },
+    "snobs": {
+     "zh": "势利小人、势利眼（snob 的复数，指谄上欺下、以地位取人的人）",
+     "pos": "n.",
+     "ipa": "/snɒbz/"
     },
     "intensely": {
-     "zh": "强烈地",
+     "zh": "强烈地、极其（程度副词，加深 disliked 的语气）",
      "pos": "adv.",
-     "ipa": "/ˌɪntˈɛnsli/"
+     "ipa": "/ɪnˈtensli/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）。\n**词组**：intensely「强烈地，极度地」，修饰 dislike；snob「势利小人」。"
+   "explanation": "**重点单词**：disliked：痛恨、厌恶；snobs：势利小人；intensely：强烈地。\n**语法**：一般过去时概述人物的长期性格；intensely 是程度副词，修饰动词 disliked，相当于 hated very much。\n**课文背景**：出自《新概念英语》第三册第 31 课 A lovable eccentric《可爱的怪人》，迪基是作者笔下一位故意标新立异、不循世俗的朋友，此句点明他反感势利眼的性格。\n**整句意思**：迪基打心眼里厌恶那些势利小人。"
   },
   {
    "en": "Though he owned a large car, he hardly ever used it, preferring always to go on foot.",
    "zh": "尽管他有一辆豪华小轿车，但却很少使用，常常喜欢以步代车。",
-   "words": {},
-   "explanation": "**句型**：Though 引导让步状语从句；现在分词短语 preferring... 作伴随状语，逻辑主语为 he。\n**词组**：hardly ever「几乎从不」；go on foot「步行」。"
+   "words": {
+    "though": {
+     "zh": "尽管、虽然（引导让步状语从句，不与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "owned": {
+     "zh": "拥有（own 的过去式，指拥有私产）",
+     "pos": "v.",
+     "ipa": "/əʊnd/"
+    },
+    "large": {
+     "zh": "大的（此指轿车宽敞气派，即“豪华”）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "hardly ever": {
+     "zh": "几乎从不、很少（hardly 含否定意味，ever 强调“任何时候都”）",
+     "pos": "phr.",
+     "ipa": "/ˈhɑːdli ˈevə/"
+    },
+    "preferring": {
+     "zh": "更喜欢、宁愿（prefer 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/prɪˈfɜːrɪŋ/"
+    },
+    "always": {
+     "zh": "总是、一贯",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "on foot": {
+     "zh": "步行、走路（固定短语，英语不说 by foot）",
+     "pos": "phr.",
+     "ipa": "/ɒn fʊt/"
+    }
+   },
+   "explanation": "**重点单词**：owned：拥有；hardly ever：几乎从不；preferring：更喜欢；on foot：步行。\n**短语**：hardly ever = 很少、几乎不；go on foot = 步行出行。\n**语法**：Though 引导让步状语从句，主句是 he hardly ever used it；汉语说“但却很少使用”，英语有 though 就不再用 but；preferring always to go on foot 是现在分词短语作伴随状语，逻辑主语是 he，补充说明他平日的习惯。\n**整句意思**：他虽然有一辆大轿车，却几乎不开，出门向来宁可走路。"
   },
   {
    "en": "Even when it was raining heavily, he refused to carry an umbrella.",
    "zh": "即使大雨倾盆，他也总是拒绝带伞。",
-   "words": {},
-   "explanation": "**句型**：even when 引导时间状语从句，even 加强让步语气「即使……时」。\n**语法**：was raining 为过去进行时，表示当时正下着大雨。\n**词组**：refuse to do sth「拒绝做某事」。"
+   "words": {
+    "even": {
+     "zh": "甚至、即使（加强语气，even when = 即使在……的时候）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "raining": {
+     "zh": "下雨（rain 的现在分词，过去进行时表当时正在下）",
+     "pos": "v.",
+     "ipa": "/ˈreɪnɪŋ/"
+    },
+    "heavily": {
+     "zh": "猛烈地、大量地（形容雨下得又大又急）",
+     "pos": "adv.",
+     "ipa": "/ˈhevɪli/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，refuse to do sth = 拒绝做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "carry": {
+     "zh": "随身携带、带着（此指带伞）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "umbrella": {
+     "zh": "雨伞",
+     "pos": "n.",
+     "ipa": "/ʌmˈbrelə/"
+    }
+   },
+   "explanation": "**重点单词**：refused：拒绝；carry：携带；umbrella：雨伞；heavily：（雨下得）大。\n**短语**：even when = 即使……的时候；refuse to do sth = 拒绝做某事。\n**语法**：when 引导时间状语从句，用过去进行时 was raining 描写当时雨下得正大；even 置于句首加强让步语气，突出他固执的怪脾气。\n**整句意思**：哪怕雨下得再大，他也坚决不肯带把伞。"
   },
   {
    "en": "One day, he walked into an expensive shop after having been caught in a particularly heavy shower.",
    "zh": "一天，他遇上一场瓢泼大雨，淋得透湿。他走进一家高级商店。",
-   "words": {},
-   "explanation": "**句型**：after + 动名词完成被动式 having been caught... 作时间状语，表示「被雨淋」先于「走进商店」。\n**词组**：be caught in a shower「遇上阵雨，被雨淋湿」；walk into「走进」。"
+   "words": {
+    "walked into": {
+     "zh": "走进（walk into + 地点，指进入商店等场所）",
+     "pos": "phr.",
+     "ipa": "/wɔːkt ˈɪntuː/"
+    },
+    "expensive": {
+     "zh": "昂贵的、高级的（指店铺档次高、货品价格贵）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "after": {
+     "zh": "在……之后（介词，后接动名词表示先发生的事）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "having been caught": {
+     "zh": "被……困住、碰上（catch 的完成式被动动名词，指进店之前已被雨淋）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ bɪn kɔːt/"
+    },
+    "caught in": {
+     "zh": "遇上、被困于（be caught in a shower 为固定搭配，指突然遭雨淋）",
+     "pos": "phr.",
+     "ipa": "/kɔːt ɪn/"
+    },
+    "particularly": {
+     "zh": "尤其、格外地（强调雨特别大）",
+     "pos": "adv.",
+     "ipa": "/pəˈtɪkjʊləli/"
+    },
+    "heavy": {
+     "zh": "大的、猛烈的（形容雨势大，如 heavy rain）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "shower": {
+     "zh": "阵雨、骤雨",
+     "pos": "n.",
+     "ipa": "/ˈʃaʊə/"
+    }
+   },
+   "explanation": "**重点单词**：caught in：淋着、遇上；shower：阵雨；particularly：格外。\n**短语**：be caught in a shower = 被阵雨淋了、赶上下雨；walked into a shop = 走进商店。\n**语法**：介词 after 后接完成式被动动名词 having been caught，表示“淋雨”先于“进店”发生；被动语态说明人是被雨淋的，动作发出者是雨，这也是中文译成“遇上大雨、淋得透湿”的原因。\n**整句意思**：有一天，他淋了一场特别大的雨之后，走进了一家高档商店。"
   },
   {
    "en": "He wanted to buy a $300 watch for his wife, but he was in such a bedraggled condition that an assistant refused to serve him.",
    "zh": "他要为妻子买一块价值300美元的手表，但店员见他浑身泥水的样子，竟不肯接待他。",
    "words": {
+    "wanted": {
+     "zh": "想要（want 的过去式，want to do sth = 想做某事）",
+     "pos": "v.",
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "buy": {
+     "zh": "买、购买（buy sth for sb = 为某人买某物）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "watch": {
+     "zh": "手表",
+     "pos": "n.",
+     "ipa": "/wɒtʃ/"
+    },
     "bedraggled": {
-     "zh": "拖泥带水的",
+     "zh": "湿透且脏乱的、浑身泥水的（形容被雨淋得又湿又狼狈）",
      "pos": "adj.",
-     "ipa": "/bɪdɹˈæɡəld/"
+     "ipa": "/bɪˈdræɡld/"
+    },
+    "condition": {
+     "zh": "状况、状态（in a ... condition 指处于……的样子）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃn/"
+    },
+    "assistant": {
+     "zh": "店员、售货员（shop assistant 的简称）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənt/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "serve": {
+     "zh": "接待、为……服务（指店员招呼顾客）",
+     "pos": "v.",
+     "ipa": "/sɜːv/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；such + 名词 + that 引导结果状语从句「如此……以至于……」。\n**词组**：in a... condition「处于……的状态」；serve sb「接待某人」。"
+   "explanation": "**重点单词**：bedraggled：浑身湿脏的；condition：状态；assistant：店员；serve：接待。\n**短语**：buy sth for sb = 为某人买某物；serve a customer = 接待顾客。\n**语法**：such a + 形容词 + 名词 + that... 引导结果状语从句，意为“如此……以至于……”，说明他落汤鸡似的狼狈模样直接导致店员拒绝接待；but 连接前后转折，refuse to serve him 中不定式作 refuse 的宾语。\n**整句意思**：他想给太太买块300美元的手表，可他浑身湿淋淋、泥糊糊的，店员竟然不肯搭理他。"
   },
   {
    "en": "Dickie left the shop without a word and returned carrying a large cloth bag.",
    "zh": "迪基二话没说就走了。一会儿，他带着一个大布口袋回到店里。",
-   "words": {},
-   "explanation": "**句型**：and 连接 left 与 returned 两个并列谓语；现在分词短语 carrying... 作伴随状语。\n**词组**：without a word「一句话也没说」；cloth bag「布口袋」。"
+   "words": {
+    "left": {
+     "zh": "离开（leave 的过去式）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "shop": {
+     "zh": "商店",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "without a word": {
+     "zh": "一言不发、二话没说（without + 名词表示“没有……”）",
+     "pos": "phr.",
+     "ipa": "/wɪˈðaʊt ə wɜːd/"
+    },
+    "returned": {
+     "zh": "返回、回来（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "carrying": {
+     "zh": "拎着、带着（carry 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ˈkæriɪŋ/"
+    },
+    "cloth": {
+     "zh": "布、布料（cloth bag 即布口袋）",
+     "pos": "n.",
+     "ipa": "/klɒθ/"
+    },
+    "bag": {
+     "zh": "袋子、包",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    }
+   },
+   "explanation": "**重点单词**：left：离开；returned：回来；carrying：拎着；cloth bag：布袋。\n**短语**：without a word = 一言不发；cloth bag = 布口袋。\n**语法**：and 连接 left 和 returned 两个并列谓语动作；carrying a large cloth bag 是现在分词短语作伴随状语，逻辑主语是 Dickie，描绘他回店时手里拎着大布袋的样子。\n**课文背景**：店员以貌取人，迪基不动声色地拎来大布袋，为下文出人意料的举动作铺垫，正体现他“可爱怪人”的脾气。\n**整句意思**：迪基一声不吭就走了出去，不多会儿又拎着个大布袋回到了店里。"
   },
   {
    "en": "As it was extremely heavy, he dumped it on the counter.",
    "zh": "布袋很沉，他重重地把布袋扔在柜台上。",
    "words": {
+    "as": {
+     "zh": "因为、由于（引导原因状语从句，说明扔布袋的缘由）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "extremely": {
+     "zh": "极其、非常（程度深到极点）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "heavy": {
+     "zh": "重的、沉重的（分量很大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
     "dumped": {
-     "zh": "把……砰的一声抛下",
+     "zh": "重重扔下、倾倒（dump 的过去式，指砰地一声放下）",
      "pos": "v.",
-     "ipa": "/ˈdʌmp/"
+     "ipa": "/dʌmpt/"
+    },
+    "on": {
+     "zh": "在……上面（表示接触物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "counter": {
+     "zh": "柜台（商店里接待顾客、结账的台面）",
+     "pos": "n.",
+     "ipa": "/ˈkaʊntə/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句「由于」。\n**词组**：dump sth on「把……重重地扔在……上」；counter「柜台」。"
+   "explanation": "**重点单词**：extremely：极其；heavy：沉重的；dumped：重重扔下；counter：柜台。\n**短语**：dump ... on ... = 把……重重扔在……上；on the counter = 在柜台上。\n**语法**：As 引导原因状语从句「由于它很沉」，解释后文“扔”这一动作的原因；主句用一般过去时，it 指上文的布袋，he 指迪基。\n**整句意思**：因为布袋实在太沉了，他把它砰地一声摔在了柜台上。"
   },
   {
    "en": "The assistant asked him to leave, but Dickie paid no attention to him and requested to see the manager.",
    "zh": "店员让迪基走开，他置之不理，并要求见经理。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句；后一分句由 and 连接 paid 与 requested 两个并列谓语。\n**词组**：ask sb to do sth「叫某人做某事」；pay no attention to「对……置之不理」；request to do sth「请求做某事」。"
+   "words": {
+    "assistant": {
+     "zh": "店员、售货员（商店里接待顾客的员工）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənt/"
+    },
+    "leave": {
+     "zh": "离开、走开（此处指让迪基离开商店）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "paid": {
+     "zh": "给予（pay 的过去式，此处与 no attention 搭配表示毫不理会）",
+     "pos": "v.",
+     "ipa": "/peɪd/"
+    },
+    "attention": {
+     "zh": "注意、理会（常与 pay 搭配使用）",
+     "pos": "n.",
+     "ipa": "/əˈtenʃn/"
+    },
+    "requested": {
+     "zh": "要求、请求（request 的过去式，比 ask 更正式、更郑重）",
+     "pos": "v.",
+     "ipa": "/rɪˈwestɪd/"
+    },
+    "manager": {
+     "zh": "经理（店铺的负责人）",
+     "pos": "n.",
+     "ipa": "/ˈmænɪdʒə/"
+    }
+   },
+   "explanation": "**重点单词**：assistant：店员；attention：注意、理会；requested：（正式）要求；manager：经理。\n**短语**：ask sb. to do sth. = 让某人做某事；pay no attention to sb. = 对某人毫不理会；request to do sth. = 郑重要求做某事。\n**语法**：but 表转折连接两个并列分句；and 连接 paid 与 requested 两个并列谓语，主语都是 Dickie；request 比 ask 语气更正式，暗示迪基以顾客身份提出正式交涉。\n**整句意思**：店员让迪基走开，可他压根不理睬，还提出要见经理。"
   },
   {
    "en": "Recognizing who the customer was, the manager was most apologetic and reprimanded the assistant severely.",
    "zh": "经理认出了这位顾客，表示了深深的歉意，还严厉地训斥了店员。",
    "words": {
+    "recognizing": {
+     "zh": "认出、辨认出（recognize 的现在分词，指认出某人是谁）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪzɪŋ/"
+    },
+    "customer": {
+     "zh": "顾客、客户（来店里购物的人）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmə/"
+    },
+    "most": {
+     "zh": "非常、极其（此处修饰 apologetic，相当于 very）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
     "apologetic": {
-     "zh": "道歉的",
+     "zh": "道歉的、满怀歉意的（连连表示歉意的样子）",
      "pos": "adj.",
-     "ipa": "/əpˌɑlədʒˈɛtɪk/"
+     "ipa": "/əˌpɒləˈdʒetɪk/"
     },
     "reprimanded": {
-     "zh": "训斥",
+     "zh": "训斥、斥责（reprimand 的过去式，指正式严厉地批评）",
      "pos": "v.",
-     "ipa": "/ˈɹɛpɹəmˌænd/"
+     "ipa": "/ˈreprɪmɑːndɪd/"
+    },
+    "severely": {
+     "zh": "严厉地、狠狠地（批评或惩罚的程度很重）",
+     "pos": "adv.",
+     "ipa": "/səˈvɪəli/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Recognizing... 作时间状语，逻辑主语为主句主语 the manager；who 引导宾语从句，作 recognizing 的宾语。\n**词组**：be apologetic「表示歉意」；most「非常」，修饰形容词表程度；reprimand「训斥」。"
+   "explanation": "**重点单词**：recognizing：认出；apologetic：满怀歉意的；reprimanded：训斥；severely：严厉地。\n**短语**：most apologetic = 非常抱歉（most 相当于 very，前面不加 the）；reprimand sb. severely = 严厉训斥某人。\n**语法**：Recognizing who... 是现在分词短语作原因状语，相当于 As he recognized...；who the customer was 是 recognizing 的宾语从句，用陈述语序。\n**课文背景**：迪基是当地有名的大富翁，经理认出他后意识到店员怠慢了贵客，赶紧赔礼并处分店员。\n**整句意思**：经理一眼认出这位顾客是谁，连连赔不是，还把店员狠狠训了一顿。"
   },
   {
    "en": "When Dickie was given the watch, he presented the assistant with the cloth bag.",
    "zh": "店员为迪基拿出了那块手表，迪基把布口袋递给他。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；was given 为 give sb sth 的被动语态。\n**词组**：present sb with sth「把某物递给/赠予某人」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "given": {
+     "zh": "被给予（give 的过去分词，用于被动语态，指收到手表）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "watch": {
+     "zh": "手表（此处指迪基购买的那块表）",
+     "pos": "n.",
+     "ipa": "/wɒtʃ/"
+    },
+    "presented": {
+     "zh": "递上、奉上（present 的过去式，指郑重地把东西交给某人）",
+     "pos": "v.",
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "cloth": {
+     "zh": "布、布料（此处指布做的口袋）",
+     "pos": "n.",
+     "ipa": "/klɒθ/"
+    },
+    "bag": {
+     "zh": "袋子、口袋",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    }
+   },
+   "explanation": "**重点单词**：given：被给予；presented：递上；cloth bag：布口袋。\n**短语**：present sb. with sth. = 把某物交给/送给某人；be given sth. = 收到某物。\n**语法**：When 引导时间状语从句，从句用被动语态 was given，即迪基“被给了”手表，强调他是收到的一方；主句用一般过去时，动作与从句一前一后接连发生。\n**整句意思**：迪基一拿到那块手表，就把布口袋递到了店员面前。"
   },
   {
    "en": "It contained $300 in pennies.",
    "zh": "口袋里面装着300美元的便士。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾结构）。\n**词组**：in + 货币单位「以……（面额）支付」，如 in pennies「以便士」；penny 的复数为 pennies。"
+   "words": {
+    "it": {
+     "zh": "它（指上文的布口袋）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "contained": {
+     "zh": "装着、容纳（contain 的过去式，指容器里面装有的东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "$300": {
+     "zh": "三百（指金额，即300美元）",
+     "pos": "num.",
+     "ipa": "/θriː ˈhʌndrəd/"
+    },
+    "in": {
+     "zh": "以、用（in pennies 表示以一美分硬币的形式）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "pennies": {
+     "zh": "便士、一分硬币（penny 的复数，此处指美国1美分硬币）",
+     "pos": "n.",
+     "ipa": "/ˈpeniz/"
+    }
+   },
+   "explanation": "**重点单词**：contained：装着；pennies：一美分硬币。\n**短语**：$300 in pennies = 以一美分硬币形式支付的300美元；in + 货币单位表示“以某种面额/形式”。\n**语法**：contain 是及物动词，表示“容器里装有”，直接接宾语，不用被动语态；主语 It 指上文的布口袋；in pennies 是介词短语作后置定语，修饰 $300。\n**课文背景**：迪基故意不用钞票，而用三万枚一美分硬币付款，捉弄刚才赶他走的店员。\n**整句意思**：口袋里装的全是硬币——300美元面值的一美分硬币。"
   },
   {
    "en": "He insisted on the assistant's counting the money before he left -- 30,000 pennies in all!",
    "zh": "他坚持要店员点清那些硬币后他才离去。这些硬币加在一起共有30,000枚！",
-   "words": {},
-   "explanation": "**句型**：insist on + 动名词复合结构 the assistant's counting the money，名词所有格作动名词的逻辑主语；before 引导时间状语从句。\n**词组**：insist on (sb's) doing sth「坚持（某人）做某事」；in all「总共」。"
+   "words": {
+    "insisted": {
+     "zh": "坚持、坚决要求（insist 的过去式，指态度强硬地提出要求）",
+     "pos": "v.",
+     "ipa": "/ɪnˈsɪstɪd/"
+    },
+    "on": {
+     "zh": "（与 insist 搭配，后接名词或动名词，构成 insist on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "counting": {
+     "zh": "清点、逐个数（count 的动名词，指数硬币）",
+     "pos": "v.",
+     "ipa": "/ˈkaʊntɪŋ/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "left": {
+     "zh": "离开（leave 的过去式，指迪基离去）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "in all": {
+     "zh": "总共、合计（把全部加在一起）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：insisted：坚决要求；counting：清点；in all：总共。\n**短语**：insist on + 名词/动名词 = 坚持要求……；in all = 总共、合计。\n**语法**：the assistant's counting 是动名词复合结构，所有格 the assistant's 作动名词 counting 的逻辑主语，即“店员数钱”这件事；before he left 是时间状语从句；破折号后的 30,000 pennies in all 是补充说明，配合感叹号强调硬币数量之多。\n**整句意思**：他坚持要店员在他走之前把硬币一枚枚点清楚——足足有三万枚！"
   },
   {
    "en": "On another occasion, he invited a number of important critics to see his private collection of modern paintings.",
    "zh": "还有一次，他邀请一些著名评论家来参观他私人收藏的现代画。",
-   "words": {},
-   "explanation": "**句型**：invite sb to do sth「邀请某人做某事」。\n**词组**：on another occasion「还有一次」；a number of「许多」，修饰复数名词；a collection of「一批……的收藏」。"
+   "words": {
+    "occasion": {
+     "zh": "场合、时机（on another occasion 指“另一次、还有一次”）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
+    },
+    "invited": {
+     "zh": "邀请（invite 的过去式，请别人来做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪtɪd/"
+    },
+    "a number of": {
+     "zh": "一些、若干（修饰可数名词复数，数量不确定）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə əv/"
+    },
+    "important": {
+     "zh": "重要的、有分量的（此指这些评论家地位显要、有影响力）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "critics": {
+     "zh": "评论家、批评家（critic 的复数，指评价艺术作品的人）",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtɪks/"
+    },
+    "private": {
+     "zh": "私人的、私有的（属于个人、不公开的）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "collection": {
+     "zh": "收藏品、收藏（一批搜集来的物品）",
+     "pos": "n.",
+     "ipa": "/kəˈlekʃn/"
+    },
+    "modern": {
+     "zh": "现代的（指现代派艺术风格的）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    }
+   },
+   "explanation": "**重点单词**：occasion：场合/一次；critics：评论家；private：私人的；collection：收藏品。\n**短语**：On another occasion = 还有一次；a number of = 一些、若干；private collection = 私人收藏。\n**语法**：invite sb. to do sth.「邀请某人做某事」，to see his private collection 是不定式，说明邀请来的目的。\n**课文背景**：迪基是课文中酷爱恶作剧的绅士，他故意请来评论界名流看画，为后面的骗局做铺垫。\n**整句意思**：另有一次，他请了好几位颇有分量的评论家来观赏他个人收藏的现代画。"
   },
   {
    "en": "This exhibition received a great deal of attention in the press, for though the pictures were supposed to be the work of famous artists, they had in fact been painted by Dickie.",
    "zh": "这次展览引起报界广泛注意，因为这些画名义上是名家的作品，事实上是迪基自己画的。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，引出原因分句；其中又含 though 引导的让步状语从句。\n**语法**：were supposed to be「被认为是」；had been painted 为过去完成时的被动语态。\n**词组**：a great deal of「大量的」，修饰不可数名词；in the press「在报界」。"
+   "words": {
+    "exhibition": {
+     "zh": "展览、展览会（公开展出作品的活动）",
+     "pos": "n.",
+     "ipa": "/ˌeksɪˈbɪʃn/"
+    },
+    "received": {
+     "zh": "受到、得到（receive 的过去式，指获得关注）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "a great deal of": {
+     "zh": "大量的（修饰不可数名词，此处修饰 attention）",
+     "pos": "phr.",
+     "ipa": "/ə ˌɡreɪt ˈdiːl əv/"
+    },
+    "attention": {
+     "zh": "注意、关注（人们的关心和留意）",
+     "pos": "n.",
+     "ipa": "/əˈtenʃn/"
+    },
+    "press": {
+     "zh": "新闻界、报刊（指报社媒体，前面常加 the）",
+     "pos": "n.",
+     "ipa": "/pres/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明前句的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "supposed": {
+     "zh": "被认为、假定（suppose 的过去分词，be supposed to be 指名义上被认为是）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊzd/"
+    },
+    "in fact": {
+     "zh": "事实上、实际上（强调与表面相反的真实情况）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfækt/"
+    },
+    "painted": {
+     "zh": "画、绘制（paint 的过去分词，指作画）",
+     "pos": "v.",
+     "ipa": "/ˈpeɪntɪd/"
+    }
+   },
+   "explanation": "**重点单词**：exhibition：展览；attention：关注；press：新闻界；painted：画。\n**短语**：a great deal of = 大量的；be supposed to be = 被认为是、名义上是；in fact = 事实上；by Dickie = 由迪基所画（被动句中用 by 引出真正的施动者）。\n**语法**：for 引导并列分句，补充原因；though 引导让步状语从句「尽管……」；had been painted 是过去完成时被动语态，表示画早在报道之前就已画好。\n**课文背景**：迪基把自己临摹的现代画冒充名家真迹展出，媒体越关注，评论家出的丑就越大。\n**整句意思**：这次展览在媒体上闹得沸沸扬扬，因为那些画名义上出自名家之手，实际上是迪基自己画的。"
   },
   {
    "en": "It took him four years to stage this elaborate joke simply to prove that critics do not always know what they are talking about.",
    "zh": "他花了4年时间策划这出精心设计的闹剧，只是想证明评论家们有时并不理解他们所谈论的事情。",
    "words": {
-    "stage": {
-     "zh": "暗中策划",
+    "took": {
+     "zh": "花费（时间）（take 的过去式，用于 It takes sb. 时间 to do sth. 句型）",
      "pos": "v.",
-     "ipa": "/ˈsteɪdʒ/"
+     "ipa": "/tʊk/"
+    },
+    "stage": {
+     "zh": "策划、上演（组织安排一场活动或表演）",
+     "pos": "v.",
+     "ipa": "/steɪdʒ/"
     },
     "elaborate": {
-     "zh": "精心构思的",
+     "zh": "精心设计的、复杂周密的（形容计划用心良苦）",
      "pos": "adj.",
-     "ipa": "/ɪlˈæbɹət/"
+     "ipa": "/ɪˈlæbərət/"
+    },
+    "joke": {
+     "zh": "玩笑、闹剧（此指逗弄别人的整人把戏）",
+     "pos": "n.",
+     "ipa": "/dʒəʊk/"
+    },
+    "simply": {
+     "zh": "仅仅、只不过（强调目的单纯）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmpli/"
+    },
+    "prove": {
+     "zh": "证明、证实（用事实证明某个观点）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
+    },
+    "critics": {
+     "zh": "评论家（critic 的复数，指品评艺术的人）",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtɪks/"
+    },
+    "what": {
+     "zh": "所……的事物（引导宾语从句，相当于 the thing that）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
     }
    },
-   "explanation": "**句型**：It takes sb + 时间 + to do sth，it 为形式主语；that 引导宾语从句，作 prove 的宾语；what 引导宾语从句，作 know 的宾语。\n**词组**：stage「策划，上演」；talk about「谈论」；not always「并非总是」，部分否定。"
+   "explanation": "**重点单词**：took：花费（时间）；stage：策划/上演；elaborate：精心设计的；prove：证明。\n**短语**：It takes sb. + 时间 + to do sth.「某人花多少时间做某事」；talk about = 谈论；not always = 并非总是（部分否定）。\n**语法**：It 是形式主语，真正主语是不定式 to stage this elaborate joke；prove 后接 that 引导的宾语从句，从句中 know 的宾语又是 what 引导的从句（know what they are talking about）；do not always 是部分否定，意为「并不总是」。\n**课文背景**：迪基前后花了整整四年布下这个局，就是要让自负的评论家当众出丑。\n**整句意思**：他花了四年时间策划这场精心设计的玩笑，只是为了证明评论家们并不总是明白自己在谈论什么。"
   }
  ]
 }

@@ -5,215 +5,386 @@
    "en": "During a bullfight, a drunk suddenly wandered into the middle of the ring.",
    "zh": "在一次斗牛时，一个醉汉突然溜达到斗牛场中间。",
    "words": {
+    "during": {
+     "zh": "在……期间（表示某事发生的时段）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
     "bullfight": {
-     "zh": "斗牛",
+     "zh": "斗牛（西班牙等国的一种传统竞技表演）",
      "pos": "n.",
-     "ipa": "/ˈbʊlfˌaɪt/"
+     "ipa": "/ˈbʊlfaɪt/"
     },
     "drunk": {
-     "zh": "醉汉",
+     "zh": "醉汉（drunk 本是形容词“喝醉的”，加 the 或带冠词可作名词指喝醉的人）",
      "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+     "ipa": "/drʌŋk/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
     },
     "wandered": {
-     "zh": "溜达，乱走",
+     "zh": "溜达、乱走（wander 的过去式，指无目的地闲逛）",
      "pos": "v.",
-     "ipa": "/ˈwɑndɚ/"
+     "ipa": "/ˈwɒndəd/"
+    },
+    "into": {
+     "zh": "进入（表示从外面到里面的移动方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "middle": {
+     "zh": "中间、中央（the middle of... 即“……的正中间”）",
+     "pos": "n.",
+     "ipa": "/ˈmɪdl/"
     },
     "ring": {
-     "zh": "圆形竞技场地",
+     "zh": "圆形场地、竞技场（此指斗牛用的圆形沙地）",
      "pos": "n.",
-     "ipa": "/ˈɹɪŋ/"
+     "ipa": "/rɪŋ/"
     }
    },
-   "explanation": "**语法**：drunk 本为形容词「醉的」，此处作可数名词，a drunk「醉汉，喝醉的人」。\n**词组**：wander into「溜达进，误入」；in the middle of...「在……中间」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **charge** (v.) 冲上去\n- **bow** (v.) 鞠躬"
+   "explanation": "**重点单词**：drunk：醉汉（drunk 本是形容词“醉的”，此处活用作名词）；wandered：溜达、乱走；ring：斗牛场。\n**短语**：during a bullfight = 在斗牛期间；wander into = 溜达进、晃进；the middle of the ring = 场地中央。\n**语法**：wander into 中的 into 强调“从外到内”的移动；句首 during a bullfight 是介词短语作时间状语。\n**课文背景**：西班牙斗牛在圆形沙地里进行，这种场地就叫 ring，与职业斗牛士 matador 表演的是同一场地。\n**整句意思**：斗牛比赛正进行着，一个喝醉酒的人晃晃悠悠地走进了场地正中央。"
   },
   {
    "en": "The crowd began to shout, but the drunk was unaware of the danger.",
    "zh": "人们开始大叫起来，但醉汉却没有意识到危险。",
    "words": {
-    "drunk": {
-     "zh": "醉汉",
+    "crowd": {
+     "zh": "人群、观众（此指看斗牛的一群人）",
      "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+     "ipa": "/kraʊd/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do sth. 即“开始做某事”）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "shout": {
+     "zh": "喊叫、大叫（大声喊出声音）",
+     "pos": "v.",
+     "ipa": "/ʃaʊt/"
     },
     "unaware": {
-     "zh": "不知道的，未觉察的",
+     "zh": "不知道的、未察觉的（常与 of 连用，be unaware of 即“没有意识到……”）",
      "pos": "adj.",
-     "ipa": "/ˌʌnəwˈɛɹ/"
+     "ipa": "/ˌʌnəˈweə/"
+    },
+    "danger": {
+     "zh": "危险（可能造成伤害的情况）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折。\n**词组**：begin to do sth.「开始做某事」；be unaware of...「没有意识到……」，与 be aware of 相对。"
+   "explanation": "**重点单词**：crowd：人群、观众；unaware：没察觉的；danger：危险。\n**短语**：begin to shout = 开始大喊；be unaware of = 没有意识到……。\n**语法**：but 连接两个并列分句，表转折；was unaware of 属于“be + 形容词 + of”结构，相当于 didn't know about，主语 the drunk 是“the + 形容词”活用作名词。\n**整句意思**：观众们开始大声喊叫起来，可醉汉压根没察觉到自己正处在危险之中。"
   },
   {
    "en": "The bull was busy with the matador at the time, but it suddenly caught sight of the drunk who was shouting rude remarks and waving a red cap.",
    "zh": "当时那公牛正忙于对付斗牛士，但突然它看见了醉汉，只见他正大声说着粗鲁的话，手里挥动着一顶红帽子。",
    "words": {
     "bull": {
-     "zh": "公牛",
+     "zh": "公牛（未阉割的雄牛，斗牛用的就是它）",
      "pos": "n.",
-     "ipa": "/ˈbʊl/"
+     "ipa": "/bʊl/"
+    },
+    "busy": {
+     "zh": "忙的、忙于……的（be busy with sth. 即“忙于某事”）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
     },
     "matador": {
-     "zh": "斗牛士",
+     "zh": "斗牛士（西班牙语借词，指职业斗牛表演者）",
      "pos": "n.",
-     "ipa": "/ˈmætədˌɔɹ/"
+     "ipa": "/ˈmætədɔː/"
     },
-    "drunk": {
-     "zh": "醉汉",
-     "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+    "caught sight of": {
+     "zh": "看见、瞥见（catch sight of 的过去式，指一眼看到）",
+     "pos": "phr.",
+     "ipa": "/kɔːt saɪt ɒv/"
+    },
+    "rude": {
+     "zh": "粗鲁的、无礼的（指言语或行为不礼貌）",
+     "pos": "adj.",
+     "ipa": "/ruːd/"
     },
     "remarks": {
-     "zh": "评论；言语",
+     "zh": "言语、话（remark 的复数，指说出的评论）",
      "pos": "n.",
-     "ipa": "/ɹɪmˈɑɹk/"
+     "ipa": "/rɪˈmɑːks/"
+    },
+    "waving": {
+     "zh": "挥动、挥舞（wave 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈweɪvɪŋ/"
+    },
+    "cap": {
+     "zh": "便帽、帽子（无檐或有帽舌的软帽）",
+     "pos": "n.",
+     "ipa": "/kæp/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 the drunk；shouting 与 waving 为并列的现在分词，与 was 构成过去进行时。\n**词组**：be busy with sb./sth.「忙于……」；at the time「那时，当时」；catch sight of「看见」。"
+   "explanation": "**重点单词**：matador：斗牛士；caught sight of：一眼看见；rude remarks：粗话。\n**短语**：be busy with = 忙于……；at the time = 当时；catch sight of = 瞥见、看见。\n**语法**：who was shouting rude remarks and waving a red cap 是定语从句，修饰 the drunk；从句用过去进行时 was shouting... and waving...，描绘醉汉当时正一边骂一边挥帽子的动作。\n**课文背景**：斗牛中常用红布（muleta）引逗公牛，醉汉挥舞红帽子等于主动向公牛挑衅。\n**整句意思**：那头公牛当时正忙着对付斗牛士，可它突然瞥见了那个满嘴粗话、正挥舞红帽子的醉汉。"
   },
   {
    "en": "Apparently sensitive to criticism, the bull forgot all about the matador and charged at the drunk.",
    "zh": "对挑衅显然非常敏感的公牛完全撇开斗牛士，直奔醉汉而来。",
    "words": {
     "apparently": {
-     "zh": "明显地",
+     "zh": "显然、看来（根据所见作出判断）",
      "pos": "adv.",
-     "ipa": "/əpˈɛɹəntli/"
+     "ipa": "/əˈpærəntli/"
     },
     "sensitive": {
-     "zh": "敏感的",
+     "zh": "敏感的（be sensitive to... 即“对……敏感”）",
      "pos": "adj.",
-     "ipa": "/ˈsɛnsətɪv/"
+     "ipa": "/ˈsensətɪv/"
     },
     "criticism": {
-     "zh": "批评",
+     "zh": "批评、指责（此指醉汉的粗话和挑衅对公牛来说算“羞辱”）",
      "pos": "n.",
-     "ipa": "/ˈkɹɪtɪsˌɪzəm/"
+     "ipa": "/ˈkrɪtɪsɪzəm/"
     },
-    "bull": {
-     "zh": "公牛",
-     "pos": "n.",
-     "ipa": "/ˈbʊl/"
-    },
-    "matador": {
-     "zh": "斗牛士",
-     "pos": "n.",
-     "ipa": "/ˈmætədˌɔɹ/"
+    "forgot": {
+     "zh": "忘记（forget 的过去式，forget all about 即“把……忘得一干二净”）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒt/"
     },
     "charged": {
-     "zh": "冲上去（过去式）",
+     "zh": "猛冲、冲锋（charge 的过去式，charge at 即“向……冲过去”）",
      "pos": "v.",
-     "ipa": "/ˈtʃɑɹdʒd/"
-    },
-    "drunk": {
-     "zh": "醉汉",
-     "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+     "ipa": "/tʃɑːdʒd/"
     }
    },
-   "explanation": "**句型**：Apparently sensitive to criticism 为形容词短语作状语（相当于 As it was apparently sensitive to criticism），逻辑主语为主句主语 the bull；forgot 与 charged 为并列谓语。\n**词组**：be sensitive to...「对……敏感」；charge at sb.「向某人冲去」。"
+   "explanation": "**重点单词**：apparently：显然；sensitive：敏感的；criticism：批评、挑衅；charged：猛冲。\n**短语**：be sensitive to = 对……敏感；forget all about = 把……忘得一干二净；charge at = 向……猛冲。\n**语法**：句首 Apparently sensitive to criticism 是形容词短语作原因状语，相当于 As it was apparently sensitive to criticism（因为它显然对挑衅很敏感），主语仍是 the bull；forgot 和 charged 是并列谓语。\n**整句意思**：这头公牛显然对“挑衅”特别敏感，它把斗牛士忘得一干二净，径直朝醉汉猛冲过去。"
   },
   {
    "en": "The crowd suddenly grew quiet.",
    "zh": "观众突然静了下来。",
-   "words": {},
-   "explanation": "**语法**：grow 为系动词「变得」，后接形容词 quiet 作表语。\n**词组**：grow quiet「安静下来」。"
+   "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指前文提到的那群观众）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "crowd": {
+     "zh": "人群、观众（前文出现过的看斗牛的人们）",
+     "pos": "n.",
+     "ipa": "/kraʊd/"
+    },
+    "suddenly": {
+     "zh": "突然、一下子（出乎意料地）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "grew": {
+     "zh": "变得（grow 的过去式，作系动词表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/ɡruː/"
+    },
+    "quiet": {
+     "zh": "安静的、静下来的（不出声）",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/"
+    }
+   },
+   "explanation": "**重点单词**：grew：变得（grow 作系动词）；quiet：安静。\n**短语**：grow quiet = 安静下来。\n**语法**：grew 是系动词，“grow + 形容词”表示状态逐渐转变，此处指人群由喧闹转为寂静；suddenly 修饰 grew，说明转变来得快。\n**整句意思**：观众们一下子全都静了下来。"
   },
   {
    "en": "The drunk, however, seemed quite sure of himself.",
    "zh": "可这醉汉像是很有把握似的。",
    "words": {
-    "drunk": {
-     "zh": "醉汉",
-     "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+    "however": {
+     "zh": "然而、可是（表转折，常前后用逗号隔开插入句中）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "seemed": {
+     "zh": "似乎、显得（seem 的过去式，表示外表给人的印象）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
+    "quite": {
+     "zh": "相当、很（加强程度的副词）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（常与 of 连用，be sure of... 即“确信……”）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，sure of himself 即“对自己有把握”）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
     }
    },
-   "explanation": "**语法**：seem 为系动词「似乎」，后接形容词短语作表语；however 为插入语，前后用逗号隔开。\n**词组**：be sure of oneself「有把握，有自信心」。"
+   "explanation": "**重点单词**：however：然而；seemed：似乎、显得；sure of himself：自信。\n**短语**：seem sure of oneself = 显得很有自信。\n**语法**：however 是插入语，前后用逗号与句子隔开，表转折；seem 是系动词，seemed quite sure of himself 是“系动词 + 副词 + 形容词 + 介词短语”的系表结构。\n**整句意思**：可这醉汉呢，看上去倒是对自己信心十足。"
   },
   {
    "en": "When the bull got close to him, he clumsily stepped aside to let it pass.",
    "zh": "当公牛逼近他时，他踉跄地住旁边一闪，牛扑空了。",
    "words": {
+    "when": {
+     "zh": "当……时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "bull": {
-     "zh": "公牛",
+     "zh": "公牛（未阉割的公牛，斗牛场里的斗牛）",
      "pos": "n.",
-     "ipa": "/ˈbʊl/"
+     "ipa": "/bʊl/"
+    },
+    "got close to": {
+     "zh": "逼近、靠近（get 的过去式 got + close to，表示距离越来越近）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt kləʊs tə/"
     },
     "clumsily": {
-     "zh": "笨拙地",
+     "zh": "笨拙地、踉跄地（形容动作不协调、站不稳的样子）",
      "pos": "adv.",
-     "ipa": "/ˈklʌmsəli/"
+     "ipa": "/ˈklʌmzɪli/"
+    },
+    "stepped aside": {
+     "zh": "闪到一旁、让开（step aside = 向旁边跨一步让路）",
+     "pos": "phr.",
+     "ipa": "/stept əˈsaɪd/"
+    },
+    "let it pass": {
+     "zh": "让它通过、放它过去（let sb./sth. pass = 让路使其经过）",
+     "pos": "phr.",
+     "ipa": "/let ɪt pɑːs/"
     }
    },
-   "explanation": "**句型**：When 引导时间状语从句；to let it pass 不定式作目的状语，let + 宾语 + 动词原形。\n**语法**：get 为系动词「变得」，close to him 作表语。\n**词组**：step aside「往旁边闪开」。"
+   "explanation": "**重点单词**：bull：公牛；clumsily：笨拙地、踉跄地；stepped aside：闪到一旁。\n**短语**：got close to = 逼近；step aside = 侧身让开；let it pass = 让它过去。\n**语法**：when 引导时间状语从句，主从句都用一般过去时；to let it pass 是不定式作目的状语，表示“为了让公牛通过”。\n**整句意思**：公牛刚一冲到他跟前，他就踉踉跄跄地往旁边一闪给它让路，结果牛扑了个空。"
   },
   {
    "en": "The crowd broke into cheers and the drunk bowed.",
    "zh": "观众欢呼起来，醉汉向人们鞠躬致谢。",
    "words": {
-    "drunk": {
-     "zh": "醉汉",
+    "crowd": {
+     "zh": "人群、观众（聚在一起围观的一群人）",
      "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+     "ipa": "/kraʊd/"
+    },
+    "broke into": {
+     "zh": "突然爆发出（break 的过去式 broke，break into + 名词表示突然进入某种状态）",
+     "pos": "phr.",
+     "ipa": "/brəʊk ˈɪntə/"
+    },
+    "cheers": {
+     "zh": "欢呼声、喝彩声（cheer 的复数，指观众发出的欢腾声）",
+     "pos": "n.",
+     "ipa": "/tʃɪəz/"
+    },
+    "drunk": {
+     "zh": "醉汉、醉鬼（此处是名词用法，指喝醉的人）",
+     "pos": "n.",
+     "ipa": "/drʌŋk/"
     },
     "bowed": {
-     "zh": "鞠躬（过去式）",
+     "zh": "鞠躬（bow 的过去式，指弯身低头致意）",
      "pos": "v.",
-     "ipa": "/ˈbaʊd/"
+     "ipa": "/baʊd/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：break into cheers「爆发出欢呼声」，类似 break into tears/laughter；bow「鞠躬」。"
+   "explanation": "**重点单词**：crowd：观众；cheers：欢呼声；drunk：醉汉；bowed：鞠躬。\n**短语**：break into cheers = 爆发出欢呼声（break into + 名词表示突然进入某种状态，如 break into tears 突然哭起来）。\n**语法**：broke 是 break 的过去式；bowed 是 bow 的过去式，bow 此处作动词“鞠躬”；drunk 通常作形容词“醉的”，这里加 the 作名词指“醉汉”。\n**整句意思**：围观的人群顿时爆发出一阵欢呼，醉汉也向大家鞠躬致谢。"
   },
   {
    "en": "By this time, however, three men had come into the ring and they quickly dragged the drunk to safety.",
    "zh": "然而，此时已有3个人进入斗牛场，迅速把醉汉拉到安全的地方。",
    "words": {
+    "by this time": {
+     "zh": "到这时、此时（表示到某个时间点为止，常与完成时连用）",
+     "pos": "phr.",
+     "ipa": "/baɪ ðɪs taɪm/"
+    },
+    "however": {
+     "zh": "然而、不过（表示转折，常放在句中并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
     "ring": {
-     "zh": "圆形竞技场地",
+     "zh": "竞技场、斗牛场（本义“圆圈”，指圆形的表演场地）",
      "pos": "n.",
-     "ipa": "/ˈɹɪŋ/"
+     "ipa": "/rɪŋ/"
     },
-    "drunk": {
-     "zh": "醉汉",
-     "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+    "had come into": {
+     "zh": "已经进入（come into 的过去完成时，表示在此刻之前已完成）",
+     "pos": "phr.",
+     "ipa": "/hæd kʌm ˈɪntə/"
     },
-    "safety": {
-     "zh": "安全地带",
-     "pos": "n.",
-     "ipa": "/ˈseɪfti/"
+    "quickly": {
+     "zh": "迅速地、飞快地",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "dragged": {
+     "zh": "拖、拽（drag 的过去式，指用力把人拉走）",
+     "pos": "v.",
+     "ipa": "/dræɡd/"
+    },
+    "to safety": {
+     "zh": "到安全的地方（safety 名词“安全”，to safety = 带到安全地带）",
+     "pos": "phr.",
+     "ipa": "/tə ˈseɪfti/"
     }
    },
-   "explanation": "**语法**：过去完成时 had come，表示在「此时」之前已经发生；and 连接两个并列分句。\n**词组**：by this time「到这时」；drag sb. to safety「把某人拉到安全处」。"
+   "explanation": "**重点单词**：however：然而；ring：斗牛场；dragged：拖拽；safety：安全。\n**短语**：by this time = 到这时；come into the ring = 进入场地；drag sb. to safety = 把某人拖到安全处。\n**语法**：had come 用过去完成时，表示“进场”发生在“到这时”之前，即过去的过去；however 位于句中表转折。\n**课文背景**：ring 在此指西班牙斗牛比赛的圆形场地，不是“戒指”或“铃声”。\n**整句意思**：不过这时候，已经有三名工作人员冲进了场内，麻利地把醉汉拽到了安全的地方。"
   },
   {
    "en": "Even the bull seemed to feel sorry for him, for it looked on sympathetically until the drunk was out of the way before once more turning its attention to the matador.",
    "zh": "好像连牛也在为他感到遗憾，因为它一直同情地看着醉汉，直到他的背影消逝，才重新将注意力转向斗牛士。",
    "words": {
-    "bull": {
-     "zh": "公牛",
-     "pos": "n.",
-     "ipa": "/ˈbʊl/"
+    "even": {
+     "zh": "甚至、连……都（用于强调出乎意料的极端例子）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "seemed to": {
+     "zh": "似乎、好像（seem 的过去式 + 不定式）",
+     "pos": "phr.",
+     "ipa": "/siːmd tə/"
+    },
+    "feel sorry for": {
+     "zh": "为……感到难过、同情（feel sorry for sb. = 同情某人）",
+     "pos": "phr.",
+     "ipa": "/fiːl ˈsɒri fə/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引导表示原因的分句，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "looked on": {
+     "zh": "旁观、在一旁看着（look on = 站在一边观看）",
+     "pos": "phr.",
+     "ipa": "/lʊkt ɒn/"
     },
     "sympathetically": {
-     "zh": "同情地",
+     "zh": "同情地、怜悯地（形容词 sympathetic 的副词形式）",
      "pos": "adv.",
-     "ipa": "/ˌsɪmpəθˈɛtɪkəli/"
+     "ipa": "/ˌsɪmpəˈθetɪkli/"
     },
-    "drunk": {
-     "zh": "醉汉",
-     "pos": "n.",
-     "ipa": "/ˈdɹʌŋk/"
+    "out of the way": {
+     "zh": "走开、不碍事了（指离开原地、不再挡路）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv ðə weɪ/"
+    },
+    "once more": {
+     "zh": "再次、又一次",
+     "pos": "phr.",
+     "ipa": "/wʌns mɔː/"
     },
     "matador": {
-     "zh": "斗牛士",
+     "zh": "斗牛士（西班牙语借词，指斗牛表演中最后刺杀公牛的主力斗牛士）",
      "pos": "n.",
-     "ipa": "/ˈmætədˌɔɹ/"
+     "ipa": "/ˈmætədɔː/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表示原因；until 引导时间状语从句；before 此处为介词，后接动名词短语 once more turning...。\n**词组**：feel sorry for sb.「为某人感到遗憾」；look on「在一旁观看」；out of the way「让开，不碍事」；turn one's attention to...「把注意力转向……」。"
+   "explanation": "**重点单词**：even：连……都；sympathetically：同情地；matador：斗牛士。\n**短语**：feel sorry for = 同情某人；look on = 旁观；out of the way = 走开了；once more = 再次；turn one's attention to = 把注意力转向。\n**语法**：第二个 for 是连词“因为”，引出原因分句；before once more turning 用“before + 动名词”结构，表示“直到……之后才……”；even 置于句首强调“连公牛都这样”，突出意外。\n**课文背景**：matador 源自西班牙语，专指斗牛赛中手持利剑与公牛周旋、最后将其刺杀的主力斗牛士。\n**整句意思**：好像连公牛都替他难为情似的，因为它一直满怀同情地在旁边看着，直到醉汉走远不碍事了，才把注意力重新转回到斗牛士身上。"
   }
  ]
 }

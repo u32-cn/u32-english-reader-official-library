@@ -5,177 +5,568 @@
    "en": "There is a car race near our town every year.",
    "zh": "在我们镇子附近每年都有一场汽车比赛。",
    "words": {
-    "race": {
-     "zh": "比赛",
+    "there is": {
+     "zh": "有（there be 存在句型，表示某处有某物）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɪz/"
+    },
+    "car": {
+     "zh": "汽车（此作定语修饰 race，指汽车类的比赛）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪs/"
+     "ipa": "/kɑː/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此指汽车比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "near": {
+     "zh": "在……附近（表示地点靠近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
     },
     "town": {
-     "zh": "城镇",
+     "zh": "镇子、城镇（比城市小、比村子大的居民点）",
      "pos": "n.",
-     "ipa": "/ˈtaʊn/"
+     "ipa": "/taʊn/"
+    },
+    "every": {
+     "zh": "每一、每个（与单数名词连用，强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
     },
     "year": {
-     "zh": "年",
+     "zh": "年（时间单位）",
      "pos": "n.",
-     "ipa": "/ˈjɪɹ/"
+     "ipa": "/jɪə/"
     }
    },
-   "explanation": "**句型**：there be 句型表示「有」；主语 a car race 为单数，be 用 is。\n**词组**：a car race「汽车比赛」；near our town「在我们镇附近」；every year「每年」，与一般现在时连用。"
+   "explanation": "**重点单词**：race：比赛；near：在附近；town：镇子；every：每一。\n**短语**：car race = 汽车比赛；near our town = 在我们镇附近；every year = 每年。\n**语法**：There be 句型表示「某地有某物」，主语 a car race 是单数所以用 is；near our town 作地点状语放在名词后面；every year 表示年年如此，与一般现在时搭配。\n**整句意思**：每年我们镇子附近都会举办一场汽车比赛。"
   },
   {
    "en": "In 1995, there was a very big race.",
    "zh": "1995年举行了一次盛大的比赛。",
    "words": {
+    "in": {
+     "zh": "在（用于年份前，表示时间）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "there was": {
+     "zh": "那时有（there be 句型的过去式）",
+     "pos": "phr.",
+     "ipa": "/ðeə wɒz/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，用于单数主语）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "big": {
+     "zh": "大的、盛大的（此指比赛规模很大）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
     "race": {
-     "zh": "比赛",
+     "zh": "比赛、竞赛",
      "pos": "n.",
-     "ipa": "/ˈɹeɪs/"
+     "ipa": "/reɪs/"
     }
    },
-   "explanation": "**语法**：in + 年份「在……年」；1995 年是过去时间，be 动词用过去式 was。\n**词组**：in 1995「在 1995 年」。"
+   "explanation": "**重点单词**：was：是（is 的过去式）；big：大的、盛大的；race：比赛。\n**短语**：in 1995 = 在1995年；there was = 那时有一场。\n**语法**：讲的是1995年过去发生的事，there be 要变成过去式 there was；in + 年份表示「在某一年」；very big 两个词连用加强程度。\n**整句意思**：1995年那儿的比赛办得规模特别大。"
   },
   {
    "en": "There were hundreds of people there.",
    "zh": "许许多多人都去了赛场。",
-   "words": {},
-   "explanation": "**语法**：there be 句型，主语 hundreds of people 为复数，be 用 were。\n**词组**：hundreds of「成百上千的、许许多多的」，数词用复数加 of 表示不确定的数量；句末 there 是副词「在那里」。"
+   "words": {
+    "there": {
+     "zh": "在那里（副词，指在赛场那儿）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "were": {
+     "zh": "是（are 的过去式，用于复数主语）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "hundreds": {
+     "zh": "数以百计、几百（hundred 的复数形式，hundreds of 表示数量多）",
+     "pos": "n.",
+     "ipa": "/ˈhʌndrədz/"
+    },
+    "of": {
+     "zh": "……的（与 hundreds 构成固定搭配 hundreds of）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身即表示复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    }
+   },
+   "explanation": "**重点单词**：hundreds：数以百计；people：人们；there：在那里。\n**短语**：hundreds of = 成百上千的、许许多多的。\n**语法**：people 是复数概念，所以 be 动词用过去式 were；注意句首的 There be 中的 there 没有词义，句末的 there 是副词「在那里」，两个 there 不是同一个词。\n**整句意思**：成百上千的人都到了赛场那儿。"
   },
   {
    "en": "My wife and I were at the race.",
    "zh": "我和我的妻子也去了。",
    "words": {
-    "race": {
-     "zh": "比赛",
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪs/"
+     "ipa": "/waɪf/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "were": {
+     "zh": "是（are 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "at": {
+     "zh": "在（表示出席某个场合或地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "race": {
+     "zh": "比赛（此指那场汽车比赛的现场）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
     }
    },
-   "explanation": "**语法**：并列主语 My wife and I 为复数，be 用 were；英语习惯把 I 放在并列主语最后。\n**词组**：at the race「在比赛现场」。"
+   "explanation": "**重点单词**：wife：妻子；at：在；race：比赛。\n**短语**：at the race = 在比赛现场；My wife and I = 我和妻子。\n**语法**：叙述过去的事用一般过去时；主语 My wife and I 是两个人，为复数，所以 be 动词用 were；英语习惯先说别人再说自己，说 My wife and I 比 I and my wife 更礼貌。\n**整句意思**：我和妻子当时都在比赛现场。"
   },
   {
    "en": "Our friends Julie and Jack were there, too.",
    "zh": "我们的朋友朱莉和杰克也去了。",
-   "words": {},
-   "explanation": "**语法**：Julie and Jack 作 Our friends 的同位语；主语为复数，be 用 were。\n**词组**：there「在那里」，指赛场；too「也」。"
+   "words": {
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "friends": {
+     "zh": "朋友们（friend 的复数形式）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "Julie": {
+     "zh": "朱莉（英文女子名）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːli/"
+    },
+    "Jack": {
+     "zh": "杰克（英文男子名）",
+     "pos": "n.",
+     "ipa": "/dʒæk/"
+    },
+    "there": {
+     "zh": "在那里（副词，指也在赛场）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "too": {
+     "zh": "也（用于肯定句句末，前面常有逗号）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：friends：朋友；Julie：朱莉；Jack：杰克；too：也。\n**短语**：Our friends Julie and Jack = 我们的朋友朱莉和杰克。\n**语法**：Julie and Jack 是 friends 的同位语，具体说明是哪两位朋友；were there 表示「当时在那儿」；too 放句末表示「也」，与上句衔接，说明作者夫妇的朋友也来了。\n**整句意思**：我们的朋友朱莉和杰克当时也在场。"
   },
   {
    "en": "You can see us in the crowd.",
    "zh": "你可以在人群中看到我们。",
    "words": {
+    "you": {
+     "zh": "你、你们（第二人称，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can": {
+     "zh": "能、可以（情态动词，后面接动词原形）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "in": {
+     "zh": "在……里（表示在其中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
     "crowd": {
-     "zh": "人群",
+     "zh": "人群（the crowd 指聚集在一起的人群）",
      "pos": "n.",
-     "ipa": "/ˈkɹaʊd/"
+     "ipa": "/kraʊd/"
     }
    },
-   "explanation": "**语法**：can + 动词原形；us 是 we 的宾格，作 see 的宾语。\n**词组**：in the crowd「在人群中」。"
+   "explanation": "**重点单词**：see：看见；us：我们；crowd：人群。\n**短语**：in the crowd = 在人群当中；can see = 能看见。\n**语法**：can 是情态动词，后面直接跟动词原形 see，不随人称变化；us 是 we 的宾格，在句中作 see 的宾语。\n**整句意思**：你能在人群里找到我们的身影。"
   },
   {
    "en": "We are standing on the left.",
    "zh": "我们站在左面。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
     "standing": {
-     "zh": "站立",
+     "zh": "站立、站着（stand 的现在分词，表示正在进行的动作）",
      "pos": "v.",
-     "ipa": "/ˈstænd/"
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "on": {
+     "zh": "在（与方位词连用表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指左方这一位置）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "left": {
+     "zh": "左、左边（与 the 连用指左方的位置）",
+     "pos": "n.",
+     "ipa": "/left/"
     }
    },
-   "explanation": "**语法**：现在进行时 are + V-ing，描述照片中人物所处的位置和姿态。\n**词组**：on the left「在左边」，对应 on the right「在右边」。"
+   "explanation": "**重点单词**：standing：站着（stand 的 -ing 形式）；left：左边、左方。\n**短语**：on the left = 在左面/左边（固定方位表达）。\n**语法**：现在进行时 are standing，表示说话此刻正在进行的动作\"正站着\"。on the left 是介词短语作地点状语。\n**整句意思**：我们正站在左边呢。"
   },
   {
    "en": "There were twenty cars in the race.",
    "zh": "参加比赛的有20辆汽车。",
    "words": {
-    "race": {
-     "zh": "比赛",
+    "were": {
+     "zh": "有、存在（be 的过去式复数形式，用于 there be 句型）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "twenty": {
+     "zh": "二十（数字，修饰 cars 表数量）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数，指多辆小汽车）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪs/"
+     "ipa": "/kɑːz/"
+    },
+    "in": {
+     "zh": "在……之中（此处指在比赛当中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此指汽车比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
     }
    },
-   "explanation": "**句型**：there be 句型，主语 twenty cars 为复数，be 用 were。\n**词组**：in the race「参加比赛」。"
+   "explanation": "**重点单词**：twenty：二十；race：比赛、竞赛。\n**短语**：in the race = 在这次比赛中；there were = 有（过去时形式）。\n**语法**：There be 句型，were 是 be 的过去式，表示\"过去有……\"，真正的主语是 twenty cars，twenty 表数量。\n**课文背景**：本课描写一场汽车比赛，此句先交代参赛车辆的总数。\n**整句意思**：这次比赛一共有二十辆车参加。"
   },
   {
    "en": "There were English cars, French cars, German cars.",
    "zh": "有英国、法国、德国的汽车。",
-   "words": {},
-   "explanation": "**语法**：三个并列名词短语，用逗号隔开；此处承接下一句继续列举，and 放在整个列举的最后一项之前（见下一句）。\n**词组**：English / French / German 作形容词，表示「英国 / 法国 / 德国制造的」。"
+   "words": {
+    "there": {
+     "zh": "有（与 were 连用构成 there were，表示\"存在有\"）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "English": {
+     "zh": "英国的（英国造的，作形容词修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "French": {
+     "zh": "法国的（法国产的，修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "German": {
+     "zh": "德国的（德国制造的，修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒɜːmən/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数，与不同国名搭配指各国产的车）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    }
+   },
+   "explanation": "**重点单词**：English：英国的；French：法国的；German：德国的。\n**短语**：English cars = 英国车（国名形容词 + cars，表示\"某国造的汽车\"）。\n**语法**：English cars, French cars, German cars 三个并列名词短语仅用逗号连接、不加连词，是列举式并列，突出参赛车国籍之多。\n**整句意思**：有英国车、法国车，还有德国车。"
   },
   {
    "en": "There were Italian cars, American cars and Japanese cars.",
    "zh": "有意大利和日本的汽车。",
-   "words": {},
-   "explanation": "**语法**：三个并列名词短语，最后一项前用 and。\n**词组**：Italian / American / Japanese 作形容词，修饰 cars。"
+   "words": {
+    "Italian": {
+     "zh": "意大利的（意大利产的，修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/ɪˈtæliən/"
+    },
+    "American": {
+     "zh": "美国的（美国造的，修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/əˈmerɪkən/"
+    },
+    "and": {
+     "zh": "和、以及（连接并列的最后一项）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "Japanese": {
+     "zh": "日本的（日本产的，修饰 cars）",
+     "pos": "adj.",
+     "ipa": "/ˌdʒæpəˈniːz/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    }
+   },
+   "explanation": "**重点单词**：Italian：意大利的；American：美国的；Japanese：日本的。\n**语法**：英语多项并列的常见格式：前几项用逗号分隔，最后一项前用 and 连接，即 A, B and C。这三个形容词均由国名加后缀构成，与上句的 English/French/German 同类。\n**课文背景**：与上句相连，比赛汇集了英、法、德、意、美、日等国的汽车，可见这是一场国际性赛事。\n**整句意思**：还有意大利车、美国车和日本车。"
   },
   {
    "en": "It was an exciting finish.",
    "zh": "比赛的结尾是激动人心的。",
    "words": {
+    "it": {
+     "zh": "它（代词，此处指比赛这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，主语为单数 it）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
     "exciting": {
-     "zh": "使人激动的",
+     "zh": "令人兴奋的、激动人心的（形容事物本身让人激动）",
      "pos": "adj.",
-     "ipa": "/ɪksˈaɪtɪŋ/"
+     "ipa": "/ɪkˈsaɪtɪŋ/"
     },
     "finish": {
-     "zh": "结尾，结束",
+     "zh": "结尾、结束（此指比赛的最后阶段/冲刺）",
      "pos": "n.",
      "ipa": "/ˈfɪnɪʃ/"
     }
    },
-   "explanation": "**语法**：现在分词 exciting 作定语，修饰物「令人激动的」；过去分词 excited 则形容人的感受。\n**词组**：an exciting finish「激动人心的结局」，finish 此处为名词「结尾」。"
+   "explanation": "**重点单词**：exciting：激动人心的；finish：结尾、冲刺阶段。\n**语法**：主系表结构 It was + 表语。不定冠词用 an 是因为 exciting 以元音音素开头。exciting 是现在分词转化的形容词，修饰事物本身；若形容人\"感到激动\"则用 excited。\n**整句意思**：比赛的结尾真是扣人心弦。"
   },
   {
    "en": "The winner was Billy Stewart.",
    "zh": "获胜者是比利.斯图尔特。",
    "words": {
+    "the": {
+     "zh": "这个（定冠词，特指这场比赛中的获胜者）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "winner": {
-     "zh": "获胜者",
+     "zh": "获胜者、赢家（动词 win 加 -er 构成，指赢得比赛的人）",
      "pos": "n.",
-     "ipa": "/ˈwɪnɚ/"
+     "ipa": "/ˈwɪnə/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，用于说明身份）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "Billy Stewart": {
+     "zh": "比利·斯图尔特（人名，本次比赛的获胜者）",
+     "pos": "n.",
+     "ipa": "/ˈbɪli ˈstjʊət/"
     }
    },
-   "explanation": "**语法**：主系表结构，表语为人名。\n**词组**：winner「获胜者」，动词 win + er 表示人。"
+   "explanation": "**重点单词**：winner：获胜者（win + -er 构成的名词，指赢得比赛的人）；Billy Stewart：人名。\n**语法**：主系表结构 The winner was + 人名，was 是 is 的过去式，用来交代\"获胜者是谁\"。\n**整句意思**：最后夺冠的是比利·斯图尔特。"
   },
   {
    "en": "He was in car number fifteen.",
    "zh": "他在第15号车里。",
-   "words": {},
-   "explanation": "**语法**：主系表结构，介词短语 in car number fifteen 作表语。\n**词组**：car number fifteen「15 号车」，number 置于名词后表示编号。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词，此处指冠军车手 Billy Stewart）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "是、在（be 动词 is/am 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "in": {
+     "zh": "在……里面（表示人处于车内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "car": {
+     "zh": "汽车、轿车（此指参加比赛的赛车）",
+     "pos": "n.",
+     "ipa": "/kɑː(r)/"
+    },
+    "number": {
+     "zh": "号码、编号（car number fifteen 即15号车）",
+     "pos": "n.",
+     "ipa": "/ˈnʌmbə(r)/"
+    },
+    "fifteen": {
+     "zh": "十五（数字15，表示赛车的编号）",
+     "pos": "num.",
+     "ipa": "/ˌfɪfˈtiːn/"
+    }
+   },
+   "explanation": "**重点单词**：was：在（is 的过去式）；car：汽车；number fifteen：15号。\n**短语**：car number fifteen = 第15号车；「名词 + number + 数字」表示编号，如 room number five（5号房间）。\n**语法**：一般过去时陈述过去的状态；was 是 is/am 的过去式；in car number fifteen 是介词短语作表语，说明「人坐在车里」。\n**课文背景**：课文讲作者和妻子观看镇附近的汽车比赛。这里的 he 指 Billy Stewart，他是这场比赛的冠军，开的是15号车。\n**整句意思**：他坐在15号赛车里。"
   },
   {
    "en": "Five other cars were just behind him.",
    "zh": "其他5辆汽车跟在他后面。",
    "words": {
+    "five": {
+     "zh": "五（数字5，修饰复数名词 cars）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "other": {
+     "zh": "其他的、另外的（five other cars 即另外5辆车）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə(r)/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数，指多辆参赛的赛车）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    },
+    "were": {
+     "zh": "是、在（be 动词 are 的过去式，主语为复数）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
     "just": {
-     "zh": "正好，恰好",
+     "zh": "就在、正好（强调紧挨着，距离很近）",
      "pos": "adv.",
-     "ipa": "/ˈdʒʌst/"
+     "ipa": "/dʒʌst/"
     },
     "behind": {
-     "zh": "在……之后",
+     "zh": "在……后面（表示位置处于后方）",
      "pos": "prep.",
-     "ipa": "/bɪhˈaɪnd/"
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "him": {
+     "zh": "他（he 的宾格形式，作介词 behind 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**语法**：主语 Five other cars 为复数，be 用 were。\n**词组**：数词 + other + 复数名词「另外几个……」；just「正好、就」，加强语气；behind him「在他后面」。"
+   "explanation": "**重点单词**：other：其他的；just：就在；behind：在……后面。\n**短语**：five other cars = 另外5辆车；just behind = 就在……紧后面。\n**语法**：一般过去时，主语 cars 是复数所以用 were；behind him 是介词短语作表语，介词后面的人称代词要用宾格 him。\n**课文背景**：那次比赛共有20辆车参赛，冠军 Billy Stewart 的15号车一路领先，其余5辆车都被甩在他后面。\n**整句意思**：另外5辆车紧紧跟在他后面。"
   },
   {
    "en": "On the way home, my wife said to me, 'Don't drive so quickly!'",
    "zh": "在回家的途中，我妻子对我说：「别开得这样快！」",
    "words": {
-    "way": {
-     "zh": "路途",
+    "on the way home": {
+     "zh": "在回家的途中（way 指路途；home 是副词，前面不加 to）",
+     "pos": "phr.",
+     "ipa": "/ɒn ðə weɪ həʊm/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性，my wife 即我妻子）",
      "pos": "n.",
-     "ipa": "/ˈweɪ/"
+     "ipa": "/waɪf/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，said to me 即对我说）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "don't": {
+     "zh": "不要（do not 的缩写，用于构成否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "drive": {
+     "zh": "驾驶、开车（此指开车行进）",
+     "pos": "v.",
+     "ipa": "/draɪv/"
+    },
+    "so": {
+     "zh": "这么、如此（表示程度，so quickly 即这么快）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "quickly": {
+     "zh": "快地、迅速地（副词，修饰动词 drive，指车速快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
     }
    },
-   "explanation": "**句型**：直接引语，引号内是否定祈使句 Don't + 动词原形；主句用过去式 said。\n**词组**：on the way home「在回家路上」，home 是副词，前不加 to；say to sb.「对某人说」；so quickly「这么快」，副词 quickly 修饰 drive。"
+   "explanation": "**重点单词**：drive：开车；so：这么；quickly：快地。\n**短语**：on the way home = 在回家的路上；say to sb. = 对某人说；so quickly = 这么快。\n**语法**：Don't + 动词原形构成否定祈使句，表示劝阻或命令；quickly 是副词修饰动词 drive，前面用 so 加强程度「这么」；引号内是直接引语，原样引用妻子说的话。\n**课文背景**：看完比赛回家的路上，丈夫把车开得飞快，妻子赶忙提醒他别开太快。\n**整句意思**：回家路上，妻子叮嘱我：开车别这么快呀！"
   },
   {
    "en": "You're not Billy Stewart!",
    "zh": "你可不是比利.斯图尔特！",
-   "words": {},
-   "explanation": "**句型**：否定陈述句，用来反驳、提醒对方；You're = You are。"
+   "words": {
+    "you": {
+     "zh": "你（第二人称代词主格）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "'re": {
+     "zh": "是（are 的缩写形式，与 you 缩合成 you're）",
+     "pos": "v.",
+     "ipa": "/ə(r)/"
+    },
+    "not": {
+     "zh": "不、不是（否定词，跟在 be 动词后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "Billy": {
+     "zh": "比利（男子的名字，此处指冠军车手的名字）",
+     "pos": "n.",
+     "ipa": "/ˈbɪli/"
+    },
+    "Stewart": {
+     "zh": "斯图尔特（英文姓氏，Billy Stewart 即冠军赛车手的全名）",
+     "pos": "n.",
+     "ipa": "/ˈstjʊət/"
+    }
+   },
+   "explanation": "**重点单词**：not：不是；Billy Stewart：比利·斯图尔特，本场比赛的冠军。\n**短语**：You're = You are 的缩写；英文人名名在前、姓在后（Billy 是名，Stewart 是姓）。\n**语法**：You are not + 人名是主系表结构的否定句，be 动词后加 not 表示否定「不是某人」；句末感叹号加强了妻子的语气。\n**课文背景**：Billy Stewart 是这场比赛的冠军。妻子打趣开快车的丈夫：你又不是冠军，干嘛开这么快！\n**整句意思**：你可不是那个赛车冠军比利·斯图尔特呀！"
   }
  ]
 }

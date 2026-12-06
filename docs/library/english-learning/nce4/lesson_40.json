@@ -6,253 +6,534 @@
    "zh": "海浪是大海和大气相斗争的产物，是无限的一种不间断的标志。",
    "words": {
     "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+     "zh": "波浪、海浪（wave 的复数，指水面起伏运动的水体）",
+     "pos": "n.",
+     "ipa": "/weɪvz/"
+    },
+    "children": {
+     "zh": "孩子、产物（child 的复数，此处为比喻，指海浪'诞生'于斗争）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "struggle": {
+     "zh": "斗争、较量（指海洋与大气之间持续的对抗）",
+     "pos": "n.",
+     "ipa": "/ˈstrʌɡl/"
+    },
+    "between": {
+     "zh": "在……之间（表示两者之间的相互作用）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "atmosphere": {
+     "zh": "大气、大气层（包围地球的空气层）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "ongoing": {
+     "zh": "不间断的、持续进行的（强调一直延续、未曾停止）",
+     "pos": "adj.",
+     "ipa": "/ˈɒŋɡəʊɪŋ/"
     },
     "signatures": {
-     "zh": "签名，标记",
+     "zh": "签名、标志（signature 的复数，此处比喻大海留下的'印记'）",
      "pos": "n.",
-     "ipa": "/ˈsɪɡnətʃɚ/"
+     "ipa": "/ˈsɪɡnətʃəz/"
     },
     "infinity": {
-     "zh": "无穷",
+     "zh": "无限、无穷（没有尽头或界限的状态）",
      "pos": "n.",
-     "ipa": "/ˌɪnfˈɪnɪti/"
-    },
-    "ongoing signatures of infinity": {
-     "zh": "无限的一种不间断的标志",
-     "pos": "",
-     "ipa": "/ˈɑnɡˌoʊɪŋ ˈsɪɡnətʃɚz ˈʌv ˌɪnfˈɪnɪti/"
-    },
-    "struggle between ocean and atmosphere": {
-     "zh": "大海和大气相斗争",
-     "pos": "",
-     "ipa": "/ˈstɹʌɡəl bɪtwˈin ˈoʊʃən ənd ˈætməsfˌɪɹ/"
+     "ipa": "/ɪnˈfɪnəti/"
     }
    },
-   "explanation": "**句型**：主系表结构，表语为 the children of...；逗号后的 the ongoing signatures of infinity 为同位语，进一步说明表语 the children of the struggle between ocean and atmosphere（即波浪本身）。\n**词组**：the struggle between A and B「A 与 B 之间的斗争」；between... and...「在……与……之间」。"
+   "explanation": "**重点单词**：struggle：斗争、较量；atmosphere：大气层；ongoing：不间断的；signatures：标志、印记。\n**语法**：主系表结构，children of... 和 signatures of infinity 两个名词短语并列作表语。children 和 signatures 都是比喻用法，把海浪拟作斗争的'孩子'和大自然签下的'印记'。\n**课文背景**：本句为课文的主题句，用拟人手法点出海浪的成因——大海与大气永恒相互作用的结果。\n**整句意思**：海浪就像大海和天空长期较量所生的'孩子'，也是大自然无穷力量持续不断的印记。"
   },
   {
    "en": "Rays from the sun excite and energize the atmosphere of the earth, awakening it to flow, to movement, to rhythm, to life.",
    "zh": "太阳光刺激了地球的大气层，并给予它能量；阳光使空气开始流动，产生节奏，获得生命。",
    "words": {
     "rays": {
-     "zh": "光线",
+     "zh": "光线、射线（ray 的复数，指太阳射出的光）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪ/"
+     "ipa": "/reɪz/"
+    },
+    "excite": {
+     "zh": "刺激、激发（使某物活跃、兴奋起来）",
+     "pos": "v.",
+     "ipa": "/ɪkˈsaɪt/"
     },
     "energize": {
-     "zh": "给予……能量",
+     "zh": "给予能量、使充满活力（较正式的动词）",
      "pos": "v.",
-     "ipa": "/ˈɛnɚdʒˌaɪz/"
+     "ipa": "/ˈenədʒaɪz/"
+    },
+    "atmosphere": {
+     "zh": "大气、大气层（此处指地球周围的空气）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "awakening": {
+     "zh": "唤醒、使觉醒（awaken 的现在分词，此处作状语表示结果）",
+     "pos": "v.",
+     "ipa": "/əˈweɪkənɪŋ/"
+    },
+    "flow": {
+     "zh": "流动、涌动（此处作动词，指空气的流动）",
+     "pos": "v.",
+     "ipa": "/fləʊ/"
+    },
+    "movement": {
+     "zh": "运动、移动（动词 move 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənt/"
     },
     "rhythm": {
-     "zh": "节奏",
+     "zh": "节奏、韵律（有规律的循环运动）",
      "pos": "n.",
-     "ipa": "/ˈɹɪðəm/"
+     "ipa": "/ˈrɪðəm/"
     }
    },
-   "explanation": "**句型**：excite 和 energize 为并列谓语，共用宾语 the atmosphere of the earth；from the sun 为后置定语，修饰 Rays；awakening... 为现在分词短语作结果状语；四个 to 引导的介词短语并列。\n**词组**：awaken... to...「唤醒……使其……」。"
+   "explanation": "**重点单词**：rays：光线；excite：刺激；energize：给予能量；awakening：唤醒。\n**短语**：awaken...to... = 唤醒……使之进入某种状态；to flow, to movement, to rhythm, to life 为排比结构。\n**语法**：excite and energize 是并列谓语，共用宾语 the atmosphere of the earth；awakening it to flow... 是现在分词短语作伴随（结果）状语，逻辑主语是 rays；四个 to 短语并列，flow 为动词，其余为名词，层层递进。\n**整句意思**：阳光激发地球大气并给它注入能量，把它'唤醒'，让它开始流动、运动、有节奏，从而获得生命。"
   },
   {
    "en": "The wind then speaks the message of the sun to the sea and the sea transmits it on through waves -- an ancient, exquisite, powerful message.",
    "zh": "然后，风把太阳的信息带给了大海，海洋用波浪的形式传递这个信息——一个源远流长、高雅而有力的信息。",
    "words": {
-    "transmits": {
-     "zh": "传送",
-     "pos": "v.",
-     "ipa": "/tɹænzmˈɪt/"
+    "wind": {
+     "zh": "风（空气的流动）",
+     "pos": "n.",
+     "ipa": "/wɪnd/"
     },
-    "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+    "then": {
+     "zh": "然后、接着（表示时间上的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "speaks": {
+     "zh": "说、传达（speak 的第三人称单数，此处为拟人用法，指传递信息）",
+     "pos": "v.",
+     "ipa": "/spiːks/"
+    },
+    "message": {
+     "zh": "信息、讯息（要传达给别人的内容）",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/"
+    },
+    "transmits": {
+     "zh": "传送、传递（transmit 的第三人称单数，指把信息从一处传到另一处）",
+     "pos": "v.",
+     "ipa": "/trænzˈmɪts/"
+    },
+    "ancient": {
+     "zh": "古老的、远古的（历史悠久、年代久远）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪnʃənt/"
     },
     "exquisite": {
-     "zh": "高雅的",
+     "zh": "精致的、高雅的（非常精美巧妙）",
      "pos": "adj.",
-     "ipa": "/ˈɛkskwəzət/"
+     "ipa": "/ɪkˈskwɪzɪt/"
+    },
+    "powerful": {
+     "zh": "强大的、有力的（力量巨大）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊəfl/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；破折号后的名词短语为 message 的同位语；it 代替 the message。\n**词组**：speak sth to sb「把……讲给……」；transmit... on「继续传递」；through waves「通过波浪」。"
+   "explanation": "**重点单词**：message：信息；transmits：传递；ancient：古老的；exquisite：精美高雅的。\n**短语**：speak sth to sb = 把……说给/传达给某人；transmit it on = 把它继续传递下去，on 表示'继续、向前'。\n**语法**：and 连接两个并列分句；破折号后的 an ancient, exquisite, powerful message 是前面 message 的同位语，三个形容词并列修饰，起总结强调作用。\n**整句意思**：接着，风把太阳的讯息说给大海听，大海再借波浪把讯息继续传递下去——一条古老、精美而有力的讯息。"
   },
   {
    "en": "These ocean waves are among the earth's most complicated natural phenomena.",
    "zh": "这些海浪属于地球上最复杂的自然现象。",
    "words": {
+    "ocean": {
+     "zh": "海洋、大海（广阔的咸水域）",
+     "pos": "n.",
+     "ipa": "/ˈəʊʃn/"
+    },
     "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+     "zh": "波浪、海浪（wave 的复数）",
+     "pos": "n.",
+     "ipa": "/weɪvz/"
+    },
+    "among": {
+     "zh": "在……之中（表示属于某个范围或群体）",
+     "pos": "prep.",
+     "ipa": "/əˈmʌŋ/"
+    },
+    "earth's": {
+     "zh": "地球的（earth 的所有格，指地球所拥有的事物）",
+     "pos": "n.",
+     "ipa": "/ɜːθs/"
+    },
+    "complicated": {
+     "zh": "复杂的、难懂的（结构或过程繁难）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmplɪkeɪtɪd/"
+    },
+    "natural": {
+     "zh": "自然的、天然的（非人为产生的）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
     },
     "phenomena": {
-     "zh": "现象",
+     "zh": "现象（phenomenon 的不规则复数，源自希腊语）",
      "pos": "n.",
-     "ipa": "/fənˈɑmənə/"
+     "ipa": "/fəˈnɒmɪnə/"
     }
    },
-   "explanation": "**句型**：among + 最高级名词短语，表示「属于……之列」。\n**词组**：among the most...「属于最……之列」。"
+   "explanation": "**重点单词**：among：在……之中；complicated：复杂的；phenomena：现象。\n**语法**：among + 最高级 most complicated... 表示'属于……之列'，相当于 one of the most complicated...；phenomena 是 phenomenon 的不规则复数形式（希腊语借词），注意不可写成 phenomenons。\n**整句意思**：这些海浪可以算得上是地球上最复杂的自然现象之一。"
   },
   {
    "en": "The basic features include a crest (the highest point of the wave), a trough (the lowest point), a height (the vertical distance from the trough to the crest), a wave length (the horizontal distance between two wave crests), and a period (which is the time it takes a wave crest to travel one wave length).",
    "zh": "它们的基本特征包括浪峰（波浪的最高点）、波谷（最低点）、浪高（从波谷到浪峰的垂直距离）、波长（两个浪峰间的水平距离）和周期（浪峰走过一个波长所需的时间）。",
    "words": {
-    "crest": {
-     "zh": "浪峰",
+    "basic": {
+     "zh": "基本的、基础的（最主要、最根本的）",
+     "pos": "adj.",
+     "ipa": "/ˈbeɪsɪk/"
+    },
+    "features": {
+     "zh": "特征、特点（feature 的复数，指显著的构成要素）",
      "pos": "n.",
-     "ipa": "/ˈkɹɛst/"
+     "ipa": "/ˈfiːtʃəz/"
+    },
+    "include": {
+     "zh": "包括、包含（列举所含的各个部分）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/"
+    },
+    "crest": {
+     "zh": "浪峰、波峰（波浪的最高点）",
+     "pos": "n.",
+     "ipa": "/krest/"
     },
     "trough": {
-     "zh": "波谷",
+     "zh": "波谷、浪谷（波浪的最低点，与 crest 相对）",
      "pos": "n.",
-     "ipa": "/ˈtɹɔf/"
+     "ipa": "/trɒf/"
     },
     "vertical": {
-     "zh": "垂直的",
+     "zh": "垂直的、竖直的（与水平面成直角）",
      "pos": "adj.",
-     "ipa": "/ˈvɝtɪkəl/"
+     "ipa": "/ˈvɜːtɪkl/"
     },
     "horizontal": {
-     "zh": "水平的",
+     "zh": "水平的、横的（与地平面平行）",
      "pos": "adj.",
-     "ipa": "/ˌhɔɹəzˈɑntəl/"
+     "ipa": "/ˌhɒrɪˈzɒntl/"
     },
-    "crests": {
-     "zh": "浪峰",
+    "period": {
+     "zh": "周期（完成一次循环所需的时间）",
      "pos": "n.",
-     "ipa": "/ˈkɹɛst/"
-    },
-    "basic features": {
-     "zh": "基本特征",
-     "pos": "",
-     "ipa": "/ˈbeɪsɪk ˈfitʃɚz/"
-    },
-    "wave length": {
-     "zh": "波长",
-     "pos": "",
-     "ipa": "/ˈweɪv ˈlɛŋkθ/"
+     "ipa": "/ˈpɪəriəd/"
     }
    },
-   "explanation": "**句型**：include 后接五个并列宾语 a crest、a trough、a height、a wave length、a period，各自用括号内的同位语作解释；最后一个括号内 which 引导非限制性定语从句，修饰 a period；the time (that) it takes a wave crest to travel... 为「it takes sb some time to do」句型，it 为形式主语，time 后省略关系词 that。\n**词组**：the distance from A to B「从 A 到 B 的距离」；the distance between A and B「A 与 B 之间的距离」；take time to do「花费时间做某事」。"
+   "explanation": "**重点单词**：crest：浪峰；trough：波谷；vertical：垂直的；horizontal：水平的；period：周期。\n**短语**：it takes sb/sth + 时间 + to do sth = 花费……（时间）做某事；from...to... = 从……到……。\n**语法**：五个括号均为同位语，逐一解释前面各术语的含义；which is the time... 是定语从句修饰 period，从句中 the time 后省略了关系代词（that），即 the time (that) it takes a wave crest to travel one wave length。\n**整句意思**：海浪的基本特征有五项：浪峰（最高点）、波谷（最低点）、浪高（谷到峰的垂直距离）、波长（两个相邻浪峰间的水平距离）和周期（浪峰移过一个波长所需的时间）。"
   },
   {
    "en": "Although an ocean wave gives the impression of a wall of water moving in your direction, in actuality waves move through the water leaving the water about where it was.",
    "zh": "虽然海浪给人的印象是一堵由水组成的墙向你压过来，而实际上，浪从水中移过，而水则留在原处。",
    "words": {
-    "actuality": {
-     "zh": "现实",
-     "pos": "n.",
-     "ipa": "/ˌæktʃuˈælətˌi/"
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句，与主句形成对比）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
     },
-    "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+    "impression": {
+     "zh": "印象、感觉（给人留下的观感）",
+     "pos": "n.",
+     "ipa": "/ɪmˈpreʃn/"
+    },
+    "wall": {
+     "zh": "墙、墙壁（此处比喻像一堵墙一样的水体）",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "direction": {
+     "zh": "方向、方位（运动所朝的方向）",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃn/"
+    },
+    "actuality": {
+     "zh": "实际、真实（in actuality 为固定搭配，意为'实际上'）",
+     "pos": "n.",
+     "ipa": "/ˌæktʃuˈæləti/"
+    },
+    "leaving": {
+     "zh": "留下、使保留（leave 的现在分词，此处指水停留在原处）",
+     "pos": "v.",
+     "ipa": "/ˈliːvɪŋ/"
+    },
+    "through": {
+     "zh": "穿过、通过（从物体内部或中间经过）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
     }
    },
-   "explanation": "**句型**：although 引导让步状语从句；of 后接「名词 + 现在分词」复合结构 a wall of water moving...；leaving... 为现在分词短语作伴随状语，其中 leave the water about where it was 为「leave + 宾语 + 宾语补足语」结构，where it was（where 引导的从句）作 the water 的宾语补足语；about 在此为副词，意为「大约，差不多」，修饰 where。\n**词组**：give the impression of「给人的印象是」；in one's direction「朝某人方向」；in actuality「实际上」。"
+   "explanation": "**重点单词**：although：虽然；impression：印象；in actuality：实际上；leaving：留下。\n**短语**：give the impression of = 给人以……的印象；in actuality = 实际上；move through = 穿过、经过；in your direction = 朝你的方向。\n**语法**：although 引导让步状语从句，与主句形成'表面印象 vs 实际情况'的对比；moving in your direction 是现在分词短语作后置定语，修饰 a wall of water；leaving the water about where it was 是现在分词短语作伴随状语，其中 where it was 为地点状语从句。\n**整句意思**：虽然海浪看上去像一堵朝你压过来的水墙，但实际上波浪只是从水中穿行而过，水本身大体留在原地不动。"
   },
   {
    "en": "If the water was moving with the wave, the ocean and everything on it would be racing in to the shore with obviously catastrophic results.",
    "zh": "如果水和浪一起移动的话，那么大海和海里所有的东西就会向岸边疾涌过来，带来明显的灾难性后果。",
    "words": {
+    "if": {
+     "zh": "如果（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "moving": {
+     "zh": "移动、运动（move 的现在分词，此指水体随浪运动）",
+     "pos": "v.",
+     "ipa": "/ˈmuːvɪŋ/"
+    },
+    "wave": {
+     "zh": "波浪、海浪（此指海水起伏形成的浪）",
+     "pos": "n.",
+     "ipa": "/weɪv/"
+    },
+    "ocean": {
+     "zh": "海洋、大海（指整片海水）",
+     "pos": "n.",
+     "ipa": "/ˈəʊʃn/"
+    },
+    "everything": {
+     "zh": "一切事物、所有东西（此处指海里的万物）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "racing": {
+     "zh": "飞速冲向、疾行（race 的现在分词，形容速度极快地冲）",
+     "pos": "v.",
+     "ipa": "/ˈreɪsɪŋ/"
+    },
+    "shore": {
+     "zh": "岸、海岸（海与陆地相接之处）",
+     "pos": "n.",
+     "ipa": "/ʃɔː/"
+    },
     "catastrophic": {
-     "zh": "大灾难的",
+     "zh": "灾难性的（指后果极其严重）",
      "pos": "adj.",
-     "ipa": "/ˌkætəstɹˈɑfɪk/"
+     "ipa": "/ˌkætəˈstrɒfɪk/"
+    },
+    "obviously": {
+     "zh": "显然、明显地（表示结果显而易见）",
+     "pos": "adv.",
+     "ipa": "/ˈɒbviəsli/"
     }
    },
-   "explanation": "**语法**：虚拟语气：if 从句用过去进行时 was moving，主句用 would be racing，表示与现在事实相反的假设。\n**词组**：race in to「向……疾冲」；on it 中的 it 代替 the ocean。"
+   "explanation": "**语法**：虚拟语气（第二条件句）。if 从句用过去进行时 was moving，主句用 would be racing，表示与现在事实相反的假设，实际上海水并不随浪一起移动。\n**短语**：move with the wave「随波浪一起移动」；race in to the shore「向岸边疾涌」；with...results「带来……的后果」。\n**重点单词**：racing：疾冲；catastrophic：灾难性的；shore：海岸。\n**整句意思**：假如水真是跟着浪一起走的话，那整个大海连同海里的一切都会向岸边猛冲过去，后果显然是毁灭性的。"
   },
   {
    "en": "An ocean wave passing through deep water causes a particle on the surface to move in a roughly circular orbit, drawing the particle first towards the advancing wave, then up into the wave, then forward with it and then -- as the wave leaves the particles behind -- back to its starting point again.",
    "zh": "穿过深水的海浪使水面上的一个微粒按照一种近乎圆形的轨道移动，先把微粒拉向前移动的海浪，然后推上波浪，随着波浪移动，然后——当波浪把微粒留在身后时——又回到出发点。",
    "words": {
     "particle": {
-     "zh": "微粒",
+     "zh": "微粒、粒子（此指水面上的一个小颗粒）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹtəkəl/"
+     "ipa": "/ˈpɑːtɪkl/"
     },
-    "particles": {
-     "zh": "微粒",
+    "surface": {
+     "zh": "表面（此指海面）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹtəkəl/"
+     "ipa": "/ˈsɜːfɪs/"
     },
-    "circular orbit": {
-     "zh": "圆形轨道",
-     "pos": "",
-     "ipa": "/ˈsɝkjəlɚ ˈɔɹbət/"
+    "roughly": {
+     "zh": "大约、近似地（表示不完全精确）",
+     "pos": "adv.",
+     "ipa": "/ˈrʌfli/"
+    },
+    "circular": {
+     "zh": "圆形的、环形的（描述轨道形状）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːkjələ/"
+    },
+    "orbit": {
+     "zh": "轨道（物体环绕运动的路径）",
+     "pos": "n.",
+     "ipa": "/ˈɔːbɪt/"
+    },
+    "drawing": {
+     "zh": "拉、带动（draw 的现在分词，此指波浪把微粒拉过去）",
+     "pos": "v.",
+     "ipa": "/ˈdrɔːɪŋ/"
+    },
+    "advancing": {
+     "zh": "前进的、推进的（advance 的现在分词作定语，指正在涌来的浪）",
+     "pos": "adj.",
+     "ipa": "/ədˈvɑːnsɪŋ/"
+    },
+    "forward": {
+     "zh": "向前（指随浪朝前移动）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːwəd/"
+    },
+    "starting point": {
+     "zh": "起点、出发点（phr.，微粒开始运动的位置）",
+     "pos": "phr.",
+     "ipa": "/ˈstɑːtɪŋ pɔɪnt/"
     }
    },
-   "explanation": "**句型**：passing through deep water 为现在分词短语作后置定语，修饰 wave；cause sb/sth to do「促使……做某事」；drawing... 为现在分词短语作伴随状语，其中 first... then... then... and then... 表示先后顺序；as 引导时间状语从句，作插入语。\n**词组**：cause... to do「使……做」；leave... behind「把……留在身后」；starting point「起点」。"
+   "explanation": "**语法**：passing through deep water 是现在分词短语作后置定语，修饰 wave，相当于定语从句 which passes...；causes a particle to move 是「cause + 宾语 + to do」的使役结构；drawing...then up...then forward... 是现在分词作伴随状语，按顺序描述微粒的整个运动过程。\n**短语**：move in a circular orbit「沿圆形轨道移动」；leave...behind「把……抛在身后」；first...then...「先……然后……」。\n**重点单词**：particle：微粒；orbit：轨道；advancing：推进中的。\n**整句意思**：海浪穿过深水时，会让水面上的一个小颗粒大致沿圆形轨道运动：先把它拉向涌来的浪头，再托上浪峰，随浪向前，等浪一走远把它甩在身后，它便又回到原点。"
   },
   {
    "en": "From both maturity to death, a wave is subject to the same laws as any other 'living' thing.",
    "zh": "从成熟到消亡，波浪和其他任何「有生命」的东西一样，都受制于共同的法则。",
    "words": {
     "maturity": {
-     "zh": "成熟",
+     "zh": "成熟（期）（指波浪发展到鼎盛阶段）",
      "pos": "n.",
-     "ipa": "/mətʃˈʊɹəti/"
+     "ipa": "/məˈtʃʊərəti/"
+    },
+    "death": {
+     "zh": "死亡、消亡（此指波浪消失，用拟人手法）",
+     "pos": "n.",
+     "ipa": "/deθ/"
+    },
+    "subject": {
+     "zh": "受支配的、易受……影响的（be subject to 受制于）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌbdʒɪkt/"
+    },
+    "laws": {
+     "zh": "法则、规律（law 的复数，此指自然法则）",
+     "pos": "n.",
+     "ipa": "/lɔːz/"
+    },
+    "living": {
+     "zh": "有生命的、活着的（加引号表示波浪并非真正的生物）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪvɪŋ/"
     }
    },
-   "explanation": "**句型**：the same... as... 结构，as 引导定语从句，as 在从句中作介词 to 的宾语（代表 the same laws），从句补全为 as any other 'living' thing is subject to，句尾省略了与主句重复的 is subject to。\n**词组**：be subject to「受制于，服从于」；from... to...「从……到……」。"
+   "explanation": "**重点单词**：maturity：成熟；death：消亡；laws：法则；living：有生命的。\n**短语**：be subject to...「受……支配/制约」；the same...as...「和……一样的……」，as 引出比较对象。\n**语法**：the same laws as any other living thing 中，the same 与 as 呼应构成同级比较结构；any other 强调「其他任何」。\n**课文背景**：本课把波浪拟人化，比作「有生命」的东西，说明它也经历成熟到消亡的生命周期，为下文波浪「被重新吸收进生命之洋」作铺垫。\n**整句意思**：波浪从成熟走向消亡，这同其他任何「活物」一样，都得遵循同样的自然法则。"
   },
   {
    "en": "For a time it assumes a miraculous individuality that, in the end, is reabsorbed into the great ocean of life.",
    "zh": "一度它获得非凡的个性，但最终又被重新融进生命的大洋。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句，修饰 individuality（that 作从句主语）；in the end 为插入语；is reabsorbed 为被动语态。\n**词组**：for a time「一度，暂时」；be reabsorbed into「被重新融入」。"
+   "words": {
+    "for a time": {
+     "zh": "一度、有一段时间（phr.，表示短暂持续）",
+     "pos": "phr.",
+     "ipa": "/fə ə taɪm/"
+    },
+    "assumes": {
+     "zh": "呈现、获得（assume 的第三人称单数，此指波浪具有了某种特质）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmz/"
+    },
+    "miraculous": {
+     "zh": "奇迹般的、非凡的（形容个性独特而出众）",
+     "pos": "adj.",
+     "ipa": "/mɪˈrækjələs/"
+    },
+    "individuality": {
+     "zh": "个性、独特性（指波浪作为一个独立个体存在）",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˌvɪdʒuˈæləti/"
+    },
+    "in the end": {
+     "zh": "最终、到头来（phr.，表示最后结果）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ˈend/"
+    },
+    "reabsorbed": {
+     "zh": "被重新吸收（reabsorb 的过去分词，re- 表示「再次、重新」）",
+     "pos": "v.",
+     "ipa": "/ˌriːəbˈzɔːbd/"
+    }
+   },
+   "explanation": "**重点单词**：assumes：呈现、获得；miraculous：非凡的；individuality：个性；reabsorbed：被重新吸收。\n**短语**：for a time「一度」；in the end「最终」；be reabsorbed into...「被重新融入……」。\n**语法**：that 引导定语从句修饰 individuality，关系代词 that 在从句中作主语；从句谓语 is reabsorbed 是一般现在时被动语态，强调个性「被吸收」。\n**整句意思**：一时间它仿佛拥有了神奇的独特个性，可到头来，这份个性又被重新融进了浩瀚的生命之洋。"
   },
   {
    "en": "The undulating waves of the open sea are generated by three natural causes: wind, earth movements or tremors, and the gravitational pull of the moon and the sun.",
    "zh": "公海上起伏的波浪是由3个自然因素构成的：风、地球的运动或震颤，和月亮、太阳的引力。",
    "words": {
     "undulating": {
-     "zh": "波动，形成波浪",
-     "pos": "v.",
-     "ipa": "/ˈʌndʒəlˌeɪt/"
+     "zh": "起伏的、波动的（来自 undulate，形容波浪起伏的样子）",
+     "pos": "adj.",
+     "ipa": "/ˈʌndjuleɪtɪŋ/"
     },
-    "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+    "open sea": {
+     "zh": "公海、开阔海域（phr.，指远离海岸的大洋）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊpən ˈsiː/"
+    },
+    "generated": {
+     "zh": "被产生、被引起（generate 的过去分词，指波浪形成）",
+     "pos": "v.",
+     "ipa": "/ˈdʒenəreɪtɪd/"
+    },
+    "causes": {
+     "zh": "原因、起因（cause 的复数，指产生波浪的因素）",
+     "pos": "n.",
+     "ipa": "/ˈkɔːzɪz/"
     },
     "tremors": {
-     "zh": "震颤",
+     "zh": "震动、颤动（tremor 的复数，此指地震引起的震动）",
      "pos": "n.",
-     "ipa": "/ˈtɹɛmɚ/"
+     "ipa": "/ˈtreməz/"
     },
     "gravitational": {
-     "zh": "地心吸力的",
+     "zh": "引力的、重力的（来自 gravity）",
      "pos": "adj.",
-     "ipa": "/ɡɹˌævɪtˈeɪʃənəl/"
+     "ipa": "/ˌɡrævɪˈteɪʃənl/"
     },
-    "gravitational pull": {
-     "zh": "引力",
-     "pos": "",
-     "ipa": "/ɡɹˌævɪtˈeɪʃənəl ˈpʊl/"
+    "pull": {
+     "zh": "拉力、引力（此指天体对海水的吸引作用）",
+     "pos": "n.",
+     "ipa": "/pʊl/"
     }
    },
-   "explanation": "**句型**：被动语态 are generated by「由……产生」；冒号后的三个名词短语为 three natural causes 的同位语。\n**词组**：be generated by「由……引起」；the gravitational pull of「……的引力」。"
+   "explanation": "**重点单词**：undulating：起伏的；generated：产生；tremors：震颤；gravitational pull：引力。\n**短语**：the open sea「公海、开阔海域」；earth movements「地球（地壳）运动」。\n**语法**：are generated by... 是一般现在时被动语态，强调波浪「被产生」，by 引出成因；冒号后列举三个自然因素，用逗号加 and 连接。\n**整句意思**：开阔海面上那些起伏的波浪，是由三种自然力量造成的：风、地壳运动或震动，以及月亮和太阳的引力。"
   },
   {
    "en": "Once waves have been generated, gravity is the force that drives them in a continual attempt to restore the ocean surface to a flat plain.",
    "zh": "一旦波浪形成，地球引力是持续不断企图使海面复原为平面的力量。",
    "words": {
-    "waves": {
-     "zh": "海浪",
-     "pos": "",
-     "ipa": "/ˈweɪvz/"
+    "once": {
+     "zh": "一旦（引导时间状语从句，表示条件发生后的情形）",
+     "pos": "conj.",
+     "ipa": "/wʌns/"
     },
-    "restore the ocean surface to a flat plain": {
-     "zh": "使海面复原为平面",
-     "pos": "",
-     "ipa": "/ɹɪstˈɔɹ ðə ˈoʊʃən ˈsɝfəs ˈtu ə ˈflæt ˈpleɪn/"
+    "gravity": {
+     "zh": "重力、引力（此指地球引力）",
+     "pos": "n.",
+     "ipa": "/ˈɡrævəti/"
+    },
+    "force": {
+     "zh": "力、力量（指自然界的作用力）",
+     "pos": "n.",
+     "ipa": "/fɔːs/"
+    },
+    "drives": {
+     "zh": "驱动、推动（drive 的第三人称单数，此指引力驱动波浪）",
+     "pos": "v.",
+     "ipa": "/draɪvz/"
+    },
+    "continual": {
+     "zh": "持续不断的、连续的（强调不停歇地重复）",
+     "pos": "adj.",
+     "ipa": "/kənˈtɪnjuəl/"
+    },
+    "attempt": {
+     "zh": "尝试、企图（此指引力不断做出的努力）",
+     "pos": "n.",
+     "ipa": "/əˈtempt/"
+    },
+    "restore": {
+     "zh": "恢复、使复原（restore...to... 使……恢复为……）",
+     "pos": "v.",
+     "ipa": "/rɪˈstɔː/"
+    },
+    "flat plain": {
+     "zh": "平坦的平面（plain 本指平原，此处喻指平整的海面）",
+     "pos": "phr.",
+     "ipa": "/ˌflæt ˈpleɪn/"
     }
    },
-   "explanation": "**句型**：once 引导时间状语从句「一旦」，从句为现在完成时被动语态 have been generated；that 引导定语从句，修饰 the force；to restore... 为不定式短语，作 attempt 的后置定语。\n**词组**：an attempt to do「做……的尝试」；restore... to...「使……恢复到……」。"
+   "explanation": "**重点单词**：gravity：引力；drives：驱动；continual：持续不断的；restore：使复原。\n**短语**：in a continual attempt to do sth「持续不断地试图做某事」；restore...to...「使……恢复为……」。\n**语法**：Once waves have been generated 中，have been generated 是现在完成时被动语态，表示波浪已经形成；that drives them 是定语从句修饰 the force；不定式 to restore... 作 attempt 的后置定语。\n**整句意思**：波浪一旦形成，引力就成了推动它们的动力，一直在不停地努力想把起伏的海面重新拉回平整状态。"
   }
  ]
 }

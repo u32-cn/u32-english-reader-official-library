@@ -6,225 +6,650 @@
    "zh": "圣伯纳德大山口连接着瑞士与意大利。",
    "words": {
     "pass": {
-     "zh": "关隘",
+     "zh": "山口、关口（山脉中供人翻越通行的低凹通道）",
      "pos": "n.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/pɑːs/"
     },
-    "st. bernard": {
-     "zh": "圣伯纳德",
-     "pos": "",
-     "ipa": "/ˈstɹit bɚnˈɑɹd/"
+    "connects": {
+     "zh": "连接、连通（connect 的第三人称单数形式，把两地连在一起）",
+     "pos": "v.",
+     "ipa": "/kəˈnekts/"
+    },
+    "switzerland": {
+     "zh": "瑞士（欧洲中部国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈswɪtsələnd/"
+    },
+    "italy": {
+     "zh": "意大利（欧洲南部国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɪtəli/"
+    },
+    "great": {
+     "zh": "大的、雄伟的（此处是大山口专有名称的一部分）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "to": {
+     "zh": "到、至（connect A to B 表示把A连接到B）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**词组**：connect A to B「把 A 与 B 连接起来」。"
+   "explanation": "**重点单词**：pass：山口；connects：连接；Switzerland：瑞士；Italy：意大利。\n**短语**：connect A to B = 把A和B连接起来；the Great St. Bernard Pass = 圣伯纳德大山口（专有名称）。\n**语法**：一般现在时 connects 表示永久的地理事实；主语 The Great St. Bernard Pass 是第三人称单数，动词须加 -s。\n**课文背景**：圣伯纳德山口位于阿尔卑斯山脉，自古就是穿越瑞士和意大利边境的重要通道。\n**整句意思**：圣伯纳德大山口把瑞士和意大利两国连在了一起。"
   },
   {
    "en": "At 2,473 metres, it is the highest mountain pass in Europe.",
    "zh": "海拔2,473米，是欧洲最高的山口。",
    "words": {
-    "pass": {
-     "zh": "关隘",
+    "at": {
+     "zh": "在（用于表示海拔、温度等具体数值）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "metres": {
+     "zh": "米（meter 的英式拼写复数，长度单位）",
      "pos": "n.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/ˈmiːtəz/"
+    },
+    "it": {
+     "zh": "它（指代上文的圣伯纳德大山口）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "highest": {
+     "zh": "最高的（high 的最高级，前面必须加 the）",
+     "pos": "adj.",
+     "ipa": "/ˈhaɪɪst/"
+    },
+    "mountain": {
+     "zh": "山、高山（本句中作定语，修饰 pass）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntən/"
+    },
+    "europe": {
+     "zh": "欧洲（世界七大洲之一，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈjʊərəp/"
     }
    },
-   "explanation": "**句型**：形容词最高级 the highest + 名词，in Europe 表范围；it 指代 the Pass。\n**词组**：at + 数字 + metres「海拔……米」，作状语。"
+   "explanation": "**重点单词**：metres：米；highest：最高的；Europe：欧洲。\n**短语**：at 2,473 metres = 海拔2,473米（at + 数值 + 单位表高度）；the highest mountain pass in Europe = 欧洲最高的山口。\n**语法**：形容词最高级 highest 前必须加 the；in Europe 点明比较范围，即\"在欧洲范围内最高\"。\n**整句意思**：它海拔2473米，是全欧洲最高的一个山口。"
   },
   {
    "en": "The famous monastery of St. Bernard, which was founded in the eleventh century, lies about a mile away.",
    "zh": "11世纪建造的著名的圣伯纳德修道院位于离山口1英里远的地方。",
    "words": {
-    "monastery": {
-     "zh": "寺院，修道院",
-     "pos": "n.",
-     "ipa": "/ˈmɑnəstˌɛɹi/"
+    "famous": {
+     "zh": "著名的、有名的（因救助旅行者而闻名）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
     },
-    "st. bernard": {
-     "zh": "圣伯纳德",
-     "pos": "",
-     "ipa": "/ˈstɹit bɚnˈɑɹd/"
+    "monastery": {
+     "zh": "修道院（僧侣修行、居住的地方）",
+     "pos": "n.",
+     "ipa": "/ˈmɒnəstri/"
+    },
+    "founded": {
+     "zh": "创建、建立（found 的过去分词，注意不是 find\"找到\"的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈfaʊndɪd/"
+    },
+    "eleventh": {
+     "zh": "第十一（序数词，the eleventh century 即11世纪）",
+     "pos": "num.",
+     "ipa": "/ɪˈlevnθ/"
+    },
+    "century": {
+     "zh": "世纪、百年（一百年为一个世纪）",
+     "pos": "n.",
+     "ipa": "/ˈsentʃəri/"
+    },
+    "lies": {
+     "zh": "位于、坐落（lie 的第三人称单数形式，指所处的位置）",
+     "pos": "v.",
+     "ipa": "/laɪz/"
+    },
+    "mile": {
+     "zh": "英里（英制长度单位，约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪl/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 monastery，用两个逗号隔开；从句为被动语态 was founded。\n**词组**：be founded in + 年代「建于……」；lie about a mile away「位于约一英里外」。"
+   "explanation": "**重点单词**：monastery：修道院；founded：创建；lies：位于；century：世纪。\n**短语**：about a mile away = 大约1英里远；be founded in + 年代 = 建于某年代。\n**语法**：which was founded in the eleventh century 是非限制性定语从句（前后有逗号隔开），修饰 monastery，which 在从句中作主语；从句用一般过去时被动语态 was founded（修道院是\"被建造\"的）；主句谓语 lies 用一般现在时，说明它现在的位置。\n**课文背景**：圣伯纳德修道院坐落在阿尔卑斯山险要地段，几个世纪以来一直是救助翻山旅行者的著名场所。\n**整句意思**：著名的圣伯纳德修道院建于11世纪，坐落在离山口大约一英里的地方。"
   },
   {
    "en": "For hundreds of years, St. Bernard dogs have saved the lives of travellers crossing the dangerous Pass.",
    "zh": "几百年来，圣伯纳德修道院驯养狗拯救了许多翻越这道山口的旅游者的生命。",
    "words": {
-    "pass": {
-     "zh": "关隘",
-     "pos": "n.",
-     "ipa": "/ˈpæs/"
+    "hundreds of": {
+     "zh": "数以百计的、几百（hundred 加 -s 再接 of，表示不确定的大数目）",
+     "pos": "phr.",
+     "ipa": "/ˈhʌndrədz əv/"
     },
-    "st. bernard": {
-     "zh": "圣伯纳德",
-     "pos": "",
-     "ipa": "/ˈstɹit bɚnˈɑɹd/"
+    "dogs": {
+     "zh": "狗（dog 的复数，此指圣伯纳德救助犬）",
+     "pos": "n.",
+     "ipa": "/dɒɡz/"
+    },
+    "saved": {
+     "zh": "拯救、挽救（save 的过去分词，与 have 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/seɪvd/"
+    },
+    "lives": {
+     "zh": "生命、性命（life 的复数形式）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
+    },
+    "travellers": {
+     "zh": "旅行者、旅客（英式拼写，traveller 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtrævələz/"
+    },
+    "crossing": {
+     "zh": "穿过、翻越（cross 的现在分词，在句中作后置定语）",
+     "pos": "v.",
+     "ipa": "/ˈkrɒsɪŋ/"
+    },
+    "dangerous": {
+     "zh": "危险的（指山路险峻、易发生事故）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
     }
    },
-   "explanation": "**语法**：现在完成时 have saved，与 for hundreds of years 连用，表示一直持续到现在。\n**句型**：crossing the dangerous Pass 为现在分词短语作后置定语，修饰 travellers（= who cross...）。\n**词组**：save the lives of「挽救……的生命」。"
+   "explanation": "**重点单词**：saved：拯救；lives：生命；travellers：旅行者；dangerous：危险的。\n**短语**：for hundreds of years = 几百年来；save the lives of ... = 挽救……的生命；crossing the dangerous Pass = 现在分词短语作定语，意为\"翻越这道危险山口的\"。\n**语法**：have saved 是现在完成时，表示从过去几百年来一直延续到现在的动作积累，强调救助成果；crossing ... 相当于定语从句 who cross，修饰 travellers。\n**课文背景**：圣伯纳德犬是修道院驯养的大型雪山救援犬，据说脖子上常挂小桶，专供迷路遇险的旅行者取暖饮用。\n**整句意思**：几百年来，圣伯纳德狗救过许多翻越这道危险山口的旅行者的性命。"
   },
   {
    "en": "These friendly dogs, which were first brought from Asia, were used as watchdogs even in Roman times.",
    "zh": "那些最先从亚洲引进的狗，待人友好，早在罗马时代就给人当看门狗了。",
    "words": {
-    "watchdogs": {
-     "zh": "看门狗",
+    "friendly": {
+     "zh": "友好的、友善的（由名词 friend + -ly 构成的形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈfrendli/"
+    },
+    "brought": {
+     "zh": "带来、引进（bring 的过去分词，此处指把狗从一地带到另一地）",
+     "pos": "v.",
+     "ipa": "/brɔːt/"
+    },
+    "asia": {
+     "zh": "亚洲（世界最大的洲，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈwɑtʃdˌɔɡ/"
+     "ipa": "/ˈeɪʒə/"
+    },
+    "used": {
+     "zh": "被用作（use 的过去分词，与 were 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "watchdogs": {
+     "zh": "看门狗、守卫犬（watch 看守 + dog 的合成名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɒtʃdɒɡz/"
+    },
+    "even": {
+     "zh": "甚至、连……都（加强语气，强调时间之早）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "roman": {
+     "zh": "古罗马的、罗马帝国的（专有形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈrəʊmən/"
+    },
+    "times": {
+     "zh": "时代、时期（time 的复数，指历史上的某段时期）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句；主句谓语 were used 为一般过去时的被动语态。\n**词组**：be used as「被用作」；bring from「从……带来」。"
+   "explanation": "**重点单词**：friendly：友好的；brought：引进；watchdogs：看门狗；Roman times：罗马时代。\n**短语**：be brought from ... = 从……引进；be used as ... = 被用作……；in Roman times = 在罗马时代。\n**语法**：which were first brought from Asia 是非限制性定语从句，插入修饰 these friendly dogs；主句 were used as watchdogs 是一般过去时被动语态（狗是\"被人使用\"的）；first 修饰 brought 表示\"最早\"，even 加强语气，强调早在罗马时代就有此用途。\n**整句意思**：这种性情友善的狗最早是从亚洲带过来的，早在古罗马时代就被人拿来看家护院了。"
   },
   {
    "en": "Now that a tunnel has been built through the mountains, the Pass is less dangerous, but each year, the dogs are still sent out into the snow whenever a traveller is in difficulty.",
    "zh": "如今由于山里开挖了隧道，翻越山口已不那么危险了。但每年还要派狗到雪山地里去帮助那些遇到困难的旅游者。",
    "words": {
-    "pass": {
-     "zh": "关隘",
+    "now that": {
+     "zh": "既然、由于（连词词组，引导原因状语从句）",
+     "pos": "phr.",
+     "ipa": "/naʊ ðæt/"
+    },
+    "tunnel": {
+     "zh": "隧道、坑道（在山体中开凿出的通道）",
      "pos": "n.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/ˈtʌnl/"
+    },
+    "built": {
+     "zh": "建造、开凿（build 的过去分词，与 has been 构成被动完成时）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "less": {
+     "zh": "较不、不那么（little 的比较级，此处修饰 dangerous）",
+     "pos": "adv.",
+     "ipa": "/les/"
+    },
+    "dangerous": {
+     "zh": "危险的（翻山可能遭遇雪崩、迷路等危险）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "sent out": {
+     "zh": "派出、派出去（send out 的过去分词，此处用于被动语态）",
+     "pos": "phr.",
+     "ipa": "/sent aʊt/"
+    },
+    "whenever": {
+     "zh": "每当、无论何时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wenˈevə/"
+    },
+    "in difficulty": {
+     "zh": "处于困境、遇到麻烦（固定搭配，difficulty 前通常不加冠词）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈdɪfɪkəlti/"
     }
    },
-   "explanation": "**句型**：Now that 引导原因状语从句「既然／由于」；but 连接两个并列分句；whenever 引导时间状语从句「每当」。\n**语法**：has been built、are sent out 均为被动语态。\n**词组**：send out「派出」；be in difficulty「处于困境」。"
+   "explanation": "**重点单词**：tunnel：隧道；less：较不；whenever：每当；in difficulty：处于困境。\n**短语**：now that + 从句 = 既然/由于……；be sent out into ... = 被派往……；each year = 每年；whenever ... = 每当……就……。\n**语法**：now that 引导原因状语从句，其中 has been built 是现在完成时被动语态，强调隧道已经建成并对现在产生影响；主句 is less dangerous 用比较级表示\"不那么危险\"；whenever a traveller is in difficulty 是时间状语从句，说明狗被派出去的条件。\n**整句意思**：现在山里已经打通了隧道，翻山不那么危险了；不过每年一旦有旅行者遇到困难，人们还是会把这些狗派进雪地里去救援。"
   },
   {
    "en": "Despite the new tunnel, there are still a few people who rashly attempt to cross the Pass on foot.",
    "zh": "尽管修通了隧道，但仍有一些人想冒险徒步跨越圣伯纳德山口。",
    "words": {
+    "despite": {
+     "zh": "尽管、虽然（介词，后接名词表让步，不接从句）",
+     "pos": "prep.",
+     "ipa": "/dɪˈspaɪt/"
+    },
+    "tunnel": {
+     "zh": "隧道（在山体或地下开凿的通道）",
+     "pos": "n.",
+     "ipa": "/ˈtʌnl/"
+    },
+    "still": {
+     "zh": "仍然、还（表示情况继续存在）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "a few": {
+     "zh": "一些、少数（修饰可数名词，数量不多但存在）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
     "rashly": {
-     "zh": "莽撞地，冒失地",
+     "zh": "轻率地、鲁莽地（不加思考就冒险行动）",
      "pos": "adv.",
      "ipa": "/ˈræʃli/"
     },
-    "pass": {
-     "zh": "关隘",
-     "pos": "n.",
-     "ipa": "/ˈpæs/"
+    "attempt": {
+     "zh": "尝试、企图（努力去做某件困难的事）",
+     "pos": "v.",
+     "ipa": "/əˈtempt/"
+    },
+    "cross": {
+     "zh": "跨越、横穿（从一边到达另一边）",
+     "pos": "v.",
+     "ipa": "/krɒs/"
+    },
+    "on foot": {
+     "zh": "徒步、步行（不乘车，靠走路）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈfʊt/"
     }
    },
-   "explanation": "**句型**：Despite + 名词（短语）表让步「尽管」（后接名词而非从句）；who 引导定语从句修饰 people。\n**词组**：attempt to do sth「试图做某事」；on foot「徒步」。"
+   "explanation": "**重点单词**：despite：尽管；rashly：轻率地；attempt：尝试；cross：跨越。\n**短语**：on foot = 徒步、步行；a few = 一些、少数；attempt to do sth = 尝试做某事。\n**语法**：despite 是介词，后直接接名词 the new tunnel 表让步；who rashly attempt to cross the Pass 是定语从句，修饰 a few people；there are still... 为存在句型，表示「仍然有」。\n**课文背景**：圣伯纳德山口连接瑞士与意大利，隧道通车后大多数人开车穿行，但仍有人执意徒步翻山。\n**整句意思**：虽然隧道已经修好，还是有一些人莽撞地想靠步行翻越这座山口。"
   },
   {
    "en": "During the summer months, the monastery is very busy, for it is visited by thousands of people who cross the Pass in cars.",
    "zh": "夏天的几个月里，修道院十分忙碌，因为有成千上万的人驾车通过山口，顺道来修道院参观。",
    "words": {
-    "monastery": {
-     "zh": "寺院，修道院",
-     "pos": "n.",
-     "ipa": "/ˈmɑnəstˌɛɹi/"
+    "during": {
+     "zh": "在……期间（表示某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
     },
-    "pass": {
-     "zh": "关隘",
+    "monastery": {
+     "zh": "修道院（修道士居住和修行的地方）",
      "pos": "n.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/ˈmɒnəstri/"
+    },
+    "busy": {
+     "zh": "忙碌的、热闹的（有很多活动或来访者）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "thousands of": {
+     "zh": "成千上万的（数以千计，形容数量非常多）",
+     "pos": "phr.",
+     "ipa": "/ˈθaʊzndz əv/"
+    },
+    "visited": {
+     "zh": "参观、造访（visit 的过去分词，此指游客前来参观）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "cross": {
+     "zh": "穿越、通过（开车经过山口）",
+     "pos": "v.",
+     "ipa": "/krɒs/"
+    },
+    "in cars": {
+     "zh": "开车、乘车（坐小汽车出行）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈkɑːz/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表原因，前面有逗号；it is visited by 为被动语态；who 引导定语从句修饰 people。\n**词组**：thousands of「成千上万的」；in cars「乘车」。"
+   "explanation": "**重点单词**：monastery：修道院；for：因为；thousands of：成千上万的；visited：参观。\n**短语**：during the summer months = 在夏季的几个月里；be visited by = 被……参观；in cars = 开车、乘车。\n**语法**：for 是并列连词，表原因，对前面的情况作补充说明；it is visited by thousands of people 是一般现在时被动语态，强调修道院「被参观」；who cross the Pass in cars 是定语从句，修饰 people。\n**课文背景**：圣伯纳德修道院建于11世纪，坐落在欧洲最高的山口附近，夏季游客络绎不绝。\n**整句意思**：夏天那几个月修道院特别热闹，因为成千上万开车翻山口的游客都会顺道来参观。"
   },
   {
    "en": "As there are so many people about, the dogs have to be kept in a special enclosure.",
    "zh": "由于来人太多，狗被关在专门的围栏里。",
    "words": {
+    "as": {
+     "zh": "由于、因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "about": {
+     "zh": "在周围、到处（此指附近四处走动的人）",
+     "pos": "adv.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "so many": {
+     "zh": "这么多、如此多（so 加强语气，后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈmeni/"
+    },
+    "have to": {
+     "zh": "必须、不得不（受客观条件所迫）",
+     "pos": "phr.",
+     "ipa": "/hæv tə/"
+    },
+    "kept": {
+     "zh": "被关着、被圈养（keep 的过去分词，此指被关起来）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "special": {
+     "zh": "专门的、特设的（为此目的专门设置的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
     "enclosure": {
-     "zh": "围场，圈地",
+     "zh": "围栏、圈地（用栅栏围起来的场地）",
      "pos": "n.",
-     "ipa": "/ɛnklˈoʊʒɚ/"
+     "ipa": "/ɪnˈkləʊʒə/"
     }
    },
-   "explanation": "**句型**：As 引导原因状语从句；have to be kept 为被动语态（have to + be + 过去分词）。\n**词组**：so many + 复数名词「这么多」；about 作副词「到处」，people about 指四处走动的人。"
+   "explanation": "**重点单词**：as：由于；enclosure：围栏；kept：被关着；about：到处。\n**短语**：so many + 可数名词复数 = 这么多……；people about = 四处走动的人；have to be kept = 不得不被关在。\n**语法**：as 引导原因状语从句，说明狗被关起来的原因；have to be kept 是「have to + 被动语态」，表示客观上不得不这样做；kept 是 keep 的过去分词。\n**课文背景**：圣伯纳德犬体型高大、性情友好，夏季游客太多时需要把它们圈起来，以免互相打扰。\n**整句意思**：因为周围来来往往的人实在太多，狗只能被关进一个特设的围栏里。"
   },
   {
    "en": "In winter, however, life at the monastery is quite different.",
    "zh": "然而到了冬天，修道院里的生活则是另一番景象。",
    "words": {
-    "monastery": {
-     "zh": "寺院，修道院",
+    "winter": {
+     "zh": "冬天（一年中最寒冷的季节）",
      "pos": "n.",
-     "ipa": "/ˈmɑnəstˌɛɹi/"
+     "ipa": "/ˈwɪntə/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，常插在句中用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "life": {
+     "zh": "生活、日子（此指修道院的日常生活）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "monastery": {
+     "zh": "修道院（修道士居住修行的地方）",
+     "pos": "n.",
+     "ipa": "/ˈmɒnəstri/"
+    },
+    "quite": {
+     "zh": "相当、颇（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "different": {
+     "zh": "不同的、不一样的（与之前情况大不相同）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
     }
    },
-   "explanation": "**词组**：however「然而」，表转折，前后用逗号隔开；at the monastery「在修道院」。"
+   "explanation": "**重点单词**：however：然而；quite：相当；different：不同的。\n**短语**：in winter = 在冬天；at the monastery = 在修道院；quite different = 大不相同。\n**语法**：however 表转折，插在句中并用逗号与句子隔开，引出与上文的对比；本句是主系表结构 life is quite different，quite 修饰形容词 different。\n**整句意思**：不过一到冬天，修道院里的日子就和夏天完全两样了。"
   },
   {
    "en": "The temperature drops to -30° and very few people attempt to cross the Pass.",
    "zh": "气温下降到零下30度，试图跨越山口的人寥寥无几。",
    "words": {
-    "pass": {
-     "zh": "关隘",
+    "temperature": {
+     "zh": "气温、温度（天气冷热的程度）",
      "pos": "n.",
-     "ipa": "/ˈpæs/"
+     "ipa": "/ˈtemprətʃə/"
+    },
+    "drops": {
+     "zh": "下降、跌落（drop 的第三人称单数，指温度降低）",
+     "pos": "v.",
+     "ipa": "/drɒps/"
+    },
+    "to": {
+     "zh": "到、至（表示达到某个数值或程度）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "very few": {
+     "zh": "极少的、寥寥无几的（几乎没有几个人）",
+     "pos": "phr.",
+     "ipa": "/ˈveri ˈfjuː/"
+    },
+    "attempt": {
+     "zh": "尝试、试图（打算去做困难的事）",
+     "pos": "v.",
+     "ipa": "/əˈtempt/"
+    },
+    "cross": {
+     "zh": "跨越、翻越（通过山口）",
+     "pos": "v.",
+     "ipa": "/krɒs/"
+    },
+    "pass": {
+     "zh": "山口、隘口（山脉中可以通行的通道，此指圣伯纳德山口）",
+     "pos": "n.",
+     "ipa": "/pɑːs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：drop to「下降到」；very few + 复数名词「几乎没有」，含否定意味。"
+   "explanation": "**重点单词**：temperature：气温；drops：下降；very few：寥寥无几；attempt：试图。\n**短语**：drop to + 数字 = 下降到……；very few = 极少数、几乎没有；attempt to do sth = 试图做某事。\n**语法**：and 连接两个并列分句；drops 是一般现在时第三人称单数形式；very few 带有否定意味，强调人非常少；-30° 读作「零下三十度」。\n**课文背景**：圣伯纳德山口海拔2400多米，冬季天寒地冻、大雪封路，零下30度的严寒使翻山变得极其危险。\n**整句意思**：气温降到零下30度，还想翻越山口的人已经少得可怜。"
   },
   {
    "en": "The monks prefer winter to summer for they have more privacy.",
    "zh": "修道士们喜欢冬天胜过夏天。因为在冬天，他们可以更多地过无人打扰的生活。",
    "words": {
     "monks": {
-     "zh": "僧侣，修道士",
+     "zh": "修道士、僧侣（monk 的复数，指在修道院修行的人）",
      "pos": "n.",
-     "ipa": "/ˈmʌŋk/"
+     "ipa": "/mʌŋks/"
+    },
+    "prefer": {
+     "zh": "更喜欢、宁愿（prefer A to B 表示与B相比更喜欢A）",
+     "pos": "v.",
+     "ipa": "/prɪˈfɜː/"
+    },
+    "winter": {
+     "zh": "冬天（此指修道院的冬季时光）",
+     "pos": "n.",
+     "ipa": "/ˈwɪntə/"
+    },
+    "summer": {
+     "zh": "夏天（此指游客众多的夏季）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmə/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "more": {
+     "zh": "更多的（much/many 的比较级，修饰名词）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
     },
     "privacy": {
-     "zh": "清静，隐居",
+     "zh": "清静、独处（不受打扰的私人空间与生活）",
      "pos": "n.",
-     "ipa": "/ˈpɹaɪvəsi/"
+     "ipa": "/ˈprɪvəsi/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表原因。\n**词组**：prefer A to B「喜欢 A 胜过 B」，to 为介词。"
+   "explanation": "**重点单词**：monks：修道士；prefer：更喜欢；privacy：清静、不受打扰。\n**短语**：prefer A to B = 与B相比更喜欢A；more privacy = 更多的私人空间。\n**语法**：prefer...to... 是固定搭配，to 前后接名词作比较对象（prefer winter to summer）；for 是并列连词表原因，补充说明前句；more 是 much 的比较级，修饰不可数名词 privacy。\n**课文背景**：夏季游客蜂拥而至，修道士不得安宁；冬天人迹罕至，他们反而能清静修行。\n**整句意思**：修道士们宁可要冬天也不要夏天，因为冬天可以享受更多无人打扰的清静时光。"
   },
   {
    "en": "The dogs have greater freedom, too, for they are allowed to wander outside their enclosure.",
    "zh": "狗也比较自由，被放出围栏，四处遛达。",
    "words": {
-    "enclosure": {
-     "zh": "围场，圈地",
+    "dogs": {
+     "zh": "狗（dog 的复数，此指修道院养的狗）",
      "pos": "n.",
-     "ipa": "/ɛnklˈoʊʒɚ/"
+     "ipa": "/dɒgz/"
+    },
+    "greater": {
+     "zh": "更大的、更多的（great 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtə/"
+    },
+    "freedom": {
+     "zh": "自由（指行动不受限制）",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "allowed": {
+     "zh": "允许（allow 的过去分词，此处为被动用法）",
+     "pos": "v.",
+     "ipa": "/əˈlaʊd/"
+    },
+    "wander": {
+     "zh": "漫步、闲逛（无目的地四处走动）",
+     "pos": "v.",
+     "ipa": "/ˈwɒndə/"
+    },
+    "outside": {
+     "zh": "在……外面（表示方位）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "enclosure": {
+     "zh": "围栏、圈地（圈起来限制活动范围的场地）",
+     "pos": "n.",
+     "ipa": "/ɪnˈkləʊʒə/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，表原因；be allowed to do sth 为被动语态「被允许做某事」。\n**词组**：wander outside...「在……外闲逛」。"
+   "explanation": "**重点单词**：freedom：自由；allowed：被允许；wander：闲逛；enclosure：围栏。\n**短语**：be allowed to do sth = 被允许做某事；wander outside... = 在……外面四处遛达；greater freedom = 更多的自由。\n**语法**：for 是并列连词，表原因「因为」，前后连接两个并列分句；they are allowed to wander 是一般现在时被动语态，强调狗「被允许」出去。\n**整句意思**：狗也有了更多的自由，因为它们被允许到围栏外面四处溜达。"
   },
   {
    "en": "The only regular visitors to the monastery in winter are parties of skiers who go there at Christmas and Easter.",
    "zh": "冬天常来修道院参观的只有一批批滑雪者。他们在圣诞节或复活节到那儿去。",
    "words": {
-    "monastery": {
-     "zh": "寺院，修道院",
+    "regular": {
+     "zh": "定期的、经常的（有规律地反复出现）",
+     "pos": "adj.",
+     "ipa": "/ˈreɡjələ/"
+    },
+    "visitors": {
+     "zh": "访客、参观者（visitor 的复数）",
      "pos": "n.",
-     "ipa": "/ˈmɑnəstˌɛɹi/"
+     "ipa": "/ˈvɪzɪtəz/"
+    },
+    "monastery": {
+     "zh": "修道院（僧侣修行居住的地方）",
+     "pos": "n.",
+     "ipa": "/ˈmɒnəstri/"
+    },
+    "winter": {
+     "zh": "冬天、冬季",
+     "pos": "n.",
+     "ipa": "/ˈwɪntə/"
+    },
+    "parties": {
+     "zh": "一批、一群（party 的复数，此指成群结队的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːtiz/"
     },
     "skiers": {
-     "zh": "滑雪者",
+     "zh": "滑雪者（skier 的复数）",
      "pos": "n.",
-     "ipa": "/ˈskaɪɹ/"
+     "ipa": "/ˈskiːəz/"
     },
-    "easter": {
-     "zh": "复活节",
+    "Christmas": {
+     "zh": "圣诞节（西方节日，12月25日）",
      "pos": "n.",
-     "ipa": "/ˈistɚ/"
+     "ipa": "/ˈkrɪsməs/"
+    },
+    "Easter": {
+     "zh": "复活节（西方节日，春分后第一个星期日）",
+     "pos": "n.",
+     "ipa": "/ˈiːstə/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 skiers；主语中心词为 visitors（复数），故系动词用 are。\n**词组**：visitors to + 地点「去……的参观者」；a party of「一批／一队」，parties of skiers「一批批滑雪者」；at Christmas「在圣诞节」。"
+   "explanation": "**重点单词**：regular：经常的；monastery：修道院；parties：一批批；skiers：滑雪者。\n**短语**：visitors to... = 到……来的访客；parties of skiers = 一批批滑雪者；at Christmas and Easter = 在圣诞节和复活节期间。\n**语法**：主句是「The only regular visitors... are parties of skiers」，为主系表结构；who go there at Christmas and Easter 是限制性定语从句，修饰先行词 skiers。\n**课文背景**：本文介绍瑞士圣伯纳德山口的修道院，那里冬季大雪封山、交通中断，只有圣诞节和复活节期间才有滑雪爱好者到访。\n**整句意思**：冬天到修道院来的常客只有一批批滑雪的人，他们是在圣诞节和复活节期间去那儿的。"
   },
   {
    "en": "These young people, who love the peace of mountains, always receive a warm welcome at St. Bernard's monastery.",
    "zh": "这些热爱高山清静环境的年轻人每年都受到圣伯纳德修道院的热烈欢迎。",
    "words": {
-    "monastery": {
-     "zh": "寺院，修道院",
-     "pos": "n.",
-     "ipa": "/ˈmɑnəstˌɛɹi/"
+    "young": {
+     "zh": "年轻的（形容这些滑雪的年轻人）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
     },
-    "st. bernard": {
-     "zh": "圣伯纳德",
-     "pos": "",
-     "ipa": "/ˈstɹit bɚnˈɑɹd/"
+    "peace": {
+     "zh": "宁静、平静（此指山中安静清静的环境）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "mountains": {
+     "zh": "山（mountain 的复数，此指高山地区）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntɪnz/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "receive": {
+     "zh": "受到、得到（收到别人给予的接待）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːv/"
+    },
+    "warm": {
+     "zh": "热情的、热诚的（形容欢迎十分友好）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "welcome": {
+     "zh": "欢迎、迎接（此为名词，指热情的接待）",
+     "pos": "n.",
+     "ipa": "/ˈwelkəm/"
+    },
+    "st. bernard's": {
+     "zh": "圣伯纳德的（专有名词，指圣伯纳德修道院）",
+     "pos": "n.",
+     "ipa": "/sənt ˈbɜːnədz/"
     }
    },
-   "explanation": "**句型**：who 引导非限制性定语从句，修饰 These young people。\n**词组**：receive a warm welcome「受到热烈欢迎」。"
+   "explanation": "**重点单词**：peace：宁静；receive：受到；welcome：欢迎。\n**短语**：receive a warm welcome = 受到热烈欢迎；the peace of mountains = 高山宁静的环境。\n**语法**：who love the peace of mountains 是非限制性定语从句（前后用逗号隔开），补充说明 These young people；主句谓语 receive 用一般现在时，always 强调每一次都如此。\n**整句意思**：这些喜欢高山宁静气氛的年轻人，每次来到圣伯纳德修道院都会受到热情的欢迎。"
   }
  ]
 }

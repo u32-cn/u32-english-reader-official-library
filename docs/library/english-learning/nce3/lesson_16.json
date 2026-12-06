@@ -4,156 +4,686 @@
   {
    "en": "Mary and her husband Dimitri lived in the tiny village of Perachora in southern Greece.",
    "zh": "玛丽与丈夫迪米特里住在希腊南部一个叫波拉考拉的小村庄里。",
-   "words": {},
-   "explanation": "**句型**：Dimitri 为 her husband 的同位语；of Perachora 作 village 的后置定语。\n**词组**：the village of...「……村」，of 后接村名；in southern Greece「在希腊南部」。"
+   "words": {
+    "mary": {
+     "zh": "玛丽（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmeəri/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚男子，相对于妻子而言）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "lived": {
+     "zh": "居住、住（live 的过去式，表示过去长期居住在某地）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "tiny": {
+     "zh": "极小的、微小的（比 small 更强调小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "village": {
+     "zh": "村庄、乡村（比城镇更小的居民点）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "southern": {
+     "zh": "南部的、南方的（指位于某地区的南部）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌðən/"
+    },
+    "greece": {
+     "zh": "希腊（欧洲东南部国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɡriːs/"
+    }
+   },
+   "explanation": "**重点单词**：lived：居住；tiny：极小的；village：村庄；southern：南部的。\n**短语**：the tiny village of Perachora = 名叫波拉考拉的小村庄（of 引出名字，作同位语）；in southern Greece = 在希腊南部。\n**语法**：一般过去时 lived 表示过去长期的状态；主语是 Mary and her husband Dimitri 两个人，Dimitri 是 husband 的同位语。\n**课文背景**：波拉考拉是希腊南部的一个真实小村庄，本课故事就是围绕这里村民玛丽家的小羊展开的。\n**整句意思**：玛丽和她的丈夫迪米特里，住在希腊南部一个名叫波拉考拉的小村子里。"
   },
   {
    "en": "One of Mary's prize possessions was a little white lamb which her husband had given her.",
    "zh": "玛丽最珍贵的财产之一就是丈夫送给她的一只白色小羔羊。",
    "words": {
     "prize": {
-     "zh": "珍贵的，宝贵的",
+     "zh": "珍贵的、一流的（作定语，指最值得珍视的）",
      "pos": "adj.",
-     "ipa": "/ˈpɹaɪz/"
+     "ipa": "/praɪz/"
+    },
+    "possessions": {
+     "zh": "财产、所有物（possession 的复数，指个人拥有的东西）",
+     "pos": "n.",
+     "ipa": "/pəˈzeʃnz/"
+    },
+    "lamb": {
+     "zh": "羔羊、小羊（幼小的绵羊）",
+     "pos": "n.",
+     "ipa": "/læm/"
+    },
+    "little": {
+     "zh": "小的、幼小的（带可爱之意）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代前面的 lamb）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "had given": {
+     "zh": "已送给（give 的过去完成时，表示送羊发生在更早之前）",
+     "pos": "v.",
+     "ipa": "/həd ˈɡɪvn/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 lamb（which 作从句宾语）；One of + 复数名词作主语，谓语用单数 was。\n**语法**：had given 为过去完成时，表示先于主句动作发生。\n**词组**：prize possessions「最珍贵的财产」。"
+   "explanation": "**重点单词**：prize：珍贵的；possessions：财产；lamb：羔羊。\n**短语**：one of + 复数名词 = ……之一；prize possessions = 最珍贵的财产。\n**语法**：which 引导定语从句修饰 lamb；从句用过去完成时 had given，表示「送羊」这个动作发生在「是财产」之前；one of 后必须接复数名词，但谓语用单数 was。\n**整句意思**：玛丽最宝贝的财产之一，就是丈夫送给她的一只白色小羊羔。"
   },
   {
    "en": "She kept it tied to a tree in a field during the day and went to fetch it every evening.",
    "zh": "白天，玛丽把羔羊拴在地里的一颗树上，每天晚上把它牵回家。",
    "words": {
-    "tied": {
-     "zh": "拴，系",
+    "kept": {
+     "zh": "使保持（keep 的过去式，keep sth + 过去分词表「使某物处于某状态」）",
      "pos": "v.",
-     "ipa": "/ˈtaɪ/"
+     "ipa": "/kept/"
+    },
+    "tied": {
+     "zh": "拴住、系住（tie 的过去分词，此处表示「被拴着」的被动状态）",
+     "pos": "v.",
+     "ipa": "/taɪd/"
+    },
+    "field": {
+     "zh": "田地、田野（种庄稼或放牧的开阔地）",
+     "pos": "n.",
+     "ipa": "/fiːld/"
+    },
+    "during": {
+     "zh": "在……期间（表示一段时间内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "fetch": {
+     "zh": "去取、去领（去某处把人或东西带回来）",
+     "pos": "v.",
+     "ipa": "/fetʃ/"
+    },
+    "every evening": {
+     "zh": "每天晚上（every + 时间名词，表示习惯性动作）",
+     "pos": "phr.",
+     "ipa": "/ˈevri ˈiːvnɪŋ/"
     }
    },
-   "explanation": "**句型**：kept 与 went 为并列谓语；keep + 宾语 + 过去分词（tied）「使……保持被拴的状态」，tied 作宾语补足语。\n**词组**：tie... to...「把……拴在……上」；during the day「白天」；go to do sth「去做某事」。"
+   "explanation": "**重点单词**：kept：使保持；tied：拴住的；fetch：去取回。\n**短语**：keep it tied to a tree = 把它拴在树上；during the day = 白天期间；every evening = 每天晚上。\n**语法**：keep + 宾语 + 过去分词（kept it tied）是「使役 + 状态」结构，tied 表被动（羊是被人拴住的）；and 连接 kept 和 went 两个并列谓语，叙述日常习惯。\n**整句意思**：白天她把羊拴在田里的一棵树上，每天傍晚再去把它领回来。"
   },
   {
    "en": "One evening, however, the lamb was missing.",
    "zh": "可是，一天晚上，那只小羔羊失踪了。",
-   "words": {},
-   "explanation": "**句型**：系表结构，was missing 表示「不见了」的状态。\n**词组**：however「然而」，作插入语表转折；missing「丢失的，不见了」。"
+   "words": {
+    "one evening": {
+     "zh": "一天晚上（讲故事时表示某个傍晚）",
+     "pos": "phr.",
+     "ipa": "/wʌn ˈiːvnɪŋ/"
+    },
+    "however": {
+     "zh": "然而、可是（作插入语，表示转折，前后常有逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "lamb": {
+     "zh": "羔羊、小羊（本文玛丽养的那只白色小羊）",
+     "pos": "n.",
+     "ipa": "/læm/"
+    },
+    "evening": {
+     "zh": "傍晚、晚上（日落前后到就寝前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "missing": {
+     "zh": "失踪的、不见了的（miss 的现在分词用作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；missing：失踪的。\n**短语**：be missing = 不见了、失踪了。\n**语法**：missing 是由动词 miss 变来的形容词，在句中作表语描述羊「不见了」的状态，不是被动语态；however 是插入语，用逗号与句子隔开，与前文的日常惯例形成转折。\n**整句意思**：可是有一天晚上，那只小羊羔不见了。"
   },
   {
    "en": "The rope had been cut, so it was obvious that the lamb had been stolen.",
    "zh": "绳子被人割断，很明显小羔羊是被人偷走了。",
-   "words": {},
-   "explanation": "**句型**：so 为并列连词，引出结果分句；it 为形式主语，真正主语是 that 从句。\n**语法**：had been cut / had been stolen 为过去完成时的被动语态，表示过去某一时刻之前已完成的被动动作。\n**词组**：it is obvious that...「很明显……」。"
+   "words": {
+    "rope": {
+     "zh": "绳子、绳索（用来拴羊的）",
+     "pos": "n.",
+     "ipa": "/rəʊp/"
+    },
+    "had been cut": {
+     "zh": "被割断（cut 的过去完成时被动语态，cut 的过去分词同形）",
+     "pos": "v.",
+     "ipa": "/həd biːn kʌt/"
+    },
+    "obvious": {
+     "zh": "明显的、显而易见的（一眼就能看出的）",
+     "pos": "adj.",
+     "ipa": "/ˈɒbviəs/"
+    },
+    "so": {
+     "zh": "所以、因此（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "it": {
+     "zh": "它（形式主语，真正的主语是后面的 that 从句）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "had been stolen": {
+     "zh": "被偷走了（steal 的过去完成时被动语态）",
+     "pos": "v.",
+     "ipa": "/həd biːn ˈstəʊlən/"
+    }
+   },
+   "explanation": "**重点单词**：rope：绳子；obvious：明显的；stolen：被偷的。\n**短语**：it is obvious that... = 很明显……；so 连接因果：绳子断了，所以推断羊被偷。\n**语法**：had been cut 与 had been stolen 都是过去完成时的被动语态，表示「割断」「偷走」发生在「发现羊不见」之前，且羊和绳子都是被动的；it 是形式主语，真正主语是 that the lamb had been stolen 这个从句。\n**整句意思**：绳子是被割断的，所以很明显，小羊是被人偷走的。"
   },
   {
    "en": "When Dimitri came in from the fields, his wife told him what had happened.",
    "zh": "迪米特里从地里回来，妻子把情况跟他一说，他马上出去找偷羔羊的人。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；what 引导宾语从句，作 told 的直接宾语（what 在从句中作主语）。\n**词组**：tell sb sth「告诉某人某事」。"
+   "words": {
+    "when": {
+     "zh": "当……时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "came in": {
+     "zh": "进来、回来（come in 的过去式，此处指从外面回到住处）",
+     "pos": "v.",
+     "ipa": "/keɪm ɪn/"
+    },
+    "fields": {
+     "zh": "田地（field 的复数，指庄稼地）",
+     "pos": "n.",
+     "ipa": "/fiːldz/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女子，相对于丈夫而言）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb sth 是「告诉某人某事」的双宾语结构）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "what had happened": {
+     "zh": "发生的事情（what 引导宾语从句，指发生的整个情况）",
+     "pos": "phr.",
+     "ipa": "/wɒt həd ˈhæpənd/"
+    }
+   },
+   "explanation": "**重点单词**：came in：回来；told：告诉；happened：发生。\n**短语**：come in from the fields = 从田里回来；tell sb what happened = 告诉某人发生了什么。\n**语法**：when 引导时间状语从句；what had happened 是宾语从句，作 told 的直接宾语（him 是间接宾语），从句用过去完成时表示「丢羊」发生在「告诉」之前。\n**整句意思**：迪米特里从地里回来时，妻子把发生的事原原本本告诉了他。"
   },
   {
    "en": "Dimitri at once set out to find the thief.",
    "zh": "他马上出去找偷羔羊的人。",
-   "words": {},
-   "explanation": "**句型**：不定式 to find the thief 表示目的。\n**词组**：set out to do sth「出发／着手去做某事」；at once「立刻」。"
+   "words": {
+    "Dimitri": {
+     "zh": "迪米特里（故事主人公，羔羊的主人）",
+     "pos": "n.",
+     "ipa": "/dɪˈmiːtri/"
+    },
+    "at once": {
+     "zh": "立刻、马上（固定短语，强调动作毫不拖延）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "set out": {
+     "zh": "出发、动身（set out to do sth 表示着手/出发去做某事；set 过去式与原形同形）",
+     "pos": "phr.",
+     "ipa": "/ˌset ˈaʊt/"
+    },
+    "find": {
+     "zh": "找到、找出（强调寻找的结果）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "thief": {
+     "zh": "小偷（偷东西的人，复数为 thieves）",
+     "pos": "n.",
+     "ipa": "/θiːf/"
+    }
+   },
+   "explanation": "**重点单词**：thief：小偷；find：找到；Dimitri：迪米特里（故事主人公）。\n**短语**：at once = 立刻、马上；set out to do sth = 动身去/着手做某事。\n**语法**：set 的过去式与原形同形，set out 用一般过去时表示已发生的动作；to find the thief 是动词不定式作目的状语，说明「出发」的目的。\n**整句意思**：迪米特里马上动身，去找那个偷羊的贼。"
   },
   {
    "en": "He knew it would not prove difficult in such a small village.",
    "zh": "他知道在这样一个小村庄里抓住小偷并不困难。",
-   "words": {},
-   "explanation": "**句型**：knew 后接省略 that 的宾语从句。\n**词组**：prove + 形容词「结果是，证明是」，prove 作系动词；such a + 形容词 + 单数名词「如此一个……」。"
+   "words": {
+    "knew": {
+     "zh": "知道、明白（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "would": {
+     "zh": "会、将（情态动词 will 的过去式，用于宾语从句表过去将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "prove": {
+     "zh": "证明是、结果是（prove + 形容词，系动词用法，相当于 turn out）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
+    },
+    "difficult": {
+     "zh": "困难的、不容易的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "such": {
+     "zh": "这样的、如此的（such a + 形容词 + 单数名词的固定结构）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "small": {
+     "zh": "小的",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "village": {
+     "zh": "村庄、村子",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：knew：知道（know 的过去式）；prove：证明是；difficult：困难的。\n**短语**：prove + 形容词 = 结果是/显得……；such a small village = 这么小的一个村庄。\n**语法**：knew 后接宾语从句，引导词 that 被省略；主句是过去时，从句用 would 表示「过去将来」；prove 在此作系动词，相当于 turn out（to be）。\n**整句意思**：他心里清楚，村子这么小，想把贼找出来根本不是难事。"
   },
   {
    "en": "After telling several of his friends about the theft, Dimitri found out that his neighbour, Aleko, had suddenly acquired a new lamb.",
    "zh": "把失窃的事告诉几个朋友后，迪米特里发现他的邻居阿列科家突然多了一只小羔羊。",
    "words": {
+    "telling": {
+     "zh": "告诉（tell 的动名词，介词 after 后必须用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪŋ/"
+    },
+    "several": {
+     "zh": "几个、一些（数目不多但多于两个）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
     "theft": {
-     "zh": "偷盗行为，偷盗案",
+     "zh": "失窃、盗窃（指羊被偷这件事本身）",
      "pos": "n.",
-     "ipa": "/θˈɛft/"
+     "ipa": "/θeft/"
+    },
+    "found out": {
+     "zh": "查明、了解到（find out 的过去式，指经打听得知真相）",
+     "pos": "phr.",
+     "ipa": "/ˌfaʊnd ˈaʊt/"
+    },
+    "neighbour": {
+     "zh": "邻居、邻人",
+     "pos": "n.",
+     "ipa": "/ˈneɪbə/"
+    },
+    "Aleko": {
+     "zh": "阿列科（邻居的名字，作 his neighbour 的同位语）",
+     "pos": "n.",
+     "ipa": "/əˈlekəʊ/"
+    },
+    "acquired": {
+     "zh": "得到、获得（acquire 的过去分词，与 had 构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/əˈkwaɪəd/"
+    },
+    "lamb": {
+     "zh": "羔羊、小羊",
+     "pos": "n.",
+     "ipa": "/læm/"
     }
    },
-   "explanation": "**句型**：after + 动名词短语作时间状语；that 引导宾语从句；Aleko 为 his neighbour 的同位语。\n**语法**：had acquired 为过去完成时，表示在 found out 之前已发生。\n**词组**：tell sb about sth「把某事告诉某人」；find out「查明，发现」。"
+   "explanation": "**重点单词**：theft：失窃；found out：查明、了解到；acquired：得到；lamb：羔羊。\n**短语**：tell sb about sth = 把某事告诉某人；several of his friends = 他的几个朋友；find out + that 从句 = 打听/查明某事。\n**语法**：After telling... 是「介词 + 动名词」结构作时间状语，逻辑主语就是主句主语 Dimitri，相当于 After he told...；Aleko 是 his neighbour 的同位语；found out 后的宾语从句用过去完成时 had acquired，表示「得到羊」发生在「发现」之前。\n**课文背景**：Dimitri 和 Aleko 是同村邻居，本课讲迪米特里的羔羊被偷后追查真凶的故事。\n**整句意思**：迪米特里把丢羊的事跟几个朋友一说，就打听到邻居阿列科家忽然多了一只小羊。"
   },
   {
    "en": "Dimitri immediately went to Aleko's house and angrily accused him of stealing the lamb.",
    "zh": "迪米特里立刻去了阿列科家，气呼呼地指责他偷了羔羊。",
    "words": {
-    "accused": {
-     "zh": "指控",
+    "immediately": {
+     "zh": "立刻、马上（比 at once 略正式）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "went": {
+     "zh": "去（go 的过去式）",
      "pos": "v.",
-     "ipa": "/əkjˈuz/"
+     "ipa": "/went/"
+    },
+    "house": {
+     "zh": "房子、家（此处指阿列科的住处）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "angrily": {
+     "zh": "愤怒地、气呼呼地（angry 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋɡrəli/"
+    },
+    "accused": {
+     "zh": "指责、控告（accuse 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈkjuːzd/"
+    },
+    "of": {
+     "zh": "（用于 accuse sb of sth 结构，引出被指责的事）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "stealing": {
+     "zh": "偷（steal 的动名词，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈstiːlɪŋ/"
+    },
+    "lamb": {
+     "zh": "羔羊（此处指迪米特里被偷的那只羊）",
+     "pos": "n.",
+     "ipa": "/læm/"
     }
    },
-   "explanation": "**句型**：went 与 accused 为并列谓语。\n**词组**：accuse sb of (doing) sth「指责某人（做）某事」，of 后接动名词。"
+   "explanation": "**重点单词**：immediately：立刻；angrily：气冲冲地；accused：指责、控告。\n**短语**：accuse sb of (doing) sth = 指责/控告某人（做）某事；go to + 地点 = 去某处。\n**语法**：went 和 accused 是由 and 连接的并列谓语，均为一般过去时；stealing 是动名词，作介词 of 的宾语，accuse sb of 后必须接动名词而不接不定式。\n**整句意思**：迪米特里当即赶到阿列科家，气冲冲地指责羊是他偷的。"
   },
   {
    "en": "He told him he had better return it or he would call the police.",
    "zh": "告诉他最好把羊交还，否则就去叫警察。",
-   "words": {},
-   "explanation": "**句型**：told him 后接省略 that 的宾语从句；or 为并列连词，表示「否则」。\n**词组**：had better do sth「最好做某事」，后接不带 to 的不定式；call the police「报警」。"
+   "words": {
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb + 从句结构）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "had better": {
+     "zh": "最好、应当（固定短语，后接动词原形，常用于劝告或警告）",
+     "pos": "phr.",
+     "ipa": "/hæd ˈbetə/"
+    },
+    "return": {
+     "zh": "归还、交还（把拿走的东西送回去）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːn/"
+    },
+    "it": {
+     "zh": "它（指被偷的那只小羊）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "or": {
+     "zh": "否则、不然（引出不做某事的后果）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "call": {
+     "zh": "叫来、召唤（call the police 即报警请警察来）",
+     "pos": "v.",
+     "ipa": "/kɔːl/"
+    },
+    "police": {
+     "zh": "警察（集合名词，常与 the 连用）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "would": {
+     "zh": "就会、将（will 的过去式，表示从过去看的将来动作）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    }
+   },
+   "explanation": "**重点单词**：return：归还；or：否则；call：叫来；police：警察。\n**短语**：had better do sth = 最好做某事（常带警告意味，后接动词原形）；call the police = 报警。\n**语法**：He told him 后接省略 that 的宾语从句，从句里的第一个 he 指阿列科，第二个 he 指迪米特里；or 连接并列分句，表示「否则」；would call 是过去将来时，表示从当时看将要采取的行动。\n**整句意思**：他警告阿列科最好赶紧把羊还回来，不然他就叫警察来。"
   },
   {
    "en": "Aleko denied taking it and led Dimitri into his backyard.",
    "zh": "阿列科不承认，并把迪米特里领进院子。",
    "words": {
     "denied": {
-     "zh": "否认",
+     "zh": "否认、不承认（deny 的过去式）",
      "pos": "v.",
-     "ipa": "/dɪnˈaɪ/"
+     "ipa": "/dɪˈnaɪd/"
+    },
+    "taking": {
+     "zh": "拿走、偷拿（take 的动名词，作 denied 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkɪŋ/"
+    },
+    "it": {
+     "zh": "它（指那只羔羊）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "led": {
+     "zh": "带领、引领（lead 的过去式，lead sb into/to...）",
+     "pos": "v.",
+     "ipa": "/led/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "backyard": {
+     "zh": "后院、院子（房屋后面的空地）",
+     "pos": "n.",
+     "ipa": "/ˌbækˈjɑːd/"
     }
    },
-   "explanation": "**句型**：denied 与 led 为并列谓语。\n**语法**：deny 后接动名词 taking，不接不定式。\n**词组**：lead sb into...「把某人领进……」。"
+   "explanation": "**重点单词**：denied：否认；led：带领；backyard：后院。\n**短语**：deny doing sth = 否认做过某事；lead sb into... = 把某人领进……。\n**语法**：denied 后接动名词 taking 作宾语，deny 之后不能直接用不定式；denied 与 led 由 and 连接为并列谓语，均为一般过去式；into 表示「由外向里」的方向。\n**整句意思**：阿列科一口咬定自己没拿羊，还把迪米特里领到自家的院子里去。"
   },
   {
    "en": "It was true that he had just bought a lamb, he explained, but his lamb was black.",
    "zh": "不错，他的确刚买了一只羔羊，阿列科解释说，但他的羔羊是黑色的。",
-   "words": {},
-   "explanation": "**句型**：it 为形式主语，真正主语是 that 从句；he explained 为插入语；but 连接转折分句。\n**词组**：It is true that...「的确……」。"
+   "words": {
+    "true": {
+     "zh": "真实的、确实的（指所说的事属实）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    },
+    "that": {
+     "zh": "用于引导从句（连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调不久之前发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式/过去分词）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "lamb": {
+     "zh": "羔羊、小羊（本篇故事的关键动物）",
+     "pos": "n.",
+     "ipa": "/læm/"
+    },
+    "explained": {
+     "zh": "解释、说明（explain 的过去式，此处作插入语表示\"他解释道\"）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪnd/"
+    },
+    "black": {
+     "zh": "黑色的（与后文羊被染色有关）",
+     "pos": "adj.",
+     "ipa": "/blæk/"
+    }
+   },
+   "explanation": "**重点单词**：true：真实的、属实；bought：买（buy 的过去式）；lamb：羔羊；black：黑色的。\n**短语**：just bought = 刚买了；It was true that... = ……是真的/没错。\n**语法**：It 是形式主语，真正的主语是 that 引导的从句「他刚买了一只羔羊」；had just bought 是过去完成时，表示买羊发生在解释之前；he explained 是插入语，相当于 he said；but 表转折，引出羊的颜色。\n**整句意思**：他解释说：没错，自己确实刚买了一只羊，不过那是一只黑羊。"
   },
   {
    "en": "Ashamed of having acted so rashly, Dimitri apologized to Aleko for having accused him.",
    "zh": "迪米特里为自己的鲁莽而感到不好意思，向阿列科道了歉，说是错怪了他。",
    "words": {
     "ashamed": {
-     "zh": "感到羞耻，惭愧",
+     "zh": "惭愧的、不好意思的（be/feel ashamed of doing sth 为做某事感到羞愧）",
      "pos": "adj.",
-     "ipa": "/əʃˈeɪmd/"
+     "ipa": "/əˈʃeɪmd/"
+    },
+    "rashly": {
+     "zh": "鲁莽地、轻率地（指没弄清事实就妄下结论）",
+     "pos": "adv.",
+     "ipa": "/ˈræʃli/"
+    },
+    "acted": {
+     "zh": "行事、表现（act 的过去式，having acted 为完成式动名词）",
+     "pos": "v.",
+     "ipa": "/ˈæktɪd/"
     },
     "apologized": {
-     "zh": "道歉",
+     "zh": "道歉（apologize 的过去式，apologize to sb for sth 因某事向某人道歉）",
      "pos": "v.",
-     "ipa": "/əpˈɑlədʒˌaɪz/"
+     "ipa": "/əˈpɒlədʒaɪzd/"
     },
     "accused": {
-     "zh": "指控",
+     "zh": "指责、控告（accuse 的过去式，accuse sb of sth 指控某人某事）",
      "pos": "v.",
-     "ipa": "/əkjˈuz/"
+     "ipa": "/əˈkjuːzd/"
+    },
+    "for": {
+     "zh": "因为、由于（表示道歉的原因）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**句型**：形容词短语 Ashamed of... 作原因状语，逻辑主语是 Dimitri（相当于省略 Being）。\n**语法**：having done 为动名词的完成式，表示动作先于谓语发生。\n**词组**：apologize to sb for (doing) sth「为（做）某事向某人道歉」。"
+   "explanation": "**重点单词**：ashamed：惭愧的；rashly：鲁莽地；apologized：道歉；accused：指责、错怪。\n**短语**：ashamed of doing sth = 为做某事感到羞愧；apologize to sb for sth = 因某事向某人道歉；for having accused him = 因为错怪了他。\n**语法**：句首 Ashamed of having acted so rashly 是形容词短语作原因状语，相当于 Because he was ashamed...；having acted / having accused 是动名词的完成式，强调这些动作发生在道歉之前。\n**整句意思**：迪米特里觉得自己行事太莽撞、挺不好意思的，于是向阿列科道歉，承认是自己错怪了他。"
   },
   {
    "en": "While they were talking it began to rain and Dimitri stayed in Aleko's house until the rain stopped.",
    "zh": "就在他俩说话的时候，天下起了雨，迪米特里便呆在阿列科家里避雨，一直等到雨停为止。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句；and 连接两个并列分句；until 引导时间状语从句「直到……」。\n**语法**：were talking 为过去进行时，表示当时正在进行的动作。\n**词组**：begin to do sth「开始做某事」。"
+   "words": {
+    "while": {
+     "zh": "当……的时候（引导时间状语从句，常与进行时连用）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "talking": {
+     "zh": "交谈、说话（talk 的现在分词，were talking 为过去进行时）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do sth 开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "stayed": {
+     "zh": "停留、待在（stay 的过去式）",
+     "pos": "v.",
+     "ipa": "/steɪd/"
+    },
+    "until": {
+     "zh": "直到……为止（表示动作延续到某时）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "stopped": {
+     "zh": "停止（stop 的过去式，指雨停了）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "rain": {
+     "zh": "雨、雨水（it began to rain 中 it 指天气）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    }
+   },
+   "explanation": "**重点单词**：while：当……的时候；began：开始；stayed：待在；until：直到……为止。\n**短语**：begin to rain = 下起雨来；stay in... = 待在……里；until the rain stopped = 一直等到雨停。\n**语法**：While they were talking 用过去进行时，描绘背景中正在进行的动作，作时间状语从句；and 连接 began 和 stayed 两个并列谓语；until 引导时间状语从句，表示\"待\"这个动作一直延续到雨停为止。\n**整句意思**：两人正聊着天，雨下了起来，迪米特里就留在阿列科家里，一直待到雨停。"
   },
   {
    "en": "When he went outside half an hour later, he was astonished to find the little black lamb was almost white.",
    "zh": "半小时后，当他从屋里出来时，他惊奇地发现小黑羔羊全身几乎都变成白色。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；to find 后接省略 that 的宾语从句。\n**词组**：be astonished to do sth「做某事时感到惊讶」；half an hour later「半小时后」。"
+   "words": {
+    "went": {
+     "zh": "去、走（go 的过去式，went outside 走到外面）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "outside": {
+     "zh": "到外面、在外面（指从屋里走出来）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "later": {
+     "zh": "之后、以后（half an hour later 半小时后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "astonished": {
+     "zh": "吃惊的、惊讶的（be astonished to do sth 因做某事而吃惊）",
+     "pos": "adj.",
+     "ipa": "/əˈstɒnɪʃt/"
+    },
+    "find": {
+     "zh": "发现（此处 to find 表示吃惊的原因）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（指羊毛大面积变白）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "white": {
+     "zh": "白色的（与 black 相对，暗示羊原来的毛色）",
+     "pos": "adj.",
+     "ipa": "/waɪt/"
+    }
+   },
+   "explanation": "**重点单词**：astonished：吃惊的；almost：几乎；white：白色的。\n**短语**：half an hour later = 半小时之后；be astonished to do sth = 因做某事而吃惊。\n**语法**：When he went outside half an hour later 是 when 引导的时间状语从句，half an hour later 作时间状语；主句中不定式 to find... 表示吃惊的原因；the little black lamb was almost white 是 find 后的宾语从句，引导词 that 被省略。\n**整句意思**：半小时后他走出屋外，惊讶地发现那只小黑羊几乎全变白了。"
   },
   {
    "en": "Its wool, which had been dyed black, had been washed clean by the rain!",
    "zh": "原来原来羊毛上染的黑色被雨水冲掉了！",
    "words": {
+    "wool": {
+     "zh": "羊毛（指羊身上的毛）",
+     "pos": "n.",
+     "ipa": "/wʊl/"
+    },
+    "which": {
+     "zh": "它、那个（关系代词，引导非限制性定语从句，指代羊毛）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "dyed": {
-     "zh": "染",
+     "zh": "染色、把……染上颜色（dye 的过去分词，had been dyed 表被动）",
      "pos": "v.",
-     "ipa": "/ˈdaɪ/"
+     "ipa": "/daɪd/"
+    },
+    "washed": {
+     "zh": "洗、冲刷（wash 的过去分词，had been washed 表被动）",
+     "pos": "v.",
+     "ipa": "/wɒʃt/"
+    },
+    "clean": {
+     "zh": "干净的（此处表示 wash 的结果，即\"被冲刷得干干净净\"）",
+     "pos": "adj.",
+     "ipa": "/kliːn/"
+    },
+    "by": {
+     "zh": "被、由（引出被动语态中动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "rain": {
+     "zh": "雨、雨水（冲掉染料的原因）",
+     "pos": "n.",
+     "ipa": "/reɪn/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 Its wool；主句谓语为 had been washed。\n**语法**：had been dyed / had been washed 为过去完成时的被动语态。\n**词组**：dye... black「把……染成黑色」；wash... clean「把……冲洗干净」，clean 作主语补足语。"
+   "explanation": "**重点单词**：wool：羊毛；dyed：染色的；washed：被冲刷；clean：干净的。\n**短语**：be dyed black = 被染成黑色；wash sth clean = 把某物冲刷干净。\n**语法**：had been dyed black 和 had been washed clean 都是过去完成时的被动语态，表示染、洗两个动作都发生在\"发现羊变白\"之前；which had been dyed black 是由逗号隔开的非限制性定语从句，修饰 wool；clean 作形容词表示 wash 的结果；by the rain 引出动作执行者。\n**课文背景**：偷羊贼把迪米特里的白羊染成黑色后卖掉，阿列科买下的正是这只羊；没想到一场雨冲掉了染料，羊恢复白色，真相就此大白，误会解除。\n**整句意思**：羊身上原本被染黑的羊毛，竟被雨水冲刷得干干净净，露出了原来的白色！"
   }
  ]
 }

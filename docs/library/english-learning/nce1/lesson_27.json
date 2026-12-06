@@ -5,141 +5,482 @@
    "en": "Mrs. Smith's living room is large.",
    "zh": "史密斯夫人的客厅很大。",
    "words": {
+    "mrs.": {
+     "zh": "夫人、太太（对已婚女性的称呼，放在姓氏前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "smith's": {
+     "zh": "史密斯的（Smith 的所有格，表示“史密斯家的”）",
+     "pos": "n.",
+     "ipa": "/smɪθs/"
+    },
     "living room": {
-     "zh": "客厅",
-     "pos": "",
-     "ipa": "/ˈlɪvɪŋ ˈɹum/"
+     "zh": "客厅、起居室（家里人休息、待客的房间）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ ruːm/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "large": {
+     "zh": "大的、宽敞的（形容面积或空间很大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
     }
    },
-   "explanation": "**句型**：主系表结构，Mrs. Smith's 为名词所有格作定语，修饰 living room；is + 形容词 large 作表语。\n**词组**：living room「客厅」，动名词 living 作定语修饰 room，表示用途。"
+   "explanation": "**重点单词**：living room：客厅、起居室，是家人日常休息、待客的房间；large：大的，形容空间宽敞。\n**短语**：Mrs. Smith's = 史密斯夫人的，名词后加 's 构成所有格，表示“某人的”。\n**语法**：主系表结构：主语 living room + 系动词 is + 表语 large，用形容词直接说明主语的特征。\n**课文背景**：本句出自《新概念英语》第一册第 27 课，全篇通过描述史密斯夫人的客厅来练习 there be 句型和方位介词。\n**整句意思**：史密斯夫人家的客厅很宽敞。"
   },
   {
    "en": "There is a television in the room.",
    "zh": "客厅里有台电视机。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，主语 a television 为单数，用 is；in the room 为地点状语。\n**词组**：in the room「在房间里」，介词短语表位置。"
+   "words": {
+    "there": {
+     "zh": "（与 be 连用）有（there be 句型的引导词，本身不译“那里”）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "is": {
+     "zh": "是、有（be 动词单数形式，此处表“存在”）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，泛指“一台”）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "television": {
+     "zh": "电视机（常缩写为 TV）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    },
+    "in": {
+     "zh": "在……里（表示位置在空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这（个）、那（个）（定冠词，特指某个事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "room": {
+     "zh": "房间（此指上文提到的客厅）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：television：电视机，口语中常缩略为 TV；room：房间，本课特指客厅。\n**短语**：in the room = 在房间里；a television = 一台电视机。\n**语法**：There be 句型表示“某处有某物”：there 是引导词，不译作“那里”；真正的主语是 a television，为单数，所以 be 动词用 is。\n**整句意思**：房间里有一台电视机。"
   },
   {
    "en": "The television is near the window.",
    "zh": "电视机靠近窗子。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指上文提到的那台电视机）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "television": {
+     "zh": "电视机（指上句刚介绍的那一台）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    },
+    "is": {
+     "zh": "是、位于（be 动词，此处表示位置）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "near": {
-     "zh": "靠近",
+     "zh": "在……附近、靠近（介词，表示距离近）",
      "pos": "prep.",
-     "ipa": "/ˈnɪɹ/"
+     "ipa": "/nɪə/"
     },
     "window": {
-     "zh": "窗户",
+     "zh": "窗、窗户（墙上透光通风的开口）",
      "pos": "n.",
-     "ipa": "/ˈwɪndoʊ/"
+     "ipa": "/ˈwɪndəʊ/"
     }
    },
-   "explanation": "**语法**：the television 特指上句提到的电视机；介词短语 near the window 作表语。\n**词组**：near + 名词「靠近……」。"
+   "explanation": "**重点单词**：near：在……附近，此处是介词，后面直接加名词 the window。\n**短语**：near the window = 靠近窗户；与上句 in the room 一样都是“介词 + 名词”的方位短语。\n**语法**：is 在本句不作“是”讲，而表示“位于”，near the window 作表语，说明电视机的位置；The 特指上句提到的那台电视机，故不再说 a television。\n**整句意思**：那台电视机就放在窗户旁边。"
   },
   {
    "en": "There are some magazines on the television.",
    "zh": "电视机上放着几本杂志。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，主语 some magazines 为复数，be 用 are。\n**词组**：some + 复数名词「一些」，多用于肯定句。"
+   "words": {
+    "there": {
+     "zh": "（与 be 连用）有（there be 句型的引导词）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "are": {
+     "zh": "是、有（be 动词的复数形式，与复数名词搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "some": {
+     "zh": "一些、几个（修饰可数名词复数，数量不确切）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "magazines": {
+     "zh": "杂志（magazine 的复数，定期出版的刊物）",
+     "pos": "n.",
+     "ipa": "/ˌmæɡəˈziːnz/"
+    },
+    "on": {
+     "zh": "在……上面（表示接触物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那台电视机）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "television": {
+     "zh": "电视机（此处指机壳上面）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    }
+   },
+   "explanation": "**重点单词**：some：一些、几个，修饰可数名词复数；magazines：杂志，magazine 的复数形式。\n**短语**：on the television = 在电视机上面；some magazines = 几本杂志。\n**语法**：there be 句型中 be 动词要与后面真正的主语保持一致：magazines 是复数，所以用 are 而不是 is；some 表示数量不多也不确定的“几本”。\n**整句意思**：电视机上面摆着几本杂志。"
   },
   {
    "en": "There is a table in the room.",
    "zh": "客厅里有张桌子。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，主语 a table 为单数，用 is；注意与复数主语时的 there are 区分。\n**词组**：there is 接单数名词，there are 接复数名词。"
+   "words": {
+    "there": {
+     "zh": "（与 be 连用）有（there be 句型的引导词）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "is": {
+     "zh": "是、有（be 动词单数形式，此处表“存在”）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（张）（不定冠词，用在以辅音音素开头的单数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "table": {
+     "zh": "桌子（有桌面和桌腿的家具）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    },
+    "in": {
+     "zh": "在……里（表示位置在空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那个房间）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "room": {
+     "zh": "房间（此指史密斯夫人的客厅）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：table：桌子，指有桌面桌腿的家具，区别于 desk（书桌）。\n**短语**：a table = 一张桌子；in the room = 在房间里。\n**语法**：仍是 There be 句型，主语 a table 为单数，故 be 动词用 is；不定冠词 a 泛指“一张”，与特指的 the 形成对比。\n**整句意思**：客厅里还有一张桌子。"
   },
   {
    "en": "There are some newspapers on the table.",
    "zh": "桌上放着几份报纸。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，主语 some newspapers 为复数，用 are；on the table 作地点状语。\n**词组**：newspaper 为复合名词 news + paper，可数。"
+   "words": {
+    "there": {
+     "zh": "（与 be 连用）有（there be 句型的引导词）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "are": {
+     "zh": "是、有（be 动词的复数形式，与复数名词搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "some": {
+     "zh": "一些、几份（修饰可数名词复数，数量不确切）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "newspapers": {
+     "zh": "报纸（newspaper 的复数，刊载新闻的出版物）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːzpeɪpəz/"
+    },
+    "on": {
+     "zh": "在……上面（表示接触物体表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指上文那张桌子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "table": {
+     "zh": "桌子（指上句介绍的那张）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    }
+   },
+   "explanation": "**重点单词**：newspapers：报纸，newspaper 的复数，指定期出版的新闻读物。\n**短语**：on the table = 在桌子上；some newspapers = 几份报纸。\n**语法**：主语 some newspapers 为复数，there be 句型因此用 are；介词短语 on the table 放在句末表示位置，与第 4 句 on the television 结构完全相同，是课文反复操练的重点句式。\n**整句意思**：桌子上放着几份报纸。"
   },
   {
    "en": "There are some armchairs in the room.",
    "zh": "客厅里有几把扶手椅。",
    "words": {
+    "there": {
+     "zh": "那里（there be 句型的引导词，本身不表示'那里'，与 be 连用表示'有'）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "有、存在（be 动词的复数形式，主语为复数时用）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "一些、几个（修饰可数名词复数，表示数量不确切）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "armchairs": {
-     "zh": "扶手椅",
+     "zh": "扶手椅（armchair 的复数，带扶手的单人椅子）",
      "pos": "n.",
-     "ipa": "/ˈɑɹmtʃˌɛɹ/"
+     "ipa": "/ˈɑːmtʃeəz/"
+    },
+    "in": {
+     "zh": "在……里（表示位置处于空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指双方都知道的那个房间）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "room": {
+     "zh": "房间（此指客厅/起居室）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
     }
    },
-   "explanation": "**句型**：there be 句型，复数主语 some armchairs，用 are。\n**词组**：armchair「扶手椅」，复合名词 arm（扶手）+ chair。"
+   "explanation": "**重点单词**：armchairs：扶手椅；some：一些；room：房间。\n**短语**：there are = 有（there be 句型的复数形式）；in the room = 在房间里；some armchairs = 几把扶手椅。\n**语法**：there be 句型表示'某处有某物'，真正的主语是 some armchairs，为复数，故 be 动词用 are；some 修饰复数可数名词，表示'几把'。\n**课文背景**：本段出自《新概念英语》第一册《史密斯太太的客厅》一课，课文按位置逐一介绍客厅的家具陈设，本句开始罗列具体物品。\n**整句意思**：房间里摆着几把扶手椅。"
   },
   {
    "en": "The armchairs are near the table.",
    "zh": "那些扶手椅靠近桌子。",
    "words": {
+    "the": {
+     "zh": "这些、那些（定冠词，特指上文刚提到的那几把扶手椅）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "armchairs": {
-     "zh": "扶手椅",
+     "zh": "扶手椅（armchair 的复数形式）",
      "pos": "n.",
-     "ipa": "/ˈɑɹmtʃˌɛɹ/"
+     "ipa": "/ˈɑːmtʃeəz/"
+    },
+    "are": {
+     "zh": "是、位于（be 动词复数形式，连接主语和方位）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
     },
     "near": {
-     "zh": "靠近",
+     "zh": "在……附近、靠近（介词，表示位置接近）",
      "pos": "prep.",
-     "ipa": "/ˈnɪɹ/"
+     "ipa": "/nɪə(r)/"
+    },
+    "table": {
+     "zh": "桌子（此指客厅里的茶几/桌子）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
     }
    },
-   "explanation": "**语法**：the armchairs 复数特指上文提到的扶手椅，be 用 are；near the table 作表语。\n**词组**：near the table「靠近桌子」。"
+   "explanation": "**重点单词**：near：靠近；table：桌子；armchairs：扶手椅。\n**短语**：near the table = 在桌子旁边。\n**语法**：主系表结构（主语 + be + 方位介词短语），The armchairs 是复数主语，故动词用 are；near the table 作表语，说明椅子的位置。本课采用'先说某物在某处，再细说其位置'的句式，此处就是承接上句的细说。\n**整句意思**：那几把扶手椅就摆在桌子旁边。"
   },
   {
    "en": "There is a stereo in the room.",
    "zh": "客厅里有台立体声音响。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，单数主语 a stereo，用 is。\n**词组**：stereo「立体声音响」。"
+   "words": {
+    "there": {
+     "zh": "那里（there be 句型的引导词，与 be 连用表示'有'）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "is": {
+     "zh": "是、有（be 动词的第三人称单数形式，主语为单数时用）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一台、一个（不定冠词，泛指单数可数名词中的一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "stereo": {
+     "zh": "立体声音响（播放音乐、声音有立体效果的设备）",
+     "pos": "n.",
+     "ipa": "/ˈsteriəʊ/"
+    },
+    "in": {
+     "zh": "在……里（表示位置处于空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "room": {
+     "zh": "房间（此指客厅）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：stereo：立体声音响；a：一台。\n**短语**：there is = 有（there be 句型的单数形式）；in the room = 在房间里。\n**语法**：there be 句型中，be 动词的形式由后面真正的主语决定：真正的主语 a stereo 是单数，故用 is；a 泛指'一台'，首次提到某物时用不定冠词。\n**整句意思**：房间里还有一台立体声音响。"
   },
   {
    "en": "The stereo is near the door.",
    "zh": "音响靠近门。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指上文刚提到的那台音响）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "stereo": {
+     "zh": "立体声音响（承接上句的音响设备）",
+     "pos": "n.",
+     "ipa": "/ˈsteriəʊ/"
+    },
+    "is": {
+     "zh": "是、位于（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "near": {
-     "zh": "靠近",
+     "zh": "在……附近、靠近（介词，表示位置接近）",
      "pos": "prep.",
-     "ipa": "/ˈnɪɹ/"
+     "ipa": "/nɪə(r)/"
     },
     "door": {
-     "zh": "门",
+     "zh": "门（房间的出入口）",
      "pos": "n.",
-     "ipa": "/ˈdɔɹ/"
+     "ipa": "/dɔː(r)/"
     }
    },
-   "explanation": "**语法**：the stereo 特指上句提到的音响；介词短语 near the door 作表语。\n**词组**：near the door「靠近门」。"
+   "explanation": "**重点单词**：stereo：音响；near：靠近；door：门。\n**短语**：near the door = 在门旁边、靠近门。\n**语法**：主系表结构，The stereo 是第三人称单数主语，be 动词用 is；near the door 是介词短语作表语，交代音响的具体位置。\n**整句意思**：那台音响就放在门旁边。"
   },
   {
    "en": "There are some books on the stereo.",
    "zh": "音响上面有几本书。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，复数主语 some books，用 are；on the stereo 作地点状语。\n**词组**：on the stereo「在音响上面」，on 表示接触物体表面。"
+   "words": {
+    "there": {
+     "zh": "那里（there be 句型的引导词，表示'某处有'）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "有、存在（be 动词复数形式，因主语 books 是复数）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "几本、一些（修饰复数可数名词）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "books": {
+     "zh": "书（book 的复数，指多本书）",
+     "pos": "n.",
+     "ipa": "/bʊks/"
+    },
+    "on": {
+     "zh": "在……上面（表示物体放置在另一物体表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "stereo": {
+     "zh": "立体声音响（此指音响的顶部/上面）",
+     "pos": "n.",
+     "ipa": "/ˈsteriəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：books：书；on：在……上面；stereo：音响。\n**短语**：on the stereo = 在音响上面；some books = 几本书。\n**语法**：there be 句型，真正的主语 some books 为复数，故用 are；on 表示物品放在物体表面上，与表示'在内部'的 in 形成对比。\n**整句意思**：音响上头还摆着几本书。"
   },
   {
    "en": "There are some pictures in the room.",
    "zh": "客厅里有几幅画。",
    "words": {
+    "there": {
+     "zh": "那里（there be 句型的引导词，表示'某处有'）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "有、存在（be 动词复数形式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "几幅、一些（修饰复数可数名词）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "pictures": {
-     "zh": "图画",
+     "zh": "画、图画（picture 的复数，指墙上挂的画作）",
      "pos": "n.",
-     "ipa": "/ˈpɪktʃɚ/"
+     "ipa": "/ˈpɪktʃəz/"
+    },
+    "in": {
+     "zh": "在……里（表示位置处于空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "room": {
+     "zh": "房间（此指客厅）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
     }
    },
-   "explanation": "**句型**：there be 句型，复数主语 some pictures，用 are。\n**词组**：picture「图画、照片」；some + 复数名词「一些」。"
+   "explanation": "**重点单词**：pictures：画；some：一些；room：房间。\n**短语**：some pictures = 几幅画；in the room = 在房间里。\n**语法**：there be 句型复数用法，主语 some pictures 为复数，be 动词用 are；本句与课文前文'There are some armchairs in the room'句式完全相同，是介绍客厅陈设时反复使用的固定句型。\n**整句意思**：房间里还挂着几幅画。"
   },
   {
    "en": "The pictures are on the wall.",
    "zh": "画挂在墙上。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指说话双方都知道的那些画）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "pictures": {
-     "zh": "图画",
+     "zh": "画、图片（picture 的复数，指墙上的多幅画或照片）",
      "pos": "n.",
-     "ipa": "/ˈpɪktʃɚ/"
+     "ipa": "/ˈpɪktʃəz/"
+    },
+    "are": {
+     "zh": "是、在（be 动词的复数形式，配合复数主语 pictures）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "on": {
+     "zh": "在……上面（表示物体附着、接触在某个表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "wall": {
-     "zh": "墙",
+     "zh": "墙、墙壁（房屋四周的墙体）",
      "pos": "n.",
-     "ipa": "/ˈwɔl/"
+     "ipa": "/wɔːl/"
     }
    },
-   "explanation": "**语法**：the pictures 复数特指上句提到的画，be 用 are。\n**词组**：on the wall「在墙上」，物体挂在墙上用介词 on。"
+   "explanation": "**重点单词**：pictures：画、图片；are：是（复数）；on：在……上面；wall：墙。\n**短语**：on the wall = 在墙上（on 强调画贴着、附着在墙的表面上，如改用 in the wall 则指嵌在墙里如窗户、洞）。\n**语法**：主系表结构——pictures（复数主语）+ are（be 动词）+ on the wall（介词短语作表语，说明位置）。主语为复数，故 be 动词用 are 而不用 is。\n**整句意思**：那些画都挂在这面墙上呢。"
   }
  ]
 }

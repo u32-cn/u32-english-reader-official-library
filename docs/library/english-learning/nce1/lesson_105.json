@@ -4,163 +4,646 @@
   {
    "en": "Where's Sandra, Bob?",
    "zh": "鲍勃，桑德拉在哪儿？",
-   "words": {},
-   "explanation": "**句型**：疑问词 where 引导的特殊疑问句，询问「在哪儿」；Where's = Where is。"
+   "words": {
+    "where's": {
+     "zh": "在哪里（where is 的缩写，用来询问地点）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "where": {
+     "zh": "在哪里、在哪儿（疑问副词，就地点提问）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "sandra": {
+     "zh": "桑德拉（女子人名，此处指秘书，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈsændrə/"
+    },
+    "bob": {
+     "zh": "鲍勃（男子人名，Robert 的昵称，专有名词）",
+     "pos": "n.",
+     "ipa": "/bɒb/"
+    }
+   },
+   "explanation": "**语法**：Where's = Where is，是询问「某人/某物在哪里」的特殊疑问句；句末的 Bob 是称呼语（呼语），用逗号与句子隔开，中文习惯把称呼提前到句首。\n**重点单词**：where's：在哪里；Sandra：桑德拉（人名）；Bob：鲍勃（人名）。\n**课文背景**：这是一段办公室对话：说话人是上司（老板），Bob 是职员，Sandra 是秘书，上司找不到人，一开口就向 Bob 打听。\n**整句意思**：鲍勃，桑德拉人呢？她现在在哪儿？"
   },
   {
    "en": "I want her.",
    "zh": "我要找她。",
-   "words": {},
-   "explanation": "**词组**：want sb.「找某人」，口语中表示要见某人。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都要大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "要、想要找（此指有事情需要见她）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，放在动词后面作宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    }
+   },
+   "explanation": "**重点单词**：want：要、要找；her：她（宾格形式）。\n**语法**：want 是及物动词，后面直接接宾语；主语是 I，一般现在时动词用原形 want。her 是 she 的宾格，只能放在动词或介词后面作宾语，不能作主语。\n**整句意思**：我这会儿正要找她（有事情需要她）。"
   },
   {
    "en": "Do you want to speak to her?",
    "zh": "您要同她谈话吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句：助动词 Do + 主语 + 动词原形？\n**词组**：want to do sth.「想做某事」；speak to sb.「和某人说话」。"
+   "words": {
+    "do": {
+     "zh": "（助动词）放在句首帮助构成一般疑问句，本身不译",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处是对对方的敬称）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要（用于 want to do sth.「想要做某事」）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "speak": {
+     "zh": "说话、谈话（不及物动词，与介词 to 连用）",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "to": {
+     "zh": "对、同（介词，speak to sb. 即「同某人说话」）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    }
+   },
+   "explanation": "**语法**：一般现在时的一般疑问句：句首加助动词 Do，主语是第二人称 you，实义动词用原形 want；肯定回答用 Yes, I do.，否定回答用 No, I don't.\n**短语**：want to do sth.「想要做某事」；speak to sb.「同某人谈话」。\n**重点单词**：speak：谈话；do：助动词，本身无词义。\n**整句意思**：您是想找她谈谈吗？"
   },
   {
    "en": "Yes, I do.",
    "zh": "是的。",
-   "words": {},
-   "explanation": "**语法**：用 do 代替上文的 want to speak to her，避免重复。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "（代动词）代替上文提到的 want to speak to her，避免重复",
+     "pos": "v.",
+     "ipa": "/duː/"
+    }
+   },
+   "explanation": "**语法**：Yes, I do. 是对 Do you want to speak to her? 的肯定简短回答；这里的 do 是代动词，代替前文的 want to speak to her，完整说法是 Yes, I want to speak to her。注意英语中不能只答 Yes, I want，简短回答必须保留助动词 do。\n**重点单词**：do：代动词；yes：肯定应答词。\n**整句意思**：是的，我正是要跟她谈谈。"
   },
   {
    "en": "I want her to come to my office.",
    "zh": "我要她到我的办公室来。",
-   "words": {},
-   "explanation": "**句型**：want sb. to do sth.「想要某人做某事」，to come 作宾语补足语。"
+   "words": {
+    "want": {
+     "zh": "要、要求（用于 want sb. to do sth.「要某人做某事」）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "her": {
+     "zh": "她（宾格；在此结构中既是 want 的宾语，也是 to come 的逻辑主语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "come": {
+     "zh": "来、过来（朝说话人所在的方向移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "to": {
+     "zh": "到、往（介词，后接地点表示去向）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "my": {
+     "zh": "我的（I 的形容词性物主代词，后面要接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "office": {
+     "zh": "办公室（办公用的房间）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    }
+   },
+   "explanation": "**重点单词**：want：要求、要；come：来；office：办公室。\n**语法**：want sb. to do sth.「要/想让某人做某事」：her 作 want 的宾语，to come to my office 是不定式作宾语补足语；注意句中第二个 to 是介词，表示「到」，与不定式符号 to 不同。\n**短语**：come to one's office「到某人的办公室来」。\n**整句意思**：我要她到我办公室来一趟。"
   },
   {
    "en": "Tell her to come at once.",
    "zh": "叫她马上就来。",
-   "words": {},
-   "explanation": "**句型**：祈使句；tell sb. to do sth.「叫某人做某事」。\n**词组**：at once「马上、立刻」。"
+   "words": {
+    "tell": {
+     "zh": "告诉、吩咐（tell sb. to do sth. 即「叫某人做某事」）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，作 tell 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "come": {
+     "zh": "来、过来（此处指让她马上过来）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "at once": {
+     "zh": "立刻、马上（= right away，强调一刻也不能耽搁）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    }
+   },
+   "explanation": "**重点单词**：tell：吩咐、叫；at once：立刻、马上。\n**语法**：这是省略主语 you 的祈使句，表示命令或指示，动词用原形 Tell；tell sb. to do sth.「叫某人做某事」中 her 是宾语，to come 是不定式作宾语补足语。\n**短语**：tell sb. to do sth.「叫某人做某事」；at once = right away「马上、立即」。\n**课文背景**：上司用祈使句下达指示，语气直接，at once 表明事情紧急、等不及。\n**整句意思**：叫她立刻就来，一刻也别耽搁。"
   },
   {
    "en": "Did you want to see me?",
    "zh": "您找我吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句：Did + 主语 + 动词原形？主句动词 want 用原形，to see 为不定式。\n**词组**：want to see sb.「想见某人」。"
+   "words": {
+    "did": {
+     "zh": "（助动词，构成疑问句，本身无实义；这里用过去式使语气更委婉礼貌）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此句用敬称）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、希望（希望某事发生或实现）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "see": {
+     "zh": "见、见一见（此指当面见面谈话，而非\"看见\"）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：did：助动词，构成疑问；want：想要；see：见一面。\n**短语**：want to do sth. = 想要做某事；see sb. = 见某人。\n**语法**：Did you want to see me? 用过去式提问，是英语口语中一种委婉礼貌的问法，比直接说 Do you want to see me? 语气更客气，常用于下级对上司说话。句中主要动词是 want to see（不定式结构）。\n**整句意思**：请问是您要见我吗？"
   },
   {
    "en": "Ah, yes, Sandra.",
    "zh": "啊，是的，桑德拉。",
-   "words": {},
-   "explanation": "**词组**：Ah「啊」，表示想起或确认的感叹语。"
+   "words": {
+    "ah": {
+     "zh": "啊、哦（感叹词，表示恍然想起或应答对方）",
+     "pos": "interj.",
+     "ipa": "/ɑː/"
+    },
+    "yes": {
+     "zh": "是的、对（表示肯定、认可的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "sandra": {
+     "zh": "桑德拉（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈsændrə/"
+    }
+   },
+   "explanation": "**重点单词**：ah：感叹词，表示\"哦、是啊\"的应答；yes：是的；Sandra：桑德拉，女子名。\n**语法**：本句是省略句，直接回应上一句 Did you want to see me?，完整意思是 Ah, yes, I wanted to see you（啊，对，我是想见你）。英语对话中常用这类简短省略来回答问题。\n**整句意思**：哦，是啊，桑德拉（我是要找你）。"
   },
   {
    "en": "How do you spell intelligent?",
    "zh": "intelligent怎样拼写？",
    "words": {
-    "spell": {
-     "zh": "拼写",
+    "how": {
+     "zh": "怎样、如何（疑问词，询问方式方法）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈspɛl/"
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "spell": {
+     "zh": "拼写、拼读（把单词的字母一个个说出来或写出来）",
+     "pos": "v.",
+     "ipa": "/spel/"
     },
     "intelligent": {
-     "zh": "聪明的，有智慧的",
+     "zh": "聪明的、有才智的（形容词，此处是正在被拼写询问的单词）",
      "pos": "adj.",
-     "ipa": "/ˌɪntˈɛlədʒənt/"
+     "ipa": "/ɪnˈtelɪdʒənt/"
     }
    },
-   "explanation": "**句型**：How do you spell...?「……怎样拼写？」询问拼写的句型。"
+   "explanation": "**重点单词**：how：怎样；spell：拼写；intelligent：聪明的、有才智的。\n**语法**：特殊疑问句，结构为\"疑问词 how + 助动词 do + 主语 you + 动词 spell\"。因为 spell 是实义动词且为一般现在时，所以需要借助 do 来构成疑问。\n**整句意思**：intelligent 这个词是怎么拼写的？"
   },
   {
    "en": "Can you tell me?",
    "zh": "你能告诉我吗？",
-   "words": {},
-   "explanation": "**句型**：Can you...?「你能……吗？」请求对方做某事的委婉句型。"
+   "words": {
+    "can": {
+     "zh": "能、可以（情态动词，表示请求或许可）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "tell": {
+     "zh": "告诉、告知（把信息说给别人听）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "tell me": {
+     "zh": "告诉我（tell 后接人作宾语的常用搭配）",
+     "pos": "phr.",
+     "ipa": "/tel miː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：can：能、可以；tell：告诉。\n**短语**：tell sb. sth. = 告诉某人某事；Can you tell me...? = 客气地请人提供信息。\n**语法**：情态动词 can 放句首构成疑问，表示礼貌的请求，相当于\"请您告诉我好吗？\"。tell 的宾语是 me，后面具体告诉的内容被省略了。\n**整句意思**：您能告诉我吗？"
   },
   {
    "en": "I-N-T-E-L-L-I-G-E-N-T.",
    "zh": "I-N-T-E-L-L-I-G-E-N-T。",
-   "words": {},
-   "explanation": "**词组**：逐个字母拼读单词 intelligent，注意中间有双写字母 ll。"
+   "words": {
+    "i-n-t-e-l-l-i-g-e-n-t": {
+     "zh": "intelligent 的逐字母拼读（注意中间有两个 l，为双写字母）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    "intelligent": {
+     "zh": "聪明的、有才智的（本句逐字母拼出的原词）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    }
+   },
+   "explanation": "**重点单词**：intelligent 中间有两个 l（双写 l），是英语中常见的双字母拼写，书写时容易漏写一个。\n**语法**：这不是普通句子，而是把 intelligent 一词的 11 个字母逐个读出来，用来回答上一句\"intelligent 怎样拼写？\"。字母之间用连字符连接，表示逐字母拼读。\n**整句意思**：intelligent 的拼写是 I-N-T-E-L-L-I-G-E-N-T。"
   },
   {
    "en": "That's right.",
    "zh": "对的。",
-   "words": {},
-   "explanation": "**词组**：That's right「对了、没错」，肯定对方的拼写正确。"
+   "words": {
+    "that": {
+     "zh": "那、那个（指示代词，指刚说的内容）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "that's": {
+     "zh": "= that is，that is 的缩写形式（口语中极为常用）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "right": {
+     "zh": "对的、正确的（表示认可、无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：right：对的、正确；that's = that is 的缩写。\n**短语**：That's right. = 固定表达\"没错/说得对\"，用来肯定对方所说的话。\n**语法**：That's 是 that is 的缩写形式，完整形式为 That is right.，其中 That 指刚才拼出的单词，is 是系动词，right 作表语。英语口语中 it's、he's、that's 这类缩写非常常见。\n**整句意思**：没错，就是这么拼的。"
   },
   {
    "en": "You've typed it with only one 'L'.",
    "zh": "但你只打了1个L。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 You've typed = You have typed，表示已打完且结果影响现在（信里有错）。\n**词组**：with + 名词「带有」，with only one 'L'「只带一个 L」；only「只、仅仅」。"
+   "words": {
+    "you've": {
+     "zh": "你已经……（you've 是 you have 的缩写，you 加助动词 have，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/juːv/"
+    },
+    "typed": {
+     "zh": "打字、打出来（type 的过去分词，指用打字机录入文字）",
+     "pos": "v.",
+     "ipa": "/taɪpt/"
+    },
+    "it": {
+     "zh": "它（指这封信）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "with": {
+     "zh": "用、以（此处不表『和』，表示打字的方式）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "one": {
+     "zh": "一个（数量为一）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：typed：打字（type 的过去分词）；with：用（表示方式）；only：只；one 'L'：一个字母 L。\n**短语**：you've = you have（你已经……）；type it with one 'L' = 打出来只带一个 L。\n**语法**：You've typed 是现在完成时（have + 过去分词），强调错误已经造成且现在仍看得见——信就在老板手里，少打了一个 L。注意 with 在这里不表示『和』，而表示方式。\n**整句意思**：你看，你打这个词时只打了一个 L，少打了一个『L』。"
   },
   {
    "en": "This letter's full of mistakes.",
    "zh": "这封信里错误百出。",
    "words": {
-    "mistakes": {
-     "zh": "错误",
+    "this": {
+     "zh": "这封（指眼前这封信）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "letter": {
+     "zh": "信、信件（本句 letter's = letter is，'s 是 is 的缩写）",
      "pos": "n.",
-     "ipa": "/mɪstˈeɪk/"
+     "ipa": "/ˈletə/"
+    },
+    "full": {
+     "zh": "满的、充满的（与 of 连用表示『满是……』）",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
+    "of": {
+     "zh": "……的（固定搭配 full of 中的介词）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "mistakes": {
+     "zh": "错误（mistake 的复数，暗示不止一两处）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪks/"
     }
    },
-   "explanation": "**语法**：letter's = letter is（不是 has），后接形容词短语作表语。\n**词组**：be full of「满是、充满……」。"
+   "explanation": "**重点单词**：letter：信件；full：满的；mistakes：错误（复数，说明不止一处）。\n**短语**：(be) full of = 充满、满是……，固定搭配，后接名词，强调数量多。\n**语法**：letter's = letter is，缩写形式；本句是『主语 + is + 表语』结构，形容词 full of mistakes 作表语，描述信的状态。mistakes 用复数与 full 呼应，语气略带讽刺。\n**整句意思**：这封信简直是漏洞百出，到处都是错。"
   },
   {
    "en": "I want you to type it again.",
    "zh": "我要你重打一遍。",
-   "words": {},
-   "explanation": "**句型**：want sb. to do sth.「要某人做某事」。\n**词组**：type it again「把它重新打一遍」。"
+   "words": {
+    "want": {
+     "zh": "想要（后接『某人 + to do』表示要某人做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "you": {
+     "zh": "你（被要求做事的对象）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "type": {
+     "zh": "打字、打印出来（用打字机录入文字）",
+     "pos": "v.",
+     "ipa": "/taɪp/"
+    },
+    "it": {
+     "zh": "它（指这封信）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "again": {
+     "zh": "再、又（表示重复做一遍已做过的动作）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：want：想要；type：打字；again：再、重新。\n**短语**：want sb. to do sth. = 想要某人做某事；type it again = 把它重新打一遍。\n**语法**：want 后接复合宾语：you 是宾语，不定式短语 to type it again 是宾语补足语，说明要求『你』做的事。again 表示重复以前做过的动作，即『重打』。\n**整句意思**：把这封信从头到尾再打一遍。"
   },
   {
    "en": "Yes, I'll do that.",
    "zh": "是，我重打。",
-   "words": {},
-   "explanation": "**语法**：I'll = I will，will + 动词原形，表示愿意做某事。\n**词组**：do that 代替上文的 type it again，避免重复。"
+   "words": {
+    "yes": {
+     "zh": "是、好的（表示同意、答应对方要求）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "I'll": {
+     "zh": "我会……（I'll 是 I will 的缩写，表示将来要做）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "do": {
+     "zh": "做、办理（指去完成某件事）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "that": {
+     "zh": "那件事（回指前面说的『重打一遍』）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "I'll do that": {
+     "zh": "我会去办的（答应任务时的常用口语表达）",
+     "pos": "phr.",
+     "ipa": "/aɪl duː ðæt/"
+    }
+   },
+   "explanation": "**重点单词**：do：做、办理；that：那件事（指重打信件这件事）。\n**短语**：I'll do that = 我这就去办，接受任务时的常用口语说法。\n**语法**：I'll = I will，用一般将来时表示当场做出的决定：『马上就去重打』。that 回指上文老板说的 type it again，避免重复。\n**整句意思**：好的，我这就去重打。"
   },
   {
    "en": "I'm sorry about that.",
    "zh": "对此我感到很抱歉。",
-   "words": {},
-   "explanation": "**词组**：be sorry about sth.「为某事感到抱歉」。"
+   "words": {
+    "I'm": {
+     "zh": "我是……（I'm 是 I am 的缩写）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉、对不起（表示歉意的常用形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "about": {
+     "zh": "关于、对于（引出道歉的原因）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "that": {
+     "zh": "那件事（指信里出的那些错误）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "sorry about": {
+     "zh": "为……感到抱歉（sorry 后接 about 引出为何道歉）",
+     "pos": "phr.",
+     "ipa": "/ˈsɒri əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：抱歉（专门用来道歉的形容词）；about：关于。\n**短语**：(be) sorry about sth. = 为某事感到抱歉/过意不去。\n**语法**：I'm = I am，后接形容词 sorry 作表语；about that 是介词短语作状语，说明道歉的原因，that 回指信中刚被指出的错误。\n**整句意思**：弄出这么多错，真是不好意思。"
   },
   {
    "en": "And here's a little present for you.",
    "zh": "这里有一件小礼物送你。",
    "words": {
+    "and": {
+     "zh": "还有、而且（承接上文，引出新的话题）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "here's": {
+     "zh": "这里有……（here's 是 here is 的缩写，用于把东西递给别人）",
+     "pos": "phr.",
+     "ipa": "/hɪəz/"
+    },
+    "a": {
+     "zh": "一件（不定冠词，修饰单数可数名词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "little": {
+     "zh": "小小的（带喜爱、亲切的语气）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
     "present": {
-     "zh": "礼物",
+     "zh": "礼物（送给别人的东西，此处为名词）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/ˈpreznt/"
+    },
+    "for": {
+     "zh": "给、送给（表示礼物接收的对象）",
+     "pos": "prep.",
+     "ipa": "/fə(r)/"
     }
    },
-   "explanation": "**句型**：Here's + 名词「这里有……」，here 置于句首。\n**词组**：a present for sb.「给某人的礼物」，for 表示对象。"
+   "explanation": "**重点单词**：present：礼物；little：小小的（含亲昵语气）；for you：给你的。\n**短语**：here's = here is（这里是/这里有……）；a present for you = 一件送你的礼物。\n**语法**：这是以 here 开头的倒装句：Here is + 名词，相当于 A little present is here，突出『就在这儿』，常用于递东西给别人。连词 and 承接上文，把话题从批评错误转到送礼物。\n**课文背景**：老板送给秘书桑德拉的礼物其实是一本词典——信里拼写错误太多，送词典既是礼物，也是委婉的提醒。\n**整句意思**：对了，我这儿还有一份小礼物要送给你。"
   },
   {
    "en": "What's it?",
    "zh": "是什么？",
-   "words": {},
-   "explanation": "**句型**：What's + it?「它是什么？」询问事物的特殊疑问句。"
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写形式，口语中最常用）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "what": {
+     "zh": "什么（用于询问事物的疑问代词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "it": {
+     "zh": "它（指代不明的事物或物品）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "what's it": {
+     "zh": "这是什么（询问物品名称的常用简短问句）",
+     "pos": "phr.",
+     "ipa": "/wɒts ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么，用来提问事物；it：它，指代自己不认识的东西。\n**短语**：what's = what is（口语中常用缩写）；what's it? 是「这是什么」最简短的问法。\n**语法**：特殊疑问句。what 是疑问代词，直接作句子主语，后面接系动词 is，疑问词要放在句首。\n**整句意思**：这是个什么东西呀？"
   },
   {
    "en": "It's a dictionary.",
    "zh": "是本词典。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "it": {
+     "zh": "它（承接上句，指刚问到的那件东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "a": {
+     "zh": "一（本）（不定冠词，泛指数量一个，用于辅音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "dictionary": {
-     "zh": "词典",
+     "zh": "词典、字典（查阅单词释义和用法的工具书）",
      "pos": "n.",
-     "ipa": "/ˈdɪkʃənˌɛɹi/"
+     "ipa": "/ˈdɪkʃənri/"
     }
    },
-   "explanation": "**词组**：a dictionary「一本词典」，dictionary 为可数名词。"
+   "explanation": "**重点单词**：it's：它是；dictionary：词典，查单词用的工具书。\n**短语**：it's = it is（缩写形式）；a dictionary 一本词典。\n**语法**：主系表结构：主语 it + 系动词 is + 表语 a dictionary，用来说明「它是什么」。a 是不定冠词，泛指「一本」，dictionary 以辅音音素开头所以用 a 不用 an。\n**整句意思**：它呀，就是一本词典。"
   },
   {
    "en": "I hope it'll help you.",
    "zh": "我希望它能对你有所帮助。",
-   "words": {},
-   "explanation": "**句型**：(that) it'll help you 作 hope 的宾语从句。\n**语法**：it'll = it will，will + 动词原形构成一般将来时。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都要大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "hope": {
+     "zh": "希望、盼望（心里期待某事能发生）",
+     "pos": "v.",
+     "ipa": "/həʊp/"
+    },
+    "it'll": {
+     "zh": "它将、它会（it will 的缩写，表示将来会发生）",
+     "pos": "phr.",
+     "ipa": "/ˈɪtl/"
+    },
+    "help": {
+     "zh": "帮助、对……有帮助（使事情变得更容易或更好）",
+     "pos": "v.",
+     "ipa": "/help/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，主格和宾格同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：hope：希望；help：帮助、有用。\n**短语**：it'll = it will（缩写形式，表将来）。\n**语法**：hope 后面接了一个省略 that 的宾语从句 it'll help you，意思是「它将会帮到你」；从句用一般将来时 will help，表示对将来的预测。you 在从句中作 help 的宾语。\n**整句意思**：我盼着这东西能帮上你的忙。"
   },
   {
    "en": "Thank you.",
    "zh": "谢谢您。",
-   "words": {},
-   "explanation": "**词组**：Thank you「谢谢」，表达感谢的常用语。"
+   "words": {
+    "thank": {
+     "zh": "感谢、谢谢（向对方表示感激）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（这里指被感谢的对象）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（日常最常用的礼貌致谢用语，比 thanks 更客气）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；you：你（您）。\n**短语**：thank you：谢谢你，日常交流中最常用的礼貌用语；单独一个 thanks 语气更随意。\n**语法**：这是省略了主语 I 的惯用表达，完整说法是 I thank you；thank 是及物动词，后面必须带宾语 you。\n**整句意思**：多谢您啦。"
   }
  ]
 }

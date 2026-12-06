@@ -5,154 +5,406 @@
    "en": "Nearly a week passed before the girl was able to explain what had happened to her.",
    "zh": "几乎过了一个星期，那姑娘才能讲述自己的遭遇。",
    "words": {
-    "explain": {
-     "zh": "解释，说明",
+    "nearly": {
+     "zh": "几乎、差不多（程度接近但未完全达到）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一周期）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间过去）",
      "pos": "v.",
-     "ipa": "/ɪksplˈeɪn/"
+     "ipa": "/pɑːst/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "girl": {
+     "zh": "女孩、姑娘（年轻女性）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "was able to": {
+     "zh": "能够、得以（be able to 的过去式，表示经过努力后做到了）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈeɪbl tə/"
+    },
+    "explain": {
+     "zh": "解释、讲述（把发生的事情说清楚）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式，指事情出现）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句，「过了……才……」；what 引导宾语从句，作 explain 的宾语。\n**语法**：had happened 为过去完成时，所指事件发生在 explain 之前。\n**词组**：be able to do sth.「能够做某事」；happen to sb.「发生在某人身上」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **darkness** (n.) 黑暗"
+   "explanation": "**重点单词**：nearly：几乎；passed：过去；explain：解释、讲述；happened：发生。\n**语法**：before 引导时间状语从句，表示主句动作发生在从句之前；what had happened to her 是宾语从句，作 explain 的宾语；从句用过去完成时 had happened，表示\"遭遇\"发生在\"讲述\"之前。\n**整句意思**：差不多过了一个星期，姑娘才能够把身上发生的事讲出来。"
   },
   {
    "en": "One afternoon she set out from the coast in a small boat and was caught in a storm.",
    "zh": "一天下午，她乘小船从海岸出发，遇上了风暴。",
    "words": {
-    "coast": {
-     "zh": "海岸",
+    "afternoon": {
+     "zh": "下午（一天中中午到傍晚的时段）",
      "pos": "n.",
-     "ipa": "/ˈkoʊst/"
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
+    "set out": {
+     "zh": "出发、启程（指动身开始一段旅程）",
+     "pos": "phr.",
+     "ipa": "/set ˈaʊt/"
+    },
+    "coast": {
+     "zh": "海岸、海滨（陆地与海相连的地带）",
+     "pos": "n.",
+     "ipa": "/kəʊst/"
+    },
+    "boat": {
+     "zh": "小船、小艇（比 ship 小的船只）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "caught": {
+     "zh": "遭遇、被困住（catch 的过去式，be caught in 指陷入恶劣天气）",
+     "pos": "v.",
+     "ipa": "/kɔːt/"
     },
     "storm": {
-     "zh": "风暴，暴风雨",
+     "zh": "风暴、暴风雨（伴随大风大雨的恶劣天气）",
      "pos": "n.",
-     "ipa": "/ˈstɔɹm/"
+     "ipa": "/stɔːm/"
     }
    },
-   "explanation": "**语法**：was caught 为被动语态，「被（风暴）困住、遇上」。\n**词组**：set out「出发」；be caught in a storm「遇上风暴」。"
+   "explanation": "**重点单词**：set out：出发；coast：海岸；caught：遭遇、被困；storm：暴风雨。\n**短语**：set out from... = 从……出发；be caught in a storm = 遇上风暴、被暴风雨所困（固定搭配）；in a small boat = 乘小船（乘坐小交通工具用 in）。\n**语法**：and 连接两个并列谓语 set out 和 was caught；was caught 是被动语态，表示她\"被动地\"陷入风暴之中。\n**整句意思**：一天下午，她乘着一条小船离开海岸出发，结果半路上遇上了暴风雨。"
   },
   {
    "en": "Towards evening, the boat struck a rock and the girl jumped into the sea.",
    "zh": "天将黑时，小船撞在了一块礁石上，姑娘跳进了海里。",
    "words": {
     "towards": {
-     "zh": "朝，向",
+     "zh": "朝、临近（表示时间或方向接近某点）",
      "pos": "prep.",
-     "ipa": "/təwˈɔɹdz/"
+     "ipa": "/təˈwɔːdz/"
+    },
+    "evening": {
+     "zh": "傍晚、晚上（日落前后的时段）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "struck": {
+     "zh": "撞上、撞击（strike 的过去式，指猛烈碰撞）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
     },
     "rock": {
-     "zh": "岩石，礁石",
+     "zh": "岩石、礁石（海中露出水面的大石块）",
      "pos": "n.",
-     "ipa": "/ˈɹɑk/"
+     "ipa": "/rɒk/"
+    },
+    "jumped": {
+     "zh": "跳、跃（jump 的过去式，指猛地跳起）",
+     "pos": "v.",
+     "ipa": "/dʒʌmpt/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的动作方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "sea": {
+     "zh": "海、大海（大片咸水水域）",
+     "pos": "n.",
+     "ipa": "/siː/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，时态一致。\n**词组**：towards evening「临近傍晚」，towards 表时间接近；strike「撞上」，过去式 struck；jump into「跳入」。"
+   "explanation": "**重点单词**：towards：临近；struck：撞上；rock：礁石；jumped：跳。\n**短语**：towards evening = 天快黑的时候；strike a rock = 撞上礁石；jump into the sea = 跳进海里。\n**语法**：and 连接两个并列分句 the boat struck a rock 和 the girl jumped into the sea；struck 是 strike 的不规则过去式；jump into 中 into 表示跳入的动作方向，区别于静态的 in。\n**整句意思**：天快黑的时候，小船撞到了礁石上，姑娘只好跳进了海里。"
   },
   {
    "en": "Then she swam to the shore after spending the whole night in the water.",
    "zh": "她在海里游了整整一夜才游到岸边。",
    "words": {
+    "swam": {
+     "zh": "游泳、游水（swim 的过去式，指在水中前行）",
+     "pos": "v.",
+     "ipa": "/swæm/"
+    },
     "shore": {
-     "zh": "岸，海滨",
+     "zh": "岸、滨（与水相接的陆地边缘）",
      "pos": "n.",
-     "ipa": "/ˈʃɔɹ/"
+     "ipa": "/ʃɔː/"
+    },
+    "after": {
+     "zh": "在……之后（此处为介词，后接动名词）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "spending": {
+     "zh": "度过、花（时间）（spend 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈspendɪŋ/"
+    },
+    "whole": {
+     "zh": "整个的、全部的（强调没有缺少一部分）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "night": {
+     "zh": "夜晚（日落到日出的时段）",
+     "pos": "n.",
+     "ipa": "/naɪt/"
+    },
+    "water": {
+     "zh": "水（此处指海水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
     }
    },
-   "explanation": "**语法**：介词 after 后接动名词 spending，作时间状语。\n**词组**：the whole night「整整一夜」；swim to「游向」。"
+   "explanation": "**重点单词**：swam：游泳；shore：岸；whole：整个的；spending：度过（时间）。\n**短语**：the whole night = 整整一夜；in the water = 在水中；after doing sth = 做完某事之后。\n**语法**：after 在此是介词，后接动名词 spending（spend + v-ing 形式）；swam 是 swim 的不规则过去式；spend + 时间表示\"度过多少时间\"。\n**整句意思**：她在水里泡了整整一夜之后，才终于游到了岸边。"
   },
   {
    "en": "During that time she covered a distance of eight miles.",
    "zh": "在那段时间里，她游了8英里。",
-   "words": {},
-   "explanation": "**词组**：during that time「在那段时间里」；cover a distance of...「行进……的距离」，cover 此处表「游过」。"
+   "words": {
+    "during": {
+     "zh": "在……期间（表示某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "time": {
+     "zh": "时间、期间（此处指游泳的那段时间）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "covered": {
+     "zh": "行过、游完（路程）（cover 的过去式，此指走完/游完某段距离）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "distance": {
+     "zh": "距离（两地相隔的长度）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstəns/"
+    },
+    "eight": {
+     "zh": "八（数字 8）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，长度单位，1英里约合1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    }
+   },
+   "explanation": "**重点单词**：during：在……期间；covered：行过（路程）；distance：距离；miles：英里。\n**短语**：during that time = 在那段时间里；cover a distance of... = 行进了……的距离（cover 在此指\"游过/走过多远\"，不是\"覆盖\"）。\n**语法**：of eight miles 是介词短语作后置定语，修饰 distance；eight miles 数字+名词复数表示具体路程长度。\n**课文背景**：姑娘夜里在海中挣扎游泳，到天亮共游完约8英里（约13公里）的距离，足见其求生意志惊人。\n**整句意思**：在那段时间里，她一共游完了8英里的路程。"
   },
   {
    "en": "Early next morning, she saw a light ahead.",
    "zh": "第二天凌晨，她看到前方有灯光。",
    "words": {
-    "light": {
-     "zh": "灯光",
+    "early": {
+     "zh": "早的、清晨的（early next morning 指第二天一大早/凌晨）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "next": {
+     "zh": "下一个的（next morning 指第二天早上）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "morning": {
+     "zh": "早晨、上午（日出到中午的时段）",
      "pos": "n.",
-     "ipa": "/ˈlaɪt/"
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，强调看到的结果）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "light": {
+     "zh": "灯、灯光（能照亮的光亮）",
+     "pos": "n.",
+     "ipa": "/laɪt/"
     },
     "ahead": {
-     "zh": "在前面，向前",
+     "zh": "在前面、在前方（指所处位置之前）",
      "pos": "adv.",
-     "ipa": "/əhˈɛd/"
+     "ipa": "/əˈhed/"
     }
    },
-   "explanation": "**词组**：early next morning「第二天凌晨」；ahead「在前方」，作后置状语。"
+   "explanation": "**重点单词**：early：清晨、一大早；saw：看见；light：灯光；ahead：在前方。\n**短语**：early next morning = 第二天清晨/凌晨；a light ahead = 前方的一盏灯。\n**语法**：ahead 是方位副词，作后置定语修饰 light，相当于 the light in front of her；saw 是 see 的不规则过去式，表示\"看见\"这一结果。\n**整句意思**：第二天一大早，她看见前方亮着一点灯光，总算看到了希望。"
   },
   {
    "en": "She knew she was near the shore because the light was high up on the cliffs.",
    "zh": "知道自己已经接近岸边了，因为那灯光是在高高的峭壁上。",
    "words": {
+    "knew": {
+     "zh": "知道、心里明白（know 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "near": {
+     "zh": "接近、靠近（离……不远，此处作介词）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
     "shore": {
-     "zh": "岸，海滨",
+     "zh": "岸、海滨（海或大湖边缘的陆地）",
      "pos": "n.",
-     "ipa": "/ˈʃɔɹ/"
+     "ipa": "/ʃɔː/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句，说明判断依据）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
     },
     "light": {
-     "zh": "灯光",
+     "zh": "灯、灯光（此指峭壁上指引方向的灯）",
      "pos": "n.",
-     "ipa": "/ˈlaɪt/"
+     "ipa": "/laɪt/"
+    },
+    "high up": {
+     "zh": "在高处、高高地（强调位置很高）",
+     "pos": "adv.",
+     "ipa": "/ˌhaɪ ˈʌp/"
+    },
+    "on": {
+     "zh": "在……上面（表示位于峭壁的顶端）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "cliffs": {
-     "zh": "悬崖，峭壁",
+     "zh": "峭壁、悬崖（cliff 的复数，临海陡峭的岩石）",
      "pos": "n.",
-     "ipa": "/ˈklɪf/"
+     "ipa": "/klɪfs/"
     }
    },
-   "explanation": "**句型**：(that) 引导宾语从句，作 knew 的宾语，that 省略；because 引导原因状语从句。\n**词组**：high up on...「高高地位于……之上」。"
+   "explanation": "**重点单词**：knew：知道；shore：岸边；light：灯光；cliffs：峭壁。\n**短语**：near the shore = 接近岸边；high up on the cliffs = 高高地位于峭壁上。\n**语法**：knew 后接省略了 that 的宾语从句 she was near the shore；because 引导原因状语从句，交代她判断位置的依据；high up 副词短语突出灯光位置之高。\n**课文背景**：本课讲述姑娘乘小船出海遇风暴，跳入海中游向岸边，全凭峭壁上的灯光辨认方向。\n**整句意思**：她心里明白自己快到岸边了，因为那盏灯就挂在高高的峭壁上。"
   },
   {
    "en": "On arriving at the shore, the girl struggled up the cliff towards the light she had seen.",
    "zh": "到达岸边后，姑娘朝着她看到的灯光方向挣扎着往峭壁上爬去。",
    "words": {
+    "on arriving": {
+     "zh": "一到达（on + 动名词，表示“一……就……”）",
+     "pos": "phr.",
+     "ipa": "/ɒn əˈraɪvɪŋ/"
+    },
     "shore": {
-     "zh": "岸，海滨",
+     "zh": "岸、海滨（姑娘游到的岸边）",
      "pos": "n.",
-     "ipa": "/ˈʃɔɹ/"
+     "ipa": "/ʃɔː/"
     },
     "struggled": {
-     "zh": "挣扎，努力",
+     "zh": "挣扎、奋力（struggle 的过去式，指费力地行动）",
      "pos": "v.",
-     "ipa": "/ˈstɹʌɡəl/"
+     "ipa": "/ˈstrʌɡld/"
+    },
+    "up": {
+     "zh": "向上、沿着……往上（表示攀爬方向）",
+     "pos": "prep.",
+     "ipa": "/ʌp/"
     },
     "cliff": {
-     "zh": "悬崖，峭壁",
+     "zh": "峭壁、悬崖（cliffs 的单数，临海的陡岩）",
      "pos": "n.",
-     "ipa": "/ˈklɪf/"
+     "ipa": "/klɪf/"
     },
     "towards": {
-     "zh": "朝，向",
+     "zh": "朝、向（表示前进的方向）",
      "pos": "prep.",
-     "ipa": "/təwˈɔɹdz/"
+     "ipa": "/təˈwɔːdz/"
     },
     "light": {
-     "zh": "灯光",
+     "zh": "灯光、光亮（指引她攀爬的那盏灯）",
      "pos": "n.",
-     "ipa": "/ˈlaɪt/"
+     "ipa": "/laɪt/"
+    },
+    "had seen": {
+     "zh": "（此前）看到过（see 的过去完成时，表示先于主句动作发生）",
+     "pos": "v.",
+     "ipa": "/hæd ˈsiːn/"
     }
    },
-   "explanation": "**语法**：on + 动名词「一……就……」；she had seen 为省略关系词 that 的定语从句，修饰 the light，had seen 是过去完成时。\n**词组**：arrive at「到达」；struggle up「挣扎着爬上」。"
+   "explanation": "**重点单词**：struggled：挣扎着、费力地；cliff：峭壁；towards：朝着。\n**短语**：On arriving at... = 一到达……就……；struggle up = 奋力爬上。\n**语法**：On + 动名词 arriving 表示“一……就……”；the light 后接省略 that/which 的定语从句 she had seen，用过去完成时表明“看到灯光”发生在“向上爬”之前。\n**整句意思**：姑娘一上岸，就朝着她先前看到的那盏灯光，费尽力气往峭壁上爬。"
   },
   {
    "en": "That was all she remembered.",
    "zh": "她所记得的就是这些。",
-   "words": {},
-   "explanation": "**句型**：all 后接省略 that 的定语从句 she remembered，all 作表语。\n**词组**：That was all...「这就是全部……」。"
+   "words": {
+    "that": {
+     "zh": "那、那件事（指代前文提到的落水经历）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，构成主系表结构）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "all": {
+     "zh": "全部、所有的一切（作表语，指所记得的全部内容）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "she": {
+     "zh": "她（主格人称代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "remembered": {
+     "zh": "记得、回忆起（remember 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembəd/"
+    }
+   },
+   "explanation": "**重点单词**：that：那件事；all：全部；remembered：记得。\n**语法**：主系表结构，all 作表语；she remembered 是省略关系代词的定语从句修饰 all（all 后的定语从句通常省略 that）。\n**整句意思**：她能想起来的就只有这么多了。"
   },
   {
    "en": "When she woke up a day later, she found herself in hospital.",
    "zh": "第二天她醒来时，发现自己躺在医院里。",
    "words": {
-    "hospital": {
-     "zh": "医院",
-     "pos": "n.",
-     "ipa": "/ˈhɑspˌɪtəl/"
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "woke up": {
+     "zh": "醒来、睡醒（wake up 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ˌwəʊk ˈʌp/"
+    },
+    "a day later": {
+     "zh": "一天之后、次日（表示过了多久）",
+     "pos": "phr.",
+     "ipa": "/ə deɪ ˈleɪtə/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式，find oneself 表示“发觉自己处于某状态”）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "herself": {
+     "zh": "她自己（反身代词，作 found 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    },
+    "in hospital": {
+     "zh": "住院、在医院（英式英语中不加冠词，表示“在住院”）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈhɒspɪtl/"
     }
    },
-   "explanation": "**句型**：find + 宾语 + 介词短语「发现自己处于某处」，复合宾语结构。\n**词组**：wake up「醒来」；a day later「一天后」；in hospital「住院」。"
+   "explanation": "**重点单词**：woke up：醒来；found：发现；herself：她自己。\n**短语**：wake up = 醒来；a day later = 一天之后；in hospital = 在住院（英式英语不加冠词）。\n**语法**：When 引导时间状语从句；found herself in hospital 是“find oneself + 地点”结构，表示不知不觉间发现自己身处某地，herself 为反身代词作宾语。\n**整句意思**：过了一天她醒来时，发觉自己已经躺在医院里了。"
   }
  ]
 }

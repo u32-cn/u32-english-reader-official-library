@@ -4,163 +4,704 @@
   {
    "en": "Can you recognize that woman, Liz?",
    "zh": "莉兹，你能认出那个女人吗？",
-   "words": {},
-   "explanation": "**句型**：情态动词 can + 动词原形，构成一般疑问句。\n**词组**：recognize sb.「认出某人」。"
+   "words": {
+    "recognize": {
+     "zh": "认出、辨认出（原认识的人或物再次见到时认出来）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "that": {
+     "zh": "那个（指示词，指距离较远的人或物）",
+     "pos": "adj.",
+     "ipa": "/ðæt/"
+    },
+    "woman": {
+     "zh": "女人、成年女子",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "can": {
+     "zh": "能、会（情态动词，表示能力，疑问句中提到主语前）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "liz": {
+     "zh": "莉兹（女子名，Elizabeth 的昵称）",
+     "pos": "n.",
+     "ipa": "/lɪz/"
+    }
+   },
+   "explanation": "**重点单词**：recognize：认出（指原来认识的人再次见到时认出来，区别于 know\"认识\"）；woman：女人。\n**语法**：Can you...? 是情态动词 can 引导的一般疑问句，把 can 提到主语 you 前面构成疑问，can 后必须接动词原形 recognize；句末的 Liz 是称呼语，用逗号与句子主体隔开，放句首句尾均可。\n**整句意思**：莉兹，那个女人你认得出来吗？"
   },
   {
    "en": "I think I can, Kate.",
    "zh": "我想我认得出来，凯特。",
-   "words": {},
-   "explanation": "**句型**：I think 后接省略 that 的宾语从句；I can 后省略了动词 recognize。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "think": {
+     "zh": "认为、想（表达自己的看法，语气不太肯定）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "can": {
+     "zh": "能、会（此处后面省略了动词 recognize，避免重复）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "kate": {
+     "zh": "凯特（女子名，Katherine 的昵称）",
+     "pos": "n.",
+     "ipa": "/keɪt/"
+    }
+   },
+   "explanation": "**重点单词**：think：认为、想；can：能。\n**语法**：think 后面接省略了 that 的宾语从句，完整形式是 I think (that) I can；句末的 can 后省略了动词 recognize，英语中前后重复同一个动词时常用情态动词单独代替，答句 I think I can 的省略说法在口语中十分常见；Kate 是称呼语，用逗号隔开。\n**整句意思**：我想我是认得出来的，凯特。"
   },
   {
    "en": "It must be Karen Marsh, the actress.",
    "zh": "那一定是女演员卡伦·马什。",
    "words": {
-    "actress": {
-     "zh": "女演员",
+    "it": {
+     "zh": "它、那（此处指远处看到的那个女人）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "must": {
+     "zh": "一定、肯定（情态动词，表示非常有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "be": {
+     "zh": "是（must 后接动词原形 be）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "karen marsh": {
+     "zh": "卡伦·马什（人名，一位著名女演员）",
      "pos": "n.",
-     "ipa": "/ˈæktɹəs/"
+     "ipa": "/ˈkærən mɑːʃ/"
+    },
+    "actress": {
+     "zh": "女演员（-ress 是表示女性的后缀，男演员为 actor）",
+     "pos": "n.",
+     "ipa": "/ˈæktrəs/"
     }
    },
-   "explanation": "**语法**：must be 表示有把握的推测「一定是」。\n**词组**：the actress 是 Karen Marsh 的同位语，起补充说明作用。"
+   "explanation": "**重点单词**：must：一定、必定（表示有把握的猜测，语气比 may\"可能\"强得多）；actress：女演员。\n**语法**：must be 意为\"一定是\"，表示根据所见作出的肯定推测；the actress 是 Karen Marsh 的同位语，紧跟在人名之后进一步说明其身份，同位语前后常用逗号隔开。\n**整句意思**：那肯定就是女演员卡伦·马什本人。"
   },
   {
    "en": "I thought so.",
    "zh": "我也这样想。",
-   "words": {},
-   "explanation": "**句型**：so 代替上文所说的内容；thought 用过去时，指刚才的想法。\n**词组**：think so「这样想」，I think so「我也这样想」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "thought": {
+     "zh": "想、认为（think 的过去式，表示刚才心里就是这么想的）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "so": {
+     "zh": "这样、如此（代指前面提到的内容，避免重复）",
+     "pos": "pron.",
+     "ipa": "/səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：thought：想、认为（think 的过去式）；so：这样（代替前面刚说过的情况）。\n**语法**：thought 用过去式，表示\"我刚才就是这样想的\"；I thought so 是口语常用句，其中 so 在句中代替前面整件事，类似说法还有 I believe so / I hope so；本句虽用过去式，但译成中文常作\"我也这样想\"。\n**整句意思**：我也觉得正是这样。"
   },
   {
    "en": "Who's that beside her?",
    "zh": "她旁边的那个人是谁？",
-   "words": {},
-   "explanation": "**句型**：Who's = Who is，who 作表语。\n**词组**：beside「在……旁边」，beside her 作后置定语修饰 that。"
+   "words": {
+    "who": {
+     "zh": "谁（疑问代词，用来询问人的身份）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "who's": {
+     "zh": "是谁（who is 的缩写，口语中询问某人是谁）",
+     "pos": "phr.",
+     "ipa": "/huːz/"
+    },
+    "that": {
+     "zh": "那、那个人（指距离较远、正在谈论的人）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "beside": {
+     "zh": "在……旁边（表示紧挨着的位置关系，注意与 besides\"除此之外\"区分）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪd/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，此处指那位女演员）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    }
+   },
+   "explanation": "**重点单词**：beside：在……旁边；who's：是谁（who is 的缩写形式）。\n**语法**：who 引导的特殊疑问句，专门询问人的身份，回答常用 That must be... 或 That's...；who's = who is，缩写形式多用于口语；beside her 是介词短语，放在 that 之后作后置定语，意为\"她旁边的（那个人）\"。\n**整句意思**：她旁边站着的那个人是谁呀？"
   },
   {
    "en": "That must be Conrad Reeves.",
    "zh": "一定是康拉德·里弗斯。",
-   "words": {},
-   "explanation": "**语法**：must be 表示有把握的推测「一定是」；That 指上文提到的她旁边那个人。"
+   "words": {
+    "that": {
+     "zh": "那、那个人（指远处的人，回答 who's that 的问句）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "must": {
+     "zh": "一定、肯定（情态动词，表示有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "be": {
+     "zh": "是（与 must 连用构成推测句型）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "conrad reeves": {
+     "zh": "康拉德·里弗斯（人名，一位男演员）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnræd ˈriːvz/"
+    }
+   },
+   "explanation": "**重点单词**：must：一定（表示根据观察作出的肯定猜测）。\n**语法**：That must be... 是\"对远处的人作身份推测\"的常用句型，must 后接动词原形 be；本句回答上句 Who's that beside her? 的提问，that 与问句中的 that 指同一个人。\n**课文背景**：本句出自两人辨认名人的一幕：凯特猜测卡伦·马什身旁的男士是男演员康拉德·里弗斯，用 must 体现出她对自己的判断很有把握。\n**整句意思**：那个肯定就是康拉德·里弗斯。"
   },
   {
    "en": "Conrad Reeves, the actor?",
    "zh": "康拉德·里弗斯，那个男演员吗？",
    "words": {
-    "actor": {
-     "zh": "男演员",
+    "conrad": {
+     "zh": "康拉德（英美常见男子名）",
      "pos": "n.",
-     "ipa": "/ˈæktɚ/"
+     "ipa": "/ˈkɒnræd/"
+    },
+    "reeves": {
+     "zh": "里弗斯（英语姓氏）",
+     "pos": "n.",
+     "ipa": "/riːvz/"
+    },
+    "the": {
+     "zh": "这、那位（定冠词，特指双方都知道的人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "actor": {
+     "zh": "男演员、演员（以表演为职业的人；女演员是 actress）",
+     "pos": "n.",
+     "ipa": "/ˈæktə/"
+    },
+    "the actor": {
+     "zh": "那位演员（紧跟人名后的同位语，补充说明身份）",
+     "pos": "phr.",
+     "ipa": "/ði ˈæktə/"
     }
    },
-   "explanation": "**句型**：省略句，重复对方的话并读升调，表示惊讶或求证。\n**词组**：the actor 作 Conrad Reeves 的同位语；actor「男演员」，actress「女演员」。"
+   "explanation": "**重点单词**：actor：演员；Conrad Reeves：康拉德·里弗斯（那位演员的名字）。\n**语法**：这是一个省略疑问句，完整说法是「Is he Conrad Reeves, the actor?」，省掉了主语和动词，只保留人名，靠句末问号和升调表达疑问。\n**短语**：the actor 是同位语，放在人名后面补充身份，相当于「（就是）那个演员」。\n**课文背景**：《新概念英语》对话场景：Kate 和 Liz 正在看女演员 Karen Marsh 的照片，猜测她身边这位男士是不是演员康拉德·里弗斯。\n**整句意思**：他是演员康拉德·里弗斯吗？"
   },
   {
    "en": "It can't be.",
    "zh": "不可能是。",
-   "words": {},
-   "explanation": "**语法**：can't be 表示有把握的否定推测「不可能是」，与 must be 相对；be 后省略了表语。"
+   "words": {
+    "it": {
+     "zh": "它、他（此处指照片上那位男士）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "can": {
+     "zh": "能够、可能（表示推测，can't 是它的否定缩写）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "can't": {
+     "zh": "不可能（cannot 的缩写，表示很有把握的否定推测）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "be": {
+     "zh": "是（动词原形，此处指「就是他」）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "it can't be": {
+     "zh": "不可能是（他），口语中表示不敢相信",
+     "pos": "phr.",
+     "ipa": "/ɪt kɑːnt biː/"
+    }
+   },
+   "explanation": "**重点单词**：can't：不可能；be：是（这里指「他就是那个人」）。\n**短语**：It can't be. = 不可能是（他），口语中常用来表示不敢相信。\n**语法**：can't + 动词原形表示有把握的否定推测「不可能……」，be 后省略了表语，完整说法是「It can't be Conrad Reeves.」\n**整句意思**：不可能是他吧。"
   },
   {
    "en": "Let me have another look.",
    "zh": "让我再看一看。",
-   "words": {},
-   "explanation": "**句型**：Let + 宾语 + 动词原形，表示请求。\n**词组**：have a look「看一看」；another「再一、另一」。"
+   "words": {
+    "let": {
+     "zh": "让、允许（使役动词，常用于 let sb do sth 结构）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，在 let 后作宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "have": {
+     "zh": "进行、做（此处不表示「拥有」，have a look 意为「看一下」）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "another": {
+     "zh": "再一个、又一次（an + other，表示在原来基础上再来一次）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "look": {
+     "zh": "看、瞧（此处是名词，指「看」这个动作）",
+     "pos": "n.",
+     "ipa": "/lʊk/"
+    },
+    "have another look": {
+     "zh": "再看一眼（have a look 的延伸说法）",
+     "pos": "phr.",
+     "ipa": "/hæv əˈnʌðə lʊk/"
+    }
+   },
+   "explanation": "**重点单词**：another：再一次、又一个；look：看（此处是名词）。\n**短语**：have a look「看一看」；have another look「再看一眼」；Let me...「让我……」。\n**语法**：let 是使役动词，构成「let + 宾语 + 动词原形」结构，所以用宾格 me 和原形 have；look 在这里作名词，前面可以加 a 或 another 这样的限定词。\n**整句意思**：让我再瞅一眼。"
   },
   {
    "en": "I think you're right!",
    "zh": "我想你是对的。",
-   "words": {},
-   "explanation": "**句型**：I think 后接省略 that 的宾语从句；you're = you are。\n**词组**：be right「是对的」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "think": {
+     "zh": "认为、觉得（表达个人看法，后面常接从句）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "you're": {
+     "zh": "you are 的缩写形式（你是/你们是）",
+     "pos": "phr.",
+     "ipa": "/jʊə/"
+    },
+    "right": {
+     "zh": "正确的、对的（反义词是 wrong）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "i think": {
+     "zh": "我想、我认为（委婉表达看法的常用开头）",
+     "pos": "phr.",
+     "ipa": "/aɪ θɪŋk/"
+    }
+   },
+   "explanation": "**重点单词**：think：认为；right：正确的、对的。\n**短语**：I think...「我认为……」；you're right「你说得对」。\n**语法**：you're right 是 think 后的宾语从句，省略了引导词 that；you're = you are，是缩写形式。感叹号表达说话人凑近再看后恍然大悟、确认对方猜对了的语气。\n**整句意思**：我看你说对了！"
   },
   {
    "en": "Isn't he her third husband?",
    "zh": "他不是她的第3个丈夫吗？",
-   "words": {},
-   "explanation": "**句型**：否定疑问句 Isn't + 主语...?「难道他不是……吗？」带惊讶语气。\n**词组**：her third husband「她的第三任丈夫」，序数词 third 前用物主代词 her。"
+   "words": {
+    "isn't": {
+     "zh": "不是（is not 的缩写，放句首构成否定疑问）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt/"
+    },
+    "he": {
+     "zh": "他（男性第三人称主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "her": {
+     "zh": "她的（she 的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "third": {
+     "zh": "第三（数词 three 的序数词形式）",
+     "pos": "num.",
+     "ipa": "/θɜːd/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚男性，对应词是 wife 妻子）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "isn't he": {
+     "zh": "他难道不是……吗？（否定疑问开头，表示惊讶并寻求认同）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt hiː/"
+    }
+   },
+   "explanation": "**重点单词**：husband：丈夫；third：第三（three 的序数词）。\n**短语**：Isn't he...? 否定疑问句；her third husband「她的第三任丈夫」。\n**语法**：否定疑问句「Isn't he...?」不是真的不知道答案，而是表示惊讶并希望对方认同，汉语常译成「他不是……吗？」；序数词 third 前面加物主代词 her，修饰 husband。\n**课文背景**：对话中两人正八卦照片上女演员的婚姻，猜测身边这位男士是她的第几任丈夫。\n**整句意思**：他不是她的第三任丈夫吗？"
   },
   {
    "en": "No. He must be her fourth or fifth.",
    "zh": "不，他一定是她的第4个或第5个丈夫。",
-   "words": {},
-   "explanation": "**语法**：must be 表示推测；fourth、fifth 是序数词。\n**词组**：or「或者」表示选择；句末 fifth 后省略了 husband。"
+   "words": {
+    "no": {
+     "zh": "不、不是（对问题作否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "must": {
+     "zh": "一定、准是（表示非常有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "be": {
+     "zh": "是（动词原形，跟在 must 后构成推测）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "her": {
+     "zh": "她的（she 的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "fourth": {
+     "zh": "第四（four 的序数词）",
+     "pos": "num.",
+     "ipa": "/fɔːθ/"
+    },
+    "fifth": {
+     "zh": "第五（five 的序数词，句末省略了 husband）",
+     "pos": "num.",
+     "ipa": "/fɪfθ/"
+    },
+    "or": {
+     "zh": "或者（连接两个并列的选择）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "must be": {
+     "zh": "一定是（must 表推测的固定结构）",
+     "pos": "phr.",
+     "ipa": "/mʌst biː/"
+    }
+   },
+   "explanation": "**重点单词**：must：一定、准是（表推测）；fourth：第四；fifth：第五。\n**短语**：must be「一定是」；fourth or fifth「第四或第五（任丈夫）」。\n**语法**：must + 动词原形表示有把握的肯定推测，与上文的 can't be「不可能」正好构成一对；句末 fifth 后面省略了 husband，避免重复。\n**整句意思**：不对，他准是她的第四任或者第五任丈夫。"
   },
   {
    "en": "Doesn't Karen Marsh look old!",
    "zh": "卡伦看上去不显老嘛！",
-   "words": {},
-   "explanation": "**句型**：否定疑问句的感叹用法，句末用感叹号，强调「她确实显得很老」。\n**词组**：look + 形容词「看上去……」，look 是系动词。"
+   "words": {
+    "doesn't": {
+     "zh": "“does not”的缩写（置于句首构成否定疑问句，带感叹语气）",
+     "pos": "phr.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "Karen": {
+     "zh": "卡伦（女子名，指演员卡伦·马什）",
+     "pos": "n.",
+     "ipa": "/ˈkærən/"
+    },
+    "Marsh": {
+     "zh": "马什（英文姓氏）",
+     "pos": "n.",
+     "ipa": "/mɑːʃ/"
+    },
+    "look": {
+     "zh": "看上去、显得（系动词，后接形容词描述外表）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "old": {
+     "zh": "老的、显老的（形容外貌不再年轻）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    }
+   },
+   "explanation": "**语法**：Doesn't Karen Marsh look old 是否定疑问句加感叹号，构成感叹句式，表示惊讶、感慨的语气；Doesn't 是 Does not 的缩写，助动词 does 提到主语前构成倒装。\n**重点单词**：look：系动词“看上去”，后直接接形容词；old：老的。\n**整句意思**：卡伦·马什看上去不显老，真让人意外！"
   },
   {
    "en": "She does, doesn't she!",
    "zh": "是的，谁说不是呢！",
-   "words": {},
-   "explanation": "**句型**：She does 是对上句的简略肯定（does 代替 look old）；doesn't she! 是反意疑问，用感叹号加强感叹语气。"
+   "words": {
+    "she": {
+     "zh": "她（第三人称女性代词，指卡伦·马什）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "does": {
+     "zh": "助动词（此处代替上一句的“看上去”，避免重复动词）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "doesn't": {
+     "zh": "“does not”的缩写（附在句尾构成附加疑问）",
+     "pos": "phr.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "she does": {
+     "zh": "“她确实……”（does 代指前文出现的动作或状态）",
+     "pos": "phr.",
+     "ipa": "/ʃiː dʌz/"
+    },
+    "doesn't she": {
+     "zh": "反问“难道不是吗”（附于句尾征求对方同意）",
+     "pos": "phr.",
+     "ipa": "/dʌznt ʃiː/"
+    }
+   },
+   "explanation": "**语法**：does 在此代替上文“look old（看上去）”这一含义，避免重复动词；doesn't she 是附加的简短反问，句末用感叹号加强语气，表示征求对方认同。\n**短语**：She does = 她确实是（does 代指前文内容）；doesn't she = 难道不是吗。\n**整句意思**：是啊，谁说不是呢！"
   },
   {
    "en": "I read she's twenty-nine.",
    "zh": "我从报上看到她是29岁。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数代词，单独使用时永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "read": {
-     "zh": "通过阅读得知",
+     "zh": "读、阅读（read 的过去式，指在报纸上读到过；拼写与原形相同但读 /red/）",
      "pos": "v.",
-     "ipa": "/ˈɹɛd/"
+     "ipa": "/red/"
+    },
+    "she's": {
+     "zh": "“she is”的缩写形式",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "twenty-nine": {
+     "zh": "二十九（复合数词：整十数加连字符加个位数）",
+     "pos": "num.",
+     "ipa": "/ˌtwentiˈnaɪn/"
+    },
+    "i read": {
+     "zh": "我读到（指从报纸上获知某信息，read 为过去式）",
+     "pos": "phr.",
+     "ipa": "/aɪ red/"
     }
    },
-   "explanation": "**句型**：read 后接省略 that 的宾语从句。\n**语法**：read 在此是过去式（read - read - read，拼写不变），指从报上看到。\n**词组**：twenty-nine「29」，整十数 + 连字符 + 个位数。"
+   "explanation": "**重点单词**：read：读（过去式，发音为 /red/）；twenty-nine：二十九。\n**语法**：she's twenty-nine 是宾语从句，省略了引导词 that；read 为过去式，表示“（从报上）读到过”这一动作发生在过去。\n**整句意思**：我从报纸上读到，她今年29岁。"
   },
   {
    "en": "but she must be at least forty.",
    "zh": "但她一定至少有40岁了。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表示转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "she": {
+     "zh": "她（指卡伦·马什）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "must": {
+     "zh": "必定、一定（情态动词，表示有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "be": {
+     "zh": "是（动词 be 的原形，用在情态动词 must 之后）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
     "at least": {
-     "zh": "至少",
-     "pos": "",
-     "ipa": "/ˈæt ˈlist/"
+     "zh": "至少（表示最保守的估计数字）",
+     "pos": "phr.",
+     "ipa": "/ət ˈliːst/"
+    },
+    "forty": {
+     "zh": "四十（数词，拼写为 forty，中间没有 u，区别于 four/fourteen）",
+     "pos": "num.",
+     "ipa": "/ˈfɔːti/"
     }
    },
-   "explanation": "**语法**：must be 表示推测。\n**词组**：at least「至少」；forty「40」。"
+   "explanation": "**重点单词**：must：一定、想必（表推测）；at least：至少。\n**语法**：must be 表示对现在情况的有把握推测，即“肯定至少有……”；情态动词 must 后面的动词要用原形 be。\n**短语**：at least + 数字 = 至少有（某个数目）。\n**整句意思**：不过她肯定起码有40岁了。"
   },
   {
    "en": "I'm sure she is.",
    "zh": "我肯定她有40岁了。",
-   "words": {},
-   "explanation": "**句型**：I'm sure (that)...「我肯定……」，后接省略 that 的从句；she is 后省略了 forty。"
+   "words": {
+    "i'm": {
+     "zh": "“I am”的缩写形式",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（后常接从句表示坚信的内容）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "she": {
+     "zh": "她（指卡伦·马什）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "is": {
+     "zh": "是（此处补全“她（有40岁）”之意，避免重复）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "i'm sure": {
+     "zh": "我确信（后接 that 从句说明确信的内容）",
+     "pos": "phr.",
+     "ipa": "/aɪm ˈʃʊə/"
+    }
+   },
+   "explanation": "**短语**：I'm sure (that) + 从句 = 我确信……，表达肯定的判断。\n**语法**：sure 后接从句 she is，省略了连接词 that；句末的 is 补全“她确实是（40岁）”的含义，避免重复。\n**整句意思**：我敢肯定，她真的是有40岁了。"
   },
   {
    "en": "She was a famous actress When I was still at school.",
    "zh": "当我还是学生时，她就是个著名的演员了。",
    "words": {
+    "was": {
+     "zh": "是、当时是（be 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某一位著名演员）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "famous": {
-     "zh": "著名的",
+     "zh": "著名的、有名的（指名气很大）",
      "pos": "adj.",
      "ipa": "/ˈfeɪməs/"
     },
     "actress": {
-     "zh": "女演员",
+     "zh": "女演员（指女性演员，后缀 -ess 表女性）",
      "pos": "n.",
-     "ipa": "/ˈæktɹəs/"
+     "ipa": "/ˈæktrəs/"
+    },
+    "when": {
+     "zh": "当……的时候（连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "still": {
+     "zh": "仍然、还（强调当时状态一直持续）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "at school": {
+     "zh": "在上学、在读书（在校求学期间，指还是学生的时候）",
+     "pos": "phr.",
+     "ipa": "/ət ˈskuːl/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，主句和从句都用一般过去时。\n**词组**：at school「在上学、求学」；still「仍然」，放在 be 动词之后。"
+   "explanation": "**语法**：主句 She was a famous actress 与时间状语从句 when I was still at school 都用一般过去时；when 引导时间状语从句，可放在句末（如本句），也可放在句首。\n**重点单词**：famous：著名的；actress：女演员；still：仍然。\n**短语**：at school = 在上学、求学时期。\n**课文背景**：本课中凯特和莉兹在谈论女演员卡伦·马什的年龄，感叹她早在自己上学时就已经出名，可见资历之深。\n**整句意思**：想当年我还是个学生的时候，她就已经是位大名鼎鼎的演员了。"
   },
   {
    "en": "That was a long time ago, wasn't it?",
    "zh": "那是好久以前的事了，是吗？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，遵循「前肯后否」：陈述部分肯定，疑问部分 wasn't it? 否定。\n**词组**：a long time ago「很久以前」。"
+   "words": {
+    "that": {
+     "zh": "那、那件事（指代上文提到的事情）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "was": {
+     "zh": "是（be 动词的过去式，指过去的情况）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "long": {
+     "zh": "长久的、久远的（形容时间跨度大）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "time": {
+     "zh": "时间（a long time 一段很长的时间）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "ago": {
+     "zh": "……以前（只能放在时间段之后，如 three years ago）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "wasn't": {
+     "zh": "不是（was not 的缩写，be 动词过去式的否定形式）",
+     "pos": "v.",
+     "ipa": "/ˈwɒznt/"
+    },
+    "it": {
+     "zh": "它（指代 that 所说的那件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：ago：以前，必须放在时间词后面（如 a long time ago 很久以前）；wasn't：was not 的缩写。\n**短语**：a long time ago = 很久以前。\n**语法**：反意疑问句（附加疑问句）：前半句 That was a long time ago 是肯定陈述，后面接 wasn't it? 否定提问，遵循「前肯后否」；附加问句要沿用陈述部分的 be 动词 was，并把主语 that 换成代词 it。朗读时附加问句通常读升调。\n**课文背景**：对话中一方提到自己还在上学时就读到过女演员凯伦·马什（Karen Marsh）的报道，另一方用这句反问打趣，暗示「那可是多少年前的事了」。\n**整句意思**：那都是很久以前的事了吧，对不对？"
   },
   {
    "en": "Not that long ago!",
    "zh": "不，没有那么久。",
-   "words": {},
-   "explanation": "**句型**：省略回答，完整形式为 It was not that long ago.\n**词组**：that「那么」，修饰 long 表示程度；not that + 形容词「没那么……」。"
+   "words": {
+    "not": {
+     "zh": "不（表示否定的副词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "that": {
+     "zh": "那么、那样（此处是程度副词，相当于 so，修饰 long 表程度）",
+     "pos": "adv.",
+     "ipa": "/ðæt/"
+    },
+    "long": {
+     "zh": "久远的、长时间的",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "ago": {
+     "zh": "……以前",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "that long": {
+     "zh": "那么久（that 作程度副词修饰 long）",
+     "pos": "phr.",
+     "ipa": "/ðæt lɒŋ/"
+    }
+   },
+   "explanation": "**重点单词**：that：这里是程度副词，相当于 so，意思是「那么」，修饰形容词 long，不是指代词「那个」。\n**短语**：not that long ago = 没那么久以前、不久前。\n**语法**：省略句，补全后是 It was not that long ago. 口语对话中承接上文时可省略主语和 be 动词，只保留剩余部分，语气干脆有力。\n**整句意思**：哪有那么久啦，没多久以前的！"
   },
   {
    "en": "I'm not more than twenty-nine myself.",
    "zh": "我自己现在还没29岁呢。",
-   "words": {},
-   "explanation": "**词组**：not more than「不超过、至多」。\n**语法**：myself 是反身代词，作主语 I 的同位语，起强调作用。"
+   "words": {
+    "not more than": {
+     "zh": "不超过、顶多（表示最大限度是这个数）",
+     "pos": "phr.",
+     "ipa": "/nɒt mɔː ðæn/"
+    },
+    "more than": {
+     "zh": "多于、超过（与 not 连用构成 not more than）",
+     "pos": "phr.",
+     "ipa": "/mɔː ðæn/"
+    },
+    "than": {
+     "zh": "比（用于比较，常与 more 连用）",
+     "pos": "prep.",
+     "ipa": "/ðæn/"
+    },
+    "twenty-nine": {
+     "zh": "二十九（29，此处指 29 岁）",
+     "pos": "num.",
+     "ipa": "/ˌtwentiˈnaɪn/"
+    },
+    "myself": {
+     "zh": "我自己、本人（反身代词，放在句末强调主语 I）",
+     "pos": "pron.",
+     "ipa": "/maɪˈself/"
+    }
+   },
+   "explanation": "**重点单词**：not more than：顶多、不超过；myself：反身代词作同位语，强调「我本人」。\n**语法**：not more than twenty-nine 后省略了 years old，英语里「be 动词＋数字」即可表示年龄（如 I'm twenty-nine. 我29岁）；myself 置于句末加强语气，相当于 I myself。not more than 表示数量上限，语气带着夸张的谦虚。\n**课文背景**：这是《新概念英语》第一册「A famous actress（著名女演员）」一课的结尾。说话人刚说自己在上学时就读过女演员凯伦·马什的报道，被对方打趣「那是很久以前的事了吧」，便俏皮地回敬一句「我本人还不到29岁」，暗示自己离开学校没多久，幽默地回避了真实年龄——按西方社交习惯，直接打听女士年龄不太礼貌，用玩笑岔开话题很常见。\n**整句意思**：我本人今年顶多也就二十九，还没到呢！"
   }
  ]
 }

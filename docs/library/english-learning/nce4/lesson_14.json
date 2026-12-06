@@ -5,188 +5,530 @@
    "en": "Beyond two or three days, the world's best weather forecasts are speculative, and beyond six or seven they are worthless.",
    "zh": "世界上最好的两三天以上的天气预报具有很强的猜测性,如果超过六七天,天气预报就没有了任何价值。",
    "words": {
-    "forecasts": {
-     "zh": "预报",
+    "beyond": {
+     "zh": "超出、越过（表示超过某个时间或范围）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
+    },
+    "world's": {
+     "zh": "世界的（world 的所有格，指全世界范围）",
      "pos": "n.",
-     "ipa": "/ˈfɔɹkˌæst/"
+     "ipa": "/wɜːldz/"
+    },
+    "best": {
+     "zh": "最好的（good 的最高级）",
+     "pos": "adj.",
+     "ipa": "/best/"
+    },
+    "forecasts": {
+     "zh": "预报、预测（forecast 的复数，指对天气情况的预先报告）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːkɑːsts/"
     },
     "speculative": {
-     "zh": "推测的",
+     "zh": "猜测性的、推测性的（并非准确可靠，只是估计）",
      "pos": "adj.",
-     "ipa": "/ˈspɛkjələtɪv/"
+     "ipa": "/ˈspekjʊlətɪv/"
+    },
+    "worthless": {
+     "zh": "毫无价值的、没用的（-less 后缀表示“没有价值”）",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːθləs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，后一分句省略了 days；beyond... 为介词短语作状语，置于句首表强调。\n**词组**：beyond「超出」（beyond two or three days「超过两三天」）。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **dust devil** () 小尘暴,尘旋风"
+   "explanation": "**重点单词**：beyond：超过；speculative：猜测性的；worthless：毫无价值的；forecasts：预报。\n**短语**：beyond two or three days = 超过两三天；weather forecasts = 天气预报；beyond six or seven (days) = 超过六七天。\n**语法**：and 连接两个并列分句；第二个分句中 they 指代 forecasts，beyond six or seven 后省略了 days。全句用一般现在时陈述普遍规律。\n**整句意思**：天气预报只要超过两三天，就只能算是猜测了；要是超过六七天，那就完全不值一提了。"
   },
   {
    "en": "The Butterfly Effect is the reason.",
    "zh": "原因是蝴蝶效应。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，is the reason 承接上句，点明原因所在。\n**词组**：butterfly effect「蝴蝶效应」。"
+   "words": {
+    "butterfly": {
+     "zh": "蝴蝶（此指蝴蝶效应中的那只“蝴蝶”）",
+     "pos": "n.",
+     "ipa": "/ˈbʌtəflaɪ/"
+    },
+    "effect": {
+     "zh": "效应、影响（指某种现象产生的结果）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekt/"
+    },
+    "reason": {
+     "zh": "原因、缘由（解释某事为何发生）",
+     "pos": "n.",
+     "ipa": "/ˈriːzn/"
+    },
+    "the butterfly effect": {
+     "zh": "蝴蝶效应（混沌理论术语：初始条件的微小差异会导致结果的巨大不同）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈbʌtəflaɪ ɪˈfekt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，构成主系表结构）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：effect：效应；reason：原因；butterfly：蝴蝶。\n**短语**：the Butterfly Effect = 蝴蝶效应；the reason for... = ……的原因。\n**语法**：主系表结构，The Butterfly Effect 作表语，回答上文“天气预报为什么超过几天就不可靠”这一问题。\n**课文背景**：蝴蝶效应是气象学家洛伦兹提出的混沌理论概念——巴西一只蝴蝶扇动翅膀，可能在几周后引起德克萨斯州的一场龙卷风，形容初始条件的微小差异会被逐级放大。\n**整句意思**：造成这种情况的，就是所谓的“蝴蝶效应”。"
   },
   {
    "en": "For small pieces of weather -- and to a global forecaster, small can mean thunderstorms and blizzards -- any prediction deteriorates rapidly.",
    "zh": "对于小片的恶劣天气 -- 对一个全球性的气象预报员来说,「小」可以意味着雷暴雨和暴风雪 -- 任何预测的质量会很快下降。",
    "words": {
-    "blizzards": {
-     "zh": "暴风雪",
+    "pieces": {
+     "zh": "片、块（piece 的复数，指小范围的天气区域）",
      "pos": "n.",
-     "ipa": "/ˈblɪzɚd/"
+     "ipa": "/ˈpiːsɪz/"
+    },
+    "global": {
+     "zh": "全球性的（覆盖全世界的）",
+     "pos": "adj.",
+     "ipa": "/ˈɡləʊbl/"
+    },
+    "forecaster": {
+     "zh": "预报员（forecast + er，做预报工作的人）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːkɑːstə/"
+    },
+    "thunderstorms": {
+     "zh": "雷暴、雷雨（伴随雷电的大暴雨）",
+     "pos": "n.",
+     "ipa": "/ˈθʌndəstɔːmz/"
+    },
+    "blizzards": {
+     "zh": "暴风雪（夹杂大风的特大降雪）",
+     "pos": "n.",
+     "ipa": "/ˈblɪzədz/"
+    },
+    "prediction": {
+     "zh": "预测、预报（预先判断未来情况）",
+     "pos": "n.",
+     "ipa": "/prɪˈdɪkʃn/"
     },
     "deteriorates": {
-     "zh": "变坏",
+     "zh": "变坏、恶化（deteriorate 的第三人称单数，指质量逐渐下降）",
      "pos": "v.",
-     "ipa": "/dɪtˈɪɹiɚˌeɪt/"
+     "ipa": "/dɪˈtɪəriəreɪts/"
+    },
+    "rapidly": {
+     "zh": "迅速地、很快地（速度快）",
+     "pos": "adv.",
+     "ipa": "/ˈræpɪdli/"
     }
    },
-   "explanation": "**句型**：两个破折号之间为插入语，补充说明 small 的含义；主干为 any prediction deteriorates rapidly。\n**词组**：a piece of「一小片」；to sb「对某人来说」。"
+   "explanation": "**重点单词**：deteriorates：变坏；prediction：预测；global：全球性的；forecaster：预报员。\n**短语**：pieces of weather = 小片天气；can mean = 可能意味着；to a global forecaster = 对全球预报员而言。\n**语法**：两个破折号之间是插入语，补充解释 small 的具体含义；主句为 any prediction deteriorates rapidly，deteriorates 用一般现在时第三人称单数形式。\n**整句意思**：对于小范围的天气现象来说——在全球预报员眼里，雷暴和暴风雪都只能算“小”天气——任何预测都会很快变得不准确。"
   },
   {
    "en": "Errors and uncertainties multiply, cascading upward through a chain of turbulent features, from dust devils and squalls up to continent-size eddies that only satellites can see.",
    "zh": "错误和不可靠性上升,接踵而来的是一系列湍流的徵状,从小尘暴和暴风发展到只有卫星上可以看到的席卷整块大陆的旋涡。",
    "words": {
+    "errors": {
+     "zh": "误差、错误（error 的复数，指预报中的偏差）",
+     "pos": "n.",
+     "ipa": "/ˈerəz/"
+    },
+    "uncertainties": {
+     "zh": "不确定性（uncertainty 的复数，指无法确定的变量）",
+     "pos": "n.",
+     "ipa": "/ʌnˈsɜːtəntiz/"
+    },
     "multiply": {
-     "zh": "增加",
+     "zh": "增多、成倍增加（数量越变越多）",
      "pos": "v.",
-     "ipa": "/ˈmʌltəplˌaɪ/"
+     "ipa": "/ˈmʌltɪplaɪ/"
     },
     "cascading": {
-     "zh": "瀑布似地落下",
+     "zh": "级联、层层传递（cascade 的现在分词，像瀑布逐级下落，此指误差逐级向上放大）",
      "pos": "v.",
-     "ipa": "/kæskˈeɪd/"
+     "ipa": "/kæˈskeɪdɪŋ/"
+    },
+    "chain": {
+     "zh": "一连串、链条（一环扣一环的系列）",
+     "pos": "n.",
+     "ipa": "/tʃeɪn/"
     },
     "turbulent": {
-     "zh": "狂暴的",
+     "zh": "湍流的、汹涌的（气流混乱不稳定的）",
      "pos": "adj.",
-     "ipa": "/ˈtɝbjələnt/"
+     "ipa": "/ˈtɜːbjələnt/"
     },
     "squalls": {
-     "zh": "暴风",
+     "zh": "狂风、飑（突然刮起的强风）",
      "pos": "n.",
-     "ipa": "/ˈskwɔl/"
+     "ipa": "/skwɔːlz/"
     },
     "eddies": {
-     "zh": "旋涡",
+     "zh": "旋涡（eddy 的复数，指气流打转形成的涡旋）",
      "pos": "n.",
-     "ipa": "/ˈɛdi/"
+     "ipa": "/ˈediz/"
+    },
+    "satellites": {
+     "zh": "卫星（satellite 的复数，指绕地球运行的探测设备）",
+     "pos": "n.",
+     "ipa": "/ˈsætəlaɪts/"
     }
    },
-   "explanation": "**句型**：cascading upward... 为现在分词短语，作伴随状语；from... up to... 表示范围；that 引导定语从句，修饰 eddies，that 作 see 的宾语。\n**词组**：a chain of「一系列」；up to「一直到」。"
+   "explanation": "**重点单词**：multiply：成倍增加；cascading：层层传递；eddies：旋涡。\n**短语**：a chain of = 一连串的；from... up to... = 从……一直到……；dust devils = 尘卷风、小尘暴；continent-size = 大陆级的。\n**语法**：cascading upward through... 是现在分词短语作伴随状语；that only satellites can see 是定语从句，修饰 eddies，that 在从句中作 see 的宾语。\n**整句意思**：误差会越滚越多，沿着湍流现象层层放大——从小尘暴、狂风一路发展到只有卫星才能看见的、整个大陆那么大的旋涡。"
   },
   {
    "en": "The modern weather models work with a grid of points of the order of sixty miles apart, and even so, some starting data has to be guessed, since ground stations and satellites cannot see everywhere.",
    "zh": "现代气象模型以一个坐标图来显示,图中每个点大约是间隔60英里。既使是这样,有些开始时的资料也不得不依靠推测,因为地面工作站和卫星不可能看到地球上的每一个地方。",
    "words": {
-    "grid": {
-     "zh": "坐标方格",
+    "models": {
+     "zh": "模型（model 的复数，指模拟天气的计算机程序）",
      "pos": "n.",
-     "ipa": "/ɡɹˈɪd/"
+     "ipa": "/ˈmɒdlz/"
+    },
+    "grid": {
+     "zh": "网格、坐标格（由纵横交叉的线划分成的格子）",
+     "pos": "n.",
+     "ipa": "/ɡrɪd/"
+    },
+    "of the order of": {
+     "zh": "大约、约莫（表示数量级，相当于 roughly）",
+     "pos": "phr.",
+     "ipa": "/əv ði ˈɔːdə əv/"
+    },
+    "apart": {
+     "zh": "相隔、间隔（表示两点之间的距离）",
+     "pos": "adv.",
+     "ipa": "/əˈpɑːt/"
+    },
+    "even so": {
+     "zh": "即便如此、尽管这样（表示让步）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn səʊ/"
+    },
+    "data": {
+     "zh": "数据、资料（此指输入模型的初始气象数据）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪtə/"
+    },
+    "guessed": {
+     "zh": "猜测、估摸（guess 的过去分词，指没有确切依据的估算）",
+     "pos": "v.",
+     "ipa": "/ɡest/"
+    },
+    "since": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；since 引导原因状语从句；of the order of sixty miles apart 作 points 的后置定语。\n**语法**：has to be guessed 为被动语态。\n**词组**：of the order of「大约」；even so「即便如此」。"
+   "explanation": "**重点单词**：grid：网格；data：数据；guessed：被估测出来的；apart：相隔。\n**短语**：work with = 使用……来运算；of the order of = 大约；even so = 即便如此；starting data = 初始数据。\n**语法**：since 引导原因状语从句；has to be guessed 是“has to + 被动语态”，表示“不得不被估测”；data 此处按单数处理，谓语用 has。\n**整句意思**：现代气象模型的网格点彼此相距约六十英里，即便这样，一些初始数据仍只能靠推测，因为地面站和卫星不可能看到地球上的每一个角落。"
   },
   {
    "en": "But suppose the earth could be covered with sensors spaced one foot apart, rising at one-foot intervals all the way to the top of the atmosphere.",
    "zh": "假设地球上可以布满传感器,每个相隔1英尺,并按1英尺的间隔从地面一直排列到大气层的顶端。",
    "words": {
+    "suppose": {
+     "zh": "假设、假想（设想一种情况）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊz/"
+    },
+    "covered": {
+     "zh": "覆盖、布满（cover 的过去分词，与 be 搭配构成被动）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
     "sensors": {
-     "zh": "传感器",
+     "zh": "传感器（sensor 的复数，指探测仪器）",
      "pos": "n.",
-     "ipa": "/ˈsɛnsɚ/"
+     "ipa": "/ˈsentəz/"
+    },
+    "spaced": {
+     "zh": "间隔排列（space 的过去分词，指按一定距离分布）",
+     "pos": "v.",
+     "ipa": "/speɪst/"
+    },
+    "foot": {
+     "zh": "英尺（长度单位，约合30厘米，复数为 feet）",
+     "pos": "n.",
+     "ipa": "/fʊt/"
+    },
+    "intervals": {
+     "zh": "间隔、间距（interval 的复数，指距离上的空隙）",
+     "pos": "n.",
+     "ipa": "/ˈɪntəvlz/"
+    },
+    "all the way": {
+     "zh": "一直（强调从头到尾、一路到底）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ðə weɪ/"
+    },
+    "atmosphere": {
+     "zh": "大气层（包围地球的空气层）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
     }
    },
-   "explanation": "**句型**：suppose 后接宾语从句，省略 that；spaced one foot apart 为过去分词短语，rising at one-foot intervals... 为现在分词短语，均作 sensors 的后置定语。\n**语法**：could be covered 为虚拟语气，表示假设。\n**词组**：be covered with「布满」；all the way to「一直到」。"
+   "explanation": "**重点单词**：suppose：假设；sensors：传感器；intervals：间隔；atmosphere：大气层。\n**短语**：be covered with = 布满、盖满；spaced... apart = 相隔……排列；all the way to = 一直到。\n**语法**：suppose 后接宾语从句，用虚拟语气 could be covered（表示不可能实现的设想）；spaced one foot apart 是过去分词短语作后置定语，修饰 sensors；rising... 是现在分词短语，表示传感器层层上升排列的状态。\n**整句意思**：不过试想一下，如果整个地球布满传感器，每隔一英尺一个，还一层一层往上排，一直排到大气层的顶端，那会怎样呢？"
   },
   {
    "en": "Suppose every sensor gives perfectly accurate readings of temperature, pressure, humidity, and any other quantity a meteorologist would want.",
    "zh": "再假定每个传感器都极极端准确地读出了温度、气压、湿度和气象学家需要的任何其他数据。",
    "words": {
+    "suppose": {
+     "zh": "假定、假设（用于引出假想的情况，如 suppose (that)...）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊz/"
+    },
     "sensor": {
-     "zh": "传感器",
+     "zh": "传感器、感应器（探测并记录温度等数据的仪器）",
      "pos": "n.",
-     "ipa": "/ˈsɛnsɚ/"
+     "ipa": "/ˈsensə/"
+    },
+    "perfectly": {
+     "zh": "完全地、极其（强调程度达到百分之百）",
+     "pos": "adv.",
+     "ipa": "/ˈpɜːfɪktli/"
+    },
+    "accurate": {
+     "zh": "精确的、准确无误的（指数据与真实值完全相符）",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/"
+    },
+    "readings": {
+     "zh": "读数、测得的数值（reading 的复数，指仪器显示出的数据）",
+     "pos": "n.",
+     "ipa": "/ˈriːdɪŋz/"
+    },
+    "temperature": {
+     "zh": "温度（天气冷热的程度）",
+     "pos": "n.",
+     "ipa": "/ˈtemprətʃə/"
+    },
+    "pressure": {
+     "zh": "气压、压力（此处指大气压强）",
+     "pos": "n.",
+     "ipa": "/ˈpreʃə/"
     },
     "humidity": {
-     "zh": "湿度",
+     "zh": "湿度（空气中水汽的含量）",
      "pos": "n.",
-     "ipa": "/hjumˈɪdəti/"
+     "ipa": "/hjuːˈmɪdəti/"
     },
     "meteorologist": {
-     "zh": "气象学家",
+     "zh": "气象学家、气象学者（专门研究天气的专业人员）",
      "pos": "n.",
-     "ipa": "/ˌmitiɚˈɑlədʒɪst/"
+     "ipa": "/ˌmiːtiəˈrɒlədʒɪst/"
     }
    },
-   "explanation": "**句型**：suppose 后接宾语从句，省略 that；a meteorologist would want 前省略关系代词 that，作 quantity 的定语从句。\n**语法**：would want 为虚拟语气。\n**词组**：readings of「……的读数」。"
+   "explanation": "**重点单词**：suppose：假定；sensor：传感器；accurate：精确的；readings：读数；meteorologist：气象学家。\n**语法**：Suppose 置于句首引出假设（相当于 Let us suppose），后面接完整的从句；quantity 后接省略了 that/which 的定语从句 a meteorologist would want，修饰 quantity；would 表示设想中的虚拟语气。\n**整句意思**：我们先来做个假定：每个传感器都能把温度、气压、湿度，以及气象学家想要的任何其他数据测得分毫不差。"
   },
   {
    "en": "Precisely at noon an infinitely powerful computer takes all the data and calculates what will happen at each point at 12.01, then 12.02, then 12.03...",
    "zh": "在正午时分,一个功能巨大的计算机搜集了所有的资料,并算出在每一个点上12:01、12:02、12:03时可能出现的情况。",
-   "words": {},
-   "explanation": "**句型**：takes... and calculates... 为并列谓语；what 引导宾语从句，作 calculates 的宾语；then... then... 表示依次递进。\n**词组**：at noon「在正午」。"
+   "words": {
+    "precisely": {
+     "zh": "恰好、正好（强调时间分秒不差）",
+     "pos": "adv.",
+     "ipa": "/prɪˈsaɪsli/"
+    },
+    "noon": {
+     "zh": "正午、中午十二点",
+     "pos": "n.",
+     "ipa": "/nuːn/"
+    },
+    "infinitely": {
+     "zh": "无限地、极其（夸张地形容能力强到没有极限）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnfɪnətli/"
+    },
+    "powerful": {
+     "zh": "强大的、功能巨大的（指计算能力极强）",
+     "pos": "adj.",
+     "ipa": "/ˈpaʊərfl/"
+    },
+    "computer": {
+     "zh": "计算机、电脑",
+     "pos": "n.",
+     "ipa": "/kəmˈpjuːtə/"
+    },
+    "data": {
+     "zh": "数据、资料（datum 的复数，常作集合名词使用）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪtə/"
+    },
+    "calculates": {
+     "zh": "计算、推算（calculate 的第三人称单数，指通过运算得出结果）",
+     "pos": "v.",
+     "ipa": "/ˈkælkjuleɪts/"
+    },
+    "point": {
+     "zh": "点、地点（此处指空间中的位置点）",
+     "pos": "n.",
+     "ipa": "/pɔɪnt/"
+    }
+   },
+   "explanation": "**重点单词**：precisely：恰好、精确地；infinitely：无限地；data：数据；calculates：计算。\n**短语**：at noon = 在正午；at each point = 在每一个点上；take all the data = 收集全部数据。\n**语法**：takes...and calculates 两个一般现在时动词并列，描写作者设定的假想情景；what will happen 是宾语从句，作 calculates 的宾语，what 在从句中作主语；12.01、12.02、12.03 是逐分钟列举的时间点。\n**整句意思**：正好中午十二点，一台运算力无穷大的计算机把全部数据收进来，推算出每个点在12:01、12:02、12:03……会发生什么。"
   },
   {
    "en": "The computer will still be unable to predict whether Princeton, New Jersey, will have sun or rain on a day one month away.",
    "zh": "计算机无法推断出1个月以后的某一天,新泽西州的普林斯顿究竟是晴天还是雨天。",
    "words": {
+    "still": {
+     "zh": "仍然、还是（表示尽管条件如此，结果依旧不变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "unable": {
+     "zh": "不能的、无法的（be unable to do = 没有能力做某事）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈeɪbl/"
+    },
+    "predict": {
+     "zh": "预测、预言（提前判断将要发生的事）",
+     "pos": "v.",
+     "ipa": "/prɪˈdɪkt/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，常与 or 连用表示选择）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
     "princeton": {
-     "zh": "普林斯顿(美国城市名)",
+     "zh": "普林斯顿（美国新泽西州的城市，地名专有名词）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪnstən/"
+     "ipa": "/ˈprɪnsətən/"
     },
     "new jersey": {
-     "zh": "新泽西(美国州名)",
+     "zh": "新泽西州（美国东部州名，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈnu ˈdʒɝzi/"
+     "ipa": "/njuː ˈdʒɜːzi/"
+    },
+    "one month away": {
+     "zh": "一个月之后（away 指时间上还有这么远）",
+     "pos": "phr.",
+     "ipa": "/wʌn mʌnθ əˈweɪ/"
     }
    },
-   "explanation": "**句型**：whether... or... 引导宾语从句，作 predict 的宾语；Princeton, New Jersey 为同位语；one month away 作 a day 的后置定语。\n**词组**：be unable to do「无法做某事」。"
+   "explanation": "**重点单词**：predict：预测；whether：是否；unable：不能；still：仍然。\n**短语**：be unable to do sth = 不能够做某事；whether...or... = 是……还是……；one month away = 一个月之后。\n**语法**：whether 引导宾语从句作 predict 的宾语，与 or 呼应表示\"晴天还是下雨\"两种选择的判断；两个 will 均表示对将来的推测。\n**课文背景**：本课讲\"混沌\"现象（即蝴蝶效应），即使传感器完美、计算机超强，超过一定时间后天气依然无法准确预报。\n**整句意思**：即便如此，这台计算机还是算不出一个月以后的某一天，新泽西州的普林斯顿到底是晴天还是会下雨。"
   },
   {
    "en": "At noon the spaces between the sensors will hide fluctuations that the computer will not know about, tiny deviations from the average.",
    "zh": "正午时分,传感器之间的距离会掩盖计算机无法知道的波动、偏离平均值的变化。",
    "words": {
-    "sensors": {
-     "zh": "传感器",
+    "spaces": {
+     "zh": "间隔、空隙（space 的复数，指传感器之间的距离）",
      "pos": "n.",
-     "ipa": "/ˈsɛnsɚ/"
+     "ipa": "/ˈspeɪsɪz/"
+    },
+    "between": {
+     "zh": "在……之间（表示两点或多点之间的位置）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "hide": {
+     "zh": "遮盖、掩盖（使某事物不被发现或察觉）",
+     "pos": "v.",
+     "ipa": "/haɪd/"
     },
     "fluctuations": {
-     "zh": "起伏,波动",
+     "zh": "波动、起伏（fluctuation 的复数，指数值上下变动）",
      "pos": "n.",
-     "ipa": "/ˌflʌktʃuˈeɪʃən/"
+     "ipa": "/ˌflʌktʃuˈeɪʃnz/"
+    },
+    "tiny": {
+     "zh": "微小的、极小的（程度非常轻微）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
     },
     "deviations": {
-     "zh": "偏差",
+     "zh": "偏差、偏离（deviation 的复数，指离开标准值的变化）",
      "pos": "n.",
-     "ipa": "/ˌdiviˈeɪʃən/"
+     "ipa": "/ˌdiːviˈeɪʃnz/"
+    },
+    "average": {
+     "zh": "平均值（将数据加总后平均得出的数值）",
+     "pos": "n.",
+     "ipa": "/ˈævərɪdʒ/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 fluctuations，that 作介词 about 的宾语；tiny deviations from the average 为 fluctuations 的同位语。\n**词组**：deviation from「偏离」。"
+   "explanation": "**重点单词**：spaces：间隔、空隙；fluctuations：波动；deviations：偏差；hide：掩盖。\n**短语**：between the sensors = 传感器之间；deviation from the average = 与平均值的偏离。\n**语法**：that the computer will not know about 是定语从句修饰 fluctuations，关系代词 that 在从句中作介词 about 的宾语；tiny deviations from the average 是 fluctuations 的同位语，对其作进一步解释说明。\n**整句意思**：到了正午，传感器之间的空隙会把计算机察觉不到的波动遮住，也就是那些偏离平均值的小小变化。"
   },
   {
    "en": "By 12.01, those fluctuations will already have created small errors one foot away.",
    "zh": "到12:01时,那些波动就已经会在1英尺远的地方造成偏差。",
    "words": {
-    "fluctuations": {
-     "zh": "起伏,波动",
+    "by": {
+     "zh": "到……之前、不迟于（与将来完成时连用）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "already": {
+     "zh": "已经（强调动作在预期时间之前就完成了）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "those": {
+     "zh": "那些（that 的复数，指代前文提到的那些波动）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "created": {
+     "zh": "造成、产生（create 的过去分词）",
+     "pos": "v.",
+     "ipa": "/kriˈeɪtɪd/"
+    },
+    "errors": {
+     "zh": "误差、错误（error 的复数，此指计算结果与真实值的差距）",
      "pos": "n.",
-     "ipa": "/ˌflʌktʃuˈeɪʃən/"
+     "ipa": "/ˈerəz/"
+    },
+    "foot": {
+     "zh": "英尺（长度单位，约30.48厘米，复数为 feet）",
+     "pos": "n.",
+     "ipa": "/fʊt/"
+    },
+    "away": {
+     "zh": "在……远的地方、相距（表示空间或时间上的距离）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
     }
    },
-   "explanation": "**语法**：will have created 为将来完成时，表示到将来某一时刻之前已完成的动作，与 by 12.01 呼应；one foot away 作 errors 的后置定语。\n**词组**：by + 时间点「到……为止」。"
+   "explanation": "**重点单词**：created：造成、产生；errors：误差；already：已经；foot：英尺。\n**短语**：by 12.01 = 到12:01的时候；one foot away = 一英尺之外。\n**语法**：will already have created 是将来完成时（will have + 过去分词），表示到将来某一时刻为止动作已经完成；by + 时间点是将来完成时最典型的时间状语搭配。\n**课文背景**：一英尺约合30厘米，作者以此说明微小的扰动在短短一分钟内就能产生可察觉的误差。\n**整句意思**：到12:01的时候，那些波动就已经在一英尺开外的地方造成了小小的误差。"
   },
   {
    "en": "Soon the errors will have multiplied to the ten-foot scale, and so on up to the size of the globe.",
    "zh": "很快这种偏差会增加到10英尺的范围,如此等等,一直到全球的范围。",
    "words": {
+    "soon": {
+     "zh": "很快、不久（指短时间内即将发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
     "multiplied": {
-     "zh": "增加",
+     "zh": "成倍增加、不断放大（multiply 的过去分词，指误差越滚越大）",
      "pos": "v.",
-     "ipa": "/ˈmʌltəplˌaɪ/"
+     "ipa": "/ˈmʌltɪplaɪd/"
+    },
+    "scale": {
+     "zh": "范围、规模（指误差影响所及的大小尺度）",
+     "pos": "n.",
+     "ipa": "/skeɪl/"
+    },
+    "and so on": {
+     "zh": "如此等等、依此类推（表示同样的情况持续下去）",
+     "pos": "phr.",
+     "ipa": "/ənd səʊ ɒn/"
+    },
+    "up to": {
+     "zh": "直到、达到（表示程度或范围的终点）",
+     "pos": "phr.",
+     "ipa": "/ʌp tuː/"
+    },
+    "size": {
+     "zh": "大小、尺寸（此处指影响范围的大小）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "globe": {
+     "zh": "地球、全球（强调整个世界的范围）",
+     "pos": "n.",
+     "ipa": "/ɡləʊb/"
     }
    },
-   "explanation": "**语法**：will have multiplied 为将来完成时；and so on up to... 为省略的并列结构，表示「如此等等，一直到……」。\n**词组**：multiply to「增加到」；and so on「如此等等」。"
+   "explanation": "**重点单词**：multiplied：成倍增加；scale：范围、规模；globe：地球；soon：很快。\n**短语**：and so on = 如此等等、依此类推；up to = 直到、达到；the size of the globe = 全球那么大的范围。\n**语法**：will have multiplied 再次使用将来完成时，表示\"不久之后误差就已经扩大到……\"；句末 up to the size of the globe 是介词短语，说明误差逐级放大的最终范围。\n**课文背景**：误差从一英尺、十英尺逐级放大直至全球范围，正是课文所讲的\"蝴蝶效应\"，初始的微小差异最终演变成巨大的偏差。\n**整句意思**：用不了多久，这些误差就会成倍扩大到十英尺的范围，就这样一步步发展下去，最后扩大到整个地球那么大。"
   }
  ]
 }

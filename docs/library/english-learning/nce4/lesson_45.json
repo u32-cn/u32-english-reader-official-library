@@ -4,231 +4,1112 @@
   {
    "en": "In man's early days, competition with other creatures must have been critical.",
    "zh": "在人类早期，人类与其他生物的竞争一定是必不可少的。",
-   "words": {},
-   "explanation": "**语法**：must have been 为「must have + 过去分词」结构，表示对过去情况的肯定推测「一定是……」。\n**词组**：in man's early days「在人类早期」；competition with「与……的竞争」；critical「关键的，至关重要的」。"
+   "words": {
+    "in": {
+     "zh": "在（表示时间范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "man's": {
+     "zh": "人类的（man 单数泛指人类，'s 为所有格）",
+     "pos": "n.",
+     "ipa": "/mænz/"
+    },
+    "early": {
+     "zh": "早期的、初期的（时间上处于开端阶段）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "days": {
+     "zh": "时期、时代（day 的复数，指某段历史时期）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    },
+    "competition": {
+     "zh": "竞争、较量（与他者争夺同一目标）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "creatures": {
+     "zh": "生物、生灵（creature 的复数，指各类动物）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃəz/"
+    },
+    "must have been": {
+     "zh": "一定是、必定曾是（must have done 表示对过去情况有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv bɪn/"
+    },
+    "critical": {
+     "zh": "至关重要的、决定性的（对成败起关键作用）",
+     "pos": "adj.",
+     "ipa": "/ˈkrɪtɪkl/"
+    }
+   },
+   "explanation": "**重点单词**：competition：竞争；creatures：生物；critical：至关重要的。\n**短语**：competition with... = 与……的竞争；in man's early days = 在人类早期。\n**语法**：must have been 是「must have + 过去分词」结构，表示对过去情况的有把握推测「一定曾……」；man's early days 中 man 单数不加冠词泛指人类，early days 指「早期阶段」。\n**整句意思**：在人类刚出现的年代，跟其他生物争高低对生存来说一定是头等大事。"
   },
   {
    "en": "But this phase of our development is now finished.",
    "zh": "但这个发展阶段已经结束。",
-   "words": {},
-   "explanation": "**句型**：简单句；this phase of our development 作主语，is finished 为被动语态「已结束」。\n**词组**：phase of development「发展阶段」。"
+   "words": {
+    "but": {
+     "zh": "但是、然而（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "phase": {
+     "zh": "阶段、时期（发展过程中的一个环节）",
+     "pos": "n.",
+     "ipa": "/feɪz/"
+    },
+    "development": {
+     "zh": "发展、进化（逐步成长演变的过程）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "now": {
+     "zh": "现在、如今（指当前这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "finished": {
+     "zh": "结束了的、完成的（finish 的过去分词，表已完成状态）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    }
+   },
+   "explanation": "**重点单词**：phase：阶段；development：发展；finished：已完成的。\n**语法**：is finished 是被动语态（be + 过去分词），表示「已被完成、已结束」，此处着重描述状态；this phase of our development 中 of 短语作后置定语，限定是「我们发展过程」中的阶段。\n**短语**：this phase of... = ……的这个阶段。\n**整句意思**：不过，我们发展历程中的这一阶段如今已经画上句号了。"
   },
   {
    "en": "Indeed, we lack practice and experience nowadays in dealing with primitive conditions.",
    "zh": "确实，我们今天缺乏对付原始环境的实践和经验。",
-   "words": {},
-   "explanation": "**句型**：in dealing with primitive conditions 为介词短语，作 practice and experience 的后置定语，说明缺乏的是应付原始环境方面的实践和经验。\n**词组**：lack practice and experience「缺乏实践和经验」；deal with「应付，处理」；nowadays「如今」。"
+   "words": {
+    "indeed": {
+     "zh": "确实、的确（用来加强或确认语气）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
+    },
+    "lack": {
+     "zh": "缺乏、缺少（没有或数量不足）",
+     "pos": "v.",
+     "ipa": "/læk/"
+    },
+    "practice": {
+     "zh": "实践、实操（亲身动手的经验）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    },
+    "experience": {
+     "zh": "经验（从经历中积累的知识）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "nowadays": {
+     "zh": "如今、当今（与过去相对的现时代）",
+     "pos": "adv.",
+     "ipa": "/ˈnaʊədeɪz/"
+    },
+    "dealing with": {
+     "zh": "处理、对付（deal with 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈdiːlɪŋ wɪð/"
+    },
+    "primitive": {
+     "zh": "原始的、未开化的（指人类社会早期、不发达的状态）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "conditions": {
+     "zh": "条件、环境（condition 的复数，指周围的生活状况）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃnz/"
+    }
+   },
+   "explanation": "**重点单词**：lack：缺乏；practice：实践；primitive：原始的；conditions：环境。\n**语法**：lack 是及物动词，直接带宾语 practice and experience；in dealing with... 介词 in 后接动名词短语，说明是在「应对……方面」缺乏。\n**短语**：deal with = 处理、对付，dealing with 是其动名词形式；nowadays = 如今、当今。\n**整句意思**：说实话，如今要应付原始的生活环境，我们既缺锻炼也没经验。"
   },
   {
    "en": "I am sure that, without modern weapons, I would make a very poor show of disputing the ownership of a cave with a bear, and in this I do not think that I stand alone.",
    "zh": "我断定，如果没有现代化的武器，要我和一只熊去争洞穴，我会出洋相的，我也相信，出洋相者并非我一人。",
    "words": {
-    "disputing": {
-     "zh": "争夺",
+    "sure": {
+     "zh": "确信的、有把握的（be sure that 认定某事属实）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "without": {
+     "zh": "没有、 lacking（表示假设条件「要是没有」）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "weapons": {
+     "zh": "武器（weapon 的复数，指攻击或防御的工具）",
+     "pos": "n.",
+     "ipa": "/ˈwepənz/"
+    },
+    "would": {
+     "zh": "会、将会（虚拟语气中 will 的形式，表与事实相反的假设）",
      "pos": "v.",
-     "ipa": "/dɪspjˈut/"
+     "ipa": "/wʊd/"
+    },
+    "make a poor show": {
+     "zh": "出洋相、表现糟糕（show 指表现，poor 指很差劲）",
+     "pos": "phr.",
+     "ipa": "/meɪk ə pɔː ʃəʊ/"
+    },
+    "disputing": {
+     "zh": "争夺、争执（dispute 的动名词，指互不相让地争）",
+     "pos": "v.",
+     "ipa": "/dɪˈspjuːtɪŋ/"
+    },
+    "ownership": {
+     "zh": "所有权（对某物拥有支配权的资格）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəʃɪp/"
+    },
+    "cave": {
+     "zh": "洞穴、山洞（山中天然形成的洞）",
+     "pos": "n.",
+     "ipa": "/keɪv/"
+    },
+    "stand alone": {
+     "zh": "独此一人、无人同行（do not stand alone 即不止我一个）",
+     "pos": "phr.",
+     "ipa": "/stænd əˈləʊn/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 sure 的补足语；从句中 without modern weapons 为含蓄条件，谓语用虚拟语气 would make；and 连接第二个分句，in this 置于句首，I do not think 后接宾语从句 that I stand alone。\n**语法**：without... 表示与现在事实相反的假设，主句用 would。\n**词组**：make a poor show of doing sth「做某事时出丑、表现拙劣」；dispute... with sb「与……争夺」；stand alone「独自一个，唯我一人」（此处指并非只有我会这样出丑）。"
+   "explanation": "**重点单词**：weapons：武器；ownership：所有权；cave：洞穴。\n**短语**：make a poor show = 表现拙劣、出洋相；dispute the ownership of... = 争夺……的所有权；stand alone = 独此一人，do not stand alone 即「不止我一个」。\n**语法**：本句含虚拟语气：without modern weapons 相当于 if 条件句，I would make... 用 would + 动词原形表示与现在事实相反的假设；两个 that 从句分别作 sure 和 think 的宾语。\n**课文背景**：作者幽默地设想自己回到原始时代与熊争洞穴，必定狼狈不堪，以此说明现代人早已丧失原始的生存本领。\n**整句意思**：我敢肯定，要是没有现代武器，让我跟熊抢山洞，我准会闹大笑话，而且闹笑话的绝不只我一个。"
   },
   {
    "en": "The last creature to compete with man was the mosquito.",
    "zh": "能与人类竞争的生物最后只有蚊子。",
    "words": {
-    "mosquito": {
-     "zh": "蚊子",
+    "last": {
+     "zh": "最后的、仅剩的（排在最末、再无其他）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "creature": {
+     "zh": "生物、动物（泛指各种生灵）",
      "pos": "n.",
-     "ipa": "/məskˈitoʊ/"
+     "ipa": "/ˈkriːtʃə/"
+    },
+    "compete": {
+     "zh": "竞争、较量（争夺同一目标）",
+     "pos": "v.",
+     "ipa": "/kəmˈpiːt/"
+    },
+    "with": {
+     "zh": "与、跟（表示竞争的对象）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "man": {
+     "zh": "人类（不加冠词时泛指全人类）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "mosquito": {
+     "zh": "蚊子（叮人吸血的小昆虫）",
+     "pos": "n.",
+     "ipa": "/məˈskiːtəʊ/"
     }
    },
-   "explanation": "**句型**：to compete with man 为不定式短语，作 the last creature 的后置定语。\n**词组**：compete with「与……竞争」。"
+   "explanation": "**重点单词**：compete：竞争；creature：生物；mosquito：蚊子；last：最后的。\n**语法**：to compete with man 是不定式作后置定语，修饰 creature，意为「能与人类竞争的（生物）」；主语 the last creature 是单数，故谓语用 was。\n**短语**：compete with... = 与……竞争、较量；man 不加冠词时泛指全人类。\n**整句意思**：最后一个还在跟人类较劲的动物，就数蚊子了。"
   },
   {
    "en": "But even the mosquito has been subdued by attention to drainage and by chemical sprays.",
    "zh": "然而即使蚊子，也由于我们注意清理污水和喷洒化学药品就被制服了。",
    "words": {
+    "even": {
+     "zh": "甚至、连（用于强调连这样的对象也不例外）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
     "mosquito": {
-     "zh": "蚊子",
+     "zh": "蚊子（叮人吸血的小昆虫）",
      "pos": "n.",
-     "ipa": "/məskˈitoʊ/"
+     "ipa": "/məˈskiːtəʊ/"
     },
     "subdued": {
-     "zh": "征服",
+     "zh": "被制服、被镇压（subdue 的过去分词，指被彻底征服）",
      "pos": "v.",
-     "ipa": "/səbdˈu/"
+     "ipa": "/səbˈdjuːd/"
+    },
+    "by": {
+     "zh": "通过、凭借（表示手段，亦可指原因）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "attention": {
+     "zh": "注意、关注（花心思去留意处理）",
+     "pos": "n.",
+     "ipa": "/əˈtenʃn/"
     },
     "drainage": {
-     "zh": "下水系统",
+     "zh": "排水、排水系统（排走污水的技术设施）",
      "pos": "n.",
-     "ipa": "/ˈdɹeɪnədʒ/"
+     "ipa": "/ˈdreɪnɪdʒ/"
+    },
+    "chemical": {
+     "zh": "化学的（与化学药品有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈkemɪkl/"
+    },
+    "sprays": {
+     "zh": "喷剂、药雾（spray 的复数，指喷洒用的药液）",
+     "pos": "n.",
+     "ipa": "/spreɪz/"
     }
    },
-   "explanation": "**句型**：现在完成时的被动语态 has been subdued；by attention to drainage 与 by chemical sprays 为并列的方式状语。\n**词组**：subdue「制服」；attention to「对……的关注」；chemical sprays「化学喷剂」。"
+   "explanation": "**重点单词**：subdued：被制服；drainage：排水；sprays：喷剂。\n**语法**：has been subdued 是现在完成时被动语态（has been + 过去分词），强调蚊子至今已被制服；两个 by 介词短语（by attention to drainage 与 by chemical sprays）并列，点明制服蚊子的两种手段。\n**短语**：attention to... = 对……的留意、整治；even 连蚊子也……，表让步强调。\n**课文背景**：人类通过疏通排水、清除污水来消灭蚊子孳生地，再配合化学药剂喷杀，最终连蚊子也被控制住，说明人类在与生物的较量中已稳操胜券。\n**整句意思**：可就连蚊子，也因为人类整治排水、喷洒化学药剂而被彻底制伏了。"
   },
   {
    "en": "Competition between our selves, person against person, community against community, still persists, however; and it is as fierce as it ever was.",
    "zh": "然而人类之间的竞争，人与人，团体与团体，依然在进行着，而且和以前一样激烈。",
-   "words": {},
-   "explanation": "**句型**：分号前后为两个并列分句；person against person 与 community against community 为并列的同位语，说明 competition between our selves；however 为插入语，表转折。\n**语法**：as fierce as it ever was 为「as... as ever」结构，「和以前一样激烈」。\n**词组**：persist「持续存在」；between our selves「我们（人类）彼此之间」（selves 为 self 的复数，指我们各人自身）。"
+   "words": {
+    "competition": {
+     "zh": "竞争、角逐（指双方争夺优势的行为）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "selves": {
+     "zh": "自身（self 的复数，our selves 即“我们自己”）",
+     "pos": "n.",
+     "ipa": "/selvz/"
+    },
+    "against": {
+     "zh": "与……对抗、和……竞争（表示对立关系）",
+     "pos": "prep.",
+     "ipa": "/əˈɡeɪnst/"
+    },
+    "community": {
+     "zh": "团体、社区（聚居在一起的人群）",
+     "pos": "n.",
+     "ipa": "/kəˈmjuːnəti/"
+    },
+    "persists": {
+     "zh": "持续存在、继续存在（persist 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/pəˈsɪsts/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，常作插入语）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "fierce": {
+     "zh": "激烈的、猛烈的（指竞争程度剧烈）",
+     "pos": "adj.",
+     "ipa": "/fɪəs/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态持续至今）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "ever": {
+     "zh": "曾经、从来（ever was 强调“过去任何时候”）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    }
+   },
+   "explanation": "**重点单词**：competition：竞争；persists：持续存在；fierce：激烈的；community：团体。\n**短语**：person against person = 人与人相对；community against community = 团体与团体相对；as fierce as = 和……一样激烈。\n**语法**：however 作插入语表转折；主语 competition 后由 between 短语和两个 against 短语补充说明；as fierce as it ever was 是 as...as 同级比较结构，it ever was 是省略了 that 的比较从句，强调“与过去任何时期一样激烈”。\n**整句意思**：不过，我们人类内部的竞争——人与人之间、团体与团体之间——依然存在，而且激烈程度丝毫未减。"
   },
   {
    "en": "But the competition of man against man is not the simple process envisioned in biology.",
    "zh": "但是，人与人的竞争并不像生物学中想像的那样是一个简单过程。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "man against man": {
+     "zh": "人与人之间的对抗（against 表示对抗关系）",
+     "pos": "phr.",
+     "ipa": "/mæn əˈɡeɪnst mæn/"
+    },
+    "simple": {
+     "zh": "简单的、单纯的（指形式不复杂）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    },
+    "process": {
+     "zh": "过程、进程（事情发展的经过）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊses/"
+    },
     "envisioned": {
-     "zh": "预想",
+     "zh": "设想、预想（envision 的过去分词，此处表被动“被设想的”）",
      "pos": "v.",
-     "ipa": "/ɛnvˈɪʒən/"
+     "ipa": "/ɪnˈvɪʒnd/"
+    },
+    "biology": {
+     "zh": "生物学（研究生物的科学）",
+     "pos": "n.",
+     "ipa": "/baɪˈɒlədʒi/"
     }
    },
-   "explanation": "**句型**：envisioned in biology 为过去分词短语，作 the simple process 的后置定语。\n**词组**：man against man「人对人」；envision「设想」。"
+   "explanation": "**重点单词**：process：过程；envisioned：被设想的；biology：生物学。\n**短语**：man against man = 人与人的竞争；in biology = 在生物学中。\n**语法**：envisioned in biology 是过去分词短语作后置定语，修饰 process，相当于 which is envisioned in biology，即“生物学中所设想的过程”，含被动意味。\n**整句意思**：但是人与人的竞争，并不是生物学所设想的那种简单过程。"
   },
   {
    "en": "It is not a simple competition for a fixed amount of food determined by the physical environment, because the environment that determines our evolution is no longer essentially physical.",
    "zh": "它已不是为争得物质环境所决定的固定数量的食物而进行的那种简单竞争，因为决定我们进化的环境已不再主要是物质的。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句；从句中 that determines our evolution 为定语从句，修饰 the environment；determined by the physical environment 为过去分词短语，作 a fixed amount of food 的后置定语。\n**语法**：no longer「不再」，置于 essentially 之前。\n**词组**：a fixed amount of「固定数量的」；physical environment「物质环境」。"
+   "words": {
+    "fixed": {
+     "zh": "固定的、限定的（指数量不可改变）",
+     "pos": "adj.",
+     "ipa": "/fɪkst/"
+    },
+    "amount": {
+     "zh": "数量、数额（多与不可数名词连用）",
+     "pos": "n.",
+     "ipa": "/əˈmaʊnt/"
+    },
+    "determined": {
+     "zh": "决定、限定（determine 的过去分词，此处作后置定语）",
+     "pos": "v.",
+     "ipa": "/dɪˈtɜːmɪnd/"
+    },
+    "physical": {
+     "zh": "物质的、自然界的（与精神、文化相对）",
+     "pos": "adj.",
+     "ipa": "/ˈfɪzɪkl/"
+    },
+    "environment": {
+     "zh": "环境（指周围的自然或社会条件）",
+     "pos": "n.",
+     "ipa": "/ɪnˈvaɪrənmənt/"
+    },
+    "determines": {
+     "zh": "决定（determine 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/dɪˈtɜːmɪnz/"
+    },
+    "evolution": {
+     "zh": "进化、演化（物种逐渐发展的过程）",
+     "pos": "n.",
+     "ipa": "/ˌiːvəˈluːʃn/"
+    },
+    "no longer": {
+     "zh": "不再（以前如此，现在不然）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈlɒŋɡə/"
+    },
+    "essentially": {
+     "zh": "本质上、基本上（指根本性质）",
+     "pos": "adv.",
+     "ipa": "/ɪˈsenʃəli/"
+    }
+   },
+   "explanation": "**重点单词**：fixed：固定的；evolution：进化；physical：物质的；no longer：不再。\n**短语**：a fixed amount of = 固定数量的；be determined by = 由……决定。\n**语法**：determined by the physical environment 是过去分词短语作后置定语，修饰 food；because 引导原因状语从句；从句中 that determines our evolution 是定语从句，修饰 the environment；no longer essentially physical 表示“本质上已不再是物质性的”。\n**课文背景**：作者在此提出关键论点：现代人类进化的“环境”已由自然环境变成了文化环境，生存不再只是争夺食物这类自然资源。\n**整句意思**：这已经不是为争夺物质环境所限定的一定量食物而进行的简单竞争了，因为决定我们进化的环境，本质上已不再是物质性的。"
   },
   {
    "en": "Our environment is chiefly conditioned by the things we believe.",
    "zh": "我们的环境主要由我们所相信的东西决定。",
-   "words": {},
-   "explanation": "**句型**：被动语态 is conditioned by；we believe 为定语从句，修饰 the things，省略了关系代词 that。\n**词组**：be conditioned by「受……制约」；chiefly「主要地」。"
+   "words": {
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "chiefly": {
+     "zh": "主要地、尤其（表示在最大程度上）",
+     "pos": "adv.",
+     "ipa": "/ˈtʃiːfli/"
+    },
+    "conditioned": {
+     "zh": "决定、制约（condition 的过去分词，此处为被动用法）",
+     "pos": "v.",
+     "ipa": "/kənˈdɪʃnd/"
+    },
+    "by": {
+     "zh": "由、被（引出被动语态中的动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "things": {
+     "zh": "事物、东西（thing 的复数，此处指所相信的内容）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "believe": {
+     "zh": "相信、认为（指内心接受为真）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːv/"
+    }
+   },
+   "explanation": "**重点单词**：chiefly：主要地；conditioned：被……决定/制约；believe：相信。\n**短语**：be conditioned by = 受……制约、由……决定；the things we believe = 我们所相信的东西。\n**语法**：全句为一般现在时被动语态 is conditioned by；the things 后省略了关系代词 that，(that) we believe 是定语从句，修饰 the things。\n**课文背景**：此句承接上文：现代人类的环境主要是由文化、信念构成的精神环境，而非纯物质环境。\n**整句意思**：我们的环境，主要是由我们所相信的那些东西塑造出来的。"
   },
   {
    "en": "Morocco and California are bits of the Earth in very similar latitudes, both on the west coasts of continents with similar climates, and probably with rather similar natural resources.",
    "zh": "摩洛哥和加利福尼亚是地球上纬度极其相似的两个地方，都在各自大陆的西海岸，气候相似，自然资源也可能相似。",
    "words": {
-    "morocco": {
-     "zh": "摩洛哥",
+    "Morocco": {
+     "zh": "摩洛哥（非洲西北部国家，专有名词）",
      "pos": "n.",
-     "ipa": "/mɚˈɑkoʊ/"
+     "ipa": "/məˈrɒkəʊ/"
+    },
+    "California": {
+     "zh": "加利福尼亚（美国西海岸的一个州，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌkælɪˈfɔːniə/"
+    },
+    "bits": {
+     "zh": "小块、部分（bit 的复数，指地球上的小块地方）",
+     "pos": "n.",
+     "ipa": "/bɪts/"
     },
     "latitudes": {
-     "zh": "纬度",
+     "zh": "纬度（latitude 的复数，地理坐标概念）",
      "pos": "n.",
-     "ipa": "/ˈlætətˌud/"
+     "ipa": "/ˈlætɪtjuːdz/"
+    },
+    "coasts": {
+     "zh": "海岸、海滨（coast 的复数）",
+     "pos": "n.",
+     "ipa": "/kəʊsts/"
+    },
+    "continents": {
+     "zh": "大陆、洲（continent 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntɪnənts/"
+    },
+    "climates": {
+     "zh": "气候（climate 的复数，指某地的常年天气状况）",
+     "pos": "n.",
+     "ipa": "/ˈklaɪməts/"
+    },
+    "similar": {
+     "zh": "相似的、类似的（指性质接近但不完全相同）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmələ/"
+    },
+    "natural resources": {
+     "zh": "自然资源（水、矿产、土地等天然财富）",
+     "pos": "phr.",
+     "ipa": "/ˈnætʃrəl rɪˈsɔːsɪz/"
     }
    },
-   "explanation": "**句型**：both on the west coasts... 与 and probably with rather similar natural resources 为并列的介词短语，作补充说明；with similar climates 作 continents 的后置定语。\n**词组**：bits of the Earth「地球上的小块地方」；in similar latitudes「纬度相似」；natural resources「自然资源」。"
+   "explanation": "**重点单词**：latitudes：纬度；continents：大陆；similar：相似的；natural resources：自然资源。\n**短语**：bits of the Earth = 地球上的小块地方；on the west coasts of continents = 位于大陆的西海岸。\n**语法**：in very similar latitudes、with similar climates、with rather similar natural resources 三个介词短语均作后置定语，补充说明 bits of the Earth；both 指 Morocco 和 California 两地都……；句中 probably 表推测，意为“可能、大概”。\n**整句意思**：摩洛哥和加利福尼亚是地球上两个纬度非常接近的地方，都处在大陆的西海岸，气候相仿，自然资源大概也十分相似。"
   },
   {
    "en": "Yet their present development is wholly different, not so much because of different people wish to emphasize.",
    "zh": "但是，这两个地方目前的发展程度完全不一样，这倒不是因为人民不同。",
-   "words": {},
-   "explanation": "**句型**：not so much because of different people「与其说是因为人不同（并非主要因为人不同）」，属 not so much A as B「与其说 A，不如说 B」结构，本句只出现 A 部分，没有 as B；句末 wish to emphasize「想要强调」缺少主语和宾语，与 because of different people 无法直接搭配，是原文脱漏造成的残缺片段，不应并入 because of 结构分析。\n**词组**：present development「当前的发展」；wholly「完全地」；wish to do「想要……」。"
+   "words": {
+    "yet": {
+     "zh": "然而、但是（表转折，多用于句首）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "present": {
+     "zh": "目前的、现在的（与过去相对）",
+     "pos": "adj.",
+     "ipa": "/ˈpreznt/"
+    },
+    "development": {
+     "zh": "发展、开发（指进步程度或发达状况）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "wholly": {
+     "zh": "完全地、全部地（指程度上毫无保留）",
+     "pos": "adv.",
+     "ipa": "/ˈhəʊlli/"
+    },
+    "different": {
+     "zh": "不同的、有差异的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "not so much": {
+     "zh": "倒不那么是因为……（部分否定，弱化原因）",
+     "pos": "phr.",
+     "ipa": "/nɒt səʊ mʌtʃ/"
+    },
+    "people": {
+     "zh": "人民、人们（此处指两地居民）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "wish": {
+     "zh": "想要、希望（表示主观愿望）",
+     "pos": "v.",
+     "ipa": "/wɪʃ/"
+    },
+    "emphasize": {
+     "zh": "强调、着重（指特别重视某方面）",
+     "pos": "v.",
+     "ipa": "/ˈemfəsaɪz/"
+    }
+   },
+   "explanation": "**重点单词**：wholly：完全地；present：目前的；emphasize：强调。\n**短语**：not so much because of... = 倒不那么是因为……（部分否定）；wish to do sth. = 想要做某事。\n**语法**：yet 位于句首表转折；not so much 表程度上的部分否定，即“并不主要是因为……”；different people wish to emphasize 前省略了连接词，指“人们（想要强调看重的东西）不同”。\n**课文背景**：此句承接上文摩洛哥与加州的对比：两地自然条件十分相似，发展却截然不同，说明起决定作用的不是自然环境，而是人的信念与文化。\n**整句意思**：然而这两个地方如今的发展完全不同，这倒不在于两地的人民有什么不同。"
   },
   {
    "en": "The most important factor in our environment is the state of our own minds.",
    "zh": "这是我需要强调的论点，我们环境中最重要的因素就是我们的思想状况。",
-   "words": {},
-   "explanation": "**句型**：简单句；in our environment 作 factor 的后置定语。\n**词组**：the state of our own minds「我们自己的思想状况」。"
+   "words": {
+    "most": {
+     "zh": "最（与形容词连用构成最高级）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "important": {
+     "zh": "重要的、首要的（重要性程度高的）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "factor": {
+     "zh": "因素、要素（影响结果的组成部分）",
+     "pos": "n.",
+     "ipa": "/ˈfæktə(r)/"
+    },
+    "environment": {
+     "zh": "环境（周围的情况和条件）",
+     "pos": "n.",
+     "ipa": "/ɪnˈvaɪrənmənt/"
+    },
+    "state": {
+     "zh": "状态、状况（某事物当下所处的情况）",
+     "pos": "n.",
+     "ipa": "/steɪt/"
+    },
+    "own": {
+     "zh": "自己的（强调属于本人，常与所有格连用）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "minds": {
+     "zh": "思想、头脑（mind 的复数，指人的思维与心态）",
+     "pos": "n.",
+     "ipa": "/maɪndz/"
+    }
+   },
+   "explanation": "**重点单词**：factor：因素；environment：环境；state：状态；minds：思想。\n**短语**：the state of... = ……的状况；our own minds = 我们自己的思想；the most important = 最重要的。\n**语法**：主系表结构。主语是 The most important factor，in our environment 是介词短语作后置定语修饰 factor，谓语动词 is，表语是 the state of our own minds。most important 是 important 的最高级形式。\n**整句意思**：对我们身边的环境来说，影响最大的其实就是我们自己脑子里的想法和心态。"
   },
   {
    "en": "It is well known that where the white man has invaded a primitive culture, the most destructive effects have come not from physical weapons but from ideas.",
    "zh": "众所周知，凡是白人侵入原始文化的地方，破坏作用最大的不是杀人的武器，而是思想。",
-   "words": {},
-   "explanation": "**句型**：it 为形式主语，that 引导主语从句；从句中 where 引导地点状语从句「凡是……的地方」；not from... but from... 为「not... but...」并列结构。\n**词组**：it is well known that「众所周知」；invade「侵入」；destructive effects「破坏性影响」。"
+   "words": {
+    "well known": {
+     "zh": "众所周知的、人所共知的（固定搭配，作表语）",
+     "pos": "adj.",
+     "ipa": "/ˌwel ˈnəʊn/"
+    },
+    "invade": {
+     "zh": "侵入、侵犯（强行进入他人的领地或文化）",
+     "pos": "v.",
+     "ipa": "/ɪnˈveɪd/"
+    },
+    "primitive": {
+     "zh": "原始的、未开化的（指社会发展早期阶段的）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "culture": {
+     "zh": "文化（一个民族的风俗、信仰与生活方式）",
+     "pos": "n.",
+     "ipa": "/ˈkʌltʃə(r)/"
+    },
+    "destructive": {
+     "zh": "破坏性的、毁灭性的（造成严重损害的）",
+     "pos": "adj.",
+     "ipa": "/dɪˈstrʌktɪv/"
+    },
+    "effects": {
+     "zh": "影响、后果（effect 的复数，指产生的结果）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekts/"
+    },
+    "physical": {
+     "zh": "物质的、实体的（指有形的、物质层面的）",
+     "pos": "adj.",
+     "ipa": "/ˈfɪzɪkl/"
+    },
+    "weapons": {
+     "zh": "武器（weapon 的复数，指刀枪等杀伤工具）",
+     "pos": "n.",
+     "ipa": "/ˈwepənz/"
+    },
+    "ideas": {
+     "zh": "思想、观念（idea 的复数，指头脑中的想法）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：invade：侵入；primitive：原始的；destructive：破坏性的；effects：影响。\n**短语**：It is well known that... = 众所周知……；not... but... = 不是……而是……。\n**语法**：It 是形式主语，真正的主语是 that 引导的主语从句。从句中 where 引导地点状语从句「凡是白人侵入原始文化的地方」。has invaded 与 have come 都是现在完成时，强调过去发生的行为对现在仍有持续影响。not from... but from... 构成对比结构。\n**课文背景**：这是作者对殖民历史的评论：欧洲白人进入原始部落社会后，真正摧毁本土文化的不是枪炮武力，而是外来的思想观念。\n**整句意思**：大家都明白，白人一旦侵入原始文化，造成最大破坏的往往不是真刀真枪，而是那些外来观念。"
   },
   {
    "en": "Ideas are dangerous.",
    "zh": "思想是危险的。",
-   "words": {},
-   "explanation": "**句型**：简单句，形容词 dangerous 作表语。\n**词组**：dangerous「危险的」。"
+   "words": {
+    "ideas": {
+     "zh": "思想、观念（idea 的复数，指人的想法主张）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪəz/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "dangerous": {
+     "zh": "危险的（可能造成伤害或破坏的）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    }
+   },
+   "explanation": "**重点单词**：ideas：思想、观念；dangerous：危险的。\n**语法**：极短的主系表句：Ideas（主语）+ are（系动词，配合复数主语）+ dangerous（形容词作表语）。本句紧承上句，言简意赅，起承上启下、引出下文宗教法庭例证的作用。\n**整句意思**：真正危险的，是思想观念本身。"
   },
   {
    "en": "The Holy Office knew this full well when it caused heretics to be burned in days gone by.",
    "zh": "宗教法庭对此是非常清楚的，因此从前它总是把异教徒烧死。",
    "words": {
-    "heretics": {
-     "zh": "异教徒，异端邪说",
+    "holy office": {
+     "zh": "宗教法庭（指天主教的异端裁判所，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈhɛɹətɪk/"
+     "ipa": "/ˌhəʊli ˈɒfɪs/"
+    },
+    "knew": {
+     "zh": "知道、清楚（know 的过去式，指深知的）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "full well": {
+     "zh": "完全地、十分清楚（固定搭配，用来加强 knew 的程度）",
+     "pos": "phr.",
+     "ipa": "/ˌfʊl ˈwel/"
+    },
+    "caused": {
+     "zh": "使、导致（cause 的过去式，cause sb. to do 结构）",
+     "pos": "v.",
+     "ipa": "/kɔːzd/"
+    },
+    "heretics": {
+     "zh": "异教徒、异端分子（heretic 的复数，指信奉非正统教义的人）",
+     "pos": "n.",
+     "ipa": "/ˈherətɪks/"
+    },
+    "burned": {
+     "zh": "烧、烧死（burn 的过去分词，此处用于被动结构）",
+     "pos": "v.",
+     "ipa": "/bɜːnd/"
+    },
+    "days gone by": {
+     "zh": "过去的日子、往昔（gone by 作后置定语修饰 days）",
+     "pos": "phr.",
+     "ipa": "/ˌdeɪz ɡɒn ˈbaɪ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；caused heretics to be burned 为「cause + 宾语 + 不定式」结构，不定式用被动式 to be burned。\n**词组**：know full well「非常清楚」；in days gone by「从前，往日」，gone by 为过去分词短语作 days 的后置定语。"
+   "explanation": "**重点单词**：the Holy Office：宗教法庭；knew：深知；heretics：异教徒；burned：烧死。\n**短语**：full well = 完全地、十分；cause sb. to do sth. = 使某人做某事；days gone by = 过去的岁月。\n**语法**：主句 The Holy Office knew this full well 用一般过去时；when 引导时间状语从句。caused heretics to be burned 中 to be burned 是不定式的被动式，表示异教徒「被烧死」。gone by 是过去分词短语作后置定语修饰 days，相当于 that had gone by。\n**课文背景**：Holy Office 即天主教的「异端裁判所」（宗教法庭），中世纪时曾以火刑处死持「异端」信仰的人。作者借此说明教会早就深知思想观念的巨大威力。\n**整句意思**：宗教法庭早就把这一点看得透透的，所以从前它总是把异端分子绑上火刑柱烧死。"
   },
   {
    "en": "Indeed, the concept of free speech only exists in our modern society because when you are inside a community, you are conditioned by the conventions of the community to such a degree that it is very difficult to conceive of anything really destructive.",
    "zh": "的确，言论自由的概念只存在于我们现代社会中，因为当你生活在一个社团中时，社团的风俗习惯会严格地制约你，使你很难有破坏性的想法。",
    "words": {
-    "conceive": {
-     "zh": "想像",
+    "indeed": {
+     "zh": "的确、确实（用于加强语气、表示肯定）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
+    },
+    "concept": {
+     "zh": "概念、观念（抽象的想法或理念）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnsept/"
+    },
+    "free speech": {
+     "zh": "言论自由（自由发表意见的权利，固定词组）",
+     "pos": "phr.",
+     "ipa": "/ˌfriː ˈspiːtʃ/"
+    },
+    "exists": {
+     "zh": "存在（exist 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/kənsˈiv/"
+     "ipa": "/ɪɡˈzɪsts/"
+    },
+    "community": {
+     "zh": "社区、社团（共同生活的一群人所组成的社会）",
+     "pos": "n.",
+     "ipa": "/kəˈmjuːnəti/"
+    },
+    "conditioned": {
+     "zh": "制约、使习惯于（condition 的过去分词，此处表被动，指受环境影响塑造）",
+     "pos": "v.",
+     "ipa": "/kənˈdɪʃnd/"
+    },
+    "conventions": {
+     "zh": "惯例、习俗（convention 的复数，指社会公认的行为规范）",
+     "pos": "n.",
+     "ipa": "/kənˈvenʃnz/"
+    },
+    "conceive of": {
+     "zh": "构想、想象出（在头脑中设想出某种想法）",
+     "pos": "phr.",
+     "ipa": "/kənˈsiːv əv/"
+    },
+    "degree": {
+     "zh": "程度（to such a degree that 表示「到了……的程度」）",
+     "pos": "n.",
+     "ipa": "/dɪˈɡriː/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句；其中 when 引导时间状语从句；to such a degree that... 为「to such a degree + that」结构，that 引导结果状语从句；从句中 it 为形式主语，真正主语为不定式 to conceive of...。\n**词组**：free speech「言论自由」；be conditioned by「受……制约」；conceive of「想象，设想」。"
+   "explanation": "**重点单词**：concept：概念；community：社团、群体；conditioned：制约、塑造；conventions：习俗。\n**短语**：free speech = 言论自由；be conditioned by = 被……所制约/熏陶；to such a degree that... = 到了……的程度；conceive of = 想象出、构想出。\n**语法**：because 引导原因状语从句，其中又嵌套 when 引导的时间状语从句。are conditioned 是一般现在时被动语态，表示「被习俗所制约」。to such a degree that it is very difficult... 中 that 从句表示结果程度；it 是形式主语，真正主语是不定式短语 to conceive of anything really destructive。\n**整句意思**：说实话，言论自由这个概念只有在现代社会才有；因为人一旦生活在某个群体里，就会被那里的习俗规矩牢牢约束，很难想出什么真正有破坏力的东西。"
   },
   {
    "en": "It is only someone looking on from outside that can inject the dangerous thoughts.",
    "zh": "只有外部的旁观者才能灌输危险的思想。",
-   "words": {},
-   "explanation": "**句型**：It is... that... 强调句型，强调主语 only someone looking on from outside；looking on from outside 为现在分词短语，作 someone 的后置定语；that 从句谓语为 can inject，can 是情态动词，后接动词原形。\n**词组**：look on「旁观」；inject「灌输」。"
+   "words": {
+    "only": {
+     "zh": "只有、仅仅（强调唯一性）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "looking on": {
+     "zh": "旁观、在一旁观看（look on 的现在分词，指不参与只观看）",
+     "pos": "phr.",
+     "ipa": "/ˌlʊkɪŋ ˈɒn/"
+    },
+    "outside": {
+     "zh": "在外面、从外部（指置身于群体之外）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "inject": {
+     "zh": "注入、灌输（原指「注射」，此处比喻把想法强行输入人的头脑）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒekt/"
+    },
+    "dangerous": {
+     "zh": "危险的（可能造成伤害或破坏的）",
+     "pos": "adj.",
+     "ipa": "/ˈdeɪndʒərəs/"
+    },
+    "thoughts": {
+     "zh": "想法、思想（thought 的复数，指头脑中的观念）",
+     "pos": "n.",
+     "ipa": "/θɔːts/"
+    }
+   },
+   "explanation": "**重点单词**：looking on：旁观；outside：外部；inject：灌输；thoughts：想法。\n**短语**：look on = 旁观、袖手旁观；from outside = 从外部；inject the dangerous thoughts = 灌输危险思想（inject 本义为「注射」，此处比喻把思想「注入」人的头脑）。\n**语法**：It is... that... 是强调句型，强调主语 only someone（looking on from outside）。looking on from outside 是现在分词短语作后置定语修饰 someone；only 加强限定「唯有」。谓语 can inject 用情态动词 can 表示可能性。\n**整句意思**：只有站在群体外面冷眼旁观的外人，才可能把危险的思想灌输进来。"
   },
   {
    "en": "I do not doubt that it would be possible to inject ideas into the modern world that would utterly destroy us.",
    "zh": "向现代世界灌输一种思想以便摧毁我们人类是可能的事，对此我并不怀疑。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 doubt 的宾语；从句中 it 为形式主语，真正主语为不定式 to inject ideas...；that would utterly destroy us 为定语从句，修饰 ideas。\n**词组**：inject... into...「把……灌输进……」；utterly「彻底地」。"
+   "words": {
+    "doubt": {
+     "zh": "怀疑、不相信（对某事的真实性不确定）",
+     "pos": "v.",
+     "ipa": "/daʊt/"
+    },
+    "possible": {
+     "zh": "可能的、做得到的（指某事可以发生）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "inject": {
+     "zh": "注入、灌输（原指注射药物，此处比喻把思想塞进某个世界）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒekt/"
+    },
+    "ideas": {
+     "zh": "思想、观念（idea 的复数，指能影响人的想法体系）",
+     "pos": "n.",
+     "ipa": "/aɪˈdiəz/"
+    },
+    "modern": {
+     "zh": "现代的、当今的（指目前的时代）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "utterly": {
+     "zh": "完全地、彻底地（强调程度到了极点）",
+     "pos": "adv.",
+     "ipa": "/ˈʌtəli/"
+    },
+    "destroy": {
+     "zh": "摧毁、毁灭（使彻底不存在）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪ/"
+    },
+    "that": {
+     "zh": "（引导从句的连接词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    }
+   },
+   "explanation": "**重点单词**：doubt：怀疑；inject：注入、灌输；utterly：彻底地；destroy：毁灭。\n**语法**：I do not doubt that ... 中 that 引导 doubt 的宾语从句；从句内 it 是形式主语，真正主语是不定式 to inject ideas into the modern world；句末 that would utterly destroy us 是修饰 ideas 的定语从句，因太长被移到句末，形成“分隔式定语从句”。\n**整句意思**：我并不怀疑，把某种足以将我们彻底毁灭的思想灌输进现代世界，是可能做到的。"
   },
   {
    "en": "I would like to give you an example, but fortunately I cannot do so.",
    "zh": "我愿为你举个例子，但幸亏我举不出。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句；do so 代指 give you an example。\n**词组**：would like to do「想要做……」；give an example「举例」。"
+   "words": {
+    "would like": {
+     "zh": "想要、愿意（表示委婉的愿望，比 want 更客气）",
+     "pos": "phr.",
+     "ipa": "/wʊd laɪk/"
+    },
+    "example": {
+     "zh": "例子、实例（用来说明观点的具体事例）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɑːmpl/"
+    },
+    "fortunately": {
+     "zh": "幸运地、幸亏（指某件好事发生了）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "cannot": {
+     "zh": "不能（can not 的合写，表示做不到）",
+     "pos": "v.",
+     "ipa": "/ˈkænɒt/"
+    },
+    "do so": {
+     "zh": "这样做（用 so 指代前文提到的动作，避免重复）",
+     "pos": "phr.",
+     "ipa": "/duː səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：fortunately：幸亏、幸好；example：例子。\n**短语**：would like to do sth = 想要做某事；do so = 这样做，so 指代前文的“举例子”，避免重复说 give you an example。\n**语法**：but 连接前后两个分句，表示转折；fortunately 是评注性副词，修饰整个后半句，表明说话人的态度。cannot do so 用一般现在时表示“现在做不到”。\n**整句意思**：我很想举个例子来说明这一点，但幸好这样的例子我举不出来。"
   },
   {
    "en": "Perhaps it will suffice to mention the nuclear bomb.",
    "zh": "也许提一下核弹就足以证明了。",
    "words": {
+    "perhaps": {
+     "zh": "也许、可能（表示不肯定的推测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
+    "it": {
+     "zh": "它（此处作形式主语，指代后面的动作）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "suffice": {
-     "zh": "足够",
+     "zh": "足够、足以（指达到目的已经够了）",
      "pos": "v.",
-     "ipa": "/səfˈaɪs/"
+     "ipa": "/səˈfaɪs/"
+    },
+    "mention": {
+     "zh": "提到、说起（简单地说及某事）",
+     "pos": "v.",
+     "ipa": "/ˈmenʃn/"
     },
     "nuclear": {
-     "zh": "原子弹的",
+     "zh": "核的、核能的（与原子核能量有关）",
      "pos": "adj.",
-     "ipa": "/ˈnukliɚ/"
+     "ipa": "/ˈnjuːkliə/"
+    },
+    "bomb": {
+     "zh": "炸弹（此处指核武器）",
+     "pos": "n.",
+     "ipa": "/bɒm/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，真正主语为不定式 to mention the nuclear bomb。\n**词组**：suffice to do sth「足以……」；mention「提起，提到」。"
+   "explanation": "**重点单词**：suffice：足够；mention：提到；nuclear：核的；bomb：炸弹。\n**语法**：It will suffice to do sth 是固定句型，it 为形式主语，真正主语是不定式 to mention the nuclear bomb，意为“做某事就足够了”。\n**课文背景**：作者以此证明前文观点：单是“核弹”这件事本身的存在，就足以说明思想能毁灭人类。\n**整句意思**：也许只要提一下核弹，就足以说明问题了。"
   },
   {
    "en": "Imagine the effect on a reasonably advanced technological society, one that still does not possess the bomb, of making it aware of the possibility, of supplying sufficient details to enable the thing to be constructed.",
    "zh": "对一个尚未拥有核弹、但科技相当发达的社会，如果告诉它制造核弹的可能性，而且向它提供制造核弹的细节，那么可以设想，这将对这个社会产生何等的影响。",
-   "words": {},
-   "explanation": "**句型**：祈使句，Imagine 后接宾语 the effect on... society；one that still does not possess the bomb 为 society 的同位语，that 引导定语从句；of making it aware of... 与 of supplying sufficient details... 为并列的介词短语，作 effect 的后置定语；to enable the thing to be constructed 为不定式，作结果状语。\n**语法**：making it aware of the possibility 为「make + 宾语 + 形容词」结构；enable sth to be done 中不定式用被动式。\n**词组**：make sb aware of「使某人意识到」；enable... to be done「使……得以做成」。"
+   "words": {
+    "imagine": {
+     "zh": "想象、设想（在脑中构想某种情景）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/"
+    },
+    "effect": {
+     "zh": "影响、效果（一事物对另一事物产生的作用）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekt/"
+    },
+    "reasonably": {
+     "zh": "相当地、颇（此处修饰 advanced，表示程度相当高）",
+     "pos": "adv.",
+     "ipa": "/ˈriːznəbli/"
+    },
+    "advanced": {
+     "zh": "先进的、发达的（指技术水平很高）",
+     "pos": "adj.",
+     "ipa": "/ədˈvɑːnst/"
+    },
+    "possess": {
+     "zh": "拥有、持有（较正式的说法，指拥有某物）",
+     "pos": "v.",
+     "ipa": "/pəˈzes/"
+    },
+    "aware": {
+     "zh": "意识到的、知道的（常用 be aware of 结构）",
+     "pos": "adj.",
+     "ipa": "/əˈweə(r)/"
+    },
+    "sufficient": {
+     "zh": "足够的、充足的（数量上足以满足需要）",
+     "pos": "adj.",
+     "ipa": "/səˈfɪʃnt/"
+    },
+    "details": {
+     "zh": "细节、详情（detail 的复数，指具体资料）",
+     "pos": "n.",
+     "ipa": "/ˈdiːteɪlz/"
+    },
+    "enable": {
+     "zh": "使能够（enable sth to do，使某事成为可能）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbl/"
+    }
+   },
+   "explanation": "**重点单词**：possess：拥有；aware：意识到的；sufficient：足够的；enable：使能够。\n**短语**：be aware of = 意识到、知道；enable sth to be done = 使某物能够被做成。\n**语法**：祈使句，以 Imagine 开头。句子主干是 Imagine the effect ... of making it aware ..., of supplying ...：两个并列的 of 介词短语都修饰 effect，说明是什么带来的影响；one that still does not possess the bomb 是 society 的同位语，其中 that 引导定语从句，补充说明这个社会“尚未拥有核弹”。\n**整句意思**：设想一下：让一个还没造出核弹但科技相当发达的社会知道制造核弹的可能性，再给它足够的细节使核弹真能被造出来，这会对它产生多大的影响！"
   },
   {
    "en": "Twenty or thirty pages of information handed to any of the major world powers around the year 1925 would have been sufficient to change the course of world history.",
    "zh": "如果把二三十页的情报交给1925年前后的任何一个世界强国，就足以改变世界历史的进程。",
-   "words": {},
-   "explanation": "**句型**：handed to any of the major world powers... 为过去分词短语，作 Twenty or thirty pages of information 的后置定语；around the year 1925 为时间状语。\n**语法**：would have been sufficient 为虚拟语气，表示与过去事实相反的假设。\n**词组**：world powers「世界强国」；change the course of「改变……的进程」。"
+   "words": {
+    "pages": {
+     "zh": "页（page 的复数，此处借指书面材料）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪdʒɪz/"
+    },
+    "information": {
+     "zh": "情报、信息（不可数名词，指有价值的数据资料）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfəˈmeɪʃn/"
+    },
+    "handed": {
+     "zh": "递给、交给（hand 的过去分词，此处表被动，被交给）",
+     "pos": "v.",
+     "ipa": "/ˈhændɪd/"
+    },
+    "major": {
+     "zh": "主要的、重要的（指规模或地位突出）",
+     "pos": "adj.",
+     "ipa": "/ˈmeɪdʒə/"
+    },
+    "powers": {
+     "zh": "强国、势力（power 的复数，此处指有实力的国家）",
+     "pos": "n.",
+     "ipa": "/ˈpaʊəz/"
+    },
+    "around": {
+     "zh": "大约、前后（用在年份等数字前表示约数）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "sufficient": {
+     "zh": "足够的、足以（达到某种效果的量）",
+     "pos": "adj.",
+     "ipa": "/səˈfɪʃnt/"
+    },
+    "course": {
+     "zh": "进程、走向（事物发展的路径，the course of history 历史进程）",
+     "pos": "n.",
+     "ipa": "/kɔːs/"
+    }
+   },
+   "explanation": "**重点单词**：major：主要的；powers：强国；sufficient：足够的；course：进程。\n**短语**：the course of world history = 世界历史的进程；around the year 1925 = 1925年前后。\n**语法**：handed to any of the major world powers ... 是过去分词短语作后置定语，修饰 information，含被动意义，相当于 which was handed to ...；would have been sufficient 是对过去情况的虚拟推测，表示这种事实际上并没有发生。\n**整句意思**：假如在1925年前后，把二三十页这样的情报交给任何一个世界强国，都足以改变世界历史的走向。"
   },
   {
    "en": "It is a strange thought, but I believe a correct one, that twenty or thirty pages of ideas and information would be capable of turning the present-day world upside down, or even destroying it.",
    "zh": "二三十页材料中的思想和情报会使当今的世界翻天覆地，甚至毁灭这个世界，这是个离奇的想法，不过我认为这个想法是正确的。",
-   "words": {},
-   "explanation": "**句型**：it 为形式主语，真正主语为 that 引导的主语从句；a correct one 与 a strange thought 由 but 并列，同作表语，one 代指 thought，I believe 为插入语；主语从句中 or even destroying it 与 turning... 并列，作 of 的宾语。\n**词组**：be capable of doing「能够……」；turn... upside down「使……翻天覆地」；present-day「当今的」。"
+   "words": {
+    "strange": {
+     "zh": "奇怪的、离奇的（出乎寻常、令人惊异）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "thought": {
+     "zh": "想法、念头（think 的名词形式，指脑中的观点）",
+     "pos": "n.",
+     "ipa": "/θɔːt/"
+    },
+    "correct": {
+     "zh": "正确的、对的（与事实相符）",
+     "pos": "adj.",
+     "ipa": "/kəˈrekt/"
+    },
+    "present-day": {
+     "zh": "当今的、现在的（修饰名词，指目前这个时代）",
+     "pos": "adj.",
+     "ipa": "/ˌpreznt ˈdeɪ/"
+    },
+    "capable": {
+     "zh": "有能力的（常用 be capable of doing 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈkeɪpəbl/"
+    },
+    "turning": {
+     "zh": "使翻转、使变得（turn 的现在分词，此处指彻底改变）",
+     "pos": "v.",
+     "ipa": "/ˈtɜːnɪŋ/"
+    },
+    "upside down": {
+     "zh": "颠倒、天翻地覆（完全混乱或彻底颠覆的状态）",
+     "pos": "phr.",
+     "ipa": "/ˌʌpsaɪd ˈdaʊn/"
+    },
+    "destroying": {
+     "zh": "毁灭、毁掉（destroy 的现在分词）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：strange：离奇的；thought：想法；capable：有能力的；upside down：颠倒、天翻地覆。\n**短语**：be capable of doing sth = 有能力做某事；turn ... upside down = 使……天翻地覆、彻底颠覆。\n**语法**：that 引导的从句（twenty or thirty pages ... or even destroying it）是 thought 的同位语从句，具体说明想法的内容，因太长被移到句末以保持句子平衡；a correct one 中 one 代替 thought；turning 与 destroying 是介词 of 后并列的两个动名词，由 or even 连接，表示程度递进。\n**整句意思**：这个想法听上去很离奇——区区二三十页的思想和资料，就能让当今世界天翻地覆，甚至把它毁掉——但我认为它是正确的。"
   },
   {
    "en": "I have often tried to conceive of what those pages might contain, but of course outside the particular patterns that our brains are conditioned to, or, to be more accurate, we can think only a very little way outside, and then only if we are very original.",
    "zh": "我常常试图想像这些纸上所写的东西，不过我是做不到的，因为我和你们大家一样，是当今世界上的凡人，我们不能脱离我们大脑所限定的模式去思考，我们只能稍微离开一点儿，就这也需要我们独创的思想。",
    "words": {
-    "conceive": {
-     "zh": "想像",
+    "conceive of": {
+     "zh": "想像、设想（在脑海中构想某事物，常与 can't/couldn't 连用表示无法想像）",
+     "pos": "phr.",
+     "ipa": "/kənˈsiːv əv/"
+    },
+    "contain": {
+     "zh": "包含、写有（指纸页上载有的内容）",
      "pos": "v.",
-     "ipa": "/kənsˈiv/"
+     "ipa": "/kənˈteɪn/"
+    },
+    "of course": {
+     "zh": "当然、不用说（表示理所当然，此处带一点自嘲的让步语气）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "patterns": {
+     "zh": "模式、样式（指思维或行为遵循的固定方式）",
+     "pos": "n.",
+     "ipa": "/ˈpætnz/"
+    },
+    "brains": {
+     "zh": "大脑（brain 的复数，指人的头脑）",
+     "pos": "n.",
+     "ipa": "/breɪnz/"
+    },
+    "conditioned": {
+     "zh": "使习惯于、制约（condition 的过去分词，指大脑受训练和环境塑造而形成的固定反应）",
+     "pos": "v.",
+     "ipa": "/kənˈdɪʃənd/"
+    },
+    "accurate": {
+     "zh": "准确的、精确的（to be more accurate 意为“更确切地说”）",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/"
     },
     "original": {
-     "zh": "有独到见解的",
+     "zh": "有独创性的、新颖的（指思想不落俗套、与众不同）",
      "pos": "adj.",
-     "ipa": "/ɚˈɪdʒənəl/"
+     "ipa": "/əˈrɪdʒənl/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；what those pages might contain 为 what 引导的宾语从句，作 conceive of 的宾语；that our brains are conditioned to 为定语从句，修饰 the particular patterns；to be more accurate 为插入语；and then only if 引出附加条件。\n**词组**：conceive of「想象」；to be more accurate「更准确地说」；only if「只有在……条件下」。"
+   "explanation": "**重点单词**：conceive of：想像、构想；patterns：模式；conditioned：受制约的、被训练成……的；original：有独创性的。\n**短语**：conceive of = 想像；to be more accurate = 更确切地说（自我修正的插入语）；a very little way = 只往……一点点；only if = 只有……才。\n**语法**：what those pages might contain 是宾语从句，作 conceive of 的宾语，might 表示不确定的推测；that our brains are conditioned to 是定语从句修饰 patterns，介词 to 留在从句末尾；to be more accurate 是不定式插入语，用来补充、修正前面的说法；only if we are very original 是条件状语从句，only 置于句首表强调“唯有”。\n**课文背景**：课文讨论超越人类认知能力的主题，作者感叹人类思维受大脑固有模式的束缚，无法真正想像另一种心智所写下的内容。\n**整句意思**：我常常试着去想像那些纸页上到底写着什么，但当然了，我们没法跳出大脑被塑造出来的那套固定模式去思考——或者说得更准确点儿，我们顶多只能往外稍稍想那么一点点，而且还得是特别有独创性的人才做得到。"
   }
  ]
 }

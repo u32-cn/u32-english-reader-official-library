@@ -4,209 +4,761 @@
   {
    "en": "At the age of twelve years, the human body is at its most vigorous.",
    "zh": "人体在12岁时是生命力最旺盛的时期。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，表语 at its most vigorous 为「at one's + 最高级」用法，表示「处于最……的状态」。\n**词组**：at the age of「在……岁时」；at its most vigorous「生命力最旺盛的时候」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **run-down** (adj.) 破旧的\n- **the process of ageing** () 衰老过程"
+   "words": {
+    "at the age of": {
+     "zh": "在……岁时（固定短语，后接年龄数字）",
+     "pos": "phr.",
+     "ipa": "/ət ði ˈeɪdʒ əv/"
+    },
+    "human": {
+     "zh": "人的、人类的（the human body 即人体）",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "body": {
+     "zh": "身体、躯体（此指人的整个身体）",
+     "pos": "n.",
+     "ipa": "/ˈbɒdi/"
+    },
+    "its": {
+     "zh": "它的（物主代词，指代 the human body 的）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "most": {
+     "zh": "最（与形容词连用构成最高级）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "vigorous": {
+     "zh": "旺盛的、精力充沛的（指生命力最强）",
+     "pos": "adj.",
+     "ipa": "/ˈvɪɡərəs/"
+    }
+   },
+   "explanation": "**重点单词**：vigorous：旺盛的、精力充沛的；human：人的；body：身体。\n**短语**：at the age of + 数字 = 在……岁时；at its most vigorous = 处于最旺盛的状态（at + its + most + 形容词，表示「处于最……的时期」）。\n**语法**：At the age of twelve years 是提前的时间状语；主句 the human body is at its most vigorous 中，at 表状态，most vigorous 是 vigorous 的最高级，its 指代人体自身。\n**整句意思**：人长到十二岁的时候，身体正处在一生中最有活力、最精神的状态。"
   },
   {
    "en": "It has yet to reach its full size and strength, and its owner his or her full intelligence; but at this age the likelihood of death is least.",
    "zh": "虽然这个时期人的身材、体力和智力还有待发展和完善，但在这个年龄死亡的可能性最小。",
    "words": {
-    "likelihood": {
-     "zh": "可能性",
+    "yet": {
+     "zh": "还、尚（has yet to do 表示「尚未、有待于做某事」）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "reach": {
+     "zh": "达到、长到（指达到某种程度或水平）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "full": {
+     "zh": "完全的、充分的（full size 指完全长成的身材）",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
+    "size": {
+     "zh": "身材、体型的大小",
      "pos": "n.",
-     "ipa": "/ˈlaɪklihˌʊd/"
+     "ipa": "/saɪz/"
+    },
+    "strength": {
+     "zh": "力量、体力",
+     "pos": "n.",
+     "ipa": "/streŋθ/"
+    },
+    "owner": {
+     "zh": "主人、拥有者（its owner 指身体的主人，即这个人）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnə(r)/"
+    },
+    "intelligence": {
+     "zh": "智力、才智",
+     "pos": "n.",
+     "ipa": "/ɪnˈtelɪdʒəns/"
+    },
+    "likelihood": {
+     "zh": "可能性（likely 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪklihʊd/"
+    },
+    "least": {
+     "zh": "最小的、最少的（little 的最高级）",
+     "pos": "adj.",
+     "ipa": "/liːst/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句，第二个分句 its owner (has yet to reach) his or her full intelligence 省略了与前面重复的谓语，属并列省略；but 引导表转折的分句。\n**词组**：have yet to do「尚未做，还有待做」；the likelihood of「……的可能性」。"
+   "explanation": "**重点单词**：likelihood：可能性；least：最小的；intelligence：智力。\n**短语**：have yet to do sth = 尚未做某事、有待做某事；full size and strength = 完全发育的身材和体力。\n**语法**：and its owner (has yet to reach) his or her full intelligence 是省略谓语的并列结构，补全后意为「它的主人也尚未达到他/她的全部智力」；but 表转折，the likelihood of death is least 用最高级表示「死亡的可能性最小」。\n**整句意思**：十二岁的孩子身材、力气还没长足，脑子也没发育到最聪明的程度，不过恰恰在这个年龄，人死掉的可能性是最小的。"
   },
   {
    "en": "Earlier, we were infants and young children, and consequently more vulnerable; later, we shall undergo a progressive loss of our vigour and resistance which, though imperceptible at first, will finally become so steep that we can live no longer, however well we look after ourselves, and however well society, and our doctors, look after us.",
    "zh": "再早一些，我们是幼儿和小孩子，身体较脆弱；再迟一些，我们就要经历生命力和抵抗力逐步衰退的过程。虽然这个过程起初难以觉察，但最终会急转直下，不管我们怎样精心照料我们自己，不管社会和医生怎样对我们进行精心照顾，我们也无法再活下去了。",
    "words": {
     "infants": {
-     "zh": "婴儿",
+     "zh": "婴儿、幼儿（infant 的复数）",
      "pos": "n.",
-     "ipa": "/ˈɪnfənt/"
+     "ipa": "/ˈɪnfənts/"
+    },
+    "consequently": {
+     "zh": "因此、所以（表示由前文推出的结果）",
+     "pos": "adv.",
+     "ipa": "/ˈkɒnsɪkwəntli/"
     },
     "vulnerable": {
-     "zh": "脆弱的",
+     "zh": "脆弱的、易受伤害的（指幼儿身体弱、容易生病）",
      "pos": "adj.",
-     "ipa": "/ˈvʌlnɚəbəl/"
+     "ipa": "/ˈvʌlnərəbl/"
+    },
+    "undergo": {
+     "zh": "经历、经受（指经历衰退这一过程）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈɡəʊ/"
+    },
+    "progressive": {
+     "zh": "逐步的、渐进的（修饰 loss，指一点一点地衰退）",
+     "pos": "adj.",
+     "ipa": "/prəˈɡresɪv/"
+    },
+    "vigour": {
+     "zh": "活力、精力（指身体的生命元气）",
+     "pos": "n.",
+     "ipa": "/ˈvɪɡə(r)/"
+    },
+    "resistance": {
+     "zh": "抵抗力（对疾病的抵御能力）",
+     "pos": "n.",
+     "ipa": "/rɪˈzɪstəns/"
     },
     "imperceptible": {
-     "zh": "感觉不到的",
+     "zh": "难以察觉的、觉察不到的",
      "pos": "adj.",
-     "ipa": "/ˌɪmpɚsˈɛptɪbəl/"
+     "ipa": "/ˌɪmpəˈseptəbl/"
     },
     "steep": {
-     "zh": "急转直下的",
+     "zh": "陡的、急剧的（比喻衰退来得又快又猛）",
      "pos": "adj.",
-     "ipa": "/ˈstip/"
+     "ipa": "/stiːp/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句，Earlier 与 later 形成对比；which 引导定语从句修饰 a progressive loss（which = loss，作从句主语）；though imperceptible at first 为省略了 it is 的让步状语，作插入语；so steep that... 为 so... that... 结构，that 引导结果状语从句。\n**语法**：两个 however 引导让步状语从句，结构为「however + 副词/形容词 + 主语 + 谓语」。\n**词组**：look after「照料」；at first「起初」。"
+   "explanation": "**重点单词**：undergo：经历、承受；vulnerable：脆弱的；vigour：活力；resistance：抵抗力。\n**短语**：look after = 照顾、照料；at first = 起初；so...that... = 如此……以至于。\n**语法**：which 引导定语从句，先行词是 loss（衰退过程），从句中 though imperceptible at first 是让步状语从句的省略形式（补全为 though it is imperceptible at first）；so steep that we can live no longer 是「so + adj + that」结果状语从句；however well we look after... 是 however + 副词引导的让步状语从句，意为「无论照顾得多周到」，两个 however well 从句并列加强语气。\n**整句意思**：小时候我们身体弱、容易受伤害；上了年纪以后，精力和抵抗力会一步一步往下掉，这个过程起初看不出什么，最后却陡得吓人——到那时，不管自己、社会还是医生照顾得多周到，我们都活不下去了。"
   },
   {
    "en": "This decline in vigour with the passing of time is called ageing.",
    "zh": "生命力随着时间的流失而衰退叫做衰老。",
    "words": {
+    "decline": {
+     "zh": "衰退、下降（此指生命力逐渐减弱）",
+     "pos": "n.",
+     "ipa": "/dɪˈklaɪn/"
+    },
+    "vigour": {
+     "zh": "活力、精力（指身体的生命力）",
+     "pos": "n.",
+     "ipa": "/ˈvɪɡə(r)/"
+    },
+    "with": {
+     "zh": "随着（表示伴随发生的变化）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "passing": {
+     "zh": "流逝、消逝（pass 的动名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "called": {
+     "zh": "被称为、叫做（call 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
     "ageing": {
-     "zh": "老化",
+     "zh": "衰老、老化（英式拼写，美式拼作 aging）",
      "pos": "n.",
      "ipa": "/ˈeɪdʒɪŋ/"
     }
    },
-   "explanation": "**句型**：一般现在时被动语态 is called「被称为」。\n**词组**：a decline in「……的衰退」，in 表示方面；with the passing of time「随着时间的流逝」。"
+   "explanation": "**重点单词**：decline：衰退；ageing：衰老；passing：流逝。\n**短语**：decline in vigour = 生命力的衰退（in 表示「在……方面」）；with the passing of time = 随着时间的流逝。\n**语法**：一般现在时被动语态 is called「被称为」；主语 This decline in vigour with the passing of time 是较长的名词短语，中心词是 decline，介词短语 in vigour 和 with the passing of time 都作后置定语修饰它。\n**整句意思**：人的生命力随着时间一点点消退，这个消退的过程就被称作衰老。"
   },
   {
    "en": "It is one of the most unpleasant discoveries which we all make that we must decline in this way, that if we escape wars, accidents and disease we shall eventually 'die of old age', and that this happens at a rate which differs little from person to person, so that there are heavy odds in favour of our dying between the ages of sixty-five and eighty.",
    "zh": "这是人类发现的最不愉快的事实之一：我们必然会这样衰老。即使我们能避开战争、意外事故和各种疾病，我们最终也会「老死」；衰老的速度在人与人之间相差甚微，我们最可能死亡的年龄在65至80岁之间。",
    "words": {
-    "odds": {
-     "zh": "可能性",
-     "pos": "n.",
-     "ipa": "/ˈɑdz/"
+    "unpleasant": {
+     "zh": "令人不快的、不愉快的",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpleznt/"
     },
-    "die of old age": {
-     "zh": "老死",
-     "pos": "",
-     "ipa": "/ˈdaɪ ˈʌv ˈoʊld ˈeɪdʒ/"
+    "discoveries": {
+     "zh": "发现、认识到的事（discovery 的复数）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəriz/"
+    },
+    "escape": {
+     "zh": "躲过、避免（逃脱战争、事故等危险）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/"
+    },
+    "die of": {
+     "zh": "死于（后接死因，如疾病、年老）",
+     "pos": "phr.",
+     "ipa": "/daɪ əv/"
+    },
+    "eventually": {
+     "zh": "最终、终究",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "rate": {
+     "zh": "速度、速率（此指衰老的快慢）",
+     "pos": "n.",
+     "ipa": "/reɪt/"
+    },
+    "differs": {
+     "zh": "不同、有差别（differ 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈdɪfəz/"
+    },
+    "odds": {
+     "zh": "可能性、几率（常用复数，heavy odds 指很大的可能性）",
+     "pos": "n.",
+     "ipa": "/ɒdz/"
+    },
+    "in favour of": {
+     "zh": "有利于、偏向于（表示可能性倾向于某个结果）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfeɪvə(r) əv/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正的主语是三个 that 引导的从句（we must decline... / if we escape... we shall... / this happens...）；which we all make 为定语从句，修饰 discoveries；第二个 that 从句中含 if 引导的条件状语从句；第三个 that 从句中 which differs little... 为定语从句，修饰 a rate，so that 引导结果状语从句。\n**词组**：die of「死于（疾病、衰老等原因）」；differ little from「与……相差甚微」；in favour of「有利于，偏向于」。"
+   "explanation": "**重点单词**：escape：躲过、避免；odds：可能性、几率；eventually：最终。\n**短语**：die of old age = 老死、寿终正寝（die of + 死因）；heavy odds in favour of... = 极大的可能性偏向于……；from person to person = 因人而异；between the ages of... and... = 在……至……岁之间。\n**语法**：It is one of the most unpleasant discoveries... 中三个 that 从句并列，作 discoveries 的同位语，说明「发现」的具体内容；which we all make 是修饰 discoveries 的定语从句；which differs little from person to person 是修饰 rate 的定语从句；so that there are heavy odds... 是 so that 引导的结果状语从句，our dying 是动名词复合结构作介词宾语。\n**整句意思**：我们人人都会发现这个最令人不痛快的事实：自己必定会这样老下去；就算躲过了战争、事故和疾病，最后也难逃「老死」，而且衰老的速度人人相差无几，所以六十五到八十岁之间去世的可能性最大。"
   },
   {
    "en": "Some of us will die sooner, a few will live longer -- on into a ninth or tenth decade.",
    "zh": "有些人会死得早一些，少数人寿命会长一些——活到八十几岁或九十几岁。",
-   "words": {},
-   "explanation": "**句型**：两个并列分句 Some of us will... 与 a few will... 形成对比；破折号后的 on into a ninth or tenth decade 为补充说明。\n**词组**：some of us「我们当中有些人」；a ninth or tenth decade「第九或第十个十年」，即八九十岁。"
+   "words": {
+    "sooner": {
+     "zh": "更早地（soon 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈsuːnə(r)/"
+    },
+    "a few": {
+     "zh": "少数几个（表肯定，指数量不多但确实存在）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "live": {
+     "zh": "活、存活",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "longer": {
+     "zh": "更长久地（long 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈlɒŋɡə(r)/"
+    },
+    "on": {
+     "zh": "继续下去（on into 表示一直延续进入）",
+     "pos": "adv.",
+     "ipa": "/ɒn/"
+    },
+    "ninth": {
+     "zh": "第九（人生第九个十年即八十几岁）",
+     "pos": "num.",
+     "ipa": "/naɪnθ/"
+    },
+    "tenth": {
+     "zh": "第十（人生第十个十年即九十几岁）",
+     "pos": "num.",
+     "ipa": "/tenθ/"
+    },
+    "decade": {
+     "zh": "十年（a decade 即十年时间）",
+     "pos": "n.",
+     "ipa": "/ˈdekeɪd/"
+    }
+   },
+   "explanation": "**重点单词**：decade：十年；sooner：更早；longer：更久。\n**短语**：a few = 少数几个；on into = 一直延续进入；a ninth or tenth decade = 第九或第十个十年。\n**语法**：will die sooner 与 will live longer 用两个比较级对照两种情况，后一分句省略了与前句相同的成分；破折号后 on into a ninth or tenth decade 是补充说明，交代「活得更久」到什么程度。\n**课文背景**：英语常以「第几个十年」计算寿命：人生的第九个十年（ninth decade）指八十一到九十岁，即八十几岁；第十个十年（tenth decade）指九十一到一百岁，即九十几岁。\n**整句意思**：我们当中有人走得早一些，也有少数人寿命更长，能一直活到八十几岁甚至九十几岁。"
   },
   {
    "en": "But the chances are against it, and there is a virtual limit on how long we can hope to remain alive, however lucky and robust we are.",
    "zh": "但这种可能性很小。不管我们多么幸运，多么健壮，我们所希望的长寿实际上是有限度的。",
    "words": {
+    "chances": {
+     "zh": "可能性、机会（chance 的复数，此指长寿的机会）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɑːnsɪz/"
+    },
+    "against": {
+     "zh": "不利于（chances are against it 意为形势对它不利）",
+     "pos": "prep.",
+     "ipa": "/əˈɡeɪnst/"
+    },
     "virtual": {
-     "zh": "实际上的",
+     "zh": "实际上的、事实上的（并非明文规定却实际存在）",
      "pos": "adj.",
-     "ipa": "/ˈvɝtʃuəl/"
+     "ipa": "/ˈvɜːtʃuəl/"
+    },
+    "limit": {
+     "zh": "限度、界限（常与 on 搭配）",
+     "pos": "n.",
+     "ipa": "/ˈlɪmɪt/"
+    },
+    "remain": {
+     "zh": "保持、仍然处于（某种状态）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪn/"
+    },
+    "alive": {
+     "zh": "活着的（多作表语，不可放在名词前）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "however": {
+     "zh": "无论多么、不管怎样（引导让步，相当于 no matter how）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
     },
     "robust": {
-     "zh": "强健的",
+     "zh": "强健的、健壮的（指身体结实、有活力）",
      "pos": "adj.",
-     "ipa": "/ɹoʊbˈʌst/"
+     "ipa": "/rəʊˈbʌst/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；how long 引导的从句作介词 on 的宾语；however 引导让步状语从句（however + 形容词 + 主语 + 系动词）。\n**词组**：the chances are against it「可能性很小」；a limit on「对……的限制」；remain alive「活着」，remain 为系动词，后接形容词。"
+   "explanation": "**重点单词**：chances：机会、可能性；virtual：实际上的；robust：健壮的；limit：限度。\n**短语**：the chances are against it = 可能性很小、机会不大；a limit on... = 对……的限度；remain alive = 保持活着、存活；however + adj. = 无论多么……\n**语法**：however lucky and robust we are 是让步状语从句，相当于 no matter how lucky and robust we are；how long we can hope to remain alive 是介词 on 的宾语从句，说明 limit 的内容。\n**整句意思**：不过这种可能性并不大，无论我们多幸运、多健壮，我们能指望活多久实际上总有个限度。"
   },
   {
    "en": "Normal people tend to forget this process unless and until they are reminded of it.",
    "zh": "衰老的过程，不经提起，正常人容易忘记；一经提醒，才会记起。",
-   "words": {},
-   "explanation": "**句型**：unless and until 并列使用，意为「除非……并且直到……」，引导条件兼时间的状语从句。\n**词组**：tend to do「往往，倾向于做某事」；remind sb of sth「使某人想起某事」，此处为被动语态 be reminded of。"
+   "words": {
+    "normal": {
+     "zh": "正常的、寻常的（指普通人）",
+     "pos": "adj.",
+     "ipa": "/ˈnɔːml/"
+    },
+    "tend": {
+     "zh": "往往会、倾向于（表示惯常的倾向）",
+     "pos": "v.",
+     "ipa": "/tend/"
+    },
+    "process": {
+     "zh": "过程、进程（此指衰老的进程）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊses/"
+    },
+    "unless": {
+     "zh": "除非、如果不（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈles/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间/条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "reminded": {
+     "zh": "提醒、使想起（remind 的过去分词，被动用法）",
+     "pos": "v.",
+     "ipa": "/rɪˈmaɪndɪd/"
+    }
+   },
+   "explanation": "**重点单词**：normal：正常的；tend：往往、易于；process：过程；reminded：被提醒。\n**短语**：tend to do sth = 往往会做某事；be reminded of = 被提醒想起；unless and until = 除非……直到……（两个连词叠用，加强语气，强调「非被提醒不可」）。\n**语法**：unless and until they are reminded of it 引导条件状语从句；从句用一般现在时表示将来的条件；are reminded of it 是被动语态，来自 remind sb of sth（提醒某人某事），此处人作主语故用被动。\n**整句意思**：一般人往往意识不到这个衰老的过程，除非有人提醒，他们才会想起来。"
   },
   {
    "en": "We are so familiar with the fact that man ages, that people have for years assumed that the process of losing vigour with time, of becoming more likely to die the older we get, was something self-evident, like the cooling of a hot kettle or the wearing-out of a pair of shoes.",
    "zh": "我们对人总是要衰老的现象并不陌生，多年来就已认识到：生命随着时间流失而丧失活力，人随着年龄的增长而接近死亡，这是不言而喻的，就像一壶热水迟早会凉下来，一双鞋渐渐会磨破一样。",
    "words": {
-    "cooling of a hot kettle": {
-     "zh": "热水壶冷却",
-     "pos": "",
-     "ipa": "/ˈkulɪŋ ˈʌv ə ˈhɑt ˈkɛtəl/"
+    "familiar": {
+     "zh": "熟悉的（be familiar with 后接人作主语，表示「对……熟悉」）",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪliə/"
     },
-    "wearing-out of a pair of shoes": {
-     "zh": "一双鞋磨破",
-     "pos": "",
-     "ipa": "/ˈwɛɹɪŋ ˈaʊt ˈʌv ə ˈpɛɹ ˈʌv ˈʃuz/"
+    "ages": {
+     "zh": "变老、衰老（age 作动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈeɪdʒɪz/"
+    },
+    "assumed": {
+     "zh": "假定、想当然地认为（assume 的过去分词）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmd/"
+    },
+    "vigour": {
+     "zh": "活力、精力（英式拼法，美式为 vigor）",
+     "pos": "n.",
+     "ipa": "/ˈvɪɡə/"
+    },
+    "likely": {
+     "zh": "很可能的（more likely to die 越容易死亡）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "self-evident": {
+     "zh": "不言而喻的、显而易见的（无需证明便知为真）",
+     "pos": "adj.",
+     "ipa": "/ˌself ˈevɪdənt/"
+    },
+    "kettle": {
+     "zh": "水壶（烧水用的壶）",
+     "pos": "n.",
+     "ipa": "/ˈketl/"
+    },
+    "wearing-out": {
+     "zh": "磨损、用坏（wear out 的动名词形式，指鞋子被磨破的过程）",
+     "pos": "n.",
+     "ipa": "/ˌweərɪŋ ˈaʊt/"
     }
    },
-   "explanation": "**句型**：so... that... 结构，that 引导结果状语从句；that man ages 为同位语从句，说明 fact 的内容；that the process... was something self-evident 为 assumed 的宾语从句；the older we get 为「the + 比较级，the + 比较级」结构的后半部分，与前文 more likely 呼应。\n**词组**：be familiar with「对……熟悉」；self-evident「不言而喻的」；the older we get「年龄越大」。"
+   "explanation": "**重点单词**：vigour：活力；self-evident：不言而喻的；kettle：水壶；wearing-out：磨损。\n**短语**：be familiar with = 对……熟悉；lose vigour = 丧失活力；more likely to die = 更容易死亡；a pair of shoes = 一双鞋。\n**语法**：so...that... 引导结果状语从句；第一个 that man ages 是 the fact 的同位语从句；that the process...was something self-evident 是 assumed 的宾语从句，其中 of losing vigour with time 和 of becoming more likely to die 是两个并列的介词短语修饰 the process；the older we get 是「the + 比较级，the + 比较级」结构的省略式，意为「年纪越大（就越可能死亡）」。\n**整句意思**：人对衰老这件事太熟悉了，以至于多年来大家一直认为：随着时间流逝失去活力、年纪越大越接近死亡，就像一壶热水会凉、一双鞋会磨破一样，是天经地义的事。"
   },
   {
    "en": "They have also assumed that all animals, and probably other organisms such as trees, or even the universe itself, must in the nature of things 'wear out'.",
    "zh": "人们不但认识到所有的动物，大概也认识到所有的有机物，如树木，甚至宇宙本身，从事物的本质上来说都会「磨损掉」。",
    "words": {
+    "assumed": {
+     "zh": "假定、认为（assume 的过去分词，与上句呼应）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmd/"
+    },
     "organisms": {
-     "zh": "有机体",
+     "zh": "生物体、有机体（organism 的复数，指有生命的个体）",
      "pos": "n.",
-     "ipa": "/ˈɔɹɡənˌɪzəm/"
+     "ipa": "/ˈɔːɡənɪzəmz/"
+    },
+    "universe": {
+     "zh": "宇宙（与 the 连用，指整个天地万物）",
+     "pos": "n.",
+     "ipa": "/ˈjuːnɪvɜːs/"
+    },
+    "itself": {
+     "zh": "它本身、它自己（反身代词，强调宇宙自身）",
+     "pos": "pron.",
+     "ipa": "/ɪtˈself/"
+    },
+    "probably": {
+     "zh": "大概、很可能（表示有把握的推测）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "such as": {
+     "zh": "例如、诸如（用来列举同类事物）",
+     "pos": "phr.",
+     "ipa": "/sʌtʃ æz/"
+    },
+    "in the nature of things": {
+     "zh": "按事物的本性、从根本上说（固定短语，表示理所当然）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈneɪtʃə əv θɪŋz/"
+    },
+    "wear out": {
+     "zh": "磨损、耗尽（指像物品一样逐渐损耗报废）",
+     "pos": "phr.",
+     "ipa": "/ˌweə ˈaʊt/"
     }
    },
-   "explanation": "**句型**：that 引导 assumed 的宾语从句；从句主语为 all animals，and probably other organisms... or even the universe itself 为并列主语的补充成分。\n**词组**：such as「例如」；in the nature of things「按事物的本质，理所当然地」；wear out「磨损，用坏」。"
+   "explanation": "**重点单词**：organisms：有机体；universe：宇宙；assume：假定；wear out：磨损、耗尽。\n**短语**：such as = 例如；in the nature of things = 从事物的本质上来说；wear out = 磨损掉、耗尽。\n**语法**：have assumed 是现在完成时，表示长期以来一直持有的看法；that all animals...must wear out 是 assumed 的宾语从句；all animals、other organisms、the universe itself 是并列主语；must 表示必然性的推断，语气强于 may。\n**整句意思**：人们还进一步认为，所有动物，大概还有树木等其他生物，甚至宇宙本身，从本质上讲都注定会像物品一样「磨损耗尽」。"
   },
   {
    "en": "Most animals we commonly observe do in fact age as we do, if given the chance to live long enough; and mechanical systems like a wound watch, or the sun, do in fact run out of energy in accordance with the second law of thermodynamics (whether the whole universe does so is a moot point at present).",
    "zh": "我们通常看到的大多数动物，即使能让它们活得足够长久的话，也会像我们一样衰老的。像上紧发条的手表那样的机械装置，或太阳，也都会消耗完其能量（整个宇宙是否如此，目前尚有争论）。",
    "words": {
-    "thermodynamics": {
-     "zh": "热力学",
+    "commonly": {
+     "zh": "通常地、平常地（与 observe 连用指日常所见的）",
+     "pos": "adv.",
+     "ipa": "/ˈkɒmənli/"
+    },
+    "observe": {
+     "zh": "观察到、看到（此指日常所见，比 see 正式）",
+     "pos": "v.",
+     "ipa": "/əbˈzɜːv/"
+    },
+    "wound": {
+     "zh": "上紧发条（wind 的过去分词，注意与 wound「受伤」同形异源）",
+     "pos": "v.",
+     "ipa": "/waʊnd/"
+    },
+    "mechanical": {
+     "zh": "机械的、机械装置的",
+     "pos": "adj.",
+     "ipa": "/məˈkænɪkl/"
+    },
+    "run out of": {
+     "zh": "用完、耗尽（指能量等被消耗光）",
+     "pos": "phr.",
+     "ipa": "/ˌrʌn ˈaʊt əv/"
+    },
+    "energy": {
+     "zh": "能量、能源（物理意义上的能量）",
      "pos": "n.",
-     "ipa": "/θˌɝmoʊdˌaɪnˈæmɪks/"
+     "ipa": "/ˈenədʒi/"
+    },
+    "in accordance with": {
+     "zh": "依照、与……一致（引出遵循的规律或法则）",
+     "pos": "phr.",
+     "ipa": "/ɪn əˈkɔːdns wɪð/"
+    },
+    "thermodynamics": {
+     "zh": "热力学（研究热与能量的物理学分支）",
+     "pos": "n.",
+     "ipa": "/ˌθɜːməʊdaɪˈnæmɪks/"
     },
     "moot": {
-     "zh": "争论未决的",
+     "zh": "有争议的、尚未有定论的（moot point 意为争论未决的问题）",
      "pos": "adj.",
-     "ipa": "/ˈmut/"
-    },
-    "second law of thermodynamics": {
-     "zh": "热力学第二定律",
-     "pos": "",
-     "ipa": "/ˈsɛkənd ˈlɔ ˈʌv θˌɝmoʊdˌaɪnˈæmɪks/"
+     "ipa": "/muːt/"
     }
    },
-   "explanation": "**句型**：(which/that) we commonly observe 为省略关系词的定语从句，修饰 Most animals；第一个 do 为助动词，强调谓语动词 age，第二个 do 代替 age；if given the chance... 为省略了主语和 be 的条件状语从句（if they are given...）；as we do「像我们一样」，do 代替 age；括号中 whether 引导主语从句。\n**词组**：in fact「实际上」；run out of「耗尽」；in accordance with「按照，依据」。"
+   "explanation": "**重点单词**：wound：上紧发条；mechanical：机械的；thermodynamics：热力学；moot：有争议的。\n**短语**：run out of = 用光、耗尽；in accordance with = 依照、按照；a moot point = 尚有争论的问题。\n**语法**：we commonly observe 是省略了关系代词 that/which 的定语从句，修饰 most animals；两个 do in fact 中的 do 均为强调用法，表示「确实、的确」；if given the chance to live long enough 是状语从句的省略形式，补全为 if they were given...；括号内 whether the whole universe does so 是主语从句，whether 引导的从句作全句主语，is 是谓语。\n**整句意思**：只要活得足够久，我们日常见到的动物其实也会和人一样衰老；上了发条的表或太阳这类东西，按热力学第二定律也确实会把能量耗光（至于整个宇宙是不是也如此，目前还没有定论）。"
   },
   {
    "en": "But these are not analogous to what happens when man ages.",
    "zh": "不过，这些衰老的情况同人并不相似。",
-   "words": {},
-   "explanation": "**句型**：what 引导宾语从句，作介词 to 的宾语，what 在从句中作主语；when 引导时间状语从句。\n**词组**：be analogous to「与……类似」。"
+   "words": {
+    "analogous": {
+     "zh": "类似的、可类比的（常与 to 搭配，指本质上相似可作比较）",
+     "pos": "adj.",
+     "ipa": "/əˈnæləɡəs/"
+    },
+    "happens": {
+     "zh": "发生（happen 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənz/"
+    },
+    "man": {
+     "zh": "人类（前面不加冠词时泛指全人类）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "ages": {
+     "zh": "变老、衰老（age 作动词）",
+     "pos": "v.",
+     "ipa": "/ˈeɪdʒɪz/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    }
+   },
+   "explanation": "**重点单词**：analogous：类似的、可比的；man：人类；ages：衰老。\n**短语**：be analogous to = 与……类似、可与……类比。\n**语法**：what happens when man ages 是介词 to 的宾语从句（what 作从句主语）；其中 when man ages 又是时间状语从句，嵌套在宾语从句内；man 前无冠词，泛指人类这个整体。\n**整句意思**：但是这些机械装置或太阳式的「损耗」，和人类衰老的实际情况其实并不是同一回事。"
   },
   {
    "en": "A run-down watch is still a watch and can be rewound.",
    "zh": "手表停了依然是只手表，还可以重新上好发条。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语，can be rewound 为情态动词的被动语态。\n**词组**：run-down「（发条）走完的，停了的」，复合形容词作定语。"
+   "words": {
+    "run-down": {
+     "zh": "停摆的、走不动的（形容手表发条走完了、状态不佳）",
+     "pos": "adj.",
+     "ipa": "/ˌrʌn ˈdaʊn/"
+    },
+    "watch": {
+     "zh": "手表（此指戴在腕上的计时器）",
+     "pos": "n.",
+     "ipa": "/wɒtʃ/"
+    },
+    "still": {
+     "zh": "仍然、依旧（强调状态没有改变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "can": {
+     "zh": "能够、可以（情态动词，表可能性）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "rewound": {
+     "zh": "重新上发条（rewind 的过去分词，re- 前缀表「再、重」）",
+     "pos": "v.",
+     "ipa": "/ˌriːˈwaʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：run-down：停摆的、走不动的；still：仍然；rewound：重新上发条。\n**短语**：run-down watch = 走不动的表；can be rewound = 能被重新上好发条。\n**语法**：and 连接两个谓语 is 和 can be rewound；can be rewound 是「情态动词 + 被动语态」，发条是人给手表上的，手表是动作对象，故用被动。\n**整句意思**：表停了不走也不要紧，它终究还是块表，重新上好发条照样能用。"
   },
   {
    "en": "An old watch, by contrast, becomes so worn and unreliable that it eventually is not worth mending.",
    "zh": "然而一只老掉牙的手表，磨损太厉害，老得一点儿不准了，最终不值得修理了。",
-   "words": {},
-   "explanation": "**句型**：so... that... 结构，that 引导结果状语从句；become 为系动词，后接形容词 worn 和 unreliable 作表语。\n**词组**：by contrast「相比之下」，作插入语；be worth doing「值得做某事」，doing 用主动形式表被动含义。"
+   "words": {
+    "by contrast": {
+     "zh": "相比之下、然而（用于引出与前面相反的情况）",
+     "pos": "phr.",
+     "ipa": "/ˌbaɪ ˈkɒntrɑːst/"
+    },
+    "becomes": {
+     "zh": "变得、成为（become 的第三人称单数，表状态转变）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌmz/"
+    },
+    "worn": {
+     "zh": "磨损的、用旧的（wear 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/wɔːn/"
+    },
+    "unreliable": {
+     "zh": "不可靠的、走时不准的（un- 否定前缀 + reliable「可靠的」）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnrɪˈlaɪəbl/"
+    },
+    "so...that": {
+     "zh": "如此……以致于（so 引出程度，that 引出结果）",
+     "pos": "phr.",
+     "ipa": "/səʊ ... ðæt/"
+    },
+    "eventually": {
+     "zh": "最终、到头来（经过一段时间之后才发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "worth": {
+     "zh": "值得的（be worth doing 表「值得做某事」）",
+     "pos": "adj.",
+     "ipa": "/wɜːθ/"
+    },
+    "mending": {
+     "zh": "修理、修补（mend 的动名词，指修手表）",
+     "pos": "v.",
+     "ipa": "/ˈmendɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：worn：磨损的；unreliable：不可靠的；eventually：最终。\n**短语**：by contrast = 相比之下；so...that... = 如此……以致于；be worth doing = 值得做某事。\n**语法**：so worn and unreliable that... 为「so + 形容词 + that 结果状语从句」，磨损程度之大导致「不值得修」的结果；is not worth mending 中 worth 后接动名词 mending，主动形式却含被动意味（不值得被修）；by contrast 是插入语，把老表和前句停摆的表作对比。\n**整句意思**：可一块又老又旧的表就不一样了，它磨损得厉害、走时也不准，到头来干脆不值得修了。"
   },
   {
    "en": "But a watch could never repair itself -- it does not consist of living parts, only of metal, which wears away by friction.",
    "zh": "但是，手表决不会自行修理——它不是由有生命的部件组成，而是由金属组成，而金属可以随着摩擦而磨损殆尽。",
    "words": {
-    "friction": {
-     "zh": "摩擦",
+    "repair": {
+     "zh": "修理、修复（使损坏的东西恢复正常功能）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeə/"
+    },
+    "itself": {
+     "zh": "它自己（反身代词，动作对象就是动作发出者本身）",
+     "pos": "pron.",
+     "ipa": "/ɪtˈself/"
+    },
+    "consist of": {
+     "zh": "由……组成（只用主动语态，不说 be consisted of）",
+     "pos": "phr.",
+     "ipa": "/kənˈsɪst əv/"
+    },
+    "living": {
+     "zh": "有生命的、活的（与无生命的金属相对）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪvɪŋ/"
+    },
+    "parts": {
+     "zh": "部件、零件（part 的复数，指机器的组成部分）",
      "pos": "n.",
-     "ipa": "/ˈfɹɪkʃən/"
+     "ipa": "/pɑːts/"
+    },
+    "metal": {
+     "zh": "金属（制造手表的材料）",
+     "pos": "n.",
+     "ipa": "/ˈmetl/"
+    },
+    "wears away": {
+     "zh": "磨损、磨掉（指因摩擦而逐渐损耗）",
+     "pos": "phr.",
+     "ipa": "/ˌweəz əˈweɪ/"
+    },
+    "friction": {
+     "zh": "摩擦（物体表面相互摩擦而产生的损耗）",
+     "pos": "n.",
+     "ipa": "/ˈfrɪkʃn/"
     }
    },
-   "explanation": "**句型**：破折号后为补充说明；only of metal 承接前文省略了谓语，即 only (consists) of metal；which 引导非限制性定语从句，修饰 metal。\n**词组**：consist of「由……组成」，无被动语态；wear away「磨损掉」。"
+   "explanation": "**重点单词**：repair：修理；itself：它自己；friction：摩擦。\n**短语**：consist of = 由……组成（只用于主动语态）；wear away = 磨损、逐渐磨掉；repair itself = 自我修理。\n**语法**：could never 表强调否定「决不会」；does not consist of living parts, only of metal 是「否定 + only」结构，相当于 not...but，译作「不是……而是……」；which wears away by friction 是非限定性定语从句，紧跟 metal 补充说明金属的特性。\n**课文背景**：本段出自一篇谈人体衰老的说明文，作者拿手表打比方：机器坏了不会自己修，人体在一定阶段内却能自我修复，这是生命体与无机物的本质区别。\n**整句意思**：但手表决不会自己修自己——它里面没有活着的零件，只有金属，而金属一摩擦就会慢慢磨掉。"
   },
   {
    "en": "We could, at one time, repair ourselves --well enough, at least, to overcome all but the most instantly fatal illnesses and accidents.",
    "zh": "而我们人，在一定时间内是可以自行修复的——除了暴病死或意外事故外，至少足以克服一切疾病和事故。",
-   "words": {},
-   "explanation": "**句型**：at one time 为插入语；破折号后的 well enough to... 为程度状语，说明 repair 的程度；to overcome... 为 enough to 引出的结果。\n**词组**：at one time「曾经，一度」；at least「至少」；all but「除……之外所有的」。"
+   "words": {
+    "at one time": {
+     "zh": "有一段时间、曾经（指人生的某个阶段）",
+     "pos": "phr.",
+     "ipa": "/ət wʌn ˈtaɪm/"
+    },
+    "ourselves": {
+     "zh": "我们自己（反身代词，对应「自行修复」）",
+     "pos": "pron.",
+     "ipa": "/ˌaʊəˈselvz/"
+    },
+    "at least": {
+     "zh": "至少（表示最小的限度）",
+     "pos": "phr.",
+     "ipa": "/ət ˈliːst/"
+    },
+    "overcome": {
+     "zh": "克服、战胜（成功对付困难或疾病）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈkʌm/"
+    },
+    "all but": {
+     "zh": "除……之外的一切（but 此处作介词，= except）",
+     "pos": "phr.",
+     "ipa": "/ɔːl bət/"
+    },
+    "instantly": {
+     "zh": "立即、顷刻间（修饰 fatal，指当场就发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɪnstəntli/"
+    },
+    "fatal": {
+     "zh": "致命的（会导人死亡的）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪtl/"
+    },
+    "illnesses": {
+     "zh": "疾病（illness 的复数，指各类病症）",
+     "pos": "n.",
+     "ipa": "/ˈɪlnəsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：overcome：克服；fatal：致命的；instantly：顷刻间的。\n**短语**：at one time = 有一段时间、曾经；at least = 至少；all but = 除……之外的一切。\n**语法**：could repair ourselves 表过去具备的能力，与上句手表 could never repair itself 形成对照；well enough to overcome... 是「enough to do」结构，「修复得足够好，足以克服……」；all but 中 but 为介词「除了」；the most instantly fatal 用最高级，指「当场致命」的那一类最凶险的病和事故。\n**整句意思**：而我们人在某个阶段是能自己修自己的——除了当场就要命的病和事故，别的至少都扛得过去。"
   },
   {
    "en": "Between twelve and eighty years we gradually lose this power; an illness which at twelve would knock us over, at eighty can knock us out, and another 700 for the survivors to be reduced by half again.",
    "zh": "在12岁至80岁之间，我们逐渐丧失这种能力。能使我们在12岁时病倒的疾病，到了80岁可能会使我们一厥不振而进入坟墓。假如我们能保持12岁时的旺盛生命力，那么我们当中的一半人过700年才会死去，剩下的一半人再过700年，才会又减少一半。",
    "words": {
-    "knock us over": {
-     "zh": "使我们病倒",
-     "pos": "",
-     "ipa": "/ˈnɑk ˈʌs ˈoʊvɚ/"
+    "gradually": {
+     "zh": "逐渐地、慢慢地（一点一点地发生变化）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
     },
-    "knock us out": {
-     "zh": "使我们一厥不振",
-     "pos": "",
-     "ipa": "/ˈnɑk ˈʌs ˈaʊt/"
+    "lose": {
+     "zh": "丧失、失去（不再拥有某种能力）",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "power": {
+     "zh": "能力、机能（此指人体自我修复的能力）",
+     "pos": "n.",
+     "ipa": "/ˈpaʊə/"
+    },
+    "knock over": {
+     "zh": "击倒、使病倒（把人撞倒或打倒在地）",
+     "pos": "phr.",
+     "ipa": "/ˌnɒk ˈəʊvə/"
+    },
+    "knock out": {
+     "zh": "打昏、彻底击垮（程度比 knock over 更重，指再也起不来）",
+     "pos": "phr.",
+     "ipa": "/ˌnɒk ˈaʊt/"
+    },
+    "survivors": {
+     "zh": "幸存者、活下来的人（survive 的名词，survive + or 表人）",
+     "pos": "n.",
+     "ipa": "/səˈvaɪvəz/"
+    },
+    "reduced": {
+     "zh": "减少、缩减（reduce 的过去分词，此处表被动「被减少」）",
+     "pos": "v.",
+     "ipa": "/rɪˈdjuːst/"
+    },
+    "half": {
+     "zh": "一半（by half 表「减少一半」）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句；which 引导定语从句修饰 an illness（which = illness，作从句主语），从句用过去式 would 表示假设；主句中 at eighty 提前作时间状语，谓语为 can knock us out；句末 and another 700 (years) for the survivors to be reduced by half again 为省略结构，补全为 and it would take another 700 years for the survivors to be reduced by half again（it 为形式主语，for the survivors to be reduced... 不定式复合结构为真正主语）。\n**词组**：knock over「把……打倒，使病倒」；knock out「把……击倒，使一蹶不振」；reduce... by half「把……减少一半」，此处为被动式 to be reduced。\n**注意**：本句英文有缺漏：knock us out 之后教材原文为 and into our grave. If we could stay as vigorous as we are at twelve, it would take about 700 years for half of us to die, and another 700 for the survivors to be reduced by half again.（句末 700 年分句正是承接 it would take；中文译文即按原文译出）。"
+   "explanation": "**重点单词**：gradually：逐渐地；power：能力；survivors：幸存者。\n**短语**：knock over = 击倒、使人病倒；knock out = 打昏、彻底击垮；be reduced by half = 减少一半。\n**语法**：which at twelve would knock us over 是定语从句，修饰 illness，从句中的 at twelve 与后文的 at eighty 形成年龄对比；would 表过去的惯常倾向，can 表现在的可能；分号连接两个并列分句，后半句 anther 700 for the survivors to be reduced by half again 承前省略了 it would take，补全为「（还需）再过 700 年，幸存者才会再减半」，其中 for...to be... 为不定式被动结构。\n**课文背景**：作者用 12 岁、80 岁、700 年这些数字说明衰老：同一疾病对 12 岁孩子只是病一场，对 80 岁老人却可能致命；而若人能始终保持 12 岁时的修复力，人口大约每 700 年才会减少一半，寿命将远超常人。\n**整句意思**：从 12 岁到 80 岁，这股自我修复的本事一点点没了：12 岁时顶多让我们病倒一场的病，到 80 岁就能把我们彻底击垮——就算这样，幸存者还得再过 700 年，人数才会再减一半。"
   }
  ]
 }

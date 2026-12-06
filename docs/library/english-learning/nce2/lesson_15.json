@@ -6,90 +6,380 @@
    "zh": "秘书告诉我说哈姆斯沃斯先生要见我。",
    "words": {
     "secretary": {
-     "zh": "秘书",
+     "zh": "秘书（协助上司处理文书和事务的职员）",
      "pos": "n.",
-     "ipa": "/ˈsɛkɹətˌɛɹi/"
+     "ipa": "/ˈsekrətri/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，把消息传达给某人）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "harmsworth": {
+     "zh": "哈姆斯沃斯（人名，公司老板的姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːmswəθ/"
+    },
+    "would": {
+     "zh": "将、会（will 的过去式，表示“过去将来”）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "see": {
+     "zh": "接见、会见（此指老板约见下属谈话）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**语法**：主句为过去时 told，宾语从句用过去将来时 would see（间接引语时态后移）。\n**词组**：tell sb that ...「告诉某人……」；Mr.「先生」，用于姓氏前。"
+   "explanation": "**重点单词**：secretary：秘书；told：告诉（tell 的过去式）；would：将、会（will 的过去式，表示“过去将来”）；see：接见、会见。\n**语法**：told me that + 从句是宾语从句，that 只起连接作用、无实义。主句用过去时，从句中将要发生的动作用 would + 动词原形，即“过去将来时”。\n**整句意思**：秘书跟我说，哈姆斯沃斯先生将要见我。"
   },
   {
    "en": "I felt very nervous when I went into his office.",
    "zh": "我走进他的办公室，感到非常紧张。",
    "words": {
+    "felt": {
+     "zh": "感到、觉得（feel 的过去式，表示内心的感受）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
     "nervous": {
-     "zh": "精神紧张的",
+     "zh": "紧张的、不安的（心里发慌、忐忑）",
      "pos": "adj.",
-     "ipa": "/ˈnɝvəs/"
+     "ipa": "/ˈnɜːvəs/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "went": {
+     "zh": "走、去（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外到内的动向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "office": {
+     "zh": "办公室（办公用的房间）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
     }
    },
-   "explanation": "**语法**：when 引导时间状语从句，主从句均为一般过去时；felt 为 feel 的过去式，后接形容词 nervous 作表语。\n**词组**：go into「走进」。"
+   "explanation": "**重点单词**：felt：感到（feel 的过去式）；nervous：紧张的、不安的；office：办公室。\n**短语**：go into = 走进、进入；feel nervous = 感到紧张。\n**语法**：when 引导时间状语从句，主句和从句都用一般过去时叙述过去发生的事。\n**整句意思**：我一走进他的办公室，心里就紧张得不行。"
   },
   {
    "en": "He did not look up from his desk when I entered.",
    "zh": "我进去的时候，他连头也没抬。",
-   "words": {},
-   "explanation": "**语法**：一般过去时否定式 did not + 动词原形 look；when 引导时间状语从句。\n**词组**：look up「抬头看」，反义为 look down；enter「进入」，作及物动词时直接接宾语、不加介词；本句中单独使用（不带宾语），相当于 went in。"
+   "words": {
+    "did": {
+     "zh": "（助动词 do 的过去式，用于构成否定式 did not）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "look up": {
+     "zh": "抬头看、往上看（look + up 表示视线向上）",
+     "pos": "phr.",
+     "ipa": "/lʊk ʌp/"
+    },
+    "desk": {
+     "zh": "书桌、办公桌",
+     "pos": "n.",
+     "ipa": "/desk/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "entered": {
+     "zh": "进入、走进（enter 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    }
+   },
+   "explanation": "**重点单词**：look up：抬头；entered：进入（enter 的过去式）；desk：办公桌。\n**短语**：look up from his desk = 从办公桌前抬起头；did not look up = 连头都没抬。\n**语法**：一般过去时的否定式是 did not + 动词原形（did not look）；when 引导时间状语从句。\n**课文背景**：客人进来老板连头都不抬，暗示他心情沉重、公司出了问题，为下文的不景气做铺垫。\n**整句意思**：我进去的时候，他连头也没从桌上抬起来。"
   },
   {
    "en": "After I had sat down, he said that business was very bad.",
    "zh": "待我坐下后，他说生意非常不景气。",
-   "words": {},
-   "explanation": "**语法**：after 从句用过去完成时 had sat，表示先于主句 said 发生；said 后接 that 宾语从句，was 与主句时态保持一致。\n**词组**：sit down「坐下」；business「生意、业务」，不可数。"
+   "words": {
+    "after": {
+     "zh": "在……之后（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "sat": {
+     "zh": "坐（sit 的过去式/过去分词，此处构成过去完成时 had sat）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "down": {
+     "zh": "向下（与 sit 连用构成 sit down，坐下）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "business": {
+     "zh": "生意、买卖（此指公司的经营状况）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
+    },
+    "bad": {
+     "zh": "差的、糟糕的（此处指生意不景气）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    }
+   },
+   "explanation": "**重点单词**：said：说（say 的过去式）；business：生意；bad：差的（此处指生意不景气）。\n**短语**：sit down = 坐下。\n**语法**：had sat down 是过去完成时（had + 过去分词），表示“坐下”发生在“说”这个过去动作之前；间接引语中 is 变为 was（直接引语为 Business is very bad）。\n**整句意思**：等我坐下来之后，他才开口说生意非常不景气。"
   },
   {
    "en": "He told me that the firm could not afford to pay such large salaries.",
    "zh": "他还告诉我，公司支付不起这么庞大的工资开支。",
    "words": {
-    "afford": {
-     "zh": "负担得起",
+    "firm": {
+     "zh": "公司、商行（多指小型企业）",
+     "pos": "n.",
+     "ipa": "/fɜːm/"
+    },
+    "could": {
+     "zh": "能够（can 的过去式，此处构成否定 could not，付不起）",
      "pos": "v.",
-     "ipa": "/əfˈɔɹd/"
+     "ipa": "/kəd/"
+    },
+    "afford": {
+     "zh": "负担得起、承担得起（常与 can/could 连用）",
+     "pos": "v.",
+     "ipa": "/əˈfɔːd/"
+    },
+    "pay": {
+     "zh": "支付、付钱",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "such": {
+     "zh": "这样的、如此的（加强语气，修饰 large salaries）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "large": {
+     "zh": "大的、庞大的（此处指数额很大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "salaries": {
+     "zh": "工资、薪水（salary 的复数，指定期发的工钱）",
+     "pos": "n.",
+     "ipa": "/ˈsæləriz/"
     }
    },
-   "explanation": "**语法**：could not 为 can not 的过去形式，用于间接引语；afford 后接 to do，常与 can/could 连用。\n**词组**：afford to do sth「负担得起」，多用于否定句、疑问句；such + 形容词 + 名词「这么大的……」。"
+   "explanation": "**重点单词**：firm：公司、商行；afford：负担得起；salaries：薪水（salary 的复数）。\n**短语**：could not afford to do sth. = 负担不起做某事；such large salaries = 这么高的工资（such + 形容词 + 名词）。\n**语法**：间接引语中 can 变为 could（直接引语为 The firm cannot afford...）；afford 后接带 to 的不定式 pay。\n**整句意思**：他还告诉我，公司根本发不起这么高的工资。"
   },
   {
    "en": "Twenty people had already left.",
    "zh": "有20个人已经离去。",
-   "words": {},
-   "explanation": "**语法**：过去完成时 had left，表示在说话之前已经离开；already「已经」位于 had 与过去分词之间。\n**词组**：leave「离开」，过去式与过去分词均为 left。"
+   "words": {
+    "twenty": {
+     "zh": "二十（数字）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身已含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "had": {
+     "zh": "（助动词 have 的过去式，与过去分词连用构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/həd/"
+    },
+    "left": {
+     "zh": "离开、离去（leave 的过去分词）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "already": {
+     "zh": "已经（表示动作此前已完成）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    }
+   },
+   "explanation": "**重点单词**：already：已经；left：离开（leave 的过去分词）。\n**语法**：had left 是过去完成时（had + 过去分词），表示“离开”发生在“老板说话”这个过去动作之前；people 是集合名词，twenty people 即二十个人。\n**课文背景**：老板用“已有20人离职”说明公司困境，“我”由此意识到下一个被裁的可能就是自己。\n**整句意思**：已经有二十个人走了。"
   },
   {
    "en": "I knew that my turn had come.",
    "zh": "我知道这次该轮到我了。",
-   "words": {},
-   "explanation": "**语法**：主句 knew 为一般过去时，从句用过去完成时 had come，表示「已经轮到」。\n**词组**：one's turn comes「轮到某人了」，turn 作名词。"
+   "words": {
+    "knew": {
+     "zh": "知道、明白（know 的过去式，指心里已经清楚某事）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "turn": {
+     "zh": "轮到的机会、次序（指按顺序该某人做某事）",
+     "pos": "n.",
+     "ipa": "/tɜːn/"
+    },
+    "had": {
+     "zh": "（助动词，与过去分词连用构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "come": {
+     "zh": "到来、来临（此指轮到\"我\"的时刻已经到了）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    }
+   },
+   "explanation": "**重点单词**：knew：知道；turn：轮到的次序、机会；had come：已经到来了。\n**语法**：that 引导宾语从句，作 knew 的宾语；从句 my turn had come 用过去完成时（had + 过去分词），表示\"轮到我\"这一时刻发生在\"我知道\"之前；turn 此处是名词，如 It's your turn.（轮到你了）。\n**整句意思**：我心里很清楚，这下该叫到我了。"
   },
   {
    "en": "\"Mr. Harmsworth,\" I said in a weak voice.",
    "zh": "「哈姆斯沃斯先生，」我无力地说。",
    "words": {
+    "mr.": {
+     "zh": "先生（mister 的缩写，放在男子姓氏前表示尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "harmsworth": {
+     "zh": "哈姆斯沃斯（英文姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːmzwəθ/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "in a weak voice": {
+     "zh": "用微弱的声音、有气无力地（表示说话时的声音状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn ə wiːk vɔɪs/"
+    },
     "weak": {
-     "zh": "弱的",
+     "zh": "虚弱的、无力的（此指说话声音小而发虚）",
      "pos": "adj.",
-     "ipa": "/ˈwik/"
+     "ipa": "/wiːk/"
+    },
+    "voice": {
+     "zh": "嗓音、说话的声音",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
     }
    },
-   "explanation": "**句型**：直接引语置于句首，后接「主语 + said」；Mr. Harmsworth 为呼语，用逗号与后文隔开。\n**词组**：in a ... voice「以……的声音」，如 in a loud voice / in a weak voice。"
+   "explanation": "**重点单词**：weak：虚弱的、无力的；voice：嗓音、说话的声音。\n**短语**：in a weak voice = 用无力的声音、有气无力地；\"in a + 形容词 + voice\" 表示\"用……的声音说话\"，如 in a loud voice（大声地）。\n**语法**：直接引语 \"Mr. Harmsworth,\" 放在句首，说话部分 I said 后置，这是英语引语的常见写法；引语与 said 之间用逗号隔开，引号内首词大写。\n**整句意思**：我有气无力地叫了一声：\"哈姆斯沃斯先生。\""
   },
   {
    "en": "\"Don't interrupt,\" he said.",
    "zh": "「不要打断我的话，」他说。",
    "words": {
+    "don't": {
+     "zh": "不要（do not 的缩写形式，用于构成否定的命令或制止）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
     "interrupt": {
-     "zh": "插话，打断",
+     "zh": "打断（别人的话）、插嘴（在别人说话时插进去）",
      "pos": "v.",
-     "ipa": "/ˌɪntɚˈʌpt/"
+     "ipa": "/ˌɪntəˈrʌpt/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "don't interrupt": {
+     "zh": "别插嘴、别打断我（制止对方说话的常用说法）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt ˌɪntəˈrʌpt/"
     }
    },
-   "explanation": "**语法**：否定祈使句 Don't + 动词原形，表示命令或请求。\n**词组**：interrupt「打断（别人说话）」。"
+   "explanation": "**重点单词**：interrupt：打断别人的话、插嘴。\n**语法**：Don't interrupt 是否定祈使句，结构为 Don't + 动词原形，用来命令或制止对方做某事；这里老板制止\"我\"说话，想先把话讲完。\n**整句意思**：他叫我别插嘴，先听他说下去。"
   },
   {
    "en": "Then he smiled and told me I would receive an extra thousand pounds a year!",
    "zh": "然后他微笑了一下告诉我说，我每年将得到1,000英镑的额外收入。",
-   "words": {},
-   "explanation": "**语法**：and 连接并列谓语 smiled 与 told；told me 后为省略 that 的宾语从句，用过去将来时 would receive。\n**词组**：an extra thousand pounds「额外一千英镑」；a year「每年」，相当于 per year。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，指脸上露出笑容）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，后可接双宾语：told sb. sth.）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "receive": {
+     "zh": "得到、领取（正式用词，指拿到给予的东西）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːv/"
+    },
+    "extra": {
+     "zh": "额外的、外加的（在原有数目之外多出的）",
+     "pos": "adj.",
+     "ipa": "/ˈekstrə/"
+    },
+    "thousand": {
+     "zh": "千（数词，a thousand = 一千）",
+     "pos": "num.",
+     "ipa": "/ˈθaʊznd/"
+    },
+    "pounds": {
+     "zh": "英镑（pound 的复数，英国货币单位）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    },
+    "a year": {
+     "zh": "每年（表示按年计算的频率，相当于 per year）",
+     "pos": "phr.",
+     "ipa": "/ə jɪə/"
+    }
+   },
+   "explanation": "**重点单词**：receive：得到、领取；extra：额外的、外加的；told：告诉。\n**短语**：an extra thousand pounds a year = 每年额外的一千英镑；a year 在此表示\"每年\"，相当于 every year / per year。\n**语法**：told me 后面的宾语从句 I would receive... 省略了引导词 that；主句用过去时 told，从句用 would + 动词原形表示\"过去将来时\"，即站在过去的时点看将要发生的事。\n**课文背景**：结合前文——\"我\"自认该轮到自己、说话有气无力——可见\"我\"原以为要被裁员，结果老板宣布的却是加薪的好消息，形成出人意料的转折。\n**整句意思**：接着他笑了笑，告诉我以后每年还能多拿一千英镑！"
   }
  ]
 }

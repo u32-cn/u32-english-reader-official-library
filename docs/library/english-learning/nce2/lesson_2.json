@@ -4,134 +4,568 @@
   {
    "en": "It was Sunday.",
    "zh": "那是个星期天。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，it 指时间；was 为一般过去时。\n**语法**：表示「那天是星期天」，星期几前不加冠词。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **ring** (v.) （铃、电话等）响"
+   "words": {
+    "it": {
+     "zh": "它（此处指时间、日期，作形式主语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 动词 is/am 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "sunday": {
+     "zh": "星期天（一周的最后一天，西方人多在此日休息，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈsʌndeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：was：是（过去式）；Sunday：星期天。\n**语法**：It was Sunday 是主系表结构，It 指代日期，was 是 be 的过去式，说明这是在讲述过去发生的某一天。星期几属于专有名词，首字母要大写。\n**整句意思**：那天正好是个星期天。"
   },
   {
    "en": "I never get up early on Sundays.",
    "zh": "而在星期天我是从来不早起的。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + 频度副词 never，表示习惯性动作；never 位于实义动词前。\n**词组**：get up early「早起」；on Sundays「每逢星期天」，复数形式表示经常性，区别于 on Sunday「在某个星期天」。"
+   "words": {
+    "never": {
+     "zh": "从不、从未（表示频率为零的否定副词，语气很强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "get up": {
+     "zh": "起床、起身（固定动词短语）",
+     "pos": "phr.",
+     "ipa": "/ɡet ʌp/"
+    },
+    "early": {
+     "zh": "早、提早（此处作副词修饰 get up）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "on": {
+     "zh": "在（具体某一天或某天的上午、下午前用 on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "sundays": {
+     "zh": "每个星期天（Sunday 的复数，泛指每周日这一习惯）",
+     "pos": "n.",
+     "ipa": "/ˈsʌndeɪz/"
+    }
+   },
+   "explanation": "**重点单词**：never：从不；early：早地；Sundays：每个星期天。\n**短语**：get up = 起床；on Sundays = 在星期天（泛指每周日，介词须用 on）。\n**语法**：一般现在时表示经常性的习惯。never 是否定意义的频率副词，必须放在实义动词 get 的前面，句中不再加 not，即“负负只用一次”。\n**整句意思**：每逢星期天我都从来不早起。"
   },
   {
    "en": "I sometimes stay in bed until lunchtime.",
    "zh": "有时我要一直躺到吃午饭的时候。",
    "words": {
+    "sometimes": {
+     "zh": "有时、偶尔（表示频率不高的副词，常置于句首或主语后）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "stay": {
+     "zh": "停留、待在（延续性动词，此处指一直待在床上）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "in bed": {
+     "zh": "在床上（躺着；bed 前不加冠词，指卧床这个状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
     "until": {
-     "zh": "直到",
+     "zh": "直到……为止（表示动作延续到某一时间点）",
      "pos": "prep.",
-     "ipa": "/əntˈɪl/"
+     "ipa": "/ənˈtɪl/"
+    },
+    "lunchtime": {
+     "zh": "午餐时间（ lunch + time 构成的合成名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌntʃtaɪm/"
     }
    },
-   "explanation": "**语法**：频度副词 sometimes 位于主语后、动词前。\n**词组**：stay in bed「待在床上，躺着」；until + 时间「直到……」，until lunchtime 表示一直持续到午饭时间。"
+   "explanation": "**重点单词**：sometimes：有时；stay：待着；until：直到；lunchtime：午饭时间。\n**短语**：stay in bed = 待在床上、赖床；until lunchtime = 直到午饭时间。\n**语法**：until 表示动作一直延续到某个时间点，stay 是延续性动词，可以直接和 until 搭配（短暂性动词则不能）。一般现在时描述平时的习惯。\n**整句意思**：我有时候会赖在床上，一躺就躺到该吃午饭。"
   },
   {
    "en": "Last Sunday I got up very late.",
    "zh": "上个星期天，我起得很晚。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 got up，Last Sunday 为过去时间状语。\n**词组**：get up late「起得晚」，与 get up early 相对；late「晚、迟」，lately 则是「最近」。"
+   "words": {
+    "last": {
+     "zh": "上一个、刚过去的（last Sunday 即上个星期天）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "sunday": {
+     "zh": "星期天（此处指刚过去的那个星期日）",
+     "pos": "n.",
+     "ipa": "/ˈsʌndeɪ/"
+    },
+    "got up": {
+     "zh": "起床（get up 的过去式，get 的过去式为 got）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt ʌp/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰 late）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "late": {
+     "zh": "晚、迟（此处作副词，修饰 got up）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
+    }
+   },
+   "explanation": "**重点单词**：last：上一个；late：晚地；very：非常。\n**短语**：last Sunday = 上个星期天；get up very late = 起得很晚。\n**语法**：last Sunday 是明确的过去时间状语，因此全句用一般过去时，get 变为过去式 got。late 在此是副词，放在动词短语之后修饰 got up。\n**整句意思**：上星期那天我拖到很晚才起床。"
   },
   {
    "en": "I looked out of the window.",
    "zh": "我望望窗外。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 looked。\n**词组**：look out of the window「向窗外看」，look out of + 地点；look out 单独用表示「小心」。"
+   "words": {
+    "looked": {
+     "zh": "看、望（look 的过去式，指朝某个方向看）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "out of": {
+     "zh": "从……里向外（表示由里向外的方向）",
+     "pos": "phr.",
+     "ipa": "/aʊt ɒv/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指说话人房间的窗户）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "window": {
+     "zh": "窗户（名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：looked：望、看；window：窗户。\n**短语**：look out of the window = 朝窗外看；out of = 从……往外。\n**语法**：一般过去时，look 加 -ed 变为 looked。out of 是复合介词，表示“从……里面向外”，后接名词 the window 作其宾语。\n**整句意思**：我朝窗外望了一眼。"
   },
   {
    "en": "It was dark outside.",
    "zh": "外面一片昏暗。",
    "words": {
+    "it": {
+     "zh": "它（此处指天气、外界环境的情况）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 动词的过去式，与 it 连用）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "dark": {
+     "zh": "黑暗的、昏暗的（形容光线很暗）",
+     "pos": "adj.",
+     "ipa": "/dɑːk/"
+    },
     "outside": {
-     "zh": "外面",
+     "zh": "在外面、向外面（地点副词，修饰整个句子）",
      "pos": "adv.",
-     "ipa": "/ˈaʊtsˈaɪd/"
+     "ipa": "/ˌaʊtˈsaɪd/"
     }
    },
-   "explanation": "**句型**：主系表结构，it 指天气、环境，outside 为副词作状语「在外面」。\n**词组**：dark「黑暗的、昏暗的」，与 light 相对。"
+   "explanation": "**重点单词**：dark：昏暗的；outside：在外面。\n**语法**：It was dark outside 是主系表结构：It 指代外界天色，dark 是形容词作表语，outside 是副词放在句尾点明位置。was 表明这是过去的情况。\n**课文背景**：作者星期天睡到很晚才起，望向窗外发现天色昏暗，便误以为时间还早，实际上已是下午——这正是本文幽默之处。\n**整句意思**：外面天色已经黑乎乎的了。"
   },
   {
    "en": "\"What a day!\" I thought.",
    "zh": "「鬼天气！」我想。",
-   "words": {},
-   "explanation": "**语法**：感叹句 What a + 单数名词！，此处省略形容词，完整形式如 What a terrible day!\n**词组**：What a day! 依语境可表抱怨或赞叹，此处指天气糟糕；thought 为 think 的过去式。"
+   "words": {
+    "what": {
+     "zh": "多么（感叹句引导词，What a...! 表示强烈的感情）",
+     "pos": "interj.",
+     "ipa": "/wɒt/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，感叹句中用于单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "day": {
+     "zh": "天、日子（此处的 day 实际指这一天的天气）",
+     "pos": "n.",
+     "ipa": "/deɪ/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "thought": {
+     "zh": "想、心里琢磨（think 的过去式，指心中暗自的想法）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：thought：想、心里琢磨（think 的过去式）；day：天，此处实指天气。\n**短语**：What a day! = 感叹句，字面是“多么……的一天啊”，此处省略了 terrible 之类的形容词，实际意思是“鬼天气！”\n**语法**：What 引导感叹句，结构为 What + a/an +（形容词）+ 名词！本句省去形容词，靠语气表达对坏天气的抱怨。\n**整句意思**：我心里暗自嘀咕：这天气真是糟糕透了！"
   },
   {
    "en": "\"It's raining again.\"",
    "zh": "「又下雨了。」",
-   "words": {},
-   "explanation": "**语法**：现在进行时 is raining，表示此刻正在发生的动作。\n**词组**：It's raining「下雨了」，it 作天气主语，无实际意义；again「又，再次」。"
+   "words": {
+    "it's": {
+     "zh": "it is 的缩写，它是/现在（此处 it 指天气）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "raining": {
+     "zh": "下雨（rain 的现在分词，用于现在进行时）",
+     "pos": "v.",
+     "ipa": "/ˈreɪnɪŋ/"
+    },
+    "again": {
+     "zh": "又、再次（表示同样的事重复发生，含不耐烦的语气）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：raining：下雨；again：又、再。\n**语法**：现在进行时 It's raining，it 指天气，表示说话这一刻雨正在下；again 暗示之前已下过多次，透露出说话人的厌烦。\n**整句意思**：这雨又下起来了，真烦人。"
   },
   {
    "en": "Just then, the telephone rang.",
    "zh": "正在这时，电话铃响了。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 rang（ring 的过去式）。\n**词组**：just then「就在那时」，置于句首用逗号隔开；the telephone rang「电话铃响了」。"
+   "words": {
+    "just": {
+     "zh": "正好、恰恰（与 then 连用构成 just then“就在那时”）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "then": {
+     "zh": "那时、然后（指前面所说时刻的当下）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指说话处的电话）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "telephone": {
+     "zh": "电话、电话机（通信工具）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "rang": {
+     "zh": "（铃）响（ring 的过去式，指电话铃发出响声）",
+     "pos": "v.",
+     "ipa": "/ræŋ/"
+    }
+   },
+   "explanation": "**重点单词**：rang：（铃）响（ring 的过去式）；telephone：电话；then：那时。\n**短语**：just then = 就在那时、正在这时，常用来引出突然发生的新情况。\n**语法**：一般过去时 rang 叙述过去发生的事；the telephone 特指说话人身边的电话。\n**整句意思**：恰好在那个时候，电话铃突然响了起来。"
   },
   {
    "en": "It was my aunt Lucy.",
    "zh": "是我姑母露西打来的。",
    "words": {
+    "it": {
+     "zh": "它（此处指打电话这件事，回答“是谁”）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，be 动词过去式）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
     "aunt": {
-     "zh": "姑，姨，婶，舅母",
+     "zh": "姑母、姨妈（父母的姐妹，此处指父亲的姐妹）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ɑːnt/"
+    },
+    "Lucy": {
+     "zh": "露西（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈluːsi/"
     }
    },
-   "explanation": "**句型**：主系表结构，It 指人（电话那头是……），Lucy 为 aunt 的同位语。\n**词组**：aunt「姑母/姨妈/婶母」，英语中不区分长幼。"
+   "explanation": "**重点单词**：aunt：姑母；Lucy：露西（人名）；was：是（is 的过去式）。\n**语法**：It was... 句型用于说明“是谁/是什么”，此处回答电话那头是谁；Lucy 是 aunt 的同位语，补充说明这位姑母的名字。\n**整句意思**：打电话来的是我姑母露西。"
   },
   {
    "en": "\"I've just arrived by train,\" she said.",
    "zh": "「我刚下火车，」她说。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 have arrived，just「刚刚」位于助动词与过去分词之间。\n**词组**：by train「乘火车」，by + 交通工具，不加冠词；arrive 为不及物动词。"
+   "words": {
+    "I've": {
+     "zh": "I have 的缩写（have 为助动词，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（常与现在完成时连用，表示动作刚完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去分词，指到达某地）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "by": {
+     "zh": "乘、坐（表示交通方式）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "train": {
+     "zh": "火车、列车（轨道交通工具）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：arrived：到达；train：火车；said：说（say 的过去式）。\n**短语**：by train = 乘火车；by + 交通工具表示出行方式（如 by bus / by plane）。\n**语法**：I've just arrived 是现在完成时，just 夹在 have 与过去分词之间，表示“刚刚完成”的动作；主句 said 用一般过去时叙述当时的情景。\n**整句意思**：她说她刚坐火车到了这儿。"
   },
   {
    "en": "\"I'm coming to see you.\"",
    "zh": "「我这就来看你。」",
-   "words": {},
-   "explanation": "**语法**：现在进行时表示近期已安排好的事，相当于将来时。\n**词组**：come to see you「来看你」，come to do 表示目的。"
+   "words": {
+    "I'm": {
+     "zh": "I am 的缩写（am 为 be 动词，与现在分词构成进行时）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "coming": {
+     "zh": "来（come 的现在分词；be coming 用进行时表示即将发生的动作）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "to see": {
+     "zh": "去看、来看（动词不定式，说明来的目的）",
+     "pos": "phr.",
+     "ipa": "/tə siː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处作宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：coming：来；to see：去看、来看。\n**语法**：come/go 的现在进行时（I'm coming）不表示“正在来”，而表示“马上就来、已经安排好了”，即用进行时表将来；to see you 是不定式作目的状语。\n**整句意思**：我这就动身来看你。"
   },
   {
    "en": "\"But I'm still having breakfast,\" I said.",
    "zh": "「但我还在吃早饭，」我说。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 am having，表示此刻正在进行；此处 have 为实义动词「吃」，可以有进行时。\n**词组**：have breakfast「吃早饭」；still「仍然」，位于 be 动词后。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，引出与对方预期不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "'m": {
+     "zh": "是（be 动词 am 的缩写形式，与 I 连用）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "still": {
+     "zh": "仍然、还（表示动作或状态到此刻仍在持续）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "having": {
+     "zh": "吃、进行（have 的现在分词，have breakfast 即吃早饭）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ/"
+    },
+    "breakfast": {
+     "zh": "早餐、早饭（一天中的第一餐）",
+     "pos": "n.",
+     "ipa": "/ˈbrekfəst/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出说话内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：still：仍然、还；having：正在吃；breakfast：早饭；said：说（say 的过去式）。\n**短语**：have breakfast = 吃早饭（三餐名词前用 have，不加冠词）。\n**语法**：I'm having breakfast 是现在进行时（am + 动词-ing），表示说话此刻正在进行的动作；still 强调「到现在还在」，暗示时间已经很晚，为下文「起得晚」埋下伏笔。\n**整句意思**：可是这会儿我还在吃早饭呢，我说。"
   },
   {
    "en": "\"What are you doing?\" she asked.",
    "zh": "「你在干什么？」她问道。",
-   "words": {},
-   "explanation": "**句型**：现在进行时的特殊疑问句：疑问词 What + be + 主语 + doing。\n**词组**：asked「问道」，ask 的过去式，直接引语作其宾语（此处置于 asked 之前）。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，询问正在做的事情）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称形式，构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doing": {
+     "zh": "做（do 的现在分词，与 be 连用表正在进行）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，引出所问的内容）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；doing：做；asked：问。\n**短语**：What are you doing? = 你在干什么？（询问对方此刻正在做的事）。\n**语法**：现在进行时特殊疑问句，语序为「疑问词 what + are + 主语 + doing」；引述动词 asked 用一般过去时，因为整段对话是过去发生的。\n**整句意思**：她问：你这会儿在干嘛呢？"
   },
   {
    "en": "\"I'm having breakfast,\" I repeated.",
    "zh": "「我正在吃早饭，」我又说了一遍。",
    "words": {
-    "repeated": {
-     "zh": "重复",
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "'m": {
+     "zh": "是（be 动词 am 的缩写形式）",
      "pos": "v.",
-     "ipa": "/ɹɪpˈit/"
+     "ipa": "/æm/"
+    },
+    "having": {
+     "zh": "吃、进行（have 的现在分词，have breakfast 即吃早饭）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ/"
+    },
+    "breakfast": {
+     "zh": "早餐、早饭（一天中的第一餐）",
+     "pos": "n.",
+     "ipa": "/ˈbrekfəst/"
+    },
+    "repeated": {
+     "zh": "重复说、再说一遍（repeat 的过去式，指把原话再讲一次）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪd/"
     }
    },
-   "explanation": "**语法**：现在进行时 am having breakfast，与上句重复，强调动作正在进行。\n**词组**：repeat「重复说」，及物动词，此处直接引语作宾语。"
+   "explanation": "**重点单词**：repeated：重复说、再说一遍；having：正在吃；breakfast：早饭。\n**短语**：I'm having breakfast = 我正在吃早饭；repeat = 把说过的话再说一次。\n**语法**：repeated 是 repeat 的过去式，表示把上一句原话又说了一遍；引语内仍用现在进行时，强调动作此刻还在进行。\n**课文背景**：选自《新概念英语》第一册：星期日的早晨，「我」起得很晚，姑妈露西打电话说要来探望。\n**整句意思**：我把刚才的话又重复了一遍：我正吃早饭呢。"
   },
   {
    "en": "\"Dear me,\" she said.",
    "zh": "「天啊，」她说。",
-   "words": {},
-   "explanation": "**词组**：Dear me!「天啊！」表示惊讶的感叹语，相当于 My goodness! / Oh dear!"
+   "words": {
+    "dear": {
+     "zh": "哎呀（作感叹词用在句首表示惊讶；作形容词时意为「亲爱的」）",
+     "pos": "interj.",
+     "ipa": "/dɪə/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，此处与 dear 连用构成感叹语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "dear me": {
+     "zh": "天哪、哎呀（表示惊讶、吃惊的固定感叹语）",
+     "pos": "phr.",
+     "ipa": "/ˌdɪə ˈmiː/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出说话内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：dear me：天哪、哎呀（表示惊讶的感叹语）。\n**短语**：Dear me! = 天哪！（同 Oh dear!，都是吃惊时的口头语）。\n**语法**：感叹语 Dear me 之后接 said 引出说话人，全句为一般过去时的引述句。\n**课文背景**：姑妈听说对方一点钟还在吃早饭，十分吃惊，情不自禁地叫出声来。\n**整句意思**：她惊讶地说道：哎呀，我的天哪！"
   },
   {
    "en": "\"Do you always get up so late?",
    "zh": "「你总是起得这么晚吗？",
-   "words": {},
-   "explanation": "**句型**：一般现在时的疑问句，助动词 Do + 主语 + 动词原形，询问习惯性动作。\n**词组**：always「总是」，位于主语后、动词前；so late「这么晚」。"
+   "words": {
+    "do": {
+     "zh": "（助动词，本身无实义）用于构成疑问句，放在主语之前",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "always": {
+     "zh": "总是、一直（频度副词，表示动作经常、习惯性发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "get up": {
+     "zh": "起床（固定短语，指早上从床上起来）",
+     "pos": "phr.",
+     "ipa": "/ˌɡet ˈʌp/"
+    },
+    "so": {
+     "zh": "这么、如此（表示程度，加强语气）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "late": {
+     "zh": "晚、迟（此处作副词，修饰 get up，指起床晚）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
+    }
+   },
+   "explanation": "**重点单词**：always：总是；get up：起床；late：晚、迟。\n**短语**：get up = 起床；so late = 这么晚（so 加强程度）。\n**语法**：一般现在时疑问句，把助动词 do 提到主语 you 之前构成 Do you...?；always 是频度副词，位于实义动词 get 之前，询问经常性、习惯性的动作。\n**课文背景**：姑妈惊讶于对方一点钟才吃早饭，于是追问是不是天天都起这么晚。\n**整句意思**：她追问：你是不是每天都起得这么晚？"
   },
   {
    "en": "It's one o'clock!\"",
    "zh": "现在已经1点钟了！」",
-   "words": {},
-   "explanation": "**语法**：It's + 时刻，表示「现在……点」，it 指时间。\n**词组**：o'clock「……点钟」，用于整点；one o'clock「1 点」。"
+   "words": {
+    "it": {
+     "zh": "它（此处不指具体事物，而指时间）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "'s": {
+     "zh": "是（is 的缩写形式，与 it 连用写作 it's）",
+     "pos": "v.",
+     "ipa": "/s/"
+    },
+    "one": {
+     "zh": "一（数字一）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "o'clock": {
+     "zh": "……点钟（只能用在整点后面，表示整点钟）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    },
+    "one o'clock": {
+     "zh": "一点钟（整点的说法）",
+     "pos": "phr.",
+     "ipa": "/ˌwʌn əˈklɒk/"
+    }
+   },
+   "explanation": "**重点单词**：o'clock：……点钟（只能用在整点后）。\n**短语**：one o'clock = 一点钟；整点表达法为「数字 + o'clock」。\n**语法**：It's = it is，it 在这里指时间；It is + 时间 是英语中谈论时间的基本句型。\n**课文背景**：姑妈点明此刻已是下午一点，点破了「我」起得实在太晚这一事实。\n**整句意思**：都已经下午一点啦！"
   }
  ]
 }

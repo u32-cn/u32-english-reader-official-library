@@ -5,148 +5,545 @@
    "en": "Two factors weigh heavily against the effectiveness of scientific research in industry.",
    "zh": "有两个因素严重地妨碍工业中科学研究的效率。",
    "words": {
-    "effectiveness": {
-     "zh": "成效,效力",
+    "factors": {
+     "zh": "因素、要素（影响结果的条件）",
      "pos": "n.",
-     "ipa": "/ɪfˈɛktɪvnəs/"
+     "ipa": "/ˈfæktəz/"
+    },
+    "weigh": {
+     "zh": "产生不利影响、有分量（本义“称重”，此处比喻“压在……上”）",
+     "pos": "v.",
+     "ipa": "/weɪ/"
+    },
+    "heavily": {
+     "zh": "严重地、沉重地（程度很深）",
+     "pos": "adv.",
+     "ipa": "/ˈhevɪli/"
+    },
+    "against": {
+     "zh": "不利于、违背（与……相对立）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "effectiveness": {
+     "zh": "效果、效力（达到预期目的的程度）",
+     "pos": "n.",
+     "ipa": "/ɪˌfektɪvnəs/"
+    },
+    "scientific": {
+     "zh": "科学的（与科学相关的）",
+     "pos": "adj.",
+     "ipa": "/ˌsaɪənˈtɪfɪk/"
+    },
+    "research": {
+     "zh": "研究、科研（系统性探究工作）",
+     "pos": "n.",
+     "ipa": "/rɪˈsɜːtʃ/"
+    },
+    "industry": {
+     "zh": "工业、产业（指生产制造行业）",
+     "pos": "n.",
+     "ipa": "/ˈɪndəstri/"
     }
    },
-   "explanation": "**句型**：简单句，主语 two factors，谓语 weigh，介词 against 引出所针对的对象。\n**词组**：weigh heavily against「严重妨碍，对……极为不利」。"
+   "explanation": "**重点单词**：factors：因素；weigh：产生影响；effectiveness：效果；industry：工业。\n**短语**：weigh against = 对……不利、妨碍；scientific research = 科学研究。\n**语法**：weigh 本义“称重”，weigh heavily against sb/sth 比喻“沉重地压在……上”，即“严重妨碍”。Two factors 是主语，weigh 作谓语，of scientific research in industry 是介词短语作后置定语，修饰 effectiveness。\n**整句意思**：有两个因素大大削弱了工业领域里科研工作的成效。"
   },
   {
    "en": "One is the general atmosphere of secrecy in which it is carried out, the other the lack of freedom of the individual research worker.",
    "zh": "一是科研工作中普遍存在的保密气氛,二是研究人员缺乏个人自由。",
    "words": {
-    "secrecy": {
-     "zh": "秘密",
+    "general": {
+     "zh": "普遍的、一般的（到处都存在的）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenrəl/"
+    },
+    "atmosphere": {
+     "zh": "气氛、氛围（本义“大气”，此指周围环境给人的感觉）",
      "pos": "n.",
-     "ipa": "/ˈsikɹəsi/"
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "secrecy": {
+     "zh": "保密、秘密状态（secrecy 是 secret 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrəsi/"
+    },
+    "carried out": {
+     "zh": "进行、开展（carry out 的被动式，指研究被实施）",
+     "pos": "phr.",
+     "ipa": "/ˈkærid ˈaʊt/"
+    },
+    "lack": {
+     "zh": "缺乏、不足（没有应有的东西）",
+     "pos": "n.",
+     "ipa": "/læk/"
+    },
+    "freedom": {
+     "zh": "自由（不受约束的状态）",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/"
+    },
+    "individual": {
+     "zh": "个人的、单个的（与集体相对）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈvɪdʒuəl/"
+    },
+    "research worker": {
+     "zh": "科研人员、研究工作者",
+     "pos": "phr.",
+     "ipa": "/rɪˈsɜːtʃ ˈwɜːkə/"
     }
    },
-   "explanation": "**句型**：the other 后省略谓语 is（One is..., the other (is)...）；in which 引导定语从句，修饰 atmosphere of secrecy，in which = in the atmosphere of secrecy。\n**语法**：is carried out 为被动语态。\n**词组**：carry out「实施，进行」；the lack of「缺乏」。"
+   "explanation": "**重点单词**：atmosphere：气氛；secrecy：保密；lack：缺乏；individual：个人的。\n**短语**：carry out = 进行、实施；the lack of = ……的缺乏；research worker = 科研人员。\n**语法**：One is..., the other (is)... 是“一个是……，另一个是……”的并列结构，第二个 is 承前省略。in which it is carried out 是“介词+关系代词”引导的定语从句，修饰 atmosphere，it 指代上文的 scientific research。\n**整句意思**：一个是科研工作普遍笼罩的保密气氛，另一个是科研人员个人缺少自由。"
   },
   {
    "en": "In so far as any inquiry is a secret one, it naturally limits all those engaged in carrying it out from effective contact with their fellow scientists either in other countries or in universities, or even, often enough, in other departments of the same firm.",
    "zh": "任何一项研究都涉及到保密,那些从事科研的人员自然受到了限制。",
    "words": {
+    "in so far as": {
+     "zh": "既然、就……的程度而言（引导原因/程度状语从句）",
+     "pos": "phr.",
+     "ipa": "/ɪn səʊ fɑːr æz/"
+    },
     "inquiry": {
-     "zh": "调查研究",
+     "zh": "探究、调查研究（此处指科学研究活动）",
      "pos": "n.",
-     "ipa": "/ˌɪnkwˈaɪɹˌi/"
+     "ipa": "/ɪnˈkwaɪəri/"
+    },
+    "secret": {
+     "zh": "秘密的、保密的（不对外公开的）",
+     "pos": "adj.",
+     "ipa": "/ˈsiːkrɪt/"
+    },
+    "limits": {
+     "zh": "限制、限定（limit 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈlɪmɪts/"
+    },
+    "engaged in": {
+     "zh": "从事于、参与（be engaged in 的分词形式作定语）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈɡeɪdʒd ɪn/"
+    },
+    "contact": {
+     "zh": "接触、联系（人与人之间的往来交流）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntækt/"
+    },
+    "fellow": {
+     "zh": "同行的、同类的（属于同一群体的）",
+     "pos": "adj.",
+     "ipa": "/ˈfeləʊ/"
+    },
+    "departments": {
+     "zh": "部门、司（机构内部的分支单位）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːtmənts/"
+    },
+    "firm": {
+     "zh": "公司、商行（英式英语中相当于 company）",
+     "pos": "n.",
+     "ipa": "/fɜːm/"
     }
    },
-   "explanation": "**句型**：in so far as 引导状语从句，意为「就……而言，只要」；engaged in carrying it out 为过去分词短语，作 those 的后置定语；either... or..., or even... 连接三个并列的介词短语，作 fellow scientists 的后置定语，点明同行科学家所在的地点。\n**词组**：limit sb from sth「限制某人做某事」；be engaged in「从事」；contact with「与……接触」。"
+   "explanation": "**重点单词**：inquiry：研究、探究；limits：限制；contact：接触；fellow：同行的。\n**短语**：in so far as = 既然、就……而论；be engaged in = 从事于；effective contact with = 与……的有效接触。\n**语法**：In so far as 引导条件/原因状语从句，表示“就……程度而言”；主句 it 指代 inquiry，limit sb from sth 表示“限制某人与某事往来”；engaged in carrying it out 是过去分词短语作后置定语，修饰 those（那些人）；either...or...or even 列出三个并列地点，层层递进。\n**整句意思**：既然研究工作多少带有保密性质，从事研究的人员自然就难以和同行自由交往了。"
   },
   {
    "en": "They cannot contact effectively with their fellow scientists either in other countries or in universities, or even, often enough, in other departments of the same firm.",
    "zh": "他们不能和其他国家、其他大学、甚至往往不能与本公司的其他部门的同行们进行有效的接触。",
-   "words": {},
-   "explanation": "**句型**：either... or..., or even... 连接三个并列的介词短语，作 fellow scientists 的后置定语；often enough 为插入语，意为「常常」。\n**词组**：contact with「与……接触」。"
+   "words": {
+    "contact": {
+     "zh": "接触、联系（与……取得交流）",
+     "pos": "v.",
+     "ipa": "/ˈkɒntækt/"
+    },
+    "effectively": {
+     "zh": "有效地（能达到实际效果的）",
+     "pos": "adv.",
+     "ipa": "/ɪˈfektɪvli/"
+    },
+    "fellow scientists": {
+     "zh": "同行科学家（同一领域的科研人员）",
+     "pos": "phr.",
+     "ipa": "/ˈfeləʊ ˈsaɪəntɪsts/"
+    },
+    "either...or": {
+     "zh": "要么……要么……（连接两者中任一）",
+     "pos": "conj.",
+     "ipa": "/ˈaɪðə ɔːr/"
+    },
+    "universities": {
+     "zh": "大学（university 的复数，指多所高校）",
+     "pos": "n.",
+     "ipa": "/ˌjuːnɪˈvɜːsətiz/"
+    },
+    "often enough": {
+     "zh": "往往、相当频繁（强调情况常发生）",
+     "pos": "phr.",
+     "ipa": "/ˈɒfn ɪˈnʌf/"
+    },
+    "departments": {
+     "zh": "部门、司（公司内部的分支单位）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːtmənts/"
+    },
+    "firm": {
+     "zh": "公司、商行（英式英语中相当于 company）",
+     "pos": "n.",
+     "ipa": "/fɜːm/"
+    }
+   },
+   "explanation": "**重点单词**：contact：接触、联系；effectively：有效地；departments：部门；firm：公司。\n**短语**：contact with = 与……接触；either...or = 或者……或者……；often enough = 往往、常常。\n**语法**：either...or...or even 列出三个递进的地点状语：其他国家、大学、甚至同一公司的其他部门，强调保密使得连本单位内部也无法交流。\n**整句意思**：他们没法与国外、大学里的同行有效交流，甚至常常连自己公司其他部门的同行也联系不上。"
   },
   {
    "en": "The degree of secrecy naturally varies considerably.",
    "zh": "保密程度自然差别很大。",
    "words": {
-    "secrecy": {
-     "zh": "秘密",
+    "degree": {
+     "zh": "程度、等级（达到的量级）",
      "pos": "n.",
-     "ipa": "/ˈsikɹəsi/"
+     "ipa": "/dɪˈɡriː/"
+    },
+    "secrecy": {
+     "zh": "保密、秘密状态（对信息加以隐藏）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrəsi/"
+    },
+    "naturally": {
+     "zh": "自然地、理所当然地（顺理成章的结果）",
+     "pos": "adv.",
+     "ipa": "/ˈnætʃrəli/"
+    },
+    "varies": {
+     "zh": "变化、各不相同（vary 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈveəriz/"
+    },
+    "considerably": {
+     "zh": "相当大地、非常（幅度或程度很大）",
+     "pos": "adv.",
+     "ipa": "/kənˈsɪdərəbli/"
     }
    },
-   "explanation": "**句型**：简单句，主语为 the degree of secrecy。\n**词组**：the degree of「……的程度」；vary considerably「差别很大」。"
+   "explanation": "**重点单词**：degree：程度；varies：各不相同；considerably：相当大地。\n**语法**：一般现在时的主谓结构，主语 the degree of secrecy 意为“保密的程度”，varies 是 vary 的第三人称单数形式，considerably 为副词修饰 varies，表示差别幅度大。\n**整句意思**：不同情况下的保密程度自然相差很大。"
   },
   {
    "en": "Some of the bigger firms are engaged in researches which are of such general and fundamental nature that it is a positive advantage to them not to keep them secret.",
    "zh": "某些大公司进行的研究属于一般和基础的研究,因此不保密对他们才有利。",
    "words": {
-    "positive": {
-     "zh": "确实的",
+    "firms": {
+     "zh": "公司、商行（firm 的复数，英式英语常用）",
+     "pos": "n.",
+     "ipa": "/fɜːmz/"
+    },
+    "engaged in": {
+     "zh": "从事于、进行（be engaged in，指正忙于某项工作）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈɡeɪdʒd ɪn/"
+    },
+    "researches": {
+     "zh": "研究项目（research 的复数形式，指多项研究）",
+     "pos": "n.",
+     "ipa": "/rɪˈsɜːtʃɪz/"
+    },
+    "fundamental": {
+     "zh": "基础的、根本性的（属于最基本层面的）",
      "pos": "adj.",
-     "ipa": "/ˈpɑzətɪv/"
+     "ipa": "/ˌfʌndəˈmentl/"
+    },
+    "nature": {
+     "zh": "性质、本性（事物的基本属性）",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "positive": {
+     "zh": "确实的、实实在在的（此指真正的好处）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒzətɪv/"
+    },
+    "advantage": {
+     "zh": "好处、优势（有利之处）",
+     "pos": "n.",
+     "ipa": "/ədˈvɑːntɪdʒ/"
+    },
+    "keep...secret": {
+     "zh": "对……保密（keep + 宾语 + 形容词的结构）",
+     "pos": "phr.",
+     "ipa": "/kiːp ˈsiːkrɪt/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 researches；such... that... 引导结果状语从句；从句中 it 为形式主语，真正主语为 not to keep them secret。\n**词组**：be engaged in「从事」；be of + 名词「具有（某种性质）」；keep sth secret「对……保密」。"
+   "explanation": "**重点单词**：fundamental：基础性的；nature：性质；positive：实实在在的；advantage：好处。\n**短语**：be engaged in = 从事于；of...nature = 具有……的性质；keep...secret = 对……保密。\n**语法**：which are of such general and fundamental nature... 是定语从句修饰 researches；such...that... 引导结果状语从句，表示“如此……以至于”；从句中 it 是形式主语，真正主语是不定式短语 not to keep them secret，them 指代 researches。\n**整句意思**：有些大公司做的是通用性、基础性的研究，这种研究不保密反倒对他们好处更大。"
   },
   {
    "en": "Yet a great many processes depending on such research are sought for with complete secrecy until the stage at which patents can be taken out.",
    "zh": "然而,依赖这种研究的很多工艺程序是在完全保密的情况下进行的,直到可以取得专利权的阶段为止。",
    "words": {
+    "yet": {
+     "zh": "然而、可是（用于句首表示转折，相当于 however）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
     "processes": {
-     "zh": "过程",
+     "zh": "工艺程序、流程（process 的复数，指生产制作的方法）",
      "pos": "n.",
-     "ipa": "/ˈpɹɑsˌɛs/"
+     "ipa": "/ˈprəʊsesɪz/"
+    },
+    "depending on": {
+     "zh": "依赖、依靠（depend on 的现在分词形式，此处作后置定语）",
+     "pos": "phr.",
+     "ipa": "/dɪˈpendɪŋ ɒn/"
+    },
+    "sought for": {
+     "zh": "被探求、被进行（seek for 的被动式，sought 是 seek 的过去分词）",
+     "pos": "v.",
+     "ipa": "/sɔːt fɔː/"
+    },
+    "complete": {
+     "zh": "完全的、彻底的（强调保密程度毫不泄漏）",
+     "pos": "adj.",
+     "ipa": "/kəmˈpliːt/"
     },
     "secrecy": {
-     "zh": "秘密",
+     "zh": "保密、秘密状态（secret 的名词形式，指守口如瓶的做法）",
      "pos": "n.",
-     "ipa": "/ˈsikɹəsi/"
+     "ipa": "/ˈsiːkrəsi/"
+    },
+    "stage": {
+     "zh": "阶段、时期（事情发展过程中的某一步）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
     },
     "patents": {
-     "zh": "专利",
+     "zh": "专利、专利权（对发明的法律保护）",
      "pos": "n.",
-     "ipa": "/ˈpætənt/"
+     "ipa": "/ˈpætənts/"
+    },
+    "taken out": {
+     "zh": "取得、申请（take out 的过去分词，此处指取得专利权）",
+     "pos": "phr.",
+     "ipa": "/ˈteɪkən aʊt/"
     }
    },
-   "explanation": "**句型**：depending on such research 为现在分词短语，作 processes 的后置定语；until the stage 为时间状语；at which 引导定语从句，修饰 the stage。\n**语法**：are sought for 为被动语态。\n**词组**：a great many「许许多多」；depend on「依靠」；take out a patent「取得专利」。"
+   "explanation": "**重点单词**：processes：工艺程序；secrecy：保密；stage：阶段；patents：专利。\n**短语**：a great many = 许许多多；depend on = 依赖、依靠；take out = 取得（专利权）。\n**语法**：主语 processes 后的 depending on such research 是现在分词短语作后置定语；the stage 后的 at which patents can be taken out 是“介词 + which”引导的定语从句，can be taken out 含被动语态。\n**整句意思**：不过，许多靠这类研究搞出来的工艺流程，都是在完全保密的状态下摸索进行的，直到能够申请专利的阶段才不再保密。"
   },
   {
    "en": "Even more processes are never patented at all but kept as secret processes.",
    "zh": "更多的工艺过程根本就不会取得专利权,而是作为秘方保存着。",
    "words": {
-    "processes": {
-     "zh": "过程",
-     "pos": "n.",
-     "ipa": "/ˈpɹɑsˌɛs/"
+    "even": {
+     "zh": "甚至、更加（用于加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "more": {
+     "zh": "更多的（many/much 的比较级）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
     },
     "patented": {
-     "zh": "专利",
-     "pos": "n.",
-     "ipa": "/ˈpætənt/"
+     "zh": "取得专利权（patent 的过去分词，此处为被动用法）",
+     "pos": "v.",
+     "ipa": "/ˈpætəntɪd/"
+    },
+    "never": {
+     "zh": "从不、根本没有（否定副词，语气强烈）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（用于否定句加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    },
+    "kept": {
+     "zh": "保存、保留（keep 的过去分词，此处表被动“被保存”）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "secret": {
+     "zh": "秘密的、保密的（不对外公开的）",
+     "pos": "adj.",
+     "ipa": "/ˈsiːkrət/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列谓语 are never patented 与 (are) kept，后者省略 are。\n**语法**：两个谓语均为被动语态。\n**词组**：never ... at all「根本不，从来不」。"
+   "explanation": "**重点单词**：patented：取得专利权；kept：被保存着；secret：秘密的。\n**短语**：at all = 根本、一点也不（加强否定语气）；as secret processes = 作为保密的工艺（秘方）。\n**语法**：本句是被动语态的并列结构：are never patented ... but (are) kept ...，but 后省略了 are，避免重复；never 与 at all 连用强调“完全不”。\n**整句意思**：甚至更多的工艺流程压根儿就不去申请专利，只当作秘方悄悄保存下来。"
   },
   {
    "en": "This applies particularly to chemical industries, where chance discoveries play a much larger part than they do in physical and mechanical industries.",
    "zh": "这在化学工业方面尤为突出。同物理和机械工业相比,化学工业中偶然发现的机会要多得多。",
-   "words": {},
-   "explanation": "**句型**：where 引导非限制性定语从句，修饰 chemical industries；than 引导比较状语从句，do 代替 play a part。\n**词组**：apply to「适用于」；play a part in「在……中起作用」。"
+   "words": {
+    "applies": {
+     "zh": "适用（apply 的第三人称单数，apply to 表示“适用于”）",
+     "pos": "v.",
+     "ipa": "/əˈplaɪz/"
+    },
+    "particularly": {
+     "zh": "尤其、格外（表示程度上的突出）",
+     "pos": "adv.",
+     "ipa": "/pəˈtɪkjələli/"
+    },
+    "chemical": {
+     "zh": "化学的（与化学物质、化学反应有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈkemɪkl/"
+    },
+    "chance": {
+     "zh": "偶然、碰运气（此处修饰 discoveries，指并非有意为之）",
+     "pos": "n.",
+     "ipa": "/tʃɑːns/"
+    },
+    "discoveries": {
+     "zh": "发现（discovery 的复数，指被找出来的新事物）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəriz/"
+    },
+    "play a part": {
+     "zh": "起作用、发挥作用（play a large part 意为“作用大得多”）",
+     "pos": "phr.",
+     "ipa": "/pleɪ ə pɑːt/"
+    },
+    "physical": {
+     "zh": "物理的（与物理学科相关的）",
+     "pos": "adj.",
+     "ipa": "/ˈfɪzɪkl/"
+    },
+    "mechanical": {
+     "zh": "机械的、机械学的（与机器、机械制造有关的）",
+     "pos": "adj.",
+     "ipa": "/məˈkænɪkl/"
+    }
+   },
+   "explanation": "**重点单词**：applies：适用；chance discoveries：偶然的发现；physical：物理的；mechanical：机械的。\n**短语**：apply to = 适用于；play a part = 起作用、发挥作用；a much larger part than... = 比……大得多的作用。\n**语法**：where 引导非限制性定语从句，修饰 chemical industries；than they do in... 是比较状语从句，助动词 do 替代前面的 play a part，避免重复。\n**整句意思**：这一点在化学工业里表现得最明显——跟物理和机械行业相比，化学行业的成果更多是靠碰运气偶然发现的。"
   },
   {
    "en": "Sometimes the secrecy goes to such an extent that the whole nature of the research cannot be mentioned.",
    "zh": "有时,保密竟达到了这样的程度,即连研究工作的整个性质都不准提及。",
    "words": {
-    "secrecy": {
-     "zh": "秘密",
+    "goes": {
+     "zh": "达到、变得（go 的第三人称单数，此处指保密程度“发展”到某地步）",
+     "pos": "v.",
+     "ipa": "/ɡəʊz/"
+    },
+    "extent": {
+     "zh": "程度、地步（常与 to 搭配，to such an extent 即“到这种程度”）",
      "pos": "n.",
-     "ipa": "/ˈsikɹəsi/"
+     "ipa": "/ɪkˈstent/"
+    },
+    "such an extent": {
+     "zh": "这样的程度（与 that 连用构成“如此……以至于”结构）",
+     "pos": "phr.",
+     "ipa": "/sʌtʃ ən ɪkˈstent/"
+    },
+    "whole": {
+     "zh": "整个的、全部的（强调无一遗漏）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "nature": {
+     "zh": "性质、本质（指事物本身是什么、属于什么类型）",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "research": {
+     "zh": "研究、研究工作（对某课题的系统性探究）",
+     "pos": "n.",
+     "ipa": "/rɪˈsɜːtʃ/"
+    },
+    "mentioned": {
+     "zh": "提及、说起（mention 的过去分词，此处表被动“不被提及”）",
+     "pos": "v.",
+     "ipa": "/ˈmenʃənd/"
     }
    },
-   "explanation": "**句型**：such... that... 引导结果状语从句；such + an + 名词（extent），冠词置于 such 之后。\n**语法**：cannot be mentioned 为被动语态。\n**词组**：go to such an extent that「达到如此程度以至于」。"
+   "explanation": "**重点单词**：extent：程度；nature：性质；mentioned：被提及。\n**短语**：go to such an extent that = 达到如此……的程度；such...that = 如此……以至于。\n**语法**：such an extent that 引导结果状语从句，表示“到了……的地步，以致于……”；cannot be mentioned 是“情态动词 + 被动语态”，表示“不被准许提及”。\n**整句意思**：有时候保密做到这个地步：连这项研究到底是干什么的，都不许对外人说。"
   },
   {
    "en": "Many firms, for instance, have great difficulty in obtaining technical or scientific books from libraries because they are unwilling to have names entered as having taken out such and such a book, for fear the agents of other firms should be able to trace the kind of research they are likely to be undertaking.",
    "zh": "比如,很多公司向图书馆借阅科技书籍时感到困难,因为它们不愿让人家记下它们公司的名字和借阅的某一本书。",
    "words": {
-    "agents": {
-     "zh": "情报人员",
+    "firms": {
+     "zh": "公司、商行（firm 的复数，指企业）",
      "pos": "n.",
-     "ipa": "/ˈeɪdʒənt/"
+     "ipa": "/fɜːmz/"
+    },
+    "difficulty": {
+     "zh": "困难、难处（have difficulty in doing 表示“做某事有困难”）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
+    },
+    "obtaining": {
+     "zh": "获得、得到（obtain 的现在分词，较 get 更正式）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪnɪŋ/"
+    },
+    "libraries": {
+     "zh": "图书馆（library 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪbrəriz/"
+    },
+    "unwilling": {
+     "zh": "不愿意的、不情愿的（un- 否定前缀 + willing）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈwɪlɪŋ/"
+    },
+    "entered": {
+     "zh": "登记、记录（enter 的过去分词，此处指名字被记入借书簿）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "for fear": {
+     "zh": "生怕、唯恐（后接从句，常用 should 表虚拟）",
+     "pos": "phr.",
+     "ipa": "/fə ˈfɪə/"
+    },
+    "agents": {
+     "zh": "情报人员、密探（agent 的复数，此处指打探消息的人）",
+     "pos": "n.",
+     "ipa": "/ˈeɪdʒənts/"
+    },
+    "trace": {
+     "zh": "追踪、摸清（顺着线索查探）",
+     "pos": "v.",
+     "ipa": "/treɪs/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句；for fear 后接省略 that 的从句，谓语用 should；they are likely to be undertaking 前省略关系代词，作 research 的定语从句。\n**词组**：have difficulty in doing「做某事有困难」；have sth done「使某事被做」；be likely to do「可能做某事」。"
+   "explanation": "**重点单词**：firms：公司；entered：登记；agents：情报人员；trace：追踪、摸清。\n**短语**：have difficulty in doing = 做某事有困难；for fear (that) = 生怕、唯恐；such and such a book = 某某书；be likely to do = 很可能做。\n**语法**：have names entered 是“have + 宾语 + 过去分词”结构，表示“让自己的名字被登记”；for fear 后省略 that，从句用 should 表虚拟语气，表达担忧；they are likely to be undertaking 是省略关系词的定语从句，修饰 research。\n**课文背景**：本课出自《新概念英语》第四册，讲述工业研究中严酷的保密措施——公司连去图书馆借本书都可能暴露研究方向。\n**整句意思**：比如，许多公司去图书馆借科技书都很犯难，因为它们不愿意自己的名字被登记下来，留下“借过某某书”的记录。"
   },
   {
    "en": "They fear that the agents of other firms should be able to trace the kind of research they are likely to be undertaking.",
    "zh": "他们生怕别的公司的情报人员据此摸到他们可能要从事的某项科研项目。",
    "words": {
+    "fear": {
+     "zh": "害怕、担心（此处为动词，后接 that 从句说明担心的内容）",
+     "pos": "v.",
+     "ipa": "/fɪə/"
+    },
     "agents": {
-     "zh": "情报人员",
+     "zh": "情报人员、密探（agent 的复数，指替公司打探消息的人）",
      "pos": "n.",
-     "ipa": "/ˈeɪdʒənt/"
+     "ipa": "/ˈeɪdʒənts/"
+    },
+    "trace": {
+     "zh": "追踪、摸清（顺着线索推断出来）",
+     "pos": "v.",
+     "ipa": "/treɪs/"
+    },
+    "kind": {
+     "zh": "种类、类型（the kind of research 即“哪一类研究”）",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    },
+    "likely": {
+     "zh": "可能的（be likely to do 表示“很可能做某事”）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "undertaking": {
+     "zh": "从事、着手进行（undertake 的现在分词，指正在开展某项工作）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈteɪkɪŋ/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 fear 的宾语；they are likely to be undertaking 前省略关系代词，作 research 的定语从句。\n**语法**：fear 后的从句用 should be，表示担忧。\n**词组**：trace「探查，查出」；be likely to do「可能做某事」。"
+   "explanation": "**重点单词**：fear：担心；trace：摸清、追踪；undertaking：从事。\n**短语**：be able to = 能够；the kind of research = 某一类研究；be likely to be doing = 很可能正在做。\n**语法**：that 引导宾语从句，说明 fear 的内容，从句用 should be 表虚拟语气，体现担忧不安；they are likely to be undertaking 省略了关系代词 that/which，作定语从句修饰 research，其中进行式 to be undertaking 强调“正在从事”。\n**整句意思**：他们担心的是：对手公司的情报人员会顺着这些借书记录，摸清他们眼下可能正在搞哪一类研究。"
   }
  ]
 }

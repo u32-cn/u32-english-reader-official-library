@@ -6,172 +6,338 @@
    "zh": "你好，海伦。",
    "words": {
     "hello": {
-     "zh": "喂（表示问候）",
-     "pos": "int.",
-     "ipa": "/həlˈoʊ/"
+     "zh": "你好、喂（最常用的见面问候语，任何场合都可以用）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "helen": {
+     "zh": "海伦（常见英语女子名，课文中的问候对象）",
+     "pos": "n.",
+     "ipa": "/ˈhelən/"
     }
    },
-   "explanation": "**语法**：呼语 Helen 置于问候语之后，用逗号隔开。\n**词组**：hello「你好」，最常用的问候语，任何时段都可用。"
+   "explanation": "**重点单词**：hello：你好（打招呼用语）；Helen：海伦（英语女子名）。\n**语法**：hello 是感叹词，独立使用，不充当句子成分；人名 Helen 作称呼语放在句末，与前面用逗号隔开，这是英语称呼语的固定格式。\n**课文背景**：这是英语入门课本最开头的问候对话，Steven 和 Helen 是熟人，见面互相问好。\n**整句意思**：嗨，海伦！（见面打招呼，并叫出对方的名字）"
   },
   {
    "en": "Hi, Steven.",
    "zh": "你好，史蒂文。",
    "words": {
     "hi": {
-     "zh": "喂，嗨",
-     "pos": "int.",
-     "ipa": "/ˈhaɪ/"
+     "zh": "嗨、你好（比 hello 更随意亲切的打招呼用语，多用于熟人之间）",
+     "pos": "interj.",
+     "ipa": "/haɪ/"
+    },
+    "steven": {
+     "zh": "史蒂文（常见英语男子名）",
+     "pos": "n.",
+     "ipa": "/ˈstiːvn/"
     }
    },
-   "explanation": "**语法**：hi + 逗号 + 呼语，结构与 hello 相同。\n**词组**：hi「嗨/你好」，比 hello 更随意亲切，多用于熟人之间。"
+   "explanation": "**重点单词**：hi：嗨（轻松随意的问候语）；Steven：史蒂文（英语男子名）。\n**语法**：hi 同样是感叹词，逗号后接称呼语 Steven；hi 比 hello 语气更亲近，常用于朋友之间，回应时一般也说 Hi。\n**整句意思**：嗨，史蒂文！（熟人之间随口打个招呼）"
   },
   {
    "en": "How are you today?",
    "zh": "你今天好吗？",
    "words": {
     "how": {
-     "zh": "如何，怎样",
+     "zh": "怎样、如何（疑问词，用来询问身体状况或情况）",
      "pos": "adv.",
-     "ipa": "/ˈhaʊ/"
+     "ipa": "/haʊ/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称单复数现在式，连接主语和状态）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，主格和宾格同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "today": {
+     "zh": "今天（指说话的这一天，此处作时间状语）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "how are you": {
+     "zh": "你好吗（英语中最常用的问候语，询问对方近况）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ ə juː/"
     }
    },
-   "explanation": "**句型**：How + be 动词 + 主语？询问身体状况的固定句型。\n**词组**：today「今天」作时间状语；回答用 I'm fine/well, thank you."
+   "explanation": "**重点单词**：how：怎样；today：今天。\n**短语**：How are you? = 你好吗/近来怎么样，是英语最常用的问候语；回答常用 I'm fine 或 I'm very well。\n**语法**：特殊疑问句：疑问词 how 放在句首，主语 you 和 be 动词 are 倒装为 are you；问的是当前状态，所以用一般现在时。\n**整句意思**：你今天（身体、心情）怎么样啊？"
   },
   {
    "en": "I'm very well, thank you.",
    "zh": "很好，谢谢你。",
    "words": {
+    "i'm": {
+     "zh": "我是……；我……（I am 的缩写，口语中几乎总用缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，放在形容词前加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "well": {
-     "zh": "身体好",
+     "zh": "健康的、身体好的（此指身体状态好，注意与表示品质好的 good 不同）",
      "pos": "adj.",
-     "ipa": "/ˈwɛl/"
+     "ipa": "/wel/"
+    },
+    "thank": {
+     "zh": "感谢（常与 you 连用构成 thank you）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，此处作 thank 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**语法**：well 在此是形容词「身体好的」，作表语；very 修饰 well。\n**词组**：I'm very well.「我很好」，回答 How are you?；句末 thank you 表示谢谢，反问对方用 And you?"
+   "explanation": "**重点单词**：well：身体好（形容词）；very：非常；thank：感谢。\n**短语**：I'm very well = 我很好；thank you = 谢谢你（固定客套话，回应问候时常用）。\n**语法**：I'm 是 I am 的缩写；well 在句中作表语，说明「我」的身体状态，用来回答 How are you；注意英语里说身体好用 well，不用 good。\n**整句意思**：我挺好的，谢谢你关心。"
   },
   {
    "en": "And you?",
    "zh": "你好吗？",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 And how are you?；and 承接上一句。\n**词组**：And you?「你呢？」，把同样的问题抛回对方。"
+   "words": {
+    "and": {
+     "zh": "那么、而（此处不表并列，而是把话题转回对方）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，指对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "and you": {
+     "zh": "你呢（省略问句，等于 And how are you?，回答问候后用来反问对方）",
+     "pos": "phr.",
+     "ipa": "/ænd juː/"
+    }
+   },
+   "explanation": "**重点单词**：and：那么、那（这里起承接转折作用，把同样的问题抛回给对方）。\n**短语**：And you? 是 And how are you? 的省略形式，回答完别人的问候后反问对方，译作「你呢？」。\n**语法**：省略句。口语中为了避免重复，把与上文相同的部分（how are you）省掉，只保留疑问焦点。\n**整句意思**：那你呢？你还好吗？"
   },
   {
    "en": "I'm fine, thanks.",
    "zh": "很好，谢谢。",
    "words": {
+    "i'm": {
+     "zh": "我是……；我……（I am 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
     "fine": {
-     "zh": "美好的",
+     "zh": "好的、不错的（问候语中指身体好、一切顺利）",
      "pos": "adj.",
-     "ipa": "/ˈfaɪn/"
+     "ipa": "/faɪn/"
     },
     "thanks": {
-     "zh": "谢谢",
-     "pos": "int.",
-     "ipa": "/θˈæŋks/"
+     "zh": "谢谢（名词复数形式，比 thank you 更轻松随意）",
+     "pos": "n.",
+     "ipa": "/θæŋks/"
     }
    },
-   "explanation": "**语法**：fine「好的」作表语，与 well 同义，fine 侧重「状况不错」，well 侧重「身体好」。\n**词组**：thanks「谢谢」，比 thank you 更随意；thanks 为名词复数形式。"
+   "explanation": "**重点单词**：fine：很好（问候语里指身体或情况都不错）；thanks：谢谢（口语化的感谢说法）。\n**短语**：I'm fine = 我很好，是回答 How are you 的标准答案；thanks 相当于 thank you 的简短随意说法。\n**语法**：fine 是形容词作表语，跟在 be 动词后说明状态；thanks 本是名词，口语里单独使用就表示「谢谢」。\n**整句意思**：我很好，多谢啦。"
   },
   {
    "en": "How is Tony?",
    "zh": "托尼好吗？",
    "words": {
     "how": {
-     "zh": "如何，怎样",
+     "zh": "怎样、如何（用于询问情况或身体近况）",
      "pos": "adv.",
-     "ipa": "/ˈhaʊ/"
+     "ipa": "/haʊ/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "tony": {
+     "zh": "托尼（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtəʊni/"
     }
    },
-   "explanation": "**句型**：How is + 人？询问第三者的近况，回答用 He's/She's fine, thanks.\n**语法**：主语 Tony 是第三人称单数，be 动词用 is。"
+   "explanation": "**重点单词**：how：怎样、如何，问别人的身体状况或近况；Tony：托尼，人名。\n**短语**：How is...? = 问候句型「……好吗？近况如何？」，回答常用 fine 或 well。\n**语法**：how 是疑问副词，置于句首引导特殊疑问句；is 是 be 动词第三人称单数形式，后接主语 Tony。\n**课文背景**：这是《新概念英语》第一册熟人见面的问候对话，英语中问候不在场的第三方常用 How is + 人名？\n**整句意思**：托尼最近身体怎么样？"
   },
   {
    "en": "He's fine, thanks.",
    "zh": "他很好，谢谢。",
    "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写形式，口语中常用）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
     "fine": {
-     "zh": "美好的",
+     "zh": "好的、不错的（此处特指身体健康状况良好）",
      "pos": "adj.",
-     "ipa": "/ˈfaɪn/"
+     "ipa": "/faɪn/"
     },
     "thanks": {
-     "zh": "谢谢",
-     "pos": "int.",
-     "ipa": "/θˈæŋks/"
+     "zh": "谢谢（thank you 的口语说法，回谢别人的关心）",
+     "pos": "interj.",
+     "ipa": "/θæŋks/"
     }
    },
-   "explanation": "**句型**：He's = He is；简答结构「主语 + be + fine/well」。\n**词组**：thanks 置于句末，语气比 thank you 轻松。"
+   "explanation": "**重点单词**：fine：身体好、不错，回答 How is...? 的高频词；thanks：谢谢，口语中最常用的道谢说法。\n**短语**：He's = He is 的缩写形式；Fine, thanks = 回应问候的固定答语。\n**语法**：fine 是形容词，跟在 be 动词后作表语，说明主语的身体状态；thanks 用逗号与句子隔开，是礼貌的补充语。\n**整句意思**：他挺好的，多谢关心。"
   },
   {
    "en": "How's Emma?",
    "zh": "埃玛好吗？",
    "words": {
     "how's": {
-     "zh": "如何，怎样",
-     "pos": "adv.",
-     "ipa": "/ˈhaʊ/"
+     "zh": "……好吗（how is 的缩写，口语问候用语）",
+     "pos": "phr.",
+     "ipa": "/haʊz/"
+    },
+    "emma": {
+     "zh": "埃玛（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈemə/"
     }
    },
-   "explanation": "**语法**：How's = How is，与 How is Tony? 同一句型，用缩写形式。\n**词组**：How's + 人？询问他人近况。"
+   "explanation": "**重点单词**：how's：how is 的缩写，问「……好吗」；Emma：埃玛，女子名。\n**短语**：How's...? 与 How is...? 意思完全相同，缩写形式在口语中更常用。\n**语法**：疑问词 how 提前构成特殊疑问句；how's 后接人名 Emma 作主语。\n**整句意思**：埃玛最近好吗？"
   },
   {
    "en": "She's very well, too, Helen.",
    "zh": "她也很好，海伦。",
    "words": {
+    "she's": {
+     "zh": "她是（she is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "very": {
+     "zh": "很、非常（副词，加强后面形容词的程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "well": {
-     "zh": "身体好",
+     "zh": "好、健康的（此处作形容词，指身体好）",
      "pos": "adj.",
-     "ipa": "/ˈwɛl/"
+     "ipa": "/wel/"
+    },
+    "too": {
+     "zh": "也（放在句尾，表示与前面提到的人情况相同）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "helen": {
+     "zh": "海伦（女子名，句尾作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈhelən/"
     }
    },
-   "explanation": "**语法**：She's = She is；too「也」置于句末，前面加逗号。\n**词组**：Helen 为句末呼语，用逗号隔开；句末 too 表「也」，否定句用 either。"
+   "explanation": "**重点单词**：well：好，这里指身体健康，是形容词用法；too：也，表示埃玛和前面说的托尼一样好；Helen：海伦，是说话人称呼对方的名字。\n**短语**：very well = 身体很好；too 放句尾且常用逗号隔开，如 She's well, too.\n**语法**：well 在此是形容词（指健康），不是副词；Helen 是称呼语，用逗号与句子主体隔开。\n**整句意思**：她身体也很棒，海伦。"
   },
   {
    "en": "Goodbye, Helen.",
    "zh": "再见，海伦。",
    "words": {
     "goodbye": {
-     "zh": "再见",
-     "pos": "int.",
-     "ipa": "/ɡˌʊdbˈaɪ/"
+     "zh": "再见（分别时的告别用语）",
+     "pos": "interj.",
+     "ipa": "/ˌɡʊdˈbaɪ/"
+    },
+    "helen": {
+     "zh": "海伦（女子名，此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈhelən/"
     }
    },
-   "explanation": "**语法**：呼语 Helen 置于告别语之后，用逗号隔开。\n**词组**：goodbye「再见」，告别用语，比 bye 正式。"
+   "explanation": "**重点单词**：goodbye：再见，最常用的告别语，可简称 bye 或 bye-bye（更随意）。\n**短语**：Goodbye + 称呼 = 向某人告别，称呼前常有逗号停顿。\n**语法**：这是一个感叹性的告别省略句，没有完整的主谓结构；Helen 作呼语，朗读时语调在逗号处自然停顿。\n**整句意思**：再见啦，海伦。"
   },
   {
    "en": "Nice to see you.",
    "zh": "见到你真高兴。",
    "words": {
+    "nice": {
+     "zh": "令人愉快的、好的（表示见到对方心里高兴）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "to": {
+     "zh": "（不定式标记，后接动词原形）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
     "see": {
-     "zh": "见",
+     "zh": "看见、见到（强调看到的结果）",
      "pos": "v.",
-     "ipa": "/ˈsi/"
+     "ipa": "/siː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，主格宾格同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**句型**：省略句，完整形式为 (It's) nice to see you。\n**词组**：see 用于与已认识的人见面，meet 用于初次见面（Nice to meet you）；本句是熟人见面时的问候语，表示「见到你真高兴」，告别时也可这样说。"
+   "explanation": "**重点单词**：nice：令人愉快的，表示好感受；see：见到，强调看见的结果。\n**短语**：Nice to see you = (It's) nice to see you，熟人见面寒暄用语；与初次见面用的 Nice to meet you 不同，see you 用于已认识的人。\n**语法**：句首省略了主语和系动词 It's；「be + 形容词 + to do」结构中，不定式 to see you 说明产生 nice 这种感受的原因。\n**整句意思**：能见到你真高兴。"
   },
   {
    "en": "Nice to see you, too, Steven.",
    "zh": "我见到你也很高兴，史蒂文。",
    "words": {
+    "nice": {
+     "zh": "高兴的、令人愉快的（见面寒暄时表示见到对方很开心）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "to": {
+     "zh": "（不定式符号，后接动词原形构成 to do 结构）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
     "see": {
-     "zh": "见",
+     "zh": "看见、见到（此指与人见面相见，而非单纯注视）",
      "pos": "v.",
-     "ipa": "/ˈsi/"
+     "ipa": "/siː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，主格与宾格同形，此处作 see 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "too": {
+     "zh": "也、同样（置于句尾，表示对方的情况同样适用于自己）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "Steven": {
+     "zh": "史蒂文（男子名，专有名词，此处是称呼对方的呼语）",
+     "pos": "n.",
+     "ipa": "/ˈstiːvn/"
     }
    },
-   "explanation": "**语法**：too「也」置于句末，前面加逗号；Steven 为句末呼语。\n**词组**：回应对方的 Nice to see you，加 too 表示「我也一样」。"
+   "explanation": "**重点单词**：nice：高兴的；see：见到；too：也；Steven：史蒂文（人名）。\n**短语**：Nice to see you = 见到你很高兴，是见面时的常用寒暄语；too 常放在句尾表示「也」，如 Me too「我也是」。\n**语法**：本句是省略句，完整形式为 (It's) nice to see you too。It 是形式主语，真正的主语是不定式短语 to see you，口语中 It's 常省略。句末的 Steven 是呼语，用逗号与句子隔开。\n**整句意思**：史蒂文，能见到你我也特别开心。"
   },
   {
    "en": "Goodbye.",
    "zh": "再见。",
    "words": {
     "goodbye": {
-     "zh": "再见",
-     "pos": "int.",
-     "ipa": "/ɡˌʊdbˈaɪ/"
+     "zh": "再见、再会（分别时说的告别语，由 good + bye 构成）",
+     "pos": "interj.",
+     "ipa": "/ˌɡʊdˈbaɪ/"
+    },
+    "good": {
+     "zh": "好的（goodbye 中的 good，原含「一路平安」的祝福意味）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "bye": {
+     "zh": "拜拜、回见（goodbye 的口语简称，用于熟人之间）",
+     "pos": "interj.",
+     "ipa": "/baɪ/"
     }
    },
-   "explanation": "**语法**：单个词独立成句的告别语。\n**词组**：回答也用 Goodbye.，口语可简化为 Bye."
+   "explanation": "**重点单词**：goodbye：再见，告别时最常用的客套话。\n**短语**：say goodbye to sb. = 向某人道别；bye / bye-bye 是 goodbye 的口语说法，语气更随意。\n**语法**：goodbye 是感叹词（interjection），可以单独成句，不需要主语和谓语动词。\n**整句意思**：好啦，那就再会啦，回头见！"
   }
  ]
 }

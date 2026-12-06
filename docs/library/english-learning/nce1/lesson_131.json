@@ -4,134 +4,630 @@
   {
    "en": "Where are you going to spend your holidays this year, Gary?",
    "zh": "加里，今年你们打算去哪里度假？",
-   "words": {},
-   "explanation": "**句型**：be going to do sth.「打算做某事」，表示计划；Where 引导特殊疑问句。\n**词组**：spend one's holidays「度假」；this year「今年」。"
+   "words": {
+    "where": {
+     "zh": "哪里（疑问副词，用来询问地点）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 结构，表示计划要做的事）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "spend": {
+     "zh": "度过（指在某地度过假期等时间）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "your": {
+     "zh": "你的、你们的（第二人称物主代词，此指“你们的”）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "holidays": {
+     "zh": "假期、假日（holiday 的复数，常指较长的休假）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪz/"
+    },
+    "this year": {
+     "zh": "今年（指说话时所在的这一年）",
+     "pos": "phr.",
+     "ipa": "/ðɪs jɪə/"
+    },
+    "gary": {
+     "zh": "加里（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɡæri/"
+    }
+   },
+   "explanation": "**重点单词**：spend：度过（假期）；holidays：假期；where：哪里。\n**短语**：be going to do sth = 打算做某事；spend one's holidays = 度假；this year = 今年。\n**语法**：特殊疑问句，疑问词 where 放在句首；are you going to spend 用“be going to + 动词原形”结构，表示已经计划、打算要做的将来动作。\n**整句意思**：加里，今年假期你们准备上哪儿过呀？"
   },
   {
    "en": "We may go abroad.",
    "zh": "我们可能到国外去。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "may": {
+     "zh": "可能、也许（情态动词，表示没把握的推测）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "go": {
+     "zh": "去、前往",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
     "abroad": {
-     "zh": "国外",
+     "zh": "在国外、到国外（副词，指去外国）",
      "pos": "adv.",
-     "ipa": "/əbɹˈɔd/"
+     "ipa": "/əˈbrɔːd/"
+    },
+    "go abroad": {
+     "zh": "出国、去国外（固定搭配，abroad 前不加介词 to）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ əˈbrɔːd/"
     }
    },
-   "explanation": "**语法**：情态动词 may + 动词原形，表示可能性「可能」。\n**词组**：go abroad「出国」。"
+   "explanation": "**重点单词**：may：可能、也许；abroad：在国外、到国外。\n**短语**：go abroad = 出国、去国外（abroad 是副词，前面不加 to）。\n**语法**：may 是情态动词，表示“可能”，语气不肯定，后面必须接动词原形 go，正好呼应下文“还没拿定主意”。\n**整句意思**：我们没准儿会出国去玩。"
   },
   {
    "en": "I'm not sure.",
    "zh": "但我不敢肯定。",
-   "words": {},
-   "explanation": "**词组**：be (not) sure「（不）确定、（不）肯定」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "not": {
+     "zh": "不（否定副词，放在 be 动词后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "sure": {
+     "zh": "确定的、有把握的（be sure 表示肯定、确信）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "i'm": {
+     "zh": "I am 的缩写（口语中 be 动词常与主语缩写在一起）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "not sure": {
+     "zh": "不确定、拿不准（口语中表示犹豫的常用说法）",
+     "pos": "phr.",
+     "ipa": "/nɒt ʃʊə/"
+    }
+   },
+   "explanation": "**重点单词**：sure：确定的、有把握的；not sure：不确定。\n**短语**：be sure = 肯定、确信；I'm not sure = 我说不好、我不太确定（口语中表达犹豫的常用句）。\n**语法**：I'm 是 I am 的缩写，否定形式直接在 be 动词后加 not，即 I'm not...；这句是对上一句 may（可能）的补充，强调出国只是想法，还没定下来。\n**整句意思**：不过我也说不好。"
   },
   {
    "en": "My wife wants to go to Egypt.",
    "zh": "我妻子想到埃及去。",
    "words": {
-    "egypt": {
-     "zh": "埃及",
+    "my": {
+     "zh": "我的（第一人称物主代词，此指“我的妻子”）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性，对应 husband 丈夫）",
      "pos": "n.",
-     "ipa": "/ˈidʒəpt/"
+     "ipa": "/waɪf/"
+    },
+    "wants": {
+     "zh": "想要（want 的第三人称单数形式，want to do sth 想做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnts/"
+    },
+    "go": {
+     "zh": "去、前往",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "egypt": {
+     "zh": "埃及（非洲东北部国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈiːdʒɪpt/"
     }
    },
-   "explanation": "**句型**：want to do sth.「想做某事」；主语 My wife 是第三人称单数，want 加 -s。\n**词组**：go to + 地名「去某地」。"
+   "explanation": "**重点单词**：wife：妻子；wants：想要；Egypt：埃及。\n**短语**：want to do sth = 想要做某事；go to + 地点 = 去某地。\n**语法**：主语 my wife 是第三人称单数，一般现在时动词 want 要加 -s 变成 wants；wants 后接不定式 to go 作宾语，表示想做的事。\n**课文背景**：埃及位于非洲东北部，有金字塔、狮身人面像和尼罗河，是很多人向往的出境游目的地。\n**整句意思**：我太太想去埃及玩。"
   },
   {
    "en": "I'd like to go there, too.",
    "zh": "我也想去那儿。",
-   "words": {},
-   "explanation": "**句型**：would like to do sth.「想要做某事」，比 want to 委婉；I'd like = I would like。\n**词组**：there「那里」，副词前不加 to；too「也」，置于句末。"
+   "words": {
+    "i'd": {
+     "zh": "I would 的缩写（I'd like 表示“我想要”）",
+     "pos": "phr.",
+     "ipa": "/aɪd/"
+    },
+    "like": {
+     "zh": "想要、愿意（与 would 连用，语气比 want 委婉客气）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "go": {
+     "zh": "去、前往",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "there": {
+     "zh": "那儿、那里（副词，指上文提到的埃及）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "too": {
+     "zh": "也、还（用于肯定句句尾，前面常加逗号）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：like：想要；there：那儿；too：也。\n**短语**：would like to do sth = 想要做某事（比 want 语气更客气）；go there = 去那儿。\n**语法**：I'd 是 I would 的缩写；there 是副词，前面不加介词 to（说 go there，不说 go to there）；too 表示“也”，放在肯定句句尾。\n**整句意思**：其实我也挺想去那里的。"
   },
   {
    "en": "We can't make up our minds.",
    "zh": "我们还拿不定主意。",
-   "words": {},
-   "explanation": "**语法**：can't + 动词原形，表示「不能」。\n**词组**：make up one's mind「拿定主意」，主语是 we，故用 our minds。"
+   "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词，此指“我和妻子”）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can't": {
+     "zh": "不能（cannot 的缩写，情态动词 can 的否定式）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "make up": {
+     "zh": "做出、定下（与 mind 搭配构成固定短语）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数物主代词）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "minds": {
+     "zh": "主意、心思（mind 的复数，与 our 对应）",
+     "pos": "n.",
+     "ipa": "/maɪndz/"
+    },
+    "make up one's mind": {
+     "zh": "下定决心、拿定主意（固定短语，主语是复数时 mind 用复数 minds）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp wʌnz maɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：make up：做出、定下；minds：主意、心思；can't：不能。\n**短语**：make up one's mind = 下定决心、拿定主意；can't make up our minds = 拿不定主意。\n**语法**：can't 是 cannot 的缩写，情态动词后面要接动词原形 make；mind 与复数主语 we 保持一致，用 our minds 复数形式。\n**整句意思**：我们俩到现在还没决定下来呢。"
   },
   {
    "en": "Will you travel by sea or air?",
    "zh": "你们乘船去，还是乘飞机去？",
-   "words": {},
-   "explanation": "**句型**：选择疑问句，用 or 连接 by sea 和 (by) air 两个选项。\n**词组**：by sea「乘船」，by air「乘飞机」；by + 交通方式，中间不加冠词。"
+   "words": {
+    "will": {
+     "zh": "将、会（助动词，构成一般将来时，此处用于疑问句询问打算）",
+     "pos": "aux.",
+     "ipa": "/wɪl/"
+    },
+    "travel": {
+     "zh": "旅行、出行（前往某地）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "by": {
+     "zh": "乘、通过（表示出行方式）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "sea": {
+     "zh": "海（by sea 即乘船走海路）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    },
+    "or": {
+     "zh": "还是、或者（连接两个选项供对方选择）",
+     "pos": "conj.",
+     "ipa": "/ɔː(r)/"
+    },
+    "air": {
+     "zh": "空中（by air 即乘飞机，字面指走空中）",
+     "pos": "n.",
+     "ipa": "/eə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：travel：旅行、出行；by：乘、通过；sea：海；air：空中。\n**短语**：by sea = 乘船；by air = 乘飞机；travel by + 交通方式表示「乘……出行」。\n**语法**：will 表示将来的打算，构成一般疑问句 Will you...?；or 连接 sea 和 air 两个选项，是典型的选择疑问句，回答时需在两者中选一个。\n**整句意思**：你们打算坐船去，还是坐飞机去？"
   },
   {
    "en": "We may travel by sea.",
    "zh": "我们可能乘船去。",
-   "words": {},
-   "explanation": "**语法**：may + 动词原形，表示可能性。\n**词组**：by sea「乘船」。"
+   "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "may": {
+     "zh": "可能、也许（情态动词，表示不太确定的推测）",
+     "pos": "aux.",
+     "ipa": "/meɪ/"
+    },
+    "travel": {
+     "zh": "旅行、前往（此处指去某地的行程）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "by": {
+     "zh": "乘、通过（表示出行方式）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "sea": {
+     "zh": "海（by sea 即乘船）",
+     "pos": "n.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：may：可能；travel：旅行；by sea：乘船。\n**短语**：by sea = 乘船出行，同类表达还有 by air（乘飞机）、by train（坐火车）、by bus（坐公交）。\n**语法**：may + 动词原形表示「可能、也许」，语气不确定，说明还没最终决定怎么去，正好回应上句 will 的提问。\n**整句意思**：我们说不定会坐船去，还没定下来。"
   },
   {
    "en": "It's cheaper, isn't it?",
    "zh": "这更便宜些，是吗？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，遵循「前肯后否」：陈述部分肯定，疑问部分 isn't it? 否定。\n**语法**：cheaper 是 cheap 的比较级。"
+   "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，is 后接形容词作表语）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "cheaper": {
+     "zh": "更便宜的（cheap 的比较级，两者相比「更……」）",
+     "pos": "adj.",
+     "ipa": "/ˈtʃiːpə(r)/"
+    },
+    "isn't": {
+     "zh": "不是（is not 的缩写，用于句尾附加提问）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt/"
+    },
+    "it": {
+     "zh": "它（指代乘船这种出行方式）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：cheaper：更便宜的；isn't：不是（is not 的缩写）。\n**语法**：cheaper 是 cheap 的比较级，指乘船比乘飞机「更便宜」；句尾 isn't it? 是反意疑问句，前半句肯定 It's cheaper，后半句用否定提问，说话人心里预期对方会同意，相当于「对吧？不是吗？」。\n**整句意思**：坐船更便宜一些，对吧？"
   },
   {
    "en": "It may be cheaper, but it takes a long time.",
    "zh": "可能是便宜些，但花的时间长。",
-   "words": {},
-   "explanation": "**句型**：may be「可能是」；but 连接两个分句，表示转折。\n**词组**：take a long time「花费很长时间」，it 指乘船这件事。"
+   "words": {
+    "may": {
+     "zh": "可能、固然可能（情态动词，此处先承认对方说的有道理）",
+     "pos": "aux.",
+     "ipa": "/meɪ/"
+    },
+    "cheaper": {
+     "zh": "更便宜的（cheap 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈtʃiːpə(r)/"
+    },
+    "but": {
+     "zh": "但是（连词，表转折，引出相反的意见）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "takes": {
+     "zh": "花费、需要（take 的第三人称单数，指占用时间）",
+     "pos": "v.",
+     "ipa": "/teɪks/"
+    },
+    "a long time": {
+     "zh": "很长时间（表示一段长的时长）",
+     "pos": "phr.",
+     "ipa": "/ə lɒŋ taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：may：可能；but：但是；takes：花费（时间）。\n**短语**：take a long time = 花很长时间；It takes + 时间表示「做某事需要多少时间」。\n**语法**：It may be cheaper 先让步承认「可能便宜」，but 转折引出缺点；it 指代「坐船这件事」，作句子的形式主语；takes 用一般现在时，陈述客观事实。\n**整句意思**：便宜是可能便宜，可就是要花好多时间。"
   },
   {
    "en": "I'm sure you'll enjoy yourselves.",
    "zh": "我肯定你们一定会玩得很痛快。",
-   "words": {},
-   "explanation": "**句型**：I'm sure (that)...「我肯定……」，后接省略 that 的宾语从句。\n**词组**：enjoy oneself「玩得痛快」，主语 you 对应 yourselves。"
+   "words": {
+    "I'm": {
+     "zh": "我是（I am 的缩写）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sure": {
+     "zh": "确信的、肯定的（be sure 表示「确信、有把握」）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
+    },
+    "you'll": {
+     "zh": "你们将（you will 的缩写，表示将来）",
+     "pos": "phr.",
+     "ipa": "/juːl/"
+    },
+    "enjoy": {
+     "zh": "享受、玩得开心（enjoy 后接反身代词表示玩得愉快）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "yourselves": {
+     "zh": "你们自己（you 的复数反身代词，与 enjoy 搭配使用）",
+     "pos": "pron.",
+     "ipa": "/jɔːˈselvz/"
+    }
+   },
+   "explanation": "**重点单词**：sure：肯定的；enjoy：享受、玩得开心；yourselves：你们自己。\n**短语**：enjoy oneself = 玩得开心、过得愉快（反身代词随主语变化：我自己用 myself，你们用 yourselves）；be sure + 从句 = 确信……。\n**语法**：I'm sure 后接省略了 that 的宾语从句 you'll enjoy yourselves；从句用 will 将来时，表示对尚未发生的旅程的乐观预测。\n**整句意思**：我相信你们这趟一定会玩得很开心。"
   },
   {
    "en": "Don't be so sure.",
    "zh": "别那么肯定。",
-   "words": {},
-   "explanation": "**句型**：否定祈使句 Don't + be + 形容词。\n**词组**：so「那么」，修饰形容词 sure。"
+   "words": {
+    "don't": {
+     "zh": "不要（do not 的缩写，构成否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "be": {
+     "zh": "是、保持（祈使句中必须用动词原形 be）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "so": {
+     "zh": "这么、那么（表示程度深）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "sure": {
+     "zh": "肯定的、有把握的（be sure 感到有把握）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：sure：肯定；so：那么；don't：不要。\n**语法**：否定祈使句结构为 Don't + 动词原形，主语 you 被省略；be sure 是「系动词 be + 形容词」结构，祈使句里的 be 不能省略。\n**课文背景**：这是一句常用口语回应，意思是「别把话说得太满」，暗示事情未必像对方想的那么顺利，为下文的转折埋下伏笔。\n**整句意思**：别那么有把握，别高兴得太早。"
   },
   {
    "en": "We might not go anywhere.",
    "zh": "我们可能哪里也去不成。",
-   "words": {},
-   "explanation": "**语法**：might + not + 动词原形；might 表示的可能性比 may 更不确定。\n**词组**：not...anywhere「哪里也不去」。"
+   "words": {
+    "we": {
+     "zh": "我们（说话人把自己和同伴都包括在内）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "might": {
+     "zh": "可能、也许（情态动词，表示把握不大的推测）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "not": {
+     "zh": "不（否定词，此处在否定 might，即\"可能不\"）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "go": {
+     "zh": "去、前往（某处）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "anywhere": {
+     "zh": "任何地方（常用于否定句，not...anywhere 即\"哪儿也不\"）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweə/"
+    }
+   },
+   "explanation": "**重点单词**：might：可能（语气比 may 更没把握）；anywhere：任何地方。\n**语法**：might 是情态动词，后面必须接动词原形 go；anywhere 多用于否定句，not...anywhere = 哪儿也去不了，不能说 not...somewhere。\n**课文背景**：一家人商量外出度假，说话人先泄了气，觉得这趟旅行多半要泡汤，与下文妻子的连环追问形成\"一愁一问\"的呼应。\n**整句意思**：我们说不定连一个地方都去不成。"
   },
   {
    "en": "My wife always worries too much.",
    "zh": "我妻子总是担心这担心那的。",
    "words": {
+    "wife": {
+     "zh": "妻子、太太（my wife 即\"我妻子\"，口语也可说\"我老婆\"）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "always": {
+     "zh": "总是、老是（频度副词，常与一般现在时连用，置于实义动词之前）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "worries": {
-     "zh": "担忧",
+     "zh": "担心、发愁（worry 的第三人称单数，y 变 i 加 -es）",
      "pos": "v.",
-     "ipa": "/ˈwɝi/"
+     "ipa": "/ˈwʌriz/"
+    },
+    "too": {
+     "zh": "太、过于（表示程度超过了合适的限度）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "much": {
+     "zh": "多、很（与 too 连用成 too much，此处修饰动词表示\"操心过头\"）",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
     }
    },
-   "explanation": "**语法**：主语 My wife 是第三人称单数，一般现在时 worry 变为 worries。\n**词组**：worry too much「担心太多」。"
+   "explanation": "**重点单词**：always：总是；worries：担心、发愁。\n**短语**：worry too much = 想得太多、操心过度；too much 在句中修饰动词 worry，表示程度过分。\n**语法**：always + 一般现在时，表示经常性、习惯性的行为；主语 my wife 是第三人称单数，worry 须变 worries。\n**整句意思**：我老婆就是爱瞎操心，老是把小事想得特别重。"
   },
   {
    "en": "Who's going to look after the dog?",
    "zh": "谁来照看狗啦？",
-   "words": {},
-   "explanation": "**句型**：Who's going to = Who is going to，be going to 表示打算；who 作主语，用陈述句语序。\n**词组**：look after「照看、照料」。"
+   "words": {
+    "who's": {
+     "zh": "谁将要（who is 的缩写，who 是疑问代词，'s 即 is）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "going to": {
+     "zh": "将、就要（be going to do sth 表示打算做或即将发生的事）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "look after": {
+     "zh": "照看、照料（固定短语，后直接接名词，不加分词）",
+     "pos": "phr.",
+     "ipa": "/lʊk ˈɑːftə/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指自家那条狗）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dog": {
+     "zh": "狗（此指家里养的宠物狗）",
+     "pos": "n.",
+     "ipa": "/dɒɡ/"
+    }
+   },
+   "explanation": "**重点单词**：who's：谁将要；look after：照看。\n**短语**：be going to do = 将要做某事；look after = 照看、照料，介词 after 不可省。\n**语法**：Who's = Who is，疑问词 who 在句中作主语；is going to look after 是\"be going to + 动词原形\"的将来结构，全句为特殊疑问句。\n**整句意思**：到时候谁来帮咱们喂狗遛狗呀？"
   },
   {
    "en": "Who's going to look after the house?",
    "zh": "谁来看管房子啦？",
-   "words": {},
-   "explanation": "**句型**：be going to + 动词原形，表示打算；who 作主语，谓语用单数 is。\n**词组**：look after「看管、照料」。"
+   "words": {
+    "house": {
+     "zh": "房子、住宅（此指自己家人住的房屋）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "look after": {
+     "zh": "看管、照看（此处指主人外出时替人留意房屋安全）",
+     "pos": "phr.",
+     "ipa": "/lʊk ˈɑːftə/"
+    },
+    "who's": {
+     "zh": "谁将要（who is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "going to": {
+     "zh": "将、就要（表示将来的安排）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指自家的房子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    }
+   },
+   "explanation": "**重点单词**：house：房子、住宅。\n**短语**：look after the house = 看管房子，指人不在家时房屋没人照看，容易失窃或出事。\n**语法**：句式与上句完全相同：Who's going to...？三句连用构成排比反问，层层叠加，把\"琐事一大堆\"的语气推到顶点。\n**整句意思**：家里没了人，房子交给谁看着呀？"
   },
   {
    "en": "Who's going to look after the garden?",
    "zh": "谁来照料花园啦？",
-   "words": {},
-   "explanation": "**句型**：who 引导特殊疑问句，who 作主语，用陈述句语序。\n**词组**：look after「照料」。"
+   "words": {
+    "garden": {
+     "zh": "花园、园子（英国住宅常带的小花园，需浇水修剪）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "look after": {
+     "zh": "照料、打理（此处指给花草浇水、修剪等日常照管）",
+     "pos": "phr.",
+     "ipa": "/lʊk ˈɑːftə/"
+    },
+    "who's": {
+     "zh": "谁将要（who is 的缩写）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "going to": {
+     "zh": "将、就要（be going to 表将来）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指自家的花园）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    }
+   },
+   "explanation": "**重点单词**：garden：花园、园子。\n**短语**：look after = 照料、打理；look after the garden 指人出门后没人给花浇水、修剪花木。\n**语法**：这是排比句三连问的最后一句，与前两句句式相同，语气层层递进；注意 look after 是动词短语，后接名词时不需要再加介词。\n**整句意思**：花园里的花草没人浇水打理可怎么办？"
   },
   {
    "en": "We have this problem every year.",
    "zh": "我们每年都碰到这类问题。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + every year，表示经常发生。\n**词组**：every year「每年」。"
+   "words": {
+    "have": {
+     "zh": "遇到、碰到（此指\"碰上\"麻烦事，不是\"拥有\"）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "this": {
+     "zh": "这、这种（指代前文所说的那类出门前的麻烦）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "problem": {
+     "zh": "问题、麻烦事（此指出行前照看猫狗房屋之类的琐事）",
+     "pos": "n.",
+     "ipa": "/ˈprɒbləm/"
+    },
+    "every": {
+     "zh": "每一、每个（与单数名词连用，强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "year": {
+     "zh": "年（every year 即\"年年、每一年\"）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    }
+   },
+   "explanation": "**重点单词**：problem：麻烦事；have：此处意为\"碰到、遇上\"，不译作\"有\"。\n**短语**：every year = 每年；have a problem = 碰到问题、遇上麻烦。\n**语法**：一般现在时 + every year，表示年年重复的惯常情况；this problem 回指前文一连串的\"谁来照看\"问题，是总结性的话。\n**整句意思**：每回一到要出门的时候，我们都得为这些琐事发愁。"
   },
   {
    "en": "In the end, we stay at home and look after everything!",
    "zh": "末了，我们呆在家里来照看一切！",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 stay 和 look after。\n**词组**：in the end「最后、末了」，置于句首；stay at home「待在家里」。"
+   "words": {
+    "in the end": {
+     "zh": "最后、到头来（经过一系列过程后最终的结局）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ˈend/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "stay": {
+     "zh": "呆、停留（留在某处不离开，此处指留在家里）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "at home": {
+     "zh": "在家（固定介词短语，表示待在家里）",
+     "pos": "phr.",
+     "ipa": "/ət ˈhəʊm/"
+    },
+    "and": {
+     "zh": "并且、然后（连接 stay 和 look after 两个并列动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "look after": {
+     "zh": "照看、照料（固定短语动词，相当于 take care of）",
+     "pos": "phr.",
+     "ipa": "/lʊk ˈɑːftə/"
+    },
+    "everything": {
+     "zh": "一切、所有事情（此处指家中全部事务）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：in the end：最后、到头来；stay：呆在；look after：照看；everything：一切。\n**短语**：in the end = 最后、终于；stay at home = 呆在家里；look after = 照看、照料（相当于 take care of）。\n**语法**：一般现在时 stay / look after 表示每次都如此的习惯性结果；and 连接两个并列谓语，共用主语 we；句末感叹号传达说话人无可奈何、略带抱怨的语气。\n**整句意思**：到头来，每次都是我们留在家里，把所有的事情都照管好！"
   }
  ]
 }

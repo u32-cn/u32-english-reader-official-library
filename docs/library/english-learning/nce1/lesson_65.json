@@ -4,167 +4,477 @@
   {
    "en": "What are you going to do this evening, Jill?",
    "zh": "今晚你打算干什么，吉尔？",
-   "words": {},
-   "explanation": "**句型**：be going to + 动词原形，表示打算、计划；疑问句把 be 提前，to 后接动词原形。\n**词组**：this evening「今天晚上」，前不加介词。"
+   "words": {
+    "what": {
+     "zh": "什么（用于询问事物或活动）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指对话中的吉尔）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "going to do": {
+     "zh": "打算做、准备做（be going to 结构，表示计划或打算）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə duː/"
+    },
+    "this evening": {
+     "zh": "今天晚上（指说话当天的晚间时段）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ˈiːvnɪŋ/"
+    },
+    "Jill": {
+     "zh": "吉尔（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/dʒɪl/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；going to do：打算做；this evening：今晚；Jill：吉尔（女孩名）。\n**短语**：be going to do = 打算做某事（表示事先已有的计划）；this evening = 今天晚上。\n**语法**：\"What are you going to do?\" 是询问对方计划、打算的常用句型，be going to 用现在进行时的形式表达将来的打算，疑问词 what 提前构成特殊疑问句。\n**整句意思**：吉尔，你今天晚上有什么安排？"
   },
   {
    "en": "I'm going to meet some friends, Dad.",
    "zh": "我打算去看几个朋友，爸爸。",
    "words": {
-    "dad": {
-     "zh": "爸（儿语）",
+    "going to": {
+     "zh": "打算、将要（与 be 动词连用表示计划）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tuː/"
+    },
+    "meet": {
+     "zh": "会面、与……碰面（此处指和朋友相聚）",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "some": {
+     "zh": "一些、几个（用于复数名词前，数量不确切）",
+     "pos": "det.",
+     "ipa": "/sʌm/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数形式，指多个朋友）",
      "pos": "n.",
-     "ipa": "/ˈdæd/"
+     "ipa": "/frendz/"
+    },
+    "Dad": {
+     "zh": "爸爸、老爸（对父亲的亲昵称呼，专有名词）",
+     "pos": "n.",
+     "ipa": "/dæd/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形，陈述计划；I'm = I am。\n**词组**：meet some friends「见几个朋友」。"
+   "explanation": "**重点单词**：meet：见面、相聚；some：几个；Dad：爸爸（孩子对父亲的口语称呼）。\n**短语**：meet some friends = 去见几个朋友；be going to = 打算。\n**语法**：I'm going to meet... 是 I am going to meet 的缩写形式，be going to 结构表示说话人已经想好的近期计划。\n**整句意思**：爸爸，我约了几个朋友，打算去跟他们聚一聚。"
   },
   {
    "en": "You mustn't come home late. You must be home at half past ten.",
    "zh": "你不准回家太晚，你必须在10点半到家。",
-   "words": {},
-   "explanation": "**语法**：mustn't「不准」表示禁止，must「必须」表示义务，两句形成对比。\n**词组**：come home「回家」，home 是副词，前面不加 to；be home「到家、在家」；at half past ten「十点半」，时刻前用 at。"
+   "words": {
+    "mustn't": {
+     "zh": "不准、不许（must not 的缩写，语气强烈的禁止）",
+     "pos": "modal.",
+     "ipa": "/ˈmʌsnt/"
+    },
+    "come home": {
+     "zh": "回家、到家（指从外面回到家里）",
+     "pos": "phr.",
+     "ipa": "/kʌm həʊm/"
+    },
+    "late": {
+     "zh": "晚、迟（此处指回家的时间太晚）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
+    },
+    "must": {
+     "zh": "必须、一定要（表示义务或命令，语气坚定）",
+     "pos": "modal.",
+     "ipa": "/mʌst/"
+    },
+    "be home": {
+     "zh": "到家、待在家里（home 为副词，前面不加介词）",
+     "pos": "phr.",
+     "ipa": "/biː həʊm/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻前，如 at ten）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "half past ten": {
+     "zh": "十点半（英式时间表达法，10:30）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːf pɑːst ˈten/"
+    }
+   },
+   "explanation": "**重点单词**：mustn't：不准、禁止；must：必须；late：晚；half past ten：十点半。\n**短语**：come home late = 回家太晚；at half past ten = 在十点半。\n**语法**：mustn't 与 must 都是情态动词，后面直接跟动词原形；mustn't 表示明令禁止（绝对不要做），must 表示义务（一定要做），两者语气都很强硬。时刻前用介词 at，half past ten 即十点过半小时。\n**课文背景**：这是父亲在女儿吉尔出门前给她定的规矩，体现父亲对孩子晚归的担心。\n**整句意思**：你可不许回来得太晚，十点半之前必须到家。"
   },
   {
    "en": "I can't get home so early, Dad!",
    "zh": "这么早我到不了家，爸爸！",
    "words": {
-    "dad": {
-     "zh": "爸（儿语）",
+    "can't": {
+     "zh": "不能、没办法（cannot 的缩写，表示做不到）",
+     "pos": "modal.",
+     "ipa": "/kɑːnt/"
+    },
+    "get": {
+     "zh": "到达、抵达（get home 即到家）",
+     "pos": "v.",
+     "ipa": "/get/"
+    },
+    "home": {
+     "zh": "家（此处为副词，修饰动词，前面不加介词）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "so": {
+     "zh": "这么、如此（表示程度）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "early": {
+     "zh": "早、提早（指时间早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "Dad": {
+     "zh": "爸爸（呼语，用来称呼对方）",
      "pos": "n.",
-     "ipa": "/ˈdæd/"
+     "ipa": "/dæd/"
     }
    },
-   "explanation": "**语法**：can't + 动词原形，表示「不能」；so 修饰 early，表示程度「这么」。\n**词组**：get home「到家」；so early「这么早」。"
+   "explanation": "**重点单词**：can't：不能；get：到达；so early：这么早。\n**短语**：get home = 到家；so early = 这么早。\n**语法**：get 在此表示\"到达\"，get home 中 home 是副词作状语，所以不加介词（不能说 get to home）。can't 表示客观上办不到。\n**整句意思**：那么早我根本回不了家呀，爸爸！"
   },
   {
    "en": "Can I have the key to the front door please?",
    "zh": "我能带上前门的钥匙吗？",
    "words": {
+    "can": {
+     "zh": "能、可以（用于礼貌地请求许可）",
+     "pos": "modal.",
+     "ipa": "/kæn/"
+    },
+    "have": {
+     "zh": "拿、带、使用（此处不指长期拥有）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
     "key": {
-     "zh": "钥匙",
+     "zh": "钥匙（开锁用的金属小器具）",
      "pos": "n.",
-     "ipa": "/ˈki/"
+     "ipa": "/kiː/"
+    },
+    "to": {
+     "zh": "的（表示所属关系，如钥匙、答案所属的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "front door": {
+     "zh": "前门、大门（房屋正面的主要出入口）",
+     "pos": "phr.",
+     "ipa": "/ˌfrʌnt ˈdɔː/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：Can I + 动词原形？请求许可。\n**词组**：the key to the front door「前门的钥匙」，key 后接介词 to 表示「……的钥匙」；have sth.「拿到某物」。"
+   "explanation": "**重点单词**：can：可以（请求许可）；have：拿、带着；key：钥匙；front door：前门。\n**短语**：the key to the front door = 前门的钥匙（key 与介词 to 搭配表所属）；Can I have...? = 我能……吗？（请求句型）。\n**语法**：\"Can I have...?\" 是向对方请求许可的固定句型，can 在此不表能力而表请求允许；the key 后用介词 to 引出所属对象，不说 the key of the door。\n**整句意思**：请问我能拿上前门的钥匙吗？"
   },
   {
    "en": "No, you can't.",
    "zh": "不行，你不能带。",
-   "words": {},
-   "explanation": "**语法**：情态动词的简短否定回答，用 can't，与问句的 can 保持一致。"
+   "words": {
+    "no": {
+     "zh": "不、不行（表示拒绝的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，指吉尔）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "can't": {
+     "zh": "不可以、不能（cannot 的缩写，回应请求）",
+     "pos": "modal.",
+     "ipa": "/kɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不行（表示拒绝）；can't：不可以。\n**短语**：No, you can't. = 对 \"Can I...?\" 类请求的固定否定回答。\n**语法**：上句用 Can 提问，答句也用 can't 作答，情态动词前后呼应；No 加强拒绝语气，完整形式是 No, you can't have the key.\n**整句意思**：不行，这钥匙你不能拿。"
   },
   {
    "en": "Jill's eighteen years old, Tom. She's not a baby.",
    "zh": "吉尔都18岁了，汤姆。她不是小孩子了。",
    "words": {
+    "jill": {
+     "zh": "吉尔（女子名，专有名词，指对话中父母18岁的女儿）",
+     "pos": "n.",
+     "ipa": "/dʒɪl/"
+    },
+    "eighteen": {
+     "zh": "十八（数字18，此处指年龄）",
+     "pos": "num.",
+     "ipa": "/ˌeɪˈtiːn/"
+    },
+    "years": {
+     "zh": "年、岁（year 的复数，与数字连用表示年龄）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "old": {
+     "zh": "……岁的（与数字和 years 连用构成表年龄的固定说法）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "tom": {
+     "zh": "汤姆（男子名，专有名词，此处是妻子对丈夫的称呼）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    },
+    "she's": {
+     "zh": "她是（she is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
     "baby": {
-     "zh": "婴儿",
+     "zh": "婴儿、小孩子（指年幼、需要大人照顾的孩子）",
      "pos": "n.",
      "ipa": "/ˈbeɪbi/"
     }
    },
-   "explanation": "**语法**：数词 + years old 表示年龄；She's not = She is not，be 动词否定。\n**词组**：eighteen years old「十八岁」。"
+   "explanation": "**重点单词**：eighteen：十八；years old：……岁；baby：小孩子、婴儿。\n**语法**：Jill's = Jill is；\"数字 + years old\" 是英语表达年龄的固定句式，如 eighteen years old 十八岁；否定句 She's not a baby 直接在 be 动词后加 not。\n**课文背景**：妈妈觉得18岁的吉尔已经长大成人，不是小孩子了，正劝丈夫汤姆放心地把家门钥匙交给女儿。\n**整句意思**：吉尔都满18岁了，汤姆，她早就不是小娃娃了。"
   },
   {
    "en": "Give her the key.",
    "zh": "把钥匙给她吧。",
    "words": {
+    "give": {
+     "zh": "给、递给（把东西交到别人手里）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，此处作间接宾语，即\"给她\"）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那把家门钥匙）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "key": {
-     "zh": "钥匙",
+     "zh": "钥匙（开锁用的东西，此处指家门钥匙）",
      "pos": "n.",
-     "ipa": "/ˈki/"
+     "ipa": "/kiː/"
     }
    },
-   "explanation": "**句型**：祈使句；give + 间接宾语 + 直接宾语，双宾语结构。\n**词组**：give sb. sth. = give sth. to sb.「把某物给某人」。"
+   "explanation": "**重点单词**：give：给；key：钥匙；her：她。\n**语法**：这是祈使句，省略了主语 you，以动词原形 give 开头，表示请求或指令。\n**短语**：give sb. sth.「给某人某物」= give sth. to sb.，本句中 her 是间接宾语，the key 是直接宾语，属于双宾语结构。\n**整句意思**：把家门钥匙交给她吧。"
   },
   {
    "en": "She always comes home early.",
    "zh": "她总早早回家的。",
-   "words": {},
-   "explanation": "**语法**：一般现在时表示习惯性动作；频度副词 always 放在实义动词前；主语第三人称单数，come 加 -s。\n**词组**：come home early「早早回家」。"
+   "words": {
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "always": {
+     "zh": "总是、一向（频率副词，表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "comes": {
+     "zh": "来、回到（come 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/kʌmz/"
+    },
+    "home": {
+     "zh": "家、到家（此处作副词，意为\"回到家\"，前面不加 to）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "early": {
+     "zh": "早、提早（比平常时间早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    }
+   },
+   "explanation": "**重点单词**：always：总是；early：早；comes home：回家。\n**语法**：一般现在时，主语 She 是第三人称单数，动词 come 要加 -s 变成 comes；频率副词 always 放在实义动词 comes 之前。\n**短语**：come home「回家」，home 在此是副词，前面不加介词 to。\n**整句意思**：她每次都是很早就到家的。"
   },
   {
    "en": "Oh, all right!",
    "zh": "那么，好吧！",
-   "words": {},
-   "explanation": "**语法**：Oh 为感叹词；all right 此处作感叹答语，表示同意或让步。\n**词组**：all right「好吧、行」。"
+   "words": {
+    "oh": {
+     "zh": "哦、唉（感叹词，表示语气转变或让步）",
+     "pos": "interj.",
+     "ipa": "/əʊ/"
+    },
+    "all": {
+     "zh": "完全、十分（加强语气，与 right 连用成固定说法）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "right": {
+     "zh": "好的、行的（all right 表示同意对方）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "all right": {
+     "zh": "好吧、行啦（口语中表示勉强同意）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    }
+   },
+   "explanation": "**重点单词**：all right：好吧、行，表示勉强同意。\n**语法**：这是口语感叹句，Oh 表示语气的转变，说话人（爸爸）从不放心转为让步答应。\n**整句意思**：唉，行吧，就依你！"
   },
   {
    "en": "Here you are. But you mustn't come home after a quarter past eleven. Do you hear?",
    "zh": "拿去。但你不能超过11点1刻回家。听见了吗？",
    "words": {
-    "hear": {
-     "zh": "听见",
+    "here": {
+     "zh": "这里（Here you are 是递东西给别人时的常用语）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "but": {
+     "zh": "但是（表示转折，引出后面的要求）",
+     "pos": "conj.",
+     "ipa": "/bət/"
+    },
+    "mustn't": {
+     "zh": "不许、不能（情态动词 must not 的缩写，表示强烈禁止）",
      "pos": "v.",
-     "ipa": "/ˈhiɹ/"
+     "ipa": "/ˈmʌsnt/"
+    },
+    "after": {
+     "zh": "在……之后（表示时间上晚于某时刻）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "quarter": {
+     "zh": "一刻钟、四分之一（a quarter = 15分钟）",
+     "pos": "n.",
+     "ipa": "/ˈkwɔːtə/"
+    },
+    "past": {
+     "zh": "过（用于报时间，表示\"几点过几分\"）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "eleven": {
+     "zh": "十一（数字11，此处指晚上11点）",
+     "pos": "num.",
+     "ipa": "/ɪˈlevn/"
+    },
+    "hear": {
+     "zh": "听见、听到（强调听的结果，此处带叮嘱口气）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
     }
    },
-   "explanation": "**句型**：Here you are. 递东西时的常用语「给你」；Do you hear? 是附加的强调问句「听见了吗？」。\n**词组**：a quarter past eleven「十一点一刻」，past 表示「过（几点）」；after + 时刻「过了……」；mustn't + 动词原形。"
+   "explanation": "**重点单词**：mustn't：不许、禁止；quarter：一刻钟；hear：听见。\n**短语**：Here you are「给你/拿去」，递东西时的常用语；a quarter past eleven「十一点一刻」即 11:15；after + 时间点表示\"过了某时刻\"。\n**语法**：mustn't 是 must not 的缩写，情态动词后接动词原形 come，表示强烈的禁止；Do you hear? 是口语中加强语气的问句，提醒对方务必记住要求。\n**整句意思**：钥匙给你。但记住，晚上十一点一刻以后就不许回家了，听见没？"
   },
   {
    "en": "Yes, Dad.",
    "zh": "听见了，爸爸。",
    "words": {
+    "yes": {
+     "zh": "是、好的（表示答应、服从对方的要求）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
     "dad": {
-     "zh": "爸（儿语）",
+     "zh": "爸爸（对父亲亲昵的口语称呼，daddy 的口语形式）",
      "pos": "n.",
-     "ipa": "/ˈdæd/"
+     "ipa": "/dæd/"
     }
    },
-   "explanation": "**语法**：用 Yes 作简短肯定回答，回应上句的 Do you hear?。"
+   "explanation": "**重点单词**：yes：是、好的，表示答应；dad：爸爸。\n**语法**：Yes 是对上句 Do you hear? 的简短肯定回答，口语中常省略完整句子，只答 Yes。\n**课文背景**：吉尔答应了爸爸的规定，表示自己会记住晚上回家的截止时间。\n**整句意思**：知道啦，爸爸。"
   },
   {
    "en": "Thanks, Mum.",
    "zh": "谢谢，妈妈。",
    "words": {
+    "thanks": {
+     "zh": "谢谢（口语中 thank you 的简略说法，用来表达感谢）",
+     "pos": "interj.",
+     "ipa": "/θæŋks/"
+    },
     "mum": {
-     "zh": "妈妈",
+     "zh": "妈妈（英式英语中对母亲的亲昵称呼，美式常拼作 Mom）",
      "pos": "n.",
-     "ipa": "/ˈmʌm/"
+     "ipa": "/mʌm/"
     }
    },
-   "explanation": "**语法**：Thanks 后接称呼语 Mum，直接称呼对方。\n**词组**：Thanks「谢谢」，口语化说法，相当于 Thank you；Mum「妈妈」，英式拼写。"
+   "explanation": "**重点单词**：thanks：谢谢；Mum：妈妈。\n**语法**：Thanks 是口语中省略式的感谢语，完整可理解为 I give you thanks，相当于 Thank you。句末的 Mum 是称呼语，与句子主体用逗号隔开，不影响句子结构。\n**整句意思**：多谢啦，妈妈。"
   },
   {
    "en": "That's all right. Goodbye. Enjoy yourself!",
    "zh": "不用谢。再见。好好玩吧！",
    "words": {
+    "that's": {
+     "zh": "那是……（that is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "all right": {
+     "zh": "没关系、不用谢（此处回应别人的道谢，意思是\"小事一桩、别客气\"）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    "goodbye": {
+     "zh": "再见（正式的告别用语）",
+     "pos": "interj.",
+     "ipa": "/ˌɡʊdˈbaɪ/"
+    },
     "enjoy": {
-     "zh": "玩得快活",
+     "zh": "享受、过得愉快（后面接反身代词表示\"玩得开心\"）",
      "pos": "v.",
-     "ipa": "/ˌɛndʒˈɔɪ/"
+     "ipa": "/ɪnˈdʒɔɪ/"
     },
     "yourself": {
-     "zh": "你自己",
+     "zh": "你自己（you 的反身代词，指动作回到主语自身）",
      "pos": "pron.",
-     "ipa": "/jɚsˈɛlf/"
+     "ipa": "/jɔːˈself/"
     }
    },
-   "explanation": "**句型**：祈使句 Enjoy yourself!，动词原形开头。\n**词组**：That's all right.「不用谢」，回应感谢；enjoy oneself「玩得开心」，相当于 have a good time。"
+   "explanation": "**重点单词**：enjoy：享受、玩得开心；yourself：你自己。\n**短语**：That's all right = 不用谢/没关系（回应感谢的惯用语）；enjoy yourself = 玩得开心、好好玩。\n**语法**：That's all right 是回应别人道谢时的固定客套话，相当于 You're welcome。Enjoy yourself! 是祈使句，省略了主语 you，表示请求或叮嘱；enjoy 后必须跟反身代词（oneself），不能说 enjoy 玩。\n**整句意思**：别客气。再见，祝你们玩得开心！"
   },
   {
    "en": "We always enjoy ourselves, Mum. Bye-bye.",
    "zh": "我们总是玩得很开心的，妈妈。再见。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词，作句子主语）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "always": {
+     "zh": "总是、一直（频度副词，表示频率最高的习惯性动作）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "enjoy": {
-     "zh": "玩得快活",
+     "zh": "享受、玩得开心（enjoy oneself 的固定搭配）",
      "pos": "v.",
-     "ipa": "/ˌɛndʒˈɔɪ/"
+     "ipa": "/ɪnˈdʒɔɪ/"
     },
     "ourselves": {
-     "zh": "我们自己",
+     "zh": "我们自己（we 的反身代词，对应主语 we）",
      "pos": "pron.",
-     "ipa": "/aʊɚsˈɛlvz/"
+     "ipa": "/ˌaʊəˈselvz/"
     },
-    "mum": {
-     "zh": "妈妈",
-     "pos": "n.",
-     "ipa": "/ˈmʌm/"
+    "bye-bye": {
+     "zh": "再见、拜拜（goodbye 的口语化、亲昵说法）",
+     "pos": "interj.",
+     "ipa": "/ˈbaɪbaɪ/"
     }
    },
-   "explanation": "**语法**：enjoy 后接反身代词，主语 we 对应 ourselves；always 放在实义动词前。\n**词组**：enjoy ourselves「玩得开心」；Bye-bye「再见」。"
+   "explanation": "**重点单词**：always：总是；enjoy：玩得开心；ourselves：我们自己。\n**短语**：enjoy ourselves = 我们玩得开心（enjoy oneself 的复数形式）。\n**语法**：一般现在时表示经常性、习惯性的行为。频度副词 always 放在实义动词 enjoy 之前。enjoy oneself 是固定搭配，意为\"玩得愉快\"，反身代词必须与主语保持一致：主语是 we，所以用 ourselves。\n**课文背景**：这是孩子出门前与妈妈的道别对话，孩子自信地回应妈妈的叮嘱，体现 enjoy oneself 在日常口语中的高频用法。\n**整句意思**：我们每次都玩得很尽兴的，妈妈。拜拜。"
   }
  ]
 }

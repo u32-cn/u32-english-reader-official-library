@@ -5,148 +5,317 @@
    "en": "What colour's your new dress?",
    "zh": "你的新连衣裙是什么颜色的？",
    "words": {
+    "what": {
+     "zh": "什么（用于提问的疑问词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
     "colour's": {
-     "zh": "颜色",
+     "zh": "是……颜色（colour is 的缩写，colour 指颜色）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌləz/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格，表示属于你）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "new": {
+     "zh": "新的（刚买不久、还没有用过的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "dress": {
+     "zh": "连衣裙（女性穿的连身裙子）",
      "pos": "n.",
-     "ipa": "/ˈkʌlɚ/"
+     "ipa": "/dres/"
     }
    },
-   "explanation": "**句型**：what colour「什么颜色」引导的特殊疑问句，结构为 What colour + be + 主语？；colour's = colour is，是 What colour is...? 的口语缩读形式。\n**词组**：your new dress 中，形容词性物主代词 your 和形容词 new 共同修饰名词 dress，顺序为「物主代词 + 形容词 + 名词」。"
+   "explanation": "**重点单词**：colour：颜色；new：新的；dress：连衣裙。\n**短语**：colour's = colour is 的缩写；What colour...? 是专门用来询问颜色的固定问法。\n**语法**：特殊疑问句，结构是 What colour + is + 主语，疑问词 What colour 放在句首，后接一般疑问句语序。\n**课文背景**：本句出自《新概念英语》第一册第13课，路易丝问安娜新连衣裙的颜色，由此展开对话。\n**整句意思**：你那件新买的裙子是什么颜色呀？"
   },
   {
    "en": "It's green.",
    "zh": "是绿色的。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指代那件连衣裙）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "green": {
-     "zh": "绿色",
+     "zh": "绿色的（一种颜色的名称）",
      "pos": "adj.",
-     "ipa": "/ɡɹˈin/"
+     "ipa": "/ɡriːn/"
     }
    },
-   "explanation": "**句型**：主系表结构 It's + 颜色词，是对 What colour...? 的回答；it 代替上句的 dress，避免重复。\n**词组**：green「绿色的」，颜色形容词作表语，前面不加冠词；It's = It is。"
+   "explanation": "**重点单词**：green：绿色的。\n**语法**：It's = It is，主系表结构；It 指代上句提到的 new dress，green 作表语，直接说明颜色。\n**整句意思**：它是绿色的那种。"
   },
   {
    "en": "Come upstairs and see it.",
    "zh": "到楼上来看看吧。",
    "words": {
     "come": {
-     "zh": "来",
+     "zh": "来（表示朝说话人所在的方向移动）",
      "pos": "v.",
-     "ipa": "/ˈkʌm/"
+     "ipa": "/kʌm/"
     },
     "upstairs": {
-     "zh": "楼上",
+     "zh": "往楼上、上楼（指到楼上一层去）",
      "pos": "adv.",
-     "ipa": "/əpstˈɛɹz/"
+     "ipa": "/ˌʌpˈsteəz/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两个先后动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "see": {
+     "zh": "看、瞧瞧（强调看的结果，亲眼见到）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "it": {
+     "zh": "它（代指那件绿色的连衣裙）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**语法**：祈使句，省略主语 you，以动词原形 come 开头；and 连接 come 与 see 两个并列动作。\n**词组**：upstairs「到楼上」，副词，直接跟在动词后，前面不加介词；come and do sth.「来做某事」，口语中邀请对方做某事时常用。"
+   "explanation": "**重点单词**：upstairs：往楼上；see：看、看看。\n**短语**：come upstairs = 上楼来；come and see = 来看看，表示邀请对方过来观看。\n**语法**：祈使句，以动词原形 come 开头，省略主语 you，用于发出邀请或建议；and 把 come 和 see 两个动作连接起来。\n**整句意思**：跟我上楼来看看它吧。"
   },
   {
    "en": "Thank you.",
    "zh": "谢谢。",
-   "words": {},
-   "explanation": "**语法**：省略主语 I 的致谢用语，完整形式为 (I) thank you.\n**词组**：回应别人的道谢可说 Not at all. / That's all right. / You're welcome；Thank you. 的语气比 Thank you very much 轻。"
+   "words": {
+    "thank": {
+     "zh": "感谢（对别人的帮助或好意表示感谢）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，此处作宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢。\n**短语**：Thank you. = 谢谢你，英语中最常用的礼貌用语，回答可用 Not at all. 或 You're welcome.\n**语法**：thank 是及物动词，you 作它的宾语；整句已固化为日常客套用语。\n**整句意思**：多谢你啦。"
   },
   {
    "en": "Look!",
    "zh": "瞧！",
-   "words": {},
-   "explanation": "**语法**：祈使句，省略主语 you，动词原形 look 开头，提醒对方注意看；感叹号加强语气。\n**词组**：look 是不及物动词，后接宾语时须加介词 at（look at the dress），单独使用时不需要。"
+   "words": {
+    "look": {
+     "zh": "看、瞧（提醒对方注意即将展示的东西）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    }
+   },
+   "explanation": "**重点单词**：look：看、瞧。\n**短语**：Look! 单独使用，用于唤起对方注意，相当于中文的「瞧！」「快看！」。\n**语法**：祈使句，只由一个动词原形构成，省略主语 you；look 强调「看」的动作本身，常与 at 搭配（look at + 事物）。\n**整句意思**：快瞧呀！"
   },
   {
    "en": "Here it is!",
    "zh": "就是这件。",
-   "words": {},
-   "explanation": "**句型**：here 放句首的固定结构 Here + it + is，表示把东西递给或指给对方看「在这儿呢」；代词作主语时放在 be 前，不倒装。\n**词组**：与 Here you are. 意思相近；it 代替双方都知道的那件连衣裙。对比：名词作主语时要说 Here is your dress."
+   "words": {
+    "here": {
+     "zh": "这里、在这儿（指说话人所在的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "it": {
+     "zh": "它（代指要展示的那件连衣裙）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：here：这里。\n**短语**：Here it is! = 就是这个/它在这儿，把东西拿出来给对方看时的常用口语。\n**语法**：Here it is 是倒装语序，副词 here 提到句首以示强调，正常语序是 It is here；注意与 Here it is（它在这儿）和 It is here（它在这里）的区别。\n**整句意思**：喏，它就在这儿——就是这件啦！"
   },
   {
    "en": "That's a nice dress.",
    "zh": "这件连衣裙真好。",
-   "words": {},
-   "explanation": "**句型**：主系表结构 That's + a + 形容词 + 单数名词，是称赞物品的常用句型；That's = That is。\n**词组**：that 指离说话人较远的那件连衣裙（近处用 this）；dress 是单数可数名词，前面要加不定冠词 a。"
+   "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写，用来指眼前看到的东西）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "a": {
+     "zh": "一、一件（不定冠词，用在首次提到的单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "nice": {
+     "zh": "好看的、不错的（夸人夸物时常用，本句夸裙子漂亮）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "dress": {
+     "zh": "连衣裙（女士穿的上下连成一体的裙子）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    }
+   },
+   "explanation": "**重点单词**：nice：好看的、不错的（夸东西时常用来表示「好、漂亮」）；dress：连衣裙（上下连成一体的女装）。\n**短语**：That's = That is「那是」的缩写；a nice dress 一件好看的连衣裙。\n**语法**：主系表结构：That（主语，指眼前的东西）+ is（系动词，缩写成 's）+ a nice dress（表语）。\n**课文背景**：出自《新概念英语》第一册的对话：安娜请路易丝上楼看她买的新连衣裙，路易丝看了之后夸赞这条裙子。\n**整句意思**：你这条裙子真是好看啊。"
   },
   {
    "en": "It's very smart.",
    "zh": "真漂亮。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指代上文提到的东西）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "very": {
+     "zh": "非常、很（放在形容词前加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "smart": {
-     "zh": "时髦的，巧妙的",
+     "zh": "漂亮的、时髦的、整洁美观的（英式英语中形容衣着好看，不是「聪明」）",
      "pos": "adj.",
-     "ipa": "/ˈsmɑɹt/"
+     "ipa": "/smɑːt/"
     }
    },
-   "explanation": "**语法**：程度副词 very 放在形容词前加以修饰；主语用 it 代替上句的 dress。\n**词组**：smart「漂亮的、时髦的」，形容衣着时与 nice 同义；It's very + 形容词 是口语中夸奖的常用说法。"
+   "explanation": "**重点单词**：smart：漂亮的、时髦的（英式英语里形容衣着整洁美观，不表示「聪明」）；very：非常（放在形容词前加强语气）。\n**短语**：It's = It is「它是」的缩写；very smart 非常时髦漂亮。\n**语法**：主系表结构：It（指代上句的连衣裙）+ is + very smart。比较：夸人机灵用 clever，夸衣服漂亮用 smart。\n**整句意思**：这件衣服真是时髦漂亮。"
   },
   {
    "en": "My hat's new, too.",
    "zh": "我的帽子也是新的。",
    "words": {
+    "my": {
+     "zh": "我的（第一人称所有格，后面接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
     "hat's": {
-     "zh": "帽子",
-     "pos": "n.",
-     "ipa": "/ˈhæt/"
+     "zh": "帽子是（hat is 的缩写，hat 常指有檐的帽子）",
+     "pos": "phr.",
+     "ipa": "/hæts/"
+    },
+    "new": {
+     "zh": "新的（刚买或刚做的，与「旧的」相对）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "too": {
+     "zh": "也、还（放在肯定句句尾，表示同样具有某性质）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：主系表结构，My hat's = My hat is，名词后的 's 是 is 的缩写。\n**词组**：too「也」，用于肯定句句末，前面常用逗号隔开；否定句句末的「也」则用 either。"
+   "explanation": "**重点单词**：hat：帽子（常指有檐的帽子）；new：新的；too：也（放在肯定句句尾）。\n**短语**：hat's = hat is 的缩写「……是」；new, too 也……（too 前通常有逗号）。\n**语法**：主系表结构：My hat（主语）+ is（系动词，缩写成 's）+ new（表语）；too 置于句尾表示「也是」，与前面提到的裙子呼应。\n**整句意思**：我的帽子也是新的呢。"
   },
   {
    "en": "What colour is it?",
    "zh": "是什么颜色的？",
    "words": {
+    "what": {
+     "zh": "什么（用来提问的疑问词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
     "colour": {
-     "zh": "颜色",
+     "zh": "颜色（英式拼写，美式写作 color）",
      "pos": "n.",
-     "ipa": "/ˈkʌlɚ/"
+     "ipa": "/ˈkʌlə(r)/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "it": {
+     "zh": "它（指代前面提到的帽子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：what colour 引导的特殊疑问句，be 动词 is 放在主语 it 之前（What colour + is + 主语？），读降调。\n**词组**：What colour + be + 主语？是询问颜色的固定句式；本句是完整形式，What colour's...? 是其缩读形式。"
+   "explanation": "**重点单词**：what：什么（用来提问的疑问词）；colour：颜色（英式拼写，美式写成 color）。\n**短语**：what colour 什么颜色（专门用来问颜色的疑问词组）。\n**语法**：特殊疑问句结构：疑问词 what colour + is + 主语 it，即「疑问词 + 一般疑问句语序」，be 动词提到主语之前构成疑问。\n**整句意思**：它是什么颜色的呀？"
   },
   {
    "en": "It's the same colour.",
    "zh": "一样的颜色。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指代帽子）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指某事物，same 前必须用它）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "same": {
-     "zh": "相同的",
+     "zh": "相同的、一样的（形容词，习惯上前面必须加 the）",
      "pos": "adj.",
-     "ipa": "/ˈseɪm/"
+     "ipa": "/seɪm/"
     },
     "colour": {
-     "zh": "颜色",
+     "zh": "颜色（英式拼写，美式写作 color）",
      "pos": "n.",
-     "ipa": "/ˈkʌlɚ/"
+     "ipa": "/ˈkʌlə(r)/"
     }
    },
-   "explanation": "**语法**：same 前通常要加定冠词 the，表示「同一个、相同的」。\n**词组**：the same...as...「和……一样的……」，如 the same colour as my dress；it 代替上句的 hat。"
+   "explanation": "**重点单词**：same：相同的、一样的（前面必须加定冠词 the）；colour：颜色。\n**短语**：the same colour 一样的颜色；the same ...「同样的……」。\n**语法**：It's = It is，主系表结构；same 习惯上永远和 the 连用，如 the same as「与……相同」。\n**整句意思**：它跟裙子是同一种颜色。"
   },
   {
    "en": "It's green, too.",
    "zh": "也是绿的。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指代帽子）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "green": {
-     "zh": "绿色",
+     "zh": "绿色的、绿色（既可作形容词「绿色的」，也可作名词表示「绿色」这种颜色）",
      "pos": "adj.",
-     "ipa": "/ɡɹˈin/"
+     "ipa": "/ɡriːn/"
+    },
+    "too": {
+     "zh": "也、还（放在肯定句句尾，表示同样具有某性质）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：主系表结构 It's + 颜色词，是对 What colour is it? 的回答；too 表示与前面所说的情况相同。\n**词组**：too 放句末，用逗号与前面隔开；It's green, too. 与上句 It's the same colour. 意思相同。"
+   "explanation": "**重点单词**：green：绿色的（形容词，也可当名词表示「绿色」这种颜色）；too：也。\n**短语**：It's = It is 的缩写；green, too「也是绿色的」。\n**语法**：本句省略了名词，green 直接作表语；too 放在句尾，呼应前文「帽子也是新的」的说法。\n**课文背景**：对话结尾揭晓：安娜的新帽子和新连衣裙一样，都是绿色的，路易丝随后夸它是「可爱的帽子」。\n**整句意思**：它也是绿色的。"
   },
   {
    "en": "That is a lovely hat!",
    "zh": "真是一顶可爱的帽子！",
    "words": {
+    "that": {
+     "zh": "那、那个（指示代词，指离说话人稍远的事物）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式，用于单数主语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，用于以辅音音素开头的单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "lovely": {
-     "zh": "可爱的，秀丽的",
+     "zh": "可爱的、漂亮讨人喜欢的（由 love 加后缀 -ly 构成，虽以 -ly 结尾却是形容词）",
      "pos": "adj.",
      "ipa": "/ˈlʌvli/"
     },
     "hat": {
-     "zh": "帽子",
+     "zh": "帽子（一般指有帽檐的帽子，软帽、鸭舌帽用 cap）",
      "pos": "n.",
-     "ipa": "/ˈhæt/"
+     "ipa": "/hæt/"
     }
    },
-   "explanation": "**句型**：That is + a + 形容词 + 单数名词，表示赞叹，相当于 What a lovely hat!；感叹号加强语气。\n**词组**：lovely「可爱的、好看的」，既可形容物品也可形容人；本句用完整的 That is，不缩写。"
+   "explanation": "**重点单词**：lovely：可爱的、惹人喜爱的，由 love（爱）+ 后缀 -ly 构成，注意它虽以 -ly 结尾却是形容词；hat：帽子，英语中 hat 多指有帽檐的帽子，与无檐或软顶的 cap 有区别。\n**短语**：a lovely hat = 一顶可爱的帽子，因 lovely 以辅音音素 /l/ 开头，冠词用 a 不用 an；That is... = 那是……，用于指远处或刚提到的事物。\n**语法**：主系表结构：That（主语，指示代词）+ is（系动词）+ a lovely hat（表语，名词短语）。句末感叹号加强赞叹语气，口语中常重读 lovely，句尾用升调，表示由衷的欣赏。\n**整句意思**：瞧，那顶帽子多可爱呀！"
   }
  ]
 }

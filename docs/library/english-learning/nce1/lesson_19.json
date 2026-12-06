@@ -5,155 +5,349 @@
    "en": "What's the matter, children?",
    "zh": "怎么啦，孩子们？",
    "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写，用于询问情况）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指双方都知道的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "matter": {
-     "zh": "事情",
+     "zh": "事情、问题（此处指遇到的麻烦或不适）",
      "pos": "n.",
-     "ipa": "/ˈmætɚ/"
+     "ipa": "/ˈmætə/"
     },
     "children": {
-     "zh": "孩子们（child的复数）",
+     "zh": "孩子们（child 的复数，指小孩）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪldɹən/"
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "what's the matter": {
+     "zh": "怎么了、出什么事了（固定询问用语，表示关心）",
+     "pos": "phr.",
+     "ipa": "/wɒts ðə ˈmætə/"
     }
    },
-   "explanation": "**句型**：What's the matter? 是固定句型，询问「怎么了」，What's = What is。\n**词组**：matter「事情、问题」，前面习惯加 the；同义表达 What's wrong?；children 是呼语，用逗号隔开。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **boy** (n.) 男孩"
+   "explanation": "**重点单词**：matter：事情、毛病（What's the matter 指出了什么状况）；children：孩子们，是 child 的复数形式。\n**短语**：What's the matter? = 怎么了？出什么事了？常用来关心地询问别人遇到了什么麻烦。\n**语法**：What's 是 What is 的缩写，本句省略了 with you，完整说法是 What's the matter with you? 句末的 children 是称呼语，用逗号与句子隔开。\n**整句意思**：孩子们，你们这是怎么了？"
   },
   {
    "en": "We're tired …",
    "zh": "我们累了……",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词，与 we、you 等复数主语连用）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "we're": {
+     "zh": "我们……（we are 的缩写，'re 即 are）",
+     "pos": "phr.",
+     "ipa": "/wɪə/"
+    },
     "tired": {
-     "zh": "累,疲乏",
+     "zh": "累的、疲倦的（形容身体没力气、想休息）",
      "pos": "adj.",
-     "ipa": "/ˈtaɪɚd/"
+     "ipa": "/ˈtaɪəd/"
     }
    },
-   "explanation": "**句型**：主系表结构，We're = We are，形容词 tired 作表语，说明主语的状态。\n**词组**：tired「累的」，be tired of「对……厌烦」；句末省略号表示话没说完，与下一句相连。"
+   "explanation": "**重点单词**：tired：累的，形容没力气、需要休息的状态。\n**短语**：be tired = 感到累；tired 是形容词，前面必须加 be 动词。\n**语法**：We're 是 We are 的缩写。句子结构为「主语 + be 动词 + 形容词」，用来说明主语的状态；句末省略号表示话没说完，后面还会补充 and thirsty。\n**整句意思**：我们累了……"
   },
   {
    "en": "… and thirsty, Mum.",
    "zh": "……口也渴，妈妈。",
    "words": {
+    "and": {
+     "zh": "和、而且（连接并列成分，此处连接 tired 和 thirsty）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
     "thirsty": {
-     "zh": "渴",
+     "zh": "渴的、口渴的（想喝水的状态）",
      "pos": "adj.",
-     "ipa": "/θˈɝsti/"
+     "ipa": "/ˈθɜːsti/"
     },
     "mum": {
-     "zh": "妈妈（儿语）",
+     "zh": "妈妈（英式英语中对母亲的口语称呼，美式常拼作 Mom）",
      "pos": "n.",
-     "ipa": "/ˈmʌm/"
+     "ipa": "/mʌm/"
     }
    },
-   "explanation": "**语法**：省略句，承接上句，完整形式为 We're tired and thirsty；and 连接两个并列表语。\n**词组**：thirsty「口渴的」，形容词；Mum「妈妈」是呼语，用逗号隔开。"
+   "explanation": "**重点单词**：thirsty：口渴的，想喝水；Mum：妈妈，英国孩子对母亲的亲切称呼。\n**短语**：tired and thirsty：又累又渴，and 连接两个并列的形容词。\n**语法**：本句是省略句，省略了 We're，补全为 We're thirsty；省略号表示接着上一句话继续说。Mum 是呼语，放在句末用逗号隔开。\n**整句意思**：……而且还口渴呢，妈妈。"
   },
   {
    "en": "Sit down here.",
    "zh": "坐在这儿吧。",
    "words": {
+    "sit": {
+     "zh": "坐（坐下这一动作）",
+     "pos": "v.",
+     "ipa": "/sɪt/"
+    },
+    "down": {
+     "zh": "向下（sit down 中表示坐下这个方向）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指示地点的副词）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
     "sit down": {
-     "zh": "坐下",
-     "pos": "",
-     "ipa": "/ˈsɪt ˈdaʊn/"
+     "zh": "坐下（动词 sit 加副词 down 构成的固定短语）",
+     "pos": "phr.",
+     "ipa": "/sɪt daʊn/"
     }
    },
-   "explanation": "**语法**：祈使句，省略主语 you，动词原形 sit 开头。\n**词组**：sit down「坐下」，down 是副词；here「在这里」，地点副词放在句末。"
+   "explanation": "**重点单词**：sit：坐；down：向下；here：这里（地点副词）。\n**短语**：sit down = 坐下，动词和副词构成的固定搭配。\n**语法**：祈使句，省略主语 you，直接以动词原形 sit 开头，表示大人对孩子的吩咐或建议；here 是地点副词，直接放在句末，前面不加介词。\n**整句意思**：就在这儿坐下歇一歇吧。"
   },
   {
    "en": "Are you all right now?",
    "zh": "你们现在好些了吗？",
    "words": {
-    "right": {
-     "zh": "好，可以",
-     "pos": "adj.",
-     "ipa": "/ˈɹaɪt/"
+    "are": {
+     "zh": "是（be 动词，一般疑问句中提到主语前）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "all right": {
+     "zh": "没事的、安好的（指身体或情况恢复正常）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    "now": {
+     "zh": "现在（指当前这个时候，暗示之前不太好）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**句型**：一般疑问句 Are + 主语 + 表语？，读升调。\n**词组**：all right「好了；没事的」，表示身体状况或情况良好，同义词 OK；now「现在」，时间副词放在句末。"
+   "explanation": "**重点单词**：all right：没事、好好的，常用来问身体或情况是否正常；now：现在，暗示刚才的状态不好。\n**语法**：be 动词 are 提到主语 you 前面，构成一般疑问句 Are you...?，朗读时句末用升调；回答要说 Yes, we are. 或 No, we aren't.，不能用 yes/no 之外的词直接回答。\n**整句意思**：你们现在好点了吗？"
   },
   {
    "en": "No, we aren't.",
    "zh": "不， 还没有。",
-   "words": {},
-   "explanation": "**句型**：否定简答 No + we + aren't（= are not），对应 Are you...? 问句。\n**语法**：否定简答以 No 开头，后面的简短陈述也用否定形式，前后保持一致。"
+   "words": {
+    "no": {
+     "zh": "不、不是（用于否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "aren't": {
+     "zh": "不是、没有（are not 的缩写，此处指「还没好」）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不，用于否定回答；aren't 即 are not，是 are 的否定形式。\n**语法**：简略否定回答 No, we aren't.，后面省略了 all right，避免重复；注意对 Are you all right? 作否定回答时，中文习惯说「还没有、还不好」。\n**整句意思**：不，我们还没好呢。"
   },
   {
    "en": "Look!",
    "zh": "瞧！",
-   "words": {},
-   "explanation": "**语法**：祈使句，省略主语 you，动词原形 look 开头，提醒对方注意看；感叹号加强语气。\n**词组**：look 单独使用，后接宾语时须加 at（look at the man）。"
+   "words": {
+    "look": {
+     "zh": "看、瞧（用来引起别人注意某个事物）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    }
+   },
+   "explanation": "**重点单词**：look：看、瞧（提醒别人注意看）。**语法**：祈使句，省略主语 you，动词用原形开头，常用来招呼别人看向某物，句末用感叹号加强语气。**整句意思**：快看这边！瞧呀！"
   },
   {
    "en": "There's an ice cream man.",
    "zh": "有个卖冰淇淋的。",
    "words": {
+    "there's": {
+     "zh": "有、存在着（there is 的缩写，表示某处有某人/某物）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的单词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
     "ice cream": {
-     "zh": "冰淇淋",
-     "pos": "",
-     "ipa": "/ˈaɪs ˈkɹim/"
+     "zh": "冰淇淋（冷冻的甜点，ice 与 cream 合成的名词）",
+     "pos": "n.",
+     "ipa": "/ˌaɪs ˈkriːm/"
+    },
+    "man": {
+     "zh": "男人（此指卖冰淇淋的人，即小贩）",
+     "pos": "n.",
+     "ipa": "/mæn/"
     }
    },
-   "explanation": "**句型**：there be 句型，表示「有……」；There's = There is，后面接单数名词。\n**词组**：ice cream「冰淇淋」，此处作定语修饰 man，ice cream man「卖冰淇淋的人」；an 用在以元音音素开头的词前。"
+   "explanation": "**重点单词**：ice cream：冰淇淋；man：男人（这里指卖东西的人）。**短语**：ice cream man = 卖冰淇淋的小贩；there's = there is。**语法**：there be 存在句，表示某处\"有\"某人或某物；an 用于元音音素开头的词前，ice 的发音 /aɪs/ 以元音开头，所以用 an 不用 a。**整句意思**：看，那边有个卖冰淇淋的来了。"
   },
   {
    "en": "Two ice cream please.",
    "zh": "请拿两份冰淇淋。",
    "words": {
+    "two": {
+     "zh": "二、两个（表示数量的数词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
     "ice cream": {
-     "zh": "冰淇淋",
-     "pos": "",
-     "ipa": "/ˈaɪs ˈkɹim/"
+     "zh": "冰淇淋（此处指要买的冰淇淋，口语中常用作不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˌaɪs ˈkriːm/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，用于请求、购物时，常放在句末）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：省略句，买东西时直接说「数量 + 物品」，完整形式可理解为 Give us two ice creams, please；原句 ice cream 未用复数，规范写法是名词加 -s：Two ice creams, please.\n**词组**：please 放句末时通常用逗号与前面隔开。"
+   "explanation": "**重点单词**：two：两个；please：请（购物、请求时的礼貌用语）。**短语**：two ice cream = 两份冰淇淋，口语中 ice cream 常作不可数名词，数词直接放在前面表数量。**语法**：省略句，完整说法类似 \"(Give us) two ice creams, please.\"，购物点东西时只说数量和物品，please 置于句末即可。**整句意思**：麻烦给我来两份冰淇淋。"
   },
   {
    "en": "Here you are, children.",
    "zh": "拿着，孩子们。",
    "words": {
+    "here": {
+     "zh": "这里、这边（表示位置，此句中配合递东西的动作）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指几个孩子）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
     "children": {
-     "zh": "孩子们（child的复数）",
+     "zh": "孩子们、孩子们（child 的不规则复数形式，对小孩的称呼）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪldɹən/"
+     "ipa": "/ˈtʃɪldrən/"
     }
    },
-   "explanation": "**句型**：Here you are. 是固定表达，把东西递给对方时说「给你；拿着」。\n**词组**：Here you are. 不受单复数限制，对比 Here it is.（单数）/ Here they are.（复数）；children 是呼语，用逗号隔开。"
+   "explanation": "**重点单词**：children：孩子们（child 的复数，属不规则变化）。**短语**：Here you are = 把东西递给别人时的固定用语，意思是\"给你／拿去吧\"。**语法**：递东西给别人时的习惯表达，children 是称呼语，用逗号与句子主体隔开；you 在此指复数的\"你们\"。**整句意思**：来，孩子们，冰淇淋给你们。"
   },
   {
    "en": "Thanks, Mum.",
    "zh": "谢谢，妈妈。",
    "words": {
-    "mum": {
-     "zh": "妈妈（儿语）",
+    "thanks": {
+     "zh": "谢谢、多谢（thank 的口语化名词形式，表示感谢）",
      "pos": "n.",
-     "ipa": "/ˈmʌm/"
+     "ipa": "/θæŋks/"
+    },
+    "mum": {
+     "zh": "妈妈（英式英语中对母亲的口语称呼，美式多拼作 mom）",
+     "pos": "n.",
+     "ipa": "/mʌm/"
     }
    },
-   "explanation": "**语法**：Thanks 是比 Thank you 更随意的口语致谢，常用于家人、朋友之间。\n**词组**：Mum「妈妈」，英式口语说法（美式多用 Mom），呼语用逗号隔开；回应可说 Not at all. / That's all right."
+   "explanation": "**重点单词**：thanks：谢谢（口语中比 thank you 更简短随便）；mum：妈妈。**语法**：thanks 是口语中最常用的道谢方式，家人朋友之间尤其常用；Mum 是称呼语，用逗号与句子隔开。**整句意思**：谢谢妈妈！"
   },
   {
    "en": "These ice creams are nice.",
    "zh": "这些冰淇淋真好吃。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，these + 复数名词 ice creams 作主语，be 动词用 are。\n**词组**：ice cream 作「一份冰淇淋」讲是可数的，复数加 -s；nice「好吃的」，形容词作表语。"
+   "words": {
+    "these": {
+     "zh": "这些（this 的复数，指近处的几个事物）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "ice creams": {
+     "zh": "冰淇淋（ice cream 的复数形式，指好几份冰淇淋）",
+     "pos": "n.",
+     "ipa": "/ˌaɪs ˈkriːmz/"
+    },
+    "are": {
+     "zh": "是（be 动词，用于复数主语和第二人称）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "nice": {
+     "zh": "好吃的、很棒的（此指冰淇淋味道好，也可泛指\"令人愉快的\"）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    }
+   },
+   "explanation": "**重点单词**：these：这些；nice：好吃的、很棒的。**短语**：these ice creams = 这些冰淇淋。**语法**：\"主语 + 系动词 + 表语\"的陈述句；复数指示代词 these 搭配复数名词 ice creams，谓语相应地用 are，主语、谓语数上保持一致；nice 作表语说明冰淇淋的味道。**整句意思**：这几份冰淇淋味道真不错！"
   },
   {
    "en": "Are you all right now?",
    "zh": "你们现在好了吗？",
    "words": {
+    "are": {
+     "zh": "是（be 动词的第二人称单复数现在式，此处提到句首构成疑问句）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指在场的几个人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "all": {
+     "zh": "完全地、全然（在 all right 中加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
     "right": {
-     "zh": "好，可以",
+     "zh": "健康的、正常的、没事的（all right 合起来表示身体安好）",
      "pos": "adj.",
-     "ipa": "/ˈɹaɪt/"
+     "ipa": "/raɪt/"
+    },
+    "now": {
+     "zh": "现在、此刻（强调当下这个时候的状态）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**句型**：一般疑问句 Are + 主语 + 表语？，读升调。\n**词组**：all right「好了；没事的」，表示身体状况或情况良好，同义词 OK；now「现在」，时间副词放在句末。"
+   "explanation": "**短语**：all right = 安好、没事、恢复正常，是日常询问他人身体状况最常用的说法。\n**语法**：一般现在时的一般疑问句，把 be 动词 are 直接提到主语 you 之前，句末用升调；now 放在句末，强调「现在」已经恢复。\n**整句意思**：你们现在没事了吧？身体都恢复过来了吗？"
   },
   {
    "en": "Yes, we are, thank you!",
    "zh": "是的，现在好了，谢谢您！",
-   "words": {},
-   "explanation": "**句型**：肯定简答 Yes + we + are，对应 Are you...? 问句；we 对应问句中的 you。\n**语法**：简答中的 are 不缩写；句末加 thank you 表示感谢，用逗号隔开，感叹号加强语气。"
+   "words": {
+    "yes": {
+     "zh": "是的、是的没错（对疑问句表示肯定回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词，指说话人和同伴）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词复数现在式，此处代替上文的 all right，避免重复）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "thank": {
+     "zh": "感谢、道谢（向对方表达谢意）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（此处作 thank 的宾语，指关心自己的人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；we：我们；thank：感谢。\n**短语**：thank you = 谢谢你，日常口语中最常用的致谢用语；yes, we are 是简短肯定回答。\n**语法**：we are 是省略式回答，完整形式为 we are all right，只用 are 代替问句中的表语部分，避免重复；这是英语对话中回答 be 动词疑问句的标准方式。\n**整句意思**：是的，我们现在都好好的，多谢您关心！"
   }
  ]
 }

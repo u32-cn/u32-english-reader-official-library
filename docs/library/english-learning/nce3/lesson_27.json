@@ -4,222 +4,877 @@
   {
    "en": "It has been said that everyone lives by selling something.",
    "zh": "据说每个人都靠出售某种东西来维持生活。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；by selling something 为方式状语。\n**语法**：has been said 为现在完成时的被动语态，即「据说」。\n**词组**：live by doing sth「靠做某事为生」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **passer-by** (n.) 过路人（复数 passers-by）"
+   "words": {
+    "said": {
+     "zh": "说、据说（say 的过去分词，此用于被动结构 It has been said）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "lives": {
+     "zh": "生活、谋生（live 的第三人称单数，live by 表示靠……过活）",
+     "pos": "v.",
+     "ipa": "/lɪvz/"
+    },
+    "by": {
+     "zh": "靠、通过（表示谋生的方式手段）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "selling": {
+     "zh": "卖、出售（sell 的现在分词，介词 by 后须用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈselɪŋ/"
+    },
+    "something": {
+     "zh": "某事物、某种东西（不确定的事物）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "everyone": {
+     "zh": "每个人、人人（谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    }
+   },
+   "explanation": "**重点单词**：lives：谋生、过活（live by 靠……过活）；selling：卖、出售；something：某种东西。\n**短语**：live by + doing「靠做某事谋生」；It has been said that...「据说……」。\n**语法**：It 是形式主语，真正的主语是 that 引导的从句；has been said 是现在完成时的被动语态，表示「已经被人们说过」；selling 是动名词，作介词 by 的宾语，说明谋生的方式。\n**整句意思**：人们常说，每个人都是靠卖出点什么来糊口的。"
   },
   {
    "en": "In the light of this statement, teachers live by selling knowledge, philosophers by selling wisdom and priests by selling spiritual comfort.",
    "zh": "根据这种说法，教师靠卖知识为生，哲学家靠卖智慧为生，牧师靠卖精神安慰为生。",
    "words": {
-    "philosophers": {
-     "zh": "哲学家",
+    "in the light of": {
+     "zh": "根据、按照、考虑到（依据某种说法或情况来判断）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə laɪt ɒv/"
+    },
+    "statement": {
+     "zh": "陈述、说法、言论（此指上文提出的观点）",
      "pos": "n.",
-     "ipa": "/fəlˈɑsəfɚ/"
+     "ipa": "/ˈsteɪtmənt/"
+    },
+    "teachers": {
+     "zh": "教师（teacher 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtiːtʃəz/"
+    },
+    "knowledge": {
+     "zh": "知识（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈnɒlɪdʒ/"
+    },
+    "philosophers": {
+     "zh": "哲学家（philosopher 的复数）",
+     "pos": "n.",
+     "ipa": "/fəˈlɒsəfəz/"
     },
     "wisdom": {
-     "zh": "智慧",
+     "zh": "智慧、才智（不可数名词）",
      "pos": "n.",
      "ipa": "/ˈwɪzdəm/"
     },
     "priests": {
-     "zh": "牧师",
+     "zh": "牧师、神父（priest 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpɹist/"
+     "ipa": "/priːsts/"
     },
     "spiritual": {
-     "zh": "精神上的",
+     "zh": "精神的、心灵的（与物质相对）",
      "pos": "adj.",
-     "ipa": "/ˈspɪɹɪtʃˌuəl/"
+     "ipa": "/ˈspɪrɪtʃuəl/"
+    },
+    "comfort": {
+     "zh": "安慰、慰藉（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfət/"
     }
    },
-   "explanation": "**句型**：三个并列分句，后两个分句省略谓语 live，只保留 by selling...，使句子简洁。\n**词组**：in the light of「根据，按照」；live by doing sth「靠……为生」。"
+   "explanation": "**重点单词**：statement：说法、言论；wisdom：智慧；spiritual：精神上的；comfort：安慰。\n**短语**：in the light of「根据、按照」；live by selling...「靠卖……为生」。\n**语法**：本句有三个并列主语 teachers、philosophers、priests，后两段承前省略了动词 live，即 philosophers (live) by selling wisdom，避免重复，使句子简洁有力。\n**课文背景**：this statement 回指上一句「每个人都靠出售某种东西为生」的观点，课文由此展开讨论哪些东西可以拿来做买卖。\n**整句意思**：照这种说法，老师靠传授知识吃饭，哲学家靠出卖智慧吃饭，牧师则靠给人心灵上的安慰吃饭。"
   },
   {
    "en": "Though it may be possible to measure the value of material good in terms of money, it is extremely difficult to estimate the true value of the services which people perform for us.",
    "zh": "虽然物质产品的价值可以用金钱来衡量，但要估算别人为我们为所提供的服务的价值却是极其困难的。",
-   "words": {},
-   "explanation": "**句型**：though 引导让步状语从句；主从两句均以 it 为形式主语，真正主语为不定式短语；which 引导定语从句，修饰 the services。\n**词组**：in terms of「按照，就……而言」；measure the value of「衡量……的价值」。\n**注意**：原句 material good 应为 material goods「物质商品」（教材原文如此，属录入笔误）。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "measure": {
+     "zh": "测量、衡量（此指用金钱衡量价值）",
+     "pos": "v.",
+     "ipa": "/ˈmeʒə/"
+    },
+    "value": {
+     "zh": "价值（此指物品或服务的价值）",
+     "pos": "n.",
+     "ipa": "/ˈvæljuː/"
+    },
+    "material": {
+     "zh": "物质的、实物的（与精神相对）",
+     "pos": "adj.",
+     "ipa": "/məˈtɪəriəl/"
+    },
+    "extremely": {
+     "zh": "极其、非常（程度很深）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "estimate": {
+     "zh": "估计、估算（动词，名词读 /ˈestɪmət/）",
+     "pos": "v.",
+     "ipa": "/ˈestɪmeɪt/"
+    },
+    "services": {
+     "zh": "服务（service 的复数，指别人提供的服务）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪsɪz/"
+    },
+    "perform": {
+     "zh": "履行、提供、做（perform services 意为提供服务）",
+     "pos": "v.",
+     "ipa": "/pəˈfɔːm/"
+    },
+    "in terms of": {
+     "zh": "用……来（衡量）、以……为单位、就……而言",
+     "pos": "phr.",
+     "ipa": "/ɪn tɜːmz ɒv/"
+    }
+   },
+   "explanation": "**重点单词**：measure：衡量、测量；estimate：估计、估算；perform：履行、提供。\n**短语**：in terms of「用……来衡量、以……为单位」；material good「物质产品」。\n**语法**：though 引导让步状语从句；主句 it is extremely difficult to estimate... 中 it 是形式主语，真正主语是不定式短语 to estimate...；which people perform for us 是定语从句，修饰先行词 services，意为「人们为我们提供的」。\n**整句意思**：虽然东西值多少钱可以用钱算清楚，但别人为我们做的事到底值多少，就很难估算了。"
   },
   {
    "en": "There are times when we would willingly give everything we possess to save our lives, yet we might grudge paying a surgeon a high fee for offering us precisely this service.",
    "zh": "有时，我们为了挽救生命，愿意付出我们所占有的一切。",
    "words": {
-    "grudge": {
-     "zh": "不愿给，舍不得给",
-     "pos": "v.",
-     "ipa": "/ɡɹˈʌdʒ/"
+    "when": {
+     "zh": "……的时候（此引导定语从句，修饰 times）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     },
-    "surgeon": {
-     "zh": "外科大夫",
+    "times": {
+     "zh": "时候、时刻（time 的复数，指某些特定的时刻）",
      "pos": "n.",
-     "ipa": "/ˈsɝdʒən/"
+     "ipa": "/taɪmz/"
+    },
+    "willingly": {
+     "zh": "心甘情愿地、乐意地（甘愿付出，毫无怨言）",
+     "pos": "adv.",
+     "ipa": "/ˈwɪlɪŋli/"
+    },
+    "everything": {
+     "zh": "一切、所有东西（全部所有物）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "possess": {
+     "zh": "拥有、占有（较 possessive 的正式用词，比 have 正式）",
+     "pos": "v.",
+     "ipa": "/pəˈzes/"
+    },
+    "save": {
+     "zh": "挽救、拯救（save our lives 挽救生命）",
+     "pos": "v.",
+     "ipa": "/seɪv/"
+    },
+    "lives": {
+     "zh": "生命（life 的复数，注意与动词 lives /lɪvz/ 读音不同）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
     }
    },
-   "explanation": "**句型**：when 引导定语从句，修饰 times；we possess 前省略 that，为定语从句，修饰 everything；yet 为并列连词，表转折。\n**语法**：paying a surgeon a high fee 为「动名词 + 间接宾语 + 直接宾语」结构，作 grudge 的宾语。\n**词组**：there are times when「有时」；grudge doing sth「不愿付出，吝惜做某事」；precisely「正是」，加强语气。"
+   "explanation": "**重点单词**：times：时候、时刻；willingly：心甘情愿地；possess：拥有、占有；save：挽救。\n**短语**：there are times when...「有时候会有……的情况」；to save our lives「为了挽救生命」。\n**语法**：when 引导定语从句修饰 times；(that) we possess 也是定语从句，修饰 everything，关系代词被省略；不定式 to save our lives 在句中作目的状语，表示「为了……」。\n**整句意思**：有的时候，为了保住性命，我们心甘情愿把自己拥有的一切都拿出来。"
   },
   {
    "en": "There are times when we would willingly give everything we possess to save our lives, yet we might grudge paying a surgeon a high fee for offering us precisely this service.",
    "zh": "但就在外科大夫给我们提供了这种服务后，我们却可能为所支付的昂贵的费用而抱怨。",
    "words": {
+    "yet": {
+     "zh": "然而、可是（表示转折，比 but 更书面）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
     "grudge": {
-     "zh": "不愿给，舍不得给",
+     "zh": "吝惜、不情愿给、对……有怨言（勉强付出、心疼钱）",
      "pos": "v.",
-     "ipa": "/ɡɹˈʌdʒ/"
+     "ipa": "/ɡrʌdʒ/"
+    },
+    "paying": {
+     "zh": "支付、付钱（pay 的现在分词，grudge 后必须接动名词）",
+     "pos": "v.",
+     "ipa": "/ˈpeɪɪŋ/"
     },
     "surgeon": {
-     "zh": "外科大夫",
+     "zh": "外科医生（与 physician 内科医生相对）",
      "pos": "n.",
-     "ipa": "/ˈsɝdʒən/"
+     "ipa": "/ˈsɜːdʒən/"
+    },
+    "fee": {
+     "zh": "费用、酬金（付给医生、律师等专业服务的钱）",
+     "pos": "n.",
+     "ipa": "/fiː/"
+    },
+    "offering": {
+     "zh": "提供、给予（offer 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈɒfərɪŋ/"
+    },
+    "precisely": {
+     "zh": "恰恰、正好、正是（强调正是这种服务）",
+     "pos": "adv.",
+     "ipa": "/prɪˈsaɪsli/"
+    },
+    "service": {
+     "zh": "服务（此指外科医生挽救生命的服务）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs/"
     }
    },
-   "explanation": "**句型**：when 引导定语从句，修饰 times；we possess 前省略 that，为定语从句，修饰 everything；yet 为并列连词，表转折。\n**语法**：paying a surgeon a high fee 为「动名词 + 间接宾语 + 直接宾语」结构，作 grudge 的宾语。\n**词组**：there are times when「有时」；grudge doing sth「不愿付出，吝惜做某事」；precisely「正是」，加强语气。"
+   "explanation": "**重点单词**：grudge：舍不得、不情愿（付出）；surgeon：外科医生；fee：服务费、酬金；precisely：恰恰、正是。\n**短语**：grudge doing sth「不情愿做某事、对花钱有怨言」；pay sb a high fee「付给某人高额费用」。\n**语法**：yet 表转折；grudge 后必须接动名词 paying；paying a surgeon a high fee 是「动词＋间接宾语＋直接宾语」的双宾语结构；for offering us precisely this service 是介词短语，说明不情愿付费的原因，precisely 强调「恰恰就是这种救命的服务」。\n**整句意思**：可是当外科医生真的救了我们的命之后，我们反倒可能嫌手术费太贵，掏钱掏得心疼。"
   },
   {
    "en": "The conditions of society are such that skills have to be paid for in the same way that goods are paid for at a shop.",
    "zh": "社会上的情况就是如此，技术是必须付钱去买的，就像在商店里要花钱买商品一样。",
-   "words": {},
-   "explanation": "**句型**：such that...「如此……以致……」，that 引导结果状语从句；in the same way that 引导方式状语从句。\n**语法**：have to be paid for 与 are paid for 为被动语态，pay for 的被动式须保留介词 for。\n**词组**：pay for sth「为……付钱」；in the same way「以同样的方式」。"
+   "words": {
+    "conditions": {
+     "zh": "情况、状况（condition 的复数，指社会的总体情形）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃnz/"
+    },
+    "society": {
+     "zh": "社会（不可数名词，泛指社会时前不加冠词）",
+     "pos": "n.",
+     "ipa": "/səˈsaɪəti/"
+    },
+    "such": {
+     "zh": "如此的、这样的（be such that... 表示「情况就是如此，以致……」）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "skills": {
+     "zh": "技能、技术、本领（skill 的复数）",
+     "pos": "n.",
+     "ipa": "/skɪlz/"
+    },
+    "paid": {
+     "zh": "被付钱（pay 的过去分词，be paid for 表示「被花钱购买」）",
+     "pos": "v.",
+     "ipa": "/peɪd/"
+    },
+    "goods": {
+     "zh": "商品、货物（只用复数形式）",
+     "pos": "n.",
+     "ipa": "/ɡʊdz/"
+    },
+    "shop": {
+     "zh": "商店（英式英语，美式多用 store）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "have to": {
+     "zh": "必须、不得不（表示客观上不得不做）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    }
+   },
+   "explanation": "**重点单词**：conditions：情况、状况；skills：技能、技术；goods：商品、货物。\n**短语**：such that「如此……以致」；pay for「付钱购买」；have to「必须、不得不」。\n**语法**：are such that... 中 such 作表语，that 从句说明「情况」的具体内容；have to be paid for 和 are paid for 都含被动语态，pay for 用被动表示「被花钱购买」；in the same way that goods are paid for at a shop 是方式状语，that 从句把「买技术」比作「在商店买东西」。\n**整句意思**：社会现实就是这样：技术也得花钱买，就跟在商店里买东西要付钱一个道理。"
   },
   {
    "en": "Everyone has something to sell.",
    "zh": "人人都有东西可以出售。",
-   "words": {},
-   "explanation": "**句型**：不定式 to sell 作 something 的后置定语。\n**词组**：have something to sell「有东西可卖」。"
+   "words": {
+    "everyone": {
+     "zh": "每个人、人人（指全体，作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "has": {
+     "zh": "有（have 的第三人称单数形式，表示拥有）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "something": {
+     "zh": "某物、某样东西（不确指的事物，不定代词）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "to": {
+     "zh": "（不定式符号，引出动词原形，此处修饰 something）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "sell": {
+     "zh": "卖、出售（换取金钱）",
+     "pos": "v.",
+     "ipa": "/sel/"
+    }
+   },
+   "explanation": "**重点单词**：everyone：每个人；something：某样东西；sell：卖、出售。\n**短语**：something to sell = 可以出售的东西（不定式作后置定语）。\n**语法**：不定式 to sell 作后置定语修饰不定代词 something，修饰不定代词的成分必须后置；everyone 作主语时谓语用第三人称单数 has。\n**整句意思**：世上人人手里都有点可以拿来卖的东西。"
   },
   {
    "en": "Tramps seem to be the only exception to this general rule.",
    "zh": "在这条普遍的规律前面，好像只有流浪汉是个例外。",
-   "words": {},
-   "explanation": "**句型**：seem to be + 名词「似乎是……」，seem 后接不定式。\n**词组**：an exception to「……的例外」，exception 与介词 to 搭配。"
+   "words": {
+    "tramps": {
+     "zh": "流浪汉、流浪者（tramp 的复数，指四处漂泊、居无定所的人）",
+     "pos": "n.",
+     "ipa": "/træmps/"
+    },
+    "seem": {
+     "zh": "似乎、好像（后接不定式，表示说话人的判断）",
+     "pos": "v.",
+     "ipa": "/siːm/"
+    },
+    "only": {
+     "zh": "唯一的、仅有的（强调再无其他）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "exception": {
+     "zh": "例外（不符合一般规律的人或事）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsepʃn/"
+    },
+    "general": {
+     "zh": "普遍的、一般的（适用于大多数情况）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenrəl/"
+    },
+    "rule": {
+     "zh": "规则、规律（普遍适用的道理）",
+     "pos": "n.",
+     "ipa": "/ruːl/"
+    },
+    "to": {
+     "zh": "对于（exception to... 表示“……的例外”）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：tramps：流浪汉；exception：例外；general rule：普遍规律。\n**短语**：an exception to... = ……的例外；general rule = 普遍规律。\n**语法**：seem to be 是“动词 seem + 不定式”结构，表示“似乎是”；the only exception 中 only 作形容词修饰 exception；to this general rule 是介词短语作后置定语。\n**整句意思**：在这条人人皆然的一般规律面前，好像唯独流浪汉是个例外。"
   },
   {
    "en": "Beggars almost sell themselves as human beings to arouse the pity of passers-by.",
    "zh": "乞丐出售的几乎是他本人，以引起过路人的怜悯。",
-   "words": {},
-   "explanation": "**句型**：as human beings 为介词短语，表身份；to arouse... 为目的状语。\n**词组**：arouse the pity of「引起……的怜悯」；passers-by「过路人」，复合名词变复数时加在主体词上。"
+   "words": {
+    "beggars": {
+     "zh": "乞丐（beggar 的复数，指靠乞讨为生的人）",
+     "pos": "n.",
+     "ipa": "/ˈbeɡəz/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（程度上接近完全）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "themselves": {
+     "zh": "他们自己（反身代词，指乞丐本人）",
+     "pos": "pron.",
+     "ipa": "/ðəmˈselvz/"
+    },
+    "as": {
+     "zh": "作为、以……的身份（把自己当作商品来卖）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "human beings": {
+     "zh": "人、人类（强调作为人的身份）",
+     "pos": "n.",
+     "ipa": "/ˌhjuːmən ˈbiːɪŋz/"
+    },
+    "arouse": {
+     "zh": "引起、唤起（多用于唤起情感）",
+     "pos": "v.",
+     "ipa": "/əˈraʊz/"
+    },
+    "pity": {
+     "zh": "怜悯、同情（对不幸者的同情心）",
+     "pos": "n.",
+     "ipa": "/ˈpɪti/"
+    },
+    "passers-by": {
+     "zh": "过路人（passer-by 的复合名词复数，-s 加在 passer 上）",
+     "pos": "n.",
+     "ipa": "/ˌpɑːsəzˈbaɪ/"
+    }
+   },
+   "explanation": "**重点单词**：arouse：唤起、引起；pity：怜悯；passers-by：过路人；themselves：他们自己。\n**短语**：sell... as... = 把……当作……来卖；arouse the pity of... = 引起……的怜悯；passer-by 的复数是 passers-by。\n**语法**：to arouse the pity... 是不定式作目的状语，说明乞丐“卖自己”的目的；sell themselves as human beings 意为“把自己作为人来出售”，as 引出出售的“名目”。\n**整句意思**：乞丐差不多是把自己这个人拿出来“卖”，好博取路上行人的同情。"
   },
   {
    "en": "But real tramps are not beggars.",
    "zh": "但真正的流浪并不是乞丐。",
-   "words": {},
-   "explanation": "**句型**：简单句（主系表结构），but 承接上文，表转折。\n**词组**：real「真正的」，与 beggars 形成对比。"
+   "words": {
+    "but": {
+     "zh": "但是、然而（表转折，与上文对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "real": {
+     "zh": "真正的、名副其实的（强调不是冒充的）",
+     "pos": "adj.",
+     "ipa": "/ˈrɪəl/"
+    },
+    "tramps": {
+     "zh": "流浪汉（tramp 的复数）",
+     "pos": "n.",
+     "ipa": "/træmps/"
+    },
+    "are": {
+     "zh": "是（be 的复数形式，此处构成否定）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "beggars": {
+     "zh": "乞丐（beggar 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbeɡəz/"
+    }
+   },
+   "explanation": "**重点单词**：real：真正的；tramps：流浪汉；beggars：乞丐。\n**语法**：主系表结构的否定句 are not + 名词，用转折连词 but 把“真正的流浪汉”和上一句的乞丐划清界限。\n**整句意思**：不过，真正的流浪汉可不是乞丐。"
   },
   {
    "en": "They have nothing to sell and require nothing from others.",
    "zh": "他们既不出售任何东西，也不需要从别人那儿得到任何东西。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 have 与 require；不定式 to sell 作 nothing 的后置定语。\n**词组**：require sth from others「从别人那里需要某物」。"
+   "words": {
+    "they": {
+     "zh": "他们（指上文提到的流浪汉）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "have": {
+     "zh": "有、拥有",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "nothing": {
+     "zh": "没有什么东西（不定代词，全盘否定，与 something 相对）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "sell": {
+     "zh": "卖、出售（与上句 sell 呼应）",
+     "pos": "v.",
+     "ipa": "/sel/"
+    },
+    "require": {
+     "zh": "需要、要求（正式用语，指需要得到）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪə/"
+    },
+    "from": {
+     "zh": "从、由（表示来源，从别人那里）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "others": {
+     "zh": "别人、其他人（other 的复数形式用作代词）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
+    }
+   },
+   "explanation": "**重点单词**：nothing：什么也没有；require：需要；others：别人。\n**短语**：nothing to sell = 没有可卖的东西；require... from others = 从别人那里需要/索求……。\n**语法**：and 连接两个并列谓语 have nothing to sell 和 require nothing from others，结构对称；nothing 是完全否定的不定代词，不定式 to sell 同样后置修饰它。\n**整句意思**：他们没什么可卖的，也不指望从别人那里得到什么。"
   },
   {
    "en": "In seeking independence, they do not sacrifice their human dignity.",
    "zh": "在追求独立自由的同时，他们并不牺牲为人的尊严。",
    "words": {
+    "in": {
+     "zh": "在……的过程中（in + 动名词表示“在做某事时/方面”）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "seeking": {
+     "zh": "寻求、追求（seek 的现在分词，seeking 双写 e 结尾加 -ing 前去掉 e？实为直接加 -ing）",
+     "pos": "v.",
+     "ipa": "/ˈsiːkɪŋ/"
+    },
+    "independence": {
+     "zh": "独立、自立（不依赖他人的状态）",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˈpendəns/"
+    },
+    "sacrifice": {
+     "zh": "牺牲、献出（为某目的而舍弃）",
+     "pos": "v.",
+     "ipa": "/ˈsækrɪfaɪs/"
+    },
+    "human": {
+     "zh": "人的、人类的（与人的身份相关）",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
     "dignity": {
-     "zh": "尊严",
+     "zh": "尊严、体面（做人应有的自尊与庄重）",
      "pos": "n.",
      "ipa": "/ˈdɪɡnəti/"
     }
    },
-   "explanation": "**句型**：in + 动名词短语作状语，表示「在……过程中」。\n**词组**：seek independence「追求独立」；sacrifice one's dignity「牺牲尊严」。"
+   "explanation": "**重点单词**：seeking：寻求（seek 的 -ing 形式）；independence：独立；sacrifice：牺牲；dignity：尊严。\n**短语**：in doing... = 在做……的过程中；human dignity = 人的尊严。\n**语法**：in seeking independence 是“介词 in + 动名词短语”作状语，相当于 while they seek independence，表示时间与方面；主句 do not sacrifice 为一般现在时否定式，用助动词 do 构成否定。\n**整句意思**：他们在争取独立自主的过程中，并没有丢掉做人的尊严。"
   },
   {
    "en": "A tramp may ask you for money, but he will never ask you to feel sorry for him.",
    "zh": "游浪汉可能会向你讨钱，但他从来不要你可怜他。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句，表转折；ask for + 名词与 ask sb to do sth 两种结构形成对比。\n**词组**：ask sb for sth「向某人要某物」；feel sorry for sb「同情某人」。"
+   "words": {
+    "tramp": {
+     "zh": "流浪汉、游浪汉（无固定住所、四处漂泊的人）",
+     "pos": "n.",
+     "ipa": "/træmp/"
+    },
+    "may": {
+     "zh": "可能、也许（情态动词，表示推测的可能性）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "ask": {
+     "zh": "请求、讨要（ask sb. for sth. 向某人要某物）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
+    "money": {
+     "zh": "钱、金钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "never": {
+     "zh": "从不、决不（语气强烈，表示任何情况下都不）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "feel sorry for": {
+     "zh": "可怜、同情（为某人感到难过）",
+     "pos": "phr.",
+     "ipa": "/fiːl ˈsɒri fɔː/"
+    },
+    "but": {
+     "zh": "但是（连接分句，表转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   },
+   "explanation": "**重点单词**：tramp：流浪汉；may：可能；never：从不；feel sorry for：可怜、同情。\n**短语**：ask sb. for sth. = 向某人要某物，如 ask you for money「向你讨钱」；ask sb. to do sth. = 要求某人做某事；feel sorry for sb. = 同情、可怜某人。\n**语法**：may 表可能性「可能会」；but 连接前后两个分句表转折，把「讨钱」和「不求怜悯」两种态度对比；ask 后接 for 短语表所要之物，后接不定式则表要求做的事。\n**整句意思**：流浪汉也许会开口向你讨钱，但他绝不会要求你同情他。"
   },
   {
    "en": "He has deliberately chosen to lead the life he leads and is fully aware of the consequences.",
    "zh": "他是故意在选择过那种生活的，并完全清楚以这种方式生活的后果。",
    "words": {
     "deliberately": {
-     "zh": "故意地",
+     "zh": "故意地、有意地（经过考虑而非偶然）",
      "pos": "adv.",
-     "ipa": "/dɪlˈɪbɚətli/"
+     "ipa": "/dɪˈlɪbərətli/"
+    },
+    "chosen": {
+     "zh": "选择（choose 的过去分词，此处用于现在完成时）",
+     "pos": "v.",
+     "ipa": "/ˈtʃəʊzn/"
+    },
+    "lead": {
+     "zh": "过（某种生活）、引领（lead the life 过……的生活）",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "life": {
+     "zh": "生活、生活方式",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "fully": {
+     "zh": "完全地、充分地（强调程度彻底）",
+     "pos": "adv.",
+     "ipa": "/ˈfʊli/"
+    },
+    "aware": {
+     "zh": "意识到的、知道的（be aware of 意识到、清楚）",
+     "pos": "adj.",
+     "ipa": "/əˈweə/"
     },
     "consequences": {
-     "zh": "后果，结果",
+     "zh": "后果、结果（consequence 的复数，指行为带来的结局）",
      "pos": "n.",
-     "ipa": "/ˈkɑnsəkwəns/"
+     "ipa": "/ˈkɒnsɪkwənsɪz/"
     }
    },
-   "explanation": "**句型**：has chosen 与 is 为并列谓语；the life 后为省略 that 的定语从句 (that) he leads。\n**语法**：has chosen 为现在完成时，表示过去作出的选择对现在的影响或结果（他至今仍过着这种生活）。\n**词组**：lead a life「过……的生活」；be aware of「意识到，清楚」。"
+   "explanation": "**重点单词**：deliberately：故意地；lead：过（生活）；aware：意识到的；consequences：后果。\n**短语**：choose to do sth. = 选择做某事；lead the life = 过……的生活；be aware of = 意识到、清楚知道。\n**语法**：has chosen 是现在完成时，强调这一选择早已作出并持续有效；he leads 是省略了关系代词 that 的定语从句，修饰 the life（他过的那种生活）；and 并列两个谓语 has chosen 和 is aware。\n**整句意思**：他是自己故意选了这种活法，而且完全明白这么过的代价。"
   },
   {
    "en": "He may never be sure where the next meal is coming from, but his is free from the thousands of anxieties which afflict other people.",
    "zh": "他可能从不知道下顿饭有无着落，但他不像有人那样被千万桩愁事所折磨。",
    "words": {
+    "his": {
+     "zh": "他的（此处为名词性物主代词，指「他的处境/生活」，作主语）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "sure": {
+     "zh": "确定的、有把握的（be sure 确信）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "meal": {
+     "zh": "一餐饭（泛指任意一顿饭，the next meal 下顿饭）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "free": {
+     "zh": "不受……影响的（be free from 免于、不受……困扰）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "thousands of": {
+     "zh": "成千上万的、数不清的（夸张表数量多）",
+     "pos": "phr.",
+     "ipa": "/ˈθaʊzndz əv/"
+    },
+    "anxieties": {
+     "zh": "忧虑、烦心事（anxiety 的复数）",
+     "pos": "n.",
+     "ipa": "/æŋˈzaɪətiz/"
+    },
     "afflict": {
-     "zh": "使苦恼，折磨",
+     "zh": "折磨、使苦恼（正式用词，指长期困扰）",
      "pos": "v.",
-     "ipa": "/əflˈɪkt/"
+     "ipa": "/əˈflɪkt/"
     }
    },
-   "explanation": "**句型**：where 引导宾语从句，作 be sure 的宾语；which 引导定语从句，修饰 anxieties。\n**词组**：be free from「不受……困扰，摆脱了」；afflict「折磨」。\n**注意**：原句 but his is free from 中的 his 应为 he（教材原句为 but he is free from ...，属录入笔误）。"
+   "explanation": "**重点单词**：sure：确定；free：免受……的；anxieties：忧虑；afflict：折磨。\n**短语**：be free from = 免受、不受……困扰；thousands of = 成千上万的；the next meal = 下一顿饭。\n**语法**：where the next meal is coming from 是宾语从句，作 be sure 的宾语，用进行时表「即将到来」；his 是名词性物主代词，相当于 his life（他的处境），作后一分句主语；which afflict other people 是定语从句，修饰 anxieties。\n**整句意思**：下顿饭有没有着落他说不准，可别人被数不清的烦心事折磨，他却一概不用操心。"
   },
   {
    "en": "His few material possessions make it possible for him to move from place to place with ease.",
    "zh": "他几乎没有什么财产，这使他能够轻松自如地在各地奔波。",
    "words": {
-    "ease": {
-     "zh": "容易",
+    "few": {
+     "zh": "很少的、几乎没有的（含否定意味，强调数量少）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "material": {
+     "zh": "物质的（与精神相对，指实物财产）",
+     "pos": "adj.",
+     "ipa": "/məˈtɪəriəl/"
+    },
+    "possessions": {
+     "zh": "财产、所有物（possession 的复数，指个人拥有的东西）",
      "pos": "n.",
-     "ipa": "/ˈiz/"
+     "ipa": "/pəˈzeʃnz/"
+    },
+    "make": {
+     "zh": "使、使得（make it possible 使……成为可能）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "possible": {
+     "zh": "可能的（make it possible for sb. to do 使某人能做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "move": {
+     "zh": "迁移、搬家（此处指从一个地方挪到另一个地方）",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "with ease": {
+     "zh": "轻而易举地、毫不费力地（固定介词短语）",
+     "pos": "phr.",
+     "ipa": "/wɪð iːz/"
     }
    },
-   "explanation": "**句型**：make it + 形容词 + for sb to do sth，it 为形式宾语，真正宾语是不定式短语 for him to move...。\n**词组**：from place to place「从一个地方到另一个地方」；with ease「轻松地」，with + 抽象名词表方式。"
+   "explanation": "**重点单词**：material possessions：物质财产；possible：可能的；with ease：轻松地。\n**短语**：from place to place = 从一处到另一处、四处；with ease = 轻而易举地；make it possible for sb. to do sth. = 使某人能够做某事。\n**语法**：it 是形式宾语，真正的宾语是不定式复合结构 for him to move...；make it possible for sb. to do sth. 是常用句型；few 带否定意味，指「几乎没有」财产。\n**整句意思**：他的家当少得可怜，反倒因此能轻轻松松地到处搬迁。"
   },
   {
    "en": "By having to sleep in the open, he gets far closer to the world of nature than most of us ever do.",
    "zh": "由于被迫在露天睡觉，他比我们中许多人都离大自然近得多。",
    "words": {
+    "by": {
+     "zh": "通过、由于（by doing 表凭借的方式或原因）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "sleep": {
+     "zh": "睡觉（having to sleep 表示「不得不睡」）",
+     "pos": "v.",
+     "ipa": "/sliːp/"
+    },
+    "in the open": {
+     "zh": "在露天、在户外（固定短语，open 此处作名词）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði ˈəʊpən/"
+    },
+    "far": {
+     "zh": "……得多（修饰比较级，加强程度差异）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "closer": {
+     "zh": "更近的（close 的比较级，get closer to 靠得更近）",
+     "pos": "adj.",
+     "ipa": "/ˈkləʊsə/"
+    },
     "nature": {
-     "zh": "大自然",
+     "zh": "大自然、自然界（the world of nature 自然界）",
      "pos": "n.",
-     "ipa": "/ˈneɪtʃɚ/"
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "ever": {
+     "zh": "曾经、在任何时候（此处加强比较语气）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
     }
    },
-   "explanation": "**句型**：by + 动名词短语作方式状语；than 引导比较状语从句，do 替代 get close to。\n**语法**：gets closer 为比较级，far 修饰比较级，表程度「……得多」。\n**词组**：in the open「在露天」；get close to「接近」。"
+   "explanation": "**重点单词**：in the open：在露天；far：……得多；closer：更近的；nature：大自然。\n**短语**：by doing sth. = 通过/由于做某事；in the open = 在户外、露天；far + 比较级 = ……得多，如 far closer「近得多」。\n**语法**：By having to sleep in the open 是介词短语作状语，表方式兼原因；far 修饰比较级 closer 加强程度；than most of us ever do 是比较状语从句，do 代替 get close to the world of nature，避免重复。\n**整句意思**：正因为只能睡在露天，他与大自然的贴近程度远远超过我们大多数人。"
   },
   {
    "en": "He may hunt, beg, or steal occasionally to keep himself alive; he may even, in times of real need, do a little work; but he will never sacrifice his freedom.",
    "zh": "为了生存，他可能会去打猎、乞讨，偶尔偷上一两回；确实需要的时候，他甚至可能干一点儿活，但他决不会牺牲自由。",
-   "words": {},
-   "explanation": "**句型**：分号连接三个并列分句；hunt, beg, or steal 为三个并列谓语；to keep himself alive 为目的状语。\n**词组**：keep sb alive「使某人生存下去」；in times of real need「在真正需要的时候」。"
+   "words": {
+    "hunt": {
+     "zh": "打猎、狩猎（为获取食物）",
+     "pos": "v.",
+     "ipa": "/hʌnt/"
+    },
+    "beg": {
+     "zh": "乞讨、行乞（向人要钱要饭）",
+     "pos": "v.",
+     "ipa": "/beɡ/"
+    },
+    "steal": {
+     "zh": "偷、窃取（原形，与 hunt、beg 并列）",
+     "pos": "v.",
+     "ipa": "/stiːl/"
+    },
+    "occasionally": {
+     "zh": "偶尔、间或（频率低，不经常）",
+     "pos": "adv.",
+     "ipa": "/əˈkeɪʒnəli/"
+    },
+    "keep himself alive": {
+     "zh": "让自己活下去、维持生存（keep sb./oneself + adj. 使某人保持某状态）",
+     "pos": "phr.",
+     "ipa": "/kiːp hɪmˈself əˈlaɪv/"
+    },
+    "in times of real need": {
+     "zh": "在真正困难/需要的时候（in times of 在……的时期）",
+     "pos": "phr.",
+     "ipa": "/ɪn taɪmz əv ˈrɪəl niːd/"
+    },
+    "sacrifice": {
+     "zh": "牺牲、舍弃（为别的东西放弃自己珍视的事物）",
+     "pos": "v.",
+     "ipa": "/ˈsækrɪfaɪs/"
+    },
+    "freedom": {
+     "zh": "自由（指不受约束的生活方式）",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/"
+    }
+   },
+   "explanation": "**重点单词**：hunt：打猎；beg：乞讨；steal：偷；sacrifice：牺牲。\n**短语**：keep himself alive = 让自己活下去；in times of real need = 在真正困难的时候；a little work = 一点儿活儿。\n**语法**：hunt, beg, or steal 三个动词并列，共同受 may 支配；to keep himself alive 是不定式作目的状语「为了活下去」；分号连接两组分句，but 引出全句重心；will never 表坚决的否定「决不」。\n**整句意思**：为了活下去，他可能打打猎、讨讨饭，偶尔也偷一回；实在没办法时甚至肯干点儿活；但自由，他是绝不会放弃的。"
   },
   {
    "en": "We often speak of tramps with contempt and put them in the same class as beggars, but how many of us can honestly say that we have not felt a little envious of their simple way of life and their freedom from care?",
    "zh": "说起流浪汉，我们常常带有轻蔑并把他们与乞丐归为一类。",
    "words": {
-    "contempt": {
-     "zh": "藐视",
+    "often": {
+     "zh": "经常、常常（表示动作频繁发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "speak of": {
+     "zh": "谈起、说起、提到（讨论某个话题）",
+     "pos": "phr.",
+     "ipa": "/spiːk əv/"
+    },
+    "tramps": {
+     "zh": "流浪汉（tramp 的复数，指四处漂泊、居无定所的人）",
      "pos": "n.",
-     "ipa": "/kəntˈɛmpt/"
+     "ipa": "/træmps/"
+    },
+    "contempt": {
+     "zh": "轻蔑、鄙视（看不起他人的态度）",
+     "pos": "n.",
+     "ipa": "/kənˈtempt/"
+    },
+    "put": {
+     "zh": "使处于、把……放到（此指把流浪汉归入某一类）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "beggars": {
+     "zh": "乞丐（beggar 的复数，靠乞讨度日的人）",
+     "pos": "n.",
+     "ipa": "/ˈbeɡəz/"
+    },
+    "honestly": {
+     "zh": "坦率地、真诚地（说实话、不加掩饰地）",
+     "pos": "adv.",
+     "ipa": "/ˈɒnɪstli/"
     },
     "envious": {
-     "zh": "嫉妒的",
+     "zh": "羡慕的、嫉妒的（常与 of 搭配：envious of 羡慕……）",
      "pos": "adj.",
-     "ipa": "/ˈɛnviəs/"
+     "ipa": "/ˈenviəs/"
+    },
+    "freedom from care": {
+     "zh": "无忧无虑、不操心（care 指忧愁牵挂，from 表\"免于\"）",
+     "pos": "phr.",
+     "ipa": "/ˈfriːdəm frəm keə/"
     }
    },
-   "explanation": "**句型**：and 连接并列谓语 speak of 与 put；but 连接转折分句；that 引导宾语从句，作 say 的宾语。\n**语法**：have not felt 为现在完成时，表示至今的经历。\n**词组**：speak of... with contempt「轻蔑地谈起」；the same... as「与……相同的」；be envious of「羡慕」；freedom from care「无忧无虑」。"
+   "explanation": "**重点单词**：contempt：轻蔑、看不起；tramps：流浪汉；beggars：乞丐；envious：羡慕的。\n**短语**：speak of = 谈起、提到；put ... in the same class as ... = 把……归为与……同一类；feel envious of = 对……感到羡慕；freedom from care = 无忧无虑。\n**语法**：but 连接前后两个并列分句；前一分句中 speak of tramps 与 put them in the same class 由 and 并列共用主语 we；后一分句 how many of us can honestly say that... 中 that 引导 say 的宾语从句；从句用现在完成时 have not felt，配合反问语气表达肯定含义：其实我们都难免有点羡慕。\n**整句意思**：一提起流浪汉，我们往往满脸瞧不起，顺手就把他们和乞丐划成一路人。"
   },
   {
    "en": "We often speak of tramps with contempt and put them in the same class as beggars, but how many of us can honestly say that we have not felt a little envious of their simple way of life and their freedom from care?",
    "zh": "但是，我们中有多少人能够坦率地说我们对流浪汉的简朴生活与无忧无虑的境况不感到有些羡慕呢？",
    "words": {
-    "contempt": {
-     "zh": "藐视",
-     "pos": "n.",
-     "ipa": "/kəntˈɛmpt/"
+    "how many": {
+     "zh": "多少、几个人（询问数量的疑问词组）",
+     "pos": "phr.",
+     "ipa": "/haʊ ˈmeni/"
+    },
+    "honestly": {
+     "zh": "坦率地、诚实地（真心实意、不打折扣地说）",
+     "pos": "adv.",
+     "ipa": "/ˈɒnɪstli/"
+    },
+    "felt": {
+     "zh": "感到、觉得（feel 的过去分词，指内心感受）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "a little": {
+     "zh": "一点儿、有些（程度轻微，比 a bit 略带感情色彩）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
     },
     "envious": {
-     "zh": "嫉妒的",
+     "zh": "羡慕的、眼红的（envious of 对……心生羡慕）",
      "pos": "adj.",
-     "ipa": "/ˈɛnviəs/"
+     "ipa": "/ˈenviəs/"
+    },
+    "simple": {
+     "zh": "简朴的、简单的（指生活不奢华、需求很少）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    },
+    "way of life": {
+     "zh": "生活方式、活法（指某人惯常的生活模式）",
+     "pos": "phr.",
+     "ipa": "/ˌweɪ əv ˈlaɪf/"
+    },
+    "freedom from care": {
+     "zh": "无忧无虑、毫无牵挂（免于操心操劳的状态）",
+     "pos": "phr.",
+     "ipa": "/ˈfriːdəm frəm keə/"
+    },
+    "care": {
+     "zh": "忧虑、操心（指让人烦心牵挂的事情）",
+     "pos": "n.",
+     "ipa": "/keə/"
     }
    },
-   "explanation": "**句型**：and 连接并列谓语 speak of 与 put；but 连接转折分句；that 引导宾语从句，作 say 的宾语。\n**语法**：have not felt 为现在完成时，表示至今的经历。\n**词组**：speak of... with contempt「轻蔑地谈起」；the same... as「与……相同的」；be envious of「羡慕」；freedom from care「无忧无虑」。"
+   "explanation": "**重点单词**：envious：羡慕的、眼红的；simple：简朴的；freedom from care：无忧无虑；honestly：坦率地。\n**短语**：feel envious of = 羡慕……；way of life = 生活方式；freedom from care = 无忧无虑（care 指\"操心、牵挂\"，from 表\"免于\"）。\n**语法**：how many of us can honestly say that... 是反问句，that 引导 say 的宾语从句；从句谓语 have not felt 为现在完成时，强调\"至今从未\"感到羡慕；反问 + 否定双重加强，实际意思是\"我们多少都有些羡慕\"。\n**课文背景**：本句出自《新概念英语》第三册关于流浪汉（tramps）的课文。西方的流浪汉居无定所、两手空空，却不必为生计四处奔波，作者借此质疑世人把流浪汉与乞丐混为一谈的世俗偏见。\n**整句意思**：可话说回来，能有几个人敢拍着胸脯说，自己对那种简朴自在、什么都不用操心的日子没有半点儿羡慕呢？"
   }
  ]
 }

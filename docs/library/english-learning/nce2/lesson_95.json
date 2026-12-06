@@ -5,142 +5,389 @@
    "en": "When the Ambassador of Escalopia returned home for lunch, his wife got a shock.",
    "zh": "当艾斯卡罗比亚国的大使回到家吃午饭时，把他的夫人吓了一跳。",
    "words": {
+    "when": {
+     "zh": "当……时候（引导时间状语从句的连词）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "ambassador": {
-     "zh": "大使",
+     "zh": "大使、使节（国家派驻外国的最高级别外交官）",
      "pos": "n.",
-     "ipa": "/æmbˈæsədɚ/"
+     "ipa": "/æmˈbæsədə(r)/"
     },
     "escalopia": {
-     "zh": "艾斯卡罗比亚（虚构的国名）",
+     "zh": "艾斯卡罗比亚（课文中虚构的国家名，专有名词）",
      "pos": "n.",
-     "ipa": "/ˌɛskəˈloʊpiə/"
+     "ipa": "/ɪˌskæləˈpəʊpiə/"
+    },
+    "returned": {
+     "zh": "返回、回到（return 的过去式，指回家）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "lunch": {
+     "zh": "午餐、午饭（中午吃的饭）",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
+    },
+    "wife": {
+     "zh": "妻子、夫人（已婚女性，对应 husband）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "got": {
+     "zh": "受到、得到（get 的过去式，got a shock 即受到惊吓）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "shock": {
+     "zh": "震惊、惊吓（突然受到的精神刺激）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
     }
    },
-   "explanation": "**句型**：When 引导时间状语从句。\n**语法**：一般过去时，叙述过去发生的事。\n**词组**：get a shock「吃了一惊」；for lunch「为吃午饭」，表目的；return home「回到家」，home 为副词。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **fantasy** (n.) 幻想故事"
+   "explanation": "**重点单词**：ambassador：大使；returned：回到；shock：惊吓；got a shock：吓了一跳。\n**短语**：return home for lunch = 回家吃午饭；get a shock = 吃一惊、受到惊吓。\n**语法**：When 引导时间状语从句「当……时」，从句与主句都用一般过去时；got a shock 中 get 表示「受到」，shock 作名词。\n**整句意思**：大使回家吃午饭的时候，他的夫人吓了一大跳。"
   },
   {
    "en": "He looked pale and his clothes were in a frightful state.",
    "zh": "他面色苍白，衣服也搞得不成样子。",
    "words": {
-    "frightful": {
-     "zh": "可怕的，令人吃惊的",
+    "looked": {
+     "zh": "看起来（look 的过去式，此处为系动词，后接形容词）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "pale": {
+     "zh": "苍白的、灰白的（形容脸色不好、缺乏血色）",
      "pos": "adj.",
-     "ipa": "/ˈfɹaɪtfəl/"
+     "ipa": "/peɪl/"
+    },
+    "clothes": {
+     "zh": "衣服（只有复数形式的名词，指身上穿的衣物）",
+     "pos": "n.",
+     "ipa": "/kləʊðz/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，主语为复数 clothes）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
+    "in": {
+     "zh": "处于（表示状态，in a ... state 处于……的状态）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "frightful": {
+     "zh": "可怕的、糟透的（fright 惊吓 + 后缀 -ful，此指状态很糟糕）",
+     "pos": "adj.",
+     "ipa": "/ˈfraɪtfl/"
+    },
+    "state": {
+     "zh": "状态、状况（人或事物所处的情形）",
+     "pos": "n.",
+     "ipa": "/steɪt/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：look + 形容词「看上去……」，look 作系动词；be in a... state「处于……的状态」。\n**词组**：in a frightful state「糟糕透顶，不成样子」。"
+   "explanation": "**重点单词**：pale：苍白的；frightful：可怕的；state：状态。\n**短语**：in a ... state = 处于……的状态；in a frightful state = 乱得一塌糊涂。\n**语法**：looked 在此是系动词，后接形容词 pale 作表语，意为「看起来苍白」；and 连接两个并列分句，第二分句是「主系表」结构 were in a frightful state。\n**整句意思**：他脸色发白，衣服也是一片狼藉。"
   },
   {
    "en": "\"What has happened?\" she asked. \"How did your clothes get into such a mess?\"",
    "zh": "「发生了什么事？」她问，「你的衣服怎么搞得一塌糊涂？」",
-   "words": {},
-   "explanation": "**句型**：两段直接引语，主句 she asked 置于第一段之后，主语为代词，不倒装。\n**语法**：What has happened 为现在完成时；happen 为不及物动词，不用被动语态；did... get into 为一般过去时的疑问式。\n**词组**：get into a mess「弄得一团糟」。"
+   "words": {
+    "happened": {
+     "zh": "发生（happen 的过去分词，has happened 用现在完成时）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "how": {
+     "zh": "怎么、如何（询问方式或状况）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "get into": {
+     "zh": "陷入、进入（某种状态，get into a mess 搞得乱糟糟）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈɪntə/"
+    },
+    "such": {
+     "zh": "这样的、如此的（such a + 名词，强调程度）",
+     "pos": "det.",
+     "ipa": "/sʌtʃ/"
+    },
+    "mess": {
+     "zh": "脏乱、乱七八糟的状态（此指衣服又脏又皱）",
+     "pos": "n.",
+     "ipa": "/mes/"
+    }
+   },
+   "explanation": "**重点单词**：happened：发生；mess：乱七八糟。\n**短语**：get into such a mess = 搞得这么乱；such a + 名词 = 如此一个……。\n**语法**：What has happened? 用现在完成时，强调事情刚刚发生并对现在有影响；How did your clothes get...? 是一般过去时的特殊疑问句，借助动词 did 提问方式。\n**整句意思**：她急着问出了什么事，又追问衣服怎么弄得这么乱。"
   },
   {
    "en": "\"A fire extinguisher, my dear,\" answered the Ambassador drily. \"University students set the Embassy on fire this morning.\"",
    "zh": "「灭火器弄的，亲爱的，」大使冷冷地回答，「今天上午大学生们放火点着了大使馆。」",
    "words": {
-    "ambassador": {
-     "zh": "大使",
+    "fire extinguisher": {
+     "zh": "灭火器（压下喷出灭火剂灭火的筒状器具，fire 火 + extinguish 熄灭）",
      "pos": "n.",
-     "ipa": "/æmbˈæsədɚ/"
+     "ipa": "/ˈfaɪə(r) ɪkˌstɪŋɡwɪʃə(r)/"
+    },
+    "dear": {
+     "zh": "亲爱的（夫妻间的昵称，此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/dɪə(r)/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，用于引出直接引语）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
     },
     "drily": {
-     "zh": "冷淡地，枯燥无味地",
+     "zh": "冷冷地、干巴巴地（drily = dryly，形容不带感情的平淡语气）",
      "pos": "adv.",
      "ipa": "/ˈdraɪli/"
     },
-    "embassy": {
-     "zh": "大使馆",
+    "university": {
+     "zh": "大学（高等学府，university students 即大学生）",
      "pos": "n.",
-     "ipa": "/ˈɛmbəsi/"
+     "ipa": "/ˌjuːnɪˈvɜːsəti/"
     },
-    "fire extinguisher": {
-     "zh": "灭火器",
-     "pos": "",
-     "ipa": "/ˈfaɪɚ ɪkstˈɪŋɡwɪʃɚ/"
+    "set": {
+     "zh": "使燃烧、点燃（set 的过去式与原形同形，set ... on fire 纵火）",
+     "pos": "v.",
+     "ipa": "/set/"
+    },
+    "embassy": {
+     "zh": "大使馆（大使办公与居住的馆舍，注意与 ambassador 区分）",
+     "pos": "n.",
+     "ipa": "/ˈembəsi/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主语为名词 the Ambassador，主谓倒装（answered the Ambassador）。\n**语法**：set 在此为过去式（与原形同形），一般过去时。\n**词组**：set... on fire = set fire to...「放火烧……」；drily「冷冷地，干巴巴地」。"
+   "explanation": "**重点单词**：fire extinguisher：灭火器；drily：冷冷地；set ... on fire：放火烧；embassy：大使馆。\n**短语**：set ... on fire = 使……着火、放火焚烧；this morning = 今天上午。\n**语法**：answered the Ambassador drily 是引述分句，主语和动词置于直接引语之后，并带方式状语 drily；set 的过去式与原形拼写相同，须靠句意判断。\n**课文背景**：本课讲艾斯卡罗比亚国大使馆遭大学生抗议纵火，大使被误喷灭火器的故事，drily 体现大使对骚乱满不在乎的态度。\n**整句意思**：大使面无表情地说是灭火器弄的，因为今天上午大学生把大使馆给点着了。"
   },
   {
    "en": "\"Good heavens!\" exclaimed his wife. \"And where were you at the time?\"",
    "zh": "「天啊！」他的夫人惊叫，「那你当时在什么地方？」",
    "words": {
-    "heavens": {
-     "zh": "天，天堂",
-     "pos": "n.",
-     "ipa": "/ˈhɛvən/"
+    "good heavens": {
+     "zh": "天啊、我的天（表示惊讶的感叹语，heaven 原指天空、天堂）",
+     "pos": "interj.",
+     "ipa": "/ɡʊd ˈhevnz/"
+    },
+    "exclaimed": {
+     "zh": "惊叫、大声说（exclaim 的过去式，因情绪激动而喊出）",
+     "pos": "v.",
+     "ipa": "/ɪkˈskleɪmd/"
+    },
+    "where": {
+     "zh": "在哪里（询问地点的疑问词）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "were": {
+     "zh": "是、在（be 的过去式，主语为 you）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
+    "at the time": {
+     "zh": "当时、在那个时候（指火灾发生的那个时间点）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈtaɪm/"
     }
    },
-   "explanation": "**句型**：感叹语 Good heavens! 单独成句；主句 exclaimed his wife 主谓倒装（主语为名词 his wife）。\n**语法**：where were you 为一般过去时的特殊疑问句，主语 you 与 were 倒装。\n**词组**：at the time「当时，那时」。"
+   "explanation": "**重点单词**：Good heavens：天啊；exclaimed：惊叫。\n**短语**：at the time = 当时、在那个时候。\n**语法**：Good heavens! 是表示强烈惊讶的感叹语，常置于句首；where were you at the time? 是一般过去时的特殊疑问句，询问过去某时刻所在的位置。\n**整句意思**：夫人吓得大叫天啊，接着追问起火那会儿他在哪儿。"
   },
   {
    "en": "\"I was in my office as usual,\" answered the Ambassador. \"The fire broke out in the basement. I went down immediately, of course, and that fool, Horst, aimed a fire extinguisher at me. He thought I was on fire. I must definitely get that fellow posted.\"",
    "zh": "「我和往常一样，在办公室里，」大使回答说。「地下室突然着火，我当然马上下去了。但那个傻瓜霍斯特把灭火器对准了我。他认为是我着火了。我一定要把那个家伙打发走。」",
    "words": {
-    "ambassador": {
-     "zh": "大使",
-     "pos": "n.",
-     "ipa": "/æmbˈæsədɚ/"
+    "as usual": {
+     "zh": "像往常一样、照例（表示与平时一样的习惯性状态）",
+     "pos": "phr.",
+     "ipa": "/əz ˈjuːʒuəl/"
+    },
+    "broke out": {
+     "zh": "突然发生、爆发（break out 的过去式，指火灾、战争等突然起来）",
+     "pos": "phr.",
+     "ipa": "/brəʊk ˈaʊt/"
     },
     "basement": {
-     "zh": "地下室",
+     "zh": "地下室（建筑物地面以下的楼层）",
      "pos": "n.",
      "ipa": "/ˈbeɪsmənt/"
     },
-    "definitely": {
-     "zh": "肯定地",
+    "immediately": {
+     "zh": "立刻、马上（毫不耽搁地）",
      "pos": "adv.",
-     "ipa": "/ˈdɛfənətli/"
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "fool": {
+     "zh": "傻瓜、蠢人（骂人糊涂、做事愚蠢，此指霍斯特）",
+     "pos": "n.",
+     "ipa": "/fuːl/"
+    },
+    "aimed": {
+     "zh": "瞄准、对准（aim 的过去式，aim ... at 把……对准……）",
+     "pos": "v.",
+     "ipa": "/eɪmd/"
+    },
+    "definitely": {
+     "zh": "肯定地、绝对（加强语气，表示毫无疑问）",
+     "pos": "adv.",
+     "ipa": "/ˈdefɪnətli/"
+    },
+    "fellow": {
+     "zh": "家伙、人（口语中对人的称呼，常带不满或轻蔑）",
+     "pos": "n.",
+     "ipa": "/ˈfeləʊ/"
     },
     "posted": {
-     "zh": "派任",
+     "zh": "调任、外派（post 的过去分词，指把人员调派到别处任职）",
      "pos": "v.",
-     "ipa": "/ˈpoʊst/"
-    },
-    "fire extinguisher": {
-     "zh": "灭火器",
-     "pos": "",
-     "ipa": "/ˈfaɪɚ ɪkstˈɪŋɡwɪʃɚ/"
+     "ipa": "/ˈpəʊstɪd/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主句 answered the Ambassador 主谓倒装；Horst 为 that fool 的同位语；thought 后为省略 that 的宾语从句。\n**语法**：must + 动词原形表示决心「一定要」；get + 宾语 + 过去分词「使……被……」，posted 作宾语补足语（get that fellow posted「把那家伙调走」）。\n**词组**：as usual「和往常一样」；break out「（火灾等）突然发生」，不及物，无被动；aim... at...「把……对准……」；be on fire「着火了」。"
+   "explanation": "**重点单词**：broke out：突然着起来；aimed ... at：对准；posted：调走；fool：傻瓜。\n**短语**：as usual = 像往常一样；break out = （火灾、战争等）突然爆发；aim ... at ... = 把……对准……；get sb. posted = 把某人调走、外派。\n**语法**：He thought I was on fire 中 thought 后接省略 that 的宾语从句，从句用过去式 was 体现时态呼应；get that fellow posted 是「get + 宾语 + 过去分词」结构，表示「让那家伙被调走」。\n**整句意思**：大使说自己照常在办公室，听说地下室起火就马上下楼，结果那个傻瓜霍斯特以为他身上着了火，拿灭火器对着他喷，他发誓一定要把这个家伙打发走。"
   },
   {
    "en": "The Ambassador's wife went on asking questions, when she suddenly noticed a big hole in her husband's hat.",
    "zh": "大使夫人继续提出问题，她突然又发现丈夫的帽子上有个洞。",
    "words": {
     "ambassador's": {
-     "zh": "大使",
+     "zh": "大使的（ambassador 的所有格，指国家派驻外国的最高外交代表）",
      "pos": "n.",
-     "ipa": "/æmbˈæsədɚ/"
+     "ipa": "/æmˈbæsədəz/"
+    },
+    "wife": {
+     "zh": "妻子、夫人（此处指大使夫人）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "went on": {
+     "zh": "继续、接着（go on doing sth.，表示动作不间断地持续）",
+     "pos": "phr.",
+     "ipa": "/went ɒn/"
+    },
+    "asking": {
+     "zh": "询问、提问（ask 的现在分词，与 went on 连用表持续动作）",
+     "pos": "v.",
+     "ipa": "/ˈɑːskɪŋ/"
+    },
+    "questions": {
+     "zh": "问题（question 的复数，指一连串问话）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃənz/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "noticed": {
+     "zh": "注意到、发觉（notice 的过去式，指无意间看到）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "hole": {
+     "zh": "洞、孔（此处指帽子被子弹打出的破洞）",
+     "pos": "n.",
+     "ipa": "/həʊl/"
+    },
+    "husband's": {
+     "zh": "丈夫的（husband 的所有格形式，表示所属关系）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbəndz/"
     }
    },
-   "explanation": "**句型**：when 为并列连词，相当于 and at that moment「就在这时」，引出突发情况。\n**语法**：go on doing sth.「继续做某事」，后接动名词。\n**词组**：a hole in...「……上的洞」。"
+   "explanation": "**重点单词**：went on：继续；noticed：注意到、发觉；hole：洞（此处是弹孔）；ambassador：大使。\n**短语**：went on asking questions = 不停地提问题；a big hole in her husband's hat = 丈夫帽子上的一个大洞。\n**语法**：went on 后接动名词 asking，构成 go on doing sth.「继续做某事」；when 在此引出突然出现的新情况，意为「就在这时」；noticed 为一般过去时，与全文叙述时态一致。\n**整句意思**：大使夫人问个不停，就在这时，她突然注意到丈夫帽子上破了个大洞。"
   },
   {
    "en": "\"And how can you explain that?\" she asked.",
    "zh": "「那么你对那又作何解释呢？」她问。",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句，how 修饰动词 explain；主句 she asked 置于引语之后，不倒装。\n**语法**：情态动词 can 后接动词原形 explain。\n**词组**：explain sth.「解释某事」，explain 为及物动词，宾语前不加 to；that 指帽子上的洞。"
+   "words": {
+    "and": {
+     "zh": "那么、于是（置于句首，承接上文引出下一个问题）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "how": {
+     "zh": "怎么、如何（询问方式或理由）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "can": {
+     "zh": "能、可以（表示可能性）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "explain": {
+     "zh": "解释、说明（用言语把事情缘由讲清楚）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/"
+    },
+    "that": {
+     "zh": "那个、那件事（指上文提到的帽子破洞）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "asked": {
+     "zh": "问、问道（ask 的过去式，叙述过去动作）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：explain：解释、说明；that：那件事（指前句发现的帽子破洞）；asked：问。\n**短语**：How can you explain that? = 你怎么解释这件事？/ 这你作何解释？\n**语法**：how 引导特殊疑问句并置于句首；can 表示「能够、可能」；句首的 And 意为「那么、于是」，起承接上文的衔接作用；asked 用一般过去时叙事。\n**整句意思**：那么，这个洞你打算怎么解释呢？"
   },
   {
    "en": "\"Oh, that,\" said the Ambassador. \"Someone fired a shot through my office window. Accurate, don't you think? Fortunately, I wasn't wearing it at the time. If I had been, I would not have been able to get home for lunch.\"",
    "zh": "「那个嘛，」大使说，「有人向我办公室窗户开了一枪。真够准的，是不是？幸亏我当时没戴帽子。如果真戴着它，我现在就不能回家来吃午饭了。」",
    "words": {
-    "ambassador": {
-     "zh": "大使",
-     "pos": "n.",
-     "ipa": "/æmbˈæsədɚ/"
+    "fired": {
+     "zh": "开枪、射击（fire 的过去式，指发射枪弹）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪəd/"
     },
     "shot": {
-     "zh": "子弹",
+     "zh": "一枪、枪声（此处为名词，指一发子弹）",
      "pos": "n.",
-     "ipa": "/ˈʃɑt/"
+     "ipa": "/ʃɒt/"
+    },
+    "through": {
+     "zh": "穿过、透过（从一侧穿透到另一侧）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "accurate": {
+     "zh": "准确的、精准的（此处指子弹打得准，带调侃语气）",
+     "pos": "adj.",
+     "ipa": "/ˈækjərət/"
+    },
+    "fortunately": {
+     "zh": "幸运地、幸亏（表示事情结果侥幸）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "wearing": {
+     "zh": "戴、穿（wear 的现在分词，此处指头上戴着帽子）",
+     "pos": "v.",
+     "ipa": "/ˈweərɪŋ/"
+    },
+    "at the time": {
+     "zh": "当时、在那个时候（指枪响之时）",
+     "pos": "phr.",
+     "ipa": "/ət ðə taɪm/"
+    },
+    "lunch": {
+     "zh": "午饭、午餐（中午的正餐）",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
     }
    },
-   "explanation": "**句型**：If I had been, I would not have been able to... 为与过去事实相反的虚拟条件句：if 从句用过去完成时，主句用 would have + 过去分词；if 从句承前省略了 wearing it。\n**语法**：wasn't wearing 为过去进行时，说明当时的状态；don't you think? 为附加疑问，征询对方看法。\n**词组**：fire a shot「开枪」；be able to do sth.「能够做某事」。"
+   "explanation": "**重点单词**：fired：开枪；shot：一枪、枪声；accurate：准确；fortunately：幸亏、幸好。\n**短语**：fire a shot = 开一枪；through my office window = 穿过我办公室的窗户；at the time = 当时；get home for lunch = 回家吃午饭。\n**语法**：If I had been (wearing it), I would not have been able to... 是与过去事实相反的虚拟条件句，从句用过去完成时 had been（后省略了 wearing it），主句用 would have done 结构，表示「要是当时戴着它，就不可能……」；don't you think? 为反问，寻求对方认同，语气俏皮。\n**课文背景**：本句出自课文《A Fantasy》：大使对帽子上弹孔的解释越发离奇夸张，一本正经地把子弹打进办公室的事说得云淡风轻，幽默中透着荒诞。\n**整句意思**：「哦，那个啊，」大使说，「有人朝我办公室的窗户开了一枪。打得还挺准，你说是不是？幸亏我当时没戴着帽子，不然的话，我可就回不了家吃午饭啦。」"
   }
  ]
 }

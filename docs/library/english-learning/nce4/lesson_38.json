@@ -6,234 +6,798 @@
    "zh": "水资源的污染通常是由于靠近水源的地方卫生条件太差而造成的：污水排入水源，污水渗入给水系统，或工农业污水造成污染。",
    "words": {
     "contamination": {
-     "zh": "污染",
+     "zh": "污染、弄脏（指水被脏物或病菌沾染）",
      "pos": "n.",
-     "ipa": "/kəntˌæmənˈeɪʃən/"
+     "ipa": "/kənˌtæmɪˈneɪʃn/"
+    },
+    "water supplies": {
+     "zh": "供水、水源（phr.，指供给人们饮用的水）",
+     "pos": "phr.",
+     "ipa": "/ˈwɔːtə səˈplaɪz/"
+    },
+    "due to": {
+     "zh": "由于、起因于（phr.，后面接原因）",
+     "pos": "phr.",
+     "ipa": "/djuː tə/"
     },
     "sanitation": {
-     "zh": "卫生，卫生设备",
+     "zh": "卫生、卫生条件（尤指清洁和排污状况）",
      "pos": "n.",
-     "ipa": "/ˌsænətˈeɪʃən/"
+     "ipa": "/ˌsænɪˈteɪʃn/"
     },
     "sewage": {
-     "zh": "污水",
+     "zh": "污水、下水道的脏水（含生活废物的水）",
      "pos": "n.",
-     "ipa": "/ˈsuədʒ/"
+     "ipa": "/ˈsuːɪdʒ/"
+    },
+    "disposal": {
+     "zh": "处理、排放（dispose 的名词，指把废物排掉）",
+     "pos": "n.",
+     "ipa": "/dɪˈspəʊzl/"
     },
     "leakage": {
-     "zh": "泄漏",
+     "zh": "渗漏、泄漏（leak 的名词，指液体漏出来）",
      "pos": "n.",
-     "ipa": "/ˈlikədʒ/"
+     "ipa": "/ˈliːkɪdʒ/"
+    },
+    "distribution systems": {
+     "zh": "输送系统、给水系统（phr.，把水送到各处的管道网络）",
+     "pos": "phr.",
+     "ipa": "/ˌdɪstrɪˈbjuːʃn ˈsɪstəmz/"
+    },
+    "waste": {
+     "zh": "废物、废水（此处指工农业排出的废弃物）",
+     "pos": "n.",
+     "ipa": "/weɪst/"
     }
    },
-   "explanation": "**句型**：主系表结构，表语为 due to 引导的四个并列名词短语：poor sanitation...、sewage disposal...、leakage...、contamination...，最后一项由 or 连接。\n**词组**：be due to「由于，归因于」；close to「靠近」；leakage into「渗入」；contamination with「受……污染」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **water and the traveller** () 水和旅行者"
+   "explanation": "**重点单词**：contamination：污染；sanitation：卫生；sewage：污水；leakage：渗漏。\n**短语**：be due to + 名词 = 由于、起因于；close to = 靠近；sewage disposal into... = 把污水排入……；contamination with = 被……污染。\n**语法**：主语是 Contamination of water supplies，谓语 is due to 后接四个并列原因：poor sanitation、sewage disposal、leakage of sewage、contamination with industrial or farm waste，后两项用 or 连接，列举污染的多种来源。\n**整句意思**：水之所以被污染，通常是因为水源附近卫生太差，污水直接排进或渗进水源和供水管道，也可能是工农业废水造成的。"
   },
   {
    "en": "Even if a piped water supply is safe at its source, it is not always safe by the time it reaches the tap.",
    "zh": "即使管道供水系统在水源处是安全的，等水到达龙头时就不一定总是安全的了。",
    "words": {
-    "piped water supply": {
-     "zh": "管道供水",
-     "pos": "",
-     "ipa": "/ˈpaɪpt ˈwɔtɚ səplˈaɪ/"
+    "even if": {
+     "zh": "即使、纵然（引导让步状语从句，'就算……也'）",
+     "pos": "conj.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "piped": {
+     "zh": "用管道输送的（pipe 的过去分词作定语，指经水管输送的）",
+     "pos": "adj.",
+     "ipa": "/paɪpt/"
+    },
+    "supply": {
+     "zh": "供应、供给（water supply 指供水系统）",
+     "pos": "n.",
+     "ipa": "/səˈplaɪ/"
+    },
+    "safe": {
+     "zh": "安全的、可放心饮用的（指水没有危险）",
+     "pos": "adj.",
+     "ipa": "/seɪf/"
+    },
+    "source": {
+     "zh": "源头、水源（水的发源处）",
+     "pos": "n.",
+     "ipa": "/sɔːs/"
+    },
+    "by the time": {
+     "zh": "等到……的时候（phr.，引导时间状语从句）",
+     "pos": "phr.",
+     "ipa": "/baɪ ðə taɪm/"
+    },
+    "reaches": {
+     "zh": "到达、抵达（reach 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈriːtʃɪz/"
+    },
+    "tap": {
+     "zh": "水龙头（拧开就有自来水的那种）",
+     "pos": "n.",
+     "ipa": "/tæp/"
     }
    },
-   "explanation": "**句型**：even if 引导让步状语从句；by the time 引导时间状语从句，意为「到……的时候」。\n**词组**：piped water supply「管道供水」，piped 为过去分词作定语；not always「并非总是」，部分否定。"
+   "explanation": "**重点单词**：piped：管道输送的；source：水源；tap：水龙头；reaches：到达。\n**短语**：even if = 即使；at its source = 在水源处；by the time + 从句 = 等到……的时候。\n**语法**：even if 引导让步状语从句，表示'就算在源头安全'；by the time it reaches the tap 是时间状语从句，it 指 water；前后两个 safe 形成对比——源头干净不等于到龙头时还干净。\n**整句意思**：就算水在源头是干净的，一路流到你家水龙头时，也未必还那么安全。"
   },
   {
    "en": "Intermittent tap-water supplies should be regarded as particularly suspect.",
    "zh": "断断续续的供水应该被视为是非常可疑的。",
    "words": {
     "intermittent": {
-     "zh": "间歇的，断断续续的",
+     "zh": "间歇的、断断续续的（时有时无、不连续）",
      "pos": "adj.",
-     "ipa": "/ˌɪntɚmˈɪtənt/"
+     "ipa": "/ˌɪntəˈmɪtnt/"
     },
-    "intermittent tap-water supplies": {
-     "zh": "断断续续的自来水供应",
-     "pos": "",
-     "ipa": "/ˌɪntɚmˈɪtənt ˈtæp ˈwɔtɚ səplˈaɪz/"
+    "tap-water": {
+     "zh": "自来水（从水龙头放出的水）",
+     "pos": "n.",
+     "ipa": "/ˈtæp wɔːtə/"
+    },
+    "supplies": {
+     "zh": "供应（supply 的复数，此处指供水）",
+     "pos": "n.",
+     "ipa": "/səˈplaɪz/"
+    },
+    "regarded": {
+     "zh": "被视为、被看作（regard 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːdɪd/"
+    },
+    "particularly": {
+     "zh": "尤其、格外（程度比一般更深）",
+     "pos": "adv.",
+     "ipa": "/pəˈtɪkjələli/"
+    },
+    "suspect": {
+     "zh": "可疑的、靠不住的（此处是形容词，重音在第一个音节）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌspekt/"
     }
    },
-   "explanation": "**句型**：情态动词 should 的被动语态 should be regarded as。\n**词组**：regard... as...「把……视为」，as 后接形容词或名词。"
+   "explanation": "**重点单词**：intermittent：断断续续的；particularly：尤其；suspect：可疑的（此处为形容词）。\n**短语**：be regarded as = 被视为、被当作；tap-water supplies = 自来水供应。\n**语法**：should be regarded as 是'情态动词 + 被动语态'结构，表示'应当被视为'，因为不必说出是谁来判断，重点在供水的状态。\n**整句意思**：那种时有时无、断断续续的自来水，应该被看作特别可疑、格外要多加小心。"
   },
   {
    "en": "Travellers on short trips to areas with water supplies of uncertain quality should avoid drinking tap-water, or untreated water from any other source.",
    "zh": "短途旅行到水质不保险的地区时，应避免饮用水龙头的水，或未经处理的任何其他来源的水。",
-   "words": {},
-   "explanation": "**句型**：主语 Travellers 后接介词短语 on short trips to areas... 作后置定语；avoid 后接动名词 drinking 作宾语。\n**词组**：avoid doing「避免做某事」；of uncertain quality「质量无保证的」，of + 名词表示性质。"
+   "words": {
+    "travellers": {
+     "zh": "旅行者、游客（英式英语双写 l，美式为 travelers）",
+     "pos": "n.",
+     "ipa": "/ˈtrævələz/"
+    },
+    "trips": {
+     "zh": "短途旅行、出行（trip 的复数，指较短的旅程）",
+     "pos": "n.",
+     "ipa": "/trɪps/"
+    },
+    "areas": {
+     "zh": "地区、区域（area 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈeəriəz/"
+    },
+    "uncertain": {
+     "zh": "不确定的、没把握的（un- 表否定 + certain）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈsɜːtn/"
+    },
+    "quality": {
+     "zh": "质量、品质（此处指水质的好坏）",
+     "pos": "n.",
+     "ipa": "/ˈkwɒləti/"
+    },
+    "avoid": {
+     "zh": "避免、回避（avoid 后接动名词 doing）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "untreated": {
+     "zh": "未经处理的（un- 表否定 + treat，指没有净化消毒过的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈtriːtɪd/"
+    },
+    "source": {
+     "zh": "来源、出处（此处指水的来源）",
+     "pos": "n.",
+     "ipa": "/sɔːs/"
+    }
+   },
+   "explanation": "**重点单词**：uncertain：不确定的；avoid：避免；untreated：未经处理的。\n**短语**：on short trips to... = 到……短途旅行；avoid doing sth = 避免做某事；of uncertain quality = 质量没有保障的。\n**语法**：with water supplies of uncertain quality 是介词短语作后置定语，修饰 areas；avoid 后面必须接动名词 drinking，不能接不定式。\n**整句意思**：去水质没有保障的地方短途旅行时，不要喝自来水，也别喝任何没经过处理的水。"
   },
   {
    "en": "It is best to stick to hot drinks, bottled or canned drinks of well-known brand names -- international standards of water treatment are usually followed at bottling plants.",
    "zh": "最好只喝热饮，或名牌瓶装或罐装饮料——装瓶厂通常遵循国际水处理标准。",
    "words": {
-    "bottled or canned drinks": {
-     "zh": "瓶装或罐装饮料",
-     "pos": "",
-     "ipa": "/ˈbɑtəld ˈɔɹ ˈkænd ˈdɹɪŋks/"
+    "stick to": {
+     "zh": "坚持、只固定用（phr.，此处指只喝某类饮品）",
+     "pos": "phr.",
+     "ipa": "/stɪk tə/"
     },
-    "international standards of water treatment": {
-     "zh": "国际水处理标准",
-     "pos": "",
-     "ipa": "/ˌɪntɚnˈæʃənəl ˈstændɚdz ˈʌv ˈwɔtɚ ˈtɹitmənt/"
+    "bottled": {
+     "zh": "瓶装的（bottle 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈbɒtld/"
+    },
+    "canned": {
+     "zh": "罐装的（can 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/kænd/"
+    },
+    "well-known": {
+     "zh": "出名的、知名的（well + known 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌwelˈnəʊn/"
+    },
+    "brand names": {
+     "zh": "品牌、名牌（phr.，商品的商业名称）",
+     "pos": "phr.",
+     "ipa": "/brænd neɪmz/"
+    },
+    "standards": {
+     "zh": "标准、规范（standard 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈstændədz/"
+    },
+    "treatment": {
+     "zh": "处理、净化（treat 的名词，此处指水处理）",
+     "pos": "n.",
+     "ipa": "/ˈtriːtmənt/"
+    },
+    "bottling plants": {
+     "zh": "装瓶厂、灌装厂（phr.，把饮料灌装进瓶罐的工厂）",
+     "pos": "phr.",
+     "ipa": "/ˈbɒtlɪŋ plɑːnts/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语为不定式 to stick to...；破折号后为补充说明，谓语 are followed 为被动语态。\n**词组**：stick to「坚持，只选用」；of well-known brand names「名牌的」，of 表示特征。"
+   "explanation": "**重点单词**：stick to：只坚持用；bottled：瓶装的；canned：罐装的；treatment：处理。\n**短语**：It is best to do sth = 最好做某事；stick to = 坚持、只局限于；well-known brand names = 知名品牌；bottling plants = 装瓶厂。\n**语法**：It 是形式主语，真正的主语是不定式 to stick to...；破折号后 are usually followed 是被动语态，说明国际标准'被遵守'，解释名牌饮料更可靠的原因。\n**整句意思**：最稳妥的办法是只喝热饮，或者只喝知名品牌的瓶装、罐装饮料——因为正规装瓶厂一般都会按国际标准来处理水。"
   },
   {
    "en": "Carbonated drinks are acidic, and slightly safer.",
    "zh": "碳酸饮料是酸性的，就更安全一些。",
    "words": {
     "carbonated": {
-     "zh": "碳化的，碳酸的",
+     "zh": "含碳酸的、起泡的（指充入二氧化碳气体的饮料）",
      "pos": "adj.",
-     "ipa": "/ˈkɑɹbənˌeɪtɪd/"
+     "ipa": "/ˈkɑːbəneɪtɪd/"
+    },
+    "drinks": {
+     "zh": "饮料（drink 的复数，此处指各种饮品）",
+     "pos": "n.",
+     "ipa": "/drɪŋks/"
     },
     "acidic": {
-     "zh": "酸的，酸性的",
+     "zh": "酸性的（含酸、pH 值偏低的）",
      "pos": "adj.",
-     "ipa": "/əsˈɪdɪk/"
+     "ipa": "/əˈsɪdɪk/"
     },
-    "carbonated drinks": {
-     "zh": "碳酸饮料",
-     "pos": "",
-     "ipa": "/ˈkɑɹbənˌeɪtɪd ˈdɹɪŋks/"
+    "slightly": {
+     "zh": "稍微、略微（程度很轻）",
+     "pos": "adv.",
+     "ipa": "/ˈslaɪtli/"
+    },
+    "safer": {
+     "zh": "更安全的（safe 的比较级，与自来水等作比较）",
+     "pos": "adj.",
+     "ipa": "/ˈseɪfə/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列表语 acidic 和 slightly safer，比较级 safer 省略了比较对象。\n**词组**：slightly + 比较级「稍微更……」。"
+   "explanation": "**重点单词**：carbonated：碳酸的；acidic：酸性的；slightly：稍微。\n**短语**：slightly + 比较级 = 稍微……一点。\n**语法**：safer 是 safe 的比较级，and slightly safer 承前省略了 they are，与 acidic 并列作表语。\n**课文背景**：酸性环境不利于大多数病菌繁殖，所以碳酸饮料比自来水更不容易带菌。\n**整句意思**：碳酸饮料本身是酸性的，细菌在里面不容易存活，所以喝起来反而更安全一些。"
   },
   {
    "en": "Make sure that all bottles are opened in your presence, and that their rims are clean and dry.",
    "zh": "确保所有瓶子都是当着你的面开启的，瓶口清洁干燥。",
-   "words": {},
-   "explanation": "**句型**：祈使句；make sure 后接两个 that 引导的宾语从句，由 and 并列。\n**词组**：make sure that...「确保……」；in your presence「当着你的面」。"
+   "words": {
+    "make sure": {
+     "zh": "确保、务必做到（表示一定要核实某事属实）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʃʊə(r)/"
+    },
+    "bottles": {
+     "zh": "瓶子（bottle 的复数，此指装饮品的瓶）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtlz/"
+    },
+    "opened": {
+     "zh": "开启、打开（open 的过去分词，此处表被动：瓶子被打开）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "presence": {
+     "zh": "在场、面前（指某人在跟前看着的情形）",
+     "pos": "n.",
+     "ipa": "/ˈprezəns/"
+    },
+    "rims": {
+     "zh": "边缘、瓶口（rim 的复数，指瓶子的口沿）",
+     "pos": "n.",
+     "ipa": "/rɪmz/"
+    },
+    "clean": {
+     "zh": "干净的、清洁的（指没有污物）",
+     "pos": "adj.",
+     "ipa": "/kliːn/"
+    },
+    "dry": {
+     "zh": "干的、干燥的（指没有水分）",
+     "pos": "adj.",
+     "ipa": "/draɪ/"
+    }
+   },
+   "explanation": "**短语**：make sure that... = 确保……；in your presence = 当着你的面、在你眼前。\n**语法**：make sure 后接两个并列的 that 从句；第一个从句 all bottles are opened 是被动语态，强调瓶子是\"被当众打开\"的；第二个从句 their rims are clean and dry 是主系表结构，clean and dry 两个形容词并列作表语。\n**整句意思**：一定要确保所有瓶子都是当着你的面打开的，而且瓶口干净又干燥。"
   },
   {
    "en": "Boiling is always a good way of treating water.",
    "zh": "烧开一直是水处理的一种好办法。",
-   "words": {},
-   "explanation": "**句型**：动名词 Boiling 作主语；of treating water 为 way 的后置定语。\n**词组**：a way of doing「做……的方法」。"
+   "words": {
+    "boiling": {
+     "zh": "烧开、煮沸（boil 的动名词，指把水加热到沸腾）",
+     "pos": "n.",
+     "ipa": "/ˈbɔɪlɪŋ/"
+    },
+    "always": {
+     "zh": "总是、一直（表示在任何情况下都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "good": {
+     "zh": "好的、有效的（指办法可靠管用）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "way": {
+     "zh": "方法、方式（处理某事的途径）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "treating": {
+     "zh": "处理、加工（treat 的动名词，此指对水进行净化处理）",
+     "pos": "v.",
+     "ipa": "/ˈtriːtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：boiling：烧开；way：方法；treating：处理。\n**短语**：a good way of doing sth = 做某事的好方法。\n**语法**：boiling 是动名词作主语，把动作\"烧开\"当作一件事情来谈；of treating water 中的 treating 也是动名词，作介词 of 的宾语，整个介词短语修饰 way。\n**整句意思**：把水烧开始终是净化水的好办法。"
   },
   {
    "en": "Some hotels supply boiled water on request and this can be used for drinking, or for brushing teeth.",
    "zh": "有的酒店根据要求可提供开水，这些开水可用于饮用和刷牙。",
-   "words": {},
-   "explanation": "**句型**：and 连接并列分句；第二个分句为情态动词被动语态 can be used。\n**词组**：boiled water「开水」，过去分词表被动；on request「应要求即提供」；be used for doing「被用来做某事」。"
+   "words": {
+    "hotels": {
+     "zh": "酒店、旅馆（hotel 的复数）",
+     "pos": "n.",
+     "ipa": "/həʊˈtelz/"
+    },
+    "supply": {
+     "zh": "提供、供应（指酒店给客人提供物品）",
+     "pos": "v.",
+     "ipa": "/səˈplaɪ/"
+    },
+    "boiled": {
+     "zh": "煮开过的、烧开过的（boil 的过去分词作形容词，修饰 water）",
+     "pos": "adj.",
+     "ipa": "/bɔɪld/"
+    },
+    "request": {
+     "zh": "请求、要求（客人提出的需求）",
+     "pos": "n.",
+     "ipa": "/rɪˈkwest/"
+    },
+    "drinking": {
+     "zh": "喝、饮用（drink 的动名词）",
+     "pos": "n.",
+     "ipa": "/ˈdrɪŋkɪŋ/"
+    },
+    "brushing": {
+     "zh": "刷、擦洗（brush 的动名词，brushing teeth 即刷牙）",
+     "pos": "v.",
+     "ipa": "/ˈbrʌʃɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：supply：提供；boiled：烧开过的；request：要求。\n**短语**：on request = 应要求、一经请求；be used for doing sth = 被用来做某事。\n**语法**：and 连接两个并列分句；第二个分句中 this 指代前面的 boiled water，can be used 是含情态动词的被动语态，说明开水的用途；for drinking 与 for brushing teeth 由 or 连接，是两个并列的用途。\n**整句意思**：有些酒店只要你开口要求，就会给你提供开水，这些水可以喝，也可以拿来刷牙。"
   },
   {
    "en": "Portable boiling elements that can boil small quantities of water are useful when the right voltage of electricity is available.",
    "zh": "如果有相配的电压，可以煮少量水的便携式热水装置是有用的。",
    "words": {
-    "portable boiling elements": {
-     "zh": "便携式煮水器",
-     "pos": "",
-     "ipa": "/ˈpɔɹtəbəl ˈbɔɪlɪŋ ˈɛləmənts/"
+    "portable": {
+     "zh": "便携式的、可携带的（指方便随身带着走）",
+     "pos": "adj.",
+     "ipa": "/ˈpɔːtəbl/"
+    },
+    "elements": {
+     "zh": "元件、加热装置（element 的复数，此指烧水的电热元件）",
+     "pos": "n.",
+     "ipa": "/ˈelɪmənts/"
+    },
+    "boil": {
+     "zh": "烧开、煮沸（把水加热至沸腾）",
+     "pos": "v.",
+     "ipa": "/bɔɪl/"
+    },
+    "quantities": {
+     "zh": "量、数量（quantity 的复数，small quantities of 即\"少量的\"）",
+     "pos": "n.",
+     "ipa": "/ˈkwɒntətiz/"
+    },
+    "useful": {
+     "zh": "有用的、能派上用场的",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfl/"
+    },
+    "voltage": {
+     "zh": "电压（电的强度单位所指）",
+     "pos": "n.",
+     "ipa": "/ˈvəʊltɪdʒ/"
+    },
+    "electricity": {
+     "zh": "电、电力（供电器使用的能源）",
+     "pos": "n.",
+     "ipa": "/ɪˌlekˈtrɪsəti/"
+    },
+    "available": {
+     "zh": "可获得的、可用的（指当地能提供、找得到）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 Portable boiling elements（that 作从句主语）；when 引导时间状语从句。\n**词组**：small quantities of「少量的」；be available「可获得的，可用的」。"
+   "explanation": "**重点单词**：portable：便携式的；voltage：电压；available：可获得的。\n**短语**：small quantities of water = 少量的水；the right voltage of electricity = 合适的电压。\n**语法**：that can boil small quantities of water 是定语从句，修饰先行词 elements；when 引导时间状语从句，说明装置派上用场的前提条件；从句中 is available 用系表结构表示\"可以拿到、有供应\"。\n**整句意思**：便携式烧水器一次能烧少量的水，只要当地有合适的电压，它就很有用。"
   },
   {
    "en": "Refuse politely any cold drink from an unknown source.",
    "zh": "应礼貌地拒绝任何不明来源的冷饮。",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形 Refuse 开头；宾语 any cold drink 因带后置定语而置于副词 politely 之后。\n**词组**：refuse sth「拒绝某物」；from an unknown source「来自不明来源的」。"
+   "words": {
+    "refuse": {
+     "zh": "拒绝、谢绝（不接受别人给的东西）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/"
+    },
+    "politely": {
+     "zh": "礼貌地、客气地（不粗鲁、不失礼地）",
+     "pos": "adv.",
+     "ipa": "/pəˈlaɪtli/"
+    },
+    "cold": {
+     "zh": "冰的、冷的（指加了冰的饮品）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    },
+    "drink": {
+     "zh": "饮料（此作名词，指喝的东西）",
+     "pos": "n.",
+     "ipa": "/drɪŋk/"
+    },
+    "unknown": {
+     "zh": "未知的、不明的（指来历不清楚的）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈnəʊn/"
+    },
+    "source": {
+     "zh": "来源、出处（东西从哪里来的）",
+     "pos": "n.",
+     "ipa": "/sɔːs/"
+    }
+   },
+   "explanation": "**重点单词**：refuse：拒绝；politely：礼貌地；source：来源。\n**短语**：an unknown source = 不明来源。\n**语法**：这是祈使句，省略了主语 you，用来提出建议或告诫；any cold drink 是 refuse 的宾语；from an unknown source 是介词短语作后置定语，修饰 drink，说明饮品的来历。\n**整句意思**：对来历不明的冷饮要有礼貌地谢绝。"
   },
   {
    "en": "Ice is only as safe as the water from which it is made, and should not be put in drinks unless it is known to be safe.",
    "zh": "冰块只有当制造冰块的水安全时才是保险的，只有知道冰块安全时才能加入饮料。",
-   "words": {},
-   "explanation": "**句型**：as... as... 同级比较结构；from which it is made 为「介词 + 关系代词」引导的定语从句，修饰 the water；unless 引导条件状语从句；it is known to be safe 为被动语态。\n**词组**：be made from「由……制成」；put... in...「把……放进……」。"
+   "words": {
+    "ice": {
+     "zh": "冰、冰块（水冻结成的固体）",
+     "pos": "n.",
+     "ipa": "/aɪs/"
+    },
+    "safe": {
+     "zh": "安全的、保险的（指喝了不会出问题）",
+     "pos": "adj.",
+     "ipa": "/seɪf/"
+    },
+    "made": {
+     "zh": "制造、制作（make 的过去分词，it is made 即\"它被造出来\"）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "put in": {
+     "zh": "放入、加进（把冰块加到饮料里）",
+     "pos": "phr.",
+     "ipa": "/pʊt ɪn/"
+    },
+    "drinks": {
+     "zh": "饮料（drink 的复数，指各种饮品）",
+     "pos": "n.",
+     "ipa": "/drɪŋks/"
+    },
+    "unless": {
+     "zh": "除非、如果不（引导条件，表示\"只有……才\"）",
+     "pos": "conj.",
+     "ipa": "/ənˈles/"
+    }
+   },
+   "explanation": "**重点单词**：safe：安全的；unless：除非；made：制造。\n**短语**：as safe as... = 和……一样安全；put in = 放进、加入。\n**语法**：as safe as the water 是 as...as 同级比较结构；from which it is made 是\"介词+which\"引导的定语从句，修饰 water，正常语序为 it is made from the water；unless 引导条件状语从句，主句 should not be put 是含情态动词的被动语态，表示\"不应被加进饮料\"。\n**整句意思**：冰块安不安全，全看制冰的水干不干净；只有确认冰块安全，才能往饮料里加。"
   },
   {
    "en": "Drink can be cooled by placing them on ice rather than adding ice to them.",
    "zh": "可以把饮料置于冰块之上来冷却，而不是把冰块加进饮料之中。",
-   "words": {},
-   "explanation": "**句型**：被动语态 be cooled；by + 动名词 placing... 表方式；rather than 连接两个动名词短语。\n**词组**：rather than doing「而不是做某事」；add... to...「把……加到……里」。"
+   "words": {
+    "drink": {
+     "zh": "饮料（此指供人饮用的液体，作名词）",
+     "pos": "n.",
+     "ipa": "/drɪŋk/"
+    },
+    "cooled": {
+     "zh": "使冷却、使变凉（cool 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kuːld/"
+    },
+    "placing": {
+     "zh": "放置、安放（place 的动名词，强调放到某个位置上）",
+     "pos": "v.",
+     "ipa": "/ˈpleɪsɪŋ/"
+    },
+    "ice": {
+     "zh": "冰、冰块",
+     "pos": "n.",
+     "ipa": "/aɪs/"
+    },
+    "rather than": {
+     "zh": "而不是（连接两种做法，表示取舍对比）",
+     "pos": "phr.",
+     "ipa": "/ˈrɑːðə ðæn/"
+    },
+    "adding": {
+     "zh": "添加、加入（add 的动名词，指往里面加东西）",
+     "pos": "v.",
+     "ipa": "/ˈædɪŋ/"
+    },
+    "by": {
+     "zh": "通过、凭借（表示方式手段）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    }
+   },
+   "explanation": "**重点单词**：cooled：使冷却；placing：放置；adding：添加；ice：冰块。\n**短语**：by placing them on ice = 通过把它们放在冰上（by+动名词表示方式）；rather than = 而不是。\n**语法**：can be cooled 是含情态动词的被动语态（can+be+过去分词）；rather than 后接动名词 adding，表示「采取前一种做法而非后一种」的取舍关系。\n**整句意思**：想让饮料变凉，应该把饮料放到冰块上面，而不是往饮料里加冰块。"
   },
   {
    "en": "Alcohol may be a medical disinfectant, but should not be relied upon to sterilize water.",
    "zh": "酒精可能是医学上的消毒剂，但决不可用来消毒饮用水。",
    "words": {
     "alcohol": {
-     "zh": "酒精",
+     "zh": "酒精（此指酒精这种液体）",
      "pos": "n.",
-     "ipa": "/ˈælkəhˌɑl/"
+     "ipa": "/ˈælkəhɒl/"
+    },
+    "medical": {
+     "zh": "医学的、医疗的",
+     "pos": "adj.",
+     "ipa": "/ˈmedɪkl/"
     },
     "disinfectant": {
-     "zh": "消毒剂",
+     "zh": "消毒剂、杀菌剂（用来杀灭细菌的药剂）",
      "pos": "n.",
-     "ipa": "/dɪsɪnfˈɛktənt/"
+     "ipa": "/ˌdɪsɪnˈfektənt/"
+    },
+    "relied upon": {
+     "zh": "依靠、依赖（rely on/upon 的被动形式，指被指望派上用场）",
+     "pos": "phr.",
+     "ipa": "/rɪˈlaɪd əˈpɒn/"
     },
     "sterilize": {
-     "zh": "消毒",
+     "zh": "杀菌、消毒（使完全无菌）",
      "pos": "v.",
-     "ipa": "/ˈstɛɹəlˌaɪz/"
+     "ipa": "/ˈsterəlaɪz/"
+    },
+    "but": {
+     "zh": "但是（表示转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列谓语 may be 与 should not be relied upon；不定式 to sterilize water 表目的。\n**词组**：rely upon「依靠，依赖」，此处为被动语态 be relied upon to do。"
+   "explanation": "**重点单词**：disinfectant：消毒剂；sterilize：消毒、杀菌；relied upon：被依赖。\n**短语**：rely upon = 依靠、信赖；be relied upon to do = 被指望用来做某事。\n**语法**：but 连接两个并列分句；前半句 may be 表推测「可能是」；后半句 should not be relied upon 为含情态动词的被动语态，意为「不该被信赖用来……」，省略了主语 it（指酒精）。\n**整句意思**：酒精虽然可以当医用消毒剂，但别指望用它来给饮用水消毒。"
   },
   {
    "en": "Ethanol is more effective at a concentration of 50-70 per cent; below 20 per cent, its bactericidal action is negligible.",
    "zh": "乙醇的浓度为50%至70%时比较有效；浓度低于20%时，杀菌能力基本上就不存在了。",
    "words": {
     "ethanol": {
-     "zh": "乙醇",
+     "zh": "乙醇（酒精的化学名称）",
      "pos": "n.",
-     "ipa": "/ˈɛθənˌɔl/"
+     "ipa": "/ˈeθənɒl/"
+    },
+    "effective": {
+     "zh": "有效的、效果好的",
+     "pos": "adj.",
+     "ipa": "/ɪˈfektɪv/"
+    },
+    "concentration": {
+     "zh": "浓度（指成分含量的比例）",
+     "pos": "n.",
+     "ipa": "/ˌkɒnsnˈtreɪʃn/"
+    },
+    "per cent": {
+     "zh": "百分之……（百分比单位）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "below": {
+     "zh": "低于、在……以下（表示数值小于某数）",
+     "pos": "prep.",
+     "ipa": "/bɪˈləʊ/"
     },
     "bactericidal": {
-     "zh": "杀菌的",
+     "zh": "杀菌的、灭细菌的（指能杀死细菌）",
      "pos": "adj.",
-     "ipa": "/bækˌtɪrɪˈsaɪdəl/"
+     "ipa": "/bækˌtɪəriˈsaɪdl/"
+    },
+    "action": {
+     "zh": "作用、效能（此处指杀菌的能力）",
+     "pos": "n.",
+     "ipa": "/ˈækʃn/"
     },
     "negligible": {
-     "zh": "可以忽略的，微不足道的",
+     "zh": "微不足道的、可以忽略不计的",
      "pos": "adj.",
-     "ipa": "/ˈnɛɡlədʒəbəl/"
+     "ipa": "/ˈneɡlɪdʒəbl/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句，前后形成对比；below 20 per cent 为介词短语作状语，提前以示强调。\n**词组**：be effective at「在……（浓度）时有效」；a concentration of「……的浓度」。"
+   "explanation": "**重点单词**：effective：有效的；concentration：浓度；negligible：微不足道、可忽略的。\n**短语**：at a concentration of... = 在……的浓度下；per cent = 百分之……；bactericidal action = 杀菌作用。\n**语法**：分号连接两个并列分句，前后形成对比；more effective 用比较级，暗含与其他浓度相比；后半句 its bactericidal action is negligible 为主系表结构，its 指代乙醇的。\n**整句意思**：乙醇浓度在50%到70%之间效果最好，一旦低于20%，就几乎起不到杀菌作用了。"
   },
   {
    "en": "Spirits labelled 95 proof contain only about 47 per cent alcohol.",
    "zh": "强度标为95的酒中含有47%的酒精。",
    "words": {
-    "alcohol": {
-     "zh": "酒精",
+    "spirits": {
+     "zh": "烈酒、蒸馏酒（spirit 表酒类时常用复数）",
      "pos": "n.",
-     "ipa": "/ˈælkəhˌɑl/"
+     "ipa": "/ˈspɪrɪts/"
+    },
+    "labelled": {
+     "zh": "标注、贴标签（label 的过去分词，此处作定语）",
+     "pos": "v.",
+     "ipa": "/ˈleɪbld/"
+    },
+    "proof": {
+     "zh": "（酒的）标准强度（英美计量酒精度的单位）",
+     "pos": "n.",
+     "ipa": "/pruːf/"
+    },
+    "contain": {
+     "zh": "含有、包含（指里面有某种成分）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪn/"
+    },
+    "only": {
+     "zh": "仅仅、只有（强调数量不多）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "about": {
+     "zh": "大约、左右（表示约数）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
     }
    },
-   "explanation": "**句型**：labelled 95 proof 为过去分词短语作后置定语，修饰 Spirits，表示被动「被标为」。\n**词组**：per cent「百分之……」。"
+   "explanation": "**重点单词**：spirits：烈酒；labelled：标有；contain：含有。\n**短语**：labelled 95 proof = 标明95度的（过去分词短语作定语）；95 proof = 酒精度数为95。\n**语法**：labelled 95 proof 是过去分词短语作后置定语，修饰 spirits，相当于定语从句 which are labelled 95 proof；主语为复数，谓语 contain 用复数形式。\n**课文背景**：proof 是英美的酒度计量单位，英制下 95 proof 折算过来酒精含量约在47%左右。\n**整句意思**：标着「95度」的烈酒，实际的酒精含量只有大约47%。"
   },
   {
    "en": "Beware of methylated alcohol, which is very poisonous, and should never be added to drinking water.",
    "zh": "要提防甲基化酒精，那是剧毒的，永远不能掺入饮用水。",
    "words": {
-    "methylated": {
-     "zh": "加入甲醇的",
-     "pos": "adj.",
-     "ipa": "/ˈmɛθəleɪtɪd/"
+    "beware of": {
+     "zh": "当心、提防（警告别人注意危险，常用祈使句）",
+     "pos": "phr.",
+     "ipa": "/bɪˈweə əv/"
     },
-    "alcohol": {
-     "zh": "酒精",
-     "pos": "n.",
-     "ipa": "/ˈælkəhˌɑl/"
+    "methylated": {
+     "zh": "甲基化的（指掺入甲醇等物质的变性酒精）",
+     "pos": "adj.",
+     "ipa": "/ˈmeθəleɪtɪd/"
+    },
+    "poisonous": {
+     "zh": "有毒的、剧毒的",
+     "pos": "adj.",
+     "ipa": "/ˈpɔɪzənəs/"
+    },
+    "never": {
+     "zh": "从不、绝不（语气强烈的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "added to": {
+     "zh": "加到、掺入（add...to... 的被动形式）",
+     "pos": "phr.",
+     "ipa": "/əˈdɪd tu/"
+    },
+    "drinking water": {
+     "zh": "饮用水（供人喝的水）",
+     "pos": "phr.",
+     "ipa": "/ˈdrɪŋkɪŋ wɔːtə/"
+    },
+    "which": {
+     "zh": "（关系代词）那、它（引导定语从句，指代前面的甲基化酒精）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
     }
    },
-   "explanation": "**句型**：祈使句；which 引导非限制性定语从句，which 指 methylated alcohol，从句中两个谓语 is very poisonous 与 should never be added 由 and 并列。\n**词组**：beware of「当心，提防」；add... to...「把……加到……」。"
+   "explanation": "**重点单词**：beware of：提防、当心；methylated：甲基化的；poisonous：有毒的。\n**短语**：beware of = 警惕、谨防；be added to = 被掺入……；drinking water = 饮用水。\n**语法**：which 引导非限制性定语从句，补充说明 methylated alcohol；从句内含两个并列谓语 is very poisonous 和 should never be added（含情态动词的被动语态），never 强化禁止语气。\n**课文背景**：甲基化酒精（变性酒精）中掺有剧毒的甲醇等物质，误饮会导致失明甚至死亡。\n**整句意思**：千万要当心甲基化酒精，它毒性极强，绝对不能往饮用水里掺。"
   },
   {
    "en": "If no other safe supply can be obtained, tap water that is too hot to touch can be left to cool and is generally safe to drink.",
    "zh": "如果没有其他安全的饮用水，水管中流出的烫手的水可以留下来冷却。这种水一般是安全的。",
-   "words": {},
-   "explanation": "**句型**：if 引导条件状语从句；that 引导定语从句，修饰 tap water；too... to... 结构「太……而不能」；can be left to cool 为被动语态。\n**词组**：leave... to do「让……（去做）」；be safe to do「做……是安全的」。"
+   "words": {
+    "obtained": {
+     "zh": "获得、得到（obtain 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪnd/"
+    },
+    "supply": {
+     "zh": "供应、供给（此处指水源、供水的来源）",
+     "pos": "n.",
+     "ipa": "/səˈplaɪ/"
+    },
+    "tap water": {
+     "zh": "自来水（从水管里放出的水）",
+     "pos": "phr.",
+     "ipa": "/ˈtæp wɔːtə/"
+    },
+    "touch": {
+     "zh": "触摸、碰（此处指用手接触）",
+     "pos": "v.",
+     "ipa": "/tʌtʃ/"
+    },
+    "left": {
+     "zh": "留下、搁置（leave 的过去分词，指放着让其自然变化）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "cool": {
+     "zh": "冷却、变凉（此处作动词用）",
+     "pos": "v.",
+     "ipa": "/kuːl/"
+    },
+    "generally": {
+     "zh": "一般地、通常（表示大多数情况下）",
+     "pos": "adv.",
+     "ipa": "/ˈdʒenrəli/"
+    },
+    "safe": {
+     "zh": "安全的、无害的",
+     "pos": "adj.",
+     "ipa": "/seɪf/"
+    }
+   },
+   "explanation": "**重点单词**：obtained：获得；tap water：自来水；generally：一般而言。\n**短语**：too hot to touch = 烫得碰不了（too...to... 结构表示「太……而不能……」）；be left to cool = 被放着晾凉；safe to drink = 可以安全饮用。\n**语法**：If 引导条件状语从句，从句用被动语态 can be obtained；that is too hot to touch 是定语从句，修饰 tap water；主句含两个并列谓语 can be left 和 is generally safe。\n**整句意思**：要是找不到别的安全水源，那就把烫得没法碰的自来水放凉再喝，一般来说这样喝是没问题的。"
   },
   {
    "en": "Those planning a trip to remote areas, or intending to live in countries where drinking water is not readily available, should know about the various possible methods for making water safe.",
    "zh": "那些计划去偏远地区旅行，或在饮用水不现成的国家居住的人，应该知道如何使水适于饮用的各种办法。",
-   "words": {},
-   "explanation": "**句型**：planning... 与 intending... 为现在分词短语，作 Those 的后置定语，由 or 并列；where 引导定语从句，修饰 countries；for making water safe 为 methods 的后置定语。\n**词组**：plan a trip to「计划去……旅行」；make + 宾语 + 形容词「使……变得……」。"
+   "words": {
+    "those": {
+     "zh": "那些人（此处指“那些……的人”，后面跟分词短语作修饰）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "planning": {
+     "zh": "计划、打算（plan 的现在分词，作后置定语修饰 those）",
+     "pos": "v.",
+     "ipa": "/ˈplænɪŋ/"
+    },
+    "remote": {
+     "zh": "偏远的、遥远的（指人烟稀少、远离城镇的地方）",
+     "pos": "adj.",
+     "ipa": "/rɪˈməʊt/"
+    },
+    "intending": {
+     "zh": "打算、有意（intend 的现在分词，intend to do sth 打算做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈtendɪŋ/"
+    },
+    "where": {
+     "zh": "在……的地方（关系副词，引导定语从句修饰 countries）",
+     "pos": "conj.",
+     "ipa": "/weə(r)/"
+    },
+    "readily": {
+     "zh": "容易地、随手可得地（readily available 即“现成可得的”）",
+     "pos": "adv.",
+     "ipa": "/ˈredɪli/"
+    },
+    "available": {
+     "zh": "可获得的、可利用的（指能随时取用、伸手可得）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
+    },
+    "methods": {
+     "zh": "方法、办法（method 的复数，指处理水的各种手段）",
+     "pos": "n.",
+     "ipa": "/ˈmeθədz/"
+    },
+    "making water safe": {
+     "zh": "使水变得安全（可饮）（make + 宾语 + 形容词的固定结构）",
+     "pos": "phr.",
+     "ipa": "/ˈmeɪkɪŋ ˈwɔːtə seɪf/"
+    }
+   },
+   "explanation": "**重点单词**：remote：偏远的；readily：容易地、现成地；available：可获得的；methods：方法。\n**短语**：plan a trip to... = 计划去……旅行；intend to do sth = 打算做某事；readily available = 现成可得的；make water safe = 使水安全（适于饮用）。\n**语法**：主语 Those 后接两个并列的现在分词短语 planning... 和 intending... 作后置定语，相当于 those who plan / intend；where 引导定语从句修饰 countries（先行词为地点）；谓语 should know 中 should 是情态动词表“应该”；for making water safe 里 making 是介词 for 后的动名词，make + water（宾语）+ safe（宾补）构成“使……怎样”结构。\n**课文背景**：本句出自谈饮用水净化处理的课文，主题是在野外或卫生条件欠发达地区如何把水处理干净以便安全饮用。\n**整句意思**：要是你打算去偏远地方旅行，或者要住在没有现成饮用水的地方，就应该了解各种把水弄干净、能放心喝的办法。"
   }
  ]
 }

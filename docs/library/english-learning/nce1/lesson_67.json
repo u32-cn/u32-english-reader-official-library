@@ -4,167 +4,403 @@
   {
    "en": "Hello. Where were you at the butcher's?",
    "zh": "您好。刚才您在肉店里吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句：be 动词过去式 Were + 主语 + 介词短语？询问过去是否在某处。\n**词组**：at the butcher's「在肉店里」，the butcher's = the butcher's shop，名词所有格可代指店铺。\n**注意**：问句中多出的 Where 与 at the butcher's 语义重复，系课文录入笔误（教材原句为 Hello. Were you at the butcher's?），不要当作 Where 特殊疑问句模仿。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **greengrocer** (n.) 蔬菜水果零售商"
+   "words": {
+    "hello": {
+     "zh": "你好、您好（见面打招呼或接电话时的常用问候语）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "where": {
+     "zh": "在哪里、到哪儿（询问地点的疑问词）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "were": {
+     "zh": "是、在（be 的过去式，用于 you 及复数主语）",
+     "pos": "v.",
+     "ipa": "/wə(r)/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/ju/"
+    },
+    "at": {
+     "zh": "在（用于表示具体的地点、场所）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的那家店）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "butcher's": {
+     "zh": "肉店（名词+'s 表示“某人开的店”，即卖肉的铺子）",
+     "pos": "n.",
+     "ipa": "/ˈbʊtʃəz/"
+    }
+   },
+   "explanation": "**重点单词**：were：是、在（be 的过去式）；butcher's：肉店；where：在哪里。\n**短语**：at the butcher's = 在肉店里；英语中名词加 's 可表示店铺，如 the butcher's（肉店）。\n**语法**：be 动词过去式：主语为 you 或复数时用 were。疑问句把 were 提到句首构成“Were you...?”，询问过去的地点或状态。\n**整句意思**：您好。刚才您是不是在肉店里？"
   },
   {
    "en": "Yes. I was.",
    "zh": "是的，我在肉店里。",
-   "words": {},
-   "explanation": "**语法**：be 动词的简短回答，用过去式 was，与问句保持一致。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定的应答语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "was": {
+     "zh": "是、在（be 的过去式，用于 I/he/she/it 等单数主语）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；was：是、在（be 的过去式）。\n**语法**：“Yes. I was.” 是简略答语，was 代替了 “was at the butcher's”，避免重复；答句须与问句保持一致的时态，问句用过去式 were，答句用过去式 was。\n**整句意思**：是的，我刚才就在肉店里。"
   },
   {
    "en": "Were you at the butcher's, too?",
    "zh": "您也在肉店里吗？",
-   "words": {},
-   "explanation": "**句型**：be 动词过去式 Were 置于句首，构成一般疑问句。\n**词组**：too「也」，用于肯定句句末，前面常用逗号。"
+   "words": {
+    "were": {
+     "zh": "是、在（be 的过去式，用于 you 及复数主语）",
+     "pos": "v.",
+     "ipa": "/wə(r)/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/ju/"
+    },
+    "at": {
+     "zh": "在（表示所在的地点、场所）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "too": {
+     "zh": "也、还（放在句末，表示和前面提到的情况相同）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：too：也、还。\n**短语**：at the butcher's = 在肉店里。\n**语法**：一般疑问句把 be 动词提到句首：“Were you...?”，回答用 Yes/No 开头；too 放在句末表示“也”，用于追问对方是否和别人一样也在肉店。\n**整句意思**：您是不是也在那家肉店？"
   },
   {
    "en": "No, I wasn't. I was at the greengrocer's.",
    "zh": "不，我不是。我在蔬菜水果店里。",
    "words": {
+    "no": {
+     "zh": "不、不是（表示否定的应答语）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "wasn't": {
+     "zh": "不是、不在（was not 的缩写形式）",
+     "pos": "v.",
+     "ipa": "/ˈwɒznt/"
+    },
+    "was": {
+     "zh": "是、在（be 的过去式，用于 I/he/she/it 等单数主语）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
     "greengrocer's": {
-     "zh": "蔬菜水果零售商",
+     "zh": "蔬菜水果店（卖蔬菜和水果的店铺，名词+'s 表店铺）",
      "pos": "n.",
-     "ipa": "/ˈɡriːnɡroʊsərz/"
+     "ipa": "/ˈɡriːnɡrəʊsəz/"
     }
    },
-   "explanation": "**语法**：wasn't = was not，否定简短回答；陈述过去的位置用 I was + 介词短语。\n**词组**：at the greengrocer's「在蔬菜水果店」。"
+   "explanation": "**重点单词**：greengrocer's：蔬菜水果店；wasn't：不是、不在。\n**短语**：at the greengrocer's = 在蔬菜水果店里；wasn't = was not。\n**语法**：“No, I wasn't.” 是否定简略答语，与问句 “Were you...?” 相对应；后半句用陈述句说明实际所在的地点，同样用过去式 was 表示过去的在处。\n**整句意思**：不，我没在肉店；我刚才在蔬菜水果店里。"
   },
   {
    "en": "How's Jimmy today?",
    "zh": "吉米今天怎么样？",
-   "words": {},
-   "explanation": "**句型**：How + be + 主语？询问某人身体状况「……怎么样了？」。"
+   "words": {
+    "how's": {
+     "zh": "……怎么样（how is 的缩写，用于询问近况、身体状况）",
+     "pos": "phr.",
+     "ipa": "/haʊz/"
+    },
+    "Jimmy": {
+     "zh": "吉米（人名，James 的昵称，课文中提到的孩子）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɪmi/"
+    },
+    "today": {
+     "zh": "今天、今日（指说话的这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：how's：……怎么样；today：今天；Jimmy：吉米（人名）。\n**语法**：“How's Jimmy today?” = “How is Jimmy today?”，how 询问状态或近况，today 点明时间为“今天”，全句用一般现在时。\n**课文背景**：这是两位熟人见面寒暄的场景，先问对方行踪，再关心对方孩子 Jimmy 的情况，体现了英语问候中“问候家人”的礼节习惯。\n**整句意思**：吉米今天身体怎么样？"
   },
   {
    "en": "He's very well, thank you.",
    "zh": "他很好，谢谢您。",
-   "words": {},
-   "explanation": "**语法**：主系表结构，well 是形容词「健康的」，作表语；He's = He is。\n**词组**：very well「很好」；thank you 用于回应问候。"
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "well": {
+     "zh": "健康的、身体好的（此处是形容词，作表语，不是“好地”这个副词用法）",
+     "pos": "adj.",
+     "ipa": "/wel/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表示感谢的礼貌用语）",
+     "pos": "phr.",
+     "ipa": "/ˈθæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：well：健康的、气色好的；very：很；thank you：谢谢。\n**短语**：he's = he is；very well = 很健康、状态很好。\n**语法**：well 在此是形容词，意为“身体好的”，放在系动词 is 之后作表语；“thank you” 是礼貌用语，表示感谢对方的关心。\n**整句意思**：他身体好着呢，多谢您的关心。"
   },
   {
    "en": "Was he absent from school last week?",
    "zh": "上星期他没上学吧？",
    "words": {
+    "was": {
+     "zh": "是（be 动词的过去式，用于第一/第三人称单数）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
     "absent": {
-     "zh": "缺席的",
+     "zh": "缺席的、不在的（指该来而没来）",
      "pos": "adj.",
      "ipa": "/ˈæbsənt/"
+    },
+    "from": {
+     "zh": "从、离开（与 absent 搭配表示缺席某处）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "school": {
+     "zh": "学校、上学",
+     "pos": "n.",
+     "ipa": "/skuːl/"
+    },
+    "last": {
+     "zh": "上一个的、刚过去的（如 last week 上周）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一个星期）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
     }
    },
-   "explanation": "**句型**：be 动词过去式 Was 置于句首，构成一般疑问句；absent 作表语。\n**词组**：be absent from school「没上学、缺课」；last week「上周」，前不加介词。"
+   "explanation": "**重点单词**：absent：缺席的；last week：上星期；school：学校。\n**短语**：be absent from = 缺席、不上（学/班），固定搭配。\n**语法**：一般过去时的一般疑问句，把 was 提到句首构成疑问；last week 是表示过去的时间状语，提示用过去时。\n**整句意思**：上星期他是不是没来上学？"
   },
   {
    "en": "Yes, he was. He was absent on Monday, Tuesday, Wednesday and Thursday.",
    "zh": "是的，他没上学。他星期一、星期二、星期三和星期四没去上学。",
    "words": {
-    "absent": {
-     "zh": "缺席的",
-     "pos": "adj.",
-     "ipa": "/ˈæbsənt/"
+    "yes": {
+     "zh": "是的、对（表示肯定回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "on": {
+     "zh": "在（用于星期几等具体某一天之前）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "monday": {
      "zh": "星期一",
      "pos": "n.",
-     "ipa": "/ˈmʌndi/"
+     "ipa": "/ˈmʌndeɪ/"
     },
     "tuesday": {
      "zh": "星期二",
      "pos": "n.",
-     "ipa": "/ˈtuzdi/"
+     "ipa": "/ˈtjuːzdeɪ/"
     },
     "wednesday": {
-     "zh": "星期三",
+     "zh": "星期三（首字母 w 不发音）",
      "pos": "n.",
-     "ipa": "/ˈwɛnzdi/"
+     "ipa": "/ˈwenzdeɪ/"
     },
     "thursday": {
      "zh": "星期四",
      "pos": "n.",
-     "ipa": "/θˈɝzdˌeɪ/"
+     "ipa": "/ˈθɜːzdeɪ/"
     }
    },
-   "explanation": "**语法**：肯定简短回答 Yes, he was.；and 连接并列的时间状语。\n**词组**：on + 星期几「在星期……」；be absent「缺席、没去」。"
+   "explanation": "**重点单词**：Yes, he was. 是对 was 开头疑问句的肯定简答；Monday 到 Thursday 是星期一至星期四。\n**短语**：on Monday = 在星期一，具体某一天前用介词 on；Yes, he was = 是的（用 was 做简短回答）。\n**语法**：Yes, he was. 重复问句中的 be 动词 was 来回答；句中并列的星期用 and 连接最后一项。\n**整句意思**：对，他没来上学，星期一到星期四这四天都不在学校。"
   },
   {
    "en": "How are you all keeping?",
    "zh": "你们身体都好吗？",
    "words": {
-    "keeping": {
-     "zh": "（身体健康）处于（状况）",
+    "how": {
+     "zh": "怎样、如何（用于问候或询问状况）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "are": {
+     "zh": "是（be 动词，用于第二人称及复数）",
      "pos": "v.",
-     "ipa": "/ˈkip/"
+     "ipa": "/ə(r)/"
+    },
+    "all": {
+     "zh": "都、全部（指在座的每一个人）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "keeping": {
+     "zh": "保持、（身体）状态如何（keep 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkiːpɪŋ/"
     }
    },
-   "explanation": "**句型**：How are you keeping? 询问健康的口语说法「身体好吗？」，相当于 How are you?。\n**词组**：keep 作系动词「保持（健康状态）」；all「都」，放在 you 之后作同位语。"
+   "explanation": "**重点单词**：keep：保持；all：都、全部，放在 you 之后指\"你们所有人\"。\n**短语**：How are you keeping? = 你身体好吗？是英式英语常用的问候语，比 How are you 更强调最近一段时间的状况。\n**语法**：现在进行时 are keeping，此处表示近期持续的身体状态；all 作同位语修饰 you。\n**整句意思**：你们大家最近身体都还好吧？"
   },
   {
    "en": "Very well, thank you.",
    "zh": "很好，谢谢您。",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 We're very well.。\n**词组**：Very well, thank you. 回答健康询问的常用语。"
+   "words": {
+    "very": {
+     "zh": "很、非常（修饰形容词或副词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "well": {
+     "zh": "健康的、身体好的（此处是形容词）",
+     "pos": "adj.",
+     "ipa": "/wel/"
+    },
+    "thank": {
+     "zh": "感谢（thank you 为固定客套话）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表感谢的固定用语）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：well：好（指身体健康，此处是形容词）；very：非常，用来加强语气。\n**短语**：Very well, thank you. = 很好，谢谢。是对问候的标准客套回答。\n**语法**：完整说法是 (I am) very well，口语中省略了主语 I 和系动词 am；注意 well 表\"健康\"时是形容词，与 good 的用法不同。\n**整句意思**：我挺好的，谢谢关心。"
   },
   {
    "en": "We're going to spend three days in the country.",
    "zh": "我们打算到乡下去三天。",
    "words": {
+    "going to": {
+     "zh": "打算、将要（be going to 表计划）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
     "spend": {
-     "zh": "度过",
+     "zh": "度过、花（时间）（spend time 度过时光）",
      "pos": "v.",
-     "ipa": "/ˈspɛnd/"
+     "ipa": "/spend/"
+    },
+    "three": {
+     "zh": "三（数词）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "days": {
+     "zh": "天、日子（day 的复数）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
     },
     "country": {
-     "zh": "乡村",
+     "zh": "乡下、乡村（加 the 指农村，与\"国家\"义不同）",
      "pos": "n.",
-     "ipa": "/ˈkʌntɹi/"
+     "ipa": "/ˈkʌntri/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形，表示计划、打算；We're = We are。\n**词组**：spend + 时间段 + 地点「在……度过……」；in the country「在乡下」，country 前加 the。"
+   "explanation": "**重点单词**：spend：度过（时间）；country：乡下，前面必须加 the，此句中不是\"国家\"的意思。\n**短语**：be going to = 打算、将要；spend three days = 待三天、度过三天；in the country = 在乡下。\n**语法**：be going to + 动词原形，表示已经计划好要做的事；We're = We are 的缩写。\n**整句意思**：我们打算去乡下待三天。"
   },
   {
    "en": "We're going to stay at my mother's for the weekend.",
    "zh": "我们打算在我母亲家度周末。",
    "words": {
-    "weekend": {
-     "zh": "周末",
+    "stay": {
+     "zh": "待在、逗留（stay at a place 住在某处）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "at": {
+     "zh": "在（表示具体的某个地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "mother's": {
+     "zh": "母亲的家（名词所有格，后面省略了 house）",
      "pos": "n.",
-     "ipa": "/ˈwikˌɛnd/"
+     "ipa": "/ˈmʌðəz/"
+    },
+    "for": {
+     "zh": "为了、用于（for the weekend 表度周末这一目的）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "weekend": {
+     "zh": "周末（周六和周日两天）",
+     "pos": "n.",
+     "ipa": "/ˌwiːkˈend/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形，表示计划。\n**词组**：stay at + 某人's「待在某人家」；for the weekend「度周末」，for + 时间段。"
+   "explanation": "**重点单词**：stay：待、逗留；weekend：周末；mother's：母亲家。\n**短语**：stay at... = 待在、住在某处；my mother's = 我母亲的家，'s 所有格后省略了 house；for the weekend = 度周末。\n**语法**：名词所有格 mother's 单独使用时可指\"某人的家\"（相当于 mother's house）；be going to stay 表示打算停留。\n**整句意思**：周末我们打算住在我妈妈家。"
   },
   {
    "en": "Friday, Saturday and Sunday in the country! Aren't you lucky!",
    "zh": "星期五、星期六和星期日在乡下过！你们真幸运啊！",
    "words": {
     "friday": {
-     "zh": "星期五",
+     "zh": "星期五（一周的第六天，专有名词首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈfɹaɪdi/"
+     "ipa": "/ˈfraɪdeɪ/"
     },
     "saturday": {
-     "zh": "星期六",
+     "zh": "星期六（周末第一天）",
      "pos": "n.",
-     "ipa": "/ˈsætɚdi/"
+     "ipa": "/ˈsætədeɪ/"
     },
     "sunday": {
-     "zh": "星期日",
+     "zh": "星期日、星期天（周末最后一天）",
      "pos": "n.",
-     "ipa": "/ˈsʌndˌeɪ/"
+     "ipa": "/ˈsʌndeɪ/"
     },
     "country": {
-     "zh": "乡村",
+     "zh": "乡下、农村（此处指乡村地区，不是“国家”）",
      "pos": "n.",
-     "ipa": "/ˈkʌntɹi/"
+     "ipa": "/ˈkʌntri/"
+    },
+    "aren't": {
+     "zh": "不是（are not 的缩写，此处用于否定疑问句）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
     },
     "lucky": {
-     "zh": "幸运的",
+     "zh": "幸运的、运气好的（指赶上了好事）",
      "pos": "adj.",
      "ipa": "/ˈlʌki/"
     }
    },
-   "explanation": "**句型**：否定疑问句 Aren't you lucky! 以感叹语气表示「你们真幸运啊！」，起强调作用。\n**词组**：be lucky「运气好」；in the country「在乡下」。"
+   "explanation": "**重点单词**：country：乡下（本句指农村地区，并非“国家”，注意 the country 特指乡村）；lucky：幸运的。\n**短语**：in the country = 在乡下；Aren't you lucky! = 你们多幸运啊！\n**语法**：Aren't you lucky! 是否定疑问句用作感叹句，相当于 How lucky you are!，语气比陈述句 You are lucky 更强烈。Friday, Saturday and Sunday 三个并列名词单独放在句首作时间状语，口语中常省略介词 on（完整说法为 on Friday, Saturday and Sunday）。\n**课文背景**：本句出自《新概念英语》第一册关于周末的对话，琼斯太太一家要去乡下度周末，说话人羡慕地感叹他们能在乡下一连待三天。\n**整句意思**：星期五、六、日三天都能待在乡下，你们真是太走运啦！"
   }
  ]
 }

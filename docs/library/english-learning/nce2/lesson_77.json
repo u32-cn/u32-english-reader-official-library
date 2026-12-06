@@ -6,180 +6,462 @@
    "zh": "死于公元前800年的一位埃及妇女的木乃伊刚刚接受了一次手术。",
    "words": {
     "mummy": {
-     "zh": "木乃伊",
+     "zh": "木乃伊（古埃及经防腐处理保存下来的干尸）",
      "pos": "n.",
      "ipa": "/ˈmʌmi/"
     },
     "egyptian": {
-     "zh": "埃及的",
+     "zh": "埃及的（形容词，也可作名词指埃及人）",
      "pos": "adj.",
-     "ipa": "/ɪdʒˈɪpʃən/"
+     "ipa": "/ɪˈdʒɪpʃn/"
+    },
+    "woman": {
+     "zh": "妇女、女人（成年女性）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "died": {
+     "zh": "死亡、去世（die 的过去式）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    },
+    "b.c.": {
+     "zh": "公元前（Before Christ 的缩写，置于年份之后）",
+     "pos": "phr.",
+     "ipa": "/ˌbiːˈsiː/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调事情刚发生不久）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "had": {
+     "zh": "接受、做（have 的过去分词，此处指做过手术）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "operation": {
+     "zh": "手术（医生为治病而进行的医疗操作）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 an Egyptian woman。\n**语法**：现在完成时 has just had，just 与完成时连用，表示「刚刚」。\n**词组**：have an operation「接受手术」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **last** (v.) 持续\n- **prove** (v.) 显示出"
+   "explanation": "**重点单词**：mummy：木乃伊，指古埃及经防腐处理后保存下来的干尸；operation：手术；B.C.：公元前，放在年份后面。\n**短语**：have an operation = 接受手术；die in 800 B.C. = 死于公元前800年。\n**语法**：who died in 800 B.C. 是定语从句，修饰 woman，说明她的年代；has just had 是现在完成时（have just done），just 表示“刚刚”，强调手术与现在关系紧密。\n**整句意思**：一位大约两千八百年前去世的埃及女子，她的木乃伊前不久刚被“做”了一次手术。"
   },
   {
    "en": "The mummy is that of Shepenmut who was once a singer in``Temple of Thebes.",
    "zh": "这是曾在底比斯神殿里当过歌手的赛潘姆特的木乃伊。",
    "words": {
-    "mummy": {
-     "zh": "木乃伊",
+    "that": {
+     "zh": "那个；此处作代词，that of Shepenmut 指 Shepenmut 的木乃伊，避免重复 mummy",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "shepenmut": {
+     "zh": "赛潘姆特（古埃及女子人名，音译）",
      "pos": "n.",
-     "ipa": "/ˈmʌmi/"
+     "ipa": "/ʃəˈpenmʌt/"
+    },
+    "who": {
+     "zh": "（关系代词）引导定语从句，指代 Shepenmut",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "once": {
+     "zh": "曾经、一度（指过去的状态）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "singer": {
+     "zh": "歌手、歌唱者（以唱歌为职业的人）",
+     "pos": "n.",
+     "ipa": "/ˈsɪŋə(r)/"
     },
     "temple": {
-     "zh": "庙",
+     "zh": "神殿、庙宇（供奉神灵的建筑）",
      "pos": "n.",
-     "ipa": "/ˈtɛmpəl/"
+     "ipa": "/ˈtempl/"
+    },
+    "thebes": {
+     "zh": "底比斯（古埃及著名都城，在今卢克索一带）",
+     "pos": "n.",
+     "ipa": "/θiːbz/"
     }
    },
-   "explanation": "**句型**：that 代指 the mummy，避免重复；who 引导定语从句修饰 Shepenmut。\n**词组**：that of...「……的那个」；once「曾经」。"
+   "explanation": "**重点单词**：that：此处不是“那个”，而是代词，that of Shepenmut = Shepenmut 的木乃伊，避免重复 mummy；once：曾经。\n**短语**：that of... = ……的那个（代指同类事物）；the Temple of Thebes = 底比斯神殿。\n**语法**：who was once a singer in the Temple of Thebes 是定语从句，修饰 Shepenmut，交代她生前的身份。\n**课文背景**：底比斯是古埃及中王国和新王国时期的首都，神殿歌手是当时女性常见且有一定地位的职位。\n**整句意思**：这具木乃伊的主人叫赛潘姆特，她生前曾在底比斯神殿里当过歌手。"
   },
   {
    "en": "As there were strange marks on```X-ray plates taken of```mummy, doctors have been trying to find out whether```woman died of a rare disease.",
    "zh": "由于在给这个木乃伊拍摄的X光片子上有点奇怪的斑点，所以，医生们一直试图搞清这位妇女是否死于一种罕见的疾病。",
    "words": {
+    "strange": {
+     "zh": "奇怪的、反常的（令人费解的）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
     "marks": {
-     "zh": "斑点",
+     "zh": "斑点、痕迹（mark 的复数，此处指片子上出现的暗斑）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹk/"
+     "ipa": "/mɑːks/"
     },
     "plates": {
-     "zh": "（照相）底片",
+     "zh": "底片、感光板（此处指X光片）",
      "pos": "n.",
-     "ipa": "/ˈpleɪt/"
+     "ipa": "/pleɪts/"
     },
-    "mummy": {
-     "zh": "木乃伊",
-     "pos": "n.",
-     "ipa": "/ˈmʌmi/"
+    "taken": {
+     "zh": "拍摄（take 的过去分词，此处作后置定语修饰 plates）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "find out": {
+     "zh": "查明、搞清楚（经努力获知真相）",
+     "pos": "phr.",
+     "ipa": "/faɪnd aʊt/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，表示不确定）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə(r)/"
+    },
+    "rare": {
+     "zh": "罕见的、少见的（很少发生的）",
+     "pos": "adj.",
+     "ipa": "/reə(r)/"
     },
     "disease": {
-     "zh": "疾病",
+     "zh": "疾病（身体上的病症）",
      "pos": "n.",
-     "ipa": "/dɪzˈiz/"
+     "ipa": "/dɪˈziːz/"
     }
    },
-   "explanation": "**句型**：As 引导原因状语从句；过去分词短语 taken of... 作后置定语，修饰 X-ray plates；whether 引导宾语从句。\n**语法**：have been trying 为现在完成进行时，表示一直在努力。\n**词组**：find out「查明」；die of「死于（疾病等）」。"
+   "explanation": "**重点单词**：marks：斑点、痕迹；plates：此处指X光底片；rare：罕见的；disease：疾病。\n**短语**：find out = 查明、弄清楚；die of = 死于（疾病等内因）。\n**语法**：As 引导原因状语从句，表示“由于”；taken of the mummy 是过去分词短语作后置定语，相当于 which were taken of the mummy；have been trying 是现在完成进行时，强调医生一直在反复尝试；whether 引导宾语从句，作 find out 的宾语。\n**整句意思**：因为X光片上出现了奇怪的斑点，医生们一直在努力查明这位妇女是不是死于某种罕见病。"
   },
   {
    "en": "The only way to do this was to operate.",
    "zh": "搞清的唯一办法就是手术。",
-   "words": {},
-   "explanation": "**句型**：to do this 为不定式短语作 way 的后置定语；to operate 作表语。\n**词组**：the only way to do sth.「做某事的唯一办法」。"
+   "words": {
+    "only": {
+     "zh": "唯一的（表示再无其他）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "way": {
+     "zh": "方法、办法（做某事的途径）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "do": {
+     "zh": "做、进行（此处为代动词，指代上文“查明死因”，避免重复）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "this": {
+     "zh": "这件事（指代查明妇女死因一事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "operate": {
+     "zh": "做手术、动手术（不及物动词，operate on sb 给某人做手术）",
+     "pos": "v.",
+     "ipa": "/ˈɒpəreɪt/"
+    }
+   },
+   "explanation": "**重点单词**：way：方法、途径；operate：做手术；do：此处是代动词，指代上文“查明死因”，避免重复。\n**短语**：the only way to do sth = 做某事的唯一办法。\n**语法**：不定式 to do this 作后置定语修饰 way；to operate 是不定式作表语，说明办法的具体内容；主语 the only way 是单数，且叙述过去，故用 was。\n**整句意思**：想弄清楚她到底是怎么死的，唯一的办法就是给木乃伊动手术。"
   },
   {
    "en": "The operation, which lasted for over four hours, proved to be very difficult because of```hard resin which covered```skin.",
    "zh": "手术持续了4个多小时，非常难做，因为皮肤上覆盖着一层硬硬的树脂。",
    "words": {
     "lasted": {
-     "zh": "持续了（过去式）",
+     "zh": "持续、延续（last 的过去式，指时间长度的延续）",
      "pos": "v.",
-     "ipa": "/ˈlæstəd/"
+     "ipa": "/ˈlɑːstɪd/"
+    },
+    "over": {
+     "zh": "超过、多于（表示数量超出）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə(r)/"
     },
     "proved": {
-     "zh": "显示出（过去式）",
+     "zh": "证明是、结果表明是（prove 的过去式，常与 to be 连用）",
      "pos": "v.",
-     "ipa": "/ˈpɹuvd/"
+     "ipa": "/pruːvd/"
+    },
+    "difficult": {
+     "zh": "困难的、难做的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "because of": {
+     "zh": "因为、由于（介词短语，后接名词或名词短语）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
     },
     "resin": {
-     "zh": "树脂",
+     "zh": "树脂（某些树木分泌的黏稠物质，凝固后变硬）",
      "pos": "n.",
-     "ipa": "/ˈɹɛzən/"
+     "ipa": "/ˈrezɪn/"
+    },
+    "covered": {
+     "zh": "覆盖、遮盖（cover 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
     },
     "skin": {
      "zh": "皮肤",
      "pos": "n.",
-     "ipa": "/ˈskɪn/"
+     "ipa": "/skɪn/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 the operation；because of + 名词短语表原因；which covered... 为定语从句，修饰 resin。\n**词组**：last + 时间段「持续……」；prove to be「结果是／证明是」。"
+   "explanation": "**重点单词**：lasted：持续；proved to be：结果是、证明是；resin：树脂，古埃及制作木乃伊时用来涂抹防腐的物质。\n**短语**：last for + 时间段 = 持续（多久）；prove to be + 形容词 = 证明是……；because of + 名词 = 因为……；over four hours = 四个多小时。\n**语法**：which lasted for over four hours 是非限制性定语从句，用逗号与主句隔开，补充说明手术时长；which covered the skin 是限制性定语从句，修饰 resin，限定是覆盖皮肤的那层树脂。\n**课文背景**：古埃及人制作木乃伊时会用树脂涂封尸体，天长日久树脂变硬，这才给几千年后的“手术”带来困难。\n**整句意思**：这场手术足足做了四个多小时，而且因为木乃伊皮肤上盖着一层硬树脂，做起来特别费劲。"
   },
   {
    "en": "The doctors removed a section of```mummy and sent it to a laboratory.",
    "zh": "医生们从木乃伊身上取下一个切片，送去化验。",
    "words": {
-    "section": {
-     "zh": "切片",
+    "doctors": {
+     "zh": "医生（doctor 的复数，此处指做手术的医生们）",
      "pos": "n.",
-     "ipa": "/ˈsɛkʃən/"
+     "ipa": "/ˈdɒktəz/"
     },
-    "mummy": {
-     "zh": "木乃伊",
+    "removed": {
+     "zh": "取下、切除、移除（remove 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈmuːvd/"
+    },
+    "section": {
+     "zh": "切片、部分（从整体上取下的一块）",
      "pos": "n.",
-     "ipa": "/ˈmʌmi/"
+     "ipa": "/ˈsekʃn/"
+    },
+    "sent": {
+     "zh": "送、寄（send 的过去式，此处指送去化验）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "it": {
+     "zh": "它（人称代词，指代取下的切片）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "laboratory": {
+     "zh": "实验室（进行科学检验的地方）",
+     "pos": "n.",
+     "ipa": "/ləˈbɒrətri/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 removed 和 sent。\n**词组**：a section of...「……的一个切片」。"
+   "explanation": "**重点单词**：removed：取下、切除；section：一片、一部分，此处指切下的小块；laboratory：实验室。\n**短语**：a section of... = ……的一部分；send... to... = 把……送到……。\n**语法**：and 连接两个并列谓语 removed 和 sent，都发生在过去，用一般过去时；it 指代前面提到的 a section，避免重复名词。\n**整句意思**：医生从木乃伊身上切下了一小块，送到实验室去化验。"
   },
   {
    "en": "They also found something which```X-ray plates did not show: a small wax figure of```god Duamutef.",
    "zh": "他们还发现了X光片所没有显示的东西：一个蜡制的杜瓦木特夫神小塑像。",
    "words": {
-    "plates": {
-     "zh": "（照相）底片",
+    "also": {
+     "zh": "也、还（表示补充说明，位于动词之前）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "found": {
+     "zh": "发现、找到（find 的过去式，指检查中发现）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "something": {
+     "zh": "某物、某个东西（不定代词，此指未知的发现物）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "x-ray": {
+     "zh": "X光、X射线（用于医学透视检查）",
      "pos": "n.",
-     "ipa": "/ˈpleɪt/"
+     "ipa": "/ˈeksreɪ/"
+    },
+    "plates": {
+     "zh": "底片、感光片（plate 的复数，此指X光底片）",
+     "pos": "n.",
+     "ipa": "/pleɪts/"
+    },
+    "show": {
+     "zh": "显示、照出（指X光片上呈现影像）",
+     "pos": "v.",
+     "ipa": "/ʃəʊ/"
+    },
+    "wax": {
+     "zh": "蜡、蜡制的（蜂蜡等，可塑形制成蜡像）",
+     "pos": "n.",
+     "ipa": "/wæks/"
     },
     "figure": {
-     "zh": "（人的）体形；人像",
+     "zh": "塑像、雕像（指人形的小雕像）",
      "pos": "n.",
-     "ipa": "/ˈfɪɡjɚ/"
+     "ipa": "/ˈfɪɡə/"
+    },
+    "duamutef": {
+     "zh": "杜瓦木特夫（古埃及护尸神，荷鲁斯四子之一，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌduːəˈmuːtef/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 something；冒号后的名词短语解释 something 的具体内容。\n**词组**：a wax figure of...「……的蜡制塑像」。"
+   "explanation": "**重点单词**：found：发现（find 的过去式）；figure：塑像；show：显示、照出；Duamutef：杜瓦木特夫神。\n**短语**：X-ray plates = X光片；a wax figure of... = 一尊……的蜡制塑像。\n**语法**：which 引导定语从句，修饰不定代词 something，which 在从句中作主语；从句 did not show 用一般过去时否定式。\n**课文背景**：杜瓦木特夫是古埃及神话中荷鲁斯四子之一，负责守护死者的胃，古埃及人常把这类守护神的小雕像放进木乃伊体内。\n**整句意思**：他们还发现了一件X光片照不出来的东西——一尊杜瓦木特夫神的小蜡像。"
   },
   {
    "en": "This god which has```head of a cow was normally placed inside a mummy.",
    "zh": "这种牛头人身的神像通常被放在木乃伊体内。",
    "words": {
+    "god": {
+     "zh": "神、神像（此指古埃及的神及其雕像）",
+     "pos": "n.",
+     "ipa": "/ɡɒd/"
+    },
+    "head": {
+     "zh": "头、头部（the head of a cow 即“牛头”）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "cow": {
+     "zh": "母牛、牛（此指神像的牛头造型）",
+     "pos": "n.",
+     "ipa": "/kaʊ/"
+    },
     "normally": {
-     "zh": "通常地",
+     "zh": "通常、正常情况下（表示一般的惯例做法）",
      "pos": "adv.",
-     "ipa": "/ˈnɔɹməli/"
+     "ipa": "/ˈnɔːməli/"
+    },
+    "placed": {
+     "zh": "放置、安放（place 的过去分词）",
+     "pos": "v.",
+     "ipa": "/pleɪst/"
+    },
+    "inside": {
+     "zh": "在……里面（表示位置在内部）",
+     "pos": "prep.",
+     "ipa": "/ˌɪnˈsaɪd/"
     },
     "mummy": {
-     "zh": "木乃伊",
+     "zh": "木乃伊（古埃及经防腐处理的干尸）",
      "pos": "n.",
      "ipa": "/ˈmʌmi/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 god；主句为被动语态 was placed。\n**词组**：the head of a cow「牛头」；be placed inside...「被放在……里面」。"
+   "explanation": "**重点单词**：normally：通常；placed：放置；inside：在……里面；mummy：木乃伊。\n**短语**：the head of a cow = 牛头；place...inside... = 把……放进……里面。\n**语法**：which has the head of a cow 是定语从句，修饰 this god，which 作从句主语；主句 was placed 是一般过去时被动语态，表示神像“被放置”，被动语态中强调动作承受者而非执行者。\n**课文背景**：古埃及人相信灵魂不灭，要把遗体做成木乃伊保存，还会在体内放入神像护佑死者，助其来世复活。\n**整句意思**：这尊长着牛头的神像，平时都会被安放在木乃伊的身体里面。"
   },
   {
    "en": "The doctors have not yet decided how```woman died.",
    "zh": "医生们至今还未确定这位妇女的死因。",
-   "words": {},
-   "explanation": "**句型**：how 引导宾语从句，作 decided 的宾语。\n**语法**：not yet 与现在完成时连用，表示「尚未」。"
+   "words": {
+    "doctors": {
+     "zh": "医生们（doctor 的复数，指参与检查的医生）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktəz/"
+    },
+    "yet": {
+     "zh": "还、尚（用于否定句，常置于句末）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "decided": {
+     "zh": "断定、确定（decide 的过去分词）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "how": {
+     "zh": "怎样、如何（引导从句，表示方式、原因）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "woman": {
+     "zh": "妇女、女人（此指那具女性木乃伊生前的身份）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "died": {
+     "zh": "死亡、死去（die 的过去式）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    }
+   },
+   "explanation": "**重点单词**：yet：还、尚（常用于否定句）；decided：断定、确定；died：死亡（die 的过去式）。\n**短语**：not...yet = 至今还没有；decide how... = 查明/断定……是怎样。\n**语法**：have not yet decided 是现在完成时的否定式，表示“到目前为止仍未”；how 引导宾语从句作 decided 的宾语，从句用陈述语序而非疑问语序。\n**整句意思**：到现在为止，医生们还没能弄清楚这位妇女到底是怎么死的。"
   },
   {
    "en": "They feared that```mummy would fall to pieces when they cut it open, but fortunately this has not happened.",
    "zh": "他们曾担心在把木乃伊切开后，它会散成碎片，但幸运得很，这种情况并未发生。",
    "words": {
-    "mummy": {
-     "zh": "木乃伊",
-     "pos": "n.",
-     "ipa": "/ˈmʌmi/"
+    "feared": {
+     "zh": "担心、害怕（fear 的过去式）",
+     "pos": "v.",
+     "ipa": "/fɪəd/"
+    },
+    "would": {
+     "zh": "会、将要（表过去将来，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "fall to pieces": {
+     "zh": "散成碎片、崩解（固定短语）",
+     "pos": "phr.",
+     "ipa": "/fɔːl tə ˈpiːsɪz/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "cut": {
+     "zh": "切、割（cut 的过去式，此指切开木乃伊）",
+     "pos": "v.",
+     "ipa": "/kʌt/"
+    },
+    "open": {
+     "zh": "打开的、敞开的（cut it open 中作宾语补足语，表切开后的状态）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊpən/"
+    },
+    "fortunately": {
+     "zh": "幸运地、幸好（表示结果运气好）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；when 引导时间状语从句；but 连接表转折的分句；this 指代前文所述情况。\n**词组**：fear that...「担心……」；fall to pieces「散成碎片」；cut... open「把……切开」。"
+   "explanation": "**重点单词**：feared：担心、害怕；fortunately：幸好；happened：发生。\n**短语**：fall to pieces = 散成碎片、破碎；cut...open = 把……切开。\n**语法**：feared 后接 that 引导的宾语从句；从句中 would fall 表示站在过去时间点看的“将来”，would 后接动词原形；when they cut it open 是时间状语从句；but 连接前后两个分句，this has not happened 用现在完成时，强调“直到现在也没有发生”。\n**整句意思**：他们原来担心切开木乃伊时它会碎掉，所幸担心的事并没有发生。"
   },
   {
    "en": "The mummy successfully survived```operation.",
    "zh": "这具木乃伊成功地经受了这次手术。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指前文提到的那具木乃伊和那次手术）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "mummy": {
-     "zh": "木乃伊",
+     "zh": "木乃伊（指被检查的那具埃及干尸）",
      "pos": "n.",
      "ipa": "/ˈmʌmi/"
     },
+    "successfully": {
+     "zh": "成功地、顺利地（修饰动词 survived）",
+     "pos": "adv.",
+     "ipa": "/səkˈsesfəli/"
+    },
     "survived": {
-     "zh": "幸免于",
+     "zh": "经受住、平安度过（survive 的过去式，及物动词）",
      "pos": "v.",
-     "ipa": "/sɚvˈaɪv/"
+     "ipa": "/səˈvaɪvd/"
+    },
+    "operation": {
+     "zh": "手术（此指对木乃伊进行的检查性“手术”）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
     }
    },
-   "explanation": "**句型**：successfully 为方式副词，修饰 survived；survive 为及物动词，直接接宾语。\n**词组**：survive an operation「经受住手术」。"
+   "explanation": "**重点单词**：successfully：成功地；survived：经受住、平安度过；operation：手术。\n**短语**：survive the operation = 平安经受住这次手术。\n**语法**：survive 是及物动词，后面直接接宾语 the operation，意思是“经历……而完好无损”，不需要加 in 或 through；全句用一般过去时叙述已完成的动作。\n**课文背景**：课文把对木乃伊的医学检查比作给病人“做手术”，以此说明整个检验过程非常精细，木乃伊毫发无损。\n**整句意思**：这具木乃伊顺顺利利地扛过了这场“手术”，一点儿也没坏。"
   }
  ]
 }

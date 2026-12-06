@@ -5,207 +5,671 @@
    "en": "I have known very few writers, but those I have known, and whom I respect, confess at once that they have little idea where they are going when they first set pen to paper.",
    "zh": "我认识的作家寥寥无几，然而凡是我所认识和尊敬的作家，都立即承认在他们动笔时，不清楚要写什么，怎么写。",
    "words": {
-    "confess": {
-     "zh": "承认",
+    "known": {
+     "zh": "认识、结识（know 的过去分词，此指认识某个人）",
      "pos": "v.",
-     "ipa": "/kənfˈɛs/"
+     "ipa": "/nəʊn/"
+    },
+    "writers": {
+     "zh": "作家、作者（write + -er，指从事写作的人）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtəz/"
+    },
+    "whom": {
+     "zh": "他（们）（关系代词，指代 those，在从句中作宾语）",
+     "pos": "pron.",
+     "ipa": "/huːm/"
+    },
+    "respect": {
+     "zh": "尊敬、敬重（对某人怀有敬意）",
+     "pos": "v.",
+     "ipa": "/rɪˈspekt/"
+    },
+    "confess": {
+     "zh": "承认、坦白（坦率说出真实想法）",
+     "pos": "v.",
+     "ipa": "/kənˈfes/"
+    },
+    "at once": {
+     "zh": "立即、马上（毫不迟延地）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "little": {
+     "zh": "很少的、几乎没有的（little 表否定意味的「少」）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
     },
     "set pen to paper": {
-     "zh": "动笔",
-     "pos": "",
-     "ipa": "/ˈsɛt ˈpɛn ˈtu ˈpeɪpɚ/"
+     "zh": "动笔、提笔写作（固定搭配，指开始写）",
+     "pos": "phr.",
+     "ipa": "/ˌset pen tə ˈpeɪpə/"
     }
    },
-   "explanation": "**句型**：but 连接并列分句；those 后省略关系词 whom/that，(whom) I have known 为定语从句；and whom I respect 为与其并列的定语从句（逗号隔开作插入），whom 作 respect 的宾语；that 引导 confess 的宾语从句；where they are going 为 have little idea 的同位语从句；when 引导时间状语从句。\n**语法**：have known 为现在完成时，表示至今为止的经历。\n**词组**：set pen to paper「动笔，下笔」；have little idea「不太清楚」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **what every writer wants** () 作家之所需\n- **make a skeleton** () 列提纲\n- **make order out of the anarchy of his heart** () 从内心的紊乱中理出头绪"
+   "explanation": "**重点单词**：confess：承认、坦白；respect：尊敬；set pen to paper：动笔。\n**短语**：at once = 立即；have little idea = 几乎不知道；set pen to paper = 提笔写作。\n**语法**：those (whom) I have known 是省略了关系代词的定语从句，whom I respect 则保留 whom 引导，两者共同修饰 those；that 引导宾语从句，其中又嵌套 where they are going（地点状语从句表「写往哪个方向」）和 when they first set pen to paper 时间状语从句；have known 用现在完成时，表示「到目前为止所认识的」。\n**整句意思**：我认识的作家不多，但凡是认识的、又是我敬重的那些，都会立刻坦白说：刚提笔时，他们其实并不知道自己要写什么。"
   },
   {
    "en": "They have a character, perhaps two; they are in that condition of eager discomfort which passes for inspiration; all admit radical changes of destination once the journey has begun; one, to my certain knowledge, spent nine months on a novel about Kashmir, then reset the whole thing in the Scottish Highlands.",
    "zh": "他们心中只有一个或两个角色。他们处于急切不安的状态，而被当作是灵感。他们无不承认，一旦「旅程」开始，「目的地」常有急剧的变化。据我所知，有位作家花了9个月的时间写了一部关于克什米尔的小说，后来却把整个故事背景换成了苏格兰高地。",
    "words": {
-    "inspiration": {
-     "zh": "灵感",
+    "character": {
+     "zh": "角色、人物（小说中塑造的人物形象）",
      "pos": "n.",
-     "ipa": "/ˌɪnspɚˈeɪʃən/"
+     "ipa": "/ˈkærəktə/"
     },
-    "kashmir": {
-     "zh": "克什米尔",
+    "eager": {
+     "zh": "急切的、热望的（内心迫不及待）",
+     "pos": "adj.",
+     "ipa": "/ˈiːɡə/"
+    },
+    "discomfort": {
+     "zh": "不安、不适（dis- 前缀表「不」，内心焦虑难受的状态）",
      "pos": "n.",
-     "ipa": "/ˈkæʃmɪɹ/"
+     "ipa": "/dɪsˈkʌmfət/"
+    },
+    "passes for": {
+     "zh": "被当作、被视为（pass for 固定搭配，常含勉强冒充的意味）",
+     "pos": "phr.",
+     "ipa": "/ˈpɑːsɪz fɔː/"
+    },
+    "inspiration": {
+     "zh": "灵感（激发创作冲动的力量）",
+     "pos": "n.",
+     "ipa": "/ˌɪnspəˈreɪʃn/"
+    },
+    "radical": {
+     "zh": "彻底的、巨大的（指变化幅度极大）",
+     "pos": "adj.",
+     "ipa": "/ˈrædɪkl/"
+    },
+    "destination": {
+     "zh": "目的地（此处比喻写作的最终走向）",
+     "pos": "n.",
+     "ipa": "/ˌdestɪˈneɪʃn/"
+    },
+    "reset": {
+     "zh": "重新设定、改换（re- 前缀表「再次」）",
+     "pos": "v.",
+     "ipa": "/ˌriːˈset/"
+    },
+    "to my certain knowledge": {
+     "zh": "据我所知、我确切知道（固定表达，语气肯定）",
+     "pos": "phr.",
+     "ipa": "/tə maɪ ˈsɜːtn ˈnɒlɪdʒ/"
     }
    },
-   "explanation": "**句型**：四个分句由分号并列；which 引导定语从句，修饰 condition of eager discomfort（which 作从句主语）；once 引导时间状语从句「一旦」；to my certain knowledge 为插入语「据我所知」。\n**词组**：pass for「被当作，被视为」；spend time on sth「在……上花费时间」；set sth in...「把故事背景安排在……」。"
+   "explanation": "**重点单词**：inspiration：灵感；radical：巨大的；destination：目的地；reset：重新设定。\n**短语**：pass for = 被当作；to my certain knowledge = 据我所知；spend + 时间 + on sth = 在某事上花费时间。\n**语法**：which passes for inspiration 为定语从句修饰 condition；once the journey has begun 用现在完成时表示「已经开始之后」；spent nine months on a novel 是 spend 时间 on sth 结构，spent 为 spend 的过去式。\n**课文背景**：作者用「旅程」和「目的地」比喻写作过程与最终走向，说明写作不是照图行军，而是边写边改、方向常变。\n**整句意思**：他们笔下往往只有一两个人物，心里又急又不安，别人却把这当成灵感。他们全都承认，写作一旦开动，「目的地」就会大变。据我所知，有位作家花九个月写克什米尔的小说，后来索性把整个故事挪到了苏格兰高地。"
   },
   {
    "en": "I never heard of anyone making a 'skeleton', as we were taught at school.",
    "zh": "我从未听说过任何一位作家像我们在学校那样，动笔前先列什么提纲。",
-   "words": {},
-   "explanation": "**句型**：anyone making a 'skeleton' 为「名词 + 现在分词」的复合结构，作介词 of 的宾语；as 引导方式状语从句「正如」，从句为被动语态 were taught。\n**词组**：hear of「听说」；be taught「被教导」，此处为 teach 的被动语态，不带宾语（指学校所教的列提纲之法）。"
+   "words": {
+    "heard of": {
+     "zh": "听说过（hear of 固定搭配，指间接听闻某事）",
+     "pos": "phr.",
+     "ipa": "/ˈhɜːd əv/"
+    },
+    "anyone": {
+     "zh": "任何人（与 never 连用，表示「没有一个人」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "skeleton": {
+     "zh": "骨架、提纲（本义「骨骼」，加引号比喻文章大纲）",
+     "pos": "n.",
+     "ipa": "/ˈskelɪtn/"
+    },
+    "as": {
+     "zh": "如同、像……一样（引导方式状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "taught": {
+     "zh": "教、讲授（teach 的过去分词，此处为被动语态）",
+     "pos": "v.",
+     "ipa": "/tɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：skeleton：提纲（本义「骨架」）；taught：teach 的过去分词；heard of：听说过。\n**短语**：hear of sb doing sth = 听说某人做某事；a 'skeleton' = 文章提纲（引号表示比喻用法）。\n**语法**：hear of anyone making 中 making 是动名词作介词 of 的宾语，anyone 是它的逻辑主语；as we were taught at school 为方式状语从句，were taught 是一般过去时被动语态，表示「我们被老师教过」。\n**整句意思**：我从没听说哪位作家真像我们在学校学的那样，动笔之前先搭一个「提纲架子」。"
   },
   {
    "en": "In the breaking and remaking, in the timing, interweaving, beginning afresh, the writer comes to discern things in his material which were not consciously in his mind when he began.",
    "zh": "作家在剪裁修改、构思时间、穿插情节、以至从头重写的过程中，会领悟到素材中很多东西是他刚动笔时所未意识到的。",
    "words": {
+    "remaking": {
+     "zh": "重做、重写（re- 前缀表「再次」，动名词作介词宾语）",
+     "pos": "n.",
+     "ipa": "/ˌriːˈmeɪkɪŋ/"
+    },
+    "timing": {
+     "zh": "时间安排、节奏把握（time 的动名词，指情节推进的时机）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmɪŋ/"
+    },
     "interweaving": {
-     "zh": "交织",
-     "pos": "v.",
-     "ipa": "/ˌɪntɚwˈiv/"
+     "zh": "交织、穿插（inter- 前缀表「相互」，指情节彼此穿插编织）",
+     "pos": "n.",
+     "ipa": "/ˌɪntəˈwiːvɪŋ/"
     },
     "afresh": {
-     "zh": "重新",
+     "zh": "重新、从头（begin afresh 固定搭配，指推倒重来）",
      "pos": "adv.",
-     "ipa": "/əfɹˈɛʃ/"
+     "ipa": "/əˈfreʃ/"
     },
     "discern": {
-     "zh": "辨明，领悟",
+     "zh": "领悟、察觉（用心看出原本不易察觉的东西）",
      "pos": "v.",
-     "ipa": "/dɪsˈɝn/"
+     "ipa": "/dɪˈsɜːn/"
     },
-    "beginning afresh": {
-     "zh": "从头重写",
-     "pos": "",
-     "ipa": "/bɪɡˈɪnɪŋ əfɹˈɛʃ/"
+    "material": {
+     "zh": "素材、材料（写作所用的原始内容）",
+     "pos": "n.",
+     "ipa": "/məˈtɪəriəl/"
+    },
+    "consciously": {
+     "zh": "有意识地、自觉地（自己清楚地察觉到）",
+     "pos": "adv.",
+     "ipa": "/ˈkɒnʃəsli/"
+    },
+    "comes to": {
+     "zh": "逐渐、终于（come to do sth，表示慢慢发展到某种状态）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌmz tə/"
     }
    },
-   "explanation": "**句型**：两个 in 引导的介词短语作状语，提前以示强调（第二个短语中 timing、interweaving、beginning afresh 三个动名词并列）；which 引导定语从句，修饰 things（which 作从句主语）；when 引导时间状语从句。\n**词组**：come to do「逐渐开始做，终于」；begin afresh「重新开始」。"
+   "explanation": "**重点单词**：discern：领悟、看出；afresh：从头再来；material：素材；consciously：有意识地。\n**短语**：breaking and remaking = 打碎重做（指反复修改）；begin afresh = 从头开始；come to do sth = 逐渐/终于做到。\n**语法**：介词 in 后接五个并列动名词 breaking, remaking, timing, interweaving, beginning afresh，具体描写写作的反复过程；which 引导定语从句修饰 things；when he began 是时间状语从句。\n**整句意思**：在拆了又改、安排节奏、穿插情节、甚至推倒重来的过程中，作家会渐渐看出素材里许多自己动笔之初并没有意识到的东西。"
   },
   {
    "en": "This organic process, often leading to moments of extraordinary self-discovery, is of an indescribable fascination.",
    "zh": "这种有机的加工过程往往达到不寻常的自我发现的境界，具有难以言表的魅力。",
    "words": {
-    "indescribable": {
-     "zh": "无法描述的",
+    "organic": {
+     "zh": "有机的、自然生长的（像生物一样逐步发展而成）",
      "pos": "adj.",
-     "ipa": "/ˌɪndɪskɹˈaɪbəbəl/"
+     "ipa": "/ɔːˈɡænɪk/"
+    },
+    "process": {
+     "zh": "过程、进程（事情逐步发展的经过）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊses/"
+    },
+    "leading to": {
+     "zh": "导致、通向（lead to 固定搭配，此处现在分词作定语）",
+     "pos": "phr.",
+     "ipa": "/ˈliːdɪŋ tə/"
+    },
+    "extraordinary": {
+     "zh": "非凡的、不寻常的（超出一般程度）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstrɔːdnri/"
+    },
+    "self-discovery": {
+     "zh": "自我发现（发现自己未知的一面）",
+     "pos": "n.",
+     "ipa": "/ˌself dɪˈskʌvəri/"
+    },
+    "indescribable": {
+     "zh": "难以形容的（in- 前缀表否定，无法用语言描述）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈskraɪbəbl/"
+    },
+    "fascination": {
+     "zh": "魅力、强烈吸引力（使人着迷的力量）",
+     "pos": "n.",
+     "ipa": "/ˌfæsɪˈneɪʃn/"
     }
    },
-   "explanation": "**句型**：often leading to... 为现在分词短语作非限制性后置定语，补充说明 process；表语为 of + 名词结构，of 表示性质。\n**词组**：lead to「导致，通向」；be of + 名词「具有……（性质）」。"
+   "explanation": "**重点单词**：organic：有机的、自然生长的；extraordinary：非凡的；indescribable：难以形容的；fascination：魅力。\n**短语**：lead to = 导致、带来；moments of self-discovery = 自我发现的时刻。\n**语法**：often leading to moments of ... 是现在分词短语作非限制性修饰语（相当于 which often leads to ...），补充说明 process；is of an indescribable fascination 用 be of + 抽象名词结构，表示「具有……的性质」，即「具有难以言表的魅力」。\n**整句意思**：这种像生命体一样自然生长的写作过程，常常带来非同寻常的自我发现，本身就有一种说不出的迷人之处。"
   },
   {
    "en": "A blurred image appears; he adds a brushstroke and another, and it is gone; but something was there, and he will not rest till he has captured it.",
    "zh": "一个朦胧的形象出现在作家的脑海里，他左添一笔，右添一笔，形象反而消逝了；可是，好像还有什么东西存在着，不把它捕捉到，作家是不会罢休的。",
    "words": {
     "blurred": {
-     "zh": "使……模糊不清",
+     "zh": "朦胧的、模糊的（轮廓不清楚的）",
+     "pos": "adj.",
+     "ipa": "/blɜːd/"
+    },
+    "image": {
+     "zh": "形象、映像（脑海中浮现的画面）",
+     "pos": "n.",
+     "ipa": "/ˈɪmɪdʒ/"
+    },
+    "appears": {
+     "zh": "出现、浮现（显现出来）",
      "pos": "v.",
-     "ipa": "/ˈblɝ/"
+     "ipa": "/əˈpɪəz/"
+    },
+    "adds": {
+     "zh": "添加、添上（往上补加一笔）",
+     "pos": "v.",
+     "ipa": "/ædz/"
+    },
+    "brushstroke": {
+     "zh": "一笔、笔画（画笔的一抹，借指写作中的笔墨修饰）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌʃstrəʊk/"
+    },
+    "is gone": {
+     "zh": "不见了、消失了（be gone 固定表达，表状态）",
+     "pos": "phr.",
+     "ipa": "/ɪz ɡɒn/"
+    },
+    "rest": {
+     "zh": "停歇、罢休（不安下心来）",
+     "pos": "v.",
+     "ipa": "/rest/"
+    },
+    "till": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/tɪl/"
+    },
+    "captured": {
+     "zh": "捕捉、捕获（capture 的过去分词，此指牢牢把握住那形象）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃəd/"
     }
    },
-   "explanation": "**句型**：分号与 but 连接多个并列分句；till 引导时间状语从句，从句用现在完成时 has captured，表示「直到……为止」。\n**词组**：not... till...「直到……才……」；be gone「消失了」。"
+   "explanation": "**重点单词**：blurred：朦胧的；image：形象；brushstroke：一笔；captured：捕捉住。\n**短语**：be gone = 消失了；not ... till ... = 直到……才……。\n**语法**：全句由分号连接三个并列分句，层层推进；it is gone 用 be + gone 表示「不见了」的状态；will not rest till he has captured it 中 has captured 用现在完成时，强调「捕捉到」这一动作完成后才会罢休。\n**课文背景**：作者借画家添笔作画的比喻，写作家反复修改时那个朦胧构想忽隐忽现、非抓住不可的创作状态。\n**整句意思**：一个模糊的影子浮现出来，他添一笔、再添一笔，那影子反倒不见了；可他分明感到那里有什么东西，不把它牢牢抓住就绝不罢休。"
   },
   {
    "en": "Sometimes the yeast within a writer outlives a book he has written.",
    "zh": "有时，一个作家一本书写完了，但兴奋仍不消散。",
    "words": {
+    "sometimes": {
+     "zh": "有时、偶尔（表示事情偶尔发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
     "yeast": {
-     "zh": "激动",
+     "zh": "酵母（发面用的酵母，此处比喻作家内心持续发酵的创作激情）",
      "pos": "n.",
-     "ipa": "/ˈjist/"
+     "ipa": "/jiːst/"
+    },
+    "within": {
+     "zh": "在……内心、内部（表示在内部范围）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
+    },
+    "writer": {
+     "zh": "作家、作者（以写作为业的人）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtə(r)/"
+    },
+    "outlives": {
+     "zh": "比……存在得更久、比……活得长（out- 前缀表“超过”，此指激情比书更持久）",
+     "pos": "v.",
+     "ipa": "/ˌaʊtˈlɪvz/"
+    },
+    "book": {
+     "zh": "书、著作（作家写成的作品）",
+     "pos": "n.",
+     "ipa": "/bʊk/"
+    },
+    "written": {
+     "zh": "写（write 的过去分词，用于现在完成时）",
+     "pos": "v.",
+     "ipa": "/ˈrɪtn/"
     }
    },
-   "explanation": "**句型**：within a writer 为介词短语作后置定语，修饰 the yeast；he has written 前省略了关系代词 that/which，为定语从句，修饰 a book。\n**词组**：outlive「比……活得长，比……更持久」。"
+   "explanation": "**重点单词**：yeast 本义“酵母”，文中比喻作家体内像酵母一样不断发酵、不肯平息的创作激情；outlives 由 out（超过）+ live（活）合成，意为“比……更长久”。\n**短语**：within a writer = 在作家内心；outlive a book = 比一本书更长久地存留。\n**语法**：he has written 是省略了关系代词 that/which 的定语从句，修饰 a book；主句用一般现在时，从句用现在完成时表示书写完这件事已完成。\n**课文背景**：作者用酵母发酵作比喻——书写成出版了，那股“发酵”的兴奋劲儿却还在作家心里翻腾，停不下来。\n**整句意思**：有时候，作家心里那股像酵母似的创作兴奋劲儿，比他写完的那本书还经得起时间，书都出版了，激情还没散。"
   },
   {
    "en": "I have heard of writers who read nothing but their own books; like adolescents they stand before the mirror, and still cannot fathom the exact outline of the vision before them.",
    "zh": "我听说一些作家，除了自己的书外，别的书一概不读，犹如青少年站在镜前，不能辨认自身的真面目。",
    "words": {
+    "heard of": {
+     "zh": "听说过（hear of 指“听说某人/某事的存在”）",
+     "pos": "phr.",
+     "ipa": "/hɜːd ɒv/"
+    },
+    "writers": {
+     "zh": "作家们（writer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtəz/"
+    },
+    "nothing but": {
+     "zh": "只有、除……之外什么都不（nothing but = only）",
+     "pos": "phr.",
+     "ipa": "/ˈnʌθɪŋ bʌt/"
+    },
+    "adolescents": {
+     "zh": "青少年、青春期的孩子（约十二三岁到十八九岁的年轻人）",
+     "pos": "n.",
+     "ipa": "/ˌædəˈlesnts/"
+    },
+    "mirror": {
+     "zh": "镜子（用来照自己形象的物件）",
+     "pos": "n.",
+     "ipa": "/ˈmɪrə(r)/"
+    },
     "fathom": {
-     "zh": "领悟，彻底了解",
+     "zh": "看透、彻底理解（本义测水深，引申为深入探究、弄明白）",
      "pos": "v.",
      "ipa": "/ˈfæðəm/"
+    },
+    "outline": {
+     "zh": "轮廓、大致模样（物体或形象的外部线条）",
+     "pos": "n.",
+     "ipa": "/ˈaʊtlaɪn/"
+    },
+    "vision": {
+     "zh": "形象、景象（此处指镜中或心中呈现的自我形象）",
+     "pos": "n.",
+     "ipa": "/ˈvɪʒn/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 writers；like adolescents 为介词短语作状语「像青少年一样」；and 连接两个并列谓语 stand 与 cannot fathom。\n**词组**：nothing but「除……之外什么也不，只」；fathom「理解，看透」。"
+   "explanation": "**重点单词**：fathom 本义是“测量水深”，引申为“透彻理解、看清”；adolescents 指青春期的青少年，作者用他们照镜子自恋又认不清自己的样子来讽刺某些作家。\n**短语**：heard of = 听说过；nothing but = 只有、仅仅（相当于 only）；like adolescents = 像青少年一样（比喻）。\n**语法**：have heard of 用现在完成时表示“曾听说过”；who read nothing but their own books 是定语从句修饰 writers；分号连接两个并列分句，后半部分将只读自己书的作家比作照镜子的青少年。\n**整句意思**：我听说过这样的作家——除了自己写的书，别的什么书都不碰；他们就像青春期的孩子对着镜子左照右照，却怎么也看不透自己到底长什么样。"
   },
   {
    "en": "For the same reason, writers talk interminably about their own books, winkling out hidden meanings, super-imposing new ones, begging response from those around them.",
    "zh": "由于这个原因，作家喋喋不休地谈论自己的书，挖掘其隐晦的含义，叠加新的含义，恳求周围人的反应。",
    "words": {
     "interminably": {
-     "zh": "没完没了地",
+     "zh": "冗长地、没完没了地（指谈话拖沓不停）",
      "pos": "adv.",
-     "ipa": "/ˈɪntɚmɪnˌæbli/"
+     "ipa": "/ɪnˈtɜːmɪnəbli/"
     },
-    "winkling": {
-     "zh": "挖掘",
+    "winkling out": {
+     "zh": "费力挖出、挑出（winkle out 本义从壳里挑出螺肉，引申为一点点抠出）",
+     "pos": "phr.",
+     "ipa": "/ˈwɪŋklɪŋ aʊt/"
+    },
+    "hidden": {
+     "zh": "隐藏的、隐晦的（hide 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈhɪdn/"
+    },
+    "meanings": {
+     "zh": "含义、意义（meaning 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈmiːnɪŋz/"
+    },
+    "super-imposing": {
+     "zh": "叠加、强加于其上（super-impose 指在原有东西上再加一层）",
      "pos": "v.",
-     "ipa": "/ˈwɪŋkəl/"
+     "ipa": "/ˌsuːpərɪmˈpəʊzɪŋ/"
     },
-    "winkling out hidden meanings": {
-     "zh": "挖掘隐晦的含义",
-     "pos": "",
-     "ipa": "/ˈaʊt ˈhɪdən ˈminɪŋz/"
+    "begging": {
+     "zh": "恳求、央求（beg 的现在分词，语气近乎乞求）",
+     "pos": "v.",
+     "ipa": "/ˈbeɡɪŋ/"
     },
-    "super-imposing new ones": {
-     "zh": "叠加新的含义",
-     "pos": "",
-     "ipa": "/ˈsupɚ ˌɪmpˈoʊzɪŋ ˈnu ˈwʌnz/"
+    "response": {
+     "zh": "回应、反应（他人对所谈内容作出的反馈）",
+     "pos": "n.",
+     "ipa": "/rɪˈspɒns/"
     }
    },
-   "explanation": "**句型**：三个现在分词短语 winkling out...、super-imposing...、begging... 并列作伴随状语，说明 talk 的内容；ones 代替 meanings。\n**词组**：talk about「谈论」；winkle out「挖掘出，找出」；beg response from「恳求……的回应」。"
+   "explanation": "**重点单词**：interminably 形容说话冗长无休止；winkling out 本义是从螺壳里挑肉，此处指作家费力地从作品里“抠”出隐藏含义；super-imposing 指在已有含义之上再硬加新含义。\n**短语**：talk about = 谈论；winkle out hidden meanings = 挖掘隐晦的含义；beg response from those around them = 恳求周围的人给出回应。\n**语法**：winkling out...、super-imposing...、begging... 三个现在分词短语并列，作伴随状语，描绘作家谈自己书时的三种表现；分词短语中的 ones 指代前文的 meanings，避免重复。\n**整句意思**：正因为同样的原因，这些作家喋喋不休地大谈自己的作品，一个劲儿地往里挖隐藏含义，又往上硬加新的解释，还求着身边的人赶紧给点反应。"
   },
   {
    "en": "Of course a writer doing this is misunderstood: he might as well try to explain a crime or a love affair.",
    "zh": "作家如此行事当然被人误解：他还不如给人讲一个犯罪案件或一个恋爱故事。",
-   "words": {},
-   "explanation": "**句型**：doing this 为现在分词短语，作 writer 的后置定语；冒号后为补充说明；is misunderstood 为被动语态。\n**词组**：might as well「还不如，不妨」。"
+   "words": {
+    "of course": {
+     "zh": "当然、自然（表示不言而喻、意料之中）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "misunderstood": {
+     "zh": "误解（misunderstand 的过去分词，此处用于被动语态，表“被人误解”）",
+     "pos": "v.",
+     "ipa": "/ˌmɪsʌndəˈstʊd/"
+    },
+    "might as well": {
+     "zh": "不妨、还不如（表示两种做法效果差不多，索性做另一件）",
+     "pos": "phr.",
+     "ipa": "/ˌmaɪt əz ˈwel/"
+    },
+    "explain": {
+     "zh": "解释、说明（把道理或情况讲清楚）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/"
+    },
+    "crime": {
+     "zh": "罪行、犯罪案件（违反法律的行为）",
+     "pos": "n.",
+     "ipa": "/kraɪm/"
+    },
+    "love affair": {
+     "zh": "恋爱、风流韵事（两人之间的爱情纠葛）",
+     "pos": "phr.",
+     "ipa": "/ˈlʌv əˌfeə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：misunderstood 是 misunderstand（误解）的过去分词，本句用于被动语态，指作家的做法“被人误解”；might as well 意为“还不如、倒不如”，暗示两种做法同样徒劳。\n**短语**：might as well try to explain = 还不如去解释；a crime or a love affair = 一桩罪案或一段恋情。\n**语法**：is misunderstood 是一般现在时被动语态，动作执行者泛指他人，故用被动；冒号后的分句对前句作解释说明，might as well + 动词原形是固定句型。\n**整句意思**：当然，作家这么做只会被人误解——反正也说不清楚，他还不如去解释一桩罪案或一段恋爱呢。"
   },
   {
    "en": "He is also, incidentally, an unforgivable bore.",
    "zh": "顺便说一句，他也是个不可饶恕的令人厌烦的人。",
    "words": {
-    "incidentally": {
-     "zh": "顺便说一下",
+    "he": {
+     "zh": "他（指上文那位不断谈论自己作品的作家）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "also": {
+     "zh": "也、此外（在误解之外再加上一层批评）",
      "pos": "adv.",
-     "ipa": "/ˌɪnsɪdˈɛntəli/"
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "incidentally": {
+     "zh": "顺便说一句、附带提一下（作插入语，引出附带的话）",
+     "pos": "adv.",
+     "ipa": "/ˌɪnsɪˈdentli/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在元音音素前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "unforgivable": {
+     "zh": "不可原谅的、不可饶恕的（un- 否定前缀 + forgivable）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnfəˈɡɪvəbl/"
+    },
+    "bore": {
+     "zh": "令人厌烦的人、讨厌鬼（名词用法；动词 bore 意为“使厌烦”）",
+     "pos": "n.",
+     "ipa": "/bɔː(r)/"
     }
    },
-   "explanation": "**句型**：主系表结构；incidentally 为插入语「顺便说一句」。\n**词组**：bore 作名词「令人厌烦的人」。"
+   "explanation": "**重点单词**：incidentally 意为“顺便说一句”，是作者的插话；bore 此处是名词，指“让人厌烦的人”，与动词 bore（使厌烦）同源；unforgivable 带否定前缀 un-，构成“不可饶恕的”。\n**短语**：an unforgivable bore = 一个不可饶恕的讨厌鬼。\n**语法**：典型的主系表简单句：He（主语）+ is（系动词）+ an unforgivable bore（表语）；incidentally 前后用逗号隔开作插入语，语气半开玩笑，其实是一针见血的讽刺。\n**整句意思**：顺带说一句，这种人实在是个让人烦到没法原谅的家伙。"
   },
   {
    "en": "This temptation to cover the distance between himself and the reader, to study his image in the sight of those who do not know him, can be his undoing: he has begun to write to please.",
    "zh": "这种企图消除自己和读者之间距离的做法，企图用不了解自己的人的观点来研究自己塑造的形象的做法，会导致作家的毁灭：因为他已经开始为取悦他人而写作了。",
-   "words": {},
-   "explanation": "**句型**：两个不定式短语 to cover... 与 to study... 并列，作 temptation 的后置定语；who 引导定语从句，修饰 those；冒号后为补充说明；to please 为目的状语。\n**词组**：in the sight of「在……眼中」；begin to do「开始做某事」。"
+   "words": {
+    "temptation": {
+     "zh": "诱惑、想要做某事的冲动（此处指作家想拉近与读者距离的冲动）",
+     "pos": "n.",
+     "ipa": "/tempˈteɪʃn/"
+    },
+    "cover": {
+     "zh": "跨越、消除（此处指缩短或消除两者之间的距离，不是“覆盖”）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvə(r)/"
+    },
+    "distance": {
+     "zh": "距离、隔阂（既指空间距离也指心理距离）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstəns/"
+    },
+    "image": {
+     "zh": "形象、映象（自己在他人眼中呈现出的样子）",
+     "pos": "n.",
+     "ipa": "/ˈɪmɪdʒ/"
+    },
+    "in the sight of": {
+     "zh": "在……眼中、从……看来（固定短语，表某人所持的看法）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə saɪt ɒv/"
+    },
+    "undoing": {
+     "zh": "毁灭、垮台的根源（导致失败或身败名裂的原因）",
+     "pos": "n.",
+     "ipa": "/ʌnˈduːɪŋ/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，用于现在完成时）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "please": {
+     "zh": "取悦、讨好（使别人高兴）",
+     "pos": "v.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：cover 在此不是“覆盖”，而是“跨越、消除（距离）”；undoing 指“毁灭、垮台的根源”；temptation 指那种驱使作家讨好读者的内在冲动。\n**短语**：cover the distance = 消除/跨越距离；in the sight of those who do not know him = 在那些不了解他的人眼中；write to please = 为取悦他人而写作。\n**语法**：两个不定式短语 to cover the distance... 与 to study his image... 并列作后置定语，共同修饰 temptation；who do not know him 是定语从句修饰 those；冒号后用现在完成时 has begun，点明这种诱惑导致的后果已经开始。\n**整句意思**：想抹平自己与读者之间的距离、想借那些不了解自己的人的眼光来端详自己的形象——这种诱惑足以毁掉一个作家：因为他已经开始为了讨好别人而写作了。"
   },
   {
    "en": "A young English writer made the pertinent observation a year or two back that the talent goes into the first draft, and the art into the drafts that follow.",
    "zh": "一两年前，一位年轻的英国作家发表了中肯的看法：他说，初稿是才华，以后各稿是艺术。",
    "words": {
+    "made": {
+     "zh": "作出、发表（make 的过去式，make an observation 意为发表看法）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
     "pertinent": {
-     "zh": "中肯的",
+     "zh": "中肯的、切题的（指评论切合要点、说得到位）",
      "pos": "adj.",
-     "ipa": "/ˈpɝtɪnɪnt/"
+     "ipa": "/ˈpɜːtɪnənt/"
+    },
+    "observation": {
+     "zh": "看法、言论（此处指经过观察后发表的评论，而非'观察'这一动作）",
+     "pos": "n.",
+     "ipa": "/ˌɒbzəˈveɪʃn/"
+    },
+    "back": {
+     "zh": "以前、之前（a year or two back 即'一两年前'）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "talent": {
+     "zh": "才华、天赋（指天生的写作才能）",
+     "pos": "n.",
+     "ipa": "/ˈtælənt/"
+    },
+    "draft": {
+     "zh": "草稿、稿子（the first draft 指初稿，写作中未定稿的版本）",
+     "pos": "n.",
+     "ipa": "/drɑːft/"
+    },
+    "art": {
+     "zh": "技艺、艺术（指后天磨练出的写作功夫，与天赋相对）",
+     "pos": "n.",
+     "ipa": "/ɑːt/"
+    },
+    "follow": {
+     "zh": "接着、随后（the drafts that follow 指初稿之后的各次修改稿）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊ/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，说明 observation 的内容（因状语 a year or two back 隔开而后置）；and the art into the drafts that follow 为并列分句，省略了谓语 goes；that follow 为定语从句，修饰 the drafts。\n**词组**：make an observation「发表看法」；a year or two back「一两年前」；go into「投入到」。"
+   "explanation": "**重点单词**：pertinent：中肯的、切题的；observation：看法、评论；talent：才华；draft：草稿、初稿。\n**短语**：make the observation 发表看法；a year or two back 一两年前；the first draft 初稿；the drafts that follow 后续各稿。\n**语法**：that 引导同位语从句，具体说明 observation 的内容；从句内 and the art into the drafts that follow 省略了谓语 goes，即 the art (goes) into...，避免与前半句重复；that follow 是定语从句修饰 drafts。\n**课文背景**：这句话点出写作的一个道理——初稿靠的是天分，而反复修改才见真功夫，修改的过程比一挥而就更能体现写作的艺术。\n**整句意思**：一两年前，一位年轻的英国作家说了一句很在理的话：才华都倾注在初稿里，而功夫则体现在之后的每一遍修改中。"
   },
   {
    "en": "For this reason also the writer, like any other artist, has no resting place, no crowd or movement in which he may take comfort, no judgment from outside which can replace the judgment from within.",
    "zh": "也是由于这个原因，作家同任何艺术家一样，找不到可休息的场所，找不到伙伴和活动使自己得到安逸，任何局外人的判断也比不上他内心的正确判断。",
-   "words": {},
-   "explanation": "**句型**：has 后接三个并列宾语 no resting place、no crowd or movement、no judgment；like any other artist 为插入语；in which 引导定语从句，修饰 crowd or movement；which 引导定语从句，修饰 judgment。\n**词组**：take comfort in「从……中得到安慰」；replace「取代」，及物动词直接接宾语。"
+   "words": {
+    "for this reason": {
+     "zh": "由于这个原因、正因如此（承上启下的连接语，引出前文道理带来的结论）",
+     "pos": "phr.",
+     "ipa": "/fɔː ðɪs ˈriːzn/"
+    },
+    "resting place": {
+     "zh": "休息之处、栖身之所（此处比喻可以让身心停歇的安适境地）",
+     "pos": "phr.",
+     "ipa": "/ˈrestɪŋ pleɪs/"
+    },
+    "crowd": {
+     "zh": "人群、伙伴圈子（指作家可以融入其中寻求慰藉的群体）",
+     "pos": "n.",
+     "ipa": "/kraʊd/"
+    },
+    "movement": {
+     "zh": "运动、流派活动（指文学艺术界的思潮或派别）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənt/"
+    },
+    "comfort": {
+     "zh": "安慰、慰藉（take comfort 意为从中得到安慰）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfət/"
+    },
+    "judgment": {
+     "zh": "判断、评判（指对作品好坏的评价）",
+     "pos": "n.",
+     "ipa": "/ˈdʒʌdʒmənt/"
+    },
+    "replace": {
+     "zh": "取代、代替（指外界的评判无法替代内心的评判）",
+     "pos": "v.",
+     "ipa": "/rɪˈpleɪs/"
+    },
+    "within": {
+     "zh": "在内部、在内心（the judgment from within 指发自内心的自我判断）",
+     "pos": "adv.",
+     "ipa": "/wɪˈðɪn/"
+    }
+   },
+   "explanation": "**重点单词**：comfort：安慰；judgment：判断、评判；replace：取代；within：在内心。\n**短语**：for this reason 由于这个原因；take comfort 得到安慰；judgment from outside / from within 外界的评判 / 内心的评判。\n**语法**：谓语 has 带三个并列宾语：no resting place、no crowd or movement...、no judgment...；in which he may take comfort 是'介词+关系代词'引导的定语从句，修饰 crowd or movement（相当于 where he may take comfort）；which can replace... 是修饰 judgment from outside 的定语从句；like any other artist 为插入语，意为'像任何其他艺术家一样'。\n**整句意思**：也是因为这个道理，作家和一切艺术家一样，没有可以歇脚的地方，没有哪个群体或哪股潮流能让他安下心来，外人的任何评判也替代不了他自己内心的判断。"
   },
   {
    "en": "A writer makes order out of the anarchy of his heart; he submits himself to a more ruthless discipline than any critic dreamed of, and when he flirts with fame, he is taking time off from living with himself, from the search for what his world contains at its inmost point.",
    "zh": "一旦作家从内心的紊乱中理出头绪，就应该按任何评论家想像不到的无情规范约束自己写作；当他沽名钓誉时，他就脱离了自我生活，脱离了对自己灵魂最深处世界的探索。",
    "words": {
-    "flirts": {
-     "zh": "调情",
+    "order": {
+     "zh": "秩序、条理（指从混乱中整理出的结构和章法）",
+     "pos": "n.",
+     "ipa": "/ˈɔːdə/"
+    },
+    "anarchy": {
+     "zh": "无序、混乱（原指无政府状态，此处指作家内心纷乱无绪的情感思绪）",
+     "pos": "n.",
+     "ipa": "/ˈænəki/"
+    },
+    "submits": {
+     "zh": "使服从、使接受（submit oneself to 的第三人称单数，指严格自我约束）",
      "pos": "v.",
-     "ipa": "/ˈflɝt/"
+     "ipa": "/səbˈmɪts/"
+    },
+    "ruthless": {
+     "zh": "无情的、不留情面的（形容极其严苛、毫不宽容）",
+     "pos": "adj.",
+     "ipa": "/ˈruːθləs/"
+    },
+    "discipline": {
+     "zh": "纪律、自我约束（此处指写作上的严格自我要求）",
+     "pos": "n.",
+     "ipa": "/ˈdɪsəplɪn/"
+    },
+    "critic": {
+     "zh": "评论家、批评家（对作品进行评价的人）",
+     "pos": "n.",
+     "ipa": "/ˈkrɪtɪk/"
+    },
+    "flirts with": {
+     "zh": "对……动心思、逗弄（原指与人调情，此处指对名声心猿意马、沽名钓誉）",
+     "pos": "phr.",
+     "ipa": "/flɜːts wɪð/"
+    },
+    "fame": {
+     "zh": "名声、名望（指外界的声誉与追捧）",
+     "pos": "n.",
+     "ipa": "/feɪm/"
     },
     "inmost": {
-     "zh": "内心深处的",
+     "zh": "最深处的、最内心的（inmost point 指灵魂的最深处）",
      "pos": "adj.",
-     "ipa": "/ˈɪnmoʊst/"
-    },
-    "flirts with fame": {
-     "zh": "沽名钓誉",
-     "pos": "",
-     "ipa": "/ˈflɝts ˈwɪð ˈfeɪm/"
+     "ipa": "/ˈɪnməʊst/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句；a more ruthless discipline than any critic dreamed of 为比较结构，than 引导比较从句；when 引导时间状语从句；what 引导宾语从句，作介词 for 的宾语。\n**词组**：make order out of「从……中理出头绪」；submit oneself to「使自己服从于」；flirt with fame「沽名钓誉」（flirt with 本义「不认真地对待，敷衍」）；take time off from「暂停，暂时离开」。"
+   "explanation": "**重点单词**：anarchy：混乱、无序；ruthless：无情的、严苛的；discipline：纪律、自律；flirt with：对……动心思。\n**短语**：make order out of... 从……中理出秩序；submit oneself to 使自己服从于；flirt with fame 沽名钓誉、追逐虚名；take time off from... 暂时撇开、放下；dreamed of 想到、想象。\n**语法**：分号连接两个并列分句；a more ruthless discipline than any critic dreamed of 中 than 引导比较从句（=than any critic dreamed of 的规范）；when he flirts with fame 是时间状语从句；is taking time off 用现在进行时，强调'正在脱离'的状态；what his world contains 是介词 for 后的宾语从句。\n**课文背景**：这句话进一步说明写作是孤独的自我较量——作家必须靠内心的严格自律完成作品，一旦贪图虚名，便中断了对自我最深处的挖掘。\n**整句意思**：作家要从内心的混沌中理出头绪，并用比任何评论家敢想的都更严苛的规矩约束自己；一旦动了追名逐利的心思，他就等于暂时撇下了与自己内心的相处，也放下了对灵魂最深处世界的探寻。"
   }
  ]
 }

@@ -6,164 +6,426 @@
    "zh": "请你来一下好吗，鲍勃？",
    "words": {
     "can": {
-     "zh": "能够",
+     "zh": "能、可以（情态动词，用于客气地提出请求）",
      "pos": "v.",
-     "ipa": "/ˈkæn/"
+     "ipa": "/kæn/"
     },
-    "minute": {
-     "zh": "分（钟）",
+    "come": {
+     "zh": "来、过来（朝说话人所在的地方移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "here": {
+     "zh": "这里、这儿（指说话人所在的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "a minute": {
+     "zh": "一会儿、片刻（指很短的时间）",
+     "pos": "phr.",
+     "ipa": "/ə ˈmɪnɪt/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，放在句末加强客气语气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "bob": {
+     "zh": "鲍勃（Bob，男子名，常作 Robert 的昵称）",
      "pos": "n.",
-     "ipa": "/ˈmɪnət/"
+     "ipa": "/bɒb/"
     }
    },
-   "explanation": "**句型**：Can + 主语 + 动词原形，表示请求。\n**词组**：come here「过来」，here 为地点副词，前面不加 to；a minute「一会儿」，表示短时间；please 使语气委婉。"
+   "explanation": "**重点单词**：can：能、可以（情态动词，用于客气地提出请求）；come：来；a minute：一会儿（指很短的时间）。\n**短语**：come here = 过来、到这儿来；a minute = 一会儿、片刻；Can you..., please? = 请你……好吗？（礼貌请求句型）。\n**语法**：这是情态动词 can 引导的一般疑问句，表示客气的请求；句末的 please 加强礼貌语气；Bob 是呼语，直接叫对方的名字，用逗号与句子隔开。\n**课文背景**：这是《新概念英语》第一册的办公室场景，老板要打一封信，先叫鲍勃过来，让他去找打字员帕梅拉帮忙。\n**整句意思**：鲍勃，麻烦你过来一下好吗？"
   },
   {
    "en": "Yes, sir?",
    "zh": "什么事，先生？",
-   "words": {},
-   "explanation": "**句型**：Yes 读升调，表示应答并询问对方有何事。\n**词组**：sir「先生」，对上级、长辈的敬称，单独使用，前面不加冠词或物主代词。"
+   "words": {
+    "yes": {
+     "zh": "哎、到（被呼叫时的应答声，此处不是“是的”，而是表示“我在听，有何吩咐”）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "sir": {
+     "zh": "先生（下级对男上司、学生对男老师的尊称）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    }
+   },
+   "explanation": "**重点单词**：yes：哎、到（此处不是表示同意，而是被叫到时的应答）；sir：先生（雇员称呼男上司的敬语，不与姓氏连用）。\n**语法**：Yes, sir? 句末用问号、读升调，实际是“先生，有什么吩咐？”的简略应答，相当于 What is it, sir?\n**整句意思**：哎，先生，有什么事吗？"
   },
   {
    "en": "Where's Pamela?",
    "zh": "帕梅拉在哪儿？",
-   "words": {},
-   "explanation": "**句型**：where 引导的特殊疑问句，询问地点：Where's + 人？"
+   "words": {
+    "where's": {
+     "zh": "……在哪儿（Where is 的缩写，用于询问地点）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "pamela": {
+     "zh": "帕梅拉（常见英文女子名）",
+     "pos": "n.",
+     "ipa": "/ˈpæmələ/"
+    }
+   },
+   "explanation": "**重点单词**：where：哪里（疑问词，问地点）；Pamela：帕梅拉（文中办公室的打字员）。\n**语法**：Where's...? 是 Where is...? 的缩写形式，属特殊疑问句，疑问词 where 位于句首，询问人或物所在的位置。\n**整句意思**：帕梅拉人呢？她在哪儿？"
   },
   {
    "en": "She's next door.",
    "zh": "她在隔壁。",
-   "words": {},
-   "explanation": "**语法**：she 代替 Pamela；主系表结构，next door 为地点副词短语，作表语。\n**词组**：next door「在隔壁」，前面不加介词；next door to + 地点「在……隔壁」。"
+   "words": {
+    "she's": {
+     "zh": "她在（She is 的缩写，此处表示“她待在”）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "next": {
+     "zh": "隔壁的、紧挨着的（指位置相邻）",
+     "pos": "adv.",
+     "ipa": "/nekst/"
+    },
+    "door": {
+     "zh": "门（此处与 next 连用指隔壁）",
+     "pos": "n.",
+     "ipa": "/dɔː/"
+    },
+    "next door": {
+     "zh": "在隔壁（固定短语，指紧挨着的房间或邻家）",
+     "pos": "phr.",
+     "ipa": "/ˌnekst ˈdɔː/"
+    }
+   },
+   "explanation": "**重点单词**：next door：在隔壁（固定短语）；door：门。\n**短语**：next door = 在隔壁、在邻侧（如 the girl next door 隔壁的女孩）。\n**语法**：she's 是 she is 的缩写；next door 是副词性短语，直接作表语，说明她的位置，相当于 in the room next door。\n**整句意思**：她就在隔壁那间屋子里。"
   },
   {
    "en": "She's in her office, sir.",
    "zh": "在她的办公室里，先生。",
-   "words": {},
-   "explanation": "**语法**：主系表结构；介词短语 in her office 作表语；her 为形容词性物主代词，修饰 office。\n**词组**：in her office「在她的办公室里」；sir 为呼语，用逗号隔开。"
+   "words": {
+    "she's": {
+     "zh": "她在（She is 的缩写，is 与主语 she 缩合）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "in": {
+     "zh": "在……里（表示位置的介词）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "her": {
+     "zh": "她的（she 的形容词性物主代词，后接名词）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "office": {
+     "zh": "办公室（供办公用的房间）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    },
+    "sir": {
+     "zh": "先生（鲍勃对老板的尊称，放在句末）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    }
+   },
+   "explanation": "**重点单词**：office：办公室；in：在……里面（介词）；her：她的。\n**短语**：in her office = 在她的办公室里；in + 房间/地点 = 在某处。\n**语法**：she's 是 she is 的缩写；in her office 是介词短语作表语，表示位置；her 修饰 office，说明是她自己的办公室；句末 sir 是对老板的尊称呼语。\n**整句意思**：先生，她正在自己的办公室里呢。"
   },
   {
    "en": "Can she type this letter for me?",
    "zh": "她能为我打一下这封信吗？",
    "words": {
     "can": {
-     "zh": "能够",
+     "zh": "能、可以（情态动词，表示请求或询问能力）",
      "pos": "v.",
-     "ipa": "/ˈkæn/"
+     "ipa": "/kæn/"
+    },
+    "type": {
+     "zh": "打字（用打字机或键盘把文字打出来）",
+     "pos": "v.",
+     "ipa": "/taɪp/"
+    },
+    "this": {
+     "zh": "这、这个（指示代词，指眼前正说到的信）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "letter": {
+     "zh": "信、信函（写给别人的书面邮件或信件）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "for": {
+     "zh": "为、替（表示动作是为某人做的、帮某人忙）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**句型**：Can + 主语 + 动词原形，询问能力。\n**词组**：type a letter「打一封信」；for + 人「替某人」，表示为谁做某事。"
+   "explanation": "**重点单词**：type：打字；letter：信；for：为、替（表示帮忙的对象）。\n**短语**：type this letter = 打这封信；for me = 为我、帮我。\n**语法**：Can she...? 是情态动词 can 引导的一般疑问句，表示请求帮忙；can 后接动词原形 type；for me 是介词短语，说明信是替“我”打的。\n**整句意思**：这封信她能帮我打一下吗？"
   },
   {
    "en": "Ask her please.",
    "zh": "请问她。",
    "words": {
     "ask": {
-     "zh": "请求，要求",
+     "zh": "问、请求（请对方去做某事或询问情况）",
      "pos": "v.",
-     "ipa": "/ˈæsk/"
+     "ipa": "/ɑːsk/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，作动词 ask 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，放在句尾使吩咐显得客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：祈使句，动词原形 ask 开头；her 为宾格代词，作宾语。\n**词组**：ask + 人「请、叫某人」，please 置于句末使语气委婉。"
+   "explanation": "**语法**：祈使句，省略主语 you，直接用动词原形 ask 开头，表示请求或吩咐。\n**重点单词**：ask：请/问；her：她（宾格）。\n**整句意思**：麻烦你去问问她吧。"
   },
   {
    "en": "Yes, sir.",
    "zh": "好的，先生。",
-   "words": {},
-   "explanation": "**句型**：Yes 读降调，表示接受指示；sir 为敬称。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示同意或答应对方）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "sir": {
+     "zh": "先生、长官（对男子的尊称，单独使用，不与姓名连用）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    }
+   },
+   "explanation": "**重点单词**：sir：先生（对男性上级或长辈的敬称，不能说 sir Bob）。\n**课文背景**：职员 Bob 听从老板吩咐时回答 Yes, sir，用 sir 表示恭敬，相当于中文的「好的，您吩咐」。\n**整句意思**：好的，先生（马上照办）。"
   },
   {
    "en": "Can you type this letter for the boss please, Pamela?",
    "zh": "请你把这封信给老板打一下可以吗，帕梅拉？",
    "words": {
     "can": {
-     "zh": "能够",
+     "zh": "能、可以（情态动词，后接动词原形，此处用来提出请求）",
      "pos": "v.",
-     "ipa": "/ˈkæn/"
+     "ipa": "/kæn/"
+    },
+    "type": {
+     "zh": "打字（用打字机或电脑把信打出来）",
+     "pos": "v.",
+     "ipa": "/taɪp/"
+    },
+    "this": {
+     "zh": "这、这个（指示形容词，指眼前这封信）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "letter": {
+     "zh": "信、信函（此处指老板口述要发出的那封信）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "for": {
+     "zh": "为、替（表示替某人做某事）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     },
     "boss": {
-     "zh": "老板，上司",
+     "zh": "老板、上司",
      "pos": "n.",
-     "ipa": "/ˈbɑs/"
+     "ipa": "/bɒs/"
+    },
+    "Pamela": {
+     "zh": "帕梅拉（女子名，公司里会打字的同事）",
+     "pos": "n.",
+     "ipa": "/ˈpæmələ/"
     }
    },
-   "explanation": "**句型**：Can + 主语 + 动词原形，表示请求。\n**词组**：type a letter for sb「替某人打一封信」；the boss 特指双方的老板；please 位于句中（宾语之后、呼语之前），本句前后未用逗号；Pamela 为呼语，用逗号与句子主体隔开。"
+   "explanation": "**重点单词**：type：打字；letter：信；boss：老板。\n**短语**：type this letter = 打这封信；for the boss = 替老板（打）；Can you... please? = 请你……好吗。\n**语法**：Can you + 动词原形...? 是情态动词 can 引导的一般疑问句，用于礼貌地请求别人帮忙；please 放在问句末尾加强客气语气；for 引出服务的对象 the boss。\n**课文背景**：《新概念英语》第一册第 45 课，老板让 Bob 去请同事 Pamela 代打一封信。\n**整句意思**：帕梅拉，麻烦你帮老板把这封信打一下好吗？"
   },
   {
    "en": "Yes, of course I can.",
    "zh": "可以，当然可以。",
    "words": {
+    "yes": {
+     "zh": "可以（爽快地答应别人的请求）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "of course": {
+     "zh": "当然、没问题（表示毫无疑问地同意，很乐意去做）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    },
     "can": {
-     "zh": "能够",
+     "zh": "能（句尾的情态动词，替代前面提到的动作 type this letter，避免重复）",
      "pos": "v.",
-     "ipa": "/ˈkæn/"
+     "ipa": "/kæn/"
     }
    },
-   "explanation": "**语法**：I can 为省略回答，情态动词 can 重复上句；of course 为插入语，用逗号隔开。\n**词组**：of course「当然」。"
+   "explanation": "**重点单词**：of course：当然（表示乐意帮忙、毫无疑问）。\n**语法**：句尾的 can 单独使用是省略用法，完整形式为 Yes, of course I can type it，情态动词可代替前面说过的整个动作。\n**整句意思**：可以呀，我当然能打。"
   },
   {
    "en": "Here you are.",
    "zh": "给你这信。",
-   "words": {},
-   "explanation": "**句型**：here 置于句首，主语是人称代词 you，语序不倒装。\n**词组**：Here you are 为固定用语，把东西递给对方时说，相当于 Here it is。"
+   "words": {
+    "here": {
+     "zh": "这里、这儿（递东西时把 here 提到句首以引起对方注意）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "you": {
+     "zh": "你（指接东西的 Pamela）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "Here you are": {
+     "zh": "给你（把东西递给别人时的固定用语）",
+     "pos": "phr.",
+     "ipa": "/hɪə juː ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：here：这儿。\n**短语**：Here you are = 给你（递物品时的习惯说法，类似表达还有 Here it is）。\n**语法**：here 提到句首构成倒装语序，是递东西时的固定表达，并非描述位置。\n**课文背景**：Bob 把老板要打的信递给 Pamela 时说这句话。\n**整句意思**：信给你，拿去吧。"
   },
   {
    "en": "Thank you, Bob.",
    "zh": "谢谢你，鲍勃。",
-   "words": {},
-   "explanation": "**词组**：Thank you「谢谢」，比 thanks 更正式；Bob 为呼语，用逗号隔开。"
+   "words": {
+    "thank": {
+     "zh": "感谢（及物动词，后面必须接宾语）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（作 thank 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "Bob": {
+     "zh": "鲍勃（男子名，此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/bɒb/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢（必须说 thank sb.，不能单独说 thank）。\n**短语**：Thank you = 谢谢你（最常用的道谢语）；称呼语 Bob 用逗号与句子隔开。\n**语法**：thank 是及物动词，you 作它的宾语；Bob 是呼语，起称呼作用，不充当句子成分。\n**整句意思**：多谢啦，鲍勃。"
   },
   {
    "en": "Bob!",
    "zh": "鲍勃！",
-   "words": {},
-   "explanation": "**句型**：呼语单独成句，用感叹号表示唤起对方注意。"
+   "words": {
+    "bob": {
+     "zh": "鲍勃（男子的名字，作呼语用来叫人）",
+     "pos": "n.",
+     "ipa": "/bɒb/"
+    }
+   },
+   "explanation": "**课文背景**：这是《新概念英语》第一册里的一段办公室对话，有人喊鲍勃过来，请他帮忙打一封信。\n**语法**：单独的人名加上感叹号构成呼语，用来称呼对方、引起注意，后面往往跟着要说的正事。\n**整句意思**：喂，鲍勃（你过来一下）！"
   },
   {
    "en": "Yes?",
    "zh": "怎么了？",
-   "words": {},
-   "explanation": "**句型**：Yes 读升调，表示应答并询问对方有何事。"
+   "words": {
+    "yes": {
+     "zh": "哎、在呢（此处作应答语，表示\"我听到了，什么事？\"）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    }
+   },
+   "explanation": "**语法**：用升调读出的 Yes? 不是表示同意，而是回应别人的呼唤，意思接近\"什么事？\"\n**整句意思**：哎，叫我什么事？"
   },
   {
    "en": "What's the matter?",
    "zh": "怎么回事？",
-   "words": {},
-   "explanation": "**句型**：what 作主语的特殊疑问句，语序与陈述句相同。\n**词组**：What's the matter? 询问「怎么了、出什么事了」的固定用语；matter「事情、问题」。"
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "matter": {
+     "zh": "麻烦、毛病（指出问题的那件事）",
+     "pos": "n.",
+     "ipa": "/ˈmætə/"
+    }
+   },
+   "explanation": "**重点单词**：matter：此处不是\"物质\"，而是\"麻烦事、毛病\"。\n**短语**：What's the matter? 是固定问句，用来关心或询问出了什么问题。\n**语法**：What's 是 What is 的缩写；the matter 在句中作表语，指\"出毛病的地方\"，疑问词 what 提到句首构成特殊疑问句。\n**整句意思**：出什么事了？哪儿不对劲？"
   },
   {
    "en": "I can't type this letter.",
    "zh": "我打不了这封信。",
-   "words": {},
-   "explanation": "**语法**：can't = cannot，情态动词的否定式，后接动词原形，表示「不能够」。\n**词组**：type a letter「打一封信」。"
+   "words": {
+    "can't": {
+     "zh": "不能（cannot 的缩写，表示没能力做成某事）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "type": {
+     "zh": "打字、用打字机打出（此处指把信件打出来）",
+     "pos": "v.",
+     "ipa": "/taɪp/"
+    },
+    "this": {
+     "zh": "这封、这个（指离说话人近或正谈论的那封信）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "letter": {
+     "zh": "信、书信（此处指待打印的信件）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    }
+   },
+   "explanation": "**重点单词**：type：打字；letter：信件。\n**短语**：type a letter = 打一封信；this letter = 这封信。\n**语法**：can't 是情态动词 can 的否定缩写，表示\"没有能力做某事\"，后面必须接动词原形 type，即 can't + do 结构。\n**整句意思**：这封信我没法打出来。"
   },
   {
    "en": "I can't read it!",
    "zh": "我看不懂这封信。",
-   "words": {},
-   "explanation": "**语法**：it 代替 this letter，作 read 的宾语；can't 后接动词原形。\n**词组**：read 在此意为「读懂、辨认出（字迹）」，不只是「读」。"
+   "words": {
+    "can't": {
+     "zh": "不能（cannot 的缩写，此处指没办法认出字迹）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "read": {
+     "zh": "读、辨认（此处不是\"读书\"，而是\"认出\"潦草的字迹）",
+     "pos": "v.",
+     "ipa": "/riːd/"
+    },
+    "it": {
+     "zh": "它（指代上一句提到的 letter，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：read：在这里指\"辨认、认清\"字迹，不是\"阅读\"。\n**语法**：it 承接上文，指代前一句中的 this letter；can't 后接动词原形 read，构成否定，说明打不了信的原因。\n**整句意思**：信上的字我认不出来！"
   },
   {
    "en": "The boss's handwriting is terrible!",
    "zh": "老板的书写太糟糕了！",
    "words": {
     "boss's": {
-     "zh": "老板，上司",
+     "zh": "老板的（名词所有格，表示\"属于老板的\"）",
      "pos": "n.",
-     "ipa": "/ˈbɑs/"
+     "ipa": "/ˈbɒsɪz/"
     },
     "handwriting": {
-     "zh": "书写",
+     "zh": "笔迹、书写（指用手写出来的字）",
      "pos": "n.",
-     "ipa": "/ˈhændɹˌaɪtɪŋ/"
+     "ipa": "/ˈhændraɪtɪŋ/"
     },
     "terrible": {
-     "zh": "糟糕的，可怕的",
+     "zh": "糟糕的、极差的（形容字迹潦草难认）",
      "pos": "adj.",
-     "ipa": "/ˈtɛɹəbəl/"
+     "ipa": "/ˈterəbl/"
     }
    },
-   "explanation": "**语法**：boss's 为名词所有格，单数名词加 's；handwriting 为不可数名词，be 用 is。\n**词组**：handwriting「笔迹、书写」；terrible「糟糕的、可怕的」。"
+   "explanation": "**重点单词**：handwriting：笔迹；terrible：糟糕透顶的。\n**语法**：boss 后加 's 构成名词所有格，表示\"老板的\"；is 是系动词，后接形容词 terrible 作表语，构成\"主语 + 系动词 + 表语\"结构，说明主语的特征。\n**课文背景**：老板亲笔写的信字迹潦草，秘书认不出来，所以才打不了这封信，这是这段对话的笑点所在。\n**整句意思**：老板写的字实在太难认了！"
   }
  ]
 }

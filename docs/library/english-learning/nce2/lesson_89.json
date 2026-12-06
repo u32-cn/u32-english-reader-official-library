@@ -4,96 +4,387 @@
   {
    "en": "People will do anything to see a free show -- even if it is a bad one.",
    "zh": "人们总要想尽办法看不花钱的演出——哪怕是拙劣的演出。",
-   "words": {},
-   "explanation": "**句型**：to see a free show 不定式作目的状语；even if 引导让步状语从句「即使」；one 指代 a show。\n**语法**：will do 表示一种习惯性倾向「总会」。\n**词组**：a free show「免费的演出」；anything「任何事」，肯定句中表「无论什么」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **slip** (n.) 小错误\n- **dull** (adj.) 枯燥，无味\n- **artiste** (n.) 艺人"
+   "words": {
+    "anything": {
+     "zh": "任何事（用于肯定句，强调人们为了看演出什么都愿意做）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "free": {
+     "zh": "免费的、不花钱的（无需买票入场）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "show": {
+     "zh": "演出、表演（本文指电影院里的喜剧演出）",
+     "pos": "n.",
+     "ipa": "/ʃəʊ/"
+    },
+    "even if": {
+     "zh": "即使、哪怕（引导让步状语从句，表示条件再差也如此）",
+     "pos": "conj.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "bad": {
+     "zh": "拙劣的、糟糕的（指演出质量差）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "one": {
+     "zh": "代替前文提到的单数可数名词 show，避免重复",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：free：免费的；show：演出；anything：任何事；one：代指前面的 show。\n**语法**：will 在此不表将来，而表示人们的习惯倾向和意愿「总要、总会」；to see a free show 是不定式作目的状语「为了看演出」；even if 引导让步状语从句，a bad one 中 one 代替 show，one 前可加形容词。\n**整句意思**：为了看一场不花钱的演出，人们什么事都干得出来——哪怕那演出很糟糕。"
   },
   {
    "en": "When that news got round that a comedy show would be presented at our local cinema by P. and U. Bird Seed Company, we all rushed to see it.",
    "zh": "当「皮尤」鸟食公司将在我们当地影院演出喜剧节目的消息传开后，我们都赶紧跑去观看。",
    "words": {
-    "comedy": {
-     "zh": "喜剧",
+    "news": {
+     "zh": "消息、新闻（形式上有 -s，实为不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈkɑmədi/"
+     "ipa": "/njuːz/"
+    },
+    "got round": {
+     "zh": "传开、散播开来（get round 的过去式，指消息在人们之间传播）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt raʊnd/"
+    },
+    "comedy": {
+     "zh": "喜剧、滑稽节目（以逗笑为内容的演出）",
+     "pos": "n.",
+     "ipa": "/ˈkɒmədi/"
     },
     "presented": {
-     "zh": "演出；adj. 出席，到场的",
+     "zh": "上演、演出（present 的过去分词，指节目被搬上舞台）",
      "pos": "v.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "local": {
+     "zh": "当地的、本地的（指我们所在地区）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "cinema": {
+     "zh": "电影院",
+     "pos": "n.",
+     "ipa": "/ˈsɪnəmə/"
+    },
+    "company": {
+     "zh": "公司（此处指赞助演出的鸟食公司）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmpəni/"
+    },
+    "rushed": {
+     "zh": "冲、赶忙跑去（rush 的过去式，形容急切匆忙的动作）",
+     "pos": "v.",
+     "ipa": "/rʌʃt/"
     }
    },
-   "explanation": "**句型**：When 引导时间状语从句；that a comedy show... 为 news 的同位语从句，因从句较长被谓语 got round 隔开；to see it 不定式表目的。\n**语法**：would be presented 过去将来时被动语态。\n**词组**：get round「（消息）传开」；rush to do sth.「赶紧去做某事」。"
+   "explanation": "**重点单词**：got round：（消息）传开；presented：上演；rushed：赶忙跑去；comedy：喜剧。\n**短语**：get round = （消息等）传开；be presented by... = 由……上演；rush to do sth. = 赶忙去做某事。\n**语法**：would be presented 是过去将来时的被动语态，表示「当时将（被）上演」，因主句叙述过去的事，从句需用过去将来时；第二个 that 引导 news 的同位语从句，交代消息的具体内容；by P. and U. Bird Seed Company 引出演出方。\n**课文背景**：P. and U. Bird Seed Company 是作者虚构的「皮尤」鸟食公司，一家卖鸟食的公司来赞助喜剧演出，本身就透着滑稽，为下文「演出乏味」埋下伏笔。\n**整句意思**：鸟食公司要在我们本地电影院演喜剧的消息一传开，我们全都急急忙忙跑去看了。"
   },
   {
    "en": "We had to queue for hours to get in and there must have been several hundred people present just before that show began.",
    "zh": "我们不得不排了好几个小时才进得场去。在演出开始前场内肯定已有好几百人了。",
    "words": {
+    "had to": {
+     "zh": "不得不（have to 的过去式，表示客观上被迫）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
     "queue": {
-     "zh": "排队",
+     "zh": "排队等候（本文指为入场排长队）",
      "pos": "v.",
-     "ipa": "/ˈkju/"
+     "ipa": "/kjuː/"
+    },
+    "get in": {
+     "zh": "进入、进场",
+     "pos": "phr.",
+     "ipa": "/ɡet ɪn/"
+    },
+    "must have been": {
+     "zh": "肯定是、想必有（must have done 表示对过去情况的有把握推测）",
+     "pos": "phr.",
+     "ipa": "/məst həv biːn/"
+    },
+    "several hundred": {
+     "zh": "好几百（数词，several 修饰 hundred 表示约数）",
+     "pos": "num.",
+     "ipa": "/ˈsevrəl ˈhʌndrəd/"
     },
     "present": {
-     "zh": "演出；adj. 出席，到场的",
-     "pos": "v.",
-     "ipa": "/ˈpɹɛzənt/"
+     "zh": "在场的、出席的（形容词后置修饰 people）",
+     "pos": "adj.",
+     "ipa": "/ˈpreznt/"
+    },
+    "just before": {
+     "zh": "就在……之前（just 加强语气）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；to get in 不定式表目的；before 引导时间状语从句。\n**语法**：must have been 对过去情况的肯定推测「肯定已经有」；present「在场的」作后置定语，修饰 people。\n**词组**：have to do sth.「不得不做某事」；queue for hours「排了几个小时的队」；get in「进入」。"
+   "explanation": "**重点单词**：queue：排队；present：在场的；had to：不得不；must have been：肯定有。\n**短语**：queue for hours = 排了几个小时的队；get in = 进场；just before = 就在……之前。\n**语法**：had to 表示过去「不得不做某事」；must have been 是对过去的肯定推测，语气强于 must be，意为「当时肯定已有……」；present 作形容词时通常后置，several hundred people present = 「在场的几百人」。\n**整句意思**：我们排了好几个小时的队才进去，演出开场前场里肯定已经挤了好几百人。"
   },
   {
    "en": "Unfortunately, that show was one of the dullest we have ever seen.",
    "zh": "不幸的是，这次演出是我们看过的最乏味的演出了。",
-   "words": {},
-   "explanation": "**句型**：one of the + 最高级「最……的之一」，dullest 后省略了复数名词（shows/ones）；we have ever seen 前省略关系代词 that，作定语从句。\n**语法**：have ever seen 现在完成时，与最高级连用表「迄今为止」。\n**词组**：one of the dullest「最乏味的演出之一」。"
+   "words": {
+    "unfortunately": {
+     "zh": "不幸地、遗憾地（引出令人失望的信息）",
+     "pos": "adv.",
+     "ipa": "/ʌnˈfɔːtʃənətli/"
+    },
+    "dull": {
+     "zh": "枯燥的、乏味的（指演出无聊不精彩）",
+     "pos": "adj.",
+     "ipa": "/dʌl/"
+    },
+    "dullest": {
+     "zh": "最乏味的（dull 的最高级，词尾变 y 为 i 加 -est 不适用，直接加 -est）",
+     "pos": "adj.",
+     "ipa": "/ˈdʌlɪst/"
+    },
+    "ever": {
+     "zh": "曾经（与完成时连用，强调迄今任何时候）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "seen": {
+     "zh": "看（see 的过去分词，与 have 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    }
+   },
+   "explanation": "**重点单词**：unfortunately：不巧的是；dullest：最乏味的；ever：曾经。\n**语法**：one of the dullest (shows) 是「one of the + 最高级」结构，意为「最……之一」，被修饰的名词 shows 省略了；(that) we have ever seen 是省略关系代词的定语从句，修饰 dullest (shows)，用现在完成时强调「迄今为止看过的」。\n**整句意思**：可惜这场演出是我们看过的演出里最无聊的一个。"
   },
   {
    "en": "Those who failed to get in need not have felt disappointed, as many of the artistes who should have appeared did not come.",
    "zh": "那些没能进到场内的人没有必要感到失望，因为很多应该出场的专业演员都没有来。",
    "words": {
+    "failed": {
+     "zh": "未能、没做到（fail 的过去式，fail to do sth. 没能做成某事）",
+     "pos": "v.",
+     "ipa": "/feɪld/"
+    },
+    "need not have felt": {
+     "zh": "本不必感到（need not have done 表示过去做了其实不必做的事）",
+     "pos": "phr.",
+     "ipa": "/niːd nɒt həv felt/"
+    },
+    "disappointed": {
+     "zh": "失望的、沮丧的（形容人的心情）",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪd/"
+    },
+    "as": {
+     "zh": "因为（引导原因状语从句，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
     "artistes": {
-     "zh": "艺人",
+     "zh": "专业演员、艺人（artiste 的复数，指以表演为职业者）",
      "pos": "n.",
-     "ipa": "/ɑːrtˈiːsts/"
+     "ipa": "/ɑːˈtiːsts/"
+    },
+    "should have appeared": {
+     "zh": "本应出场（should have done 表示该做而实际没做）",
+     "pos": "phr.",
+     "ipa": "/ʃʊd həv əˈpɪəd/"
     }
    },
-   "explanation": "**句型**：两个 who 均引导定语从句，分别修饰 Those 和 artistes；as 引导原因状语从句「因为」。\n**语法**：need not have done「本不必做」（做了但不必要）；should have done「本应做而未做」。\n**词组**：fail to do sth.「未能做某事」；feel disappointed「感到失望」。"
+   "explanation": "**重点单词**：failed to get in：没能进场；artistes：专业演员；disappointed：失望的。\n**语法**：need not have felt disappointed 是「need not have + 过去分词」，意为「本不必失望（却失望了）」；should have appeared 是「should have + 过去分词」，意为「本应出场（实际没出场）」，两句中谁引导定语从句分别修饰 those 和 the artistes；as 引导原因状语从句。\n**整句意思**：没进去的人其实根本不用失望，因为好多本该登台的演员压根就没来。"
   },
   {
    "en": "The only funny things we heard that evening came from the advertiser at that beginning of the programme.",
    "zh": "那天晚上唯一有趣的事情是节目开始时那个报幕员的开场白。",
    "words": {
-    "advertiser": {
-     "zh": "报幕员",
+    "funny": {
+     "zh": "有趣的、滑稽好笑的（能引人发笑的）",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/"
+    },
+    "heard": {
+     "zh": "听到（hear 的过去式，指亲耳听见）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "evening": {
+     "zh": "晚上、傍晚",
      "pos": "n.",
-     "ipa": "/ˈædvɚtˌaɪzɚ/"
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "advertiser": {
+     "zh": "报幕员、广告播报者（此处指演出开始时致辞报幕的人）",
+     "pos": "n.",
+     "ipa": "/ˈædvətaɪzə/"
+    },
+    "programme": {
+     "zh": "节目、节目单（英式拼写）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊɡræm/"
+    },
+    "came from": {
+     "zh": "来自、出自（come from 的过去式）",
+     "pos": "phr.",
+     "ipa": "/keɪm frɒm/"
+    },
+    "beginning": {
+     "zh": "开始、开头（名词，指节目刚开始的阶段）",
+     "pos": "n.",
+     "ipa": "/bɪˈɡɪnɪŋ/"
     }
    },
-   "explanation": "**句型**：we heard that evening 前省略关系代词 that，作定语从句修饰 things。\n**语法**：came 为一般过去时。\n**词组**：come from「来自」；at the beginning of...「在……的开始」（原句作 at that beginning of the programme）。"
+   "explanation": "**重点单词**：funny：好笑的；advertiser：报幕员；programme：节目。\n**短语**：come from = 来自；at the beginning of = 在……开始时；the only funny things = 唯一有趣的东西。\n**语法**：(that) we heard that evening 是省略了关系代词 that/which 的定语从句，修饰 things；谓语 came 用一般过去时叙述当晚发生的事；that evening 是过去时间状语，呼应定语从句。\n**课文背景**：这场免费演出由鸟食公司赞助，正片演员大多缺席，结果全场最逗乐的只有报幕员的开场白，讽刺意味十足。\n**整句意思**：那晚唯一让我们发笑的，就是节目开头报幕员说的那几句话。"
   },
   {
    "en": "He was obviously very nervous and for some minutes stood awkwardly before that microphone.",
    "zh": "他显然非常紧张，局促不安地在麦克风前站了好几分钟。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 was 和 stood，主语同为 He；for some minutes 为时间状语，提前。\n**语法**：nervous 为形容词作表语；awkwardly 为副词，修饰 stood。\n**词组**：for some minutes「有好几分钟」；stand before...「站在……前面」。"
+   "words": {
+    "obviously": {
+     "zh": "明显地、显然（情况很容易看出来）",
+     "pos": "adv.",
+     "ipa": "/ˈɒbviəsli/"
+    },
+    "nervous": {
+     "zh": "紧张的、不安的（心里害怕、放不开）",
+     "pos": "adj.",
+     "ipa": "/ˈnɜːvəs/"
+    },
+    "stood": {
+     "zh": "站着、站立（stand 的过去式，此处指僵在原地）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "awkwardly": {
+     "zh": "笨拙地、局促不安地（动作或样子显得不自然）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːkwədli/"
+    },
+    "before": {
+     "zh": "在……面前（表示位置，站在麦克风前面）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "microphone": {
+     "zh": "麦克风、话筒（扩音设备，课文中的演讲场合）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkrəfəʊn/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，指好几分钟的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    }
+   },
+   "explanation": "**重点单词**：obviously：显然；nervous：紧张；awkwardly：局促不安地；microphone：麦克风。\n**短语**：for some minutes = 好几分钟（表示持续的时间段）；before the microphone = 在麦克风前。\n**语法**：and 连接两个并列谓语 was nervous 和 stood；主语 He 同时统领前后两个动作，stood 前省略了 he。全句用一般过去时叙述过去的事情。\n**整句意思**：一看就知道他紧张得不行，在话筒前手足无措地干站了好几分钟。"
   },
   {
    "en": "As soon as he opened his mouth, everyone burst out laughing.",
    "zh": "但他刚一开口说话，人们便哄堂大笑起来。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」。\n**词组**：open one's mouth「开口说话」；burst out laughing「大笑起来」，类似 burst into tears「突然大哭」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（从句动作刚发生，主句动作立即跟着发生）",
+     "pos": "phr.",
+     "ipa": "/əz ˈsuːn æz/"
+    },
+    "opened": {
+     "zh": "张开、打开（open 的过去式，此处指开口说话）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "mouth": {
+     "zh": "嘴、口（说话的器官）",
+     "pos": "n.",
+     "ipa": "/maʊθ/"
+    },
+    "everyone": {
+     "zh": "每个人、大家（指在场的所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "burst out": {
+     "zh": "突然爆发（burst 的过去式仍是 burst，后接 doing 表示突然进入某种状态）",
+     "pos": "phr.",
+     "ipa": "/bɜːst aʊt/"
+    },
+    "laughing": {
+     "zh": "大笑、笑出声（laugh 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ˈlɑːfɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：opened his mouth：开口；everyone：大家；burst out laughing：哄堂大笑。\n**短语**：as soon as = 一……就……；burst out laughing = 突然大笑起来、哄堂大笑。\n**语法**：as soon as 引导时间状语从句，表示「他一开口」这个动作发生后，「大家大笑」立即随之出现；主从句都用一般过去时。\n**整句意思**：他嘴巴一张，在场的所有人立刻全都哈哈大笑起来。"
   },
   {
    "en": "We all know what that poor man should have said, but what he actually said was: 'This is the Poo and Ee Seed Bird Company.",
    "zh": "我们都明白那个可怜的人应该说些什么，而他实际说的却是：「这是「浦伊」鸟食公司。",
-   "words": {},
-   "explanation": "**句型**：what 引导宾语从句，作 know 的宾语；what he actually said 为 what 引导的主语从句；but 连接转折。\n**语法**：should have said「本应该说」，实际却没说对。\n**词组**：actually「实际上」。"
+   "words": {
+    "poor": {
+     "zh": "可怜的、令人同情的（此处表示同情，不是指贫穷）",
+     "pos": "adj.",
+     "ipa": "/pɔː/"
+    },
+    "should have said": {
+     "zh": "本应该说（should have + 过去分词，表示该做而没做，含遗憾口气）",
+     "pos": "phr.",
+     "ipa": "/ʃʊd həv sed/"
+    },
+    "actually": {
+     "zh": "实际上、真正地（指真实发生的情况）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "seed": {
+     "zh": "种子、鸟食（此处指供鸟吃的谷物种子）",
+     "pos": "n.",
+     "ipa": "/siːd/"
+    },
+    "bird": {
+     "zh": "鸟（长翅膀会飞的动物）",
+     "pos": "n.",
+     "ipa": "/bɜːd/"
+    },
+    "company": {
+     "zh": "公司、商号（经营生意的企业）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmpəni/"
+    },
+    "know": {
+     "zh": "知道、明白（此处指大家都清楚实情）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：poor：可怜的；should have said：本该说；actually：实际上；company：公司。\n**短语**：the Poo and Ee Seed Bird Company =「浦伊」鸟食公司（把 Good evening 的音念岔了，听上去像一家鸟食公司的名字）。\n**语法**：what that poor man should have said 是 know 的宾语从句；what he actually said 是主语从句，整体作 was 前的主语。should have done 表示「过去本应该做却没做」，暗含惋惜。\n**课文背景**：这篇课文讲一位紧张的人在话筒前致辞，把本该说的问候语说岔了，听起来像在介绍一家鸟食公司，于是全场大笑。\n**整句意思**：大家都清楚那位倒霉的人当时该说哪句话，可他嘴里冒出来的却是：「这里是「浦伊」鸟食公司。」"
   },
   {
    "en": "Good ladies, evening and gentlemen!'",
    "zh": "好女士们，晚上和先生们！」",
-   "words": {},
-   "explanation": "**句型**：这是把 Ladies and gentlemen 与 Good evening 两句称呼语混在一起说错的口误。\n**词组**：ladies and gentlemen「女士们，先生们」；good evening「晚上好」。"
+   "words": {
+    "good": {
+     "zh": "好的（此处是问候语，因词序颠倒而闹出笑话）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "ladies": {
+     "zh": "女士们（lady 的复数，对女性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdiz/"
+    },
+    "evening": {
+     "zh": "晚上、傍晚（日落之后的时间）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "gentlemen": {
+     "zh": "先生们（gentleman 的复数，对男性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈdʒentlmən/"
+    }
+   },
+   "explanation": "**重点单词**：ladies：女士们；evening：晚上；gentlemen：先生们。\n**短语**：ladies and gentlemen = 女士们、先生们（演讲开头的固定称呼语）；Good evening = 晚上好。\n**语法**：正确说法应为 Good evening, ladies and gentlemen!（晚上好，女士们先生们）。这句话因紧张把词序说乱了，把 evening 拆到了 ladies 后面，变成一句不通的话，这正是全场哄笑的原因。\n**课文背景**：这是那位演讲者因为紧张而说错的话，本想跟大家问晚上好，结果说成了荒唐的「好女士们，晚上和先生们」。\n**整句意思**：他把问候语说得颠三倒四：「好女士们，晚上和先生们！」"
   }
  ]
 }

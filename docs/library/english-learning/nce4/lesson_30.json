@@ -5,172 +5,580 @@
    "en": "Our knowledge of the oceans a hundred years ago was confined to the two-dimensional shape of the sea surface and the hazards of navigation presented by the irregularities in depth of the shallow water close to the land.",
    "zh": "100年前，我们只知道海洋是二维平面形的，以及靠近陆地浅水区的深浅不一能给航行带来危险。",
    "words": {
-    "navigation": {
-     "zh": "航海",
+    "knowledge": {
+     "zh": "知识、了解（此指人们对海洋的认识）",
      "pos": "n.",
-     "ipa": "/ˈnævəɡˈeɪʃən/"
+     "ipa": "/ˈnɒlɪdʒ/"
+    },
+    "confined": {
+     "zh": "局限、限于（confine 的过去分词，be confined to 意为被限制在……范围内）",
+     "pos": "v.",
+     "ipa": "/kənˈfaɪnd/"
+    },
+    "two-dimensional": {
+     "zh": "二维的、平面的（只有长和宽、没有深度维度的）",
+     "pos": "adj.",
+     "ipa": "/ˌtuː daɪˈmenʃənl/"
+    },
+    "surface": {
+     "zh": "表面、水面（the sea surface 即海面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "hazards": {
+     "zh": "危险、隐患（hazard 的复数，指航行中的种种风险）",
+     "pos": "n.",
+     "ipa": "/ˈhæzədz/"
+    },
+    "navigation": {
+     "zh": "航行、航海（船只在大海上的行驶）",
+     "pos": "n.",
+     "ipa": "/ˌnævɪˈɡeɪʃn/"
+    },
+    "presented": {
+     "zh": "造成、带来（present 的过去分词，presented by 意为由……引起）",
+     "pos": "v.",
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "irregularities": {
+     "zh": "不规则、深浅不一（irregularity 的复数，此指水深变化无规律）",
+     "pos": "n.",
+     "ipa": "/ɪˌreɡjəˈlærətiz/"
+    },
+    "shallow": {
+     "zh": "浅的（水深不深的，与 deep 相对）",
+     "pos": "adj.",
+     "ipa": "/ˈʃæləʊ/"
     }
    },
-   "explanation": "**句型**：主句为被动语态 was confined to；to 后接 the shape 与 the hazards 两个并列宾语；presented by... 为过去分词短语，作后置定语，修饰 the hazards；close to the land 为形容词短语，作后置定语，修饰 the shallow water。\n**词组**：be confined to「局限于」；close to「靠近」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **porcupine** (n.) 箭猪\n- **tableland** (n.) 高地"
+   "explanation": "**重点单词**：confined：局限于；hazards：危险；irregularities：深浅不一；shallow：浅的。\n**短语**：be confined to = 被局限于；the hazards of navigation = 航行危险；close to the land = 靠近陆地。\n**语法**：主干为 Our knowledge was confined to...，一般过去时被动语态；presented by... 是过去分词短语作后置定语，修饰 the hazards of navigation，即「由浅水区深浅不一造成的航行危险」；a hundred years ago 为时间状语。\n**整句意思**：一百年前，我们对海洋的了解只限于海面是什么形状的平面，再加上近岸浅水区深浅不一给行船带来的危险。"
   },
   {
    "en": "The open sea was deep and mysterious, and anyone who gave more than a passing thought to the bottom confines of the oceans probably assumed that the sea bed was flat.",
    "zh": "无边无际的海洋深邃而又神秘，凡是稍稍想过大海海底的人大概都会认为海底是平坦的。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；who 引导定语从句，修饰 anyone；that 引导宾语从句。\n**词组**：give a thought to「考虑……」；more than a passing thought「不止是一闪而过的念头」。"
+   "words": {
+    "open": {
+     "zh": "开阔的、无遮拦的（the open sea 指远离陆地的公海）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊpən/"
+    },
+    "mysterious": {
+     "zh": "神秘的、难以捉摸的",
+     "pos": "adj.",
+     "ipa": "/mɪˈstɪəriəs/"
+    },
+    "passing": {
+     "zh": "匆匆的、粗略的（a passing thought 即随意一想的念头）",
+     "pos": "adj.",
+     "ipa": "/ˈpɑːsɪŋ/"
+    },
+    "thought": {
+     "zh": "想法、思考（此处为名词，give a thought to 意为想一想）",
+     "pos": "n.",
+     "ipa": "/θɔːt/"
+    },
+    "confines": {
+     "zh": "边界、范围（confine 的名词复数，指大洋底部的边缘区域）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnfaɪnz/"
+    },
+    "probably": {
+     "zh": "大概、很可能（表示有较大把握的推测）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "assumed": {
+     "zh": "假定、想当然认为（assume 的过去式，指未经证实就认定）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmd/"
+    },
+    "flat": {
+     "zh": "平坦的、平的",
+     "pos": "adj.",
+     "ipa": "/flæt/"
+    }
+   },
+   "explanation": "**重点单词**：open：开阔的；confines：范围、边界；assumed：想当然认为；flat：平坦的。\n**短语**：the open sea = 公海、开阔海域；give more than a passing thought to = 对……稍加认真思考（超过匆匆一念）。\n**语法**：who gave more than a passing thought to... 为定语从句修饰 anyone；assumed 后接 that 引导的宾语从句 the sea bed was flat；and 连接两个并列分句，全句为一般过去时。\n**整句意思**：外海又深又神秘，谁要是稍微认真琢磨过海底那片深不可测的区域，多半就会想当然地认为海底是平的。"
   },
   {
    "en": "Sir James Clark Ross had obtained a sounding of over 2,400 fathoms in 1839, but it was not until 1869 that a series of deep soundings was obtained in the Atlantic and the first samples were collected by dredging the bottom.",
    "zh": "1839年，詹姆斯·克拉克·罗斯爵士曾测得海水深度超过2,400英寻，但直到1869年才在大西洋测得一系列深度数据，同时通过挖掘海底，取得了研究海底的首批样品。",
    "words": {
+    "sir": {
+     "zh": "爵士（英国对受封骑士的尊称，置于教名之前）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    },
+    "obtained": {
+     "zh": "获得、测得（obtain 的过去完成式，指通过测量取得数据）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪnd/"
+    },
     "sounding": {
-     "zh": "水深度",
+     "zh": "测深、水深测量（数据）（用测深锤等测得的深度）",
      "pos": "n.",
      "ipa": "/ˈsaʊndɪŋ/"
     },
     "fathoms": {
-     "zh": "寻（1寻等于1.8米）",
+     "zh": "英寻（fathom 的复数，传统测深单位，约合1.8米）",
      "pos": "n.",
-     "ipa": "/ˈfæðəm/"
+     "ipa": "/ˈfæðəmz/"
     },
-    "soundings": {
-     "zh": "水深度",
+    "series": {
+     "zh": "系列、一系列（常用于 a series of）",
      "pos": "n.",
-     "ipa": "/ˈsaʊndɪŋ/"
+     "ipa": "/ˈsɪəriːz/"
+    },
+    "atlantic": {
+     "zh": "大西洋（世界第二大洋，专有名词）",
+     "pos": "n.",
+     "ipa": "/ətˈlæntɪk/"
+    },
+    "samples": {
+     "zh": "样品、样本（sample 的复数，指取自海底的沉积物）",
+     "pos": "n.",
+     "ipa": "/ˈsɑːmplz/"
     },
     "dredging": {
-     "zh": "挖掘",
+     "zh": "挖掘、捞取（dredge 的动名词，指用挖泥装置从海底挖取）",
      "pos": "v.",
-     "ipa": "/ˈdɹɛdʒ/"
+     "ipa": "/ˈdredʒɪŋ/"
     }
    },
-   "explanation": "**句型**：It was not until ... that ... 为强调句型，强调时间状语 not until 1869；that 后为 and 连接的两个并列分句，均为被动语态。\n**语法**：had obtained 为过去完成时；by + 动名词 dredging... 作方式状语。\n**词组**：a series of「一系列的」。"
+   "explanation": "**重点单词**：obtained：测得、获得；sounding：水深测量（数据）；fathoms：英寻（约合1.8米）；dredging：挖掘海底。\n**短语**：a series of = 一系列；it was not until...that = 直到……才；by dredging the bottom = 通过挖掘海底（by+动名词表手段）。\n**语法**：had obtained 为过去完成时，表明1839年的测深发生在叙述主线（1869年）之前；it was not until 1869 that... 是强调句型，突出时间状语；was obtained 与 were collected 均为被动语态，由 and 并列连接。\n**课文背景**：詹姆斯·克拉克·罗斯爵士是英国著名极地探险家兼海洋学家；英寻是传统海洋测深单位，1英寻约合1.8米。\n**整句意思**：早在1839年罗斯爵士就测得超过2400英寻的水深；可一直要到1869年，人们才在大西洋拿到成系列的深水测量数据，并靠挖取海底取得第一批样品。"
   },
   {
    "en": "Shortly after this the famous H. M. S. Challenger expedition established the study of the sea-floor as a subject worthy of the most qualified physicists and geologists.",
    "zh": "此后不久，英国著名的「挑战者」号舰艇对海底的那次考察，把对海床的研究确立为一个值得一流物理学家和地质学家从事的研究课题。",
    "words": {
+    "shortly": {
+     "zh": "不久、很快（shortly after 意为在……之后不久）",
+     "pos": "adv.",
+     "ipa": "/ˈʃɔːtli/"
+    },
     "expedition": {
-     "zh": "远征",
+     "zh": "考察、探险（有组织的远征科考活动）",
      "pos": "n.",
-     "ipa": "/ˌɛkspədˈɪʃən/"
+     "ipa": "/ˌekspəˈdɪʃn/"
+    },
+    "established": {
+     "zh": "确立、建立（establish 的过去式，使成为公认的学科或地位）",
+     "pos": "v.",
+     "ipa": "/ɪˈstæblɪʃt/"
+    },
+    "sea-floor": {
+     "zh": "海底、海床（sea floor 的合成写法）",
+     "pos": "n.",
+     "ipa": "/ˈsiːflɔː/"
+    },
+    "worthy": {
+     "zh": "值得的、有价值的（worthy of 后接名词）",
+     "pos": "adj.",
+     "ipa": "/ˈwɜːði/"
+    },
+    "qualified": {
+     "zh": "合格的、有资格的（the most qualified 指最优秀的）",
+     "pos": "adj.",
+     "ipa": "/ˈkwɒlɪfaɪd/"
     },
     "physicists": {
-     "zh": "物理学家",
+     "zh": "物理学家（physicist 的复数）",
      "pos": "n.",
-     "ipa": "/ˈfɪzɪsɪst/"
+     "ipa": "/ˈfɪzɪsɪsts/"
+    },
+    "geologists": {
+     "zh": "地质学家（geologist 的复数）",
+     "pos": "n.",
+     "ipa": "/dʒiˈɒlədʒɪsts/"
     }
    },
-   "explanation": "**句型**：establish ... as ...「把……确立为……」；worthy of... 为形容词短语，作后置定语，修饰 a subject。\n**词组**：shortly after「不久之后」；be worthy of「值得……」。"
+   "explanation": "**重点单词**：expedition：考察、探险；established：确立；worthy：值得的；qualified：称职的、一流的。\n**短语**：shortly after this = 此后不久；establish...as... = 把……确立为……；worthy of = 值得、配得上。\n**语法**：谓语 established 带宾语 the study of the sea-floor，介词 as 引出补足语 a subject；worthy of the most qualified physicists and geologists 是形容词短语作后置定语修饰 subject，其中 the most qualified 为最高级。\n**课文背景**：「挑战者」号（H.M.S. Challenger）是英国海军调查船，其1872—1876年的环球科学考察被视为现代海洋学的开端。\n**整句意思**：这以后没多久，「挑战者」号的著名考察就使海底研究正式成了一门配得上一流物理学家和地质学家投身其中的学问。"
   },
   {
    "en": "A burst of activity associated with the laying of submarine cables soon confirmed the challenger's observation that many parts of the ocean were two to three miles deep, and the existence of underwater features of considerable magnitude.",
    "zh": "铺设海底电缆的热潮很快证实了「挑战者」号的观察结果：海洋中很多地方可深达两三英里，水下特征差异极大。",
    "words": {
-    "magnitude": {
-     "zh": "巨大",
+    "burst": {
+     "zh": "爆发、一阵（突然集中出现的活动，此指一阵热潮）",
      "pos": "n.",
-     "ipa": "/ˈmæɡnətˌud/"
+     "ipa": "/bɜːst/"
+    },
+    "laying": {
+     "zh": "铺设、敷设（lay 的动名词，指铺设电缆）",
+     "pos": "n.",
+     "ipa": "/ˈleɪɪŋ/"
+    },
+    "submarine": {
+     "zh": "海底的、水下的（submarine cable 即海底电缆）",
+     "pos": "adj.",
+     "ipa": "/ˌsʌbməˈriːn/"
+    },
+    "cables": {
+     "zh": "电缆（cable 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪblz/"
+    },
+    "confirmed": {
+     "zh": "证实、确认（confirm 的过去式，使观察结果得到验证）",
+     "pos": "v.",
+     "ipa": "/kənˈfɜːmd/"
+    },
+    "observation": {
+     "zh": "观察结果、观测（指「挑战者」号考察所得的发现）",
+     "pos": "n.",
+     "ipa": "/ˌɒbzəˈveɪʃn/"
+    },
+    "features": {
+     "zh": "特征、地貌（feature 的复数，此指海底地形特点）",
+     "pos": "n.",
+     "ipa": "/ˈfiːtʃəz/"
+    },
+    "considerable": {
+     "zh": "相当大的、可观的",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪdərəbl/"
+    },
+    "magnitude": {
+     "zh": "大小、规模（此指水下地貌的巨大规模）",
+     "pos": "n.",
+     "ipa": "/ˈmæɡnɪtjuːd/"
     }
    },
-   "explanation": "**句型**：associated with... 为过去分词短语，作后置定语，修饰 activity；that 引导同位语从句，说明 observation 的内容；confirmed 后接 the observation 与 the existence 两个并列宾语。\n**词组**：a burst of「一阵，一股」；be associated with「与……相关联」。"
+   "explanation": "**重点单词**：burst：一阵、热潮；confirmed：证实；features：地貌、特征；magnitude：规模、巨大。\n**短语**：a burst of activity = 一阵热潮；be associated with = 与……相关；the laying of submarine cables = 铺设海底电缆。\n**语法**：associated with the laying of submarine cables 为过去分词短语作后置定语，修饰 activity；that many parts of the ocean were two to three miles deep 是同位语从句，具体交代 observation 的内容；数词+deep 结构表示深度。\n**整句意思**：铺设海底电缆掀起的一阵热潮，很快印证了「挑战者」号的发现：海洋许多地方深达两三英里，水下还存在着规模相当可观的地貌特征。"
   },
   {
    "en": "Today, enough soundings are available to enable a relief map of the Atlantic to be drawn and we know something of the great variety of the sea bed's topography.",
    "zh": "现在已有足够的水深测量数据来绘制一张大西洋洋底地形图，而且我们对海底地形的千变万化也有了一定的了解。",
    "words": {
-    "soundings": {
-     "zh": "水深度",
+    "enough": {
+     "zh": "足够的（修饰名词时可置于名词前后）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "available": {
+     "zh": "可获得的、现成可用的（此处作表语）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
+    },
+    "enable": {
+     "zh": "使能够、使成为可能（enable sth to do/to be done）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbl/"
+    },
+    "relief": {
+     "zh": "地势起伏、地形（relief map 即地形图）",
      "pos": "n.",
-     "ipa": "/ˈsaʊndɪŋ/"
+     "ipa": "/rɪˈliːf/"
+    },
+    "drawn": {
+     "zh": "绘制（draw 的过去分词，to be drawn 为被动不定式）",
+     "pos": "v.",
+     "ipa": "/drɔːn/"
+    },
+    "variety": {
+     "zh": "多样性、千变万化（a great variety of 种类繁多的）",
+     "pos": "n.",
+     "ipa": "/vəˈraɪəti/"
     },
     "topography": {
-     "zh": "地形",
+     "zh": "地形、地貌（某一地区的地表形态特征）",
      "pos": "n.",
-     "ipa": "/təpˈɑɡɹəfi/"
+     "ipa": "/təˈpɒɡrəfi/"
+    },
+    "something": {
+     "zh": "一些、某种程度（know something of 意为略知一二）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；不定式 to enable... 作状语，enable + 宾语 + to be done（被动不定式作宾语补足语）。\n**词组**：be available「可获得的」；enable sb/sth to do「使……能够……」。"
+   "explanation": "**重点单词**：available：现成可用的；relief：地势起伏；variety：多样性；topography：地形、地貌。\n**短语**：know something of = 对……略知一二；a relief map = 地形图；enable...to be drawn = 使……得以绘制出来。\n**语法**：enough soundings are available 为「主语+系表」结构，形容词 available 作表语表示「现成可用」；不定式 to enable a relief map of the Atlantic to be drawn 作结果状语，其中 to be drawn 是被动不定式；and 连接两个并列分句，后半句为一般现在时。\n**整句意思**：如今测深数据已经足够多，画一张大西洋海底地形图不成问题；至于海底地形有多丰富多变，我们心里也大致有了数。"
   },
   {
    "en": "Since the sea covers the greater part of the earth's surface, it is quite reasonable to regard the sea floor as the basic form of the crust of the earth, with, superimposed upon it the continents, together with the islands and other features of the oceans.",
    "zh": "既然海洋覆盖着地球的大部分表面，因此完全有理由把海床看作地壳的基本形式，上面附加着大陆以及岛屿和海洋的其他形态。",
    "words": {
-    "crust": {
-     "zh": "地壳",
+    "since": {
+     "zh": "既然、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "covers": {
+     "zh": "覆盖、覆盖住（cover 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəz/"
+    },
+    "surface": {
+     "zh": "表面（此指地球表面）",
      "pos": "n.",
-     "ipa": "/ˈkɹʌst/"
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "reasonable": {
+     "zh": "合理的、有道理的（指说法站得住脚）",
+     "pos": "adj.",
+     "ipa": "/ˈriːznəbl/"
+    },
+    "regard": {
+     "zh": "看待、认为（常用于 regard A as B 把A看作B）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːd/"
+    },
+    "crust": {
+     "zh": "地壳、外壳（地球最外层的坚硬部分）",
+     "pos": "n.",
+     "ipa": "/krʌst/"
+    },
+    "superimposed": {
+     "zh": "叠加在……上的（superimpose 的过去分词，指附于其上）",
+     "pos": "v.",
+     "ipa": "/ˌsuːpərɪmˈpəʊzd/"
+    },
+    "together with": {
+     "zh": "连同、加上（表示附带包括）",
+     "pos": "phr.",
+     "ipa": "/təˈɡeðə wɪð/"
+    },
+    "features": {
+     "zh": "形态、地貌特征（feature 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈfiːtʃəz/"
     }
    },
-   "explanation": "**句型**：since 引导原因状语从句；it 为形式主语，真正主语为不定式 to regard...；with, superimposed upon it, the continents 为 with 复合结构，宾语 the continents 被后置。\n**词组**：regard ... as ...「把……看作」；superimpose ... upon ...「把……叠加在……之上」。"
+   "explanation": "**重点单词**：reasonable：合理的；regard...as：把……看作；crust：地壳；superimposed：叠加其上的。\n**短语**：it is reasonable to do sth 做某事是合理的；regard A as B 把A看作B；together with 连同、加上。\n**语法**：Since 引导原因状语从句「既然……」；主句 it 是形式主语，真正主语是不定式 to regard...as...；with superimposed upon it the continents... 是「with＋名词＋过去分词」复合结构作状语，it 指海床，描述附带状况。\n**整句意思**：既然海洋占了地球表面的大头，那我们完全有理由认为海床才是地壳的基本形态，大陆连同岛屿和海洋的其他地貌不过是附加在它上面的东西。"
   },
   {
    "en": "The continents form rugged tablelands which stand nearly three miles above the floor of the open ocean.",
    "zh": "大陆是崎岖不平的高地，高出辽阔的海洋海底近三英里。",
    "words": {
+    "form": {
+     "zh": "形成、构成（此指大陆构成、构成高地）",
+     "pos": "v.",
+     "ipa": "/fɔːm/"
+    },
     "rugged": {
-     "zh": "崎岖不平",
+     "zh": "崎岖的、高低不平的（形容地表起伏）",
      "pos": "adj.",
-     "ipa": "/ˈɹʌɡəd/"
+     "ipa": "/ˈrʌɡɪd/"
     },
     "tablelands": {
-     "zh": "高地",
+     "zh": "高原、高地（tableland 的复数，形如桌子的平顶高地）",
      "pos": "n.",
      "ipa": "/ˈteɪbəllændz/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句并作从句主语）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "stand": {
+     "zh": "矗立、高出（此指位于某高度之上）",
+     "pos": "v.",
+     "ipa": "/stænd/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（表示接近某数值）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "above": {
+     "zh": "在……上方、高出（表示高度差）",
+     "pos": "prep.",
+     "ipa": "/əˈbʌv/"
+    },
+    "floor": {
+     "zh": "海底、底部（the floor of the ocean 即洋底）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
+    },
+    "open": {
+     "zh": "辽阔的、开阔的（形容远离陆地的外海）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊpən/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 tablelands。\n**词组**：stand above「高出……」。"
+   "explanation": "**重点单词**：rugged：崎岖不平的；tableland：高地、高原；stand：此处理解为「高出、矗立于」。\n**短语**：nearly three miles above... 高出……近三英里；the open ocean 开阔的外海；the floor of the ocean 洋底。\n**语法**：which stand nearly three miles above... 是定语从句，修饰先行词 tablelands，关系代词 which 在从句中作主语；stand 表示「位于、高出」的状态，后接高度状语。\n**整句意思**：大陆就像一块块崎岖的高地，比开阔大洋的海底高出将近三英里。"
   },
   {
    "en": "From the shore line, out to a distance which may be anywhere from a few miles to a few hundred miles, runs the gentle slope of the continental shelf, geologically part of the continents.",
    "zh": "从海岸线向大海延伸几英里到几百英里的区域是大陆架缓坡，从地质学上来说，它是大陆的一部分。",
-   "words": {},
-   "explanation": "**句型**：地点状语 From the shore line... 置于句首，引起全部倒装（主语为 the gentle slope of the continental shelf，谓语 runs）；which 引导定语从句，修饰 a distance；geologically part of the continents 为名词短语，作同位语，补充说明主语 the gentle slope of the continental shelf。\n**词组**：anywhere from ... to ...「从……到……之间的任何范围」；continental shelf「大陆架」。"
+   "words": {
+    "shore line": {
+     "zh": "海岸线、滨线（陆地与海洋的分界）",
+     "pos": "n.",
+     "ipa": "/ˈʃɔː laɪn/"
+    },
+    "distance": {
+     "zh": "距离（指向海延伸的远近）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstəns/"
+    },
+    "anywhere": {
+     "zh": "（数量、位置）大约、不定（表示范围不确切）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweə/"
+    },
+    "gentle": {
+     "zh": "平缓的、缓的（形容坡度小）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentl/"
+    },
+    "slope": {
+     "zh": "斜坡、坡地（此指水下的缓坡）",
+     "pos": "n.",
+     "ipa": "/sləʊp/"
+    },
+    "continental shelf": {
+     "zh": "大陆架（大陆边缘向海延伸的浅水地带）",
+     "pos": "n.",
+     "ipa": "/ˌkɒntɪˈnentl ʃelf/"
+    },
+    "geologically": {
+     "zh": "从地质学上说、就地质而言",
+     "pos": "adv.",
+     "ipa": "/ˌdʒiːəˈlɒdʒɪkli/"
+    },
+    "runs": {
+     "zh": "延伸、绵延（此为倒装句的谓语，指坡地向外延伸）",
+     "pos": "v.",
+     "ipa": "/rʌnz/"
+    }
+   },
+   "explanation": "**重点单词**：gentle slope：平缓的坡地；continental shelf：大陆架；geologically：从地质学角度。\n**短语**：from the shore line 从海岸线起；anywhere from...to... 大约在……到……之间不等。\n**语法**：本句为完全倒装：地点状语 From the shore line, out to a distance... 提前，谓语 runs 置于主语 the gentle slope 之前；which may be anywhere from... 是定语从句修饰 distance；geologically part of the continents 是无动词的同位补充成分，说明大陆架的地质属性。\n**整句意思**：从海岸线往外，延伸几英里到几百英里不等的这片区域，就是大陆架的缓坡，按地质学说法，这块地方算是大陆的一部分。"
   },
   {
    "en": "The real dividing line between continents and oceans occurs at the foot of a steeper slope.",
    "zh": "大陆和海洋的真正分界线是在陡坡脚下。",
-   "words": {},
-   "explanation": "**句型**：简单句；between continents and oceans 为后置定语，修饰 dividing line。\n**词组**：at the foot of「在……的脚下」。"
+   "words": {
+    "real": {
+     "zh": "真正的、实实在在的（强调区别于表面的）",
+     "pos": "adj.",
+     "ipa": "/ˈrɪəl/"
+    },
+    "dividing line": {
+     "zh": "分界线、分界（divide 的动名词作定语）",
+     "pos": "n.",
+     "ipa": "/dɪˈvaɪdɪŋ laɪn/"
+    },
+    "between": {
+     "zh": "在……与……之间（表示两者之间的界线）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "occurs": {
+     "zh": "出现、被找到（occur 的第三人称单数，指界线所在位置）",
+     "pos": "v.",
+     "ipa": "/əˈkɜːz/"
+    },
+    "foot": {
+     "zh": "底部、脚下（the foot of a slope 即坡脚）",
+     "pos": "n.",
+     "ipa": "/fʊt/"
+    },
+    "steeper": {
+     "zh": "更陡的（steep 的比较级，与前文缓坡对比）",
+     "pos": "adj.",
+     "ipa": "/ˈstiːpə/"
+    }
+   },
+   "explanation": "**重点单词**：dividing line：分界线；occur：出现、位于；the foot of a slope：坡脚、坡底。\n**短语**：between...and... 在……与……之间；at the foot of... 在……的脚下。\n**语法**：steeper 是 steep 的比较级，暗示这道坡比前文提到的缓坡更陡；句型为「主语＋谓语＋地点状语」，一般现在时陈述客观事实。\n**整句意思**：真正能算大陆和海洋分界的地方，是在那道更陡的坡的坡脚处。"
   },
   {
    "en": "This continental slope usually starts at a place somewhere near the 100-fathom mark and in the course of a few hundred miles reaches the true ocean floor at 2,500-3,500 fathoms.",
    "zh": "大陆坡一般是从差不多100英寻水深的地方开始的，一直延伸到几百英里远深达2,500至3,500英寻的地方，那里才是真正的海底。",
    "words": {
+    "continental slope": {
+     "zh": "大陆坡（大陆架外缘向深海倾斜的坡）",
+     "pos": "n.",
+     "ipa": "/ˌkɒntɪˈnentl sləʊp/"
+    },
+    "usually": {
+     "zh": "通常、一般（表示常规情况）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "starts": {
+     "zh": "开始、起自（start 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/stɑːts/"
+    },
+    "somewhere": {
+     "zh": "在大约某个地方（表示位置不确定）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmweə/"
+    },
     "fathom": {
-     "zh": "寻（1寻等于1.8米）",
+     "zh": "英寻（测量水深的单位，约1.8米）",
      "pos": "n.",
      "ipa": "/ˈfæðəm/"
     },
-    "fathoms": {
-     "zh": "寻（1寻等于1.8米）",
+    "mark": {
+     "zh": "标记、刻度线（此指水深的刻度位置）",
      "pos": "n.",
-     "ipa": "/ˈfæðəm/"
+     "ipa": "/mɑːk/"
+    },
+    "in the course of": {
+     "zh": "在……的过程中、经过（表示一段进程）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə kɔːs ɒv/"
+    },
+    "reaches": {
+     "zh": "到达、抵达（reach 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ˈriːtʃɪz/"
     }
    },
-   "explanation": "**句型**：starts 与 reaches 为 and 连接的并列谓语；in the course of... 为状语，插在两个谓语之间。\n**词组**：in the course of「在……的过程中」。"
+   "explanation": "**重点单词**：fathom：英寻（测水深单位，约合1.8米）；mark：此处指水深刻度；reach：到达。\n**短语**：somewhere near... 大约在……附近；in the course of a few hundred miles 经过几百英里的延伸过程；the true ocean floor 真正的洋底。\n**语法**：and 连接并列谓语 starts... and reaches...，共用主语 This continental slope；100-fathom 是「数词＋名词」构成的复合形容词，修饰 mark；2,500-3,500 fathoms 前的 at 表示达到的深度。\n**整句意思**：大陆坡一般是从水深一百英寻上下开始的，一路延伸几百英里，最后到达两千五百到三千五百英寻深的地方——那才算是真正的海底。"
   },
   {
    "en": "The slope averages about 1 in 30, but contains steep, probably vertical, cliffs, and gentle sediment-covered terraces, and near its lower reaches there is a long tailing-off which is almost certainly the result of material transported out to deep water after being eroded from the continental masses.",
    "zh": "坡度平均约为1比30，但其中包括陡峭的、乃至垂直的峭壁和沉积物覆盖的缓和的阶梯地带，在这个地带的低处是很长的一段尾沙地段，基本上可以断定这个地段是大陆块体上侵蚀下来的物质被水冲到深水处形成的。",
    "words": {
-    "sediment": {
-     "zh": "沉淀物",
+    "averages": {
+     "zh": "平均为（average 作动词，第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ˈævərɪdʒɪz/"
+    },
+    "contains": {
+     "zh": "包含、包含有（contain 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnz/"
+    },
+    "vertical": {
+     "zh": "垂直的、笔直的（指峭壁近乎立直）",
+     "pos": "adj.",
+     "ipa": "/ˈvɜːtɪkl/"
+    },
+    "cliffs": {
+     "zh": "峭壁、悬崖（cliff 的复数）",
      "pos": "n.",
-     "ipa": "/ˈsɛdəmənt/"
+     "ipa": "/klɪfs/"
+    },
+    "sediment-covered": {
+     "zh": "覆盖着沉积物的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈsedɪmənt ˌkʌvəd/"
     },
     "terraces": {
-     "zh": "阶地",
+     "zh": "阶地、梯状地带（terrace 的复数）",
      "pos": "n.",
-     "ipa": "/ˈtɛɹəs/"
+     "ipa": "/ˈterəsɪz/"
+    },
+    "tailing-off": {
+     "zh": "尾部渐缓地段、尾沙地带（指坡度渐渐趋平的部分）",
+     "pos": "n.",
+     "ipa": "/ˈteɪlɪŋ ɒf/"
+    },
+    "transported": {
+     "zh": "被运送、被输送（transport 的过去分词，表被动）",
+     "pos": "v.",
+     "ipa": "/trænˈspɔːtɪd/"
     },
     "eroded": {
-     "zh": "侵蚀",
+     "zh": "被侵蚀、被冲刷（erode 的过去分词，表被动）",
      "pos": "v.",
-     "ipa": "/ɪɹˈoʊd/"
+     "ipa": "/ɪˈrəʊdɪd/"
     }
    },
-   "explanation": "**句型**：averages 与 contains 为并列谓语，but 表转折；probably vertical 为插入语；and 引出并列分句，其中 there be 句型，which 引导定语从句，修饰 a long tailing-off；transported... 为过去分词短语，作后置定语，修饰 material；after being eroded... 为「介词 + 被动动名词」结构，作时间状语。\n**词组**：average「平均为」（动词）；lower reaches「下段」；tail off「逐渐变细、减少」。"
+   "explanation": "**重点单词**：average：此处作动词「平均为」；vertical：垂直的；tailing-off：坡度渐缓的尾部地带；erode：侵蚀。\n**短语**：1 in 30 一比三十（坡度比例）；lower reaches 下段、低处；the result of... ……所造成的结果。\n**语法**：but 连接并列谓语 averages 和 contains；near its lower reaches there is... 是 there be 存在句；which 引导定语从句修饰 tailing-off；transported out to deep water 与 being eroded 均为被动结构作后置定语，说明 material 是先被侵蚀、后被输送到深水的。\n**课文背景**：本句出自《新概念英语》第四册海底地貌的科普课文，介绍大陆坡的坡度、构成及沉积物来源。\n**整句意思**：这道坡平均坡度大约是1比30，不过坡上既有近乎垂直的陡崖，也有盖满沉积物的平缓阶地；快到坡底的地方还有很长一段渐渐变缓的「尾巴」，那几乎可以肯定就是大陆上的物质被冲刷下来、输送到深水里堆积而成的。"
   }
  ]
 }

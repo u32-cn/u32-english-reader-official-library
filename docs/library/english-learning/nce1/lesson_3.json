@@ -6,160 +6,299 @@
    "zh": "请把我的大衣和伞拿给我。",
    "words": {
     "my": {
-     "zh": "我的",
-     "pos": "possessive adjective",
-     "ipa": "/ˈmaɪ/"
+     "zh": "我的（第一人称 I 的所有格，表示所属）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "coat": {
+     "zh": "大衣、外套（长袖保暖的外衣）",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列的名词）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     },
     "umbrella": {
-     "zh": "伞",
+     "zh": "雨伞（下雨时用来遮挡的用具）",
      "pos": "n.",
-     "ipa": "/əmbɹˈɛlə/"
+     "ipa": "/ʌmˈbrelə/"
     },
     "please": {
-     "zh": "请",
-     "pos": "int.",
-     "ipa": "/ˈpliz/"
+     "zh": "请（表示礼貌请求的用语，可放句首或句尾）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：省略句，只保留宾语 + please 表示请求，完整形式为 (Give me) my coat and my umbrella, please.\n**词组**：名词 + please「请给我……」，取物、点单时常用；and 连接两个并列宾语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **cloakroom** (n.) 衣帽存放处"
+   "explanation": "**重点单词**：coat：大衣；umbrella：雨伞；please：请。\n**短语**：my coat and my umbrella = 我的大衣和我的伞；……please 是口语中礼貌提要求的常用格式。\n**语法**：这是一个省略句，完整说法是 Please give me my coat and my umbrella.，口语中常省略动词，直接说名词 + please。\n**整句意思**：麻烦您把我的大衣和伞递给我一下。"
   },
   {
    "en": "Here is my ticket.",
    "zh": "这是我（寄存东西）的牌子。",
    "words": {
     "here": {
-     "zh": "这里",
+     "zh": "这里、在这儿（指近处的地点或出示某物）",
      "pos": "adv.",
-     "ipa": "/ˈhiɹ/"
+     "ipa": "/hɪə/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
     },
     "my": {
-     "zh": "我的",
-     "pos": "possessive adjective",
-     "ipa": "/ˈmaɪ/"
+     "zh": "我的（第一人称所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     },
     "ticket": {
-     "zh": "票",
+     "zh": "票、牌子（此指寄存衣物时领到的取物牌）",
      "pos": "n.",
-     "ipa": "/ˈtɪkət/"
+     "ipa": "/ˈtɪkɪt/"
     }
    },
-   "explanation": "**句型**：Here is + 单数名词，here 置于句首的倒装结构，真正的主语是后面的 my ticket（复数则用 Here are）。\n**词组**：Here is...「这是……/给你……」，递东西或出示物品时用；ticket 在此指寄存物品的「牌子/凭据」。"
+   "explanation": "**重点单词**：here：这里；ticket：票、牌子（本课指存东西的取物牌）。\n**短语**：Here is... = 这里是……/这就是……，出示或递上东西时的常用表达。\n**语法**：完全倒装句。正常语序是 My ticket is here.，把 here 提到句首强调位置，主语 my ticket 放在动词 is 之后。\n**整句意思**：这就是我存东西时领的取物牌。"
   },
   {
    "en": "Thank you, sir.",
    "zh": "谢谢，先生。",
    "words": {
+    "thank": {
+     "zh": "感谢（表示谢意，常与 you 连用）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
     "sir": {
-     "zh": "先生",
+     "zh": "先生（对男士的尊称，单独使用时不加姓名）",
      "pos": "n.",
-     "ipa": "/ˈsɝ/"
+     "ipa": "/sɜː/"
     }
    },
-   "explanation": "**语法**：呼语 sir 置于句末，用逗号与句子隔开。\n**词组**：sir「先生」，对不相识或年长男性的尊称，单独使用，不能像 Mr. 那样接姓氏。"
+   "explanation": "**重点单词**：thank：感谢；sir：先生，是对男士礼貌的称呼语。\n**短语**：Thank you = 谢谢你，最常用的致谢表达；Thank you, sir = 谢谢您，先生。\n**语法**：Thank you 中 you 是宾语，字面意思是「感谢你」；逗号后的 sir 是称呼语，用逗号与句子主体隔开。\n**整句意思**：多谢您了，先生。"
   },
   {
    "en": "Number five.",
    "zh": "是5号。",
    "words": {
     "number": {
-     "zh": "号码",
+     "zh": "号码、数字（此指取物牌上的编号）",
      "pos": "n.",
-     "ipa": "/ˈnʌmbɚ/"
+     "ipa": "/ˈnʌmbə/"
     },
     "five": {
-     "zh": "五",
-     "pos": "n.",
-     "ipa": "/ˈfaɪv/"
+     "zh": "五（基数词，此处指编号5）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
     }
    },
-   "explanation": "**语法**：省略句，相当于 (It is) Number five.\n**词组**：Number + 基数词表示编号「……号」（缩写 No.），用基数词而非序数词。"
+   "explanation": "**重点单词**：number：号码；five：五。\n**短语**：Number five = 5号，口语中常用 Number + 数字来报号码，如 Number one（1号）。\n**语法**：省略句，完整说法是 It is number five.，口语中把主语和系动词省略，只保留核心信息，回答干脆直接。\n**整句意思**：这个牌子的号码是5号。"
   },
   {
    "en": "Here's your umbrella and your coat.",
    "zh": "这是您的伞和大衣。",
    "words": {
     "here's": {
-     "zh": "这里",
-     "pos": "adv.",
-     "ipa": "/ˈhiɹ/"
+     "zh": "这里是、给您（Here is 的缩写，递东西时常用）",
+     "pos": "phr.",
+     "ipa": "/hɪəz/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称 you 的所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
     },
     "umbrella": {
-     "zh": "伞",
+     "zh": "雨伞（本课指寄存的伞）",
      "pos": "n.",
-     "ipa": "/əmbɹˈɛlə/"
+     "ipa": "/ʌmˈbrelə/"
+    },
+    "and": {
+     "zh": "和、与（连接并列事物）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "coat": {
+     "zh": "大衣、外套（寄存的外衣）",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
     }
    },
-   "explanation": "**句型**：Here's = Here is，here 置句首的倒装结构；虽有两个物品，口语中仍按最近的名词 umbrella 用 is。\n**词组**：your... and your... 并列时各自重复物主代词，使所指更清楚。"
+   "explanation": "**重点单词**：your：您的；umbrella：雨伞；coat：大衣。\n**短语**：Here's your... = 给您、这是您的，服务人员递还物品时的礼貌用语。\n**语法**：完全倒装句，真正的两个并列主语 your umbrella and your coat 放在动词 is 之后；口语中即便后面接两个并列名词，here's 也常不作变化，不改为 here are。\n**整句意思**：给您，这把伞和这件大衣都是您的。"
   },
   {
    "en": "This is not my umbrella.",
    "zh": "这不是我的伞。",
    "words": {
+    "this": {
+     "zh": "这、这个（指近处的事物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词的单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "not": {
+     "zh": "不（否定词，放在 be 动词后构成否定句）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
     "my": {
-     "zh": "我的",
-     "pos": "possessive adjective",
-     "ipa": "/ˈmaɪ/"
+     "zh": "我的（第一人称所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     },
     "umbrella": {
-     "zh": "伞",
+     "zh": "雨伞（此处指拿错的那把伞）",
      "pos": "n.",
-     "ipa": "/əmbɹˈɛlə/"
+     "ipa": "/ʌmˈbrelə/"
     }
    },
-   "explanation": "**句型**：This is... 的否定式，在 be 动词后加 not：This is not...，口语常用缩写 This isn't...\n**词组**：is not 分开写语气较强，isn't 为缩写形式。"
+   "explanation": "**重点单词**：this：这个；not：不，构成否定的关键词；umbrella：雨伞。\n**短语**：This is not... = 这不是……，指认物品时的否定句型。\n**语法**：主系表结构的否定句，在 be 动词 is 后加 not 构成否定，口语中常缩写为 isn't；this 作主语，my umbrella 作表语，说明「这不是」某物。\n**整句意思**：这一把不是我的伞，您拿错了。"
   },
   {
    "en": "Sorry sir.",
    "zh": "对不起，先生。",
    "words": {
     "sorry": {
-     "zh": "对不起的",
-     "pos": "adj.",
-     "ipa": "/ˈsɑɹi/"
+     "zh": "对不起、抱歉（口语中表示歉意的常用语）",
+     "pos": "interj.",
+     "ipa": "/ˈsɒri/"
     },
     "sir": {
-     "zh": "先生",
+     "zh": "先生（对男性的尊称，常用于称呼陌生男子）",
      "pos": "n.",
-     "ipa": "/ˈsɝ/"
+     "ipa": "/sɜː/"
     }
    },
-   "explanation": "**语法**：I'm sorry 的省略形式，只保留表语 sorry。\n**词组**：sorry「对不起」，做错事道歉或礼貌地表示歉意时用；Excuse me 用于打扰对方之前，sorry 用于事后道歉。"
+   "explanation": "**重点单词**：sorry：对不起，表示道歉；sir：先生，对男子的尊称。\n**语法**：完整形式是 I'm sorry, sir，口语中常省略主语和 be 动词，直接说 Sorry，语气简短自然。\n**课文背景**：本句出自《新概念英语》第一册第3课，男士到衣帽间取自己的伞时闹了小误会，工作人员向他道歉。\n**整句意思**：真不好意思，先生。"
   },
   {
    "en": "Is this your umbrella?",
    "zh": "这把伞是您的吗？",
    "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处提至句首构成疑问）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "this": {
+     "zh": "这、这个（指离说话人较近的事物，此处指着眼前的伞）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称所有格，表示属于对方）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "umbrella": {
-     "zh": "伞",
+     "zh": "伞、雨伞（可数名词，指用来遮雨的工具）",
      "pos": "n.",
-     "ipa": "/əmbɹˈɛlə/"
+     "ipa": "/ʌmˈbrelə/"
     }
    },
-   "explanation": "**句型**：一般疑问句，be 动词 Is 提到句首：Is this + 名词？\n**词组**：this 近指「这个」；回答用 Yes, it is. / No, it isn't."
+   "explanation": "**重点单词**：this：这个，指近处的东西；umbrella：雨伞；your：您的。\n**语法**：一般疑问句，把 be 动词 is 提到主语 this 之前构成，朗读时句末用升调，回答以 Yes 或 No 开头。\n**整句意思**：请问这把伞是您的吗？"
   },
   {
    "en": "No, it isn't.",
    "zh": "不，不是！",
-   "words": {},
-   "explanation": "**句型**：一般疑问句的否定简答，用 it 代替 this；isn't = is not。\n**语法**：否定简答常缩写（对比肯定简答 Yes, it is. 不缩写）。"
+   "words": {
+    "no": {
+     "zh": "不、不是（用于否定回答，与 yes 相对）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的那把伞，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "isn't": {
+     "zh": "不是（is not 的缩写形式，口语中常用缩写）",
+     "pos": "v.",
+     "ipa": "/ˈɪznt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不，否定回答用语；it：它，代替前文提到的 umbrella；isn't：is not 的缩写。\n**语法**：这是对一般疑问句的否定简短回答，结构为 No, it isn't.。回答时用 it 代替问句中的 this。\n**整句意思**：不，这把不是我的。"
   },
   {
    "en": "Is this it?",
    "zh": "这把是吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句；it 指代上文提到的 umbrella，避免重复。\n**词组**：Is this it?「是这个吗？」，核对物品时用。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词，疑问句中提前至句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "this": {
+     "zh": "这、这把（指说话人手里正拿着的伞）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "it": {
+     "zh": "它（回指上文说过的 umbrella，即对方的那把伞）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：this：这把，指眼前正递过去的伞；it：它，回指对方的伞。\n**语法**：一般疑问句 is 提前；句中用 it 代替 umbrella 一词，避免重复，这是英语中常见的指代用法。\n**整句意思**：那这一把是不是您的呢？"
   },
   {
    "en": "Yes, it is.",
    "zh": "是，是这把。",
-   "words": {},
-   "explanation": "**句型**：肯定简答，主语用 it 代替 this。\n**语法**：肯定简答中 it is 不能缩写为 it's，读降调。"
+   "words": {
+    "yes": {
+     "zh": "是、对（用于肯定回答，与 no 相对）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "it": {
+     "zh": "它（指代那把伞）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词，肯定回答中不能缩写）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：对、是的，肯定回答用语。\n**语法**：这是对一般疑问句的肯定简短回答，结构为 Yes, it is.。注意肯定回答末尾的 it is 不能缩写成 it's，与否定回答中的 isn't 可以缩写不同。\n**整句意思**：没错，正是这把。"
   },
   {
    "en": "Thank you very much.",
    "zh": "非常感谢。",
-   "words": {},
-   "explanation": "**语法**：省略主语 I 的习惯表达。\n**词组**：very much「非常」，修饰 thank you 加强谢意；thanks 为更随意的说法。"
+   "words": {
+    "thank": {
+     "zh": "感谢、道谢（动词，后接感谢的对象作宾语）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处作 thank 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "much": {
+     "zh": "很、大大地（与 very 连用修饰动词，加强感谢的程度）",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；very：非常；much：很，加强程度。\n**短语**：Thank you very much. = 非常感谢，比单独说 Thank you 语气更重、更客气。\n**语法**：thank 是动词，you 是它的宾语；very much 作程度状语修饰 thank，说明感谢之深。\n**整句意思**：真是太谢谢您了！"
   }
  ]
 }

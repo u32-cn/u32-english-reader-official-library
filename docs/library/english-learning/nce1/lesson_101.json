@@ -5,215 +5,578 @@
    "en": "Read Jimmy's card to me please, penny.",
    "zh": "请把吉米的明信片念给我听听，彭妮。",
    "words": {
-    "card": {
-     "zh": "明信片",
+    "read": {
+     "zh": "念、朗读（把文字读出声给别人听）",
+     "pos": "v.",
+     "ipa": "/riːd/"
+    },
+    "Jimmy's": {
+     "zh": "吉米的（人名 Jimmy 的所有格，表示所属关系）",
      "pos": "n.",
-     "ipa": "/ˈkɑɹd/"
+     "ipa": "/ˈdʒɪmiz/"
+    },
+    "card": {
+     "zh": "卡片、明信片（此处指吉米寄来的明信片）",
+     "pos": "n.",
+     "ipa": "/kɑːd/"
+    },
+    "to": {
+     "zh": "给、对（表示动作的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "Penny": {
+     "zh": "彭妮（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpeni/"
     }
    },
-   "explanation": "**句型**：祈使句，以动词原形 read 开头。\n**词组**：read sth. to sb.「把某物读给某人听」；Jimmy's 为名词所有格「吉米的」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **wrote** (v.) 写（过去式）\n- **written** (v.) 写（过去分词）"
+   "explanation": "**重点单词**：read：念、朗读；card：明信片；Jimmy's：吉米的（所有格）。\n**短语**：read sth. to sb. = 把某物念给某人听；Jimmy's card = 吉米的明信片，'s 表示所属。\n**语法**：祈使句，省略主语 you，动词用原形 read；please 放在句尾使请求更客气；to me 指出念的对象是“我”（奶奶）。\n**整句意思**：麻烦你把吉米寄来的那张明信片念出来给我听听。"
   },
   {
    "en": "'I have just arrived in Scotland and I'm staying at a Youth Hostel.'",
    "zh": "我刚到苏格兰，我现在住在一家青年招待所。",
    "words": {
-    "scotland": {
-     "zh": "苏格兰（英国）",
-     "pos": "n.",
-     "ipa": "/ˈskɑtlənd/"
+    "just": {
+     "zh": "刚刚、刚才（常与完成时连用，位于 have/has 之后）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
     },
-    "youth": {
-     "zh": "青年",
-     "pos": "n.",
-     "ipa": "/ˈjuθ/"
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去分词，指到了某地）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
     },
-    "hostel": {
-     "zh": "招待所，旅馆",
+    "Scotland": {
+     "zh": "苏格兰（英国的一部分，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈhɑstəl/"
+     "ipa": "/ˈskɒtlənd/"
+    },
+    "staying": {
+     "zh": "暂住、逗留（stay 的现在分词，指短期住在某处）",
+     "pos": "v.",
+     "ipa": "/ˈsteɪɪŋ/"
+    },
+    "youth hostel": {
+     "zh": "青年招待所、青年旅舍（供年轻旅行者廉价投宿的地方）",
+     "pos": "phr.",
+     "ipa": "/juːθ ˈhɒstəl/"
+    },
+    "and": {
+     "zh": "和、并且（连接两个分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     }
    },
-   "explanation": "**语法**：现在完成时 have arrived 与 just 连用「刚刚到达」；and 连接两个并列分句。\n**词组**：arrive in + 大地点「到达……」；stay at + 地点「暂住在……」。"
+   "explanation": "**重点单词**：arrived：到达；just：刚刚；staying：暂住；Youth Hostel：青年招待所。\n**短语**：arrive in + 大地方“到达某地”；stay at + 地点“住在某处”；Youth Hostel 即青年旅舍。\n**语法**：have just arrived 是现在完成时，强调“刚到”这一动作对现在的影响；I'm staying 是现在进行时，表示目前临时居住的状态；and 连接两个并列分句。\n**课文背景**：这是吉米明信片上的原话，青年招待所是专供年轻人旅行时廉价住宿的旅舍。\n**整句意思**：我刚到苏格兰，眼下暂时住在一家青年招待所里。"
   },
   {
    "en": "Eh?",
    "zh": "什么？",
-   "words": {},
-   "explanation": "**词组**：Eh?「什么？」表示惊讶或没有听清的感叹语。"
+   "words": {
+    "eh": {
+     "zh": "啊？什么？（语气词，表示没听清，请对方再说一遍）",
+     "pos": "interj.",
+     "ipa": "/eɪ/"
+    }
+   },
+   "explanation": "**重点单词**：eh：语气词，表示没听清或惊讶，请对方重复刚才的话，相当于“什么？你说什么？”\n**语法**：单独成句的感叹疑问，用升调读出，实际是要求对方再说一遍。\n**课文背景**：奶奶年纪大没听清明信片的内容，于是发出疑问，彭妮便把吉米的原话改成“他说……”的间接引语来转述。\n**整句意思**：嗯？什么？你再说一遍好不好？"
   },
   {
    "en": "He says he's just arrived in Scotland.",
    "zh": "他说他刚到苏格兰。",
    "words": {
-    "scotland": {
-     "zh": "苏格兰（英国）",
+    "says": {
+     "zh": "说、讲（say 的第三人称单数形式，用于转述别人的话）",
+     "pos": "v.",
+     "ipa": "/sez/"
+    },
+    "he": {
+     "zh": "他（主格代词，此处指吉米）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调事情不久前发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去分词）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "in": {
+     "zh": "在（后接国家、城市等大地点）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "Scotland": {
+     "zh": "苏格兰（英国的一部分，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈskɑtlənd/"
+     "ipa": "/ˈskɒtlənd/"
     }
    },
-   "explanation": "**句型**：间接引语：he's = he has，从句作 says 的宾语，引导词 that 省略。\n**语法**：转述时人称由 I 变为 he，现在完成时保持不变。"
+   "explanation": "**重点单词**：says：说（第三人称单数）；arrived：到达；just：刚刚。\n**短语**：arrive in + 大地方“到达某国/某城市”。\n**语法**：宾语从句作间接引语：He says (that) he's just arrived...，引导词 that 被省略；原话中的 I 变成了 he；因现在完成时强调对现在的影响，从句时态保持不变。\n**课文背景**：因为奶奶没听清，彭妮把明信片上吉米的原话（直接引语）转述给奶奶听（间接引语）。\n**整句意思**：他说呀，他刚刚才到苏格兰。"
   },
   {
    "en": "He says he's staying at a Youth Hostel.",
    "zh": "他说他住在一家青年招待所。",
    "words": {
-    "youth": {
-     "zh": "青年",
-     "pos": "n.",
-     "ipa": "/ˈjuθ/"
+    "says": {
+     "zh": "说、讲（say 的第三人称单数，用于转述）",
+     "pos": "v.",
+     "ipa": "/sez/"
     },
-    "hostel": {
-     "zh": "招待所，旅馆",
-     "pos": "n.",
-     "ipa": "/ˈhɑstəl/"
+    "staying": {
+     "zh": "暂住、住在（stay 的现在分词，指目前临时住在某处）",
+     "pos": "v.",
+     "ipa": "/ˈsteɪɪŋ/"
+    },
+    "at": {
+     "zh": "在（后接招待所、旅馆等具体地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，表泛指，此处指“一家”招待所）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "youth hostel": {
+     "zh": "青年招待所、青年旅舍（年轻人旅行时廉价住宿之处）",
+     "pos": "phr.",
+     "ipa": "/juːθ ˈhɒstəl/"
     }
    },
-   "explanation": "**句型**：间接引语：he's = he is，从句作 says 的宾语。\n**语法**：主句 says 为一般现在时，从句的现在进行时保持不变。"
+   "explanation": "**重点单词**：says：说；staying：暂住；Youth Hostel：青年招待所。\n**短语**：stay at + 地点“住在某处”；a Youth Hostel 一家青年招待所，a 表示泛指。\n**语法**：同样是省略 that 的宾语从句（间接引语），从句用现在进行时 he's staying，转述目前仍在持续的状态。\n**整句意思**：他还说他眼下住的地方是一家青年招待所。"
   },
   {
    "en": "You know he's a member of the Y.H.A.",
    "zh": "你知道，他是青招协的一个成员。",
-   "words": {},
-   "explanation": "**句型**：(that) he's a member... 作 know 的宾语从句，that 省略。\n**词组**：a member of...「……的成员」。"
+   "words": {
+    "know": {
+     "zh": "知道、了解（表示掌握已有的信息）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "member": {
+     "zh": "成员、会员（属于某个组织的人）",
+     "pos": "n.",
+     "ipa": "/ˈmembə/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，用于特指的组织名称前）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "Y.H.A.": {
+     "zh": "青招协（Youth Hostels Association 青年招待所协会的缩写）",
+     "pos": "n.",
+     "ipa": "/ˌwaɪˌeɪtʃˈeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：know：知道；member：成员、会员；Y.H.A.：青招协（Youth Hostels Association 的缩写）。\n**短语**：a member of... = ……中的一员/会员；You know 在口语中常作插入语，意思是“你是知道的”。\n**语法**：You know 后接省略了 that 的宾语从句 he's a member of the Y.H.A.，用来提醒对方一件双方都了解的事实。\n**课文背景**：Y.H.A. 即英国的青年招待所协会，会员凭证可在各地青年招待所廉价住宿，吉米就是它的会员。\n**整句意思**：你是知道的呀，他可是青招协的会员呢。"
   },
   {
    "en": "The what?",
    "zh": "什么？",
-   "words": {},
-   "explanation": "**词组**：The what?「什么？」没听清对方所说的词，请对方重复。"
+   "words": {
+    "the": {
+     "zh": "这个、那个（定冠词，此处是听者把对方话里的 the 重复出来，表示没听清）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "what": {
+     "zh": "什么（疑问代词，此处表示惊讶、要求对方再说一遍）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；the：定冠词，特指某个东西。\n**语法**：\"The what?\" 是口语表达，听话人没听清对方说的名词，于是重复对方话开头的 the，再用 what 追问\"什么东西？\"，带惊讶、疑惑的语气，相当于\"你说的是什么？\"\n**课文背景**：奶奶看明信片时听到没听清的词（青招协 Y.H.A.），不知道它指什么，便这样反问；下句 Penny 就把这个缩写的全称说了出来。\n**整句意思**：什么东西？（什么？你再说一遍？）"
   },
   {
    "en": "The Y.H.A., Mum.",
    "zh": "青招协，妈妈。",
-   "words": {},
-   "explanation": "**词组**：Mum「妈妈」，直接称呼语；Y.H.A. 是 Youth Hostels Association 的缩写。"
+   "words": {
+    "y.h.a.": {
+     "zh": "青招协（Youth Hostels Association「青年招待所协会」的首字母缩写，口头按字母逐个读出）",
+     "pos": "n.",
+     "ipa": "/ˌwaɪˌeɪtʃˈeɪ/"
+    },
+    "mum": {
+     "zh": "妈妈（英式英语中对母亲的口语称呼，相当于美式的 Mom）",
+     "pos": "n.",
+     "ipa": "/mʌm/"
+    }
+   },
+   "explanation": "**重点单词**：Y.H.A.：青年招待会协会的缩写\"青招协\"；Mum：妈妈（英式口语）。\n**语法**：本句是省略句，省去了主语和系动词，完整形式是 \"It's the Y.H.A., Mum.\"，是对上句 \"The what?\" 的直接回答，称呼语 Mum 用逗号与句子隔开。\n**课文背景**：Jimmy 在明信片上说自己在苏格兰住 youth hostel（青年旅舍），奶奶没听清，Penny 便解释：住的是 Y.H.A.——青年招待所协会下属的旅舍。\n**整句意思**：是青招协呀，妈妈。"
   },
   {
    "en": "The Youth Hostels Association.",
    "zh": "青年招待所协会。",
    "words": {
     "youth": {
-     "zh": "青年",
+     "zh": "青年、年轻人（此处作定语修饰 hostels，指年轻人群体）",
      "pos": "n.",
-     "ipa": "/ˈjuθ/"
+     "ipa": "/juːθ/"
     },
     "hostels": {
-     "zh": "招待所，旅馆",
+     "zh": "青年旅舍、廉价招待所（hostel 的复数，为旅行者提供的便宜住宿）",
      "pos": "n.",
-     "ipa": "/ˈhɑstəl/"
+     "ipa": "/ˈhɒstəlz/"
     },
     "association": {
-     "zh": "协会",
+     "zh": "协会、社团（由成员组成的组织）",
      "pos": "n.",
-     "ipa": "/əsˌoʊsiˈeɪʃən/"
+     "ipa": "/əˌsəʊʃiˈeɪʃn/"
     }
    },
-   "explanation": "**词组**：Youth Hostels Association「青年招待所协会」，即 Y.H.A. 的全称。"
+   "explanation": "**重点单词**：Youth：青年；Hostels：廉价旅舍；Association：协会。\n**短语**：Youth Hostels Association = 青年招待所协会，缩写为 Y.H.A.；名词 youth 作定语修饰 hostels。\n**语法**：本句同样是省略句，省去 \"It's\"，专门用来解释前面缩写的全称；三个普通名词组合成一个专有组织名称，首字母大写。\n**课文背景**：青年招待所协会（YHA）是给外出旅行的年轻人提供廉价住宿的组织，价格便宜，很受学生和背包客欢迎。\n**整句意思**：就是青年招待所协会呀——专门给年轻人提供便宜住处的那种组织。"
   },
   {
    "en": "What else does he say?",
    "zh": "他还说了些什么？",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句：疑问词 + 助动词 does + 主语 + 动词原形。\n**词组**：what else「还有什么」，else 修饰疑问词 what。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，此处作 say 的宾语，问话语的内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "else": {
+     "zh": "别的、另外的（用于疑问词之后，表示\"除此之外还……\"）",
+     "pos": "adv.",
+     "ipa": "/els/"
+    },
+    "does": {
+     "zh": "（助动词 do 的第三人称单数形式，本身无实义，用于构成疑问句）",
+     "pos": "aux.",
+     "ipa": "/dʌz/"
+    },
+    "say": {
+     "zh": "说、讲到（此处指明信片上写的话）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    }
+   },
+   "explanation": "**重点单词**：else：别的、还；say：说。\n**短语**：What else = 还有什么、另外说什么。\n**语法**：一般现在时的特殊疑问句：疑问词 what else 放句首，助动词 does 提到主语 he 之前构成倒装；does 已体现第三人称单数，实义动词 say 用原形。\n**整句意思**：除了这个，他信里还写了些什么？"
   },
   {
    "en": "'I'll write a letter soon.",
    "zh": "我很快会写信的。",
    "words": {
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写，表示将要发生的事）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
     "write": {
-     "zh": "写",
+     "zh": "写（此指写信给家人）",
      "pos": "v.",
-     "ipa": "/ˈɹaɪt/"
+     "ipa": "/raɪt/"
+    },
+    "letter": {
+     "zh": "信、书信（通过邮局寄出的书面消息）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
     },
     "soon": {
-     "zh": "不久",
+     "zh": "不久、很快（表示从现在起过不了多久）",
      "pos": "adv.",
-     "ipa": "/ˈsun/"
+     "ipa": "/suːn/"
     }
    },
-   "explanation": "**语法**：I'll = I will，will + 动词原形构成一般将来时。\n**词组**：write a letter「写信」；soon「不久、很快」。"
+   "explanation": "**重点单词**：write：写；letter：信；soon：很快。\n**短语**：write a letter = 写信；I'll = I will。\n**语法**：I'll write 是一般将来时（will + 动词原形），表示对将来动作的承诺；soon 作时间状语放在句末，强调\"不久之后\"。\n**课文背景**：这是 Jimmy 明信片上的话。他在苏格兰旅行，时间匆忙，只能先寄一张明信片报平安，并承诺以后再正式写信回家。\n**整句意思**：我过不了多久就给家里写封正式的信。"
   },
   {
    "en": "I hope you all well.'",
    "zh": "祝你们大家身体都好。",
-   "words": {},
-   "explanation": "**句型**：I hope (that)...「我希望……」，从句中省略了 are（= you are all well）。\n**词组**：all「全体、都」，置于主语 you 之后。"
+   "words": {
+    "hope": {
+     "zh": "希望、祝愿（表达对某人某事的良好愿望）",
+     "pos": "v.",
+     "ipa": "/həʊp/"
+    },
+    "you": {
+     "zh": "你们（此处指全家人，复数含义）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "all": {
+     "zh": "大家、全体（放在 you 之后强调\"你们每一个人\"）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "well": {
+     "zh": "健康的、身体好的（此处是形容词作表语，指身体状况，不是副词\"好地\"）",
+     "pos": "adj.",
+     "ipa": "/wel/"
+    }
+   },
+   "explanation": "**重点单词**：hope：希望、祝愿；well：健康的（形容词）。\n**短语**：hope + (that) 宾语从句 = 希望……；you all = 你们大家。\n**语法**：hope 后接宾语从句，完整形式是 \"I hope (that) you are all well.\"，此处按口语化书信语言省略了 are；从句中 all 放在 you 之后作同位强调，well 作表语说明主语的状态。\n**整句意思**：希望你们全家老小个个都平安健康。"
   },
   {
    "en": "What?",
    "zh": "什么？",
-   "words": {},
-   "explanation": "**词组**：What?「什么？」没听清对方的话，请对方再说一遍。"
+   "words": {
+    "what": {
+     "zh": "什么（单独成句表示没听清，请对方再说一遍）",
+     "pos": "interj.",
+     "ipa": "/wɒt/"
+    }
+   },
+   "explanation": "**语法**：what 单独成句，表示没听清对方的话，要求再说一遍，读时用升调。\n**课文背景**：奶奶在听彭妮念吉米的明信片，因为声音太小没听清，所以问「什么？」。\n**整句意思**：你说什么？我没听清。"
   },
   {
    "en": "Speak up, Penny.",
    "zh": "彭妮，大声一点。",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形开头。\n**词组**：speak up「大声点说」。"
+   "words": {
+    "speak": {
+     "zh": "说话、讲（此指出声朗读）",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "up": {
+     "zh": "向上（此处引申为把声音提高）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "penny": {
+     "zh": "彭妮（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpeni/"
+    }
+   },
+   "explanation": "**短语**：speak up = 大声点说、提高音量（口语常用表达）。\n**语法**：祈使句，省略主语 you，表示请求；Penny 是呼语，用逗号与句子隔开。\n**整句意思**：彭妮，请念得大声一点。"
   },
   {
    "en": "I'm afraid I can't hear you.",
    "zh": "我可听不见你念的。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，从句作 afraid 的内容，that 省略。"
+   "words": {
+    "i'm": {
+     "zh": "我是（I am 的缩写）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "afraid": {
+     "zh": "恐怕、担心的（委婉用语，客气地说出不好的消息）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "hear": {
+     "zh": "听见（强调听到声音这个结果）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
+    },
+    "can't": {
+     "zh": "不能（can not 的缩写，情态动词否定式）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指你念的声音）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：恐怕；hear：强调「听见」的结果，listen 只强调「听」的动作，本句指听清声音，故用 hear。\n**短语**：I'm afraid = 恐怕（后常接从句，委婉地表达遗憾或不好的消息）。\n**语法**：I'm afraid 后是省略了 that 的宾语从句；can't 后接动词原形 hear，表示「不能听见」。\n**整句意思**：恐怕我听不见你念的声音。"
   },
   {
    "en": "He says he'll write a letter soon.",
    "zh": "他说他很快会写信的。",
    "words": {
-    "write": {
-     "zh": "写",
+    "says": {
+     "zh": "说（say 的第三人称单数，-ays 读 /ez/）",
      "pos": "v.",
-     "ipa": "/ˈɹaɪt/"
+     "ipa": "/sez/"
+    },
+    "he'll": {
+     "zh": "他将（he will 的缩写，表将来）",
+     "pos": "phr.",
+     "ipa": "/hiːl/"
+    },
+    "write": {
+     "zh": "写、写信（同音词 right「右边/正确的」）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
+    },
+    "letter": {
+     "zh": "信、书信",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
     },
     "soon": {
-     "zh": "不久",
+     "zh": "很快、不久（指不久的将来）",
      "pos": "adv.",
-     "ipa": "/ˈsun/"
+     "ipa": "/suːn/"
     }
    },
-   "explanation": "**句型**：间接引语：he'll = he will，从句作 says 的宾语。\n**语法**：转述时 I'll 变为 he'll。"
+   "explanation": "**重点单词**：says：说；write：写；letter：信；soon：很快。\n**短语**：write a letter = 写一封信。\n**语法**：says 后是省略 that 的宾语从句；主句用一般现在时，从句用 will 表示将来，这是转述他人话语的常用结构。\n**课文背景**：这句话是彭妮向奶奶转述吉米明信片上写的内容。\n**整句意思**：他说他很快就会给我们写信的。"
   },
   {
    "en": "He hopes we are all well.",
    "zh": "他祝我们大家身体好。",
-   "words": {},
-   "explanation": "**句型**：间接引语：从句作 hopes 的宾语，that 省略。\n**语法**：转述时人称 you 变为 we。"
+   "words": {
+    "hopes": {
+     "zh": "希望（hope 的第三人称单数，词尾 -s 读 /s/）",
+     "pos": "v.",
+     "ipa": "/həʊps/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "all": {
+     "zh": "都、全部（指我们每一个人）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "well": {
+     "zh": "身体好的、健康的（此处是形容词，指健康状况，不是副词「好地」）",
+     "pos": "adj.",
+     "ipa": "/wel/"
+    }
+   },
+   "explanation": "**重点单词**：hopes：希望；well 在本句是形容词，指「身体健康的」，不要误当作副词。\n**语法**：hopes 后省略 that，引导宾语从句 we are all well；all 作 we 的同位语，放在 be 动词 are 之后，表示「我们大家」。\n**整句意思**：他希望我们大家身体都健康。"
   },
   {
    "en": "'Love, Jimmy.'",
    "zh": "谨此问候，吉米。",
-   "words": {},
-   "explanation": "**词组**：Love, Jimmy「谨此问候，吉米」，信件或明信片结尾的署名套语。"
+   "words": {
+    "love": {
+     "zh": "爱你的（书信结尾的客套语，此处不是动词「爱」）",
+     "pos": "n.",
+     "ipa": "/lʌv/"
+    },
+    "jimmy": {
+     "zh": "吉米（男子名，专有名词，是信末署名）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɪmi/"
+    }
+   },
+   "explanation": "**重点单词**：love 在信末署名前不是动词，而是英文书信结尾的问候语，意为「爱你的／谨此问候」。\n**课文背景**：英文书信或明信片结尾常写 Love、Best wishes 等客套语，加逗号后署名；吉米在明信片末尾就这样向家人问候。\n**整句意思**：明信片末尾写着——爱你们的，吉米。"
   },
   {
    "en": "Is that all?",
    "zh": "就这些吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句；that 指代明信片上的内容。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，构成疑问句时提到句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that": {
+     "zh": "那、那个（指代刚提到的内容，这里指明信片上写的话）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "all": {
+     "zh": "全部、所有（此处指「全部内容」，暗示只有这么一点）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "is that all": {
+     "zh": "就这些吗？完了吗？（口语常用句，询问内容是否到此为止）",
+     "pos": "phr.",
+     "ipa": "/ɪz ðæt ɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：that：那个，指代信上写的内容；all：全部、所有，此处作表语指「就这些」。\n**语法**：一般疑问句，be 动词 is 提到主语 that 之前构成提问；that 指代前文谈论的内容（明信片上写的话），Is that all? 语气里带着「怎么这么少」的意外感。\n**整句意思**：就只有这么几句吗？没别的了？"
   },
   {
    "en": "He doesn't say very much, does he?",
    "zh": "他没写许多，是吗？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句：前句否定 doesn't say，后句用肯定 does he?「是吗？」"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数阳性代词，此处指明信片的写信人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "doesn't": {
+     "zh": "不、没（does not 的缩写，第三人称单数否定的助动词）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "say": {
+     "zh": "写、说（此处指明信片上「写着」，不是当面说话）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "very": {
+     "zh": "非常、很（加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "much": {
+     "zh": "许多、大量（此处指所写内容的量，作 say 的宾语）",
+     "pos": "pron.",
+     "ipa": "/mʌtʃ/"
+    },
+    "does he": {
+     "zh": "是吗？对吧？（附加疑问句尾，前半句为否定故用肯定提问）",
+     "pos": "phr.",
+     "ipa": "/dʌz hiː/"
+    }
+   },
+   "explanation": "**重点单词**：say：本句指「（卡片上）写着、写着说」，不是当面「说话」；much：许多，指写的内容多不多。\n**短语**：not ... very much = 不太多；does he = 是吗（反问尾句）。\n**语法**：反义疑问句（附加疑问句）：前半句 He doesn't say very much 是否定陈述，后半句须用肯定式 does he?，即「前否后肯」，说话人其实已知道答案，只是期待对方认同。\n**整句意思**：他没写多少内容，对吧？"
   },
   {
    "en": "He can't write very much on a card, Mum.",
    "zh": "在明信片上他写不了很多，妈妈。",
    "words": {
-    "write": {
-     "zh": "写",
+    "a": {
+     "zh": "一（张）（不定冠词，泛指任意一张卡片）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "can't": {
+     "zh": "不能、没法（can not 的缩写，表示没有条件做到）",
      "pos": "v.",
-     "ipa": "/ˈɹaɪt/"
+     "ipa": "/kɑːnt/"
+    },
+    "write": {
+     "zh": "写、书写（把字写在纸或卡片上）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
+    },
+    "on": {
+     "zh": "在……上面（表示字写在卡片的表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "card": {
-     "zh": "明信片",
+     "zh": "卡片、明信片（此处指 postcard，纸面空间很小）",
      "pos": "n.",
-     "ipa": "/ˈkɑɹd/"
+     "ipa": "/kɑːd/"
+    },
+    "very much": {
+     "zh": "很多、许多（强调数量或程度大）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈmʌtʃ/"
+    },
+    "Mum": {
+     "zh": "妈妈（英式英语对母亲的口语称呼，美式常拼作 Mom）",
+     "pos": "n.",
+     "ipa": "/mʌm/"
     }
    },
-   "explanation": "**语法**：情态动词的否定式 can't + 动词原形「不能写」。\n**词组**：on a card「在明信片上」。"
+   "explanation": "**重点单词**：card：本句指 postcard 明信片；can't = cannot，表示「写不了、没法写很多」。\n**短语**：write on a card = 在卡片上写字；very much = 很多。\n**语法**：情态动词 can't 后接动词原形 write，表示能力或可能——明信片地方小，自然「写不了很多」；介词 on 表示字写在卡片表面上，句首状语 on a card 说明地点，句尾 Mum 是呼语。\n**课文背景**：这是母子俩一起看明信片时的对话。明信片纸面有限，写信人往往只能寥寥数语报个平安，所以孩子用这句话解释为什么上面内容少。\n**整句意思**：明信片就那么一小块地方，他当然写不了多少啦，妈妈。"
   }
  ]
 }

@@ -4,137 +4,410 @@
   {
    "en": "Hello, Ken.",
    "zh": "你好，肯。",
-   "words": {},
-   "explanation": "**句型**：见面时的问候语，Hello 后直接称呼对方，人名用逗号隔开。"
+   "words": {
+    "hello": {
+     "zh": "你好、喂（常用的打招呼用语，语气友好）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "Ken": {
+     "zh": "肯（男子名，专有名词，本课对话人物之一）",
+     "pos": "n.",
+     "ipa": "/ken/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好；Ken：肯（人名）。\n**语法**：这是打招呼用语，人名 Ken 作称呼语放在句末，用逗号与问候语隔开。\n**课文背景**：本句出自《新概念英语》第一册第85课《Paris in the spring》，George 和 Ken 是两位朋友，对话围绕刚看过的电影展开。\n**整句意思**：你好呀，肯。"
   },
   {
    "en": "Hi, George.",
    "zh": "你好，乔治。",
-   "words": {},
-   "explanation": "**句型**：Hi 与 Hello 同为问候语，但更随意、口语化；人名 George 为称呼语，用逗号隔开。"
+   "words": {
+    "hi": {
+     "zh": "嗨、你好（比 hello 更随意的打招呼用语，多用于熟人朋友之间）",
+     "pos": "interj.",
+     "ipa": "/haɪ/"
+    },
+    "George": {
+     "zh": "乔治（男子名，专有名词，本课对话人物之一）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：hi：嗨（熟人之间的随口问候）；George：乔治（人名）。\n**语法**：hi 是比 hello 更轻松随意的问候语；George 作称呼语，用逗号与 hi 分开。\n**课文背景**：本课采用对话形式练习现在完成时，Ken 回应 George 的问候，两人接着聊起看电影的事。\n**整句意思**：嗨，乔治。"
   },
   {
    "en": "Have you just been to the cinema?",
    "zh": "你刚去过电影院吗？",
    "words": {
+    "have": {
+     "zh": "（助动词，与过去分词连用构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调动作发生不久，常放在完成时助动词之后）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "been": {
+     "zh": "到过、去过（be 的过去分词，have been to 表示“去过某地且人已回来”）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "to": {
+     "zh": "到、去（been to 表示去过的地点）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "（定冠词，特指双方都知道的那个电影院）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "cinema": {
-     "zh": "电影院",
+     "zh": "电影院（放映电影的场所）",
      "pos": "n.",
      "ipa": "/ˈsɪnəmə/"
     }
    },
-   "explanation": "**句型**：现在完成时的一般疑问句：Have + 主语 + 过去分词。\n**词组**：have been to + 地点「去过某地」（人已经回来）；just「刚刚」，置于助动词与过去分词之间。"
+   "explanation": "**重点单词**：just：刚刚；been：去过；cinema：电影院。\n**短语**：have been to + 地点 = 曾去过某地（人已回来），注意与 have gone to「去了某地（人还没回来）」相区别。\n**语法**：这是现在完成时的一般疑问句，结构为 Have + 主语 + 过去分词？just 须放在 have 和 been 之间，表示“刚刚”。\n**课文背景**：这是本课对话的开头，George 猜测 Ken 刚从电影院回来，由此引出关于电影《巴黎之春》的谈话。\n**整句意思**：你是不是刚看完电影回来呀？"
   },
   {
    "en": "Yes, I have.",
    "zh": "是的，我刚去过。",
-   "words": {},
-   "explanation": "**语法**：现在完成时的简略回答，用 Yes, 主语 + have 代替完整句子，避免重复。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答的用语）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词，任何时候都要大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "（助动词，此处代替问句中的整个 have been to the cinema 部分）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；have：此处是助动词，代表前面问句里的完整动作“去过”。\n**语法**：这是现在完成时的简短肯定回答，完整说法是「Yes, I have just been to the cinema.」，口语中用 have 代替后面整个部分以避免重复。\n**整句意思**：对呀，我刚去看过了。"
   },
   {
    "en": "What's on?",
    "zh": "上映什么片子？",
-   "words": {},
-   "explanation": "**句型**：What's = What is；on 为副词，作表语。\n**词组**：What's on?「上映什么片子？」用于询问电影院、剧院正在上演什么。"
+   "words": {
+    "what's": {
+     "zh": "……是什么（what is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "on": {
+     "zh": "上映、放映中（此处 on 不指“在……上面”，而表示电影正在上演）",
+     "pos": "adv.",
+     "ipa": "/ɒn/"
+    }
+   },
+   "explanation": "**重点单词**：on：本句中不是介词“在……上面”，而是表示“上映、上演”。\n**短语**：be on = （电影、戏剧等）上映、上演；What's on? = “上映什么片子？”是询问正在放映什么节目的常用口语。\n**语法**：What's on 是 What is on 的缩写，what 作主语，is 是系动词，on 作表语说明正在进行的状态。\n**整句意思**：现在放的是什么电影呀？"
   },
   {
    "en": "'Paris in the spring'.",
    "zh": "「巴黎之春」。",
    "words": {
-    "paris": {
-     "zh": "巴黎",
+    "Paris": {
+     "zh": "巴黎（法国首都，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹɪs/"
+     "ipa": "/ˈpærɪs/"
+    },
+    "in": {
+     "zh": "在（用于季节/时间前，in the spring 即“在春天”）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "（定冠词，季节 spring 前常与 in 连用构成 in the spring）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spring": {
+     "zh": "春天、春季（一年中的第一个季节；spring 还可指“泉水”“弹簧”）",
+     "pos": "n.",
+     "ipa": "/sprɪŋ/"
     }
    },
-   "explanation": "**句型**：省略回答，只说出片名即可。\n**词组**：in the spring「在春天」，英式英语季节前常用 the；这里作 Paris 的后置定语。"
+   "explanation": "**重点单词**：Paris：巴黎；spring：春天。\n**短语**：in the spring = 在春天（泛指季节时用 in，如 in spring / in the spring）。\n**语法**：这是一部电影片名，用引号括起；Paris 是专有名词，前面不加冠词；片名中省略了系动词 is，完整可理解为 Paris in the spring（巴黎的春天）。\n**课文背景**：《巴黎之春》是本课对话提到的电影名，春日巴黎的美景是文艺作品常用的浪漫意象；这是一部老片子，后文 George 说自己去年就在电视上看过了。\n**整句意思**：（放的电影是）《巴黎之春》。"
   },
   {
    "en": "Oh, I've already seen it. I saw it on television last year.",
    "zh": "噢，我已看过了。我是去年在电视上看的。",
-   "words": {},
-   "explanation": "**语法**：前句用现在完成时，强调「已经看过」这一结果；后句有明确的过去时间 last year，所以用一般过去时 saw。\n**词组**：already「已经」，用于完成时的肯定句；on television「在电视上」。"
+   "words": {
+    "oh": {
+     "zh": "哦、噢（表示惊讶或应答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/əʊ/"
+    },
+    "already": {
+     "zh": "已经（常用于完成时，表示动作早就完成）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "seen": {
+     "zh": "看过（see 的过去分词，指看过这部电影）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "on": {
+     "zh": "在……上；通过（on television 指通过电视观看）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "television": {
+     "zh": "电视、电视机（此指电视播映）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    },
+    "last year": {
+     "zh": "去年（明确的过去时间，要求句子用过去时）",
+     "pos": "phr.",
+     "ipa": "/ˌlɑːst ˈjɪə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：already：已经；seen：看过（see 的过去分词）；television：电视；last year：去年。\n**短语**：on television = 在电视上（通过电视节目观看）；I've already seen = 我已经看过；last year = 去年。\n**语法**：第一句 I've seen 是现在完成时（have + 过去分词），强调\"看\"这个经历早已完成；第二句因带有明确过去时间 last year，必须换成一般过去时 saw——完成时不能与具体的过去时间状语连用，这正是两句时态切换的关键。\n**整句意思**：哦，这部片子我早就看过了，去年就在电视上看的。"
   },
   {
    "en": "It's an old film, but it's very good.",
    "zh": "这是老部片子，但很好。",
    "words": {
+    "old": {
+     "zh": "老的、旧的（此指影片年代久、上映很久了）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
     "film": {
-     "zh": "电影",
+     "zh": "电影、影片（英式英语常用，相当于美式 movie）",
      "pos": "n.",
-     "ipa": "/ˈfɪlm/"
+     "ipa": "/fɪlm/"
+    },
+    "but": {
+     "zh": "但是、可是（连接两个意思相对的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词，表示程度高）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "good": {
+     "zh": "好的、不错的（指影片质量好）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
     }
    },
-   "explanation": "**句型**：but 连接两个分句，表示转折；两个 it 都指代这部影片。\n**词组**：very 修饰形容词 good，加强程度。"
+   "explanation": "**重点单词**：film：电影；old：老的；but：但是（表转折）；good：好的。\n**短语**：an old film = 一部老片子；very good = 很不错。\n**语法**：but 连接两个并列分句，前句说片子旧，后句夸质量好，形成转折；it's = it is，两句都是\"主语 + 系动词 + 表语\"的主系表结构。\n**整句意思**：虽然是部老片子，不过拍得很不错。"
   },
   {
    "en": "Paris is a beautiful city.",
    "zh": "巴黎是座美丽的城市。",
    "words": {
-    "paris": {
-     "zh": "巴黎",
+    "Paris": {
+     "zh": "巴黎（法国首都，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹɪs/"
+     "ipa": "/ˈpærɪs/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式，用于主系表结构）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（座），不定冠词，泛指众多城市中的一座",
+     "pos": "art.",
+     "ipa": "/ə/"
     },
     "beautiful": {
-     "zh": "漂亮的",
+     "zh": "美丽的、漂亮的（形容景色或事物好看）",
      "pos": "adj.",
-     "ipa": "/ˈbjutəfəl/"
+     "ipa": "/ˈbjuːtɪfl/"
     },
     "city": {
-     "zh": "城市",
+     "zh": "城市（指规模较大的都市）",
      "pos": "n.",
      "ipa": "/ˈsɪti/"
     }
    },
-   "explanation": "**句型**：主系表结构：主语 + is + a + 形容词 + 名词，说明主语是什么。"
+   "explanation": "**重点单词**：Paris：巴黎；beautiful：美丽的；city：城市。\n**短语**：a beautiful city = 一座美丽的城市。\n**语法**：主系表结构 Paris is...；a beautiful city 的语序为\"不定冠词 a → 形容词 beautiful → 名词 city\"，形容词必须紧跟名词之前。\n**课文背景**：巴黎是法国首都，以塞纳河、埃菲尔铁塔等景观闻名，本课两人正是围绕电影《巴黎之春》谈论这座城市。\n**整句意思**：巴黎可是一座非常漂亮的城市。"
   },
   {
    "en": "I've never been there. Have you ever been there, Ken?",
    "zh": "我从未去过。肯，你去过吗？",
    "words": {
     "never": {
-     "zh": "从来没有",
+     "zh": "从未、从不（本身含否定意义，句中不再加 not）",
      "pos": "adv.",
-     "ipa": "/ˈnɛvɚ/"
+     "ipa": "/ˈnevə(r)/"
+    },
+    "been": {
+     "zh": "到过、去过（be 的过去分词，have been there 表示去过某地的经历）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "there": {
+     "zh": "那里、那儿（指代巴黎，避免重复地名）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "have": {
+     "zh": "（助动词）无实义，与过去分词 been 连用构成完成时",
+     "pos": "v.",
+     "ipa": "/həv/"
     },
     "ever": {
-     "zh": "在任何时候",
+     "zh": "曾经（用于疑问句，询问到目前为止的经历）",
      "pos": "adv.",
-     "ipa": "/ˈɛvɚ/"
+     "ipa": "/ˈevə(r)/"
+    },
+    "Ken": {
+     "zh": "肯（男子名，句尾作呼语）",
+     "pos": "n.",
+     "ipa": "/ken/"
     }
    },
-   "explanation": "**语法**：never「从未」用于否定陈述，ever「曾经」用于疑问，两者常与现在完成时连用。\n**词组**：have been there「去过那里」，there 代替 Paris；句末 Ken 为称呼语。"
+   "explanation": "**重点单词**：never：从未（自带否定）；been：去/到过；ever：曾经。\n**短语**：have been there = 去过那里；Have you ever been...? = 你曾去过……吗？\n**语法**：两句均为现在完成时（have + been），表示\"去过某地\"的人生经历；never 使第一句成为否定句且不再加 not；第二句变一般疑问句时把 Have 提到主语 you 之前；句尾的 Ken 是呼语，用逗号与主句隔开。\n**整句意思**：我压根没去过那里。肯，你去过没有？"
   },
   {
    "en": "Yes, I have. I was there in April.",
    "zh": "是的，我去过。4月份我在那儿。",
-   "words": {},
-   "explanation": "**语法**：in April 指过去的具体时间，所以后句用一般过去时 was。\n**词组**：in + 月份「在……月」。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（肯定回答的开头词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "have": {
+     "zh": "（助动词）简短回答时保留它，Yes, I have = 是的，我去过",
+     "pos": "v.",
+     "ipa": "/həv/"
+    },
+    "was": {
+     "zh": "是、待在（be 的过去式，说明过去某时在某地）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "there": {
+     "zh": "那里（指巴黎）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "in": {
+     "zh": "在（用于月份、年份等时间段之前）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "April": {
+     "zh": "四月（一年中的第四个月，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈeɪprəl/"
+    }
+   },
+   "explanation": "**重点单词**：Yes, I have：是的，我去过；was：在/待（be 的过去式）；April：四月。\n**短语**：in April = 在四月（月份前用介词 in）。\n**语法**：Yes, I have. 是对 Have you ever been there? 的简短回答，只需重复助动词 have；第二句因带有具体过去时间 in April，须用一般过去时 was，不能用完成时。\n**整句意思**：去过了呀，四月的时候我还正好在那儿待过。"
   },
   {
    "en": "Paris in the spring, eh?",
    "zh": "那是巴黎之春，是吗？",
    "words": {
-    "paris": {
-     "zh": "巴黎",
+    "Paris": {
+     "zh": "巴黎（法国首都，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹɪs/"
+     "ipa": "/ˈpærɪs/"
+    },
+    "in": {
+     "zh": "在（表示季节、时间）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "定冠词，特指春天这个季节",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "spring": {
+     "zh": "春天、春季（一年中的第一个季节）",
+     "pos": "n.",
+     "ipa": "/sprɪŋ/"
+    },
+    "eh": {
+     "zh": "嗯、是吧（句尾语气词，表示感叹并征求对方认同）",
+     "pos": "interj.",
+     "ipa": "/eɪ/"
     }
    },
-   "explanation": "**句型**：省略句，承接对方的话（肯 4 月在巴黎，正值春天），并呼应前面的片名；句尾加 eh「是吗？」，表示带着感慨的反问。"
+   "explanation": "**重点单词**：spring：春天；eh：是吧（句尾语气词，寻求对方认同）。\n**短语**：in the spring = 在春天；Paris in the spring = 春天的巴黎。\n**语法**：省略句，补全后相当于 Paris in the spring is beautiful, isn't it?；介词短语 in the spring 作后置定语修饰 Paris；句尾用 eh 收束，变成随口的感叹加反问。\n**课文背景**：《Paris in the Spring（巴黎之春）》正是本课那部老电影的名字，说话人回味片名，感叹春天的巴黎想必美极了。\n**整句意思**：春天的巴黎，肯定美得很哪，你说是不是？"
   },
   {
    "en": "It was spring, but the weather was awful. It rained all the time.",
    "zh": "是春天，但天气太糟了。一直在下雨。",
-   "words": {},
-   "explanation": "**语法**：叙述当时的情况，用一般过去时 was、rained；两个 It 都是谈论季节、天气的虚主语（无人称代词），不指代具体事物。\n**词组**：all the time「一直、始终」；but 表示转折。"
+   "words": {
+    "spring": {
+     "zh": "春天、春季（一年中的第一个季节）",
+     "pos": "n.",
+     "ipa": "/sprɪŋ/"
+    },
+    "but": {
+     "zh": "但是（连接两个相反、相对的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "weather": {
+     "zh": "天气（某地某段时间的阴晴冷暖状况，通常与 the 连用）",
+     "pos": "n.",
+     "ipa": "/ˈweðə/"
+    },
+    "awful": {
+     "zh": "糟糕的、极坏的（令人不快、难受）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːfl/"
+    },
+    "rained": {
+     "zh": "下雨（rain 的过去式，指下了雨）",
+     "pos": "v.",
+     "ipa": "/reɪnd/"
+    },
+    "all the time": {
+     "zh": "一直、始终（不停地，强调动作持续不断）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ðə taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：spring：春天；weather：天气；awful：糟糕的；rained：下雨（过去式）。\n**短语**：all the time = 一直、不停地，放在句末强调持续；the weather = 泛指天气时习惯加定冠词 the。\n**语法**：was 和 rained 均为一般过去时，描述过去一段时间的天气状况；It rained 中的 it 是无人称代词，专门用来指天气；but 连接转折，表示「是春天却天气很差」。\n**整句意思**：明明是春天，天气却坏透了，雨下个没完。"
   },
   {
    "en": "Just like London.",
    "zh": "就像伦敦一样。",
-   "words": {},
-   "explanation": "**句型**：省略句，完整形式为 It's just like London.\n**词组**：like「像……一样」；just「简直、正好」，加强语气。"
+   "words": {
+    "just": {
+     "zh": "正好、简直就是（加强语气的副词，相当于 exactly）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "like": {
+     "zh": "像、如同（此处是介词，后接名词；不是动词「喜欢」）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    },
+    "just like": {
+     "zh": "就像……一样（固定搭配，用于比较相似之处）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst laɪk/"
+    }
+   },
+   "explanation": "**短语**：just like + 名词 = 就像……一样、正如；like 在此是介词，后接名词 London，不是动词「喜欢」。\n**语法**：省略句，补全为 It was just like London.，口语中承前省略主语和 be 动词，避免重复，使表达简洁有力。\n**课文背景**：伦敦以多雨多雾的阴沉天气闻名，这句话是承接上文「春天下雨不停」的调侃——这天气简直和伦敦一个样。\n**整句意思**：跟伦敦一个样，老是阴雨连绵。"
   }
  ]
 }

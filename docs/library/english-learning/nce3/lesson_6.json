@@ -5,191 +5,628 @@
    "en": "The expensive shops in a famous arcade near Piccadilly were just \"opening\".",
    "zh": "皮卡迪利大街附近的一条著名拱廊街道上，几家高档商店刚刚开始营业。",
    "words": {
-    "arcade": {
-     "zh": "有拱廊的街道（两旁常设商店）",
-     "pos": "n.",
-     "ipa": "/ɑɹkˈeɪd/"
+    "expensive": {
+     "zh": "高档的、昂贵的（价格高，面向富裕顾客）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
     },
-    "piccadilly": {
-     "zh": "皮卡迪利大街",
+    "shops": {
+     "zh": "商店（shop 的复数，指几家店铺）",
      "pos": "n.",
-     "ipa": "/ˈpɪkədˌɪli/"
+     "ipa": "/ʃɒps/"
+    },
+    "famous": {
+     "zh": "著名的、有名的（广为人知的）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "arcade": {
+     "zh": "拱廊街道（带顶棚、两侧开满店铺的商业街）",
+     "pos": "n.",
+     "ipa": "/ɑːˈkeɪd/"
+    },
+    "near": {
+     "zh": "在……附近（表示地理位置靠近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "Piccadilly": {
+     "zh": "皮卡迪利大街（伦敦市中心著名繁华街道，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌpɪkəˈdɪli/"
+    },
+    "opening": {
+     "zh": "开门、开始营业（open 的现在分词，此处指商店开始营业）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənɪŋ/"
+    },
+    "just": {
+     "zh": "刚刚、正好（强调时间点）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
     }
    },
-   "explanation": "**语法**：过去进行时 were opening，表示当时正处于开始营业的时刻；opening 加引号表示「开始营业」这一动作。\n**词组**：near Piccadilly「在皮卡迪利附近」，作 arcade 的后置定语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **smash-and-grab** (n.) 砸橱窗抢劫"
+   "explanation": "**重点单词**：arcade：拱廊街道；expensive：高档昂贵的；opening：开始营业；just：刚刚。\n**短语**：near Piccadilly = 在皮卡迪利大街附近；in a famous arcade = 在一条著名拱廊街上。\n**语法**：were just \"opening\" 是过去进行时，表示过去某一时刻正在进行的动作；opening 加引号是一种生动写法，把开店营业描绘成正在展开的动作。\n**课文背景**：这条著名拱廊街指伦敦皮卡迪利大街附近的伯灵顿拱廊，是历史悠久的高档购物街，汇聚众多珠宝店铺。\n**整句意思**：离皮卡迪利大街不远的著名拱廊街上，几家价格昂贵的店铺正\"开门迎客\"。"
   },
   {
    "en": "At this time of the morning, the arcade was almost empty.",
    "zh": "在早晨的这个时候，拱廊街上几乎空无一人。",
    "words": {
-    "arcade": {
-     "zh": "有拱廊的街道（两旁常设商店）",
+    "time": {
+     "zh": "时候、时刻（指一天中的某个时间点）",
      "pos": "n.",
-     "ipa": "/ɑɹkˈeɪd/"
+     "ipa": "/taɪm/"
+    },
+    "morning": {
+     "zh": "早晨、上午（日出后到中午前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "arcade": {
+     "zh": "拱廊街道（两侧店铺、带顶棚的商业通道）",
+     "pos": "n.",
+     "ipa": "/ɑːˈkeɪd/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（程度接近但未完全达到）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "empty": {
+     "zh": "空的、空无一人的（里面没有人或东西）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
     }
    },
-   "explanation": "**句型**：主系表结构，almost 修饰 empty。\n**词组**：at this time of...「在……的这个时分」。"
+   "explanation": "**重点单词**：almost：几乎；empty：空无一人的。\n**短语**：at this time of the morning = 在早晨的这个时候，介词 at 用于具体时刻。\n**语法**：was empty 是\"系动词 + 形容词\"结构，empty 作表语描述拱廊街当时的状态，描绘清晨店铺尚未迎客的冷清景象。\n**整句意思**：清晨这个时段，拱廊街里几乎见不到人影。"
   },
   {
    "en": "Mr. Taylor, the owner of a jewellery shop was admiring a new display.",
    "zh": "珠宝店主泰勒先生正在欣赏新布置的橱窗。",
    "words": {
+    "owner": {
+     "zh": "主人、店主（拥有某物或某店铺的人）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnə/"
+    },
     "jewellery": {
-     "zh": "珠宝（总称）",
+     "zh": "珠宝、首饰（英式拼写，美式写作 jewelry）",
      "pos": "n.",
      "ipa": "/ˈdʒuːəlri/"
+    },
+    "shop": {
+     "zh": "商店、店铺（进行买卖的场所）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "admiring": {
+     "zh": "欣赏、观赏（admire 的现在分词，带着喜爱之情看）",
+     "pos": "v.",
+     "ipa": "/ədˈmaɪərɪŋ/"
+    },
+    "display": {
+     "zh": "陈列、展示（此处指商店橱窗里的陈列布置）",
+     "pos": "n.",
+     "ipa": "/dɪˈspleɪ/"
     }
    },
-   "explanation": "**句型**：the owner of a jewellery shop 是 Mr. Taylor 的同位语；过去进行时 was admiring，描述当时正在进行的动作。\n**词组**：admire a display「欣赏橱窗陈列」。"
+   "explanation": "**重点单词**：owner：店主；admiring：欣赏；display：橱窗陈列。\n**短语**：the owner of a jewellery shop = 一家珠宝店的店主，of 表示所属关系。\n**语法**：\"the owner of a jewellery shop\" 是 Mr. Taylor 的同位语，补充说明他的身份；was admiring 为过去进行时，表示当时正在进行的动作。\n**整句意思**：珠宝店老板泰勒先生正站在那儿，兴致勃勃地端详着新布置好的橱窗。"
   },
   {
    "en": "Two of his assistants had been working busily since eight o'clock and had only just finished.",
    "zh": "他手下两名店员从早上8点就开始忙碌，这时刚刚布置完毕。",
-   "words": {},
-   "explanation": "**语法**：had been working 为过去完成进行时，与 since eight o'clock 连用，表示到过去某时为止一直在进行的动作；had only just finished 为过去完成时，表示刚刚完成。\n**词组**：since + 时间点「自……以来」；only just「刚刚」。"
+   "words": {
+    "two": {
+     "zh": "二、两个（基数词，修饰可数名词复数）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "assistants": {
+     "zh": "助手、店员（assistant 的复数，此处指店里的帮工）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənts/"
+    },
+    "had been working": {
+     "zh": "一直不停地工作（过去完成进行时，强调动作的持续性）",
+     "pos": "phr.",
+     "ipa": "/həd biːn ˈwɜːkɪŋ/"
+    },
+    "busily": {
+     "zh": "忙碌地（busy 的副词形式，指干劲十足地做事）",
+     "pos": "adv.",
+     "ipa": "/ˈbɪzɪli/"
+    },
+    "since": {
+     "zh": "自从（引导时间起点，常与完成时态连用）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "o'clock": {
+     "zh": "……点钟（用于整点时间，如 eight o'clock 八点钟）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    },
+    "finished": {
+     "zh": "完成、做完（finish 的过去分词，指工作收尾结束）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    }
+   },
+   "explanation": "**重点单词**：assistants：店员、助手；busily：忙碌地；finished：完成。\n**短语**：since eight o'clock = 从八点钟起；only just finished = 刚刚才做完，only just 强调时间之近。\n**语法**：had been working 是过去完成进行时，表示动作从过去某一点（八点）开始一直持续到过去的另一时刻；had finished 是过去完成时，表明\"完成\"发生在泰勒先生欣赏橱窗之前，体现\"过去的过去\"。\n**整句意思**：他的两名店员从早上八点起就一直忙个不停，到这时才刚刚把活干完。"
   },
   {
    "en": "Diamond necklaces and rings had been beautifully arranged on a background of black velvet.",
    "zh": "钻石项链、戒指漂亮地陈列在黑色丝绒上面。",
    "words": {
-    "necklaces": {
-     "zh": "项链",
+    "diamond": {
+     "zh": "钻石（坚硬名贵的宝石，常用于首饰）",
      "pos": "n.",
-     "ipa": "/ˈnɛkləs/"
+     "ipa": "/ˈdaɪəmənd/"
+    },
+    "necklaces": {
+     "zh": "项链（necklace 的复数，戴在颈上的首饰）",
+     "pos": "n.",
+     "ipa": "/ˈnekləsɪz/"
     },
     "rings": {
-     "zh": "戒指",
+     "zh": "戒指（ring 的复数，戴在手指上的首饰）",
      "pos": "n.",
-     "ipa": "/ˈɹɪŋ/"
+     "ipa": "/rɪŋz/"
+    },
+    "beautifully": {
+     "zh": "漂亮地、精美地（beautiful 的副词，修饰摆放的方式）",
+     "pos": "adv.",
+     "ipa": "/ˈbjuːtɪfli/"
+    },
+    "arranged": {
+     "zh": "布置、陈列（arrange 的过去分词，指精心摆放物品）",
+     "pos": "v.",
+     "ipa": "/əˈreɪndʒd/"
     },
     "background": {
-     "zh": "背景",
+     "zh": "背景、底衬（衬托主体物品的底层）",
      "pos": "n.",
-     "ipa": "/ˈbækɡɹˌaʊnd/"
+     "ipa": "/ˈbækɡraʊnd/"
     },
     "velvet": {
-     "zh": "天鹅绒，丝绒",
+     "zh": "丝绒、天鹅绒（质地柔软、光泽细腻的织物）",
      "pos": "n.",
-     "ipa": "/ˈvɛlvət/"
+     "ipa": "/ˈvelvɪt/"
     }
    },
-   "explanation": "**语法**：had been arranged 为过去完成时的被动语态，表示先于过去某时已完成的动作。\n**词组**：a background of「以……为衬底」。"
+   "explanation": "**重点单词**：arranged：布置、陈列；velvet：丝绒；background：底衬、背景。\n**短语**：a background of black velvet = 黑色丝绒底衬，of 表示材质；on a background of... = 陈列在……的底子上。\n**语法**：had been arranged 是过去完成时的被动语态，主语 necklaces and rings 是被摆放的对象；动作发生在泰勒先生欣赏之前，属于\"过去的过去\"；beautifully 是副词，修饰 arranged，说明陈列之精美。\n**整句意思**：钻石项链和戒指早已被精心摆好，衬在黑丝绒的底面上，显得格外华美。"
   },
   {
    "en": "After gazing at the display for several minutes, Mr. Taylor went back into his shop.",
    "zh": "泰勒先生站在橱窗外凝神欣赏了几分钟就回到了店里。",
-   "words": {},
-   "explanation": "**语法**：after 为介词，后接动名词短语 gazing...，表示「在……之后」。\n**词组**：gaze at「凝视」；go back into「回到……里」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（介词，后接动名词表示先后顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "gazing": {
+     "zh": "凝视、凝望（gaze 的现在分词，指长时间专注地看）",
+     "pos": "v.",
+     "ipa": "/ˈɡeɪzɪŋ/"
+    },
+    "display": {
+     "zh": "陈列、橱窗展示（商店为吸引顾客布置的展品）",
+     "pos": "n.",
+     "ipa": "/dɪˈspleɪ/"
+    },
+    "several": {
+     "zh": "几个、数个（不确定数目，通常指三至七个）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "went back": {
+     "zh": "回去、返回（go back 的过去式，指回到原来的地方）",
+     "pos": "phr.",
+     "ipa": "/went bæk/"
+    }
+   },
+   "explanation": "**重点单词**：gazing：凝视、专注地看；several：几个；went back：回去。\n**短语**：gaze at... = 凝视着……；for several minutes = 长达几分钟；go back into... = 回到……里面。\n**语法**：After gazing at the display for several minutes 是\"介词 after + 动名词短语\"作时间状语，其逻辑主语与主句主语 Mr. Taylor 一致；for + 时间段表示动作持续的长短；went back 是 go back 的一般过去式。\n**整句意思**：对着橱窗凝神观赏了好几分钟之后，泰勒先生才转身回到自己的店里。"
   },
   {
    "en": "The silence was suddenly broken when a large car, with its headlights on and its horn blaring, roared down the arcade.",
    "zh": "宁静突然被打破，一辆大轿车亮着前灯，响着喇叭，呼啸着冲进了拱廊街。",
    "words": {
-    "headlights": {
-     "zh": "（汽车等）前灯",
+    "silence": {
+     "zh": "寂静、宁静（一点声音都没有的安静状态）",
      "pos": "n.",
-     "ipa": "/ˈhɛdlˌaɪt/"
+     "ipa": "/ˈsaɪləns/"
+    },
+    "broken": {
+     "zh": "被打破、被打断（break 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈbrəʊkən/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句的连词）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "headlights": {
+     "zh": "车前灯、大灯（headlight 的复数，指汽车前面的照明灯）",
+     "pos": "n.",
+     "ipa": "/ˈhedlaɪts/"
+    },
+    "horn": {
+     "zh": "喇叭、喇叭筒（汽车上按响的鸣笛装置）",
+     "pos": "n.",
+     "ipa": "/hɔːn/"
     },
     "blaring": {
-     "zh": "发嘟嗜声，吼叫",
+     "zh": "发出响亮刺耳的声音（blare 的现在分词，指喇叭大响不止）",
      "pos": "v.",
-     "ipa": "/ˈblɛɹ/"
+     "ipa": "/ˈbleərɪŋ/"
+    },
+    "roared": {
+     "zh": "呼啸、轰鸣着疾驰（roar 的过去式，指车吼叫着快速冲过）",
+     "pos": "v.",
+     "ipa": "/rɔːd/"
     },
     "arcade": {
-     "zh": "有拱廊的街道（两旁常设商店）",
+     "zh": "拱廊街（两侧开满商店、顶部有拱顶的商业街）",
      "pos": "n.",
-     "ipa": "/ɑɹkˈeɪd/"
+     "ipa": "/ɑːˈkeɪd/"
     }
    },
-   "explanation": "**句型**：主句为被动语态 was broken；when 引导时间状语从句；with its headlights on and its horn blaring 为 with 复合结构，作 car 的定语（名词 + 副词 / 现在分词）。\n**词组**：with + 名词 + on / doing「……亮着、响着」；roar down「呼啸着驶过」。"
+   "explanation": "**重点单词**：silence：宁静；broken：被打破；roared：呼啸而过；arcade：拱廊街。\n**短语**：with its headlights on = 车灯亮着；with its horn blaring = 喇叭响个不停；roared down the arcade = 呼啸着冲进拱廊街。\n**语法**：was broken 是一般过去时被动语态「宁静被打破」。with its headlights on and its horn blaring 是 with 复合结构（with+名词+介词/现在分词），插在句中描绘这辆车的状态。when 引导时间状语从句，说明宁静是何时被打破的。\n**整句意思**：宁静猛地被一阵巨响打破——一辆大轿车开着大灯、按着喇叭呼啸着冲进了拱廊街。"
   },
   {
    "en": "It came to a stop outside the jeweller's.",
    "zh": "在珠宝店门口停了下来。",
-   "words": {},
-   "explanation": "**句型**：came to a stop「停了下来」；jeweller's 后省略 shop，所有格表示店铺。\n**词组**：come to a stop「停下」；the jeweller's「珠宝店」。"
+   "words": {
+    "it": {
+     "zh": "它（代指上句那辆大轿车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "came": {
+     "zh": "来、来到（come 的过去式，此处指车开过来）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "stop": {
+     "zh": "停止、停车（此处作名词，a stop 指「一次停住」的动作）",
+     "pos": "n.",
+     "ipa": "/stɒp/"
+    },
+    "outside": {
+     "zh": "在……外面（表示位置的介词）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "jeweller's": {
+     "zh": "珠宝店（jeweller's 后省略了 shop，用名词所有格指店铺）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːələz/"
+    }
+   },
+   "explanation": "**重点单词**：came to a stop：停了下来；jeweller's：珠宝店。\n**短语**：come to a stop = 停住、刹住；the jeweller's = 珠宝店（名词所有格后省略了 shop）。\n**语法**：stop 在本句不是动词而是名词，a stop 表示「一次停住」的动作；outside 是介词，后接地点 the jeweller's 作状语。\n**整句意思**：那辆大轿车一路开到珠宝店门口才停住。"
   },
   {
    "en": "One man stayed at the wheel while two others with black stocking over their faces jumped out and smashed the window of the shop with iron bars.",
    "zh": "一人留在驾驶座上，另外两个用黑色长筒丝袜蒙面的人跳下车来。他们用铁棒把商店橱窗的玻璃砸碎。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句，表示主句与从句的动作同时发生，此处兼有对比意味（「而」）；with black stocking over their faces 作 two others 的后置定语；jumped out 与 smashed 由 and 并列。\n**词组**：at the wheel「在驾驶座上」；jump out「跳下车」。"
+   "words": {
+    "stayed": {
+     "zh": "留下、留在（stay 的过去式，指没有下车）",
+     "pos": "v.",
+     "ipa": "/steɪd/"
+    },
+    "wheel": {
+     "zh": "方向盘、车轮（at the wheel 指坐在驾驶座上掌舵）",
+     "pos": "n.",
+     "ipa": "/wiːl/"
+    },
+    "while": {
+     "zh": "而、与此同时（连接同时发生或相对照的两个动作）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "others": {
+     "zh": "另外的人、其余的人（other 的复数代词用法，指另外两个同伙）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
+    },
+    "stocking": {
+     "zh": "长筒袜（此处指套在头上用来蒙面的长筒丝袜）",
+     "pos": "n.",
+     "ipa": "/ˈstɒkɪŋ/"
+    },
+    "over": {
+     "zh": "覆盖在……上面（指丝袜罩在脸上）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "jumped": {
+     "zh": "跳、跳下（jump 的过去式，指从车上跳下来）",
+     "pos": "v.",
+     "ipa": "/dʒʌmpt/"
+    },
+    "smashed": {
+     "zh": "砸碎、猛力击碎（smash 的过去式，指把玻璃砸得粉碎）",
+     "pos": "v.",
+     "ipa": "/smæʃt/"
+    },
+    "iron bars": {
+     "zh": "铁棒、铁条（iron 铁质，bars 棍棒，抢劫时用来砸橱窗的工具）",
+     "pos": "phr.",
+     "ipa": "/ˈaɪən bɑːz/"
+    }
+   },
+   "explanation": "**重点单词**：stayed：留在；wheel：方向盘；smashed：砸碎；iron bars：铁棒。\n**短语**：at the wheel = 在驾驶座上；jumped out = 跳下车；with black stocking over their faces = 用黑丝袜蒙着脸。\n**语法**：while 表「与此同时」，把一人留在车里与两人跳下车两组动作对照连接；with black stocking over their faces 是介词短语作后置定语，修饰 two others；and 并列 jumped out 和 smashed 两个谓语。\n**课文背景**：把长筒丝袜套在头上蒙面是劫匪惯用的手法，既能遮住面目又不挡视线。\n**整句意思**：司机留在驾驶座上，另外两个用黑丝袜蒙住脸的同伙跳下车，抡起铁棒把珠宝店的橱窗砸得粉碎。"
   },
   {
    "en": "While this was going on, Mr. Taylor was upstairs.",
    "zh": "这一切开始发生时，泰勒先生正在楼上。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句，从句用过去进行时 was going on，表示当时正在发生的事。\n**词组**：go on「发生，进行」。"
+   "words": {
+    "while": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "this": {
+     "zh": "这、这一切（代指楼下正在发生的抢劫场面）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "going on": {
+     "zh": "发生、进行（go on 的过去进行式 was going on，指事情正在发生）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊɪŋ ˈɒn/"
+    },
+    "Taylor": {
+     "zh": "泰勒（人名，珠宝店老板的姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈteɪlə/"
+    },
+    "upstairs": {
+     "zh": "在楼上、往楼上（指楼上的位置）",
+     "pos": "adv.",
+     "ipa": "/ˌʌpˈsteəz/"
+    }
+   },
+   "explanation": "**重点单词**：was going on：正在发生；upstairs：在楼上。\n**短语**：go on = 发生、进行；this was going on = 这一切正在发生。\n**语法**：while 引导时间状语从句，从句用过去进行时 was going on，强调抢劫正在进行的当口；主句 was upstairs 表示当时所处的状态，与从句动作同时发生。\n**整句意思**：楼下闹得天翻地覆的时候，泰勒先生人还在楼上。"
   },
   {
    "en": "He and his staff began throwing furniture out of the window.",
    "zh": "他与店员动手向窗外投掷家具。",
    "words": {
     "staff": {
-     "zh": "全体工作人员",
+     "zh": "全体员工、店员们（集合名词，指店里所有的店员）",
      "pos": "n.",
-     "ipa": "/ˈstæf/"
+     "ipa": "/stɑːf/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，后接动名词表示开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "throwing": {
+     "zh": "扔、投掷（throw 的现在分词，指用力把东西向外抛出）",
+     "pos": "v.",
+     "ipa": "/ˈθrəʊɪŋ/"
+    },
+    "furniture": {
+     "zh": "家具（不可数名词，桌椅等家具的总称，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈfɜːnɪtʃə/"
+    },
+    "out of": {
+     "zh": "从……里出来（表示由内向外的方向）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv/"
     }
    },
-   "explanation": "**句型**：begin + doing「开始做某事」；out of the window 作方向状语。\n**词组**：throw... out of...「把……扔出……」。"
+   "explanation": "**重点单词**：staff：店员们；throwing：投掷；furniture：家具。\n**短语**：begin doing sth. = 开始做某事；throw ... out of the window = 把……扔出窗外。\n**语法**：began 后接动名词 throwing，即 begin doing 结构；furniture 是不可数名词，指家具总称，不加 -s。\n**课文背景**：泰勒先生不是坐以待毙，而是组织店员把家具往外扔，砸向楼下砸店的劫匪进行反击。\n**整句意思**：泰勒先生带着店员们动手把家具一件件往窗外扔。"
   },
   {
    "en": "Chairs and tables went flying into arcade.",
    "zh": "椅子，桌子飞落在拱廊街上。",
    "words": {
-    "arcade": {
-     "zh": "有拱廊的街道（两旁常设商店）",
+    "chairs": {
+     "zh": "椅子（chair 的复数，指一把把椅子）",
      "pos": "n.",
-     "ipa": "/ɑɹkˈeɪd/"
+     "ipa": "/tʃeəz/"
+    },
+    "tables": {
+     "zh": "桌子（table 的复数，指一张张桌子）",
+     "pos": "n.",
+     "ipa": "/ˈteɪblz/"
+    },
+    "went": {
+     "zh": "去、进入某种状态（go 的过去式，went flying 指桌椅「飞」了起来）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "flying": {
+     "zh": "飞、飞舞（fly 的现在分词，形容桌椅被扔得在空中乱飞）",
+     "pos": "v.",
+     "ipa": "/ˈflaɪɪŋ/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示进入的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "arcade": {
+     "zh": "拱廊街（两侧开满商店、顶部有拱顶的商业街）",
+     "pos": "n.",
+     "ipa": "/ɑːˈkeɪd/"
     }
    },
-   "explanation": "**语法**：go + doing 结构，表示「进入某种状态」，went flying「飞了出去」。\n**词组**：go flying「飞了出去」，类似 go crashing / go begging。"
+   "explanation": "**重点单词**：went flying：飞了起来；arcade：拱廊街。\n**短语**：went flying = 飞了出去；flying into = 飞进。\n**语法**：went flying 是「go + 现在分词」结构，表示一下子进入某种急剧的状态，生动地写出桌椅被扔得四处乱飞的场面。\n**整句意思**：椅子、桌子嗖嗖地飞落到了拱廊街上。"
   },
   {
    "en": "One of the thieves was struck by a heavy statue, but he was too busy helping himself to diamonds to notice any pain.",
    "zh": "一个窃贼被一尊很重的雕像击中，但由于他忙着抢钻石首饰，竟连疼痛都顾不上了。",
-   "words": {},
-   "explanation": "**句型**：was struck 为被动语态；too... to...「太……而不能……」；be busy doing「忙于做某事」。\n**词组**：help oneself to「擅自拿取，随意取用」。"
+   "words": {
+    "thieves": {
+     "zh": "窃贼（thief 的复数，指偷窃的人）",
+     "pos": "n.",
+     "ipa": "/θiːvz/"
+    },
+    "struck": {
+     "zh": "击中、打中（strike 的过去式，指被物体砸中）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
+    },
+    "statue": {
+     "zh": "雕像、塑像（人形的雕刻作品）",
+     "pos": "n.",
+     "ipa": "/ˈstætʃuː/"
+    },
+    "busy": {
+     "zh": "忙碌的（忙于做某事而无暇他顾）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "helping himself to": {
+     "zh": "随意拿取、私自占用（擅自取用他人的东西）",
+     "pos": "phr.",
+     "ipa": "/ˈhelpɪŋ hɪmˈself tuː/"
+    },
+    "diamonds": {
+     "zh": "钻石（珍贵的宝石）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪməndz/"
+    },
+    "notice": {
+     "zh": "注意到、察觉（意识到某事发生）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪs/"
+    },
+    "pain": {
+     "zh": "疼痛（身体受伤时的痛感）",
+     "pos": "n.",
+     "ipa": "/peɪn/"
+    }
+   },
+   "explanation": "**重点单词**：struck：击中（strike 的过去式）；statue：雕像；notice：注意到；pain：疼痛。\n**短语**：too...to... = 太……以至于不能……；help oneself to = 随意拿取、私自享用；be busy doing sth = 忙于做某事。\n**语法**：was struck by 为一般过去时被动语态，「被……击中」；too busy helping himself to diamonds to notice any pain 是 too...to 结构，too 后接 busy doing sth 形式，to 后接动词原形 notice，表示「忙于抢钻石以致感觉不到疼痛」。\n**整句意思**：一个窃贼被沉重的雕像砸中，可他忙着抢钻石，疼都顾不上感觉了。"
   },
   {
    "en": "The raid was all over in three minutes, for the men scrambled back into the car and it moved off at a fantastic speed.",
    "zh": "这场抢劫只持续了3分钟，因为窃贼争先恐后地爬上轿车，以惊人的速度开跑了。",
    "words": {
     "raid": {
-     "zh": "偷袭",
+     "zh": "抢劫、突袭（指有组织的突然袭击或劫掠）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪd/"
+     "ipa": "/reɪd/"
+    },
+    "all over": {
+     "zh": "结束、完毕（事情完全结束）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ˈəʊvə/"
+    },
+    "for": {
+     "zh": "因为（引导补充原因的连词）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
     },
     "scrambled": {
-     "zh": "偷袭",
-     "pos": "n.",
-     "ipa": "/ˈskɹæmbəl/"
+     "zh": "攀爬、争先恐后地爬（scrabble 的过去式，指慌忙地爬）",
+     "pos": "v.",
+     "ipa": "/ˈskræmbld/"
+    },
+    "moved off": {
+     "zh": "开走、驶离（车辆启程离开）",
+     "pos": "phr.",
+     "ipa": "/muːvd ɒf/"
     },
     "fantastic": {
-     "zh": "非常大的",
+     "zh": "惊人的、极快的（此指速度非常快）",
      "pos": "adj.",
-     "ipa": "/fæntˈæstɪk/"
+     "ipa": "/fænˈtæstɪk/"
+    },
+    "speed": {
+     "zh": "速度（移动的快慢）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
     }
    },
-   "explanation": "**句型**：for 表原因，连接两个并列分句。\n**词组**：be over「结束」；in three minutes「三分钟内」；move off「开走」；at a... speed「以……的速度」。"
+   "explanation": "**重点单词**：raid：抢劫、突袭；scrambled：争先恐后地爬；fantastic：惊人的；speed：速度。\n**短语**：all over = 结束；move off = （车）开走、出发；at a fantastic speed = 以惊人的速度。\n**语法**：for 是并列连词，引导原因分句，语气比 because 弱，表示对前面情况的补充说明；scrambled back into the car 与 it moved off 为并列谓语，描述连续动作；all over 在句中作表语，意为「彻底结束」。\n**整句意思**：整场抢劫三分钟就完事了，因为那帮人慌忙爬回车里，车子一溜烟飞快开走了。"
   },
   {
    "en": "Just as it was leaving, Mr. Taylor rushed out and ran after it throwing ashtrays and vases, but it was impossible to stop the thieves.",
    "zh": "就在轿车离开的时候，泰勒先生从店里冲了出来，跟在车后追赶，一边还往车上扔烟灰缸、花瓶。但他已无法抓住那些窃贼了。",
    "words": {
+    "rushed out": {
+     "zh": "冲出去（rushed 是 rush 的过去式，指急速跑出）",
+     "pos": "phr.",
+     "ipa": "/rʌʃt aʊt/"
+    },
+    "ran after": {
+     "zh": "追赶、追逐（run after 的过去式，指跟在后面追）",
+     "pos": "phr.",
+     "ipa": "/ræn ˈɑːftə/"
+    },
+    "throwing": {
+     "zh": "扔、投掷（throw 的现在分词，指用力抛出）",
+     "pos": "v.",
+     "ipa": "/ˈθrəʊɪŋ/"
+    },
     "ashtrays": {
-     "zh": "烟灰缸",
+     "zh": "烟灰缸（ashtray 的复数，盛烟灰的器皿）",
      "pos": "n.",
-     "ipa": "/ˈæʃtɹˌeɪ/"
+     "ipa": "/ˈæʃtreɪz/"
+    },
+    "vases": {
+     "zh": "花瓶（vase 的复数，插花的容器）",
+     "pos": "n.",
+     "ipa": "/ˈvɑːzɪz/"
+    },
+    "impossible": {
+     "zh": "不可能的（无法做到的）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "thieves": {
+     "zh": "窃贼（thief 的复数）",
+     "pos": "n.",
+     "ipa": "/θiːvz/"
     }
    },
-   "explanation": "**句型**：just as 引导时间状语从句「就在……的时候」；throwing ashtrays and vases 为现在分词短语作伴随状语；it 作形式主语，真正主语是 to stop the thieves。\n**词组**：rush out「冲出去」；run after「追赶」。"
+   "explanation": "**重点单词**：rushed：冲；ran after：追赶；ashtrays：烟灰缸；vases：花瓶；impossible：不可能的。\n**短语**：rush out = 冲出去；run after = 追赶；It is impossible to do sth = 做某事是不可能的。\n**语法**：Just as it was leaving 中 as 引导时间状语从句，「正当……的时候」；was leaving 用过去进行时表示当时正在发生的动作；running after it 后的 throwing ashtrays and vases 是现在分词短语作伴随状语，表示边追边扔；it was impossible to stop... 中 it 是形式主语，真正主语是不定式 to stop the thieves。\n**整句意思**：车刚要开走，泰勒先生就冲出来在后面猛追，还不停往车上扔烟灰缸和花瓶，可怎么也拦不住那伙贼。"
   },
   {
    "en": "They had got away with thousands of pounds worth of diamonds.",
    "zh": "他们已带着价值数千镑的首饰逃之夭夭了。",
-   "words": {},
-   "explanation": "**语法**：had got away 为过去完成时，表示逃跑发生在过去某时之前。\n**词组**：get away with「携带……潜逃」；thousands of pounds worth of「价值数千英镑的」。"
+   "words": {
+    "got away with": {
+     "zh": "带着……逃走、携物逃脱（get away 的过去式，指带赃物逃逸）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt əˈweɪ wɪð/"
+    },
+    "thousands of": {
+     "zh": "数千的、成千上万的（表示数量极多）",
+     "pos": "num.",
+     "ipa": "/ˈθaʊzndz əv/"
+    },
+    "pounds": {
+     "zh": "英镑（pound 的复数，英国货币单位）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    },
+    "worth": {
+     "zh": "价值（值某数额的钱）",
+     "pos": "n.",
+     "ipa": "/wɜːθ/"
+    },
+    "diamonds": {
+     "zh": "钻石、钻石首饰（diamond 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪməndz/"
+    }
+   },
+   "explanation": "**重点单词**：got away：逃走；worth：价值；diamonds：钻石首饰。\n**短语**：get away with... = 带着某物逃走、携……逃脱；thousands of pounds worth of diamonds = 价值数千英镑的钻石。\n**语法**：had got away 是过去完成时，表示这一逃逸动作发生在叙述过去事件之前已经完成；thousands of pounds worth of 是「价值……」的表达方式，worth of 后接名词，说明物品值多少钱。\n**课文背景**：本文讲述窃贼袭击珠宝店老板泰勒先生并抢劫钻石首饰的故事，这句交代了窃贼最终带走了大量赃物。\n**整句意思**：那伙贼已经卷着价值几千英镑的钻石首饰跑得无影无踪了。"
   }
  ]
 }

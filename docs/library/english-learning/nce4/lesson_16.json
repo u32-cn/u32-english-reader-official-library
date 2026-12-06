@@ -5,212 +5,535 @@
    "en": "In the organization of industrial life the influence of the factory upon the physiological and mental state of the workers has been completely neglected.",
    "zh": "在工业生活的组织中,工厂对工人的生理和精神状态的影响完全被忽视了。",
    "words": {
-    "physiological": {
-     "zh": "生理的",
+    "organization": {
+     "zh": "组织、安排（指工业生活的方式与结构）",
+     "pos": "n.",
+     "ipa": "/ˌɔːɡənaɪˈzeɪʃn/"
+    },
+    "industrial": {
+     "zh": "工业的、产业的（与工厂生产有关的）",
      "pos": "adj.",
-     "ipa": "/ˌfɪziəlˈɑdʒɪkəl/"
+     "ipa": "/ɪnˈdʌstriəl/"
+    },
+    "influence": {
+     "zh": "影响、作用（此指工厂对工人身心的影响）",
+     "pos": "n.",
+     "ipa": "/ˈɪnfluəns/"
+    },
+    "upon": {
+     "zh": "在……之上（正式用语，相当于 on，常用于 influence upon）",
+     "pos": "prep.",
+     "ipa": "/əˈpɒn/"
+    },
+    "physiological": {
+     "zh": "生理的（关于身体机能的）",
+     "pos": "adj.",
+     "ipa": "/ˌfɪziəˈlɒdʒɪkl/"
+    },
+    "mental": {
+     "zh": "精神的、心理的（关于头脑与情绪的）",
+     "pos": "adj.",
+     "ipa": "/ˈmentl/"
+    },
+    "completely": {
+     "zh": "完全地、彻底地（程度达到百分之百）",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/"
+    },
+    "neglected": {
+     "zh": "忽视、忽略（neglect 的过去分词，此处表被动「被忽视」）",
+     "pos": "v.",
+     "ipa": "/nɪˈɡlektɪd/"
     }
    },
-   "explanation": "**句型**：主干为 the influence... has been neglected；in the organization of industrial life 为状语，置于句首；upon... 为 influence 的后置定语。\n**语法**：has been neglected 为现在完成时的被动语态。\n**词组**：the influence of A upon B「A 对 B 的影响」。"
+   "explanation": "**重点单词**：influence：影响；physiological：生理的；mental：精神的；neglected：被忽视。\n**短语**：the influence of A upon B = A 对 B 的影响；industrial life = 工业生活。\n**语法**：现在完成时被动语态 has been neglected，强调「忽视」造成的状态持续至今；completely 作状语插在 has been 之后；句首 In the organization of industrial life 为介词短语作状语，主语是 the influence of the factory。\n**整句意思**：在安排工业生活的时候，人们压根没把工厂对工人身心状态的影响当回事。"
   },
   {
    "en": "Modern industry is based on the conception of maximum production at lowest cost, in order that an individual or a group of individuals may earn as much money as possible.",
    "zh": "现代工业的基本概念是:以最低成本获取最多产品,为的是让某个个人或某一部分人尽可能多地赚钱。",
    "words": {
-    "maximum": {
-     "zh": "最大限度的",
+    "modern": {
+     "zh": "现代的（指当前时代的）",
      "pos": "adj.",
-     "ipa": "/ˈmæksəməm/"
+     "ipa": "/ˈmɒdn/"
+    },
+    "industry": {
+     "zh": "工业、产业（此指制造业整体）",
+     "pos": "n.",
+     "ipa": "/ˈɪndəstri/"
+    },
+    "conception": {
+     "zh": "概念、观念（对事物的总体设想）",
+     "pos": "n.",
+     "ipa": "/kənˈsepʃn/"
+    },
+    "maximum": {
+     "zh": "最大量的、最高限度的（能达到的最多）",
+     "pos": "adj.",
+     "ipa": "/ˈmæksɪməm/"
+    },
+    "individual": {
+     "zh": "个人、个体（单个的人）",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˈvɪdʒuəl/"
+    },
+    "earn": {
+     "zh": "赚得、挣得（通过劳动获得金钱）",
+     "pos": "v.",
+     "ipa": "/ɜːn/"
+    },
+    "as much as possible": {
+     "zh": "尽可能多（as...as possible 固定结构，表示「尽可能……」）",
+     "pos": "phr.",
+     "ipa": "/əz mʌtʃ əz ˈpɒsəbl/"
     }
    },
-   "explanation": "**句型**：in order that 引导目的状语从句，从句中用情态动词 may。\n**词组**：be based on「建立在……基础上」；at lowest cost「以最低成本」；as much... as possible「尽可能多地」。"
+   "explanation": "**重点单词**：conception：概念；maximum：最大限度的；individual：个人；earn：赚取。\n**短语**：be based on = 以……为基础；in order that = 为了、以便；at lowest cost = 以最低成本；as much money as possible = 尽可能多的钱。\n**语法**：in order that 引导目的状语从句，从句中常用 may 等情态动词表目的；as...as possible 表示「尽可能……」；at lowest cost 为介词短语，说明生产的成本条件。\n**整句意思**：现代工业的出发点就是：花最少的成本、产最多的东西，好让某个个人或一群人尽量多赚钱。"
   },
   {
    "en": "It has expanded without any idea of the true nature of the human beings who run the machines, and without giving any consideration to the effects produced on the individuals and on their descendants by the artificial mode of existence imposed by the factory.",
    "zh": "现代工业发展起来了,却根本没想到操作机器的人的本质。",
    "words": {
-    "consideration": {
-     "zh": "考虑",
+    "expanded": {
+     "zh": "扩张、发展（expand 的过去分词，指规模不断变大）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspændɪd/"
+    },
+    "nature": {
+     "zh": "本性、本质（人或事物本来的样子）",
      "pos": "n.",
-     "ipa": "/kənsˌɪdɚˈeɪʃən/"
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "run": {
+     "zh": "操作、开动（此指操作机器，不是「跑步」）",
+     "pos": "v.",
+     "ipa": "/rʌn/"
+    },
+    "consideration": {
+     "zh": "考虑、顾及（认真想一想）",
+     "pos": "n.",
+     "ipa": "/kənˌsɪdəˈreɪʃn/"
     },
     "descendants": {
-     "zh": "子孙,后代",
+     "zh": "后代、子孙（descendant 的复数）",
      "pos": "n.",
-     "ipa": "/dɪsˈɛndənt/"
+     "ipa": "/dɪˈsendənts/"
     },
     "artificial": {
-     "zh": "人工的",
+     "zh": "人为的、非自然的（由人强行造成的）",
      "pos": "adj.",
-     "ipa": "/ˌɑɹtəfˈɪʃəl/"
+     "ipa": "/ˌɑːtɪˈfɪʃl/"
+    },
+    "mode": {
+     "zh": "方式、模式（生活或做事的样式）",
+     "pos": "n.",
+     "ipa": "/məʊd/"
     },
     "imposed": {
-     "zh": "强加",
+     "zh": "强加（impose 的过去分词，指把……硬套在别人身上）",
      "pos": "v.",
-     "ipa": "/ˌɪmpˈoʊz/"
+     "ipa": "/ɪmˈpəʊzd/"
     }
    },
-   "explanation": "**句型**：without any idea of... 与 without giving... 为两个并列的介词短语，作状语；who 引导定语从句，修饰 human beings；produced on... 与 imposed by... 为过去分词短语，分别作 the effects 与 mode of existence 的后置定语。\n**语法**：has expanded 为现在完成时。\n**词组**：give consideration to「考虑，顾及」；impose sth on/upon sb「把……强加给」，本句为被动式 imposed by the factory「由工厂强加的」。"
+   "explanation": "**重点单词**：expanded：扩张、发展；run：操作（机器）；artificial：人为的；imposed：被强加的。\n**短语**：give consideration to = 考虑到；mode of existence = 生存方式；the true nature of = ……的真实本性。\n**语法**：who run the machines 为定语从句，修饰 human beings；两个 without 短语并列，表示工业扩张「既没有……也没有……」；the effects produced on... by... 中 produced 为过去分词短语作后置定语，相当于 which are produced，by 引出原因。\n**课文背景**：中文译文只译出前半句；英文后半句进一步指出，工业也从未考虑工厂强加的人为生存方式对工人个人及其后代的影响，与下文形成呼应。\n**整句意思**：现代工业一路扩张，却从没想过操作机器的到底是什么样的人，也没想过工厂强加的那种人为生活方式会给工人和他们的子孙带来什么后果。"
   },
   {
    "en": "The factory imposes an artificial mode of existence upon the workers without giving any consideration to the effects produced on the individuals and on their descendants.",
    "zh": "工厂把一种人为的生存方式强加给工人,却不顾及这种生存方式给工人及其后代带来的影响。",
    "words": {
     "imposes": {
-     "zh": "强加",
+     "zh": "强加（impose 的第三人称单数，指把……硬加于人）",
      "pos": "v.",
-     "ipa": "/ˌɪmpˈoʊz/"
+     "ipa": "/ɪmˈpəʊzɪz/"
     },
     "artificial": {
-     "zh": "人工的",
+     "zh": "人为的、不自然的（指这种生存方式非天然形成）",
      "pos": "adj.",
-     "ipa": "/ˌɑɹtəfˈɪʃəl/"
+     "ipa": "/ˌɑːtɪˈfɪʃl/"
+    },
+    "mode": {
+     "zh": "方式、模式（生活样式）",
+     "pos": "n.",
+     "ipa": "/məʊd/"
+    },
+    "existence": {
+     "zh": "生存、生活方式（人活着的状态与样式）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
     },
     "consideration": {
-     "zh": "考虑",
+     "zh": "考虑、顾及",
      "pos": "n.",
-     "ipa": "/kənsˌɪdɚˈeɪʃən/"
+     "ipa": "/kənˌsɪdəˈreɪʃn/"
+    },
+    "effects": {
+     "zh": "影响、后果（effect 的复数，指产生的结果）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekts/"
+    },
+    "individuals": {
+     "zh": "个人（individual 的复数，指一个个的人）",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˈvɪdʒuəlz/"
     },
     "descendants": {
-     "zh": "子孙,后代",
+     "zh": "后代、子孙（descendant 的复数）",
      "pos": "n.",
-     "ipa": "/dɪsˈɛndənt/"
+     "ipa": "/dɪˈsendənts/"
     }
    },
-   "explanation": "**句型**：impose sth upon sb 结构；without giving... 为介词短语，作状语；produced on... 为过去分词短语，作 the effects 的后置定语。\n**词组**：impose... upon「把……强加于」；give consideration to「考虑，顾及」。"
+   "explanation": "**重点单词**：imposes：强加；artificial：人为的；existence：生存方式；descendants：后代。\n**短语**：impose A upon B = 把 A 强加给 B；give any consideration to = 对……加以考虑；mode of existence = 生存方式。\n**语法**：without giving any consideration to... 为介词 + 动名词短语作状语，表示「却不考虑……」；the effects produced on the individuals and on their descendants 中 produced 为过去分词作后置定语，相当于 which are produced；两个 on 短语并列，说明影响的对象是工人本人和后代。\n**整句意思**：工厂硬把一种不自然的生活方式套在工人身上，压根不管这会给工人本人和他们的子孙造成什么影响。"
   },
   {
    "en": "The great cities have been built with no regard for us.",
    "zh": "大城市的建设毫不关心我们。",
-   "words": {},
-   "explanation": "**语法**：have been built 为现在完成时的被动语态。\n**词组**：with no regard for「毫不顾及」。"
+   "words": {
+    "great": {
+     "zh": "巨大的、庞大的（形容城市规模大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "cities": {
+     "zh": "城市（city 的复数，辅音字母+y 结尾变 -ies）",
+     "pos": "n.",
+     "ipa": "/ˈsɪtiz/"
+    },
+    "built": {
+     "zh": "建造、修建（build 的过去分词，此处表被动「被建成」）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "regard": {
+     "zh": "关心、顾及（考虑某人的需要）",
+     "pos": "n.",
+     "ipa": "/rɪˈɡɑːd/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作介词 for 的宾语）",
+     "pos": "pron.",
+     "ipa": "/əs/"
+    }
+   },
+   "explanation": "**重点单词**：built：建造（build 的过去分词）；regard：关心、顾及；great：巨大的。\n**短语**：with no regard for = 毫不考虑、全然不顾。\n**语法**：现在完成时被动语态 have been built，强调大城市「已经建成」这一结果；with no regard for us 为介词短语作状语，说明建城时的态度，us 是 we 的宾格，作介词 for 的宾语。\n**整句意思**：人们在盖这些大城市的时候，压根没把我们放在心上。"
   },
   {
    "en": "The shape and dimensions of the skyscrapers depend entirely on the necessity of obtaining the maximum income per square foot of ground, and of offering to the tenants offices and apartments that please them.",
    "zh": "摩天大楼完全是按这样的需要修建的:每平方英尺地皮取得最大收入和向租房人提供使他满意的办公室和住房。",
    "words": {
-    "dimensions": {
-     "zh": "尺寸",
+    "shape": {
+     "zh": "形状、外形（大楼的外观轮廓）",
      "pos": "n.",
-     "ipa": "/dɪmˈɛnʃən/"
+     "ipa": "/ʃeɪp/"
+    },
+    "dimensions": {
+     "zh": "尺寸、规模（dimension 的复数，指大小高低）",
+     "pos": "n.",
+     "ipa": "/daɪˈmenʃnz/"
     },
     "skyscrapers": {
-     "zh": "摩天大楼",
+     "zh": "摩天大楼（skyscraper 的复数，指非常高的大楼）",
      "pos": "n.",
-     "ipa": "/ˈskaɪskɹˌeɪpɚ/"
+     "ipa": "/ˈskaɪskreɪpəz/"
     },
-    "maximum": {
-     "zh": "最大限度的",
-     "pos": "adj.",
-     "ipa": "/ˈmæksəməm/"
+    "depend": {
+     "zh": "取决于、依靠（depend on 后接决定因素）",
+     "pos": "v.",
+     "ipa": "/dɪˈpend/"
+    },
+    "entirely": {
+     "zh": "完全地、全然地（百分之百如此）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtaɪəli/"
+    },
+    "necessity": {
+     "zh": "需要、必要（此指现实的需求）",
+     "pos": "n.",
+     "ipa": "/nəˈsesəti/"
+    },
+    "income": {
+     "zh": "收入、收益（赚到的钱）",
+     "pos": "n.",
+     "ipa": "/ˈɪnkʌm/"
     },
     "tenants": {
-     "zh": "租户",
+     "zh": "租户、房客（tenant 的复数，指租用房屋的人）",
      "pos": "n.",
-     "ipa": "/ˈtɛnənt/"
+     "ipa": "/ˈtenənts/"
     }
    },
-   "explanation": "**句型**：of obtaining... 与 of offering... 为两个并列的介词短语，作 necessity 的后置定语；that 引导定语从句，修饰 offices and apartments。\n**词组**：depend on「取决于」；offer sth to sb「向某人提供某物」；per「每」。"
+   "explanation": "**重点单词**：dimensions：尺寸、规模；skyscrapers：摩天大楼；necessity：需要；tenants：租户。\n**短语**：depend entirely on = 完全取决于；per square foot = 每平方英尺；maximum income = 最大收入。\n**语法**：depend on 后接两个并列的 of 介词短语（of obtaining... and of offering...），共同说明「需要」的内容；that please them 为定语从句修饰 offices and apartments，please 在此是动词「使满意」，them 指 tenants；obtaining 与 offering 均为动名词。\n**整句意思**：摩天大楼盖成什么形状、多大个头，完全看两点：每平方英尺地皮能不能榨出最多的钱，以及租户对办公室和住房满不满意。"
   },
   {
    "en": "This caused the construction of gigantic buildings where too large masses of human beings are crowded together.",
    "zh": "这样就导致了许多摩天大厦拔地而起,大厦内众多的人挤在一起。",
-   "words": {},
-   "explanation": "**句型**：where 引导定语从句，修饰 buildings，where = in which。\n**词组**：masses of「大批的」；be crowded together「挤在一起」。"
+   "words": {
+    "caused": {
+     "zh": "导致、引起（cause 的过去式，指引发某种结果）",
+     "pos": "v.",
+     "ipa": "/kɔːzd/"
+    },
+    "construction": {
+     "zh": "建造、建设（指建筑物的修建过程）",
+     "pos": "n.",
+     "ipa": "/kənˈstrʌkʃn/"
+    },
+    "gigantic": {
+     "zh": "巨大的、庞大的（形容体积极其巨大）",
+     "pos": "adj.",
+     "ipa": "/dʒaɪˈɡæntɪk/"
+    },
+    "buildings": {
+     "zh": "建筑物、楼房（building 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbɪldɪŋz/"
+    },
+    "masses": {
+     "zh": "大批、大量（mass 的复数，指成群的人）",
+     "pos": "n.",
+     "ipa": "/ˈmæsɪz/"
+    },
+    "crowded": {
+     "zh": "拥挤的、挤满的（crowd 的过去分词，此处表被动）",
+     "pos": "adj.",
+     "ipa": "/ˈkraʊdɪd/"
+    },
+    "together": {
+     "zh": "一起、共同（表示聚在一处）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə/"
+    }
+   },
+   "explanation": "**重点单词**：caused：导致；construction：建造；gigantic：巨大的；masses：大批人群。\n**短语**：the construction of……的建造；masses of = 大批的、成群的；be crowded together = 挤在一起。\n**语法**：where 引导定语从句，修饰 buildings，说明大楼里的状况；are crowded together 为一般现在时被动语态，表示人们「被挤」在一起。\n**整句意思**：这样一来，许多巨型大楼纷纷建起，楼里挤满了密密麻麻的人群。"
   },
   {
    "en": "Civilized men like such a way of living.",
    "zh": "文明人喜欢这样一种生活方式。",
    "words": {
     "civilized": {
-     "zh": "文明的",
+     "zh": "文明的、有教养的（指社会发展到高阶段的）",
      "pos": "adj.",
-     "ipa": "/ˈsɪvəlˌaɪzd/"
+     "ipa": "/ˈsɪvəlaɪzd/"
+    },
+    "men": {
+     "zh": "人、人类（man 的复数，泛指人们）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "like": {
+     "zh": "喜欢（表示对某事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "such": {
+     "zh": "这样的、如此的（修饰名词短语）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "way": {
+     "zh": "方式、方法（指做事或生活的形式）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "living": {
+     "zh": "生活、生计（live 的动名词形式，此处作名词）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ/"
     }
    },
-   "explanation": "**句型**：简单句，主谓宾结构。\n**词组**：a way of living「生活方式」。"
+   "explanation": "**重点单词**：civilized：文明的；like：喜欢；way：方式；living：生活。\n**短语**：a way of living = 一种生活方式；such a + 单数名词 = 这样的一个……。\n**语法**：like 是及物动词，全句为一般现在时，表示普遍性看法；such a way of living 整体作 like 的宾语，of living 修饰 way。\n**整句意思**：所谓文明人，恰恰偏爱这样一种生活方式。"
   },
   {
    "en": "While they enjoy the comfort and banal luxury of their dwelling, they do not realize that they are deprived of the necessities of life.",
    "zh": "在享受自己住宅的舒适和庸俗的豪华时,却没有意识到被剥夺了生活所必需的东西。",
    "words": {
+    "while": {
+     "zh": "当……的时候、然而（引导时间或对比状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "enjoy": {
+     "zh": "享受、享用（指从中获得乐趣）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "comfort": {
+     "zh": "舒适、安逸（指物质上的舒服享受）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfət/"
+    },
     "banal": {
-     "zh": "平庸的",
+     "zh": "平庸的、庸俗的（指缺乏新意、俗气的）",
      "pos": "adj.",
-     "ipa": "/bənˈɑl/"
+     "ipa": "/bəˈnɑːl/"
     },
     "luxury": {
-     "zh": "豪华",
+     "zh": "豪华、奢侈品（指昂贵奢华的东西）",
      "pos": "n.",
-     "ipa": "/ˈlʌɡʒɚi/"
+     "ipa": "/ˈlʌkʃəri/"
+    },
+    "dwelling": {
+     "zh": "住所、住宅（dwell 的动名词，此处作名词，较正式）",
+     "pos": "n.",
+     "ipa": "/ˈdwelɪŋ/"
+    },
+    "realize": {
+     "zh": "意识到、认识到（指明白某事实）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/"
     },
     "deprived": {
-     "zh": "剥夺",
+     "zh": "被剥夺的（deprive 的过去分词，常用于被动）",
      "pos": "v.",
-     "ipa": "/dɪpɹˈaɪv/"
+     "ipa": "/dɪˈpraɪvd/"
+    },
+    "necessities": {
+     "zh": "必需品（necessity 的复数，指生活不可缺少的东西）",
+     "pos": "n.",
+     "ipa": "/nəˈsesətiz/"
     }
    },
-   "explanation": "**句型**：while 引导时间状语从句，意为「在……的同时」；that 引导宾语从句，作 realize 的宾语。\n**语法**：are deprived of 为被动语态。\n**词组**：deprive sb of sth「剥夺某人的某物」；the necessities of life「生活必需品」。"
+   "explanation": "**重点单词**：banal：庸俗的；luxury：豪华；dwelling：住宅；necessities：必需品。\n**短语**：be deprived of = 被剥夺……；the necessities of life = 生活必需品。\n**语法**：while 引导时间/让步状语从句，「在……的同时」；主句中 that 引导宾语从句，作 realize 的宾语；are deprived of 为一般现在时被动语态，表示「被剥夺」。\n**整句意思**：他们在自家住宅里享受着舒适和俗气的奢华，却浑然不知生活中真正必不可少的东西早已被剥夺了。"
   },
   {
    "en": "The modern city consists of monstrous edifices and of dark, narrow streets full of petrol fumes and toxic gases, torn by the noise of the taxicabs, lorries and buses, and thronged ceaselessly by great crowds.",
    "zh": "大得吓人的高楼和阴暗狭窄的街道组成了今日现代化的城市。",
    "words": {
-    "monstrous": {
-     "zh": "畸形的",
+    "modern": {
+     "zh": "现代的、现代化的（指当代的、新型的）",
      "pos": "adj.",
-     "ipa": "/ˈmɑnstɹəs/"
+     "ipa": "/ˈmɒdn/"
+    },
+    "consists": {
+     "zh": "由……组成（consist of 固定搭配，无被动式）",
+     "pos": "v.",
+     "ipa": "/kənˈsɪsts/"
+    },
+    "monstrous": {
+     "zh": "骇人的、巨大的（指大得吓人、怪异的）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒnstrəs/"
     },
     "edifices": {
-     "zh": "大厦",
+     "zh": "大厦、宏伟建筑物（edifice 的复数，正式用词）",
      "pos": "n.",
-     "ipa": "/ˈɛdəfəs/"
+     "ipa": "/ˈedɪfɪsɪz/"
+    },
+    "narrow": {
+     "zh": "狭窄的（指宽度很小）",
+     "pos": "adj.",
+     "ipa": "/ˈnærəʊ/"
     },
     "toxic": {
-     "zh": "有毒的",
+     "zh": "有毒的（指含毒性的）",
      "pos": "adj.",
-     "ipa": "/ˈtɑksɪk/"
+     "ipa": "/ˈtɒksɪk/"
+    },
+    "torn": {
+     "zh": "被撕裂、被搅扰（tear 的过去分词，此处指被噪音破坏）",
+     "pos": "v.",
+     "ipa": "/tɔːn/"
     },
     "thronged": {
-     "zh": "挤满,壅塞",
+     "zh": "被挤满、聚集（throng 的过去分词，指人群密集）",
      "pos": "v.",
-     "ipa": "/θɹˈɔŋ/"
+     "ipa": "/θrɒŋd/"
     },
     "ceaselessly": {
-     "zh": "不停地",
+     "zh": "不停地、不间断地（指持续不断发生）",
      "pos": "adv.",
-     "ipa": "/ˈsizləsli/"
+     "ipa": "/səˈsiːləsli/"
     }
    },
-   "explanation": "**句型**：consist of 后接两个并列宾语 edifices 与 streets；full of...、torn by...、thronged by... 均作 streets 的后置定语。\n**语法**：torn、thronged 为过去分词，表被动。\n**词组**：consist of「由……组成」；be full of「充满」。"
+   "explanation": "**重点单词**：monstrous：大得吓人的；edifices：大厦；torn：被撕裂；thronged：被挤满。\n**短语**：consist of = 由……构成；be torn by = 被……搅扰/撕裂；be thronged by = 挤满了……。\n**语法**：consists of... and of... 为并列结构，说明城市由两部分构成；torn 和 thronged 是过去分词短语作后置定语，相当于 which are torn... and (which are) thronged...，两个 by 短语分别引出噪音和人群这两个施动者。\n**课文背景**：本句出自批评现代城市规划的文章，作者认为现代城市盲目求大，环境恶劣，缺乏人性化的设计。\n**整句意思**：如今的现代城市，就是由骇人的高楼和阴暗狭窄的街道拼凑而成的，街上废气毒气弥漫，被噪音撕裂，还被乌泱泱的人群塞得水泄不通。"
   },
   {
    "en": "The streets are full of petrol fumes and toxic gases, torn by the noise of the taxicabs, lorries and buses, and thronged ceaselessly by great crowds.",
    "zh": "街道上充斥着汽油味和有毒气体,出租汽车、卡车、公共汽车的噪音刺耳难忍,络绎不绝的人群挤来挤去。",
    "words": {
-    "toxic": {
-     "zh": "有毒的",
-     "pos": "adj.",
-     "ipa": "/ˈtɑksɪk/"
+    "streets": {
+     "zh": "街道（street 的复数，指城市中的道路）",
+     "pos": "n.",
+     "ipa": "/striːts/"
+    },
+    "petrol": {
+     "zh": "汽油（英式英语用词，美式多用 gasoline）",
+     "pos": "n.",
+     "ipa": "/ˈpetrəl/"
+    },
+    "fumes": {
+     "zh": "烟气、刺鼻的气体（常指有害的烟雾）",
+     "pos": "n.",
+     "ipa": "/fjuːmz/"
+    },
+    "gases": {
+     "zh": "气体（gas 的复数，指各种气态物质）",
+     "pos": "n.",
+     "ipa": "/ˈɡæsɪz/"
+    },
+    "torn": {
+     "zh": "被撕裂、被刺扰（tear 的过去分词，此处指噪音刺耳难忍）",
+     "pos": "v.",
+     "ipa": "/tɔːn/"
+    },
+    "taxicabs": {
+     "zh": "出租汽车（taxicab 的复数，即出租车）",
+     "pos": "n.",
+     "ipa": "/ˈtæksikæbz/"
+    },
+    "lorries": {
+     "zh": "卡车、货运汽车（lorry 的复数，英式用词）",
+     "pos": "n.",
+     "ipa": "/ˈlɒriz/"
     },
     "thronged": {
-     "zh": "挤满,壅塞",
+     "zh": "被挤满、涌满（throng 的过去分词，指人多拥挤）",
      "pos": "v.",
-     "ipa": "/θɹˈɔŋ/"
+     "ipa": "/θrɒŋd/"
     },
-    "ceaselessly": {
-     "zh": "不停地",
-     "pos": "adv.",
-     "ipa": "/ˈsizləsli/"
+    "crowds": {
+     "zh": "人群（crowd 的复数，指聚集的人们）",
+     "pos": "n.",
+     "ipa": "/kraʊdz/"
     }
    },
-   "explanation": "**句型**：are full of...、torn by...、and thronged by... 为三个并列成分，共享主语 the streets。\n**语法**：torn、thronged 为过去分词，表被动。\n**词组**：be full of「充满」；be thronged by「挤满」。"
+   "explanation": "**重点单词**：fumes：烟气；toxic：有毒的；torn：被刺扰；thronged：被挤满。\n**短语**：be full of = 充满、充斥；be torn by = 被……撕裂/搅扰；be thronged by = 挤满了……。\n**语法**：torn by... and thronged by... 是两个并列的过去分词短语，作 streets 的后置定语，相当于 which are torn... and thronged...；by 短语表示被动动作的执行者，即噪音与人群。\n**整句意思**：街道上汽油味和毒气四处弥漫，出租车、卡车、公共汽车的噪音吵得人耳朵生疼，成群结队的人还挤来挤去，没有一刻消停。"
   },
   {
    "en": "Obviously, it has not been planned for the good of its inhabitants.",
    "zh": "显然,现代化的城市不是为了居民的利益而规划的。",
-   "words": {},
-   "explanation": "**语法**：has not been planned 为现在完成时被动语态的否定式。\n**词组**：for the good of「为了……的利益」。"
+   "words": {
+    "obviously": {
+     "zh": "显然、明显地（指事实一目了然）",
+     "pos": "adv.",
+     "ipa": "/ˈɒbviəsli/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的现代化城市）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "planned": {
+     "zh": "规划、设计（plan 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/plænd/"
+    },
+    "good": {
+     "zh": "利益、好处（此处作名词用，指益处）",
+     "pos": "n.",
+     "ipa": "/ɡʊd/"
+    },
+    "inhabitants": {
+     "zh": "居民、居住者（inhabitant 的复数，指长期居住的人）",
+     "pos": "n.",
+     "ipa": "/ɪnˈhæbɪtənts/"
+    },
+    "its": {
+     "zh": "它的（第三人称单数事物所有格）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    }
+   },
+   "explanation": "**重点单词**：obviously：显然；planned：规划；inhabitants：居民；good：利益。\n**短语**：for the good of = 为了……的利益；for the good of its inhabitants = 为了其居民的利益。\n**语法**：has not been planned 为现在完成时被动语态，强调「从未被（好好）规划」这一延续至今的状态；it 指代上文所批判的现代化城市，obviously 为评注性副词，置于句首表强调。\n**整句意思**：明摆着，这座现代化城市当初的规划设计根本就没把居民的利益放在心上。"
   }
  ]
 }

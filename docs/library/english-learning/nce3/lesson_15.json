@@ -5,149 +5,658 @@
    "en": "Children always appreciate small gifts of money.",
    "zh": "孩子们总是喜欢得到一些零花钱。",
    "words": {
+    "children": {
+     "zh": "孩子、儿童（child 的复数，指未成年人）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "always": {
+     "zh": "总是、一向（表频率极高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "appreciate": {
-     "zh": "欣赏，感激",
+     "zh": "喜欢、珍视（本句指乐于接受并看重）",
      "pos": "v.",
-     "ipa": "/əpɹˈiʃiˌeɪt/"
+     "ipa": "/əˈpriːʃieɪt/"
+    },
+    "small": {
+     "zh": "小的、少量的（修饰 gifts，指金额不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "gifts": {
+     "zh": "礼物、馈赠（gift 的复数，此指别人给的零钱）",
+     "pos": "n.",
+     "ipa": "/ɡɪfts/"
+    },
+    "money": {
+     "zh": "钱（不可数名词，货币的统称）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：一般现在时 + always，表示普遍情况。\n**词组**：appreciate「感激，喜欢得到」，后直接接名词；gifts of money「零花钱」，of money 作 gifts 的后置定语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **stick** (v.) 卡住，夹住，不能再动"
+   "explanation": "**重点单词**：appreciate：喜欢、珍视；gifts：礼物（此处指给的零钱）；money：钱。\n**短语**：gifts of money = 以钱为形式的馈赠，即零花钱；small gifts of money 少量零花钱。\n**语法**：一般现在时配合 always，表示孩子一贯的习性；appreciate 是及物动词，直接带名词宾语 small gifts of money。\n**整句意思**：孩子们总是很乐意有人塞给他们一点零花钱。"
   },
   {
    "en": "Mum or dad, of course, provide a regular supply of pocket money, but uncles and aunts are always a source of extra income.",
    "zh": "爸爸妈妈当然经常给孩子零花钱，但是，叔舅婶姨也是孩子们额外收入来源。",
    "words": {
+    "mum": {
+     "zh": "妈妈（英式口语中对母亲的称呼）",
+     "pos": "n.",
+     "ipa": "/mʌm/"
+    },
+    "of course": {
+     "zh": "当然、不用说（插入语，表示理所当然）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "provide": {
+     "zh": "提供、供给（正式用词，指 supplying）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪd/"
+    },
+    "regular": {
+     "zh": "定期的、经常的（指按时反复给予）",
+     "pos": "adj.",
+     "ipa": "/ˈreɡjələ/"
+    },
+    "supply": {
+     "zh": "供给、供应量（指持续提供的一批东西）",
+     "pos": "n.",
+     "ipa": "/səˈplaɪ/"
+    },
     "pocket money": {
-     "zh": "零用钱",
-     "pos": "",
-     "ipa": "/ˈpɑkət ˈmʌni/"
+     "zh": "零花钱（家长定期给孩子的小额钱款）",
+     "pos": "phr.",
+     "ipa": "/ˈpɒkɪt ˌmʌni/"
+    },
+    "source": {
+     "zh": "来源、出处（指钱从哪里来）",
+     "pos": "n.",
+     "ipa": "/sɔːs/"
+    },
+    "extra": {
+     "zh": "额外的、外加的（指计划之外多出来的）",
+     "pos": "adj.",
+     "ipa": "/ˈekstrə/"
+    },
+    "income": {
+     "zh": "收入、所得（指定期获得的钱）",
+     "pos": "n.",
+     "ipa": "/ˈɪnkʌm/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折；of course 为插入语。\n**词组**：a supply of「一批，一份供应」；pocket money「零花钱」；a source of...「……的来源」；extra income「额外收入」。"
+   "explanation": "**重点单词**：provide：提供；supply：供给；source：来源；income：收入。\n**短语**：provide a regular supply of = 定期稳定地提供……；a source of extra income = 额外收入的来源。\n**语法**：but 连接前后两个并列分句形成对比；of course 是插入语；前一分句中 provide 为谓语，a regular supply of pocket money 是宾语。\n**整句意思**：当然，爸爸妈妈会按时给孩子零花钱，而叔叔舅舅、姑姑姨妈们则常常是孩子们额外进账的来源。"
   },
   {
    "en": "With some children, small sums go a long way.",
    "zh": "对于有些孩子来说，少量的钱可以花很长一段时间。",
-   "words": {},
-   "explanation": "**句型**：with some children 为介词短语作状语，表示「对于……来说」。\n**词组**：go a long way「够用很长时间，发挥作用很大」；small sums「少量的钱」。"
+   "words": {
+    "with": {
+     "zh": "对、就……而言（表示涉及的对象）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "some": {
+     "zh": "一些、某些（指部分而非全部孩子）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "children": {
+     "zh": "孩子（child 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "small": {
+     "zh": "少量的、数目不大的",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "sums": {
+     "zh": "金额、款项（sum 的复数，指一定数额的钱）",
+     "pos": "n.",
+     "ipa": "/sʌmz/"
+    },
+    "go a long way": {
+     "zh": "经用很久、很经花（本义“走很远的路”，比喻钱能维持很长时间）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ə ˌlɒŋ ˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：sums：金额；go a long way：经用、经花。\n**短语**：with some children = 对某些孩子来说；go a long way 是习语，本义“走很远”，此处比喻“钱花得久、经得起花”，也可指影响深远。\n**语法**：with some children 是介词短语作状语；主语 small sums，谓语 go 用一般现在时表普遍情况。\n**课文背景**：go a long way 常用于谈钱，a small sum goes a long way 即“钱不多却经得住花”。\n**整句意思**：有些孩子手里的钱虽不多，却能省着用上很长时间。"
   },
   {
    "en": "If fifty pence pieces are not exchanged for sweets, they rattle for months inside money boxes.",
    "zh": "如果50便士不拿来换糖吃，则可以放在储蓄罐里叮当响上好几月。",
-   "words": {},
-   "explanation": "**句型**：if 引导条件状语从句；主句用一般现在时，表示普遍情况。\n**语法**：are not exchanged 为被动语态。\n**词组**：exchange... for...「用……换……」；rattle「咔哒作响」。"
+   "words": {
+    "fifty pence pieces": {
+     "zh": "面值五十便士的硬币（pence 是 penny 的复数）",
+     "pos": "phr.",
+     "ipa": "/ˌfɪfti ˈpens ˌpiːsɪz/"
+    },
+    "exchanged": {
+     "zh": "交换、兑换（exchange 的过去分词，此处指被拿去换取）",
+     "pos": "v.",
+     "ipa": "/ɪksˈtʃeɪndʒd/"
+    },
+    "sweets": {
+     "zh": "糖果（sweet 的复数，英式英语说法）",
+     "pos": "n.",
+     "ipa": "/swiːts/"
+    },
+    "rattle": {
+     "zh": "发出叮当声、格格作响（指硬币碰撞声）",
+     "pos": "v.",
+     "ipa": "/ˈrætl/"
+    },
+    "months": {
+     "zh": "月、数月（month 的复数，表示持续很长时间）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    },
+    "inside": {
+     "zh": "在……里面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪnˈsaɪd/"
+    },
+    "money boxes": {
+     "zh": "储蓄罐、存钱罐（存零钱的盒子）",
+     "pos": "phr.",
+     "ipa": "/ˈmʌni ˌbɒksɪz/"
+    }
+   },
+   "explanation": "**重点单词**：exchanged：被换掉；rattle：叮当作响；sweets：糖果。\n**短语**：be exchanged for = 被拿去换……；inside money boxes 在储蓄罐里。\n**语法**：if 引导真实条件句；从句用被动语态 are not exchanged（动作执行者不重要）；主句中 rattle 作不及物动词，they 指代五十便士硬币，for months 表持续的时间。\n**课文背景**：50便士是英国常见的七边形硬币，孩子们常把钱投进金属或陶制储蓄罐，摇一摇就会叮当作响。\n**整句意思**：要是这50便士没被拿去换糖吃，它就会在储蓄罐里叮叮当当地响上好几个月。"
   },
   {
    "en": "Only very thrifty children manage to fill up a money box.",
    "zh": "但是能把储蓄罐装满的只有屈指可数的几个特别节俭的孩子。",
    "words": {
+    "only": {
+     "zh": "只有、仅仅（强调排他性）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "thrifty": {
-     "zh": "节约的",
+     "zh": "节俭的、会攒钱的（形容花钱节省）",
      "pos": "adj.",
-     "ipa": "/θɹˈɪfti/"
+     "ipa": "/ˈθrɪfti/"
+    },
+    "children": {
+     "zh": "孩子（child 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "manage": {
+     "zh": "设法做到、成功办到（后接不定式）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒ/"
+    },
+    "fill up": {
+     "zh": "装满、填满（fill 的完成体，表示完全装满）",
+     "pos": "phr.",
+     "ipa": "/ˌfɪl ˈʌp/"
+    },
+    "money box": {
+     "zh": "储蓄罐（存零钱的盒子）",
+     "pos": "phr.",
+     "ipa": "/ˈmʌni ˌbɒks/"
     }
    },
-   "explanation": "**句型**：Only + 名词作主语，表示「只有……才」。\n**词组**：manage to do sth「设法做成某事」；fill up「装满」；thrifty「节俭的」。"
+   "explanation": "**重点单词**：thrifty：节俭的；manage to：设法做到；fill up：装满。\n**短语**：manage to do sth = 成功做成某事；fill up a money box 把储蓄罐装满。\n**语法**：only 置于句首并紧贴主语 very thrifty children，强调“唯有”这类孩子才能做到；manage 后接不定式 to fill up 作宾语。\n**整句意思**：只有特别会省钱的极少数孩子，才能真正把储蓄罐装得满满的。"
   },
   {
    "en": "For most of them, fifty pence is a small price to pay for a nice big bar of chocolate.",
    "zh": "对大部分孩子来说，用50便士来买一大块好的巧克力，是算不了什么的。",
-   "words": {},
-   "explanation": "**句型**：to pay for... 为不定式短语，作 price 的后置定语。\n**词组**：a small price to pay for...「为……付出的小小代价」；a bar of chocolate「一块巧克力」。"
+   "words": {
+    "most": {
+     "zh": "大部分、大多数（many/much 的最高级）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "fifty pence": {
+     "zh": "五十便士（英国货币，1英镑=100便士）",
+     "pos": "phr.",
+     "ipa": "/ˌfɪfti ˈpens/"
+    },
+    "price": {
+     "zh": "价格、代价（指为得到某物付出的钱或成本）",
+     "pos": "n.",
+     "ipa": "/praɪs/"
+    },
+    "pay": {
+     "zh": "支付、付出（后接 for 表示为某物付钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "nice": {
+     "zh": "好的、上等的（口语中表令人满意）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "bar": {
+     "zh": "条、块（长条形的东西，用于巧克力计量）",
+     "pos": "n.",
+     "ipa": "/bɑː/"
+    },
+    "chocolate": {
+     "zh": "巧克力（不可数名词，与 bar 连用计块数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɒklət/"
+    }
+   },
+   "explanation": "**重点单词**：price：价格、代价；pay：支付；bar：条、块。\n**短语**：for most of them = 对他们中的大多数人来说；a small price to pay for... = 为得到……付出的小小代价；a bar of chocolate 一块巧克力。\n**语法**：句首介词短语 for most of them 作状语；不定式 to pay for... 作后置定语修饰 price，说明是什么的代价。\n**整句意思**：对大多数孩子而言，花50便士换来一大块好巧克力，这点钱根本不算回事。"
   },
   {
    "en": "My nephew, George, has a money box but it is always empty.",
    "zh": "我的外甥乔治有一个储蓄罐，但总是空空的。",
    "words": {
     "nephew": {
-     "zh": "侄子，外甥",
+     "zh": "外甥、侄子（nephew 泛指兄弟姐妹的儿子，此处按译文指外甥）",
      "pos": "n.",
-     "ipa": "/ˈnɛfju/"
+     "ipa": "/ˈnefjuː/"
+    },
+    "George": {
+     "zh": "乔治（常见英国男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    },
+    "has": {
+     "zh": "有（have 的第三人称单数形式，表示拥有）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "money box": {
+     "zh": "储蓄罐、存钱罐（孩子存放零钱的小盒子）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni bɒks/"
+    },
+    "but": {
+     "zh": "但是、可是（连接两个分句表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "always": {
+     "zh": "总是、一向（频度副词，表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "empty": {
+     "zh": "空的、空空的（里面什么都没有）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折。\n**词组**：George 为 My nephew 的同位语，起补充说明作用。"
+   "explanation": "**重点单词**：nephew：外甥；money box：储蓄罐；empty：空的；always：总是。\n**语法**：but 连接两个并列分句，构成“有储蓄罐”与“罐子总是空着”的转折对比；always 是频度副词，置于 be 动词 is 之后，配合一般现在时说明这是乔治的常态。\n**课文背景**：money box 即存钱罐（piggy bank），英国孩子常用来攒零钱；本句是课文开头，先抛出“罐子总空着”这一有趣矛盾，为下文做铺垫。\n**整句意思**：我外甥乔治有个存钱罐，可那罐子从来没满过，总是空空的。"
   },
   {
    "en": "Very few of the fifty pence pieces and pound coins I have given him have found their way there.",
    "zh": "我给了不少50便士的硬币，但没有几个存到储蓄罐里。",
-   "words": {},
-   "explanation": "**句型**：(that) I have given him 为定语从句，修饰 the fifty pence pieces and pound coins，关系词省略。\n**语法**：Very few of... 作主语，few 含否定意味「很少」；主句为现在完成时 have found。\n**词组**：find one's way to/into...「设法到达，进入」。"
+   "words": {
+    "very": {
+     "zh": "很、非常（加强程度，修饰 few）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "few": {
+     "zh": "很少、几乎没有（few 带否定意味，指“没几个”）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "fifty pence pieces": {
+     "zh": "50便士硬币（piece 指“一枚”硬币，pence 是 penny 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɪfti pens ˈpiːsɪz/"
+    },
+    "pound coins": {
+     "zh": "1英镑硬币（pound 是英国主币单位）",
+     "pos": "n.",
+     "ipa": "/paʊnd kɔɪnz/"
+    },
+    "given": {
+     "zh": "给（give 的过去分词，have given 表示“已经给过”）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "found their way": {
+     "zh": "辗转到达、进了（find one's way 指东西一路“找到路”到达某处，此指硬币进了储蓄罐）",
+     "pos": "phr.",
+     "ipa": "/faʊnd ðeə weɪ/"
+    },
+    "there": {
+     "zh": "那里（指前文提到的储蓄罐里）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    }
+   },
+   "explanation": "**重点单词**：few：没几个；given：给过；found their way：辗转进了；there：那里。\n**短语**：find one's way（+ there/to...）= 设法到达、最终来到；fifty pence piece = 一枚50便士硬币；pound coin = 一枚1英镑硬币。\n**语法**：I have given him 是省略了关系词的定语从句，修饰 coins；真正的主语是 few of the fifty pence pieces and pound coins，谓语 have found 用现在完成时，强调过去给的钱到现在也没存进去；few 表否定含义“几乎没有”，very few 即“少得可怜”。\n**课文背景**：英国货币中 1 英镑（pound）= 100 便士（pence 是 penny 的复数），50便士和1英镑都是日常流通硬币。\n**整句意思**：我前前后后给过他不少硬币，可没几枚真正进了储蓄罐。"
   },
   {
    "en": "I gave him fifty pence yesterday and advised him to save it.",
    "zh": "昨天，我给了他50便士便存起来。",
-   "words": {},
-   "explanation": "**句型**：gave 与 advised 为并列谓语；advise sb to do sth「建议某人做某事」，不定式作宾语补足语。\n**词组**：give sb sth「给某人某物」。"
+   "words": {
+    "yesterday": {
+     "zh": "昨天（指说话的前一天）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "gave": {
+     "zh": "给（give 的过去式，gave him fifty pence 是双宾语结构）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "fifty pence": {
+     "zh": "50便士（指一笔钱，pence 为 penny 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɪfti pens/"
+    },
+    "advised": {
+     "zh": "劝告、建议（advise 的过去式，advise sb. to do sth. 劝某人做某事）",
+     "pos": "v.",
+     "ipa": "/ədˈvaɪzd/"
+    },
+    "to save": {
+     "zh": "把……存起来（不定式，save 此指把钱存下不乱花）",
+     "pos": "phr.",
+     "ipa": "/tə seɪv/"
+    }
+   },
+   "explanation": "**重点单词**：gave：给；advised：劝告；to save：存起来；yesterday：昨天。\n**短语**：advise sb. to do sth. = 建议/劝某人做某事；save it = 把这笔钱存起来。\n**语法**：一般过去时叙述昨天发生的事；and 连接 gave 和 advised 两个并列谓语；to save it 是不定式作宾语补足语，说明“劝”的具体内容。\n**整句意思**：昨天我给了他50便士，还特意劝他把这笔钱存进储蓄罐。"
   },
   {
    "en": "Instead he bought himself fifty pence worth of trouble.",
    "zh": "却拿这钱给自己买了50便士的麻烦。",
-   "words": {},
-   "explanation": "**句型**：buy sb sth 双宾语结构，himself 为间接宾语，fifty pence worth of trouble 为直接宾语。\n**词组**：instead「反而，却」，承接上句表转折；... worth of...「价值……的……」。"
+   "words": {
+    "instead": {
+     "zh": "反而、却（没有做原本打算做的事，而是做了另一件事）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈsted/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，bought himself sth. 即给自己买某物）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，强调“给他自己”）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "fifty pence worth of": {
+     "zh": "价值50便士的（worth of 表示“值这么多钱的量”）",
+     "pos": "phr.",
+     "ipa": "/ˈfɪfti pens wɜːθ ɒv/"
+    },
+    "trouble": {
+     "zh": "麻烦、倒霉事（此处幽默地指他惹来的麻烦）",
+     "pos": "n.",
+     "ipa": "/ˈtrʌbl/"
+    }
+   },
+   "explanation": "**重点单词**：instead：反而；bought：买；trouble：麻烦；fifty pence worth of：价值50便士的。\n**短语**：buy oneself sth. = 给自己买某物；...worth of... = 价值……的……；fifty pence worth of trouble = 价值50便士的麻烦。\n**语法**：himself 是反身代词作间接宾语，点明“买给自己”；Instead 置于句首承接上句“劝他存钱”，形成鲜明转折；“买50便士的麻烦”是幽默的夸张说法，指他拿这笔钱惹了麻烦。\n**整句意思**：结果他倒好，用这钱给自己惹来了一堆麻烦。"
   },
   {
    "en": "On his way to the sweet shop, he dropped his fifty pence and it bounced along the pavement and then disappeared down a drain.",
    "zh": "在他去糖果店的路上，50便士掉在地上，在人行道上跳了几下，掉进了阴沟里。",
    "words": {
-    "bounced": {
-     "zh": "弹起，跳起",
+    "on his way to": {
+     "zh": "在去……的路上（固定搭配 on one's way to + 地点）",
+     "pos": "phr.",
+     "ipa": "/ɒn hɪz weɪ tuː/"
+    },
+    "sweet shop": {
+     "zh": "糖果店（英国卖糖果零食的小店）",
+     "pos": "n.",
+     "ipa": "/swiːt ʃɒp/"
+    },
+    "dropped": {
+     "zh": "掉落、掉下（drop 的过去式，指硬币从手中滑落到地上）",
      "pos": "v.",
-     "ipa": "/ˈbaʊns/"
+     "ipa": "/drɒpt/"
+    },
+    "bounced": {
+     "zh": "弹跳（bounce 的过去式，指硬币落地后蹦跳着滚动）",
+     "pos": "v.",
+     "ipa": "/baʊnst/"
+    },
+    "along": {
+     "zh": "沿着（表示硬币沿人行道一路弹跳）",
+     "pos": "prep.",
+     "ipa": "/əˈlɒŋ/"
     },
     "pavement": {
-     "zh": "人行道",
+     "zh": "人行道（英式英语，路边供行人走的路；美语称 sidewalk）",
      "pos": "n.",
      "ipa": "/ˈpeɪvmənt/"
+    },
+    "disappeared": {
+     "zh": "消失、不见了（disappear 的过去式，指硬币看不见了）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪəd/"
+    },
+    "drain": {
+     "zh": "阴沟、下水道（街边带盖板的排水沟）",
+     "pos": "n.",
+     "ipa": "/dreɪn/"
     }
    },
-   "explanation": "**句型**：第一个 and 连接两个分句，主语分别为 he 和 it（it 指 his fifty pence）；第二个 and 连接 bounced 与 disappeared 两个并列谓语（主语同为 it），then 表示动作先后。\n**词组**：on one's way to...「在去……的路上」；along the pavement「沿人行道」；down a drain「掉进阴沟」。"
+   "explanation": "**重点单词**：dropped：掉落；bounced：弹跳；pavement：人行道；disappeared：消失；drain：阴沟。\n**短语**：on one's way to + 地点 = 在去……的路上；disappear down a drain = 顺着阴沟口掉下去不见了。\n**语法**：and 连接 dropped、bounced、disappeared 三个并列谓语，均为一般过去式，按先后顺序交代“掉—跳—消失”的过程；it 指代那枚50便士硬币；along 表示沿人行道弹跳，down 表示朝阴沟口下落。\n**课文背景**：drain 指英国街边带金属盖板的排水阴沟，硬币掉进去正是后文乔治伸手去捞的起因。\n**整句意思**：在去糖果店的路上他把钱弄掉了，硬币沿人行道一路蹦跳，最后掉进阴沟不见了。"
   },
   {
    "en": "George took off his jacket, rolled up his sleeves and pushed his right arm through the drain cover.",
    "zh": "乔治脱掉外套，卷起袖子，将右胳膊伸进了阴沟盖。",
-   "words": {},
-   "explanation": "**句型**：took off、rolled up、pushed 为三个并列谓语，按动作先后排列。\n**词组**：take off「脱下」；roll up「卷起」；push... through...「把……伸进……」。"
+   "words": {
+    "took off": {
+     "zh": "脱下（take off 的过去式，指脱掉衣物）",
+     "pos": "phr.",
+     "ipa": "/tʊk ɒf/"
+    },
+    "rolled up": {
+     "zh": "卷起（roll up 的过去式，指把袖子往上卷）",
+     "pos": "phr.",
+     "ipa": "/rəʊld ʌp/"
+    },
+    "sleeves": {
+     "zh": "袖子（sleeve 的复数，衣服遮住手臂的部分）",
+     "pos": "n.",
+     "ipa": "/sliːvz/"
+    },
+    "pushed": {
+     "zh": "伸、塞（push 的过去式，此指把胳膊伸进缝隙）",
+     "pos": "v.",
+     "ipa": "/pʊʃt/"
+    },
+    "through": {
+     "zh": "穿过、透过（表示胳膊从阴沟盖的缝隙中伸进去）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "right arm": {
+     "zh": "右臂（right 此指身体右侧）",
+     "pos": "n.",
+     "ipa": "/raɪt ɑːm/"
+    },
+    "drain cover": {
+     "zh": "阴沟盖（盖在阴沟口上有缝隙的金属盖板）",
+     "pos": "n.",
+     "ipa": "/dreɪn ˈkʌvə/"
+    }
+   },
+   "explanation": "**重点单词**：took off：脱下；rolled up：卷起；pushed：伸进；drain cover：阴沟盖。\n**短语**：take off + 衣物 = 脱下；roll up one's sleeves = 卷起袖子；push... through... = 把……穿过/伸进……的缝隙。\n**语法**：took off、rolled up、pushed 三个并列谓语由 and 连接，用一般过去时，动作按先后顺序展开，生动描绘乔治准备捞硬币的过程；through 表示胳膊从阴沟盖的缝隙穿过去。\n**整句意思**：乔治脱掉外套、挽起袖子，把右胳膊从阴沟盖的缝隙里伸了进去。"
   },
   {
    "en": "He could not find his fifty pence piece anywhere, and what is more, he could not get his arm out.",
    "zh": "但他摸了半天也没找到那50便士硬币，他的胳膊反倒退不出来了。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；what is more 为插入语「而且，更重要的是」。\n**词组**：get... out「把……弄出来」；not... anywhere「哪里都没有……」。"
+   "words": {
+    "find": {
+     "zh": "找到、寻得（强调找到的结果，而非寻找的过程）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "pence": {
+     "zh": "便士（penny 的复数，英国辅币单位，100便士=1英镑）",
+     "pos": "n.",
+     "ipa": "/pents/"
+    },
+    "anywhere": {
+     "zh": "任何地方、到处（多用于否定句，意为“哪儿都……”）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweə/"
+    },
+    "what is more": {
+     "zh": "更有甚者、而且（插入语，引出更糟或更进一步的情况）",
+     "pos": "phr.",
+     "ipa": "/wɒt ɪz mɔː/"
+    },
+    "could": {
+     "zh": "能、会（can 的过去式，表示过去具备的能力）",
+     "pos": "v.",
+     "ipa": "/kəd/"
+    },
+    "get ... out": {
+     "zh": "把……弄出来、抽出（get+宾语+副词out的结构）",
+     "pos": "phr.",
+     "ipa": "/ɡet aʊt/"
+    }
+   },
+   "explanation": "**重点单词**：find：找到（强调结果）；anywhere：任何地方（常与否定词连用）；what is more：更有甚者。\n**短语**：fifty pence piece = 50便士硬币；get one's arm out = 把胳膊抽出来。\n**语法**：could not 是 can not 的过去式，表示过去“做不到”：既找不到硬币，也抽不出胳膊。what is more 是插入语，起递进作用，引出比前半句更糟糕的情况。\n**课文背景**：pence 是 penny 的复数，fifty pence 硬币约合半英镑，是英国儿童常用的零花钱。\n**整句意思**：他哪儿都找不到那枚50便士的硬币，更糟的是，胳膊还卡在里面拔不出来了。"
   },
   {
    "en": "A crowd of people gathered round him and a lady rubbed his arm with soap and butter, but George was firmly stuck.",
    "zh": "这时在他周围上了许多人，一位女士在乔治胳膊上抹了肥皂、黄油，但乔治的胳膊仍然卡得紧紧的。",
    "words": {
-    "stuck": {
-     "zh": "卡住，夹住，不能再动（过去式，过去分词）",
+    "a crowd of": {
+     "zh": "一群（crowd 指聚集在一起的人群）",
+     "pos": "phr.",
+     "ipa": "/ə kraʊd əv/"
+    },
+    "gathered": {
+     "zh": "聚集、围拢（gather 的过去式，指人们围过来）",
      "pos": "v.",
-     "ipa": "/ˈstʌk/"
+     "ipa": "/ˈɡæðəd/"
+    },
+    "round": {
+     "zh": "在……周围（英式英语，相当于 around）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
+    "rubbed": {
+     "zh": "涂、擦（rub 的过去式，指把东西抹在皮肤上）",
+     "pos": "v.",
+     "ipa": "/rʌbd/"
+    },
+    "soap": {
+     "zh": "肥皂（滑的东西，想用来润滑）",
+     "pos": "n.",
+     "ipa": "/səʊp/"
+    },
+    "butter": {
+     "zh": "黄油（油脂类，此处用来润滑胳膊）",
+     "pos": "n.",
+     "ipa": "/ˈbʌtə/"
+    },
+    "firmly": {
+     "zh": "牢牢地、紧紧地（强调程度之深）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːmli/"
+    },
+    "stuck": {
+     "zh": "卡住的、动不了的（stick 的过去分词，此处作表语）",
+     "pos": "adj.",
+     "ipa": "/stʌk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，but 引出转折分句。\n**语法**：was stuck「被卡住」，stuck 为过去分词作表语，表示状态；firmly 作状语。\n**词组**：a crowd of「一群」；gather round「聚集在……周围」；rub... with...「用……擦抹……」。"
+   "explanation": "**重点单词**：gathered：围拢过来；rubbed：涂抹；firmly：紧紧地；stuck：卡住的。\n**短语**：a crowd of people = 一群人；gather round = 围拢过来；rub ... with ... = 用……涂抹……。\n**语法**：was stuck 表示“被卡住”的状态（was+过去分词），firmly 修饰 stuck，加强卡得之紧。全句由 and 连接两个并列分句，再由 but 转折：众人围观、抹油帮忙都没用，乔治依然动弹不得。\n**整句意思**：一大群人围了上来，一位女士往他胳膊上抹肥皂和黄油想润滑一下，可乔治还是被卡得死死的，怎么也弄不出来。"
   },
   {
    "en": "The fire brigade was called and two firefighters freed George using a special type of grease.",
    "zh": "有人打电话叫来消防队，两位消防队员使用了一种特殊的润滑剂才使乔治得以解脱。",
    "words": {
-    "brigade": {
-     "zh": "旅，（消防）队",
+    "fire brigade": {
+     "zh": "消防队（英式英语，美式常称 fire department）",
+     "pos": "phr.",
+     "ipa": "/ˈfaɪə brɪɡeɪd/"
+    },
+    "called": {
+     "zh": "打电话叫来（call 的过去式，此处为被动用法）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "firefighters": {
+     "zh": "消防员、消防队员（fight+er，灭火的人）",
      "pos": "n.",
-     "ipa": "/bɹəɡˈeɪd/"
+     "ipa": "/ˈfaɪəˌfaɪtəz/"
+    },
+    "freed": {
+     "zh": "使解脱、解救出（free 的过去式，此处作动词）",
+     "pos": "v.",
+     "ipa": "/friːd/"
+    },
+    "using": {
+     "zh": "使用（use 的现在分词，作方式状语）",
+     "pos": "v.",
+     "ipa": "/ˈjuːzɪŋ/"
+    },
+    "special": {
+     "zh": "特别的、专门的（区别于一般的肥皂黄油）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
     },
     "grease": {
-     "zh": "润滑油",
+     "zh": "油脂、润滑脂（专用于润滑的油膏）",
      "pos": "n.",
-     "ipa": "/ɡɹˈis/"
+     "ipa": "/ɡriːs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；现在分词短语 using a special type of grease 作方式状语。\n**语法**：was called 为被动语态「被叫来」。\n**词组**：a type of「一种」。"
+   "explanation": "**重点单词**：fire brigade：消防队；freed：使脱身、解救出；grease：润滑脂。\n**短语**：be called = 被叫来；a type of = 一种；special type of grease = 特殊的润滑剂。\n**语法**：was called 是一般过去时被动语态（was+过去分词），谁打电话并不重要，只交代消防队被叫来这一结果。using a special type of grease 是现在分词短语作方式状语，说明两位消防队员是怎么把乔治救出来的。\n**课文背景**：fire brigade 是英式英语的“消防队”；肥皂、黄油不行，最后靠专业润滑脂才解围，凸显专业救援的必要。\n**整句意思**：有人打电话叫来了消防队，两名消防队员用一种特制的润滑剂，这才把乔治的胳膊弄了出来。"
   },
   {
    "en": "George was not too upset by his experience because the lady who owns the sweet shop heard about his troubles and rewarded him with a large box of chocolates.",
    "zh": "不过，此事并没使乔治过于伤心，因为糖果店老板娘听说了他遇到的麻烦后，赏给他一大盒巧克力。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句；从句中 who 引导定语从句，修饰 the lady；heard 与 rewarded 为并列谓语。\n**词组**：hear about「听说」；reward sb with sth「用某物奖赏某人」。"
+   "words": {
+    "upset": {
+     "zh": "心烦的、难过的（形容情绪低落）",
+     "pos": "adj.",
+     "ipa": "/ʌpˈset/"
+    },
+    "experience": {
+     "zh": "经历、遭遇（此处指胳膊被卡这番折腾）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "owns": {
+     "zh": "拥有（own 的第三人称单数形式，指店主）",
+     "pos": "v.",
+     "ipa": "/əʊnz/"
+    },
+    "sweet shop": {
+     "zh": "糖果店（英式英语，卖糖果零食的小店）",
+     "pos": "phr.",
+     "ipa": "/ˈswiːt ʃɒp/"
+    },
+    "heard about": {
+     "zh": "听说、听闻（hear about 强调从别人处得知某事）",
+     "pos": "phr.",
+     "ipa": "/hɜːd əˈbaʊt/"
+    },
+    "rewarded": {
+     "zh": "奖赏、酬谢（reward 的过去式，指给好处作为回报）",
+     "pos": "v.",
+     "ipa": "/rɪˈwɔːdɪd/"
+    },
+    "troubles": {
+     "zh": "麻烦、困难（复数，指他遇到的这桩倒霉事）",
+     "pos": "n.",
+     "ipa": "/ˈtrʌblz/"
+    }
+   },
+   "explanation": "**重点单词**：upset：难过的；experience：经历；rewarded：奖赏。\n**短语**：be upset by = 因……而难过；hear about = 听说；reward sb. with sth. = 用某物奖赏某人；a large box of chocolates = 一大盒巧克力。\n**语法**：who owns the sweet shop 是定语从句，修饰先行词 the lady；从句用一般现在时 owns，表示“拥有”这一当前状态，与主句的过去时 was upset 形成对照。主句用被动语态 was upset by his experience，强调经历对他的影响。\n**课文背景**：sweet shop 是英国街头常见的糖果零食小店，老板娘送巧克力作为谢礼，给这个倒霉故事添了个甜蜜的结尾。\n**整句意思**：经历了这番折腾，乔治倒也没太难过，因为糖果店老板娘听说了他的倒霉事后，还送了他一大盒巧克力作为奖赏。"
   }
  ]
 }

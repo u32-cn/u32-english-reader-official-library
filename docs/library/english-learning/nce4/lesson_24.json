@@ -4,144 +4,442 @@
   {
    "en": "A young man sees a sunset and, unable to understand or to express the emotion that it rouses in him, concludes that it must be the gateway to a world that lies beyond.",
    "zh": "一个年轻人看到日落，由于无法理解和表达日落在他心中唤起的激情，便得出结论：日落处想必是通往遥远世界的大门。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 sees 和 concludes；unable to understand or to express... 为形容词短语，插入作原因状语；that it rouses in him 为定语从句，修饰 the emotion；concludes 后接 that 引导的宾语从句；that lies beyond 为定语从句，修饰 a world。\n**词组**：rouse... in sb「唤起某人的……」；the gateway to「通往……的大门」；lie beyond「位于更远处」。"
+   "words": {
+    "young": {
+     "zh": "年轻的、年幼的（形容年纪不大的人）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "sunset": {
+     "zh": "日落、夕阳（太阳落山时的景象）",
+     "pos": "n.",
+     "ipa": "/ˈsʌnset/"
+    },
+    "unable": {
+     "zh": "不能的、无法的（unable to do sth 不能做某事）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈeɪbl/"
+    },
+    "express": {
+     "zh": "表达、表述（把内心的感受说出来）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspres/"
+    },
+    "emotion": {
+     "zh": "情感、激情（内心强烈的感受）",
+     "pos": "n.",
+     "ipa": "/ɪˈməʊʃn/"
+    },
+    "rouses": {
+     "zh": "唤起、激起（rouse 的第三人称单数，指在心中引发情感）",
+     "pos": "v.",
+     "ipa": "/ˈraʊzɪz/"
+    },
+    "concludes": {
+     "zh": "得出结论、断定（conclude 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/kənˈkluːdz/"
+    },
+    "gateway": {
+     "zh": "大门、入口（比喻通往另一个世界的门户）",
+     "pos": "n.",
+     "ipa": "/ˈɡeɪtweɪ/"
+    },
+    "beyond": {
+     "zh": "在远处、彼方（指更遥远、超越现实的地方）",
+     "pos": "adv.",
+     "ipa": "/bɪˈjɒnd/"
+    }
+   },
+   "explanation": "**重点单词**：sunset：日落；emotion：情感；rouse：唤起；gateway：大门。\n**短语**：unable to do sth = 无法做某事；the gateway to a world = 通往一个世界的大门；concludes that = 得出结论认为。\n**语法**：and 连接两个谓语 sees 和 concludes；unable to understand or to express... 是形容词短语作插入成分，交代原因；that it rouses in him 是定语从句修饰 emotion；that it must be the gateway... 是宾语从句，其中 must 表示很有把握的推测；that lies beyond 是定语从句修饰 a world。\n**整句意思**：年轻人看到日落，心中的激动说不清也道不明，于是认定这落日一定是一扇通往另一个世界的大门。"
   },
   {
    "en": "It is difficult for any of us in moments of intense aesthetic experience to resist the suggestion that we are catching a glimpse of a light that shines down to us from a different realm of existence, different and, because the experience is intensely moving, in some way higher.",
    "zh": "无论是谁，在强烈感受到美的时刻，心中都不禁油生一种遐想：我们似乎瞥见从另一个世界射向我们的一线光芒，那个世界不仅不同于我们这个世界，而且由于美感的强烈感染，在某些方面比我们这个世界更美好。",
    "words": {
     "intense": {
-     "zh": "强烈的",
+     "zh": "强烈的、剧烈的（程度很深的）",
      "pos": "adj.",
-     "ipa": "/ˌɪntˈɛns/"
+     "ipa": "/ɪnˈtens/"
     },
     "aesthetic": {
-     "zh": "审美的",
+     "zh": "审美的、美感的（与感受美有关的）",
      "pos": "adj.",
-     "ipa": "/ɛsθˈɛtɪk/"
+     "ipa": "/iːsˈθetɪk/"
+    },
+    "resist": {
+     "zh": "抵制、抵挡（难以抑制某种念头）",
+     "pos": "v.",
+     "ipa": "/rɪˈzɪst/"
+    },
+    "suggestion": {
+     "zh": "念头、联想（此指心中的遐想，不是「建议」）",
+     "pos": "n.",
+     "ipa": "/səˈdʒestʃən/"
+    },
+    "glimpse": {
+     "zh": "一瞥、一眼（catch a glimpse of 瞥见）",
+     "pos": "n.",
+     "ipa": "/ɡlɪmps/"
     },
     "realm": {
-     "zh": "世界",
+     "zh": "领域、世界（指另一种存在层面）",
      "pos": "n.",
-     "ipa": "/ˈɹɛlm/"
+     "ipa": "/relm/"
+    },
+    "existence": {
+     "zh": "存在（a different realm of existence 另一个存在的世界）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
+    },
+    "intensely": {
+     "zh": "强烈地、极度地（intense 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtensli/"
+    },
+    "moving": {
+     "zh": "动人的、令人感动的（move 的现在分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈmuːvɪŋ/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语为不定式 to resist...；that we are catching... 为 suggestion 的同位语从句；that shines down to us... 为定语从句，修饰 a light；different and... in some way higher 为形容词短语，作 a different realm of existence 的后置定语。\n**语法**：because 引导原因状语从句，作插入语。\n**词组**：catch a glimpse of「瞥见」；in some way「在某些方面」。"
+   "explanation": "**重点单词**：aesthetic：审美的；resist：抵挡；glimpse：一瞥；realm：世界。\n**短语**：catch a glimpse of = 瞥见；in moments of = 在……的时刻；It is difficult for sb to do sth = 某人很难做某事。\n**语法**：It 是形式主语，真正主语是 to resist the suggestion...；that we are catching a glimpse of a light 是同位语从句，说明 suggestion 的具体内容；that shines down to us 是定语从句修饰 a light；different 和 in some way higher 都是补充说明那个世界「不同且更高」；because the experience is intensely moving 是插入的原因状语从句。\n**整句意思**：我们任何人在强烈感受美的时刻，都很难打消这种念头：我们仿佛瞥见了另一个世界射来的一线光，那世界不仅不同，而且因为这体验动人至深，在某种程度上更高远。"
   },
   {
    "en": "And, though the gleams blind and dazzle, yet do they convey a hint of beauty and serenity greater than we have known or imagined.",
    "zh": "虽然这光芒令人眼花缭乱，但它确实给予我们一种不曾经历和无法想象的美感和静谧的启示。",
    "words": {
-    "beauty": {
-     "zh": "美",
-     "pos": "",
-     "ipa": "/ˈbjuti/"
+    "gleams": {
+     "zh": "闪光、亮光（gleam 的复数，指刺眼的道道光芒）",
+     "pos": "n.",
+     "ipa": "/ɡliːmz/"
+    },
+    "blind": {
+     "zh": "使看不见、晃眼（此处作动词用）",
+     "pos": "v.",
+     "ipa": "/blaɪnd/"
+    },
+    "dazzle": {
+     "zh": "使眼花缭乱、使目眩（光强得让人睁不开眼）",
+     "pos": "v.",
+     "ipa": "/ˈdæzl/"
+    },
+    "convey": {
+     "zh": "传达、传递（把感受带给别人）",
+     "pos": "v.",
+     "ipa": "/kənˈveɪ/"
+    },
+    "hint": {
+     "zh": "暗示、一丝迹象（a hint of 一点……的意味）",
+     "pos": "n.",
+     "ipa": "/hɪnt/"
     },
     "serenity": {
-     "zh": "静谧",
+     "zh": "宁静、安详（平静安适的状态）",
      "pos": "n.",
-     "ipa": "/sɚˈɛnəti/"
+     "ipa": "/səˈrenəti/"
+    },
+    "greater": {
+     "zh": "更伟大的、更大的（great 的比较级，后置修饰美与宁静）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtə/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句；主句以 yet 开头，助动词 do 提到主语 they 之前，构成部分倒装；greater than we have known or imagined 为形容词短语，作后置定语，修饰 beauty and serenity。\n**语法**：blind 与 dazzle 在从句中均为动词，作谓语「使目眩」。\n**词组**：a hint of「一丝，一点」；convey「传达」。"
+   "explanation": "**重点单词**：gleam：亮光；dazzle：使目眩；convey：传达；serenity：宁静。\n**短语**：a hint of = 一丝、一点（启示）；greater than = 比……更伟大。\n**语法**：though 引导让步状语从句，blind 和 dazzle 都作动词，意为「使人看不见/使人眼花」；主句用 yet do they convey... 的部分倒装，把助动词 do 提到主语 they 之前以加强语气；greater than we have known or imagined 是形容词短语后置修饰 beauty and serenity，than 引导比较从句，从句末省略了 beauty and serenity。\n**整句意思**：虽然这光芒晃得人睁不开眼，但它确实透露出一种我们从未经历过、也无法想象的美感与安宁。"
   },
   {
    "en": "Greater too than we can describe; for language, which was invented to convey the meanings of this world, cannot readily be fitted to the uses of another.",
    "zh": "这种美感和静谧是我们无法描述的，因为我们发明的语言是用来描述这个世界的含义，不能随便拿来去描述另一个世界。",
-   "words": {},
-   "explanation": "**句型**：句首省略主语和系动词（= It is greater too than we can describe），承接上句；for 为并列连词，连接表原因的分句；which 引导非限制性定语从句，修饰 language；another 代指 another world。\n**语法**：was invented 与 cannot readily be fitted 均为被动语态。\n**词组**：be fitted to「适用于，契合」；readily「轻易地」。"
+   "words": {
+    "describe": {
+     "zh": "描述、形容（用语言说出来）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪb/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "invented": {
+     "zh": "发明、创造（invent 的过去分词，语言是被人造出来的）",
+     "pos": "v.",
+     "ipa": "/ɪnˈventɪd/"
+    },
+    "convey": {
+     "zh": "表达、传达（传递意思）",
+     "pos": "v.",
+     "ipa": "/kənˈveɪ/"
+    },
+    "meanings": {
+     "zh": "意义、含义（meaning 的复数，指世间事物的意义）",
+     "pos": "n.",
+     "ipa": "/ˈmiːnɪŋz/"
+    },
+    "readily": {
+     "zh": "轻易地、毫不费力地（表示很容易做到）",
+     "pos": "adv.",
+     "ipa": "/ˈredɪli/"
+    },
+    "fitted": {
+     "zh": "适合、使适应（fit 的过去分词，be fitted to 被调整以适应）",
+     "pos": "v.",
+     "ipa": "/ˈfɪtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：describe：描述；convey：传达；readily：轻易地；fit：适合。\n**短语**：be fitted to = 适合于、被用来适应；the meanings of this world = 这个世界的种种意义。\n**语法**：Greater too than we can describe 承接上句，省略了主语 beauty and serenity，是形容词比较级构成的独立成分；for 是并列连词，表原因「因为」；which was invented to convey... 是非限定性定语从句修饰 language，从句用被动语态；cannot readily be fitted 是「情态动词 + 被动语态」结构，表示「很难被拿来适应」。\n**整句意思**：而且这种美也超出了我们所能描述的范围；因为语言是为了表达这个世界的意义而发明的，很难硬套去描述另一个世界。"
   },
   {
    "en": "That all great art has this power of suggesting a world beyond is undeniable.",
    "zh": "不可否认，一切伟大的艺术都具有使人遐想到进入天外世界的魅力。",
    "words": {
+    "art": {
+     "zh": "艺术（绘画、音乐、文学等艺术的总称）",
+     "pos": "n.",
+     "ipa": "/ɑːt/"
+    },
+    "power": {
+     "zh": "力量、魅力（产生某种效果的能力）",
+     "pos": "n.",
+     "ipa": "/ˈpaʊə/"
+    },
+    "suggesting": {
+     "zh": "使人联想到、暗示（suggest 的动名词形式，不是「建议」）",
+     "pos": "v.",
+     "ipa": "/səˈdʒestɪŋ/"
+    },
+    "beyond": {
+     "zh": "在更远处、彼方（指超越现实的世界）",
+     "pos": "adv.",
+     "ipa": "/bɪˈjɒnd/"
+    },
     "undeniable": {
-     "zh": "不可否认的",
+     "zh": "不可否认的、无可争辩的（un- 否定前缀 + deny「否认」）",
      "pos": "adj.",
-     "ipa": "/ˌʌndɪnˈaɪəbəl/"
+     "ipa": "/ˌʌndɪˈnaɪəbl/"
     }
    },
-   "explanation": "**句型**：that 引导主语从句，置于句首；主语从句作主语，谓语用单数 is。\n**词组**：a world beyond「天外世界，彼岸世界」；suggest「使人联想到」。"
+   "explanation": "**重点单词**：undeniable：不可否认的；suggest：使人联想到；power：魅力；beyond：彼方。\n**短语**：the power of doing sth = 做某事的力量；a world beyond = 天外世界、彼岸世界。\n**语法**：That all great art has this power of suggesting a world beyond 是主语从句，作全句真正的主语，谓语是 is undeniable，这种「主语从句 + 表语」结构起强调作用；suggest 在此意为「暗示、使人想到」。\n**整句意思**：一切伟大的艺术都有让人联想到另一个世界的力量，这一点无可否认。"
   },
   {
    "en": "In some moods, Nature shares it.",
    "zh": "在某种状态下，大自然也有这种魅力。",
-   "words": {},
-   "explanation": "**句型**：简单句；in some moods 为介词短语，作状语；it 代指上句的 this power of suggesting a world beyond。\n**词组**：in some moods「在某种心境之下」；share「共有，也具有」。"
+   "words": {
+    "in": {
+     "zh": "在……状态中（表示所处的情绪状态）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "some": {
+     "zh": "某种、某些（不确指的某一种）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "moods": {
+     "zh": "心境、情绪（mood 的复数，指一时的心理状态）",
+     "pos": "n.",
+     "ipa": "/muːdz/"
+    },
+    "nature": {
+     "zh": "大自然（大写 Nature 拟人化，指自然界这一整体）",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "shares": {
+     "zh": "分享、同样具有（share 的第三人称单数，指大自然也有这种魅力）",
+     "pos": "v.",
+     "ipa": "/ʃeəz/"
+    },
+    "it": {
+     "zh": "它（回指上一句中的 this power，即这种魅力）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：mood：心境；Nature：大自然；share：共同具有。\n**短语**：in some moods = 在某种心境之下。\n**语法**：it 回指上一句的 this power（这种使人遐想天外世界的魅力），shares it 意为「大自然也拥有这种魅力」；句首介词短语 In some moods 作状语，说明是在什么样的情绪状态下。\n**整句意思**：人在某些心绪之下，大自然也会流露出同样的魅力。"
   },
   {
    "en": "There is no sky in June so blue that it does not point forward to a bluer, no sunset so beautiful that it does not waken the vision of a greater beauty, a vision which passes before it is fully glimpsed, and in passing leaves an indefinable longing and regret.",
    "zh": "六月蔚蓝的天空总使人遥想一个更加蔚蓝的苍穹；美丽的落日总会引起一个更加绚丽的景象未及饱览便一闪即逝，并在消逝中给人留下不可名状的渴望和惆怅。",
    "words": {
-    "beauty": {
-     "zh": "美",
-     "pos": "",
-     "ipa": "/ˈbjuti/"
+    "blue": {
+     "zh": "蔚蓝的、蓝的（形容六月晴空的颜色；a bluer 指「更蓝的天空」）",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "point forward to": {
+     "zh": "指向、预示着（引导人联想到更远更美的东西）",
+     "pos": "phr.",
+     "ipa": "/pɔɪnt ˈfɔːwəd tə/"
+    },
+    "sunset": {
+     "zh": "日落、落日（太阳落山时的景象）",
+     "pos": "n.",
+     "ipa": "/ˈsʌnset/"
+    },
+    "waken": {
+     "zh": "唤醒、唤起（使某种想象或情感在心中出现）",
+     "pos": "v.",
+     "ipa": "/ˈweɪkən/"
+    },
+    "vision": {
+     "zh": "幻象、景象（脑海中浮现出的画面）",
+     "pos": "n.",
+     "ipa": "/ˈvɪʒən/"
+    },
+    "glimpse": {
+     "zh": "瞥见、隐约看见（匆匆看上一眼）",
+     "pos": "v.",
+     "ipa": "/ɡlɪmps/"
     },
     "indefinable": {
-     "zh": "模糊不清的",
+     "zh": "难以形容的、说不清的（无法明确界定的）",
      "pos": "adj.",
-     "ipa": "/ˌɪndɪfˈaɪnəbəl/"
+     "ipa": "/ˌɪndɪˈfaɪnəbl/"
+    },
+    "longing": {
+     "zh": "渴望、向往（强烈的企盼之情）",
+     "pos": "n.",
+     "ipa": "/ˈlɒŋɪŋ/"
+    },
+    "regret": {
+     "zh": "惆怅、遗憾（对美好事物转瞬即逝的惋惜）",
+     "pos": "n.",
+     "ipa": "/rɪˈɡret/"
     }
    },
-   "explanation": "**句型**：there be 句型的否定形式，no sky... 与 no sunset... 为并列主语；「no + 名词 + so + 形容词 + that + 否定谓语」为双重否定，表示「再……也无不……」；a vision which passes... 为 the vision of a greater beauty 的同位语，which 引导定语从句，修饰 a vision。\n**语法**：passes 与 leaves 为 and 连接的并列谓语；before 引导时间状语从句。\n**词组**：point forward to「预示，使人遥想到」；waken the vision of「唤起对……的想象」；in passing「在消逝的过程中」。"
+   "explanation": "**重点单词**：waken：唤起；vision：幻象；glimpse：瞥见；indefinable：难以形容的。\n**短语**：so...that... = 如此……以致于……；point forward to = 指向、预示着；in passing = 在掠过（消逝）之际。\n**语法**：no sky so blue that it does not... 是「否定词＋so...that...not」的双重否定，实际起强调作用，意思是六月的天空蓝得总让人想更蓝的天空。a vision which passes... 是 which 引导的定语从句修饰 vision；before it is fully glimpsed 是时间状语从句；leaves an indefinable longing and regret 中 leave 表示「留下」。\n**课文背景**：作者用六月晴空与美丽落日作比，点出全文主旨——美的事物总是暗示着更美的境界，而那境界稍纵即逝，只留下说不清的向往与惆怅。\n**整句意思**：六月的天空再蓝，也总会让人联想到更蓝的苍穹；落日再美，也总会唤起对更美的景象的幻想——那景象还没看清便一闪而过，消逝之中只留下难以名状的渴望和惆怅。"
   },
   {
    "en": "But, if this world is not merely a bad joke, life a vulgar flare amid the cool radiance of the stars, and existence an empty laugh braying across the mysteries; if these intimations of a something behind and beyond are not evil humour born of indigestion, or whimsies sent by the devil to mock and madden us, if, in a word, beauty means something, yet we must not seek to interpret the meaning.",
    "zh": "如果这个世界不只是一个拙劣的恶作剧，如果人生不只是群星寒光中平凡的一闪，如果存在不只是对神秘事物的一种空虚的笑声，如果某种玄妙事物的暗示不是消化不良引起的邪恶情绪，也不是魔鬼为了捉弄我们，使我们发狂而送给我们的邪念，一句话，如果美有某种意义的话，我们千万不要去阐明它的意义。",
    "words": {
+    "merely": {
+     "zh": "仅仅、只不过（只是如此，没有更多）",
+     "pos": "adv.",
+     "ipa": "/ˈmɪəli/"
+    },
     "vulgar": {
-     "zh": "平庸的",
+     "zh": "庸俗的、粗俗的（缺乏高雅格调的）",
      "pos": "adj.",
-     "ipa": "/ˈvʌlɡɚ/"
+     "ipa": "/ˈvʌlɡə/"
+    },
+    "flare": {
+     "zh": "闪光、闪焰（短暂而耀眼的一道亮光）",
+     "pos": "n.",
+     "ipa": "/fleə/"
+    },
+    "amid": {
+     "zh": "在……中间、在……之中（被环绕着）",
+     "pos": "prep.",
+     "ipa": "/əˈmɪd/"
     },
     "radiance": {
-     "zh": "发光",
+     "zh": "光辉、清辉（星体发出的光亮）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪdˌiəns/"
+     "ipa": "/ˈreɪdiəns/"
     },
     "intimations": {
-     "zh": "暗示",
+     "zh": "暗示、隐约的提示（intimation 的复数，指隐约透露的迹象）",
      "pos": "n.",
-     "ipa": "/ˌɪntəmˈeɪʃən/"
+     "ipa": "/ˌɪntɪˈmeɪʃənz/"
     },
-    "beauty": {
-     "zh": "美",
-     "pos": "",
-     "ipa": "/ˈbjuti/"
+    "whimsies": {
+     "zh": "怪念头、奇想（whimsy 的复数，指荒诞无稽的想法）",
+     "pos": "n.",
+     "ipa": "/ˈwɪmziz/"
+    },
+    "madden": {
+     "zh": "使发狂、使恼怒（把人逼疯）",
+     "pos": "v.",
+     "ipa": "/ˈmædən/"
+    },
+    "interpret": {
+     "zh": "解释、阐释（说明某事物背后的含义）",
+     "pos": "v.",
+     "ipa": "/ɪnˈtɜːprɪt/"
     }
    },
-   "explanation": "**句型**：三个 if 引导的条件状语从句并列，前两个以分号隔开；第一个 if 从句中 life a vulgar flare... 与 existence an empty laugh... 与 this world is not merely a bad joke 并列，均省略 is；born of indigestion 与 sent by the devil... 为过去分词短语，分别修饰 evil humour 和 whimsies；主句由 yet 引出。\n**语法**：braying across the mysteries 为现在分词短语，作后置定语，修饰 an empty laugh；to mock and madden us 为不定式，作目的状语。\n**词组**：in a word「一句话，总之」；be born of「源于」；seek to do sth「试图做某事」。"
+   "explanation": "**重点单词**：merely：只不过；flare：闪光；intimations：暗示；interpret：阐释。\n**短语**：a bad joke = 拙劣的玩笑（恶作剧）；in a word = 一句话、总而言之；seek to do sth = 试图/力求做某事。\n**语法**：连用三个 if 引导的假设条件句，构成排比；life a vulgar flare 与 existence an empty laugh 是省略系动词 is 的并列结构（= life is..., existence is...）；born of indigestion 和 sent by the devil 都是过去分词短语作后置定语，分别修饰 evil humour 和 whimsies；句末 yet 表转折。\n**课文背景**：作者先罗列种种对世界与人生的悲观、虚无式的理解——世界只是恶作剧、人生只是寒星光中一闪——以此反衬结论：即便美真有深意，我们也应心存敬畏，不必道破。\n**整句意思**：但如果这个世界不只是个拙劣的恶作剧，人生不只是群星寒光中平凡的一闪，存在不只是掠过神秘事物的空洞笑声；如果这些玄妙事物的暗示既不是消化不良引起的坏情绪，也不是魔鬼捉弄我们、逼疯我们的怪念头；总之一句话，如果美当真意味着什么——我们也千万别去把那层意思说破。"
   },
   {
    "en": "If we glimpse the unutterable, it is unwise to try to utter it, nor should we seek to invest with significance that which we cannot grasp.",
    "zh": "如果我们瞥见了只可意会不可言传的事物，企图把它说出来，那是不明智的；对于我们不理解的事物，我们也不应该去赋予它某种意义。",
    "words": {
+    "glimpse": {
+     "zh": "瞥见、隐约望见（匆匆看一眼，看得不完全）",
+     "pos": "v.",
+     "ipa": "/ɡlɪmps/"
+    },
     "unutterable": {
-     "zh": "不可言传的",
+     "zh": "不可言传的、说不出的（无法用语言表达的）",
      "pos": "adj.",
-     "ipa": "/ʌnˈʌtərəbəl/"
+     "ipa": "/ʌnˈʌtərəbl/"
+    },
+    "unwise": {
+     "zh": "不明智的、欠考虑的（做了会失当的）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈwaɪz/"
+    },
+    "utter": {
+     "zh": "说出、讲出（用言语把它表达出来）",
+     "pos": "v.",
+     "ipa": "/ˈʌtə/"
+    },
+    "nor": {
+     "zh": "也不（承接前面的否定，置于句首引起倒装）",
+     "pos": "conj.",
+     "ipa": "/nɔː/"
     },
     "invest": {
-     "zh": "赋予",
+     "zh": "赋予、授予（invest...with... 把……加于……之上）",
      "pos": "v.",
-     "ipa": "/ˌɪnvˈɛst/"
+     "ipa": "/ɪnˈvest/"
+    },
+    "significance": {
+     "zh": "意义、含义（重要性或深层的意味）",
+     "pos": "n.",
+     "ipa": "/sɪɡˈnɪfɪkəns/"
+    },
+    "grasp": {
+     "zh": "理解、领会（也指用手抓住）",
+     "pos": "v.",
+     "ipa": "/ɡrɑːsp/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；it 为形式主语，真正主语为不定式 to try to utter it；nor 引导的否定分句用部分倒装（nor should we seek...）；that which we cannot grasp 中 that 为指示代词「那个」，which 引导定语从句。\n**语法**：the unutterable 为「the + 形容词」，表示一类事物「不可言传的事物」；invest 的宾语 that which we cannot grasp 后置，with significance 提前。\n**词组**：invest... with...「赋予……以……」。"
+   "explanation": "**重点单词**：unutterable：不可言传的；utter：说出口；significance：意义；grasp：理解。\n**短语**：invest...with... = 把……赋予……；that which... = ……的那个东西（相当于 what）。\n**语法**：it is unwise to try to utter it 中 it 作形式主语，真正的主语是不定式 to try to utter it；nor should we seek... 中否定连词 nor 置于句首，情态动词 should 提到主语 we 之前，构成部分倒装，表示「也不」；that which we cannot grasp 中 which 引导定语从句修饰先行词 that，指「我们无法把握的东西」。\n**整句意思**：如果我们隐约瞥见了那种只可意会、不可言传的东西，硬要把它说出来是不明智的；同样，对我们理解不了的事物，也不该硬给它安上一种意义。"
   },
   {
    "en": "Beauty in terms of our human meanings is meaningless.",
    "zh": "用对我们人类有意义的词解释美是没有意义的。",
    "words": {
     "beauty": {
-     "zh": "美",
-     "pos": "",
-     "ipa": "/ˈbjuti/"
+     "zh": "美、美丽（指美的本质，而非具体的美人美景）",
+     "pos": "n.",
+     "ipa": "/ˈbjuːti/"
+    },
+    "in terms of": {
+     "zh": "用……的措辞、按照……来说（以某种标准或说法去界定）",
+     "pos": "phr.",
+     "ipa": "/ɪn tɜːmz ɒv/"
+    },
+    "human": {
+     "zh": "人类的、人的（与人有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "meaning": {
+     "zh": "意义、含义（词语或事物所表达的意思）",
+     "pos": "n.",
+     "ipa": "/ˈmiːnɪŋ/"
+    },
+    "meaningless": {
+     "zh": "无意义的、没有意思的（meaning 加后缀 -less 构成，即「没有意义」）",
+     "pos": "adj.",
+     "ipa": "/ˈmiːnɪŋləs/"
     }
    },
-   "explanation": "**句型**：简单句；in terms of our human meanings 为插入的介词短语，作状语，限定范围。\n**词组**：in terms of「从……角度，就……而言」。"
+   "explanation": "**重点单词**：in terms of：按照……来说；meaning：意义；meaningless：无意义的。\n**短语**：in terms of our human meanings = 用我们人类的概念/意义来（解释美）。\n**语法**：主语 Beauty 带介词短语 in terms of our human meanings 作修饰语；is meaningless 是「主系表」结构；meaningless 由 meaning＋否定后缀 -less 构成，与句中的 meaning 形成呼应，产生「有意义/无意义」的对比效果。\n**课文背景**：这是全文的结论句，回应前文「美暗示着言外之意」的观点：美所指向的东西超出了人类的语言和概念，硬用人类的意义去界定它，美反而失去了意义。\n**整句意思**：如果非要用我们人类的那些概念去解释美，美反而就变得毫无意义了。"
   }
  ]
 }

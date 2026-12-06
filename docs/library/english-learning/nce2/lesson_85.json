@@ -5,137 +5,339 @@
    "en": "I have just received a letter from my old school, informing me that my former headmaster, Mr. Stuart Page, will be retiring next week.",
    "zh": "我刚刚收到母校的一封信，通知我说以前的校长斯图亚特.佩奇先生下星期就退休了。",
    "words": {
-    "informing": {
-     "zh": "告诉，通知",
+    "just": {
+     "zh": "刚刚、刚才（表示动作不久前才完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "received": {
+     "zh": "收到、接到（receive 的过去分词，与 have 连用表已完成）",
      "pos": "v.",
-     "ipa": "/ˌɪnfˈɔɹm/"
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "informing": {
+     "zh": "通知、告知（inform 的现在分词，此处作伴随状语补充信的内容）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmɪŋ/"
+    },
+    "former": {
+     "zh": "以前的、从前的（former headmaster 即老校长）",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːmə/"
     },
     "headmaster": {
-     "zh": "校长",
+     "zh": "（中小学）校长（英国对中小学男性的称呼）",
      "pos": "n.",
-     "ipa": "/ˈhɛdmˈæstɚ/"
+     "ipa": "/ˌhedˈmɑːstə/"
+    },
+    "retiring": {
+     "zh": "退休、离职（retire 的现在分词，此处表将要发生）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪərɪŋ/"
+    },
+    "that": {
+     "zh": "（连接词，引导 informing 的宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**句型**：informing me that... 为现在分词短语作后置定语，修饰 a letter（其逻辑主语是 a letter 而非 I，相当于非限制性定语从句 which informed me that...），说明信的内容；that 引导宾语从句，作 informing 的宾语；Mr. Stuart Page 作 headmaster 的同位语。\n**语法**：have just received 现在完成时，just「刚刚」常与完成时连用；will be retiring 将来进行时，表示已确定要发生的动作。\n**词组**：a letter from...「来自……的信」；retire「退休」。"
+   "explanation": "**重点单词**：received：收到；informing：通知；former：以前的；headmaster：（中小学）校长。\n**短语**：a letter from... = 来自……的一封信；inform sb. that... = 通知某人某事；next week = 下周。\n**语法**：have just received 是现在完成时，just「刚刚」放在 have 与过去分词之间。informing me that... 是现在分词短语作伴随状语；that 引导宾语从句，说明信的内容。will be retiring 是将来进行时，表示按计划将要发生的动作。\n**课文背景**：作者收到母校来信，得知执教多年的老校长斯图亚特·佩奇即将退休，全文围绕为他送别展开。\n**整句意思**：我刚收到母校的来信，信里说从前的校长斯图亚特·佩奇先生下周就要退休了。"
   },
   {
    "en": "Pupils of the school, old and new, will be sending him a present to mark the occasion.",
    "zh": "为了纪念这个日子，学校的学生——无论老同学还是新同学——将送他一件礼物。",
-   "words": {},
-   "explanation": "**句型**：old and new 为插入语，补充说明 pupils（无论新老）；to mark the occasion 不定式作目的状语。\n**语法**：will be sending 将来进行时，表示按计划将要发生的动作。\n**词组**：send sb. sth.「送某人某物」（双宾语）；mark the occasion「纪念这个日子」。"
+   "words": {
+    "pupils": {
+     "zh": "学生、小学生（尤指中中小学生）",
+     "pos": "n.",
+     "ipa": "/ˈpjuːplz/"
+    },
+    "old and new": {
+     "zh": "新老（的）（此处并列修饰 pupils，指老同学和新同学）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊld ənd ˈnjuː/"
+    },
+    "sending": {
+     "zh": "送、赠送（send 的现在分词，此处表将来的动作）",
+     "pos": "v.",
+     "ipa": "/ˈsendɪŋ/"
+    },
+    "present": {
+     "zh": "礼物、礼品（此处作名词，重音在前）",
+     "pos": "n.",
+     "ipa": "/ˈpreznt/"
+    },
+    "mark": {
+     "zh": "纪念、庆贺（此处作动词，mark the occasion 即纪念这个日子）",
+     "pos": "v.",
+     "ipa": "/mɑːk/"
+    },
+    "occasion": {
+     "zh": "特殊时刻、重大场合（指校长退休这一天）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
+    }
+   },
+   "explanation": "**重点单词**：pupils：学生；present：礼物；mark：纪念；occasion：特殊日子。\n**短语**：mark the occasion = 纪念这个日子；send him a present = 送他一件礼物（send sb. sth. 双宾语结构）。\n**语法**：will be sending 是将来进行时，表示将来预定要做的动作，比 will send 更具体生动。old and new 是插入的并列形容词，补充说明 pupils 包括老同学和新同学。\n**整句意思**：学校的新老学生们都会送他一件礼物，来纪念这个特别的日子。"
   },
   {
    "en": "All those who have contributed towards the gift will sign their names in a large album which will be sent to the headmaster's home.",
    "zh": "所有凑钱买此礼品的人都将自己的名字签在一本大签名簿上，签名簿将被送到校长的家里。",
    "words": {
-    "contributed": {
-     "zh": "捐助，援助",
-     "pos": "v.",
-     "ipa": "/kəntɹˈɪbjut/"
+    "those": {
+     "zh": "那些人（此处指那些出过钱的学生）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
     },
-    "gift": {
-     "zh": "礼物，赠品",
-     "pos": "n.",
-     "ipa": "/ɡˈɪft/"
+    "contributed": {
+     "zh": "捐助、出资（contribute 的过去分词，此处指凑钱买礼物）",
+     "pos": "v.",
+     "ipa": "/kənˈtrɪbjuːtɪd/"
+    },
+    "towards": {
+     "zh": "对、为（contribute towards 表示为某项用途出钱）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "sign": {
+     "zh": "签名、签字（此处作动词）",
+     "pos": "v.",
+     "ipa": "/saɪn/"
     },
     "album": {
-     "zh": "签名簿，相册",
+     "zh": "签名簿、纪念册（供人签名留念的本子）",
      "pos": "n.",
      "ipa": "/ˈælbəm/"
     },
-    "headmaster's": {
-     "zh": "校长",
-     "pos": "n.",
-     "ipa": "/ˈhɛdmˈæstɚ/"
+    "sent": {
+     "zh": "送、寄（send 的过去分词，与 will be 连用构成被动）",
+     "pos": "v.",
+     "ipa": "/sent/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 those（who 作从句主语）；which 引导定语从句修饰 album，从句用被动语态。\n**语法**：have contributed 现在完成时；will be sent 一般将来时被动语态。\n**词组**：contribute towards/to sth.「为……出钱、凑钱」；sign one's name「签名」。"
+   "explanation": "**重点单词**：contributed：凑钱、捐助；sign：签名；album：签名簿。\n**短语**：contribute towards the gift = 为这份礼物出钱；sign one's names = 签上自己的名字。\n**语法**：who have contributed towards the gift 是定语从句，修饰 those「那些人」，用现在完成时强调已经出过钱。which will be sent to the headmaster's home 也是定语从句，修饰 album，从句内用一般将来时被动语态 will be sent，签名簿是被送出的对象。\n**整句意思**：所有为礼物凑了钱的人都会在一本大签名簿上签名，这本签名簿之后会被送到校长家。"
   },
   {
    "en": "We shall all remember Mr. Page for his patience and understanding and for the kindly encouragement he gave us when we went so unwillingly to school.",
    "zh": "我们不会忘记佩奇先生对我们既有耐心又充满理解，也不会忘记在我们不愿去上学时他给予我们的亲切鼓励。",
    "words": {
+    "remember": {
+     "zh": "记得、怀念（此处指铭记某人的好）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə/"
+    },
     "patience": {
-     "zh": "耐心",
+     "zh": "耐心（patient 的名词形式）",
      "pos": "n.",
-     "ipa": "/ˈpeɪʃəns/"
+     "ipa": "/ˈpeɪʃns/"
+    },
+    "understanding": {
+     "zh": "理解、体谅（此处作名词，指善解人意）",
+     "pos": "n.",
+     "ipa": "/ˌʌndəˈstændɪŋ/"
+    },
+    "kindly": {
+     "zh": "亲切的、和蔼的（此处作形容词修饰 encouragement）",
+     "pos": "adj.",
+     "ipa": "/ˈkaɪndli/"
     },
     "encouragement": {
-     "zh": "鼓励",
+     "zh": "鼓励、鼓舞（encourage 的名词形式）",
      "pos": "n.",
-     "ipa": "/ɛnkˈɝɪdʒmənt/"
+     "ipa": "/ɪnˈkʌrɪdʒmənt/"
+    },
+    "unwillingly": {
+     "zh": "不情愿地、勉强地（un- 否定前缀 + willingly）",
+     "pos": "adv.",
+     "ipa": "/ʌnˈwɪlɪŋli/"
     }
    },
-   "explanation": "**句型**：for... and for... 两个介词短语并列，表原因；he gave us 前省略了关系代词 that/which，作 encouragement 的定语从句；when 引导时间状语从句。\n**语法**：shall 用于第一人称表将来（= will）；went 为 go 的过去式。\n**词组**：remember sb. for sth.「因……而记住某人」；go to school「去上学」。"
+   "explanation": "**重点单词**：patience：耐心；understanding：体谅；encouragement：鼓励；unwillingly：不情愿地。\n**短语**：remember sb. for... = 因……而铭记/怀念某人。\n**语法**：介词 for 引出两个并列原因：for his patience and understanding 和 for the kindly encouragement。encouragement 后的 he gave us 是省略了关系代词 that/which 的定语从句；when we went so unwillingly to school 是时间状语从句，so 加强「多么不情愿」的语气。shall 与第一人称 we 连用表将来。\n**整句意思**：我们都会记得佩奇先生的耐心和体谅，也记得当年我们不想上学时他给我们的亲切鼓励。"
   },
   {
    "en": "A great many former pupils will be attending a farewell dinner in his honour next Thursday.",
    "zh": "很多老同学都准备参加下星期四为他举行的告别宴会。",
    "words": {
+    "a great many": {
+     "zh": "许多、大量（后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
+    "attending": {
+     "zh": "出席、参加（attend 的现在分词，此处表将来的动作）",
+     "pos": "v.",
+     "ipa": "/əˈtendɪŋ/"
+    },
     "farewell": {
-     "zh": "告别",
+     "zh": "告别、欢送（farewell dinner 即告别宴会）",
      "pos": "n.",
-     "ipa": "/ˌfɛɹwˈɛl/"
+     "ipa": "/ˌfeəˈwel/"
+    },
+    "dinner": {
+     "zh": "宴会、正餐（此处指正式宴请）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnə/"
     },
     "honour": {
-     "zh": "敬意，荣誉；v. 尊敬",
+     "zh": "敬意、荣幸（英式拼写，in his honour 即向他致敬）",
      "pos": "n.",
-     "ipa": "/ˈɑnɚ/"
+     "ipa": "/ˈɒnə/"
+    },
+    "next thursday": {
+     "zh": "下周四（表达将来时间的短语）",
+     "pos": "phr.",
+     "ipa": "/ˌnekst ˈθɜːzdeɪ/"
     }
    },
-   "explanation": "**语法**：will be attending 将来进行时，表示已安排好的计划。\n**词组**：a great many + 复数名词「很多」；in one's honour「为向某人表示敬意／为某人举办」；a farewell dinner「告别宴会」。"
+   "explanation": "**重点单词**：a great many：许多；attending：出席；farewell：告别；honour：敬意。\n**短语**：a great many + 复数名词 = 很多；a farewell dinner = 告别宴会；in one's honour = 为向某人表示敬意而举办。\n**语法**：will be attending 再次使用将来进行时，与前文 will be sending 呼应，表示已经安排好的将来活动；next Thursday 作时间状语放在句尾。\n**整句意思**：下星期四，很多老同学都要出席一场专为他举办的告别宴会。"
   },
   {
    "en": "It is a curious coincidence that the day before his retirement, Mr. Page will have been teaching for a total of forty years.",
    "zh": "佩奇先生退休的前一天正好是他执教满40年的日子，这真是奇妙的巧合。",
    "words": {
+    "it": {
+     "zh": "它（此处作形式主语，真正的主语是后面的 that 从句）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "curious": {
+     "zh": "奇异的、巧妙的（此处形容巧合，不是「好奇」的意思）",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊəriəs/"
+    },
     "coincidence": {
-     "zh": "巧合",
+     "zh": "巧合、巧事（两件事碰巧同时发生）",
      "pos": "n.",
-     "ipa": "/koʊˈɪnsɪdəns/"
+     "ipa": "/kəʊˈɪnsɪdəns/"
+    },
+    "retirement": {
+     "zh": "退休、退职（retire 的名词形式）",
+     "pos": "n.",
+     "ipa": "/rɪˈtaɪəmənt/"
     },
     "total": {
-     "zh": "总数",
+     "zh": "总数、合计（a total of 即总共……）",
      "pos": "n.",
-     "ipa": "/ˈtoʊtəl/"
+     "ipa": "/ˈtəʊtl/"
+    },
+    "teaching": {
+     "zh": "教书、任教（teach 的现在分词，与将来完成时连用表持续）",
+     "pos": "v.",
+     "ipa": "/ˈtiːtʃɪŋ/"
     }
    },
-   "explanation": "**句型**：It 作形式主语，that 引导的从句才是真正的主语。\n**语法**：will have been teaching 将来完成进行时，表示到将来某一时刻为止一直进行的动作；for a total of forty years「总共四十年」，与完成时连用。\n**词组**：a curious coincidence「奇妙的巧合」；the day before...「……的前一天」。"
+   "explanation": "**重点单词**：curious：奇妙的；coincidence：巧合；retirement：退休；a total of：总计。\n**短语**：It is a curious coincidence that... = ……真是奇妙的巧合；the day before his retirement = 他退休的前一天；for a total of forty years = 总共四十年。\n**语法**：It 是形式主语，真正的主语是 that 引导的从句。will have been teaching 是将来完成进行时，表示到将来某一时刻（退休前一天）为止一直持续进行的动作，for a total of forty years 引出持续时间，这是本课的语法重点。\n**课文背景**：佩奇先生退休前两天正好执教满四十周年，作者感叹时间上的这种巧合。\n**整句意思**：真巧，到佩奇先生退休的前一天为止，他教书就正好满四十年了。"
   },
   {
    "en": "After he has retired, he will devote himself to gardening.",
    "zh": "他退休后，将致力于园艺。",
    "words": {
-    "devote": {
-     "zh": "致力于",
+    "after": {
+     "zh": "在……之后（此句中引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "retired": {
+     "zh": "退休（retire 的过去分词，指不再工作、离开岗位）",
      "pos": "v.",
-     "ipa": "/dɪvˈoʊt/"
+     "ipa": "/rɪˈtaɪəd/"
+    },
+    "devote": {
+     "zh": "奉献、投身于（把时间和精力专门用在某事上）",
+     "pos": "v.",
+     "ipa": "/dɪˈvəʊt/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，强调动作落回自身）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "to": {
+     "zh": "到、用于（devote...to 中的介词，后接名词或动名词）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
     },
     "gardening": {
-     "zh": "园艺",
+     "zh": "园艺（种花、栽草、打理花园的活动）",
      "pos": "n.",
-     "ipa": "/ɡˈɑɹdənɪŋ/"
+     "ipa": "/ˈɡɑːdnɪŋ/"
     }
    },
-   "explanation": "**句型**：After 引导时间状语从句，从句用现在完成时表将来先完成的动作，主句用 will。\n**词组**：devote oneself to + 名词／动名词「致力于……」，此处 to 是介词，后接 gardening。"
+   "explanation": "**重点单词**：retired：退休；devote：奉献、致力于；gardening：园艺。\n**短语**：devote oneself to sth = 献身于/致力于某事，注意 to 是介词，后面要接名词或动名词（gardening）。\n**语法**：After he has retired 是时间状语从句，用现在完成时 has retired，强调「退休」发生在主句动作之前；主句用一般将来时 will devote，表示退休之后的打算。\n**整句意思**：等他退了休，就打算一门心思扑在园艺上。"
   },
   {
    "en": "For him, this will be an entirely new hobby.",
    "zh": "对于他来说，这将是一种全新的爱好。",
    "words": {
+    "for": {
+     "zh": "对、对于（表示对象，for him 即「对他而言」）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "this": {
+     "zh": "这、此事（指他退休后要搞园艺这件事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "entirely": {
+     "zh": "完全地、彻底地（强调全部如此，没有一点例外）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtaɪəli/"
+    },
+    "new": {
+     "zh": "新的、从未接触过的",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
     "hobby": {
-     "zh": "爱好，嗜好",
+     "zh": "爱好、业余消遣（工作之余喜欢做的事情）",
      "pos": "n.",
-     "ipa": "/ˈhɑbi/"
+     "ipa": "/ˈhɒbi/"
     }
    },
-   "explanation": "**句型**：For him 介词短语作状语，提前强调「对他而言」；this 指代上句的 gardening。\n**语法**：will be 一般将来时。\n**词组**：for sb.「对某人来说」；entirely「完全地」，修饰 new。"
+   "explanation": "**重点单词**：entirely：完全地；hobby：爱好；for：对……来说。\n**短语**：for him = 对他来说，介词短语放在句首作状语；an entirely new hobby = 一种全新的爱好，entirely 修饰形容词 new，加强语气。\n**语法**：一般将来时 will be 表示对将来的判断；副词 entirely 插在冠词 an 和形容词 new 之间，意思是「完完全全是新的」，暗示园艺对他是从没干过的新行当。\n**整句意思**：对老先生来说，这可是件从头到脚都新鲜的事儿。"
   },
   {
    "en": "But this does not matter, for, as he has often remarked, one is never too old to learn.",
    "zh": "但这没有关系，因为正如他常说的那样，人要活到老学到老。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，表原因「因为」；as he has often remarked 为插入语，as 引导非限制性定语从句，指代整个主句「正如他常说的」。\n**语法**：does not matter 一般现在时否定；has often remarked 现在完成时。\n**词组**：not matter「没关系」；never too... to...「永远不会太……而不能……」，never too old to learn 即「活到老学到老」。"
+   "words": {
+    "matter": {
+     "zh": "要紧、有关系（常用于否定句，this does not matter 即「这不要紧」）",
+     "pos": "v.",
+     "ipa": "/ˈmætə/"
+    },
+    "for": {
+     "zh": "因为（并列连词，用来补充说明前面的判断理由）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "as": {
+     "zh": "正如、如同（引导方式状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "remarked": {
+     "zh": "说、评论（remark 的过去分词，指发表自己的看法）",
+     "pos": "v.",
+     "ipa": "/rɪˈmɑːkt/"
+    },
+    "one": {
+     "zh": "一个人、任何人（泛指所有人，不是数字「一」）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "often": {
+     "zh": "经常、常常（表示频率很高）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "learn": {
+     "zh": "学习、学（新东西）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
+    }
+   },
+   "explanation": "**重点单词**：matter：要紧；remarked：说道；one：任何人；learn：学习。\n**短语**：too...to... = 太……而不能……；never too old to learn = 再老也能学，即「活到老学到老」；as he has often remarked = 正如他常说的那样。\n**语法**：for 是并列连词，引出补充原因；as 引导方式状语从句插入句中；one 泛指「任何人」；too...to 本是「太……而不能」的否定含义，加上 never 变成「从不会老到学不了」，语气反而加强。\n**课文背景**：本句出自《新概念英语》第二册第85课《活到老学到老》。作者的老校长 Stuart Page 即将退休，学生们准备送礼物留念；作者相信老校长退休后照样能学会种花弄草的新本事。\n**整句意思**：不过没关系，老校长常说，人这辈子什么时候开始学都不嫌晚。"
   }
  ]
 }

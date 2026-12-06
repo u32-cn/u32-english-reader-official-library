@@ -4,305 +4,1086 @@
   {
    "en": "The quiet life of the country has never appealed to me.",
    "zh": "宁静的乡村生活从来没有吸引过我。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾）。\n**语法**：has never appealed 为现在完成时的否定式。\n**词组**：appeal to sb「吸引某人」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **breed** (v.) 培育"
+   "words": {
+    "quiet": {
+     "zh": "安静的、宁静的（指乡村生活没有喧嚣）",
+     "pos": "adj.",
+     "ipa": "/ˈkwaɪət/"
+    },
+    "life": {
+     "zh": "生活、生活方式",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "country": {
+     "zh": "乡村、农村（与城市相对，注意不是“国家”）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "never": {
+     "zh": "从来没有、从不（语气强烈的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "appealed": {
+     "zh": "有吸引力、使感兴趣（appeal 的过去分词，appeal to sb 即“吸引某人”）",
+     "pos": "v.",
+     "ipa": "/əˈpiːld/"
+    },
+    "to": {
+     "zh": "对、对于（appeal to 的固定搭配）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "me": {
+     "zh": "我（宾格，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：appealed：吸引；quiet：宁静的；country：乡村；never：从未。\n**短语**：appeal to sb = 对某人有吸引力；the life of the country = 乡村生活。\n**语法**：has never appealed 是现在完成时，never 紧跟助动词 has 之后，强调从过去到现在一直“从未”被吸引过；主语 the quiet life 是第三人称单数，故用 has。\n**整句意思**：乡村那种宁静的日子，从头到尾就没让我动过心。"
   },
   {
    "en": "City born and city bred, I have always regarded the country as something you look at through a train window, or something you occasionally visit during the weekend.",
    "zh": "我生在城市，长在城市，总认为乡村是透过火车车窗看到的那个样子，或偶尔周末去游玩一下的景象。",
    "words": {
-    "bred": {
-     "zh": "培育(过去式)",
+    "city born and city bred": {
+     "zh": "生在城里、长在城里（并列形容词短语作状语，交代说话人的出身）",
+     "pos": "phr.",
+     "ipa": "/ˈsɪti bɔːn ənd ˈsɪti bred/"
+    },
+    "regarded": {
+     "zh": "看待、认为（regard 的过去分词，与 as 连用表示“把……视为……”）",
      "pos": "v.",
-     "ipa": "/ˈbɹɛd/"
+     "ipa": "/rɪˈɡɑːdɪd/"
+    },
+    "as": {
+     "zh": "作为、当作（regard...as... 的固定搭配）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "something": {
+     "zh": "某种事物（此处指“一种……的东西”）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "you": {
+     "zh": "你、你们（此处泛指任何人，相当于 one）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "through": {
+     "zh": "透过、从……往外（指隔着车窗向外看）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "occasionally": {
+     "zh": "偶尔、间或（不经常、只是有时候）",
+     "pos": "adv.",
+     "ipa": "/əˈkeɪʒnəli/"
+    },
+    "visit": {
+     "zh": "去游玩、造访、观光",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/"
     }
    },
-   "explanation": "**句型**：City born and city bred 为过去分词短语，作状语，说明主语 I 的出身；you look at... 与 you occasionally visit... 为省略 that 的定语从句，分别修饰两个 something。\n**语法**：have always regarded 为现在完成时。\n**词组**：born and bred「土生土长」；regard...as...「把……视为」；through a train window「透过火车车窗」。"
+   "explanation": "**重点单词**：regarded：看待、认为；bred：养育、抚养（breed 的过去分词）；occasionally：偶尔；visit：去游玩。\n**短语**：city born and city bred = 生在城里、长在城里；regard...as... = 把……看作……；through a train window = 透过火车车窗。\n**语法**：City born and city bred 是并列形容词短语置于句首作状语，交代主语 I 的出身背景，相当于 As I was born in the city and bred there。两个 something 由 or 并列，you look at 是省略 that 的定语从句，修饰第一个 something；这里的 you 泛指任何人。\n**整句意思**：我这个土生土长的城里人，一直把乡下当成隔着火车窗户瞄一眼、顶多周末偶尔去逛逛的那种地方。"
   },
   {
    "en": "Most of my friends live in the city, yet they always go into raptures at the mere mention of the country.",
    "zh": "我的许多朋友都住在城市，但他们只要一提起乡村，马上就会变得欣喜若狂。",
    "words": {
-    "raptures": {
-     "zh": "欣喜",
+    "live": {
+     "zh": "居住、住在",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "yet": {
+     "zh": "然而、但是（表转折，比 but 更书面）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "go into raptures": {
+     "zh": "变得欣喜若狂、兴奋异常（固定表达，rapture 意为“狂喜”）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ˈɪntə ˈræptʃəz/"
+    },
+    "mere": {
+     "zh": "仅仅的、只不过的（强调程度之低，连“一提”都足以引起狂热）",
+     "pos": "adj.",
+     "ipa": "/mɪə/"
+    },
+    "mention": {
+     "zh": "提及、说起（at the mention of 即“一提起……”）",
      "pos": "n.",
-     "ipa": "/ˈɹæptʃɚ/"
+     "ipa": "/ˈmenʃn/"
+    },
+    "always": {
+     "zh": "总是、每次都（暗示他们一贯如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
     }
    },
-   "explanation": "**句型**：yet 为并列连词，连接两个表转折的分句。\n**词组**：go into raptures「欣喜若狂」；at the mere mention of「一提到……」；most of「大多数」。"
+   "explanation": "**重点单词**：go into raptures：欣喜若狂；mere：仅仅的；mention：提起；yet：然而。\n**短语**：go into raptures = 变得欣喜若狂；at the mere mention of... = 一提到……就……。\n**语法**：yet 连接前后对比：明明住在城里，却狂热向往乡村。at the mere mention of 是介词短语作状语，mere 强调“只需一提”，反衬他们的热情之夸张；always 与一般现在时连用，暗示他们每次都是这副模样。\n**课文背景**：这是作者讽刺的开端——把乡村夸上天的人恰恰都住在城里，为全文“田园幻想”的主题做铺垫。\n**整句意思**：我的朋友大多住城里，可一提起乡下，他们立马眉飞色舞、兴奋得不得了。"
   },
   {
    "en": "Though they extol the virtues of the peaceful life, only one of them has ever gone to live in the country and he was back in town within six months.",
    "zh": "尽管他们都交口称赞宁静的乡村生活的种种优点，但其中只有一个人真去农村住过，而且不足6个月就回来了。",
    "words": {
+    "though": {
+     "zh": "尽管、虽然（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
     "extol": {
-     "zh": "赞美，颂扬",
+     "zh": "赞美、极力称赞、颂扬（较正式的大词）",
      "pos": "v.",
-     "ipa": "/ɪkstˈoʊl/"
+     "ipa": "/ɪkˈstəʊl/"
+    },
+    "virtues": {
+     "zh": "优点、好处（virtue 的复数，指乡村生活的种种长处）",
+     "pos": "n.",
+     "ipa": "/ˈvɜːtʃuːz/"
+    },
+    "ever": {
+     "zh": "曾经（与完成时连用，强调“到底有没有过一次”）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "peaceful": {
+     "zh": "宁静的、平和的",
+     "pos": "adj.",
+     "ipa": "/ˈpiːsfl/"
+    },
+    "within": {
+     "zh": "在……之内（表示时间不超过六个月）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
+    },
+    "back": {
+     "zh": "回原处、返回（be back 即“回到原来的地方”）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句；主句由 and 连接两个并列分句。\n**语法**：has ever gone 为现在完成时，与 ever 连用；was back 为一般过去时。\n**词组**：extol the virtues of「赞美……的优点」；be back in town「回到城里」；within six months「不到六个月」。"
+   "explanation": "**重点单词**：extol：极力称赞；virtues：优点；within：在……之内；ever：曾经。\n**短语**：extol the virtues of... = 大加称赞……的优点；within six months = 六个月之内、不到半年；be back in town = 回到城里。\n**语法**：Though 引导让步状语从句，主句由 and 连接两个分句：only one of them has ever gone... 与 he was back...。has ever gone 用现在完成时，ever 加强“曾经去过一次”的语气；was back 用一般过去时陈述过去的事实，与前句形成“嘴上热爱、行动短暂”的对比。\n**整句意思**：他们把乡村生活夸得天花乱坠，可真正搬去乡下住的只有一个人，还不到半年就卷铺盖回城了。"
   },
   {
    "en": "Even he still lives under the illusion that country life is somehow superior to town life.",
    "zh": "即使他也仍存有幻觉，好像乡村生活就是比城市生活优越。",
    "words": {
+    "even": {
+     "zh": "甚至、连（置于句首加强语气，指“连他也不例外”）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态持续未变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
     "illusion": {
-     "zh": "幻想，错觉",
+     "zh": "幻觉、错觉、不切实际的想法",
      "pos": "n.",
-     "ipa": "/ˌɪlˈuʒən/"
+     "ipa": "/ɪˈluːʒn/"
+    },
+    "that": {
+     "zh": "（引导同位语从句，说明 illusion 的具体内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "somehow": {
+     "zh": "不知怎么地、反正（表示说不清理由却认定如此）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmhaʊ/"
     },
     "superior": {
-     "zh": "优越的",
+     "zh": "优越的、更好的（本身含比较意义，须与 to 连用）",
      "pos": "adj.",
-     "ipa": "/supˈɪɹiɚ/"
+     "ipa": "/suːˈpɪəriə/"
+    },
+    "town": {
+     "zh": "城镇、城市（与 country 乡村相对）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，说明 the illusion 的内容（that 在从句中不作成分）。\n**词组**：under the illusion that「抱有……的幻觉」；be superior to「优于，胜过」；somehow「不知怎的」。"
+   "explanation": "**重点单词**：illusion：幻觉、错觉；superior：优越的；somehow：不知怎么地；even：甚至。\n**短语**：under the illusion that... = 抱着……的幻想；be superior to... = 比……优越。\n**语法**：that 引导同位语从句，具体交代 illusion 的内容。superior 本身含比较意义，后面接 to 而不是 than。句首 Even 加强语气：连唯一真正住过乡下的他也未能幸免。\n**课文背景**：本课标题 Illusions of pastoral peace（宁静田园生活的遐想）正呼应此句——作者要论证的正是这种“乡村更优越”的信念只是一种幻觉。\n**整句意思**：连他这个亲身体验过的人，脑子里还存着“乡下生活反正就是比城里强”的幻想。"
   },
   {
    "en": "He is forever talking about the friendly people, the clean atmosphere, the closeness to nature and the gentle pace of living.",
    "zh": "他滔滔不绝地大谈友好的农民，洁净的空气，贴近大自然的环境和悠闲的生活节奏。",
-   "words": {},
-   "explanation": "**句型**：and 连接四个并列宾语。\n**语法**：is forever talking 为现在进行时，与 forever 连用，表示带感情色彩的反复动作「总是没完没了地」。\n**词组**：talk about「谈论」；the closeness to nature「贴近自然」；a pace of living「生活节奏」。"
+   "words": {
+    "forever": {
+     "zh": "不停地、总是（与进行时连用，表示动作反复没完没了）",
+     "pos": "adv.",
+     "ipa": "/fərˈevə/"
+    },
+    "friendly": {
+     "zh": "友好的、友善的（friendly people 此处指友好的乡民）",
+     "pos": "adj.",
+     "ipa": "/ˈfrendli/"
+    },
+    "atmosphere": {
+     "zh": "大气、空气（此处指乡间洁净的空气）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "closeness": {
+     "zh": "亲近、贴近（close 的名词形式，the closeness to nature 即“与大自然的贴近”）",
+     "pos": "n.",
+     "ipa": "/ˈkləʊsnəs/"
+    },
+    "nature": {
+     "zh": "大自然、自然界",
+     "pos": "n.",
+     "ipa": "/ˈneɪtʃə/"
+    },
+    "gentle": {
+     "zh": "轻缓的、温和的（此处指节奏缓慢悠闲）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentl/"
+    },
+    "pace": {
+     "zh": "步伐、节奏、速度（the pace of living 即“生活节奏”）",
+     "pos": "n.",
+     "ipa": "/peɪs/"
+    }
+   },
+   "explanation": "**重点单词**：forever：不停地；atmosphere：空气；closeness：贴近；pace：节奏。\n**短语**：talk about = 谈论、大谈；the closeness to nature = 与大自然的贴近；the gentle pace of living = 悠闲的生活节奏。\n**语法**：is forever talking 是“进行时 + forever”结构，表示动作反复发生、没完没了，常带夸张或不耐烦的意味。about 后接四个并列名词短语作宾语：the friendly people、the clean atmosphere、the closeness to nature、the gentle pace of living。\n**整句意思**：他总是没完没了地夸：乡下人多友好、空气多干净、离大自然多近、日子过得多悠闲。"
   },
   {
    "en": "Nothing can be compared, he maintains, with the first cockcrow, the twittering of birds at dawn, the sight of the rising sun glinting on the trees and pastures.",
    "zh": "他坚持认为，凌晨雄鸡第一声啼叫，黎明时分小鸟吱喳欢叫，冉冉升起的朝阳染红树木、牧场，此番美景无与伦比。",
    "words": {
+    "nothing": {
+     "zh": "没有任何东西（此处作主语，与 can be compared 连用，表示「无可比拟」）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "compared": {
+     "zh": "比较、比拟（compare 的过去分词，be compared with 指「与……相比」）",
+     "pos": "v.",
+     "ipa": "/kəmˈpeəd/"
+    },
+    "maintains": {
+     "zh": "坚持认为、断言（maintain 的第三人称单数形式，在插入语中引出观点）",
+     "pos": "v.",
+     "ipa": "/meɪnˈteɪnz/"
+    },
     "cockcrow": {
-     "zh": "鸡叫",
+     "zh": "鸡鸣、雄鸡啼叫（crow 本指公鸡打鸣，cockcrow 特指黎明时分的鸡叫）",
      "pos": "n.",
-     "ipa": "/ˈkɑːkkroʊ/"
+     "ipa": "/ˈkɒkrəʊ/"
     },
     "twittering": {
-     "zh": "（鸟）吱吱叫，嘁嘁喳喳叫",
-     "pos": "v.",
-     "ipa": "/ˈtwɪtɚ/"
+     "zh": "吱喳鸣叫（twitter 的动名词，形容小鸟轻快细碎的叫声）",
+     "pos": "n.",
+     "ipa": "/ˈtwɪtərɪŋ/"
+    },
+    "dawn": {
+     "zh": "黎明、破晓（天刚亮的时刻）",
+     "pos": "n.",
+     "ipa": "/dɔːn/"
+    },
+    "sight": {
+     "zh": "景象、情景（the sight of... 指「看到……的景象」）",
+     "pos": "n.",
+     "ipa": "/saɪt/"
     },
     "glinting": {
-     "zh": "闪烁",
+     "zh": "闪耀、闪烁（glint 的现在分词，指阳光在物体表面闪动发光）",
      "pos": "v.",
-     "ipa": "/ɡlˈɪnt/"
+     "ipa": "/ˈɡlɪntɪŋ/"
     },
     "pastures": {
-     "zh": "牧场",
+     "zh": "牧场、草地（pasture 的复数，指放牧牲畜的草场）",
      "pos": "n.",
-     "ipa": "/ˈpæstʃɚ/"
+     "ipa": "/ˈpɑːstʃəz/"
     }
    },
-   "explanation": "**句型**：he maintains 为插入语；can be compared 与 with 被插入语分隔；with 后接三个并列名词短语。\n**语法**：现在分词 glinting on... 作 the rising sun 的后置定语。\n**词组**：compare...with...「把……与……相比」；at dawn「黎明时分」；cockcrow「雄鸡报晓」。"
+   "explanation": "**重点单词**：maintains：坚持认为；cockcrow：鸡鸣；twittering：鸟鸣；glinting：闪烁。\n**短语**：be compared with = 与……相比；at dawn = 在黎明时分；the sight of... = ……的景象。\n**语法**：主干是 Nothing can be compared with...，为含情态动词的被动语态；he maintains 是插入语；the first cockcrow、the twittering of birds、the sight of the rising sun 三个名词短语并列作介词 with 的宾语；glinting on the trees 为现在分词短语作后置定语，修饰 the rising sun。\n**整句意思**：他一口咬定，啥也比不上凌晨的鸡叫、黎明时小鸟的欢唱，还有朝阳在树林牧场上闪闪发光的美景。"
   },
   {
    "en": "This idyllic pastoral scene is only part of the picture.",
    "zh": "但这种田园诗般的乡村风光仅仅是一个侧面。",
    "words": {
     "idyllic": {
-     "zh": "田园诗的",
+     "zh": "田园诗般的、恬静美好的（形容乡村生活宁静迷人，常带理想化色彩）",
      "pos": "adj.",
-     "ipa": "/aɪdˈɪlɪk/"
+     "ipa": "/ɪˈdɪlɪk/"
     },
     "pastoral": {
-     "zh": "田园的",
+     "zh": "田园的、牧歌式的（与乡村放牧生活相关）",
      "pos": "adj.",
-     "ipa": "/ˈpæstɚəl/"
+     "ipa": "/ˈpɑːstərəl/"
+    },
+    "scene": {
+     "zh": "景色、场景（眼前所见的风景画面）",
+     "pos": "n.",
+     "ipa": "/siːn/"
+    },
+    "only": {
+     "zh": "仅仅、只是（强调范围小、不全面）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "picture": {
+     "zh": "全貌、整体情况（此处为比喻用法，并非「图画」本义）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə/"
     }
    },
-   "explanation": "**句型**：简单句（主系表结构）。\n**词组**：part of the picture「事情的一个方面」；idyllic「田园诗般的」；pastoral「田园的」。"
+   "explanation": "**重点单词**：idyllic：田园诗般的；pastoral：田园牧歌式的；picture：整体情况。\n**短语**：part of the picture = 事情的一部分；only part of = 仅仅是……的一角。\n**语法**：主系表结构（This scene is part of the picture）；picture 此处为比喻，指「事情的全貌」；only 埋下伏笔，暗示下文要揭露乡村生活不如人意的一面。\n**整句意思**：这么美好的田园风光呀，其实只是整个故事里的一小部分而已。"
   },
   {
    "en": "My friend fails to mention the long and friendless winter evenings in front of the TV -- virtually the only form of entertainment.",
    "zh": "我的朋友没有提到在电视机前度过的漫长寂寞的冬夜——电视是唯一的娱乐形式。",
    "words": {
+    "fails": {
+     "zh": "未能、没有做到（fail 的第三人称单数，fail to do sth. 指「没能做某事」）",
+     "pos": "v.",
+     "ipa": "/feɪlz/"
+    },
+    "mention": {
+     "zh": "提到、说起（口头或书面谈及某事）",
+     "pos": "v.",
+     "ipa": "/ˈmenʃn/"
+    },
+    "friendless": {
+     "zh": "没有朋友的、寂寞的（-less 后缀表「没有……」）",
+     "pos": "adj.",
+     "ipa": "/ˈfrendləs/"
+    },
     "virtually": {
-     "zh": "几乎，差不多",
+     "zh": "实际上、几乎（相当于 in fact 或 almost）",
      "pos": "adv.",
-     "ipa": "/ˈvɝtʃuəli/"
+     "ipa": "/ˈvɜːtʃuəli/"
+    },
+    "form": {
+     "zh": "形式、方式（某种事物的存在样式）",
+     "pos": "n.",
+     "ipa": "/fɔːm/"
+    },
+    "entertainment": {
+     "zh": "娱乐、消遣（使人快乐放松的活动）",
+     "pos": "n.",
+     "ipa": "/ˌentəˈteɪnmənt/"
     }
    },
-   "explanation": "**句型**：in front of the TV 作后置定语，修饰 winter evenings；破折号后 virtually the only form of entertainment 为补充说明。\n**词组**：fail to do sth「没有做某事」；in front of「在……前面」；virtually「几乎，实际上」。"
+   "explanation": "**重点单词**：fails to mention：没能提到；friendless：无友寂寞的；virtually：几乎就是。\n**短语**：fail to do sth. = 未能做某事；in front of the TV = 守在电视机前；the only form of entertainment = 唯一的娱乐形式。\n**语法**：破折号后 virtually the only form of entertainment 是 the TV 的同位语，补充说明电视在乡村生活中的地位；long and friendless 两个形容词并列修饰 winter evenings。\n**整句意思**：我的朋友可没提那些漫长又冷清的冬夜只能守着电视过——电视机差不多就是乡下唯一的娱乐了。"
   },
   {
    "en": "He says nothing about the poor selection of goods in the shops, or about those unfortunate people who have to travel from the country to the city every day to get to work.",
    "zh": "他也不说商店货物品种单调，以及那些每天不得不从乡下赶到城里工作的不幸的人们。",
-   "words": {},
-   "explanation": "**句型**：about...or about... 为两个并列的介词短语；who 引导定语从句，修饰 people。\n**词组**：say nothing about「对……只字不提」；have to do sth「不得不」；get to work「上班」。"
+   "words": {
+    "says nothing about": {
+     "zh": "对……只字不提（say nothing about 指「对某事什么也不说」）",
+     "pos": "phr.",
+     "ipa": "/seɪz ˈnʌθɪŋ əˈbaʊt/"
+    },
+    "poor": {
+     "zh": "贫乏的、差的（此处指商品种类少，而非「贫穷」）",
+     "pos": "adj.",
+     "ipa": "/pɔː/"
+    },
+    "selection": {
+     "zh": "可供选择的范围、品种（the selection of goods 指商店里商品的种类）",
+     "pos": "n.",
+     "ipa": "/sɪˈlekʃn/"
+    },
+    "goods": {
+     "zh": "商品、货物（恒用复数形式）",
+     "pos": "n.",
+     "ipa": "/ɡʊdz/"
+    },
+    "unfortunate": {
+     "zh": "不幸的、倒霉的（带同情意味）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈfɔːtʃənət/"
+    },
+    "travel": {
+     "zh": "长途奔波、赶路（此处指每天往返通勤）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "get to work": {
+     "zh": "去上班、到达工作地点（get to + 地点表「抵达」）",
+     "pos": "phr.",
+     "ipa": "/ɡet tə wɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：selection：品种；goods：商品；unfortunate：不幸的。\n**短语**：say nothing about = 对……只字不提；the poor selection of goods = 商品种类贫乏；get to work = 去上班。\n**语法**：who have to travel... to get to work 是定语从句，修饰 those unfortunate people；have to 表「不得不」；or about those... 与 about the poor selection... 由 or 并列，同属 say nothing about 的内容；to get to work 是目的状语。\n**整句意思**：商店里东西品种少得可怜，还有那些天天得从乡下赶进城上班的倒霉人，这些他也都绝口不提。"
   },
   {
    "en": "Why people are prepared to tolerate a four-hour journey each day for the dubious privilege of living in the country is beyond me.",
    "zh": "人们为什么情愿每天在路上奔波4个小时去换取值得怀疑的乡间的优点，我是无法理解的。",
    "words": {
-    "dubious": {
-     "zh": "可疑的，怀疑的",
+    "prepared": {
+     "zh": "甘愿的、准备好的（be prepared to do sth. 指「愿意/甘愿做某事」）",
      "pos": "adj.",
-     "ipa": "/ˈdubiəs/"
+     "ipa": "/prɪˈpeəd/"
+    },
+    "tolerate": {
+     "zh": "忍受、容忍（勉强接受不愉快的事情）",
+     "pos": "v.",
+     "ipa": "/ˈtɒləreɪt/"
+    },
+    "journey": {
+     "zh": "旅程、行程（此处指每天往返的通勤路程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "dubious": {
+     "zh": "可疑的、靠不住的（含贬义，指好处未必真实存在）",
+     "pos": "adj.",
+     "ipa": "/ˈdjuːbiəs/"
     },
     "privilege": {
-     "zh": "特权",
+     "zh": "特权、优越之处（此处带讽刺意味，指住在乡下的所谓「好处」）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪvlədʒ/"
+     "ipa": "/ˈprɪvəlɪdʒ/"
+    },
+    "beyond": {
+     "zh": "超出……的理解范围（be beyond me = 我无法理解）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
     }
    },
-   "explanation": "**句型**：Why 引导主语从句，谓语用单数 is；for the dubious privilege... 表目的（为了换取……）。\n**词组**：be prepared to do sth「愿意做某事」；be beyond sb「超出某人的理解」；a four-hour journey「四小时的路程」（复合形容词）。"
+   "explanation": "**重点单词**：tolerate：忍受；dubious：靠不住的；privilege：好处（此处含讽刺）；beyond：超出。\n**短语**：be prepared to do sth. = 甘愿做某事；for the privilege of... = 为了换取……的好处；be beyond me = 我无法理解。\n**语法**：Why people are prepared to tolerate... 是主语从句，从句用陈述语序，整个从句作全句主语，谓语为 is beyond me。\n**课文背景**：dubious privilege 带明显讽刺，作者暗示所谓「住在乡下的好处」根本不值每天四小时通勤的折腾。\n**整句意思**：人们为啥甘心每天来回跑四个小时，就为了换个不一定划算的「乡下人」身份，这我真想不通。"
   },
   {
    "en": "They could be saved so much misery and expense if they chose to live in the city where they rightly belong.",
    "zh": "要是他们愿意住在本来属于他们的城市，则可以让他们省去诸多不便与节约大量开支。",
    "words": {
+    "saved": {
+     "zh": "省去、使免除（save 的过去分词，save sb. sth. 指「使某人省去某事」）",
+     "pos": "v.",
+     "ipa": "/seɪvd/"
+    },
     "misery": {
-     "zh": "苦难",
+     "zh": "痛苦、苦恼（此处指通勤奔波的辛苦）",
      "pos": "n.",
-     "ipa": "/ˈmɪzɚi/"
+     "ipa": "/ˈmɪzəri/"
+    },
+    "expense": {
+     "zh": "花费、开支（指金钱上的支出）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/"
+    },
+    "chose": {
+     "zh": "选择、愿意（choose 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʃəʊz/"
+    },
+    "rightly": {
+     "zh": "理所当然地、正当地（修饰 belong，强调本该如此）",
+     "pos": "adv.",
+     "ipa": "/ˈraɪtli/"
+    },
+    "belong": {
+     "zh": "属于、应在（指人或物本应处在某地）",
+     "pos": "v.",
+     "ipa": "/bɪˈlɒŋ/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句，为虚拟语气（从句用过去式 chose，表示与现在事实相反的假设）；where 引导定语从句，修饰 the city。\n**语法**：could be saved 为虚拟语气主句的被动语态。\n**词组**：save sb sth「使某人免受……」；choose to do sth「选择做某事」。"
+   "explanation": "**重点单词**：saved：省去；misery：苦恼；expense：开支；belong：属于。\n**短语**：choose to do sth. = 决定/愿意做某事；save sb. sth. = 使某人省去……；rightly belong = 本来就属于。\n**语法**：主句 could be saved 为含情态动词的被动语态（他们得以被省去痛苦）；if they chose 用过去式表委婉的假设；where they rightly belong 是定语从句，修饰 the city。\n**整句意思**：要是他们肯住回自己本来就该待的城市，既能少受不少罪，还能省下一大笔钱呢。"
   },
   {
    "en": "If you can do without the few pastoral pleasures of the country, you will find the city can provide you with the best that life can offer.",
    "zh": "如果你愿舍弃乡下生活那一点点乐趣的话，那么你会发现城市可以为你提供生活最美好的东西。",
    "words": {
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "do without": {
+     "zh": "没有……也行、舍弃（can do without 即舍得不要）",
+     "pos": "phr.",
+     "ipa": "/duː wɪˈðaʊt/"
+    },
     "pastoral": {
-     "zh": "田园的",
+     "zh": "田园的、乡村的（形容乡下牧歌式的生活）",
      "pos": "adj.",
-     "ipa": "/ˈpæstɚəl/"
+     "ipa": "/ˈpɑːstərəl/"
+    },
+    "pleasures": {
+     "zh": "乐事、乐趣（pleasure 的复数，指乡下生活的种种享受）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒəz/"
+    },
+    "country": {
+     "zh": "乡村、乡下（the country 特指农村地区，并非国家）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "provide": {
+     "zh": "提供、供给（provide sb. with sth. 向某人提供某物）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪd/"
+    },
+    "offer": {
+     "zh": "给予、提供（主动拿出来供人享用）",
+     "pos": "v.",
+     "ipa": "/ˈɒfə/"
     }
    },
-   "explanation": "**句型**：if 引导真实条件状语从句，主句用 will；find 后为省略 that 的宾语从句；that 引导定语从句，修饰 the best，that 作 offer 的宾语。\n**词组**：do without「没有……也行，舍弃」；provide sb with sth「向某人提供」。"
+   "explanation": "**重点单词**：do without：舍弃、没有……也行；pastoral：田园的；provide：提供；offer：给予。\n**短语**：can do without = 可以不需要、舍得放弃；provide sb. with sth. = 向某人提供某物；the best that life can offer = 生活所能给予的最好东西。\n**语法**：if 引导条件状语从句，遵循“主将从现”（主句用 will find，从句用一般现在时 can do）；the city can provide... 是省略了 that 的宾语从句，作 find 的宾语；that life can offer 是定语从句，修饰先行词 the best。\n**课文背景**：这是课文开头，作者亮出观点：只要肯放弃乡下的小乐趣，城市生活其实更优越，为下文城乡生活对比做铺垫。\n**整句意思**：要是你舍得放弃乡下那点儿小乐趣，就会发现城市能给你生活里最好的东西。"
   },
   {
    "en": "You never have to travel miles to see your friends.",
    "zh": "你去看朋友根本不用跋涉好几英里。",
-   "words": {},
-   "explanation": "**句型**：简单句；不定式 to see... 作目的状语。\n**词组**：have to do sth「不得不」；travel miles「跋涉数英里」。"
+   "words": {
+    "never": {
+     "zh": "从不、根本不（强调否定，语气比 not 强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "have to": {
+     "zh": "必须、不得不（never have to 即完全不必）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    },
+    "travel": {
+     "zh": "跋涉、赶路（此指为见朋友走远路）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，travel miles 夸张地说路途遥远）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "see": {
+     "zh": "看望、会见（此指拜访朋友）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数，指住得近的友人）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    }
+   },
+   "explanation": "**重点单词**：never：根本不；have to：必须；travel：跋涉；miles：英里。\n**短语**：never have to do sth. = 完全不必做某事；travel miles = 走好几英里的路（夸张说法，极言路远）。\n**语法**：never 否定 have to，语气比 not have to 更强，相当于“根本无须”；to see your friends 是不定式作目的状语，说明出行目的。\n**整句意思**：你想见朋友，压根儿不用跑好几英里的路。"
   },
   {
    "en": "They invariably lie nearby and are always available for an informal chat or an evening's entertainment.",
    "zh": "因为他们都住在附近，你随时可以同他们聊天或在晚上一起一起娱乐。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语（lie 与 are available）。\n**词组**：lie nearby「就在附近」；be available for「可以……」；invariably「总是」。"
+   "words": {
+    "invariably": {
+     "zh": "总是、不变地（毫无例外，一贯如此）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈveərəbli/"
+    },
+    "lie": {
+     "zh": "位于、处在（此指住在某处，并非躺下）",
+     "pos": "v.",
+     "ipa": "/laɪ/"
+    },
+    "nearby": {
+     "zh": "在附近（副词，修饰 lie，说明住处不远）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəbaɪ/"
+    },
+    "available": {
+     "zh": "可找到的、随时有空的（指朋友随叫随到）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
+    },
+    "informal": {
+     "zh": "非正式的、随意的（不拘礼节的）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈfɔːml/"
+    },
+    "chat": {
+     "zh": "闲聊、聊天（轻松随意的谈话）",
+     "pos": "n.",
+     "ipa": "/tʃæt/"
+    },
+    "entertainment": {
+     "zh": "娱乐、消遣（供消遣解闷的活动）",
+     "pos": "n.",
+     "ipa": "/ˌentəˈteɪnmənt/"
+    }
+   },
+   "explanation": "**重点单词**：invariably：总是、无一例外；available：随叫随到的；informal：随意的；chat：闲聊。\n**短语**：be available for = 随时可以……、随叫随到；an evening's entertainment = 一晚上的娱乐（名词所有格 's 表时间）。\n**语法**：and 连接两个并列谓语 lie nearby 与 are always available；invariably 和 always 两个频度副词层层强调朋友“永远就在身边”；or 连接 chat 与 entertainment 两个并列名词。\n**整句意思**：朋友们一向就住在左近，随时都能找他们随便聊聊天，或者晚上一起找点乐子。"
   },
   {
    "en": "Some of my acquaintances in the country come up to town once or twice a year to visit the theatre as a special treat.",
    "zh": "我在乡村有一些熟人，他们每年进城来看一回或几回戏，并把此看作一种特殊的享受。",
    "words": {
     "acquaintances": {
-     "zh": "熟人",
+     "zh": "熟人、相识的人（认识但交情不算深的朋友）",
      "pos": "n.",
-     "ipa": "/əkwˈeɪntəns/"
+     "ipa": "/əˈkweɪntənsɪz/"
+    },
+    "come up to town": {
+     "zh": "进城（英国人从乡下到都市习惯说 come up）",
+     "pos": "phr.",
+     "ipa": "/kʌm ʌp tə taʊn/"
+    },
+    "once or twice": {
+     "zh": "一两次（表频率，后接 a year 即每年一两次）",
+     "pos": "phr.",
+     "ipa": "/wʌns ɔː twaɪs/"
+    },
+    "visit": {
+     "zh": "去、光顾（visit the theatre 即去剧院看戏）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/"
+    },
+    "theatre": {
+     "zh": "剧院、戏院（英式拼写，美式写作 theater）",
+     "pos": "n.",
+     "ipa": "/ˈθɪətə/"
+    },
+    "special": {
+     "zh": "特别的、难得的（不同寻常的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
     },
     "treat": {
-     "zh": "难得的乐事，享受",
+     "zh": "难得的乐事、特殊款待（a special treat 即一次特别的享受）",
      "pos": "n.",
-     "ipa": "/ˈtɹit/"
+     "ipa": "/triːt/"
     }
    },
-   "explanation": "**句型**：不定式 to visit... 作目的状语；as a special treat 为方式状语。\n**词组**：come up to town「进城」；once or twice a year「每年一两次」；a treat「享受，乐事」；acquaintance「熟人」。"
+   "explanation": "**重点单词**：acquaintances：熟人；theatre：剧院；treat：难得的乐事；special：特殊的。\n**短语**：come up to town = 进城（英国人从乡下入市常说 come up）；once or twice a year = 每年一两次；as a special treat = 作为一种特殊的享受。\n**语法**：Some of my acquaintances 中 of 短语表部分与整体的关系；to visit the theatre 是不定式作目的状语；as a special treat 是介词短语作方式状语，说明以何种“身份”进城看戏。\n**课文背景**：英国传统上把从乡下或外省前往伦敦说成 come/go up to town，town 特指首都，可见“进城看戏”对乡居者是件郑重其事的大事。\n**整句意思**：我有些住在乡下的熟人，一年才进城看一两回戏，还把这当成特别难得的享受。"
   },
   {
    "en": "For them this is a major operation which involves considerable planning.",
    "zh": "看戏在他们是件大事，需要精心计划。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句，修饰 operation，which 作从句主语。\n**词组**：involve「涉及，需要」；operation「行动」。"
+   "words": {
+    "major": {
+     "zh": "重大的、主要的（规模或重要性大的）",
+     "pos": "adj.",
+     "ipa": "/ˈmeɪdʒə/"
+    },
+    "operation": {
+     "zh": "行动、大动作（此处比喻像大工程般郑重的事，并非手术）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
+    },
+    "involve": {
+     "zh": "需要、牵涉（做某事必然包含的环节）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvɒlv/"
+    },
+    "considerable": {
+     "zh": "相当大的、可观的（程度或数量很大）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪdərəbl/"
+    },
+    "planning": {
+     "zh": "筹划、计划（plan 的动名词形式，指安排打算）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：major：重大的；operation：此处指“大动作、重大行动”（不是“手术”）；involve：需要、牵涉；considerable：相当大的。\n**短语**：a major operation = 一项重大行动；considerable planning = 大量的筹划工作。\n**语法**：which involves considerable planning 是定语从句，修饰先行词 operation，关系代词 which 在从句中作主语；句首 for them 介词短语强调“对他们来说”，突出乡下人看戏之不易。\n**整句意思**：对他们来说，看趟戏简直是件大工程，得好好筹划一番。"
   },
   {
    "en": "As the play draws to its close, they wonder whether they will ever catch that last train home.",
    "zh": "当戏快演完时，他们又为是否能赶上末班火车回家而犯愁。",
-   "words": {},
-   "explanation": "**句型**：as 引导时间状语从句；whether 引导宾语从句，作 wonder 的宾语。\n**词组**：draw to a close「接近尾声」；catch a train「赶火车」。"
+   "words": {
+    "draws": {
+     "zh": "渐渐移向、临近（draw to its close 指戏渐近结束）",
+     "pos": "v.",
+     "ipa": "/drɔːz/"
+    },
+    "close": {
+     "zh": "结束、尾声（draw to its close 快要收场，惯用搭配）",
+     "pos": "n.",
+     "ipa": "/kləʊs/"
+    },
+    "wonder": {
+     "zh": "纳闷、心里嘀咕（自问而犯愁）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndə/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，表不确定）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "ever": {
+     "zh": "到底、究竟（加强疑问与不确定的语气）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "catch": {
+     "zh": "赶上（车、船等，未及时赶到就错过）",
+     "pos": "v.",
+     "ipa": "/kætʃ/"
+    },
+    "last train": {
+     "zh": "末班火车（last 最后一班的，修饰 train）",
+     "pos": "phr.",
+     "ipa": "/lɑːst treɪn/"
+    },
+    "home": {
+     "zh": "回家（副词，the last train home 即回家的末班车）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：wonder：心里嘀咕、犯愁；whether：是否；catch：赶上；ever：到底、究竟。\n**短语**：draw to its close = 接近尾声、快要结束（惯用搭配）；catch the last train = 赶末班火车；the last train home = 回家的末班车（home 是副词，后置修饰 train）。\n**语法**：As 引导时间状语从句，表示“当……时”，主从句动作同时进行；whether 引导宾语从句，作 wonder 的宾语；从句用 will ever catch 将来时，ever 突出“究竟能不能赶上”的忐忑不安。\n**整句意思**：戏一快收场，他们心里就开始打鼓：今晚到底还赶不赶得上回家那趟末班火车？"
   },
   {
    "en": "The city dweller never experiences anxieties of this sort.",
    "zh": "这种焦虑，城里人是从未体验过的。",
    "words": {
     "dweller": {
-     "zh": "居住者",
+     "zh": "居民、居住者（dwell「居住」派生的名词，指长期住在某地的人）",
      "pos": "n.",
-     "ipa": "/ˈdwɛlɚ/"
+     "ipa": "/ˈdwelə/"
+    },
+    "never": {
+     "zh": "从不、从未（语气强烈的否定副词，强调一次也没有）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "experiences": {
+     "zh": "经历、体验（experience 的第三人称单数，此句作动词用）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspɪəriənsɪz/"
+    },
+    "anxieties": {
+     "zh": "焦虑、忧虑（anxiety 的复数，指让人担心不安的情绪）",
+     "pos": "n.",
+     "ipa": "/æŋˈzaɪətiz/"
+    },
+    "sort": {
+     "zh": "种类、类型（常与 of 搭配，this sort = 这种）",
+     "pos": "n.",
+     "ipa": "/sɔːt/"
+    },
+    "of this sort": {
+     "zh": "这种（类型）的（固定搭配，作后置定语修饰 anxieties）",
+     "pos": "phr.",
+     "ipa": "/əv ðɪs sɔːt/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾）。\n**词组**：of this sort「这一类的」，作 anxieties 的后置定语；dweller「居民」。"
+   "explanation": "**重点单词**：dweller：居民、城里人；experiences：体验；anxieties：焦虑；sort：种类。\n**短语**：of this sort = 这种（类型）的；city dweller = 城里人。\n**语法**：experiences 此处是动词（第三人称单数形式），意为「体验」，而不是名词；anxieties of this sort 中 of this sort 作后置定语，修饰「这类焦虑」。\n**整句意思**：这种让人担忧的焦虑，城里人是一辈子都不会碰到的。"
   },
   {
    "en": "The latest exhibitions, films, or plays are only a short bus ride away.",
    "zh": "坐公共汽车几站路，就可看到最新的展览、电影、戏剧。",
-   "words": {},
-   "explanation": "**句型**：简单句（主系表结构）。\n**词组**：a short bus ride away「坐公共汽车几站路之遥」。"
+   "words": {
+    "latest": {
+     "zh": "最新的、最近的（late 的最高级，指刚出现的）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtɪst/"
+    },
+    "exhibitions": {
+     "zh": "展览、展览会（exhibition 的复数，指艺术或物品展出）",
+     "pos": "n.",
+     "ipa": "/ˌeksɪˈbɪʃnz/"
+    },
+    "plays": {
+     "zh": "戏剧、话剧（play 的复数，此作名词）",
+     "pos": "n.",
+     "ipa": "/pleɪz/"
+    },
+    "only": {
+     "zh": "仅仅、只需（强调距离很短、很容易）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "ride": {
+     "zh": "乘坐、车程（名词用法，a bus ride = 坐一段公共汽车）",
+     "pos": "n.",
+     "ipa": "/raɪd/"
+    },
+    "away": {
+     "zh": "距离……远、在……远处（副词，与 ride 连用表示距离）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：latest：最新的；exhibitions：展览；plays：戏剧；away：距离。\n**短语**：a short bus ride away = 坐几站公共汽车就到；be only... away = 只离……远。\n**语法**：a short bus ride 是名词短语作表语，away 补充说明「距离之远」；or 连接三个并列主语 exhibitions, films, plays，谓语用复数 are。\n**整句意思**：想看最新的展览、电影或话剧，坐几站公交车就到了，方便得很。"
   },
   {
    "en": "Shopping, too, is always a pleasure.",
    "zh": "买东西也是一种乐趣。",
-   "words": {},
-   "explanation": "**句型**：动名词 Shopping 作主语，谓语用单数 is。\n**词组**：too「也」，作插入语；a pleasure「一件乐事」。"
+   "words": {
+    "shopping": {
+     "zh": "购物、买东西（动名词，此处作主语，指购物这件事）",
+     "pos": "n.",
+     "ipa": "/ˈʃɒpɪŋ/"
+    },
+    "too": {
+     "zh": "也、同样（前后有逗号隔开作插入语，承接上文）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "always": {
+     "zh": "总是、一贯（频率副词，表示一直如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "pleasure": {
+     "zh": "乐趣、令人愉快的事（不可数名词，a pleasure 表示一件乐事）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒə/"
+    }
+   },
+   "explanation": "**重点单词**：shopping：购物；too：也；always：总是；pleasure：乐趣。\n**短语**：be a pleasure = 是一件乐事；It's a pleasure 常用于应答。\n**语法**：动名词 Shopping 作主语，谓语用单数 is；too 是插入语，用两个逗号隔开，表示「也同样」，使句子更口语化。\n**整句意思**：购物这件事，也总是让人心情愉快的。"
   },
   {
    "en": "There is so much variety that you never have to make do with second best.",
    "zh": "物品种繁多，从来不必用二等品来凑合。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；so...that... 引导结果状语从句「如此……以至于」。\n**词组**：make do with「用……凑合，将就」；second best「次等的东西」。"
+   "words": {
+    "variety": {
+     "zh": "多样性、种类繁多（不可数名词，指品种丰富多样）",
+     "pos": "n.",
+     "ipa": "/vəˈraɪəti/"
+    },
+    "so": {
+     "zh": "如此、这么（与 that 搭配，引导结果状语从句）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "have to": {
+     "zh": "不得不、必须（情态含义，表示客观上需要）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    },
+    "make do with": {
+     "zh": "用……凑合、将就使用（固定搭配，指没有更好的就勉强接受）",
+     "pos": "phr.",
+     "ipa": "/meɪk duː wɪð/"
+    },
+    "second best": {
+     "zh": "二等品、次好的东西（名词用法，指不是最好的选择）",
+     "pos": "n.",
+     "ipa": "/ˌsekənd ˈbest/"
+    }
+   },
+   "explanation": "**重点单词**：variety：品种繁多；make do with：凑合；second best：二等品。\n**短语**：so...that... = 如此……以至于……；have to = 不得不；make do with = 用……将就；second best = 次好的、二等品。\n**语法**：so much variety that... 是 so...that 引导的结果状语从句；variety 是不可数名词，故用 much 修饰，谓语用单数 is。\n**整句意思**：东西多到眼花缭乱，你根本用不着委屈自己，拿个二等品凑合。"
   },
   {
    "en": "Country people run wild when they go shopping in the city and stagger home loaded with as many of the exotic items as they can carry.",
    "zh": "乡里人进城采购欣喜若狂，每次回家时都买足了外来商品，直到拿不动方才罢休，连走路都摇摇晃晃的。",
    "words": {
+    "run wild": {
+     "zh": "欣喜若狂、兴奋失控（run wild 原指「变得狂野」，此处形容乡下人进城购物时的激动心情）",
+     "pos": "phr.",
+     "ipa": "/rʌn waɪld/"
+    },
+    "go shopping": {
+     "zh": "去购物、采购（固定搭配，go + 动名词表示去做某事）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ˈʃɒpɪŋ/"
+    },
     "stagger": {
-     "zh": "摇晃，蹒跚",
+     "zh": "摇晃、蹒跚地走（指负重过多、走路东倒西歪的样子）",
      "pos": "v.",
-     "ipa": "/ˈstæɡɚ/"
+     "ipa": "/ˈstæɡə/"
+    },
+    "loaded with": {
+     "zh": "装满了、满载着（load 的过去分词短语，作状语表示携带的状态）",
+     "pos": "phr.",
+     "ipa": "/ˈləʊdɪd wɪð/"
     },
     "exotic": {
-     "zh": "异乎寻常的，外来的",
+     "zh": "外来的、异国风情的（形容乡里人难得见到的稀罕商品）",
      "pos": "adj.",
-     "ipa": "/ɪɡzˈɑtɪk/"
+     "ipa": "/ɪɡˈzɒtɪk/"
+    },
+    "items": {
+     "zh": "物品、商品（item 的复数，指一件件货物）",
+     "pos": "n.",
+     "ipa": "/ˈaɪtəmz/"
+    },
+    "carry": {
+     "zh": "携带、搬运（指用手提拿东西）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "as many...as": {
+     "zh": "尽可能多的……（as many + 复数名词 + as...can，表示能拿多少拿多少）",
+     "pos": "phr.",
+     "ipa": "/əz ˈmeni æz/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；as many...as... 引导比较状语从句「尽可能多」。\n**语法**：loaded with... 为过去分词短语，作伴随状语，表示回家时的状态。\n**词组**：run wild「欣喜若狂」；go shopping「去购物」；stagger home「摇摇晃晃地走回家」。"
+   "explanation": "**重点单词**：run wild：欣喜若狂；stagger：摇摇晃晃；exotic：外来的；items：商品。\n**短语**：go shopping = 去购物；loaded with = 满载着；as many of the exotic items as they can carry = 能拿多少外来商品就拿多少。\n**语法**：when 引导时间状语从句；loaded with... 是过去分词短语作伴随状语，描写回家路上的状态；stagger 是不及物动词，直接跟副词 home；as many...as they can carry 是「as many as + 从句」结构，表示极限数量。\n**课文背景**：本句与上文城里人购物形成对比，刻画乡下人难得进城一次，见什么都新鲜，恨不得把整个商场搬回家的有趣场景。\n**整句意思**：乡下人进城采购会兴奋得忘乎所以，回村时恨不得把见到的稀罕玩意儿全买下，扛到实在拿不动了，走路都东倒西歪的。"
   },
   {
    "en": "Nor is the city without its moments of beauty.",
    "zh": "城市也并非没有良辰美景。",
-   "words": {},
-   "explanation": "**句型**：否定词 Nor 置于句首，引起部分倒装（is the city），承接上文表示「……也」。\n**语法**：否定式与 without 连用，构成双重否定，表肯定意义。\n**词组**：moments of beauty「美好的时刻」。"
+   "words": {
+    "nor": {
+     "zh": "也不（连词，置于句首时句子要部分倒装，承接上文的否定）",
+     "pos": "conj.",
+     "ipa": "/nɔː/"
+    },
+    "city": {
+     "zh": "城市（本篇讨论的主题，指大城市）",
+     "pos": "n.",
+     "ipa": "/ˈsɪti/"
+    },
+    "without": {
+     "zh": "没有、缺乏（介词，表否定条件）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "moments": {
+     "zh": "时刻、瞬间（moment 的复数，指美好的时光片段）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənts/"
+    },
+    "beauty": {
+     "zh": "美、美景（不可数名词，指美好动人之处）",
+     "pos": "n.",
+     "ipa": "/ˈbjuːti/"
+    }
+   },
+   "explanation": "**重点单词**：nor：也不；without：没有；moments：时刻；beauty：美景。\n**短语**：moments of beauty = 美的时刻、良辰美景。\n**语法**：nor 置于句首引起部分倒装：助动词 is 提到主语 the city 之前，等于 The city is not without...either；not without 是双重否定，实际表示肯定「也有」。\n**整句意思**：当然，城里也并不是没有美景可看的。"
   },
   {
    "en": "There is something comforting about the warm glow shed by advertisements on cold wet winter nights.",
    "zh": "寒冷潮湿的冬夜里，广告灯箱发出的暖光，会给人某种安慰。",
    "words": {
+    "something": {
+     "zh": "某种东西、某种感受（不定代词，此指某种安慰的感觉）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "comforting": {
+     "zh": "令人安慰的、给人宽慰的（comfort 的现在分词作形容词，指抚慰人心的）",
+     "pos": "adj.",
+     "ipa": "/ˈkʌmfətɪŋ/"
+    },
+    "about": {
+     "zh": "关于、在……方面（此处指安慰的来源与……有关）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
     "glow": {
-     "zh": "白炽光",
+     "zh": "暖光、光晕（柔和而稳定的光亮）",
      "pos": "n.",
-     "ipa": "/ɡlˈoʊ/"
+     "ipa": "/ɡləʊ/"
+    },
+    "shed": {
+     "zh": "发出、洒落（此为过去分词，指灯箱散发出光线）",
+     "pos": "v.",
+     "ipa": "/ʃed/"
+    },
+    "advertisements": {
+     "zh": "广告（advertisement 的复数，此指街头的广告灯箱）",
+     "pos": "n.",
+     "ipa": "/ədˈvɜːtɪsmənts/"
+    },
+    "wet": {
+     "zh": "潮湿的、湿漉漉的（指冬夜阴雨潮湿）",
+     "pos": "adj.",
+     "ipa": "/wet/"
+    },
+    "winter": {
+     "zh": "冬天（作定语修饰 nights，即冬夜）",
+     "pos": "n.",
+     "ipa": "/ˈwɪntə/"
     }
    },
-   "explanation": "**句型**：there be 句型；shed by advertisements 为过去分词短语，作 glow 的后置定语。\n**语法**：comforting 为形容词，作 something 的后置定语。\n**词组**：there is something... about...「……中有种令人……之处」；shed a glow「发出光」。"
+   "explanation": "**重点单词**：comforting：令人安慰的；glow：暖光；shed：发出、洒落；advertisements：广告（灯箱）。\n**短语**：something comforting = 令人宽慰的事物；the warm glow shed by advertisements = 广告灯箱洒下的暖光；on cold wet winter nights = 在寒冷潮湿的冬夜。\n**语法**：There is...about...句型，表示“在……方面存在某种……”；comforting 是形容词后置修饰不定代词 something（修饰 something 等不定代词时形容词须放在后面）；shed by advertisements 是过去分词短语作后置定语修饰 glow，带被动意味，即“被灯箱发出的”。\n**课文背景**：英国冬季阴冷多雨，城市里广告灯箱彻夜亮着，作者反过来说这些灯光给人温暖安慰，为下文对比城市与乡村生活埋下伏笔。\n**整句意思**：天又冷又潮的冬夜里，广告灯箱洒出来的那片暖光，会让人觉得心里踏实、有点安慰。"
   },
   {
    "en": "Few things could be more impressive than the peace that descends on deserted city streets at weekends when the thousands that travel to work every day are tucked away in their homes in the country.",
    "zh": "周末，当成千上万进城上班的人回到他们的乡间寓所之后，空旷的街市笼罩着一种宁静气氛，没有什么能比此时的宁静更令人难忘了。",
    "words": {
+    "few": {
+     "zh": "很少的、几乎没有（带否定意味的“少”，后接可数名词）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
+    },
+    "impressive": {
+     "zh": "令人印象深刻的、打动人的（给人难忘的感受）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpresɪv/"
+    },
+    "peace": {
+     "zh": "宁静、平静（此指街道上的安静氛围）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
     "descends": {
-     "zh": "下降",
+     "zh": "降临、笼罩（descend 的第三人称单数，本义“下来”，此指宁静笼罩街道）",
      "pos": "v.",
-     "ipa": "/dɪsˈɛnd/"
+     "ipa": "/dɪˈsendz/"
+    },
+    "deserted": {
+     "zh": "空无一人的、冷清的（desert 的过去分词作形容词，指人去街空）",
+     "pos": "adj.",
+     "ipa": "/dɪˈzɜːtɪd/"
+    },
+    "thousands": {
+     "zh": "成千上万的人（thousand 的复数，the thousands 指大批上班族）",
+     "pos": "n.",
+     "ipa": "/ˈθaʊzndz/"
+    },
+    "tucked away": {
+     "zh": "安顿好、安稳地待在（tuck away 此指舒舒服服躲在家中）",
+     "pos": "phr.",
+     "ipa": "/tʌkt əˈweɪ/"
+    },
+    "travel to work": {
+     "zh": "通勤上班、进城工作（每天往返于住处与工作地点）",
+     "pos": "phr.",
+     "ipa": "/ˈtrævl tə wɜːk/"
     }
    },
-   "explanation": "**句型**：否定词 Few + 比较级 more impressive，表示最高级含义「没有什么比……更……」；that 引导定语从句，修饰 the peace；when 引导时间状语从句，其中 that 引导定语从句，修饰 the thousands。\n**语法**：could be 表示委婉的推断。\n**词组**：descend on「降临，笼罩」；be tucked away「安顿在，藏身于」；the thousands「成千上万的人」。"
+   "explanation": "**重点单词**：descends：降临、笼罩；deserted：空无一人的；impressive：令人难忘的；tucked away：安顿在家。\n**短语**：Few things could be more...than... = 没有什么比……更……；descend on... = 降临于……；be tucked away in their homes = 安安稳稳待在自己家中；travel to work = 通勤上班。\n**语法**：Few things could be more impressive than...用“否定词＋比较级”表达最高级含义（没有什么更……＝最……）；that descends on deserted city streets 是修饰 peace 的定语从句；when 引导时间状语从句，其中 that travel to work every day 又是修饰 the thousands 的定语从句，从句层层嵌套，是本句难点。\n**课文背景**：英国不少上班族平日进城工作，周末回到乡间住所，于是市区周末格外空旷宁静，这正是作者笔下典型的英国城乡往返生活图景。\n**整句意思**：周末，成千上万的上班族都回了乡下家，空荡荡的城市街道安静极了，那种宁静给人的印象最深，别的都比不上它。"
   },
   {
    "en": "It has always been a mystery to me why city dwellers, who appreciate all these things, obstinately pretend that they would prefer to live in the country.",
    "zh": "城里人对这一切心里很明白，却偏要执拗地装出他们喜欢住在乡村的样子，这对我来说一直是个谜。",
    "words": {
-    "dwellers": {
-     "zh": "居住者",
+    "mystery": {
+     "zh": "谜、难以理解的事（令人费解的事情）",
      "pos": "n.",
-     "ipa": "/ˈdwɛlɚ/"
+     "ipa": "/ˈmɪstri/"
+    },
+    "dwellers": {
+     "zh": "居住者、居民（dwell 居住 + -er；city dwellers 即城里人）",
+     "pos": "n.",
+     "ipa": "/ˈdweləz/"
+    },
+    "appreciate": {
+     "zh": "欣赏、充分意识到（此指心里清楚城市生活的种种好处）",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/"
     },
     "obstinately": {
-     "zh": "固执地，顽固地",
+     "zh": "固执地、执拗地（明知如此偏要那样，含贬义）",
      "pos": "adv.",
-     "ipa": "/ˈɑːbstɪnətli/"
+     "ipa": "/ˈɒbstɪnətli/"
+    },
+    "pretend": {
+     "zh": "假装、装出（并非真心，只是摆出样子）",
+     "pos": "v.",
+     "ipa": "/prɪˈtend/"
+    },
+    "prefer": {
+     "zh": "更喜欢、宁愿（would prefer to do 宁愿做某事）",
+     "pos": "v.",
+     "ipa": "/prɪˈfɜː/"
+    },
+    "always": {
+     "zh": "一直、始终（与完成时连用，强调从未改变）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "the country": {
+     "zh": "乡村、乡下（与 the city 相对，习惯上加 the）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈkʌntri/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 why 引导的从句；who 引导非限制性定语从句，修饰 city dwellers；that 引导宾语从句，作 pretend 的宾语。\n**语法**：has been 为现在完成时；would prefer to do「更愿意」。\n**词组**：a mystery to sb「对某人来说是个谜」；pretend that「假装」；prefer to do sth「更愿意做某事」。"
+   "explanation": "**重点单词**：mystery：谜；appreciate：心里明白、欣赏；obstinately：固执地；pretend：假装。\n**短语**：a mystery to me = 对我来说是个谜；would prefer to live in the country = 更愿意住在乡下；the country = 乡村（习惯与 the 连用）。\n**语法**：It 是形式主语，真正的主语是 why 引导的主语从句；has always been 用现在完成时强调“从来如此”；who appreciate all these things 是非限制性定语从句，补充说明 city dwellers；pretend 后接 that 引导的宾语从句；would prefer 表示委婉的意愿。\n**整句意思**：城里人明明清楚城市生活的种种好处，却偏要装出一副更喜欢乡下生活的样子，我始终琢磨不透这到底是为什么。"
   }
  ]
 }

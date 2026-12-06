@@ -5,193 +5,582 @@
    "en": "In his own lifetime Galileo was the centre of violent controversy; but the scientific dust has long since settled, and today we can see even his famous clash with the Inquisition in something like its proper perspective.",
    "zh": "伽利略在世时是激烈论战的中心。但是，自他逝世以来，那场科学上的纷争早已平息了下来，甚至他和宗教法庭的著名冲突，我们今天也能正确如实地看待。",
    "words": {
-    "controversy": {
-     "zh": "争议，争论",
+    "lifetime": {
+     "zh": "一生、终身（指人活着的整个时期，in one's lifetime 即“在某人一生中”）",
      "pos": "n.",
-     "ipa": "/ˈkɑntɹəvˌɝsi/"
+     "ipa": "/ˈlaɪftaɪm/"
     },
-    "dust": {
-     "zh": "纠纷，骚动",
+    "centre": {
+     "zh": "中心（英式拼写，美式为 center，the centre of... 即“……的中心”）",
      "pos": "n.",
-     "ipa": "/ˈdʌst/"
+     "ipa": "/ˈsentə/"
+    },
+    "violent": {
+     "zh": "激烈的、猛烈的（此指争论很尖锐，非指身体暴力）",
+     "pos": "adj.",
+     "ipa": "/ˈvaɪələnt/"
+    },
+    "controversy": {
+     "zh": "论战、公开争论（尤指长期的重大分歧）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntrəvɜːsi/"
+    },
+    "settled": {
+     "zh": "平息、安定下来（settle 的过去分词，指争端尘埃落定）",
+     "pos": "v.",
+     "ipa": "/ˈsetld/"
+    },
+    "long since": {
+     "zh": "早已、很久以前（常与完成时连用）",
+     "pos": "phr.",
+     "ipa": "/ˌlɒŋ ˈsɪns/"
     },
     "clash": {
-     "zh": "冲突",
+     "zh": "冲突、交锋（指双方激烈对抗的事件）",
      "pos": "n.",
-     "ipa": "/ˈklæʃ/"
+     "ipa": "/klæʃ/"
     },
-    "inquisition": {
-     "zh": "（罗马天主教的）宗教法庭",
+    "Inquisition": {
+     "zh": "宗教法庭（历史上罗马天主教审判“异端”的机构，专有名词）",
      "pos": "n.",
-     "ipa": "/ˌɪnkwəzˈɪʃən/"
+     "ipa": "/ˌɪnkwɪˈzɪʃn/"
     },
     "perspective": {
-     "zh": "观点，看法",
+     "zh": "视角、看法（in its proper perspective 即“以恰当的眼光看待”）",
      "pos": "n.",
-     "ipa": "/pɚspˈɛktɪv/"
+     "ipa": "/pəˈspektɪv/"
     }
    },
-   "explanation": "**句型**：分号后 but 连接并列分句，and 再引出第三个分句。\n**语法**：has long since settled 为现在完成时，long since「早已」。\n**词组**：the centre of controversy「争论的焦点」；clash with「与……的冲突」；in...perspective「以……的角度」；something like「类似于，大约」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **potentiality** (n.) 潜能\n- **nebula** (n.) 星云"
+   "explanation": "**重点单词**：controversy：论战、激烈争论；settled：平息了；clash：冲突、交锋；perspective：视角、恰当的看法。\n**短语**：in his own lifetime = 在他一生之中；long since = 早已；see ... in something like its proper perspective = 大体上恰当地看待……。\n**语法**：分号连接前后两个并列分句，but 和 and 又进一步衔接；has long since settled 用现在完成时，强调“早已平息”且状态延续至今；today we can see 与之呼应。\n**课文背景**：Inquisition（宗教法庭）是罗马天主教审判“异端”的机构，伽利略因支持日心说于 1633 年受其审判，这就是他与宗教法庭的“著名冲突”。\n**整句意思**：伽利略活着的时候是众矢之的，可如今科学界的那场争吵早已烟消云散，连他和宗教法庭那场著名的冲突，我们今天也能比较客观公正地看待了。"
   },
   {
    "en": "But, in contrast, it is only in modern times that Galileo has become a problem child for historians of science.",
    "zh": "但是相比之下，对于科学史家来说，伽利略只是在现代才变成了一个新的难题。",
-   "words": {},
-   "explanation": "**句型**：it is + 被强调部分 + that... 强调句型，此处强调时间状语 only in modern times。\n**词组**：in contrast「相比之下」；a problem child「伤脑筋的难题」，比喻用法。"
+   "words": {
+    "contrast": {
+     "zh": "对比、反差（in contrast 为固定短语“相比之下”）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntrɑːst/"
+    },
+    "modern": {
+     "zh": "现代的、近代的（in modern times 即“在现代”）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "times": {
+     "zh": "时代（time 的复数，指某个历史时期）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    },
+    "problem child": {
+     "zh": "难题、棘手的事（本义“问题儿童”，此处比喻让科学史家头疼的研究对象）",
+     "pos": "phr.",
+     "ipa": "/ˈprɒbləm tʃaɪld/"
+    },
+    "historians": {
+     "zh": "历史学家、史学家（historian 的复数，historians of science 即“科学史家”）",
+     "pos": "n.",
+     "ipa": "/hɪˈstɔːriənz/"
+    }
+   },
+   "explanation": "**重点单词**：contrast：对比、反差；problem child：难题、麻烦（比喻用法）；historians：历史学家。\n**短语**：in contrast = 相比之下；in modern times = 在现代；historians of science = 科学史家。\n**语法**：It is only in modern times that ... 是强调句型（It is + 被强调部分 + that + 其余部分），此处突出 only in modern times“只有在现代”；has become 用现在完成时，表示这一变化从过去延续到现在。\n**整句意思**：可恰恰相反，直到现代，伽利略才成了让科学史家们大伤脑筋的一道难题。"
   },
   {
    "en": "The old view of Galileo was delightfully uncomplicated.",
    "zh": "令人高兴的是，过去对伽利略的看法并不复杂。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，副词 delightfully 修饰表语 uncomplicated。\n**词组**：a view of sb「对某人的看法」。"
+   "words": {
+    "Galileo": {
+     "zh": "伽利略（意大利物理学家、天文学家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌɡælɪˈleɪəʊ/"
+    },
+    "old": {
+     "zh": "旧的、过去的（此指“以往流传的”看法）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "view": {
+     "zh": "观点、看法（the view of... 即“对……的看法”）",
+     "pos": "n.",
+     "ipa": "/vjuː/"
+    },
+    "delightfully": {
+     "zh": "令人愉快地、可喜地（修饰形容词，表示“简单得让人舒心”）",
+     "pos": "adv.",
+     "ipa": "/dɪˈlaɪtʃəfli/"
+    },
+    "uncomplicated": {
+     "zh": "不复杂的、简单明了的（un- 前缀表否定，complicate“使复杂”的否定形式）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkɒmplɪkeɪtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：view：看法、观点；delightfully：令人愉快地；uncomplicated：不复杂的（un- 否定前缀 + complicated）。\n**语法**：典型主系表结构（The old view ... was uncomplicated）；delightfully 是副词修饰形容词 uncomplicated，“令人高兴地不复杂”，暗含与下文现代难题的对比。\n**整句意思**：过去人们对伽利略的看法简单得很，让人省心。"
   },
   {
    "en": "He was, above all, a man who experimented: who despised the prejudices and book learning of the Aristotelians, who put his questions to nature instead of to the ancients, and who drew his conclusions fearlessly.",
    "zh": "他首先是个实验工作者，他蔑视亚里士多德学派的偏见和空洞的书本知识。他向自然界而不是向古人提出问题，并大胆地得出结论。",
    "words": {
-    "despised": {
-     "zh": "蔑视",
-     "pos": "v.",
-     "ipa": "/dɪspˈaɪz/"
+    "above all": {
+     "zh": "首先、最重要的是（用于列举中突出最重要一点）",
+     "pos": "phr.",
+     "ipa": "/əˌbʌv ˈɔːl/"
     },
-    "aristotelians": {
-     "zh": "亚里士多德学派的人",
+    "despised": {
+     "zh": "蔑视、瞧不起（despise 的过去式，语气很强的不屑）",
+     "pos": "v.",
+     "ipa": "/dɪˈspaɪzd/"
+    },
+    "prejudices": {
+     "zh": "偏见（prejudice 的复数，指先入为主的成见）",
      "pos": "n.",
-     "ipa": "/ɚˌɪstətˈiliən/"
+     "ipa": "/ˈpredʒʊdɪsɪz/"
+    },
+    "book learning": {
+     "zh": "书本知识、死书本的学问（略带贬义，指脱离实际的纸上学问）",
+     "pos": "phr.",
+     "ipa": "/ˌbʊk ˈlɜːnɪŋ/"
+    },
+    "Aristotelians": {
+     "zh": "亚里士多德学派的人（奉亚里士多德著作为权威的学者，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌærɪstəˈtiːliənz/"
+    },
+    "instead of": {
+     "zh": "而不是、代替（连接两个并列成分，取前舍后）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈsted əv/"
+    },
+    "ancients": {
+     "zh": "古人（the ancients 指古代的学者权威，此处与“自然界”相对）",
+     "pos": "n.",
+     "ipa": "/ˈeɪnʃənts/"
+    },
+    "conclusions": {
+     "zh": "结论（conclusion 的复数，draw conclusions 即“得出结论”）",
+     "pos": "n.",
+     "ipa": "/kənˈkluːʒnz/"
+    },
+    "fearlessly": {
+     "zh": "无畏地、大胆地（fearless“不怕的”+ ly）",
+     "pos": "adv.",
+     "ipa": "/ˈfɪələsli/"
     }
    },
-   "explanation": "**句型**：冒号后三个 who 引导的定语从句并列，共同修饰 a man。\n**词组**：above all「首先，最重要的是」；put questions to sb「向某人提出问题」；instead of「而不是」；draw conclusions「得出结论」。"
+   "explanation": "**重点单词**：despised：蔑视、瞧不起；prejudices：偏见；fearlessly：无畏地；conclusions：结论。\n**短语**：above all = 首先、最重要的是；book learning = 书本上的死学问；instead of = 而不是；put questions to = 向……提出问题；draw conclusions = 得出结论。\n**语法**：a man 后接四个并列定语从句——who experimented、who despised ...、who put ... 和 who drew ...，层层刻画伽利略的形象；instead of to the ancients 中省略了与前文相同的动词，意为“向自然界而不是向古人提问”。\n**课文背景**：Aristotelians 指奉亚里士多德著作为绝对权威的经院学者，他们只从书本找答案；伽利略则主张向大自然本身求证。\n**整句意思**：首先，他是个动手做实验的人：他瞧不起亚里士多德派那套偏见和死书本，向大自然而非向古人请教问题，并且大胆无畏地得出自己的结论。"
   },
   {
    "en": "He had been the first to turn a telescope to the sky, and he had seen there evidence enough to overthrow Aristotle and Ptolemy together.",
    "zh": "他是第一个把望远镜对准天空的人，观察到的论据足以把亚里士多德和托勒密一起推翻。",
    "words": {
-    "aristotle": {
-     "zh": "亚里士多德（公元前384-322，古希腊哲学家）",
+    "telescope": {
+     "zh": "望远镜（tele-“远”+ scope“观察”）",
      "pos": "n.",
-     "ipa": "/ˈɛɹəstˌɑtəl/"
+     "ipa": "/ˈtelɪskəʊp/"
     },
-    "ptolemy": {
-     "zh": "托勒密（公元90-168，古希腊天文学家）",
+    "turn": {
+     "zh": "转向、对准（turn ... to ... 即“把……对准……”）",
+     "pos": "v.",
+     "ipa": "/tɜːn/"
+    },
+    "evidence": {
+     "zh": "证据、论据（不可数名词，指能证明观点的事实）",
      "pos": "n.",
-     "ipa": "/ˈtɑləmi/"
+     "ipa": "/ˈevɪdəns/"
+    },
+    "enough": {
+     "zh": "足够的（修饰名词时常后置，如 evidence enough = 足够的证据）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "overthrow": {
+     "zh": "推翻、颠覆（over + throw，指推翻理论或政权）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈθrəʊ/"
+    },
+    "Aristotle": {
+     "zh": "亚里士多德（古希腊哲学家，主张地心说式的宇宙观，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈærɪstɒtl/"
+    },
+    "Ptolemy": {
+     "zh": "托勒密（古希腊天文学家，地心说体系的集大成者，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtɒləmi/"
+    },
+    "together": {
+     "zh": "一起、一并（此指把两位古人的学说一并推翻）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə/"
     }
    },
-   "explanation": "**句型**：不定式 to turn... 与 to overthrow... 分别作 the first 和 evidence 的后置定语；evidence enough = enough evidence。\n**语法**：过去完成时 had been / had seen，表示在过去某时之前已发生。\n**词组**：turn...to...「把……对准……」。"
+   "explanation": "**重点单词**：telescope：望远镜；evidence：证据、论据；overthrow：推翻。\n**短语**：turn ... to ... = 把……对准……；evidence enough = 足够的证据（enough 修饰名词时后置）。\n**语法**：had been 和 had seen 都用过去完成时，表示“过去的过去”——叙述更早于旧观点时期的事情；不定式 to overthrow Aristotle and Ptolemy together 说明这些证据的分量和作用。\n**课文背景**：亚里士多德和托勒密都主张地心说，认为日月星辰绕地球运转；伽利略用望远镜观测到木星的卫星、月面的凹凸等，动摇了这套旧体系。\n**整句意思**：他是头一个把望远镜对准星空的人，亲眼看到了足以把亚里士多德和托勒密一并掀翻的证据。"
   },
   {
    "en": "He was the man who climbed the Leaning Tower of Pisa and dropped various weights from the top, who rolled balls down inclined planes, and then generalized the results of his many experiments into the famous law of free fall.",
    "zh": "他就是那个曾经爬上比萨斜塔，从塔顶向下抛掷各种重物的人；他是那个使球体沿斜面向下滚动，然后将多次实验结果概括成著名的自由落体定律的人。",
    "words": {
-    "generalized": {
-     "zh": "归纳",
-     "pos": "v.",
-     "ipa": "/ˈdʒɛnɚəlˌaɪz/"
+    "Leaning Tower of Pisa": {
+     "zh": "比萨斜塔（意大利比萨的著名斜塔，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˌliːnɪŋ ˌtaʊə əv ˈpiːzə/"
     },
-    "leaning tower of pisa": {
-     "zh": "比萨斜塔",
-     "pos": "",
-     "ipa": "/ˈlinɪŋ ˈtaʊɚ ˈʌv ˈpisə/"
+    "dropped": {
+     "zh": "抛下、扔下（drop 的过去式，指松手让物体落下）",
+     "pos": "v.",
+     "ipa": "/drɒpt/"
+    },
+    "various": {
+     "zh": "各种各样的（修饰复数名词，强调种类多）",
+     "pos": "adj.",
+     "ipa": "/ˈveəriəs/"
+    },
+    "weights": {
+     "zh": "重物（weight 的复数，此指用来抛掷的重物）",
+     "pos": "n.",
+     "ipa": "/weɪts/"
+    },
+    "rolled": {
+     "zh": "使滚动、使滚落（roll 的过去式，roll balls down... 即“使球沿……滚下”）",
+     "pos": "v.",
+     "ipa": "/rəʊld/"
+    },
+    "inclined planes": {
+     "zh": "斜面（物理实验装置，incline“倾斜”的过去分词作定语）",
+     "pos": "phr.",
+     "ipa": "/ɪnˌklaɪnd ˈpleɪnz/"
+    },
+    "generalized": {
+     "zh": "概括、归纳（generalize 的过去式，指从具体结果推出普遍规律）",
+     "pos": "v.",
+     "ipa": "/ˈdʒenrəlaɪzd/"
+    },
+    "law of free fall": {
+     "zh": "自由落体定律（物理学定律，指物体只受重力下落的规律）",
+     "pos": "phr.",
+     "ipa": "/ˌlɔː əv ˌfriː ˈfɔːl/"
     }
    },
-   "explanation": "**句型**：两个 who 引导的定语从句并列，修饰 the man；第二个从句中 who rolled... and then generalized... 为并列谓语。\n**词组**：generalize...into...「把……概括成……」；the law of free fall「自由落体定律」。"
+   "explanation": "**重点单词**：dropped：抛下、扔下；weights：重物；rolled：使滚动；generalized：归纳、概括。\n**短语**：from the top = 从顶端；roll down = 使沿……滚下；generalize ... into ... = 把……归纳成……；law of free fall = 自由落体定律。\n**语法**：the man 后接两个并列定语从句——who climbed ... and dropped ... 和 who rolled ... and then generalized ...，与上句 who experimented / who despised ... 的排比结构相呼应；into the famous law of free fall 是结果状语，说明实验结果最终归结为何。\n**课文背景**：传说伽利略曾在比萨斜塔上同时松手释放轻重不同的物体，证明它们同时落地，以驳斥亚里士多德“重物落得快”的说法；斜面实验则帮他“放慢”了下落过程，便于测量。\n**整句意思**：他就是那个爬上比萨斜塔、从塔顶扔下各式重物的人；也是那个让小球沿斜面滚下、再把无数次实验结果归结为著名自由落体定律的人。"
   },
   {
    "en": "But a closer study of the evidence, supported by a deeper sense of the period, and particularly by a new consciousness of the philosophical undercurrents in the scientific revolution, has profoundly modified this view of Galileo.",
    "zh": "但是，对那个时代的深入了解，尤其是以科学革命中哲学潜流的新意识为依据，进一步仔细研究，就会极大地改变对伽利略的看法。",
    "words": {
-    "undercurrents": {
-     "zh": "潜流",
+    "closer": {
+     "zh": "更仔细的、更深入的（close 的比较级，指研究更细致）",
+     "pos": "adj.",
+     "ipa": "/ˈkləʊsə(r)/"
+    },
+    "study": {
+     "zh": "研究、考察（此处作名词，指对证据的研究）",
      "pos": "n.",
-     "ipa": "/ˈʌndɚkˌɝənt/"
+     "ipa": "/ˈstʌdi/"
+    },
+    "evidence": {
+     "zh": "证据、依据（指支持观点的事实材料）",
+     "pos": "n.",
+     "ipa": "/ˈevɪdəns/"
+    },
+    "sense": {
+     "zh": "了解、认识（此处指对时代背景的深入理解）",
+     "pos": "n.",
+     "ipa": "/sens/"
+    },
+    "consciousness": {
+     "zh": "意识、认识（指新形成的觉察和认知）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnʃəsnəs/"
+    },
+    "undercurrent": {
+     "zh": "潜流、暗流（本指水面下的水流，比喻隐藏的思潮）",
+     "pos": "n.",
+     "ipa": "/ˈʌndəkʌrənt/"
+    },
+    "supported": {
+     "zh": "支持、佐证（support 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːtɪd/"
+    },
+    "profoundly": {
+     "zh": "深刻地、极大地（指改变程度很深）",
+     "pos": "adv.",
+     "ipa": "/prəˈfaʊndli/"
+    },
+    "modified": {
+     "zh": "修改、改变（modify 的过去分词，指修正原有看法）",
+     "pos": "v.",
+     "ipa": "/ˈmɒdɪfaɪd/"
     }
    },
-   "explanation": "**句型**：supported by... and particularly by... 为过去分词短语，作非限制性定语（插入语），修饰 a closer study；主句主语为 a closer study，谓语为 has modified。\n**词组**：a sense of「对……的了解」；undercurrent「潜流」。"
+   "explanation": "**重点单词**：evidence：证据；consciousness：意识、认识；undercurrent：潜流、暗流；profoundly：深刻地。\n**短语**：a closer study of... = 对……更仔细的研究；be supported by = 得到……的支持；a deeper sense of the period = 对那个时代更深入的了解。\n**语法**：主干为 A closer study... has profoundly modified this view，现在完成时强调影响延续至今。supported by... 是过去分词短语作后置定语修饰 study，说明研究的依据；and particularly by... 是并列补充，表示「尤其是」。\n**整句意思**：但若结合对时代更深的了解，尤其是对科学革命中哲学暗流的新认识，再去仔细研究证据，我们对伽利略的看法就会大大改变。"
   },
   {
    "en": "Today, although the old Galileo lives on in many popular writings, among historians of science a new and more sophisticated picture has emerged.",
    "zh": "今天，虽然旧时的伽利略继续活在许多通俗读物中，但在科学史家中间，一个新的更加复杂的伽利略形象出现了。",
-   "words": {},
-   "explanation": "**句型**：although 引导让步状语从句；主句中 among historians of science 为提前的地点状语。\n**词组**：live on「继续存在」；a sophisticated picture「复杂（深入）的形象」。"
+   "words": {
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
+    },
+    "lives on": {
+     "zh": "继续存在、长存（live on 指形象或精神长久流传）",
+     "pos": "phr.",
+     "ipa": "/lɪvz ɒn/"
+    },
+    "popular": {
+     "zh": "通俗的、大众的（指面向普通读者的读物）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒpjələ(r)/"
+    },
+    "historians": {
+     "zh": "历史学家、史家（historian 的复数）",
+     "pos": "n.",
+     "ipa": "/hɪˈstɔːriənz/"
+    },
+    "sophisticated": {
+     "zh": "复杂精细的、深入缜密的（指认识更全面更细致）",
+     "pos": "adj.",
+     "ipa": "/səˈfɪstɪkeɪtɪd/"
+    },
+    "picture": {
+     "zh": "形象、描绘（此处指对人物的整体认识和印象）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə(r)/"
+    },
+    "emerged": {
+     "zh": "出现、浮现（emerge 的过去分词，指新形象逐渐形成）",
+     "pos": "v.",
+     "ipa": "/ɪˈmɜːdʒd/"
+    }
+   },
+   "explanation": "**重点单词**：popular：通俗的、大众的；sophisticated：复杂精细的；emerged：出现、浮现。\n**短语**：lives on = 继续存在、长存；popular writings = 通俗读物；historians of science = 科学史家。\n**语法**：although 引导让步状语从句；主句用现在完成时 has emerged，强调新形象「已经」形成；among historians of science 是范围状语，前置以形成对比。\n**整句意思**：如今通俗读物里流传的还是老一套的伽利略，可在科学史专家眼中，一个更复杂精细的新伽利略形象早已登场。"
   },
   {
    "en": "At the same time our sympathy for Galileo's opponents has grown somewhat.",
    "zh": "与此同时，我们对伽利略的反对派的同情也有所增加。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has grown。\n**词组**：sympathy for「对……的同情」；at the same time「与此同时」。"
+   "words": {
+    "at the same time": {
+     "zh": "与此同时、同时（承接上文，引出另一方面的变化）",
+     "pos": "phr.",
+     "ipa": "/ət ðə seɪm taɪm/"
+    },
+    "sympathy": {
+     "zh": "同情、同情心（指对他人处境的理解与体谅）",
+     "pos": "n.",
+     "ipa": "/ˈsɪmpəθi/"
+    },
+    "opponents": {
+     "zh": "反对者、对手（opponent 的复数，指反对伽利略的人）",
+     "pos": "n.",
+     "ipa": "/əˈpəʊnənts/"
+    },
+    "grown": {
+     "zh": "增加、增长（grow 的过去分词，指同情心有所增多）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊn/"
+    },
+    "somewhat": {
+     "zh": "稍微、有点（指程度不深）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmwɒt/"
+    }
+   },
+   "explanation": "**重点单词**：sympathy：同情；opponents：反对者；somewhat：稍微、有点。\n**短语**：at the same time = 与此同时；sympathy for... = 对……的同情。\n**语法**：现在完成时 has grown 表示同情「已经增加」，somewhat 作程度状语，说明增幅不大。\n**整句意思**：与此同时，我们对伽利略的那些反对者，反倒多了几分同情。"
   },
   {
    "en": "His telescopic observations are justly immortal; they aroused great interest at the time, they had important theoretical consequences, and they provided a striking demonstration of the potentialities hidden in instruments and apparatus.",
    "zh": "伽利略用望远镜所作的观察确实是不朽的，这些观察当时引起人们极大的兴趣，具有重要的理论意义，并充分显示出了仪表和仪器的潜在力量。",
    "words": {
-    "theoretical": {
-     "zh": "理论上的",
+    "telescopic": {
+     "zh": "望远镜的、用望远镜的（指借助望远镜进行的）",
      "pos": "adj.",
-     "ipa": "/θˌiɚˈɛtɪkəl/"
+     "ipa": "/ˌtelɪˈskɒpɪk/"
+    },
+    "observations": {
+     "zh": "观察、观测结果（observation 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌɒbzəˈveɪʃnz/"
+    },
+    "justly": {
+     "zh": "公正地、理所应当地（此处指「确实当得起」）",
+     "pos": "adv.",
+     "ipa": "/ˈdʒʌstli/"
+    },
+    "immortal": {
+     "zh": "不朽的、名垂青史的（指成就永存后世）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmɔːtl/"
+    },
+    "aroused": {
+     "zh": "唤起、激起（arouse 的过去式，指引起兴趣）",
+     "pos": "v.",
+     "ipa": "/əˈraʊzd/"
+    },
+    "consequences": {
+     "zh": "后果、影响（consequence 的复数，此处指理论上的意义）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnsɪkwənsɪz/"
+    },
+    "demonstration": {
+     "zh": "证明、展示（指生动有力的示范）",
+     "pos": "n.",
+     "ipa": "/ˌdemənˈstreɪʃn/"
     },
     "potentialities": {
-     "zh": "潜能",
+     "zh": "潜力、潜能（potentiality 的复数，指隐藏的能力）",
      "pos": "n.",
-     "ipa": "/pəˌtɛnʃiˈælətiz/"
+     "ipa": "/pəˌtenʃiˈælətiz/"
+    },
+    "apparatus": {
+     "zh": "仪器、设备（指成套的科学器械）",
+     "pos": "n.",
+     "ipa": "/ˌæpəˈrætəs/"
     }
    },
-   "explanation": "**句型**：分号后三个分句并列，主语均为 they（指 observations）。\n**词组**：provide a demonstration of「展示……」；hidden in... 为过去分词短语，作后置定语，修饰 the potentialities。"
+   "explanation": "**重点单词**：immortal：不朽的；aroused：激起；consequences：影响、后果；potentialities：潜能。\n**短语**：telescopic observations = 用望远镜作出的观察；arouse great interest = 激起极大兴趣；a striking demonstration of... = 对……的惊人展示。\n**语法**：分号前是总述 His telescopic observations are justly immortal（一般现在时表评价）；分号后三个并列分句 they aroused..., they had..., they provided... 用一般过去时列举历史作用。hidden in instruments and apparatus 是过去分词短语作后置定语，修饰 potentialities。\n**整句意思**：伽利略的望远镜观测确实当得起「不朽」二字——当年轰动一时，理论意义重大，还生动展示了仪器设备蕴藏的巨大潜力。"
   },
   {
    "en": "But can we blame those who looked and failed to see what Galileo saw, if we remember that to use a telescope at the limit of its powers calls for long experience and intimate familiarity with one's instrument?",
    "zh": "但是，如果我们想到，使用一架倍数有限的望远镜需要长期的经验和对自己仪器的熟悉程度，那么我们怎么能去责备观察了天空但没有看到伽利略所看到的东西的那些人呢？",
    "words": {
+    "blame": {
+     "zh": "责备、指责（指把过错归于某人）",
+     "pos": "v.",
+     "ipa": "/bleɪm/"
+    },
+    "failed to": {
+     "zh": "未能、没能（fail to do sth. 指没能做成某事）",
+     "pos": "phr.",
+     "ipa": "/feɪld tə/"
+    },
+    "at the limit of": {
+     "zh": "处于……的极限（指用到仪器性能的极限）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈlɪmɪt əv/"
+    },
+    "calls for": {
+     "zh": "需要、要求（call for 指需要某种条件或素质）",
+     "pos": "phr.",
+     "ipa": "/kɔːlz fɔː(r)/"
+    },
     "intimate": {
-     "zh": "详尽的",
+     "zh": "深入的、透彻的（此处指对仪器极为熟悉）",
      "pos": "adj.",
-     "ipa": "/ˈɪntəmət/"
+     "ipa": "/ˈɪntɪmət/"
     },
     "familiarity": {
-     "zh": "熟悉",
+     "zh": "熟悉、通晓（familiarity with 指对某物的熟练掌握）",
      "pos": "n.",
-     "ipa": "/fəmˌɪljˈɛɹəti/"
+     "ipa": "/ˌfæməliˈærəti/"
+    },
+    "instrument": {
+     "zh": "仪器、器械（此处指望远镜等观测工具）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstrəmənt/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 those；what Galileo saw 作 see 的宾语从句；if 引导条件状语从句，从句内 that 引导宾语从句，其主语为不定式 to use a telescope...。\n**词组**：fail to do sth「未能做……」；call for「需要」；at the limit of「处于……的极限」；familiarity with「对……的熟悉」。"
+   "explanation": "**重点单词**：blame：责备；calls for：需要；familiarity：熟悉；intimate：深入的、透彻的。\n**短语**：fail to do sth. = 未能做某事；at the limit of its powers = 在其性能极限上；call for = 需要；familiarity with... = 对……的熟悉。\n**语法**：主句为疑问句 can we blame those...？who looked and failed to see... 是定语从句修饰 those；what Galileo saw 是宾语从句作 see 的宾语；if 引导条件状语从句，其中 that 从句作 remember 的宾语，该宾语从句的主语是不定式短语 to use a telescope，故谓语用第三人称单数 calls for。\n**整句意思**：把望远镜用到性能极限本就需要长期经验和对自己仪器的了如指掌，那些看了却没看出伽利略所见的人，我们还好意思责怪吗？"
   },
   {
    "en": "Was the philosopher who refused to look through Galileo's telescope more culpable than those who alleged that the spiral nebulae observed with Lord Rosse's great telescope in the eighteen-forties were scratches left by the grinder?",
    "zh": "某位哲学家曾拒绝使用伽利略的望远镜去观察天空；到了19世纪40年代，有人硬把罗斯勋爵高倍望远镜观测到的螺旋状星云说成是磨镜工留下的磨痕。难道反对伽利略的哲学家比诋毁罗斯勋爵的人应受到更大的谴责吗？",
    "words": {
+    "philosopher": {
+     "zh": "哲学家（指当时拒用望远镜的学者）",
+     "pos": "n.",
+     "ipa": "/fəˈlɒsəfə(r)/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，refuse to do 指不肯做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
     "culpable": {
-     "zh": "应受遣责的",
+     "zh": "应受责备的、有过错的（指罪责更重）",
      "pos": "adj.",
-     "ipa": "/ˈkʌlpəbəl/"
+     "ipa": "/ˈkʌlpəbl/"
+    },
+    "alleged": {
+     "zh": "硬说、声称（allege 的过去式，含「无充分凭据地断言」之意）",
+     "pos": "v.",
+     "ipa": "/əˈledʒd/"
     },
     "spiral": {
-     "zh": "螺旋状的",
+     "zh": "螺旋状的（修饰星云的形状）",
      "pos": "adj.",
-     "ipa": "/ˈspaɪɹəl/"
+     "ipa": "/ˈspaɪrəl/"
+    },
+    "nebulae": {
+     "zh": "星云（nebula 的拉丁语式复数）",
+     "pos": "n.",
+     "ipa": "/ˈnebjəliː/"
     },
     "scratches": {
-     "zh": "擦痕",
+     "zh": "划痕、擦痕（scratch 的复数，指镜面上的痕迹）",
      "pos": "n.",
-     "ipa": "/ˈskɹætʃ/"
+     "ipa": "/skrætʃɪz/"
+    },
+    "grinder": {
+     "zh": "磨工、研磨者（指磨制镜片的工人）",
+     "pos": "n.",
+     "ipa": "/ˈɡraɪndə(r)/"
     }
    },
-   "explanation": "**句型**：一般疑问句，主体为 more...than 比较结构；两个 who 引导定语从句，分别修饰 the philosopher 和 those；that 引导宾语从句，作 alleged 的宾语。\n**词组**：refuse to do sth「拒绝做……」；observed with... 与 left by... 均为过去分词短语，作后置定语。"
+   "explanation": "**重点单词**：culpable：应受责备的；alleged：硬说、声称；nebulae：星云；scratches：划痕。\n**短语**：refuse to do sth. = 拒绝做某事；look through the telescope = 透过望远镜观察；more... than... = 比……更……。\n**语法**：比较级疑问句 Was the philosopher more culpable than those...？who refused... 与 who alleged... 分别是修饰 the philosopher 和 those 的定语从句；that 引导宾语从句交代 alleged 的内容，其中 observed with Lord Rosse's great telescope 修饰 nebulae，left by the grinder 修饰 scratches，均为过去分词短语作后置定语。\n**课文背景**：罗斯勋爵是19世纪爱尔兰天文学家，其巨型望远镜观测到的螺旋星云曾被讥为镜面磨痕，这与伽利略时代拒绝用望远镜观察的哲学家形成对照。\n**整句意思**：当年死活不肯用伽利略望远镜看天的哲学家，和硬把罗斯勋爵观测到的螺旋星云说成磨镜工划痕的那些人，谁的过错更大呢？"
   },
   {
    "en": "We can perhaps forgive those who said the moons of Jupiter were produced by Galileo's spyglass if we recall that in his day, as for centuries before, curved glass was the popular contrivance for producing not truth but illusion, untruth; and if a single curved glass would distort nature, how much more would a pair of them?",
    "zh": "如果我们回想一下伽利略之前几个世纪期间，曲面镜一直是一种用于产生幻影而不是产生真象的把戏装置，那么我们就会原谅那些当时把伽利略观察到的木星卫星说成是伽利略用他的小望远镜变出来的人们，何况一片曲面镜就可歪曲自然，那么伽利略的两片曲面镜对自然的歪曲又该多大呢？",
    "words": {
-    "contrivance": {
-     "zh": "器械",
+    "forgive": {
+     "zh": "原谅、宽恕（不追究别人的过错，此处指体谅那些持怀疑态度的人）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɪv/"
+    },
+    "moons": {
+     "zh": "卫星（moon 的复数，此指围绕行星运行的天体，而非「月亮」）",
      "pos": "n.",
-     "ipa": "/kəntɹˈaɪvəns/"
+     "ipa": "/muːnz/"
+    },
+    "produced": {
+     "zh": "产生、造出（produce 的过去分词，被动语态中表示「被造出来」）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːst/"
+    },
+    "spyglass": {
+     "zh": "小望远镜（早期的单筒望远镜，伽利略所用之物）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪɡlɑːs/"
+    },
+    "recall": {
+     "zh": "回想起、回忆（recall that... 后可接宾语从句）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːl/"
+    },
+    "curved": {
+     "zh": "弯曲的、弧形的（curved glass 即曲面镜片，也即透镜）",
+     "pos": "adj.",
+     "ipa": "/kɜːvd/"
+    },
+    "contrivance": {
+     "zh": "装置、发明物（此处略带贬义，指「把戏般的小玩意儿」）",
+     "pos": "n.",
+     "ipa": "/kənˈtraɪvəns/"
+    },
+    "illusion": {
+     "zh": "幻觉、幻象（看似真实，实为虚假的影像）",
+     "pos": "n.",
+     "ipa": "/ɪˈluːʒn/"
     },
     "distort": {
-     "zh": "歪曲",
+     "zh": "歪曲、使变形（使事物失去本来面目）",
      "pos": "v.",
-     "ipa": "/dɪstˈɔɹt/"
+     "ipa": "/dɪˈstɔːt/"
     }
    },
-   "explanation": "**句型**：who said... 为定语从句；if we recall that... 为条件从句，内含宾语从句；not...but... 连接并列宾语；句末 how much more... 为反问。\n**词组**：as for centuries before「正如之前几个世纪那样」；distort nature「歪曲自然」；how much more「更何况」。"
+   "explanation": "**重点单词**：contrivance：装置（略含「花招」之意）；illusion：幻象；distort：歪曲；spyglass：小望远镜。\n**短语**：curved glass = 曲面镜片；not... but... = 不是……而是……（producing not truth but illusion 造出的是幻象而非真相）；a pair of them = 一对、一副（指两片透镜叠成的望远镜）；how much more = 更要厉害多少。\n**语法**：主句为 We can perhaps forgive those...；who said... 是定语从句修饰 those；said 后省略 that 的宾语从句 the moons of Jupiter were produced by... 用一般过去时被动语态；if we recall that... 是条件状语从句，recall 接 that 引导的宾语从句，其中 in his day 与 as for centuries before 为插入的时间状语；分号后 how much more would a pair of them? 是省略的反问句，补全为 how much more would a pair of them distort nature，比较级 + 倒装（would 提至主语前），加强质疑语气。\n**课文背景**：1609 年伽利略用自制望远镜发现木星的四颗卫星，这是支持哥白尼日心说的重要证据；但当时许多人拒绝相信，认为只是透镜制造的骗人幻象——因为此前几个世纪曲面镜片多用于魔术戏法而非科学观察。\n**整句意思**：想想看，在伽利略那个时代（连同之前好几百年），曲面镜一直是用来制造幻象、弄虚作假的玩意儿，那我们就不难原谅那些把木星卫星说成是伽利略用小望远镜「变」出来的人了——再说，一片曲面镜就能把自然景象歪曲成那样，两片叠起来岂不是歪曲得更厉害？"
   }
  ]
 }

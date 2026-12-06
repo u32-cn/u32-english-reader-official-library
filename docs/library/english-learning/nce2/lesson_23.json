@@ -4,119 +4,409 @@
   {
    "en": "I had a letter from my sister yesterday.",
    "zh": "昨天我收到了姐姐的一封信，",
-   "words": {},
-   "explanation": "**词组**：have a letter from sb.「收到某人的来信」（= receive a letter from sb.）；yesterday 与一般过去时连用。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **begin** (v.) 开始"
+   "words": {
+    "had": {
+     "zh": "收到、接到（have 的过去式，此指收到来信）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "letter": {
+     "zh": "信、书信（邮寄来的书面消息）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "from": {
+     "zh": "来自、由（表示信的寄件人）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "sister": {
+     "zh": "姐姐、妹妹（英文不区分长幼）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstə/"
+    },
+    "yesterday": {
+     "zh": "昨天（过去的具体某天）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：had：收到；letter：信；sister：姐姐/妹妹；yesterday：昨天。\n**短语**：a letter from sb. = 某人写来的信；have a letter from = 收到某人的来信。\n**语法**：一般过去时，had 是 have 的过去式；yesterday 是典型的过去时间标志词。\n**整句意思**：昨天我收到了姐姐写来的一封信。"
   },
   {
    "en": "She lives in Nigeria.",
    "zh": "她住在尼日利亚。",
-   "words": {},
-   "explanation": "**语法**：一般现在时表示经常状况，主语为第三人称单数，谓语用 lives。\n**词组**：live in + 地点「住在……」。"
+   "words": {
+    "she": {
+     "zh": "她（指前文提到的姐姐）",
+     "pos": "pron.",
+     "ipa": "/ʃi/"
+    },
+    "lives": {
+     "zh": "居住、住（live 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/lɪvz/"
+    },
+    "in": {
+     "zh": "在（表示长期居住的地点）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "Nigeria": {
+     "zh": "尼日利亚（西非国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/naɪˈdʒɪəriə/"
+    }
+   },
+   "explanation": "**重点单词**：lives：居住；Nigeria：尼日利亚。\n**语法**：一般现在时表示长期状态；主语 she 是第三人称单数，live 须加 -s 变为 lives。\n**课文背景**：尼日利亚位于西非，姐姐远在国外，与下文「明年回英国」形成呼应。\n**整句意思**：她目前定居在尼日利亚。"
   },
   {
    "en": "In her letter, she said that she would come to England next year.",
    "zh": "在信中她说她明年将到英国来。",
-   "words": {},
-   "explanation": "**语法**：said 后 that 引导宾语从句；主句为过去时，从句用 would（will 的过去式）保持时态一致。\n**词组**：come to England「来英国」；next year 在间接引语中指「次年」。"
+   "words": {
+    "letter": {
+     "zh": "信（指姐姐寄来的那封信）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "said": {
+     "zh": "说、写道（say 的过去式，此指信中所写的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示站在过去说的将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "come to": {
+     "zh": "来到、到……去（到某地）",
+     "pos": "phr.",
+     "ipa": "/kʌm tu/"
+    },
+    "England": {
+     "zh": "英国（此处指英格兰，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    },
+    "next year": {
+     "zh": "明年（说话那一年的下一年）",
+     "pos": "phr.",
+     "ipa": "/nekst jɪə/"
+    }
+   },
+   "explanation": "**重点单词**：said：说、写道；would：将会；England：英国。\n**短语**：come to England = 来到英国；next year = 明年。\n**语法**：said 后接 that 引导的宾语从句；主句是过去时，从句里的将来要用过去将来时 would come，即「从过去的时间点看将来」。\n**整句意思**：她在信里说自己打算明年来英国。"
   },
   {
    "en": "If she comes, she will get a surprise.",
    "zh": "如果她来了，她会感到非常惊奇了。",
    "words": {
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "comes": {
+     "zh": "来（come 的第三人称单数，条件句中用现在时表将来）",
+     "pos": "v.",
+     "ipa": "/kʌmz/"
+    },
+    "will": {
+     "zh": "将、会（表示将来的助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "get": {
+     "zh": "得到、受到（此处指产生某种感受）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
     "surprise": {
-     "zh": "惊奇",
+     "zh": "惊奇、意外之事（让人大吃一惊的事）",
      "pos": "n.",
-     "ipa": "/sɚpɹˈaɪz/"
+     "ipa": "/səˈpraɪz/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句：从句用一般现在时 comes，主句用 will + 动词原形（主将从现）。\n**词组**：get a surprise「感到惊奇」。"
+   "explanation": "**重点单词**：if：如果；get：受到；surprise：惊奇。\n**短语**：get a surprise = 大吃一惊、感到意外。\n**语法**：if 引导的真实条件句遵循「主将从现」：从句用一般现在时 comes 表示将来的条件，主句用 will get 表示将来的结果。\n**整句意思**：要是她来了，一定会大吃一惊。"
   },
   {
    "en": "We are now living in a beautiful new house in the country.",
    "zh": "我们现在住在乡间的一栋漂亮的新住宅里。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 are living，表示目前的状态。\n**词组**：in the country「在乡间」；形容词顺序：beautiful（观点）在前，new（新旧）在后。"
+   "words": {
+    "now": {
+     "zh": "现在、目前（强调当下状态）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "living": {
+     "zh": "居住（live 的现在分词，与 are 构成进行时）",
+     "pos": "v.",
+     "ipa": "/ˈlɪvɪŋ/"
+    },
+    "beautiful": {
+     "zh": "漂亮的、美丽的（形容房子外观好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "new": {
+     "zh": "新的（指刚建成的房子）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "house": {
+     "zh": "房子、住宅（独栋的房屋）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "country": {
+     "zh": "乡下、乡村（the country 指郊外农村地区，不是「国家」）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：living：住；beautiful：漂亮的；country：乡下。\n**短语**：in the country = 在乡下、在农村。\n**语法**：现在进行时 are living 表示目前持续的状态；多个形容词修饰名词时按「观点→新旧」等顺序排列，故为 beautiful new house。\n**整句意思**：我们眼下住在乡下一座漂亮的新房子里。"
   },
   {
    "en": "Work on it had begun before my sister left.",
    "zh": "这栋房子在我姐姐离开之前就已动工了，",
    "words": {
-    "begun": {
-     "zh": "开始(过去分词)",
-     "pos": "v.",
-     "ipa": "/bɪɡˈʌn/"
+    "work": {
+     "zh": "工作、工程（此处指建房的施工工程）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
     },
-    "work on": {
-     "zh": "从事，致力于",
-     "pos": "",
-     "ipa": "/ˈwɝk ˈɑn/"
+    "on": {
+     "zh": "在……上（work on 指对某项工程进行施工）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "had": {
+     "zh": "（过去完成时的助动词，表示「过去的过去」）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，与 had 构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "left": {
+     "zh": "离开（leave 的过去式，指姐姐此前离开英国）",
+     "pos": "v.",
+     "ipa": "/left/"
     }
    },
-   "explanation": "**语法**：had begun 过去完成时，表示在 left 之前已发生；before 引导时间状语从句。\n**词组**：work on sth.「……的工程」，此处 work 是名词，on it 为介词短语作后置定语（并非动词短语 work on「从事于」）。"
+   "explanation": "**重点单词**：work：工程；begun：开始；left：离开。\n**短语**：work on it = 在它（房子）上面动工、施工。\n**语法**：过去完成时 had begun 表示「过去的过去」——动工发生在姐姐离开这一过去动作之前；before 引导时间状语从句，从句用一般过去时 left。\n**整句意思**：早在姐姐离开之前，房子的修建工程就已经动工了。"
   },
   {
    "en": "The house was completed five months ago.",
    "zh": "是在5个月以前竣工的。",
    "words": {
+    "house": {
+     "zh": "房子、住宅（此指乡下新建的住家房屋）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
     "completed": {
-     "zh": "完成",
+     "zh": "完工、竣工（complete 的过去分词，指房子全部建好）",
      "pos": "v.",
-     "ipa": "/kəmplˈit/"
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "five": {
+     "zh": "五（数词，此处修饰 months 表数量）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "months": {
+     "zh": "月、月份（month 的复数，指五个月）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    },
+    "ago": {
+     "zh": "以前、……之前（与过去时连用，从现在往前推算）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
     }
    },
-   "explanation": "**语法**：was completed 一般过去时的被动语态。\n**词组**：five months ago「五个月前」。"
+   "explanation": "**语法**：一般过去时被动语态 was completed「被建成、竣工」，建房的施工方不重要，故用被动；five months ago 是过去时间状语，与过去时搭配使用。\n**短语**：be completed = 被建成/完工；five months ago = 五个月以前。\n**重点单词**：completed：竣工、建好；ago：以前（只能放在时间词后面）；house：房子。\n**课文背景**：本句出自《新概念英语》第二册第23课《新居》，课文讲述「我」一家搬进乡下新建的房子，并邀请住在国外的姐姐来做客。\n**整句意思**：这栋房子五个月前就已经建好完工了。"
   },
   {
    "en": "In my letter, I told her that she could stay with us.",
    "zh": "我在信中告诉她，她可以和我们住在一起。",
-   "words": {},
-   "explanation": "**语法**：told 后 that 引导宾语从句；could 为 can 的过去式，与主句过去时呼应。\n**词组**：stay with sb.「和某人住在一起」。"
+   "words": {
+    "letter": {
+     "zh": "信、书信（写给别人的信件，此指作者写给姐姐的信）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "told": {
+     "zh": "告诉、告知（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，此处作 told 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "could": {
+     "zh": "可以、能够（can 的过去式，此处指过去允许或有可能）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "stay": {
+     "zh": "暂住、小住（在某处停留居住一段时间）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "with": {
+     "zh": "和……一起（表示陪伴）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作介词 with 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    }
+   },
+   "explanation": "**语法**：that 引导宾语从句「she could stay with us」，作 told 的宾语，说明告诉的内容；could 是 can 的过去式，与主句过去时态保持一致，表示「那时候可以」。\n**短语**：tell sb. that... = 告诉某人……；stay with sb. = 住在某人家/和某人一起住；in my letter = 在我的信里。\n**重点单词**：letter：信；told：告诉；stay：暂住。\n**整句意思**：我在信里跟她说了，她可以搬来和我们一块儿住。"
   },
   {
    "en": "The house has many large rooms and there is a lovely garden.",
    "zh": "这栋房子里有许多房间，还有一个漂亮的花园。",
    "words": {
+    "has": {
+     "zh": "有、拥有（have 的第三人称单数形式，表示所属关系）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "many": {
+     "zh": "许多、很多（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "large": {
+     "zh": "大的、宽敞的（强调面积或空间大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "rooms": {
+     "zh": "房间（room 的复数，指屋子里的多个房间）",
+     "pos": "n.",
+     "ipa": "/ruːmz/"
+    },
     "lovely": {
-     "zh": "可爱的",
+     "zh": "可爱的、漂亮的（令人喜爱、赏心悦目的）",
      "pos": "adj.",
      "ipa": "/ˈlʌvli/"
+    },
+    "garden": {
+     "zh": "花园（房子周围种花植草的园地）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "there is": {
+     "zh": "有、存在（there be 结构，后接单数名词）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɪz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，后一分句为 there be 句型。\n**词组**：there is + 单数名词「有……」。"
+   "explanation": "**语法**：本句是由 and 连接的并列句：前一分句用 has 表示「拥有」，后一分句用 there be 结构表示「存在有」；there be 后接单数可数名词 a lovely garden，故动词用 is。\n**短语**：there is = 有/存在着；many large rooms = 许多宽敞的房间。\n**重点单词**：large：大（侧重面积大）；lovely：漂亮可爱；garden：花园。\n**整句意思**：房子里面有好些宽敞的大房间，屋外还有一个招人喜欢的花园。"
   },
   {
    "en": "It is a very modern house, so it looks strange to some people.",
    "zh": "它是一栋非常现代化的住宅，因此在有些人看来很古怪。",
    "words": {
     "modern": {
-     "zh": "新式的，与以往不同的",
+     "zh": "现代化的、新式的（指设计和风格都很新潮）",
      "pos": "adj.",
-     "ipa": "/ˈmɑdɚn/"
+     "ipa": "/ˈmɒdn/"
+    },
+    "so": {
+     "zh": "因此、所以（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "looks": {
+     "zh": "看起来、显得（系动词 look 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/lʊks/"
     },
     "strange": {
-     "zh": "奇怪的",
+     "zh": "奇怪的、古怪的（让人觉得不寻常）",
      "pos": "adj.",
-     "ipa": "/ˈstɹeɪndʒ/"
+     "ipa": "/streɪndʒ/"
+    },
+    "some": {
+     "zh": "一些、某些（修饰不确定数量的人）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身表示复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "to": {
+     "zh": "对、对于（表示感受或看法所针对的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：so 并列连词表结果「所以」；look 为系动词，后接形容词 strange 作表语。\n**词组**：look strange to sb.「在某人看来很古怪」。"
+   "explanation": "**语法**：so 是并列连词，连接原因（a very modern house）和结果（it looks strange）；looks 在此是系动词，后面直接跟形容词 strange 作表语，构成「主系表」结构，意思是「看起来古怪」。\n**短语**：look + 形容词 + to sb. = 在某人看来显得……；some people = 有些人。\n**重点单词**：modern：新式、现代；strange：古怪；looks：看起来（系动词，后接形容词）。\n**整句意思**：这房子太新潮了，所以在有些人眼里显得怪里怪气的。"
   },
   {
    "en": "It must be the only modern house in the district.",
    "zh": "它肯定是这个地区唯一的一栋现代化住宅。",
    "words": {
-    "modern": {
-     "zh": "新式的，与以往不同的",
+    "must": {
+     "zh": "一定、肯定（情态动词，表示有把握的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "only": {
+     "zh": "唯一的、仅有的（表示再没有别的）",
      "pos": "adj.",
-     "ipa": "/ˈmɑdɚn/"
+     "ipa": "/ˈəʊnli/"
+    },
+    "modern": {
+     "zh": "现代化的、新式的（指风格新颖的房子）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "house": {
+     "zh": "房子、住宅（此指现代风格的住宅）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
     },
     "district": {
-     "zh": "地区",
+     "zh": "地区、区域（城市或某片地方的一个区域）",
      "pos": "n.",
-     "ipa": "/ˈdɪstɹɪkt/"
+     "ipa": "/ˈdɪstrɪkt/"
+    },
+    "in": {
+     "zh": "在……里（表示所在的范围或地区）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：must be 表示有把握的推测「一定是」。\n**词组**：the only + 名词「唯一的……」；in the district「在这个地区」。"
+   "explanation": "**语法**：must + 动词原形，表示肯定的推测「必定是」，语气很有把握；the only modern house 中 only 作形容词修饰 house；in the district 是地点状语，限定范围。\n**短语**：must be = 必定是/肯定是；the only + 名词 = 唯一的……。\n**重点单词**：must：肯定（表推测）；only：唯一；district：地区。\n**课文背景**：结合课文上下文，这栋房子式样新颖，在一片传统住宅中显得独一无二，所以作者敢肯定它是当地唯一的现代住宅。\n**整句意思**：这一片恐怕就数它是唯一的新式住宅了。"
   }
  ]
 }

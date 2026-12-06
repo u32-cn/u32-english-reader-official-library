@@ -4,199 +4,890 @@
   {
    "en": "We must conclude from the work of those who have studied the origin of life, that given a planet only approximately like our own, life is almost certain to start.",
    "zh": "根据研究生命起源的人们所作的工作，我们必然会得出这样的结论：如果设想有一颗行星和我们地球的情况基本相似，那几乎肯定会产生生命。",
-   "words": {},
-   "explanation": "**句型**：主句谓语 conclude 后接 that 引导的宾语从句，中间被 from the work of those... 隔开；who have studied the origin of life 为定语从句，修饰 those。\n**语法**：given a planet only approximately like our own 为过去分词短语，作条件状语「假如有……」；be almost certain to do「几乎肯定会……」。\n**词组**：conclude from「从……中得出结论」；the origin of life「生命的起源」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **megacycle** (n.) 兆周"
+   "words": {
+    "conclude": {
+     "zh": "得出结论、断定（conclude that... 意为“得出……的结论”）",
+     "pos": "v.",
+     "ipa": "/kənˈkluːd/"
+    },
+    "work": {
+     "zh": "工作、研究成果（此指科学家们的研究成果）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
+    },
+    "those": {
+     "zh": "那些人（those who... 意为“……的那些人”）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "origin": {
+     "zh": "起源、由来（the origin of life 即“生命的起源”）",
+     "pos": "n.",
+     "ipa": "/ˈɒrɪdʒɪn/"
+    },
+    "approximately": {
+     "zh": "大约、近似地（说明相似程度接近但并非完全一样）",
+     "pos": "adv.",
+     "ipa": "/əˈprɒksɪmətli/"
+    },
+    "given": {
+     "zh": "假如有、给定（given + 名词，表示假定的条件）",
+     "pos": "prep.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "certain": {
+     "zh": "确定的、肯定的（be certain to do 表示“肯定会”）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "planet": {
+     "zh": "行星（围绕恒星运转的天体，如地球）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    }
+   },
+   "explanation": "**重点单词**：conclude：得出结论；origin：起源；approximately：大约、近似；certain：肯定的。\n**短语**：conclude from... that... = 从……得出……的结论；the origin of life = 生命的起源；be certain to do = 肯定会做某事。\n**语法**：who have studied the origin of life 是定语从句，修饰 those；主句谓语是 must conclude，that 引导 conclude 的宾语从句；从句内 given a planet only approximately like our own 是过去分词短语作条件状语，相当于 if we are given a planet...（假如给我们一颗行星）。\n**整句意思**：从那些研究生命起源的人们的成果中，我们必然会得出这样的结论：只要有一颗大致和地球相似的行星，生命几乎肯定会诞生。"
   },
   {
    "en": "Of all the planets in our solar system, we are now pretty certain the Earth is the only one on which life can survive.",
    "zh": "我们目前可以肯定的是，在我们太阳系的所有行星中，地球是生命能存在的唯一行星。",
-   "words": {},
-   "explanation": "**句型**：of all the planets in our solar system 为介词短语，置于句首限定范围；certain 后接省略 that 的宾语从句 the Earth is the only one...；on which life can survive 为「介词 + which」引导的定语从句，修饰 the only one。\n**词组**：be pretty certain「相当肯定」；solar system「太阳系」；the only one「唯一的一个」。"
+   "words": {
+    "solar": {
+     "zh": "太阳的（solar system 即“太阳系”）",
+     "pos": "adj.",
+     "ipa": "/ˈsəʊlə/"
+    },
+    "system": {
+     "zh": "系统、体系（此指太阳系这一行星体系）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstəm/"
+    },
+    "pretty": {
+     "zh": "相当、很（副词，修饰 certain，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈprɪti/"
+    },
+    "certain": {
+     "zh": "确信的、有把握的（be certain 后接从句表示“确信……”）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "survive": {
+     "zh": "生存、存活（生命得以存在、延续）",
+     "pos": "v.",
+     "ipa": "/səˈvaɪv/"
+    },
+    "only": {
+     "zh": "唯一的（the only one 指唯一的那颗行星）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "on which": {
+     "zh": "在……之上（介词 on + 关系代词 which，引导定语从句）",
+     "pos": "phr.",
+     "ipa": "/ɒn wɪtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：solar：太阳的；pretty：相当；certain：确信的；survive：生存。\n**短语**：solar system = 太阳系；of all the planets... = 在所有行星之中（表范围）；pretty certain = 相当有把握。\n**语法**：Of all the planets in our solar system 是介词短语提前，作范围状语；the Earth is the only one... 是 certain 后的宾语从句，引导词 that 被省略；on which life can survive 是“介词 + which”引导的定语从句，修饰 the only one，因 survive 与 on 搭配（生存于某处），故用 on which。\n**整句意思**：在太阳系的所有行星之中，我们现在已经相当有把握地认定：地球是生命能够存在的唯一一颗行星。"
   },
   {
    "en": "Mars is too dry and poor in oxygen, Venus far too hot, and so is Mercury, and the outer planets have temperatures near absolute zero and hydrogen-dominated atmospheres.",
    "zh": "火星太干燥又缺氧，金星太热，水星也一样，除此之外，太阳系的其他行星的温度都接近绝对零度，并围绕着以氢气为主的大气层。",
    "words": {
-    "mercury": {
-     "zh": "水星",
-     "pos": "n.",
-     "ipa": "/ˈmɝkjɚi/"
+    "dry": {
+     "zh": "干燥的、缺水的（形容火星表面水分极少）",
+     "pos": "adj.",
+     "ipa": "/draɪ/"
     },
-    "hydrogen": {
-     "zh": "氢气",
+    "poor": {
+     "zh": "缺乏的、贫乏的（be poor in... 意为“缺少……”）",
+     "pos": "adj.",
+     "ipa": "/pɔː/"
+    },
+    "oxygen": {
+     "zh": "氧气（生命呼吸所必需的气体）",
      "pos": "n.",
-     "ipa": "/ˈhaɪdɹədʒən/"
+     "ipa": "/ˈɒksɪdʒən/"
+    },
+    "far": {
+     "zh": "远远地、极其（修饰 too，起加强作用，far too hot 即“热得太过分”）",
+     "pos": "adv.",
+     "ipa": "/fɑː/"
+    },
+    "outer": {
+     "zh": "外层的、远离中心的（the outer planets 指太阳系外围的行星）",
+     "pos": "adj.",
+     "ipa": "/ˈaʊtə/"
+    },
+    "temperatures": {
+     "zh": "温度（temperature 的复数，指各行星的温度）",
+     "pos": "n.",
+     "ipa": "/ˈtemprətʃəz/"
+    },
+    "absolute": {
+     "zh": "绝对的（absolute zero 即绝对零度，约零下273摄氏度）",
+     "pos": "adj.",
+     "ipa": "/ˈæbsəluːt/"
+    },
+    "hydrogen-dominated": {
+     "zh": "以氢为主的（名词 + 过去分词构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈhaɪdrədʒən ˈdɒmɪneɪtɪd/"
+    },
+    "atmospheres": {
+     "zh": "大气层、大气（atmosphere 的复数，指行星外围的气体层）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪəz/"
     }
    },
-   "explanation": "**句型**：三个分句并列（前两个分句以逗号连接，第二、三个分句由 and 连接）；Venus far too hot 为省略句（= Venus is far too hot）；and so is Mercury 为「so + 助动词 + 主语」倒装，表示「……也一样」。\n**语法**：hydrogen-dominated 为「名词 + 过去分词」构成的复合形容词，修饰 atmospheres。\n**词组**：be poor in「缺乏……」；far too「实在太……」；absolute zero「绝对零度」。"
+   "explanation": "**重点单词**：dry：干燥的；oxygen：氧气；outer：外层的；atmospheres：大气层。\n**短语**：be poor in = 缺乏……；far too hot = 热得太过分（far 加强 too）；absolute zero = 绝对零度（约 -273℃）；hydrogen-dominated atmospheres = 以氢气为主的大气层。\n**语法**：本句由 and 连接两个并列分句；Venus far too hot 承前省略了系动词 is（即 Venus is far too hot）；so is Mercury 是“so + be + 主语”的倒装结构，意为“水星也一样”；hydrogen-dominated 是复合形容词，结构为“名词 + 过去分词”，表示“以氢为主导的”。\n**课文背景**：火星、金星、水星是离地球较近的行星，作者在此逐一排除它们存在生命的可能，为后文转向其他恒星做铺垫。\n**整句意思**：火星又干燥又缺氧气，金星热得实在太过分，水星也是如此，而外圈的那些行星温度接近绝对零度，大气层里主要是氢气。"
   },
   {
    "en": "But other suns, stars as the astronomers call them, are bound to have planets like our own, and as the number of stars in the universe is so vast, this possibility becomes virtual certainty.",
    "zh": "但是，其他的太阳，即天文学家所说的恒星，肯定会有像我们地球一样的行星，因为宇宙中恒星的数目极其庞大，所以存在着产生生命星球的这种可能性是肯定无疑的。",
-   "words": {},
-   "explanation": "**句型**：stars as the astronomers call them 为 other suns 的同位语，as 引导方式状语从句；and 连接第二个分句，其中 as 引导原因状语从句。\n**词组**：be bound to do「必定会……」；as sb call sb/sth「如某人所称的」；the number of「……的数量」。"
+   "words": {
+    "astronomers": {
+     "zh": "天文学家（专门研究恒星、行星等天体的科学家）",
+     "pos": "n.",
+     "ipa": "/əˈstrɒnəməz/"
+    },
+    "as": {
+     "zh": "正如、如同（as the astronomers call them 即“正如天文学家对它们的称呼”）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "bound": {
+     "zh": "一定的、必然的（be bound to do 表示“注定会、肯定会”）",
+     "pos": "adj.",
+     "ipa": "/baʊnd/"
+    },
+    "vast": {
+     "zh": "巨大的、极其庞大的（形容恒星数量之多）",
+     "pos": "adj.",
+     "ipa": "/vɑːst/"
+    },
+    "possibility": {
+     "zh": "可能性（指存在生命行星的可能性）",
+     "pos": "n.",
+     "ipa": "/ˌpɒsəˈbɪləti/"
+    },
+    "virtual": {
+     "zh": "实际上的、事实上的（virtual certainty 即“事实上已成定局”）",
+     "pos": "adj.",
+     "ipa": "/ˈvɜːtʃuəl/"
+    },
+    "certainty": {
+     "zh": "必然的事、确定无疑的事（certain 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːtnti/"
+    },
+    "universe": {
+     "zh": "宇宙（包括所有星系、恒星和行星的总体）",
+     "pos": "n.",
+     "ipa": "/ˈjuːnɪvɜːs/"
+    }
+   },
+   "explanation": "**重点单词**：bound：必定的；vast：庞大的；virtual：实际上的；certainty：必然的事。\n**短语**：be bound to do = 必定会、肯定会；stars as the astronomers call them = 天文学家所说的恒星；virtual certainty = 十拿九稳的事。\n**语法**：stars as the astronomers call them 是插入语，as 意为“正如”，补充说明 other suns 就是我们通常所说的恒星；as the number of stars in the universe is so vast 中 as 引导原因状语从句；全句由 and 连接两个并列分句，前一分句陈述判断，后一分句给出理由。\n**整句意思**：但是其他的太阳，也就是天文学家口中的恒星，必定也拥有类似我们地球的行星；而且由于宇宙中恒星的数量极其庞大，这种可能性实际上已经变成了必然。"
   },
   {
    "en": "There are one hundred thousand million stars in our own Milky Way alone, and the total number of galaxies in existence is now estimated at about 300 million million.",
    "zh": "仅我们的银河系就有1000亿颗星，况且在宇宙中还有30亿个天河，即银河系，因此，我们所知道的现有恒星数目估计约有30亿×1000亿颗。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；前一分句为 there be 句型，后一分句为被动语态 is estimated at。\n**语法**：alone 后置作定语「仅……就」；in existence「现存的」，作 galaxies 的后置定语。\n**词组**：be estimated at「估计为……」；the total number of「……的总数」。"
+   "words": {
+    "million": {
+     "zh": "百万（数词，million million 即“百万乘百万”，指万亿级别）",
+     "pos": "num.",
+     "ipa": "/ˈmɪljən/"
+    },
+    "one hundred thousand million": {
+     "zh": "一千亿（100 × 1000 × 100万，指银河系恒星总数）",
+     "pos": "phr.",
+     "ipa": "/wʌn ˈhʌndrəd ˈθaʊznd ˈmɪljən/"
+    },
+    "alone": {
+     "zh": "仅仅、单是（后置修饰 Milky Way，强调“仅银河系一家就有”）",
+     "pos": "adj.",
+     "ipa": "/əˈləʊn/"
+    },
+    "total": {
+     "zh": "总的、全部的（the total number 即“总数”）",
+     "pos": "adj.",
+     "ipa": "/ˈtəʊtl/"
+    },
+    "galaxies": {
+     "zh": "星系（galaxy 的复数，指由无数恒星组成的天体系统）",
+     "pos": "n.",
+     "ipa": "/ˈɡæləksiz/"
+    },
+    "existence": {
+     "zh": "存在（in existence 表示“现存的、存在于世的”）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
+    },
+    "estimated": {
+     "zh": "估计、估算（estimate 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈestɪmeɪtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：alone：仅仅、单是；total：总的；galaxies：星系；existence：存在。\n**短语**：Milky Way = 银河系；alone 后置 = “仅……就”；in existence = 现存的、在世的；estimate...at about = 估计约为……。\n**语法**：There are... 是存在句，说明某处有某物；alone 作后置定语修饰 our own Milky Way，强调范围之小与数字之大形成对比；is now estimated at about... 是一般现在时被动语态，介词 at 引出估计出的数值。\n**整句意思**：光是我们银河系自己就有一千亿颗恒星，而宇宙中现存星系的总数，如今据估算大约有三百亿亿个之多。"
   },
   {
    "en": "Although perhaps only 1 per cent of the life that has started somewhere will develop into highly complex and intelligent patterns, so vast is the number of planets, that intelligent life is bound to be a natural part of the universe.",
    "zh": "虽然在已经产生生命的某个地方，可能只有1%会发展成高度复杂有智力的生命形态，但是行星的数目是那么庞大，有智力的生命必然是宇宙的自然组成部分。",
-   "words": {},
-   "explanation": "**句型**：although 引导让步状语从句；that has started somewhere 为定语从句，修饰 the life；主句为「so + 形容词 + 助动词 + 主语 + that」结构，so vast 置于句首引起部分倒装（so vast is the number of planets），that 引导结果状语从句。\n**词组**：per cent「百分之……」；develop into「发展成」；be bound to do「必定会」。"
+   "words": {
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句，与主句形成转折）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
+    },
+    "per cent": {
+     "zh": "百分之……（1 per cent 即“百分之一”）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "develop": {
+     "zh": "发展、演化成（develop into 表示“逐渐演变成为”）",
+     "pos": "v.",
+     "ipa": "/dɪˈveləp/"
+    },
+    "complex": {
+     "zh": "复杂的、高度组织化的（形容生命结构之精密）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmpleks/"
+    },
+    "intelligent": {
+     "zh": "有智力的、聪明的（指具备思维能力的生命）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    "patterns": {
+     "zh": "形态、模式（此指生命的结构形态）",
+     "pos": "n.",
+     "ipa": "/ˈpætnz/"
+    },
+    "vast": {
+     "zh": "庞大的、数目巨大的（形容行星数量极多）",
+     "pos": "adj.",
+     "ipa": "/vɑːst/"
+    },
+    "bound": {
+     "zh": "注定的、必然的（be bound to 表示“必定会”）",
+     "pos": "adj.",
+     "ipa": "/baʊnd/"
+    },
+    "natural": {
+     "zh": "自然的、理所当然的（natural part 即“自然而然的一部分”）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
+    }
+   },
+   "explanation": "**重点单词**：complex：复杂的；intelligent：有智力的；patterns：形态；vast：庞大的。\n**短语**：per cent = 百分之……；develop into = 发展成、演化为；be bound to = 必然会、注定。\n**语法**：Although 引导让步状语从句；that has started somewhere 是定语从句，修饰 life；so vast is the number of planets 是倒装句，正常语序为 the number of planets is so vast，将 so vast 提前是为了强调；倒装句与后面的 that 从句构成 so...that...（如此……以至于……）结果状语结构。\n**整句意思**：虽然在某处已经诞生的生命当中，也许只有百分之一能够演化成高度复杂、具有智慧的生命形态，但行星的数量实在太过庞大，因此智慧生命注定会成为宇宙里自然而然的一部分。"
   },
   {
    "en": "If then we are so certain that other intelligent life exists in the universe, why have we had no visitors from outer space yet?",
    "zh": "既然我们如此坚信宇宙中存在着其他有智力的生命，那么我们为什么还未见到外层空间来访的客人呢？",
-   "words": {},
-   "explanation": "**句型**：if 引导条件状语从句；certain 后接 that 引导的从句，说明确信的内容；主句为 why 引导的特殊疑问句，助动词 have 提前。\n**语法**：现在完成时 have had 与 yet 搭配，表示「到目前为止尚未」。\n**词组**：outer space「外层空间」；no... yet「尚未」。"
+   "words": {
+    "if": {
+     "zh": "如果、既然（此处 If then 意为「既然如此」）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "so": {
+     "zh": "如此、这么（用于 so...that 结构表示程度）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "certain": {
+     "zh": "确信的、肯定的（be certain that... = 确信某事）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "intelligent": {
+     "zh": "有智力的、聪明的（intelligent life = 有智慧的生命）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    "exists": {
+     "zh": "存在（exist 的第三人称单数，主语 life 为不可数名词）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzɪsts/"
+    },
+    "universe": {
+     "zh": "宇宙（天地万物的总称）",
+     "pos": "n.",
+     "ipa": "/ˈjuːnɪvɜːs/"
+    },
+    "visitors": {
+     "zh": "来访者、访客（此处指来自外星的访客）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtəz/"
+    },
+    "outer space": {
+     "zh": "外层空间、太空（地球大气层以外的宇宙空间）",
+     "pos": "n.",
+     "ipa": "/ˌaʊtə ˈspeɪs/"
+    },
+    "yet": {
+     "zh": "还、尚未（常用于疑问句或否定句句尾，与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    }
+   },
+   "explanation": "**重点单词**：certain：确信的；intelligent：有智力的；exists：存在；visitors：来访者。\n**短语**：be certain that... = 确信……；outer space = 外层空间；so...that = 如此……以至于。\n**语法**：If then 引导推论，意为「既然这样、那么」；that other intelligent life exists... 是宾语从句，说明 certain 的内容；why have we had... yet? 是现在完成时的特殊疑问句，yet 与完成时连用强调「至今还没有」。\n**整句意思**：既然我们如此笃定宇宙里还有其他智慧生命，那为什么到现在还没见到外太空来的访客呢？"
   },
   {
    "en": "First of all, they may have come to this planet of ours thousands or millions of years ago, and found our then prevailing primitive state completely uninteresting to their own advanced knowledge.",
    "zh": "首先，他们可能在几千年前或几百万年前已来过我们地球，并且发现我们地球当时普遍存在着的原始状态同他们的先进的知识相比是索然无味的。",
    "words": {
+    "first of all": {
+     "zh": "首先（列举要点时的开场用语）",
+     "pos": "phr.",
+     "ipa": "/ˌfɜːst əv ˈɔːl/"
+    },
+    "planet": {
+     "zh": "行星、星球（此处指我们居住的地球）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪt/"
+    },
+    "may have come": {
+     "zh": "可能已经来过（may have done 表对过去事情的推测）",
+     "pos": "phr.",
+     "ipa": "/ˌmeɪ həv ˈkʌm/"
+    },
     "prevailing": {
-     "zh": "普遍的",
+     "zh": "普遍存在的、盛行的（当时到处可见的）",
      "pos": "adj.",
-     "ipa": "/pɹɪvˈeɪlɪŋ/"
+     "ipa": "/prɪˈveɪlɪŋ/"
+    },
+    "primitive": {
+     "zh": "原始的、落后的（指文明发展程度很低）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "state": {
+     "zh": "状态、状况（此处指文明的发展状况）",
+     "pos": "n.",
+     "ipa": "/steɪt/"
+    },
+    "uninteresting": {
+     "zh": "乏味的、索然无味的（un- 前缀表否定）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈɪntrəstɪŋ/"
+    },
+    "advanced": {
+     "zh": "先进的、高级的（指文明或技术发达）",
+     "pos": "adj.",
+     "ipa": "/ədˈvɑːnst/"
+    },
+    "knowledge": {
+     "zh": "知识、学问（advanced knowledge = 先进的知识）",
+     "pos": "n.",
+     "ipa": "/ˈnɒlɪdʒ/"
     }
    },
-   "explanation": "**句型**：may have come 与 (may have) found 为 and 连接的并列谓语；found 后接「宾语 + 宾语补足语」结构：our then prevailing primitive state 为宾语，completely uninteresting 为补足语。\n**语法**：may have done 表示对过去的推测「可能已经……」；then prevailing 为现在分词短语，作 primitive state 的前置定语。\n**词组**：first of all「首先」；thousands or millions of years ago「几千/几百万年前」；of ours「我们的」，双重所有格。"
+   "explanation": "**重点单词**：prevailing：普遍存在的；primitive：原始的；uninteresting：索然无味的；advanced：先进的。\n**短语**：first of all = 首先；this planet of ours = 我们这个星球；thousands or millions of years ago = 几千或几百万年前。\n**语法**：may have come 用「may have + 过去分词」表示对过去动作的推测，意为「可能已经来过」；found + our then prevailing primitive state + completely uninteresting 是「find + 宾语 + 形容词宾补」结构；then 是副词修饰 prevailing，意为「当时的」。\n**整句意思**：首先，他们也许几千甚至几百万年前就来过我们这颗星球，但看到当时普遍的原始状态，比起他们的先进知识实在乏味得很，便没再多加理会。"
   },
   {
    "en": "Professor Ronald Bracewell, a leading American radio astronomer, argued in Nature that such a superior civilization, on a visit to our own solar system, may have left an automatic messenger behind to await the possible awakening of an advanced civilization.",
    "zh": "美国一位重要的射电天文学家罗纳德·布雷斯韦尔教授在《自然》杂志上提出了这样的观点：假如有如此高级文明生命访问了我们的太阳系，很可能会在离开太阳系时留下自动化信号装置，等待先进文明的觉醒。",
    "words": {
+    "leading": {
+     "zh": "重要的、一流的（处于领先地位的人或物）",
+     "pos": "adj.",
+     "ipa": "/ˈliːdɪŋ/"
+    },
     "radio astronomer": {
-     "zh": "射电天文学家",
+     "zh": "射电天文学家（用无线电波研究天体的科学家）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪdiˌoʊ əstɹˈɑnəmɚ/"
+     "ipa": "/ˈreɪdiəʊ əˈstrɒnəmə/"
+    },
+    "argued": {
+     "zh": "主张、论证（argue 的过去式，此处指提出论点而非争吵）",
+     "pos": "v.",
+     "ipa": "/ˈɑːɡjuːd/"
+    },
+    "superior": {
+     "zh": "高级的、优越的（比其他文明更先进）",
+     "pos": "adj.",
+     "ipa": "/suːˈpɪəriə/"
+    },
+    "civilization": {
+     "zh": "文明、文明社会（此处指外星高等文明）",
+     "pos": "n.",
+     "ipa": "/ˌsɪvəlaɪˈzeɪʃn/"
+    },
+    "solar system": {
+     "zh": "太阳系（以太阳为中心的天体系统）",
+     "pos": "n.",
+     "ipa": "/ˈsəʊlə ˌsɪstəm/"
+    },
+    "automatic messenger": {
+     "zh": "自动信使、自动化信号装置（能自动工作的传信设备）",
+     "pos": "n.",
+     "ipa": "/ˌɔːtəˌmætɪk ˈmesɪndʒə/"
+    },
+    "await": {
+     "zh": "等待（比 wait 更正式的用词）",
+     "pos": "v.",
+     "ipa": "/əˈweɪt/"
+    },
+    "awakening": {
+     "zh": "觉醒、唤醒（awake 的名词形式）",
+     "pos": "n.",
+     "ipa": "/əˈweɪkənɪŋ/"
     }
    },
-   "explanation": "**句型**：a leading American radio astronomer 为同位语，说明 Professor Ronald Bracewell；argued 后接 that 引导的宾语从句；on a visit to our own solar system 为插入的介词短语，作状语。\n**语法**：may have left 为「may have + 过去分词」，表示对过去的推测。\n**词组**：leave... behind「留下……」；await the awakening of「等待……的觉醒」。"
+   "explanation": "**重点单词**：leading：重要的、一流的；superior：高级的；messenger：信使、信号装置；await：等待。\n**短语**：leave...behind = 留下、把……留在身后；on a visit to... = 在访问……时；solar system = 太阳系。\n**语法**：a leading American radio astronomer 是主语 Professor Ronald Bracewell 的同位语；argued that... 中 that 引导宾语从句，argue 在此意为「论证、提出观点」；may have left 表示对过去的推测；to await... 是不定式作目的状语。\n**课文背景**：《自然》是英国出版的国际权威科学期刊；罗纳德·布雷斯韦尔是美国著名射电天文学家，长期研究地外文明通讯问题。\n**整句意思**：美国著名射电天文学家布雷斯韦尔教授在《自然》杂志上论证说：如果高级文明来访过我们的太阳系，很可能留下一个自动信使，等着我们这样的先进文明觉醒。"
   },
   {
    "en": "Such a messenger, receiving our radio and television signals, might well re-transmit them back to its home-planet, although what impression any other civilization would thus get from us is best left unsaid.",
    "zh": "这种自动化信息装置，在接收到我们的无线电和电视信号后，完全有可能把这些信号发回到原来的行星，至于其他文明行星对我们地球会有什么印象，还是不说为好。",
-   "words": {},
-   "explanation": "**句型**：receiving our radio and television signals 为现在分词短语，插入作状语；although 引导让步状语从句，其中 what impression any other civilization would thus get from us 为 what 引导的主语从句。\n**语法**：is best left unsaid 为被动语态，源于「leave + 宾语 + 过去分词」结构。\n**词组**：might well「很可能」；re-transmit... back to「把……转发回……」。"
+   "words": {
+    "receiving": {
+     "zh": "接收、收到（receive 的现在分词）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvɪŋ/"
+    },
+    "signals": {
+     "zh": "信号（signal 的复数，此处指无线电和电视信号）",
+     "pos": "n.",
+     "ipa": "/ˈsɪɡnəlz/"
+    },
+    "might well": {
+     "zh": "完全可能、很有可能（表示有充分依据的推测）",
+     "pos": "phr.",
+     "ipa": "/ˌmaɪt ˈwel/"
+    },
+    "re-transmit": {
+     "zh": "转发、重新发送（re- 前缀表「再、重新」）",
+     "pos": "v.",
+     "ipa": "/ˌriːtrænsˈmɪt/"
+    },
+    "home-planet": {
+     "zh": "母星、原来的行星（信使所属出发的星球）",
+     "pos": "n.",
+     "ipa": "/ˌhəʊm ˈplænɪt/"
+    },
+    "impression": {
+     "zh": "印象（对人或事物留下的感受和看法）",
+     "pos": "n.",
+     "ipa": "/ɪmˈpreʃn/"
+    },
+    "civilization": {
+     "zh": "文明、文明世界（此处指其他星球上的文明）",
+     "pos": "n.",
+     "ipa": "/ˌsɪvəlaɪˈzeɪʃn/"
+    },
+    "thus": {
+     "zh": "从而、这样（指通过这种方式）",
+     "pos": "adv.",
+     "ipa": "/ðʌs/"
+    },
+    "unsaid": {
+     "zh": "未说出口的、不说为妙的（leave...unsaid = 不予言说）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈsed/"
+    }
+   },
+   "explanation": "**重点单词**：re-transmit：转发；impression：印象；thus：从而；unsaid：不说为妙的。\n**短语**：might well = 完全有可能；back to... = 发回到……；is best left unsaid = 还是不说为好。\n**语法**：receiving our radio and television signals 是现在分词短语作时间状语，相当于 when it receives...；although 引导让步从句，其中 what impression any other civilization would thus get from us 是主语从句，作 although 从句内的主语；is best left unsaid 用被动语态，意为「最好不予言说」。\n**整句意思**：这种自动信使一收到我们的广播和电视信号，很可能就原样转发回自己的母星；至于别的文明会因此对我们留下什么印象，还是不提为妙。"
   },
   {
    "en": "But here we come up against the most difficult of all obstacles to contact with people on other planets -- the astronomical distances which separate us.",
    "zh": "然而，在和外星人联系中我们遇到的最大困难是分隔我们的天文距离。",
-   "words": {},
-   "explanation": "**句型**：the most difficult of all obstacles 为「of all + 名词」表示范围的最高级结构；to contact with people on other planets 作 obstacles 的后置定语；破折号后 the astronomical distances 为 obstacles 的同位语，which separate us 为定语从句。\n**词组**：come up against「遇到（困难等）」；contact with「与……的联系」。"
+   "words": {
+    "come up against": {
+     "zh": "遭遇、碰到（困难或障碍）",
+     "pos": "phr.",
+     "ipa": "/kʌm ˌʌp əˈɡenst/"
+    },
+    "difficult": {
+     "zh": "困难的（the most difficult 为最高级，后面省略了 obstacles）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "obstacles": {
+     "zh": "障碍（obstacle 的复数，阻碍前进的事物）",
+     "pos": "n.",
+     "ipa": "/ˈɒbstəklz/"
+    },
+    "contact": {
+     "zh": "联系、接触（此处指与外星人取得联络）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntækt/"
+    },
+    "astronomical": {
+     "zh": "天文的、天文数字般的（形容距离极其遥远）",
+     "pos": "adj.",
+     "ipa": "/ˌæstrəˈnɒmɪkl/"
+    },
+    "distances": {
+     "zh": "距离（distance 的复数，指星际间的遥远间隔）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstənsɪz/"
+    },
+    "separate": {
+     "zh": "分隔、使分开（此处为动词）",
+     "pos": "v.",
+     "ipa": "/ˈsepəreɪt/"
+    },
+    "planets": {
+     "zh": "行星（planet 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪts/"
+    }
+   },
+   "explanation": "**重点单词**：come up against：遭遇、碰到；obstacle：障碍；astronomical：天文的、巨大的；separate：分隔。\n**短语**：obstacles to contact = 联系上的障碍；contact with... = 与……的联系；the most difficult of all obstacles = 所有障碍中最难的一个。\n**语法**：the most difficult 后省略了名词 obstacle，是「形容词最高级 + of all...」结构；which separate us 是定语从句修饰 distances；破折号后的内容是对 obstacles 的具体补充说明。\n**整句意思**：但就在这里，我们碰上了与外星人联系的最大拦路虎——那就是把我们彼此隔开的遥远的天文距离。"
   },
   {
    "en": "As a reasonable guess, they might, on an average, be 100 light years away.",
    "zh": "据合理推算，外星人离我们平均距离也有100光年之远。",
-   "words": {},
-   "explanation": "**句型**：as a reasonable guess 为介词短语，作状语「据合理推测」；on an average 为插入语。\n**语法**：might 表示语气不十分肯定的推测。\n**词组**：on an average「平均」；light year「光年」；be... away「距离……」。"
+   "words": {
+    "as": {
+     "zh": "作为（表示身份或方式）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "reasonable": {
+     "zh": "合理的、有道理的（有依据可以接受的）",
+     "pos": "adj.",
+     "ipa": "/ˈriːznəbl/"
+    },
+    "guess": {
+     "zh": "猜测、推测（此处为名词，a guess = 一个估计）",
+     "pos": "n.",
+     "ipa": "/ɡes/"
+    },
+    "might": {
+     "zh": "可能（情态动词，表示委婉、不确定的推测）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "on an average": {
+     "zh": "平均来说、平均而言（作插入语）",
+     "pos": "phr.",
+     "ipa": "/ɒn ən ˈævərɪdʒ/"
+    },
+    "light years": {
+     "zh": "光年（光在一年中走过的距离，天文学距离单位）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪt ˌjɪəz/"
+    },
+    "away": {
+     "zh": "相距、在远处（表示距离的远近）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：reasonable：合理的；guess：猜测；average：平均；away：相距。\n**短语**：as a reasonable guess = 作为合理的推测；on an average = 平均而言；100 light years away = 100光年之远。\n**语法**：As a reasonable guess 是评注性状语，表明整句话的性质；on an average 是插入语；might 表示委婉的推测，语气比 may 更不肯定。\n**课文背景**：光年是天文学的距离单位，指光在一年中走过的距离，约9.5万亿公里，专门用来衡量恒星之间的遥远间隔。\n**整句意思**：合理估计一下，这些外星生命离我们平均大概有100光年那么远。"
   },
   {
    "en": "Radio waves also travel at the speed of light, and assuming such an automatic messenger picked up our first broadcasts of the 1920's, the message to its home planet is barely halfway there.",
    "zh": "无线电波也是以光速传播的，假定外星人的这种自动化信息装置接收了我们二十世纪二十年代的第一次广播信号，那么这个信号在发回到原来的行星途中刚刚走了一半路程。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；assuming 为连词化分词，引导条件状语「假定……」，后接省略 that 的从句。\n**语法**：the 1920's 表示「20 世纪 20 年代」。\n**词组**：at the speed of「以……的速度」；pick up「接收到」；barely halfway there「才走了一半路程」。"
+   "words": {
+    "radio waves": {
+     "zh": "无线电波（radio 无线电 + wave 波，指用于传播信号的电磁波）",
+     "pos": "phr.",
+     "ipa": "/ˈreɪdiəʊ weɪvz/"
+    },
+    "travel": {
+     "zh": "传播、行进（此指电波在空间中移动，而非人旅行）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "assuming": {
+     "zh": "假定、假设（放在句首引导条件，相当于 if we assume）",
+     "pos": "conj.",
+     "ipa": "/əˈsjuːmɪŋ/"
+    },
+    "automatic": {
+     "zh": "自动的（不需要人工操作、自行运作）",
+     "pos": "adj.",
+     "ipa": "/ˌɔːtəˈmætɪk/"
+    },
+    "messenger": {
+     "zh": "信使、送信者（此处指外星人用来传递信息的自动化装置）",
+     "pos": "n.",
+     "ipa": "/ˈmesɪndʒə/"
+    },
+    "picked up": {
+     "zh": "接收到、拾取（pick up 的过去式，专指用设备接收信号）",
+     "pos": "phr.",
+     "ipa": "/pɪkt ʌp/"
+    },
+    "barely": {
+     "zh": "仅仅、几乎不（强调程度之少，带有否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈbeəli/"
+    },
+    "halfway": {
+     "zh": "在中途、到一半（指路程走到一半的位置）",
+     "pos": "adv.",
+     "ipa": "/ˌhɑːfˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：assuming：假定（引出假设条件）；messenger：信使；barely：仅仅、才；halfway：走到一半。\n**短语**：at the speed of light = 以光速；picked up = 接收到（信号）；halfway there = 在半路上、走了一半。\n**语法**：assuming 引导条件状语，相当于「假如说」；主句 the message is barely halfway there 中 barely 含否定意味，强调「才、仅仅」；前半句 travel 表示电波的「传播」而非旅行。\n**整句意思**：无线电波跟光跑得一样快。就算外星人的自动信使刚收到我们上世纪二十年代的第一次广播，现在把消息送回它的老家行星，也才走了一半的路。"
   },
   {
    "en": "Similarly, our own present primitive chemical rockets, though good enough to orbit men, have no chance of transporting us to the nearest other star, four light years away, let alone distances of tens or hundreds of light years.",
    "zh": "同样，我们目前使用的原始化学火箭，虽然把人送入轨道，但尚不能把我们送到离我们最近、相距4光年的其他星球上去，更不用说几十光年或几百光年远的地方了。",
-   "words": {},
-   "explanation": "**句型**：though good enough to orbit men 为省略主语和 be 动词的让步状语从句（= though they are good enough...）；four light years away 为 the nearest other star 的同位语。\n**语法**：let alone「更不用说」，后接与前文并列的成分，此处为名词短语 distances of tens or hundreds of light years。\n**词组**：have no chance of doing「没有做……的可能」；transport... to「把……送到」；tens or hundreds of「几十或几百」。"
+   "words": {
+    "similarly": {
+     "zh": "同样地、类似地（用来引出与前文相似的情况）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmələli/"
+    },
+    "primitive": {
+     "zh": "原始的、简陋落后的（指技术还很初步）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "chemical": {
+     "zh": "化学的（指靠化学燃料推进的）",
+     "pos": "adj.",
+     "ipa": "/ˈkemɪkl/"
+    },
+    "rockets": {
+     "zh": "火箭（rocket 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈrɒkɪts/"
+    },
+    "orbit": {
+     "zh": "使进入轨道、绕轨道运行（此处是动词，把人送入环绕轨道）",
+     "pos": "v.",
+     "ipa": "/ˈɔːbɪt/"
+    },
+    "transporting": {
+     "zh": "运送、输送（transport 的动名词，指把人送往远方）",
+     "pos": "v.",
+     "ipa": "/trænˈspɔːtɪŋ/"
+    },
+    "light years": {
+     "zh": "光年（光走一年的距离，约9.46万亿公里，用来量星际距离）",
+     "pos": "n.",
+     "ipa": "/laɪt jɪəz/"
+    },
+    "let alone": {
+     "zh": "更不用说、更别提（用来递进，强调后面的事更不可能）",
+     "pos": "phr.",
+     "ipa": "/let əˈləʊn/"
+    }
+   },
+   "explanation": "**重点单词**：primitive：原始的、简陋的；orbit：使入轨运行；let alone：更不用说。\n**短语**：good enough to do sth. = 足以做某事；have no chance of doing sth. = 根本不可能做成某事；let alone = 更别提（层层递进）。\n**语法**：though good enough to orbit men 是省略了 they are 的让步状语；have no chance of 后接动名词 transporting；four light years away 是插入语，补充说明那颗最近恒星的距离。\n**整句意思**：同样地，我们现在的化学火箭虽然能把人送上轨道，但要飞到最近的另一颗恒星——4光年之外——压根没戏，几十上百光年的地方就更别想了。"
   },
   {
    "en": "Fortunately, there is a 'uniquely rational way' for us to communicate with other intelligent beings, as Walter Sullivan has put it in his excellent book, We Are not Alone.",
    "zh": "幸运的是，有一种我们可以和其他智力生命通讯联系的「唯一合理的方法」，正如沃尔特·沙利文在其杰作《我们并不孤独》中阐述的。",
    "words": {
-    "uniquely": {
-     "zh": "唯一地",
+    "fortunately": {
+     "zh": "幸运的是、好在（引出令人庆幸的情况）",
      "pos": "adv.",
-     "ipa": "/junˈikli/"
+     "ipa": "/ˈfɔːtʃənətli/"
     },
     "rational": {
-     "zh": "合理的",
+     "zh": "合理的、理性的（指有道理、经得起推敲）",
      "pos": "adj.",
-     "ipa": "/ˈɹæʃənəl/"
+     "ipa": "/ˈræʃnəl/"
+    },
+    "communicate": {
+     "zh": "通讯、交流（指相互传递信息、联络）",
+     "pos": "v.",
+     "ipa": "/kəˈmjuːnɪkeɪt/"
+    },
+    "intelligent": {
+     "zh": "有智力的、聪明的（指具备思维能力）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    "beings": {
+     "zh": "生命体、生物（being 的复数，intelligent beings 即智慧生命）",
+     "pos": "n.",
+     "ipa": "/ˈbiːɪŋz/"
+    },
+    "put it": {
+     "zh": "表述、说（as sb. has put it 即「正如某人所说」，put 在此指措辞表达）",
+     "pos": "phr.",
+     "ipa": "/pʊt ɪt/"
+    },
+    "excellent": {
+     "zh": "杰出的、极好的（夸赞书写得出色）",
+     "pos": "adj.",
+     "ipa": "/ˈeksələnt/"
     }
    },
-   "explanation": "**句型**：there be 句型；for us to communicate with other intelligent beings 为不定式复合结构，作 way 的后置定语；as Walter Sullivan has put it 为 as 引导的非限制性定语从句，指代主句内容；We Are not Alone 为 book 的同位语。\n**词组**：communicate with「与……交流」；as sb put it「正如某人所说」。"
+   "explanation": "**重点单词**：rational：合理的；communicate：通讯、交流；intelligent beings：智慧生命。\n**短语**：communicate with sb. = 与某人通讯联络；as sb. has put it = 正如某人所表述的那样。\n**语法**：for us to communicate with... 是「for + 代词 + 不定式」复合结构，作 way 的后置定语，说明是「供我们使用的」办法；as 引导非限制性定语从句，指代前面整个主句，意为「正如」。\n**课文背景**：沃尔特·沙利文是美国《纽约时报》的科学记者，《我们并不孤独》是他讲述人类探索外星生命的科普名著。\n**整句意思**：幸运的是，正如沃尔特·沙利文在他那本很棒的《我们并不孤独》里说的，有一个「唯一合理的办法」能让我们跟别的智慧生命取得联系。"
   },
   {
    "en": "This depends on the precise radio frequency of the 21-cm wavelength, or 1420 megacycles per second.",
    "zh": "这种通讯联系要靠21厘米波段，即每秒1420兆周的精确无线电频率。",
    "words": {
-    "cm": {
-     "zh": "厘米",
+    "depends on": {
+     "zh": "依靠、取决于（depend on 的第三人称单数形式）",
+     "pos": "phr.",
+     "ipa": "/dɪˈpendz ɒn/"
+    },
+    "precise": {
+     "zh": "精确的、丝毫不差的（强调数值非常准确）",
+     "pos": "adj.",
+     "ipa": "/prɪˈsaɪs/"
+    },
+    "frequency": {
+     "zh": "频率（指电波每秒振荡的次数）",
      "pos": "n.",
-     "ipa": "/ˈsɛntɪmiːtər/"
+     "ipa": "/ˈfriːkwənsi/"
+    },
+    "wavelength": {
+     "zh": "波长（wave 波 + length 长度，指一个波的长度）",
+     "pos": "n.",
+     "ipa": "/ˈweɪvleŋθ/"
     },
     "megacycles": {
-     "zh": "兆周",
+     "zh": "兆周、兆赫（频率单位，mega 兆 + cycle 周期）",
      "pos": "n.",
-     "ipa": "/ˈmɛɡəsaɪkəlz/"
+     "ipa": "/ˈmeɡəsaɪklz/"
     },
-    "radio frequency": {
-     "zh": "无线电频率",
-     "pos": "",
-     "ipa": "/ˈɹeɪdiˌoʊ ˈfɹikwənsi/"
+    "per second": {
+     "zh": "每秒（per 表示「每」，用于频率、速度等）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsekənd/"
     }
    },
-   "explanation": "**句型**：简单句；or 引出的 1420 megacycles per second 为 the 21-cm wavelength 的同位语，作解释说明。\n**词组**：depend on「依靠，取决于」；radio frequency「无线电频率」；per second「每秒」。"
+   "explanation": "**重点单词**：precise：精确的；frequency：频率；wavelength：波长。\n**短语**：depend on = 取决于、依靠；21-cm = 21厘米的（数词+名词构成复合形容词）；per second = 每秒。\n**语法**：depend on 后面接宾语 the precise radio frequency；or 连接的 21-cm wavelength 和 1420 megacycles per second 其实是同一个频率的两种说法，一个讲波长、一个讲频率。\n**整句意思**：这种联络靠的是一个精确的无线电频率——21厘米波长，也就是每秒1420兆周。"
   },
   {
    "en": "It is the natural frequency of emission of the hydrogen atoms in space and was discovered by us in 1951; it must be known to any kind of radio astronomer in the universe.",
    "zh": "这个频率是空间氢原子释放的自然频率，是在1951年被人类发现的，这个频率是宇宙中任何射电天文学家都应该熟悉的。",
    "words": {
+    "natural": {
+     "zh": "自然的、天然的（指非人为产生的）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
+    },
     "emission": {
-     "zh": "散发",
+     "zh": "释放、发射（指原子发出辐射的过程）",
      "pos": "n.",
-     "ipa": "/ɪmˈɪʃən/"
+     "ipa": "/ɪˈmɪʃn/"
     },
     "hydrogen": {
-     "zh": "氢气",
+     "zh": "氢（宇宙中最简单、最丰富的化学元素）",
      "pos": "n.",
-     "ipa": "/ˈhaɪdɹədʒən/"
+     "ipa": "/ˈhaɪdrədʒən/"
     },
-    "radio astronomer": {
-     "zh": "射电天文学家",
+    "atoms": {
+     "zh": "原子（atom 的复数，物质的最小基本单位）",
      "pos": "n.",
-     "ipa": "/ˈɹeɪdiˌoʊ əstɹˈɑnəmɚ/"
+     "ipa": "/ˈætəmz/"
+    },
+    "discovered": {
+     "zh": "发现（discover 的过去式，指原本就存在、被人找到）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "astronomer": {
+     "zh": "天文学家（astro 星 + nomer 研究者；radio astronomer 即射电天文学家）",
+     "pos": "n.",
+     "ipa": "/əˈstrɒnəmə/"
+    },
+    "universe": {
+     "zh": "宇宙（指整个天地万物）",
+     "pos": "n.",
+     "ipa": "/ˈjuːnɪvɜːs/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句；前一分句中 is 与 was discovered 为 and 连接的并列谓语：is 为系动词（主系表结构），was discovered 为被动语态。\n**语法**：must be known 为「must + 被动语态」，表示有把握的推测。\n**词组**：be known to「为……所知」；emission「发射，释放」。"
+   "explanation": "**重点单词**：emission：释放、发射；hydrogen atoms：氢原子；astronomer：天文学家。\n**短语**：be known to sb. = 为某人所知；in space = 在宇宙空间中。\n**语法**：and 连接两个并列谓语 is... 和 was discovered...；was discovered by us 是一般过去时的被动语态，突出「被发现」这一事实；must be known to 表示有把握的推断，即「必定为……所知」。\n**整句意思**：这个频率是宇宙空间里氢原子自然释放出来的频率，人类到1951年才发现它；宇宙里随便哪个射电天文学家都肯定认得它。"
   },
   {
    "en": "Once the existence of this wave-length had been discovered, it was not long before its use as the uniquely recognizable broadcasting frequency for interstellar communication was suggested.",
    "zh": "一旦这种波长的实际存在被发现，提出把它作为星际间唯一可辨认的广播频率就为期不远了。",
    "words": {
-    "uniquely": {
-     "zh": "唯一地",
-     "pos": "adv.",
-     "ipa": "/junˈikli/"
+    "existence": {
+     "zh": "存在（exist 的名词形式，指某事物实际存在这一事实）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
+    },
+    "discovered": {
+     "zh": "发现、探明（discover 的过去分词，此句用被动式）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "recognizable": {
+     "zh": "可辨认的、能识别出来的（recognize 认出 + -able 可……的）",
+     "pos": "adj.",
+     "ipa": "/ˈrekəɡnaɪzəbl/"
+    },
+    "broadcasting": {
+     "zh": "广播（指向外发送无线电信号）",
+     "pos": "n.",
+     "ipa": "/ˈbrɔːdkɑːstɪŋ/"
     },
     "interstellar": {
-     "zh": "星际的",
+     "zh": "星际的、恒星之间的（inter 在……之间 + stellar 恒星的）",
      "pos": "adj.",
-     "ipa": "/ˌɪntɚstˈɛlɚ/"
+     "ipa": "/ˌɪntəˈstelə/"
+    },
+    "communication": {
+     "zh": "通讯、交流（指传递信息的行为）",
+     "pos": "n.",
+     "ipa": "/kəˌmjuːnɪˈkeɪʃn/"
+    },
+    "suggested": {
+     "zh": "提出、建议（suggest 的过去式，此句用被动式表示「被提出」）",
+     "pos": "v.",
+     "ipa": "/səˈdʒestɪd/"
     }
    },
-   "explanation": "**句型**：once 引导时间状语从句；主句为 it was not long before...「不久就……」；before 从句中主语为 its use as... frequency，谓语 was suggested 为被动语态。\n**语法**：had been discovered 为过去完成时的被动语态，表示先于主句动作发生。\n**词组**：it is/was not long before...「不久就……」；its use as...「把它用作……」；interstellar communication「星际通讯」。"
+   "explanation": "**重点单词**：existence：存在；recognizable：可辨认的；interstellar：星际的。\n**短语**：not long before... = 没过多久就……；its use as... = 把它用作……。\n**语法**：Once 引导时间状语从句「一旦……」，从句用过去完成时被动语态 had been discovered，表示「被发现」先于主句动作；it was not long before... 是固定句型「不久便……」；句末 was suggested 又是被动语态，动作执行者「人们」被省略。\n**整句意思**：一旦查明这种波长确实存在，没过多久就有人提出：干脆把它当作星际通讯里唯一能一眼认出来的广播频率。"
   },
   {
    "en": "Without something of this kind, searching for intelligences on other planets would be like trying to meet a friend in London without a pre-arranged rendezvous and absurdly wandering the streets in the hope of a chance encounter.",
    "zh": "没有这手段，要想寻觅其他星球上的智力生命，就如同去伦敦见一位朋友，事先未约定地点，而荒唐地在街上游逛，以期待碰巧遇上一样。",
    "words": {
-    "rendezvous": {
-     "zh": "约会地点",
+    "without": {
+     "zh": "没有、缺乏（表示不具备某条件）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "searching": {
+     "zh": "寻找、搜寻（search 的动名词，作句子主语）",
+     "pos": "v.",
+     "ipa": "/ˈsɜːtʃɪŋ/"
+    },
+    "intelligences": {
+     "zh": "智力生命、智慧生物（intelligence 指外星智慧存在时的用法）",
      "pos": "n.",
-     "ipa": "/ˈɹɑndɪvˌu/"
+     "ipa": "/ɪnˈtelɪdʒənsɪz/"
+    },
+    "planets": {
+     "zh": "行星、星球（planet 的复数，指地球以外的天体）",
+     "pos": "n.",
+     "ipa": "/ˈplænɪts/"
+    },
+    "pre-arranged": {
+     "zh": "事先安排好的、预先约定的（pre- 前缀表\"预先\"）",
+     "pos": "adj.",
+     "ipa": "/ˌpriːəˈreɪndʒd/"
+    },
+    "rendezvous": {
+     "zh": "约会地点、约定会面处（源自法语的常用词）",
+     "pos": "n.",
+     "ipa": "/ˈrɒndɪvuː/"
+    },
+    "absurdly": {
+     "zh": "荒唐地、荒谬地（形容行为不合情理）",
+     "pos": "adv.",
+     "ipa": "/əbˈsɜːdli/"
+    },
+    "wandering": {
+     "zh": "游逛、漫无目的地走（wander 的动名词，与 trying 并列）",
+     "pos": "v.",
+     "ipa": "/ˈwɒndərɪŋ/"
+    },
+    "in the hope of": {
+     "zh": "怀着……的希望、指望（固定短语，后接名词或动名词）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə həʊp ɒv/"
     }
    },
-   "explanation": "**句型**：without something of this kind 为介词短语，作条件状语；动名词短语 searching for... 为主语；like 后接 trying to meet... 与 absurdly wandering the streets 两个并列的动名词短语。\n**语法**：would be 为虚拟语气，表示与现在事实相反的假设。\n**词组**：search for「寻找」；in the hope of「怀着……的希望」；a chance encounter「偶遇」。"
+   "explanation": "**重点单词**：intelligences：智力生命；rendezvous：约定的会面地点；absurdly：荒唐地；wander：游逛、瞎走。\n**短语**：searching for = 寻找、搜寻；of this kind = 这类的、这样的；in the hope of = 怀着……的希望、指望；chance encounter = 偶然相遇、不期而遇。\n**语法**：动名词短语 searching for intelligences on other planets 作全句主语；would be like 表示虚拟式的类比\"就好比……\"；like 后接 trying to meet... and wandering... 两个并列动名词结构，构成具体比方；without something of this kind 和 without a pre-arranged rendezvous 均为介词短语作条件状语。\n**课文背景**：本句出自新概念英语第四册讨论探索外星智慧生命的课文，作者以此类比说明：若没有射电望远镜这类技术手段（即\"约定的会面地点\"），在茫茫宇宙中寻找智慧生命就如同在伦敦街头漫无目的地瞎碰运气，注定徒劳。\n**整句意思**：要是没有这样一类手段，想在其他星球上寻找智慧生命，就好比事先没约好碰头地点，就跑去伦敦见朋友，还傻乎乎地在街上瞎逛，指望能撞上他一样。"
   }
  ]
 }

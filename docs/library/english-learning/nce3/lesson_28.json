@@ -5,319 +5,1090 @@
    "en": "Small boats loaded with wares sped to the great liner as she was entering the harbour.",
    "zh": "当一艘大型班船进港的时候，许多小船载着各种杂货快速向客轮驶来。",
    "words": {
+    "loaded": {
+     "zh": "装载、装满（load 的过去分词，loaded with 指船上载着货物）",
+     "pos": "v.",
+     "ipa": "/ˈləʊdɪd/"
+    },
     "wares": {
-     "zh": "货物，商品",
+     "zh": "商品、货物（指小贩兜售的各式杂货）",
      "pos": "n.",
-     "ipa": "/ˈwɛɹz/"
+     "ipa": "/weəz/"
+    },
+    "sped": {
+     "zh": "疾驶、飞快行驶（speed 的过去式，指小船开得飞快）",
+     "pos": "v.",
+     "ipa": "/sped/"
+    },
+    "liner": {
+     "zh": "班轮、大型客轮（按固定航线定期航行的轮船）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪnə(r)/"
+    },
+    "as": {
+     "zh": "当……的时候（连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "entering": {
+     "zh": "进入、驶入（enter 的现在分词，指船正在进港）",
+     "pos": "v.",
+     "ipa": "/ˈentərɪŋ/"
+    },
+    "harbour": {
+     "zh": "港口、海港（船只停靠抛锚的地方）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbə(r)/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「当……时」，从句用过去进行时表示动作正在进行。\n**语法**：loaded with wares 为过去分词短语，作 boats 的后置定语，boats 与 load 为被动关系。\n**词组**：be loaded with「装载着」；speed to「快速驶向」，sped 为 speed 的过去式（不规则变化）。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **gesticulate** (v.) （讲话时）打手势"
+   "explanation": "**重点单词**：wares：待售的杂货；sped：疾驶（speed 的过去式）；liner：大型班船、邮轮；harbour：港口。\n**短语**：be loaded with = 装载着、载满；speed to = 飞快驶向。\n**语法**：loaded with wares 是过去分词短语作后置定语，修饰 boats，相当于 boats which were loaded with wares；as 引导时间状语从句，从句用过去进行时 was entering，表示\"进港\"还在进行时，小船就已经驶来了。\n**课文背景**：轮船时代，大客轮停靠地中海或东方港口时，当地商贩常驾着小船围上去，向船上乘客兜售手工艺品和土特产。\n**整句意思**：大客轮正要驶进港口，装满货物的小船就飞快地朝它划了过去。"
   },
   {
    "en": "Before she had anchored, men from the boats had climbed on board and decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
    "zh": "大船还未下锚。",
    "words": {
-    "anchored": {
-     "zh": "停航下锚",
+    "before": {
+     "zh": "在……之前（此作连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "she": {
+     "zh": "她（英语中习惯用 she 拟人化地指代船只、车辆等）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "had": {
+     "zh": "已经（此处是构成过去完成时的助动词，不表\"拥有\"）",
      "pos": "v.",
-     "ipa": "/ˈæŋkɚ/"
+     "ipa": "/hæd/"
     },
-    "decks": {
-     "zh": "甲板",
-     "pos": "n.",
-     "ipa": "/ˈdɛk/"
+    "anchored": {
+     "zh": "下锚、抛锚停船（anchor 的过去分词，指船抛锚停稳）",
+     "pos": "v.",
+     "ipa": "/ˈæŋkəd/"
     },
-    "silverware": {
-     "zh": "银器",
+    "harbour": {
+     "zh": "港口、海港（船进港后才会下锚停泊）",
      "pos": "n.",
-     "ipa": "/ˈsɪlvɚwˌɛɹ/"
+     "ipa": "/ˈhɑːbə(r)/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句由 and 连接两个并列分句。\n**语法**：had anchored 与 had climbed 为过去完成时，表示「尚未下锚人就已上船」；were covered with 为被动语态。\n**词组**：climb on board「登上船」；be covered with「铺满，摆满」，后接四个并列名词。"
+   "explanation": "**重点单词**：anchored：下锚、抛锚；she：此处拟人化指代大客轮；before：在……之前。\n**短语**：before + 过去完成时 = 还没来得及……就……。\n**语法**：had anchored 是过去完成时，用在 before 引导的从句里，强调\"下锚\"这一动作在上船的人之前根本没有发生，即\"船还没来得及抛锚，人就上来了\"，突出小贩动作之快。\n**整句意思**：这艘大客轮还没来得及抛锚停稳。"
   },
   {
    "en": "Before she had anchored, men from the boats had climbed on board and decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
    "zh": "小船上的人就纷纷爬上客轮。",
    "words": {
-    "anchored": {
-     "zh": "停航下锚",
+    "men": {
+     "zh": "男人、汉子们（man 的复数，此指小船上的商贩）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "boats": {
+     "zh": "小船（boat 的复数，指围着大客轮兜售货物的小商船）",
+     "pos": "n.",
+     "ipa": "/bəʊts/"
+    },
+    "had": {
+     "zh": "已经（过去完成时的助动词）",
      "pos": "v.",
-     "ipa": "/ˈæŋkɚ/"
+     "ipa": "/hæd/"
     },
-    "decks": {
-     "zh": "甲板",
-     "pos": "n.",
-     "ipa": "/ˈdɛk/"
+    "climbed": {
+     "zh": "爬、攀爬（climb 的过去分词，此指攀上大船）",
+     "pos": "v.",
+     "ipa": "/klaɪmd/"
     },
-    "silverware": {
-     "zh": "银器",
-     "pos": "n.",
-     "ipa": "/ˈsɪlvɚwˌɛɹ/"
+    "on board": {
+     "zh": "上船、在船（甲板）上（board 原指船舷、甲板）",
+     "pos": "phr.",
+     "ipa": "/ɒn bɔːd/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句由 and 连接两个并列分句。\n**语法**：had anchored 与 had climbed 为过去完成时，表示「尚未下锚人就已上船」；were covered with 为被动语态。\n**词组**：climb on board「登上船」；be covered with「铺满，摆满」，后接四个并列名词。"
+   "explanation": "**重点单词**：men：汉子们；climbed：爬上；on board：上船、在船上。\n**短语**：men from the boats = 小船上的人；climb on board = 爬上船、登船。\n**语法**：had climbed 是过去完成时，表示\"爬上客轮\"发生在船下锚之前；on board 是固定短语，board 前习惯不加冠词，又如 go on board（上船）。\n**整句意思**：大船还没停稳，小船上的商贩们就已经一个接一个地爬到了客轮上。"
   },
   {
    "en": "Before she had anchored, men from the boats had climbed on board and decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
    "zh": "一会儿工夫，甲板上就摆满了色彩斑斓的波斯地毯。",
    "words": {
-    "anchored": {
-     "zh": "停航下锚",
-     "pos": "v.",
-     "ipa": "/ˈæŋkɚ/"
-    },
     "decks": {
-     "zh": "甲板",
+     "zh": "甲板（deck 的复数，此指客轮的各层甲板）",
      "pos": "n.",
-     "ipa": "/ˈdɛk/"
+     "ipa": "/deks/"
     },
-    "silverware": {
-     "zh": "银器",
+    "covered": {
+     "zh": "覆盖、铺满（cover 的过去分词，be covered with 被……盖满）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "soon": {
+     "zh": "很快、不久（指\"一会儿工夫\"）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "colourful": {
+     "zh": "色彩鲜艳的、五颜六色的（colour + ful 构成的形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈkʌləfl/"
+    },
+    "rugs": {
+     "zh": "小地毯、毯子（rug 的复数，指可铺可挂的地毯）",
      "pos": "n.",
-     "ipa": "/ˈsɪlvɚwˌɛɹ/"
+     "ipa": "/rʌɡz/"
+    },
+    "Persia": {
+     "zh": "波斯（伊朗的旧称，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːʃə/"
+    },
+    "with": {
+     "zh": "用、以（引出铺满甲板的东西）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句由 and 连接两个并列分句。\n**语法**：had anchored 与 had climbed 为过去完成时，表示「尚未下锚人就已上船」；were covered with 为被动语态。\n**词组**：climb on board「登上船」；be covered with「铺满，摆满」，后接四个并列名词。"
+   "explanation": "**重点单词**：decks：甲板；covered：铺满；colourful：色彩斑斓的；rugs：地毯。\n**短语**：be covered with = 被……覆盖、摆满了；from Persia = 波斯产的。\n**语法**：were soon covered with 是一般过去时的被动语态，强调甲板\"被摆满\"这一结果，不强调是谁摆的；soon 呼应前文，突出小贩上船摆货速度之快。\n**课文背景**：波斯即今天的伊朗，其手工地毯世界闻名，是当时商贩向游客兜售的热门货。\n**整句意思**：没一会儿工夫，甲板上就铺满了五颜六色的波斯地毯。"
   },
   {
    "en": "Before she had anchored, men from the boats had climbed on board and decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
    "zh": "印度丝绸。",
    "words": {
-    "anchored": {
-     "zh": "停航下锚",
-     "pos": "v.",
-     "ipa": "/ˈæŋkɚ/"
-    },
-    "decks": {
-     "zh": "甲板",
+    "silks": {
+     "zh": "丝绸、绸缎制品（silk 的复数，指各种各样的丝织品）",
      "pos": "n.",
-     "ipa": "/ˈdɛk/"
+     "ipa": "/sɪlks/"
     },
-    "silverware": {
-     "zh": "银器",
+    "India": {
+     "zh": "印度（南亚国家，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈsɪlvɚwˌɛɹ/"
+     "ipa": "/ˈɪndiə/"
+    },
+    "from": {
+     "zh": "来自、产自（引出货物产地）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "Persia": {
+     "zh": "波斯（今伊朗，与 India 构成 from + 国名的平行结构）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːʃə/"
+    },
+    "wares": {
+     "zh": "货物、商品（丝绸正是小贩兜售的货物之一）",
+     "pos": "n.",
+     "ipa": "/weəz/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句由 and 连接两个并列分句。\n**语法**：had anchored 与 had climbed 为过去完成时，表示「尚未下锚人就已上船」；were covered with 为被动语态。\n**词组**：climb on board「登上船」；be covered with「铺满，摆满」，后接四个并列名词。"
+   "explanation": "**重点单词**：silks：各种丝织品；India：印度；from India：来自印度。\n**短语**：silks from India = 印度产的丝绸，与 rugs from Persia 结构完全相同。\n**语法**：silk 作\"丝绸布料\"讲一般不可数，这里用复数 silks，指各式各样的绸缎制品；from India 是介词短语作后置定语，放在名词后面说明产地，与前文 from Persia 前后呼应。\n**课文背景**：印度自古盛产丝绸与棉布，商贩把东方物产带到地中海港口高价卖给乘客。\n**整句意思**：还有产自印度的各式丝织品。"
   },
   {
    "en": "Before she had anchored, men from the boats had climbed on board and decks were soon covered with colourful rugs from Persia, silks from India, copper coffee pots, and beautiful handmade silverware.",
    "zh": "铜咖啡壶以及手工制作的漂亮的银器。",
    "words": {
-    "anchored": {
-     "zh": "停航下锚",
-     "pos": "v.",
-     "ipa": "/ˈæŋkɚ/"
-    },
-    "decks": {
-     "zh": "甲板",
+    "copper": {
+     "zh": "铜、铜制的（名词直接作定语修饰 pots）",
      "pos": "n.",
-     "ipa": "/ˈdɛk/"
+     "ipa": "/ˈkɒpə(r)/"
+    },
+    "coffee pots": {
+     "zh": "咖啡壶（pot 壶、罐的复数，煮咖啡的器具）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi pɒts/"
+    },
+    "beautiful": {
+     "zh": "漂亮的、精美的（修饰银器的做工）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "handmade": {
+     "zh": "手工制作的（hand 手 + made 制作的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌhændˈmeɪd/"
     },
     "silverware": {
-     "zh": "银器",
+     "zh": "银器、银餐具（指银制的器皿和餐具）",
      "pos": "n.",
-     "ipa": "/ˈsɪlvɚwˌɛɹ/"
+     "ipa": "/ˈsɪlvəweə(r)/"
+    },
+    "and": {
+     "zh": "和、以及（连接并列列举的最后一项）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；主句由 and 连接两个并列分句。\n**语法**：had anchored 与 had climbed 为过去完成时，表示「尚未下锚人就已上船」；were covered with 为被动语态。\n**词组**：climb on board「登上船」；be covered with「铺满，摆满」，后接四个并列名词。"
+   "explanation": "**重点单词**：copper：铜（制的）；handmade：手工制作的；silverware：银器；beautiful：精美的。\n**短语**：copper coffee pots = 铜咖啡壶（copper 作定语直接修饰 pots）；handmade silverware = 手工制作的银器。\n**语法**：and 连接并列列举的最后一项，全句构成 A, B, C, and D 的并列结构（地毯、丝绸、铜壶、银器）；handmade 是\"名词 + 过去分词\"构成的复合形容词，作前置定语。\n**整句意思**：再加上铜做的咖啡壶，还有手工打造的漂亮银餐具。"
   },
   {
    "en": "It was difficult not to be tempted.",
    "zh": "要想不为这些东西所动心是很困难的。",
    "words": {
-    "tempted": {
-     "zh": "吸引；引诱",
+    "it": {
+     "zh": "它（此处作形式主语，代替后面的不定式短语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处为系动词）",
      "pos": "v.",
-     "ipa": "/ˈtɛmpt/"
+     "ipa": "/wɒz/"
+    },
+    "difficult": {
+     "zh": "困难的、不容易做到的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "not": {
+     "zh": "不（否定词，此处否定后面的不定式）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "tempted": {
+     "zh": "被诱惑、动心（tempt 的过去分词，指被勾起购买欲望）",
+     "pos": "v.",
+     "ipa": "/ˈtemptɪd/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是否定不定式 not to be tempted。\n**语法**：to be tempted 为不定式的被动式，表示「被诱惑」。\n**词组**：be tempted「动心，被诱惑」。"
+   "explanation": "**重点单词**：difficult：困难的；tempted：被诱惑的、动心的。\n**短语**：be tempted = 被诱惑、动心。\n**语法**：It 是形式主语，真正的主语是后面的不定式短语 not to be tempted，即「不动心」这件事很难；be tempted 为被动语态，指人被东西勾起欲望。\n**整句意思**：面对这些诱人的东西，要想忍住不动心实在太难了。"
   },
   {
    "en": "Many of the tourists on board had begun bargaining with the tradesmen, but I decided not to buy anything until I had disembarked.",
    "zh": "船上许多游客开始同商贩讨价还价起来，但我打定主意上岸之前什么也不买。",
    "words": {
-    "bargaining": {
-     "zh": "讨价还价",
+    "tourists": {
+     "zh": "游客、观光者（tourist 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʊərɪsts/"
+    },
+    "on board": {
+     "zh": "在船上（泛指在船、飞机等交通工具上）",
+     "pos": "phr.",
+     "ipa": "/ˌɒn ˈbɔːd/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，此处与 had 构成过去完成时）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹɡən/"
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "bargaining": {
+     "zh": "讨价还价（bargain 的现在分词，指为价格争执磋商）",
+     "pos": "v.",
+     "ipa": "/ˈbɑːɡənɪŋ/"
+    },
+    "tradesmen": {
+     "zh": "商贩、小商人（tradesman 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪdzmən/"
+    },
+    "decided": {
+     "zh": "决定、拿定主意（decide 的过去式）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "until": {
+     "zh": "直到……为止（与 not 连用表示「直到……才」）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
     },
     "disembarked": {
-     "zh": "下船上岸",
+     "zh": "下船、上岸（dis+embark，指离开船只登陆）",
      "pos": "v.",
-     "ipa": "/dɪsɛmbˈɑɹk/"
+     "ipa": "/ˌdɪsɪmˈbɑːkt/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折；until 引导时间状语从句。\n**语法**：had begun 为过去完成时；decide 后接不定式，否定式为 not to buy。\n**词组**：bargain with sb「与某人讨价还价」；not... until...「直到……才……」。"
+   "explanation": "**重点单词**：bargaining：讨价还价；tradesmen：商贩；disembarked：下船、上岸。\n**短语**：on board = 在船上；bargain with sb = 与某人讨价还价；not...until = 直到……才。\n**语法**：had begun 是过去完成时，表示「开始讨价还价」发生在「我决定」之前；decided not to buy 用 not 否定不定式；until 引导时间状语从句，从句用过去完成时 had disembarked，强调动作「先上岸、后购物」。\n**整句意思**：船上好多游客已经跟商贩砍起价来了，可我拿定主意：不上岸就什么都不买。"
   },
   {
    "en": "I had no sooner got off the ship than I was assailed by a man who wanted to sell me a diamond ring.",
    "zh": "我刚下船，就被一个人截住，他向我兜售一枚钻石戒指。",
    "words": {
-    "assailed": {
-     "zh": "纠缠",
+    "no sooner... than": {
+     "zh": "刚……就……（一……立即……，固定搭配）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈsuːnə ðæn/"
+    },
+    "got off": {
+     "zh": "下（船、车等）（get off 的过去式）",
      "pos": "v.",
-     "ipa": "/əsˈeɪl/"
+     "ipa": "/ɡɒt ɒf/"
+    },
+    "assailed": {
+     "zh": "攻击、纠缠（assail 的过去分词，此处指被小贩缠住不放）",
+     "pos": "v.",
+     "ipa": "/əˈseɪld/"
+    },
+    "by": {
+     "zh": "被、由（被动语态中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "who": {
+     "zh": "（关系代词，引导定语从句修饰 a man）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "diamond": {
+     "zh": "钻石（坚硬贵重的宝石）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪəmənd/"
+    },
+    "ring": {
+     "zh": "戒指、指环",
+     "pos": "n.",
+     "ipa": "/rɪŋ/"
     }
    },
-   "explanation": "**句型**：no sooner... than...「一……就……」，no sooner 所在主句用过去完成时，than 从句用一般过去时。\n**语法**：was assailed 为一般过去时的被动语态；who 引导定语从句，修饰 a man。\n**词组**：get off the ship「下船」；sell sb sth「卖给某人某物」，双宾语结构。"
+   "explanation": "**重点单词**：assailed：纠缠、围攻（此指被小贩缠住）；got off：下（船）；diamond ring：钻石戒指。\n**短语**：no sooner... than = 刚……就……；get off the ship = 下船。\n**语法**：no sooner 引导的部分用过去完成时 had got off，than 后接一般过去时，表示两个动作紧接着发生；was assailed by 是被动语态，「被某人纠缠」；who 引导定语从句修饰 a man，说明他要做什么。\n**整句意思**：我刚一下船，就冲上来一个男人缠住我，非要卖给我一枚钻石戒指。"
   },
   {
    "en": "I had no intention of buying one, but I could not conceal the fact that I was impressed by the size of the diamonds.",
    "zh": "我根本不想买，但我不能掩饰这样一个事实：其钻石之大给我留下了深刻的印象。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句；that 引导同位语从句，说明 the fact 的内容。\n**语法**：was impressed 为一般过去时的被动语态。\n**词组**：have no intention of doing sth「无意做某事」，of 后接动名词；conceal the fact that「掩饰……的事实」。"
+   "words": {
+    "intention": {
+     "zh": "意图、打算（have no intention of doing 即「无意做某事」）",
+     "pos": "n.",
+     "ipa": "/ɪnˈtenʃn/"
+    },
+    "buying": {
+     "zh": "买（buy 的动名词形式，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈbaɪɪŋ/"
+    },
+    "conceal": {
+     "zh": "隐藏、掩饰（指把真实的想法藏起来不表露）",
+     "pos": "v.",
+     "ipa": "/kənˈsiːl/"
+    },
+    "fact": {
+     "zh": "事实（此处由 that 从句补充说明具体内容）",
+     "pos": "n.",
+     "ipa": "/fækt/"
+    },
+    "impressed": {
+     "zh": "印象深刻的（impress 的过去分词，be impressed by 指被打动）",
+     "pos": "v.",
+     "ipa": "/ɪmˈprest/"
+    },
+    "size": {
+     "zh": "大小、尺寸（此处指钻石的个头之大）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "diamonds": {
+     "zh": "钻石（diamond 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪəməndz/"
+    }
+   },
+   "explanation": "**重点单词**：intention：打算、意图；conceal：掩饰、隐藏；impressed：印象深刻的。\n**短语**：have no intention of doing = 无意做某事；be impressed by = 给……留下深刻印象；the fact that... = ……这一事实。\n**语法**：buying 是动名词，作介词 of 的宾语；that 引导同位语从句，具体说明 the fact 的内容；was impressed by 为被动语态，表示「我被打动了」。\n**整句意思**：我本来压根不想买，可那钻石个头实在太惊人，我脸上藏不住，一眼就被人看穿了心思。"
   },
   {
    "en": "Some of them were as big as marbles.",
    "zh": "有的钻石像玻璃球那么大。",
    "words": {
+    "some": {
+     "zh": "一些、有些（此处指其中一部分钻石）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "them": {
+     "zh": "它们（宾格代词，指代前文提到的钻石）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "as big as": {
+     "zh": "和……一样大（as+形容词原级+as 的同级比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz bɪɡ əz/"
+    },
+    "big": {
+     "zh": "大的（比较结构中用原级）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
     "marbles": {
-     "zh": "小玻璃球",
+     "zh": "玻璃弹珠、玻璃球（marble 的复数，一种儿童玩具）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹbəl/"
+     "ipa": "/ˈmɑːblz/"
     }
    },
-   "explanation": "**句型**：as + 形容词 + as「和……一样……」，同级比较。\n**词组**：marble「玻璃弹球」，as big as marbles 为比喻，说明钻石之大。"
+   "explanation": "**重点单词**：marbles：玻璃弹珠（一种儿童玩具）；big：大的。\n**短语**：as big as... = 和……一样大。\n**语法**：as + 形容词原级 + as 是同级比较结构，两个 as 之间必须用原级 big；were 为过去时系动词，与主语 some of them 保持一致，them 指代上文的 diamonds。\n**整句意思**：其中有些钻石，居然有小孩玩的玻璃弹珠那么大。"
   },
   {
    "en": "The man went to great lengths to prove that the diamonds were real.",
    "zh": "那人竭力想证明那钻石是真货。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 prove 的宾语。\n**词组**：go to great lengths to do sth「竭尽全力做某事」。"
+   "words": {
+    "went to great lengths": {
+     "zh": "竭尽全力、不遗余力（go to great lengths 的过去式，指想尽一切办法）",
+     "pos": "phr.",
+     "ipa": "/went tə ɡreɪt leŋθs/"
+    },
+    "prove": {
+     "zh": "证明、证实（指拿出证据使人相信）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，作 prove 的宾语）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "diamonds": {
+     "zh": "钻石（diamond 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪəməndz/"
+    },
+    "real": {
+     "zh": "真的、真货（非假货、非赝品）",
+     "pos": "adj.",
+     "ipa": "/ˈrɪəl/"
+    }
+   },
+   "explanation": "**重点单词**：prove：证明；real：真的、不是假货。\n**短语**：go to great lengths to do sth = 竭尽全力、不遗余力地做某事。\n**语法**：to prove that... 是不定式作目的状语，说明他竭力是为了什么；that 引导宾语从句，作 prove 的宾语；were real 为过去时系表结构，说明钻石「是真货」。\n**整句意思**：为了证明这些钻石是真家伙，那人简直使出了浑身解数。"
   },
   {
    "en": "As we were walking past a shop, he held a diamond firmly against the window and made a deep impression in the glass.",
    "zh": "我们路过一家商店时，他将一颗钻石使劲地往橱窗上一按，在玻璃上留下一道深痕。",
-   "words": {},
-   "explanation": "**句型**：as 引导时间状语从句，过去进行时表背景；held 与 made 为并列谓语。\n**词组**：walk past「走过」；hold... against...「把……按在……上」；make an impression in「在……上留下印痕」。"
+   "words": {
+    "as": {
+     "zh": "当……的时候（引导时间状语从句，强调两个动作同时进行）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "walking": {
+     "zh": "走、行走（walk 的现在分词，与 were 构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/ˈwɔːkɪŋ/"
+    },
+    "past": {
+     "zh": "经过、路过（从……旁边走过去）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "held": {
+     "zh": "按、握住（hold 的过去式，此指把钻石按在玻璃上）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "diamond": {
+     "zh": "钻石（自然界最硬的宝石，硬度足以划伤玻璃）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪəmənd/"
+    },
+    "firmly": {
+     "zh": "用力地、牢牢地（强调按压的力度很大）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːmli/"
+    },
+    "against": {
+     "zh": "紧贴着、抵着（表示物体接触在另一物体表面上）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "impression": {
+     "zh": "印痕、压痕（本句指划出的凹痕；注意它与「印象」义的区别）",
+     "pos": "n.",
+     "ipa": "/ɪmˈpreʃn/"
+    },
+    "glass": {
+     "zh": "玻璃（此处指商店的橱窗玻璃）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːs/"
+    }
+   },
+   "explanation": "**重点单词**：firmly 用力地、牢牢地；against 紧贴着；impression 印痕（此处不取「印象」义）。\n**短语**：walk past a shop = 路过一家商店；hold ... against ... = 把……紧按在……上；make a deep impression in the glass = 在玻璃上留下深深的痕迹。\n**语法**：as 引导时间状语从句，were walking 用过去进行时，为主句动作提供背景；主句中 held 和 made 是 and 连接的两个并列谓语，先后叙述「按」和「留痕」两个动作。\n**课文背景**：小贩用钻石划玻璃是为了炫耀钻石是真的，这是街头兜售珠宝时常用的推销噱头。\n**整句意思**：我们正走过一家店门口，他把钻石死死按在橱窗玻璃上，玻璃上顿时被划出一道深深的痕。"
   },
   {
    "en": "It took me over half an hour to get rid of him.",
    "zh": "我花了半个多小时才摆脱了他的纠缠。",
-   "words": {},
-   "explanation": "**句型**：it takes sb + 时间 + to do sth「某人花……时间做某事」，It 为形式主语。\n**词组**：get rid of「摆脱」；over「超过」。"
+   "words": {
+    "it": {
+     "zh": "它（此处作形式主语，真正主语是后面的不定式）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "took": {
+     "zh": "花费（时间）（take 的过去式，用于 It took sb. 时间 to do sth. 句型）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "over": {
+     "zh": "超过、多于（over half an hour 即半小时以上）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "half": {
+     "zh": "一半（half an hour = 半小时）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "hour": {
+     "zh": "小时（注意 h 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə/"
+    },
+    "get rid of": {
+     "zh": "摆脱、甩掉（指甩开纠缠不休的人或除掉讨厌的东西）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈrɪd əv/"
+    },
+    "him": {
+     "zh": "他（宾格，指上文缠着「我」卖钻石的小贩）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：took 花费（时间）；get rid of 摆脱、甩掉；over 超过。\n**短语**：get rid of sb. = 甩开、摆脱某人；over half an hour = 半个多小时。\n**语法**：It took sb. + 时间 + to do sth. 是固定句型，it 是形式主语，真正主语是不定式 to get rid of him，表示「做某事花了某人多少时间」；句中 him 指上文那个兜售钻石戒指的小贩。\n**整句意思**：我花了半个多钟头，才把这个缠人的家伙打发走。"
   },
   {
    "en": "The next man to approach me was selling expensive pens and watches.",
    "zh": "向我兜售的第二个人是卖名贵钢笔和手表的。",
-   "words": {},
-   "explanation": "**句型**：不定式 to approach me 作 the next man 的后置定语；was selling 为过去进行时，表示当时正在卖。\n**词组**：approach sb「靠近某人」。"
+   "words": {
+    "next": {
+     "zh": "下一个的、接下来的（按顺序紧随其后的）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "man": {
+     "zh": "男人、家伙（此指街头兜售货物的商贩）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "approach": {
+     "zh": "靠近、走近（指凑上前来搭话兜售）",
+     "pos": "v.",
+     "ipa": "/əˈprəʊtʃ/"
+    },
+    "selling": {
+     "zh": "卖、出售（sell 的现在分词，与 was 构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/ˈselɪŋ/"
+    },
+    "expensive": {
+     "zh": "昂贵的、名贵的（价格高的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "pens": {
+     "zh": "钢笔（pen 的复数）",
+     "pos": "n.",
+     "ipa": "/penz/"
+    },
+    "watches": {
+     "zh": "手表（watch 的复数，以 ch 结尾须加 -es）",
+     "pos": "n.",
+     "ipa": "/ˈwɒtʃɪz/"
+    }
+   },
+   "explanation": "**重点单词**：approach 走近、凑上前；expensive 昂贵的、名贵的；selling 出售。\n**短语**：the next man to approach me = 接着向我走来的那个人（the next + 名词 + 不定式）。\n**语法**：to approach me 是动词不定式作后置定语，修饰 the next man，相当于 who approached me；was selling 用过去进行时，表示那人当时正在兜售。\n**整句意思**：紧接着凑上来纠缠我的，是一个卖高价钢笔和手表的家伙。"
   },
   {
    "en": "I examined one of the pens closely.",
    "zh": "我仔细察看了一枝钢笔，那看上去确实不假。",
-   "words": {},
-   "explanation": "**句型**：简单句；one of + 复数名词「……之一」。\n**词组**：examine... closely「仔细察看」，方式副词 closely 修饰 examined。"
+   "words": {
+    "examined": {
+     "zh": "检查、仔细察看（examine 的过去式，指认真查看细节）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzæmɪnd/"
+    },
+    "one": {
+     "zh": "一支、一个（指那些钢笔当中的一支）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "of": {
+     "zh": "……之中的（one of... 表示整体中的一部分）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "the": {
+     "zh": "定冠词（特指摊子上的那些钢笔）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "pens": {
+     "zh": "钢笔（pen 的复数）",
+     "pos": "n.",
+     "ipa": "/penz/"
+    },
+    "closely": {
+     "zh": "仔细地、细致地（修饰动词，指察看得非常认真）",
+     "pos": "adv.",
+     "ipa": "/ˈkləʊsli/"
+    }
+   },
+   "explanation": "**重点单词**：examined 察看、检查；closely 仔细地；one of……中的一支。\n**短语**：one of the pens = 那些钢笔中的一支；examine ... closely = 仔细检查……。\n**语法**：examined 是一般过去式，叙述过去发生的动作；closely 是副词，后置修饰 examined 表示「细致地看」，注意 closely（仔细地）与 close（距离近）词义不同。\n**整句意思**：我从那堆钢笔里拿出一支，仔仔细细地端详了一番。"
   },
   {
    "en": "It certainly looked genuine.",
    "zh": "金笔帽下方整齐地刻有「美国制造」字样。",
-   "words": {},
-   "explanation": "**句型**：look + 形容词「看上去……」，系动词后接形容词作表语。\n**词组**：certainly「确实」，修饰整个句子；genuine「真的」。"
+   "words": {
+    "it": {
+     "zh": "它（指上文谈到的那支钢笔）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "certainly": {
+     "zh": "肯定地、确实（加强肯定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "looked": {
+     "zh": "看上去、显得（look 作系动词，后接形容词表外观）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "genuine": {
+     "zh": "真的、货真价实的（指不是假冒的）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenjuɪn/"
+    }
+   },
+   "explanation": "**重点单词**：certainly 确实、肯定；genuine 真的、正版正货的（非假货）。\n**语法**：look 在此是系动词，looked genuine 即「看上去是真的」，构成「look + 形容词」的系表结构，描述事物外观给人的感觉；certainly 是副词，进一步强调语气。\n**整句意思**：这支笔看起来还真像支正经的名笔，一点儿都不像假货。"
   },
   {
    "en": "At the base of the gold cap, the words \"made in the U.S.A.\" had been nearly inscribed.",
    "zh": "那人说那支笔值50英镑，作为特别优惠，他愿意让我出30英镑成交。",
    "words": {
+    "base": {
+     "zh": "底部、底端（此处指金笔帽的最下端）",
+     "pos": "n.",
+     "ipa": "/beɪs/"
+    },
+    "gold": {
+     "zh": "金的、金制的（修饰 cap，即金笔帽）",
+     "pos": "adj.",
+     "ipa": "/ɡəʊld/"
+    },
+    "cap": {
+     "zh": "帽、盖（此处指钢笔的笔帽）",
+     "pos": "n.",
+     "ipa": "/kæp/"
+    },
+    "words": {
+     "zh": "字、文字（word 的复数，指刻在笔帽上的字样）",
+     "pos": "n.",
+     "ipa": "/wɜːdz/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（注：原版课文此处应为 neatly「整齐地」，句中 nearly 疑为误排）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
     "inscribed": {
-     "zh": "刻写，雕",
+     "zh": "刻、铭刻（inscribe 的过去分词，指把字刻写在硬物表面上）",
      "pos": "v.",
-     "ipa": "/ˌɪnskɹˈaɪb/"
+     "ipa": "/ɪnˈskraɪbd/"
+    },
+    "made in the u.s.a.": {
+     "zh": "美国制造（标注商品产地的惯用短语）",
+     "pos": "phr.",
+     "ipa": "/meɪd ɪn ðə ˌjuː es ˈeɪ/"
     }
    },
-   "explanation": "**句型**：At the base of the gold cap 为地点状语；the words 作主语，引号内为 words 的内容。\n**语法**：had been inscribed 为过去完成时的被动语态，表示「被刻上」。\n**词组**：at the base of「在……的底部」。"
+   "explanation": "**重点单词**：base 底部、底端；cap 笔帽；inscribed 刻上、铭刻。\n**短语**：at the base of ... = 在……的底部；made in the U.S.A. = 美国制造（标产地的惯用语）。\n**语法**：had been inscribed 是过去完成时的被动语态：刻字这个动作发生在「我」察看钢笔（过去动作）之前，即过去的过去；字是被人刻上去的，故用被动语态；主语 the words 与 made in the U.S.A. 是同位关系，说明刻的具体内容。另注：原版课文此处为 neatly「整齐地」，句中 nearly（几乎）疑为误排。\n**课文背景**：本段出自《新概念英语》第三册：作者在雅典刚下船就被小贩纠缠，笔上刻的「美国制造」字样让它显得像真货，实为骗局伏笔。\n**整句意思**：金笔帽最下端那一圈上，端端正正地刻着「美国制造」几个字。"
   },
   {
    "en": "The man said that the pen was worth $50, but as a special favour, he would let me have it for $30.",
    "zh": "我摇摇头，伸出5根手指表示我只愿出5镑钱。",
    "words": {
+    "said": {
+     "zh": "说、开口说（say 的过去式，引出转述的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "worth": {
+     "zh": "值（多少钱）、价值为（形容词，后直接接金额，如 be worth $50）",
+     "pos": "adj.",
+     "ipa": "/wɜːθ/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折，引出真正的开价）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "special": {
+     "zh": "特别的、特殊的（此处指超出平常待遇的优待）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
     "favour": {
-     "zh": "好处，优惠",
+     "zh": "恩惠、人情、照顾（英式拼写，美式作 favor）",
      "pos": "n.",
-     "ipa": "/ˈfeɪvɚ/"
+     "ipa": "/ˈfeɪvə/"
+    },
+    "let": {
+     "zh": "让、允许（let sb. have sth. 即让某人得到/买走某物）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "have": {
+     "zh": "得到、买下（在 let me have it for $30 中指以30美元卖给我）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "as a special favour": {
+     "zh": "作为特别照顾、给个特殊人情（商贩降价前的客套说法）",
+     "pos": "phr.",
+     "ipa": "/əz ə ˈspeʃl ˈfeɪvə/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 said 的宾语；but 连接转折分句。\n**词组**：be worth + 钱「值……」；as a special favour「作为特殊优惠」；let sb have sth for + 钱「以……价格把某物让给某人」。"
+   "explanation": "**重点单词**：worth：值（多少钱），形容词后直接接金额；favour：人情、照顾；let sb. have sth.：让某人买走/得到某物。\n**短语**：as a special favour「作为一种特别照顾」；be worth + 金额「值多少钱」；let me have it for $30「以30美元让我买下它」。\n**语法**：said 后接 that 引导的宾语从句（间接引语）；主句用过去式 said，从句相应地用一般过去时 was worth 和过去将来时 would let（would + 动词原形，表示站在过去看将要做的让价）；but 表转折，从虚高的50美元转到真正的开价30美元。\n**课文背景**：出自《新概念英语》第三册第28课 Five pounds too dear《五镑也太贵》：作者下船观光时被小贩缠住兜售钢笔，小贩先报高价，再装作「给面子」降价，是街头兜售的惯用伎俩。\n**整句意思**：那人说这支笔值50美元，不过看在特别情面上，他愿意只收30美元就让我拿走。"
   },
   {
    "en": "I shook my head and held up five fingers indicating that I was willing to pay $5.",
    "zh": "那人激动地打着手势，仿佛我的出价使他不能容忍。",
-   "words": {},
-   "explanation": "**句型**：shook 与 held up 为并列谓语；现在分词短语 indicating... 作伴随状语，其中 that 引导宾语从句。\n**词组**：shake one's head「摇头」；hold up「举起」；be willing to do sth「愿意做某事」。"
+   "words": {
+    "shook": {
+     "zh": "摇、摇动（shake 的过去式；shook my head 摇头表示拒绝）",
+     "pos": "v.",
+     "ipa": "/ʃʊk/"
+    },
+    "head": {
+     "zh": "头（shake one's head 摇头，常表示不同意）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "held up": {
+     "zh": "举起、伸出（hold up 的过去式，held 是 hold 的过去式）",
+     "pos": "v.",
+     "ipa": "/held ʌp/"
+    },
+    "fingers": {
+     "zh": "手指（finger 的复数，此处伸出五根手指表示价钱）",
+     "pos": "n.",
+     "ipa": "/ˈfɪŋɡəz/"
+    },
+    "indicating": {
+     "zh": "表明、示意（indicate 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ˈɪndɪkeɪtɪŋ/"
+    },
+    "willing": {
+     "zh": "愿意的、乐意的（常用于 be willing to do sth.）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪlɪŋ/"
+    },
+    "pay": {
+     "zh": "付钱、支付（pay + 金额，指付多少钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    }
+   },
+   "explanation": "**重点单词**：shake one's head 摇头（表示拒绝）；hold up 举起、伸出；willing 愿意的。\n**短语**：shake one's head 摇头；hold up five fingers 伸出五根手指；be willing to do sth. 愿意做某事。\n**语法**：and 连接两个并列的过去式谓语 shook 和 held up；indicating that... 是现在分词短语作伴随状语，说明伸手指想表达的意思；that 引导 indicating 的宾语从句，从句用一般过去时 was willing to pay。\n**整句意思**：我摇了摇头，伸出五根手指，示意我最多只肯出5美元。"
   },
   {
    "en": "Gesticulating wildly, the man acted as if he found my offer outrageous, but he eventually reduced the price to $10.",
    "zh": "但他终于把价钱降到了10英镑。",
    "words": {
     "gesticulating": {
-     "zh": "（讲话时）打手势",
+     "zh": "打手势、比划（gesticulate 的现在分词，指激动地挥手示意）",
      "pos": "v.",
-     "ipa": "/dʒɛˈstɪkjəleɪtɪŋ/"
+     "ipa": "/dʒesˈtɪkjuleɪtɪŋ/"
+    },
+    "wildly": {
+     "zh": "疯狂地、猛烈地（形容动作幅度大、情绪激动）",
+     "pos": "adv.",
+     "ipa": "/ˈwaɪldli/"
+    },
+    "acted": {
+     "zh": "表现、装出……的样子（act 的过去式，此处指装模作样）",
+     "pos": "v.",
+     "ipa": "/ˈæktɪd/"
+    },
+    "as if": {
+     "zh": "好像、仿佛（引导方式状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz ɪf/"
+    },
+    "offer": {
+     "zh": "出价、报价（此处指我愿意付的钱数）",
+     "pos": "n.",
+     "ipa": "/ˈɒfə/"
     },
     "outrageous": {
-     "zh": "出人预料的；令人不悦的",
+     "zh": "过分的、令人不能容忍的（形容出价低得离谱）",
      "pos": "adj.",
-     "ipa": "/aʊtɹˈeɪdʒəs/"
+     "ipa": "/aʊtˈreɪdʒəs/"
+    },
+    "eventually": {
+     "zh": "最终、终于（经过一番周折之后）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "reduced": {
+     "zh": "降低、减（reduce 的过去式；reduce the price 即降价）",
+     "pos": "v.",
+     "ipa": "/rɪˈdjuːst/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Gesticulating wildly 作伴随状语；as if 引导方式状语从句「仿佛」；but 连接转折分句。\n**词组**：act as if「表现得好像」；reduce... to...「把……降到……」。"
+   "explanation": "**重点单词**：gesticulating：打手势；outrageous：过分的、令人无法容忍的；eventually：最终；reduce the price：降价。\n**短语**：act as if...「表现得好像……」；find + 宾语 + 形容词「觉得……如何」，found my offer outrageous 即觉得我的出价离谱；reduce the price to + 金额「把价钱降到……」。\n**语法**：Gesticulating wildly 是现在分词短语作伴随状语，其逻辑主语是主句的 the man；as if 引导方式状语从句，他并非真觉得出价离谱而是装出来的，故用 acted as if + 过去式 found；but 表转折，引出最终让步。\n**课文背景**：先假装被冒犯、再勉为其难地降价，是街头商贩讨价还价的经典表演。\n**整句意思**：那人手舞足蹈地打着手势，装出一副被我的出价气坏了的样子，不过最后还是把价钱降到了10美元。"
   },
   {
    "en": "Shrugging my shoulders, I began to walk away when, a moment later, he ran after me and thrust the pen into my hands.",
    "zh": "我耸耸肩膀掉头走开了。",
    "words": {
-    "thrust": {
-     "zh": "硬塞给",
+    "shrugging": {
+     "zh": "耸肩（shrug 的现在分词；shrug one's shoulders 表示无奈或不在乎）",
      "pos": "v.",
-     "ipa": "/θɹˈʌst/"
+     "ipa": "/ˈʃrʌɡɪŋ/"
+    },
+    "shoulders": {
+     "zh": "肩膀（shoulder 的复数，指双肩）",
+     "pos": "n.",
+     "ipa": "/ˈʃəʊldəz/"
+    },
+    "walk away": {
+     "zh": "走开、掉头离开（常暗示放弃交易）",
+     "pos": "phr.",
+     "ipa": "/wɔːk əˈweɪ/"
+    },
+    "when": {
+     "zh": "就在这时、正在此时（并列连词，相当于 and then，而非「当……时」）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "a moment later": {
+     "zh": "过了一会儿、片刻之后",
+     "pos": "phr.",
+     "ipa": "/ə ˈməʊmənt ˈleɪtə/"
+    },
+    "ran after": {
+     "zh": "追赶、追上来（run after 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ræn ˈɑːftə/"
+    },
+    "thrust": {
+     "zh": "猛塞、硬塞（thrust 的过去式与原形同形，动作粗鲁而迅速）",
+     "pos": "v.",
+     "ipa": "/θrʌst/"
+    },
+    "hands": {
+     "zh": "手（hand 的复数；into my hands 即塞到我手里）",
+     "pos": "n.",
+     "ipa": "/hændz/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Shrugging my shoulders 作伴随状语；when 表示「这时，突然」，引出意外情况。\n**词组**：shrug one's shoulders「耸肩」；run after sb「追赶某人」；thrust... into...「把……塞进……」。"
+   "explanation": "**重点单词**：shrug one's shoulders 耸肩（表示无可奈何、无所谓）；thrust 猛塞、硬塞。\n**短语**：walk away 走开、掉头离开；a moment later 过了一会儿；run after sb. 追赶某人；thrust... into... 把……硬塞进……。\n**语法**：Shrugging my shoulders 是现在分词短语作伴随状语；这里的 when 不是「当……时」，而是并列连词，意为「就在这时（突然）」，相当于 and just then；ran after 与 thrust 是并列的过去式谓语，thrust 原形与过去式同形。\n**课文背景**：耸肩走开其实是砍价技巧——假装不买了，小贩怕生意泡汤，马上追上来把笔塞给我。\n**整句意思**：我耸耸肩转身要走，谁知刚走开一小会儿，他就追了上来，把那支笔硬塞进我手里。"
   },
   {
    "en": "Shrugging my shoulders, I began to walk away when, a moment later, he ran after me and thrust the pen into my hands.",
    "zh": "一会儿，他突然从后追了上来，把笔塞到我手里。",
    "words": {
-    "thrust": {
-     "zh": "硬塞给",
+    "shrugging": {
+     "zh": "耸肩（shrug 的现在分词；shrug one's shoulders 表示无奈或不在乎）",
      "pos": "v.",
-     "ipa": "/θɹˈʌst/"
+     "ipa": "/ˈʃrʌɡɪŋ/"
+    },
+    "shoulders": {
+     "zh": "肩膀（shoulder 的复数，指双肩）",
+     "pos": "n.",
+     "ipa": "/ˈʃəʊldəz/"
+    },
+    "walk away": {
+     "zh": "走开、掉头离开（常暗示放弃交易）",
+     "pos": "phr.",
+     "ipa": "/wɔːk əˈweɪ/"
+    },
+    "when": {
+     "zh": "就在这时、正在此时（并列连词，相当于 and then，而非「当……时」）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "a moment later": {
+     "zh": "过了一会儿、片刻之后",
+     "pos": "phr.",
+     "ipa": "/ə ˈməʊmənt ˈleɪtə/"
+    },
+    "ran after": {
+     "zh": "追赶、追上来（run after 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ræn ˈɑːftə/"
+    },
+    "thrust": {
+     "zh": "猛塞、硬塞（thrust 的过去式与原形同形，动作粗鲁而迅速）",
+     "pos": "v.",
+     "ipa": "/θrʌst/"
+    },
+    "hands": {
+     "zh": "手（hand 的复数；into my hands 即塞到我手里）",
+     "pos": "n.",
+     "ipa": "/hændz/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Shrugging my shoulders 作伴随状语；when 表示「这时，突然」，引出意外情况。\n**词组**：shrug one's shoulders「耸肩」；run after sb「追赶某人」；thrust... into...「把……塞进……」。"
+   "explanation": "**重点单词**：a moment later 过了一会儿；run after 追上来；thrust 猛地塞给。\n**短语**：thrust the pen into my hands 把笔塞到我手里；run after me 从后面追赶我。\n**语法**：when 在此作并列连词，表示「就在这时」，构成「正要做某事，这时突然……」的句式；ran after 和 thrust 是并列的过去式谓语，thrust 原形与过去式同形；a moment later 为插入的时间状语。\n**课文背景**：小贩先前「绝望」的表演只是压价姿态，见我真要走便立刻追上来成交。\n**整句意思**：过了片刻，他突然从后面追了上来，把笔一下子塞到了我手里。"
   },
   {
    "en": "Though he kept throwing up his arms in despair, he readily accepted the $5 I gave him.",
    "zh": "虽然他绝望地举起双手，但他毫不迟疑地收下了我付给他的5镑钱。",
-   "words": {},
-   "explanation": "**句型**：though 引导让步状语从句；I gave him 前省略 that，为定语从句，修饰 the $5。\n**词组**：keep doing sth「不停地做某事」；throw up one's arms「举起双臂」；in despair「绝望地」。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "kept": {
+     "zh": "持续、不断（keep 的过去式；kept doing sth. 不停地做某事）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "throwing up": {
+     "zh": "举起、挥起（throw up 的现在分词，此处指反复扬起双臂）",
+     "pos": "phr.",
+     "ipa": "/ˈθrəʊɪŋ ʌp/"
+    },
+    "arms": {
+     "zh": "手臂（arm 的复数，指两条胳膊）",
+     "pos": "n.",
+     "ipa": "/ɑːmz/"
+    },
+    "in despair": {
+     "zh": "绝望地、陷于绝望之中（介词短语作状语）",
+     "pos": "phr.",
+     "ipa": "/ɪn dɪˈspeə/"
+    },
+    "readily": {
+     "zh": "爽快地、毫不犹豫地（指没再讨价还价就答应）",
+     "pos": "adv.",
+     "ipa": "/ˈredɪli/"
+    },
+    "accepted": {
+     "zh": "接受、收下（accept 的过去式，指把钱收下）",
+     "pos": "v.",
+     "ipa": "/əkˈseptɪd/"
+    },
+    "gave": {
+     "zh": "给、付给（give 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    }
+   },
+   "explanation": "**重点单词**：readily 爽快地、毫不犹豫地；in despair 绝望地；keep doing sth. 不停地做某事。\n**短语**：throw up one's arms 举起双臂（表示绝望、无可奈何）；in despair 绝望之中。\n**语法**：Though 引导让步状语从句，主句与从句都用一般过去时；kept throwing up 中 keep + doing 表示动作持续反复；the $5 I gave him 是省略了关系代词 that/which 的定语从句，修饰 the $5。\n**整句意思**：虽然他摆出一副绝望的样子、不停地挥舞双臂，但还是痛痛快快地把我付的5美元收下了。"
   },
   {
    "en": "I felt especially pleased with my wonderful bargain -- until I got back to the ship.",
    "zh": "在回到船上之前，我一直为我的绝妙的讨价还价而洋洋得意。",
    "words": {
-    "bargain": {
-     "zh": "讨价还价",
+    "felt": {
+     "zh": "感到、觉得（feel 的过去式，后接形容词表状态）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹɡən/"
+     "ipa": "/felt/"
+    },
+    "especially": {
+     "zh": "尤其、特别地（强调程度比一般更甚）",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
+    },
+    "pleased": {
+     "zh": "高兴的、满意的（常用于 be pleased with 对……满意）",
+     "pos": "adj.",
+     "ipa": "/pliːzd/"
+    },
+    "wonderful": {
+     "zh": "绝妙的、极好的（令人赞叹的）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌndəfl/"
+    },
+    "bargain": {
+     "zh": "便宜货、划算的买卖（也指讨价还价，此指买到的划算交易）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːɡən/"
+    },
+    "until": {
+     "zh": "直到……为止（后接从句，之前的状态一直持续）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "got back": {
+     "zh": "回来、返回（get back to + 地点，回到某处）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt bæk/"
+    },
+    "ship": {
+     "zh": "船、大船（海上交通工具）",
+     "pos": "n.",
+     "ipa": "/ʃɪp/"
     }
    },
-   "explanation": "**句型**：until 引导时间状语从句；破折号引出转折，强调得意到此为止。\n**词组**：be pleased with「对……感到满意」；bargain「便宜货，划算的交易」。"
+   "explanation": "**重点单词**：bargain：便宜货、划算的买卖；pleased：满意的；until：直到。\n**短语**：be pleased with = 对……感到满意；get back to = 回到（某处）。\n**语法**：felt 是 feel 的过去式，后接形容词 pleased 作表语；until 引导时间状语从句，表示'洋洋得意'的状态一直持续到'回到船上'那一刻为止。\n**课文背景**：叙述者随船旅行，趁船停靠时上岸购物，砍价买下这支便宜的钢笔，本以为捡了大便宜。\n**整句意思**：我一直美滋滋地觉得自己砍价功夫了得、买到好货，结果一回到船上就傻眼了。"
   },
   {
    "en": "No matter how hard I tried, it was impossible to fill this beautiful pen with ink and to this day it has never written a single word!",
    "zh": "然而不管我如何摆弄，那枝漂亮的钢笔就是吸不进墨水来。",
-   "words": {},
-   "explanation": "**句型**：no matter how 引导让步状语从句「无论多么……」；and 连接两个并列分句，第二分句中 it 指钢笔。\n**语法**：has never written 为现在完成时，与 to this day 连用，表示持续至今的状态。\n**词组**：fill... with...「用……装满……」；to this day「直到今天」；never + a single + 名词「连一个……也没有」，加强否定。"
+   "words": {
+    "no matter how": {
+     "zh": "无论怎样、不管多么（后接形容词/副词，引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə haʊ/"
+    },
+    "hard": {
+     "zh": "努力地、使劲地（修饰动词 tried，表费尽心力）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
+    },
+    "tried": {
+     "zh": "尝试、设法（try 的过去式，反复试着做）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "impossible": {
+     "zh": "不可能的、办不到的",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "fill": {
+     "zh": "装满、灌满（fill ... with ... 把……灌满……）",
+     "pos": "v.",
+     "ipa": "/fɪl/"
+    },
+    "beautiful": {
+     "zh": "漂亮的、美观的（外表好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "pen": {
+     "zh": "钢笔、笔（书写工具）",
+     "pos": "n.",
+     "ipa": "/pen/"
+    },
+    "ink": {
+     "zh": "墨水（钢笔所用的书写墨汁）",
+     "pos": "n.",
+     "ipa": "/ɪŋk/"
+    }
+   },
+   "explanation": "**重点单词**：tried：尝试；impossible：不可能；fill：灌满；ink：墨水。\n**短语**：no matter how + adj./adv. = 无论多么……；fill ... with ... = 把……灌满……；try hard = 使劲尝试。\n**语法**：it 是形式主语，真正的主语是后面的不定式 to fill this beautiful pen with ink，即 it was impossible to do sth. 句型，表示'做某事是不可能的'。\n**整句意思**：不管我怎么费劲摆弄，这支漂亮的钢笔就是灌不进墨水。"
   },
   {
    "en": "No matter how hard I tried, it was impossible to fill this beautiful pen with ink and to this day it has never written a single word!",
    "zh": "直到今天，那枝笔连一个字也没写过！",
-   "words": {},
-   "explanation": "**句型**：no matter how 引导让步状语从句「无论多么……」；and 连接两个并列分句，第二分句中 it 指钢笔。\n**语法**：has never written 为现在完成时，与 to this day 连用，表示持续至今的状态。\n**词组**：fill... with...「用……装满……」；to this day「直到今天」；never + a single + 名词「连一个……也没有」，加强否定。"
+   "words": {
+    "to this day": {
+     "zh": "直到今天、至今（强调状态从过去一直延续到现在）",
+     "pos": "phr.",
+     "ipa": "/tə ðɪs deɪ/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，语气很强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "written": {
+     "zh": "写、书写（write 的过去分词，与 has 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/ˈrɪtn/"
+    },
+    "single": {
+     "zh": "单一的、仅有的（a single word 强调'连一个字'）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪŋɡl/"
+    },
+    "word": {
+     "zh": "字、词（此指笔写出的字迹）",
+     "pos": "n.",
+     "ipa": "/wɜːd/"
+    }
+   },
+   "explanation": "**重点单词**：to this day：直到今天；never：从未；single：单一的。\n**短语**：a single word = 连一个字，与 never 连用加强否定语气，即'一个字都没有'。\n**语法**：has never written 是现在完成时，表示从买笔那天起一直到今天'一个字都没写过'的持续结果。\n**整句意思**：直到今天，这支笔连一个字都没能写出来过。"
   }
  ]
 }

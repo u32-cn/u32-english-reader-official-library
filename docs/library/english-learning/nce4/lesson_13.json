@@ -4,154 +4,523 @@
   {
    "en": "The deepest holes of all are made for oil, and they go down to as much as 25,000 feet.",
    "zh": "在所有洞穴中,为寻找石油所钻出的洞是最深的,这些洞可深达25,000英尺。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；of all「在所有……当中」作 holes 的后置定语，与最高级 deepest 呼应。\n**语法**：are made 为被动语态，for oil 表目的。\n**词组**：go down to「深达」；as much as「多达」，后接数量，强调程度之高。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **stratum** (n.) 岩层[单]"
+   "words": {
+    "deepest": {
+     "zh": "最深的（deep 的最高级，指深度居所有洞之首）",
+     "pos": "adj.",
+     "ipa": "/ˈdiːpɪst/"
+    },
+    "holes": {
+     "zh": "洞、深洞（hole 的复数，此指钻出的井洞）",
+     "pos": "n.",
+     "ipa": "/həʊlz/"
+    },
+    "made": {
+     "zh": "钻成、打成（make 的过去分词，被动语态中指洞被开凿出来）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "oil": {
+     "zh": "石油（地下开采的燃料，此处指钻井的目的物）",
+     "pos": "n.",
+     "ipa": "/ɔɪl/"
+    },
+    "go down": {
+     "zh": "向下延伸、往下去（指洞往地下深处打）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ daʊn/"
+    },
+    "as much as": {
+     "zh": "多达、深达（强调数字或程度大得出人意料）",
+     "pos": "phr.",
+     "ipa": "/æz ˈmʌtʃ æz/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "of all": {
+     "zh": "在所有……之中（常与最高级连用，限定比较范围）",
+     "pos": "phr.",
+     "ipa": "/əv ɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：deepest：最深的；holes：洞、钻孔；oil：石油；feet：英尺。\n**短语**：of all = 在所有……之中；as much as = 多达、深达，强调数字之大；go down to + 深度 = 向下延伸到。\n**语法**：are made for oil 是一般现在时的被动语态，意为「为石油而打成」，突出洞是被人钻出来的；as much as 25,000 feet 用 as much as 强调深度之大。\n**整句意思**：所有这些洞里面，为找石油打的那些最深，能一路往下钻到两万五千英尺。"
   },
   {
    "en": "But we do not need to send men down to get the oil out, as we must with other mineral deposits.",
    "zh": "但是,我们不必像开采其他矿藏那样,把人送到地下去把石油取出。",
    "words": {
+    "need": {
+     "zh": "需要、有必要（do not need to do 表示不必做某事）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "send": {
+     "zh": "派、送（send men down 指把人送到下面去）",
+     "pos": "v.",
+     "ipa": "/send/"
+    },
+    "get out": {
+     "zh": "取出、弄出来（文中 get the oil out 指把石油从地下取出）",
+     "pos": "phr.",
+     "ipa": "/ɡet aʊt/"
+    },
+    "as": {
+     "zh": "像、如同（引导方式比较，表示按……那样做）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "must": {
+     "zh": "必须、一定要（情态动词，此处后接省略的 send men down）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
     "mineral": {
-     "zh": "矿物的",
+     "zh": "矿物的、矿业的（与矿藏开采相关）",
      "pos": "adj.",
-     "ipa": "/ˈmɪnɚəl/"
+     "ipa": "/ˈmɪnərəl/"
+    },
+    "deposits": {
+     "zh": "矿床、矿藏（deposit 的复数，指地下积存的矿物）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɒzɪts/"
     }
    },
-   "explanation": "**句型**：as 引导方式状语从句，意为「正如」；从句省略了与主句相同的动词部分，补全为 as we must send men down with other mineral deposits。\n**词组**：send sb down「把人送下去」；get sth out「把……取出」。"
+   "explanation": "**重点单词**：send：派送；get out：取出；mineral deposits：矿藏；must：必须。\n**短语**：send men down = 把人送下去；get the oil out = 把石油取出来。\n**语法**：do not need to do sth 表示「不必做某事」；as we must（with other mineral deposits）是 as 引导的方式比较，后省略了 send men down，意为「像开采其他矿藏时必须做的那样」。\n**整句意思**：不过采石油不必像采别的矿藏那样派人下井去把油弄出来。"
   },
   {
    "en": "The holes are only borings, less than a foot in diameter.",
    "zh": "这些洞只不过是一些钻孔,直径不到1英尺。",
    "words": {
-    "borings": {
-     "zh": "钻孔",
+    "only": {
+     "zh": "仅仅、只不过（强调数量少、程度低）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "holes": {
+     "zh": "洞、孔（hole 的复数）",
      "pos": "n.",
-     "ipa": "/ˈbɔɹɪŋ/"
+     "ipa": "/həʊlz/"
+    },
+    "borings": {
+     "zh": "钻孔、钻出的孔（bore 的动名词转名词，指钻头打出的孔洞）",
+     "pos": "n.",
+     "ipa": "/ˈbɔːrɪŋz/"
+    },
+    "less than": {
+     "zh": "少于、不到（表示数量低于某个数）",
+     "pos": "phr.",
+     "ipa": "/les ðæn/"
+    },
+    "foot": {
+     "zh": "英尺（英制长度单位，复数为 feet）",
+     "pos": "n.",
+     "ipa": "/fʊt/"
+    },
+    "diameter": {
+     "zh": "直径（圆形开口两端的直线距离）",
+     "pos": "n.",
+     "ipa": "/daɪˈæmɪtə/"
     }
    },
-   "explanation": "**句型**：less than a foot in diameter 为形容词短语，作 borings 的非限制性后置定语，补充说明其尺寸。\n**词组**：less than「不到，少于」；in diameter「在直径上」。"
+   "explanation": "**重点单词**：borings：钻孔；diameter：直径；foot：英尺；less than：不到。\n**短语**：less than a foot = 不到一英尺；in diameter = 就直径而言。\n**语法**：less than a foot in diameter 作后置补充说明，交代这些洞的粗细；only 与 borings 搭配，强调洞其实只是些小钻孔，并非人们想象的大洞。\n**整句意思**：这些洞说白了就是些钻出来的孔，直径连一英尺都不到。"
   },
   {
    "en": "My particular experience is largely in oil, and the search for oil has done more to improve deep drilling than any other mining activity.",
    "zh": "我是专门搞石油的,寻找石油比其他任何采矿业对改进钻探工作的贡献都要大。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；more... than... 为比较结构，比较 the search for oil 与 any other mining activity。\n**语法**：has done 为现在完成时，表示已产生的影响。\n**词组**：the search for「对……的寻找」；do more to do sth「在……方面贡献更大」。"
+   "words": {
+    "particular": {
+     "zh": "专门的、特定的（指作者专攻的领域）",
+     "pos": "adj.",
+     "ipa": "/pəˈtɪkjələ/"
+    },
+    "experience": {
+     "zh": "经验、经历（此处指工作上的专业经验）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "largely": {
+     "zh": "主要地、在很大程度上（表示范围占大头）",
+     "pos": "adv.",
+     "ipa": "/ˈlɑːdʒli/"
+    },
+    "search": {
+     "zh": "寻找、勘探（the search for oil 指勘探寻找石油）",
+     "pos": "n.",
+     "ipa": "/sɜːtʃ/"
+    },
+    "improve": {
+     "zh": "改进、改善（使方法或技术变得更好）",
+     "pos": "v.",
+     "ipa": "/ɪmˈpruːv/"
+    },
+    "drilling": {
+     "zh": "钻探、钻井作业（drill 的动名词转名词）",
+     "pos": "n.",
+     "ipa": "/ˈdrɪlɪŋ/"
+    },
+    "mining": {
+     "zh": "采矿、矿业（从地下开采矿物的活动）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：particular：专门的；search：寻找、勘探；improve：改进；drilling：钻探。\n**短语**：the search for oil = 对石油的勘探；more...than any other... = 比其他任何……都更……，用比较级表达最高级含义。\n**语法**：has done 是现在完成时，强调找油工作对改进深井钻探的长远影响；比较对象 than any other mining activity 排除了石油业自身，暗示其在改进钻探方面居首位。\n**整句意思**：我主要就是干石油这一行的，找油对钻探技术进步的推动比其他任何采矿行业都大。"
   },
   {
    "en": "When it has been decided where we are going to drill, we put up at the surface an oil derrick.",
    "zh": "当确定钻孔地点后,我们就在那里竖起一个井架。",
    "words": {
-    "derrick": {
-     "zh": "井架",
+    "decided": {
+     "zh": "决定、确定（decide 的过去分词，被动语态中指地点已被定下）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "where": {
+     "zh": "在……的地方（引导从句，指钻孔的地点）",
+     "pos": "conj.",
+     "ipa": "/weə/"
+    },
+    "drill": {
+     "zh": "钻探、打钻（用钻头往地下打洞）",
+     "pos": "v.",
+     "ipa": "/drɪl/"
+    },
+    "put up": {
+     "zh": "竖起、架设（把井架立起来）",
+     "pos": "phr.",
+     "ipa": "/pʊt ʌp/"
+    },
+    "surface": {
+     "zh": "地面、地表（与地下相对而言）",
      "pos": "n.",
-     "ipa": "/ˈdɛɹɪk/"
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "derrick": {
+     "zh": "井架、钻塔（打油井用的塔形支架）",
+     "pos": "n.",
+     "ipa": "/ˈderɪk/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；it 为形式主语，真正主语为 where 引导的从句；主句中宾语 an oil derrick 后置，状语 at the surface 提前。\n**语法**：has been decided 为现在完成时的被动语态。\n**词组**：put up「竖起，搭起」。"
+   "explanation": "**重点单词**：drill：钻探；put up：竖起；derrick：井架；surface：地面。\n**短语**：put up an oil derrick = 竖起一个井架；at the surface = 在地面上。\n**语法**：when 引导时间状语从句；has been decided 是现在完成时的被动语态，指地点已被定下；从句中 where we are going to drill 是宾语从句，it 只是形式主语；be going to do 表示「打算、即将做」。\n**整句意思**：等定好了往哪儿下钻，我们第一步就是在地面上把井架立起来。"
   },
   {
    "en": "It has to be tall because it is like a giant block and tackle.",
    "zh": "井架必须很高,因为它像一个巨型滑轮组。",
    "words": {
+    "has to": {
+     "zh": "必须、不得不（have to 的第三人称单数形式，表客观上的需要）",
+     "pos": "phr.",
+     "ipa": "/ˈhæz tə/"
+    },
+    "tall": {
+     "zh": "高的（指井架的高度很大）",
+     "pos": "adj.",
+     "ipa": "/tɔːl/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "like": {
+     "zh": "像、如同（介词，表示类比）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "giant": {
+     "zh": "巨大的、庞大的（强调比一般的更大）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒaɪənt/"
+    },
     "block and tackle": {
-     "zh": "滑轮组",
-     "pos": "",
-     "ipa": "/ˈblɑk ənd ˈtækəl/"
+     "zh": "滑轮组、滑车组（由滑轮和绳索构成的起吊装置）",
+     "pos": "phr.",
+     "ipa": "/ˌblɒk ənd ˈtækl/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句。\n**词组**：have to be「必须是」；be like「像……一样」；block and tackle「滑轮组」。"
+   "explanation": "**重点单词**：tall：高的；giant：巨大的；block and tackle：滑轮组；like：像。\n**短语**：has to be = 必须、不得不；be like... = 像……一样。\n**语法**：because 引导原因状语从句，解释井架必须高的原因；it is like a... 中 like 是介词，后面接名词短语 a giant block and tackle 作类比。\n**课文背景**：滑轮组由若干滑轮和绳索组成，能让人用小力气吊起极重的物体；钻油井架修得很高，正是为了容纳这套长长的吊升系统，把数千米长的钻杆送进地下。\n**整句意思**：井架得修得够高才行，因为它就像一台超大型滑轮吊装设备。"
   },
   {
    "en": "We have to lower into the ground and haul out of the ground great lengths of drill pipe which are rotated by an engine at the top and are fitted with a cutting bit at the bottom.",
    "zh": "我们必须把很长的钻杆一节节地钻入地下,然后再从地下拉出来。",
    "words": {
-    "haul": {
-     "zh": "拖,拉",
+    "lower": {
+     "zh": "把……放下、降下（此指把钻杆放入地下）",
      "pos": "v.",
-     "ipa": "/ˈhɔl/"
+     "ipa": "/ˈləʊə/"
+    },
+    "haul": {
+     "zh": "拖、拉、拽（用力把重物拉出）",
+     "pos": "v.",
+     "ipa": "/hɔːl/"
+    },
+    "great lengths": {
+     "zh": "很长的长度（length 指一节节管子的长度）",
+     "pos": "phr.",
+     "ipa": "/ɡreɪt leŋθs/"
+    },
+    "drill pipe": {
+     "zh": "钻杆（钻井用的长钢管，可逐节加接）",
+     "pos": "phr.",
+     "ipa": "/drɪl paɪp/"
     },
     "rotated": {
-     "zh": "使转动",
+     "zh": "使旋转、转动（rotate 的过去分词，钻杆靠转动往下钻）",
      "pos": "v.",
-     "ipa": "/ˈɹoʊtˌeɪt/"
+     "ipa": "/rəʊˈteɪtɪd/"
+    },
+    "engine": {
+     "zh": "发动机、引擎（提供转动动力的机器）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪn/"
+    },
+    "fitted": {
+     "zh": "安装、配备（fit 的过去分词，be fitted with 表示装有）",
+     "pos": "v.",
+     "ipa": "/ˈfɪtɪd/"
     },
     "cutting bit": {
-     "zh": "钻头",
-     "pos": "",
-     "ipa": "/ˈkʌtɪŋ ˈbɪt/"
+     "zh": "钻头（装在钻杆底端、用来切削岩石的部件）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌtɪŋ bɪt/"
     }
    },
-   "explanation": "**句型**：lower... and haul... 为并列谓语，共用宾语 great lengths of drill pipe；宾语较长而后置，介词短语 into the ground / out of the ground 提前；which 引导定语从句，修饰 great lengths of drill pipe（谓语随 lengths 用复数 are），从句内 are rotated... 与 are fitted... 并列。\n**语法**：are rotated、are fitted 为被动语态。\n**词组**：great lengths of「很长的」；be fitted with「装配有」。"
+   "explanation": "**重点单词**：lower：放下、降下；haul：拖、拉；rotated：被旋转；fitted：装有、配备。\n**短语**：lower into the ground = 放入地下；haul out of the ground = 从地下拉出；be fitted with = 装有、配备着。\n**语法**：which 引导定语从句修饰 drill pipe；从句中 are rotated by an engine 和 are fitted with a cutting bit 是两个并列的一般现在时被动语态，by an engine 说明动力来源。\n**整句意思**：我们得把一根根长长的钻杆放下去钻进地下，然后再从地下把它们拽出来。"
   },
   {
    "en": "The geologist needs to know what rocks the drill has reached, so every so often a sample is obtained with a coring bit.",
    "zh": "地质学家需要知道钻头已经到达什么样的岩层,因此时常要用取芯钻头取样。",
    "words": {
     "geologist": {
-     "zh": "地质学家",
+     "zh": "地质学家（研究岩石和地层的科学家）",
      "pos": "n.",
-     "ipa": "/dʒiˈɑlədʒəst/"
+     "ipa": "/dʒiˈɒlədʒɪst/"
     },
-    "coring": {
-     "zh": "取芯钻头",
-     "pos": "",
-     "ipa": "/ˈkɔːrɪŋ/"
+    "drill": {
+     "zh": "钻头、钻机（此用作名词，指钻孔的工具）",
+     "pos": "n.",
+     "ipa": "/drɪl/"
+    },
+    "reached": {
+     "zh": "到达、抵达（reach 的过去分词，指钻到某一岩层）",
+     "pos": "v.",
+     "ipa": "/riːtʃt/"
+    },
+    "every so often": {
+     "zh": "时不时、隔一段时间（表示动作定期但不固定地发生）",
+     "pos": "phr.",
+     "ipa": "/ˈevri səʊ ˈɒfn/"
+    },
+    "sample": {
+     "zh": "样品、样本（此指取出的一段岩芯样品）",
+     "pos": "n.",
+     "ipa": "/ˈsɑːmpl/"
+    },
+    "obtained": {
+     "zh": "获得、取得（obtain 的过去分词，比 get 正式）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪnd/"
+    },
+    "coring bit": {
+     "zh": "取芯钻头（能取出圆柱形岩芯的特殊钻头）",
+     "pos": "phr.",
+     "ipa": "/ˈkɔːrɪŋ bɪt/"
     }
    },
-   "explanation": "**句型**：what rocks the drill has reached 为宾语从句，what 作 rocks 的定语，从句用陈述语序；so 为连词，引出结果。\n**语法**：has reached 为现在完成时；is obtained 为被动语态。\n**词组**：every so often「时常，不时」。"
+   "explanation": "**重点单词**：geologist：地质学家；sample：样品；obtained：被取得；drill：钻头。\n**短语**：every so often = 不时地、隔一阵子；be obtained with = 用……取得。\n**语法**：what rocks the drill has reached 是宾语从句，作 know 的宾语，what 修饰 rocks；a sample is obtained 是一般现在时被动语态，取样者不重要故用被动。\n**整句意思**：地质学家得弄清钻头到底钻到了什么岩石，所以每隔一阵子就要用取芯钻头取一次样。"
   },
   {
    "en": "It cuts a clean cylinder of rock, from which can be seen the strata the drill has been cutting through.",
    "zh": "这种钻头能切割一段光滑的圆柱形岩石,从中能看出所钻透的地层。",
    "words": {
+    "cuts": {
+     "zh": "切割、切削（cut 的第三人称单数，指切下岩芯）",
+     "pos": "v.",
+     "ipa": "/kʌts/"
+    },
+    "clean": {
+     "zh": "光洁的、平整的（形容切面干净利落）",
+     "pos": "adj.",
+     "ipa": "/kliːn/"
+    },
     "cylinder": {
-     "zh": "圆柱体",
+     "zh": "圆柱体（取出的岩芯呈圆柱形）",
      "pos": "n.",
-     "ipa": "/ˈsɪləndɚ/"
+     "ipa": "/ˈsɪlɪndə/"
     },
     "strata": {
-     "zh": "岩层[复]",
+     "zh": "地层、岩层（stratum 的复数，指一层层的岩石）",
      "pos": "n.",
-     "ipa": "/ˈstɹætə/"
+     "ipa": "/ˈstrɑːtə/"
+    },
+    "cutting through": {
+     "zh": "钻透、穿过（cut through 表示穿透某物，现在完成进行时）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌtɪŋ θruː/"
     }
    },
-   "explanation": "**句型**：from which 引导非限制性定语从句，修饰 cylinder；从句为倒装语序，主语 the strata 后置；the drill has been cutting through 为省略关系代词的定语从句，修饰 the strata。\n**语法**：can be seen 为被动语态；has been cutting 为现在完成进行时。\n**词组**：cut through「钻透」。"
+   "explanation": "**重点单词**：cylinder：圆柱体；strata：地层；clean：光洁的。\n**短语**：cut through = 穿透、钻透；from which = 从中（介词+关系代词引导定语从句）。\n**语法**：from which can be seen the strata... 是\"介词+which\"引导的定语从句且完全倒装，正常语序为 the strata... can be seen from it；the drill has been cutting through 是现在完成进行时的定语从句，修饰 strata，关系代词 that/which 被省略，表示钻头一路持续钻透的地层。\n**整句意思**：它能切下一根光溜溜的圆柱形岩芯，从这根岩芯上就能看出钻头一路钻穿了哪些地层。"
   },
   {
    "en": "Once we get down to the oil, it usually flows to the surface because of great pressure from gas or water that is pushing it.",
    "zh": "一旦到达油层,石油就会由于地下巨大的压力流到地面上来,这种巨大的压力来自地下天然气或水。",
-   "words": {},
-   "explanation": "**句型**：once 引导时间状语从句，意为「一旦」；that 引导定语从句，修饰 gas or water。\n**词组**：get down to「到达」；because of「由于」，后接名词短语。"
+   "words": {
+    "once": {
+     "zh": "一旦、当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wʌns/"
+    },
+    "get down to": {
+     "zh": "下到、触及（此指钻到油层所在深度）",
+     "pos": "phr.",
+     "ipa": "/ɡet daʊn tu/"
+    },
+    "flows": {
+     "zh": "流动、涌出（flow 的第三人称单数，指石油自己流出来）",
+     "pos": "v.",
+     "ipa": "/fləʊz/"
+    },
+    "surface": {
+     "zh": "地面、表面（此指地表面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "because of": {
+     "zh": "因为、由于（介词短语，后面接名词）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "pressure": {
+     "zh": "压力（地下气体和液体对石油的挤压力量）",
+     "pos": "n.",
+     "ipa": "/ˈpreʃə/"
+    },
+    "gas": {
+     "zh": "天然气、气体（石油常与天然气共存）",
+     "pos": "n.",
+     "ipa": "/ɡæs/"
+    },
+    "pushing": {
+     "zh": "推、挤压（push 的现在分词，指压力把油往外推）",
+     "pos": "v.",
+     "ipa": "/ˈpʊʃɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：once：一旦；flow：流出；pressure：压力；surface：地面。\n**短语**：get down to = 下到、钻到（某深度或目标）；because of = 由于（后接名词短语）。\n**语法**：Once 引导时间状语从句；that is pushing it 是定语从句修饰 gas or water，因就近的 gas 是单数，从句谓语用 is。\n**课文背景**：石油埋在地下深处，被天然气和地下水挤压着，一旦钻通油层，压力就会把石油自动顶上来。\n**整句意思**：只要钻到油层，石油通常就会因为地下天然气或水的巨大推力，自己涌到地面上来。"
   },
   {
    "en": "This pressure must be under control, and we control it by means of the mud which we circulate down the drill pipe.",
    "zh": "这种压力必须加以控制,我们让泥浆顺着钻杆向下循环,用这种方法来控制压力。",
    "words": {
+    "under control": {
+     "zh": "处于控制之下、被管住（under 表示处于某种状态）",
+     "pos": "phr.",
+     "ipa": "/ˈʌndə kənˈtrəʊl/"
+    },
+    "by means of": {
+     "zh": "借助、通过……的手段（后接所用的工具或方法）",
+     "pos": "phr.",
+     "ipa": "/baɪ miːnz əv/"
+    },
+    "mud": {
+     "zh": "泥浆（钻井时灌入的特殊泥浆，用来压住地下压力）",
+     "pos": "n.",
+     "ipa": "/mʌd/"
+    },
     "circulate": {
-     "zh": "注入,环流",
+     "zh": "使循环、循环流动（泥浆沿管道不断来回流动）",
      "pos": "v.",
-     "ipa": "/ˈsɝkjəlˌeɪt/"
+     "ipa": "/ˈsɜːkjəleɪt/"
+    },
+    "drill pipe": {
+     "zh": "钻杆（泥浆顺着它往下循环的管道）",
+     "pos": "phr.",
+     "ipa": "/drɪl paɪp/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；which 引导定语从句，修饰 the mud，which 作 circulate 的宾语。\n**词组**：under control「处于控制之中」；by means of「通过，借助」。"
+   "explanation": "**重点单词**：mud：泥浆；circulate：使循环；under control：被控制住。\n**短语**：be under control = 得到控制；by means of = 借助于、用……办法。\n**语法**：must be under control 用情态动词 must 表必须，under control 介词短语作表语；which we circulate down the drill pipe 是限制性定语从句修饰 mud，down the drill pipe 是方向状语，说明泥浆往下走。\n**整句意思**：这种压力必须管得住，办法就是让泥浆顺着钻杆往下循环，用它把压力压住。"
   },
   {
    "en": "We endeavour to avoid the old, romantic idea of a gusher, which wastes oil and gas.",
    "zh": "我们尽量避免使用陈旧天真的喷井方法,那样会浪费石油和天然气。",
    "words": {
+    "endeavour": {
+     "zh": "力图、尽力（正式用语，endeavour to do 表示努力做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdevə/"
+    },
+    "avoid": {
+     "zh": "避免、避开（后接名词或动名词）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "romantic": {
+     "zh": "浪漫的、想入非非的（此指不切实际的天真想法）",
+     "pos": "adj.",
+     "ipa": "/rəʊˈmæntɪk/"
+    },
     "gusher": {
-     "zh": "喷油井",
+     "zh": "自喷井、喷井（石油猛烈喷出地面的油井）",
      "pos": "n.",
-     "ipa": "/ɡˈʌʃɚ/"
+     "ipa": "/ˈɡʌʃə/"
+    },
+    "waste": {
+     "zh": "浪费、白白损耗（第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/weɪsts/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 a gusher。\n**词组**：endeavour to do「努力做某事」。"
+   "explanation": "**重点单词**：endeavour：力图；avoid：避免；gusher：喷井；romantic：不切实际的。\n**短语**：endeavour to avoid = 尽力避免；the idea of a gusher = 喷井式的主意（让油自喷）。\n**语法**：endeavour to avoid 中不定式 to avoid 作宾语；which wastes oil and gas 是非限制性定语从句，which 指代 gusher 这种做法，逗号后的从句起补充说明作用。\n**课文背景**：早期钻井不控制压力，石油会猛烈喷出形成喷井，看似壮观，实际上既浪费石油和天然气又容易引发事故，现代钻井用泥浆控制压力，尽量避免这种情况。\n**整句意思**：我们尽力避免那种老一套、想得挺美的喷井做法，因为那样会把石油和天然气白白糟蹋掉。"
   },
   {
    "en": "We want it to stay down the hole until we can lead it off in a controlled manner.",
    "zh": "我们要让石油留在井下,直到我们能用一种有控制的方法把它引上来为止。",
-   "words": {},
-   "explanation": "**句型**：want sth to do 结构；until 引导时间状语从句。\n**词组**：lead off「引出」；in a... manner「以……的方式」。"
+   "words": {
+    "want": {
+     "zh": "想要、希望（表达主语的意愿要求）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "stay": {
+     "zh": "停留、留在（保持在原处不动）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "hole": {
+     "zh": "洞、孔（此指钻探石油时打出的井眼、井孔）",
+     "pos": "n.",
+     "ipa": "/həʊl/"
+    },
+    "until": {
+     "zh": "直到……为止（主句动作持续到从句发生时结束）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "lead": {
+     "zh": "引导、引领（lead it off 即把石油引出井外）",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "off": {
+     "zh": "离开、出（lead off 合起来表示“引出、引走”）",
+     "pos": "adv.",
+     "ipa": "/ɒf/"
+    },
+    "controlled": {
+     "zh": "受控制的、有节制的（control 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/kənˈtrəʊld/"
+    },
+    "manner": {
+     "zh": "方式、方法（in a ... manner 表示“以……的方式”）",
+     "pos": "n.",
+     "ipa": "/ˈmænə/"
+    }
+   },
+   "explanation": "**重点单词**：stay：留在原处；until：直到……为止；lead：引导、引出；manner：方式、方法。\n**短语**：down the hole = 在井下、沿井眼往下；lead it off = 把它引出来；in a controlled manner = 用一种受控制的方法。\n**语法**：want + 宾语 + to do 结构「want it to stay 想让它留在」，不定式作宾语补足语；until 引导时间状语从句，主句“留在井下”这一状态一直持续到“能把它引上来”为止；lead off 中的 off 为副词，代词 it 须置于动词与副词之间。\n**课文背景**：此句出自讲述石油钻探的课文。钻头钻到含油层后，不能让原油立即喷出，否则井压失控会造成井喷，所以要先把石油封在井眼下部，待准备工作就绪后再用可控的方式引出。\n**整句意思**：我们要先让石油一直待在井里，直到我们能够有控制地把它引上来为止。"
   }
  ]
 }

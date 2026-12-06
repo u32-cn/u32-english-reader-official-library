@@ -6,134 +6,366 @@
    "zh": "油煎鱼加炸土豆片一直是英国人喜爱的一道菜，但是随着海洋里的滥捕滥捞，鱼已经变得越来越昂贵。",
    "words": {
     "chips": {
-     "zh": "油煎土豆片",
+     "zh": "炸土豆片、薯条（英式英语常指油炸土豆，与鱼同炸食用）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/tʃɪps/"
+    },
+    "always": {
+     "zh": "一直、向来（表示状态从过去持续到现在）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "favourite": {
+     "zh": "最喜爱的、深受喜欢的（英式拼写，美式写作 favorite）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/"
+    },
+    "dish": {
+     "zh": "菜肴、一道菜（也指盘子，此处指一种食物）",
+     "pos": "n.",
+     "ipa": "/dɪʃ/"
+    },
+    "Britain": {
+     "zh": "英国、不列颠（专有名词，指英国这个国家）",
+     "pos": "n.",
+     "ipa": "/ˈbrɪtn/"
+    },
+    "as": {
+     "zh": "随着、由于（连词，引导时间/原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
     },
     "overfished": {
-     "zh": "过度捕捞",
+     "zh": "被过度捕捞、滥捕（overfish 的过去分词，前缀 over- 表示'过度'）",
      "pos": "v.",
-     "ipa": "/ˌoʊvərˈfɪʃt/"
+     "ipa": "/ˌəʊvəˈfɪʃt/"
+    },
+    "more and more": {
+     "zh": "越来越……（表示程度不断加深）",
+     "pos": "phr.",
+     "ipa": "/mɔː ənd mɔː/"
+    },
+    "expensive": {
+     "zh": "昂贵的、价格高的",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；as 引导状语从句「随着」，表伴随的变化。\n**语法**：Fish and chips 作为一道菜名视为单数，谓语用 has；have been overfished 现在完成时被动语态；has become 现在完成时。\n**词组**：more and more + 形容词「越来越……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **overfish** (v.) 过度捕捞\n- **oil rig** () 石油钻塔"
+   "explanation": "**重点单词**：favourite 最喜爱的；dish 菜肴；overfished 被过度捕捞；expensive 昂贵的。\n**短语**：fish and chips 油煎鱼加炸土豆片（英国传统美食）；more and more 越来越……。\n**语法**：fish and chips 指一道菜，整体看待故用单数动词 has；has always been 是现在完成时，表示'一直以来都是'；as 引导状语从句，表示'随着/由于'；oceans have been overfished 是现在完成时的被动语态；become more and more expensive 表示程度递增。\n**课文背景**：炸鱼薯条是英国最具代表性的国民小吃，传统上用报纸包着趁热吃。\n**整句意思**：炸鱼配薯条向来是英国人的心头好，可这些年海洋被捞得太狠，鱼价也就一路看涨了。"
   },
   {
    "en": "So it comes as a surprise to learn that giant fish are terrifying divers on North Sea oil rigs.",
    "zh": "因此，听说北海石油钻井平台上的潜水员受到巨型鱼类的恐吓，确实很让人吃惊。",
    "words": {
+    "so": {
+     "zh": "因此、所以（承接上文的推断）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "surprise": {
+     "zh": "意外之事、令人吃惊的事（指听到消息后的惊讶）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
     "giant": {
-     "zh": "巨大的",
+     "zh": "巨大的、特大的（形容体型远超寻常）",
      "pos": "adj.",
      "ipa": "/ˈdʒaɪənt/"
     },
     "terrifying": {
-     "zh": "吓，使恐怖",
+     "zh": "恐吓、使惊恐（terrify 的现在分词，此句表示大鱼正在吓唬潜水员）",
      "pos": "v.",
-     "ipa": "/ˈtɛɹəfˌaɪ/"
+     "ipa": "/ˈterɪfaɪɪŋ/"
     },
     "divers": {
-     "zh": "潜水员",
+     "zh": "潜水员（diver 的复数，指从事水下作业的人）",
      "pos": "n.",
-     "ipa": "/ˈdaɪvɚ/"
+     "ipa": "/ˈdaɪvəz/"
+    },
+    "oil rigs": {
+     "zh": "石油钻井平台（海上采油的大型钢架装置）",
+     "pos": "n.",
+     "ipa": "/ˈɔɪl rɪɡz/"
+    },
+    "North Sea": {
+     "zh": "北海（英国与欧洲大陆之间的海域，盛产石油天然气）",
+     "pos": "n.",
+     "ipa": "/ˌnɔːθ ˈsiː/"
+    },
+    "learn": {
+     "zh": "获悉、得知（此指听说某个消息，而非学习）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 to learn...；that 引导宾语从句，作 learn 的宾语。\n**语法**：are terrifying 现在进行时，表示正在发生。\n**词组**：come as a surprise「令人吃惊」。"
+   "explanation": "**重点单词**：giant 巨大的；terrifying 恐吓；divers 潜水员；surprise 吃惊的事。\n**短语**：come as a surprise to sb 令某人感到意外；oil rigs 石油钻井平台；the North Sea 北海。\n**语法**：it 是形式主语，真正的主语是 to learn that...；that 引导宾语从句，作 learn 的宾语；are terrifying 是现在进行时，表示大鱼正在恐吓潜水员。\n**整句意思**：所以，一听说北海钻井平台上的潜水员正被大鱼吓唬，人们难免觉得意外。"
   },
   {
    "en": "Oil rigs have to be repaired frequently and divers, who often have to work in darkness a hundred feet under water, have been frightened out of their wits by giant fish bumping into them as they work.",
    "zh": "钻井平台需要经常修理，潜水员常常要在水面100英尺以下摸黑工作，他们曾在工作时被撞到他们身上的大鱼吓得惊惶失措。",
    "words": {
-    "divers": {
-     "zh": "潜水员",
+    "repaired": {
+     "zh": "修理、检修（repair 的过去分词，指平台需定期维护）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeəd/"
+    },
+    "frequently": {
+     "zh": "经常、频繁地（频率很高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈfriːkwəntli/"
+    },
+    "darkness": {
+     "zh": "黑暗、无光的环境（-ness 为名词后缀）",
      "pos": "n.",
-     "ipa": "/ˈdaɪvɚ/"
+     "ipa": "/ˈdɑːknəs/"
+    },
+    "who": {
+     "zh": "他们（关系代词，引导非限定性定语从句，补充说明潜水员）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "have to": {
+     "zh": "不得不、必须（表示客观条件所迫）",
+     "pos": "phr.",
+     "ipa": "/hæv tə/"
+    },
+    "frightened": {
+     "zh": "使惊恐、吓坏（frighten 的过去分词，此处表'被吓得'）",
+     "pos": "v.",
+     "ipa": "/ˈfraɪtnd/"
     },
     "wits": {
-     "zh": "（复数）理智，头脑",
+     "zh": "头脑、理智（wit 的复数，常用于吓得失去理智的说法）",
      "pos": "n.",
-     "ipa": "/ˈwɪt/"
+     "ipa": "/wɪts/"
     },
-    "giant": {
-     "zh": "巨大的",
-     "pos": "adj.",
-     "ipa": "/ˈdʒaɪənt/"
+    "bumping": {
+     "zh": "碰撞、撞上（bump 的现在分词，bump into sb 撞到某人身上）",
+     "pos": "v.",
+     "ipa": "/ˈbʌmpɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；who 引导非限制性定语从句，修饰 divers；bumping into them 为现在分词短语作后置定语，修饰 giant fish；as 引导时间状语从句。\n**语法**：have to be repaired 被动语态「不得不被修理」；have been frightened 现在完成时被动语态。\n**词组**：frighten sb. out of their wits「把某人吓得魂飞魄散」；bump into「撞上」。"
+   "explanation": "**重点单词**：repaired 修理；darkness 黑暗；frightened 吓坏；wits 理智。\n**短语**：have to do sth 不得不做某事；frighten sb out of their wits 把某人吓得魂不附体；bump into 撞上、碰到；a hundred feet under water 水下100英尺处。\n**语法**：have to be repaired 是'have to + 被动语态'，指平台必须被检修；who often have to work in darkness... 是用逗号隔开的非限定性定语从句，补充说明 divers；have been frightened 是现在完成时被动语态；bumping into them 是现在分词短语作后置定语，修饰 giant fish，即'正撞向他们的大鱼'。\n**整句意思**：钻井平台得经常检修，潜水员们常常要在水下100英尺的黑暗里干活，工作时还被撞过来的大鱼吓得魂飞魄散。"
   },
   {
    "en": "Now they have had special cages made to protect them from these monsters.",
    "zh": "现在他们有了特制的笼子，用来保护他们免受大鱼的侵袭。",
    "words": {
+    "special": {
+     "zh": "特制的、专门的（为特定目的专门做的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
     "cages": {
-     "zh": "笼",
+     "zh": "笼子、罩笼（cage 的复数，此处指保护潜水员的铁笼）",
      "pos": "n.",
-     "ipa": "/ˈkeɪdʒ/"
+     "ipa": "/ˈkeɪdʒɪz/"
+    },
+    "had": {
+     "zh": "有、使（have 的过去分词，此处构成'请人做好某物'的结构）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "made": {
+     "zh": "制作、做（make 的过去分词，笼子是请别人做出来的）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "protect": {
+     "zh": "保护、防护（常与 from 连用）",
+     "pos": "v.",
+     "ipa": "/prəˈtekt/"
+    },
+    "them": {
+     "zh": "他们（宾格代词，指潜水员们）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "monsters": {
+     "zh": "怪物、庞然大物（此处戏称那些体型吓人的大鱼）",
+     "pos": "n.",
+     "ipa": "/ˈmɒnstəz/"
     }
    },
-   "explanation": "**句型**：have + 宾语 + 过去分词「请人做好某事」，made 作宾语补足语；to protect... 不定式表目的。\n**词组**：protect... from...「保护……免受……」。"
+   "explanation": "**重点单词**：special 特制的；cages 笼子；protect 保护；monsters 怪物。\n**短语**：protect...from... 保护……免受……的伤害；have sth done 请人做某事。\n**语法**：have had special cages made 是 have sth done 结构，过去分词 made 作宾语补足语，表示笼子是请他人造好的，并非潜水员自己动手；to protect... 是不定式短语作目的状语，说明造笼子的用途。\n**课文背景**：潜水员在水下作业时会被撞过来的大鱼惊吓，于是钻进特制铁笼里工作，这种笼子类似鲨鱼笼，能把人与大鱼隔开。\n**整句意思**：现在他们已经请人做好了特制的笼子，好保护自己不被这些大家伙袭击。"
   },
   {
    "en": "The fish are not sharks or killer whales, but favourite eating varieties like cod and skate which grow to unnatural sizes, sometimes as much as twelve feet in length.",
    "zh": "这些鱼并不是鲨鱼或逆戟鲸，而是深受人们喜爱的食用鱼品种，如鳕鱼和鳐鱼，只不过它们长得出奇地大，有时长达12英尺。",
    "words": {
     "sharks": {
-     "zh": "鲨鱼",
+     "zh": "鲨鱼（shark 的复数，海洋中的凶猛鱼类）",
      "pos": "n.",
-     "ipa": "/ˈʃɑɹk/"
+     "ipa": "/ʃɑːks/"
     },
-    "whales": {
-     "zh": "鲸",
+    "killer whales": {
+     "zh": "虎鲸、逆戟鲸（性情凶猛的大型鲸类）",
      "pos": "n.",
-     "ipa": "/ˈweɪl/"
+     "ipa": "/ˈkɪlə weɪlz/"
     },
     "varieties": {
-     "zh": "品种",
+     "zh": "品种、种类（variety 的复数，指食用鱼的品种）",
      "pos": "n.",
-     "ipa": "/vɚˈaɪəti/"
+     "ipa": "/vəˈraɪətiz/"
     },
     "cod": {
-     "zh": "鳕",
+     "zh": "鳕鱼（英国人最常吃的海鱼之一，炸鱼薯条多用它）",
      "pos": "n.",
-     "ipa": "/ˈkɑd/"
+     "ipa": "/kɒd/"
     },
     "skate": {
-     "zh": "鳐",
+     "zh": "鳐鱼（身体扁平、呈翼状的食用鱼）",
      "pos": "n.",
-     "ipa": "/ˈskeɪt/"
+     "ipa": "/skeɪt/"
+    },
+    "grow": {
+     "zh": "生长、长大（此指鱼长到很大的体型）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊ/"
+    },
+    "unnatural": {
+     "zh": "反常的、出奇的（前缀 un- 表否定，指大得不正常）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈnætʃrəl/"
+    },
+    "as much as": {
+     "zh": "多达、足有（强调数量或程度之大）",
+     "pos": "phr.",
+     "ipa": "/æz mʌtʃ æz/"
+    },
+    "in length": {
+     "zh": "在长度上、长度达（用于说明体长）",
+     "pos": "phr.",
+     "ipa": "/ɪn leŋθ/"
     }
    },
-   "explanation": "**句型**：not... but...「不是……而是……」；which 引导定语从句，修饰 varieties。\n**语法**：主语 The fish 为复数，系动词用 are；grow to...「长到……」。\n**词组**：as much as「多达」；in length「在长度上」。"
+   "explanation": "**重点单词**：varieties 品种；cod 鳕鱼；skate 鳐鱼；unnatural 大得反常的。\n**短语**：not...but... 不是……而是……；as much as 多达、足有；in length 在长度上。\n**语法**：not sharks or killer whales, but... 用 not...but... 结构否定前者、肯定后者；which grow to unnatural sizes 是定语从句，修饰 cod and skate；sometimes as much as twelve feet in length 补充说明这些鱼能长到什么程度。\n**整句意思**：这些鱼可不是鲨鱼、虎鲸那样的猛兽，而是鳕鱼、鳐鱼这类人们爱吃的鱼，只是长得离谱地大，有的足有12英尺长。"
   },
   {
    "en": "Three factors have caused these fish to grow so large: warm water round that hot oil pipes under sea; plentiful supply of food thrown overboard by that crews on that rigs; total absence of fishing boats around that oil rigs.",
    "zh": "这些鱼能长得这么大是由3个因素造成的：海底热的了输油管道附近的温暖的海水；钻井平台工作人员抛到海里充足的食物；钻井平台周围根本没有捕鱼船只。",
    "words": {
     "factors": {
-     "zh": "因素",
+     "zh": "因素、要素（factor 的复数，指造成结果的原因）",
      "pos": "n.",
-     "ipa": "/ˈfæktɚ/"
+     "ipa": "/ˈfæktəz/"
+    },
+    "caused": {
+     "zh": "引起、造成（cause 的过去分词，cause sth to do 使某物如何）",
+     "pos": "v.",
+     "ipa": "/kɔːzd/"
+    },
+    "round": {
+     "zh": "在……周围、围绕（英式常用介词，相当于 around）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
+    "plentiful": {
+     "zh": "丰富的、充足的（指数量很多、供应不断）",
+     "pos": "adj.",
+     "ipa": "/ˈplentɪfl/"
+    },
+    "supply": {
+     "zh": "供应、供给（此指食物的供应量）",
+     "pos": "n.",
+     "ipa": "/səˈplaɪ/"
+    },
+    "overboard": {
+     "zh": "越过船舷、向船外（throw...overboard 把……抛入海中）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊvəbɔːd/"
+    },
+    "total": {
+     "zh": "完全的、彻底的（强调程度，一点也没有）",
+     "pos": "adj.",
+     "ipa": "/ˈtəʊtl/"
+    },
+    "absence": {
+     "zh": "缺乏、不存在（absent 的名词形式，指渔船完全不来）",
+     "pos": "n.",
+     "ipa": "/ˈæbsəns/"
     },
     "crews": {
-     "zh": "全体工作人员",
+     "zh": "全体工作人员、船员（crew 的复数形式，此指平台上的工人）",
      "pos": "n.",
-     "ipa": "/ˈkɹu/"
+     "ipa": "/kruːz/"
     }
    },
-   "explanation": "**句型**：冒号后三个名词短语并列，解释 Three factors 的具体内容；thrown overboard 为过去分词短语作后置定语，修饰 food。\n**语法**：have caused 现在完成时。\n**词组**：cause sb./sth. to do sth.「导致……」；a (plentiful) supply of「……的（充足）供应」；absence of「没有、缺乏……」。"
+   "explanation": "**重点单词**：factors 因素；plentiful 丰富的；overboard 向船外；absence 缺乏、没有。\n**短语**：cause sb/sth to do 使……变得……；throw...overboard 把……抛出船外；total absence 完全没有。\n**语法**：句子主干为 Three factors have caused these fish to grow so large，cause...to do 表示'使……如何'；冒号后是三个并列名词短语，逐项解释这三个因素：温暖的海水、充足的食物、没有捕鱼船；thrown overboard 是过去分词短语作后置定语，修饰 food，指被抛进海里的食物。\n**整句意思**：让这些鱼长这么大个儿的原因有三个：海底热油管周围水温高、平台工人往海里倒的食物多、附近又完全没有渔船来捕捞。"
   },
   {
    "en": "As a result, fish just eat and eat and grow and grow in that lovely warm water.",
    "zh": "结果是，这些鱼就在可爱的温暖的水流中吃呀吃，长呀长。",
-   "words": {},
-   "explanation": "**句型**：eat and eat、grow and grow 动词重复，强调动作持续不断。\n**语法**：一般现在时，表示习惯性、反复发生的动作。\n**词组**：as a result「结果、因此」。"
+   "words": {
+    "as a result": {
+     "zh": "结果是、因此（引出前述原因所产生的结果）",
+     "pos": "phr.",
+     "ipa": "/əz ə rɪˈzʌlt/"
+    },
+    "fish": {
+     "zh": "鱼（集合名词，单复数同形，泛指这些鱼）",
+     "pos": "n.",
+     "ipa": "/fɪʃ/"
+    },
+    "just": {
+     "zh": "只管、只顾（强调鱼只顾着做这件事）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "eat": {
+     "zh": "吃（动词原形，与 grow 重复连用表持续动作）",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "grow": {
+     "zh": "生长、长大（指不断变大变肥）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊ/"
+    },
+    "that": {
+     "zh": "那、那个（指示词，特指那片水域）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "lovely": {
+     "zh": "可爱的、宜人的（令人感觉舒适美好）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
+    "warm": {
+     "zh": "温暖的（水温适宜）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "water": {
+     "zh": "水、水域（此指温暖的水流、海域）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
+    }
+   },
+   "explanation": "**重点单词**：as a result：结果是；grow：生长、长大；lovely：可爱的、宜人的；warm：温暖的。\n**短语**：as a result = 结果、因此；eat and eat and grow and grow = 吃呀吃、长呀长（动词重复表持续）；in that lovely warm water = 在那片温暖宜人的水中。\n**语法**：一般现在时描述反复发生的常态动作；eat and eat / grow and grow 属动词重叠结构，表示动作接连不断地进行，生动刻画出鱼不停地吃、不停地长的画面。\n**整句意思**：这样一来，鱼儿就在那片暖洋洋、舒舒服服的水里一个劲儿地吃呀吃、长呀长。"
   },
   {
    "en": "Who eats who?",
    "zh": "究竟谁吃谁呢？",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句，第一个 who 作主语，第二个 who 作宾语；宾格正式写法为 whom，口语中常用 who 代替。\n**语法**：who 作主语视为单数，动词用 eats。"
+   "words": {
+    "who": {
+     "zh": "谁（疑问代词，主格，此句中既可指吃的一方也可指被吃的一方）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "eats": {
+     "zh": "吃（eat 的第三人称单数形式，疑问词 who 视作单数）",
+     "pos": "v.",
+     "ipa": "/iːts/"
+    },
+    "who eats who": {
+     "zh": "谁吃谁（口语俏皮说法，规范语法应为 who eats whom）",
+     "pos": "phr.",
+     "ipa": "/huː iːts huː/"
+    }
+   },
+   "explanation": "**重点单词**：who：谁；eats：吃（eat 的三单形式）。\n**语法**：who 作主语提问，严格语法中作宾语应用宾格 whom，但口语里常用 who 代替，Who eats who 正是这种随意的口语表达；eats 加 -s 是因为疑问词 who 被视作第三人称单数。\n**课文背景**：前文说鱼在温暖水域里食物充足、吃个不停长得肥大，此句顺势反问“谁吃谁”，暗指海洋食物链“大鱼吃小鱼”，也幽默地暗示：究竟是人类吃鱼，还是轮到鱼来“吃”我们？\n**整句意思**：说到底，究竟是谁把谁端上餐桌呢？"
   }
  ]
 }

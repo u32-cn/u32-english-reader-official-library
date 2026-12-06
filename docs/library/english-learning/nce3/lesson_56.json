@@ -5,380 +5,1353 @@
    "en": "The river which forms the eastern boundary of our farm has always played an important part in our lives.",
    "zh": "形成我们农场东部边界的一条河流一直在我们生活中发挥着重要作用。",
    "words": {
-    "boundary": {
-     "zh": "界线；边界",
+    "river": {
+     "zh": "河流（本文中作者一家对其充满感情）",
      "pos": "n.",
-     "ipa": "/ˈbaʊndɚi/"
+     "ipa": "/ˈrɪvə(r)/"
+    },
+    "which": {
+     "zh": "……的那个（关系代词，引导定语从句，指代 river）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "forms": {
+     "zh": "形成、构成（form 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/fɔːmz/"
+    },
+    "eastern": {
+     "zh": "东部的、东方的（east 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ˈiːstən/"
+    },
+    "boundary": {
+     "zh": "边界、分界线（指地块之间的界线）",
+     "pos": "n.",
+     "ipa": "/ˈbaʊndri/"
+    },
+    "farm": {
+     "zh": "农场（种植庄稼、饲养牲畜的土地）",
+     "pos": "n.",
+     "ipa": "/fɑːm/"
+    },
+    "always": {
+     "zh": "一直、总是（常与完成时连用，强调持续）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "played": {
+     "zh": "扮演、起（作用）（play 的过去分词）",
+     "pos": "v.",
+     "ipa": "/pleɪd/"
+    },
+    "lives": {
+     "zh": "生活（life 的复数，指日常生活）",
+     "pos": "n.",
+     "ipa": "/laɪvz/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 river；主句用现在完成时 has played，与 always 连用。\n**词组**：play an important part in「在……中起重要作用」；form the boundary of「构成……的边界」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **crown** (v.) 给……戴花环\n- **holly** (n.) 一种冬青植物"
+   "explanation": "**重点单词**：boundary 边界；forms 形成；played 起（作用）；lives 生活（life 的复数）。\n**短语**：play an important part in = 在……中起重要作用；the eastern boundary of our farm = 我们农场的东部边界。\n**语法**：which forms the eastern boundary of our farm 是定语从句，修饰先行词 the river；主句谓语 has always played 是现在完成时，always 与完成时连用表示从过去一直持续到现在。\n**整句意思**：有一条河构成了我们农场的东边界，长期以来它在我们生活中扮演着重要角色。"
   },
   {
    "en": "Without it we could not make a living.",
    "zh": "要是没有这条河，我们就无法生存下去。",
-   "words": {},
-   "explanation": "**句型**：介词短语 Without it 置于句首，表示假设条件，主句用 could not。\n**词组**：make a living「谋生」。"
+   "words": {
+    "without": {
+     "zh": "没有、缺乏（本句中暗含假设条件）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的河流）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "could": {
+     "zh": "能、可以（can 的过去式，此处表虚拟假设）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "make": {
+     "zh": "做、谋（生）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "living": {
+     "zh": "生计、谋生（make a living 固定搭配）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：without 没有；could 能（can 的过去式）；living 生计。\n**短语**：make a living = 谋生、维持生活；without it = 要是没有它。\n**语法**：without it 是介词短语表示含蓄条件，相当于 if we didn't have it；could not 表示虚拟语气，是与事实相反的假设（事实上有这条河，所以才能生活）。\n**整句意思**：如果缺了这条河，我们一家人就没法过日子了。"
   },
   {
    "en": "There is only enough spring water to supply the needs of the houses, so we have to pump from the river for farm use.",
    "zh": "泉水只能满足家庭生活用水，因此我们必须从河里抽水以用于农业生产。",
    "words": {
-    "pump": {
-     "zh": "用泵抽",
+    "enough": {
+     "zh": "足够的（修饰名词时可前可后）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "spring": {
+     "zh": "泉、泉水（地下涌出的天然水源）",
+     "pos": "n.",
+     "ipa": "/sprɪŋ/"
+    },
+    "supply": {
+     "zh": "供给、满足（需求）",
      "pos": "v.",
-     "ipa": "/ˈpʌmp/"
+     "ipa": "/səˈplaɪ/"
+    },
+    "needs": {
+     "zh": "需求、需要（need 的复数，指日常所需）",
+     "pos": "n.",
+     "ipa": "/niːdz/"
+    },
+    "houses": {
+     "zh": "住宅、房屋（house 的复数，此处指家中生活）",
+     "pos": "n.",
+     "ipa": "/ˈhaʊzɪz/"
+    },
+    "pump": {
+     "zh": "抽水、用泵抽吸（把水从低处抽上来）",
+     "pos": "v.",
+     "ipa": "/pʌmp/"
+    },
+    "use": {
+     "zh": "使用、用途（名词，读 /juːs/，动词读 /juːz/）",
+     "pos": "n.",
+     "ipa": "/juːs/"
     }
    },
-   "explanation": "**句型**：there be 句型；不定式 to supply... 作 water 的后置定语；so 引导结果状语从句。\n**词组**：enough...to do「足够的……来做」；supply the needs of「满足……的需要」；pump from「从……抽水」。"
+   "explanation": "**重点单词**：spring 泉；supply 供给；pump 抽（水）；enough 足够的。\n**短语**：supply the needs of = 满足……的需求；have to = 不得不、必须；for farm use = 供农场使用。\n**语法**：There is only enough spring water... 是 there be 句型；不定式 to supply the needs of the houses 作后置定语修饰 water；so 引导结果状语从句；have to pump 表示客观条件要求的\"必须\"。\n**整句意思**：泉水只够家里日常用，农场上要用水，就得从河里抽。"
   },
   {
    "en": "We tell the river all our secrets.",
    "zh": "我们向那条河倾诉我们的秘密。",
-   "words": {},
-   "explanation": "**句型**：tell + 间接宾语 + 直接宾语，双宾语结构。\n**词组**：tell sb sth「告诉某人某事」。"
+   "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wi/"
+    },
+    "tell": {
+     "zh": "告诉、讲述（常接双宾语）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "river": {
+     "zh": "河（此处被拟人化，当作倾诉对象）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə(r)/"
+    },
+    "all": {
+     "zh": "全部的、所有的（强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "secrets": {
+     "zh": "秘密、心事（secret 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrɪts/"
+    }
+   },
+   "explanation": "**重点单词**：tell 告诉；secrets 秘密；all 所有的。\n**短语**：tell sb. sth. = 告诉某人某事（双宾语结构）。\n**语法**：the river 是间接宾语，all our secrets 是直接宾语，构成\"动词+间接宾语+直接宾语\"的双宾语结构；river 本是无生命之物，这里被拟人化，当作可以倾诉心事的对象。\n**整句意思**：我们连心里的秘密都会向这条河倾诉。"
   },
   {
    "en": "We know instinctively, just as beekeepers with their bees, that misfortune might overtake us if the important events of our lives were not related to it.",
    "zh": "我们本能地懂得，就像养蜂人和他的蜜蜂蜜蜂那样，要是我们不把生活中的重大的事件告诉那条河，就可能大祸临头。",
    "words": {
-    "overtake": {
-     "zh": "突然降临",
+    "instinctively": {
+     "zh": "本能地、直觉地（不经思考自然就知道）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈstɪŋktɪvli/"
+    },
+    "beekeepers": {
+     "zh": "养蜂人（beekeeper 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbiːkiːpəz/"
+    },
+    "bees": {
+     "zh": "蜜蜂（bee 的复数）",
+     "pos": "n.",
+     "ipa": "/biːz/"
+    },
+    "misfortune": {
+     "zh": "不幸、灾祸（mis- 前缀表\"坏\"，与 fortune 相对）",
+     "pos": "n.",
+     "ipa": "/mɪsˈfɔːtʃuːn/"
+    },
+    "might": {
+     "zh": "可能、也许（may 的过去式，语气较委婉）",
      "pos": "v.",
-     "ipa": "/ˈoʊvɚtˌeɪk/"
+     "ipa": "/maɪt/"
+    },
+    "overtake": {
+     "zh": "突然降临、袭击（原义\"赶上、超过\"，此指灾祸临头）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈteɪk/"
+    },
+    "events": {
+     "zh": "事件、大事（event 的复数）",
+     "pos": "n.",
+     "ipa": "/ɪˈvents/"
+    },
+    "related": {
+     "zh": "讲述、告知（relate 的过去式，此为被动用法）",
+     "pos": "v.",
+     "ipa": "/rɪˈleɪtɪd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；从句内 if 引导虚拟条件句（were not related），主句用 might；just as beekeepers with their bees 为省略的比较插入语。\n**词组**：overtake sb「（不幸）降临到某人头上」；relate sth to sb「把某事讲给某人听」。"
+   "explanation": "**重点单词**：instinctively 本能地；misfortune 灾祸；overtake（灾祸）突然降临；related 讲述（relate 的过去式）。\n**短语**：just as = 正如、就像……一样；be related to = 与……相关，此处 relate sth. to sb. 意为\"把某事讲给某人听\"。\n**语法**：that misfortune might overtake us... 是 that 引导的宾语从句，作 know 的宾语；if 从句用一般过去时 were not related，表示与现在事实相反的虚拟语气；just as beekeepers with their bees 是比较状语，插入主句之中。\n**课文背景**：西方养蜂人有个古老习俗——必须把家中发生的大事告诉蜜蜂，否则蜜蜂会飞走或死去；作者借此类比：河也像蜜蜂一样，得把家里的大事\"告知\"它。\n**整句意思**：我们凭直觉就明白，就像养蜂人要把大事告诉蜜蜂那样，生活中的大事要是不说给这条河听，倒霉事可能就会找上门来。"
   },
   {
    "en": "We have special river birthday parties in the summer.",
    "zh": "夏天，我们为这条河举办特殊的生日宴会。",
-   "words": {},
-   "explanation": "**句型**：简单句。\n**词组**：birthday party「生日宴会」；in the summer「在夏天」。"
+   "words": {
+    "special": {
+     "zh": "特殊的、特别的（与众不同、特意举办的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
+    "river": {
+     "zh": "河（此处作名词定语，修饰 birthday parties）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə(r)/"
+    },
+    "birthday": {
+     "zh": "生日（出生纪念日）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːθdeɪ/"
+    },
+    "parties": {
+     "zh": "聚会、宴会（party 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːtiz/"
+    },
+    "summer": {
+     "zh": "夏天、夏季",
+     "pos": "n.",
+     "ipa": "/ˈsʌmə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：special 特殊的；birthday 生日；parties 聚会、宴会。\n**短语**：river birthday parties = 为河庆生的聚会；in the summer = 在夏天（季节前用 in）。\n**语法**：river 是名词作定语，修饰 birthday parties，说明聚会是为这条河庆生；谓语 have 表示\"举办\"。\n**课文背景**：作者一家把这条河当作家庭的一员来看待，甚至夏天还为它举办生日聚会，可见他们对河的感情之深。\n**整句意思**：每年夏天，我们还会专门为这条河开生日派对呢。"
   },
   {
    "en": "Sometimes we go upstream to a favourite backwater, sometimes we have our party at the boat-house, which a predecessor of ours at the farm built in the meadow hard by the deepest pool for swimming and diving.",
    "zh": "有时，我们溯流而上来到我们喜爱的回水河汊举办；有时在船坞举办。",
    "words": {
+    "sometimes": {
+     "zh": "有时、偶尔（表示动作不时发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "upstream": {
+     "zh": "向上游、溯流（朝河流上游方向去）",
+     "pos": "adv.",
+     "ipa": "/ˌʌpˈstriːm/"
+    },
+    "favourite": {
+     "zh": "特别喜爱的、心爱的（英式拼写，美式作 favorite）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/"
+    },
     "backwater": {
-     "zh": "回水河汊",
+     "zh": "回水、河汊（与主流隔开、水流缓慢平静的水湾）",
      "pos": "n.",
-     "ipa": "/ˈbækwˌɔtɚ/"
+     "ipa": "/ˈbækwɔːtə(r)/"
+    },
+    "party": {
+     "zh": "聚会、庆祝会（生日聚会等庆祝活动）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
+    },
+    "boat-house": {
+     "zh": "船坞、船库（建在水边存放船只的小屋）",
+     "pos": "n.",
+     "ipa": "/ˈbəʊthaʊs/"
     },
     "predecessor": {
-     "zh": "前任，前辈",
+     "zh": "前辈、前任（此前在同一地方生活的人）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛdəsˌɛsɚ/"
+     "ipa": "/ˈpriːdɪsesə(r)/"
     },
-    "meadow": {
-     "zh": "草地，草场",
-     "pos": "n.",
-     "ipa": "/ˈmɛdˌoʊ/"
+    "ours": {
+     "zh": "我们的（名词性物主代词，a predecessor of ours 即「我们的一位前辈」）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "hard by": {
+     "zh": "紧挨着、就在……旁边（书面语，hard 此处意为「紧紧地」）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːd ˈbaɪ/"
     }
    },
-   "explanation": "**句型**：sometimes..., sometimes...「有时……有时……」并列结构；which 引导非限制性定语从句修饰 boat-house。\n**词组**：go upstream「溯流而上」；a predecessor of ours「我们的一位前辈」，of + 名词性物主代词；hard by「紧挨着」。"
+   "explanation": "**重点单词**：upstream 溯流而上；backwater 回水河汊；predecessor 前辈；hard by 紧挨着。\n**短语**：go upstream = 逆流而上；a predecessor of ours = 我们的一位前辈（of ours 表示「我们之中的」）；at the boat-house = 在船坞里。\n**语法**：which 引导非限制性定语从句，修饰 the boat-house，交代船坞的来历；which 在从句中作 built 的宾语；hard by the deepest pool 说明草地的位置，for swimming and diving 点明深水池的专门用途。\n**课文背景**：作者一家住在英国河畔的农场里，生日聚会多在水边举行，船坞是农场早先的住户留下的。\n**整句意思**：有时我们逆流而上，到心爱的平静河湾去办聚会；有时就在船坞里办，那船坞是农场先前住户盖的，位置紧挨着供游泳跳水的深水潭。"
   },
   {
    "en": "Which a predecessor of ours at the farm built in the meadow hard by the deepest pool for swimming and diving.",
    "zh": "那船坞是农场一位前辈在一块草地上盖的，草地紧挨着一个专供游泳、跳水的深水池。",
    "words": {
+    "which": {
+     "zh": "那个、它（指代上句的 the boat-house，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "predecessor": {
-     "zh": "前任，前辈",
+     "zh": "前辈、前任（早先住在农场的人）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛdəsˌɛsɚ/"
+     "ipa": "/ˈpriːdɪsesə(r)/"
+    },
+    "ours": {
+     "zh": "我们的（of ours 表示「我们之中的/我们的」）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "farm": {
+     "zh": "农场、农庄（务农的田庄）",
+     "pos": "n.",
+     "ipa": "/fɑːm/"
+    },
+    "built": {
+     "zh": "建造、盖（build 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
     },
     "meadow": {
-     "zh": "草地，草场",
+     "zh": "草地、草场（长满青草的平地）",
      "pos": "n.",
-     "ipa": "/ˈmɛdˌoʊ/"
+     "ipa": "/ˈmedəʊ/"
+    },
+    "hard by": {
+     "zh": "紧挨着、紧靠（文学化说法）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːd ˈbaɪ/"
+    },
+    "pool": {
+     "zh": "水潭、水池（此处指供游泳的深水潭）",
+     "pos": "n.",
+     "ipa": "/puːl/"
+    },
+    "diving": {
+     "zh": "跳水（头朝下跃入水中）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪvɪŋ/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句（补充说明 boat-house），which 在从句中作 built 的宾语。\n**词组**：a predecessor of ours「我们的一位前辈」；hard by「紧挨着」；for swimming and diving「供游泳和跳水用」。"
+   "explanation": "**重点单词**：predecessor 前辈；meadow 草地；hard by 紧挨着；pool 水潭。\n**短语**：a predecessor of ours = 我们农场的一位前辈；hard by the deepest pool = 紧挨着最深的水潭；for swimming and diving = 供游泳跳水之用。\n**语法**：本句是承接上句的定语从句片段，which 指代 the boat-house 并作 built 的宾语，补全即 The boat-house was built...；in the meadow 作地点状语，hard by the deepest pool 进一步限定草地的位置。\n**整句意思**：那个船坞是我们农场早先的一位住户盖起来的，就盖在紧挨着游泳跳水深水潭的那片草地上。"
   },
   {
    "en": "In a heat wave we choose a midnight birthday party and that is the most exciting of all.",
    "zh": "天气炎热时，我们便选择在半夜举办生日聚会，这种聚会是最令人激动的。",
-   "words": {},
-   "explanation": "**句型**：and 连接并列分句；that 指代前文的 midnight birthday party。\n**词组**：in a heat wave「在热浪期间」；the most exciting of all「其中最令人激动的」。"
+   "words": {
+    "heat wave": {
+     "zh": "热浪、持续酷热天气（一段异常炎热的时期）",
+     "pos": "phr.",
+     "ipa": "/ˈhiːt ˌweɪv/"
+    },
+    "choose": {
+     "zh": "选择、挑选（决定采用某种方式）",
+     "pos": "v.",
+     "ipa": "/tʃuːz/"
+    },
+    "midnight": {
+     "zh": "午夜、半夜（夜里十二点前后）",
+     "pos": "n.",
+     "ipa": "/ˈmɪdnaɪt/"
+    },
+    "birthday": {
+     "zh": "生日（出生纪念日）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːθdeɪ/"
+    },
+    "exciting": {
+     "zh": "令人兴奋的、刺激的（使人激动的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪŋ/"
+    },
+    "most": {
+     "zh": "最（与多音节形容词构成最高级，the most exciting 最令人兴奋的）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "of all": {
+     "zh": "在所有之中（与最高级连用，表比较范围）",
+     "pos": "phr.",
+     "ipa": "/əv ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：heat wave 热浪；choose 选择；midnight 午夜；exciting 令人兴奋的。\n**短语**：in a heat wave = 热浪袭来时；a midnight birthday party = 午夜生日聚会；of all = 在所有之中。\n**语法**：and 连接前后两个并列分句；the most exciting 是形容词最高级（most + 多音节形容词 exciting），of all 点明比较范围「在一切聚会之中」；that 指代「午夜办生日聚会」这件事。\n**整句意思**：碰上酷热难耐的天气，我们就干脆把生日聚会放到半夜来办，这种聚会反而是最刺激、最让人兴奋的。"
   },
   {
    "en": "We welcome the seasons by the riverside, crowing the youngest girl with flowers in the spring, holding a summer festival on Midsummer Eve, giving thanks for the harvest in the autumn, and throwing a holy wreath into the current in the winter.",
    "zh": "我们在河边迎接一年四季。",
    "words": {
-    "wreath": {
-     "zh": "花环",
+    "welcome": {
+     "zh": "迎接、欢迎（欣然迎接某事物的到来）",
+     "pos": "v.",
+     "ipa": "/ˈwelkəm/"
+    },
+    "riverside": {
+     "zh": "河边、河畔（河的岸边）",
      "pos": "n.",
-     "ipa": "/ˈɹiθ/"
+     "ipa": "/ˈrɪvəsaɪd/"
+    },
+    "crowing": {
+     "zh": "给……戴上花冠（此处作 crown「加冕、戴花冠」之意理解，指用鲜花为姑娘加冕）",
+     "pos": "v.",
+     "ipa": "/ˈkrəʊɪŋ/"
+    },
+    "midsummer eve": {
+     "zh": "仲夏前夜（6月23日晚，欧洲传统节庆之夜）",
+     "pos": "n.",
+     "ipa": "/ˌmɪdˌsʌmə ˈiːv/"
+    },
+    "harvest": {
+     "zh": "收成、收获（庄稼的收割所得）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːvɪst/"
+    },
+    "holy": {
+     "zh": "神圣的、圣洁的（带有庄重虔诚意味）",
+     "pos": "adj.",
+     "ipa": "/ˈhəʊli/"
+    },
+    "wreath": {
+     "zh": "花环、花圈（花叶编成的环形物）",
+     "pos": "n.",
+     "ipa": "/riːθ/"
+    },
+    "current": {
+     "zh": "水流（河中流动的水）",
+     "pos": "n.",
+     "ipa": "/ˈkʌrənt/"
     }
    },
-   "explanation": "**句型**：四个现在分词短语并列作伴随状语，说明迎接四季的方式。\n**词组**：by the riverside「在河边」；crown sb with flowers「为某人戴上花冠」（句中 crowing 应为 crowning）；give thanks for「为……表示感谢」。"
+   "explanation": "**重点单词**：welcome 迎接；harvest 收成；holy 神圣的；wreath 花环。\n**短语**：by the riverside = 在河畔；crown sb. with flowers = 给某人戴上花冠；give thanks for the harvest = 为丰收感恩；throw...into the current = 把……抛进水流。\n**语法**：主句 We welcome the seasons by the riverside 后跟四个并列的现在分词短语（crowing/crowning...、holding...、giving...、throwing...）作伴随状语，逐一说明迎接四季的方式；各分词短语末尾分别带 in the spring / on Midsummer Eve / in the autumn / in the winter，与「四季」前后呼应。\n**课文背景**：仲夏前夜欢庆与秋收感恩是英国乡村流传已久的节令习俗，向河中抛掷花环寄托祈福之意，体现人们把河流当作生活一部分的感情。\n**整句意思**：我们在河边迎接春夏秋冬的更替：春天给最小的姑娘戴上花冠，仲夏前夜欢庆夏日节，秋天为丰收感恩，冬天把圣洁的花环抛进河水里。"
   },
   {
    "en": "Crowing the youngest girl with flowers in the spring, holding a summer festival on Midsummer Eve, giving thanks for the harvest in the autumn, and throwing a holy wreath into the current in the winter.",
    "zh": "春天在河边为最年轻的姑娘戴上花冠，夏天在河边欢庆「仲夏前夜」，秋天在河边丰收而感恩，冬天往河中抛撒一个冬表花环。",
    "words": {
-    "wreath": {
-     "zh": "花环",
+    "crowing": {
+     "zh": "给……戴上花冠（作 crown 之意理解，本句承接上文的分词结构）",
+     "pos": "v.",
+     "ipa": "/ˈkrəʊɪŋ/"
+    },
+    "youngest": {
+     "zh": "最年幼的、最小的（young 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈjʌŋɡɪst/"
+    },
+    "festival": {
+     "zh": "节庆、庆祝活动（盛大的节日庆典）",
      "pos": "n.",
-     "ipa": "/ˈɹiθ/"
+     "ipa": "/ˈfestɪvl/"
+    },
+    "harvest": {
+     "zh": "收成、收获得来的庄稼",
+     "pos": "n.",
+     "ipa": "/ˈhɑːvɪst/"
+    },
+    "giving thanks": {
+     "zh": "致谢、感恩（为所得的恩惠表达感谢）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɪvɪŋ ˈθæŋks/"
+    },
+    "throwing": {
+     "zh": "抛、投掷（throw 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈθrəʊɪŋ/"
+    },
+    "wreath": {
+     "zh": "花环（花叶扎成的圆环）",
+     "pos": "n.",
+     "ipa": "/riːθ/"
+    },
+    "current": {
+     "zh": "水流（河中流动的水）",
+     "pos": "n.",
+     "ipa": "/ˈkʌrənt/"
     }
    },
-   "explanation": "**句型**：四个现在分词短语并列作伴随状语（承接上一句）。\n**词组**：hold a festival「举办节日活动」；Midsummer Eve「仲夏前夜」；throw...into「把……抛入」；the current「水流」。"
+   "explanation": "**重点单词**：youngest 最小的；harvest 收成；wreath 花环；current 水流。\n**短语**：crown...with flowers = 用花为……加冕（戴花冠）；give thanks for = 为……感恩；throw...into = 把……抛入。\n**语法**：本句完整呈现上句的四个并列现在分词短语，构成排比结构；每个短语各配一个时间状语（in the spring / on Midsummer Eve / in the autumn / in the winter），一一对应四季，句式工整、富有节奏感。\n**整句意思**：春天给年纪最小的姑娘戴上鲜花花冠，仲夏前夜欢庆夏日节，秋天为庄稼丰收献上感谢，冬天把神圣的花环丢进流动的河水里。"
   },
   {
    "en": "After a long period of rain the river may overflow its banks.",
    "zh": "久雨之后，河水会泛滥成灾。",
-   "words": {},
-   "explanation": "**句型**：简单句，情态动词 may 表可能。\n**词组**：a long period of rain「长时间的降雨」；overflow its banks「涨出堤岸，泛滥」。"
+   "words": {
+    "period": {
+     "zh": "时期、一段时间（a period of rain 连续降雨的时段）",
+     "pos": "n.",
+     "ipa": "/ˈpɪəriəd/"
+    },
+    "long": {
+     "zh": "长久的、长时间的（修饰 period）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "rain": {
+     "zh": "雨、降雨",
+     "pos": "n.",
+     "ipa": "/reɪn/"
+    },
+    "river": {
+     "zh": "河、江（天然的水流）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə(r)/"
+    },
+    "may": {
+     "zh": "可能、也许（情态动词，表可能性）",
+     "pos": "aux.",
+     "ipa": "/meɪ/"
+    },
+    "overflow": {
+     "zh": "泛滥、溢出（over「越过」+ flow「流」，水漫过堤岸）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈfləʊ/"
+    },
+    "banks": {
+     "zh": "河岸、堤岸（bank 的复数，指河两侧的岸）",
+     "pos": "n.",
+     "ipa": "/bæŋks/"
+    }
+   },
+   "explanation": "**重点单词**：period 一段时间；overflow 泛滥；banks 河岸；may 可能。\n**短语**：after a long period of rain = 在长时间降雨之后；overflow its banks = 河水漫过堤岸、泛滥成灾。\n**语法**：After 引导的介词短语在句首作时间状语；may 是情态动词，表示「可能会」；overflow 由 over（越过）+ flow（流）合成，its 指代 the river，its banks 即「河的两岸」。\n**课文背景**：课文描写河畔人家既享受河流带来的乐趣，也要面对河流「发脾气」的一面，久雨泛滥正是其中之一。\n**整句意思**：要是雨下个没完没了，河水就可能漫出堤岸，泛滥成灾。"
   },
   {
    "en": "This is a rare occurrence as our climate seldom goes to extremes.",
    "zh": "但是在我们这里，气候很少发生异常，河水极少泛滥。",
    "words": {
+    "rare": {
+     "zh": "稀有的、罕见的（指很少发生的事）",
+     "pos": "adj.",
+     "ipa": "/reə(r)/"
+    },
     "occurrence": {
-     "zh": "偶发事件",
+     "zh": "发生的事情、事件（指某件事的出现）",
      "pos": "n.",
-     "ipa": "/əkˈɝəns/"
+     "ipa": "/əˈkʌrəns/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "climate": {
+     "zh": "气候（某地长期的天气状况）",
+     "pos": "n.",
+     "ipa": "/ˈklaɪmət/"
+    },
+    "seldom": {
+     "zh": "很少、难得（频率极低，含否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈseldəm/"
+    },
+    "goes": {
+     "zh": "去、走向（go 的第三人称单数，go to extremes 走向极端）",
+     "pos": "v.",
+     "ipa": "/ɡəʊz/"
+    },
+    "extremes": {
+     "zh": "极端（extreme 的复数，指气候过冷过热等异常情况）",
+     "pos": "n.",
+     "ipa": "/ɪkˈstriːmz/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句。\n**词组**：a rare occurrence「罕见的事」；go to extremes「走极端」。"
+   "explanation": "**重点单词**：rare：罕见的；occurrence：发生的事情；seldom：很少。\n**短语**：a rare occurrence = 罕见的事；go to extremes = 走向极端；seldom goes to extremes = 很少走极端。\n**语法**：as 引导原因状语从句，意为\"因为\"，解释前面\"罕见\"的原因；seldom 是含否定意义的频度副词，谓语用一般现在时陈述常态气候；this 指代上文提到的河水泛滥等异常情况。\n**整句意思**：这种异常情况在我们这儿很少见，因为这里的气候很少走极端，河水几乎不会泛滥。"
   },
   {
    "en": "We are lucky in that only the lower fields, which make up a very small proportion of our farm, are affected by flooding, but other farms are less favourably sited, and flooding can sometimes spell disaster for their owners.",
    "zh": "值得庆幸的是，只有低洼的受到洪水影响，而低洼地在我们农场比例很小。",
    "words": {
-    "proportion": {
-     "zh": "部分",
+    "lucky": {
+     "zh": "幸运的、运气好的（庆幸自己情况不错）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    },
+    "in that": {
+     "zh": "因为、在于（引导从句说明\"幸运\"的具体原因）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðæt/"
+    },
+    "fields": {
+     "zh": "田地、农田（field 的复数）",
      "pos": "n.",
-     "ipa": "/pɹəpˈɔɹʃən/"
+     "ipa": "/fiːldz/"
+    },
+    "make up": {
+     "zh": "组成、构成（指占整体的一部分）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp/"
+    },
+    "proportion": {
+     "zh": "比例、部分（指低洼地占农场面积的份额）",
+     "pos": "n.",
+     "ipa": "/prəˈpɔːʃn/"
+    },
+    "affected": {
+     "zh": "影响、波及（affect 的过去分词，此处被动\"被淹及\"）",
+     "pos": "v.",
+     "ipa": "/əˈfektɪd/"
+    },
+    "flooding": {
+     "zh": "洪水泛滥、水灾（flood 的动名词形式作名词用）",
+     "pos": "n.",
+     "ipa": "/ˈflʌdɪŋ/"
     },
     "sited": {
-     "zh": "使位于",
+     "zh": "坐落于、选址于（site 的过去分词，指位置的好坏）",
      "pos": "v.",
-     "ipa": "/ˈsaɪt/"
-    },
-    "spell": {
-     "zh": "招致，带来",
-     "pos": "v.",
-     "ipa": "/ˈspɛl/"
+     "ipa": "/ˈsaɪtɪd/"
     }
    },
-   "explanation": "**句型**：in that「因为」引导原因状语从句；which 引导非限制性定语从句修饰 lower fields；but 与 and 连接三个并列分句。\n**词组**：make up「占（比例）」；be affected by「受到……影响」；spell disaster for sb「给某人带来灾难」。"
+   "explanation": "**重点单词**：proportion：比例、部分；affected：受影响的；sited：位于。\n**短语**：in that = 因为、在于（引出原因）；make up = 组成、占……的比例；be affected by = 受到……的影响。\n**语法**：which 引导非限制性定语从句，插入说明 the lower fields 只占农场很小的比例；主句 only the lower fields are affected by flooding 为一般现在时被动语态；but 后接转折分句，and 再并列一层，说明别家农场处境更差。\n**整句意思**：我们运气不错，因为会被洪水淹到的只有低洼地，而低洼地只占自家农场很小一块；别人家的农场位置可没这么好，大水有时真会给他们招来大祸。"
   },
   {
    "en": "Other farms are less favourably sited, and flooding can sometimes spell disaster for their owners.",
    "zh": "其他农场地势欠佳，洪水有时会给农场主带来灾难。",
    "words": {
+    "less": {
+     "zh": "较不、更少地（修饰 favourably，构成比较含义）",
+     "pos": "adv.",
+     "ipa": "/les/"
+    },
+    "favourably": {
+     "zh": "有利地、条件好地（指位置有优势）",
+     "pos": "adv.",
+     "ipa": "/ˈfeɪvərəbli/"
+    },
     "sited": {
-     "zh": "使位于",
+     "zh": "坐落于、位于（site 的过去分词，指选址位置）",
      "pos": "v.",
-     "ipa": "/ˈsaɪt/"
+     "ipa": "/ˈsaɪtɪd/"
+    },
+    "flooding": {
+     "zh": "洪水泛滥、发大水",
+     "pos": "n.",
+     "ipa": "/ˈflʌdɪŋ/"
     },
     "spell": {
-     "zh": "招致，带来",
+     "zh": "意味着、招致（spell disaster 为固定说法\"招致灾难\"）",
      "pos": "v.",
-     "ipa": "/ˈspɛl/"
+     "ipa": "/spel/"
+    },
+    "disaster": {
+     "zh": "灾难、灾祸（指严重损失）",
+     "pos": "n.",
+     "ipa": "/dɪˈzɑːstə(r)/"
+    },
+    "owners": {
+     "zh": "主人、所有者（owner 的复数，此处指农场主）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəz/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；less favourably 修饰过去分词 sited，表「地势欠佳」。\n**词组**：spell disaster for sb「给某人带来灾难」。"
+   "explanation": "**重点单词**：favourably：有利地；sited：位于；spell：意味着、招致；disaster：灾难。\n**短语**：be less favourably sited = 地处不那么有利的位置；spell disaster for... = 给……带来灾难。\n**语法**：less 修饰副词 favourably，表示比较\"位置条件没那么好\"；and 连接两个并列分句；can sometimes 表示\"有时可能会\"，语气委婉。\n**整句意思**：别家农场的地段就没那么好了，一发大水，有时真会给农场主招来大祸。"
   },
   {
    "en": "One hard winter we watched the river creep up the lower meadows.",
    "zh": "有一年冬天，天气不好，我们眼看着河水浸没了地势较低的草场。",
    "words": {
-    "meadows": {
-     "zh": "草地，草场",
+    "one": {
+     "zh": "一（个）（one + 单数名词表示\"某一个……\"）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "hard": {
+     "zh": "严酷的、难熬的（形容冬天寒冷严酷）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "watched": {
+     "zh": "注视、目睹（watch 的过去式，指亲眼看着过程发生）",
+     "pos": "v.",
+     "ipa": "/wɒtʃt/"
+    },
+    "river": {
+     "zh": "河、河流",
      "pos": "n.",
-     "ipa": "/ˈmɛdˌoʊ/"
+     "ipa": "/ˈrɪvə(r)/"
+    },
+    "creep up": {
+     "zh": "悄悄上涨、逐渐漫上（指水位缓慢升高逼近）",
+     "pos": "phr.",
+     "ipa": "/kriːp ʌp/"
+    },
+    "lower": {
+     "zh": "较低的（low 的比较级，指地势低的）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊə(r)/"
+    },
+    "meadows": {
+     "zh": "草地、草场（meadow 的复数，指牧场草地）",
+     "pos": "n.",
+     "ipa": "/ˈmedəʊz/"
     }
    },
-   "explanation": "**句型**：watch + 宾语 + 不带 to 的不定式（creep up）。\n**词组**：creep up「悄悄上涨，漫上」；meadow「草场」。"
+   "explanation": "**重点单词**：hard：严酷的、难熬的；creep up：悄悄上涨；meadows：草场。\n**短语**：one hard winter = 有一个严冬（one + 名词表\"某一个\"）；creep up the meadows = 沿着草场慢慢漫上来。\n**语法**：watch + 宾语 + 动词原形，即 watch sth do sth 结构，表示\"眼看着整个动作发生\"，故 creep 用原形；One hard winter 作时间状语；全句用一般过去时回忆往事。\n**整句意思**：记得有一个寒冬，我们眼睁睁地看着河水一点点漫上低处的草场。"
   },
   {
    "en": "All the cattle had been moved into stalls and we stood to lose little.",
    "zh": "所有的牲口已提前转移到畜圈里，没有造成什么损失。",
    "words": {
-    "stalls": {
-     "zh": "牲口棚",
+    "cattle": {
+     "zh": "牛、牲口（集合名词，本身含复数意义，不加 s）",
      "pos": "n.",
-     "ipa": "/ˈstɔl/"
+     "ipa": "/ˈkætl/"
+    },
+    "moved": {
+     "zh": "转移、搬动（move 的过去分词，此处被动\"被转移\"）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示移动的方向和结果）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "stalls": {
+     "zh": "畜栏、牛棚（stall 的复数，圈养牲口的地方）",
+     "pos": "n.",
+     "ipa": "/stɔːlz/"
+    },
+    "stood": {
+     "zh": "处于……境地（stand 的过去式，stood to lose 为固定说法）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "lose": {
+     "zh": "遭受损失、失去",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "little": {
+     "zh": "很少、几乎没有（含否定意味，指损失极小）",
+     "pos": "pron.",
+     "ipa": "/ˈlɪtl/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；前一分句为过去完成时被动语态 had been moved。\n**词组**：stand to do sth「处于可能……的境地」，stand to lose little「几乎不会有什么损失」。"
+   "explanation": "**重点单词**：cattle：牲口（集合名词）；stalls：畜栏；stood：处于（某境地）。\n**短语**：be moved into = 被转移到……；stand to lose = 处于可能遭受损失的境地；lose little = 几乎没有损失。\n**语法**：had been moved 是过去完成时的被动语态，表示在水淹之前牲口早已被转移；stood to lose little 中 little 含否定意义，即\"基本没什么可损失的\"，与上文\"提前转移\"呼应。\n**整句意思**：好在牲口都已经提前赶进了牛棚，我们基本上不会有什么损失。"
   },
   {
    "en": "We were, however, worried about our nearest neighbors, whose farm was low-lying and who were newcomers to the district.",
    "zh": "不过，我们很为我们的近邻担心。",
-   "words": {},
-   "explanation": "**句型**：however 为插入语；whose 与 who 分别引导两个并列的定语从句，修饰 neighbors。\n**词组**：be worried about「担心……」；low-lying「地势低洼的」；a newcomer to「新来……的人」。"
+   "words": {
+    "however": {
+     "zh": "然而、不过（表转折，常作插入语并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "worried": {
+     "zh": "担心的、发愁的（worry 的过去分词作表语）",
+     "pos": "adj.",
+     "ipa": "/ˈwʌrid/"
+    },
+    "nearest": {
+     "zh": "最近的（near 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈnɪərɪst/"
+    },
+    "neighbors": {
+     "zh": "邻居（neighbor 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbəz/"
+    },
+    "low-lying": {
+     "zh": "低洼的、地势低的（low + lying 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌləʊ ˈlaɪɪŋ/"
+    },
+    "whose": {
+     "zh": "谁的（关系代词，引导定语从句并表所属关系）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "newcomers": {
+     "zh": "新来的人、新搬来者（newcomer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːkʌməz/"
+    },
+    "district": {
+     "zh": "地区、地段（指周围一带地方）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstrɪkt/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而、不过；worried：担心的；newcomers：新搬来的人。\n**短语**：be worried about = 为……担忧；newcomers to the district = 刚搬到本地区的人。\n**语法**：however 作插入语，前后用逗号与句子隔开，表转折；whose farm was low-lying 和 who were newcomers 是两个并列定语从句，共同修饰 nearest neighbors，说明担心的原因：地势低洼易被淹，又是初来乍到不熟悉水情。\n**整句意思**：不过，我们心里一直为最近的邻居捏把汗——他们农场地势低洼，人又是刚搬来的。"
   },
   {
    "en": "Their farm was low-lying and who were newcomers to the district.",
    "zh": "他们的农场地势低洼，而且他们又新来乍到。",
-   "words": {},
-   "explanation": "**句型**：本条为上一句后半部分的改写（Their farm 对应原句 whose farm）；who 引导定语从句修饰 neighbors，与 whose farm was low-lying 并列。\n**词组**：low-lying「地势低洼的」；newcomer to the district「新来本地区的人」。"
+   "words": {
+    "their": {
+     "zh": "他们的（they 的所有格，指那家人的）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "farm": {
+     "zh": "农场、田庄（种地养牲口的地方）",
+     "pos": "n.",
+     "ipa": "/fɑːm/"
+    },
+    "low-lying": {
+     "zh": "低洼的、地势低的（容易被水淹）",
+     "pos": "adj.",
+     "ipa": "/ˌləʊˈlaɪɪŋ/"
+    },
+    "newcomers": {
+     "zh": "新来的人、新搬来的住户（newcomer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːkʌməz/"
+    },
+    "district": {
+     "zh": "地区、地带（指他们搬入的这一片地方）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstrɪkt/"
+    }
+   },
+   "explanation": "**重点单词**：low-lying：地势低洼的；newcomers：新来的人；district：地区。\n**短语**：newcomers to the district = 新搬到这个地区的人；be low-lying = 地势低洼。\n**语法**：low-lying 是「形容词+现在分词」构成的复合形容词，作表语说明农场的特点；newcomer 由 new（新）+ comer（来的人）合成，指刚搬来的住户。\n**整句意思**：他们家的农场位置很低、容易被水淹，而且他们刚搬来不久，对这一带还不熟。"
   },
   {
    "en": "As the floods had put the telephone out of order, we could not find out how they were managing.",
    "zh": "由于洪水造成了电话中断，我们无法了解他们情况。",
-   "words": {},
-   "explanation": "**句型**：as 引导原因状语从句，用过去完成时；how 引导宾语从句作 find out 的宾语。\n**词组**：put...out of order「使……失灵」；find out「了解，查明」。"
+   "words": {
+    "as": {
+     "zh": "由于、因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "floods": {
+     "zh": "洪水、水灾（flood 的复数，指河水泛滥）",
+     "pos": "n.",
+     "ipa": "/flʌdz/"
+    },
+    "put": {
+     "zh": "使处于（某种状态）（put ... out of order 使……出故障）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "out of order": {
+     "zh": "出故障、坏了（指电话线路损坏无法通话）",
+     "pos": "phr.",
+     "ipa": "/ˌaʊt əv ˈɔːdə/"
+    },
+    "telephone": {
+     "zh": "电话（此指电话线路及通话联系）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "find out": {
+     "zh": "查明、打听（设法弄清情况）",
+     "pos": "phr.",
+     "ipa": "/ˌfaɪnd ˈaʊt/"
+    },
+    "managing": {
+     "zh": "应付、设法撑过（manage 的过去进行时，指他们在困难中的境况）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：out of order：（设备）出故障、不能用；find out：查明、了解；manage：设法应付。\n**短语**：put ... out of order = 使……发生故障；find out + 从句 = 打听、弄清楚某事。\n**语法**：as 引导原因状语从句「由于」；从句用过去完成时 had put，说明洪水先造成电话中断，主句用 could not find out 表示结果；how they were managing 是宾语从句，作 find out 的宾语。\n**整句意思**：洪水把电话线路弄坏了，所以我们没办法打电话问问他们那边情况怎么样。"
   },
   {
    "en": "From an attic window we could get a sweeping view of the river where their land joined ours, and at the most critical juncture we took turns in watching that point.",
    "zh": "从顶楼窗口看去，我们农场与他们农场接壤处的那段河流一览无余。",
    "words": {
     "attic": {
-     "zh": "顶楼",
+     "zh": "顶楼、阁楼（屋顶下的一层）",
      "pos": "n.",
      "ipa": "/ˈætɪk/"
     },
     "sweeping": {
-     "zh": "范围广大的",
+     "zh": "开阔的、一览无余的（形容视野范围很大）",
      "pos": "adj.",
-     "ipa": "/ˈswipɪŋ/"
+     "ipa": "/ˈswiːpɪŋ/"
+    },
+    "view": {
+     "zh": "视野、景色（能看到的全景）",
+     "pos": "n.",
+     "ipa": "/vjuː/"
+    },
+    "where": {
+     "zh": "在……的地方（引导定语从句修饰 the river）",
+     "pos": "conj.",
+     "ipa": "/weə/"
+    },
+    "joined": {
+     "zh": "与……相连、接壤（join 的过去式，指两家土地相接）",
+     "pos": "v.",
+     "ipa": "/dʒɔɪnd/"
     },
     "critical": {
-     "zh": "危急的",
+     "zh": "危急的、紧要的（形容情况到了最关键处）",
      "pos": "adj.",
-     "ipa": "/ˈkɹɪtɪkəl/"
+     "ipa": "/ˈkrɪtɪkl/"
     },
     "juncture": {
-     "zh": "时刻，关头",
+     "zh": "关头、时刻（事情发展的关键节点）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌŋktʃɚ/"
+     "ipa": "/ˈdʒʌŋktʃə/"
+    },
+    "took turns": {
+     "zh": "轮流（take turns 的过去式，换着做同一件事）",
+     "pos": "phr.",
+     "ipa": "/tʊk tɜːnz/"
     }
    },
-   "explanation": "**句型**：where 引导定语从句修饰 the river；and 连接并列分句。\n**词组**：get a sweeping view of「将……尽收眼底」；at the most critical juncture「在最紧急的时刻」；take turns in doing sth「轮流做某事」。"
+   "explanation": "**重点单词**：attic：顶楼、阁楼；sweeping view：一览无余的视野；critical juncture：关键时刻。\n**短语**：get a sweeping view of = 把……尽收眼底；take turns in doing sth = 轮流做某事；at the most critical juncture = 在最紧要的关头。\n**语法**：where their land joined ours 是定语从句，修饰 the river，说明是哪一段河；ours 等于 our land，用名词性物主代词避免重复；and 连接前后两个分句。\n**整句意思**：站在阁楼的窗口望出去，两家农场交界的那段河看得清清楚楚，最紧张的时候我们就轮流盯着那儿。"
   },
   {
    "en": "At the most critical juncture we took turns in watching that point.",
    "zh": "在最紧急的时刻，我们轮流监视那段河流的险情。",
    "words": {
+    "at": {
+     "zh": "在（用于时刻、地点短语）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "most": {
+     "zh": "最（与形容词构成最高级 the most critical）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
     "critical": {
-     "zh": "危急的",
+     "zh": "危急的、紧要的（形容形势十分严峻）",
      "pos": "adj.",
-     "ipa": "/ˈkɹɪtɪkəl/"
+     "ipa": "/ˈkrɪtɪkl/"
     },
     "juncture": {
-     "zh": "时刻，关头",
+     "zh": "关头、时刻（事情发展的重要节点）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌŋktʃɚ/"
+     "ipa": "/ˈdʒʌŋktʃə/"
+    },
+    "took turns": {
+     "zh": "轮流（take turns 的过去式，指大家换班做某事）",
+     "pos": "phr.",
+     "ipa": "/tʊk tɜːnz/"
+    },
+    "watching": {
+     "zh": "监视、守望（watch 的动名词，密切注意动静）",
+     "pos": "v.",
+     "ipa": "/ˈwɒtʃɪŋ/"
+    },
+    "point": {
+     "zh": "地点、部位（此指需要盯住的那段河）",
+     "pos": "n.",
+     "ipa": "/pɔɪnt/"
     }
    },
-   "explanation": "**句型**：简单句，介词短语置于句首作时间状语。\n**词组**：take turns in doing sth「轮流做某事」；critical juncture「关键时刻」。"
+   "explanation": "**重点单词**：critical：危急的；juncture：关头；take turns：轮流。\n**短语**：at the most critical juncture = 在最紧急的时刻；take turns in doing = 轮流做某事；watch that point = 盯住那个地点。\n**语法**：in watching that point 里 in + 动名词与 take turns 搭配，表示轮流干的活儿是「监视」；that point 指上文两家土地交界的那段河流。\n**课文背景**：洪水期间这段交界河道最先出险情，两家人只有换班守望，才能第一时间发现危险。\n**整句意思**：到了最要紧的时候，大家换着班盯着那段河，一有险情马上就能知道。"
   },
   {
    "en": "The first sign of disaster was a dead sheep floating down.",
    "zh": "灾难的第一迹象是一只死羊顺流而下。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 floating down 作 sheep 的后置定语。\n**词组**：the sign of「……的迹象」；float down「顺流而下」。"
+   "words": {
+    "first": {
+     "zh": "最初的、第一个（顺序上排第一）",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
+    },
+    "sign": {
+     "zh": "迹象、征兆（显示某种情况出现的信号）",
+     "pos": "n.",
+     "ipa": "/saɪn/"
+    },
+    "disaster": {
+     "zh": "灾难、大祸（指洪水带来的灾害）",
+     "pos": "n.",
+     "ipa": "/dɪˈzɑːstə/"
+    },
+    "dead": {
+     "zh": "死的（指羊已被淹死）",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "sheep": {
+     "zh": "羊（单复数同形，此处指一只羊）",
+     "pos": "n.",
+     "ipa": "/ʃiːp/"
+    },
+    "floating": {
+     "zh": "漂浮、漂流（float 的现在分词，被水冲着漂动）",
+     "pos": "v.",
+     "ipa": "/ˈfləʊtɪŋ/"
+    },
+    "down": {
+     "zh": "向下游、顺流（表示顺着水流的方向）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    }
+   },
+   "explanation": "**重点单词**：sign：迹象、征兆；disaster：灾难；floating：漂浮。\n**短语**：a sign of disaster = 灾难的迹象；float down = 顺流漂下。\n**语法**：floating down 是现在分词短语作后置定语，修饰 a dead sheep，相当于 which was floating down「正顺流漂下来」；本句为主系表结构，说明灾情的第一个信号是什么。\n**整句意思**：情况不妙的头一个信号，就是一只死羊从上游漂了下来。"
   },
   {
    "en": "Next came a horse, swimming bravely, but we were afraid that the strength of the current would prevent its landing anywhere before it became exhausted.",
    "zh": "接着一匹活马勇敢地与水搏击。",
-   "words": {},
-   "explanation": "**句型**：Next came a horse 为完全倒装，副词 next 置于句首；that 引导宾语从句；before 引导时间状语从句。\n**词组**：the strength of the current「水流的冲力」；prevent one's doing sth「阻止某物做某事」；become exhausted「筋疲力尽」。"
+   "words": {
+    "next": {
+     "zh": "接着、然后（表示接下来发生的事）",
+     "pos": "adv.",
+     "ipa": "/nekst/"
+    },
+    "came": {
+     "zh": "来到、出现（come 的过去式；Next came... 为倒装，「接着来了一匹马」）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "swimming": {
+     "zh": "游水、泅渡（swim 的现在分词，作状语描述马的动作）",
+     "pos": "v.",
+     "ipa": "/ˈswɪmɪŋ/"
+    },
+    "bravely": {
+     "zh": "勇敢地（形容马拼力搏击水流）",
+     "pos": "adv.",
+     "ipa": "/ˈbreɪvli/"
+    },
+    "strength": {
+     "zh": "力量、强度（指水流冲力的大小）",
+     "pos": "n.",
+     "ipa": "/streŋθ/"
+    },
+    "current": {
+     "zh": "水流、急流（洪水中湍急的水）",
+     "pos": "n.",
+     "ipa": "/ˈkʌrənt/"
+    },
+    "prevent": {
+     "zh": "阻止、使不能（prevent its landing 使它上不了岸）",
+     "pos": "v.",
+     "ipa": "/prɪˈvent/"
+    },
+    "landing": {
+     "zh": "上岸、靠岸（land 的动名词，指登上岸边）",
+     "pos": "n.",
+     "ipa": "/ˈlændɪŋ/"
+    },
+    "exhausted": {
+     "zh": "筋疲力尽的（力气全部耗尽）",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/"
+    }
+   },
+   "explanation": "**重点单词**：current：急流；prevent：阻止；exhausted：筋疲力尽的。\n**短语**：the strength of the current = 水流的冲击力；prevent its landing = 使它无法上岸；become exhausted = 变得筋疲力尽。\n**语法**：Next came a horse 是完全倒装，副词提前、主语 horse 后置；that 引导从句作 were afraid 的内容；would prevent 是过去将来时，表示从过去看将要发生的后果；its landing 中 its 是动名词 landing 的逻辑主语；swimming bravely 是分词短语作伴随状语。\n**课文背景**：洪水淹了农场，牲畜接连被卷进激流，这匹马还在奋力挣扎求生。\n**整句意思**：紧接着又冲来一匹马，还在拼命划水；我们担心水流太急，它会累垮在半路上岸不了。"
   },
   {
    "en": "But we were afraid that the strength of the current would prevent its landing anywhere before it became exhausted.",
    "zh": "但我们担心，洪水力量将使它上岸之前就筋疲力尽了。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 afraid 的补足成分；before 引导时间状语从句。\n**词组**：prevent its landing「使它无法上岸」；before it became exhausted「在它筋疲力尽之前」。"
+   "words": {
+    "afraid": {
+     "zh": "担心的、害怕的（be afraid that... 担心某事会发生）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "strength": {
+     "zh": "力量、强度（此指水流的冲力）",
+     "pos": "n.",
+     "ipa": "/streŋθ/"
+    },
+    "current": {
+     "zh": "水流、激流（河中湍急流动的水）",
+     "pos": "n.",
+     "ipa": "/ˈkʌrənt/"
+    },
+    "prevent": {
+     "zh": "阻止、使……不能发生",
+     "pos": "v.",
+     "ipa": "/prɪˈvent/"
+    },
+    "landing": {
+     "zh": "靠岸、上岸（land 的动名词，指漂流的动物上岸）",
+     "pos": "n.",
+     "ipa": "/ˈlændɪŋ/"
+    },
+    "anywhere": {
+     "zh": "任何地方（用于否定/疑问语境）",
+     "pos": "adv.",
+     "ipa": "/ˈeniweə/"
+    },
+    "exhausted": {
+     "zh": "筋疲力尽的、耗尽体力的（become exhausted 累垮）",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪd/"
+    }
+   },
+   "explanation": "**重点单词**：strength：力量、冲力；current：激流；prevent：阻止；exhausted：筋疲力尽的。\n**短语**：be afraid that... = 担心……；the strength of the current = 水流的冲力；prevent its landing = 使它无法靠岸；become exhausted = 累得精疲力竭。\n**语法**：were afraid that 引导宾语从句；从句用过去将来时 would prevent（站在过去的时间点看将要发生的事）；prevent + 名词/动名词表示「阻止某事发生」，its landing 指「它靠岸」这件事，its 和从句里的 it 都指前文被洪水卷走、在激流中挣扎的那头牛。\n**整句意思**：可我们担心，那头牛会被激流冲得根本停不下来，还没等到哪儿靠岸就先累垮了。"
   },
   {
    "en": "Suddenly a raft appeared, looking rather like Noah's ark, carrying the whole family, a few hens, dogs, cat, and bird in a cage.",
    "zh": "突然，出现了一只筏子，看起来很像诺亚方舟，上面载着他们全家老小，还有几只母鸡、几只狗，一只猫与一只鸟笼，那里那里头有一只小鸟。",
    "words": {
     "raft": {
-     "zh": "木筏",
+     "zh": "木筏、筏子（用木头扎成的漂浮物）",
      "pos": "n.",
-     "ipa": "/ˈɹæft/"
+     "ipa": "/rɑːft/"
+    },
+    "appeared": {
+     "zh": "出现、显露（appear 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəd/"
+    },
+    "rather": {
+     "zh": "相当、颇（修饰 like，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈrɑːðə/"
+    },
+    "ark": {
+     "zh": "方舟（大船，特指圣经中的诺亚方舟）",
+     "pos": "n.",
+     "ipa": "/ɑːk/"
+    },
+    "carrying": {
+     "zh": "载着、载运（carry 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkæriɪŋ/"
+    },
+    "hens": {
+     "zh": "母鸡（hen 的复数）",
+     "pos": "n.",
+     "ipa": "/henz/"
+    },
+    "cage": {
+     "zh": "笼子（关鸟兽的笼）",
+     "pos": "n.",
+     "ipa": "/keɪdʒ/"
+    },
+    "Noah's": {
+     "zh": "诺亚的（Noah 的名词所有格；诺亚为《圣经》中的族长）",
+     "pos": "n.",
+     "ipa": "/ˈnəʊəz/"
     }
    },
-   "explanation": "**句型**：looking... 与 carrying... 两个现在分词短语作伴随状语。\n**词组**：look like「看起来像」；rather「颇为，相当」。"
+   "explanation": "**重点单词**：raft：木筏；appeared：出现；ark：方舟；carrying：载着。\n**短语**：rather like = 颇像、很像；Noah's ark = 诺亚方舟（'s 名词所有格）；in a cage = 在笼子里。\n**语法**：looking 和 carrying 是两个现在分词短语，作伴随状语，分别描写筏子的模样和上面所载的人畜，相当于 which looked... and carried...。\n**课文背景**：Noah's ark（诺亚方舟）出自《圣经·创世记》：上帝降洪水灭世，诺亚造大方舟，带全家及成对的动物登舟避难。课文把载着全家老小和鸡、狗、猫、鸟的筏子比作方舟，既传神又滑稽。\n**整句意思**：冷不丁冒出一只筏子，模样活像诺亚方舟，上面坐着他们全家，还带着几只母鸡、几条狗、一只猫和笼子里的一只鸟。"
   },
   {
    "en": "We realized that they must have become unduly frightened by the rising flood, for their house, which had sound foundations, would have stood stoutly even if it had been almost submerged.",
    "zh": "我们意识到他们一定是被不断上涨的洪水吓坏了。",
    "words": {
+    "realized": {
+     "zh": "意识到、明白（realize 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
     "unduly": {
-     "zh": "过度地",
+     "zh": "过度地、过分地（超出应有的程度）",
      "pos": "adv.",
-     "ipa": "/əndˈuli/"
+     "ipa": "/ʌnˈdjuːli/"
+    },
+    "frightened": {
+     "zh": "受惊吓的、吓坏了的",
+     "pos": "adj.",
+     "ipa": "/ˈfraɪtnd/"
+    },
+    "rising": {
+     "zh": "上涨的、不断升高的（rise 的现在分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈraɪzɪŋ/"
+    },
+    "flood": {
+     "zh": "洪水、水灾",
+     "pos": "n.",
+     "ipa": "/flʌd/"
+    },
+    "sound": {
+     "zh": "牢固的、结实的（此处形容地基，不是「声音」）",
+     "pos": "adj.",
+     "ipa": "/saʊnd/"
     },
     "foundations": {
-     "zh": "地基",
+     "zh": "地基（foundation 的复数，指房屋底下的基座）",
      "pos": "n.",
-     "ipa": "/faʊndˈeɪʃənz/"
+     "ipa": "/faʊnˈdeɪʃnz/"
     },
     "stoutly": {
-     "zh": "牢固地，粗壮的",
+     "zh": "坚固地、牢牢地（形容立得稳）",
      "pos": "adv.",
      "ipa": "/ˈstaʊtli/"
     },
     "submerged": {
-     "zh": "浸没",
+     "zh": "淹没、浸没（submerge 的过去分词）",
      "pos": "v.",
-     "ipa": "/səbmˈɝdʒ/"
+     "ipa": "/səbˈmɜːdʒd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；must have done 表示对过去的肯定推测；for 并列连词表原因；which 引导非限制性定语从句；even if 引导让步状语从句，主句用 would have stood 表虚拟。\n**词组**：be frightened by「被……吓坏」；sound foundations「牢固的地基」。"
+   "explanation": "**重点单词**：realized：意识到；unduly：过度地；sound：牢固的；submerged：淹没。\n**短语**：must have done = 一定做过某事（对过去的肯定推测）；sound foundations = 牢固的地基。\n**语法**：must have become unduly frightened 用「must + 完成式」表示对过去情况的肯定推测；for 引导并列分句说明原因；which had sound foundations 是非限制性定语从句，修饰 house；主句 would have stood 与 even if it had been almost submerged 构成与过去事实相反的虚拟语气。\n**整句意思**：我们明白，他们准是被越涨越高的洪水吓坏了——其实他家房子地基牢得很，哪怕几乎被整个淹没，也照样立得住。"
   },
   {
    "en": "For their house, which had sound foundations, would have stood stoutly even if it had been almost submerged.",
    "zh": "因为他们的房子地基牢固，即使洪水几乎灭顶也不会倒塌。",
    "words": {
+    "for": {
+     "zh": "因为（并列连词，表原因推断，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "sound": {
+     "zh": "牢固的、坚实的（此处指地基结实，不是「声音」）",
+     "pos": "adj.",
+     "ipa": "/saʊnd/"
+    },
     "foundations": {
-     "zh": "地基",
+     "zh": "地基（foundation 的复数）",
      "pos": "n.",
-     "ipa": "/faʊndˈeɪʃənz/"
+     "ipa": "/faʊnˈdeɪʃnz/"
+    },
+    "stood": {
+     "zh": "屹立、矗立（stand 的过去式，指房子立得住）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
     },
     "stoutly": {
-     "zh": "牢固地，粗壮的",
+     "zh": "坚固地、稳稳地",
      "pos": "adv.",
      "ipa": "/ˈstaʊtli/"
     },
+    "even if": {
+     "zh": "即使、纵然（引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "almost": {
+     "zh": "几乎、差不多",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməst/"
+    },
     "submerged": {
-     "zh": "浸没",
+     "zh": "淹没、浸没（submerge 的过去分词，与 had been 构成被动）",
      "pos": "v.",
-     "ipa": "/səbmˈɝdʒ/"
+     "ipa": "/səbˈmɜːdʒd/"
     }
    },
-   "explanation": "**句型**：for 并列连词表原因（补充上一句）；which 引导非限制性定语从句；even if 引导让步条件从句，主句 would have stood 为虚拟语气。\n**词组**：sound foundations「牢固的地基」；stand stoutly「稳稳地挺立」；be submerged「被淹没」。"
+   "explanation": "**重点单词**：sound：牢固的；foundations：地基；stoutly：坚固地；submerged：被淹没。\n**短语**：even if = 即使；stand stoutly = 稳稳地立着；sound foundations = 牢固的地基。\n**语法**：本句是与过去事实相反的虚拟语气：主句用 would have stood（对过去结果的假设），even if 从句用过去完成时 had been almost submerged；which had sound foundations 是非限制性定语从句，对 house 作补充说明。\n**整句意思**：因为房子地基打得牢，就算洪水几乎把它整个泡了，它也照样稳稳当当立着不倒。"
   },
   {
    "en": "The men of our family waded down through our flooded meadows with boathooks, in the hope of being able to grapple a corner of the raft and pull it out of the current towards our bank.",
    "zh": "我家的男人们手拿船篙过被水淹没草场，希望能够钩住筏子一角，将它拽出激流，拖回岸边。",
    "words": {
+    "waded": {
+     "zh": "蹚水、涉水而行（wade 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈweɪdɪd/"
+    },
+    "flooded": {
+     "zh": "被洪水淹没的（flood 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈflʌdɪd/"
+    },
     "meadows": {
-     "zh": "草地，草场",
+     "zh": "草地、草场（meadow 的复数）",
      "pos": "n.",
-     "ipa": "/ˈmɛdˌoʊ/"
+     "ipa": "/ˈmedəʊz/"
+    },
+    "boathooks": {
+     "zh": "长柄船钩、钩篙（boathook 的复数，用来钩拉船只）",
+     "pos": "n.",
+     "ipa": "/ˈbəʊthʊks/"
+    },
+    "in the hope of": {
+     "zh": "怀着……的希望（后接动名词）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə həʊp ɒv/"
     },
     "grapple": {
-     "zh": "抓住",
+     "zh": "钩住、抓住（用钩子钩牢）",
      "pos": "v.",
-     "ipa": "/ɡɹˈæpəl/"
+     "ipa": "/ˈɡræpl/"
     },
-    "raft": {
-     "zh": "木筏",
+    "pull": {
+     "zh": "拉、拽（pull...out of... 把……从……拉出来）",
+     "pos": "v.",
+     "ipa": "/pʊl/"
+    },
+    "bank": {
+     "zh": "河岸、堤岸",
      "pos": "n.",
-     "ipa": "/ˈɹæft/"
+     "ipa": "/bæŋk/"
     }
    },
-   "explanation": "**句型**：in the hope of + 动名词短语作目的状语；grapple 与 pull 为并列成分。\n**词组**：wade through「蹚水穿过」；in the hope of doing sth「希望能……」；pull...out of「把……从……拉出」。"
+   "explanation": "**重点单词**：waded：蹚水；meadows：草场；grapple：钩住；bank：河岸。\n**短语**：in the hope of = 怀着……的希望；grapple a corner of the raft = 钩住筏子一角；pull it out of the current = 把它拉出激流；towards our bank = 朝我们这边岸上。\n**语法**：waded down through our flooded meadows 中 down through 表示「一路向下穿过」，flooded 是过去分词作定语修饰 meadows；in the hope of 后接动名词短语 being able to grapple...and pull...，两个动作并列，说明希望做到的两件事。\n**整句意思**：我家男人们拿着长柄船钩，蹚水穿过被淹的草场，盼着能钩住筏子一角，把它从急流里拽回我们这边岸上。"
   },
   {
    "en": "We still think it a miracle that they were able to do so.",
    "zh": "他们终于成功了。",
-   "words": {},
-   "explanation": "**句型**：think it + 名词 + that 从句，it 作形式宾语，that 从句为真正的宾语。\n**词组**：think it a miracle that「认为……是个奇迹」；be able to do so「能够做到」。"
+   "words": {
+    "still": {
+     "zh": "仍然、至今还",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "think": {
+     "zh": "认为、觉得（think it a miracle 认为这是奇迹）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "miracle": {
+     "zh": "奇迹、不可思议的事",
+     "pos": "n.",
+     "ipa": "/ˈmɪrəkl/"
+    },
+    "were able to": {
+     "zh": "能够、得以（be able to 的过去式，指最终做到了）",
+     "pos": "phr.",
+     "ipa": "/wə ˈeɪbl tu/"
+    },
+    "do so": {
+     "zh": "这样做、做到这一点（代替前文提到的动作）",
+     "pos": "phr.",
+     "ipa": "/duː səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：miracle：奇迹；think：认为；still：至今仍然。\n**短语**：think it a miracle = 认为这是奇迹；do so = 这样做（避免重复前文动作）；were able to = 能够并最终做到了。\n**语法**：think + it + a miracle + that 从句：it 是形式宾语，代替后面真正的宾语 that they were able to do so，a miracle 作宾语补足语，类似用法还有 find it difficult to do。\n**整句意思**：我们至今仍觉得，他们最后居然真把筏子拽了回来，这简直就是个奇迹。"
   },
   {
    "en": "We still think it a miracle that they were able to do so.",
    "zh": "至今我们仍认为这是个奇迹。",
-   "words": {},
-   "explanation": "**句型**：think it + 名词 + that 从句，it 作形式宾语，that 从句为真正的宾语。\n**词组**：think it a miracle that「认为……是个奇迹」；be able to do so「能够做到」。"
+   "words": {
+    "still": {
+     "zh": "仍然、还（强调某种看法或状态一直持续到现在）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "think": {
+     "zh": "认为、觉得（表达个人的看法或判断）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "it": {
+     "zh": "它（此处为形式宾语，占位用，真正的宾语是后面的 that 从句）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "miracle": {
+     "zh": "奇迹（超出常理、令人惊叹不巳的事）",
+     "pos": "n.",
+     "ipa": "/ˈmɪrəkl/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身无实义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "were": {
+     "zh": "是（be 动词 are 的过去式，与主语 they 搭配）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "able": {
+     "zh": "能够的（be able to do 表示有能力做成某事）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪbl/"
+    },
+    "so": {
+     "zh": "这样、如此（指代前文提到的事情，避免重复）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：miracle：奇迹；still：仍然；able：能够；so：这样。\n**短语**：be able to do sth. = 能够做某事；do so = 这样做（用 so 指代前文提到的动作，避免重复）。\n**语法**：think it a miracle that... 是「think + it + 宾语补足语 + 从句」结构：it 是形式宾语，a miracle 作宾语补足语，真正被「认为」的宾语是 that they were able to do so 这个从句；谓语用一般过去时 were able to do，说明他们当时确实做到了。\n**整句意思**：直到现在我们仍然觉得，他们居然能办到这件事，实在是个奇迹。"
   }
  ]
 }

@@ -4,152 +4,444 @@
   {
    "en": "Is that bag heavy, Penny?",
    "zh": "那个提包重吗，彭妮？",
-   "words": {},
-   "explanation": "**句型**：主系表结构的一般疑问句：Be + 主语 + 表语，读升调。\n**词组**：that bag「那个提包」，that 指离说话人较远的；heavy「重的」，反义词 light。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处提到句首构成疑问句）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that": {
+     "zh": "那个（指离说话人较远的事物）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "bag": {
+     "zh": "提包、袋子（此指手提购物袋）",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    },
+    "heavy": {
+     "zh": "重的、沉的（分量大、拿起来费力）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "penny": {
+     "zh": "彭妮（女子名，作呼语放在句末称呼对方）",
+     "pos": "n.",
+     "ipa": "/ˈpeni/"
+    }
+   },
+   "explanation": "**重点单词**：heavy：重的；bag：提包；that：那个。\n**语法**：一般疑问句，把 be 动词 is 提到主语 that bag 之前构成问句；heavy 是形容词作表语，说明 bag 的特点；句末的 Penny 是呼语，用来称呼对方。\n**整句意思**：彭妮，那只包沉不沉呀？"
   },
   {
    "en": "Not very.",
    "zh": "不太重。",
-   "words": {},
-   "explanation": "**句型**：省略句，补全为 It's not very heavy，省略了与上句重复的部分。\n**词组**：Not very「不太……」，单独成句表示程度不深，语气委婉。"
+   "words": {
+    "not": {
+     "zh": "不（表示否定的副词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词，表示程度高）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    }
+   },
+   "explanation": "**语法**：省略句，完整说法是 It is not very heavy.，口语中把主语和 be 动词省去，只回答程度；very 实际修饰被省略的 heavy。\n**整句意思**：不算太沉。"
   },
   {
    "en": "Here!",
    "zh": "放在这儿。",
-   "words": {},
-   "explanation": "**句型**：省略的祈使句，相当于 Put it here!\n**词组**：here「这里」，地点副词，与 there 相对，前面不加介词。"
+   "words": {
+    "here": {
+     "zh": "这里、这儿（指说话人所在的地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    }
+   },
+   "explanation": "**语法**：独词省略句，相当于 Put it here.（把它放这儿），here 是地点副词；日常口语中单独说 Here! 可表示「喏、给你」或「就在这儿」。\n**整句意思**：喏，就放这儿吧。"
   },
   {
    "en": "Put it on this chair.",
    "zh": "把它放在这把椅子上。",
-   "words": {},
-   "explanation": "**句型**：祈使句，动词原形 put 开头；it 代替 that bag，作宾语。\n**词组**：put + 物 + on + 地点「把……放在……上」。"
+   "words": {
+    "put": {
+     "zh": "放、放置（把东西移到某个位置，过去式与原形同形）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "it": {
+     "zh": "它（指代前文提到的那个提包）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "on": {
+     "zh": "在……上面（表示与物体表面接触）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "this": {
+     "zh": "这、这个（指离说话人较近的事物）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "chair": {
+     "zh": "椅子（有靠背的坐具）",
+     "pos": "n.",
+     "ipa": "/tʃeə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：put：放；on：在……上面；chair：椅子。\n**短语**：put...on... ＝ 把……放到……上面。\n**语法**：祈使句，省略主语 you，动词 put 用原形开头；it 是代词，指代那只提包，作 put 的宾语；on this chair 是介词短语，说明放置的位置。\n**整句意思**：把包放到这把椅子上去。"
   },
   {
    "en": "What's in it?",
    "zh": "里面是什么东西？",
-   "words": {},
-   "explanation": "**句型**：what 作主语的特殊疑问句，语序与陈述句相同；介词短语 in it 作表语。\n**词组**：in it「在里面」，it 代替 that bag。"
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写形式，用来提问事物）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "in": {
+     "zh": "在……里面（表示空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "it": {
+     "zh": "它（指代那个提包）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：what's ＝ what is「是什么」；in：在……里面。\n**语法**：特殊疑问句，疑问代词 what 作主语，后面接介词短语 in it，提问包内的东西；what's 是 what is 的口语缩写。\n**整句意思**：这包里头装的到底是什么呀？"
   },
   {
    "en": "A piece of cheese.",
    "zh": "一块乳酪。",
    "words": {
-    "cheese": {
-     "zh": "乳酪，干酪",
+    "a": {
+     "zh": "一个（不定冠词，泛指数量为「一」）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "piece": {
+     "zh": "一块、一片（给不可数名词计量的量词）",
      "pos": "n.",
-     "ipa": "/ˈtʃiz/"
+     "ipa": "/piːs/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词，表示部分关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "cheese": {
+     "zh": "乳酪、奶酪（西餐常见食品，不可数名词）",
+     "pos": "n.",
+     "ipa": "/tʃiːz/"
     }
    },
-   "explanation": "**语法**：省略句，相当于 There is a piece of cheese in it.\n**词组**：a piece of + 不可数名词「一块/一片……」；cheese 为不可数名词，不能说 a cheese。"
+   "explanation": "**重点单词**：piece：一块、一片；cheese：乳酪（不可数名词）。\n**短语**：a piece of ＝ 一块/一片，用来给不可数名词计量。\n**语法**：cheese 是不可数名词，不能直接说 a cheese，须用 a piece of cheese 表示「一块乳酪」；本句是省略回答，完整说法为 There is a piece of cheese in it.\n**课文背景**：彭妮购物归来，包里装着乳酪、面包、巧克力等食品；英语中这类不可数名词常借助 a loaf of（一条面包）、a bar of（一块巧克力）等量词短语来表示数量。\n**整句意思**：里面装着一块奶酪。"
   },
   {
    "en": "A loaf of bread.",
    "zh": "一块面包。",
    "words": {
-    "bread": {
-     "zh": "面包",
+    "a": {
+     "zh": "一（个）、一条（不定冠词，泛指数量一）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "loaf": {
+     "zh": "一条、一只（面包的计量单位，指整条面包）",
      "pos": "n.",
-     "ipa": "/ˈbɹɛd/"
+     "ipa": "/ləʊf/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词，表示计量关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "bread": {
+     "zh": "面包（不可数名词，本身没有复数形式）",
+     "pos": "n.",
+     "ipa": "/bred/"
     }
    },
-   "explanation": "**词组**：a loaf of bread「一条面包」，loaf 指长条形的一个；bread 为不可数名词，需借助 loaf 计量。"
+   "explanation": "**重点单词**：loaf：一条（面包的量词）；bread：面包。\n**短语**：a loaf of bread = 一条面包，用“a + 量词 + of + 不可数名词”的结构来计量。\n**语法**：bread 是不可数名词，不能直接说 a bread，必须借助量词 loaf，说 a loaf of bread 才表示“一条面包”。\n**课文背景**：本课是购物场景，逐条列出要购买的食品，练习各种计量单位的表达。\n**整句意思**：要买一条面包。"
   },
   {
    "en": "A bar of soap.",
    "zh": "一块肥皂。",
    "words": {
-    "soap": {
-     "zh": "肥皂",
+    "a": {
+     "zh": "一（个）、一块（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "bar": {
+     "zh": "一条、一块（肥皂、巧克力等条块状物品的量词）",
      "pos": "n.",
-     "ipa": "/ˈsoʊp/"
+     "ipa": "/bɑː/"
+    },
+    "of": {
+     "zh": "……的（连接量词 bar 与名词 soap）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "soap": {
+     "zh": "肥皂（不可数名词）",
+     "pos": "n.",
+     "ipa": "/səʊp/"
     }
    },
-   "explanation": "**词组**：a bar of soap「一块肥皂」，bar 用于条状、块状物品；soap 为不可数名词。"
+   "explanation": "**重点单词**：bar：一块、一条；soap：肥皂。\n**短语**：a bar of soap = 一块肥皂，bar 是肥皂最常用的量词。\n**语法**：soap 为不可数名词，不能加 a 或加 -s，要用 a bar of soap 来表示“一块”的数量。\n**整句意思**：要买一块肥皂。"
   },
   {
    "en": "A bar of chocolate.",
    "zh": "一块巧克力。",
    "words": {
-    "chocolate": {
-     "zh": "巧克力",
+    "a": {
+     "zh": "一（个）、一块（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "bar": {
+     "zh": "一条、一块（巧克力等条状物品的量词）",
      "pos": "n.",
-     "ipa": "/ˈtʃɔklət/"
+     "ipa": "/bɑː/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "chocolate": {
+     "zh": "巧克力（不可数名词，此处指成条的巧克力块）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɒklət/"
     }
    },
-   "explanation": "**词组**：a bar of chocolate「一块巧克力」，bar 指长条块状物；chocolate 作物质名词时不可数。"
+   "explanation": "**重点单词**：bar：一条、一块；chocolate：巧克力。\n**短语**：a bar of chocolate = 一块（条）巧克力，巧克力习惯上用 bar 作量词。\n**语法**：结构与 a bar of soap 完全相同：a + bar + of + 不可数名词。同一个量词 bar 可以搭配不同的物品（肥皂、巧克力等）。\n**整句意思**：要买一块巧克力。"
   },
   {
    "en": "A bottle of milk.",
    "zh": "一瓶牛奶。",
-   "words": {},
-   "explanation": "**词组**：a bottle of + 液体「一瓶……」，bottle 为计量容器；milk 为不可数液体名词。"
+   "words": {
+    "a": {
+     "zh": "一（个）、一瓶（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "bottle": {
+     "zh": "瓶、一瓶（瓶状容器，也是液体常用量词）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtl/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "milk": {
+     "zh": "牛奶（不可数名词）",
+     "pos": "n.",
+     "ipa": "/mɪlk/"
+    }
+   },
+   "explanation": "**重点单词**：bottle：瓶、一瓶；milk：牛奶。\n**短语**：a bottle of milk = 一瓶牛奶，bottle 是牛奶、水、果汁等液体类不可数名词的常用量词。\n**语法**：milk 是不可数名词，要表示数量须借助容器量词 bottle，即 a bottle of + 不可数名词。\n**整句意思**：要买一瓶牛奶。"
   },
   {
    "en": "A pound of sugar.",
    "zh": "一磅糖。",
    "words": {
-    "sugar": {
-     "zh": "糖",
+    "a": {
+     "zh": "一（个）、一磅（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "pound": {
+     "zh": "磅（英制重量单位，约等于454克）",
      "pos": "n.",
-     "ipa": "/ˈʃʊɡɚ/"
+     "ipa": "/paʊnd/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "sugar": {
+     "zh": "糖（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈʃʊɡə/"
     }
    },
-   "explanation": "**词组**：a pound of sugar「一磅糖」，pound 为重量单位（约 454 克）；sugar 为不可数名词。"
+   "explanation": "**重点单词**：pound：磅（重量单位）；sugar：糖。\n**短语**：a pound of sugar = 一磅糖，这里用重量单位 pound 来计量。\n**语法**：sugar 不可数，量词既可以是容器（如 bottle），也可以是重量单位（如 pound），a pound of 表示“一磅”的量。\n**课文背景**：pound 是英美常用的重量单位，1磅约合0.45千克，英式读法本课用英音。\n**整句意思**：要买一磅糖。"
   },
   {
    "en": "Half a pound of coffee.",
    "zh": "半磅咖啡。",
    "words": {
-    "coffee": {
-     "zh": "咖啡",
+    "half": {
+     "zh": "一半、半（放在冠词 a 之前，表示半个或半量）",
      "pos": "n.",
-     "ipa": "/ˈkɑfi/"
+     "ipa": "/hɑːf/"
+    },
+    "a": {
+     "zh": "一（个）、一磅（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "pound": {
+     "zh": "磅（英制重量单位）",
+     "pos": "n.",
+     "ipa": "/paʊnd/"
+    },
+    "of": {
+     "zh": "……的（连接量词与名词）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
     }
    },
-   "explanation": "**词组**：half a pound of + 不可数名词「半磅……」，half 放在不定冠词 a 之前；coffee 为不可数名词。"
+   "explanation": "**重点单词**：half：一半；pound：磅；coffee：咖啡。\n**短语**：half a pound of coffee = 半磅咖啡；half a pound 表示“半磅”。\n**语法**：表示“半个/半量”时，half 要放在冠词 a 前面，语序为 half a pound，这是英语的固定用法。\n**整句意思**：要买半磅咖啡。"
   },
   {
    "en": "A quarter of a pound of tea.",
    "zh": "四分之一磅茶叶。",
    "words": {
-    "tea": {
-     "zh": "茶",
+    "quarter": {
+     "zh": "四分之一（把整体分成四份取其中一份，也用于数量表达）",
      "pos": "n.",
-     "ipa": "/ˈti/"
+     "ipa": "/ˈkwɔːtə/"
+    },
+    "pound": {
+     "zh": "磅（英美重量单位，约454克）",
+     "pos": "n.",
+     "ipa": "/paʊnd/"
+    },
+    "tea": {
+     "zh": "茶叶（泡茶用的干茶叶，此指要买的茶叶，不可数）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "of": {
+     "zh": "……的（表示所属或数量关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "a": {
+     "zh": "一（不定冠词，用在辅音开头的词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**词组**：a quarter of + 名词「……的四分之一」，a quarter of a pound「四分之一磅」；tea 为不可数名词，用重量计量。"
+   "explanation": "**重点单词**：quarter：四分之一；pound：磅；tea：茶叶。\n**短语**：a quarter of a pound of tea = 四分之一磅茶叶；\"分数 + of + 数量 + of + 物品\"是英语表示部分数量的固定结构。\n**语法**：这是一个省略句，省去了 I want / I'd like 等词。购物时报出要买的东西，常直接说名词短语。\n**课文背景**：出自《新概念英语》第一册 Penny's bag 一课：彭妮购物归来，山姆翻看她的购物袋，逐样报出袋里买的东西。\n**整句意思**：这是四分之一磅的茶叶。"
   },
   {
    "en": "And a tin of tobacco.",
    "zh": "和一听烟丝。",
    "words": {
-    "tobacco": {
-     "zh": "烟草，烟丝",
+    "and": {
+     "zh": "和、还有（连接前后两样并列的东西）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "tin": {
+     "zh": "听、罐（装食品的小金属盒，也作量词）",
      "pos": "n.",
-     "ipa": "/təbˈækˌoʊ/"
+     "ipa": "/tɪn/"
+    },
+    "tobacco": {
+     "zh": "烟丝、烟草（用于抽烟的烟叶丝，不可数名词）",
+     "pos": "n.",
+     "ipa": "/təˈbækəʊ/"
+    },
+    "of": {
+     "zh": "……的（用在量词短语 a tin of 中表示计量）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "a": {
+     "zh": "一（不定冠词，与 tin 搭配表示\"一听\"）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**语法**：and 开头承接上文的列举，相当于 There is a tin of tobacco, too.\n**词组**：a tin of tobacco「一听烟丝」，tin 指罐、听；tobacco 为不可数名词。"
+   "explanation": "**重点单词**：tin：听、罐；tobacco：烟丝（不可数名词）。\n**短语**：a tin of tobacco = 一听烟丝；\"a tin of + 不可数名词\"表示一听/一罐某物。\n**语法**：and 连接上一句的茶叶，表示购物袋里\"还有\"一样东西。tobacco 是不可数名词，不能加 -s，要用 a tin of 这样的量词短语来计量。\n**整句意思**：袋子里还有一听烟丝。"
   },
   {
    "en": "Is that tin of tobacco for me?",
    "zh": "那听烟丝是给我的吗？",
    "words": {
-    "tobacco": {
-     "zh": "烟草，烟丝",
+    "that": {
+     "zh": "那、那个（指示词，指离说话人较远的事物，修饰 tin）",
+     "pos": "adj.",
+     "ipa": "/ðæt/"
+    },
+    "tin": {
+     "zh": "听、罐（此指那听烟丝，是句子主语的中心词）",
      "pos": "n.",
-     "ipa": "/təbˈækˌoʊ/"
+     "ipa": "/tɪn/"
+    },
+    "tobacco": {
+     "zh": "烟丝（不可数名词）",
+     "pos": "n.",
+     "ipa": "/təˈbækəʊ/"
+    },
+    "for": {
+     "zh": "给、为（表示对象，此处指东西是\"给谁\"的）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，用在介词 for 之后）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**句型**：主系表结构的一般疑问句；介词短语 for me 作表语。\n**词组**：be for + 人「是给某人的」，for 表示对象；that tin of tobacco 特指上文那听烟丝。"
+   "explanation": "**重点单词**：that：那个；for：给；me：我（宾格）。\n**短语**：a tin of tobacco = 一听烟丝；for me = 给我的、为我准备的。\n**语法**：一般疑问句，把 be 动词 Is 放到句首；主语的中心词是单数名词 tin，所以用 Is 而不是 Are。\n**整句意思**：那听烟丝是买给我的吗？"
   },
   {
    "en": "Well, it's certainly not for me!",
    "zh": "噢，当然不会给我的！",
-   "words": {},
-   "explanation": "**语法**：well 为语气词，引出回答；certainly「肯定、确实」为副词，修饰 not；it 代替 that tin of tobacco。\n**词组**：not for me「不是给我的」，与上句的 for me 相对。"
+   "words": {
+    "well": {
+     "zh": "噢、嗯（感叹词，表示停顿、语气拖延或无奈）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "certainly": {
+     "zh": "当然、肯定（表示语气非常确定，修饰后面的否定）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "not": {
+     "zh": "不、不是（表示否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "for": {
+     "zh": "给、为（表示对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：well：嗯、噢；certainly：当然；not：不。\n**短语**：certainly not = 当然不是；not for me = 不是给我的。\n**语法**：it's 是 it is 的缩写；certainly 放在 not 前面加强否定语气，意为\"绝不是\"。全句可补全为 It is certainly not for me。\n**课文背景**：山姆在翻看彭妮的购物袋，一样样报出里面的东西，还打趣问烟丝是不是买给他的，彭妮这句带着俏皮的回答是课文的幽默结尾。\n**整句意思**：哼，这烟丝当然不是买给我的啦！"
   }
  ]
 }

@@ -4,149 +4,499 @@
   {
    "en": "What are you doing, Carol?",
    "zh": "卡罗尔，你在干什么？",
-   "words": {},
-   "explanation": "**语法**：现在进行时疑问句：be + 现在分词，询问正在做的事。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问词，询问动作或事物的内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词的现在时形式，与 you 搭配使用）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doing": {
+     "zh": "做、干（do 的现在分词，此处指此刻正在进行的动作）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "Carol": {
+     "zh": "卡罗尔（女子名，本课中是 Tom 的妻子）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    }
+   },
+   "explanation": "**重点单词**：doing：做、干（do 的现在分词）；what：什么；Carol：卡罗尔（人名）。\n**短语**：What are you doing? = 你在干什么？是询问对方此刻正在做某事的最常用句型。\n**语法**：现在进行时特殊疑问句，结构为「疑问词 What + are + 主语 + doing？」。are 与现在分词 doing 连用，表示动作此刻正在进行。\n**课文背景**：出自《新概念英语》第一册第 59 课《Is that all?》，丈夫 Tom 看见妻子 Carol 在忙，便开口询问，由此引出写购物单、去食品店采购的对话。\n**整句意思**：卡罗尔，你这是在忙什么呢？"
   },
   {
    "en": "I'm making a shopping list, Tom.",
    "zh": "我在写购物单，汤姆。",
    "words": {
+    "i'm": {
+     "zh": "我是/我在（I am 的缩写形式，撇号表示省略了 a）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "making": {
+     "zh": "制作、编写（make 的现在分词，此处指把要买的东西逐条写下）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "a": {
+     "zh": "一（不定冠词，泛指一份清单）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "shopping": {
-     "zh": "购物",
+     "zh": "购物、买东西（此处作定语修饰 list，表示「购物用的」）",
      "pos": "n.",
-     "ipa": "/ˈʃɑpɪŋ/"
+     "ipa": "/ˈʃɒpɪŋ/"
     },
     "list": {
-     "zh": "单子",
+     "zh": "清单、单子（把事项逐条列出的纸单）",
      "pos": "n.",
-     "ipa": "/ˈlɪst/"
+     "ipa": "/lɪst/"
+    },
+    "Tom": {
+     "zh": "汤姆（男子名，本课中是 Carol 的丈夫）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
     }
    },
-   "explanation": "**语法**：现在进行时 be + doing（make → making）。\n**词组**：make a shopping list「列购物单」。"
+   "explanation": "**重点单词**：making：制作、编写；list：清单；Tom：汤姆（人名）。\n**短语**：make a shopping list = 写购物单、列采购清单。\n**语法**：I'm 是 I am 的缩写，am + making（现在分词）构成现在进行时，表示「此刻正在写」，回答上一句 What are you doing? 的提问。\n**课文背景**：Carol 正为这周的家用采购列单子，后文所列的茶、咖啡、糖、果酱等都会写进这张购物单。\n**整句意思**：汤姆，我正在列购物单呢。"
   },
   {
    "en": "What do we need?",
    "zh": "我们都需要什么？",
    "words": {
-    "need": {
-     "zh": "需要",
+    "what": {
+     "zh": "什么（疑问词，此处询问所需要的东西）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "do": {
+     "zh": "（助动词，帮助构成疑问句，本身不译出）",
      "pos": "v.",
-     "ipa": "/ˈnid/"
+     "ipa": "/də/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数代词，此处指夫妻俩/全家人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "need": {
+     "zh": "需要（表示必不可少、缺了不行）",
+     "pos": "v.",
+     "ipa": "/niːd/"
     }
    },
-   "explanation": "**句型**：特殊疑问句：疑问词 + 助动词 do + 主语 + 动词原形。\n**词组**：need + 名词「需要某物」。"
+   "explanation": "**重点单词**：need：需要；do：助动词，放在主语前帮助构成疑问句，本身无实义。\n**语法**：一般现在时特殊疑问句：疑问词 What + 助动词 do + 主语 we + 动词原形 need？主语 we 是复数，所以助动词用 do 而不用 does。\n**整句意思**：咱们这回都得买点啥呀？"
   },
   {
    "en": "We need a lot of things this week.",
    "zh": "这星期我们需要很多东西。",
    "words": {
     "need": {
-     "zh": "需要",
+     "zh": "需要（本句作实义动词，主语复数时用原形）",
      "pos": "v.",
-     "ipa": "/ˈnid/"
+     "ipa": "/niːd/"
+    },
+    "a lot of": {
+     "zh": "许多、大量（既可修饰可数名词复数，也可修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə lɒt əv/"
     },
     "things": {
-     "zh": "事情",
+     "zh": "东西、物品（thing 的复数，泛指要买的各类物件）",
      "pos": "n.",
-     "ipa": "/θˈɪŋ/"
+     "ipa": "/θɪŋz/"
+    },
+    "this": {
+     "zh": "这、本（指说话时所在的这段时间）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一周）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
     }
    },
-   "explanation": "**词组**：a lot of + 复数/不可数名词「许多」；this week 与现在时连用。"
+   "explanation": "**重点单词**：need：需要；a lot of：许多；week：星期。\n**短语**：a lot of + 名词 = 很多……；this week = 这星期。\n**语法**：一般现在时陈述句，need 是实义动词，主语 we 后用动词原形；a lot of things 中 things 是复数名词；this week 作时间状语放在句末。\n**整句意思**：这个星期咱们要买的东西还不少呢。"
   },
   {
    "en": "I must go to the grocer's.",
    "zh": "我得去一下食品店。",
-   "words": {},
-   "explanation": "**语法**：must + 动词原形，表必须。\n**词组**：the grocer's「食品店」，名词所有格表店铺。"
+   "words": {
+    "must": {
+     "zh": "必须、得（表示有必要或义务去做某事，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "go": {
+     "zh": "去、前往（到某个地方去）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "to": {
+     "zh": "到、去（表示动作的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，此处特指那家食品店）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "grocer's": {
+     "zh": "食品店、杂货店（grocer 的名词所有格形式，等于 grocer's shop，指店铺本身）",
+     "pos": "n.",
+     "ipa": "/ˈɡrəʊsəz/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须、得；grocer's：食品店。\n**短语**：go to the grocer's = 去食品店；「the + 名词's」表示「某某的店铺」。\n**语法**：must 是情态动词，后接动词原形 go，表示「有必要去做」，且没有人称和数的变化。\n**课文背景**：英国人习惯用「the + 名词所有格」称呼各类店铺，如 the butcher's（肉店）、the chemist's（药店），本课 Carol 就要照着购物单跑好几家这样的店铺。\n**整句意思**：我得跑一趟食品店。"
   },
   {
    "en": "We haven't got much tea or coffee, and we haven't got any sugar or jam.",
    "zh": "我们的茶叶和咖啡不多了，糖和果酱也没有了。",
-   "words": {},
-   "explanation": "**语法**：have got = have「有」，否定式 haven't got；否定句中用 or 连接。\n**词组**：much + 不可数名词「许多」；any 用于否定句。"
+   "words": {
+    "haven't got": {
+     "zh": "没有（have got「拥有」的否定式，是英式口语中表示「有」的常用说法）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ɡɒt/"
+    },
+    "much": {
+     "zh": "许多、大量（修饰 tea、coffee 这类不可数名词，多用于否定句和疑问句）",
+     "pos": "adj.",
+     "ipa": "/mʌtʃ/"
+    },
+    "tea": {
+     "zh": "茶叶、茶（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "or": {
+     "zh": "和（用于否定句中连接并列成分，相当于肯定句里的 and）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "any": {
+     "zh": "一些、任何（用于否定句和疑问句，代替 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "sugar": {
+     "zh": "糖（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈʃʊɡə/"
+    },
+    "jam": {
+     "zh": "果酱（不可数名词）",
+     "pos": "n.",
+     "ipa": "/dʒæm/"
+    }
+   },
+   "explanation": "**重点单词**：haven't got：没有；much：许多（修饰不可数名词）；any：一些（用于否定句）。\n**短语**：not...or... = 既不……也不……（否定句中并列成分用 or 连接，不用 and）；haven't got = 没有。\n**语法**：have got 表示「拥有」，否定式为 haven't got；much 修饰不可数名词 tea、coffee；any 用在否定句里修饰 sugar、jam；句中两个并列的否定分句由 and 连接。\n**课文背景**：这是典型的英式口语，美式英语多说 we don't have...。Carol 在盘点家里的存货：茶叶和咖啡所剩不多，糖和果酱已经一点不剩，所以必须写购物单补齐。\n**整句意思**：咱家的茶叶和咖啡不多了，糖和果酱也都用光了。"
   },
   {
    "en": "What about vegetables?",
    "zh": "蔬菜呢？",
    "words": {
+    "what": {
+     "zh": "什么（用于询问事物或情况）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "what about": {
+     "zh": "……怎么样？……呢？（用于询问情况或提出建议的常用口语句型）",
+     "pos": "phr.",
+     "ipa": "/wɒt əˈbaʊt/"
+    },
+    "about": {
+     "zh": "关于（What about... 中的介词，引出谈论的对象）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
     "vegetables": {
-     "zh": "蔬菜",
+     "zh": "蔬菜（vegetable 的复数，指各类青菜）",
      "pos": "n.",
-     "ipa": "/ˈvɛdʒtəbəl/"
+     "ipa": "/ˈvedʒtəblz/"
     }
    },
-   "explanation": "**句型**：What about + 名词?「……呢？」用于询问或提出建议。"
+   "explanation": "**重点单词**：vegetables：蔬菜；about：关于。\n**短语**：What about...? = 「……怎么样？/……呢？」常用于询问情况或提出建议。\n**语法**：本句是省略句，完整形式类似 What about buying some vegetables?，What about 后面可接名词或动名词，省略了双方都知道的动词部分。\n**整句意思**：蔬菜怎么样？家里还剩多少？"
   },
   {
    "en": "I must go to the greengrocer's.",
    "zh": "我还得到蔬菜水果店去一下。",
-   "words": {},
-   "explanation": "**词组**：the greengrocer's「蔬菜水果店」，名词所有格表店铺。"
+   "words": {
+    "must": {
+     "zh": "必须、得（情态动词，表示不得不做某事）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "go to": {
+     "zh": "去、到……去（go 后接 to 引出目的地）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tuː/"
+    },
+    "greengrocer's": {
+     "zh": "蔬菜水果店（greengrocer 卖蔬菜水果的人，加 's 表示店铺）",
+     "pos": "n.",
+     "ipa": "/ˈɡriːnɡrəʊsəz/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须、得；greengrocer's：蔬菜水果店。\n**短语**：go to the greengrocer's = 去蔬菜水果店；表示「人的名词 + 's」可以指店铺，如 the butcher's 肉店。\n**语法**：must 是情态动词，后面必须接动词原形 go，表示「必须、不得不」，语气比 should 强，说明这趟是必须要去的。\n**整句意思**：我得到蔬菜水果店跑一趟了。"
   },
   {
    "en": "We haven't got many tomatoes, but we've got a lot of potatoes.",
    "zh": "我们番茄不多了，但土豆还有不少。",
-   "words": {},
-   "explanation": "**语法**：many + 复数可数名词；but 表转折。\n**词组**：a lot of「许多」，可修饰可数与不可数名词。"
+   "words": {
+    "haven't got": {
+     "zh": "没有（have got 表「拥有」的否定式，英式口语常用）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ˈɡɒt/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数，否定句中意为「不多」）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "tomatoes": {
+     "zh": "番茄、西红柿（tomato 的复数，词尾加 -es）",
+     "pos": "n.",
+     "ipa": "/təˈmɑːtəʊz/"
+    },
+    "but": {
+     "zh": "但是（连词，表示前后意思转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "a lot of": {
+     "zh": "很多、大量（既可修饰可数名词也可修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    },
+    "potatoes": {
+     "zh": "土豆、马铃薯（potato 的复数，词尾加 -es）",
+     "pos": "n.",
+     "ipa": "/pəˈteɪtəʊz/"
+    }
+   },
+   "explanation": "**重点单词**：tomatoes：番茄；potatoes：土豆；a lot of：很多。\n**短语**：haven't got = 没有；a lot of = 许多、大量；not many = 不多。\n**语法**：have got 是英式口语中表「拥有」的说法；many 修饰可数名词复数 tomatoes，常用于否定句和疑问句；but 表转折，把「番茄不多」和「土豆很多」两种情况对比；a lot of 既可接可数名词也可接不可数名词。\n**整句意思**：我们的番茄没剩几个了，不过土豆还有一大堆。"
   },
   {
    "en": "I must go to the butcher's, too.",
    "zh": "我还要到肉店去一下。",
-   "words": {},
-   "explanation": "**词组**：the butcher's「肉店」；too「也」，肯定句句末。"
+   "words": {
+    "must": {
+     "zh": "必须、得（情态动词，表示不得不做某事）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "butcher's": {
+     "zh": "肉店、肉铺（butcher 卖肉的人，加 's 表示店铺）",
+     "pos": "n.",
+     "ipa": "/ˈbʊtʃəz/"
+    },
+    "too": {
+     "zh": "也、还（用于肯定句句末，表示同样要做某事）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：butcher's：肉店；too：也。\n**短语**：go to the butcher's = 去肉店；butcher 是「屠夫、卖肉的」，加 's 省略了 shop，指店铺。\n**语法**：too 意为「也」，放在肯定句句末，前面常用逗号隔开，此处表示除了去蔬菜水果店之外还要去肉店；must + 动词原形表「必须」。\n**整句意思**：除了蔬菜水果店，我还得再跑一趟肉店。"
   },
   {
    "en": "We need some meat.",
    "zh": "我们需要些肉。",
    "words": {
     "need": {
-     "zh": "需要",
+     "zh": "需要（表示有必要得到某物）",
      "pos": "v.",
-     "ipa": "/ˈnid/"
+     "ipa": "/niːd/"
+    },
+    "some": {
+     "zh": "一些（多用于肯定句，修饰不可数名词时不变化）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "meat": {
+     "zh": "肉（不可数名词，指供食用的肉类总称）",
+     "pos": "n.",
+     "ipa": "/miːt/"
     }
    },
-   "explanation": "**语法**：some + 不可数名词，用于肯定句。"
+   "explanation": "**重点单词**：need：需要；meat：肉。\n**短语**：some meat = 一些肉。\n**语法**：meat 是不可数名词，没有复数形式，也不能加 a；some 意为「一些」，一般用于肯定句，修饰不可数名词时直接放在名词前面；need 后直接接名词作宾语。\n**整句意思**：我们得买点肉回来。"
   },
   {
    "en": "We haven't got any meat at all.",
    "zh": "我们一点肉也没有了。",
-   "words": {},
-   "explanation": "**词组**：not...at all「根本没有」，加强否定。"
+   "words": {
+    "haven't got": {
+     "zh": "没有（have got 表「拥有」的否定式，英式口语常用）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ˈɡɒt/"
+    },
+    "any": {
+     "zh": "任何、一些（用于否定句和疑问句，代替肯定句中的 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "meat": {
+     "zh": "肉（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/miːt/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（与 not 连用，加强否定语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：any：任何；at all：根本、一点也（不）。\n**短语**：not...at all = 一点也不、完全没有，用来加强否定语气。\n**语法**：否定句中要把肯定句里的 some 换成 any；haven't got any meat = 没有任何肉，句末再加 at all 进一步强调「完全没有」，否定程度比上一句的 some meat 更强。\n**整句意思**：我们家里的肉已经一点儿都不剩了。"
   },
   {
    "en": "Have we got any beer and wine? And I'm not going to get any!",
    "zh": "我们还有啤酒和葡萄酒吗？没有了。不过，我不打算去买。",
-   "words": {},
-   "explanation": "**语法**：疑问句用 any；be going to + 动词原形表打算。\n**词组**：get = buy「买」。"
+   "words": {
+    "have got": {
+     "zh": "有、拥有（英式口语说法，相当于 have，疑问句把 have 提到主语前）",
+     "pos": "phr.",
+     "ipa": "/hæv ɡɒt/"
+    },
+    "any": {
+     "zh": "一些、任何（疑问句和否定句中用 any 代替 some；句末的 any 代指啤酒和葡萄酒）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "beer": {
+     "zh": "啤酒（不可数名词）",
+     "pos": "n.",
+     "ipa": "/bɪə/"
+    },
+    "wine": {
+     "zh": "葡萄酒、果酒（不可数名词）",
+     "pos": "n.",
+     "ipa": "/waɪn/"
+    },
+    "and": {
+     "zh": "而且、并且（连接两个句子，此处带出抱怨的语气）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 结构，与动词原形连用表示打算做某事）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "get": {
+     "zh": "去拿、去买、弄到（此处指去把啤酒和葡萄酒买回来）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    }
+   },
+   "explanation": "**重点单词**：have got：有；beer：啤酒；wine：葡萄酒；get：去买、去拿。\n**短语**：have got = 有（英式口语，相当于 have）；be going to + 动词原形 = 打算做某事；not...any = 一点也不（否定句中用 any 不用 some）。\n**语法**：Have we got...? 是 have got 的疑问句形式，把 Have 提到主语 we 前面；I'm not going to get any 是 be going to 的否定式，句末的 any 代指 any beer and wine，避免重复。\n**课文背景**：这是《新概念英语》第一册中 Tom 和 Carol 夫妇收拾行李准备度假时的对话，家里的啤酒和葡萄酒已经没有了，Tom 不想再去买。\n**整句意思**：咱们家里还有啤酒和葡萄酒吗？我可是一点儿也不打算去买。"
   },
   {
    "en": "I hope that you've got some money.",
    "zh": "我希望你还有钱。",
    "words": {
     "hope": {
-     "zh": "希望",
+     "zh": "希望、盼望（表示希望某事实现，后面常接 that 从句）",
      "pos": "v.",
-     "ipa": "/ˈhoʊp/"
+     "ipa": "/həʊp/"
+    },
+    "that": {
+     "zh": "（连接词，引导宾语从句，本身没有实际词义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "you've got": {
+     "zh": "你有（you have got 的缩写，英式口语表示「拥有」）",
+     "pos": "phr.",
+     "ipa": "/juːv ɡɒt/"
+    },
+    "some": {
+     "zh": "一些、若干（多用于肯定句，与疑问句、否定句中的 any 相对）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
     },
     "money": {
-     "zh": "钱",
+     "zh": "钱（不可数名词，问数量多少用 how much）",
      "pos": "n.",
      "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：hope + that 宾语从句，that 可省略。\n**词组**：you've got = you have got「你有」。"
+   "explanation": "**重点单词**：hope：希望；some：一些；money：钱。\n**短语**：you've got = you have got「你有」，英式口语中用 have got 表示拥有。\n**语法**：that 引导宾语从句 you've got some money，作 hope 的宾语，that 本身无词义、可以省略；这是陈述句，所以表示「一些」用 some 而不是 any。\n**整句意思**：但愿你身上还带着钱呢。"
   },
   {
    "en": "I haven't got much.",
    "zh": "我的钱不多了。",
-   "words": {},
-   "explanation": "**语法**：much 作代词，代指不可数名词 money。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，书写时永远大写为 I）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "haven't got": {
+     "zh": "没有（have not got 的缩写，have got 的否定形式）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ɡɒt/"
+    },
+    "got": {
+     "zh": "get 的过去分词（在 have got 搭配中不表示「得到」而表示「拥有」）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "much": {
+     "zh": "多、很多（修饰不可数名词；本句末省略了 money，即 much money）",
+     "pos": "pron.",
+     "ipa": "/mʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：haven't got：没有；much：多。\n**语法**：haven't got 是 have got 的否定形式；much 后面省略了不可数名词 money，完整说法是 I haven't got much money，对话中习惯把名词省掉。\n**整句意思**：我身上带的钱也没剩多少了。"
   },
   {
    "en": "Well, I haven't got much either.",
    "zh": "唉，我也不多了。",
-   "words": {},
-   "explanation": "**词组**：either「也」，用于否定句句末；well「唉/好吧」，语气词。"
+   "words": {
+    "well": {
+     "zh": "唉、嗯（感叹词，表示感慨、无奈或用来缓和语气）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "haven't got": {
+     "zh": "没有（have not got 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ˈhævnt ɡɒt/"
+    },
+    "much": {
+     "zh": "多、很多（此处省略了 money，指钱不多）",
+     "pos": "pron.",
+     "ipa": "/mʌtʃ/"
+    },
+    "either": {
+     "zh": "也（不）（用于否定句句末，表示「也不」，与肯定句句末的 too 相对）",
+     "pos": "adv.",
+     "ipa": "/ˈaɪðə/"
+    }
+   },
+   "explanation": "**重点单词**：well：唉（感叹词）；either：也（不）。\n**短语**：not...either = 也不，本句 haven't got much either 即「（我的钱）也不多」。\n**语法**：either 用于否定句句末表示「也不」，肯定句句末表示「也」则要用 too；much 后同样省略了 money，与上句 I haven't got much 前后呼应。\n**整句意思**：唉，我带的钱也多不到哪儿去。"
   }
  ]
 }

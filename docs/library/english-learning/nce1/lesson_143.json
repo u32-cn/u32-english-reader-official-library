@@ -5,222 +5,524 @@
    "en": "I live in a very old town which is surrounded by beautiful woods.",
    "zh": "我住在一个由美丽的树林环绕的古老的小镇上。",
    "words": {
-    "surrounded": {
-     "zh": "包围",
+    "live": {
+     "zh": "居住、住（长期在某地生活）",
      "pos": "v.",
-     "ipa": "/sɚˈaʊnd/"
+     "ipa": "/lɪv/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词表示程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "town": {
+     "zh": "城镇、小镇（比村庄大、比城市小的地方）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    },
+    "which": {
+     "zh": "（关系代词）那个、它（引导定语从句，指代前面的 town）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "surrounded": {
+     "zh": "环绕、包围（surround 的过去分词，此处表被动「被环绕」）",
+     "pos": "v.",
+     "ipa": "/səˈraʊndɪd/"
+    },
+    "beautiful": {
+     "zh": "美丽的、漂亮的（景色好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
     },
     "woods": {
-     "zh": "树林",
+     "zh": "树林、林地（wood 的复数，指成片的树木）",
      "pos": "n.",
-     "ipa": "/ˈwʊd/"
+     "ipa": "/wʊdz/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 town（which = town，作从句主语）。\n**语法**：从句为被动语态 is surrounded by「被……环绕」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **litter basket** () 废物筐\n- **threw** (v.) 扔（过去式）\n- **thrown** (v.) 扔（过去分词）"
+   "explanation": "**重点单词**：live：居住；surrounded：环绕；woods：树林；which：引导定语从句的关系代词。\n**短语**：be surrounded by = 被……环绕/包围。\n**语法**：which is surrounded by beautiful woods 是定语从句，修饰先行词 town，which 指代 town；从句为一般现在时被动语态，树林是「环绕」这一动作的执行者。\n**整句意思**：我住在一座古老的小镇上，小镇四周都是美丽的树林。"
   },
   {
    "en": "It is a famous beauty spot.",
    "zh": "这是一个著名的风景胜地。",
    "words": {
-    "beauty spot": {
-     "zh": "风景点",
-     "pos": "",
-     "ipa": "/ˈbjuti ˈspɑt/"
+    "it": {
+     "zh": "它（指代上文提到的小镇）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "famous": {
+     "zh": "著名的、出名的（很多人都知道）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "beauty": {
+     "zh": "美、美景（指美丽的自然风光）",
+     "pos": "n.",
+     "ipa": "/ˈbjuːti/"
+    },
+    "spot": {
+     "zh": "地点、场所（指某一特定的地点）",
+     "pos": "n.",
+     "ipa": "/spɒt/"
     }
    },
-   "explanation": "**词组**：beauty spot「风景胜地」。"
+   "explanation": "**重点单词**：famous：著名的；beauty：美景；spot：地点。\n**短语**：beauty spot = 风景胜地、名胜景点。\n**语法**：It 指代上文的小镇；句子是一般现在时的主系表结构，is 后接名词短语 a famous beauty spot 作表语。\n**整句意思**：我们这座小镇是个有名的观光景点。"
   },
   {
    "en": "On Sundays, hundreds of people come from the city to see our town.",
    "zh": "每逢星期天，有许许多人从城里来观赏我们的小镇。",
    "words": {
-    "hundreds": {
-     "zh": "百",
+    "on": {
+     "zh": "在（用于具体的某一天或某一天的上下午，如 on Sundays）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "Sundays": {
+     "zh": "星期天（Sunday 的复数，on Sundays 表「每逢星期天」）",
      "pos": "n.",
-     "ipa": "/ˈhʌndɹəd/"
+     "ipa": "/ˈsʌndeɪz/"
+    },
+    "hundreds": {
+     "zh": "数以百计（hundred 的复数，hundreds of 表「许多、成百上千」）",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrədz/"
+    },
+    "people": {
+     "zh": "人们（集体名词，本身已表复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "come": {
+     "zh": "来、来到（从一处到说话人所在处）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
     },
     "city": {
-     "zh": "城市",
+     "zh": "城市（规模较大的都市，与小镇相对）",
      "pos": "n.",
      "ipa": "/ˈsɪti/"
+    },
+    "see": {
+     "zh": "看、参观（到某处游览观看）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "our": {
+     "zh": "我们的（we 的形容词性物主代词，带亲切感）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
     }
    },
-   "explanation": "**语法**：不定式 to see 表目的。\n**词组**：on Sundays「每逢星期天」；hundreds of「数以百计的」；come from「来自」。"
+   "explanation": "**重点单词**：hundreds：成百上千；people：人们；see：参观、观看；our：我们的。\n**短语**：hundreds of people = 数以百计的人；on Sundays = 每逢星期天；come from the city = 从城里来。\n**语法**：一般现在时 come 和 see 描述经常性、习惯性的动作；on Sundays 中介词 on 用于星期几前，复数形式表示「每逢周日」。\n**整句意思**：一到星期天，就有许许多多人从城里赶来观赏我们的小镇。"
   },
   {
    "en": "And to walk through the woods.",
    "zh": "并在树林中散步。",
    "words": {
+    "and": {
+     "zh": "并且、而且（连接两个并列的成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "walk": {
+     "zh": "散步、步行（为休闲而走）",
+     "pos": "v.",
+     "ipa": "/wɔːk/"
+    },
     "through": {
-     "zh": "穿过",
+     "zh": "穿过、通过（从物体内部或中间穿过）",
      "pos": "prep.",
-     "ipa": "/θɹˈu/"
+     "ipa": "/θruː/"
     },
     "woods": {
-     "zh": "树林",
+     "zh": "树林（wood 的复数，指成片的树木）",
      "pos": "n.",
-     "ipa": "/ˈwʊd/"
+     "ipa": "/wʊdz/"
     }
    },
-   "explanation": "**语法**：承接上句，省略主语和谓语，仅保留不定式 to walk，与 to see 并列。\n**词组**：walk through「步行穿过」。"
+   "explanation": "**重点单词**：walk：散步；through：穿过；woods：树林。\n**短语**：walk through the woods = 穿过树林散步；through 强调从树林内部穿行而过。\n**语法**：省略句，与上句并列，补全为 ...come to walk through the woods；and 连接 come to see our town 和 walk through the woods 两个目的。\n**整句意思**：顺便还要在树林里走走、散散步。"
   },
   {
    "en": "Visitors have been asked to keep the woods clean and tidy.",
    "zh": "游客已被告知要保持树林的整洁。",
    "words": {
     "visitors": {
-     "zh": "参观者，游客，来访者",
+     "zh": "游客、参观者（visitor 的复数，指来观光的人）",
      "pos": "n.",
-     "ipa": "/ˈvɪzɪtɚ/"
+     "ipa": "/ˈvɪzɪtəz/"
     },
-    "woods": {
-     "zh": "树林",
-     "pos": "n.",
-     "ipa": "/ˈwʊd/"
+    "asked": {
+     "zh": "要求、请求（ask 的过去分词；ask sb. to do sth. 要求某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "been": {
+     "zh": "be 的过去分词（与 have 连用构成完成时）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "keep": {
+     "zh": "保持、使维持（某种状态）",
+     "pos": "v.",
+     "ipa": "/kiːp/"
+    },
+    "clean": {
+     "zh": "干净的、清洁的（没有脏东西）",
+     "pos": "adj.",
+     "ipa": "/kliːn/"
     },
     "tidy": {
-     "zh": "整齐的",
+     "zh": "整洁的、整齐的（井井有条）",
      "pos": "adj.",
      "ipa": "/ˈtaɪdi/"
     }
    },
-   "explanation": "**语法**：现在完成时的被动语态 have been asked，主语 visitors 是动作承受者。\n**词组**：keep + 宾语 + 形容词「保持……（状态）」。"
+   "explanation": "**重点单词**：visitors：游客；asked：被要求；keep：保持；clean and tidy：干净整洁。\n**短语**：ask sb. to do sth. = 要求某人做某事；keep + 宾语 + 形容词 = 使……保持某种状态；keep the woods clean and tidy = 保持树林干净整洁。\n**语法**：have been asked 是现在完成时被动语态，表示「已经被要求」，ask sb. to do sth. 变被动后为 be asked to do sth.；to keep... 不定式作主语补足语，说明要求的具体内容。\n**整句意思**：游客们已经被告知要让树林保持干净整齐。"
   },
   {
    "en": "Litter baskets have been placed under the trees, but people still throw their rubbish everywhere.",
    "zh": "树下都已设置了废物筐，但是人们仍到处扔垃圾。",
    "words": {
     "litter": {
-     "zh": "杂乱的东西",
+     "zh": "废弃物、杂物（指随手乱扔的垃圾）",
      "pos": "n.",
-     "ipa": "/ˈlɪtɚ/"
+     "ipa": "/ˈlɪtə/"
+    },
+    "baskets": {
+     "zh": "篮子、筐（basket 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪts/"
     },
     "placed": {
-     "zh": "放",
+     "zh": "放置、安放（place 的过去分词，此处表被动「被放置」）",
      "pos": "v.",
-     "ipa": "/ˈpleɪs/"
+     "ipa": "/pleɪst/"
+    },
+    "under": {
+     "zh": "在……下面（表示位置在下方）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "still": {
+     "zh": "仍然、还（表示情况没有改变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
     },
     "throw": {
-     "zh": "扔，抛",
+     "zh": "扔、抛、丢弃（随手乱丢东西）",
      "pos": "v.",
-     "ipa": "/θɹˈoʊ/"
+     "ipa": "/θrəʊ/"
     },
     "rubbish": {
-     "zh": "垃圾",
+     "zh": "垃圾、废物（指没用的废弃物）",
      "pos": "n.",
-     "ipa": "/ˈɹʌbɪʃ/"
+     "ipa": "/ˈrʌbɪʃ/"
+    },
+    "everywhere": {
+     "zh": "到处、处处（各个地方都是）",
+     "pos": "adv.",
+     "ipa": "/ˈevriweə/"
     }
    },
-   "explanation": "**语法**：前半句为现在完成时的被动语态 have been placed；but 连接转折分句。\n**词组**：litter basket「废物筐」；throw rubbish「扔垃圾」。"
+   "explanation": "**重点单词**：litter：废弃物；placed：被放置；throw：扔；rubbish：垃圾。\n**短语**：litter basket = 废物筐；throw rubbish everywhere = 到处扔垃圾；under the trees = 在树下。\n**语法**：have been placed 是现在完成时被动语态，强调废物筐「已经放好」这一结果；but 表转折，把「设施已备」与「人们仍乱扔垃圾」作对比，still 突出问题依旧存在。\n**课文背景**：作者借此批评部分游客缺乏公德心，美丽的风景区因乱扔垃圾而遭到破坏。\n**整句意思**：树下明明已经放好了废物筐，可大家还是随手乱扔垃圾。"
   },
   {
    "en": "Last Wednesday, I went for a walk in the woods.",
    "zh": "上星期三我到树林里去散步。",
    "words": {
-    "woods": {
-     "zh": "树林",
+    "last": {
+     "zh": "上一个的、刚过去的（用在时间词前，如 last week 上周）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "Wednesday": {
+     "zh": "星期三（一周的第四天，专有名词首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈwʊd/"
+     "ipa": "/ˈwenzdeɪ/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，表示过去发生的动作）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "for a walk": {
+     "zh": "散步（固定搭配，go for a walk 即出去走走）",
+     "pos": "phr.",
+     "ipa": "/fə(r) ə wɔːk/"
+    },
+    "in": {
+     "zh": "在……里（表示地点范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "woods": {
+     "zh": "树林（wood 的复数形式，指成片的树木、林子）",
+     "pos": "n.",
+     "ipa": "/wʊdz/"
     }
    },
-   "explanation": "**语法**：一般过去时 went。\n**词组**：go for a walk「去散步」。"
+   "explanation": "**重点单词**：last：上一个（用于时间词前）；woods：树林；went：去（go 的过去式）。\n**短语**：go for a walk = 去散步，过去式为 went for a walk；in the woods = 在树林里。\n**语法**：一般过去时叙述过去发生的事，Last Wednesday「上星期三」是明确的过去时间状语，因此动词 went 必须用过去式。\n**整句意思**：上星期三，我去树林里散了个步。"
   },
   {
    "en": "What I saw made me very sad.",
    "zh": "我所见到的一切使我非常难过。",
-   "words": {},
-   "explanation": "**语法**：what 引导主语从句 What I saw，谓语为 made。\n**词组**：make + 宾语 + 形容词「使……（感到）……」。"
+   "words": {
+    "what": {
+     "zh": "……的事物、所……的东西（引导主语从句，相当于 the thing that）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "made": {
+     "zh": "使、让（make 的过去式，make sb + 形容词表示使某人怎样）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "sad": {
+     "zh": "难过的、悲伤的（形容心情不好）",
+     "pos": "adj.",
+     "ipa": "/sæd/"
+    }
+   },
+   "explanation": "**重点单词**：saw：看见（see 的过去式）；made：使、让；sad：难过的。\n**语法**：What I saw 是主语从句，意思是「我所见到的东西」，整个从句作句子的主语；make + 人 + 形容词表示「使某人处于某种状态」，made me very sad = 使我非常难过。\n**整句意思**：我眼前看到的一切，让我心里特别难受。"
   },
   {
    "en": "I counted seven old cars and three old refrigerators.",
    "zh": "我数了一下，有7辆旧汽车和3台旧冰箱。",
    "words": {
     "counted": {
-     "zh": "数，点",
+     "zh": "数、清点（count 的过去式，指逐个点数）",
      "pos": "v.",
-     "ipa": "/ˈkaʊnt/"
+     "ipa": "/ˈkaʊntɪd/"
+    },
+    "seven": {
+     "zh": "七（数词，修饰复数名词）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
+    },
+    "old": {
+     "zh": "旧的、老的（形容东西用旧了）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    },
+    "three": {
+     "zh": "三（数词，修饰复数名词）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "refrigerators": {
+     "zh": "冰箱（refrigerator 的复数，口语也常说 fridge）",
+     "pos": "n.",
+     "ipa": "/rɪˈfrɪdʒəreɪtəz/"
+    },
+    "and": {
+     "zh": "和、又（连接两个并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：一般过去时 counted。\n**词组**：count + 数词 + 名词「数出……」。"
+   "explanation": "**重点单词**：counted：数、清点；refrigerators：冰箱。\n**语法**：一般过去时，counted 是 count 加 -ed 的规则过去式；seven old cars、three old refrigerators 中，数词位于最前面修饰名词，形容词 old 紧挨名词；and 连接两个并列的宾语。\n**整句意思**：我数了数，一共有七辆旧汽车和三台旧冰箱。"
   },
   {
    "en": "The little baskets were empty.",
    "zh": "废物筐是空的。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的系表结构，were + 形容词 empty。"
+   "words": {
+    "little": {
+     "zh": "小的（常带感情色彩，此指小废物筐）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "baskets": {
+     "zh": "筐、篮子（basket 的复数，此指树林里装垃圾的筐）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪts/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，主语为复数时用）",
+     "pos": "v.",
+     "ipa": "/wə(r)/"
+    },
+    "empty": {
+     "zh": "空的（里面什么都没有）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    }
+   },
+   "explanation": "**重点单词**：little：小的；baskets：筐子；empty：空的。\n**语法**：主系表结构（主语 + 系动词 + 表语），were 是 be 的过去式，与复数主语 baskets 搭配，描述过去的状态。\n**课文背景**：树林里原本设有专门装垃圾的小筐，本句却说筐是空的，暗示人们没有把垃圾扔进筐里，而是随手乱丢。\n**整句意思**：那些小废物筐竟然全是空的。"
   },
   {
    "en": "The ground was covered with pieces of paper, cigarette ends.",
    "zh": "而满地都是纸片、烟头。",
    "words": {
-    "covered": {
-     "zh": "覆盖",
-     "pos": "v.",
-     "ipa": "/ˈkʌvɚ/"
+    "ground": {
+     "zh": "地面、地上（指户外的土地表面）",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "was covered with": {
+     "zh": "被……覆盖、满是……（被动语态，cover 的过去式被动结构）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈkʌvəd wɪð/"
     },
     "pieces": {
-     "zh": "碎片",
+     "zh": "片、张（piece 的复数，pieces of paper 即纸片）",
      "pos": "n.",
-     "ipa": "/ˈpis/"
+     "ipa": "/ˈpiːsɪz/"
+    },
+    "paper": {
+     "zh": "纸（不可数名词，须借助 piece 计数）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə(r)/"
+    },
+    "cigarette ends": {
+     "zh": "烟头、烟蒂（抽剩的烟屁股）",
+     "pos": "phr.",
+     "ipa": "/ˌsɪɡəˈret endz/"
     }
    },
-   "explanation": "**语法**：一般过去时的被动语态 was covered with「覆盖着……」，表状态。\n**词组**：be covered with「被……覆盖」；pieces of paper「纸片」，paper 不可数，借 piece 计数。"
+   "explanation": "**重点单词**：ground：地面；covered：覆盖；cigarette ends：烟头。\n**短语**：be covered with = 被……覆盖、满是……。\n**语法**：一般过去时被动语态 was covered with，地面是「被覆盖」的对象，垃圾是覆盖物，突出垃圾之多；paper 是不可数名词，要表示「纸片」需用 pieces of paper。\n**整句意思**：满地都是纸片和烟头这样的垃圾。"
   },
   {
    "en": "Old tyres, empty bottles and rusty tins.",
    "zh": "旧轮胎，空瓶子和生锈的空罐头盒。",
    "words": {
+    "old": {
+     "zh": "旧的（形容废弃不用的东西）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
     "tyres": {
-     "zh": "轮胎",
+     "zh": "轮胎（tyre 的复数，英式拼写，美式拼作 tire）",
      "pos": "n.",
-     "ipa": "/ˈtaɪɹ/"
+     "ipa": "/ˈtaɪəz/"
+    },
+    "empty": {
+     "zh": "空的（指瓶子和罐头盒里没有东西）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
+    "bottles": {
+     "zh": "瓶子（bottle 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtlz/"
     },
     "rusty": {
-     "zh": "生锈的",
+     "zh": "生锈的（由 rust「铁锈」加 -y 构成，指金属氧化变色）",
      "pos": "adj.",
-     "ipa": "/ˈɹʌsti/"
+     "ipa": "/ˈrʌsti/"
+    },
+    "tins": {
+     "zh": "罐头盒（tin 的复数，英式英语，美式说 cans）",
+     "pos": "n.",
+     "ipa": "/tɪnz/"
+    },
+    "and": {
+     "zh": "和（连接最后一项并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：三个名词短语并列，承接上句，省略 was covered with。\n**词组**：and 连接最后一项；rusty「生锈的」。"
+   "explanation": "**重点单词**：tyres：轮胎；rusty：生了锈的；tins：罐头盒。\n**语法**：本句是省略句，省去了与前句相同的主语和谓语，完整说法相当于 The ground was covered with old tyres, empty bottles and rusty tins，and 连接列举的最后一项。\n**课文背景**：这段课文描写树林里被游客乱扔的各种垃圾，批评缺乏公德心的行为，提醒大家要保护环境、不乱丢废弃物。\n**整句意思**：还有旧轮胎、空瓶子，以及锈迹斑斑的空罐头盒。"
   },
   {
    "en": "Among the rubbish, I found a sign.",
    "zh": "在垃圾堆中我发现了一块牌子。",
    "words": {
     "among": {
-     "zh": "在......之间",
+     "zh": "在……之中、在……中间（表示被包围在一堆东西里面）",
      "pos": "prep.",
-     "ipa": "/əmˈʌŋ/"
+     "ipa": "/əˈmʌŋ/"
     },
     "rubbish": {
-     "zh": "垃圾",
+     "zh": "垃圾、废弃物（指被丢弃没用的东西）",
      "pos": "n.",
-     "ipa": "/ˈɹʌbɪʃ/"
+     "ipa": "/ˈrʌbɪʃ/"
+    },
+    "found": {
+     "zh": "发现、找到（find 的过去式，指无意中看到）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "sign": {
+     "zh": "牌子、告示牌（写有文字提醒人们的板子）",
+     "pos": "n.",
+     "ipa": "/saɪn/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "a": {
+     "zh": "一（块）（不定冠词，泛指一块牌子）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**语法**：介词短语 Among the rubbish 置于句首，表位置。\n**词组**：among「在……之中」；sign「牌子、标牌」。"
+   "explanation": "**重点单词**：among：在……之中；rubbish：垃圾；found：发现（find 的过去式）；sign：牌子、告示牌。\n**短语**：among the rubbish = 在垃圾堆里；a sign = 一块牌子。\n**语法**：Among the rubbish 是地点状语，提前到句首起强调作用；found 是 find 的过去式，本句用一般过去时叙述过去发生的事。\n**整句意思**：我在一堆垃圾里面翻出了一块告示牌。"
   },
   {
    "en": "It said, 'Anyone who leaves litter in these woods will be prosecuted!'",
    "zh": "上面写着：「凡在此树林里丢弃垃圾者，将依法处置！」",
    "words": {
+    "said": {
+     "zh": "写着、说（say 的过去式，此处指牌子上写着字）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "anyone": {
+     "zh": "任何人、无论谁（强调不管是谁都一样）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰 anyone）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "leaves": {
+     "zh": "丢弃、留下（leave 的第三人称单数形式，此指随手丢下垃圾）",
+     "pos": "v.",
+     "ipa": "/liːvz/"
+    },
     "litter": {
-     "zh": "杂乱的东西",
+     "zh": "垃圾、乱扔的杂物（指随手丢弃在公共场所的废弃物）",
      "pos": "n.",
-     "ipa": "/ˈlɪtɚ/"
+     "ipa": "/ˈlɪtə/"
     },
     "woods": {
-     "zh": "树林",
+     "zh": "树林、林地（wood 的复数形式，指成片的树木）",
      "pos": "n.",
-     "ipa": "/ˈwʊd/"
+     "ipa": "/wʊdz/"
     },
     "prosecuted": {
-     "zh": "依法处置",
+     "zh": "依法起诉、检控（prosecute 的过去分词，指受到法律处置）",
      "pos": "v.",
-     "ipa": "/ˈpɹɑsəkjˌut/"
+     "ipa": "/ˈprɒsɪkjuːtɪd/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 Anyone（who = anyone，作从句主语）。\n**语法**：从句用一般现在时 leaves，主句用 will be prosecuted（被动语态表将来）。\n**词组**：leave litter「丢垃圾」。"
+   "explanation": "**重点单词**：anyone：任何人；litter：（乱扔的）垃圾；woods：树林；prosecuted：被依法起诉。\n**短语**：leaves litter = 乱扔垃圾；in these woods = 在这片树林里。\n**语法**：who leaves litter in these woods 是定语从句，修饰先行词 anyone，意为「任何……的人」；主句用 will be prosecuted，是一般将来时的被动语态，表示「将会被起诉」，警告意味很强。\n**课文背景**：这是英语国家公园、树林等公共场所常见的告示牌用语，语气正式而严厉，提醒人们不得乱丢垃圾。\n**整句意思**：牌子上写着：不管是谁，只要在这片树林里乱扔垃圾，就要被依法查办！"
   }
  ]
 }

@@ -4,133 +4,568 @@
   {
    "en": "Have you just made a new film, Miss Marsh?",
    "zh": "您刚拍完一部新电影吗，马什小姐？",
-   "words": {},
-   "explanation": "**语法**：现在完成时的一般疑问句，have 置于句首；just「刚刚」放在 have 与过去分词之间。\n**词组**：make a film「拍电影」；Miss + 姓氏「……小姐」，此处作呼语。"
+   "words": {
+    "have": {
+     "zh": "（助动词）已经（与过去分词连用构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/həv/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（常与完成时连用，表示动作刚发生不久）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "made": {
+     "zh": "制作、拍摄（make 的过去分词，此指拍电影）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "new": {
+     "zh": "新的、新拍的",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "film": {
+     "zh": "电影、影片",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    },
+    "Miss": {
+     "zh": "小姐（对未婚女性的尊称，置于姓氏前）",
+     "pos": "n.",
+     "ipa": "/mɪs/"
+    },
+    "Marsh": {
+     "zh": "马什（英文姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/mɑːʃ/"
+    }
+   },
+   "explanation": "**重点单词**：just：刚刚；made：make（制作、拍摄）的过去分词；film：电影。\n**短语**：make a film = 拍电影；have just done = 刚做完某事。\n**语法**：现在完成时疑问句 Have you just made...?，结构为 Have + 主语 + just + 过去分词，强调“拍完电影”这一动作刚发生、与现在的情况相关；称呼 Miss Marsh 放在句末，前面用逗号隔开。\n**整句意思**：马什小姐，您是不是刚拍完一部新电影呀？"
   },
   {
    "en": "Yes, I have.",
    "zh": "是的，我刚拍完。",
-   "words": {},
-   "explanation": "**语法**：现在完成时的肯定简答，用 have 代替整个谓语部分，不再重复过去分词。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（用于肯定回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "（助动词）已经（此处代替 have made，避免重复）",
+     "pos": "v.",
+     "ipa": "/həv/"
+    }
+   },
+   "explanation": "**语法**：一般疑问句的简短肯定回答 Yes, I have.，只用助动词 have 就代替了完整句子 I have just made a new film，避免重复；回答必须沿用问句开头的助动词，前后时态保持一致。\n**整句意思**：是的，我刚拍完一部。"
   },
   {
    "en": "Are you going to make another?",
    "zh": "您准备再拍一部吗？",
-   "words": {},
-   "explanation": "**语法**：be going to 的一般疑问句，be 动词提前，表示打算。\n**词组**：another「另一个」，此处代指 another film，作 make 的宾语。"
+   "words": {
+    "are": {
+     "zh": "（be 动词）与 going to 连用表示打算",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "going": {
+     "zh": "去（go 的现在分词；be going to 表示打算做某事）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "（不定式符号）后接动词原形",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "make": {
+     "zh": "制作、拍摄（此处指再拍一部电影）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "another": {
+     "zh": "另一个、再一个（此处代替 another film，指再拍一部电影）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    }
+   },
+   "explanation": "**重点单词**：make：拍摄；another：再一个、另一个。\n**短语**：be going to + 动词原形 = 打算/准备做某事（表示事先的计划）；another 单独使用相当于 another film，把名词 film 省略以免重复。\n**语法**：be going to 结构表示已经计划好的将来打算，这里记者用它追问马什小姐下一步的安排；another 既可作形容词修饰名词，也可独立代替“another + 名词”。\n**整句意思**：您是不是还打算再拍一部电影呢？"
   },
   {
    "en": "No, I'm not.",
    "zh": "不，我不准备拍了。",
-   "words": {},
-   "explanation": "**语法**：be going to 的否定简答，I'm not 后省略 going to，避免重复。"
+   "words": {
+    "no": {
+     "zh": "不、不是（用于否定回答）",
+     "pos": "adv.",
+     "ipa": "/nəʊ/"
+    },
+    "I'm": {
+     "zh": "我是……（I am 的缩写形式，此处表“我不打算……”）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "not": {
+     "zh": "不（否定词，与 I'm 连用构成否定简略回答）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    }
+   },
+   "explanation": "**语法**：一般疑问句的简短否定回答 No, I'm not.，完整说法是 No, I am not going to make another，缩写和省略让回答干脆自然；回答要沿用问句开头的系动词 are（此处缩写为 'm）加 not，不能换成 do 或其他助动词。\n**整句意思**：不，我不打算再拍了。"
   },
   {
    "en": "I'm going to retire.",
    "zh": "我准备退休了。",
-   "words": {},
-   "explanation": "**语法**：be going to + 动词原形，表示计划或打算。\n**词组**：retire「退休」，不及物动词。"
+   "words": {
+    "I'm": {
+     "zh": "我是……（I am 的缩写，此处与 going to 连用表打算）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "going": {
+     "zh": "去（go 的现在分词；be going to 表示打算、准备）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "（不定式符号）后接动词原形",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "retire": {
+     "zh": "退休、退出（不再从事职业工作，此处指退出影坛）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪə/"
+    }
+   },
+   "explanation": "**重点单词**：retire：退休、退出演艺生涯。\n**短语**：be going to retire = 打算退休，be going to 表示事先决定好的打算。\n**语法**：本句是 be going to 结构的陈述句，表示马什小姐已下决心要退休，是关于将来的计划；retire 是不及物动词，后面不接宾语。\n**课文背景**：马什小姐是一位电影明星，正在接受记者采访，这句话表明她打算结束演艺生涯。\n**整句意思**：我打算退休啦。"
   },
   {
    "en": "I feel very tired.",
    "zh": "我感觉累得很。",
-   "words": {},
-   "explanation": "**语法**：feel 为系动词，后接形容词 tired 作表语，表主观感受。\n**词组**：tired「疲倦的」修饰人；tiring「令人疲倦的」修饰事物。"
+   "words": {
+    "feel": {
+     "zh": "感觉、觉得（系动词，后面直接接形容词说明状态）",
+     "pos": "v.",
+     "ipa": "/fiːl/"
+    },
+    "very": {
+     "zh": "非常、很（用于修饰形容词或副词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "tired": {
+     "zh": "疲劳的、累的（由动词 tire 变来的形容词，形容人）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪəd/"
+    }
+   },
+   "explanation": "**重点单词**：feel：感觉（系动词）；tired：累的、疲倦的。\n**语法**：主系表结构：feel 作系动词，后面直接跟形容词 tired 作表语，说明主语的身体状态，中间不需要再加 be 动词；very 修饰 tired，加强“累”的程度。\n**整句意思**：我觉得特别累。"
   },
   {
    "en": "I don't want to make another film for a long time.",
    "zh": "我早就不想再拍片子了。",
-   "words": {},
-   "explanation": "**语法**：want to do sth.「想要做某事」，不定式作 want 的宾语；否定借 don't 构成。\n**词组**：make another film「再拍一部电影」；for a long time「很长时间」。"
+   "words": {
+    "want": {
+     "zh": "想要、想（表达自己的愿望）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "make": {
+     "zh": "制作、拍摄（此指拍摄电影）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "another": {
+     "zh": "另一个、再一部（在此之上又来一部）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "film": {
+     "zh": "电影、影片（此指她参演的电影作品）",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    },
+    "long": {
+     "zh": "长的、长久的（指时间跨度大）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "time": {
+     "zh": "时间、一段时期",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "for a long time": {
+     "zh": "很长时间、好久（表示时间持续很久）",
+     "pos": "phr.",
+     "ipa": "/fə(r) ə ˈlɒŋ ˈtaɪm/"
+    }
+   },
+   "explanation": "**重点单词**：want：想要；make：制作；film：电影；another：另一个。\n**短语**：want to do sth. = 想要做某事；make a film = 拍电影；for a long time = 很长一段时间。\n**语法**：don't want 是一般现在时的否定式；want 后接带 to 的不定式 to make another film 作宾语，说明想要（不）做的事。\n**课文背景**：说话者是影星卡伦·马什，她厌倦了拍片生涯，向朋友表示短期内不再接戏。\n**整句意思**：我好长一段时间都不想再拍电影了。"
   },
   {
    "en": "Let's buy a newspaper, Liz.",
    "zh": "我们买份报纸吧，莉兹。",
-   "words": {},
-   "explanation": "**句型**：Let's + 动词原形，表示建议「我们……吧」。\n**词组**：Liz 为呼语，用逗号与句子隔开。"
+   "words": {
+    "let's": {
+     "zh": "让我们……吧（let us 的缩写，用于提出建议）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "buy": {
+     "zh": "买、购买（用钱换取东西）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "a": {
+     "zh": "一份、一个（不定冠词，泛指任何一份报纸）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "newspaper": {
+     "zh": "报纸（news 新闻 + paper 纸）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːzpeɪpə/"
+    },
+    "Liz": {
+     "zh": "莉兹（Elizabeth 的昵称，女子人名）",
+     "pos": "n.",
+     "ipa": "/lɪz/"
+    }
+   },
+   "explanation": "**重点单词**：buy：买；newspaper：报纸；Liz：莉兹（人名）。\n**短语**：Let's = Let us 的缩写；buy a newspaper = 买一份报纸。\n**语法**：Let's + 动词原形是提出建议的句型，意为'咱们……吧'；句末的 Liz 是呼语，点明说话对象。\n**整句意思**：莉兹，咱们去买份报纸看看吧。"
   },
   {
    "en": "Listen to this!",
    "zh": "你听这段！",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形开头。\n**词组**：listen to + 名词「听……」，listen 不及物，接宾语须加 to。"
+   "words": {
+    "listen": {
+     "zh": "听、留神听（有意识地注意去听）",
+     "pos": "v.",
+     "ipa": "/ˈlɪsn/"
+    },
+    "to": {
+     "zh": "（与 listen 连用，引出听的内容）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "listen to": {
+     "zh": "听……（固定搭配，后接听的对象）",
+     "pos": "phr.",
+     "ipa": "/ˈlɪsn tuː/"
+    },
+    "this": {
+     "zh": "这个（指报纸上的这条报道）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    }
+   },
+   "explanation": "**重点单词**：listen：听；this：这个。\n**短语**：listen to = 听……（listen 是不及物动词，接宾语必须加 to）。\n**语法**：祈使句，省略了主语 you，表示提醒、引起对方注意；句末感叹号加强语气，this 指报纸上的那则新闻。\n**整句意思**：你听听这条消息！"
   },
   {
    "en": "'Karen Marsh: Sensational News! By our reporter, Alan Jones.",
    "zh": "卡伦·马什：爆炸性新闻！由本报记者艾伦·琼斯报导。",
    "words": {
+    "Karen Marsh": {
+     "zh": "卡伦·马什（著名女演员，本课新闻的主角）",
+     "pos": "n.",
+     "ipa": "/ˈkærən mɑːʃ/"
+    },
     "sensational": {
-     "zh": "爆炸性的，耸人听闻的",
+     "zh": "轰动的、爆炸性的（指新闻耸人听闻、吸引眼球）",
      "pos": "adj.",
-     "ipa": "/sɛnsˈeɪʃənəl/"
+     "ipa": "/senˈseɪʃənl/"
+    },
+    "news": {
+     "zh": "新闻、消息（不可数名词，词尾的 s 并非复数）",
+     "pos": "n.",
+     "ipa": "/njuːz/"
+    },
+    "by": {
+     "zh": "由、被（引出动作执行者，此处署名报道者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "our": {
+     "zh": "我们的（报社自称，即'本报的'）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
     },
     "reporter": {
-     "zh": "记者",
+     "zh": "记者、通讯员（report 报道 + -er 表人）",
      "pos": "n.",
-     "ipa": "/ɹɪpˈɔɹtɚ/"
+     "ipa": "/rɪˈpɔːtə/"
+    },
+    "Alan Jones": {
+     "zh": "艾伦·琼斯（撰写此报道的记者人名）",
+     "pos": "n.",
+     "ipa": "/ˈælən dʒəʊnz/"
     }
    },
-   "explanation": "**语法**：报纸新闻标题「Karen Marsh: Sensational News!」，为名词短语，无完整主谓结构（新闻标题常省略冠词和系动词）。\n**词组**：by + 作者「由……撰写/报导」；sensational news「爆炸性新闻」，news 不可数。"
+   "explanation": "**重点单词**：sensational：轰动的；news：新闻；reporter：记者；by：由。\n**短语**：By our reporter = 由本报记者（报道），是报纸文章标题下方常见的署名格式。\n**语法**：这是报纸标题，为求醒目简洁省略了系动词；news 是不可数名词，形式上带 -s 却没有复数含义。\n**课文背景**：这是西方报纸关于影星卡伦·马什的头条标题，'爆炸性新闻'是小报常用的耸动说法，为她与另一位演员'私奔'的传闻造势。\n**整句意思**：卡伦·马什：爆炸性新闻！本报记者艾伦·琼斯报道。"
   },
   {
    "en": "Karen Marsh arrived at London Airport today.",
    "zh": "卡伦·马什今天到达伦敦机场。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 arrived，叙述已发生的事。\n**词组**：arrive at + 小地点「到达……」（机场、车站等）；arrive in + 大地点（城市、国家）。"
+   "words": {
+    "Karen Marsh": {
+     "zh": "卡伦·马什（影星，本句主语）",
+     "pos": "n.",
+     "ipa": "/ˈkærən mɑːʃ/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，指乘坐飞机到达）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "arrive at": {
+     "zh": "到达（后接机场、车站等具体小地点）",
+     "pos": "phr.",
+     "ipa": "/əˈraɪv ət/"
+    },
+    "at": {
+     "zh": "在（表示到达的那个具体小地点）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "London Airport": {
+     "zh": "伦敦机场（英国伦敦的机场，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən ˈeəpɔːt/"
+    },
+    "today": {
+     "zh": "今天（本句中作时间状语）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：arrive：到达；airport：机场；today：今天。\n**短语**：arrive at + 机场/车站等小地点；大地点则用 arrive in，如 arrive in London 到达伦敦。\n**语法**：一般过去时 arrived，表示'今天'已经完成的动作；London Airport 是专有名词，各词首字母大写，前面不加冠词。\n**整句意思**：卡伦·马什今天抵达了伦敦机场。"
   },
   {
    "en": "She was wearing a blue dress and a mink coat.",
    "zh": "她穿着一身蓝色的套装和一件貂皮大衣。",
    "words": {
-    "mink coat": {
-     "zh": "貂皮大衣",
-     "pos": "",
-     "ipa": "/ˈmɪŋk ˈkoʊt/"
+    "wearing": {
+     "zh": "穿着、戴着（wear 的现在分词，强调身上的着装状态）",
+     "pos": "v.",
+     "ipa": "/ˈweərɪŋ/"
+    },
+    "blue": {
+     "zh": "蓝色的（颜色词）",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "dress": {
+     "zh": "连衣裙、套装（女士穿的衣服）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "mink": {
+     "zh": "貂皮的（用貂皮制成的，指昂贵的皮草）",
+     "pos": "n.",
+     "ipa": "/mɪŋk/"
+    },
+    "coat": {
+     "zh": "大衣、外套（穿在最外面的衣服）",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
+    },
+    "and": {
+     "zh": "和、又（并列连接两件衣着）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：过去进行时 was wearing，强调到达当时正穿着的状态。\n**词组**：wear + 衣物「穿着/戴着」；mink coat「貂皮大衣」。"
+   "explanation": "**重点单词**：wear：穿着；dress：套装；mink：貂皮；coat：大衣。\n**短语**：mink coat = 貂皮大衣；a blue dress = 一身蓝色套装。\n**语法**：过去进行时 was wearing，描述她今天抵达机场那一刻身上穿着的样子；wear 强调'穿着'的状态，区别于 put on（穿上的动作）；and 并列两件衣着。\n**课文背景**：貂皮大衣是名贵皮草，常被视为影星、名流豪华生活的标志，正因这身打扮，记者才把矛头指向她。\n**整句意思**：她当时穿了一身蓝色套装，还披着一件貂皮大衣。"
   },
   {
    "en": "She told me she had just made a new film.",
    "zh": "她告诉我她刚拍完一部新片子。",
-   "words": {},
-   "explanation": "**语法**：told 引导宾语从句，主句为过去时，从句时态后移为过去完成时 had made。\n**词组**：tell sb. sth.「告诉某人某事」，tell 后接人，say 后接内容。"
+   "words": {
+    "told": {
+     "zh": "告诉（tell 的过去式，转述别人说过的话）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，此处作间接宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调事情发生在不久之前）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "made": {
+     "zh": "制作、拍摄（make 的过去分词，此指拍电影）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "new": {
+     "zh": "新的（刚完成的、最新的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "film": {
+     "zh": "电影、影片",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    }
+   },
+   "explanation": "**重点单词**：told：告诉（tell 的过去式）；just：刚刚；made：拍、制作（make 的过去分词）；film：电影。\n**短语**：make a new film = 拍一部新电影；tell sb. + 从句 = 告诉某人某事。\n**语法**：told me 后接宾语从句（间接引语），引导词 that 被省略；从句用过去完成时 had just made，表示“拍电影”发生在“告诉”之前，即“过去的过去”——她原话是 I have just made a new film（现在完成时），转述时退成了过去完成时。\n**整句意思**：她跟我说呀，她刚拍完了一部新片子。"
   },
   {
    "en": "She said she was not going to make another.",
    "zh": "她说她不准备再拍电影了。",
-   "words": {},
-   "explanation": "**语法**：said 引导宾语从句，am going to 后移为 was going to（间接引语）。\n**词组**：make another「再拍一部」，another 代指 another film。"
+   "words": {
+    "said": {
+     "zh": "说（say 的过去式，用于转述别人的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "not": {
+     "zh": "不、没（否定后面整个 was going to）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "was going to": {
+     "zh": "打算、将要做（be going to 的过去式，表过去时谈到的将来打算）",
+     "pos": "phr.",
+     "ipa": "/wɒz ˈɡəʊɪŋ tu/"
+    },
+    "make": {
+     "zh": "制作、拍摄（此指再拍一部电影）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "another": {
+     "zh": "另一个、再一个（此处代替 another film，省略了名词）",
+     "pos": "pron.",
+     "ipa": "/əˈnʌðə/"
+    }
+   },
+   "explanation": "**重点单词**：said：说（say 的过去式）；make：拍（制作）；another：另一个、再一个。\n**短语**：be going to = 打算做某事；make another (film) = 再拍一部电影。\n**语法**：间接引语中的过去将来时：主句 said 是过去时，从句里的 be going to 相应变成 was going to，表示“她当时所说的将来打算”；another 后面省略了名词 film，避免重复。\n**整句意思**：她说她不打算再接拍下一部电影了。"
   },
   {
    "en": "She said she was going to retire.",
    "zh": "她说她准备退休。",
-   "words": {},
-   "explanation": "**语法**：间接引语，said 后接省略 that 的宾语从句；be going to 随主句后移为 was going to。"
+   "words": {
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处与 going to 连用表过去的打算）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "going to": {
+     "zh": "将要、打算（be going to 结构，表计划或打算）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tu/"
+    },
+    "retire": {
+     "zh": "退休、退职（此处指影星息影，不再拍戏）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪə/"
+    }
+   },
+   "explanation": "**重点单词**：retire：退休、退职，此处指“息影”。\n**短语**：be going to do = 打算/即将做某事。\n**语法**：主句 said 是过去时，从句相应用 was going to 表示“当时打算将来做”（过去将来时）；retire 是不及物动词，后面不接宾语。\n**课文背景**：课文报道著名影星凯伦·马什向记者宣布即将退出影坛，媒体把它当作“爆炸性新闻”来炒作。\n**整句意思**：她说她打算退休，从此息影。"
   },
   {
    "en": "She told reporters she felt very tired.",
    "zh": "她告诉记者她感到很疲劳。",
    "words": {
+    "told": {
+     "zh": "告诉（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
     "reporters": {
-     "zh": "记者",
+     "zh": "记者（reporter 的复数，指采访报道新闻的人）",
      "pos": "n.",
-     "ipa": "/ɹɪpˈɔɹtɚ/"
+     "ipa": "/rɪˈpɔːtəz/"
+    },
+    "felt": {
+     "zh": "感到、觉得（feel 的过去式，表身体或内心的感受）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词 tired）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "tired": {
+     "zh": "疲劳的、累的",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪəd/"
     }
    },
-   "explanation": "**语法**：told 引导宾语从句，feel 后移为一般过去时 felt。\n**词组**：tell reporters「告诉记者」；feel tired「感到疲倦」。"
+   "explanation": "**重点单词**：reporters：记者；felt：感到（feel 的过去式）；tired：疲劳的。\n**短语**：feel tired = 感到累；tell sb. + 从句 = 告诉某人某事。\n**语法**：又是间接引语：她原话 I feel very tired 是一般现在时，因为主句 told 是过去时，转述时从句“时态后移”成一般过去时 felt。\n**整句意思**：她对记者们说，她感觉非常累。"
   },
   {
    "en": "And she didn't want to make another film for a long time.",
    "zh": "早就不想再拍电影了。",
-   "words": {},
-   "explanation": "**语法**：间接引语，don't want 后移为 didn't want。\n**词组**：want to do sth.「想做某事」；for a long time「很长时间」。"
+   "words": {
+    "didn't": {
+     "zh": "不、没（did not 的缩写，助动词 do 的过去式否定形式）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "want to": {
+     "zh": "想要做……（want to do sth. 想做某事）",
+     "pos": "phr.",
+     "ipa": "/wɒnt tu/"
+    },
+    "make": {
+     "zh": "制作、拍摄（此指拍电影）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "another": {
+     "zh": "另一个、再一次（修饰 film，指“再一部”）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "for a long time": {
+     "zh": "很长时间、许久（表示动作持续的时间长度）",
+     "pos": "phr.",
+     "ipa": "/fə ə lɒŋ taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：didn't：不、没（did not 的缩写）；another film：另一部电影；for a long time：很长一段时间。\n**短语**：want to do sth. = 想做某事；not ... for a long time = 很长时间内都不……。\n**语法**：一般过去时的否定：didn't want，didn't = did not，后面的动词用原形 want；句首 And 承接上一句，把她的话连成一片。\n**整句意思**：而且在很长一段时间里，她都不想再拍电影了。"
   },
   {
    "en": "I wonder why!",
    "zh": "我很想知道为什么！",
-   "words": {},
-   "explanation": "**语法**：I wonder + 疑问词「我很想知道……」，why 后省略从句其余部分。\n**词组**：wonder「想知道」，后可接 why/what/whether 等引导的宾语从句。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "wonder": {
+     "zh": "想知道、纳闷（作动词是“想知道”，作名词才是“奇迹”）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndə/"
+    },
+    "why": {
+     "zh": "为什么（疑问副词，此处引导省略的从句）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    }
+   },
+   "explanation": "**重点单词**：wonder：想知道、纳闷；why：为什么。\n**语法**：wonder 后接宾语从句 why（she doesn't want to ...），口语中把从句部分省略，只说 why；句末感叹号加强好奇、惊讶的语气。\n**课文背景**：课文通篇都在转述影星自己诉苦——觉得累、不想再拍戏、准备退休——原因她自己都说得清清楚楚，作者却故意来一句“我很想知道为什么”，是幽默的调侃。\n**整句意思**：我可太想知道这是为什么啦！"
   }
  ]
 }

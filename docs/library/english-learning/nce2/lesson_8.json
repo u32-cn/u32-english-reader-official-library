@@ -4,77 +4,321 @@
   {
    "en": "Joe Sanders has the most beautiful garden in our town.",
    "zh": "乔·桑德斯拥有我们镇上最漂亮的花园。",
-   "words": {},
-   "explanation": "**语法**：the most beautiful 为 beautiful 的最高级，前面加 the。\n**词组**：in our town 表比较范围「在我们镇上」。"
+   "words": {
+    "joe": {
+     "zh": "乔（男子名，文中爱侍弄花园的人）",
+     "pos": "n.",
+     "ipa": "/dʒəʊ/"
+    },
+    "sanders": {
+     "zh": "桑德斯（英文姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈsændəz/"
+    },
+    "has": {
+     "zh": "有、拥有（have 的第三人称单数形式，此处指拥有花园）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "most": {
+     "zh": "最（与形容词连用构成最高级）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "beautiful": {
+     "zh": "漂亮的、美丽的（形容花园好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "garden": {
+     "zh": "花园、园子（种花种菜的园地）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "town": {
+     "zh": "镇、城镇（比村庄大、比城市小的居民区）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    }
+   },
+   "explanation": "**重点单词**：has：拥有；most：最；beautiful：漂亮的；town：城镇。\n**短语**：the most beautiful garden = 最漂亮的花园；in our town = 在我们镇上。\n**语法**：has 是 have 的第三人称单数形式，表示“拥有”。the most beautiful 是形容词 beautiful 的最高级，三者或以上比较时用 the most + 形容词，且最高级前必须加 the；in our town 点出比较的范围。\n**整句意思**：在我们镇上，数乔·桑德斯的花园最漂亮。"
   },
   {
    "en": "Nearly everybody enters for 'The Nicest Garden Competition' each year, but Joe wins every time.",
    "zh": "几乎每个人都参加每年举办的「最佳花园竞赛」，而每次都是乔获胜。",
    "words": {
+    "nearly": {
+     "zh": "几乎、差不多（非常接近全部）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "everybody": {
+     "zh": "每个人、人人（作主语时视作单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "enter for": {
+     "zh": "报名参加（比赛、考试等）",
+     "pos": "phr.",
+     "ipa": "/ˈentə fɔː/"
+    },
+    "nicest": {
+     "zh": "最好的、最漂亮的（nice 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈnaɪsɪst/"
+    },
     "competition": {
-     "zh": "比赛，竞赛",
+     "zh": "比赛、竞赛",
      "pos": "n.",
-     "ipa": "/ˌkɑmpətˈɪʃən/"
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "each year": {
+     "zh": "每年（年复一年都如此）",
+     "pos": "phr.",
+     "ipa": "/iːtʃ jɪə/"
+    },
+    "but": {
+     "zh": "但是（连接分句，表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "wins": {
+     "zh": "获胜、赢得（win 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/wɪnz/"
+    },
+    "every time": {
+     "zh": "每一次、回回（每次结果都一样）",
+     "pos": "phr.",
+     "ipa": "/ˈevri taɪm/"
     }
    },
-   "explanation": "**句型**：but 连接并列句，表转折。\n**词组**：enter for「报名参加」；each year「每年」；every time「每次」。\n**语法**：everybody 为单数，谓语用 enters。"
+   "explanation": "**重点单词**：nearly：几乎；enters for：报名参加；competition：竞赛；wins：获胜。\n**短语**：enter for = 报名参加（比赛、考试等）；each year = 每年；every time = 每一次、回回。\n**语法**：everybody 作主语时视作单数，动词用第三人称单数形式 enters；Joe 也是单数，故用 wins。but 连接两个分句，表转折：大家年年参赛，乔却回回夺冠。\n**整句意思**：每年差不多人人都报名参加“最佳花园竞赛”，可每次赢的都是乔。"
   },
   {
    "en": "Bill Frith's garden is larger than Joe's.",
    "zh": "比尔·弗里斯的花园比乔的花园大。",
-   "words": {},
-   "explanation": "**语法**：larger 为 large 的比较级，than 引出比较对象；Joe's 为名词所有格，这里 = Joe's garden。"
+   "words": {
+    "bill": {
+     "zh": "比尔（男子名，William 的昵称）",
+     "pos": "n.",
+     "ipa": "/bɪl/"
+    },
+    "frith's": {
+     "zh": "弗里斯的（姓氏 Frith 加 's，表示“……的”）",
+     "pos": "n.",
+     "ipa": "/frɪθs/"
+    },
+    "garden": {
+     "zh": "花园、园子",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "larger": {
+     "zh": "更大的（large 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒə/"
+    },
+    "than": {
+     "zh": "比（引出被比较的对象）",
+     "pos": "prep.",
+     "ipa": "/ðæn/"
+    },
+    "joe's": {
+     "zh": "乔的花园（所有格 Joe's 后省略了 garden）",
+     "pos": "n.",
+     "ipa": "/dʒəʊz/"
+    }
+   },
+   "explanation": "**重点单词**：larger：更大的；than：比；Joe's：乔的（花园）。\n**短语**：Bill Frith's garden = 比尔·弗里斯的花园（人名加 's 构成所有格）。\n**语法**：larger 是 large 的比较级，两者比较时用“比较级 + than”；句末的 Joe's 是所有格，其后省略了 garden，相当于 Joe's garden，避免名词重复。\n**整句意思**：比尔·弗里斯的花园比乔的那个更大。"
   },
   {
    "en": "Bill works harder than Joe and grows more flowers and vegetables, but Joe's garden is more interesting.",
    "zh": "他比乔也更为勤奋，种植的花卉和蔬菜也更多，但乔的花园更富有情趣。",
-   "words": {},
-   "explanation": "**语法**：harder、more 为比较级；more interesting 为多音节形容词的比较级。\n**词组**：work hard「努力工作」。"
+   "words": {
+    "works": {
+     "zh": "干活、劳作（work 的第三人称单数，指做事勤快）",
+     "pos": "v.",
+     "ipa": "/wɜːks/"
+    },
+    "harder": {
+     "zh": "更努力地、更卖力地（hard 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdə/"
+    },
+    "grows": {
+     "zh": "种植、栽种（grow 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊz/"
+    },
+    "more": {
+     "zh": "更多的（many/much 的比较级）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
+    },
+    "flowers": {
+     "zh": "花卉、花（flower 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈflaʊəz/"
+    },
+    "vegetables": {
+     "zh": "蔬菜（vegetable 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈvedʒtəblz/"
+    },
+    "interesting": {
+     "zh": "有趣的、引人入胜的（指花园有看头）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪŋ/"
+    },
+    "but": {
+     "zh": "但是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   },
+   "explanation": "**重点单词**：harder：更努力地；grows：种植；more：更多的；interesting：有趣的。\n**短语**：works harder = 干活更卖力；more flowers and vegetables = 更多的花草和蔬菜；more interesting = 更有情趣。\n**语法**：harder、more、more interesting 都是比较级，把比尔和乔作对比；and 并列 works 和 grows 两个动词；but 表转折，暗示花园“高产”并不等于“有趣”。\n**整句意思**：比尔干活比乔更卖力，种的花和菜也更多，可乔的花园更有意思。"
   },
   {
    "en": "He has made neat paths and has built a wooden bridge over a pool.",
    "zh": "他修筑了一条条整洁的小路，并在一个池塘上架了一座小木桥。",
    "words": {
+    "made": {
+     "zh": "修筑、铺建（make 的过去分词，此指修小路）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
     "neat": {
-     "zh": "整齐的，整洁的",
+     "zh": "整洁的、整齐的",
      "pos": "adj.",
-     "ipa": "/ˈnit/"
+     "ipa": "/niːt/"
     },
     "paths": {
-     "zh": "小路，小径",
+     "zh": "小路、小径（path 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpæθ/"
+     "ipa": "/pɑːðz/"
+    },
+    "built": {
+     "zh": "建造、架设（build 的过去分词，此指架桥）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
     },
     "wooden": {
-     "zh": "木头的",
+     "zh": "木制的、木头的",
      "pos": "adj.",
-     "ipa": "/ˈwʊdən/"
+     "ipa": "/ˈwʊdn/"
+    },
+    "bridge": {
+     "zh": "桥",
+     "pos": "n.",
+     "ipa": "/brɪdʒ/"
+    },
+    "over": {
+     "zh": "在……上方、横跨",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
     },
     "pool": {
-     "zh": "水池",
+     "zh": "水塘、池塘（此处指花园里的小水池）",
      "pos": "n.",
-     "ipa": "/ˈpul/"
+     "ipa": "/puːl/"
     }
    },
-   "explanation": "**语法**：现在完成时 has made / has built，表示已完成且结果保留至今。\n**词组**：over a pool「在池塘上方」，over 表「在……之上」。"
+   "explanation": "**重点单词**：neat：整洁的；paths：小路；built：建造；wooden：木制的。\n**短语**：a wooden bridge = 一座木桥；over a pool = 横跨在池塘上方。\n**语法**：has made 和 has built 都是现在完成时（has + 过去分词），强调过去的动作留下了现在的结果——花园里如今有了小路和木桥；and 连接两个并列的完成时结构。\n**整句意思**：他修了些干干净净的小路，还在池塘上架起一座小木桥。"
   },
   {
    "en": "I like gardens too, but I do not like hard work.",
    "zh": "我也喜欢花园，但我却不愿意辛勤劳动。",
-   "words": {},
-   "explanation": "**语法**：but 连接两个并列分句，表转折。\n**词组**：too「也」，用于句末；hard work「辛苦劳动」。"
+   "words": {
+    "like": {
+     "zh": "喜欢（表示喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "gardens": {
+     "zh": "花园（garden 的复数，泛指各类花园）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdnz/"
+    },
+    "too": {
+     "zh": "也、同样（用于肯定句句末）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "but": {
+     "zh": "但是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "do not": {
+     "zh": "不（助动词 do + not，构成否定）",
+     "pos": "phr.",
+     "ipa": "/duː nɒt/"
+    },
+    "hard": {
+     "zh": "辛苦的、繁重的（修饰 work）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "work": {
+     "zh": "劳动、活儿（此处是不可数名词）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：too：也；hard：辛苦的；work：劳动。\n**短语**：hard work = 繁重的劳动（work 作名词）；too 常放句末表示“也”。\n**语法**：do not like 是一般现在时的否定式，结构为助动词 do + not + 动词原形；前后两个分句用 but 连接，“喜欢花园”与“不喜欢干活”形成反差。\n**课文背景**：作者幽默自嘲：只会欣赏别人的花园，自己却懒得动手，与前文乔和比尔两位勤奋园丁的形象形成对比。\n**整句意思**：我也喜欢花园，可又懒得干那些辛苦的活儿。"
   },
   {
    "en": "Every year I enter for the garden competition too, and I always win a little prize for the worst garden in the town!",
    "zh": "每年的花园竞赛我也参加，但总因是镇上最劣的花园而获得一个小奖！",
    "words": {
-    "competition": {
-     "zh": "比赛，竞赛",
+    "every year": {
+     "zh": "每年（时间状语，表示每年都发生、有规律性）",
+     "pos": "phr.",
+     "ipa": "/ˈevri jɪə(r)/"
+    },
+    "enter for": {
+     "zh": "报名参加（enter for a competition 指正式报名参赛）",
+     "pos": "phr.",
+     "ipa": "/ˈentə fə(r)/"
+    },
+    "garden": {
+     "zh": "花园、园子（种花种菜的场地，本文指各家门前打理的庭院）",
      "pos": "n.",
-     "ipa": "/ˌkɑmpətˈɪʃən/"
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "competition": {
+     "zh": "比赛、竞赛（本文指镇上一年一度的花园评比大赛）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "too": {
+     "zh": "也、还（用在句末，表示“我同样……”）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "always": {
+     "zh": "总是、一直（频率副词，强调从不例外）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "win": {
+     "zh": "赢得、获得（后接 prize 表示“获奖”）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    },
+    "prize": {
+     "zh": "奖品、奖项（本文的 prize 是自嘲性质的搞笑奖项）",
+     "pos": "n.",
+     "ipa": "/praɪz/"
+    },
+    "worst": {
+     "zh": "最差的、最糟的（bad 的最高级，与最好的花园形成反差）",
+     "pos": "adj.",
+     "ipa": "/wɜːst/"
     }
    },
-   "explanation": "**语法**：the worst 为 bad 的最高级；and 连接两个并列分句。\n**词组**：enter for「参加」；win a prize for...「因……获奖」。"
+   "explanation": "**重点单词**：enter for：报名参加；competition：竞赛；prize：奖项；worst：最差的（bad 的最高级）。\n**短语**：enter for the garden competition = 报名参加花园竞赛；win a prize for... = 因……而获奖；the worst garden in the town = 镇上最差的花园。\n**语法**：every year 和 always 是一般现在时的标志，表示年年如此的习惯性动作；and 连接两个并列分句；the worst 是最高级，最高级后常用 in/of 短语点明比较范围，如 in the town。\n**课文背景**：本文出自《新概念英语》第二册，邻居 Joe Sanders 拥有全镇最美的花园，年年得头奖；作者故意反着说，自嘲年年参赛、年年得“最差花园奖”，语气是开玩笑式的幽默。\n**整句意思**：每年我也报名参加花园竞赛，可惜奖品就是那么一个小奖——“全镇最差花园奖”！"
   }
  ]
 }

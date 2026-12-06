@@ -4,181 +4,602 @@
   {
    "en": "Are you really going to retire, miss Marsh?",
    "zh": "马什小姐，您真的准备退休吗？",
-   "words": {},
-   "explanation": "**语法**：be going to 的一般疑问句，Are 置于句首。\n**词组**：really「真的」修饰谓语；Miss Marsh 作呼语。"
+   "words": {
+    "really": {
+     "zh": "真正地、确实地（加强语气，追问是否当真）",
+     "pos": "adv.",
+     "ipa": "/ˈrɪəli/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 结构，表示已计划好的将来动作）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "retire": {
+     "zh": "退休、退出（此指退出影坛不再拍戏）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪə/"
+    },
+    "miss": {
+     "zh": "小姐（放在未婚女子姓氏前的尊称）",
+     "pos": "n.",
+     "ipa": "/mɪs/"
+    },
+    "Marsh": {
+     "zh": "马什（女影星的姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/mɑːʃ/"
+    }
+   },
+   "explanation": "**重点单词**：retire 退休、退出影坛；really 真的；going to 打算；Miss Marsh 马什小姐。\n**短语**：be going to + 动词原形「打算、将要」，表示事先计划好的将来动作；really 放在疑问句中加强语气，问对方“是不是当真”。\n**语法**：一般疑问句，把 are 提到主语 you 之前；really 修饰 going to retire，询问这一计划是否确定。\n**课文背景**：记者正在采访当红女影星马什小姐，外面传闻她即将退出影坛，记者特来求证。\n**整句意思**：马什小姐，您当真打算退出影坛吗？"
   },
   {
    "en": "I may.",
    "zh": "有可能退。",
-   "words": {},
-   "explanation": "**语法**：情态动词 may 的肯定简答，may 后省略动词原形，表示「有可能」。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "may": {
+     "zh": "也许、可能（情态动词，表示可能性，语气不肯定）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    }
+   },
+   "explanation": "**重点单词**：may 也许、可能。\n**语法**：may 是情态动词，此处表可能性而非请求许可；I may 后省略了动词 retire，避免与前文重复，完整说法是 I may retire.\n**整句意思**：有可能退吧。"
   },
   {
    "en": "I can't make up my mind.",
    "zh": "我还拿不定主意。",
-   "words": {},
-   "explanation": "**语法**：can't + 动词原形，表示「不能」。\n**词组**：make up one's mind「拿定主意」，否定即「拿不定主意」。"
+   "words": {
+    "can't": {
+     "zh": "不能（can not 的缩写，表示暂时做不到）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "make up my mind": {
+     "zh": "下决心、拿定主意（固定短语，one's 要换成对应物主代词，本句用 my）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp maɪ maɪnd/"
+    },
+    "mind": {
+     "zh": "主意、心思（此指想法和决定）",
+     "pos": "n.",
+     "ipa": "/maɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：can't 不能；mind 主意、心思。\n**短语**：make up one's mind「下决心、拿定主意」，one's 必须换成 my/your/his 等物主代词；can't make up my mind 就是“犹豫不决”。\n**语法**：情态动词 can 的否定式 can't 后接动词原形 make up，表示目前还做不到、还没做到。\n**整句意思**：我还犹豫着，没下定决心呢。"
   },
   {
    "en": "I will have to ask my future husband.",
    "zh": "我得问一下我的未婚夫。",
    "words": {
+    "will": {
+     "zh": "将、要（表示将来，此处修饰 have to）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "have to": {
+     "zh": "必须、不得不（表示客观上的必要）",
+     "pos": "phr.",
+     "ipa": "/hæv tə/"
+    },
+    "ask": {
+     "zh": "问、征询（向某人征求意见）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
     "future": {
-     "zh": "未来的",
+     "zh": "未来的、将来的（此指尚未结婚的）",
+     "pos": "adj.",
+     "ipa": "/ˈfjuːtʃə/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚男性配偶）",
      "pos": "n.",
-     "ipa": "/ˈfjutʃɚ/"
+     "ipa": "/ˈhʌzbənd/"
     }
    },
-   "explanation": "**语法**：will have to 为 have to「不得不」的将来时形式。\n**词组**：ask sb.「问某人」；future husband「未婚夫」。"
+   "explanation": "**重点单词**：have to 必须；future 未来的；husband 丈夫。\n**短语**：have to + 动词原形「必须、不得不」；future husband 字面是“未来的丈夫”，即“未婚夫”。\n**语法**：will have to 表示“到时候将不得不”，比 must 更强调客观需要；ask 后直接接人，ask my future husband 即“问一问我的未婚夫”。\n**整句意思**：这件事我得先征求一下未婚夫的意见。"
   },
   {
    "en": "He won't let me make another film.",
    "zh": "他不会再让我拍电影了。",
-   "words": {},
-   "explanation": "**语法**：let sb. do sth.「让某人做某事」，let 后接不带 to 的不定式；won't = will not。\n**词组**：another film「另一部电影」。"
+   "words": {
+    "won't": {
+     "zh": "将不会（will not 的缩写，表示将来不会或不肯）",
+     "pos": "v.",
+     "ipa": "/wəʊnt/"
+    },
+    "let": {
+     "zh": "让、允许（let sb. do sth. 结构，后接不带 to 的动词原形）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "another": {
+     "zh": "另一个、再一个（an + other，泛指又一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "make": {
+     "zh": "制作、拍摄（make a film 即拍电影）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "film": {
+     "zh": "电影、影片（此指拍电影这份工作）",
+     "pos": "n.",
+     "ipa": "/fɪlm/"
+    }
+   },
+   "explanation": "**重点单词**：let 让、允许；another 再一部；film 电影。\n**短语**：let sb. do sth.「让某人做某事」，let 后接不带 to 的动词原形；make a film「拍电影」，another film 指再拍一部新电影。\n**语法**：won't 是 will not 的缩写，表示将来不会；me 是 let 的宾语，make another film 是宾语补足语，构成“让我拍电影”的结构。\n**整句意思**：他不会再允许我拍电影了。"
   },
   {
    "en": "Your future husband, Miss Marsh?",
    "zh": "您的未婚夫，马什小姐？",
    "words": {
+    "your": {
+     "zh": "你的、您的（第二人称所有格代词，礼貌场合译作“您”）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "future": {
-     "zh": "未来的",
+     "zh": "未来的、将来的",
+     "pos": "adj.",
+     "ipa": "/ˈfjuːtʃə/"
+    },
+    "husband": {
+     "zh": "丈夫",
      "pos": "n.",
-     "ipa": "/ˈfjutʃɚ/"
+     "ipa": "/ˈhʌzbənd/"
     }
    },
-   "explanation": "**句型**：陈述语序的省略问句，靠语调表疑问，表示惊讶或追问。\n**词组**：Miss Marsh 为呼语。"
+   "explanation": "**重点单词**：your 您的；future husband 未婚夫。\n**语法**：省略句，记者只重复了让他吃惊的 future husband 二词，省去其余成分，读时用升调，表示惊讶并求证，是口语中常见的核实性反问。\n**课文背景**：马什小姐刚提到自己有未婚夫，记者大感意外，于是复述关键词确认自己没听错。\n**整句意思**：您说的是未婚夫？马什小姐？"
   },
   {
    "en": "Yes. Let me introduce him to you.",
    "zh": "是的，让我把他给你们介绍一下。",
    "words": {
-    "introduce": {
-     "zh": "介绍",
+    "yes": {
+     "zh": "是的、对（表示肯定的回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "let": {
+     "zh": "让、允许（let sb do sth 让某人做某事）",
      "pos": "v.",
-     "ipa": "/ˌɪntɹədˈus/"
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，作 let 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "introduce": {
+     "zh": "介绍（引见，使双方认识）",
+     "pos": "v.",
+     "ipa": "/ˌɪntrəˈdjuːs/"
+    },
+    "him": {
+     "zh": "他（he 的宾格形式，作 introduce 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "to": {
+     "zh": "给、向（表示介绍的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "you": {
+     "zh": "你、你们（主格宾格同形，此处指听话的两人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
     }
    },
-   "explanation": "**句型**：Let me + 动词原形「让我……」。\n**词组**：introduce sb. to sb.「把某人介绍给某人」。"
+   "explanation": "**重点单词**：introduce：介绍；let：让；him：他（宾格）。\n**短语**：introduce sb to sb = 把某人介绍给某人；Let me... = 让我来……（表示主动提议）。\n**语法**：Let me introduce... 是祈使句，let 后接宾格代词 me，再接动词原形 introduce，不能用 to introduce。him 是 he 的宾格，作动词 introduce 的宾语。\n**整句意思**：好，我来给你们引荐一下他。"
   },
   {
    "en": "His name is Carlos.",
    "zh": "他叫卡洛斯。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，人名作表语。"
+   "words": {
+    "his": {
+     "zh": "他的（he 的形容词性物主代词，修饰名词）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "name": {
+     "zh": "名字、姓名",
+     "pos": "n.",
+     "ipa": "/neɪm/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "Carlos": {
+     "zh": "卡洛斯（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːləs/"
+    }
+   },
+   "explanation": "**重点单词**：his：他的；name：名字；Carlos：卡洛斯（西班牙语男子名）。\n**语法**：主系表结构：His name（主语）+ is（系动词）+ Carlos（表语）。his 是形容词性物主代词，必须放在名词 name 前。\n**整句意思**：他名叫卡洛斯。"
   },
   {
    "en": "We're going to get married next week.",
    "zh": "下星期我们就要结婚了。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "going to": {
+     "zh": "将要、打算（be going to 表计划好的将来）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
     "get married": {
-     "zh": "结婚",
-     "pos": "",
-     "ipa": "/ɡˈɛt ˈmɛɹid/"
+     "zh": "结婚（get + 过去分词表状态变化，强调“成为已婚”）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈmærid/"
+    },
+    "next": {
+     "zh": "下一个的（next week 下星期）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "week": {
+     "zh": "星期、周",
+     "pos": "n.",
+     "ipa": "/wiːk/"
     }
    },
-   "explanation": "**语法**：be going to 表示近期的安排。\n**词组**：get married「结婚」；next week「下星期」，与将来时连用。"
+   "explanation": "**重点单词**：get married：结婚；next week：下周。\n**短语**：be going to do sth = 打算/将要做某事；get married = 结婚；next week = 下星期。\n**语法**：We're 是 We are 的缩写。be going to + 动词原形，表示事先计划好的将来动作。get married 中 get 表示状态的变化，不能说成 are married（那是已婚状态）。\n**整句意思**：我们下星期就要成婚啦。"
   },
   {
    "en": "Look, Liz!",
    "zh": "看啊，莉兹！",
-   "words": {},
-   "explanation": "**句型**：祈使句 Look 用于引起注意。\n**词组**：Liz 为呼语。"
+   "words": {
+    "look": {
+     "zh": "看、瞧（提醒别人注意，后接看的内容时常加 at）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "Liz": {
+     "zh": "莉兹（Elizabeth 的昵称，女子名）",
+     "pos": "n.",
+     "ipa": "/lɪz/"
+    }
+   },
+   "explanation": "**重点单词**：look：看、瞧；Liz：莉兹（人名）。\n**语法**：祈使句，省略主语 you，以动词原形 look 开头，用于引起对方注意。Liz 是称呼语，与句子用逗号隔开。\n**整句意思**：嘿，莉兹，快瞧！"
   },
   {
    "en": "Here's another report about Karen Marsh.",
    "zh": "这又有一篇关于卡伦·马什的报道。",
-   "words": {},
-   "explanation": "**句型**：Here's 引导倒装句，here 置于句首，主语为名词时全倒装。\n**词组**：a report about/on sb./sth.「关于……的报道」。"
+   "words": {
+    "here's": {
+     "zh": "这里有、这是（Here is 的缩写，引出新出现的东西）",
+     "pos": "phr.",
+     "ipa": "/hɪəz/"
+    },
+    "another": {
+     "zh": "又一个、再一个（an + other，泛指三者以上中另一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "report": {
+     "zh": "报道、报告（此处指报纸上的新闻报道）",
+     "pos": "n.",
+     "ipa": "/rɪˈpɔːt/"
+    },
+    "about": {
+     "zh": "关于（表示谈论或报道的内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "Karen Marsh": {
+     "zh": "卡伦·马什（人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærən mɑːʃ/"
+    }
+   },
+   "explanation": "**重点单词**：another：又一个；report：报道；about：关于。\n**短语**：a report about... = 一篇关于……的报道；Here's... = 这儿是/这里有……。\n**语法**：Here's 是 Here is 的缩写，here 置于句首引出新信息，真正的主语是 another report。another 泛指“又一个”，暗示之前已有过关于她的报道。\n**整句意思**：这儿又有一篇讲卡伦·马什的新报道。"
   },
   {
    "en": "Listen: 'Karen Marsh: The latest.",
    "zh": "你听，「卡伦·马什：最新消息。」",
    "words": {
-    "latest": {
-     "zh": "最新的",
-     "pos": "adj.",
-     "ipa": "/ˈleɪtəst/"
+    "listen": {
+     "zh": "听、注意听（提醒别人听，后接内容时加 to）",
+     "pos": "v.",
+     "ipa": "/ˈlɪsn/"
+    },
+    "the latest": {
+     "zh": "最新消息、最新动态（latest 是 late 的最高级，此处名词化）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈleɪtɪst/"
+    },
+    "Karen Marsh": {
+     "zh": "卡伦·马什（人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærən mɑːʃ/"
     }
    },
-   "explanation": "**语法**：新闻报道的标题，为名词短语，非完整句子（无谓语动词）。\n**词组**：the latest「最新消息」，形容词最高级名词化。"
+   "explanation": "**重点单词**：listen：听；the latest：最新消息。\n**短语**：Listen! = 你听/听着（口语中引起注意）；the latest = 最新消息（the + 形容词表一类东西）。\n**语法**：Listen 是祈使句，提醒对方注意听。The latest 中 latest 是形容词最高级加定冠词 the 作名词用，指“最新报道/消息”。冒号后引出报纸标题内容。\n**整句意思**：你听听这个：“卡伦·马什的最新消息。”"
   },
   {
    "en": "At her London Hotel today Miss Marsh told reporters she might retire.",
    "zh": "今天在伦敦旅馆，马什小姐告诉记者她可能要退休。",
    "words": {
+    "at": {
+     "zh": "在（表示地点，at her London Hotel 即「在她的伦敦旅馆」）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
     "hotel": {
-     "zh": "饭店",
+     "zh": "旅馆、酒店（供旅客住宿的地方）",
      "pos": "n.",
-     "ipa": "/hoʊtˈɛl/"
+     "ipa": "/həʊˈtel/"
+    },
+    "today": {
+     "zh": "今天（指说话的这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "miss marsh": {
+     "zh": "马什小姐（人名，Miss 是对未婚女性的称呼）",
+     "pos": "n.",
+     "ipa": "/mɪs mɑːʃ/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，指转告某人某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "reporters": {
+     "zh": "记者（reporter 的复数，指采访报道新闻的人）",
+     "pos": "n.",
+     "ipa": "/rɪˈpɔːtəz/"
+    },
+    "might": {
+     "zh": "可能、也许（情态动词 may 的过去式，语气较委婉）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "retire": {
+     "zh": "退休、退出（此指影星退出影坛、不再工作）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪə/"
     }
    },
-   "explanation": "**语法**：间接引语，may 后移为 might；地点、时间状语置于句首。\n**词组**：tell reporters「告诉记者」。"
+   "explanation": "**重点单词**：told：告诉；might：可能；retire：退休；reporters：记者。\n**语法**：本句用间接引语（宾语从句）：told reporters (that) she might retire，连接词 that 被省略。直接引语是 I may retire，因主句 told 是过去时，转述时 may 变为 might，表示当时的可能性。\n**课文背景**：马什小姐是课文中的电影明星，此句是记者对她原话的转述，出自《新概念英语》第一册第133课「Sensational news! 轰动的新闻」，重点练习直接引语变间接引语。\n**整句意思**：今天，马什小姐在伦敦的旅馆里向记者透露，她可能要退出影坛了。"
   },
   {
    "en": "She said she couldn't make up her mind.",
    "zh": "她说她还拿不定主意。",
-   "words": {},
-   "explanation": "**语法**：间接引语，can't 后移为 couldn't。\n**词组**：make up one's mind「拿定主意」。"
+   "words": {
+    "said": {
+     "zh": "说（say 的过去式，用于转述别人的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "couldn't": {
+     "zh": "不能（could not 的缩写，could 是 can 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈkʊdnt/"
+    },
+    "make up": {
+     "zh": "下定决心（与 mind 连用构成 make up one's mind「拿定主意」）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʌp/"
+    },
+    "her": {
+     "zh": "她的（第三人称女性所有格，随主语 she 变化）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "mind": {
+     "zh": "主意、心思（make up one's mind 中指内心的决定）",
+     "pos": "n.",
+     "ipa": "/maɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：said：说；couldn't：不能；mind：主意、心思。\n**短语**：make up one's mind = 下定决心、拿定主意，否定式 couldn't make up her mind 就是「还拿不定主意」。\n**语法**：间接引语：said (that) she couldn't make up her mind。直接引语是 I can't make up my mind，转述时 can 变 couldn't、my 随主语变为 her。\n**整句意思**：她说自己还没下定决心。"
   },
   {
    "en": "She said she would have to ask her future husband.",
    "zh": "她说她得问问她的未婚夫。",
    "words": {
+    "would": {
+     "zh": "将会、要（will 的过去式，表示过去所说的将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "have to": {
+     "zh": "必须、不得不（强调客观上不得不做某事）",
+     "pos": "phr.",
+     "ipa": "/hæv tu/"
+    },
+    "ask": {
+     "zh": "问、询问（此指向未婚夫征求意见）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
     "future": {
-     "zh": "未来的",
+     "zh": "未来的、将来的（修饰 husband，指还没正式结婚的）",
+     "pos": "adj.",
+     "ipa": "/ˈfjuːtʃə/"
+    },
+    "husband": {
+     "zh": "丈夫（future husband 即「未婚夫」）",
      "pos": "n.",
-     "ipa": "/ˈfjutʃɚ/"
+     "ipa": "/ˈhʌzbənd/"
     }
    },
-   "explanation": "**语法**：间接引语，will 后移为 would，即 will have to → would have to。\n**词组**：have to do「不得不做」。"
+   "explanation": "**重点单词**：would：将会；ask：询问；future：未来的；husband：丈夫。\n**短语**：have to = 必须、不得不；would have to 是它的过去将来式，即「到时候得……」；future husband = 未婚夫。\n**语法**：间接引语：直接引语是 I will have to ask my future husband，转述时主句过去时要求 will 变为 would、my 变为 her。\n**整句意思**：她说这件事她得先问问未婚夫的意思。"
   },
   {
    "en": "She said her future husband would not let her make another film.",
    "zh": "她说她的未婚夫不会再让她拍电影。",
    "words": {
-    "future": {
-     "zh": "未来的",
+    "would not": {
+     "zh": "不会、将不会（will not 的过去将来否定式，表示转述中的将来否定）",
+     "pos": "phr.",
+     "ipa": "/wʊd nɒt/"
+    },
+    "let": {
+     "zh": "让、允许（let sb. do sth. 允许某人做某事）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "her": {
+     "zh": "她（宾格，作 let 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "make": {
+     "zh": "拍摄、制作（make a film 拍电影）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "another": {
+     "zh": "再一个、又一个（指在此之外再拍一部）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "film": {
+     "zh": "电影（此指作为演员出演的影片）",
      "pos": "n.",
-     "ipa": "/ˈfjutʃɚ/"
+     "ipa": "/fɪlm/"
     }
    },
-   "explanation": "**语法**：间接引语，won't 后移为 would not；let sb. do sth. 中不定式不带 to。\n**词组**：let her make another film「让她再拍一部电影」。"
+   "explanation": "**重点单词**：let：让、允许；another：再一个；film：电影。\n**短语**：let sb. do sth. = 让某人做某事，let 后接省略 to 的动词原形，故为 let her make；make a film = 拍电影；another film 指再拍一部新电影。\n**语法**：间接引语中直接引语的 will not 变为 would not；would not let her make another film 中 make 是不带 to 的不定式。\n**整句意思**：她说未婚夫不会再允许她拍电影了。"
   },
   {
    "en": "Then she introduced us to Carlos and told us they would get married next week'.",
    "zh": "然后她把我们介绍给卡洛斯，并告诉我们说他们下星期结婚。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示叙述中动作的先后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "introduced": {
-     "zh": "介绍",
+     "zh": "介绍（introduce 的过去式，指为双方引见认识）",
      "pos": "v.",
-     "ipa": "/ˌɪntɹədˈus/"
+     "ipa": "/ˌɪntrəˈdjuːst/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作 introduced 和 told 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "carlos": {
+     "zh": "卡洛斯（人名，马什小姐的未婚夫）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːlɒs/"
     },
     "get married": {
-     "zh": "结婚",
-     "pos": "",
-     "ipa": "/ɡˈɛt ˈmɛɹid/"
+     "zh": "结婚（强调「结婚」这一动作的发生）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈmærid/"
+    },
+    "next week": {
+     "zh": "下星期（以说话当时为基准的下一周）",
+     "pos": "phr.",
+     "ipa": "/ˌnekst ˈwiːk/"
     }
    },
-   "explanation": "**语法**：and 连接 introduced 与 told 两个并列谓语；told 后接宾语从句（省略 that），直接引语 are going to get married 后移为 would get married。\n**词组**：introduce sb. to sb.「把……介绍给……」；get married「结婚」。"
+   "explanation": "**重点单词**：introduced：介绍；get married：结婚；next week：下星期。\n**短语**：introduce sb. to sb. = 把某人介绍给某人；get married = 结婚，get 在此表示状态的变化，类似 get tired「变得疲倦」。\n**语法**：and 连接两个并列谓语 introduced us to Carlos 和 told us...；宾语从句 they would get married next week 由直接引语 We will get married next week 转述而来，will 变为 would、we 变为 they。\n**整句意思**：接着她把卡洛斯介绍给我们，并告诉我们他们俩下周就要结婚了。"
   },
   {
    "en": "That's sensational news, isn't it, Kate?",
    "zh": "凯特，这真是条轰动的消息，是不是？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，遵循「前肯后否」：陈述部分 That's 为肯定，简短问句用否定 isn't it，用 it 代替 that。\n**词组**：sensational news「轰动的消息」，news 不可数。"
+   "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写，this/that 指代刚听到的消息）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "sensational": {
+     "zh": "轰动的、令人震惊的（指消息非常吸引眼球）",
+     "pos": "adj.",
+     "ipa": "/senˈseɪʃənl/"
+    },
+    "news": {
+     "zh": "消息、新闻（不可数名词，一条消息要说 a piece of news）",
+     "pos": "n.",
+     "ipa": "/njuːz/"
+    },
+    "isn't it": {
+     "zh": "是不是（反义疑问句的附加部分，用来征求对方认同）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt ɪt/"
+    },
+    "kate": {
+     "zh": "凯特（人名，句末的称呼语，是被问话的人）",
+     "pos": "n.",
+     "ipa": "/keɪt/"
+    }
+   },
+   "explanation": "**重点单词**：sensational：轰动的、令人震惊的；news：消息、新闻。\n**短语**：sensational news = 轰动的新闻；isn't it? = 反义疑问句「是不是？」。\n**语法**：That's..., isn't it? 是反义疑问句：陈述部分 That's（that is 的缩写）为肯定式，附加问句就用否定的 isn't it，主语 that 用 it 指代；Kate 是放在句末的称呼语。\n**整句意思**：这消息真够轰动的，你说是不是，凯特？"
   },
   {
    "en": "It certainly is.",
    "zh": "当然啦。",
-   "words": {},
-   "explanation": "**语法**：肯定答语，certainly「当然」置于 be 动词 is 之前以加强语气。"
+   "words": {
+    "it": {
+     "zh": "它、这（指代前文提到的事物）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "certainly": {
+     "zh": "当然、肯定地（用于加强肯定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：certainly：当然、无疑；it：它（指代上文谈到的事物）。\n**短语**：It certainly is = 当然是（强烈的肯定回答，相当于 Certainly!）。\n**语法**：这是省略句，完整说法为 It certainly is so。certainly 放在主语 it 和动词 is 之间起强调作用，比单纯回答 Yes 语气更肯定。\n**整句意思**：那当然没错啦！"
   },
   {
    "en": "He'll be her sixth husband!",
    "zh": "他将是她的第6个丈夫！",
-   "words": {},
-   "explanation": "**语法**：He'll = He will，一般将来时。\n**词组**：序数词 sixth「第六个」，前用物主代词 her 代替 the。"
+   "words": {
+    "he'll": {
+     "zh": "他将（he will 的缩写形式，will 表示将来）",
+     "pos": "phr.",
+     "ipa": "/hiːl/"
+    },
+    "be": {
+     "zh": "是、成为（此处指将来成为她的丈夫）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "her": {
+     "zh": "她的（形容词性物主代词，作定语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "sixth": {
+     "zh": "第六的（序数词，six 的序数形式，修饰 husband）",
+     "pos": "adj.",
+     "ipa": "/sɪksθ/"
+    },
+    "husband": {
+     "zh": "丈夫（已婚女性对配偶的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    }
+   },
+   "explanation": "**重点单词**：sixth：第六；husband：丈夫；be：成为、是。\n**短语**：he'll = he will（口语缩写）；her sixth husband = 她的第六任丈夫。\n**语法**：will be 构成一般将来时，表示「将要成为」；sixth 是序数词，作定语修饰 husband。序数词前通常加 the，但因前面已有物主代词 her 限定，故不再加 the。\n**整句意思**：他可要当她的第6任丈夫啦！"
   }
  ]
 }

@@ -4,179 +4,595 @@
   {
    "en": "People are always talking about 'the problem of youth'.",
    "zh": "人们总是在谈论「青年问题」。",
-   "words": {},
-   "explanation": "**语法**：现在进行时与 always 连用，表示反复发生的动作，常带说话人的感情色彩（此处含不以为然的意味）。\n**词组**：talk about「谈论」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **social climber** () 追求更高社会地位的，向上爬的人"
+   "words": {
+    "people": {
+     "zh": "人们、大家（集合名词，本身即复数含义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "always": {
+     "zh": "总是、老是（频度副词，位置在 be 动词之后）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "talking": {
+     "zh": "谈论、议论（talk 的现在分词，表示 ongoing 的动作）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "about": {
+     "zh": "关于、有关（引出谈论的内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "problem": {
+     "zh": "问题、难题（需要解决或讨论的麻烦事）",
+     "pos": "n.",
+     "ipa": "/ˈprɒbləm/"
+    },
+    "youth": {
+     "zh": "青年、年轻人（the youth 泛指青年群体；也可指青春时期）",
+     "pos": "n.",
+     "ipa": "/juːθ/"
+    },
+    "the": {
+     "zh": "这（些）、那（些）（定冠词，特指大家常谈的那件事）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，of youth 修饰 problem）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    }
+   },
+   "explanation": "**重点单词**：always：总是（频度副词）；problem：问题、难题；youth：青年、年轻人。\n**短语**：talk about = 谈论、议论；the problem of youth = 青年问题（of 表所属，“有关青年人”的问题）。\n**语法**：are talking 是现在进行时；be always doing sth 表示“总是/老是在做某事”，常带反复、略带不耐烦的语气，暗示人们议论个没完。\n**课文背景**：本文是《新概念英语》第四册第5课 Youth 的开头，作者一开篇就点出社会上人人爱谈的“青年问题”，为下文替年轻人辩护、把矛头转向老年人埋下伏笔。\n**整句意思**：人们老是把“年轻人的问题”挂在嘴边。"
   },
   {
    "en": "If there is one -- which I take leave to doubt -- then it is older people who create it, not the young themselves.",
    "zh": "如果这个问题存在的话请允许我对此持怀疑态度那么，这个问题是由老年人而不是青年人造成的。",
    "words": {
-    "leave": {
-     "zh": "允许",
-     "pos": "n.",
-     "ipa": "/ˈliv/"
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "there is": {
+     "zh": "有、存在（there be 句型，表示某事物存在）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɪz/"
+    },
+    "take leave to": {
+     "zh": "恕我冒昧、请允许（正式客气用语，take leave to do sth）",
+     "pos": "phr.",
+     "ipa": "/teɪk liːv tu/"
+    },
+    "doubt": {
+     "zh": "怀疑、不太相信（认为某事未必属实）",
+     "pos": "v.",
+     "ipa": "/daʊt/"
+    },
+    "older": {
+     "zh": "年纪更大的、年长的（old 的比较级，older people 老年人）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊldə/"
+    },
+    "create": {
+     "zh": "造成、制造、引起（使某问题产生）",
+     "pos": "v.",
+     "ipa": "/kriˈeɪt/"
+    },
+    "young": {
+     "zh": "年轻人（the + 形容词泛指一类人，即 the young = 青年人）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "themselves": {
+     "zh": "他们自己（反身代词，起强调作用）",
+     "pos": "pron.",
+     "ipa": "/ðəmˈselvz/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句，one 指代 a problem；which I take leave to doubt 为 which 引导的非限制性定语从句，which 指代整个 if 从句的内容；主句为 it is... who... 强调句型，强调 older people。\n**词组**：take leave to do「冒昧做某事」；the + 形容词表示一类人，the young「年轻人」，themselves 反指 the young。"
+   "explanation": "**重点单词**：doubt：怀疑；create：造成、制造；themselves：他们自己。\n**短语**：take leave to do sth = 恕我冒昧做某事（英式正式书面语，表示客气地表达不同意见）；the young = 年轻人（the + 形容词，泛指一类人）。\n**语法**：if 引导条件状语从句，one 指上文的 the problem；破折号之间 which I take leave to doubt 是插入性的非限定性定语从句，修饰 one，表示作者客气地表示怀疑；it is older people who create it 是强调句型 It is + 被强调部分 + who/that...，强调造成问题的正是“老年人”而非年轻人。\n**整句意思**：就算真有这么个问题——恕我直言，我很怀疑——那也是老年人搞出来的，怪不到年轻人头上。"
   },
   {
    "en": "Let us get down to fundamentals and agree that the young are after all human beings -- people just like their elders.",
    "zh": "让我们来认真研究一些基本事实：承认青年人和他们的长辈一样也是人。",
    "words": {
+    "get down to": {
+     "zh": "开始认真处理、着手做（言归正传谈正事）",
+     "pos": "phr.",
+     "ipa": "/ɡet daʊn tu/"
+    },
     "fundamentals": {
-     "zh": "基本原则",
+     "zh": "基本事实、基本道理（fundamental 的复数，指最基础的东西）",
      "pos": "n.",
-     "ipa": "/ˌfʌndəmˈɛntəlz/"
+     "ipa": "/ˌfʌndəˈmentlz/"
+    },
+    "agree": {
+     "zh": "同意、承认（认可某种说法或观点）",
+     "pos": "v.",
+     "ipa": "/əˈɡriː/"
+    },
+    "after all": {
+     "zh": "毕竟、终究（别忘了这一基本事实）",
+     "pos": "phr.",
+     "ipa": "/ˈɑːftə ɔːl/"
+    },
+    "human beings": {
+     "zh": "人、人类（human being 的复数，强调作为人的身份）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈbiːɪŋz/"
+    },
+    "just": {
+     "zh": "正、恰恰（加强语气，强调完全一样）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "like": {
+     "zh": "像、如同（此处为介词，like their elders 修饰 people）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "elders": {
+     "zh": "长辈、长者（elder 的复数，指比自己年长的人）",
+     "pos": "n.",
+     "ipa": "/ˈeldəz/"
     }
    },
-   "explanation": "**句型**：let us 引导祈使句，get down to 和 agree 为并列的宾语补足语；that 引导 agree 的宾语从句；破折号后的 people just like their elders 是 human beings 的同位语。\n**词组**：get down to「开始认真处理，着手做」；after all「毕竟，终究」。"
+   "explanation": "**重点单词**：fundamentals：基本事实、基本道理；agree：承认、同意；elders：长辈。\n**短语**：get down to = 开始认真处理、言归正传；after all = 毕竟、别忘了；human beings = 人、人类。\n**语法**：Let us do sth 用于提出建议；agree 后接 that 引导的宾语从句；people just like their elders 是 human beings 的同位语，作补充说明，其中 like 为介词，后接名词短语 their elders。\n**整句意思**：咱们先来谈谈最根本的一点吧：年轻人毕竟也是人，跟他们的长辈没什么两样。"
   },
   {
    "en": "There is only one difference between an old man and a young one: the young man has a glorious future before him and the old one has a splendid future behind him: and maybe that is where the rub is.",
    "zh": "老年人和青年人只有一个区别：青年人有光辉灿烂的前景，而老年人的辉煌已成为过去，问题的症结恐怕就在这里。",
    "words": {
+    "difference": {
+     "zh": "差别、区别（两者之间的不同之处）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfrəns/"
+    },
+    "between": {
+     "zh": "在……之间（用于两者之间）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "one": {
+     "zh": "泛指的人（代词，代替前文的 man，a young one = 一个年轻人，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
     "glorious": {
-     "zh": "光辉灿烂的",
+     "zh": "光辉灿烂的、荣耀的（形容前景美好）",
      "pos": "adj.",
-     "ipa": "/ɡlˈɔɹiəs/"
+     "ipa": "/ˈɡlɔːriəs/"
+    },
+    "future": {
+     "zh": "未来、前途（指将要到来的岁月与前景）",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃə/"
     },
     "splendid": {
-     "zh": "灿烂的",
+     "zh": "辉煌的、极好的（与 glorious 呼应，形容老年人昔日的辉煌）",
      "pos": "adj.",
-     "ipa": "/ˈsplɛndɪd/"
+     "ipa": "/ˈsplendɪd/"
+    },
+    "before": {
+     "zh": "在……前面（此处指未来时间在前方等着年轻人）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "behind": {
+     "zh": "在……后面（此处指过去的岁月已留在老年人身后）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
     },
     "rub": {
-     "zh": "难题",
+     "zh": "症结、麻烦所在（the rub 为习语，指问题的难处所在）",
      "pos": "n.",
-     "ipa": "/ˈɹʌb/"
+     "ipa": "/rʌb/"
     }
    },
-   "explanation": "**句型**：there be 句型，冒号后的内容解释 one difference；第二个冒号引出总结性的分句；where 引导表语从句，作 is 的表语。\n**词组**：the difference between A and B「A 与 B 之间的区别」；where the rub is「问题的症结所在」；one 替代前文出现过的 man，避免重复。"
+   "explanation": "**重点单词**：glorious：光辉灿烂的；splendid：辉煌的；rub：症结、麻烦所在；difference：区别。\n**短语**：a difference between A and B = A 与 B 之间的区别；where the rub is = 症结所在。\n**语法**：an old man and a young one 中 one 代替 man 避免重复；before him 与 behind him 一前一后形成巧妙对比——年轻人的未来在前方，老年人的辉煌已在身后；that is where the rub is 中 where 引导表语从句，表示“……的地方”。\n**课文背景**：the rub 典出莎士比亚《哈姆雷特》著名独白 “ay, there's the rub”（唉，问题就在这儿），后来成为英语中指“症结、难处”的经典表达。\n**整句意思**：老人和年轻人只有一点不同：年轻人的锦绣前程还在前面等着，老年人的辉煌已经留在身后了——问题恐怕恰恰就出在这儿。"
   },
   {
    "en": "When I was a teenager, I felt that I was just young and uncertain -- that I was a new boy in a huge school, and I would have been very pleased to be regarded as something so interesting as a problem.",
    "zh": "我十几岁时，总感到自己年轻，有些事拿不准我是一所大学里的一名新生，如果我当时真的被看成像一个问题那样有趣，我会感到很得意的。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；that 引导 felt 的宾语从句，破折号后的第二个 that 从句是对第一个从句的补充说明；I would have been very pleased... 与 I was a new boy 并列，同在第二个 that 从句之内。\n**语法**：would have been 为虚拟语气（would + 完成式），表示与过去事实相反的设想「本来会感到得意」。\n**词组**：be regarded as「被看作」；so... as...「像……那样」，something so interesting as a problem「像问题那样有趣的东西」。"
+   "words": {
+    "teenager": {
+     "zh": "青少年（指13至19岁之间的少年）",
+     "pos": "n.",
+     "ipa": "/ˈtiːneɪdʒə/"
+    },
+    "uncertain": {
+     "zh": "拿不准的、无把握的（心中没底、对未来不确定）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈsɜːtn/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（形容学校之大，反衬新生之渺小）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "new boy": {
+     "zh": "新生、新来的男孩（比喻初来乍到、人生地不熟的人）",
+     "pos": "phr.",
+     "ipa": "/njuː bɔɪ/"
+    },
+    "would have been very pleased": {
+     "zh": "本来会非常得意（would have done 表对过去的推测/虚拟）",
+     "pos": "phr.",
+     "ipa": "/wʊd həv biːn ˈveri pliːzd/"
+    },
+    "regarded": {
+     "zh": "看待、把……视为（regard 的过去分词，与 as 搭配构成被动）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːdɪd/"
+    },
+    "felt": {
+     "zh": "感觉、觉得（feel 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "pleased": {
+     "zh": "高兴的、得意的（be pleased to do sth 乐意/高兴做某事）",
+     "pos": "adj.",
+     "ipa": "/pliːzd/"
+    }
+   },
+   "explanation": "**重点单词**：teenager：青少年；uncertain：心中没底的、拿不准的；pleased：得意的、高兴的。\n**短语**：be regarded as = 被视为、被当作；a new boy in a huge school = 大学校里的新生（比喻人生地不熟、心里没底）。\n**语法**：When I was a teenager 是时间状语从句；两个 that 从句并列作 felt 的宾语；would have been very pleased to be regarded as... 属对过去的推测/虚拟（would have done + be regarded as 被动不定式），表示“当时如果真被看作……我会很得意”；so...as... 结构用于这类含比较意味的表达。\n**整句意思**：我十几岁的时候只觉得自己年轻、心里没底，就像一所大学校里刚来的新生；要是那时真有人把我当成“一个问题”这么有趣的东西来看待，我大概还挺乐意的呢。"
   },
   {
    "en": "For one thing, being a problem gives you a certain identity, and that is one of the things the young are busily engaged in seeking.",
    "zh": "因为这至少使我得到了某种承认，这正是年轻人所热衷追求的。",
    "words": {
+    "for one thing": {
+     "zh": "首先、一来（列举理由，暗示还有其他原因）",
+     "pos": "phr.",
+     "ipa": "/fɔː wʌn θɪŋ/"
+    },
+    "gives": {
+     "zh": "给予、带来（give 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɡɪvz/"
+    },
+    "certain": {
+     "zh": "某种、一定的（不十分明确但确实存在的）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
     "identity": {
-     "zh": "身份",
+     "zh": "身份、认同（你在别人眼中被认可的形象）",
      "pos": "n.",
-     "ipa": "/aɪdˈɛntɪtˌi/"
+     "ipa": "/aɪˈdentəti/"
+    },
+    "busily": {
+     "zh": "忙碌地、起劲地（修饰 engaged，表示兴致勃勃地忙着）",
+     "pos": "adv.",
+     "ipa": "/ˈbɪzɪli/"
+    },
+    "engaged": {
+     "zh": "忙于……的（be engaged in sth 从事、忙于某事）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈɡeɪdʒd/"
+    },
+    "seeking": {
+     "zh": "寻求、追求（seek 的现在分词，正式用语；介词 in 后用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈsiːkɪŋ/"
     }
    },
-   "explanation": "**句型**：being a problem 为动名词短语作主语；the young are busily engaged in seeking 为省略 that 的定语从句，修饰 the things；and 连接两个并列分句。\n**词组**：for one thing「首先，一来」；be engaged in doing「忙于做某事」。"
+   "explanation": "**重点单词**：identity：身份、自我认同；certain：某种；engaged：忙于……的；seeking：追求。\n**短语**：for one thing = 首先、一来（暗示还有其二）；be engaged in (doing) sth = 从事、忙于某事；be busily engaged in seeking = 起劲地追求。\n**语法**：being a problem 是动名词短语作主语，谓语用第三人称单数 gives；the things 后的定语从句省略了关系代词 which/that，即 the things (which) the young are busily engaged in seeking；seeking 是介词 in 后面的动名词，故用 -ing 形式。\n**整句意思**：一来，当个“问题”反倒能让你拥有一种明确的身份，而年轻人正忙忙碌碌寻找的不正是这个吗？"
   },
   {
    "en": "I find young people exciting.",
    "zh": "我觉得年轻人令人振奋。",
-   "words": {},
-   "explanation": "**句型**：find + 宾语 + 形容词，exciting 作宾语补足语。\n**词组**：exciting「令人振奋的」，现在分词作形容词表主动含义；excited 则表示「感到兴奋的」。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "find": {
+     "zh": "觉得、发现（此指表达个人看法，find + 宾语 + 形容词）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "young": {
+     "zh": "年轻的、年少的",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "exciting": {
+     "zh": "令人振奋的、使人激动的（指事物本身让人兴奋，区别于 excited）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：find：觉得、发现（表达个人看法时常用）；exciting：令人振奋的（指事物本身让人兴奋，而 excited 指人感到兴奋）。\n**语法**：find + 宾语 + 形容词（find sb./sth. + adj.）结构，表示「觉得某人/某物怎么样」，exciting 作宾语 young people 的补足语。\n**整句意思**：我觉得年轻人浑身是劲，让人振奋。"
   },
   {
    "en": "They have an air of freedom, and they have not a dreary commitment to mean ambitions or love of comfort.",
    "zh": "他们无拘无束，既不追逐卑鄙的名利，也不贪图生活的舒适。",
    "words": {
+    "air": {
+     "zh": "神态、气质、样子（此处不是「空气」，指人给人的整体印象）",
+     "pos": "n.",
+     "ipa": "/eə/"
+    },
+    "freedom": {
+     "zh": "自由、无拘无束",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/"
+    },
     "dreary": {
-     "zh": "沉郁的",
+     "zh": "沉闷的、乏味压抑的（形容令人厌倦、灰暗的东西）",
      "pos": "adj.",
-     "ipa": "/ˈdɹɪɹi/"
+     "ipa": "/ˈdrɪəri/"
     },
     "commitment": {
-     "zh": "信奉",
+     "zh": "执着投入、献身（此指对名利等事情放不下的执着）",
      "pos": "n.",
-     "ipa": "/kəmˈɪtmənt/"
+     "ipa": "/kəˈmɪtmənt/"
     },
     "mean": {
-     "zh": "吝啬，小气",
+     "zh": "卑鄙的、低劣的（形容词，指不高尚、只顾私利）",
      "pos": "adj.",
-     "ipa": "/ˈmin/"
+     "ipa": "/miːn/"
+    },
+    "ambitions": {
+     "zh": "野心、名利欲（ambition 的复数，指追求名利的欲望）",
+     "pos": "n.",
+     "ipa": "/æmˈbɪʃnz/"
+    },
+    "comfort": {
+     "zh": "舒适、安逸（此指生活上的享受）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfət/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；后一分句为否定句，not 修饰 a dreary commitment。\n**词组**：an air of「……的神态/样子」；commitment to「对……的追求/投入」；mean「卑鄙的，低劣的」。"
+   "explanation": "**重点单词**：air：神态、气质（不是「空气」）；mean：卑鄙的；dreary：沉闷乏味的；comfort：舒适安逸。\n**短语**：an air of freedom = 一副自由的气度；commitment to = 对……的执着投入。\n**语法**：and 连接两个并列分句；not a dreary commitment to mean ambitions or love of comfort 中，or 并列 commitment 和 love 两个名词，整体表示「既不执着于……也不贪恋……」。\n**整句意思**：他们浑身透着自由的气息，不会乏味地追逐卑鄙的名利，也不贪图安逸的生活。"
   },
   {
    "en": "They are not anxious social climbers, and they have no devotion to material things.",
    "zh": "他们不热衷于向上爬，也不一味追求物质享受。",
    "words": {
+    "anxious": {
+     "zh": "急切的、渴望的（此指急于达到某种目的）",
+     "pos": "adj.",
+     "ipa": "/ˈæŋkʃəs/"
+    },
+    "social climbers": {
+     "zh": "攀附权贵者、一心向上爬的人（惯用语，指想挤进上层社会的人）",
+     "pos": "phr.",
+     "ipa": "/ˌsəʊʃl ˈklaɪməz/"
+    },
     "devotion": {
-     "zh": "热爱",
+     "zh": "热衷、执着奉献（devotion to sth. 表示对某事的全身心投入）",
      "pos": "n.",
-     "ipa": "/dɪvˈoʊʃən/"
+     "ipa": "/dɪˈvəʊʃn/"
+    },
+    "material": {
+     "zh": "物质的（与精神相对，指钱财、实物方面的享受）",
+     "pos": "adj.",
+     "ipa": "/məˈtɪəriəl/"
+    },
+    "things": {
+     "zh": "东西、事物（此指与物质享受相关的财物）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列的否定分句。\n**词组**：social climber「向上爬的人，攀附权贵者」；devotion to「对……的热爱/追求」。"
+   "explanation": "**重点单词**：anxious：急切渴望的；devotion：热衷、执着投入；material：物质的。\n**短语**：social climber = 攀附权贵、一心向上爬的人；devotion to = 对……的执着追求。\n**语法**：and 连接两个并列分句，构成 not.../no... 的否定排比，刻画年轻人淡泊名利的特点；no devotion 表完全否定，语气比 not any 更强。\n**整句意思**：他们不急着巴结往上爬，也不一门心思追求物质享受。"
   },
   {
    "en": "All this seems to me to link them with life, and the origins of things.",
    "zh": "在我看来，所有这些使他们与生命和万物之源联系在了一起。",
-   "words": {},
-   "explanation": "**句型**：seem to sb to do sth「在某人看来似乎……」，不定式 to link... 作 seems 的补足语；and 连接 life 和 the origins of things，作 with 的并列宾语。\n**词组**：link... with...「把……与……联系起来」；the origins of things「万物的起源」。"
+   "words": {
+    "all": {
+     "zh": "所有这一切（指前文提到的年轻人的种种品质）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "seem": {
+     "zh": "似乎、看来（seem to sb. to do 表示「在某人看来似乎……」）",
+     "pos": "v.",
+     "ipa": "/siːm/"
+    },
+    "link": {
+     "zh": "连接、联系（link...with... 把……与……联系起来）",
+     "pos": "v.",
+     "ipa": "/lɪŋk/"
+    },
+    "origins": {
+     "zh": "起源、本源（origin 的复数，指事物的根源）",
+     "pos": "n.",
+     "ipa": "/ˈɒrɪdʒɪnz/"
+    },
+    "life": {
+     "zh": "生命、活力（此指生命本身）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    }
+   },
+   "explanation": "**重点单词**：seem：似乎、看来；link：联系、连接；origins：起源、本源。\n**短语**：seem to sb. to do sth. = 在某人看来似乎……；link...with... = 把……与……联系起来；the origins of things = 万物之源。\n**语法**：seem + to me（插入语，表「依我看来」）+ 不定式 to link，不定式短语作 seem 的补足成分，说明「这一切」给人的印象。\n**整句意思**：依我看，这一切让年轻人和生命、和万物的本源连在了一起。"
   },
   {
    "en": "It's as if they were, in some sense, cosmic beings in violent and lovely contrast with us suburban creatures.",
    "zh": "从某种意义上讲，他们似乎是宇宙人，同我们这些凡夫俗子形成了强烈而鲜明的对照。",
    "words": {
+    "as if": {
+     "zh": "好像、仿佛（引导从句时常用虚拟语气）",
+     "pos": "phr.",
+     "ipa": "/əz ˈɪf/"
+    },
+    "in some sense": {
+     "zh": "在某种意义上（缓和语气的插入语）",
+     "pos": "phr.",
+     "ipa": "/ɪn sʌm sens/"
+    },
     "cosmic": {
-     "zh": "宇宙的",
+     "zh": "宇宙的（属于浩瀚宇宙范围的）",
      "pos": "adj.",
-     "ipa": "/ˈkɑzmɪk/"
+     "ipa": "/ˈkɒzmɪk/"
+    },
+    "beings": {
+     "zh": "生命、生灵（being 的复数，指有生命的存在）",
+     "pos": "n.",
+     "ipa": "/ˈbiːɪŋz/"
+    },
+    "violent": {
+     "zh": "强烈的、激烈的（此处指对比鲜明强烈，并非「暴力的」）",
+     "pos": "adj.",
+     "ipa": "/ˈvaɪələnt/"
+    },
+    "lovely": {
+     "zh": "美好的、悦目的（此处形容对比鲜明而动人）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
+    "contrast": {
+     "zh": "对照、反差（in contrast with 与……形成对比）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntrɑːst/"
     },
     "suburban": {
-     "zh": "见识不广的，偏狭的",
+     "zh": "郊区的（此处引申为眼界狭小、平庸世俗的）",
      "pos": "adj.",
-     "ipa": "/səbˈɝbən/"
+     "ipa": "/səˈbɜːbən/"
+    },
+    "creatures": {
+     "zh": "生灵、生物（creature 的复数，此处带自嘲意味指「凡夫俗子」）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃəz/"
     }
    },
-   "explanation": "**句型**：as if 引导表语从句；in some sense 为插入语；从句用 were，为虚拟语气，表示与事实相反的比喻。\n**词组**：in some sense「在某种意义上」；in contrast with「与……形成对照」。"
+   "explanation": "**重点单词**：cosmic：宇宙的；contrast：对照、反差；suburban：郊区的，此处引申为庸俗狭隘的；creatures：生灵（带自嘲意味）。\n**短语**：as if = 好像、仿佛；in some sense = 在某种意义上；in contrast with = 与……形成对比。\n**语法**：as if 引导的从句用虚拟语气，动词用 were 而不用 was，表示与事实不符的想象；violent and lovely contrast 修饰语并列，violent 此处意为「强烈的」而非「暴力的」。\n**课文背景**：作者把年轻人想象成属于浩瀚宇宙的生灵，把自己这类人贬为「郊区的凡俗生物」，以夸张的对比赞叹年轻人身上自由奔放的天性。\n**整句意思**：从某种意义上说，他们仿佛是宇宙间的精灵，和我们这些庸庸碌碌的凡人构成了强烈又动人的反差。"
   },
   {
    "en": "All that is in my mind when I meet a young person.",
    "zh": "每逢我遇到年轻人，脑子里就想到这些。",
-   "words": {},
-   "explanation": "**句型**：all 为先行词，that 引导定语从句修饰 all（that 作从句主语）；when 引导时间状语从句。\n**词组**：be in one's mind「在某人的脑海中」。"
+   "words": {
+    "that": {
+     "zh": "（关系代词）引导定语从句修饰 all，在从句中作主语",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "mind": {
+     "zh": "头脑、心思（in one's mind 表示「在某人的脑海中」）",
+     "pos": "n.",
+     "ipa": "/maɪnd/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "meet": {
+     "zh": "遇见、碰到",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "person": {
+     "zh": "人（单数个体，与 people 的集合意义相对）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːsn/"
+    }
+   },
+   "explanation": "**重点单词**：mind：头脑、脑海；meet：遇见；that：引导定语从句的关系代词。\n**语法**：All 后接 that 引导的定语从句（先行词为 all 时关系代词只能用 that），that 在从句中作主语，不可省略；when 引导时间状语从句，表示「每当……的时候」，主从句均用一般现在时表达经常性情形。\n**整句意思**：每次我碰到一个年轻人，前面说的这些想法就会浮现在我心头。"
   },
   {
    "en": "He may be conceited, ill-mannered, presumptuous or fatuous, but I do not turn for protection to dreary cliches about respect of elders -- as if mere age were a reason for respect.",
    "zh": "年轻人也许狂妄自负，举止无理，傲慢放肆，愚昧无知，但我不会用应当尊重长者这一套陈词滥调来为我自己辩护，似乎年长就是受人尊敬的理由。",
    "words": {
     "conceited": {
-     "zh": "自高自大的",
+     "zh": "自负的、狂妄的（自以为很了不起）",
      "pos": "adj.",
-     "ipa": "/kənsˈitəd/"
+     "ipa": "/kənˈsiːtɪd/"
+    },
+    "ill-mannered": {
+     "zh": "举止无礼的、没教养的（ill- 前缀表'不好的'，与 mannered 构成复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌɪlˈmænəd/"
     },
     "presumptuous": {
-     "zh": "自以为是的，放肆的",
+     "zh": "傲慢放肆的、专横的（自作主张、摆架子）",
      "pos": "adj.",
-     "ipa": "/pɹɪzˈʌmptʃəwəs/"
+     "ipa": "/prɪˈzʌmptʃuəs/"
     },
     "fatuous": {
-     "zh": "愚蠢的",
+     "zh": "愚昧的、昏庸的（愚蠢而无知）",
      "pos": "adj.",
-     "ipa": "/ˈfætʃəwəs/"
+     "ipa": "/ˈfætʃuəs/"
     },
     "dreary": {
-     "zh": "沉郁的",
+     "zh": "沉闷的、乏味的（令人厌倦的老一套）",
      "pos": "adj.",
-     "ipa": "/ˈdɹɪɹi/"
+     "ipa": "/ˈdrɪəri/"
     },
     "cliches": {
-     "zh": "陈词滥调",
+     "zh": "陈词滥调、老生常谈（cliche 的复数，源自法语的外来词）",
      "pos": "n.",
-     "ipa": "/kliʃˈeɪ/"
+     "ipa": "/ˈkliːʃeɪz/"
+    },
+    "elders": {
+     "zh": "长者、长辈（elder 的复数，指年岁大的人）",
+     "pos": "n.",
+     "ipa": "/ˈeldəz/"
+    },
+    "mere": {
+     "zh": "仅仅的、只不过的（强调光凭年龄本身不足为凭）",
+     "pos": "adj.",
+     "ipa": "/mɪə(r)/"
+    },
+    "as if": {
+     "zh": "好像、仿佛（引导虚拟语气，暗含与作者看法相反的假设）",
+     "pos": "phr.",
+     "ipa": "/əz ɪf/"
     }
    },
-   "explanation": "**句型**：or 连接四个并列的表语形容词；but 连接两个并列分句；破折号后 as if 引导方式状语从句，were 为虚拟语气。\n**语法**：may be 表示对现状的推测「也许是」。\n**词组**：turn to sb/sth for...「求助于……以获得……」，此处因 to 的宾语较长而把 for protection 提前；as if「仿佛，好像」。"
+   "explanation": "**重点单词**：conceited：自负的；presumptuous：傲慢放肆的；fatuous：愚昧的；cliches：陈词滥调。\n**短语**：turn for protection to... = 求助于……来为自己辩护；respect of elders = 尊敬长者；mere age = 仅仅是年龄。\n**语法**：may be 表示推测，'他也许……'；but 连接转折，前承认年轻人缺点、后表明作者态度；as if 引导虚拟语气从句，用 were 而非 was，表示与事实相反的假设——作者并不认为年长本身就值得尊敬。\n**整句意思**：他也许狂妄自大、没礼貌、放肆又糊涂，但我不会搬出'要尊敬长辈'这种乏味的老调来给自己撑腰，好像光凭年纪大就该受人尊敬似的。"
   },
   {
    "en": "I accept that we are equals, and I will argue with him, as an equal, if I think he is wrong.",
    "zh": "我认为我和他们是平等的，如果我认为他们错了，我就以平等的身份和他们争个明白。",
-   "words": {},
-   "explanation": "**句型**：that 引导 accept 的宾语从句；as an equal 为介词短语作方式状语「以平等的身份」；if 引导条件状语从句，he is wrong 前省略 that。\n**词组**：argue with sb「与某人争辩」；equal 作名词「同等的人」。"
+   "words": {
+    "accept": {
+     "zh": "接受、承认（认可某个事实或观点）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
+    },
+    "equals": {
+     "zh": "平等的人（equal 作名词，指地位、身份相等者）",
+     "pos": "n.",
+     "ipa": "/ˈiːkwəlz/"
+    },
+    "argue": {
+     "zh": "争论、辩论（据理力争地讨论，非吵架）",
+     "pos": "v.",
+     "ipa": "/ˈɑːɡjuː/"
+    },
+    "as an equal": {
+     "zh": "以平等的身份（as + 名词表示身份）",
+     "pos": "phr.",
+     "ipa": "/əz ən ˈiːkwəl/"
+    },
+    "wrong": {
+     "zh": "错误的、不对的（观点站不住脚）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
+    },
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    }
+   },
+   "explanation": "**重点单词**：accept：承认、接受；equals：平等的人；argue：争论、辩论。\n**短语**：argue with sb. = 和某人争辩；as an equal = 以平等的身份；think... is wrong = 认为……错了。\n**语法**：第一个 that 引导宾语从句，作 accept 的宾语；if 引导条件状语从句'如果我认为他错了'；will argue 用一般将来时，语气坚决，表明作者的处事态度；as an equal 是插入语，强调争论时双方地位平等。\n**整句意思**：我承认彼此是平等的，要是我觉得他错了，我就以平等的身份跟他据理力争、辩个明白。"
   }
  ]
 }

@@ -5,162 +5,463 @@
    "en": "Modern alpinists try to climb mountains by a route which will give them good sport, and the more difficult it is, the more highly it is regarded.",
    "zh": "现代登山运动员总想找一条能够给他们带来运动乐趣的路线来攀登山峰，他们认为，道路愈艰险愈带劲儿。",
    "words": {
+    "modern": {
+     "zh": "现代的、当今的（与早期形成对比）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
     "alpinists": {
-     "zh": "登山运动员",
+     "zh": "登山运动员（alpinist 的复数，专指登山运动参与者）",
      "pos": "n.",
      "ipa": "/ˈælpɪnɪsts/"
+    },
+    "climb": {
+     "zh": "攀登、爬山",
+     "pos": "v.",
+     "ipa": "/klaɪm/"
+    },
+    "route": {
+     "zh": "路线、路径（登山时选择的攀登线路）",
+     "pos": "n.",
+     "ipa": "/ruːt/"
+    },
+    "sport": {
+     "zh": "运动乐趣、挑战的趣味（此指登山带来的乐趣而非比赛）",
+     "pos": "n.",
+     "ipa": "/spɔːt/"
+    },
+    "difficult": {
+     "zh": "困难的、艰险的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "highly": {
+     "zh": "高度地、非常（修饰 regarded，表示评价之高）",
+     "pos": "adv.",
+     "ipa": "/ˈhaɪli/"
+    },
+    "regarded": {
+     "zh": "被看待、受推崇（regard 的过去分词，表被动）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːdɪd/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 a route（which = a route，作从句主语）；the more difficult it is, the more highly it is regarded 为「the + 比较级，the + 比较级」结构「越……就越……」。\n**词组**：try to do「设法，努力做某事」；regard... highly「对……评价很高」，此处为被动语态 is regarded。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **matterhorn** (n.) 马特霍恩峰（阿尔卑斯山之一，在意大利和瑞士边境）\n- **alpinist** (n.) 登山运动员\n- **flea-ridden** (adj.) 布满跳蚤的"
+   "explanation": "**重点单词**：alpinists：登山运动员；route：路线；highly：高度地；regarded：被认为。\n**短语**：give sb. good sport = 给某人带来运动乐趣；the more..., the more... = 越……越……\n**语法**：which will give them good sport 是定语从句，修饰 route；后半句用 the + 比较级, the + 比较级 结构，it is regarded 是被动语态，表示路线越难，越受推崇。\n**整句意思**：如今的登山者挑路线讲究够刺激，路子越难走，他们越觉得值。"
   },
   {
    "en": "In the pioneering days, however, this was not the case at all.",
    "zh": "然而，在登山运动的初期，全然不是这种情况。",
    "words": {
     "pioneering": {
-     "zh": "开辟，倡导",
-     "pos": "v.",
-     "ipa": "/ˌpaɪənˈɪɹ/"
+     "zh": "开创性的、初期的（pioneer 的现在分词作定语，指创业初期阶段）",
+     "pos": "adj.",
+     "ipa": "/ˌpaɪəˈnɪərɪŋ/"
+    },
+    "days": {
+     "zh": "时期、年代（此指过去的某个时代，非具体日子）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    },
+    "however": {
+     "zh": "然而、不过（引出与前文相反的情况）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "case": {
+     "zh": "情况、情形（this was not the case 指情况并非如此）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    },
+    "at all": {
+     "zh": "根本、全然（与否定词连用，加强否定语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
     }
    },
-   "explanation": "**句型**：主句为「主系表」结构，this 指代上文所说的现代登山者的做法。\n**词组**：this is/was not the case「情况并非如此」；at all「根本」，加强否定语气。"
+   "explanation": "**重点单词**：pioneering：开创性的、初期的；case：情况；however：然而。\n**短语**：in the pioneering days = 在初创时期；not ... at all = 根本不、全然不。\n**语法**：was not the case 用一般过去时与上句的现代情况作对比；however 表转折，at all 与否定连用加强完全否定的语气。\n**整句意思**：不过，登山运动刚起步那阵子，情况完全不是这样。"
   },
   {
    "en": "The early climbers were looking for the easiest way to the top, because the summit was the prize they sought, especially if it had never been attained before.",
    "zh": "早期登山者所寻找的是通往山顶的最方便的途径，因为顶峰特别是前人未曾到过的顶峰才是他们寻求的目标。",
    "words": {
-    "summit": {
-     "zh": "顶峰",
+    "early": {
+     "zh": "早期的、早年的",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "climbers": {
+     "zh": "登山者、攀登者（climb 的名词形式）",
      "pos": "n.",
-     "ipa": "/ˈsʌmət/"
+     "ipa": "/ˈklaɪməz/"
+    },
+    "easiest": {
+     "zh": "最容易的、最方便的（easy 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈiːziɪst/"
+    },
+    "top": {
+     "zh": "顶端、顶点",
+     "pos": "n.",
+     "ipa": "/tɒp/"
+    },
+    "summit": {
+     "zh": "山顶、顶峰（山的最高点）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmɪt/"
+    },
+    "prize": {
+     "zh": "奖赏、追求的目标（此指登顶这一胜利果实）",
+     "pos": "n.",
+     "ipa": "/praɪz/"
+    },
+    "sought": {
+     "zh": "寻求、追求（seek 的过去式）",
+     "pos": "v.",
+     "ipa": "/sɔːt/"
     },
     "attained": {
-     "zh": "到达",
+     "zh": "达到、被登上（attain 的过去分词，表被动完成）",
      "pos": "v.",
-     "ipa": "/ətˈeɪn/"
+     "ipa": "/əˈteɪnd/"
+    },
+    "especially": {
+     "zh": "尤其、特别是",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句；they sought 为省略 that/which 的定语从句，修饰 the prize；especially if 引导条件状语从句。\n**语法**：had never been attained 为过去完成时的被动语态，表示「在此之前未曾被登顶」。\n**词组**：look for「寻找」；the way to「通往……的路」。"
+   "explanation": "**重点单词**：summit：顶峰；prize：奖赏、目标；sought：寻求（seek 的过去式）；attained：被到达。\n**短语**：look for = 寻找；the way to the top = 通往山顶的路；especially if = 尤其是在……的情况下。\n**语法**：were looking for 过去进行时，强调当时一直在寻找；they sought 是省略了关系代词 that/which 的定语从句，修饰 prize；had never been attained 过去完成时被动语态，表示在此之前从未被登顶过。\n**整句意思**：早期登山的人专挑最好走的道上山，因为登上顶峰——尤其是从没人登上去过的顶峰——就是他们心中的头号奖赏。"
   },
   {
    "en": "It is true that during their explorations they often faced difficulties and dangers of the most perilous nature, equipped in a manner which would make a modern climber shudder at the thought, but they did not go out of their way to court such excitement.",
    "zh": "确实，在探险中他们经常遇到惊心动魄的困难和危险，而他们装备之简陋足以使现代登山者一想起来就胆战心惊，但是，他们并非故意寻求这种刺激。",
    "words": {
+    "explorations": {
+     "zh": "探险、探险活动（explore 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˌekspləˈreɪʃənz/"
+    },
+    "faced": {
+     "zh": "面对、遭遇（face 的过去式，指直面困难危险）",
+     "pos": "v.",
+     "ipa": "/feɪst/"
+    },
     "perilous": {
-     "zh": "危险的",
+     "zh": "凶险的、充满危险的（程度比 dangerous 更重）",
      "pos": "adj.",
-     "ipa": "/ˈpɛɹələs/"
+     "ipa": "/ˈperələs/"
+    },
+    "equipped": {
+     "zh": "装备（equip 的过去分词，此处作状语，指随身携带的装备）",
+     "pos": "v.",
+     "ipa": "/ɪˈkwɪpt/"
+    },
+    "manner": {
+     "zh": "方式、样式（in a manner 以某种方式）",
+     "pos": "n.",
+     "ipa": "/ˈmænə/"
     },
     "shudder": {
-     "zh": "不寒而栗",
+     "zh": "战栗、发抖（因害怕而哆嗦）",
      "pos": "v.",
-     "ipa": "/ˈʃʌdɚ/"
+     "ipa": "/ˈʃʌdə/"
+    },
+    "at the thought": {
+     "zh": "一想到、一想起（后接内容省略）",
+     "pos": "phr.",
+     "ipa": "/ət ðə θɔːt/"
     },
     "court": {
-     "zh": "追求",
+     "zh": "刻意追求、招惹（此指主动去寻求危险刺激）",
      "pos": "v.",
-     "ipa": "/ˈkɔɹt/"
+     "ipa": "/kɔːt/"
+    },
+    "excitement": {
+     "zh": "刺激、兴奋感",
+     "pos": "n.",
+     "ipa": "/ɪkˈsaɪtmənt/"
     }
    },
-   "explanation": "**句型**：It is true that... 中 it 作形式主语，that 从句为真正主语，与 but 分句构成「确实……但是……」的让步转折；equipped in a manner... 为过去分词短语作伴随状语；which would make a modern climber shudder... 为定语从句，修饰 a manner。\n**语法**：make + 宾语 + 动词原形 shudder「使……发抖」。\n**词组**：shudder at the thought「一想到就发抖」；go out of one's way to do「特地，特意去做」；court「招惹，招致」。"
+   "explanation": "**重点单词**：perilous：凶险的；shudder：战栗；court：刻意追求、招惹；explorations：探险活动。\n**短语**：go out of one's way to do sth. = 特意/故意做某事；at the thought = 一想起；make sb. shudder = 使某人发抖。\n**语法**：It is true that... 表让步，意为'诚然……'；equipped in a manner which... 是过去分词短语作伴随状语，其中 which 引导定语从句修饰 manner；would make 表示推想，'足以使……'。\n**整句意思**：诚然，他们探险时常碰上险到极点的困难和危险，装备差得让今天的登山者想起来都打哆嗦，可他们并不是存心去找这份刺激。"
   },
   {
    "en": "They had a single aim, a solitary goal -- the top!",
    "zh": "他们只有一个目标，唯一的目标顶峰！",
    "words": {
-    "solitary": {
-     "zh": "唯一的",
+    "single": {
+     "zh": "单一的、仅有的（强调没有第二个）",
      "pos": "adj.",
-     "ipa": "/ˈsɑlətˌɛɹi/"
+     "ipa": "/ˈsɪŋɡl/"
+    },
+    "aim": {
+     "zh": "目的、目标",
+     "pos": "n.",
+     "ipa": "/eɪm/"
+    },
+    "solitary": {
+     "zh": "唯一的、独自的（强调孤零零只有一个）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒlɪtəri/"
+    },
+    "goal": {
+     "zh": "目标、终点（此指登顶这一终极追求）",
+     "pos": "n.",
+     "ipa": "/ɡəʊl/"
+    },
+    "top": {
+     "zh": "顶峰、最高点",
+     "pos": "n.",
+     "ipa": "/tɒp/"
     }
    },
-   "explanation": "**句型**：a solitary goal 作 a single aim 的同位语，破折号后的 the top 再作补充说明，层层递进以加强语气。\n**词组**：a single aim「唯一的目标」。"
+   "explanation": "**重点单词**：single：单一的；solitary：唯一的；goal：目标；top：顶峰。\n**短语**：a single aim = 唯一的目标；a solitary goal = 唯一的追求。\n**语法**：a solitary goal 是 a single aim 的同位语，两个近义名词短语连用形成层层强调；破折号后的 the top 进一步点明目标内容，全句以感叹号收尾，语气强烈。\n**整句意思**：他们心里就装着一件事——登顶！"
   },
   {
    "en": "It is hard for us to realize nowadays how difficult it was for the pioneers.",
    "zh": "我们今天很难想像昔日的登山先驱们是多么艰苦。",
    "words": {
-    "pioneers": {
-     "zh": "开辟，倡导",
+    "hard": {
+     "zh": "困难的、不容易的",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "realize": {
+     "zh": "意识到、体会到（此处含'设身处地想象到'之意）",
      "pos": "v.",
-     "ipa": "/ˌpaɪənˈɪɹ/"
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "nowadays": {
+     "zh": "如今、现今（与过去的状况相对照）",
+     "pos": "adv.",
+     "ipa": "/ˈnaʊədeɪz/"
+    },
+    "difficult": {
+     "zh": "艰难的、艰苦的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "pioneers": {
+     "zh": "先驱者、开拓者（pioneer 的复数，指早期登山探险者）",
+     "pos": "n.",
+     "ipa": "/ˌpaɪəˈnɪəz/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 to realize...；how 引导 realize 的宾语从句，从句中的 it 指情况，for the pioneers 表示「对先驱者们来说」。\n**词组**：It is hard for sb to do sth「某人很难做某事」。"
+   "explanation": "**重点单词**：realize：意识到、体会到；nowadays：如今；pioneers：先驱者；hard：困难的。\n**短语**：It is hard for sb. to do sth. = 某人做某事很困难。\n**语法**：It 是形式主语，真正主语是不定式 to realize...；how difficult it was for the pioneers 是 how 引导的感叹式宾语从句，作 realize 的宾语，how 修饰 difficult，表示'多么艰难'。\n**整句意思**：生活在今天的我们，很难想象当年那些登山先驱吃过多大的苦。"
   },
   {
    "en": "Except for one or two places such as Zermatt and Chamonix, which had rapidly become popular, Alpine villages tended to be impoverished settlements cut off from civilization by the high mountains.",
    "zh": "除了泽曼特和夏蒙尼等一两个很快出了名的地方外，阿尔卑斯山山区的小村几乎全是高山环抱、与世隔绝的穷乡僻壤。",
    "words": {
-    "alpine": {
-     "zh": "阿尔卑斯山的",
+    "except for": {
+     "zh": "除……之外（表示排除个别例外情况）",
+     "pos": "phr.",
+     "ipa": "/ɪkˈsept fə/"
+    },
+    "rapidly": {
+     "zh": "迅速地、很快地（速度快地发生变化）",
+     "pos": "adv.",
+     "ipa": "/ˈræpɪdli/"
+    },
+    "popular": {
+     "zh": "受欢迎的、出名的（受到众多游客喜爱）",
      "pos": "adj.",
-     "ipa": "/ˈælpˌaɪn/"
+     "ipa": "/ˈpɒpjələ/"
+    },
+    "alpine": {
+     "zh": "阿尔卑斯山的（Alps 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ˈælpaɪn/"
+    },
+    "tended": {
+     "zh": "往往会、倾向于（tend 的过去式，表示通常如此）",
+     "pos": "v.",
+     "ipa": "/ˈtendɪd/"
     },
     "impoverished": {
-     "zh": "使贫困",
-     "pos": "v.",
-     "ipa": "/ˌɪmpˈɑvɹɪʃ/"
+     "zh": "贫困的、赤贫的（非常穷困）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒvərɪʃt/"
+    },
+    "settlements": {
+     "zh": "聚居地、村落（settlement 的复数，指人们定居的地方）",
+     "pos": "n.",
+     "ipa": "/ˈsetlmənts/"
+    },
+    "cut off": {
+     "zh": "隔绝、切断（cut 的过去分词，与外界断开联系）",
+     "pos": "phr.",
+     "ipa": "/ˌkʌt ˈɒf/"
+    },
+    "civilization": {
+     "zh": "文明、文明世界（指外界发达的社会生活）",
+     "pos": "n.",
+     "ipa": "/ˌsɪvəlaɪˈzeɪʃn/"
     }
    },
-   "explanation": "**句型**：except for 短语作状语「除……之外」；which had rapidly become popular 为非限制性定语从句，修饰 one or two places；cut off from civilization by the high mountains 为过去分词短语作 settlements 的后置定语。\n**语法**：had become 为过去完成时，表示「变得出名」发生在 tended 之前。\n**词组**：except for「除……之外」；tend to be「往往是」；cut off from「与……隔绝」。"
+   "explanation": "**重点单词**：impoverished：贫困的；settlements：聚居村落；cut off：隔绝；civilization：文明世界。\n**短语**：except for = 除……之外；such as = 例如；cut off from = 与……隔绝。\n**语法**：which had rapidly become popular 是非限制性定语从句，用过去完成时修饰 Zermatt and Chamonix，说明这两地已率先出了名；tended to be 表示“往往是、大多为”；cut off from civilization by the high mountains 是过去分词短语作后置定语，修饰 settlements，含被动意味“被高山隔绝”。\n**整句意思**：除了泽曼特和夏蒙尼这两三个很快走红的地方，阿尔卑斯山里的村庄大多都是被高山与外界文明隔绝开的穷困小村落。"
   },
   {
    "en": "Such inns as there were generally dirty and flea-ridden; the food simply local cheese accompanied by bread often twelve months old, all washed down with coarse wine.",
    "zh": "那里的小客栈一般都很肮脏，而且跳蚤猖獗，食物是当地的干酪和通常存放了一年之久的面包，人们就着劣酒吞下这种食物。",
    "words": {
-    "coarse": {
-     "zh": "粗劣的",
+    "inns": {
+     "zh": "小客栈（inn 的复数，旧时供旅人住宿的小旅店）",
+     "pos": "n.",
+     "ipa": "/ɪnz/"
+    },
+    "generally": {
+     "zh": "一般地、通常（指大体情况如此）",
+     "pos": "adv.",
+     "ipa": "/ˈdʒenrəli/"
+    },
+    "dirty": {
+     "zh": "肮脏的、不干净的",
      "pos": "adj.",
-     "ipa": "/ˈkɔɹs/"
+     "ipa": "/ˈdɜːti/"
+    },
+    "flea-ridden": {
+     "zh": "满是跳蚤的、跳蚤猖獗的（ridden 意为“充斥着……的”）",
+     "pos": "adj.",
+     "ipa": "/ˈfliːˌrɪdn/"
+    },
+    "accompanied": {
+     "zh": "伴随、配套（accompany 的过去分词，与……一起供应）",
+     "pos": "v.",
+     "ipa": "/əˈkʌmpənid/"
+    },
+    "washed down": {
+     "zh": "就着（饮料）吞下（wash down 的过去分词，指用饮品送服食物）",
+     "pos": "phr.",
+     "ipa": "/ˌwɒʃt ˈdaʊn/"
+    },
+    "coarse": {
+     "zh": "粗劣的、低劣的（质量差、粗糙）",
+     "pos": "adj.",
+     "ipa": "/kɔːs/"
     }
    },
-   "explanation": "**句型**：such... as... 结构，as 引导定语从句修饰 inns（such inns as there were「现有的那些客栈」），整个短语 Such inns as there were 作主语，其后的谓语系动词 were 省略（补全为 Such inns as there were were generally dirty and flea-ridden），generally dirty and flea-ridden 作表语；分号后 the food 之后同样省略系动词 was，直接以名词短语 local cheese 作表语；accompanied by bread... 和 all washed down with coarse wine 均为过去分词短语，作补充说明。\n**词组**：flea-ridden「跳蚤猖獗的」，名词 + -ridden 表示「满是……的」；wash down「用饮料送下（食物）」。"
+   "explanation": "**重点单词**：inns：小客栈；flea-ridden：跳蚤猖獗的；coarse：粗劣的；accompanied：伴随的。\n**短语**：such inns as there were = 那里仅有的那些客栈；twelve months old = 存放了一年之久；wash down with = 就着（饮品）吞下。\n**语法**：such...as there were 中 as 引导定语从句与 such 呼应，意为“仅有的那些客栈”；分号后半句是省略结构，补全为 the food was simply local cheese；accompanied by bread 和 all washed down with coarse wine 均为过去分词短语，作后置修饰，表伴随。\n**整句意思**：那里仅有的客栈普遍又脏又满是跳蚤；吃的不过是本地干酪配上放了一年的陈面包，再灌下几口劣质酒把食物送下肚。"
   },
   {
    "en": "Often a valley boasted no inn at all, and climbers found shelter wherever they could -- sometimes with the local priest (who was usually as poor as his parishioners), sometimes with shepherds or cheese-makers.",
    "zh": "山谷里常常没有小客栈，登山者只好随遇而安，有时同当地牧师（他通常和他的教民一样穷）住在一起，有时同牧羊人或制乳酪的人住在一起。",
    "words": {
     "boasted": {
-     "zh": "自恃有",
+     "zh": "拥有、备有（夸耀有某种好东西，此处常用于否定）",
      "pos": "v.",
-     "ipa": "/ˈboʊst/"
+     "ipa": "/ˈbəʊstɪd/"
+    },
+    "valley": {
+     "zh": "山谷、溪谷（两侧有山的低地）",
+     "pos": "n.",
+     "ipa": "/ˈvæli/"
+    },
+    "climbers": {
+     "zh": "登山者（climber 的复数，指爬山的人）",
+     "pos": "n.",
+     "ipa": "/ˈklaɪməz/"
+    },
+    "shelter": {
+     "zh": "栖身之处、住所（可遮风避雨的地方）",
+     "pos": "n.",
+     "ipa": "/ˈʃeltə/"
+    },
+    "wherever": {
+     "zh": "无论哪里（引导地点状语从句）",
+     "pos": "conj.",
+     "ipa": "/weərˈevə/"
+    },
+    "priest": {
+     "zh": "牧师、神父（负责教区事务的教会人员）",
+     "pos": "n.",
+     "ipa": "/priːst/"
     },
     "parishioners": {
-     "zh": "教区居民",
+     "zh": "教区居民、教民（parishioner 的复数，指同一教堂辖区的人）",
      "pos": "n.",
-     "ipa": "/pɚˈɪʃənɚ/"
+     "ipa": "/pəˈrɪʃənəz/"
     },
     "shepherds": {
-     "zh": "牧羊人",
+     "zh": "牧羊人（shepherd 的复数，放羊的人）",
      "pos": "n.",
-     "ipa": "/ˈʃɛpɚd/"
+     "ipa": "/ˈʃepədz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；wherever they could 为地点状语从句「凡是能找到住处的地方」，could 后省略 find shelter；括号内 who was usually as poor as his parishioners 为非限制性定语从句，修饰 the local priest。\n**词组**：boast「拥有（值得夸耀的东西）」，boast no inn「没有一家客栈」；find shelter「找到栖身之处」；as... as...「和……一样」。"
+   "explanation": "**重点单词**：boasted：拥有；shelter：栖身之处；priest：神父；parishioners：教民。\n**短语**：no...at all = 完全没有；find shelter = 找到落脚处；as poor as = 和……一样穷。\n**语法**：wherever they could 是地点状语从句（could 后省略了动词 find shelter），意为“哪里能落脚就住哪里”；who was usually as poor as his parishioners 是非限制性定语从句，补充说明 priest；sometimes...sometimes... 构成平行结构，列举两种借宿选择。\n**课文背景**：本文讲早期阿尔卑斯登山旅游，当时山区旅游业刚起步，设施简陋，登山者常不得不借宿在当地人家中。\n**整句意思**：山谷里常常连一家客栈都没有，登山者只好走到哪儿能落脚就住哪儿——有时投宿本地神父家（神父往往和教民一样穷），有时借住牧羊人或做奶酪的人家。"
   },
   {
    "en": "Invariably the background was the same: dirt and poverty, and very uncomfortable.",
    "zh": "无论住在哪儿，情况都一样：肮脏、贫穷，极其不舒适。",
-   "words": {},
-   "explanation": "**句型**：冒号后的 dirt and poverty, and very uncomfortable 对 the same 作解释说明；名词短语与形容词短语并列，形容词前省略了 it was。\n**词组**：invariably「始终不变地，总是」。"
+   "words": {
+    "invariably": {
+     "zh": "总是、无一例外地（每次都一样，毫无变化）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈveəriəbli/"
+    },
+    "background": {
+     "zh": "背景、环境（指所处的基本情形）",
+     "pos": "n.",
+     "ipa": "/ˈbækɡraʊnd/"
+    },
+    "dirt": {
+     "zh": "肮脏、污垢（不清洁的状态）",
+     "pos": "n.",
+     "ipa": "/dɜːt/"
+    },
+    "poverty": {
+     "zh": "贫穷、贫困（缺钱缺物的状态）",
+     "pos": "n.",
+     "ipa": "/ˈpɒvəti/"
+    },
+    "uncomfortable": {
+     "zh": "不舒适的、难受的（un- 否定前缀 + comfortable）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkʌmftəbl/"
+    }
+   },
+   "explanation": "**重点单词**：invariably：总是、无一例外；dirt：肮脏；poverty：贫穷；uncomfortable：不舒适的。\n**短语**：the background was the same = 情况千篇一律、如出一辙。\n**语法**：invariably 置于句首，强调“没有例外”；冒号后的 dirt and poverty 和 very uncomfortable 是对 the same 的具体列举说明，属补充说明结构，后者承前省略了 was。\n**整句意思**：不管投宿在哪里，情形都一模一样：又脏又穷，还极不舒适。"
   },
   {
    "en": "For men accustomed to eating seven-course dinners and sleeping between fine linen sheets at home, the change to the Alps must have been very hard indeed.",
    "zh": "对于过惯了一顿饭吃7道菜、睡亚麻细布床单的人来说，变换一下生活环境来到阿尔卑斯山山区，那一定是很艰难的。",
    "words": {
-    "linen": {
-     "zh": "亚麻布床单",
-     "pos": "n.",
-     "ipa": "/ˈlɪnən/"
+    "accustomed": {
+     "zh": "习惯的、惯常的（常用于 be accustomed to 结构）",
+     "pos": "adj.",
+     "ipa": "/əˈkʌstəmd/"
     },
-    "the alps": {
-     "zh": "阿尔卑斯山脉",
+    "seven-course": {
+     "zh": "七道菜的（复合形容词，“数词+名词”修饰另一名词时名词用单数）",
+     "pos": "adj.",
+     "ipa": "/ˌsevn ˈkɔːs/"
+    },
+    "linen": {
+     "zh": "亚麻布、亚麻织物（质地精细的布料）",
      "pos": "n.",
-     "ipa": "/ðə ˈælps/"
+     "ipa": "/ˈlɪnɪn/"
+    },
+    "sheets": {
+     "zh": "床单（sheet 的复数）",
+     "pos": "n.",
+     "ipa": "/ʃiːts/"
+    },
+    "change": {
+     "zh": "变化、变换（此处指从家中舒适生活换成山区生活）",
+     "pos": "n.",
+     "ipa": "/tʃeɪndʒ/"
+    },
+    "alps": {
+     "zh": "阿尔卑斯山脉（欧洲最高大山脉，横跨多国）",
+     "pos": "n.",
+     "ipa": "/ælps/"
+    },
+    "indeed": {
+     "zh": "确实、实在（加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
     }
    },
-   "explanation": "**句型**：for men... 为介词短语，表示「对……来说」；accustomed to eating... and sleeping... 为过去分词短语作 men 的后置定语；主句为 the change to the Alps must have been very hard indeed。\n**语法**：must have been 为「情态动词 + 完成式」，表示对过去情况的肯定推测「一定是」。\n**词组**：be accustomed to doing「习惯于做某事」，to 为介词，后接动名词。"
+   "explanation": "**重点单词**：accustomed：习惯的；linen：亚麻布；sheets：床单；indeed：确实。\n**短语**：be accustomed to doing = 习惯于做某事；seven-course dinners = 一顿七道菜的正餐；fine linen sheets = 细亚麻床单。\n**语法**：For men accustomed to eating...and sleeping... 中，accustomed to... 是形容词短语作后置定语修饰 men，to 后接两个并列动名词 eating 和 sleeping；must have been 是对过去情况的有把握推测，意为“当时一定非常……”。\n**整句意思**：对那些在家过惯了顿顿七道菜大餐、睡细亚麻床单的舒服日子的人来说，一下子换到阿尔卑斯山的条件，那日子必定是相当难熬的。"
   }
  ]
 }

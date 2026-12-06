@@ -5,184 +5,635 @@
    "en": "Are you doing the football pools, Brain?",
    "zh": "布赖恩，你正在下足球赛的赌注吗？",
    "words": {
+    "are": {
+     "zh": "是（be 动词的第二人称形式，此处构成现在进行时疑问句）",
+     "pos": "v.",
+     "ipa": "/ə/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/ju/"
+    },
+    "doing": {
+     "zh": "做、进行（do 的现在分词，do the pools 指填写足球赌单）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
     "football": {
-     "zh": "足球",
+     "zh": "足球（英式说法，此指足球赛）",
      "pos": "n.",
-     "ipa": "/ˈfʊtbˌɔl/"
+     "ipa": "/ˈfʊtbɔːl/"
     },
     "pools": {
-     "zh": "赌注",
+     "zh": "足球赛赌注、博彩（pool 的复数，指英国流行的足球竞猜游戏）",
      "pos": "n.",
-     "ipa": "/ˈpul/"
+     "ipa": "/puːlz/"
+    },
+    "Brain": {
+     "zh": "布赖恩（男子名，Julie 的丈夫）",
+     "pos": "n.",
+     "ipa": "/breɪn/"
     }
    },
-   "explanation": "**语法**：现在进行时的一般疑问句，Are 置于句首。\n**词组**：do the football pools「下足球赛赌注」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **won** (v.) 赢（过去式和过去分词）"
+   "explanation": "**重点单词**：pools：赌注；doing：做；Brain：布赖恩（人名）。\n**短语**：do the football pools = 下足球赛赌注、参加足球竞猜（把 do 当作固定动词搭配使用）。\n**语法**：现在进行时疑问句 Are you doing...?，把 are 提到主语前构成问句，询问对方此刻正在做的事。\n**课文背景**：football pools 是英国流行的一种足球彩票，参与者猜比赛结果，猜中可赢得大奖，许多英国家庭每周都填写赌单。\n**整句意思**：布赖恩，你是不是正在填足球赌单呢？"
   },
   {
    "en": "Yes, I've nearly finished, Julie.",
    "zh": "是的。我这就做完了，朱莉。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 I've finished；nearly「几乎」置于助动词与过去分词之间。\n**词组**：nearly finished「快做完了」。"
+   "words": {
+    "Yes": {
+     "zh": "是的（表示肯定回答的语气词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "I've": {
+     "zh": "我已（I have 的缩写，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（离完成只差一点点）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "finished": {
+     "zh": "完成、做完（finish 的过去分词，此指填完赌单）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "Julie": {
+     "zh": "朱莉（女子名，Brain 的妻子）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːli/"
+    }
+   },
+   "explanation": "**重点单词**：nearly：几乎、差不多；finished：完成；Julie：朱莉（人名）。\n**语法**：现在完成时 have finished，表示填赌单这件事已经基本完成；nearly 修饰 finished，说明「就差一点就做完了」，即「马上完成」。\n**整句意思**：对啊，我马上就填完了，朱莉。"
   },
   {
    "en": "I'm sure we'll win something this week.",
    "zh": "我敢肯定这星期我们会赢一点的。",
    "words": {
+    "I'm": {
+     "zh": "我是（I am 的缩写，am 后接形容词 sure）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（对某事非常肯定）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "we'll": {
+     "zh": "我们将（we will 的缩写，构成一般将来时）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
     "win": {
-     "zh": "赢",
+     "zh": "赢、赢得（获得奖金或奖品）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/wɪn/"
+    },
+    "something": {
+     "zh": "某物、一些东西（此处指能赢到的一点奖金）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "week": {
+     "zh": "星期、周（this week 指本周）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
     }
    },
-   "explanation": "**句型**：I'm sure (that)...「我确信……」，后接省略 that 的宾语从句。\n**词组**：win something「赢点什么」；this week「这个星期」。"
+   "explanation": "**重点单词**：sure：肯定的；win：赢；something：一些东西。\n**短语**：win something = 赢得点什么、中点奖；this week = 这星期。\n**语法**：be sure + that 宾语从句，I'm sure (that) we'll... 表示「我确信……」；从句用一般将来时 we'll win，表达对未来的预测。\n**整句意思**：我敢打保票，这个星期咱们准能中点什么。"
   },
   {
    "en": "You always say that, but we never win anything!",
    "zh": "你老是那样说，但是我们从来没赢过！",
    "words": {
-    "win": {
-     "zh": "赢",
+    "always": {
+     "zh": "总是、老是（每次都如此，频率极高）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "say": {
+     "zh": "说、讲（表达某句话）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/seɪ/"
+    },
+    "that": {
+     "zh": "那、那个（指代 Julie 之前听过的话）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "but": {
+     "zh": "但是（连接前后两个意思相反的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "never": {
+     "zh": "从不、从未（一次也没有，频率为零）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "anything": {
+     "zh": "任何东西（用于否定句，表示「什么也没」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
     }
    },
-   "explanation": "**语法**：but 连接转折分句；always 与 never 相对，均置于实义动词之前。\n**词组**：anything 用于否定句；that 指代上文说的话。"
+   "explanation": "**重点单词**：always：老是；never：从未；anything：任何东西。\n**短语**：win anything = 赢到任何东西（anything 常用于否定句中）。\n**语法**：一般现在时表示反复发生的习惯性动作；频度副词 always、never 放在实义动词前（always say、never win）；but 连接前后形成转折；never win anything = 「从没赢过任何东西」。\n**整句意思**：你每次都这么说，可咱们一回也没中过奖！"
   },
   {
    "en": "What will you do if you win a lot of money?",
    "zh": "要是你赢了许多钱，你打算做什么呢？",
    "words": {
-    "win": {
-     "zh": "赢",
+    "what": {
+     "zh": "什么（疑问代词，询问打算做什么事）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "will": {
+     "zh": "将要（助动词，构成一般将来时）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/wɪl/"
+    },
+    "if": {
+     "zh": "如果、要是（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "win": {
+     "zh": "赢、中奖（此处指赢得大笔奖金）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    },
+    "a lot of": {
+     "zh": "许多、大量的（修饰不可数名词 money）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    },
+    "money": {
+     "zh": "钱（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：第一类条件句的特殊疑问句：if + 一般现在时，主句用 will。\n**词组**：a lot of money「许多钱」，money 不可数。"
+   "explanation": "**重点单词**：if：要是；will：将要；a lot of：许多。\n**短语**：a lot of money = 许多钱；win a lot of money = 赢一大笔钱。\n**语法**：if 引导的真实条件句，遵循「主将从现」规则：主句用将来时 What will you do，if 从句用一般现在时 win 代替将来。\n**整句意思**：要是真中了一大笔钱，你打算拿它干什么呀？"
   },
   {
    "en": "If I win a lot of money I'll buy you a mink coat.",
    "zh": "要是我赢了许多钱，我给你买件貂皮大衣。",
    "words": {
+    "if": {
+     "zh": "如果、要是（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
     "win": {
-     "zh": "赢",
+     "zh": "赢、中奖（赢得大量奖金）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/wɪn/"
+    },
+    "a lot of": {
+     "zh": "许多、大量的（后接不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    },
+    "I'll": {
+     "zh": "我将（I will 的缩写，构成一般将来时）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "buy": {
+     "zh": "买、购买（常用于 buy sb. sth. 给某人买某物）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "mink": {
+     "zh": "貂皮（一种名贵的毛皮）",
+     "pos": "n.",
+     "ipa": "/mɪŋk/"
+    },
+    "coat": {
+     "zh": "大衣、外套（此指女式长外套）",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
     }
    },
-   "explanation": "**句型**：if 条件从句用一般现在时 win，主句用 I'll buy；从句置于主句之前。\n**词组**：buy sb. sth.「给某人买某物」，双宾语结构。"
+   "explanation": "**重点单词**：buy：买；mink：貂皮；coat：大衣。\n**短语**：a mink coat = 貂皮大衣（名贵的女式外套）；buy you a mink coat = 给你买件貂皮大衣。\n**语法**：与前句同为 if 条件句，仍是「主将从现」：主句将来时 I'll buy，从句一般现在时 win；buy you a mink coat 是「buy + 间接宾语 + 直接宾语」的双宾语结构，you 指买给的对象。\n**课文背景**：貂皮大衣在20世纪的欧美是昂贵的奢侈品，常被当作送给妻子的厚礼，Brain 许下这个承诺来哄妻子开心。\n**整句意思**：要是我真赢了好多钱，我就给你买件貂皮大衣。"
   },
   {
    "en": "I don't want a mink coat!",
    "zh": "我不要貂皮大衣。",
-   "words": {},
-   "explanation": "**语法**：want + 名词，否定借 don't 构成。"
+   "words": {
+    "don't": {
+     "zh": "不要、不（do not 的缩写，直接放在动词前构成否定）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某样东西）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "a": {
+     "zh": "一件（不定冠词，泛指一件大衣）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "mink": {
+     "zh": "貂、貂皮（一种十分名贵的皮草）",
+     "pos": "n.",
+     "ipa": "/mɪŋk/"
+    },
+    "coat": {
+     "zh": "大衣、外套（穿在外面的长衣服）",
+     "pos": "n.",
+     "ipa": "/kəʊt/"
+    }
+   },
+   "explanation": "**重点单词**：want：想要；mink：貂皮（名贵皮草）；coat：大衣；mink coat 合起来就是「貂皮大衣」。\n**语法**：don't want 是一般现在时的否定形式，don't = do not，放在动词 want 前表示「不想要」；a mink coat 是 want 的宾语，a 表示一件。\n**整句意思**：我才不想要什么貂皮大衣呢。"
   },
   {
    "en": "I want to see the world.",
    "zh": "我要去见识见识世面。",
    "words": {
+    "want": {
+     "zh": "想要（want to do sth. 表示想做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "to": {
+     "zh": "（不定式符号，后接动词原形，构成 want to see「想去看」）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "see": {
+     "zh": "看、见识（此指去外面亲眼看看）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "the": {
+     "zh": "这个、这些（定冠词，特指这个世界）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "world": {
-     "zh": "世界",
+     "zh": "世界（指外面的广阔天地）",
      "pos": "n.",
-     "ipa": "/ˈwɝld/"
+     "ipa": "/wɜːld/"
+    },
+    "see the world": {
+     "zh": "见世面、开阔眼界（固定说法，指去各地游历长见识）",
+     "pos": "phr.",
+     "ipa": "/ˌsiː ðə ˈwɜːld/"
     }
    },
-   "explanation": "**句型**：want to do sth.「想要做某事」。\n**词组**：see the world「见识世面、周游世界」。"
+   "explanation": "**重点单词**：world：世界；see：看、见识。\n**短语**：want to do sth.「想做某事」；see the world「见世面、周游各地」，不是字面的「看见世界」。\n**语法**：want 后接带 to 的不定式作宾语，即 want to + 动词原形。\n**整句意思**：我想到外面去闯一闯、见见世面。"
   },
   {
    "en": "All right.",
    "zh": "好吧。",
-   "words": {},
-   "explanation": "**词组**：all right「好吧」，表示同意。"
+   "words": {
+    "all": {
+     "zh": "完全、十分（all right 中起加强语气的作用）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "right": {
+     "zh": "对的、合适的、没问题的",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "all right": {
+     "zh": "好吧、行、可以（口语中常用来表示同意对方的建议或安排）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    }
+   },
+   "explanation": "**短语**：all right「行、好吧」，口语中常用来表示同意别人的提议，相当于 That's fine.\n**语法**：口语省略句，省去了主语和动词，完整意思接近 It's all right.\n**整句意思**：行，好吧，就按你说的办。"
   },
   {
    "en": "If we win a lot of money,",
    "zh": "要是我们赢了很多钱。",
    "words": {
+    "if": {
+     "zh": "如果、要是（引导条件从句的连词）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
     "win": {
-     "zh": "赢",
+     "zh": "赢得、赢（指赢得奖金、比赛的胜利）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/wɪn/"
+    },
+    "a lot of": {
+     "zh": "很多、大量（后接不可数名词或复数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    },
+    "money": {
+     "zh": "钱、金钱（不可数名词，没有复数）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**语法**：if 条件状语从句，用一般现在时；此处单独成句，主句在下一句。"
+   "explanation": "**重点单词**：win：赢、赢得（后面可直接接 money、比赛等）；money：钱（不可数名词）。\n**短语**：a lot of「很多、大量的」，修饰不可数名词 money，表示一大笔钱。\n**语法**：if 引导条件状语从句，时态遵循「主将从现」：从句用一般现在时 win，主句用 will。本句是从句部分，逗号后面接主句。\n**课文背景**：这段对话出自《新概念英语》第一册，夫妇俩在谈论「足球彩票赌注」，畅想中奖之后要怎么花钱。\n**整句意思**：要是我们能中一大笔奖金的话……"
   },
   {
    "en": "We'll travel round the world and we'll stay at the best hotels.",
    "zh": "我们就去周游世界，并且住最好的旅馆。",
    "words": {
+    "we'll": {
+     "zh": "我们将（we will 的缩写，will 后接动词原形表将来）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "travel": {
+     "zh": "旅行、周游（到处游览）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "round": {
+     "zh": "环绕、在……各处（travel round the world 即周游世界）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
     "world": {
-     "zh": "世界",
+     "zh": "世界（指全世界各地）",
      "pos": "n.",
-     "ipa": "/ˈwɝld/"
+     "ipa": "/wɜːld/"
+    },
+    "stay": {
+     "zh": "暂住、停留（stay at 表示下榻在某处）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "at": {
+     "zh": "在（表示住在某个具体地点，如旅馆）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "best": {
+     "zh": "最好的（good 的最高级，前面常加 the）",
+     "pos": "adj.",
+     "ipa": "/best/"
+    },
+    "hotels": {
+     "zh": "旅馆（hotel 的复数，指各家旅馆）",
+     "pos": "n.",
+     "ipa": "/həʊˈtelz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，均为 will 将来时，承接上句 if 条件。\n**词组**：travel round the world「周游世界」；stay at + 地点「住在……」。"
+   "explanation": "**重点单词**：travel：周游、旅行；stay：暂住；best：最好的（good 的最高级）。\n**短语**：travel round the world「周游世界」；stay at + 地点「下榻在、住在」。\n**语法**：we'll = we will，will + 动词原形表示将来要做的事；and 并列两个将来动作 travel 和 stay，两句都说了一遍 we'll。\n**整句意思**：我们就环游全世界，住最豪华的宾馆。"
   },
   {
    "en": "Then we'll return home and buy a big house in the country.",
    "zh": "然后我们返回家园，在乡下买幢大房子。",
-   "words": {},
-   "explanation": "**语法**：and 连接 return 与 buy，共用助动词 we'll。\n**词组**：return home「回家」，home 为副词，不加 to；in the country「在乡下」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示事情先后发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "return": {
+     "zh": "返回、回到（return home 即返回家乡）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːn/"
+    },
+    "home": {
+     "zh": "家、家乡（return home 里 home 作状语，前面不加 to）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    },
+    "buy": {
+     "zh": "买、购买（过去式为 bought）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "big": {
+     "zh": "大的（形容房子宽敞）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "house": {
+     "zh": "房子、住宅（一栋独立的房屋）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "in the country": {
+     "zh": "在乡下、在农村（the country 指乡村地区，此处不指「国家」）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：return：返回；buy：买；country：乡下（in the country「在乡下」是固定用法，country 在这里不是「国家」的意思）。\n**短语**：return home「回家、返回家乡」，home 前不加 to；in the country「在乡下」。\n**语法**：then 表示「然后」，连接先后顺序；and 并列 return 和 buy 两个动作，都跟在 we'll（we will）后面，用动词原形表将来。\n**整句意思**：到时候我们就回老家，在乡间买栋大房子。"
   },
   {
    "en": "We'll have a beautiful garden and …",
    "zh": "我们将有一个漂亮的花园和……",
-   "words": {},
-   "explanation": "**语法**：一般将来时 We'll have；and … 表示话未说完，用省略号收尾。"
+   "words": {
+    "we'll": {
+     "zh": "我们将（we will 的缩写，will 表示将要发生）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "have": {
+     "zh": "拥有、有（指将来会享有花园）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一（个）（冠词，用在以辅音开头的单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "beautiful": {
+     "zh": "美丽的、漂亮的（形容花园很好看）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfl/"
+    },
+    "garden": {
+     "zh": "花园（种花种草的园子）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "and": {
+     "zh": "和、还有（连接并列的事物，此处话未说完）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    }
+   },
+   "explanation": "**重点单词**：beautiful：美丽的；garden：花园；have：拥有。\n**语法**：We'll = we will，will + 动词原形 have 构成一般将来时，表示「将会有」。句末的省略号说明话还没说完，后面还要列举别的东西。\n**整句意思**：我们将会有一个漂亮的花园，还有……"
   },
   {
    "en": "But if we spend all that money we'll be poor again.",
    "zh": "但是如果我们把所有钱都花光了，我们又会变穷的。",
    "words": {
-    "poor": {
-     "zh": "贫穷的",
+    "but": {
+     "zh": "但是（表示转折，引出相反的意见）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "if": {
+     "zh": "如果（引导条件，假设一种情况）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "spend": {
+     "zh": "花、花费（spend + 钱，指把钱用掉）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "all": {
+     "zh": "全部、所有的（修饰 money，强调一点不剩）",
      "pos": "adj.",
-     "ipa": "/ˈpuɹ/"
+     "ipa": "/ɔːl/"
+    },
+    "money": {
+     "zh": "钱（此处指他们赢来的那笔钱）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "poor": {
+     "zh": "穷的、贫穷的（与有钱时的状态相对）",
+     "pos": "adj.",
+     "ipa": "/pɔː(r)/"
+    },
+    "again": {
+     "zh": "再、又（表示回到从前穷的日子）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**句型**：if + 一般现在时 spend，主句用 we'll be。\n**词组**：spend money「花钱」；all that money「那么多钱」；again「又、重新」。"
+   "explanation": "**重点单词**：spend：花（钱）；money：钱；poor：穷的；again：又一次。\n**短语**：spend all that money = 把那笔钱全部花光。\n**语法**：if 引导条件状语从句，遵循「主将从现」：从句用一般现在时 spend 表示将来的条件，主句用 we'll be 表将来的结果。again 暗示他们原本就穷，刚靠赢钱富起来。\n**整句意思**：可要是把那笔钱全花光了，我们就又会变穷了。"
   },
   {
    "en": "What'll we do then?",
    "zh": "那时我们怎么办呢？",
-   "words": {},
-   "explanation": "**语法**：What'll = What will，will 构成特殊疑问句，承接上句假设。\n**词组**：then「那么」，置于句末。"
+   "words": {
+    "what'll": {
+     "zh": "我们将（what will 的缩写，引出特殊疑问句）",
+     "pos": "phr.",
+     "ipa": "/ˈwɒtl/"
+    },
+    "we": {
+     "zh": "我们（指对话中的夫妻两人）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "will": {
+     "zh": "将要、将会（表将来的助动词，缩写形式为 'll）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "do": {
+     "zh": "做、办（此处指「想办法、采取措施」）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "then": {
+     "zh": "那时、到那时候（指钱花光之后的情形）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    }
+   },
+   "explanation": "**重点单词**：then：到那时；do：做、办。\n**语法**：What'll = what will，疑问词 what + will + 主语构成特殊疑问句，询问将来的打算；will + 动词原形 do 表将来。then 回指上句所说「钱花光之后」那个时候。\n**整句意思**：到那时候我们该怎么办呢？"
   },
   {
    "en": "If we spend all the money we'll try and win the football pools again.",
    "zh": "如果我们花光了所有钱，我们设法在足球赛赌注上再赢一次。",
    "words": {
-    "win": {
-     "zh": "赢",
+    "if": {
+     "zh": "如果（引导条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "spend": {
+     "zh": "花、花费（一般现在时表示将来的条件）",
      "pos": "v.",
-     "ipa": "/ˈwɪn/"
+     "ipa": "/spend/"
     },
-    "football": {
-     "zh": "足球",
-     "pos": "n.",
-     "ipa": "/ˈfʊtbˌɔl/"
+    "all": {
+     "zh": "全部的（强调钱一点不剩）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
     },
-    "pools": {
-     "zh": "赌注",
+    "money": {
+     "zh": "钱（指那笔赢来的钱）",
      "pos": "n.",
-     "ipa": "/ˈpul/"
+     "ipa": "/ˈmʌni/"
+    },
+    "try": {
+     "zh": "设法、尝试（try and do = try to do）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "win": {
+     "zh": "赢、赢得（获得奖金）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    },
+    "football pools": {
+     "zh": "足球赛赌注（英国流行的博彩方式，预测足球比赛结果，猜中可赢奖金）",
+     "pos": "n.",
+     "ipa": "/ˌfʊtbɔːl ˈpuːlz/"
+    },
+    "again": {
+     "zh": "再一次（又一次赢钱）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**语法**：try and do = try to do，try and 后接动词原形。\n**词组**：try and win「设法赢」；again「再一次」。"
+   "explanation": "**重点单词**：spend：花（钱）；try：设法；win：赢；football pools：足球赛赌注。\n**短语**：try and win = try to win 设法去赢（口语中 try and + 动词原形相当于 try to + 动词原形）；again 表示再来一次。\n**语法**：if 条件从句又用一般现在时 spend，主句用 we'll（will + 动词原形）表将来，遵循「主将从现」，与上句结构相同。\n**课文背景**：football pools（足球赌注）是英国很流行的博彩方式，参与者预测足球比赛结果，猜中就能赢得奖金，本课夫妻俩正是靠它发了一笔财。\n**整句意思**：要真把钱花光了，那我们就再去玩足球赌注，想办法再赢一回。"
   },
   {
    "en": "It's a pleasant dream but everything depends on 'if'!",
    "zh": "这是个美好的梦，但一切都取决于「如果」！",
    "words": {
-    "depends": {
-     "zh": "依靠（on）",
-     "pos": "v.",
-     "ipa": "/dɪpˈɛnd/"
+    "it's": {
+     "zh": "它是（it is 的缩写，指他们做的这个梦）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "pleasant": {
+     "zh": "美好的、令人愉快的（形容梦很美）",
+     "pos": "adj.",
+     "ipa": "/ˈpleznt/"
+    },
+    "dream": {
+     "zh": "梦、梦想（此处指想象中的美好生活）",
+     "pos": "n.",
+     "ipa": "/driːm/"
+    },
+    "but": {
+     "zh": "但是（话锋一转，指出问题所在）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "everything": {
+     "zh": "一切、所有事情",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "depend on": {
+     "zh": "取决于、依靠（on 是介词，后接名词或代词）",
+     "pos": "phr.",
+     "ipa": "/dɪˈpend ɒn/"
+    },
+    "if": {
+     "zh": "如果（加引号特指前面假设的条件「如果把钱花光」）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
     }
    },
-   "explanation": "**句型**：but 连接两个转折分句。\n**词组**：depend on「取决于」；'if' 被当作名词，作 on 的宾语。"
+   "explanation": "**重点单词**：pleasant：美好的；dream：梦、梦想；everything：一切；depend on：取决于。\n**短语**：depend on + 名词「取决于……」，on 是介词，后面接名词或代词；a pleasant dream 一个美梦。\n**语法**：It's = It is。'if' 加引号特指前文反复出现的条件「如果把钱花光」，点明全课主题：美梦能否成真全看这个假设，句末感叹号加强语气。\n**整句意思**：这个梦是挺美的，可能不能实现全得看那个「如果」了！"
   }
  ]
 }

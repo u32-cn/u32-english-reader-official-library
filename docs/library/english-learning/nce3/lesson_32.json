@@ -6,286 +6,810 @@
    "zh": "打捞工作彻底失败了。",
    "words": {
     "salvage": {
-     "zh": "救助，营救，打捞",
-     "pos": "v.",
-     "ipa": "/ˈsælvədʒ/"
+     "zh": "打捞、营救（指打捞沉船及其货物）",
+     "pos": "n.",
+     "ipa": "/ˈsælvɪdʒ/"
+    },
+    "operation": {
+     "zh": "行动、作业（此指有组织的打捞行动）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
+    },
+    "complete": {
+     "zh": "完全的、彻底的（强调失败得毫无保留）",
+     "pos": "adj.",
+     "ipa": "/kəmˈpliːt/"
+    },
+    "failure": {
+     "zh": "失败（fail 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈfeɪljə(r)/"
     }
    },
-   "explanation": "**句型**：简单句（主系表结构）。\n**语法**：had been 为过去完成时，表示打捞行动在叙述之前已以失败告终。\n**词组**：salvage operation「打捞行动」；a complete failure「彻底的失败」。"
+   "explanation": "**重点单词**：salvage：打捞；operation：行动；complete：彻底的；failure：失败。\n**短语**：salvage operation = 打捞行动；a complete failure = 彻底的失败。\n**语法**：had been 是过去完成时，表示打捞工作在（船只返航）之前就已经失败，强调「过去的过去」。\n**整句意思**：这次打捞行动已经彻底泡汤了。"
   },
   {
    "en": "The small ship, Elkor, which had been searching the Barents Sea for weeks, was on its way home.",
    "zh": "小船「埃尔科」号在巴伦支海搜寻了几个星期之后，正在返航途中。",
    "words": {
-    "barents": {
-     "zh": "巴伦支（海）",
+    "ship": {
+     "zh": "船、船只（此指执行搜寻任务的船）",
      "pos": "n.",
-     "ipa": "/ˈbɛɹənts/"
+     "ipa": "/ʃɪp/"
+    },
+    "Elkor": {
+     "zh": "「埃尔科」号（船名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈelkɔː(r)/"
+    },
+    "searching": {
+     "zh": "搜寻、搜索（search 的现在分词，此处表过去持续进行的动作）",
+     "pos": "v.",
+     "ipa": "/ˈsɜːtʃɪŋ/"
+    },
+    "Barents Sea": {
+     "zh": "巴伦支海（北冰洋边缘海，在挪威和俄罗斯以北）",
+     "pos": "n.",
+     "ipa": "/ˈbærənts ˈsiː/"
+    },
+    "weeks": {
+     "zh": "数周、几个星期（week 的复数）",
+     "pos": "n.",
+     "ipa": "/wiːks/"
+    },
+    "on its way home": {
+     "zh": "在返航途中（on the way 表「在去……的路上」）",
+     "pos": "phr.",
+     "ipa": "/ɒn ɪts weɪ həʊm/"
     }
    },
-   "explanation": "**句型**：Elkor 为 the small ship 的同位语；which 引导非限制性定语从句，修饰 Elkor。\n**语法**：had been searching 为过去完成进行时，表示搜寻动作持续到过去某时，与 for weeks 连用。\n**词组**：be on one's way home「在返航途中」。"
+   "explanation": "**重点单词**：searching：搜寻；Barents Sea：巴伦支海；on its way home：在返航途中。\n**短语**：search... for weeks = 连续搜寻数周；on one's way home = 在回家的路上/返航途中。\n**语法**：which had been searching... 是非限制性定语从句，补充说明 Elkor；had been searching 是过去完成进行时，表示搜寻动作一直持续到返航前；Elkor 是 the small ship 的同位语，说明船的名字。\n**整句意思**：这艘叫「埃尔科」号的小船在巴伦支海找了好几个星期，现在正往回开。"
   },
   {
    "en": "A radio message from the mainland had been received by the ship's captain instructing him to give up the search.",
    "zh": "返航前，该船船长收到了大陆发来的电报，指示他们放弃这次搜寻。",
-   "words": {},
-   "explanation": "**句型**：had been received by... 为过去完成时的被动语态；现在分词短语 instructing... 作后置定语，修饰 a radio message。\n**词组**：instruct sb to do sth「指示某人做某事」；give up the search「放弃搜寻」。"
+   "words": {
+    "radio": {
+     "zh": "无线电（此指无线电报）",
+     "pos": "n.",
+     "ipa": "/ˈreɪdiəʊ/"
+    },
+    "message": {
+     "zh": "消息、电文（此指电报内容）",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/"
+    },
+    "mainland": {
+     "zh": "大陆、本土（与船只所在海域相对的陆地）",
+     "pos": "n.",
+     "ipa": "/ˈmeɪnlənd/"
+    },
+    "received": {
+     "zh": "收到、接收（receive 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "captain": {
+     "zh": "船长（负责指挥全船的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "instructing": {
+     "zh": "指示、命令（instruct 的现在分词，补充说明电报的内容）",
+     "pos": "v.",
+     "ipa": "/ɪnˈstrʌktɪŋ/"
+    },
+    "give up": {
+     "zh": "放弃、停止（固定短语动词）",
+     "pos": "phr.",
+     "ipa": "/ɡɪv ʌp/"
+    }
+   },
+   "explanation": "**重点单词**：message：电文；mainland：大陆；instructing：指示；give up：放弃。\n**短语**：give up the search = 放弃搜寻；instruct sb. to do sth. = 指示某人做某事。\n**语法**：had been received 是过去完成时被动语态，突出电报「被收到」，谁发的电报并不重要；instructing him to give up the search 是现在分词短语作后置定语，相当于 which instructed him to...，说明电报的具体内容。\n**整句意思**：船长收到了大陆发来的电报，电报让他别再找了。"
   },
   {
    "en": "The captain knew that another attempt would be made later, for the sunken ship he was trying to find had been carrying a precious cargo of gold bullion.",
    "zh": "船长知道日后还会再作尝试，因为他试图寻找的沉船上载有一批珍贵的金条。",
    "words": {
+    "knew": {
+     "zh": "知道、心里清楚（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "attempt": {
+     "zh": "尝试、努力（此指再次进行的打捞行动）",
+     "pos": "n.",
+     "ipa": "/əˈtempt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，用来补充原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
     "sunken": {
-     "zh": "沉没的",
+     "zh": "沉没的（sink 的过去分词用作形容词，指沉在海底的船）",
      "pos": "adj.",
      "ipa": "/ˈsʌŋkən/"
     },
-    "find": {
-     "zh": "找到的物品",
-     "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+    "carrying": {
+     "zh": "装载、载有（carry 的现在分词，指船上载着货物）",
+     "pos": "v.",
+     "ipa": "/ˈkæriɪŋ/"
+    },
+    "precious": {
+     "zh": "珍贵的、贵重的（价值很高）",
+     "pos": "adj.",
+     "ipa": "/ˈpreʃəs/"
     },
     "cargo": {
-     "zh": "货物",
+     "zh": "货物（船或飞机运载的一批货）",
      "pos": "n.",
-     "ipa": "/ˈkɑɹɡˌoʊ/"
+     "ipa": "/ˈkɑːɡəʊ/"
     },
-    "bullion": {
-     "zh": "金条，银条",
-     "pos": "n.",
-     "ipa": "/ˈbʊljən/"
+    "gold bullion": {
+     "zh": "金条、金锭（未铸成币的金块）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊld ˈbʊliən/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 knew 的宾语；for 为并列连词，引出原因分句；he was trying to find 为省略关系代词的定语从句，修饰 the sunken ship。\n**语法**：would be made 为过去将来时的被动语态；had been carrying 为过去完成进行时，表示沉船一直载着金条。\n**词组**：make an attempt「作尝试」；gold bullion「金条」。"
+   "explanation": "**重点单词**：attempt：尝试；sunken：沉没的；precious：珍贵的；gold bullion：金条。\n**短语**：another attempt = 再作一次尝试；a cargo of gold bullion = 一批金条。\n**语法**：knew 后接 that 引导的宾语从句；would be made 是过去将来时的被动语态，表示站在过去看「日后将会进行」；for 是并列连词，引导第二个分句补充原因；he was trying to find 前省略了关系代词 that/which，作定语修饰 the sunken ship；had been carrying 是过去完成进行时，表示沉船此前一直装载着货物。\n**课文背景**：课文取材于真实事件——二战期间英国巡洋舰「爱丁堡」号在巴伦支海被击沉，船上载有运往苏联的金条，多年后被成功打捞。\n**整句意思**：船长心里明白，以后肯定还会再来打捞一次，因为他要找的那艘沉船上装着值钱的金条。"
   },
   {
    "en": "Despite the message, the captain of the Elkor decided to try once more.",
    "zh": "尽管船长接了电报，他还是决定再试一试。",
-   "words": {},
-   "explanation": "**句型**：despite 为介词，直接接名词 the message，构成让步状语「尽管……」。\n**词组**：decide to do sth「决定做某事」；once more「再一次」。"
+   "words": {
+    "despite": {
+     "zh": "尽管、虽然（介词，后接名词表让步）",
+     "pos": "prep.",
+     "ipa": "/dɪˈspaɪt/"
+    },
+    "message": {
+     "zh": "消息、电文（此指大陆发来的电报）",
+     "pos": "n.",
+     "ipa": "/ˈmesɪdʒ/"
+    },
+    "decided": {
+     "zh": "决定、下定决心（decide 的过去式）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "try": {
+     "zh": "尝试、试一试（此指再次尝试打捞）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "once more": {
+     "zh": "再一次、又一次（固定短语）",
+     "pos": "phr.",
+     "ipa": "/wʌns mɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：despite：尽管；decided：决定；once more：再一次。\n**短语**：despite + 名词 = 虽然……；decide to do sth. = 决定做某事；once more = again，再来一次。\n**语法**：Despite the message 是介词短语作让步状语，相当于 Although he had received the message；decide 后接不定式 to try 作宾语。\n**整句意思**：虽然接到了那封叫他们放弃的电报，「埃尔科」号的船长还是决定再试一次。"
   },
   {
    "en": "The sea bed was scoured with powerful nets and there was tremendous excitement on board when a chest was raised from the bottom.",
    "zh": "他们用结实的网把海床搜索了一遍。当一只箱子从海底被打捞上来时，甲板上人们激动不已。",
    "words": {
+    "sea bed": {
+     "zh": "海床、海底（海洋的底部）",
+     "pos": "n.",
+     "ipa": "/ˈsiː bed/"
+    },
     "scoured": {
-     "zh": "彻底搜索",
+     "zh": "彻底搜寻、来回翻找（scour 的过去分词，此处用于被动语态）",
      "pos": "v.",
-     "ipa": "/ˈskaʊɚ/"
+     "ipa": "/ˈskaʊəd/"
+    },
+    "nets": {
+     "zh": "网（net 的复数，指打捞用的大网）",
+     "pos": "n.",
+     "ipa": "/nets/"
+    },
+    "tremendous": {
+     "zh": "极大的、巨大的（程度非常强烈）",
+     "pos": "adj.",
+     "ipa": "/trəˈmendəs/"
+    },
+    "excitement": {
+     "zh": "兴奋、激动（excite 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsaɪtmənt/"
+    },
+    "on board": {
+     "zh": "在船上（固定短语，此指船上的人们）",
+     "pos": "phr.",
+     "ipa": "/ɒn bɔːd/"
     },
     "chest": {
-     "zh": "大箱子",
+     "zh": "大箱子、木箱（有盖的箱子，此指可能装金条的箱子）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛst/"
+     "ipa": "/tʃest/"
+    },
+    "raised": {
+     "zh": "打捞上来、吊起（raise 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/reɪzd/"
+    },
+    "bottom": {
+     "zh": "底部、海底（the bottom 指海的最深处）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtəm/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；后一分句为 there be 句型，并带 when 引导的时间状语从句。\n**语法**：was scoured 与 was raised 均为一般过去时的被动语态。\n**词组**：on board「在船上」。"
+   "explanation": "**重点单词**：scoured：彻底搜寻；tremendous：极大的；excitement：激动；chest：箱子。\n**短语**：scour... with... = 用……彻底搜索；on board = 在船上；raise... from the bottom = 从海底打捞上来。\n**语法**：was scoured 和 was raised 都是一般过去时被动语态，海床「被」搜索、箱子「被」捞上来，突出动作本身而非执行者；when 引导时间状语从句；there was tremendous excitement 是 there be 句型，指「船上的人们非常激动」。\n**整句意思**：他们用结实的大网把海底来回耙了一遍，当一只箱子从海底被捞上来时，全船的人都激动坏了。"
   },
   {
    "en": "Though the crew were at first under the impression that the lost ship had been found, the contents of the chest proved them wrong.",
    "zh": "船员们开始认为沉船找着了，但海底沉箱内的物品证明他们弄错了。",
    "words": {
-    "found": {
-     "zh": "找到的物品",
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，表转折）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "crew": {
+     "zh": "全体船员（集合名词，指船上所有工作人员）",
      "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+     "ipa": "/kruː/"
+    },
+    "at first": {
+     "zh": "起初、一开始（后来情况发生了变化）",
+     "pos": "phr.",
+     "ipa": "/ət fɜːst/"
+    },
+    "impression": {
+     "zh": "印象；under the impression that... 固定搭配「以为、误认为」",
+     "pos": "n.",
+     "ipa": "/ɪmˈpreʃn/"
+    },
+    "lost": {
+     "zh": "失踪的、失事的（lose 的过去分词作形容词，指丢失的船）",
+     "pos": "adj.",
+     "ipa": "/lɒst/"
     },
     "contents": {
-     "zh": "复数，所装的东西",
+     "zh": "内容物、里面装的东西（content 的复数，指箱内物品）",
      "pos": "n.",
-     "ipa": "/ˈkɑntɛnts/"
+     "ipa": "/ˈkɒntents/"
     },
     "chest": {
-     "zh": "大箱子",
+     "zh": "箱子、木箱（此指从海底打捞上来的大箱子）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛst/"
+     "ipa": "/tʃest/"
+    },
+    "proved": {
+     "zh": "证明、证实（prove 的过去式，此指事实证明）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "wrong": {
+     "zh": "错误的、弄错的（prove them wrong 即证明他们想错了）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句；that 引导同位语从句，说明 the impression 的内容；wrong 为形容词作宾语补足语。\n**语法**：had been found 为过去完成时的被动语态，表示「找到」先于「以为」。\n**词组**：be under the impression that「误以为……」；prove sb wrong「证明某人错了」。"
+   "explanation": "**重点单词**：crew 全体船员；contents 内容物；chest 箱子；proved 证明。\n**短语**：at first 起初；under the impression that... 以为……；prove sb wrong 证明某人错了。\n**语法**：though 引导让步状语从句「尽管……」；that the lost ship had been found 是同位语从句，具体说明 impression 的内容，从句用过去完成时被动语态 had been found，表示「沉船被找到」发生在「以为」之前。\n**整句意思**：船员们一开始还以为失踪的那艘船找到了，可箱子里装的东西却表明他们想错了。"
   },
   {
    "en": "What they had in fact found was a ship which had been sunk many years before.",
    "zh": "事实上，他们发现的是另一艘沉没多年的船。",
    "words": {
+    "what": {
+     "zh": "……的事物、所……的东西（引导主语从句 what they had found）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "in fact": {
+     "zh": "事实上、实际上（纠正前面的误解）",
+     "pos": "phr.",
+     "ipa": "/ɪn fækt/"
+    },
     "found": {
-     "zh": "找到的物品",
+     "zh": "找到、发现（find 的过去分词，此处用于过去完成时 had found）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "ship": {
+     "zh": "船、船只（此指海底的另一艘沉船）",
      "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+     "ipa": "/ʃɪp/"
+    },
+    "sunk": {
+     "zh": "沉没（sink 的过去分词，此处用于被动语态 had been sunk）",
+     "pos": "v.",
+     "ipa": "/sʌŋk/"
+    },
+    "before": {
+     "zh": "以前、在此之前（表示比过去某时更早）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：what 引导主语从句，what 作 found 的宾语；which 引导定语从句，修饰 a ship。\n**语法**：had been sunk 为过去完成时的被动语态；before 为副词「在此之前」。\n**词组**：in fact「事实上」。"
+   "explanation": "**重点单词**：found 找到；sunk 沉没；before 在此以前。\n**短语**：in fact 事实上；many years before 许多年以前。\n**语法**：What they had in fact found 是 what 引导的主语从句，作全句主语，意为「他们实际上找到的东西」；which had been sunk many years before 是定语从句修饰 ship，用过去完成时被动语态 had been sunk，表示沉没发生在「发现」之前。\n**整句意思**：其实他们找到的只是另一艘很早以前就沉没了的船。"
   },
   {
    "en": "The chest contained the personal belongings of a seaman, Alan Fielding.",
    "zh": "木箱内装有水手艾伦·菲尔丁的私人财物。",
    "words": {
     "chest": {
-     "zh": "大箱子",
+     "zh": "箱子、木箱（指打捞上来的那只大箱）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛst/"
+     "ipa": "/tʃest/"
+    },
+    "contained": {
+     "zh": "装有、容纳（contain 的过去式，指箱子里放着什么）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "personal": {
+     "zh": "私人的、个人的（personal belongings 即私人财物）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːsənl/"
     },
     "belongings": {
-     "zh": "复数，所有物",
+     "zh": "财物、所有物（belong 加 ings，指属于个人的东西，常用复数）",
      "pos": "n.",
-     "ipa": "/bɪlˈɔŋɪŋz/"
+     "ipa": "/bɪˈlɒŋɪŋz/"
+    },
+    "seaman": {
+     "zh": "水手、海员（在船上工作的男性船员）",
+     "pos": "n.",
+     "ipa": "/ˈsiːmən/"
+    },
+    "alan fielding": {
+     "zh": "艾伦·菲尔丁（人名，作 a seaman 的同位语，补充说明水手姓名）",
+     "pos": "n.",
+     "ipa": "/ˈælən ˈfiːldɪŋ/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）；Alan Fielding 为 a seaman 的同位语。\n**词组**：personal belongings「私人财物」，belongings 常用复数。"
+   "explanation": "**重点单词**：contained 装有；belongings 财物；seaman 水手。\n**短语**：personal belongings 私人财物、随身物品。\n**语法**：contained 是 contain 的过去式，表示「箱子里装有……」；Alan Fielding 是 a seaman 的同位语，用逗号隔开，进一步交代这位水手的名字。\n**整句意思**：箱子里装的，全是一位名叫艾伦·菲尔丁的水手的私人物品。"
   },
   {
    "en": "There were books, clothing and photographs, together with letters which the seaman had once received from his wife.",
    "zh": "其中有书籍、衣服、照片以及水手收到的妻子的来信。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；which 引导定语从句，修饰 letters，which 作 received 的宾语。\n**语法**：had received 为过去完成时，表示收信早于打捞。\n**词组**：together with「连同，以及」；clothing「衣服（总称）」，不可数。"
+   "words": {
+    "clothing": {
+     "zh": "衣服、服装（衣服的总称，不可数集合名词）",
+     "pos": "n.",
+     "ipa": "/ˈkləʊðɪŋ/"
+    },
+    "photographs": {
+     "zh": "照片（photograph 的复数，指拍下来的相片）",
+     "pos": "n.",
+     "ipa": "/ˈfəʊtəɡrɑːfs/"
+    },
+    "together with": {
+     "zh": "连同、加上、以及（用于补充列举）",
+     "pos": "phr.",
+     "ipa": "/təˈɡeðə wɪð/"
+    },
+    "letters": {
+     "zh": "信、书信（letter 的复数，指妻子写来的信）",
+     "pos": "n.",
+     "ipa": "/ˈletəz/"
+    },
+    "received": {
+     "zh": "收到、接到（receive 的过去分词，此处用于过去完成时）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "once": {
+     "zh": "曾经、一度（指过去某个时候）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "which": {
+     "zh": "（关系代词）那些、它们（引导定语从句修饰 letters，并在从句中作宾语）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：clothing 衣服；photographs 照片；letters 信件；received 收到。\n**短语**：together with 连同、还有；receive... from... 从……收到……。\n**语法**：There were... 是 there be 句型的过去式，列举箱内物品；which the seaman had once received from his wife 是定语从句修饰 letters，which 作 received 的宾语；从句用过去完成时 had once received，表示收信发生在打捞之前。\n**整句意思**：箱子里有书、衣服和照片，还有一些水手当年收到过的、妻子写来的信。"
   },
   {
    "en": "The captain of the Elkor ordered his men to salvage as much as possible from the wreck.",
    "zh": "「埃尔科」号船长命令船员们尽量从沉船中打捞物品。",
    "words": {
-    "salvage": {
-     "zh": "救助，营救，打捞",
+    "captain": {
+     "zh": "船长、舰长（指挥整艘船的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "elkor": {
+     "zh": "「埃尔科」号（打捞船的船名，专有名词，前面加 the）",
+     "pos": "n.",
+     "ipa": "/ˈelkɔː/"
+    },
+    "ordered": {
+     "zh": "命令、下令（order 的过去式，order sb to do sth 命令某人做某事）",
      "pos": "v.",
-     "ipa": "/ˈsælvədʒ/"
+     "ipa": "/ˈɔːdəd/"
+    },
+    "men": {
+     "zh": "手下、船员们（man 的复数，此指听命于船长的部下）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "salvage": {
+     "zh": "打捞、抢救（指从沉船中打捞出财物）",
+     "pos": "v.",
+     "ipa": "/ˈsælvɪdʒ/"
+    },
+    "as much as possible": {
+     "zh": "尽可能多、尽量多（fixed 搭配，表达到最大程度）",
+     "pos": "phr.",
+     "ipa": "/əz mʌtʃ əz ˈpɒsəbl/"
+    },
+    "wreck": {
+     "zh": "沉船、失事船只的残骸（此指沉在海底的那艘船）",
+     "pos": "n.",
+     "ipa": "/rek/"
     }
    },
-   "explanation": "**句型**：order sb to do sth「命令某人做某事」。\n**词组**：as... as possible「尽可能……」；salvage sth from「从……中打捞某物」。"
+   "explanation": "**重点单词**：captain 船长；ordered 命令；salvage 打捞；wreck 沉船残骸。\n**短语**：order sb to do sth 命令某人做某事；as much as possible 尽可能多地。\n**语法**：ordered his men to salvage... 属「动词+宾语+带 to 的不定式」结构，不定式 to salvage 作宾语补足语；the Elkor 表船名时前面要加定冠词 the。\n**课文背景**：Elkor（埃尔科号）是一艘打捞船，本文讲述它出海打捞失踪沉船的故事。\n**整句意思**：「埃尔科」号的船长吩咐手下人，从沉船里能捞多少就捞多少。"
   },
   {
    "en": "Nothing of value was found, but the numerous items which were brought to the surface proved to be of great interest.",
    "zh": "但没发现什么值钱的东西，不过打捞出来的众多的物品还是引起了大家极大的兴趣。",
    "words": {
-    "found": {
-     "zh": "找到的物品",
+    "nothing": {
+     "zh": "没有什么东西、毫无（作主语，谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "value": {
+     "zh": "价值；nothing of value 即「没什么值钱的东西」",
      "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+     "ipa": "/ˈvæljuː/"
+    },
+    "numerous": {
+     "zh": "众多的、数量很多的（修饰 items，强调多）",
+     "pos": "adj.",
+     "ipa": "/ˈnjuːmərəs/"
     },
     "items": {
-     "zh": "物件",
+     "zh": "物品、一件件东西（item 的复数，指捞上来的各样物件）",
      "pos": "n.",
-     "ipa": "/ˈaɪtəm/"
+     "ipa": "/ˈaɪtəmz/"
+    },
+    "surface": {
+     "zh": "水面、表面（bring to the surface 即打捞到水面上来）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "proved": {
+     "zh": "证明是、结果是（prove to be... 结构，表示后来的事实如何）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "interest": {
+     "zh": "兴趣、趣味；of great interest 即「非常有趣的」",
+     "pos": "n.",
+     "ipa": "/ˈɪntrəst/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；which 引导定语从句，修饰 items。\n**语法**：of + 抽象名词相当于形容词：nothing of value = nothing valuable；of great interest = very interesting。\n**词组**：bring... to the surface「把……打捞出水面」；prove to be「结果是，证明是」。"
+   "explanation": "**重点单词**：nothing 没有东西；numerous 众多的；surface 水面；interest 兴趣。\n**短语**：nothing of value 没有值钱的东西；bring... to the surface 把……打捞到水面；prove to be of great interest 结果证明非常有意思。\n**语法**：Nothing of value was found 是一般过去时被动语态；which were brought to the surface 是定语从句修饰 items，同样用被动语态；of + 抽象名词表性质：of value「有价值的」，of great interest「很有趣的」，分别相当于 valuable 和 very interesting。\n**整句意思**：值钱的东西一件也没捞到，不过捞上来的一大堆物件倒是让大家觉得特别有意思。"
   },
   {
    "en": "From a heavy gun that was raised, the captain realized that the ship must have been a cruiser.",
    "zh": "从捞起的一门大炮来看，船长认为那艘船一定是艘巡洋舰。",
    "words": {
-    "cruiser": {
-     "zh": "巡洋舰",
+    "heavy": {
+     "zh": "重的、大型的（此指火力重型的）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "gun": {
+     "zh": "炮、火炮（军舰上装备的重型武器）",
      "pos": "n.",
-     "ipa": "/ˈkɹuzɚ/"
+     "ipa": "/ɡʌn/"
+    },
+    "raised": {
+     "zh": "打捞上来、捞起（raise 的过去分词，指把沉船物件捞到水面）",
+     "pos": "v.",
+     "ipa": "/reɪzd/"
+    },
+    "captain": {
+     "zh": "船长（负责指挥船只的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
+    },
+    "realized": {
+     "zh": "意识到、推断出（realize 的过去式，经过判断后明白某事）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
+    "cruiser": {
+     "zh": "巡洋舰（一种大型军用战舰）",
+     "pos": "n.",
+     "ipa": "/ˈkruːzə/"
+    },
+    "must have been": {
+     "zh": "当时一定是（must have done 结构，对过去情况作很有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv biːn/"
     }
    },
-   "explanation": "**句型**：第一个 that 引导定语从句，修饰 a heavy gun；第二个 that 引导宾语从句，作 realized 的宾语。\n**语法**：must have been 为 must + 完成式，表示对过去情况的肯定推测「一定是」。\n**词组**：from...「从……来看，根据……」。"
+   "explanation": "**重点单词**：realized：意识到、推断出；cruiser：巡洋舰；raised：被打捞上来的；captain：船长。\n**短语**：From ... the captain realized ... = 从……船长推断出……；a heavy gun = 一门重型火炮。\n**语法**：that was raised 是定语从句修饰 gun，用被动语态，说明大炮是被人打捞起来的；must have been 是「must have done」结构，表示对过去情况非常肯定的推测：「当年一定是」。\n**课文背景**：打捞者常根据捞到的武器来判断沉船类型——巡洋舰属于大型军舰，配有重型火炮，捞到重炮便能推断船的身份。\n**整句意思**：通过打捞出的一门重型火炮，船长推断这艘沉船当年必定是一艘巡洋舰。"
   },
   {
    "en": "In another chest, which contained the belongings of a ship's officer, there was an unfinished letter which had been written on March 14th, 1943.",
    "zh": "另一只海底沉箱中装的是船上一位军官的财物，其中有一封写于1943年3月14日的信，但没有写完。",
    "words": {
     "chest": {
-     "zh": "大箱子",
+     "zh": "沉箱、大木箱（此指从海底打捞上来的箱子）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛst/"
+     "ipa": "/tʃest/"
+    },
+    "contained": {
+     "zh": "装有、包含（contain 的过去式，指箱子里放着东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
     },
     "belongings": {
-     "zh": "复数，所有物",
+     "zh": "财物、个人物品（指属于某人的随身物件，常用复数）",
      "pos": "n.",
-     "ipa": "/bɪlˈɔŋɪŋz/"
+     "ipa": "/bɪˈlɒŋɪŋz/"
+    },
+    "officer": {
+     "zh": "军官（船上或军队中有职位的官员）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪsə/"
+    },
+    "unfinished": {
+     "zh": "未完成的、没写完的（un- 否定前缀 + finished）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈfɪnɪʃt/"
+    },
+    "letter": {
+     "zh": "信、书信",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "had been written": {
+     "zh": "已被写好（过去完成时被动语态，write 的过去分词形式）",
+     "pos": "phr.",
+     "ipa": "/həd biːn ˈrɪtn/"
     }
    },
-   "explanation": "**句型**：there be 句型，地点状语 In another chest 前置；第一个 which 引导非限制性定语从句，修饰 chest；第二个 which 引导定语从句，修饰 letter。\n**语法**：had been written 为过去完成时的被动语态。\n**词组**：an unfinished letter「一封未写完的信」。"
+   "explanation": "**重点单词**：chest：沉箱、大木箱；belongings：个人财物；unfinished：没写完的。\n**短语**：the belongings of... = ……的随身财物；on March 14th, 1943：具体某一天用介词 on。\n**语法**：全句是 there was 存在句型。第一个 which 引导非限制性定语从句修饰 chest，说明箱子里装的是什么；which had been written 是定语从句修饰 letter，用过去完成时被动语态，因为「写信」发生在「被发现」之前。\n**整句意思**：另一只箱子里装着船上一位军官的物品，里面还有一封写于1943年3月14日、但没写完的信。"
   },
   {
    "en": "The captain learnt from the letter that the name of the lost ship was the Karen.",
    "zh": "从这封信中船长了解到沉船船名是「卡伦」号。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 learnt 的宾语；from the letter 为状语，插在谓语与从句之间。\n**词组**：learn from... that...「从……得知……」。"
+   "words": {
+    "learnt": {
+     "zh": "得知、了解到（learn 的过去式，指通过信息获知某事）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "from": {
+     "zh": "从、根据（表示信息来源）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "letter": {
+     "zh": "信（此指打捞上来的那封信）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "name": {
+     "zh": "名字、名称",
+     "pos": "n.",
+     "ipa": "/neɪm/"
+    },
+    "lost": {
+     "zh": "失事的、沉没的（lose 的过去分词作定语，指已消失的船）",
+     "pos": "adj.",
+     "ipa": "/lɒst/"
+    },
+    "ship": {
+     "zh": "船、轮船",
+     "pos": "n.",
+     "ipa": "/ʃɪp/"
+    },
+    "the Karen": {
+     "zh": "「卡伦」号（沉船船名，专有名词，船名前常加 the）",
+     "pos": "n.",
+     "ipa": "/ðə ˈkærən/"
+    }
+   },
+   "explanation": "**重点单词**：learnt：learn 的过去式，这里是「得知、了解到」；lost：失事沉没的，作定语修饰 ship。\n**短语**：learn from... that... = 从……得知……；the name of the ship = 船名。\n**语法**：that 引导宾语从句，充当 learnt 的具体内容；the lost ship 用过去分词 lost 作前置定语，表示「已沉没的那艘船」。英文中船名前通常加定冠词 the，如 the Karen。\n**课文背景**：这封没写完的信成了确认沉船身份的关键线索，由此得知船名叫「卡伦」号。\n**整句意思**：船长从信里得知，那艘失事沉没的船名叫「卡伦」号。"
   },
   {
    "en": "The most valuable find of all was the ship's log book, parts of which it was still possible to read.",
    "zh": "打捞到的东西中最有价值的是船上的航海日志，其中有一部分仍然清晰可读。",
    "words": {
+    "valuable": {
+     "zh": "有价值的、珍贵的（valuable 最高级为 the most valuable）",
+     "pos": "adj.",
+     "ipa": "/ˈvæljuəbl/"
+    },
     "find": {
-     "zh": "找到的物品",
+     "zh": "发现物、找到的东西（此作名词，指打捞到的物件）",
      "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+     "ipa": "/faɪnd/"
     },
     "log book": {
-     "zh": "航海日志",
-     "pos": "",
-     "ipa": "/ˈlɔɡ ˈbʊk/"
+     "zh": "航海日志（船上记录航行情况的簿册）",
+     "pos": "n.",
+     "ipa": "/ˈlɒɡ bʊk/"
+    },
+    "parts": {
+     "zh": "部分（part 的复数，指日志中的某些段落）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态延续至今）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "possible": {
+     "zh": "可能的、可做到的",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "read": {
+     "zh": "阅读、辨认读出（指字迹虽旧但还能认出来）",
+     "pos": "v.",
+     "ipa": "/riːd/"
     }
    },
-   "explanation": "**句型**：主句为主系表结构；parts of which 引导非限制性定语从句，修饰 log book；从句中 it 为形式主语，真正主语是 to read。\n**词组**：of all「在所有……当中」；log book「航海日志」。"
+   "explanation": "**重点单词**：find：此处是名词，指「打捞到的东西」；log book：航海日志；valuable：有价值的。\n**短语**：the most valuable find of all = 所有发现物中最有价值的；it was possible to do = 有可能做到。\n**语法**：the most valuable 是形容词最高级，of all 限定比较范围；parts of which 引导非限制性定语从句修饰 log book，即「日志的其中一些部分」；从句内 it 是形式主语，真正主语是不定式 to read。\n**整句意思**：所有打捞物里最珍贵的要数航海日志了，虽然有所破损，但其中几部分还能辨认着读出来。"
   },
   {
    "en": "From this the captain was able to piece together all the information that had come to light.",
    "zh": "据此，船长可以将所有的那些已经搞清的材料拼凑起来。",
    "words": {
-    "piece": {
-     "zh": "拼成整体",
-     "pos": "v.",
-     "ipa": "/ˈpis/"
+    "from": {
+     "zh": "从、根据（this 指代上文提到的航海日志）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "was able to": {
+     "zh": "能够、得以做到（be able to 的过去式，强调当时确实做到了）",
+     "pos": "phr.",
+     "ipa": "/wɒz ˈeɪbl tə/"
+    },
+    "piece together": {
+     "zh": "拼凑、拼接（像拼图一样把零散信息组合成整体）",
+     "pos": "phr.",
+     "ipa": "/piːs təˈɡeðə/"
+    },
+    "information": {
+     "zh": "信息、资料（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfəˈmeɪʃn/"
+    },
+    "come to light": {
+     "zh": "显露出来、被查明（指原本不为人知的事情被发现）",
+     "pos": "phr.",
+     "ipa": "/kʌm tə laɪt/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 information。\n**语法**：had come to light 为过去完成时，表示信息在拼凑之前已被发现。\n**词组**：piece together「拼凑」；come to light「显露，被发现」。"
+   "explanation": "**重点单词**：piece together：把零散的信息拼合起来；come to light：显露、被查明。\n**短语**：come to light = 被发现、真相大白；piece together = 拼凑；be able to = 能够。\n**语法**：that had come to light 是定语从句修饰 information，用过去完成时，表示这些信息在船长拼凑之前就已经浮出水面；was able to 强调「当时有能力并且做到了」。\n**整句意思**：凭借这份日志，船长把已经弄清楚的各种信息一一拼接起来，还原出完整的情况。"
   },
   {
    "en": "The Karen had been sailing in a convoy to Russia when she was torpedoed by an enemy submarine.",
    "zh": "「卡伦」号当年在为其他船只护航驶往俄国的途中突然遭到敌方潜水艇鱼雷的袭击。",
    "words": {
+    "had been sailing": {
+     "zh": "一直在航行（过去完成进行时，表示在被袭击之前持续进行的动作）",
+     "pos": "phr.",
+     "ipa": "/həd biːn ˈseɪlɪŋ/"
+    },
     "convoy": {
-     "zh": "护航",
+     "zh": "护航船队（多艘船在军舰保护下一起航行）",
      "pos": "n.",
-     "ipa": "/ˈkɑnvˌɔɪ/"
+     "ipa": "/ˈkɒnvɔɪ/"
+    },
+    "Russia": {
+     "zh": "俄国、俄罗斯（国家名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈrʌʃə/"
+    },
+    "she": {
+     "zh": "她（英语习惯用 she 指代船只或车辆）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
     },
     "torpedoed": {
-     "zh": "用鱼雷攻击",
+     "zh": "被鱼雷击中（torpedo 的过去式，此处用于被动语态）",
      "pos": "v.",
-     "ipa": "/tɔɹpˈidˌoʊ/"
+     "ipa": "/tɔːˈpiːdəʊd/"
+    },
+    "enemy": {
+     "zh": "敌方的、敌人的（此处作定语修饰 submarine）",
+     "pos": "adj.",
+     "ipa": "/ˈenəmi/"
     },
     "submarine": {
-     "zh": "潜水艇",
+     "zh": "潜水艇、潜艇（水下作战的舰艇）",
      "pos": "n.",
-     "ipa": "/ˈsʌbmɚˌin/"
+     "ipa": "/ˌsʌbməˈriːn/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，表示「正在……这时突然……」。\n**语法**：had been sailing 为过去完成进行时，表示航行持续到遇袭那一刻；was torpedoed 为一般过去时的被动语态。\n**词组**：in a convoy「在护航船队中」；she 指代船舶「它（船）」。"
+   "explanation": "**重点单词**：convoy：护航船队；torpedoed：被鱼雷击中；submarine：潜水艇。\n**短语**：in a convoy = 在护航船队中；to Russia = 驶往俄国。\n**语法**：had been sailing 是过去完成进行时，表示在被鱼雷击中之前一直在航行；when 引导时间状语从句；was torpedoed by 是被动语态，by 引出动作执行者 enemy submarine。注意英文习惯用 she 指代船只。\n**课文背景**：第二次世界大战期间，盟国船队穿越北海向俄国运送物资，途中经常遭到德军潜艇袭击，许多船只被鱼雷击沉，「卡伦」号就是其中之一。\n**整句意思**：「卡伦」号当时正随护航船队驶往俄国，途中被敌方一艘潜水艇用鱼雷击中了。"
   },
   {
    "en": "This was later confirmed by naval officials at the Ministry of Defence after the Elkor had returned home.",
    "zh": "这一说法在「埃尔科」号返航后得到的国防部一位海军官员的证实。",
    "words": {
-    "naval": {
-     "zh": "海军的",
-     "pos": "adj.",
-     "ipa": "/ˈneɪvəl/"
+    "later": {
+     "zh": "后来、以后（表示在过去某件事之后发生）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
     },
-    "ministry": {
-     "zh": "政府的部",
+    "confirmed": {
+     "zh": "证实、确认（confirm 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kənˈfɜːmd/"
+    },
+    "naval": {
+     "zh": "海军的（与海上军事力量有关）",
+     "pos": "adj.",
+     "ipa": "/ˈneɪvl/"
+    },
+    "officials": {
+     "zh": "官员、要员（official 的复数，指政府部门工作人员）",
      "pos": "n.",
-     "ipa": "/ˈmɪnəstɹi/"
+     "ipa": "/əˈfɪʃlz/"
+    },
+    "ministry of defence": {
+     "zh": "国防部（英国政府负责军事的部门，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˈmɪnɪstri əv dɪˈfens/"
+    },
+    "returned": {
+     "zh": "返回、回到（return 的过去分词，此处用于过去完成时）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "home": {
+     "zh": "回家、到家（此处为副词，前面不加介词）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
     }
    },
-   "explanation": "**句型**：was confirmed by... 为一般过去时的被动语态；after 引导时间状语从句。\n**语法**：had returned 为过去完成时，表示返航发生在证实之前。\n**词组**：the Ministry of Defence「国防部」；naval officials「海军官员」。"
+   "explanation": "**重点单词**：confirmed：证实；naval officials：海军官员；Ministry of Defence：国防部；returned：返回。\n**短语**：be confirmed by... = 由/得到……的证实；return home = 返航、回家。\n**语法**：主句是一般过去时被动语态 was confirmed，动作执行者用 by 引出；after 引导时间状语从句，从句用过去完成时 had returned，因为「返航」发生在「证实」之前，体现动作的先后关系。\n**课文背景**：「埃尔科」号（Elkor）是一艘打捞船，课文讲述它搜寻并打捞沉船货物后返航的经历，官方的证实为打捞结果提供了权威确认。\n**整句意思**：「埃尔科」号回来之后，国防部的海军官员们证实了这一说法。"
   },
   {
    "en": "All the items that were found were sent to the War Museum.",
    "zh": "那次打捞到的所有物品均被送往军事博物馆。",
    "words": {
+    "all": {
+     "zh": "全部、所有（表示无一例外）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
     "items": {
-     "zh": "物件",
+     "zh": "物品、物件（item 的复数，此处指打捞上来的东西）",
      "pos": "n.",
-     "ipa": "/ˈaɪtəm/"
+     "ipa": "/ˈaɪtəmz/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句，修饰前面的 items）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
     },
     "found": {
-     "zh": "找到的物品",
-     "pos": "n.",
-     "ipa": "/ˈfaɪnd/"
+     "zh": "找到、发现（find 的过去分词，此处指打捞时被发现）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "sent": {
+     "zh": "送、送往（send 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "war museum": {
+     "zh": "军事博物馆（收藏战争文物的场所，专有名词）",
+     "pos": "phr.",
+     "ipa": "/wɔː mjuˈziːəm/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 items；主句谓语为被动语态 were sent to。\n**词组**：send sth to...「把某物送往……」。"
+   "explanation": "**重点单词**：items：物品；found：被打捞到；sent：被送往。\n**短语**：be sent to... = 被送往……；the items that were found = 找到（打捞到）的那些物品。\n**语法**：that were found 是定语从句，修饰 items，说明这些物品是「被找到的」；主句同样用被动语态 were sent，因为主语 items 是动作的承受者，重点在物品的下落而非谁送的。\n**整句意思**：凡是在打捞中被发现的物品，全都送去了军事博物馆。"
   }
  ]
 }

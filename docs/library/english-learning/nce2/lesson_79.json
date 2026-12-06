@@ -4,109 +4,434 @@
   {
    "en": "I used to travel by air a great deal when I was a boy.",
    "zh": "我在幼年的时候，曾多次乘飞机旅行。",
-   "words": {},
-   "explanation": "**语法**：used to + 动词原形「过去常常……（现在不再如此）」；when 引导时间状语从句。\n**词组**：by air「乘飞机」（= by plane）；a great deal「多次，大量」，作程度状语修饰 travel。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **parent** (n.) 父（母）亲\n- **plant** (v.) 安放"
+   "words": {
+    "used to": {
+     "zh": "过去常常、曾经（表示过去的习惯，现在已不再如此）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tə/"
+    },
+    "travel": {
+     "zh": "旅行、出行（指到较远的地方去）",
+     "pos": "v.",
+     "ipa": "/ˈtrævl/"
+    },
+    "by air": {
+     "zh": "乘飞机、坐飞机（by + 交通方式表示出行手段）",
+     "pos": "phr.",
+     "ipa": "/baɪ eə(r)/"
+    },
+    "a great deal": {
+     "zh": "大量地、很多次（修饰动词，表示程度或频率很高）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt diːl/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "boy": {
+     "zh": "男孩（此指作者小时候的年龄阶段）",
+     "pos": "n.",
+     "ipa": "/bɔɪ/"
+    }
+   },
+   "explanation": "**重点单词**：used to：过去常常；by air：乘飞机；a great deal：很多次、大量地。\n**短语**：used to do sth. = 过去常常做某事；by air = 乘飞机；a great deal = 多次、频繁地。\n**语法**：used to + 动词原形表示过去的习惯动作，且暗示现在已不是这样；when I was a boy 是一般过去时的时间状语从句，be 动词用过去式 was。\n**整句意思**：我小时候坐飞机旅行过好多好多回，那是常事。"
   },
   {
    "en": "My parents used to live in South America and I used to fly there from Europe in```holidays.",
    "zh": "我的父母曾经住在南美洲，所以假期里我常从欧洲乘飞机到他们那里。",
    "words": {
     "parents": {
-     "zh": "父母（复数）",
+     "zh": "父母、双亲（parent 的复数，指父亲和母亲）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹənts/"
+     "ipa": "/ˈpeərənts/"
+    },
+    "South America": {
+     "zh": "南美洲（世界七大洲之一，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌsaʊθ əˈmerɪkə/"
+    },
+    "fly": {
+     "zh": "乘飞机前往、飞往（此指坐飞机出行，而非鸟飞）",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "there": {
+     "zh": "那里、往那里（指父母所住的南美洲）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "from": {
+     "zh": "从、自（表示出发的地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "Europe": {
+     "zh": "欧洲（世界七大洲之一，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈjʊərəp/"
+    },
+    "holidays": {
+     "zh": "假期、假日（holiday 的复数，指放假的那些日子）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，均用 used to 表示过去的习惯。\n**词组**：fly there from...「从……飞往那里」，there 是副词，前面不加介词；in the holidays「在假期里」。"
+   "explanation": "**重点单词**：fly：乘飞机前往；there：那里；holidays：假期。\n**短语**：used to live = 曾经住在；fly there from Europe = 从欧洲飞往那里；in the holidays = 在假期里。\n**语法**：句中两个 used to 并列出现，都表示过去的习惯：父母那时住在南美，我过去常在假期飞过去；fly 此处作不及物动词，fly from... to... 表示乘飞机从某地到某地。\n**整句意思**：父母那时候住在南美洲，所以每年放假我都从欧洲坐飞机去看他们。"
   },
   {
    "en": "A flight attendant would take charge of me and I never had an unpleasant experience.",
    "zh": "我总是由一位空中乘务员照管，从未遇到过不愉快的经历。",
    "words": {
     "flight attendant": {
-     "zh": "空中乘务员",
-     "pos": "",
-     "ipa": "/ˈflaɪt ətˈɛndənt/"
+     "zh": "空中乘务员、空乘（飞机上负责照管乘客的工作人员）",
+     "pos": "n.",
+     "ipa": "/flaɪt əˌtendənt/"
+    },
+    "would": {
+     "zh": "总是、总会（would 表示过去反复发生的动作）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "take charge of": {
+     "zh": "照管、负责照料（对某人或某事负起责任）",
+     "pos": "phr.",
+     "ipa": "/teɪk tʃɑːdʒ əv/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，强调一次也没有）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
+    },
+    "unpleasant": {
+     "zh": "不愉快的、令人难受的（un- 前缀表否定，pleasant 的反义词）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpleznt/"
+    },
+    "experience": {
+     "zh": "经历、遭遇（此指亲身碰到的事情）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
     }
    },
-   "explanation": "**语法**：would + 动词原形表示过去经常发生的动作，相当于 used to。\n**词组**：take charge of sb./sth.「负责照管某人/某事」；flight attendant「空中乘务员」。"
+   "explanation": "**重点单词**：flight attendant：空乘人员；unpleasant：不愉快的；experience：经历。\n**短语**：take charge of = 照管、负责；would do = 过去总是做某事；have an unpleasant experience = 遇到不愉快的经历。\n**语法**：would 在此表示过去的习惯性动作，相当于 used to，暗示『每次飞行都有一位空乘照管我』；never 本身含否定意义，置于 had 之前加强语气，全句不必再加 not。\n**课文背景**：作者小时候独自乘飞机去南美看父母，航空公司会安排空乘专门照看无成人陪伴的儿童。\n**整句意思**：每回都有一位空姐负责照顾我，所以一次不愉快的经历都没有过。"
   },
   {
    "en": "I am used to traveling by air and only on one occasion have I ever felt frightened.",
    "zh": "我习惯了乘飞机旅行，只是有一次把我吓坏了。",
    "words": {
+    "be used to": {
+     "zh": "习惯于（这里 to 是介词，后须接动名词，表示已经适应某事）",
+     "pos": "phr.",
+     "ipa": "/bi ˈjuːst tə/"
+    },
+    "traveling": {
+     "zh": "旅行（travel 的动名词形式，作 be used to 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈtrævlɪŋ/"
+    },
+    "only": {
+     "zh": "只是、仅仅（强调例外只有一次）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "occasion": {
+     "zh": "场合、时刻（on one occasion = 有一次）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
+    },
+    "ever": {
+     "zh": "曾经、到底（与完成时连用，起强调作用）",
+     "pos": "adv.",
+     "ipa": "/ˈevə(r)/"
+    },
     "frightened": {
-     "zh": "害怕，担惊",
+     "zh": "害怕的、受惊的（feel frightened = 感到害怕）",
      "pos": "adj.",
-     "ipa": "/ˈfɹaɪtənd/"
+     "ipa": "/ˈfraɪtnd/"
     }
    },
-   "explanation": "**句型**：only + 状语 on one occasion 位于第二个分句句首（and 之后），引起部分倒装：have I ever felt。\n**语法**：be used to + 名词/doing「习惯于……」，区别于 used to do「过去常常」；feel frightened「感到害怕」，frightened 为过去分词作表语。"
+   "explanation": "**重点单词**：frightened：害怕的；occasion：场合、一次；ever：曾经。\n**短语**：be used to doing = 习惯于做某事；on one occasion = 有一次；by air = 乘飞机。\n**语法**：注意区分 used to do（过去常常做）与 be used to doing（习惯于做），后者 to 是介词所以接 traveling；only on one occasion have I ever felt frightened 用了部分倒装——『only + 状语』置于句首时须把助动词 have 提到主语 I 之前，正常语序为 I have ever felt frightened only on one occasion；全句后半用现在完成时，强调从过去到现在的全部经历中只有一次例外。\n**整句意思**：坐飞机对我来说早已是家常便饭，只有那么一回，我真的被吓着了。"
   },
   {
    "en": "After taking off, we were flying low over```city and slowly gaining height, when```plane suddenly turned round and flew back to```airport.",
    "zh": "起飞之后，我们在城市上空低低地飞行，然后慢慢爬高。",
-   "words": {},
-   "explanation": "**句型**：After taking off 为「介词 + 动名词」作时间状语；when 在此表示「正在这时（突然）……」，连接一个并列分句。\n**语法**：were flying / (were) gaining 为过去进行时，描绘背景；when 后用一般过去时表示突然发生的动作。\n**词组**：take off「起飞」（反义：land）；gain height「爬升」；turn round「掉头」。"
+   "words": {
+    "taking off": {
+     "zh": "起飞（take off 的动名词形式，指飞机离地升空）",
+     "pos": "phr.",
+     "ipa": "/ˈteɪkɪŋ ɒf/"
+    },
+    "low": {
+     "zh": "低低地、高度很低地（指飞机飞得离地面近）",
+     "pos": "adv.",
+     "ipa": "/ləʊ/"
+    },
+    "over": {
+     "zh": "在……上方、越过（指飞机处于城市上空）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə(r)/"
+    },
+    "gaining": {
+     "zh": "增加、逐渐获得（gain 的现在分词，与 height 连用指飞机爬升）",
+     "pos": "v.",
+     "ipa": "/ˈɡeɪnɪŋ/"
+    },
+    "height": {
+     "zh": "高度（gain height = 爬高、升高）",
+     "pos": "n.",
+     "ipa": "/haɪt/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（表示毫无预兆地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "turned round": {
+     "zh": "调转方向、掉头（turn round 指飞机转身往回飞）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd raʊnd/"
+    },
+    "flew back": {
+     "zh": "飞回（fly back 的过去式，指返回出发的机场）",
+     "pos": "phr.",
+     "ipa": "/fluː bæk/"
+    }
+   },
+   "explanation": "**重点单词**：taking off：起飞；height：高度；turned round：掉头、调转。\n**短语**：after doing sth. = 在做……之后；fly low over... = 在……上空低飞；gain height = 爬高、升高；fly back to... = 飞回……。\n**语法**：were flying 与 gaining 用过去进行时，描绘起飞后正在持续进行的动作；when 引导的从句中 turned round 与 flew back 用一般过去时，表示进行中的动作被突发动作打断——背景动作用进行时、突发动作用过去时。\n**课文背景**：飞机正常起飞本应继续爬升，却突然返航，原来警方接到匿名电话，称机上被安放了炸弹，飞机只得紧急飞回机场。\n**整句意思**：起飞之后，我们贴着城市上空低低地飞，正慢慢往上爬，突然飞机一个掉头，又飞回了机场。"
   },
   {
    "en": "While we were waiting to land, a flight attendant told us to keep calm and to get off```plane quietly as soon as it had touched down.",
    "zh": "这时飞机突然调转头来，飞回了机场。",
    "words": {
-    "flight attendant": {
-     "zh": "空中乘务员",
-     "pos": "",
-     "ipa": "/ˈflaɪt ətˈɛndənt/"
+    "while": {
+     "zh": "当……的时候（引导进行中的时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "land": {
+     "zh": "着陆、降落（指飞机降落到地面）",
+     "pos": "v.",
+     "ipa": "/lænd/"
+    },
+    "told": {
+     "zh": "告诉、吩咐（tell 的过去式，tell sb. to do sth. = 叫某人做某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "keep calm": {
+     "zh": "保持冷静、不要惊慌（keep + 形容词表示保持某种状态）",
+     "pos": "phr.",
+     "ipa": "/kiːp kɑːm/"
+    },
+    "get off": {
+     "zh": "下（飞机、公共汽车、火车等交通工具）",
+     "pos": "phr.",
+     "ipa": "/ɡet ɒf/"
+    },
+    "quietly": {
+     "zh": "安静地、悄悄地（指不吵不闹、秩序井然）",
+     "pos": "adv.",
+     "ipa": "/ˈkwaɪətli/"
+    },
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，强调紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "touched down": {
+     "zh": "着陆、触地（touch down 指飞机轮子接触地面）",
+     "pos": "phr.",
+     "ipa": "/tʌtʃt daʊn/"
     }
    },
-   "explanation": "**句型**：While 引导时间状语从句；tell sb. to do sth.，to keep calm 与 to get off 为两个并列的不定式。\n**语法**：as soon as 引导时间状语从句，修饰 get off；从句用过去完成时 had touched down 并非表示先于主句 told 发生（当时尚在等待降落），而是转述吩咐时的「时态后移」（直接引语为 as soon as it has touched down），表示「先着陆、后下机」的先后关系。\n**词组**：keep calm「保持镇静」（keep + 形容词）；get off「下（飞机、车）」；touch down「着陆」。"
+   "explanation": "**重点单词**：keep calm：保持冷静；get off：下来；touched down：着陆。\n**短语**：wait to do sth. = 等着做某事；tell sb. to do sth. = 叫某人做某事；get off the plane = 下飞机；as soon as = 一……就……。\n**语法**：were waiting 用过去进行时，表现等待降落时的持续状态；as soon as 引导的从句中 it had touched down 用过去完成时，表示『着陆』先于『下飞机』发生，先发生的动作用过去完成时；told us 后接两个并列的不定式 to keep calm and to get off... 作宾语补足语。\n**课文背景**：因接到机上可能藏有炸弹的报告，机组要求乘客保持镇定，落地后安静有序地撤离，以免引起恐慌。\n**整句意思**：正等着降落的时候，空姐让大家千万别慌，等飞机一落地就安安静静地依次下机。"
   },
   {
    "en": "Everybody on board was worried and we were curious to find out what had happened.",
    "zh": "在我们等待降落时，一位空中乘务员告诉我们要保持镇静，待飞机一着陆，就马上不声不响地离开飞机。",
    "words": {
-    "curious": {
-     "zh": "急于了解，好奇的",
+    "everybody": {
+     "zh": "每个人、人人（强调整体中的所有成员，作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "on board": {
+     "zh": "在飞机/船/车上（固定短语，指身处交通工具之上）",
+     "pos": "phr.",
+     "ipa": "/ɒn bɔːd/"
+    },
+    "worried": {
+     "zh": "担心的、不安的（worry 的过去分词作形容词，形容人的心情）",
      "pos": "adj.",
-     "ipa": "/ˈkjʊɹiəs/"
+     "ipa": "/ˈwʌrid/"
+    },
+    "curious": {
+     "zh": "好奇的、渴望知道的（be curious to do sth 表示极想做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊəriəs/"
+    },
+    "find out": {
+     "zh": "查明、弄清楚（指经打听了解而获知真相，区别于偶然发现 find）",
+     "pos": "phr.",
+     "ipa": "/faɪnd aʊt/"
+    },
+    "what": {
+     "zh": "什么（引导宾语从句，意为“所……的事情”）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "had happened": {
+     "zh": "发生了（happen 的过去完成时，指在“感到好奇”之前发生的事）",
+     "pos": "v.",
+     "ipa": "/həd ˈhæpənd/"
     }
    },
-   "explanation": "**句型**：on board「在飞机上」，介词短语作 Everybody 的后置定语；what had happened 为宾语从句，作 find out 的宾语。\n**词组**：be worried「担心的」；be curious to do sth.「急于想知道……」；find out「查明，弄清楚」。"
+   "explanation": "**重点单词**：everybody：人人；worried：担心的；curious：好奇的；find out：查明。\n**短语**：on board = 在飞机上；be curious to do sth = 极想做某事；find out what had happened = 想弄清到底出了什么事。\n**语法**：everybody 是不定代词，谓语用单数 was worried，描述人人焦虑的状态；and 连接两个并列分句；what had happened 是 find out 的宾语从句，用过去完成时，表示“出事”发生在大家感到好奇之前。\n**整句意思**：机上人人都提心吊胆，我们都特别想知道究竟出了什么事。"
   },
   {
    "en": "Later we learnt that there was a very important person on board.",
    "zh": "后来我们才得知，飞机上坐了一位非常重要的人物。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 learnt 的宾语；从句为 there be 句型。\n**词组**：learn「得知」（过去式 learnt，英式拼写）；on the plane「在飞机上」（= on board）。"
+   "words": {
+    "later": {
+     "zh": "后来、以后（指在这件事之后的时间）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə(r)/"
+    },
+    "learnt": {
+     "zh": "得知、了解到（learn 的过去式，英式拼法，指获知信息）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "that": {
+     "zh": "（引导宾语从句，本身无实义，口语中常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "there was": {
+     "zh": "有、存在（there be 句型的过去式，后接单数名词）",
+     "pos": "phr.",
+     "ipa": "/ðeə(r) wɒz/"
+    },
+    "important": {
+     "zh": "重要的、地位高的（a very important person 即“要人/VIP”）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "person": {
+     "zh": "人、人物（指具体的某个人）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːsn/"
+    },
+    "on board": {
+     "zh": "在飞机上（同上句，指身处这架飞机之中）",
+     "pos": "phr.",
+     "ipa": "/ɒn bɔːd/"
+    }
+   },
+   "explanation": "**重点单词**：learnt：得知（learn 的过去式）；important：重要的；person：人物。\n**短语**：a very important person = 非常重要的人物（可联想 VIP = Very Important Person）；on board = 在飞机上。\n**语法**：learnt 后接 that 引导的宾语从句，that 在口语中常省略；从句是 there be 存在句型 there was...，时态与主句一致，用一般过去时。\n**课文背景**：VIP 指“要客”，机场和机组会为其采取特殊安保措施，这也是后文炸弹传闻的起因。\n**整句意思**：直到后来我们才弄明白，原来这架飞机上坐着一位大人物。"
   },
   {
    "en": "The police had been told that a bomb had been planted on```plane.",
    "zh": "有人报告警察，说飞机上安放了一枚炸弹。",
    "words": {
-    "bomb": {
-     "zh": "炸弹",
+    "police": {
+     "zh": "警方、警察（集合名词，形式为单数、意义为复数，前面须加 the）",
      "pos": "n.",
-     "ipa": "/ˈbɑm/"
+     "ipa": "/pəˈliːs/"
+    },
+    "had been told": {
+     "zh": "被告知、接到通知（tell 的过去完成时被动语态，主语是被告知的一方）",
+     "pos": "phr.",
+     "ipa": "/həd bɪn təʊld/"
+    },
+    "bomb": {
+     "zh": "炸弹（恐吓或袭击中常被安放的爆炸物）",
+     "pos": "n.",
+     "ipa": "/bɒm/"
     },
     "planted": {
-     "zh": "被安放（过去分词）",
+     "zh": "安放、埋设（plant 的过去分词，本义“种植”，此处指偷偷放置炸弹）",
      "pos": "v.",
-     "ipa": "/ˈplæntɪd/"
+     "ipa": "/ˈplɑːntɪd/"
+    },
+    "that": {
+     "zh": "（引导宾语从句，引出传闻的具体内容）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 told 的宾语。\n**语法**：had been told / had been planted 均为过去完成时的被动语态；放炸弹发生在「被告知」之前。\n**词组**：the police「警察」，集合名词，作主语时谓语用复数；plant a bomb「安放炸弹」。"
+   "explanation": "**重点单词**：police：警方；bomb：炸弹；planted：安放。\n**短语**：a bomb had been planted = 炸弹被安放了；主动说法 tell the police（向警方报告）在本句变成了被动式 had been told。\n**语法**：句中两处过去完成时：had been told 表示“有人报了警”发生在故事讲述的时间点之前；had been planted 表示炸弹被安放得更早；police 是集合名词，前面必须加 the，作主语时动词可用复数。\n**整句意思**：有人给警方报了信，说飞机上被人偷偷装了一枚炸弹。"
   },
   {
    "en": "After we had landed,```plane was searched thoroughly.",
    "zh": "我们降落之后，飞机被彻底搜查了一遍。",
-   "words": {},
-   "explanation": "**语法**：after 引导时间状语从句，从句用过去完成时 had landed，表示先于主句的动作；主句 was searched 为一般过去时的被动语态。\n**词组**：search... thoroughly「彻底搜查……」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（引导时间状语从句，表示动作先后顺序）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "had landed": {
+     "zh": "已着陆、已降落（land 的过去完成时，表动作发生在搜查之前）",
+     "pos": "v.",
+     "ipa": "/həd ˈlændɪd/"
+    },
+    "plane": {
+     "zh": "飞机（aeroplane/airplane 的简写，此指他们乘坐的客机）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "was searched": {
+     "zh": "被搜查（search 的一般过去时被动语态，飞机是被搜查的对象）",
+     "pos": "phr.",
+     "ipa": "/wɒz sɜːtʃt/"
+    },
+    "thoroughly": {
+     "zh": "彻底地、全面地（副词，强调搜查得非常仔细）",
+     "pos": "adv.",
+     "ipa": "/ˈθʌrəli/"
+    }
+   },
+   "explanation": "**重点单词**：landed：着陆；searched：搜查；thoroughly：彻底地。\n**短语**：be searched thoroughly = 被彻底搜查；after 引导时间从句，点明“先降落、后搜查”的先后顺序。\n**语法**：had landed 用过去完成时，明确“降落”发生在“搜查”之前；was searched 是一般过去时被动语态，飞机是被搜查的对象，搜查者不必说出来；thoroughly 置于句尾修饰 searched，强调搜得一丝不苟。\n**整句意思**：等我们落地以后，有人把整架飞机翻了个底朝天搜了一遍。"
   },
   {
    "en": "Fortunately, nothing was found and five hours later we were able to take off again.",
    "zh": "幸运的是，什么也没有找到。5个小时后，我们又起飞了。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；nothing was found 为被动语态。\n**词组**：be able to do sth.「能够做某事」，此处表示设法做到了；take off again「再次起飞」。"
+   "words": {
+    "fortunately": {
+     "zh": "幸运的是、幸好（副词，修饰整个句子，表示结果令人庆幸）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "nothing": {
+     "zh": "什么也没有（不定代词，作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "was found": {
+     "zh": "被发现（find 的一般过去时被动语态，此处指没搜到任何东西）",
+     "pos": "phr.",
+     "ipa": "/wɒz faʊnd/"
+    },
+    "were able to": {
+     "zh": "能够（be able to 的过去式，指经过等待后恢复了行动的可能）",
+     "pos": "phr.",
+     "ipa": "/wə(r) ˈeɪbl tə/"
+    },
+    "take off": {
+     "zh": "起飞（指飞机离开地面升空，反义词是 land 着陆）",
+     "pos": "phr.",
+     "ipa": "/teɪk ɒf/"
+    },
+    "again": {
+     "zh": "再、又（指中断五小时后重新起飞）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：fortunately：幸好；nothing：什么也没有；take off：起飞。\n**短语**：nothing was found = 什么都没找到；be able to do sth = 能够做某事；take off = （飞机）起飞，与 land（着陆）相对。\n**语法**：nothing 作主语时谓语用单数，was found 是一般过去时被动语态；and 连接两个并列分句；后半句 were able to take off 表示经过长时间耽搁后终于重新具备起飞条件，again 强调“再次”升空。\n**课文背景**：因为一枚传闻中的炸弹，全机乘客被耽搁了整整五个小时，结果证明是虚惊一场。\n**整句意思**：万幸的是炸弹纯属子虚乌有，白白耗了五个钟头之后，我们的飞机总算又重新飞上了天。"
   }
  ]
 }

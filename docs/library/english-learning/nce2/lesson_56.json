@@ -4,126 +4,466 @@
   {
    "en": "Once a year, a race is held for old cars.",
    "zh": "旧式汽车的比赛每年举行一次。",
-   "words": {},
-   "explanation": "**语法**：一般现在时的被动语态 is held，表示定期举行的活动。\n**词组**：once a year「每年一次」（次数 + a + 时间单位）；hold a race「举行比赛」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **sound** (n.) 声音\n- **rolls-royce** () 罗尔斯--罗伊斯"
+   "words": {
+    "once": {
+     "zh": "一次（once a year 意为每年一次，表频率）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "year": {
+     "zh": "年（与 once 连用表示一年一次）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此指旧式汽车的比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "held": {
+     "zh": "举行、举办（hold 的过去分词，is held 表比赛被举办）",
+     "pos": "v.",
+     "ipa": "/held/"
+    },
+    "for": {
+     "zh": "为、供（表示比赛专为某种车而设）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "old": {
+     "zh": "旧的、老式的（此指老式汽车，而非破旧）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数，泛指这一类车）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    }
+   },
+   "explanation": "**重点单词**：race：比赛；held：举行；old cars：旧式汽车。\n**短语**：once a year = 每年一次；is held for... = 为……而举办。\n**语法**：一般现在时被动语态 is held，比赛由人们举办，此处强调动作承受者故用被动；once a year 表频率，置于句首。\n**整句意思**：一场专为老式汽车举办的比赛，每年举行一次。"
   },
   {
    "en": "A lot of cars entered for this race last year and there was a great deal of excitement just before it began.",
    "zh": "去年有很多汽车参加了这项比赛。比赛开始之前，人们异常激动。",
    "words": {
-    "excitement": {
-     "zh": "激动，兴奋",
+    "a lot of": {
+     "zh": "许多、大量（此处修饰可数名词复数 cars）",
+     "pos": "phr.",
+     "ipa": "/əˈlɒtəv/"
+    },
+    "entered": {
+     "zh": "报名参加（enter 的过去式，enter for 指报名参赛）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（this race 指这项旧式汽车赛）",
      "pos": "n.",
-     "ipa": "/ɪksˈaɪtmənt/"
+     "ipa": "/reɪs/"
+    },
+    "a great deal of": {
+     "zh": "大量的、非常多的（只能修饰不可数名词，如 excitement）",
+     "pos": "phr.",
+     "ipa": "/əˌɡreɪtˈdiːləv/"
+    },
+    "excitement": {
+     "zh": "激动、兴奋（指人们围观比赛时激动的情绪）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsaɪtmənt/"
+    },
+    "just before": {
+     "zh": "就在……之前（just 加强语气）",
+     "pos": "phr.",
+     "ipa": "/ˌdʒʌstbɪˈfɔː/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，指比赛开始）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，后一分句为 there be 句型；before 引导时间状语从句。\n**词组**：enter for「报名参加（比赛）」；a great deal of + 不可数名词「大量的、很多的」。"
+   "explanation": "**重点单词**：entered：报名参加；excitement：激动、兴奋；began：开始。\n**短语**：enter for = 报名参加（比赛）；a lot of = 许多（接可数名词）；a great deal of = 大量（接不可数名词）；just before = 就在……之前。\n**语法**：and 连接两个并列分句；there was a great deal of excitement 是 there be 句型的一般过去式；a great deal of 只修饰不可数名词 excitement，与修饰可数复数名词的 a lot of 形成对比。\n**整句意思**：去年有许多汽车报名参加了这项比赛，开赛之前大家都兴奋极了。"
   },
   {
    "en": "One of the most handsome cars was a Rolls-Royce Silver Ghost.",
    "zh": "最漂亮的汽车之一是罗尔斯--罗伊斯生产的银鬼汽车。",
    "words": {
+    "one": {
+     "zh": "一、之一（one of + 复数名词表示“……之一”）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "most": {
+     "zh": "最（与多音节形容词连用构成最高级 the most handsome）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
     "handsome": {
-     "zh": "漂亮的；美观的",
+     "zh": "漂亮的、美观的（多形容男子英俊，此处形容汽车外观精美）",
      "pos": "adj.",
      "ipa": "/ˈhænsəm/"
+    },
+    "Rolls-Royce": {
+     "zh": "罗尔斯-罗伊斯（英国顶级豪华汽车品牌，又称劳斯莱斯）",
+     "pos": "n.",
+     "ipa": "/ˌrəʊlzˈrɔɪs/"
+    },
+    "Silver Ghost": {
+     "zh": "银鬼（劳斯莱斯1906年推出的传奇车型名称）",
+     "pos": "n.",
+     "ipa": "/ˌsɪlvəˈɡəʊst/"
+    },
+    "was": {
+     "zh": "是（is 的过去式，主语为单数 one）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
     }
    },
-   "explanation": "**句型**：one of the + 最高级 + 复数名词「最……的……之一」，谓语动词用单数。\n**词组**：handsome「漂亮的、气派的」，此处形容汽车。"
+   "explanation": "**重点单词**：handsome：漂亮的；Rolls-Royce：罗尔斯-罗伊斯；Silver Ghost：银鬼。\n**短语**：one of the most handsome cars = 最漂亮的汽车之一。\n**语法**：one of + the + 形容词最高级 + 复数名词，表示“最……的东西之一”；谓语 was 与单数主语 one 保持一致，用一般过去时。\n**课文背景**：劳斯莱斯是英国顶级豪车品牌，“银鬼”是其1906年推出的经典车型，当年曾被誉为“世界上最好的汽车”。\n**整句意思**：外观最漂亮的车当中，有一辆就是罗尔斯-罗伊斯的“银鬼”。"
   },
   {
    "en": "The most unusual car was a Benz which had only three wheels.",
    "zh": "而最不寻常的一辆则要属只有3只轮子的奔驰牌汽车了。",
    "words": {
-    "benz": {
-     "zh": "奔驰",
+    "unusual": {
+     "zh": "不寻常的、奇特的（un- 否定前缀 + usual 构成）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈjuːʒʊəl/"
+    },
+    "Benz": {
+     "zh": "奔驰（德国汽车品牌，源自发明人卡尔·本茨的姓氏）",
      "pos": "n.",
-     "ipa": "/ˈbɛnz/"
+     "ipa": "/benz/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代 Benz 并在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "had": {
+     "zh": "有（have 的过去式，从句谓语）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "only": {
+     "zh": "仅仅、只有（强调轮子数量之少，突出车的奇特）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "three": {
+     "zh": "三（数词，修饰 wheels）",
+     "pos": "num.",
+     "ipa": "/θriː/"
     },
     "wheels": {
-     "zh": "轮子",
+     "zh": "轮子（wheel 的复数，一般汽车有四个轮子）",
      "pos": "n.",
-     "ipa": "/ˈwil/"
+     "ipa": "/wiːlz/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 Benz（which = Benz，作从句主语）。\n**词组**：the most unusual 为多音节形容词 unusual 的最高级。"
+   "explanation": "**重点单词**：unusual：不寻常的；Benz：奔驰；wheels：轮子。\n**短语**：the most unusual car = 最不寻常的车；only three wheels = 仅有三个轮子。\n**语法**：which had only three wheels 是定语从句，由 which 引导，修饰先行词 Benz，which 在从句中作主语；unusual 由 un-（否定前缀）+ usual 构成，意为“不寻常的”。\n**课文背景**：德国人卡尔·本茨1885年制造的三轮机动车被公认为世界上第一辆汽车，奔驰品牌即以他的名字命名。\n**整句意思**：最特别的一辆要数奔驰牌汽车了，它只有三个轮子。"
   },
   {
    "en": "Built in 1885, it was the oldest car taking part.",
    "zh": "该车造于1885年，是参赛车中最老的一辆。",
-   "words": {},
-   "explanation": "**句型**：Built in 1885 过去分词短语作状语，逻辑主语为 it（被制造于……）；taking part 现在分词短语作后置定语，相当于 that took part。\n**词组**：take part (in)「参加」。"
+   "words": {
+    "built": {
+     "zh": "建造、制造（build 的过去分词，Built in 1885 意为“建于1885年”）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "it": {
+     "zh": "它（指代上句提到的奔驰三轮汽车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "oldest": {
+     "zh": "最老的、年代最久的（old 的最高级，指车龄最大）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊldɪst/"
+    },
+    "taking part": {
+     "zh": "参加（take part 的现在分词，作后置定语修饰 car）",
+     "pos": "phr.",
+     "ipa": "/ˌteɪkɪŋˈpɑːt/"
+    }
+   },
+   "explanation": "**重点单词**：built：建造；oldest：最老的；taking part：参加。\n**短语**：take part (in) = 参加；the oldest car taking part = 参赛车辆中最老的一辆。\n**语法**：Built in 1885 是过去分词短语作状语，含被动意味，相当于 Because it was built in 1885；taking part 是现在分词短语作后置定语，修饰 car，相当于 which was taking part。\n**整句意思**：这辆车1885年就造出来了，是所有参赛车中年代最久远的一辆。"
   },
   {
    "en": "After a great many loud explosions, the race began.",
    "zh": "在好一阵喧闹的爆炸声之后，比赛开始了。",
    "words": {
+    "after": {
+     "zh": "在……之后（介词，后接名词性短语作时间状语）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "a great many": {
+     "zh": "许多、好多个（后接可数名词复数，语气比 many 强）",
+     "pos": "phr.",
+     "ipa": "/əˌɡreɪtˈmeni/"
+    },
+    "loud": {
+     "zh": "响亮的、喧闹的（形容爆炸声很大）",
+     "pos": "adj.",
+     "ipa": "/laʊd/"
+    },
     "explosions": {
-     "zh": "爆炸，轰响",
+     "zh": "爆炸声、爆响（explosion 的复数，此指老式发动机的噼啪爆响）",
      "pos": "n.",
-     "ipa": "/ɪksplˈoʊʒən/"
+     "ipa": "/ɪkˈspləʊʒənz/"
+    },
+    "race": {
+     "zh": "比赛（即前文提到的旧式汽车比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，叙述过去发生的事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
     }
    },
-   "explanation": "**词组**：a great many + 可数名词复数「许许多多的」；explosion「爆炸」，为 explode 的名词形式。"
+   "explanation": "**重点单词**：explosions：爆炸声；loud：响亮的；began：开始。\n**短语**：a great many = 许多（接可数名词复数）；after + 名词 = 在……之后。\n**语法**：After a great many loud explosions 是介词短语作时间状语；began 是 begin 的不规则过去式，全句用一般过去时叙述已发生的事。\n**课文背景**：老式汽车发动机技术落后，燃油燃烧不充分，气缸里会接连发出噼里啪啦的爆响，听起来就像放炮的爆炸声。\n**整句意思**：在一阵接一阵震耳的爆响之后，比赛终于开始了。"
   },
   {
    "en": "Many of the cars broke down on the course and some drivers spent more time under their cars than in them!",
    "zh": "很多汽车在途中就抛了锚，而有些驾驶员花在汽车底下的时间比坐在汽车里面的时间还长！",
    "words": {
-    "course": {
-     "zh": "跑道；行程",
+    "many": {
+     "zh": "许多（修饰可数名词复数，many of 后接特指的复数名词）",
+     "pos": "pron.",
+     "ipa": "/ˈmeni/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数，此处指参赛车辆）",
      "pos": "n.",
-     "ipa": "/ˈkɔɹs/"
+     "ipa": "/kɑːz/"
+    },
+    "broke down": {
+     "zh": "抛锚、出故障（break down 的过去式，指机器/车辆坏掉）",
+     "pos": "phr.",
+     "ipa": "/brəʊk daʊn/"
+    },
+    "course": {
+     "zh": "赛程、路线（比赛行进的路线，不是“课程”之意）",
+     "pos": "n.",
+     "ipa": "/kɔːs/"
+    },
+    "drivers": {
+     "zh": "驾驶员、司机（driver 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvəz/"
+    },
+    "spent": {
+     "zh": "花费（时间）（spend 的过去式，常用 spend time + 地点/doing）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
+    "more": {
+     "zh": "更多的（many/much 的比较级，构成 more...than 比较结构）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
+    },
+    "under": {
+     "zh": "在……下面（此处指钻到车底下修车）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "than": {
+     "zh": "比（引出比较的对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；more... than...「比……更多」，under their cars 与 in them 两个介词短语作对比。\n**词组**：break down「（汽车、机器）抛锚、出故障」；on the course「在赛道上」。"
+   "explanation": "**重点单词**：broke down：抛锚、出故障；course：赛程、路线；spent：花费（spend 的过去式）；than：比。\n**短语**：break down = 抛锚、（机器）出故障；on the course = 在赛程中/途中；spend time under/in... = 把时间花在某处。\n**语法**：一般过去时叙述过去的比赛；more time under their cars than in them 是 more...than 比较结构，under their cars 与 in them 为介词短语表地点，them 指代 cars，全句风趣地说司机修车的时间比开车还长。\n**整句意思**：很多车半路上就趴窝了，有些司机钻在车底下修车的时间比坐在车里开车的时间还要多！"
   },
   {
    "en": "A few cars, however, completed the race.",
    "zh": "然而还是有几辆汽车跑完了全程。",
-   "words": {},
-   "explanation": "**语法**：however 为插入语，表转折「然而」，前后用逗号隔开。\n**词组**：a few「少数几辆」，修饰可数名词复数；complete「完成」，此处为动词。"
+   "words": {
+    "a few": {
+     "zh": "一些、有几个（修饰可数名词复数，含肯定意味）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，插入句中时前后常加逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "completed": {
+     "zh": "完成、跑完（complete 的过去式，指完整地走完全程）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（此处指汽车比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；completed：完成；race：比赛。\n**短语**：a few + 复数名词 = 有几个（肯定含义，对比 few 表“几乎没有”）；complete the race = 跑完全程。\n**语法**：however 表转折，插入句中且用两个逗号与句子隔开；谓语 completed 为一般过去时，说明上一句“很多车抛锚”之后的转折结果。\n**整句意思**：不过，还是有那么几辆车坚持跑完了全程。"
   },
   {
    "en": "The winning car reached a speed of forty miles an hour -- much faster than any of its rivals.",
    "zh": "获胜的那辆车达到了时速40英里--远远超过任何对手。",
    "words": {
-    "speed": {
-     "zh": "疾驶",
+    "winning": {
+     "zh": "获胜的、赢得比赛的（win 的现在分词作定语，修饰 car）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪnɪŋ/"
+    },
+    "car": {
+     "zh": "汽车、赛车",
+     "pos": "n.",
+     "ipa": "/kɑː/"
+    },
+    "reached": {
+     "zh": "达到（速度等）（reach 的过去式，reach a speed of... 固定搭配）",
      "pos": "v.",
-     "ipa": "/ˈspid/"
+     "ipa": "/riːtʃt/"
+    },
+    "speed": {
+     "zh": "速度（reach a speed of 表“达到……的速度”）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，英制长度单位，1英里约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "faster": {
+     "zh": "更快的（fast 的比较级，much 修饰比较级加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈfɑːstə/"
     },
     "rivals": {
-     "zh": "对手",
+     "zh": "对手、竞争者（rival 的复数，指比赛中的其他选手）",
      "pos": "n.",
-     "ipa": "/ˈɹaɪvəl/"
+     "ipa": "/ˈraɪvlz/"
     }
    },
-   "explanation": "**句型**：much faster than...「比……快得多」，much 修饰比较级以加强程度；破折号后为补充说明。\n**词组**：reach a speed of...「达到……的速度」；forty miles an hour「每小时四十英里」，an 相当于 per。"
+   "explanation": "**重点单词**：winning：获胜的；reached：达到；speed：速度；rivals：对手。\n**短语**：reach a speed of... = 达到……的速度；forty miles an hour = 时速四十英里；much faster than... = 比……快得多。\n**语法**：破折号后的 much faster than any of its rivals 是补充说明的比较结构，much 放在比较级 faster 前加强程度，any of its rivals 指“它的任何一个对手”，句中不用 than 从句而省略了谓语（was）。\n**整句意思**：夺冠的那辆车跑出了每小时40英里的速度，把它的每一个对手都远远甩在了后面。"
   },
   {
    "en": "It sped downhill at the end of the race and its driver had a lot of trouble trying to stop it.",
    "zh": "它在接近终点时，冲下了山坡，驾驶员费了好大劲才把车停下来。",
    "words": {
+    "sped": {
+     "zh": "飞驰、疾冲（speed 作动词的过去式，指快速行驶）",
+     "pos": "v.",
+     "ipa": "/sped/"
+    },
     "downhill": {
-     "zh": "下坡",
+     "zh": "向山下、冲下坡（副词，修饰 sped 表行进方向）",
      "pos": "adv.",
-     "ipa": "/ˈdaʊnhˈɪl/"
+     "ipa": "/ˌdaʊnˈhɪl/"
+    },
+    "end": {
+     "zh": "末端、结尾（at the end of the race 指比赛的最后阶段）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "driver": {
+     "zh": "驾驶员、司机",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvə/"
+    },
+    "trouble": {
+     "zh": "麻烦、困难（have trouble doing sth 中 trouble 为不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈtrʌbl/"
+    },
+    "trying": {
+     "zh": "设法、努力（try 的现在分词，try to do = 设法做某事）",
+     "pos": "v.",
+     "ipa": "/ˈtraɪɪŋ/"
+    },
+    "stop": {
+     "zh": "使停下、刹住（此处指让车停下来）",
+     "pos": "v.",
+     "ipa": "/stɒp/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；have trouble (in) doing sth.「做某事费劲」，后接动名词。\n**词组**：speed 的过去式 sped「疾驰、飞奔」；downhill「朝坡下、下坡」；at the end of...「在……结束时」。"
+   "explanation": "**重点单词**：sped：飞驰（speed 的过去式）；downhill：冲下坡；trouble：麻烦；stop：停下。\n**短语**：at the end of... = 在……的末尾/接近……时；have a lot of trouble (in) doing sth = 做某事非常费劲。\n**语法**：sped 是 speed 的过去式，此处 speed 作动词；have trouble (in) doing 是固定句型，介词 in 常省略，trying to stop it 为动名词短语作状语，it 指获胜的那辆车。\n**整句意思**：快到终点时，这辆车一路往下坡猛冲，司机费了九牛二虎之力才把它刹住。"
   },
   {
    "en": "The race gave everyone a great deal of pleasure.",
    "zh": "这次比赛使每个人都挺开心。",
-   "words": {},
-   "explanation": "**句型**：give sb. sth. 双宾语结构，「给某人某物」。\n**词组**：a great deal of + 不可数名词「大量的」；pleasure「乐趣、愉快」。"
+   "words": {
+    "race": {
+     "zh": "比赛、竞赛",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "gave": {
+     "zh": "给、带来（give 的过去式，give sb. sth. 双宾语结构）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "everyone": {
+     "zh": "每个人、人人（指全体参与者或观众）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "a great deal of": {
+     "zh": "大量的、很多的（只修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt diːl ɒv/"
+    },
+    "pleasure": {
+     "zh": "快乐、乐趣（不可数名词，此处指观赛带来的愉悦）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒə/"
+    }
+   },
+   "explanation": "**重点单词**：gave：给、带来；everyone：每个人；pleasure：快乐。\n**短语**：give sb. sth. = 给某人某物（双宾语）；a great deal of + 不可数名词 = 大量的。\n**语法**：gave 后接双宾语——间接宾语 everyone（人）在前，直接宾语 a great deal of pleasure（物）在后；pleasure 是不可数名词，所以用 a great deal of 而不能用 many。\n**整句意思**：这场比赛给每个人都带来了莫大的乐趣。"
   },
   {
    "en": "It was very different from modern car races but no less exciting.",
    "zh": "它虽然与现代汽车比赛大不相同，但激动人心的程度并不亚于现代化汽车大赛。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列表语；no less + 形容词「同样地、不亚于」，no less exciting 即「同样激动人心」。\n**词组**：be different from「与……不同」。"
+   "words": {
+    "different": {
+     "zh": "不同的、有差别的（常用于 be different from 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "from": {
+     "zh": "与、和（different from 为固定搭配，表“与……不同”）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "modern": {
+     "zh": "现代的、现代化的（修饰 car races 指现代汽车比赛）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdən/"
+    },
+    "races": {
+     "zh": "比赛（race 的复数，泛指各类现代车赛）",
+     "pos": "n.",
+     "ipa": "/ˈreɪsɪz/"
+    },
+    "no less": {
+     "zh": "并不逊色、同样……（no + 比较级，双重否定表肯定强调）",
+     "pos": "phr.",
+     "ipa": "/nəʊ les/"
+    },
+    "exciting": {
+     "zh": "令人兴奋的、激动人心的（-ing 结尾的形容词，修饰事物本身的性质）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈsaɪtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：different：不同的；modern：现代的；no less：毫不逊色；exciting：激动人心的。\n**短语**：be different from = 与……不同；no less exciting = 同样精彩、并不逊色。\n**语法**：but 连接前后两个并列成分；no less + 形容词原级是双重否定表肯定，no less exciting 意为“一样令人兴奋”，语气比 as exciting as 更强调；exciting 以 -ing 结尾，说明比赛本身让人兴奋。\n**整句意思**：这场比赛虽然和现代汽车赛很不一样，但精彩刺激的程度一点儿也不输。"
   }
  ]
 }

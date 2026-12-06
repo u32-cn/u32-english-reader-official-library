@@ -4,98 +4,389 @@
   {
    "en": "I have just moved to a house in Bridge Street.",
    "zh": "我刚刚搬进了大桥街的一所房子。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 have moved，just「刚刚」位于 have 与过去分词之间。\n**词组**：move to + 地点「搬到……」；in Bridge Street「在大桥街」，街道名前用介词 in（英式）。"
+   "words": {
+    "have": {
+     "zh": "已经（助动词，与过去分词连用构成现在完成时）",
+     "pos": "aux.",
+     "ipa": "/həv/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（表示动作发生在不久之前）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "moved": {
+     "zh": "搬家、迁居（move 的过去分词，指搬到新住处）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "house": {
+     "zh": "房子、住宅（供人居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "bridge street": {
+     "zh": "大桥街（街道名称，专有名词，首字母大写）",
+     "pos": "n.",
+     "ipa": "/brɪdʒ striːt/"
+    },
+    "in": {
+     "zh": "在（表示所处的位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    }
+   },
+   "explanation": "**重点单词**：just：刚刚；moved：搬家；house：房子。\n**短语**：move to + 地点 = 搬到某地；in Bridge Street = 住在大桥街。\n**语法**：have just moved 是现在完成时（have + 过去分词），just 表示「刚刚」，须放在 have 与过去分词之间；该时态强调搬进来不久、与新住处的现在状况有关。\n**整句意思**：我不久前刚搬到大桥街上的一所房子里住。"
   },
   {
    "en": "Yesterday a beggar knocked at my door.",
    "zh": "昨天一个乞丐来敲我的门。",
    "words": {
+    "yesterday": {
+     "zh": "昨天（明确指向过去的時間词）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
     "beggar": {
-     "zh": "乞丐",
+     "zh": "乞丐（靠乞讨为生的人，由动词 beg「乞讨」派生而来）",
      "pos": "n.",
-     "ipa": "/ˈbɛɡɚ/"
+     "ipa": "/ˈbeɡə(r)/"
+    },
+    "knocked": {
+     "zh": "敲、叩（knock 的过去式，指用手敲击门）",
+     "pos": "v.",
+     "ipa": "/nɒkt/"
+    },
+    "at": {
+     "zh": "（表示动作所朝的对象）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "my": {
+     "zh": "我的（第一人称所有格代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "door": {
+     "zh": "门（房屋的出入口）",
+     "pos": "n.",
+     "ipa": "/dɔː(r)/"
     }
    },
-   "explanation": "**语法**：一般过去时 knocked，Yesterday 为过去时间状语。\n**词组**：knock at the door「敲门」，knock at/on + 门。"
+   "explanation": "**重点单词**：beggar：乞丐；knocked：敲；door：门。\n**短语**：knock at the door = 敲门。\n**语法**：yesterday（昨天）是典型的过去时间标志词，故谓语用一般过去时 knocked；注意 knock 词首的字母 k 不发音。\n**整句意思**：昨天有个要饭的来敲我家的门。"
   },
   {
    "en": "He asked me for a meal and a glass of beer.",
    "zh": "问我要一顿饭和一杯啤酒。",
-   "words": {},
-   "explanation": "**句型**：ask sb for sth「向某人请求/要某物」。\n**词组**：a glass of beer「一杯啤酒」；meal「一顿饭」。"
+   "words": {
+    "asked": {
+     "zh": "请求、索要（ask 的过去式，指向人讨要东西）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "for": {
+     "zh": "要、为了（引出所索要的东西）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "meal": {
+     "zh": "一顿饭（一餐所吃的食物）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "a glass of": {
+     "zh": "一杯（用玻璃杯计量的量词短语）",
+     "pos": "phr.",
+     "ipa": "/ə ɡlɑːs əv/"
+    },
+    "beer": {
+     "zh": "啤酒（一种酒精饮料）",
+     "pos": "n.",
+     "ipa": "/bɪə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：asked：要、请求；meal：一顿饭；beer：啤酒。\n**短语**：ask sb. for sth. = 向某人索要某物；a glass of beer = 一杯啤酒。\n**语法**：ask for 表示「要求得到」，介词 for 引出想要的东西；me 是 ask 的宾语，指动作的对象。\n**整句意思**：他开口向我要了一顿饭和一杯啤酒。"
   },
   {
    "en": "In return for this, the beggar stood on his head and sang songs.",
    "zh": "作为回报，那乞丐头顶地倒立起来，嘴里还唱着歌。",
    "words": {
-    "beggar": {
-     "zh": "乞丐",
+    "in return for": {
+     "zh": "作为对……的回报（固定介词短语，指答谢别人的付出）",
+     "pos": "phr.",
+     "ipa": "/ɪn rɪˈtɜːn fɔː(r)/"
+    },
+    "stood": {
+     "zh": "站立（stand 的过去式，此处指倒立支撑）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "on": {
+     "zh": "在……上面（此处指头顶接触地面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "head": {
+     "zh": "头（身体最上端的部位）",
      "pos": "n.",
-     "ipa": "/ˈbɛɡɚ/"
+     "ipa": "/hed/"
+    },
+    "sang": {
+     "zh": "唱、歌唱（sing 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæŋ/"
+    },
+    "songs": {
+     "zh": "歌曲（song 的复数，指不止一首歌）",
+     "pos": "n.",
+     "ipa": "/sɒŋz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语 stood 与 sang（sing 的过去式）。\n**词组**：in return for「作为……的回报」；stand on one's head「倒立」。"
+   "explanation": "**重点单词**：stood：站立；head：头；sang：唱歌。\n**短语**：in return for... = 作为对……的报答；stand on one's head = 头顶地倒立。\n**语法**：stood（stand→stood）和 sang（sing→sang）都是不规则动词的过去式，由 and 连接构成并列谓语，表示先后做的两个动作。\n**课文背景**：乞丐用倒立唱歌这种滑稽的街头表演来答谢请他吃饭的人，可见他是个有趣的乞丐。\n**整句意思**：为了报答我，那个乞丐来了个倒立，嘴里还唱起了歌。"
   },
   {
    "en": "I gave him a meal.",
    "zh": "我给了他一顿饭。",
-   "words": {},
-   "explanation": "**句型**：give + 间接宾语 + 直接宾语，give sb sth = give sth to sb。\n**语法**：gave 为 give 的过去式。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，作句子主语）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "gave": {
+     "zh": "给、给予（give 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词的间接宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，此处表示一顿）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "meal": {
+     "zh": "一顿饭（一餐所吃的食物）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    }
+   },
+   "explanation": "**重点单词**：gave：给；him：他；meal：一顿饭。\n**语法**：give sb. sth. 是双宾语结构——him 是间接宾语（给的对象），a meal 是直接宾语（给的东西）；gave 是 give 的过去式，全句为一般过去时。\n**整句意思**：我请他吃了一顿饭。"
   },
   {
    "en": "He ate the food and drank the beer.",
    "zh": "他把食物吃完，又喝了酒。",
    "words": {
+    "ate": {
+     "zh": "吃、吃掉（eat 的过去式）",
+     "pos": "v.",
+     "ipa": "/eɪt/"
+    },
     "food": {
-     "zh": "食物",
+     "zh": "食物（可以吃的东西）",
      "pos": "n.",
-     "ipa": "/ˈfud/"
+     "ipa": "/fuːd/"
+    },
+    "and": {
+     "zh": "和、然后（连接两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "drank": {
+     "zh": "喝（drink 的过去式）",
+     "pos": "v.",
+     "ipa": "/dræŋk/"
+    },
+    "beer": {
+     "zh": "啤酒（即上文乞丐要的那种饮料）",
+     "pos": "n.",
+     "ipa": "/bɪə(r)/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语，ate（eat）与 drank（drink）均为不规则过去式。\n**词组**：eat food / drink beer，此处 the food、the beer 特指前文提到的那顿饭和那杯啤酒。"
+   "explanation": "**重点单词**：ate：吃；drank：喝；food：食物。\n**短语**：eat the food = 吃掉食物；drink the beer = 喝啤酒，此处用其过去式 drank。\n**语法**：ate 是 eat 的过去式，drank 是 drink 的过去式，均属不规则变化；and 连接两个并列谓语，表示动作先后完成。\n**整句意思**：他把那些饭菜都吃光了，啤酒也喝掉了。"
   },
   {
    "en": "Then he put a piece of cheese in his pocket and went away.",
    "zh": "然后把一块乳酪装进衣袋里走了。",
    "words": {
-    "pocket": {
-     "zh": "衣服口袋",
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "put": {
+     "zh": "放、放置（put 的过去式，与原形同形）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "piece": {
+     "zh": "块、片（表示量的词，常用于 a piece of 结构）",
      "pos": "n.",
-     "ipa": "/ˈpɑkət/"
+     "ipa": "/piːs/"
+    },
+    "cheese": {
+     "zh": "乳酪、奶酪（用牛奶等制成的食品）",
+     "pos": "n.",
+     "ipa": "/tʃiːz/"
+    },
+    "pocket": {
+     "zh": "衣袋、口袋（衣服上装东西的小袋）",
+     "pos": "n.",
+     "ipa": "/ˈpɒkɪt/"
+    },
+    "in": {
+     "zh": "在……里（表示放进某物内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "went away": {
+     "zh": "走开、离开（go away 的过去式，指人离去了）",
+     "pos": "phr.",
+     "ipa": "/went əˈweɪ/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 put 与 went away；put 的过去式与原形同形。\n**词组**：a piece of cheese「一块奶酪」；put ... in one's pocket「把……放进衣袋」；go away「走开、离开」。"
+   "explanation": "**重点单词**：put：放；piece：一块；cheese：乳酪；pocket：衣袋。\n**短语**：a piece of cheese = 一块乳酪；put...in... = 把……放进……里；go away = 走开、离开。\n**语法**：put 和 went 都是一般过去时。put 的过去式与原形拼写完全相同，要靠上下文判断时态；and 连接 put 和 went 两个先后发生的动作。\n**课文背景**：课文讲述一位乞讨者上门讨饭，吃饱喝足后还把一块乳酪揣进口袋带走，这个细节为下文邻居介绍他的身份埋下伏笔。\n**整句意思**：接着他把一块奶酪塞进口袋里，然后就走了。"
   },
   {
    "en": "Later a neighbour told me about him.",
    "zh": "后来，一位邻居告诉了我他的情况。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 told（tell 的过去式）。\n**词组**：tell sb about sb/sth「告诉某人关于……的情况」；later「后来」。"
+   "words": {
+    "later": {
+     "zh": "后来、以后（表示在那之后的一段时间）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "neighbour": {
+     "zh": "邻居（住在附近的人）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbə/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词或介词宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "about": {
+     "zh": "关于（表示谈论的内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，此处指那位乞讨者）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：later：后来；neighbour：邻居；told：告诉。\n**短语**：tell sb. about sb./sth. = 向某人讲述关于……的情况，told me about him 即「把他的情况告诉我」。\n**语法**：told 是 tell 的过去式；me 和 him 都是人称代词宾格，me 作 told 的间接宾语，him 作介词 about 的宾语，介词后面必须用宾格。\n**整句意思**：过了些日子，有位邻居把他的情况讲给我听。"
   },
   {
    "en": "Everybody knows him.",
    "zh": "大家都认识他。",
-   "words": {},
-   "explanation": "**语法**：一般现在时，主语 Everybody 为单数，动词加 -s。\n**词组**：everybody 为不定代词，作主语时谓语用第三人称单数。"
+   "words": {
+    "everybody": {
+     "zh": "每个人、大家（指所有人，无例外）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "knows": {
+     "zh": "认识、知道（know 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/nəʊz/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：everybody：大家、每个人；knows：认识。\n**语法**：everybody 是不定代词，作主语时按第三人称单数处理，所以动词 know 要加 -s 变成 knows；him 是 he 的宾格，放在动词后面作宾语，不能说 know he。\n**整句意思**：这条街上人人都认识他。"
   },
   {
    "en": "His name is Percy Buttons.",
    "zh": "他叫珀西·巴顿斯。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，人名作表语。\n**词组**：one's name is ...「某人叫……」= He is Percy Buttons. / He is called ..."
+   "words": {
+    "his": {
+     "zh": "他的（he 的形容词性物主代词，后接名词）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "name": {
+     "zh": "名字、姓名（人的称呼）",
+     "pos": "n.",
+     "ipa": "/neɪm/"
+    },
+    "Percy Buttons": {
+     "zh": "珀西·巴顿斯（人名，指那位常来讨饭的人）",
+     "pos": "n.",
+     "ipa": "/ˌpɜːsi ˈbʌtnz/"
+    }
+   },
+   "explanation": "**重点单词**：name：名字；Percy Buttons：珀西·巴顿斯（人名）。\n**语法**：主系表结构：His name（主语）+ is（系动词）+ Percy Buttons（表语），用来回答「他叫什么」。英语中人名的首字母要大写。\n**课文背景**：通过邻居的介绍，「我」才知道这位讨饭人的名字，揭示他就是街坊都熟悉的珀西·巴顿斯。\n**整句意思**：他的名字叫珀西·巴顿斯。"
   },
   {
    "en": "He calls at every house in the street once a month and always asks for a meal and a glass of beer.",
    "zh": "他每月对这条街上的每户人家光顾一次，总是请求给他一顿饭和一杯啤酒。",
    "words": {
-    "calls": {
-     "zh": "拜访，光顾",
-     "pos": "v.",
-     "ipa": "/ˈkɔl/"
+    "calls at": {
+     "zh": "拜访、光顾（指到某家或某处短暂造访）",
+     "pos": "phr.",
+     "ipa": "/kɔːlz ət/"
+    },
+    "every": {
+     "zh": "每一、每个（强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "house": {
+     "zh": "房子、住宅（此处指一户人家）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "street": {
+     "zh": "街道、街（两旁建有房屋的路）",
+     "pos": "n.",
+     "ipa": "/striːt/"
+    },
+    "once a month": {
+     "zh": "每月一次（表示频率的固定说法）",
+     "pos": "phr.",
+     "ipa": "/ˌwʌns ə ˈmʌnθ/"
+    },
+    "always": {
+     "zh": "总是、一贯（频率最高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "asks for": {
+     "zh": "请求、要求得到（ask for 后接想要的东西）",
+     "pos": "phr.",
+     "ipa": "/ɑːsks fɔː/"
+    },
+    "meal": {
+     "zh": "一顿饭（早餐、午餐、晚餐的统称）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "glass": {
+     "zh": "玻璃杯（a glass of + 液体，表示一杯）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːs/"
     }
    },
-   "explanation": "**语法**：一般现在时 + always、once a month，表示习惯性动作；and 连接并列谓语 calls 与 asks。\n**词组**：call at + 地点「拜访某地」，call on + 人；once a month「每月一次」；ask for「请求得到」。"
+   "explanation": "**重点单词**：calls at：光顾、拜访；asks for：请求得到；meal：一顿饭；once a month：每月一次。\n**短语**：call at + 地点 = 到……拜访；ask for + 事物 = 要、讨要；once a month = 每月一次，表频率；a glass of beer = 一杯啤酒。\n**语法**：一般现在时描述经常性的习惯动作；主语 He 是第三人称单数，动词要加 -s（calls、asks）；and 连接两个并列谓语；in the street 作后置定语，修饰 every house。\n**课文背景**：珀西·巴顿斯是个流浪者，他挨家挨户讨吃讨喝，作为回报会为人家唱几支歌，因此全街的人都认识他。\n**整句意思**：这条街上的每一户人家，他每个月都会上门一次，每次都要讨一顿饭和一杯啤酒。"
   }
  ]
 }

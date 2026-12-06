@@ -5,179 +5,379 @@
    "en": "People are not so honest as they once were.",
    "zh": "人们不再像以前那样诚实了。",
    "words": {
+    "people": {
+     "zh": "人们、大家（集合名词，泛指一般人）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
     "honest": {
-     "zh": "诚实的",
+     "zh": "诚实的、老实的（注意首字母 h 不发音）",
      "pos": "adj.",
-     "ipa": "/ˈɑnəst/"
+     "ipa": "/ˈɒnɪst/"
+    },
+    "so": {
+     "zh": "如此、这么（与 as 连用构成否定比较 not so...as）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "as": {
+     "zh": "像、如同（引导比较结构中后面的分句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
     },
     "once": {
-     "zh": "曾经，以前",
+     "zh": "曾经、以前（指过去的情况，与现在对比）",
      "pos": "adv.",
-     "ipa": "/ˈwʌns/"
+     "ipa": "/wʌns/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，指过去的状况）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
     }
    },
-   "explanation": "**句型**：not so + 形容词 + as...「不如……」，as 引导比较状语从句。\n**词组**：once「曾经」，位于 were 之前。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **wrap** (v.) 包裹\n- **arrest** (v.) 逮捕\n- **stole** (v.) 偷(过去式)\n- **stolen** (v.) 偷(过去分词)\n- **well-dressed** (adj.) 穿着讲究的\n- **choose** (v.) 选择\n- **chosen** (v.) 选择(过去分词)"
+   "explanation": "**重点单词**：honest：诚实的（首字母 h 不发音）；once：曾经、以前，指过去的状况。\n**短语**：not so...as = not as...as「不像……那样」，是同级比较的否定式。\n**语法**：are 与 once were 形成现在和过去的对比：过去诚实，现在不如过去，比较的对象是时间。\n**整句意思**：如今的人已经不像从前那么老实了。"
   },
   {
    "en": "The temptation to steal is greater than ever before -- especially in large shops.",
    "zh": "偷窃的诱惑力比以往任何时候都更强烈 —— 特别是在大的商店里。",
    "words": {
     "temptation": {
-     "zh": "诱惑",
+     "zh": "诱惑、诱惑力（指吸引人去做坏事的东西）",
      "pos": "n.",
-     "ipa": "/tɛmtˈeɪʃən/"
+     "ipa": "/tempˈteɪʃn/"
     },
     "steal": {
-     "zh": "偷",
+     "zh": "偷、窃取（未经允许拿走别人的东西）",
      "pos": "v.",
-     "ipa": "/ˈstil/"
+     "ipa": "/stiːl/"
+    },
+    "greater": {
+     "zh": "更大的、更强烈的（great 的比较级，与 than 连用）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtə/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "ever": {
+     "zh": "任何时候（与 before 连用，强调「比以往任何时候都」）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "before": {
+     "zh": "以前、之前（此处为副词，指到现在为止之前）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
     },
     "especially": {
-     "zh": "特别地",
+     "zh": "尤其、特别（表示程度更深或重点强调）",
      "pos": "adv.",
-     "ipa": "/əspˈɛʃli/"
-    },
-    "shops": {
-     "zh": "商场",
-     "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+     "ipa": "/ɪˈspeʃəli/"
     }
    },
-   "explanation": "**语法**：比较级 greater 与 than ever before 连用，「比以往任何时候都更……」。\n**词组**：the temptation to do sth.「做某事的诱惑」，不定式作后置定语；especially「尤其是」。"
+   "explanation": "**重点单词**：temptation：诱惑；steal：偷窃；especially：尤其。\n**短语**：than ever before「比以往任何时候都更……」；the temptation to do sth「做某事的诱惑」，不定式 to steal 作后置定语修饰 temptation。\n**语法**：greater 是 great 的比较级，与 than ever before 连用构成比较结构，强调程度达到历史最高。\n**整句意思**：现在偷东西的念头比过去任何时候都强烈，大商店里尤其如此。"
   },
   {
    "en": "A detective recently watched a well-dressed woman who always went into a large store on Monday mornings.",
    "zh": "一名侦探最近注意到一位穿着讲究的妇女，她总是在星期一上午进入一家大商场。",
    "words": {
     "detective": {
-     "zh": "侦探",
+     "zh": "侦探、便衣警察（负责侦查、观察可疑人员）",
      "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+     "ipa": "/dɪˈtektɪv/"
+    },
+    "recently": {
+     "zh": "最近、近来（表示不久前发生）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "watched": {
+     "zh": "观察、盯梢（watch 的过去式，指留意观察某人的举动）",
+     "pos": "v.",
+     "ipa": "/wɒtʃt/"
+    },
+    "well-dressed": {
+     "zh": "穿着讲究的、衣着体面的（复合形容词：well + dressed）",
+     "pos": "adj.",
+     "ipa": "/ˌwel ˈdrest/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示过去反复发生的习惯动作）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "went into": {
+     "zh": "走进、进入（go into 的过去式，指走进某个场所）",
+     "pos": "phr.",
+     "ipa": "/went ˈɪntuː/"
     },
     "store": {
-     "zh": "商店",
+     "zh": "商店、大商场（指售卖多种商品的大店铺）",
      "pos": "n.",
-     "ipa": "/ˈstɔɹ/"
+     "ipa": "/stɔː/"
+    },
+    "who": {
+     "zh": "……的那个人（关系代词，引导定语从句修饰 woman）",
+     "pos": "pron.",
+     "ipa": "/huː/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 woman（who = woman，作从句主语）。\n**词组**：well-dressed「穿着讲究的」，复合形容词；on Monday mornings「每逢星期一上午」。"
+   "explanation": "**重点单词**：detective：侦探；watched：观察、盯梢；well-dressed：穿着讲究的。\n**短语**：well-dressed 由「副词 + 过去分词」构成复合形容词；go into = 走进；on Monday mornings 用 on 加复数 mornings，表示「每逢周一上午」。\n**语法**：who always went into... 是 who 引导的定语从句，修饰 woman；主句和从句都用一般过去时，描述过去的习惯性动作。\n**整句意思**：最近一名侦探盯上了一位衣着体面的女士，她每逢周一上午都会进一家大商场。"
   },
   {
    "en": "One Monday, there were fewer people in the shop than usual when the woman came in, so it was easier for the detective to watch her.",
    "zh": "有一个星期一，当这位妇女走进这家商场时，里面的人比往常少，因此，侦探比较容易监视她。",
    "words": {
-    "shop": {
-     "zh": "商场",
-     "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+    "fewer": {
+     "zh": "更少的（few 的比较级，只修饰可数名词，如 people）",
+     "pos": "adj.",
+     "ipa": "/ˈfjuːə/"
     },
-    "detective": {
-     "zh": "侦探",
-     "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+    "than usual": {
+     "zh": "比平常、比往常（固定搭配，用于比较级之后）",
+     "pos": "phr.",
+     "ipa": "/ðæn ˈjuːʒuəl/"
+    },
+    "came in": {
+     "zh": "进来、进入（come in 的过去式，指走进店里）",
+     "pos": "phr.",
+     "ipa": "/keɪm ˈɪn/"
+    },
+    "easier": {
+     "zh": "更容易的（easy 的比较级，常用于 it is easier for sb to do sth 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈiːziə/"
+    },
+    "it": {
+     "zh": "它（形式主语，代替后面真正的主语 to watch her）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "so": {
+     "zh": "因此、所以（连词，引出结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "watch": {
+     "zh": "监视、密切观察（指留意盯住某人的举动）",
+     "pos": "v.",
+     "ipa": "/wɒtʃ/"
     }
    },
-   "explanation": "**句型**：there be 句型 + fewer... than usual「比往常少」；so 引导结果状语从句；it 作形式主语，真正主语是 to watch her。\n**词组**：than usual「比往常」；it is + 形容词 + for sb. to do sth.「对某人来说做某事……」。"
+   "explanation": "**重点单词**：fewer：更少的（修饰可数名词 people）；easier：更容易的。\n**短语**：than usual「比往常、比平时」；come in = 进来。\n**语法**：there were fewer...than usual 是 there be 句型加比较级；so 引出结果；it was easier for the detective to watch her 中 it 是形式主语，真正主语是不定式 to watch her，意思是「对侦探来说，监视她更容易了」。\n**整句意思**：那天是周一，女士进店时顾客比平常少，侦探盯起她来就方便多了。"
   },
   {
    "en": "The woman first bought a few small articles.",
    "zh": "这位妇女先是买了几样小商品。",
    "words": {
+    "first": {
+     "zh": "首先、先（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/fɜːst/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，指花钱购得商品）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数，数量不多）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "small": {
+     "zh": "小的、不起眼的（指商品体积小、价值不高）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
     "articles": {
-     "zh": "物品，东西",
+     "zh": "商品、物品（article 在此指「物品」，不是「文章」）",
      "pos": "n.",
-     "ipa": "/ˈɑɹtəkəl/"
+     "ipa": "/ˈɑːtɪklz/"
     }
    },
-   "explanation": "**语法**：a few「几个」，修饰可数名词复数，表肯定。\n**词组**：article 此处指「商品、物品」。"
+   "explanation": "**重点单词**：articles：此处指「商品、物品」，而非「文章」；bought：buy 的过去式。\n**短语**：a few「几个、一些」，只能修饰可数名词复数，如 a few small articles。\n**语法**：bought 用一般过去时表示已完成的动作；first 作状语表示先后顺序，与下文 After a little time 相呼应。\n**整句意思**：这位女士先挑了几样小玩意儿买下了。"
   },
   {
    "en": "After a little time, she chose one of the most expensive dresses in the shop and handed it to an assistant who wrapped it up for her as quickly as possible.",
    "zh": "过了一会儿，她又选了商场里最昂贵的一件衣服，把它递给了售货员。",
    "words": {
     "chose": {
-     "zh": "选择(过去式)",
+     "zh": "挑选、选中（choose 的过去式，指从多个中挑出一个）",
      "pos": "v.",
-     "ipa": "/ˈtʃoʊz/"
+     "ipa": "/tʃəʊz/"
     },
-    "shop": {
-     "zh": "商场",
+    "expensive": {
+     "zh": "昂贵的、价格高的（指价格很贵）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "dresses": {
+     "zh": "连衣裙、衣服（dress 的复数，指店里出售的服装）",
      "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+     "ipa": "/ˈdresɪz/"
+    },
+    "handed": {
+     "zh": "递给（hand 作动词，过去式，指把东西交给某人）",
+     "pos": "v.",
+     "ipa": "/ˈhændɪd/"
     },
     "assistant": {
-     "zh": "售货员",
+     "zh": "店员、售货员（商店里为顾客服务的员工）",
      "pos": "n.",
-     "ipa": "/əsˈɪstənt/"
+     "ipa": "/əˈsɪstənt/"
     },
     "wrapped": {
-     "zh": "包裹(过去式和过去分词)",
+     "zh": "包好、包装（wrap 的过去式；wrap up 指把商品包装起来）",
      "pos": "v.",
-     "ipa": "/ˈɹæpt/"
+     "ipa": "/ræpt/"
+    },
+    "as quickly as possible": {
+     "zh": "尽快地、尽可能快（as...as possible 固定结构）",
+     "pos": "phr.",
+     "ipa": "/əz ˈkwɪkli əz ˈpɒsəbl/"
+    },
+    "who": {
+     "zh": "……的那个人（关系代词，引导定语从句修饰 assistant）",
+     "pos": "pron.",
+     "ipa": "/huː/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 assistant；and 连接 chose 与 handed 两个并列谓语。\n**词组**：one of the + 最高级 + 复数名词「最……之一」；hand sth. to sb.「把某物递给某人」；wrap up「包起来」；as + 副词 + as possible「尽可能……」。"
+   "explanation": "**重点单词**：chose：choose 的过去式，挑选；handed：hand 作动词「递给」的过去式；assistant：店员。\n**短语**：one of the most expensive dresses 用「one of + the + 最高级 + 复数名词」结构，表示「最……之一」；hand sth to sb「把某物递给某人」；wrap up「包装好」；as quickly as possible「尽快」。\n**语法**：who wrapped it up for her as quickly as possible 是 who 引导的定语从句，修饰 assistant；全句用一般过去时叙述动作的先后顺序。\n**整句意思**：过了一小会儿，她挑中了店里最贵的一件衣服，递给店员，店员飞快地替她包了起来。"
   },
   {
    "en": "Then the woman simply took the parcel and walked out of the shop without paying.",
    "zh": "那售货员以最快的速度为她包好了衣服。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示接下来发生的动作）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "simply": {
-     "zh": "仅仅",
+     "zh": "径直、干脆（此处强调动作直接、毫不犹豫）",
      "pos": "adv.",
      "ipa": "/ˈsɪmpli/"
     },
+    "took": {
+     "zh": "拿、取（take 的过去式，此处指拿走包裹）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
     "parcel": {
-     "zh": "包裹",
+     "zh": "包裹、包（商店包好的货物）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹsəl/"
+     "ipa": "/ˈpɑːsl/"
+    },
+    "walked out of": {
+     "zh": "走出（从……里面走出去）",
+     "pos": "phr.",
+     "ipa": "/wɔːkt aʊt əv/"
     },
     "shop": {
-     "zh": "商场",
+     "zh": "商店、店铺（文中指大型商场的店铺）",
      "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+     "ipa": "/ʃɒp/"
+    },
+    "without": {
+     "zh": "没有、不（后接动名词，表示没做某事）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "paying": {
+     "zh": "付钱（pay 的动名词形式，作介词宾语）",
+     "pos": "v.",
+     "ipa": "/ˈpeɪɪŋ/"
     }
    },
-   "explanation": "**语法**：without + 动名词 paying「没有付钱」，作伴随状语。\n**词组**：walk out of「走出」；simply「只是、干脆」，强调动作之直接。"
+   "explanation": "**重点单词**：simply：径直、干脆；parcel：包裹；without：没有。\n**短语**：walked out of = 走出；without paying = 没有付钱（without + 动名词）。\n**语法**：and 连接两个并列的一般过去式动作 took 和 walked，表示一连串先后发生的行为；without paying 中，动名词 paying 作介词 without 的宾语，意为\"没有付钱\"。\n**课文背景**：上一句说店员以最快速度为这位妇女包好衣服，谁料她拿过包裹径直走出商店，压根没打算付钱。\n**整句意思**：接着，那位妇女干脆拿起包裹就大步走出了商店，一分钱也没付。"
   },
   {
    "en": "When she was arrested, the detective found out that the shop assistant was her daughter.",
    "zh": "然后，那妇女拿过包就走出了商场，根本没有付钱。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "arrested": {
-     "zh": "逮捕(过去式和过去分词)",
+     "zh": "逮捕、拘捕（arrest 的过去式，此处用于被动语态，指\"被逮捕\"）",
      "pos": "v.",
-     "ipa": "/ɚˈɛstɪd/"
+     "ipa": "/əˈrestɪd/"
     },
     "detective": {
-     "zh": "侦探",
+     "zh": "侦探（负责暗中调查、破案的人）",
      "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+     "ipa": "/dɪˈtektɪv/"
     },
-    "shop": {
-     "zh": "商场",
-     "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+    "found out": {
+     "zh": "查明、发现（find out 的过去式，指经调查得知真相）",
+     "pos": "phr.",
+     "ipa": "/faʊnd aʊt/"
     },
-    "assistant": {
-     "zh": "售货员",
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "shop assistant": {
+     "zh": "店员、售货员（商店里接待顾客的职员）",
+     "pos": "phr.",
+     "ipa": "/ʃɒp əˈsɪstənt/"
+    },
+    "daughter": {
+     "zh": "女儿（某人的女性孩子）",
      "pos": "n.",
-     "ipa": "/əsˈɪstənt/"
+     "ipa": "/ˈdɔːtə/"
+    },
+    "her": {
+     "zh": "她的（女性第三人称所有格，指那位妇女的）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
     }
    },
-   "explanation": "**句型**：was arrested 为一般过去时被动语态；that 引导宾语从句，作 found out 的宾语。\n**词组**：find out「查明、发现」。"
+   "explanation": "**重点单词**：arrested：被逮捕；detective：侦探；found out：查明；daughter：女儿。\n**短语**：find out = 查明、弄清真相（强调经调查后获知）；shop assistant = 售货员、店员。\n**语法**：When she was arrested 是一般过去时被动语态的时间状语从句——她\"被\"逮捕，动作执行者不必说出；主句中 found out 后接 that 引导的宾语从句，that 在口语中常可省略。\n**课文背景**：侦探一直在暗中监视这位偷衣服的妇女，直到逮捕她后才揭开谜底——店员竟是她的女儿，母女俩串通\"偷\"衣服。\n**整句意思**：她被捕之后，侦探这才查明，那名售货员原来是她的亲生女儿。"
   },
   {
    "en": "The girl 'gave' her mother a free dress once a week!",
    "zh": "那姑娘每周「送」给她母亲一件免费的衣服！",
    "words": {
-    "once": {
-     "zh": "曾经，以前",
-     "pos": "adv.",
-     "ipa": "/ˈwʌns/"
+    "girl": {
+     "zh": "姑娘、女孩（此处指那位年轻的店员）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "gave": {
+     "zh": "给、送（give 的过去式，文中加引号，并非真正赠送）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "mother": {
+     "zh": "母亲、妈妈（文中指那名偷衣服的妇女）",
+     "pos": "n.",
+     "ipa": "/ˈmʌðə/"
+    },
+    "free": {
+     "zh": "免费的、不花钱的（不用付钱的）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "dress": {
+     "zh": "连衣裙、衣服（女性穿的裙式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "once a week": {
+     "zh": "每周一次（表示频率的固定说法）",
+     "pos": "phr.",
+     "ipa": "/wʌns ə wiːk/"
     }
    },
-   "explanation": "**句型**：give sb. sth. 双宾语结构，her mother 为间接宾语，a free dress 为直接宾语。\n**词组**：once a week「每周一次」；'gave' 加引号表反语：并非正当赠送，而是未付钱白拿，实为偷窃。"
+   "explanation": "**重点单词**：gave：给、送；free：免费的；dress：连衣裙。\n**短语**：give sb. sth. = 给某人某物（give 后接双宾语）；once a week = 每周一次。\n**语法**：gave her mother a free dress 是\"动词 + 间接宾语 + 直接宾语\"的双宾语结构；gave 加引号是反语，暗指并非真心\"赠送\"，而是借职务之便偷拿。\n**课文背景**：店员女儿每周利用工作之便\"送\"母亲一件免费衣服，母女俩就这样每周白拿一件衣服，句末感叹号透出作者的调侃语气。\n**整句意思**：这个姑娘每周都会\"白送\"她妈妈一件不要钱的衣服！"
   }
  ]
 }

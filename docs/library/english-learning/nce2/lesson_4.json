@@ -5,89 +5,329 @@
    "en": "I have just received a letter from my brother, Tim.",
    "zh": "我刚刚收到弟弟蒂姆的来信。",
    "words": {
+    "just": {
+     "zh": "刚刚、方才（强调时间很短，常与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
     "received": {
-     "zh": "接受，收到",
+     "zh": "收到、接到（receive 的过去分词，指收到来信等）",
      "pos": "v.",
-     "ipa": "/ɹəsˈiv/"
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "letter": {
+     "zh": "信、书信（书面写给别人并寄出的文字）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    },
+    "from": {
+     "zh": "从、来自（表示信的寄出者）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "brother": {
+     "zh": "兄弟、哥哥或弟弟（此处指弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðə/"
+    },
+    "tim": {
+     "zh": "蒂姆（男子的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɪm/"
     }
    },
-   "explanation": "**语法**：现在完成时 have received，just「刚刚」位于 have 与过去分词之间。\n**词组**：receive a letter from sb「收到某人的来信」= hear from sb；Tim 为 my brother 的同位语。"
+   "explanation": "**重点单词**：just：刚刚；received：收到；letter：信；brother：弟弟。\n**短语**：receive a letter from sb. = 收到某人的来信。\n**语法**：现在完成时 have just received，just 意为「刚刚」，常插在 have 和过去分词之间，强调动作刚发生不久、与现在情况有关。\n**整句意思**：弟弟蒂姆的来信我这才刚刚收到。"
   },
   {
    "en": "He is in Australia.",
    "zh": "他正在澳大利亚。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，介词短语 in Australia 作表语，表示「在某地」。\n**词组**：be in + 国名「在……」，国名前不加冠词。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式，此处表状态）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "in": {
+     "zh": "在（表示目前所在的地点）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "australia": {
+     "zh": "澳大利亚（南半球国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɒˈstreɪliə/"
+    }
+   },
+   "explanation": "**语法**：一般现在时「主语 + be + 介词短语」，is in Australia 表示人目前身在澳大利亚这一状态。\n**短语**：be in + 国家/城市，表示「（人现在）在……」，国家等大地名前不加冠词。\n**整句意思**：他现在人就在澳大利亚。"
   },
   {
    "en": "He has been there for six months.",
    "zh": "他在那儿已经住了6个月了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has been，for + 一段时间表示持续的长度。\n**词组**：have been (in) + 地点 + for + 时间「在某地待了多久」；区别：have been to「去过（已回来）」，have gone to「去了（还没回来）」。"
+   "words": {
+    "has": {
+     "zh": "已（助动词，与过去分词连用构成完成时）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "been": {
+     "zh": "待、处于（be 的过去分词，此处指「一直在」某地）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "there": {
+     "zh": "那里、那儿（指他现在所在的地方）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "for": {
+     "zh": "达、有（表示持续的时间长度）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "six": {
+     "zh": "六（数字六）",
+     "pos": "num.",
+     "ipa": "/sɪks/"
+    },
+    "months": {
+     "zh": "月、月份（month 的复数，指六个月）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    }
+   },
+   "explanation": "**短语**：for + 一段时间，如 for six months「长达六个月」，表示状态或动作持续多久。\n**语法**：has been there 是现在完成时，表示「去了那里并一直待到现在」。注意与 has gone to「去了（人还没回来）」的区别：has been 指「去过/待过」。there 是副词，前面不加介词，不能说 to there。\n**整句意思**：他到那边已经待了整整六个月啦。"
   },
   {
    "en": "Tim is an engineer.",
    "zh": "蒂姆是个工程师。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，职业名词前用不定冠词 an（engineer 以元音音素开头）。\n**词组**：表示职业时用 a/an + 职业名词作表语，不加 the。"
+   "words": {
+    "tim": {
+     "zh": "蒂姆（男子的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɪm/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式，连接主语和职业）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "an": {
+     "zh": "一（个）（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "engineer": {
+     "zh": "工程师（从事工程设计的技术人员）",
+     "pos": "n.",
+     "ipa": "/ˌendʒɪˈnɪə/"
+    }
+   },
+   "explanation": "**语法**：主系表结构「Tim is an engineer」，表职业时，单数可数名词前必须加冠词；engineer 以元音音素开头，故用 an 不用 a。\n**整句意思**：蒂姆的职业是一名工程师。"
   },
   {
    "en": "He is working for a big firm and he has already visited a great number of different places in Australia.",
    "zh": "他正在一家大公司工作，并且已经去过澳大利亚的不少地方了。",
    "words": {
+    "working": {
+     "zh": "工作、任职（work 的现在分词，此处指在职上班）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
     "firm": {
-     "zh": "商行，公司",
+     "zh": "公司、商行（比 company 略小的企业机构）",
      "pos": "n.",
-     "ipa": "/ˈfɝm/"
+     "ipa": "/fɜːm/"
+    },
+    "already": {
+     "zh": "已经（常用于完成时，置于助动词后、过去分词前）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "visited": {
+     "zh": "参观、到访（visit 的过去分词，指去过某地）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "a great number of": {
+     "zh": "许多、大量（只能修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈnʌmbə əv/"
     },
     "different": {
-     "zh": "不同的",
+     "zh": "不同的、各种各样的",
      "pos": "adj.",
-     "ipa": "/ˈdɪfɚənt/"
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "places": {
+     "zh": "地方、地点（place 的复数，指多处地方）",
+     "pos": "n.",
+     "ipa": "/ˈpleɪsɪz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句：前句现在进行时 is working，后句现在完成时 has visited，already「已经」位于 has 与过去分词之间。\n**词组**：work for + 公司「为……工作/任职」；a great number of + 可数名词复数「大量的」= a lot of。"
+   "explanation": "**重点单词**：firm：公司；already：已经；a great number of：许多。\n**短语**：work for + 单位「受雇于、为……工作」；a great number of + 复数名词「许多……」，类似 many，但语气更强。\n**语法**：and 连接两个并列分句：前半句 is working 用现在进行时，说明目前的工作状态；后半句 has already visited 用现在完成时，强调「至今已经去过」，already 习惯放在 has 与过去分词之间。\n**整句意思**：他在一家大公司上班，而且澳大利亚好多各种各样的地方他都跑遍了。"
   },
   {
    "en": "He has just bought an Australian car and has gone to Alice Springs, a small town in the centre of Australia.",
    "zh": "他刚买了一辆澳大利亚小汽车，现在去了澳大利亚中部的小镇艾利斯斯普林斯。",
    "words": {
-    "centre": {
-     "zh": "中心",
+    "just": {
+     "zh": "刚刚、才（强调动作刚完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "bought": {
+     "zh": "买、购买（buy 的过去分词）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "australian": {
+     "zh": "澳大利亚的（Australia 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ɒˈstreɪliən/"
+    },
+    "gone": {
+     "zh": "去、前往（go 的过去分词，has gone to 指人已去某地还没回来）",
+     "pos": "v.",
+     "ipa": "/ɡɒn/"
+    },
+    "alice springs": {
+     "zh": "艾利斯斯普林斯（澳大利亚中部的小镇，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈsɛntɚ/"
+     "ipa": "/ˌælɪs ˈsprɪŋz/"
+    },
+    "town": {
+     "zh": "城镇、小镇（比村庄大、比城市小的地方）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    },
+    "centre": {
+     "zh": "中心、中部（指澳大利亚的中央地带）",
+     "pos": "n.",
+     "ipa": "/ˈsentə/"
+    },
+    "small": {
+     "zh": "小的、规模不大的",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
     }
    },
-   "explanation": "**语法**：and 连接两个现在完成时，共用助动词 has；has gone to 表示「已去了（尚未回来）」。\n**词组**：a small town in the centre of Australia 为 Alice Springs 的同位语；in the centre of「在……的中心」。"
+   "explanation": "**短语**：has gone to = 去了某地（人还在那里，未回来），与 has been to「去过（已经回来了）」形成对比；the centre of ...「……的中部/中心」。\n**语法**：and 连接两个并列的现在完成时谓语 has just bought 和 has gone to，共用主语 he，just 紧跟在第一个 has 之后。a small town in the centre of Australia 是 Alice Springs 的同位语，用来补充说明这个小镇的位置和规模。\n**整句意思**：他刚买了一辆澳大利亚产的车，这会儿人已经跑到澳大利亚中部小镇艾利斯斯普林斯去了。"
   },
   {
    "en": "He will soon visit Darwin.",
    "zh": "他不久还将到达达尔文去。",
-   "words": {},
-   "explanation": "**语法**：一般将来时 will + 动词原形，soon「不久」位于 will 后。\n**词组**：visit + 地点「访问、参观某地」。"
+   "words": {
+    "he": {
+     "zh": "他（指作者的弟弟，第三人称单数男性）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "will": {
+     "zh": "将要、将会（助动词，构成一般将来时，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "soon": {
+     "zh": "不久、很快（指时间上不久之后）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "visit": {
+     "zh": "拜访、到访（此指前往某地访问游览）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/"
+    },
+    "Darwin": {
+     "zh": "达尔文（澳大利亚北部的港口城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdɑːwɪn/"
+    }
+   },
+   "explanation": "**重点单词**：soon：不久、很快；visit：到访；Darwin：达尔文，澳大利亚北部港口城市。\n**语法**：will + 动词原形构成一般将来时，表示尚未发生、将要发生的动作；soon 放在 will 之后、动词之前，说明动作不久就会实现。\n**课文背景**：本文作者的弟弟正乘船环游澳大利亚，达尔文是他旅程中的下一站。\n**整句意思**：过不了多久，他就要到访达尔文了。"
   },
   {
    "en": "From there, he will fly to Perth.",
    "zh": "从那里，他再飞往珀斯。",
-   "words": {},
-   "explanation": "**语法**：一般将来时 will fly；From there「从那里」置于句首作状语。\n**词组**：fly to + 地点「飞往……」。"
+   "words": {
+    "from": {
+     "zh": "从、自（表示出发的地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "there": {
+     "zh": "那里（指上文的达尔文）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "fly": {
+     "zh": "飞、飞行（此指乘飞机前往某地）",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "to": {
+     "zh": "到、往（表示目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "Perth": {
+     "zh": "珀斯（澳大利亚西南部的城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/pɜːθ/"
+    }
+   },
+   "explanation": "**重点单词**：there：那里，指上句提到的达尔文；fly：乘飞机前往；Perth：珀斯，澳大利亚西南部城市。\n**短语**：from there = 从那里出发；fly to + 地点 = 飞往某地。\n**语法**：will fly 仍是一般将来时，说明这是行程计划中接下来要做的事；from……to…… 点出路线的起点与终点。\n**整句意思**：从达尔文那里，他还要接着坐飞机去珀斯。"
   },
   {
    "en": "My brother has never been abroad before, so he is finding this trip very exciting.",
    "zh": "我弟弟以前从未出过国，因此，他觉得这次旅行非常令人激动。",
    "words": {
-    "abroad": {
-     "zh": "在国外",
+    "brother": {
+     "zh": "兄弟（此指说话人的弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðə/"
+    },
+    "never": {
+     "zh": "从未、从来没有（语气最强的否定副词）",
      "pos": "adv.",
-     "ipa": "/əbɹˈɔd/"
+     "ipa": "/ˈnevə/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（常用 go/be abroad 表示出国）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    },
+    "before": {
+     "zh": "以前（指到目前为止之前的任何时候）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "so": {
+     "zh": "所以、因此（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "finding": {
+     "zh": "觉得、发现（find 的现在分词，指产生某种感受）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "trip": {
+     "zh": "旅行、旅程（指一次外出的行程）",
+     "pos": "n.",
+     "ipa": "/trɪp/"
     },
     "exciting": {
-     "zh": "令人兴奋的",
+     "zh": "令人激动的、使人兴奋的（形容事物本身让人激动）",
      "pos": "adj.",
-     "ipa": "/ɪksˈaɪtɪŋ/"
+     "ipa": "/ɪkˈsaɪtɪŋ/"
     }
    },
-   "explanation": "**语法**：so 连接因果并列句；has never been 为现在完成时的否定，never「从未」位于 has 与过去分词之间，before「以前」常与完成时连用。\n**词组**：be abroad「在国外」，abroad 为副词，前不加介词；find + 宾语 + 形容词「觉得……怎样」，exciting 修饰事物。"
+   "explanation": "**重点单词**：abroad：出国、在国外；trip：旅程；exciting：令人兴奋的（形容事物，形容人的感受则用 excited）。\n**短语**：has been abroad = 出过国；find sth. + 形容词 = 觉得某物/某事怎么样。\n**语法**：has never been 是现在完成时，never 加强否定，表示到目前为止从未有过出国经历；so 表结果，连接前后两个分句；is finding 用现在进行时，描述现阶段正在产生的感受，比一般现在时更生动。\n**整句意思**：我弟弟这是头一回出国，所以一路上觉得特别新鲜刺激。"
   }
  ]
 }

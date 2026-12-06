@@ -6,139 +6,494 @@
    "zh": "当那人试图让快艇转弯时，方向盘脱手了。",
    "words": {
     "swing": {
-     "zh": "转向",
+     "zh": "摆动、使转向（此指打方向盘让快艇掉头）",
      "pos": "v.",
-     "ipa": "/ˈswɪŋ/"
+     "ipa": "/swɪŋ/"
+    },
+    "tried": {
+     "zh": "试图、设法（try 的过去式）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "round": {
+     "zh": "转过来、掉头（swing round 使……转向）",
+     "pos": "adv.",
+     "ipa": "/raʊnd/"
     },
     "speedboat": {
-     "zh": "快艇",
+     "zh": "快艇（speed 速度 + boat 船 的合成词）",
      "pos": "n.",
-     "ipa": "/ˈspidbˌoʊt/"
+     "ipa": "/ˈspiːdbəʊt/"
+    },
+    "steering wheel": {
+     "zh": "方向盘、舵轮（操纵船只或汽车方向的轮）",
+     "pos": "n.",
+     "ipa": "/ˈstɪərɪŋ wiːl/"
+    },
+    "came away": {
+     "zh": "脱落、脱开（come away 的过去式，指部件从整体上松脱）",
+     "pos": "v.",
+     "ipa": "/keɪm əˈweɪ/"
+    },
+    "as": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "hands": {
+     "zh": "手（hand 的复数，指两只手）",
+     "pos": "n.",
+     "ipa": "/hændz/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「当……时」。\n**词组**：swing... round「使……转过弯」；come away「脱落、脱开」；steering wheel「方向盘」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **water ski** () （由快艇牵引水橇）滑水"
+   "explanation": "**重点单词**：swing：摆动、使转向；steering wheel：方向盘；came away：脱落、脱开；round：转过来。\n**短语**：try to do sth.「试图做某事」；swing sth. round「使……转过来/掉头」；come away in one's hands「（东西）从手中脱落」。\n**语法**：as 引导时间状语从句「当……的时候」，从句动作 tried 与主句 came away 几乎同时发生；主句为一般过去时，叙述事故经过。\n**课文背景**：这是故事的开场：开快艇的人一打方向盘，整个方向盘竟然脱了手，为后文两人落水的意外埋下伏笔。\n**整句意思**：那人正想打方向盘让快艇掉头，谁知方向盘一下子就从他手里脱了出来。"
   },
   {
    "en": "He waved desperately to his companion, who had been water skiing for the last fifteen minutes.",
    "zh": "他绝望地向他的伙伴挥手，他的伙伴在过去的15分钟里一直在滑水。",
    "words": {
+    "waved": {
+     "zh": "挥手、挥动（wave 的过去式，此指挥手示意）",
+     "pos": "v.",
+     "ipa": "/weɪvd/"
+    },
     "desperately": {
-     "zh": "绝望地",
+     "zh": "绝望地、不顾一切地（形容情急之下拼命的样子）",
      "pos": "adv.",
-     "ipa": "/ˈdɛspɚətli/"
+     "ipa": "/ˈdespərətli/"
     },
     "companion": {
-     "zh": "同伙，伙伴",
+     "zh": "同伴、伙伴（一起出行的人）",
      "pos": "n.",
-     "ipa": "/kəmpˈænjən/"
+     "ipa": "/kəmˈpæniən/"
+    },
+    "who": {
+     "zh": "他、这个人（关系代词，引导定语从句修饰 companion）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "water skiing": {
+     "zh": "滑水（由快艇拖拽、脚踏滑水板的水上运动）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə ˈskiːɪŋ/"
+    },
+    "for": {
+     "zh": "达、有（表示持续的时间长度）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "fifteen": {
+     "zh": "十五（数词）",
+     "pos": "num.",
+     "ipa": "/ˌfɪfˈtiːn/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
     }
    },
-   "explanation": "**句型**：who 引导非限制性定语从句，修饰 companion，用逗号隔开。\n**语法**：had been water skiing 过去完成进行时，表示到过去某时为止一直进行的动作；for the last fifteen minutes「在之前的十五分钟里」，与完成时连用。\n**词组**：wave to sb.「向某人挥手」；water ski「滑水」。"
+   "explanation": "**重点单词**：desperately：绝望地、不顾一切地；companion：同伴；waved：挥手。\n**短语**：wave to sb.「向某人挥手」；water skiing「滑水（运动）」；for the last fifteen minutes「在最近的十五分钟里」。\n**语法**：who 引导非限制性定语从句，补充说明 companion 的情况；从句用过去完成进行时 had been water skiing，表示滑水动作从过去某时起一直持续进行着。\n**整句意思**：他拼命朝伙伴挥手求救，而伙伴在这之前的十五分钟里一直在滑水。"
   },
   {
    "en": "Both men had hardly had time to realize what was happening when they were thrown violently into the sea.",
    "zh": "他们两个还没来得及意识到究竟发生了什么事情，就被猛地抛入了海里。",
-   "words": {},
-   "explanation": "**句型**：hardly... when...「刚……就……」，主句用过去完成时，when 从句用一般过去时；what 引导宾语从句，作 realize 的宾语。\n**语法**：were thrown 一般过去时被动语态「被抛入」。\n**词组**：have time to do sth.「有时间做某事」。"
+   "words": {
+    "both": {
+     "zh": "两个都（指两个人同时）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "hardly": {
+     "zh": "几乎不、简直没有（此处指还没来得及）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "realize": {
+     "zh": "意识到、明白（认识到某种情况）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "happening": {
+     "zh": "发生（happen 的现在分词，was happening 指当时正在发生的事）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənɪŋ/"
+    },
+    "when": {
+     "zh": "就在这时（引导时间从句，与 hardly 呼应）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "thrown": {
+     "zh": "抛、扔（throw 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/θrəʊn/"
+    },
+    "violently": {
+     "zh": "猛烈地、剧烈地（形容用力极大）",
+     "pos": "adv.",
+     "ipa": "/ˈvaɪələntli/"
+    },
+    "sea": {
+     "zh": "海、大海",
+     "pos": "n.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：hardly：几乎不、来不及；realize：意识到；violently：猛烈地；thrown：抛、扔。\n**短语**：have time to do sth.「有时间做某事」；be thrown into「被抛入」；hardly ... when ...「还没来得及……就……」。\n**语法**：had hardly had 用过去完成时，强调两人「还来不及」；what was happening 是宾语从句，作 realize 的宾语；when 引导的从句用一般过去时被动语态 were thrown，写出入海动作的突然而猛烈。\n**整句意思**：两人还没弄明白发生了什么，就一下子被狠狠地甩进了海里。"
   },
   {
    "en": "The speedboat had struck a buoy, but it continued to move very quickly across the water.",
    "zh": "快艇撞上了一个浮标，但它仍在水面上快速行驶着。",
    "words": {
-    "speedboat": {
-     "zh": "快艇",
-     "pos": "n.",
-     "ipa": "/ˈspidbˌoʊt/"
+    "struck": {
+     "zh": "撞上、撞击（strike 的过去式）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
     },
     "buoy": {
-     "zh": "浮标",
+     "zh": "浮标（漂浮在水面、标示航道或障碍物的标志）",
      "pos": "n.",
-     "ipa": "/ˈbui/"
+     "ipa": "/bɔɪ/"
+    },
+    "but": {
+     "zh": "但是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "continued": {
+     "zh": "继续（continue 的过去式，指动作没有停止）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuːd/"
+    },
+    "move": {
+     "zh": "移动、行驶",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "across": {
+     "zh": "横过、穿过（从水面一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "water": {
+     "zh": "水、水面",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句，表转折；it 指代 the speedboat。\n**语法**：had struck 过去完成时，表示先于 continued 发生的动作。\n**词组**：continue to do sth.「继续做某事」；across the water「在水面上」。"
+   "explanation": "**重点单词**：struck：撞上（strike 的过去式）；buoy：浮标；continued：继续。\n**短语**：continue to do sth.「继续做某事」；across the water「在水面上横穿而过」。\n**语法**：had struck 用过去完成时，表示撞击发生在故事叙述的过去时刻之前；but 连接转折，强调快艇撞上浮标后并未停下来。\n**课文背景**：浮标是漂浮在水面上用于标示航道或危险区的标志物；快艇失控撞上浮标，正解释了上一句两人被抛入海里的原因。\n**整句意思**：原来快艇早就撞上了浮标，可它丝毫没有减速，仍在水面上飞快地往前冲。"
   },
   {
    "en": "Both men had just begun to swim towards the shore, when they noticed with dismay that the speedboat was moving in a circle.",
    "zh": "两个人刚开始向岸边游去，就突然惊愕地发现快艇正在转着圈行驶，它现在正以惊人的速度直冲他们驶来。",
    "words": {
-    "dismay": {
-     "zh": "沮丧",
-     "pos": "n.",
-     "ipa": "/dɪsmˈeɪ/"
+    "begun": {
+     "zh": "开始（begin 的过去分词，had begun 为过去完成时）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
     },
-    "speedboat": {
-     "zh": "快艇",
+    "towards": {
+     "zh": "朝、向（表示运动方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "shore": {
+     "zh": "岸、海岸（与水域相对的陆地边缘）",
      "pos": "n.",
-     "ipa": "/ˈspidbˌoʊt/"
+     "ipa": "/ʃɔː/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（发现某种情况）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "dismay": {
+     "zh": "惊愕、沮丧（又惊又慌的心情）",
+     "pos": "n.",
+     "ipa": "/dɪsˈmeɪ/"
+    },
+    "with dismay": {
+     "zh": "惊愕地、心慌意乱地（介词短语作状语）",
+     "pos": "phr.",
+     "ipa": "/wɪð dɪsˈmeɪ/"
+    },
+    "moving": {
+     "zh": "移动、行驶（move 的现在分词，was moving 表当时正进行）",
+     "pos": "v.",
+     "ipa": "/ˈmuːvɪŋ/"
+    },
+    "circle": {
+     "zh": "圆圈（in a circle 指转着圈）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːkl/"
     }
    },
-   "explanation": "**句型**：had just done... when...「刚刚……就……」；that 引导宾语从句，作 noticed 的宾语。\n**语法**：was moving 过去进行时，表示当时正在进行的动作。\n**词组**：with dismay「惊愕地、沮丧地」；in a circle「转着圈」。"
+   "explanation": "**重点单词**：noticed：注意到、察觉；dismay：惊愕、慌乱；shore：岸；circle：圆圈。\n**短语**：begin to do sth.「开始做某事」；with dismay「惊愕地」；move in a circle「转着圈行驶」；swim towards the shore「朝岸边游」。\n**语法**：had just begun 用过去完成时表示「刚刚才……」；that the speedboat was moving in a circle 是宾语从句，作 noticed 的宾语，用过去进行时描写当时正在发生的动作；with dismay 为介词短语作状语，刻画人物的惊慌情绪。\n**整句意思**：两人刚开始朝岸边游，就惊慌地发现快艇竟然在原地打转。"
   },
   {
    "en": "It now came straight towards them at tremendous speed.",
    "zh": "它现在正以惊人的速度直冲他们驶来。",
    "words": {
+    "came": {
+     "zh": "来、驶来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "now": {
+     "zh": "现在、此时（指故事推进到的这一刻）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "straight": {
+     "zh": "径直地、笔直地（方向不偏不斜）",
+     "pos": "adv.",
+     "ipa": "/streɪt/"
+    },
+    "towards": {
+     "zh": "朝、向着（表示运动方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "them": {
+     "zh": "他们（they 的宾格，指那两个人）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "at": {
+     "zh": "以、按（表示速度、速率）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
     "tremendous": {
-     "zh": "巨大的",
+     "zh": "惊人的、极大的（形容速度快得吓人）",
      "pos": "adj.",
-     "ipa": "/tɹəmˈɛndəs/"
+     "ipa": "/trəˈmendəs/"
+    },
+    "speed": {
+     "zh": "速度",
+     "pos": "n.",
+     "ipa": "/spiːd/"
     }
    },
-   "explanation": "**句型**：it 指代 the speedboat；straight 作副词修饰 came「径直地」。\n**语法**：came 为一般过去时。\n**词组**：come towards...「朝……驶来」；at tremendous speed「以惊人的速度」，at + speed 表速度。"
+   "explanation": "**重点单词**：straight：径直地；tremendous：惊人的、巨大的；speed：速度。\n**短语**：at tremendous speed「以惊人的速度」；come straight towards「径直朝……冲来」。\n**语法**：at tremendous speed 是介词短语作方式状语；now 与一般过去时 came 连用，表示故事推进到此刻发生的动作；straight 修饰 came towards，强调方向笔直、来势凶猛。\n**整句意思**：就在这时，快艇以飞快的速度径直朝他们俩冲了过来。"
   },
   {
    "en": "In less than a minute, it roared past them only a few feet away.",
    "zh": "不到1分钟的工夫，它从离他们只有几英尺远的地方呼啸着驶了过去。",
-   "words": {},
-   "explanation": "**句型**：In less than a minute 时间状语提前；only a few feet away 作状语，表距离。\n**词组**：in less than a minute「不到一分钟」；roar past「呼啸着驶过」；a few feet away「几英尺远」。"
+   "words": {
+    "less than": {
+     "zh": "不到、少于（表示数量或时间未达到某个数目）",
+     "pos": "phr.",
+     "ipa": "/les ðæn/"
+    },
+    "minute": {
+     "zh": "分钟（时间单位，六十秒为一分钟）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪt/"
+    },
+    "roared": {
+     "zh": "呼啸、轰鸣着疾驰（roar 的过去式，指引擎发出巨响飞快驶过）",
+     "pos": "v.",
+     "ipa": "/rɔːd/"
+    },
+    "past": {
+     "zh": "从……旁边经过（介词，表示从近旁驶过）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "only": {
+     "zh": "仅仅、只有（强调距离非常近）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位，约30厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "away": {
+     "zh": "相距、离……远（副词，表示距离的远近）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：roared：呼啸而过；less than：不到；feet：英尺；away：相距。\n**短语**：roared past = 呼啸着从……驶过；a few feet away = 几英尺远的地方；less than a minute = 不到一分钟。\n**语法**：roared 是 roar 的过去式，此处指快艇引擎轰鸣着飞速驶过。only a few feet away 是副词短语作状语，强调距离极近，突出惊险气氛。\n**整句意思**：还没到一分钟，快艇就轰鸣着从离他们只有几英尺的地方飞驰过去了。"
   },
   {
    "en": "After it had passed, they swam on as quickly as they could because they knew that the boat would soon return.",
    "zh": "快艇过去之后，他们以最快的速度向前游去，因为他们知道快艇马上就要转回来。",
-   "words": {},
-   "explanation": "**句型**：After 引导时间状语从句；because 引导原因状语从句；that 引导宾语从句，作 knew 的宾语。\n**语法**：had passed 过去完成时，先于 swam 发生；would return 过去将来时，因主句 knew 为过去时。\n**词组**：as quickly as they could「尽可能快地」；swim on「继续向前游」，on 表继续。"
+   "words": {
+    "after": {
+     "zh": "在……之后（表示时间先后顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "passed": {
+     "zh": "经过、驶过（pass 的过去式，指快艇从身边开过去）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "swam": {
+     "zh": "游泳、游动（swim 的过去式，此指拼命向前游）",
+     "pos": "v.",
+     "ipa": "/swæm/"
+    },
+    "as quickly as they could": {
+     "zh": "尽可能快地（as...as one can 结构，表示尽最大努力）",
+     "pos": "phr.",
+     "ipa": "/æz ˈkwɪkli æz ðə kʊd/"
+    },
+    "knew": {
+     "zh": "知道、明白（know 的过去式，表示心里清楚）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "soon": {
+     "zh": "很快、不久（表示时间间隔很短）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "return": {
+     "zh": "返回、折回（指快艇转回来）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːn/"
+    }
+   },
+   "explanation": "**短语**：as quickly as they could = 尽可能快地；swam on = 继续向前游；soon return = 很快折返。\n**语法**：had passed 用过去完成时，表示\"驶过\"发生在\"游走\"之前。because 引导原因状语从句；that the boat would soon return 是 knew 的宾语从句，主句是过去时，从句用 would 表示\"过去将来\"，即站在过去看将要发生的事。\n**整句意思**：快艇一开过去，他们就拼了命地往前游，因为他们心里清楚快艇很快就会掉头回来。"
   },
   {
    "en": "They had just had enough time to swim out of danger when the boat again completed a circle.",
    "zh": "他们刚刚来得及游出危险区，快艇就又转完了一圈。",
-   "words": {},
-   "explanation": "**句型**：had just done... when...「刚刚来得及……就……」，主句过去完成时 + when 从句一般过去时。\n**词组**：enough time to do sth.「足够的时间做某事」；out of danger「脱离危险」；complete a circle「转完一圈」。"
+   "words": {
+    "enough": {
+     "zh": "足够的（修饰名词时放在名词前面，如 enough time）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "danger": {
+     "zh": "危险（此指会被快艇撞到或卷入的危险区域）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə(r)/"
+    },
+    "again": {
+     "zh": "又、再次（表示同样的事情又一次发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "completed": {
+     "zh": "完成、走完（complete 的过去式，指转完一整圈）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "circle": {
+     "zh": "圆圈、环行一圈（指快艇绕行的整圈路线）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːkl/"
+    },
+    "when": {
+     "zh": "就在这时（此处不译\"当……时\"，而表示\"这时突然\"）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    }
+   },
+   "explanation": "**重点单词**：enough：足够的；danger：危险；completed：完成；circle：一圈。\n**短语**：swim out of danger = 游出危险区；complete a circle = 转完一圈；have enough time to do = 有足够的时间做某事。\n**语法**：had had 是过去完成时，表示\"来得及游开\"发生在快艇转圈之前。这里 when 不表示\"当……的时候\"，而是\"就在这时\"，常和过去完成时搭配，突出两件事一前一后紧接着发生：had just done sth when... = 刚做完……这时……。\n**整句意思**：他们刚好抢在危险之前游开了，快艇紧接着就又转完了一圈。"
   },
   {
    "en": "On this occasion, however, it had slowed down considerably.",
    "zh": "然而这一次它的速度慢多了。",
-   "words": {},
-   "explanation": "**句型**：however 为插入语，表转折「然而」；it 指代 the speedboat。\n**语法**：had slowed down 过去完成时。\n**词组**：on this occasion「这一次」；slow down「减速」；considerably「相当地」。"
+   "words": {
+    "occasion": {
+     "zh": "场合、时机（on this occasion 意为\"在这这一次\"）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
+    },
+    "however": {
+     "zh": "然而、不过（表示转折，插在句中时前后用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "slowed down": {
+     "zh": "减速、放慢（slow down 的过去完成时，指速度明显变慢）",
+     "pos": "phr.",
+     "ipa": "/sləʊd daʊn/"
+    },
+    "considerably": {
+     "zh": "相当地、大幅地（表示程度或数量上差别很大）",
+     "pos": "adv.",
+     "ipa": "/kənˈsɪdərəbli/"
+    }
+   },
+   "explanation": "**重点单词**：occasion：场合；however：然而；considerably：相当大地。\n**短语**：on this occasion = 在这一次；slow down = 减慢速度。\n**语法**：had slowed down 是过去完成时，表示减速发生在前文叙述的动作之前。however 表转折，放在句中时须用两个逗号与句子隔开，相当于 but，但更书面。\n**整句意思**：不过这一次，快艇的速度已经慢下来很多了。"
   },
   {
    "en": "The petrol had nearly all been used up.",
    "zh": "汽油几乎已经用光。",
    "words": {
     "petrol": {
-     "zh": "汽油",
+     "zh": "汽油（英式英语的说法，美式英语多用 gas）",
      "pos": "n.",
-     "ipa": "/ˈpɛtɹoʊl/"
+     "ipa": "/ˈpetrəl/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（表示非常接近某种程度）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "used up": {
+     "zh": "用光、耗尽（use up 的被动形式，表示一点不剩）",
+     "pos": "phr.",
+     "ipa": "/juːzd ʌp/"
     }
    },
-   "explanation": "**语法**：had been used up 过去完成时被动语态「汽油被用光」；nearly all 作主语 The petrol 的同位语。\n**词组**：use up「用光、用完」，被动形式 be used up。"
+   "explanation": "**重点单词**：petrol：汽油；nearly：几乎；used up：用光。\n**短语**：use up = 用完、耗尽；nearly all = 几乎全部。\n**语法**：had been used up 是过去完成时的被动语态（had + been + 过去分词），表示\"汽油被用光\"发生在过去某一时刻之前；汽油是被（快艇）用掉的，谁用的不重要，所以用被动语态。\n**整句意思**：汽油这会儿差不多已经被耗光了。"
   },
   {
    "en": "Before long, the noise dropped completely and the boat began to drift gently across the water.",
    "zh": "没过多久，噪音便彻底消失，快艇开始在水面上慢悠悠地漂流。",
    "words": {
-    "drift": {
-     "zh": "漂动，漂流",
+    "before long": {
+     "zh": "不久、没过多久（指时间很快过去，常用在句首）",
+     "pos": "phr.",
+     "ipa": "/bɪˈfɔː lɒŋ/"
+    },
+    "noise": {
+     "zh": "噪音、响声（指快艇引擎发出的声音）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
+    },
+    "dropped": {
+     "zh": "下降、消失（drop 的过去式，此指声音减弱直至消失）",
      "pos": "v.",
-     "ipa": "/ˈdɹɪft/"
+     "ipa": "/drɒpt/"
+    },
+    "completely": {
+     "zh": "完全地、彻底地（表示一点不剩）",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do 表示开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "drift": {
+     "zh": "漂流、漂移（指失去动力后随水缓慢移动）",
+     "pos": "v.",
+     "ipa": "/drɪft/"
     },
     "gently": {
-     "zh": "缓慢地，轻轻地",
+     "zh": "轻轻地、慢悠悠地（表示动作轻缓柔和）",
      "pos": "adv.",
-     "ipa": "/ˈdʒɛntli/"
+     "ipa": "/ˈdʒentli/"
+    },
+    "across": {
+     "zh": "横过、穿过（表示在物体表面上从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：dropped、began 均为一般过去时；drop 此处意为「（声音）减弱、消失」。\n**词组**：before long「不久、没过多久」；begin to do sth.「开始做某事」；drift gently「慢悠悠地漂流」。"
+   "explanation": "**重点单词**：dropped：消失；completely：彻底地；drift：漂流；gently：慢悠悠地。\n**短语**：before long = 不久之后；begin to do = 开始做某事；drift across the water = 在水面上漂流。\n**语法**：dropped 和 began 是并列谓语，都用一般过去时按先后顺序叙述事件。began to drift 中 to drift 是不定式作宾语；对比前文的过去完成时，此处用一般过去时表示事件仍在连续发生。\n**整句意思**：没多久，引擎声就完全停了，快艇开始在水面上轻轻悠悠地漂来漂去。"
   }
  ]
 }

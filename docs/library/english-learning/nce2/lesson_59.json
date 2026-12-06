@@ -5,136 +5,488 @@
    "en": "Our dog, Rex, used to sit outside our front gate and bark.",
    "zh": "我家的狗雷克斯，过去常坐在大门外面叫。",
    "words": {
+    "dog": {
+     "zh": "狗（家养宠物犬，本课主角 Rex 就是一条狗）",
+     "pos": "n.",
+     "ipa": "/dɒɡ/"
+    },
+    "Rex": {
+     "zh": "雷克斯（狗的名字，源自拉丁语，意为「王」）",
+     "pos": "n.",
+     "ipa": "/reks/"
+    },
+    "used to": {
+     "zh": "过去常常（表示过去的习惯，暗含现在已不再如此）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tu/"
+    },
+    "outside": {
+     "zh": "在……外面（此处为介词，指大门外）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "front": {
+     "zh": "前面的、正面的（front gate 即临街的院门）",
+     "pos": "adj.",
+     "ipa": "/frʌnt/"
+    },
+    "gate": {
+     "zh": "大门、院门（花园院子的门，与房门 door 不同）",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
+    },
     "bark": {
-     "zh": "狗叫",
+     "zh": "吠叫、汪汪叫（专指狗的叫声）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹk/"
+     "ipa": "/bɑːk/"
     }
    },
-   "explanation": "**语法**：used to do「过去常常做某事」（现在不再如此）；Rex 为同位语，补充说明 Our dog。\n**词组**：and 连接 sit 与 bark 两个并列谓语；outside our front gate「在我们家前门外」。"
+   "explanation": "**重点单词**：used to：过去常常；gate：院门；bark：（狗）吠叫；outside：在……外面。\n**短语**：used to do sth = 过去常做某事；front gate = 前院大门。\n**语法**：used to + 动词原形表示过去的习惯动作，隐含「现在不这样了」；outside 在此是介词，outside our front gate = 在我们大门外；and 连接 sit 和 bark 两个并列动作，都由 used to 支配。\n**课文背景**：Rex 是本文作者家的一条狗，整篇课文讲这条聪明的狗学会自己按门闩开院门的趣事。\n**整句意思**：我家那条叫雷克斯的狗，以前老是蹲在大门口外头汪汪叫。"
   },
   {
    "en": "Every time he wanted to come into the garden he would bark until someone opened the gate.",
    "zh": "每当它想到花园里来时，便汪汪叫个不停，直到有人把门打开。",
    "words": {
-    "bark": {
-     "zh": "狗叫",
+    "every time": {
+     "zh": "每当、每次（引导时间状语从句，相当于 whenever）",
+     "pos": "conj.",
+     "ipa": "/ˈevri taɪm/"
+    },
+    "wanted": {
+     "zh": "想要（want 的过去式，后接不定式表示想做某事）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹk/"
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "come into": {
+     "zh": "进入、走进（指从门外进到花园里来）",
+     "pos": "phr.",
+     "ipa": "/kʌm ˈɪntuː/"
+    },
+    "garden": {
+     "zh": "花园、园子（住宅周围种花植草的场地）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "would": {
+     "zh": "总会、老是（表示过去反复发生的习惯动作）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "bark": {
+     "zh": "吠叫、汪汪叫（此处指叫个不停）",
+     "pos": "v.",
+     "ipa": "/bɑːk/"
+    },
+    "until": {
+     "zh": "直到……为止（动作一直持续到某时才停）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "someone": {
+     "zh": "某人、有人（不确定是谁）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "opened": {
+     "zh": "打开（open 的过去式，指打开院门）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
     }
    },
-   "explanation": "**句型**：every time 引导时间状语从句「每当……」，相当于连词；until 引导时间状语从句「直到……」。\n**语法**：would bark 表示过去的习惯性动作。\n**词组**：come into「进入」。"
+   "explanation": "**重点单词**：would：总会（过去的习惯）；until：直到……为止；someone：有人；garden：花园。\n**短语**：every time = 每当……的时候；come into = 走进、进入。\n**语法**：every time 引导时间状语从句；主句中 would 表示过去反复发生的动作，与第一句的 used to 相呼应；until 引导时间从句 someone opened the gate，说明「叫」这一动作一直持续到有人开门为止；主从句均用一般过去时。\n**整句意思**：每当它想进到花园里来，就一直汪汪叫个不停，直到有人来开门才罢休。"
   },
   {
    "en": "As the neighbours complained of the noise, my husband spent weeks training him to press his paw on the latch to let himself in.",
    "zh": "由于邻居们对狗叫很有意见，所以我丈夫花了几个星期的时间训练它用脚爪按住门闩把自己放进来。",
    "words": {
-    "press": {
-     "zh": "按，压",
+    "neighbours": {
+     "zh": "邻居（neighbour 的英式拼写复数，指住在附近的人）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbəz/"
+    },
+    "complained": {
+     "zh": "抱怨、发牢骚（complain 的过去式，表示不满）",
      "pos": "v.",
-     "ipa": "/ˈpɹɛs/"
+     "ipa": "/kəmˈpleɪnd/"
+    },
+    "noise": {
+     "zh": "噪音、喧闹声（此指狗叫声吵扰了大家）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
+    },
+    "husband": {
+     "zh": "丈夫（本文作者以第一人称叙事，即「我先生」）",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
+    "spent": {
+     "zh": "花费（spend 的过去式，常后接一段时间再加动名词，表示花时间做某事）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
+    "training": {
+     "zh": "训练、调教（train 的动名词形式，接在 spent weeks 之后）",
+     "pos": "v.",
+     "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "press": {
+     "zh": "按、压（指用爪子压下门闩）",
+     "pos": "v.",
+     "ipa": "/pres/"
     },
     "paw": {
-     "zh": "脚爪",
+     "zh": "爪子（猫、狗等动物的脚爪）",
      "pos": "n.",
-     "ipa": "/ˈpɔ/"
+     "ipa": "/pɔː/"
     },
     "latch": {
-     "zh": "门闩",
+     "zh": "门闩、插销（一压就能打开门的装置）",
      "pos": "n.",
-     "ipa": "/ˈlætʃ/"
+     "ipa": "/lætʃ/"
     }
    },
-   "explanation": "**句型**：As 引导原因状语从句「由于」；spend + 时间 + doing sth.「花时间做某事」；to let himself in 为不定式作目的状语。\n**词组**：complain of / about sth.「抱怨某事」；train sb. to do sth.「训练某人做某事」；let oneself in「自己进去」。"
+   "explanation": "**重点单词**：complained：抱怨；spent：花费（时间）；paw：爪子；latch：门闩。\n**短语**：complain of = 抱怨、对……有意见；spend + 时间 + doing sth = 花时间做某事；press...on... = 把……按在……上；let sb in = 让某人进来。\n**语法**：As 引导原因状语从句，说明训练狗的缘由；spent 后接 weeks training him（动名词短语）表示「花了几个星期训练它」；train him to press... 中不定式作宾语补足语，句末的 to let himself in 表目的，himself 是反身代词，强调「它自己放自己进来」。\n**整句意思**：因为邻居们嫌狗叫太吵，我丈夫花了好几个星期教它用爪子按门闩，好让它自己开门进来。"
   },
   {
    "en": "Rex soon became an expert at opening the gate.",
    "zh": "雷克斯很快成了开门的专家。",
    "words": {
+    "soon": {
+     "zh": "很快、不久（表示时间间隔短）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "became": {
+     "zh": "变成、成为（become 的过去式，指身份或状态的变化）",
+     "pos": "v.",
+     "ipa": "/bɪˈkeɪm/"
+    },
     "expert": {
-     "zh": "专家",
+     "zh": "行家、能手（此处指狗开门技术娴熟，带幽默夸张意味）",
      "pos": "n.",
-     "ipa": "/ˈɛkspɚt/"
+     "ipa": "/ˈekspɜːt/"
+    },
+    "opening": {
+     "zh": "打开（open 的动名词形式，介词 at 后必须用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənɪŋ/"
+    },
+    "gate": {
+     "zh": "大门、院门",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
     }
    },
-   "explanation": "**词组**：an expert at (doing) sth.「（做）某事的能手」，at 后接名词或动名词。"
+   "explanation": "**重点单词**：soon：很快；became：成为；expert：行家、能手。\n**短语**：become an expert at (doing) sth = 成为做某事的行家。\n**语法**：become 是系动词，an expert 作表语，表示主语身份的变化；介词 at 后接动名词短语 opening the gate 作宾语，故 open 用 -ing 形式。\n**整句意思**：没过多久，雷克斯开门的手艺就练熟了，成了个中好手。"
   },
   {
    "en": "However, when I was going out shopping last week, I noticed him in the garden near the gate.",
    "zh": "然而上星期我正要出去买东西时，发现它正呆在花园里边靠门的地方。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，过去进行时 was going out 表示当时正在进行的动作。\n**词组**：go shopping「去购物」，go + doing 表示去做某事；however「然而」。"
+   "words": {
+    "however": {
+     "zh": "然而、不过（表示转折，常放句首并用逗号与后文隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "going out": {
+     "zh": "出去、外出（go out 的现在分词，指正要出门）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊɪŋ ˈaʊt/"
+    },
+    "shopping": {
+     "zh": "购物、买东西（与 go out 构成固定搭配）",
+     "pos": "n.",
+     "ipa": "/ˈʃɒpɪŋ/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（notice 的过去式，指无意间看见）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "him": {
+     "zh": "他、它（宾格，此处指狗 Rex；英语里常用人称代词指代亲近的动物）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "near": {
+     "zh": "在……附近、靠近（介词，说明狗所处的位置离门很近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "gate": {
+     "zh": "大门、院门",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；noticed：注意到；shopping：购物；near：靠近。\n**短语**：go out shopping = 外出购物；near the gate = 靠近大门。\n**语法**：when 引导时间状语从句，从句用过去进行时 was going out，描绘「正要出门」这一进行中的场景；主句谓语 noticed 是瞬间动作，用一般过去时；noticed him in the garden near the gate 中 in the garden 和 near the gate 均为地点状语，层层限定狗的位置。\n**整句意思**：可是上礼拜我正要出门买东西的时候，一眼瞧见它就待在花园里挨着大门的地方。"
   },
   {
    "en": "This time he was barking so that someone would let him out!",
    "zh": "这次它叫着让人把它放出去！",
    "words": {
     "barking": {
-     "zh": "狗叫",
+     "zh": "吠叫、汪汪叫（bark 的现在分词，was barking 表示正在叫）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹk/"
+     "ipa": "/ˈbɑːkɪŋ/"
+    },
+    "so that": {
+     "zh": "以便、为的是（引导目的状语从句，说明叫的目的）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "someone": {
+     "zh": "某人、随便哪个人",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "would": {
+     "zh": "会、好让（表示期待将会发生的结果）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "let out": {
+     "zh": "放出去、放出来（与 let in「放进来」正好相对）",
+     "pos": "phr.",
+     "ipa": "/let aʊt/"
     }
    },
-   "explanation": "**句型**：so that 引导目的状语从句「以便、为了」，从句中常用 would。\n**词组**：let sb. out「放某人出去」，反义 let sb. in「放某人进来」。"
+   "explanation": "**重点单词**：barking：正在吠叫；so that：为的是；let out：放出去。\n**短语**：so that 引导目的状语从句；let sb out = 把某人放出去，与上文的 let himself in「它自己进来」形成鲜明对照。\n**语法**：was barking 是过去进行时，表示当时那一刻正在叫；so that 从句中用 would，说明狗叫是为了让对方做出「放它出去」这个动作，即过去将来的一种期待。\n**课文背景**：雷克斯已学会按门闩自己进花园，这次它却在园里叫着求人放它出去——先前是「叫着要进来」，如今反过来「叫着要出去」，狗把人指挥得团团转，幽默感正在于此。\n**整句意思**：这一回它汪汪叫，是想让哪位好心人把它给放出去呢！"
   },
   {
    "en": "Since then, he has developed another bad habit.",
    "zh": "从那以后，它养成了另外一种坏习惯。",
    "words": {
+    "since": {
+     "zh": "自从、从……以后（与完成时连用，表起点）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "then": {
+     "zh": "那时、然后（指前面提到的那次之后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "developed": {
-     "zh": "养成",
+     "zh": "养成、形成（develop 的过去分词，此指逐渐养成习惯）",
      "pos": "v.",
-     "ipa": "/dɪvˈɛləp/"
+     "ipa": "/dɪˈveləpt/"
+    },
+    "another": {
+     "zh": "另一个、再一个（在原有基础上又多出一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "bad": {
+     "zh": "坏的、不好的",
+     "pos": "adj.",
+     "ipa": "/bæd/"
     },
     "habit": {
-     "zh": "习惯",
+     "zh": "习惯（经常重复做的行为）",
      "pos": "n.",
-     "ipa": "/ˈhæbət/"
+     "ipa": "/ˈhæbɪt/"
     }
    },
-   "explanation": "**语法**：since then「从那时起」，句子用现在完成时。\n**词组**：develop a habit「养成习惯」。"
+   "explanation": "**重点单词**：since：自从；developed：养成；habit：习惯；another：又一种。\n**短语**：since then = 从那以后；develop a habit = 养成习惯；another bad habit = 又一种坏习惯。\n**语法**：has developed 是现在完成时（has + 过去分词），表示过去发生的事对现在产生了影响；since then 指明时间起点，常与完成时搭配使用。\n**整句意思**：打那以后，它又多养成了一个坏毛病。"
   },
   {
    "en": "As soon as he opens the gate from the outside, he comes into the garden and waits until the gate shuts.",
    "zh": "它从外面把门一打开，就走进花园，等着门自动关上。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」；and 连接 comes 与 waits 两个并列谓语；until 引导时间状语从句。全句用一般现在时叙述习惯。\n**词组**：from the outside「从外面」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（前一件事刚发生，后一件事紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "opens": {
+     "zh": "打开（open 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənz/"
+    },
+    "gate": {
+     "zh": "大门、栅栏门（指花园院子的门）",
+     "pos": "n.",
+     "ipa": "/ɡeɪt/"
+    },
+    "from the outside": {
+     "zh": "从外面（指从门的外侧）",
+     "pos": "phr.",
+     "ipa": "/frɒm ði ˈaʊtsaɪd/"
+    },
+    "comes into": {
+     "zh": "走进、进入（come into 指从外面进入某处）",
+     "pos": "phr.",
+     "ipa": "/kʌmz ˈɪntuː/"
+    },
+    "garden": {
+     "zh": "花园、院子",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "waits": {
+     "zh": "等待、等候（wait 的第三人称单数，表持续等待）",
+     "pos": "v.",
+     "ipa": "/weɪts/"
+    },
+    "until": {
+     "zh": "直到……为止（引出动作持续的终点）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "shuts": {
+     "zh": "关上（shut 的第三人称单数，此指门自动合上）",
+     "pos": "v.",
+     "ipa": "/ʃʌts/"
+    }
+   },
+   "explanation": "**重点单词**：gate：栅栏门；shuts：关上；until：直到……为止。\n**短语**：as soon as = 一……就……；from the outside = 从外面；wait until... = 一直等到……。\n**语法**：as soon as 引导时间状语从句，表示动作紧接着发生；主句动词 waits 是延续性动作，until 引出持续到门关上为止。opens/comes/waits/shuts 均为主语 he 后的第三人称单数一般现在时形式。\n**整句意思**：它只要从外面一推开门进来，就待在花园里等着，直到门自己关上。"
   },
   {
    "en": "Then he sits and barks until someone lets him out.",
    "zh": "这之后他就坐下汪汪叫起来，直到有人来把它放出去。",
    "words": {
-    "barks": {
-     "zh": "狗叫",
+    "then": {
+     "zh": "然后、接着（表动作先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "sits": {
+     "zh": "坐下、坐着（sit 的第三人称单数）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹk/"
+     "ipa": "/sɪts/"
+    },
+    "barks": {
+     "zh": "吠叫、汪汪叫（bark 的第三人称单数，专指狗叫）",
+     "pos": "v.",
+     "ipa": "/bɑːks/"
+    },
+    "until": {
+     "zh": "直到……为止",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "someone": {
+     "zh": "某人、有人（不确定指谁）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "lets": {
+     "zh": "让、放（let 的第三人称单数，指允许出去）",
+     "pos": "v.",
+     "ipa": "/lets/"
+    },
+    "him": {
+     "zh": "他（宾格，此处指狗）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "out": {
+     "zh": "出去、向外（副词，跟在动词后表方向）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
     }
    },
-   "explanation": "**句型**：and 连接 sits 与 barks 两个并列谓语；until 引导时间状语从句。\n**词组**：let sb. out「放某人出去」。"
+   "explanation": "**重点单词**：barks：汪汪叫；until：直到；lets：让、放。\n**短语**：let sb. out = 把某人/某物放出去；sit and bark = 坐着叫唤。\n**语法**：until 引导时间状语从句，前面主句的 sits and barks 是持续性动作，表示“一直叫，直到有人放它出去才停”。lets him out 是 let + 宾语 + 副词小品词的结构，表示“放它出去”。\n**整句意思**：然后它就坐在那儿不停地叫唤，非得有人把它放出来才肯罢休。"
   },
   {
    "en": "After this he immediately lets himself in and begins barking again.",
    "zh": "出去之后，它又马上把自己放进来，接着再开始叫。",
    "words": {
-    "barking": {
-     "zh": "狗叫",
+    "after": {
+     "zh": "在……之后",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "immediately": {
+     "zh": "立刻、马上（毫不耽搁地）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "lets": {
+     "zh": "让、使（let 的第三人称单数）",
      "pos": "v.",
-     "ipa": "/ˈbɑɹk/"
+     "ipa": "/lets/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，此处指狗自己）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "in": {
+     "zh": "进入、进来（副词，跟在动词后表方向）",
+     "pos": "adv.",
+     "ipa": "/ɪn/"
+    },
+    "begins": {
+     "zh": "开始（begin 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪnz/"
+    },
+    "barking": {
+     "zh": "吠叫（bark 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ˈbɑːkɪŋ/"
+    },
+    "again": {
+     "zh": "再、又（动作重复发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语。\n**词组**：let oneself in「自己进去」；begin doing sth.「开始做某事」。"
+   "explanation": "**重点单词**：immediately：立刻、马上；himself：它自己；begins：开始。\n**短语**：after this = 在这之后；let oneself in = 让自己进来、自行进入；begin doing sth. = 开始做某事。\n**语法**：himself 是反身代词，作 lets 的宾语，表示狗“自己把自己放进来”；begins barking 中 begin 后接动名词作宾语，也可说 begin to bark，意思相同。\n**整句意思**：被放出去以后，它马上又自己开门钻回屋里，接着又汪汪叫起来。"
   },
   {
    "en": "Yesterday my husband removed the gate and Rex got so annoyed we have not seen him since.",
    "zh": "昨天，我丈夫把门卸了下来，雷克斯很生气，此后我们便再也没有见到它。",
    "words": {
+    "yesterday": {
+     "zh": "昨天",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "husband": {
+     "zh": "丈夫",
+     "pos": "n.",
+     "ipa": "/ˈhʌzbənd/"
+    },
     "removed": {
-     "zh": "拆掉，取下",
+     "zh": "移走、拆除（remove 的过去式，此指把门卸下来）",
      "pos": "v.",
-     "ipa": "/ɹimˈuv/"
+     "ipa": "/rɪˈmuːvd/"
+    },
+    "Rex": {
+     "zh": "雷克斯（狗的名字，拉丁语中意为“国王”，英语常见宠物名）",
+     "pos": "n.",
+     "ipa": "/reks/"
+    },
+    "got": {
+     "zh": "变得（get 的过去式，get + 形容词表状态变化）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "annoyed": {
+     "zh": "恼火的、生气的（因被打扰而不高兴）",
+     "pos": "adj.",
+     "ipa": "/əˈnɔɪd/"
+    },
+    "so": {
+     "zh": "如此、这么（so...that 结构，表程度以致产生某结果）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "seen": {
+     "zh": "看见（see 的过去分词，用于完成时）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "since": {
+     "zh": "从那以后、此后（句尾副词，与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/sɪns/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；so annoyed 后省略 that，so... that...「如此……以至于……」。\n**词组**：get annoyed「变得恼火」；remove「拆除、移走」；since 作副词「从那以后」，与现在完成时连用。"
+   "explanation": "**重点单词**：removed：拆掉、卸下；annoyed：生气的、恼火的；seen：看见（see 的过去分词）。\n**短语**：get annoyed = 变得恼火；so...that = 如此……以至于；not...since = 从那以后就再没……。\n**语法**：removed 用一般过去时叙述昨天发生的事；got so annoyed 中 get + 形容词表示状态变化。so annoyed (that) we have not seen him since 是 so...that 引导的结果状语从句，that 被省略；从句用现在完成时 have not seen，表示从昨天起一直延续到现在的结果，句尾 since 是副词，意为“从那以后”。\n**课文背景**：Rex（雷克斯）是本课那条聪明狗的名字，Rex 在拉丁语中意为“国王”，是英语里很常见的宠物名。\n**整句意思**：昨天我丈夫把那扇门给拆了，雷克斯气得不轻，打那以后我们就再没见过它的影儿。"
   }
  ]
 }

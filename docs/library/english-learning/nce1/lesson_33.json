@@ -5,177 +5,373 @@
    "en": "It is a fine day today.",
    "zh": "今天天气好。",
    "words": {
+    "it": {
+     "zh": "它（此处不指具体东西，用来谈论天气）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（不定冠词）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "fine": {
+     "zh": "晴朗的、好的（此指天气好）",
+     "pos": "adj.",
+     "ipa": "/faɪn/"
+    },
     "day": {
-     "zh": "日子",
+     "zh": "天、日子",
      "pos": "n.",
-     "ipa": "/ˈdeɪ/"
+     "ipa": "/deɪ/"
+    },
+    "today": {
+     "zh": "今天（时间副词）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
     }
    },
-   "explanation": "**句型**：主系表结构，it 指天气；today 为时间状语，置于句末。\n**词组**：a fine day「晴朗的好天气」。"
+   "explanation": "**重点单词**：fine：晴朗的、好的；day：天；today：今天。\n**语法**：英语谈天气的固定句型 \"It is + 形容词\"，it 不翻译成\"它\"，而是泛指天气。today 作时间副词放在句末。\n**整句意思**：今天天气真不错。"
   },
   {
    "en": "There are some clouds in the sky,",
    "zh": "天空中飘着几朵云。",
    "words": {
+    "there": {
+     "zh": "（与 be 动词连用表示\"有\"，there be 句型的引导词，本身不译）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "是（be 的复数现在式）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "一些、几朵（用于肯定句，表示不确定的数量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "clouds": {
-     "zh": "云",
+     "zh": "云、云朵（cloud 的复数）",
      "pos": "n.",
-     "ipa": "/ˈklaʊd/"
+     "ipa": "/klaʊdz/"
+    },
+    "in": {
+     "zh": "在……里（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     },
     "sky": {
      "zh": "天空",
      "pos": "n.",
-     "ipa": "/ˈskaɪ/"
+     "ipa": "/skaɪ/"
     }
    },
-   "explanation": "**句型**：there be 句型，主语 some clouds 为复数，be 用 are。\n**词组**：in the sky「在天空中」；句末逗号提示与下句 but 连成一句。"
+   "explanation": "**重点单词**：clouds：云；sky：天空；some：一些。\n**语法**：there be 句型 \"There are + 复数名词\" 表示\"某处有某物\"，句子的真正主语是 clouds，be 动词用 are 与复数主语一致。in the sky 表示\"在天空中\"。\n**整句意思**：天上飘着几朵云。"
   },
   {
    "en": "but the sun is shining.",
    "zh": "但阳光灿烂。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，太阳独一无二，须加 the）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "sun": {
-     "zh": "太阳",
+     "zh": "太阳、阳光",
      "pos": "n.",
-     "ipa": "/ˈsʌn/"
+     "ipa": "/sʌn/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
     },
     "shining": {
-     "zh": "照耀",
+     "zh": "照耀、发光（shine 的现在分词，此指阳光明亮）",
      "pos": "v.",
-     "ipa": "/ˈʃaɪn/"
+     "ipa": "/ˈʃaɪnɪŋ/"
     }
    },
-   "explanation": "**语法**：but 为并列连词，连接两个分句，表示转折。\n**语法**：现在进行时 is shining，表示此刻阳光正照耀；shine 去 e 再加 -ing。"
+   "explanation": "**重点单词**：but：但是；sun：太阳；shining：照耀。\n**语法**：is shining 是现在进行时（be + 现在分词），表示此刻正在发生的动作；but 表转折，与前句\"有几朵云\"形成对比——虽然有点云，但阳光很好。\n**整句意思**：不过太阳正亮堂堂地照着呢。"
   },
   {
    "en": "Mr. Jones is with his family.",
    "zh": "琼斯先生同他的家人在一起。",
    "words": {
+    "mr. jones": {
+     "zh": "琼斯先生（Mr. 加在姓氏前称呼男性，Jones 是英国常见姓氏）",
+     "pos": "phr.",
+     "ipa": "/ˈmɪstə ˈdʒəʊnz/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "with": {
-     "zh": "和……在一起",
+     "zh": "和……一起（表示陪伴）",
      "pos": "prep.",
-     "ipa": "/ˈwɪð/"
+     "ipa": "/wɪð/"
+    },
+    "his": {
+     "zh": "他的（男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
     },
     "family": {
-     "zh": "家庭（成员）",
+     "zh": "家人、家庭（此处指家人整体）",
      "pos": "n.",
      "ipa": "/ˈfæməli/"
     }
    },
-   "explanation": "**语法**：主系表结构，介词短语 with his family 作表语；his 为形容词性物主代词。\n**词组**：be with + 人「和……在一起」。"
+   "explanation": "**重点单词**：with：和……一起；family：家人。\n**短语**：be with sb. = 和某人在一起。\n**语法**：with his family 是介词短语作状语，表示陪伴关系；family 是集合名词，此处指\"全家人\"。\n**整句意思**：琼斯先生正和家人待在一块儿。"
   },
   {
    "en": "They are walking over the bridge.",
    "zh": "他们正在过桥。",
    "words": {
-    "walking": {
-     "zh": "走路, 步行",
+    "they": {
+     "zh": "他们（第三人称复数代词，指琼斯先生一家人）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 的复数现在式，与 walking 构成进行时）",
      "pos": "v.",
-     "ipa": "/ˈwɔk/"
+     "ipa": "/ɑː(r)/"
+    },
+    "walking": {
+     "zh": "走、步行（walk 的现在分词，构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ˈwɔːkɪŋ/"
     },
     "over": {
-     "zh": "跨越，在……之上",
+     "zh": "越过、跨过（表示从上方经过）",
      "pos": "prep.",
-     "ipa": "/ˈoʊvɚ/"
+     "ipa": "/ˈəʊvə(r)/"
     },
     "bridge": {
-     "zh": "桥",
+     "zh": "桥、桥梁",
      "pos": "n.",
-     "ipa": "/ˈbɹɪdʒ/"
+     "ipa": "/brɪdʒ/"
     }
    },
-   "explanation": "**语法**：现在进行时 are + walking，表示正在进行的动作。\n**词组**：over the bridge「过桥」，over 表示从上方跨越。"
+   "explanation": "**重点单词**：walking：正在走；over：越过；bridge：桥。\n**短语**：walk over the bridge = 走过桥、过桥。\n**语法**：are walking 是现在进行时（be + 现在分词），表示\"正在走\"这一正在进行的动作；over 表示从桥的上方跨越而过。\n**整句意思**：他们这会儿正走着过桥呢。"
   },
   {
    "en": "There are some boats on the river.",
    "zh": "河上有几艘船。",
    "words": {
+    "there": {
+     "zh": "（与 be 动词连用表示\"有\"，there be 句型的引导词）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "是（be 的复数现在式）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "一些、几艘（用于肯定句，表示不确定的数量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "boats": {
-     "zh": "船",
+     "zh": "船、小船（boat 的复数）",
      "pos": "n.",
-     "ipa": "/ˈboʊt/"
+     "ipa": "/bəʊts/"
+    },
+    "on": {
+     "zh": "在……上面（表示位于水面之上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "river": {
-     "zh": "河",
+     "zh": "河、江",
      "pos": "n.",
-     "ipa": "/ˈɹɪvɚ/"
+     "ipa": "/ˈrɪvə(r)/"
     }
    },
-   "explanation": "**句型**：there be 句型，复数主语 some boats，用 are。\n**词组**：on the river「在河面上」。"
+   "explanation": "**重点单词**：boats：船；river：河；on：在……上面。\n**语法**：there be 句型 \"There are + 复数名词 + 地点状语\" 表示\"某处有某物\"，主语 boats 是复数，故用 are。on the river 指船浮在河面上。\n**课文背景**：本句描写琼斯先生一家人过桥时看到的河上景色，引出下一句\"琼斯先生和其中一艘船上的人打招呼\"的情节。\n**整句意思**：河面上漂着几只小船。"
   },
   {
    "en": "Mr. Jones and his wife are looking at them.",
    "zh": "琼斯先生和他的妻子正在看这些船。",
-   "words": {},
-   "explanation": "**语法**：并列主语 Mr. Jones and his wife 为复数，be 用 are；现在进行时 are looking。\n**词组**：look at + 宾语「看……」；them 代替上句的 some boats。"
+   "words": {
+    "mr.": {
+     "zh": "先生（Mister 的缩写，用于男士姓名前，如 Mr. Jones 琼斯先生）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə(r)/"
+    },
+    "jones": {
+     "zh": "琼斯（英国常见姓氏，此处指一家人）",
+     "pos": "n.",
+     "ipa": "/dʒəʊnz/"
+    },
+    "his": {
+     "zh": "他的（第三人称男性所有格代词）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性，复数为 wives）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，与 looking 一起构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "looking at": {
+     "zh": "看、注视（look at 强调『看』这个动作本身，looking 是 look 的现在分词）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ ət/"
+    },
+    "them": {
+     "zh": "他们、它们（they 的宾格，此处指上文提到的那些小船）",
+     "pos": "pron.",
+     "ipa": "/ðəm/"
+    }
+   },
+   "explanation": "**重点单词**：wife：妻子；looking at：看着；them：他们/它们（此处指这些船）。\n**短语**：look at = 看、注视（强调看的动作）；Mr. Jones = 琼斯先生。\n**语法**：现在进行时 are looking at，结构为 be + 动词-ing，表示此刻正在发生的动作；主语是 Mr. Jones and his wife 两个人，所以 be 动词用复数 are；them 是 they 的宾格，只能作动词宾语，指代上文的 boats（小船）。\n**课文背景**：本句出自《新概念英语》第一册第33课《A fine day（晴朗的一天）》，琼斯先生一家在晴天外出，正沿着河上的桥散步，河面上有几条小船。\n**整句意思**：琼斯先生和太太正在看河上的那些船。"
   },
   {
    "en": "Sally is looking at a big ship.",
    "zh": "莎莉正在观看一艘大船。",
    "words": {
-    "ship": {
-     "zh": "轮船",
+    "sally": {
+     "zh": "萨莉（女子名，琼斯家的女儿）",
      "pos": "n.",
-     "ipa": "/ˈʃɪp/"
+     "ipa": "/ˈsæli/"
+    },
+    "big": {
+     "zh": "大的（体积或规模很大）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "ship": {
+     "zh": "轮船、大船（海上航行的大型船只，比 boat 大）",
+     "pos": "n.",
+     "ipa": "/ʃɪp/"
+    },
+    "a": {
+     "zh": "一（艘）（不定冠词，泛指众多船只中的一艘）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**语法**：现在进行时 is looking；形容词 big 作定语修饰 ship。\n**词组**：look at「看」，at 为介词，后接名词或代词。"
+   "explanation": "**重点单词**：ship：大船；big：大的；Sally：萨莉（琼斯家的女儿）。\n**短语**：look at = 看、望着；a big ship = 一艘大船。\n**语法**：主语 Sally 是第三人称单数，be 动词用 is，构成现在进行时 is looking，表示她此刻正在进行的动作；a 是不定冠词，泛指『一艘』，因 ship 以辅音音素开头所以用 a 而不用 an；big 作定语放在名词 ship 前面修饰它。\n**整句意思**：萨莉这会儿正盯着看一艘大船呢。"
   },
   {
    "en": "The ship is going under the bridge.",
    "zh": "那船正从桥下驶过。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指说话双方都知道的那艘船、那座桥）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "ship": {
-     "zh": "轮船",
+     "zh": "轮船、大船（此处特指莎莉正在看的那艘）",
      "pos": "n.",
-     "ipa": "/ˈʃɪp/"
+     "ipa": "/ʃɪp/"
+    },
+    "going": {
+     "zh": "行驶、前进（go 的现在分词，此处指船在水上移动）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "under": {
+     "zh": "在……正下方（指物体下方，此处指船从桥底下穿过）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə(r)/"
     },
     "bridge": {
-     "zh": "桥",
+     "zh": "桥（横跨河面、供人车通行的建筑物）",
      "pos": "n.",
-     "ipa": "/ˈbɹɪdʒ/"
+     "ipa": "/brɪdʒ/"
     }
    },
-   "explanation": "**语法**：现在进行时 is going；the ship 特指上句的大船。\n**词组**：under the bridge「在桥下」，与 over the bridge「过桥」相对。"
+   "explanation": "**重点单词**：going：行驶、驶去；under：在……正下方；bridge：桥。\n**短语**：go under... = 从……下面驶过；under the bridge = 在桥底下。\n**语法**：现在进行时 is going，表示船此刻正在移动；under 表示处于物体『正下方』，说明船与桥的相对位置——船低、桥高，与下一句表示『正上方』的 over 形成对照。\n**课文背景**：琼斯一家散步的这座桥横跨在河上，大船正从桥洞里穿行而过，所以站在桥上往下看正好能看到这个场景。\n**整句意思**：那艘船正往桥洞底下开过去。"
   },
   {
    "en": "Tim is looking at an aeroplane.",
    "zh": "蒂姆正望着一架飞机。",
    "words": {
-    "aeroplane": {
-     "zh": "飞机",
+    "tim": {
+     "zh": "蒂姆（男子名，琼斯家的儿子）",
      "pos": "n.",
-     "ipa": "/ˈɛroʊpleɪn/"
+     "ipa": "/tɪm/"
+    },
+    "looking": {
+     "zh": "看、望着（look 的现在分词，此处指目光追随着某物）",
+     "pos": "v.",
+     "ipa": "/ˈlʊkɪŋ/"
+    },
+    "at": {
+     "zh": "朝、向（look at 表示目光落向某个对象）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "an": {
+     "zh": "一（架）（不定冠词，用在以元音音素开头的单词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "aeroplane": {
+     "zh": "飞机（英式英语拼法，美式英语写作 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪn/"
     }
    },
-   "explanation": "**语法**：现在进行时 is looking。\n**词组**：aeroplane 以元音音素开头，不定冠词用 an；英式 aeroplane = 美式 airplane。"
+   "explanation": "**重点单词**：aeroplane：飞机；an：一（架）；Tim：蒂姆（琼斯家的孩子）。\n**短语**：look at = 望着、注视；an aeroplane = 一架飞机。\n**语法**：an 是不定冠词 a 的变体，用在以元音音素开头的词前——aeroplane 的首音是元音 /eə/，所以用 an；is looking at 是现在进行时，表示蒂姆此刻正在进行的注视动作。\n**整句意思**：蒂姆这会儿正抬头望着一架飞机。"
   },
   {
    "en": "The aeroplane is flying over the river.",
    "zh": "飞机正从河上飞过。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指那架飞机、那条河）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "aeroplane": {
-     "zh": "飞机",
+     "zh": "飞机（英式拼法，指正在天上飞的那架）",
      "pos": "n.",
-     "ipa": "/ˈɛroʊpleɪn/"
+     "ipa": "/ˈeərəpleɪn/"
     },
     "flying": {
-     "zh": "飞",
+     "zh": "飞、飞行（fly 的现在分词，指飞机在空中飞行）",
      "pos": "v.",
-     "ipa": "/ˈflaɪ/"
+     "ipa": "/ˈflaɪɪŋ/"
     },
     "over": {
-     "zh": "跨越，在……之上",
+     "zh": "在……正上方、越过（指从物体上方掠过而不接触）",
      "pos": "prep.",
-     "ipa": "/ˈoʊvɚ/"
+     "ipa": "/ˈəʊvə(r)/"
     },
     "river": {
-     "zh": "河",
+     "zh": "河、江（天然流动的水道）",
      "pos": "n.",
-     "ipa": "/ˈɹɪvɚ/"
+     "ipa": "/ˈrɪvə(r)/"
     }
    },
-   "explanation": "**语法**：the aeroplane 特指上句提到的飞机；现在进行时 is flying，fly 直接加 -ing。\n**词组**：fly over「飞越……」。"
+   "explanation": "**重点单词**：flying：飞行；over：在……上方掠过；river：河。\n**短语**：fly over = 飞过、从上空越过；over the river = 在河的上方。\n**语法**：现在进行时 is flying，表示飞机此刻正在空中飞行；over 与上一句的 under 恰好相反——over 指在物体『正上方』越过（飞机高、河面低），under 指在『正下方』经过（船低、桥高），一上一下位置对比鲜明。\n**整句意思**：那架飞机正贴着河面上空飞过去。"
   }
  ]
 }

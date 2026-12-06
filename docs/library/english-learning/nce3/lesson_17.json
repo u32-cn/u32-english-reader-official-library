@@ -4,203 +4,669 @@
   {
    "en": "Verrazano, an Italian about whom little is known, sailed into New York Harbour in 1524 and named it Angouleme.",
    "zh": "1524年，一位鲜为人知的意大利人维拉萨诺驾船驶进纽约港，并将该港名为安古拉姆。",
-   "words": {},
-   "explanation": "**句型**：an Italian 作 Verrazano 的同位语，其中 about whom little is known 为定语从句（介词 about 提前，whom 指 an Italian）；sailed 与 named 为并列谓语。\n**语法**：little is known about sb「某人鲜为人知」，little 含否定意味。\n**词组**：name sth + 名字「将某地命名为……」。"
+   "words": {
+    "Verrazano": {
+     "zh": "维拉萨诺（16世纪意大利航海家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌverəˈzɑːnəʊ/"
+    },
+    "Italian": {
+     "zh": "意大利人（意大利国籍的人）",
+     "pos": "n.",
+     "ipa": "/ɪˈtæliən/"
+    },
+    "little": {
+     "zh": "很少、几乎没有（little is known 即「知之甚少」）",
+     "pos": "pron.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "known": {
+     "zh": "知道、了解（know 的过去分词，is known 被人知晓）",
+     "pos": "v.",
+     "ipa": "/nəʊn/"
+    },
+    "sailed": {
+     "zh": "驾船航行、驶入（sail 的过去式，指乘船而行）",
+     "pos": "v.",
+     "ipa": "/seɪld/"
+    },
+    "harbour": {
+     "zh": "港口、海港（船只停泊之处）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbə/"
+    },
+    "named": {
+     "zh": "命名、取名（name 的过去式，name it... 即「给它取名为……」）",
+     "pos": "v.",
+     "ipa": "/neɪmd/"
+    }
+   },
+   "explanation": "**重点单词**：sailed：驾船驶入；harbour：港口；named：命名；little：很少（little is known 知之甚少）。\n**短语**：sail into = 驶入；little is known about... = 关于……鲜为人知；name it Angouleme = 把它命名为安古拉姆。\n**语法**：an Italian about whom little is known 是 Verrazano 的同位语，其中 about whom 引导定语从句，介词 about 被提前到关系代词 whom 之前；主句由 and 连接 sailed into 和 named 两个并列谓语，都用一般过去时。\n**整句意思**：1524年，一个几乎没人了解的意大利航海家维拉萨诺开船进了纽约港，还给这个港口起了个名字叫安古拉姆。"
   },
   {
    "en": "He described it as \"a very agreeable situation located within two small hills in the midst of which flowed a great river.\"",
    "zh": "他对该港作了这样的描述：「地理位置十分适宜，位于两座小山的中间，一条大河从中间流过」。",
    "words": {
+    "described": {
+     "zh": "描述、形容（describe 的过去式）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "as": {
+     "zh": "作为（describe... as 把……描述为）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
     "agreeable": {
-     "zh": "宜人的",
+     "zh": "宜人的、适宜的（指位置条件很好、令人满意）",
      "pos": "adj.",
-     "ipa": "/əɡɹˈiəbəl/"
+     "ipa": "/əˈɡriːəbl/"
     },
     "situation": {
-     "zh": "地点，地方",
+     "zh": "位置、地段（旧式用法，特指地理位置）",
      "pos": "n.",
-     "ipa": "/ˌsɪtʃuˈeɪʃən/"
+     "ipa": "/ˌsɪtʃuˈeɪʃn/"
     },
     "located": {
-     "zh": "位于",
+     "zh": "坐落于、位于（locate 的过去分词，表所处位置）",
      "pos": "v.",
-     "ipa": "/ˈloʊkˌeɪt/"
+     "ipa": "/ləʊˈkeɪtɪd/"
+    },
+    "within": {
+     "zh": "在……之内（表示空间范围）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
+    },
+    "midst": {
+     "zh": "中间、正中（in the midst of 在……中间）",
+     "pos": "n.",
+     "ipa": "/mɪdst/"
+    },
+    "flowed": {
+     "zh": "流淌、流过（flow 的过去式，指河水流动）",
+     "pos": "v.",
+     "ipa": "/fləʊd/"
     }
    },
-   "explanation": "**句型**：describe... as...「把……描述为……」；located within... 为过去分词短语，作 situation 的后置定语；in the midst of which 引导定语从句，修饰 two small hills。\n**语法**：从句中 flowed a great river 为完全倒装（介词短语提前，谓语在前、主语在后）。\n**词组**：in the midst of...「在……之中」。"
+   "explanation": "**重点单词**：described：描述；agreeable：宜人的；situation：位置；flowed：流淌。\n**短语**：describe... as... = 把……描述为……；in the midst of = 在……中间；be located within = 位于……之内。\n**语法**：a very agreeable situation 是引语中心词，located within two small hills 是过去分词短语作后置定语；in the midst of which flowed a great river 是「介词 + which」引导的定语从句，因主语 a great river 与前面 longer 的状语搭配，从句用了完全倒装，正常语序为 a great river flowed in the midst of the two hills。\n**整句意思**：他说这地方位置特别理想，夹在两座小山中间，还有一条大河从两山之间流过。"
   },
   {
    "en": "Though Verrazano is by no means considered to be a great explorer, his name will probably remain immortal, for on November 21st, 1964, the longest suspension bridge in the world was named after him.",
    "zh": "虽然维拉萨诺绝对算不上一个伟大的探险家，但他的名字将流芳百世，因为1964年11月21日建成的一座世界上最长的吊桥是以他的名字命名。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "considered": {
+     "zh": "认为、被视为（consider 的过去分词，is considered to be 被认为是）",
+     "pos": "v.",
+     "ipa": "/kənˈsɪdəd/"
+    },
+    "explorer": {
+     "zh": "探险家、探索者（从事探险考察的人）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsplɔːrə/"
+    },
+    "probably": {
+     "zh": "大概、很可能（表示有把握的推测）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "remain": {
+     "zh": "保持、仍然是（remain immortal 即「保持不朽」）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪn/"
+    },
     "immortal": {
-     "zh": "永生的，流芳百世的",
+     "zh": "不朽的、永存的（指名声流传后世）",
      "pos": "adj.",
-     "ipa": "/ˌɪmˈɔɹtəl/"
+     "ipa": "/ɪˈmɔːtl/"
     },
     "suspension": {
-     "zh": "悬，吊",
+     "zh": "悬挂、悬吊（suspension bridge 即吊桥、悬索桥）",
      "pos": "n.",
-     "ipa": "/səspˈɛnʃən/"
+     "ipa": "/səˈspenʃn/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出补充说明的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "named after": {
+     "zh": "以……命名（be named after sb 沿用某人的名字）",
+     "pos": "phr.",
+     "ipa": "/ˌneɪmd ˈɑːftə/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句；for 为并列连词，引出原因分句。\n**语法**：is considered to be「被认为是」，被动语态；was named after「以……命名」，被动语态。\n**词组**：by no means「绝不」；suspension bridge「吊桥」。"
+   "explanation": "**重点单词**：explorer：探险家；immortal：不朽的；suspension：悬吊；named after：以……命名。\n**短语**：by no means = 绝不、根本不是；be considered to be = 被认为是；be named after sb = 以某人的名字命名。\n**语法**：Though 引导让步状语从句，从句用被动语态 is considered，主句 his name will probably remain immortal 用一般将来时；for 是并列连词，表补充原因（一般不置于句首），引出后面的解释；the longest suspension bridge 中 longest 为形容词最高级。\n**课文背景**：维拉萨诺是最早驶入纽约港的欧洲探险家之一，1964年建成通车、当时世界最长的吊桥便以他的名字命名，使他名留后世。\n**整句意思**：虽说维拉萨诺绝对算不上大探险家，他的名字却很可能流传千古——因为1964年11月21日，世界上最长的吊桥就是用他的名字命名的。"
   },
   {
    "en": "The Verrazano Bridge, which was designed by Othmar Ammann, joins Brooklyn to Staten Island.",
    "zh": "维拉萨诺大桥由奥斯马·阿曼设计，连结着布鲁克林与斯塔顿岛。",
    "words": {
-    "brooklyn": {
-     "zh": "布鲁克林（纽约一区名）",
-     "pos": "n.",
-     "ipa": "/ˈbɹʊklən/"
+    "designed": {
+     "zh": "设计（design 的过去式，指由某人设计出图样）",
+     "pos": "v.",
+     "ipa": "/dɪˈzaɪnd/"
     },
-    "staten": {
-     "zh": "斯塔顿（岛）",
+    "joins": {
+     "zh": "连接、联结（join 的第三人称单数，指把两地连起来）",
+     "pos": "v.",
+     "ipa": "/dʒɔɪnz/"
+    },
+    "bridge": {
+     "zh": "桥、桥梁",
      "pos": "n.",
-     "ipa": "/ˈstætən/"
+     "ipa": "/brɪdʒ/"
+    },
+    "Brooklyn": {
+     "zh": "布鲁克林（美国纽约市的一个区）",
+     "pos": "n.",
+     "ipa": "/ˈbrʊklɪn/"
+    },
+    "Staten Island": {
+     "zh": "斯塔顿岛（纽约市的一个岛区）",
+     "pos": "n.",
+     "ipa": "/ˌstætn ˈaɪlənd/"
+    },
+    "which": {
+     "zh": "（关系代词）它、该桥（引导非限定性定语从句）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "by": {
+     "zh": "由、被（被动语态中引出动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 The Verrazano Bridge。\n**词组**：join... to...「把……与……连接起来」。"
+   "explanation": "**重点单词**：designed：设计；joins：连接；bridge：桥。\n**短语**：join A to B = 把 A 与 B 连接起来；be designed by sb = 由某人设计。\n**语法**：which was designed by Othmar Ammann 是非限定性定语从句，用逗号与主句隔开，对桥的设计者作补充说明；主句谓语 joins 用一般现在时，表示桥「连接两地」是一种持续存在的功能。\n**整句意思**：这座维拉萨诺大桥是奥斯马·阿曼设计的，一头接着布鲁克林，一头接着斯塔顿岛。"
   },
   {
    "en": "It has a span of 4,260 feet.",
    "zh": "桥长4,260英尺。",
    "words": {
+    "it": {
+     "zh": "它（指代上文的维拉萨诺大桥）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "has": {
+     "zh": "有、具有（have 的第三人称单数，指桥具有某一规格）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
     "span": {
-     "zh": "跨度",
+     "zh": "跨度、跨距（桥两端支点之间的长度）",
      "pos": "n.",
-     "ipa": "/ˈspæn/"
+     "ipa": "/spæn/"
+    },
+    "of": {
+     "zh": "……的（用于表示数量、度量）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位，1英尺约合30.48厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
     }
    },
-   "explanation": "**词组**：a span of + 数量「……的跨度」，of 短语作 span 的后置定语；类似 a length/depth of...。"
+   "explanation": "**重点单词**：span：跨度、跨距；feet：英尺（foot 的复数形式）。\n**语法**：a span of 4,260 feet 中 of 表数量度量，即「4260英尺的跨度」；主语 It 指代上文的 The Verrazano Bridge，避免重复，谓语 has 用一般现在时说明桥的固定规格。\n**整句意思**：这座桥的跨度有4260英尺，约合1298米。"
   },
   {
    "en": "The bridge is so long that the shape of the earth had to be taken into account by its designer.",
    "zh": "由于桥身太长，设计者不得不考虑了地表的形状。",
-   "words": {},
-   "explanation": "**句型**：so + 形容词 + that 从句「如此……以至于……」，that 引导结果状语从句。\n**语法**：had to be taken 为被动语态「不得不加以考虑」。\n**词组**：take... into account「考虑到……」。"
+   "words": {
+    "long": {
+     "zh": "长的（指桥身长度很大）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "so... that": {
+     "zh": "如此……以至于……（引导结果状语从句）",
+     "pos": "phr.",
+     "ipa": "/səʊ ... ðæt/"
+    },
+    "shape": {
+     "zh": "形状、外形（此指地面的弯曲弧度）",
+     "pos": "n.",
+     "ipa": "/ʃeɪp/"
+    },
+    "earth": {
+     "zh": "地球、地面（此指地表而非地球这颗行星）",
+     "pos": "n.",
+     "ipa": "/ɜːθ/"
+    },
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式，表客观必要性）",
+     "pos": "phr.",
+     "ipa": "/ˈhæd tə/"
+    },
+    "taken into account": {
+     "zh": "被考虑进去（take into account 的被动式，即「把……考虑在内」）",
+     "pos": "phr.",
+     "ipa": "/ˌteɪkən ˌɪntuː əˈkaʊnt/"
+    },
+    "designer": {
+     "zh": "设计者、设计师（design 加 -er 表做该动作的人）",
+     "pos": "n.",
+     "ipa": "/dɪˈzaɪnə/"
+    }
+   },
+   "explanation": "**重点单词**：shape：形状；earth：地面；designer：设计者；taken into account：被考虑到。\n**短语**：so... that... = 如此……以至于……；take... into account = 把……考虑在内；had to = 不得不。\n**语法**：so long that 引导结果状语从句，说明「桥太长」带来的后果；从句用被动语态 had to be taken into account，施动者由 by its designer 引出；had to 是 have to 的过去式，强调客观情况使然，别无选择。\n**整句意思**：这桥实在长得离谱，连地球表面的弯曲弧度，设计者都不得不算进去。"
   },
   {
    "en": "Two great towers support four huge cables.",
    "zh": "两座巨塔支撑着4根粗大的钢缆。",
    "words": {
-    "cables": {
-     "zh": "缆索",
+    "two": {
+     "zh": "二、两（数词，修饰复数名词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "great": {
+     "zh": "巨大的、宏伟的（此指塔身规模宏大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "towers": {
+     "zh": "塔、塔架（tower 的复数，指桥的两座主塔）",
      "pos": "n.",
-     "ipa": "/ˈkeɪbəl/"
+     "ipa": "/ˈtaʊəz/"
+    },
+    "support": {
+     "zh": "支撑、承受（承担重量使某物不倒塌）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːt/"
+    },
+    "four": {
+     "zh": "四（数词）",
+     "pos": "num.",
+     "ipa": "/fɔː/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（强调体积和分量大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "cables": {
+     "zh": "缆索、钢缆（cable 的复数，指粗壮的绳缆）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪblz/"
     }
    },
-   "explanation": "**句型**：简单的主谓宾结构。\n**词组**：support「支撑」；cable「钢缆，缆索」。"
+   "explanation": "**重点单词**：support：支撑；tower：塔；cable：钢缆；huge：巨大的。\n**语法**：主谓宾结构的简单句，一般现在时陈述客观事实。two、four 是数词，后接复数名词 towers、cables，表示确切数量。\n**课文背景**：本课描写美国纽约的韦拉扎诺海峡大桥（Verrazano Bridge），它是一座悬索桥，两座主塔撑起四根巨大钢缆，是全桥的骨架。\n**整句意思**：两座高大的塔架撑起了四根粗大的钢缆。"
   },
   {
    "en": "The towers are built on immense underwater platforms made of steel and concrete.",
    "zh": "塔身建在巨大的水下钢盘混凝土平台上。",
    "words": {
-    "concrete": {
-     "zh": "混凝土",
+    "built": {
+     "zh": "建造（build 的过去分词，are built 表被动：被建在……）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
+    },
+    "immense": {
+     "zh": "巨大的、极大的（语气比 huge 更强，强调规模惊人）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmens/"
+    },
+    "underwater": {
+     "zh": "水下的、位于水中的（under + water 构成的形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌʌndəˈwɔːtə/"
+    },
+    "platforms": {
+     "zh": "平台、台基（platform 的复数，此指塔的水下基础结构）",
      "pos": "n.",
-     "ipa": "/kənkɹˈit/"
+     "ipa": "/ˈplætfɔːmz/"
+    },
+    "made": {
+     "zh": "制成、由……构成（make 的过去分词，made of 说明材质）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "steel": {
+     "zh": "钢、钢铁（用于建造的金属材料）",
+     "pos": "n.",
+     "ipa": "/stiːl/"
+    },
+    "concrete": {
+     "zh": "混凝土（建筑材料，用水泥、沙石制成）",
+     "pos": "n.",
+     "ipa": "/ˈkɒŋkriːt/"
     }
    },
-   "explanation": "**句型**：are built 为被动语态；made of steel and concrete 为过去分词短语，作 platforms 的后置定语。\n**词组**：be built on「建在……之上」；be made of「由……制成」。"
+   "explanation": "**重点单词**：immense：巨大的；platform：平台；concrete：混凝土；underwater：水下的。\n**短语**：be built on + 地基 \"建在……之上\"；be made of + 材料 \"由……制成\"。\n**语法**：are built 是一般现在时被动语态，说明塔所处的状态。made of steel and concrete 是过去分词短语作后置定语，修饰 platforms，相当于 which are made of steel and concrete。\n**整句意思**：两座塔建在巨大的水下平台上，平台由钢和混凝土浇成。"
   },
   {
    "en": "The platforms extend to a depth of over 100 feet under the sea.",
    "zh": "平台深入海底100英尺。",
-   "words": {},
-   "explanation": "**词组**：extend to a depth of...「延伸至……的深度」，与 rise to a height of... 同类表达；over「超过」。"
+   "words": {
+    "extend": {
+     "zh": "延伸、伸展（向下/向远处扩展到某处）",
+     "pos": "v.",
+     "ipa": "/ɪkˈstend/"
+    },
+    "depth": {
+     "zh": "深度（deep 的名词形式）",
+     "pos": "n.",
+     "ipa": "/depθ/"
+    },
+    "over": {
+     "zh": "超过、多于（over 100 feet 即100多英尺）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位，约合30.48厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "under": {
+     "zh": "在……下面（表示位于海面之下）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə/"
+    },
+    "sea": {
+     "zh": "海、海洋",
+     "pos": "n.",
+     "ipa": "/siː/"
+    }
+   },
+   "explanation": "**重点单词**：extend：延伸；depth：深度；feet：英尺。\n**短语**：extend to a depth of ... \"延伸到……的深度\"；over 100 feet \"超过100英尺\"。\n**语法**：一般现在时描述客观情况。to a depth of over 100 feet 是介词短语作状语，表示延伸达到的程度；under the sea 进一步说明位置在海下。\n**整句意思**：这些平台一直向下延伸，深入到海面下100多英尺的地方。"
   },
   {
    "en": "These alone took sixteen months to build.",
    "zh": "仅这两座塔就花了16个月才建成。",
-   "words": {},
-   "explanation": "**句型**：sth take + 时间 + to do 结构，主语 These 是 build 的逻辑宾语（＝ It took sixteen months to build these）。\n**词组**：alone「仅仅，单单」，放在名词／代词后作后置定语。"
+   "words": {
+    "these": {
+     "zh": "这些（指上文提到的水下平台）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "alone": {
+     "zh": "仅、单单（放在名词或代词之后，强调只算这一个）",
+     "pos": "adv.",
+     "ipa": "/əˈləʊn/"
+    },
+    "took": {
+     "zh": "花费、耗费（take 的过去式，表示做某事占用多少时间）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "sixteen": {
+     "zh": "十六（数词）",
+     "pos": "num.",
+     "ipa": "/ˌsɪkˈstiːn/"
+    },
+    "months": {
+     "zh": "月、月份（month 的复数）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    },
+    "build": {
+     "zh": "建造、修建",
+     "pos": "v.",
+     "ipa": "/bɪld/"
+    }
+   },
+   "explanation": "**重点单词**：alone：仅、单单（此处后置，是关键用法）；took：花费（时间）。\n**短语**：these alone \"仅这些东西\"（alone 置于代词后表\"只、仅仅\"）；take + 时间段 + to do \"花多长时间做某事\"。\n**语法**：took 是 take 的过去式，句型为 \"主语 + took + 时间段 + to do\"，说明建造它们所耗时间。alone 作副词修饰 these，语气上强调\"单是\"，与后面的数字对比，凸显工程浩大。\n**整句意思**：光是把它们建起来，就用了整整16个月。"
   },
   {
    "en": "Above the surface of the water, the towers rise to a height of nearly 700 feet.",
    "zh": "塔身高出水面将近700英尺。",
-   "words": {},
-   "explanation": "**句型**：Above the surface of the water 为介词短语，作地点状语。\n**词组**：rise to a height of...「高达……」；the surface of the water「水面」。"
+   "words": {
+    "above": {
+     "zh": "在……上方、高出（above the surface 即高出水面之上）",
+     "pos": "prep.",
+     "ipa": "/əˈbʌv/"
+    },
+    "surface": {
+     "zh": "表面、水面（the surface of the water 水的表面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "water": {
+     "zh": "水（此指海面、水面）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
+    },
+    "rise": {
+     "zh": "升高、上升到（rise to 即上升到某高度）",
+     "pos": "v.",
+     "ipa": "/raɪz/"
+    },
+    "height": {
+     "zh": "高度（high 的名词形式）",
+     "pos": "n.",
+     "ipa": "/haɪt/"
+    },
+    "nearly": {
+     "zh": "几乎、将近（差一点就达到某个数字）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    }
+   },
+   "explanation": "**重点单词**：rise：上升到；height：高度；surface：表面；nearly：将近。\n**短语**：the surface of the water \"水面\"；rise to a height of ... \"高达/上升到……的高度\"；nearly 700 feet \"将近700英尺\"。\n**语法**：Above the surface of the water 是介词短语作状语，放在句首强调起算的位置。rise to + 数量表示达到的高度；nearly 修饰 700 feet，说明还差一点到700英尺。\n**整句意思**：从水面往上算，这两座塔的高度接近700英尺。"
   },
   {
    "en": "They support the cables from which the bridge has been suspended.",
    "zh": "高塔支撑着钢缆，而钢缆又悬吊着大桥。",
    "words": {
+    "support": {
+     "zh": "支撑、支持（承担重量）",
+     "pos": "v.",
+     "ipa": "/səˈpɔːt/"
+    },
     "cables": {
-     "zh": "缆索",
+     "zh": "缆索、钢缆（cable 的复数）",
      "pos": "n.",
-     "ipa": "/ˈkeɪbəl/"
+     "ipa": "/ˈkeɪblz/"
+    },
+    "from": {
+     "zh": "从、由（与 suspend 搭配：从……上悬挂下来）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "which": {
+     "zh": "（关系代词）指代 cables，引导定语从句",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "bridge": {
+     "zh": "桥、桥梁",
+     "pos": "n.",
+     "ipa": "/brɪdʒ/"
     },
     "suspended": {
-     "zh": "悬挂",
+     "zh": "悬吊、悬挂（suspend 的过去分词；has been suspended 表已被悬吊住）",
      "pos": "v.",
-     "ipa": "/səspˈɛnd/"
+     "ipa": "/səˈspendɪd/"
     }
    },
-   "explanation": "**句型**：介词 from + 关系代词 which 引导定语从句，修饰 the cables。\n**语法**：has been suspended 为现在完成时的被动语态。\n**词组**：suspend... from...「把……悬吊在……上」。"
+   "explanation": "**重点单词**：suspend：悬吊；support：支撑；cable：钢缆。\n**短语**：suspend ... from ... \"把……悬挂在……上\"；from which 即\"从钢缆上（悬吊下来）\"。\n**语法**：from which the bridge has been suspended 是\"介词 + 关系代词\"引导的定语从句，修饰 cables，可理解为 the bridge has been suspended from the cables。has been suspended 是现在完成时被动语态，强调桥已被吊起且这种状态持续至今。\n**课文背景**：这正是悬索桥（suspension bridge）的工作原理：主塔撑起巨大的钢缆，桥面再悬挂在钢缆之下，重量最终由塔和地基承受。\n**整句意思**：塔架撑起四根钢缆，整座桥就吊在这些钢缆上。"
   },
   {
    "en": "Each of the four cables contains 26,108 lengths of wire.",
    "zh": "4根钢缆中的每根由26，108股钢绳组成。",
    "words": {
+    "each": {
+     "zh": "每一个、各自（each of + 复数名词，强调其中任一根）",
+     "pos": "pron.",
+     "ipa": "/iːtʃ/"
+    },
+    "four": {
+     "zh": "四（数词，指四根钢缆）",
+     "pos": "num.",
+     "ipa": "/fɔː(r)/"
+    },
     "cables": {
-     "zh": "缆索",
+     "zh": "钢缆、缆绳（cable 的复数，悬索桥悬吊桥面的主缆）",
      "pos": "n.",
-     "ipa": "/ˈkeɪbəl/"
+     "ipa": "/ˈkeɪblz/"
+    },
+    "contains": {
+     "zh": "包含、由……组成（contain 的第三人称单数，指缆内包含的钢绳）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnz/"
     },
     "lengths": {
-     "zh": "根，段",
+     "zh": "股、段（length 的复数，指一段一段的钢绳，作计量单位）",
      "pos": "n.",
-     "ipa": "/ˈlɛŋkθ/"
+     "ipa": "/leŋθs/"
+    },
+    "wire": {
+     "zh": "钢绳、金属丝（此指绞成主缆的钢丝）",
+     "pos": "n.",
+     "ipa": "/ˈwaɪə(r)/"
     }
    },
-   "explanation": "**句型**：Each of + 复数名词作主语，谓语用单数 contains。\n**词组**：lengths of wire「股钢绳」。"
+   "explanation": "**重点单词**：each：每一个；cables：钢缆；contains：包含；wire：钢绳。\n**短语**：each of + 复数名词 = ……中的每一个（谓语用单数）；lengths of wire = 一股股钢绳。\n**语法**：主语 Each 是单数概念，故动词用第三人称单数形式 contains；26,108 lengths of wire 中 lengths 表计量单位，类似 two cups of tea。\n**整句意思**：四根主钢缆中，每一根都由两万六千一百零八股钢绳绞合而成。"
   },
   {
    "en": "It has been estimated that if the bridge were packed with cars, it would still only be carrying a third of its total capacity.",
    "zh": "据估计，若桥上摆满了汽车，也只不过是桥的总承载力的1/3。",
    "words": {
     "estimated": {
-     "zh": "估计",
+     "zh": "估计、估算（estimate 的过去分词，指大致推算数据）",
      "pos": "v.",
-     "ipa": "/ˈɛstəmət/"
+     "ipa": "/ˈestɪmeɪtɪd/"
+    },
+    "packed": {
+     "zh": "挤满、塞满（pack 的过去分词，指汽车密密麻麻停满桥面）",
+     "pos": "v.",
+     "ipa": "/pækt/"
+    },
+    "cars": {
+     "zh": "汽车（car 的复数）",
+     "pos": "n.",
+     "ipa": "/kɑːz/"
+    },
+    "still": {
+     "zh": "仍然、还（强调即便如此也只不过）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "carrying": {
+     "zh": "承载、负担（carry 的现在分词，指桥承受的重量）",
+     "pos": "v.",
+     "ipa": "/ˈkæriɪŋ/"
+    },
+    "a third of": {
+     "zh": "三分之一（分数表达法：a/one + 序数词）",
+     "pos": "phr.",
+     "ipa": "/ə θɜːd ɒv/"
+    },
+    "total": {
+     "zh": "总的、全部的（指全部承载能力）",
+     "pos": "adj.",
+     "ipa": "/ˈtəʊtl/"
     },
     "capacity": {
-     "zh": "承受量",
+     "zh": "承载力、容量（此处指桥梁能承受的最大负荷）",
      "pos": "n.",
-     "ipa": "/kəpˈæsəti/"
+     "ipa": "/kəˈpæsəti/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；从句中 if 引导虚拟条件句。\n**语法**：has been estimated 为现在完成时的被动语态；if the bridge were packed... it would be carrying 为对现在的虚拟，were 不随主语变化。\n**词组**：be packed with「挤满，装满」；a third of...「……的三分之一」。"
+   "explanation": "**重点单词**：estimated：估计；packed：挤满；capacity：承载力；total：总的。\n**短语**：be packed with = 挤满了……；a third of = 三分之一的。\n**语法**：It has been estimated that... 是现在完成时被动语态，it 为形式主语，真正主语是 that 从句。从句用 were packed、主句用 would be carrying，是与现在事实相反的虚拟语气，表示假设桥被塞满的情形。would be carrying 为将来进行时形式，强调届时正在承受的重量。\n**整句意思**：据估算，就算桥上停满了汽车，桥承担的重量也不过是它总承载力的大约三分之一。"
   },
   {
    "en": "However, size and strength are not the only important things about this bridge.",
    "zh": "然而，这座桥重要特点不仅是它的规模与强度。",
-   "words": {},
-   "explanation": "**句型**：系表结构，size and strength 为并列主语；about this bridge 作 things 的后置定语。\n**词组**：however「然而」，表转折。"
+   "words": {
+    "however": {
+     "zh": "然而、不过（副词，表转折，常独立用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "size": {
+     "zh": "规模、大小（指桥的巨大体量）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "strength": {
+     "zh": "强度、坚固（指桥承受重量的能力）",
+     "pos": "n.",
+     "ipa": "/streŋθ/"
+    },
+    "only": {
+     "zh": "仅有的、唯一的（the only + 名词，表示别无其他）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "important": {
+     "zh": "重要的（指值得称道的特点）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "things": {
+     "zh": "事物、特点（thing 的复数，此指桥的优点之处）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；size：规模；strength：强度；only：唯一的。\n**短语**：not the only... = 并非唯一的……；important things about this bridge = 这座桥的重要特点。\n**语法**：并列主语 size and strength 视为复数，故用 are；not the only 表示否定\"唯一性\"，暗示后文要介绍桥的其他优点，起承上启下作用。\n**整句意思**：不过，规模宏大、坚固有力并不是这座桥仅有的优点。"
   },
   {
    "en": "Despite its immensity, it is both simple and elegant, fulfilling its designer's dream to create \"an enormous object drawn as faintly as possible.\"",
    "zh": "尽管此桥很大，但它的结构简单，造型优美，实现了设计者企图创造一个「尽量用细线条勾画出一个庞然大物」的梦想。",
    "words": {
+    "despite": {
+     "zh": "尽管、虽然（介词，后接名词，表让步，不可接从句）",
+     "pos": "prep.",
+     "ipa": "/dɪˈspaɪt/"
+    },
     "immensity": {
-     "zh": "巨大",
+     "zh": "巨大、浩瀚（指桥体极其庞大的规模）",
      "pos": "n.",
-     "ipa": "/ɪˈmɛnsəti/"
+     "ipa": "/ɪˈmensəti/"
+    },
+    "simple": {
+     "zh": "简单的、简洁的（指桥梁结构不繁复）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
     },
     "elegant": {
-     "zh": "优美别致的",
+     "zh": "优美的、雅致的（指造型美观大方）",
      "pos": "adj.",
-     "ipa": "/ˈɛləɡənt/"
+     "ipa": "/ˈelɪɡənt/"
+    },
+    "fulfilling": {
+     "zh": "实现、完成（fulfil 的现在分词，指梦想得以实现）",
+     "pos": "v.",
+     "ipa": "/fʊlˈfɪlɪŋ/"
+    },
+    "designer": {
+     "zh": "设计者、设计师（design 加 -er，指做事的人）",
+     "pos": "n.",
+     "ipa": "/dɪˈzaɪnə(r)/"
+    },
+    "dream": {
+     "zh": "梦想、心愿（指设计师的创作理想）",
+     "pos": "n.",
+     "ipa": "/driːm/"
+    },
+    "enormous": {
+     "zh": "庞大的、巨大的（指体量惊人的物体）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːməs/"
     },
     "faintly": {
-     "zh": "微细地",
+     "zh": "淡淡地、细淡地（faint 的副词，指线条轻细如淡笔描画）",
      "pos": "adv.",
      "ipa": "/ˈfeɪntli/"
     }
    },
-   "explanation": "**句型**：现在分词短语 fulfilling... 作结果状语；to create... 为不定式，作 dream 的后置定语；drawn as faintly as possible 为过去分词短语，作 object 的后置定语。\n**词组**：despite「尽管」，后接名词，相当于 in spite of；both... and...「既……又……」；as + 副词 + as possible「尽可能地……」。"
+   "explanation": "**重点单词**：despite：尽管；elegant：优美雅致；enormous：庞大；faintly：线条细淡地。\n**短语**：despite + 名词 = 尽管……；both... and... = 既……又……；as faintly as possible = 尽可能淡地、轻细地。\n**语法**：Despite its immensity 是介词短语作让步状语；fulfilling... 是现在分词短语作结果状语，表示主句行为带来的结果；to create... 是不定式作 dream 的同位语，说明梦想的具体内容。\n**课文背景**：本句出自介绍纽约韦拉札诺海峡大桥的课文。设计师认为桥梁虽庞大，造型却应简洁纤细，像用淡笔勾勒出的庞然大物，体现\"重而不笨\"的美学理念。\n**整句意思**：这座桥虽然巨大无比，却结构简洁、造型优美，圆了设计师\"用最细淡的线条勾画庞然大物\"的心愿。"
   }
  ]
 }

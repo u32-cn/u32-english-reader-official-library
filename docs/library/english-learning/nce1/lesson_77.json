@@ -4,98 +4,421 @@
   {
    "en": "Good morning, Mr. Croft.",
    "zh": "早上好，克罗夫特先生。",
-   "words": {},
-   "explanation": "**词组**：Good morning「早上好」；Mr. + 姓氏「……先生」。"
+   "words": {
+    "good": {
+     "zh": "好的（问候语中的客套词，此指上午好）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "morning": {
+     "zh": "早晨、上午（中午之前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "mr.": {
+     "zh": "先生（对男性的尊称，放在姓氏前使用）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "croft": {
+     "zh": "克罗夫特（病人姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/krɒft/"
+    }
+   },
+   "explanation": "**重点单词**：morning：早晨；Mr.：先生（置于姓氏前的尊称）。\n**语法**：Good morning 是固定问候语，用于中午之前打招呼，对方回应也说 Good morning。英语中尊称必须 Mr. + 姓氏，如 Mr. Croft「克罗夫特先生」，不能单独用 Mr.。\n**整句意思**：护士向克罗夫特先生道早安。"
   },
   {
    "en": "Good morning, nurse. I want to see the dentist, please.",
    "zh": "早上好，护士。我想见牙科医生。",
-   "words": {},
-   "explanation": "**句型**：I want to do sth.「想做某事」。\n**词组**：see the dentist「看牙医」。"
+   "words": {
+    "nurse": {
+     "zh": "护士（诊所里协助医生、负责接待挂号的人员）",
+     "pos": "n.",
+     "ipa": "/nɜːs/"
+    },
+    "want": {
+     "zh": "想要、希望（表示自己的愿望）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "see": {
+     "zh": "见、看（此指就诊时见医生）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "dentist": {
+     "zh": "牙科医生（专门治疗牙齿疾病的医生）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪst/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求语气客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：nurse：护士；dentist：牙科医生；want：想要。\n**短语**：want to do sth. = 想要做某事；see the dentist = 看牙医。\n**语法**：want 后接不定式 to see，构成 want to see「想见」，说明想做的事。句末加 please 使请求听起来更礼貌。\n**整句意思**：我想请牙科医生给我看一下病。"
   },
   {
    "en": "Do you have an appointment?",
    "zh": "您约好了吗？",
    "words": {
+    "do": {
+     "zh": "（助动词，提到主语前构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处是接待时的客气说法）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "have": {
+     "zh": "有、拥有（此指是否已经约好）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "an": {
+     "zh": "一个（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/æn/"
+    },
     "appointment": {
-     "zh": "约会，预约",
+     "zh": "预约、约定（看病前提前约好的就诊时间）",
      "pos": "n.",
-     "ipa": "/əpˈɔɪntmənt/"
+     "ipa": "/əˈpɔɪntmənt/"
     }
    },
-   "explanation": "**句型**：一般现在时疑问句，询问是否「有预约」。\n**词组**：have an appointment「有预约」。"
+   "explanation": "**重点单词**：appointment：预约（诊所看病通常要先约好时间）；have：有。\n**短语**：have an appointment = 有预约。\n**语法**：一般疑问句把助动词 Do 提到主语 you 之前：Do you have...?「你有……吗？」。appointment 以元音音素开头，冠词用 an 而不用 a。\n**整句意思**：您跟牙医约好时间了吗？"
   },
   {
    "en": "No, I don't.",
    "zh": "没有。",
-   "words": {},
-   "explanation": "**句型**：用助动词 don't 代替前句的 have，避免重复。"
+   "words": {
+    "no": {
+     "zh": "不、没有（用于否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写形式，构成否定）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    }
+   },
+   "explanation": "**重点单词**：don't = do not，是助动词 do 的否定缩写形式。\n**语法**：对 Do you have...? 这类由 do 构成的一般疑问句作否定回答，用 No, I don't，don't 代替了整个 have an appointment，避免重复。\n**整句意思**：没有，我没预约。"
   },
   {
    "en": "Is it urgent?",
    "zh": "急吗？",
    "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处提到句首构成疑问）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "it": {
+     "zh": "它（指他的病情、当前的情况）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "urgent": {
-     "zh": "紧急的，急迫的",
+     "zh": "紧急的、急迫的（指病情需要马上处理）",
      "pos": "adj.",
-     "ipa": "/ˈɝdʒənt/"
+     "ipa": "/ˈɜːdʒənt/"
     }
    },
-   "explanation": "**句型**：主系表疑问句；it 指病情。\n**词组**：urgent「紧急的」。"
+   "explanation": "**重点单词**：urgent：紧急的（护士询问病情是否必须立刻就诊）。\n**语法**：一般疑问句：be 动词 is 直接提到主语 it 前，构成 Is it...?「……吗？」，回答用 Yes, it is 或 No, it isn't。it 不是指某件东西，而是指他这种情况。\n**整句意思**：情况紧急吗？需要马上看吗？"
   },
   {
    "en": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
    "zh": "是的，很急。我难受极了，牙痛得要命。",
    "words": {
-    "urgent": {
-     "zh": "紧急的，急迫的",
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "feel": {
+     "zh": "感觉、觉得（系动词，表示身体感受）",
+     "pos": "v.",
+     "ipa": "/fiːl/"
+    },
+    "awful": {
+     "zh": "极难受的、糟糕的（此指身体非常不舒服）",
      "pos": "adj.",
-     "ipa": "/ˈɝdʒənt/"
+     "ipa": "/ˈɔːfl/"
+    },
+    "terrible": {
+     "zh": "严重的、剧烈的（形容疼痛程度厉害）",
+     "pos": "adj.",
+     "ipa": "/ˈterəbl/"
+    },
+    "toothache": {
+     "zh": "牙痛（tooth 牙 + ache 痛构成的复合名词）",
+     "pos": "n.",
+     "ipa": "/ˈtuːθeɪk/"
+    },
+    "have": {
+     "zh": "患有、得（此指得了病痛）",
+     "pos": "v.",
+     "ipa": "/hæv/"
     }
    },
-   "explanation": "**词组**：feel + 形容词「感到……」；have a toothache「患牙痛」（have + 疾病名词）；terrible「厉害的」，修饰 toothache。"
+   "explanation": "**重点单词**：awful：难受极了；terrible：厉害的；toothache：牙痛。\n**短语**：feel awful = 感觉很难受；have a toothache = 牙痛。\n**语法**：feel 是系动词，后面接形容词 awful 作表语，描述身体状态，类似用法还有 feel tired「觉得累」。have a terrible toothache 中 terrible 修饰 toothache，表示「剧烈的牙痛」。Yes, it is 是对上句 Is it urgent? 的简短肯定回答。\n**课文背景**：看病挂号时，护士常先问有没有预约、病情是否紧急；没有预约但病情急的病人，医生一般会优先安排。\n**整句意思**：是的，特别急。我难受死了，牙疼得要命。"
   },
   {
    "en": "Can you come at 10 a.m. on Monday, April 24th?",
    "zh": "您在4月24日星期一上午10点钟来行吗？",
-   "words": {},
-   "explanation": "**语法**：时间介词：at + 钟点，on + 具体某天。\n**词组**：a.m.「上午」。"
+   "words": {
+    "can": {
+     "zh": "能、可以（用于客气地提出请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "come": {
+     "zh": "来、过来（到说话人所在的地方）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "at": {
+     "zh": "在（用于具体的钟点时刻前）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "a.m.": {
+     "zh": "上午、午前（中午12点之前的时间）",
+     "pos": "phr.",
+     "ipa": "/ˌeɪˈem/"
+    },
+    "on": {
+     "zh": "在（用于具体的某一天、日期前）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "Monday": {
+     "zh": "星期一（一周的第一天，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈmʌndeɪ/"
+    },
+    "April": {
+     "zh": "四月（一年中的第四个月，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈeɪprəl/"
+    },
+    "24th": {
+     "zh": "第24日（twenty-fourth 的序数词缩写形式，用于日期）",
+     "pos": "num.",
+     "ipa": "/ˌtwentiˈfɔːθ/"
+    }
+   },
+   "explanation": "**重点单词**：a.m.：上午；on：用于具体某一天；at：用于具体钟点。\n**短语**：at 10 a.m. = 在上午10点；on Monday, April 24th = 在4月24日星期一。\n**语法**：Can you...? 是礼貌提出请求的疑问句。英语中具体时刻用 at，具体某天用 on；时间表达由小到大排列：先时刻（at 10 a.m.），再星期和日期（on Monday, April 24th）。\n**整句意思**：请您在4月24日星期一上午10点过来一趟，方便吗？"
   },
   {
    "en": "I must see the dentist now, nurse.",
    "zh": "我必须现在就见牙科医生，护士。",
-   "words": {},
-   "explanation": "**语法**：情态动词 must + 动词原形，表「必须」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "must": {
+     "zh": "必须、一定要（表示强烈的主观要求）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "see": {
+     "zh": "见、看（此处指病人找医生就诊）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指诊所里的那位牙医）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dentist": {
+     "zh": "牙科医生（专门治疗牙齿的医生）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪst/"
+    },
+    "now": {
+     "zh": "现在、马上（此处强调立刻就要）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "nurse": {
+     "zh": "护士（协助医生工作的人，句末作称呼语）",
+     "pos": "n.",
+     "ipa": "/nɜːs/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须；dentist：牙科医生；nurse：护士（此处是当面称呼）。\n**短语**：see the dentist = 看牙医；now 在此不指泛泛的现在，而是强调马上、立刻。\n**语法**：must 是情态动词，后接动词原形 see，语气比 have to 更坚决急切；句末的 nurse 是称呼语，要用逗号与句子主体隔开。\n**整句意思**：护士，我现在就得见牙医，一刻也不能等。"
   },
   {
    "en": "The dentist is very busy at the moment. Can you come at 2 p.m.?",
    "zh": "牙科医生这会儿很忙。您下午两点钟来行吗？",
-   "words": {},
-   "explanation": "**词组**：at the moment「此刻/现在」，与现在时连用；p.m.「下午」。"
+   "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指说话双方都知道的那位牙医）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "busy": {
+     "zh": "忙的、忙碌的（没有空闲时间）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "at the moment": {
+     "zh": "此刻、眼下（现在这个时候，常用口语表达）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈməʊmənt/"
+    },
+    "can": {
+     "zh": "能、可以（再次用于礼貌地提出请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "come": {
+     "zh": "来、过来（请对方再次赴约）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "p.m.": {
+     "zh": "下午、午后（中午12点之后的时间）",
+     "pos": "phr.",
+     "ipa": "/ˌpiːˈem/"
+    }
+   },
+   "explanation": "**重点单词**：busy：忙的；moment：片刻；p.m.：下午。\n**短语**：at the moment = 此刻、现在，口语中很常用；at 2 p.m. = 在下午两点。\n**语法**：at the moment 多与一般现在时连用，强调眼下这个时侯的状况；Can you come at 2 p.m.? 与上文的 Can you come at 10 a.m.? 结构相同，都是 can 表请求，护士在帮牙医改约时间。\n**整句意思**：牙医现在正忙着呢，您改成下午两点来行不行？"
   },
   {
    "en": "That's very late. Can the dentist see me now?",
    "zh": "那就太晚了。牙科医生现在就不能给我看一下吗？",
-   "words": {},
-   "explanation": "**句型**：that 指上文提议的时间；Can...? 表请求。"
+   "words": {
+    "that": {
+     "zh": "那、那个（指代上文提到的下午两点这个时间）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词表示程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "late": {
+     "zh": "晚的、迟的（时间上太靠后）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "can": {
+     "zh": "能、可以（用于疑问句向对方提出要求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "see": {
+     "zh": "接诊、给……看病（此处主语是医生）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格，作 see 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "now": {
+     "zh": "现在、马上（坚持要立刻就诊）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：late：晚的；see：接诊；that：那个（指下午两点）。\n**语法**：That's very late 中 that 指代上文的 2 p.m.；本句 see 的主语换成了牙医，the dentist see me 是牙医给我看病，与第2句 I see the dentist（我去见医生）视角正好相反，see 是两面动词。\n**整句意思**：那也太晚了吧，牙医就不能现在给我看一下吗？"
   },
   {
    "en": "I'm afraid that he can't, Mr. Croft. Can't you wait till this afternoon?",
    "zh": "恐怕不能，克罗夫特先生。您就不能等到今天下午吗？",
    "words": {
+    "afraid": {
+     "zh": "恐怕、担心的（I'm afraid 是委婉说不行/拒绝的客套语）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "that": {
+     "zh": "（无实义）引导宾语从句的连词，口语中常省略",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "can't": {
+     "zh": "不能（can not 的缩写，此处代牙医表示无法接诊）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "mr.": {
+     "zh": "先生（用于男子姓氏前的尊称，是 Mister 的缩写）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "wait": {
+     "zh": "等待、等候（等一段时间再就诊）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
     "till": {
-     "zh": "直到……为止",
+     "zh": "直到……为止（wait till 即等到某个时间）",
      "pos": "prep.",
-     "ipa": "/ˈtɪl/"
+     "ipa": "/tɪl/"
+    },
+    "this": {
+     "zh": "这个（this afternoon 指今天下午）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "afternoon": {
+     "zh": "下午（中午到傍晚之间的时间段）",
+     "pos": "n.",
+     "ipa": "/ˌɑːftəˈnuːn/"
     }
    },
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」；否定疑问句 Can't you...? 表建议或责备。\n**词组**：wait till + 时间「等到……」。"
+   "explanation": "**重点单词**：afraid：恐怕（委婉拒绝）；wait：等候；till：直到。\n**短语**：I'm afraid (that)... = 恐怕……，口语中婉转说不行/拒绝别人的固定开头；wait till this afternoon = 等到今天下午。\n**语法**：I'm afraid that he can't 中 that 引导宾语从句，口语里 that 常可省略；Can't you wait till this afternoon? 是否定疑问句，带有劝说、催促的语气，比 Can you wait 更强烈地暗示对方应该等一等。\n**整句意思**：恐怕不行呀，克罗夫特先生，您就等不到今天下午吗？"
   },
   {
    "en": "I can wait, but my toothache can't.",
    "zh": "我倒是可以等。可是我的牙痛等不了啊。",
-   "words": {},
-   "explanation": "**句型**：but 表转折；my toothache can't 后省略 wait。\n**语法**：把 toothache 当作能「等」的主语，拟人化，语气幽默。"
+   "words": {
+    "wait": {
+     "zh": "等待、等候（把牙痛拟人化说成它也等不了）",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "but": {
+     "zh": "但是、可是（引出转折，前后对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "toothache": {
+     "zh": "牙痛、牙疼（tooth 牙 + ache 疼痛构成的复合名词）",
+     "pos": "n.",
+     "ipa": "/ˈtuːθeɪk/"
+    },
+    "can't": {
+     "zh": "不能（此处代替 can't wait，构成省略句）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：toothache：牙痛；but：但是；wait：等。\n**语法**：but my toothache can't 是省略句，can't 后省略了 wait，补全为 but my toothache can't wait；句中把 toothache 当作人来写（拟人手法），幽默地强调牙痛忍不住、一刻也等不了。\n**课文背景**：病人克罗夫特先生牙痛难忍，护士一再让他改约到下午，这句妙答正是他对一次次改期的巧妙回击。\n**整句意思**：我本人是可以等的，可我这颗牙疼可等不了啦！"
   }
  ]
 }

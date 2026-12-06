@@ -4,102 +4,409 @@
   {
    "en": "It must have been about two in the morning when I returned home.",
    "zh": "我回到家时，肯定已是凌晨两点左右了。",
-   "words": {},
-   "explanation": "**句型**：It 指时间；when 引导时间状语从句。\n**语法**：must have been 对过去情况的肯定推测「肯定已经……」。\n**词组**：about「大约」；return home「回到家」，home 为副词，前面不加介词。"
+   "words": {
+    "must have been": {
+     "zh": "肯定是、想必是（must have done 结构，表示对过去情况的有把握推测）",
+     "pos": "phr.",
+     "ipa": "/məst həv biːn/"
+    },
+    "about": {
+     "zh": "大约、左右（修饰数字，表示估计）",
+     "pos": "adv.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "two": {
+     "zh": "二、两点钟（此指凌晨两点这个时刻）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "in the morning": {
+     "zh": "在早晨、在凌晨（此处指半夜过后到天亮的时段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɔːnɪŋ/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "returned": {
+     "zh": "返回、回到（return 的过去式，相当于 come back）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "home": {
+     "zh": "到家、回家（此处为副词，前面不加介词 to）",
+     "pos": "adv.",
+     "ipa": "/həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：must have been：肯定是（对过去的推测）；returned：回到；about：大约。\n**短语**：about two = 大约两点钟；in the morning = 在凌晨；return home = 回到家。\n**语法**：must have been 是「must have + 过去分词」结构，表示对过去发生之事作有把握的推断；when 引导时间状语从句，从句用一般过去时 returned。\n**课文背景**：选自《新概念英语》第二册第 92 课「Ask for trouble」（自找麻烦）：作者深夜回家不想吵醒熟睡的妻子，便搬梯子爬窗进屋，结果被楼下的警察撞个正着。\n**整句意思**：我到家那会儿，估计已经是凌晨两点上下了。"
   },
   {
    "en": "I tried to wake up my wife by ringing the doorbell, but she was fast asleep, so I got a ladder from the shed in the garden, put it against the wall, and began climbing towards the bedroom window.",
    "zh": "我按响了门铃，试图唤醒我的妻子，但她睡得很熟。于是，我从花园的小棚里搬来了一个梯子，把它靠在墙边，开始向卧室的窗口爬去。",
    "words": {
-    "fast": {
-     "zh": "熟（睡）",
-     "pos": "adv.",
-     "ipa": "/ˈfæst/"
+    "tried": {
+     "zh": "尝试、设法（try 的过去式，try to do sth 努力做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "wake up": {
+     "zh": "唤醒、弄醒（把睡着的人叫醒）",
+     "pos": "phr.",
+     "ipa": "/weɪk ʌp/"
+    },
+    "ringing": {
+     "zh": "按、摇（ring 的动名词，此处指按门铃）",
+     "pos": "v.",
+     "ipa": "/ˈrɪŋɪŋ/"
+    },
+    "doorbell": {
+     "zh": "门铃（door + bell 构成的复合词）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːbel/"
+    },
+    "fast asleep": {
+     "zh": "睡得很熟、酣睡（fast 在此指「沉、深」，不是「快」）",
+     "pos": "phr.",
+     "ipa": "/fɑːst əˈsliːp/"
     },
     "ladder": {
-     "zh": "梯子",
+     "zh": "梯子（爬高用的工具，本课的关键道具）",
      "pos": "n.",
-     "ipa": "/ˈlædɚ/"
+     "ipa": "/ˈlædə/"
     },
     "shed": {
-     "zh": "棚子",
+     "zh": "棚屋、小屋（花园里存放工具的小房子）",
      "pos": "n.",
-     "ipa": "/ˈʃɛd/"
+     "ipa": "/ʃed/"
+    },
+    "against": {
+     "zh": "靠着、倚着（put it against the wall 把它靠在墙上）",
+     "pos": "prep.",
+     "ipa": "/əˈɡenst/"
+    },
+    "towards": {
+     "zh": "朝、向（表示动作的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
     }
    },
-   "explanation": "**句型**：but 连接转折分句，so 连接结果分句；got、put、began 为三个并列谓语，共用主语 I。\n**语法**：by + 动名词「通过……的方式」；began climbing，begin 后可接动名词。\n**词组**：wake up「叫醒」；be fast asleep「睡得很熟」（fast 为副词，修饰 asleep）；put... against...「把……靠在……上」。"
+   "explanation": "**重点单词**：ladder：梯子；shed：小棚屋；against：靠着；fast asleep：睡得很熟。\n**短语**：try to do sth = 设法做某事；wake up = 唤醒；by ringing the doorbell = 通过按门铃的方式（by + doing 表手段）；put ... against ... = 把……靠在……上。\n**语法**：got、put、began 三个谓语动词由 and 并列，按先后顺序连续发生，描绘出一连串动作；fast 修饰 asleep 表「睡得沉」。\n**整句意思**：我按门铃想叫醒妻子，可她睡得死沉，我只好从花园小棚里搬来梯子，架到墙上，朝卧室窗户爬上去。"
   },
   {
    "en": "I was almost there when a sarcastic voice below said, 'I don't think the windows need cleaning at this time of the night.'",
    "zh": "快要爬到窗口时，下面一个人用讽刺的口吻说：「我看不必在夜里这个时候擦窗子吧。」",
    "words": {
+    "almost": {
+     "zh": "几乎、将近（差点儿就到了）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
     "sarcastic": {
-     "zh": "讽刺的，讥笑的",
+     "zh": "讽刺的、挖苦的（说话带刺、话里有话）",
      "pos": "adj.",
-     "ipa": "/sɑɹkˈæstɪk/"
+     "ipa": "/sɑːˈkæstɪk/"
+    },
+    "voice": {
+     "zh": "说话声、嗓音（指从下面传来的声音）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
+    },
+    "below": {
+     "zh": "在下面（指梯子下方的地面上）",
+     "pos": "adv.",
+     "ipa": "/bɪˈləʊ/"
+    },
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "need": {
+     "zh": "需要（need doing 为特殊结构，表被动含义）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "cleaning": {
+     "zh": "擦净、打扫（clean 的动名词）",
+     "pos": "v.",
+     "ipa": "/ˈkliːnɪŋ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句「这时……」；below 为副词作后置定语，修饰 voice；直接引语作 said 的宾语。\n**语法**：need + doing「需要被……」，主动形式表被动含义（need cleaning = need to be cleaned）；I don't think + 宾语从句为否定转移，否定的实际是从句内容。\n**词组**：at this time of the night「在夜里这个时候」。"
+   "explanation": "**重点单词**：sarcastic：讽刺挖苦的；below：在下面；almost：几乎、快要。\n**短语**：need cleaning = 需要擦洗；at this time of the night = 在夜里这个时候。\n**语法**：need doing 中动名词含被动意义，相当于 need to be cleaned「窗户需要被擦」；I don't think... 是「否定转移」，否定词前移到 think 上，实际否定的是后面从句的内容「窗户需要擦」。\n**整句意思**：眼看就要爬到窗口，下面冒出一个阴阳怪气的声音：「这么晚了，我看就不必擦窗户了吧。」"
   },
   {
    "en": "I looked down and nearly fell off the ladder when I saw a policeman.",
    "zh": "我向下面看去。当我看清是一个警察时，差一点儿从梯子上掉下去。",
    "words": {
+    "looked down": {
+     "zh": "向下看、低头看（look down 往下瞧）",
+     "pos": "phr.",
+     "ipa": "/lʊkt daʊn/"
+    },
+    "nearly": {
+     "zh": "几乎、差一点（险些发生但实际没发生）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "fell off": {
+     "zh": "跌落、从……掉下来（fall off 的过去式）",
+     "pos": "phr.",
+     "ipa": "/fel ɒf/"
+    },
     "ladder": {
-     "zh": "梯子",
+     "zh": "梯子（此处指作者爬的那架梯子）",
      "pos": "n.",
-     "ipa": "/ˈlædɚ/"
+     "ipa": "/ˈlædə/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，强调看的结果）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "policeman": {
+     "zh": "警察（police + man 合成词，复数 policemen）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；when 引导时间状语从句「这时」。\n**语法**：一般过去时叙述过去发生的事；nearly「差点儿」修饰 fell。\n**词组**：look down「向下看」；fall off...「从……上掉下来」。"
+   "explanation": "**重点单词**：nearly：差一点、险些；policeman：警察；saw：看见。\n**短语**：look down = 向下看；fall off the ladder = 从梯子上掉下来；nearly fell off = 差点儿摔下来。\n**语法**：and 连接 looked down 与 nearly fell off 两个先后动作；nearly 修饰 fell off，表示动作几乎发生而实际未发生；when 从句点出受惊吓的原因。\n**整句意思**：我往下一瞧，发现竟然是个警察，吓得差点儿从梯子上栽下去。"
   },
   {
    "en": "I immediately regretted answering in the way I did, but I said, 'I enjoy cleaning windows at night.'",
    "zh": "我回答了他的话，但马上又后悔不该那样说，我是这样说的：「我喜欢在夜里擦窗子。」",
-   "words": {},
-   "explanation": "**句型**：in the way I did 中 way 后省略关系词 that / in which；直接引语作 said 的宾语。\n**语法**：regret + doing「后悔做过某事」（动作已发生）；enjoy + doing「喜欢做某事」，两处均接动名词。\n**词组**：in the way I did「以我那样的方式」。"
+   "words": {
+    "immediately": {
+     "zh": "立刻、马上（紧接着就发生）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "regretted": {
+     "zh": "后悔、懊悔（regret 的过去式，重读闭音节双写 t 再加 -ed）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡretɪd/"
+    },
+    "answering": {
+     "zh": "回答（answer 的动名词，作 regret 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsərɪŋ/"
+    },
+    "in the way": {
+     "zh": "以……的方式（in the way I did 以我刚才那种方式）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə weɪ/"
+    },
+    "enjoy": {
+     "zh": "喜欢、享受（enjoy doing sth 喜欢做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "at night": {
+     "zh": "在夜里、在夜间（固定搭配，中间不加 the）",
+     "pos": "phr.",
+     "ipa": "/ət naɪt/"
+    }
+   },
+   "explanation": "**重点单词**：immediately：立刻；regretted：后悔；enjoy：喜欢。\n**短语**：regret doing sth = 后悔做了某事；enjoy doing sth = 喜欢做某事；in the way I did = 以我刚才那种方式。\n**语法**：regret 和 enjoy 后均接动名词作宾语；in the way I did 中 I did 是省略了 that 的定语从句，修饰 way；引语 I enjoy cleaning windows at night 是作者说的气话（反话）。\n**整句意思**：话一出口我就后悔不该那样答，嘴上却仍硬邦邦地说：「我就喜欢半夜擦窗户。」"
   },
   {
    "en": "'So do I,' answered the policeman in the same tone.",
    "zh": "「我也是的，」警察用同样的声调回答。",
    "words": {
-    "tone": {
-     "zh": "语气，腔调",
+    "so do I": {
+     "zh": "我也是（so + 助动词 + 主语的倒装结构，表示与上文情况相同）",
+     "pos": "phr.",
+     "ipa": "/səʊ duː aɪ/"
+    },
+    "answered": {
+     "zh": "回答、应答（answer 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "policeman": {
+     "zh": "警察（复数 policemen）",
      "pos": "n.",
-     "ipa": "/ˈtoʊn/"
+     "ipa": "/pəˈliːsmən/"
+    },
+    "same": {
+     "zh": "同样的、相同的（通常与 the 连用）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "tone": {
+     "zh": "语气、腔调（说话时的口吻）",
+     "pos": "n.",
+     "ipa": "/təʊn/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主语为名词 the policeman，主谓倒装（answered the policeman）。\n**语法**：So do I「我也一样」，结构为 so + 助动词 + 主语，表示前述肯定情况也适用于另一人。\n**词组**：in the same tone「用同样的语调」。"
+   "explanation": "**重点单词**：tone：语气、腔调；same：同样的；answered：回答。\n**短语**：So do I = 我也是；in the same tone = 用同样的语气。\n**语法**：So do I 是倒装句式（so + 助动词 + 主语），用 do 代替上文的实义动词 enjoy，表示「上文所说的情况我也一样」；引语放在句首时，转述部分 answered the policeman 后置。\n**课文背景**：警察并非真喜欢夜里擦窗户，而是以其人之道还治其人之身，用同样挖苦的腔调回敬作者，随后便要求他去警察局走一趟——正应了课题「自找麻烦」。\n**整句意思**：「我也是。」警察用一模一样的腔调答道。"
   },
   {
    "en": "'Excuse my interrupting you. I hate to interrupt a man when he's busy working, but would you mind coming with me to the station?'",
    "zh": "「请原谅我打断了您。当一个人在忙着干活时，我是不愿意去打断他的，但请您跟我到警察局去一趟好吗？」",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；but 连接转折分句。\n**语法**：Excuse + 动名词复合结构 my interrupting you「原谅我打扰你」；Would you mind + doing...?「你介意做……吗？」，礼貌请求。\n**词组**：be busy doing sth.「忙于做某事」；hate to do sth.「不愿意做某事」；the station 此处指警察局。"
+   "words": {
+    "excuse": {
+     "zh": "原谅、宽恕（Excuse my doing sth. 是礼貌道歉的固定句式）",
+     "pos": "v.",
+     "ipa": "/ɪkˈskjuːz/"
+    },
+    "interrupting": {
+     "zh": "打断、中断（interrupt 的动名词形式，指打断别人说话或干活）",
+     "pos": "v.",
+     "ipa": "/ˌɪntəˈrʌptɪŋ/"
+    },
+    "hate": {
+     "zh": "讨厌、不愿意（hate to do 表示不愿做某事）",
+     "pos": "v.",
+     "ipa": "/heɪt/"
+    },
+    "busy": {
+     "zh": "忙碌的（be busy doing sth. 忙着做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "mind": {
+     "zh": "介意（would you mind doing 是礼貌请求的委婉说法）",
+     "pos": "v.",
+     "ipa": "/maɪnd/"
+    },
+    "station": {
+     "zh": "警察局（此处是 police station 的简略说法）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：interrupt：打断；hate：不愿；mind：介意；station：警察局。\n**短语**：Excuse my interrupting you = 请原谅我打断您；be busy working = 忙着干活；would you mind doing... = 您介意……吗（礼貌请求）；come with me to the station = 跟我去警察局。\n**语法**：Excuse my interrupting you 中，my interrupting 是动名词复合结构（物主代词+动名词）作 excuse 的宾语；when he's busy working 是时间状语从句；would you mind + 动名词表示委婉客气的请求，比 Do you mind 更礼貌。\n**整句意思**：不好意思打扰您，您正忙着干活我本不该打断的，可您能跟我去趟警察局吗？"
   },
   {
    "en": "'Well, I'd prefer to stay here,' I said. 'You see. I've forgotten my key.'",
    "zh": "「可我更愿意呆在这儿，」我说。「您瞧。我忘带钥匙了。」",
-   "words": {},
-   "explanation": "**句型**：两段直接引语之间插入主句 I said，主语为代词，不倒装。\n**语法**：I'd prefer = I would prefer，prefer to do sth.「更愿意做某事」；I've forgotten 为现在完成时，表示忘带钥匙对现在的影响。\n**词组**：You see「你瞧，要知道」，用于引出解释。"
+   "words": {
+    "prefer": {
+     "zh": "更喜欢、宁愿（prefer to do 表示更愿意做某事）",
+     "pos": "v.",
+     "ipa": "/prɪˈfɜː/"
+    },
+    "stay": {
+     "zh": "呆在、停留（此指留在原地不跟警察走）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "You see": {
+     "zh": "您瞧、要知道（口语中用于引出解释或原因）",
+     "pos": "phr.",
+     "ipa": "/juː siː/"
+    },
+    "forgotten": {
+     "zh": "忘记（forget 的过去分词，与 have 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
+    },
+    "key": {
+     "zh": "钥匙（开门用的，暗示主人公进不了家门）",
+     "pos": "n.",
+     "ipa": "/kiː/"
+    }
+   },
+   "explanation": "**重点单词**：prefer：宁愿；forgotten：忘记；key：钥匙。\n**短语**：would prefer to do = 更愿意做某事；stay here = 呆在这儿；You see = 您瞧/是这样的（解释原因时的口头语）。\n**语法**：I'd 是 I would 的缩写；have forgotten 是现在完成时，表示过去忘带钥匙这一动作对现在造成影响——现在进不了家门，所以更想留在原地。\n**整句意思**：呃，我倒更想待在这儿不走——您瞧，我忘带钥匙了，进不去家门。"
   },
   {
    "en": "'Your what?' he called.",
    "zh": "「什么？」他大声问。",
-   "words": {},
-   "explanation": "**句型**：省略的特殊疑问句，只保留疑问部分 Your what?，反问以示没听清或难以置信。\n**语法**：what 为疑问代词，Your 修饰 what。\n**词组**：call「大声说，喊道」。"
+   "words": {
+    "your": {
+     "zh": "你的（第二人称所有格，此指对方刚提到的东西）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "what": {
+     "zh": "什么（疑问代词，此句放在名词位置表示没听清、要求重复）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "he": {
+     "zh": "他（第三人称单数，指警察）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "called": {
+     "zh": "大声喊、喊道（call 在此不是“打电话”，指隔着距离高声说话）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；called：大声喊。\n**语法**：Your what? 是口语省略句，把疑问词 what 直接放在名词 key 的位置上，完整意思相当于 Did you say your what?，表示警察没听清对方说的是什么东西，要求重复。\n**整句意思**：他大声问：你说是你的“什么”？"
   },
   {
    "en": "'My key,' I shouted.",
    "zh": "「钥匙！」我喊道。",
-   "words": {},
-   "explanation": "**句型**：直接引语在前，主语为代词 I，主谓不倒装；My key 为承前省略的简略回答。\n**词组**：shout「喊叫」，指大声呼喊让对方听见。"
+   "words": {
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "key": {
+     "zh": "钥匙（开门用的，此句是对警察疑问的回答）",
+     "pos": "n.",
+     "ipa": "/kiː/"
+    },
+    "shouted": {
+     "zh": "喊、大声叫（shout 的过去式，因隔着窗户、距离远须高声喊）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    }
+   },
+   "explanation": "**重点单词**：key：钥匙；shouted：大声喊。\n**语法**：My key 是省略式回答，完整说法可理解为 I said my key / I've forgotten my key，直接用名词短语回答对方的问题；shout 用过去式表示叙述过去发生的事，因楼下警察听不见，所以只能喊。\n**整句意思**：我扯着嗓子喊道——钥匙！我忘带的是钥匙！"
   },
   {
    "en": "Fortunately, the shouting woke up my wife who opened the window just as the policeman had started to climb towards me.",
    "zh": "幸运得很，这喊声惊醒了我的妻子。就在警察开始向我爬上来时，她打开了窗子。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句，修饰 my wife；just as 引导时间状语从句「正当……时」。\n**语法**：had started 为过去完成时，表示在 opened 之前已开始的动作；the shouting 为「the + 动名词」结构，指前面的喊声。\n**词组**：wake up「吵醒」；climb towards...「朝……爬去」。"
+   "words": {
+    "Fortunately": {
+     "zh": "幸运地、幸亏（表示结果碰巧是好的）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "shouting": {
+     "zh": "喊叫声（shout 的动名词作名词用，指上文主人公的呼喊声）",
+     "pos": "n.",
+     "ipa": "/ˈʃaʊtɪŋ/"
+    },
+    "woke up": {
+     "zh": "吵醒、唤醒（wake up 的过去式，指声音把人从睡梦中叫醒）",
+     "pos": "phr.",
+     "ipa": "/wəʊk ʌp/"
+    },
+    "opened": {
+     "zh": "打开（open 的过去式，此指推开窗户）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "climb": {
+     "zh": "爬、攀爬（指警察顺着梯子往上爬）",
+     "pos": "v.",
+     "ipa": "/klaɪm/"
+    },
+    "towards": {
+     "zh": "朝、向（表示爬的方向是朝着我）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "who": {
+     "zh": "（关系代词，引导定语从句修饰 my wife）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "just as": {
+     "zh": "正当……的时候（引导时间状语从句，强调两个动作同时发生）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst əz/"
+    }
+   },
+   "explanation": "**重点单词**：fortunately：幸亏；shouting：喊叫声；woke up：吵醒；climb：爬。\n**短语**：wake up = 吵醒/唤醒；just as = 正当……的时候；climb towards = 朝……爬过来。\n**语法**：who opened the window 是定语从句，修饰先行词 my wife，先行词指人故用关系代词 who；had started 是过去完成时，表示“警察开始爬”发生在“开窗”之前；just as 引导时间状语从句，强调两个动作几乎同时进行。\n**整句意思**：还好喊声把妻子吵醒了，就在警察开始顺着梯子朝我爬上来的时候，她把窗户打开了。"
   }
  ]
 }

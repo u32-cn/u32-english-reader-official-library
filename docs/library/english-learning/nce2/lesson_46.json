@@ -5,135 +5,416 @@
    "en": "When a plane from London arrived at Sydney airport, workers began to unload a number of wooden boxes which contained clothing.",
    "zh": "当一架来自伦敦的飞机抵达悉尼机场时，工人们开始卸下装有服装的一批木箱。",
    "words": {
-    "unload": {
-     "zh": "卸（货）",
+    "plane": {
+     "zh": "飞机（可数名词，本句指一架客机）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式，接小地点用 arrive at）",
      "pos": "v.",
-     "ipa": "/ənlˈoʊd/"
+     "ipa": "/əˈraɪvd/"
+    },
+    "unload": {
+     "zh": "卸下、卸货（un- 表相反 + load 装载，即把货物从运输工具上取下来）",
+     "pos": "v.",
+     "ipa": "/ˌʌnˈləʊd/"
+    },
+    "a number of": {
+     "zh": "若干、许多（修饰可数名词复数，数量不确切）",
+     "pos": "phr.",
+     "ipa": "/ə ˈnʌmbə(r) əv/"
     },
     "wooden": {
-     "zh": "木制的",
+     "zh": "木制的（名词 wood 加 -en 构成的形容词）",
      "pos": "adj.",
-     "ipa": "/ˈwʊdən/"
+     "ipa": "/ˈwʊdn/"
+    },
+    "boxes": {
+     "zh": "箱子（box 的复数，以 x 结尾加 -es）",
+     "pos": "n.",
+     "ipa": "/ˈbɒksɪz/"
+    },
+    "which": {
+     "zh": "（关系代词）它、它们，引导定语从句修饰前面的名词",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "contained": {
+     "zh": "装有、包含（contain 的过去式，指箱子里面装着东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "clothing": {
+     "zh": "衣服、服装（衣服的总称，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkləʊðɪŋ/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；which 引导定语从句，修饰 wooden boxes（which 作从句主语）。\n**词组**：arrive at「到达」；a number of「若干、许多」。"
+   "explanation": "**重点单词**：unload 卸下（un- 表相反 + load 装）；clothing 服装总称（不可数）；contained 装有。\n**短语**：arrive at 到达（机场、车站等小地点用 at）；a number of 若干、许多（修饰可数复数）；begin to do sth 开始做某事；from London 来自伦敦。\n**语法**：When 引导时间状语从句「当……时」；主句为 workers began to unload...；which contained clothing 是定语从句，修饰先行词 boxes，which 在从句中作主语。\n**整句意思**：一架从伦敦飞来的飞机刚一降落悉尼机场，工人们就开始把一批装着衣服的木箱搬下飞机。"
   },
   {
    "en": "No one could account for the fact that one of the boxes was extremely heavy.",
    "zh": "其中有只箱子特别重，可谁也弄不清是怎么回事。",
    "words": {
+    "no one": {
+     "zh": "没有人（作主语时谓语用单数，语气比 none 更绝对）",
+     "pos": "pron.",
+     "ipa": "/ˌnəʊ ˈwʌn/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，此处表示可能性）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "account for": {
+     "zh": "解释、说明（某事的原因），固定短语",
+     "pos": "phr.",
+     "ipa": "/əˈkaʊnt fɔː(r)/"
+    },
+    "fact": {
+     "zh": "事实（后常接 that 从句说明具体内容）",
+     "pos": "n.",
+     "ipa": "/fækt/"
+    },
+    "that": {
+     "zh": "（连接词）引导同位语从句解释 fact 的内容，本身不译",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
     "extremely": {
-     "zh": "非常，极其",
+     "zh": "极其、非常（程度比 very 更强的副词）",
      "pos": "adv.",
-     "ipa": "/ɛkstɹˈimli/"
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "heavy": {
+     "zh": "重的（本句指箱子分量特别大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，解释说明 the fact 的内容。\n**词组**：account for「解释、说明（原因）」。"
+   "explanation": "**重点单词**：account for 解释、说明原因；extremely 极其（比 very 语气更强）；fact 事实。\n**短语**：account for = 对……做出解释；one of + 复数名词 = ……当中的一个；No one could... = 谁也不能……\n**语法**：that 引导同位语从句，具体交代 fact 的内容（那只箱子特别重）；No one 作主语表示完全否定，即「没有任何人」。\n**整句意思**：其中有一只箱子重得出奇，可谁也说不清这到底是怎么回事。"
   },
   {
    "en": "It suddenly occurred to one of the workers to open up the box.",
    "zh": "突然一个工人想到打开箱子看看。",
    "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
     "occurred": {
-     "zh": "发生",
+     "zh": "（想法）突然想起（occur to sb 的过去式，双写 r 加 -ed）",
      "pos": "v.",
-     "ipa": "/əkˈɝ/"
+     "ipa": "/əˈkɜːd/"
+    },
+    "one of": {
+     "zh": "……之一（后接复数名词，指其中的一个）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "workers": {
+     "zh": "工人们（worker 的复数，指机场装卸工人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkəz/"
+    },
+    "open up": {
+     "zh": "打开、掀开（比 open 更口语化的说法）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊpən ˈʌp/"
+    },
+    "box": {
+     "zh": "箱子（本句特指那只特别重的木箱）",
+     "pos": "n.",
+     "ipa": "/bɒks/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 to open up the box。\n**词组**：it occurs to sb. to do sth.「某人想到要做某事」；open up「打开」。"
+   "explanation": "**重点单词**：occurred 想起、想到；suddenly 突然；open up 打开。\n**短语**：occur to sb =（主意）突然浮现在某人脑海中；open up = 打开、掀开；one of the workers = 工人们中的一个。\n**语法**：It occurred to sb to do sth 是固定句型，it 是形式主语，真正的主语是不定式 to open up the box，意为「某人突然想到要做某事」，不定式逻辑上的动作执行者由 to one of the workers 引出。\n**整句意思**：一个工人灵机一动，突然想到要把那只箱子打开看看。"
   },
   {
    "en": "He was astonished at what he found.",
    "zh": "看到的情景使他吃惊。",
    "words": {
-    "astonished": {
-     "zh": "使惊讶",
+    "he": {
+     "zh": "他（指前句想到开箱的那位工人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，主语为第三人称单数）",
      "pos": "v.",
-     "ipa": "/əstˈɑnɪʃ/"
+     "ipa": "/wɒz/"
+    },
+    "astonished": {
+     "zh": "大为吃惊的（语气比 surprised 更强烈的形容词）",
+     "pos": "adj.",
+     "ipa": "/əˈstɒnɪʃt/"
+    },
+    "at": {
+     "zh": "对、因（表示对某事的情绪反应）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "what": {
+     "zh": "所……的事物（引导名词性从句，相当于 the thing that）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "found": {
+     "zh": "发现、看到（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
     }
    },
-   "explanation": "**句型**：what 引导宾语从句，作介词 at 的宾语（what = the thing that）。\n**词组**：be astonished at「对……感到惊讶」。"
+   "explanation": "**重点单词**：astonished 大吃一惊（语气强于 surprised）；found 发现（find 的过去式）；what 所……的东西。\n**短语**：be astonished at = 对……感到大为吃惊。\n**语法**：what he found 是介词 at 的宾语从句，what 相当于 the thing(s) that，既引导从句又在从句中作 found 的宾语，意为「他所看到的东西」，介词短语作全句的表语补足语说明吃惊的原因。\n**整句意思**：箱子里看到的东西让他大吃一惊。"
   },
   {
    "en": "A man was lying in the box on top of a pile of woollen goods.",
    "zh": "箱内有一个人正躺在一堆毛织品之上。",
    "words": {
-    "pile": {
-     "zh": "堆",
+    "man": {
+     "zh": "男人（本句指出现在箱子里的那个人）",
      "pos": "n.",
-     "ipa": "/ˈpaɪl/"
+     "ipa": "/mæn/"
+    },
+    "was lying": {
+     "zh": "正躺着（lie「躺」的过去进行时；lie-lay-lain，注意与 lie「说谎」的 lay-laid-laid 区分）",
+     "pos": "v.",
+     "ipa": "/wəz ˈlaɪɪŋ/"
+    },
+    "on top of": {
+     "zh": "在……上面、在……顶上（指物体的表层之上）",
+     "pos": "phr.",
+     "ipa": "/ˌɒn ˈtɒp əv/"
+    },
+    "pile": {
+     "zh": "一堆、一摞（常与 of 连用：a pile of）",
+     "pos": "n.",
+     "ipa": "/paɪl/"
     },
     "woollen": {
-     "zh": "羊毛的",
+     "zh": "毛织的、羊毛的（英式拼写，美式为 woolen）",
      "pos": "adj.",
      "ipa": "/ˈwʊlən/"
     },
     "goods": {
-     "zh": "（常用复数）货物，商品",
+     "zh": "货物、商品（只有复数形式的集合名词）",
      "pos": "n.",
-     "ipa": "/ɡˈʊdz/"
+     "ipa": "/ɡʊdz/"
     }
    },
-   "explanation": "**语法**：was lying 为过去进行时，lie「躺」的现在分词为 lying。\n**词组**：on top of「在……之上」；a pile of「一堆」。"
+   "explanation": "**重点单词**：was lying 正躺着；woollen 毛织的；goods 货物（只用复数形式）。\n**短语**：on top of 在……顶上；a pile of 一堆；woollen goods 毛织品。\n**语法**：was lying 是过去进行时，表示「当时正躺着」这一持续状态；in the box 说明位置，on top of a pile of woollen goods 进一步说明他躺在货物的上面。\n**整句意思**：箱子里竟然躺着一个人，就趴在一堆毛织品上面。"
   },
   {
    "en": "He was so surprised at being discovered that he did not even try to run away.",
    "zh": "他由于被人发现而感到非常吃惊，甚至都没有企图逃跑。",
    "words": {
-    "discovered": {
-     "zh": "发现",
+    "so": {
+     "zh": "如此、这么（与 that 呼应构成 so...that 结果句型）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "surprised": {
+     "zh": "惊讶的、吃惊的（常用于 be surprised at 结构）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "being discovered": {
+     "zh": "被发现（动名词的被动式，作介词 at 的宾语）",
+     "pos": "phr.",
+     "ipa": "/ˌbiːɪŋ dɪˈskʌvəd/"
+    },
+    "that": {
+     "zh": "（连接词）引导结果状语从句，与前面的 so 呼应",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "even": {
+     "zh": "甚至、连（用于加强语气，本句指「连……都没有」）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "try": {
+     "zh": "尝试、试图（try to do sth 试图做某事）",
      "pos": "v.",
-     "ipa": "/dɪskˈʌvɚ/"
+     "ipa": "/traɪ/"
+    },
+    "run away": {
+     "zh": "逃跑、跑掉（不及物动词短语）",
+     "pos": "phr.",
+     "ipa": "/ˌrʌn əˈweɪ/"
     }
    },
-   "explanation": "**句型**：so + 形容词 + that 从句，「如此……以至于……」。\n**语法**：being discovered 为动名词被动式，作介词 at 的宾语。\n**词组**：be surprised at「对……感到吃惊」；try to do sth.「企图做某事」；run away「逃跑」。"
+   "explanation": "**重点单词**：surprised 吃惊的；even 甚至（加强否定语气）；run away 逃跑。\n**短语**：be surprised at 对……感到惊讶；run away 逃跑；try to do sth 试图做某事。\n**语法**：so...that 引导结果状语从句「如此……以至于」；being discovered 是动名词的被动式（be being + 过去分词省略形式），作介词 at 的宾语，表示「被人发现」这件事，其逻辑主语与主句主语 he 一致；not even = 连……都没有。\n**整句意思**：他被人发现后吃惊得不得了，甚至连逃跑都没试一下。"
   },
   {
    "en": "After he was arrested, the man admitted hiding in the box before the plane left London.",
    "zh": "此人被逮捕后，承认他是在飞机离开伦敦前躲进箱里的。",
    "words": {
-    "admitted": {
-     "zh": "承认",
+    "arrested": {
+     "zh": "逮捕、抓捕（arrest 的过去分词，此处用于被动语态，指被警方抓住）",
      "pos": "v.",
-     "ipa": "/ədmˈɪt/"
+     "ipa": "/əˈrestɪd/"
+    },
+    "admitted": {
+     "zh": "承认（admit 的过去式，指招认自己做过的事）",
+     "pos": "v.",
+     "ipa": "/ədˈmɪtɪd/"
+    },
+    "hiding": {
+     "zh": "躲藏（hide 的动名词形式，指藏在某处不让人发现）",
+     "pos": "v.",
+     "ipa": "/ˈhaɪdɪŋ/"
+    },
+    "box": {
+     "zh": "箱子、盒子（此指装货物的木箱）",
+     "pos": "n.",
+     "ipa": "/bɒks/"
+    },
+    "plane": {
+     "zh": "飞机（airplane 的简写形式）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "left": {
+     "zh": "离开、起飞离开（leave 的过去式，指飞机离开某地）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "before": {
+     "zh": "在……之前（此处作连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
     }
    },
-   "explanation": "**句型**：after 与 before 分别引导时间状语从句；was arrested 为被动语态。\n**语法**：admit 后接动名词 hiding，「承认做过某事」。\n**词组**：admit doing sth.「承认做了某事」。"
+   "explanation": "**重点单词**：arrested：被逮捕；admitted：承认；hiding：躲藏；left：离开。\n**短语**：admit doing sth = 承认做过某事（admit 后必须接动名词）；before + 从句 = 在……之前。\n**语法**：After he was arrested 是时间状语从句，其中 was arrested 为一般过去时被动语态（他被警方逮捕）；hiding in the box 是动名词短语，作 admitted 的宾语；before the plane left London 是第二个时间状语从句，点明躲藏动作发生在飞机起飞之前。\n**整句意思**：被警察抓到之后，这个人老实交代了自己是在飞机起飞离开伦敦之前就藏进了箱子里。"
   },
   {
    "en": "He had had a long and uncomfortable trip, for he had been confined to the wooden box for over eighteen hours.",
    "zh": "他经历了一次漫长而又难受的旅程，因为他在那木箱里闷了18个多小时。",
    "words": {
+    "trip": {
+     "zh": "旅程、旅行（指一次完整的行程）",
+     "pos": "n.",
+     "ipa": "/trɪp/"
+    },
+    "uncomfortable": {
+     "zh": "不舒服的、难受的（指条件很差、让人受罪）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈkʌmftəbl/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
     "confined": {
-     "zh": "关在（一个狭小的空间里）",
+     "zh": "限制、禁闭（confine 的过去分词，be confined to 指被关在狭小的空间里）",
      "pos": "v.",
-     "ipa": "/kənfˈaɪn/"
+     "ipa": "/kənˈfaɪnd/"
     },
     "wooden": {
-     "zh": "木制的",
+     "zh": "木制的、木头做的（材质为木头）",
      "pos": "adj.",
-     "ipa": "/ˈwʊdən/"
+     "ipa": "/ˈwʊdn/"
+    },
+    "over": {
+     "zh": "超过、多于（表示数量超出某数目）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə(r)/"
+    },
+    "eighteen": {
+     "zh": "十八（基数词）",
+     "pos": "num.",
+     "ipa": "/ˌeɪˈtiːn/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，表示时间长度的单位）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
     }
    },
-   "explanation": "**语法**：had had 为 have 的过去完成时；had been confined 为过去完成时被动语态；for over eighteen hours 表持续时间，与完成时连用。\n**句型**：for 为并列连词，表原因。\n**词组**：be confined to「被限制在……之内」。"
+   "explanation": "**重点单词**：uncomfortable：难受的；confined：被关住；wooden：木制的。\n**短语**：be confined to = 被困在、被限制在（某处）；for over eighteen hours = 足足超过18个小时。\n**语法**：had had 是过去完成时（had + 过去分词），表示在被捕之前就已完成的经历；for 是并列连词，引导表示原因的分句；had been confined 是过去完成时的被动语态，强调他整个旅程都是被动地被困在箱子里。\n**课文背景**：本句讲的是一名男子藏进运货的木箱偷乘飞机，从伦敦一路被当作货物运到目的地机场才被发现，所以这趟旅程格外漫长难受。\n**整句意思**：这一趟旅程又长又受罪，因为他在那只木箱里整整闷了18个多小时。"
   },
   {
    "en": "The man was ordered to pay $3,500 for the cost of the trip.",
    "zh": "此人被责令交付旅费3,500美元。",
-   "words": {},
-   "explanation": "**句型**：order sb. to do sth. 的被动语态，sb. be ordered to do sth.「被责令做某事」。\n**词组**：pay... for...「为……支付……」。"
+   "words": {
+    "man": {
+     "zh": "男人、此人（指那个偷藏进木箱的男子）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "ordered": {
+     "zh": "命令、责令（order 的过去分词，用于被动语态，指官方正式要求某人做某事）",
+     "pos": "v.",
+     "ipa": "/ˈɔːdəd/"
+    },
+    "pay": {
+     "zh": "支付、缴纳（付钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "cost": {
+     "zh": "费用、成本（做某事所花的钱）",
+     "pos": "n.",
+     "ipa": "/kɒst/"
+    },
+    "for": {
+     "zh": "作为……的费用（说明付钱的目的或用途）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "trip": {
+     "zh": "旅程、行程",
+     "pos": "n.",
+     "ipa": "/trɪp/"
+    }
+   },
+   "explanation": "**重点单词**：ordered：被责令；pay：支付；cost：费用。\n**短语**：be ordered to do sth = 被责令/命令做某事；pay + 金额 + for sth = 为某事支付……钱。\n**语法**：was ordered to pay 是 order sb to do sth（命令某人做某事）的被动形式，用一般过去时被动语态，表示他被迫按要求付钱；for the cost of the trip 是介词短语，说明这笔钱的用途，充当这趟旅程的费用。\n**整句意思**：官方责令这个人掏出3500美元，用来支付这趟行程的费用。"
   },
   {
    "en": "The normal price of a ticket is $2,000!",
    "zh": "而正常票价是2,000美元！",
    "words": {
     "normal": {
-     "zh": "正常的，通常的",
+     "zh": "正常的、通常的（指一般情况下的标准价格）",
      "pos": "adj.",
-     "ipa": "/ˈnɔɹməl/"
+     "ipa": "/ˈnɔːml/"
+    },
+    "price": {
+     "zh": "价格、价钱（商品或服务的出售金额）",
+     "pos": "n.",
+     "ipa": "/praɪs/"
+    },
+    "ticket": {
+     "zh": "票、机票（乘坐交通工具的凭证）",
+     "pos": "n.",
+     "ipa": "/ˈtɪkɪt/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，把票和价格连起来）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "a": {
+     "zh": "一个、一张（不定冠词，泛指任何一张票）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
     }
    },
-   "explanation": "**词组**：the price of...「……的价格」。"
+   "explanation": "**重点单词**：normal：正常的；price：价格；ticket：票。\n**短语**：the price of ... = ……的价格/票价。\n**语法**：主系表结构：The price（主语）+ is（系动词）+ $2,000（表语）；of a ticket 是介词短语作后置定语，修饰 price；句末的感叹号传达出惊讶的语气，与上一句的3500美元形成鲜明对比。\n**整句意思**：要知道，正常买一张票才2000美元！（言下之意：他被迫付的3500美元比正常票价贵了不少。）"
   }
  ]
 }

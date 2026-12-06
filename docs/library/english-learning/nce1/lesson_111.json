@@ -4,168 +4,589 @@
   {
    "en": "I like television very much. How much does it cost?",
    "zh": "我非常喜欢这台电视机。请问它多少钱？",
-   "words": {},
-   "explanation": "**语法**：How much does it cost? 询问价格，主语 it 为第三人称单数，助动词用 does，cost 用原形。\n**词组**：like...very much「非常喜欢……」；cost「花费、售价为」，主语为物。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **instalment** (n.) 分期付款"
+   "words": {
+    "like": {
+     "zh": "喜欢、喜爱（表示对某物有好感）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "television": {
+     "zh": "电视机、电视（口语中也常简称 TV）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪvɪʒn/"
+    },
+    "very much": {
+     "zh": "非常、很（程度很深，常放在句尾加强语气）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈmʌtʃ/"
+    },
+    "how much": {
+     "zh": "多少钱（询问价格的固定问法）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ ˈmʌtʃ/"
+    },
+    "does": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "it": {
+     "zh": "它（指代前文提到的那台电视机）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "cost": {
+     "zh": "花费、售价为（主语是物，表示某物值多少钱）",
+     "pos": "v.",
+     "ipa": "/kɒst/"
+    }
+   },
+   "explanation": "**重点单词**：like：喜欢；television：电视机；cost：花费、售价为。\n**短语**：very much = 非常、很，放在句尾加强程度；How much...? = 问价钱时的固定句式。\n**语法**：How much does it cost? 是特殊疑问句，does 是助动词帮助构成提问，后面接动词原形 cost；cost 表示「某物值多少钱」，主语是物而不是人。\n**整句意思**：我特别喜欢这台电视机，它卖多少钱呀？"
   },
   {
    "en": "It's the most expensive model in the shop. It costs five hundred pounds.",
    "zh": "这是店里最贵的型号。它的售价是500英镑。",
    "words": {
+    "most": {
+     "zh": "最（与多音节形容词连用构成最高级）",
+     "pos": "adv.",
+     "ipa": "/məʊst/"
+    },
+    "expensive": {
+     "zh": "昂贵的、价格高的（花钱多的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
     "model": {
-     "zh": "型号",
+     "zh": "型号、款式（指同一商品的不同规格）",
      "pos": "n.",
-     "ipa": "/ˈmɑdəl/"
+     "ipa": "/ˈmɒdl/"
+    },
+    "shop": {
+     "zh": "商店、店铺（购物的地方）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "costs": {
+     "zh": "花费、售价为（cost 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/kɒsts/"
+    },
+    "hundred": {
+     "zh": "百（数字，与具体数词连用时后不加 s）",
+     "pos": "num.",
+     "ipa": "/ˈhʌndrəd/"
+    },
+    "pounds": {
+     "zh": "英镑（英国货币单位，pound 的复数形式）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
     }
    },
-   "explanation": "**语法**：the most expensive 为 expensive 的最高级（多音节词前加 the most），in the shop 表示比较范围。\n**词组**：hundred「百」，前面有具体数字时不加 -s；costs 为第三人称单数形式。"
+   "explanation": "**重点单词**：expensive：昂贵的；model：型号；pounds：英镑。\n**短语**：the most expensive = 最贵的（多音节形容词前加 the most 构成最高级）；five hundred pounds = 五百英镑。\n**语法**：in the shop 是介词短语作定语，限定比较范围「在店里」；It costs... 主语是物，cost 不用人作主语；hundred 与数词连用不加 s，但货币单位 pounds 要加 s。\n**整句意思**：这台可是全店最贵的一款，标价五百英镑。"
   },
   {
    "en": "That's too expensive for us. We can't afford all that money.",
    "zh": "这对我们来说是太贵了。我们花不起那么多钱。",
    "words": {
-    "afford": {
-     "zh": "付得起（钱）",
+    "too": {
+     "zh": "太、过于（超出可接受的程度，含否定意味）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "expensive": {
+     "zh": "昂贵的（此处指价格超出承受能力）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "for": {
+     "zh": "对……来说（引出评价的对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作介词 for 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "can't": {
+     "zh": "不能、没法（cannot 的缩写，表示没有能力）",
      "pos": "v.",
-     "ipa": "/əfˈɔɹd/"
+     "ipa": "/kɑːnt/"
+    },
+    "afford": {
+     "zh": "买得起、负担得起（多与 can/can't 连用）",
+     "pos": "v.",
+     "ipa": "/əˈfɔːd/"
+    },
+    "all": {
+     "zh": "全部、那么多（强调数量之大）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "money": {
+     "zh": "钱、金钱（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：too + 形容词 + for sb.「对某人来说太……」。\n**词组**：can't afford + 名词「负担不起……」，afford 常与 can/can't 连用；all that money「那么多钱」。"
+   "explanation": "**重点单词**：too：太、过于；afford：买得起、负担得起；money：钱。\n**短语**：too... for... = 对……来说太……；can't afford = 买不起、付不起。\n**语法**：for us 介词短语点明评价对象「对我们而言」；afford 多与 can/can't 连用，表示有无支付能力，后接名词或 to do；all that money 中 all 强调「那么多钱」，语气更重。\n**整句意思**：这个价对咱们来说太贵了，我们可掏不出这么多钱。"
   },
   {
    "en": "This model's less expensive than that one.",
    "zh": "这种型号比那种要便宜些。",
    "words": {
-    "model's": {
-     "zh": "型号",
+    "this": {
+     "zh": "这、这个（指近处的这台电视机）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "model": {
+     "zh": "型号、款式（model's 是 model is 的缩写）",
      "pos": "n.",
-     "ipa": "/ˈmɑdəl/"
+     "ipa": "/ˈmɒdl/"
+    },
+    "less expensive": {
+     "zh": "较便宜的、没那么贵（expensive 的降级比较形式）",
+     "pos": "phr.",
+     "ipa": "/ˌles ɪkˈspensɪv/"
+    },
+    "than": {
+     "zh": "比（引出比较的对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "that": {
+     "zh": "那、那个（指远处的另一台电视机）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "one": {
+     "zh": "一个（代词，代替前文提过的单数名词，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
     }
    },
-   "explanation": "**语法**：less + 原级 + than「不如……」，是比较级的否定形式，相当于 cheaper than。\n**词组**：model's = model is；that one 中的 one 代替 model。"
+   "explanation": "**重点单词**：less：不那么、较少；than：比；one：代词，代替前面提到的那台电视机。\n**短语**：less expensive than = 比……便宜、不如……贵（与 more expensive than 正好相反）。\n**语法**：less + 多音节形容词原级 + than 构成「降级比较」，表示程度较低；one 是代词，代替上文出现过的 model，避免重复；model's 是 model is 的缩写。\n**整句意思**：这一款要比那一款便宜一些。"
   },
   {
    "en": "It's only three hundred pounds.",
    "zh": "它只要300英镑。",
-   "words": {},
-   "explanation": "**语法**：it 指代 this model。\n**词组**：only「仅仅、只是」，暗示价格不算高；数字 + hundred + pounds，hundred 不加 -s。"
+   "words": {
+    "it": {
+     "zh": "它（指代那台较便宜的电视机）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词，此处后接价格，表示「售价为」）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调价钱低，突出便宜）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "three hundred": {
+     "zh": "三百（数词）",
+     "pos": "num.",
+     "ipa": "/ˌθriː ˈhʌndrəd/"
+    },
+    "pounds": {
+     "zh": "英镑（英国货币单位，pound 的复数）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    }
+   },
+   "explanation": "**重点单词**：only：只、仅仅；three hundred：三百；pounds：英镑。\n**短语**：only + 数词 = 只要……，突出价格便宜。\n**语法**：It's only... 中 be 动词后直接接金额，表示「售价为」；only 放在数词之前起强调作用，与上一句的 five hundred pounds 形成对比。\n**整句意思**：这台嘛，才三百英镑。"
   },
   {
    "en": "But, of course, it's not as good as the expensive one.",
    "zh": "但是，它当然没有价钱高那种好。",
-   "words": {},
-   "explanation": "**句型**：not as + 形容词原级 + as...「不如……」，表示两者比较中一方不及另一方。\n**词组**：of course「当然」，插入语，前后用逗号隔开；the expensive one 中的 one 代替 model。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，引出不同意见）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "of course": {
+     "zh": "当然、自然（表示理所当然、不用说）",
+     "pos": "phr.",
+     "ipa": "/ˌəv ˈkɔːs/"
+    },
+    "as": {
+     "zh": "一样、如同（as...as 结构表示同级比较，与 not 连用表否定）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "good": {
+     "zh": "好的、质量好的（指东西的品质）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "expensive": {
+     "zh": "昂贵的（此处作定语修饰 one，指那台贵的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "one": {
+     "zh": "一个（代词，代替前面提到的那台电视机）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：of course：当然；good：好的；one：代词，代替前面提到的那台贵电视机。\n**短语**：not as good as = 不如……好；as...as 中间放形容词原级，表示「和……一样」；the expensive one = 那台贵的。\n**语法**：not as/so + 形容词原级 + as 是同级比较的否定形式，表示「不如……」；句首 But 表转折，与上一句「便宜」形成对比。\n**整句意思**：不过话说回来，它当然比不上那台贵的好喽。"
   },
   {
    "en": "I don't like the model. The other model's more expensive, but it's worth the money.",
    "zh": "我不喜欢这种型号。那种型号价格是贵一些，但它值得那么多钱。",
    "words": {
     "model": {
-     "zh": "型号",
+     "zh": "型号、款式（指商品的规格样式）",
      "pos": "n.",
-     "ipa": "/ˈmɑdəl/"
+     "ipa": "/ˈmɒdl/"
     },
-    "model's": {
-     "zh": "型号",
+    "like": {
+     "zh": "喜欢（表达对事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "other": {
+     "zh": "另一个、其余的（the other 指两种中的另一种）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə(r)/"
+    },
+    "more": {
+     "zh": "更加、更（加在多音节形容词前构成比较级）",
+     "pos": "adv.",
+     "ipa": "/mɔː(r)/"
+    },
+    "expensive": {
+     "zh": "昂贵的、花钱多的",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "but": {
+     "zh": "但是、可是（表示前后转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "worth": {
+     "zh": "值得……的、值……（be worth + 名词，指物有所值）",
+     "pos": "prep.",
+     "ipa": "/wɜːθ/"
+    },
+    "money": {
+     "zh": "钱、价款（worth the money 即值这笔钱）",
      "pos": "n.",
-     "ipa": "/ˈmɑdəl/"
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**语法**：more expensive 为 expensive 的比较级（多音节词前加 more）。\n**词组**：the other + 名词「另一个」；be worth + 名词「值……」；model's = model is。"
+   "explanation": "**重点单词**：model：型号；expensive：昂贵的；worth：值得的；money：钱。\n**短语**：the other model = 另一种型号；be worth the money = 物有所值、值这个价钱。\n**语法**：model's 是 model is 的缩写，口语中常把 is 缩写成 's；expensive 是多音节形容词，比较级在其前加 more，即 more expensive「更贵」；but 表转折，先承认它更贵，再强调它值得。\n**整句意思**：我不喜欢这个型号；另一种型号虽然价格高一些，但花这些钱很值。"
   },
   {
    "en": "Can we buy it on instalments?",
    "zh": "我们可以用分期付款的方式购买吗？",
    "words": {
+    "can": {
+     "zh": "可以、能够（情态动词，表请求许可）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "buy": {
+     "zh": "买、购买",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
     "instalments": {
-     "zh": "分期付款",
+     "zh": "分期付款、分期交付的款项（instalment 的复数）",
      "pos": "n.",
      "ipa": "/ɪnˈstɔːlmənts/"
+    },
+    "on instalments": {
+     "zh": "以分期付款的方式（固定搭配，on 表方式）",
+     "pos": "phr.",
+     "ipa": "/ɒn ɪnˈstɔːlmənts/"
     }
    },
-   "explanation": "**句型**：Can we...?「我们可以……吗？」用于请求允许。\n**词组**：on instalments「以分期付款方式」；buy sth. on instalments「分期付款购买某物」。"
+   "explanation": "**重点单词**：buy：买；instalments：分期付款，即分几次支付钱款。\n**短语**：on instalments = 以分期付款的方式；buy it on instalments = 用分期付款的办法买下它。\n**语法**：Can we...? 是情态动词 can 开头的一般疑问句，表示客气地请求许可，回答常用 Of course. / Certainly. 等。\n**整句意思**：我们能不能分期付款来买它？"
   },
   {
    "en": "Of course.",
    "zh": "当然可以。",
-   "words": {},
-   "explanation": "**词组**：Of course.「当然可以。」对请求的肯定答复。"
+   "words": {
+    "of": {
+     "zh": "……的（介词，of course 为固定搭配）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "course": {
+     "zh": "过程、进程（of course 字面义为'在理所当然的过程中'）",
+     "pos": "n.",
+     "ipa": "/kɔːs/"
+    },
+    "of course": {
+     "zh": "当然、没问题（爽快表示同意或许可的固定短语）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    }
+   },
+   "explanation": "**重点单词**：of course：当然，表示毫不犹豫地答应对方的请求。\n**短语**：Of course. = 当然可以，是日常口语中痛快答应别人请求的常用表达。\n**整句意思**：没问题，当然可以。"
   },
   {
    "en": "You can pay a deposit of thirty pounds,",
    "zh": "您可以先付30英镑定金。",
    "words": {
+    "can": {
+     "zh": "可以（情态动词，表示许可或可能）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "pay": {
+     "zh": "支付、付款（付出钱款）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
     "deposit": {
-     "zh": "预付定金",
+     "zh": "定金、押金（买贵重物品时先付的一部分钱）",
      "pos": "n.",
-     "ipa": "/dəpˈɑzɪt/"
+     "ipa": "/dɪˈpɒzɪt/"
+    },
+    "of": {
+     "zh": "……的（a deposit of thirty pounds 中引出金额）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "thirty": {
+     "zh": "三十（数词）",
+     "pos": "num.",
+     "ipa": "/ˈθɜːti/"
+    },
+    "pounds": {
+     "zh": "英镑（pound 的复数，英国货币单位）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
     }
    },
-   "explanation": "**语法**：can 表示许可「可以」，后接动词原形。\n**词组**：pay a deposit of + 金额「支付……的定金」；deposit「定金、押金」。"
+   "explanation": "**重点单词**：pay：支付；deposit：定金；pounds：英镑（英国货币单位）。\n**短语**：pay a deposit of + 金额 = 支付……金额的定金；thirty pounds = 30 英镑。\n**语法**：can pay 为情态动词 can 加动词原形，表示可以做什么；a deposit of thirty pounds 中 of 短语说明定金的具体数额。\n**整句意思**：您可以先付一笔30英镑的定金。"
   },
   {
    "en": "And then fourteen pounds a month for three years.",
    "zh": "然后每月14镑，3年付清。",
-   "words": {},
-   "explanation": "**语法**：省略句，承前省略 you can pay。\n**词组**：数字 + pounds a month「每月……英镑」，a month 表示「每月」；for + 时间段「持续……」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示接下来发生的事）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "fourteen": {
+     "zh": "十四（数词）",
+     "pos": "num.",
+     "ipa": "/ˌfɔːˈtiːn/"
+    },
+    "pounds": {
+     "zh": "英镑（英国货币单位，pound 的复数）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    },
+    "a month": {
+     "zh": "每月（a 相当于 every，表频率的惯用说法）",
+     "pos": "phr.",
+     "ipa": "/ə mʌnθ/"
+    },
+    "for": {
+     "zh": "达、为期（表示持续的时间长度）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "years": {
+     "zh": "年（year 的复数，for three years 即为期三年）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：fourteen：十四；month：月；for：长达（表持续时长）。\n**短语**：a month = 每月（a 相当于 every）；for three years = 为期三年。\n**语法**：fourteen pounds a month 用「金额 + a + 时间单位」的结构表示单价，即每月十四镑；for three years 说明付款总共要持续三年。\n**整句意思**：然后每个月付十四镑，一共要付三年。"
   },
   {
    "en": "Do you like it, dear?",
    "zh": "你喜欢吗，亲爱的？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句 Do you like...?；dear「亲爱的」，称呼语置于句末，前面加逗号。"
+   "words": {
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢（表达对事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "it": {
+     "zh": "它（指代刚谈论的那件商品）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "dear": {
+     "zh": "亲爱的（夫妻或亲密之人间的称呼）",
+     "pos": "n.",
+     "ipa": "/dɪə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：like：喜欢；dear：亲爱的（亲密者间的称呼）。\n**短语**：Do you like...? = 你喜欢……吗？用于询问对方的看法或喜好。\n**语法**：一般现在时疑问句，助动词 do 提到主语 you 之前构成问句；dear 是称呼语，放在句末并用逗号隔开。\n**课文背景**：这是妻子买东西时征求丈夫的意见，dear 是夫妻之间亲昵的称呼。\n**整句意思**：亲爱的，你觉得这个怎么样，喜欢它吗？"
   },
   {
    "en": "I certainly do, but I don't like the price.",
    "zh": "我当然喜欢，但是我不喜欢这个价钱。",
    "words": {
+    "certainly": {
+     "zh": "当然、肯定（用于强调肯定回答，语气坚决）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "do": {
+     "zh": "（代动词）代替前面提到过的 like，避免重复",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "but": {
+     "zh": "但是、可是（表示转折关系）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写形式，构成一般现在时否定）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "like": {
+     "zh": "喜欢（表示对某事物的认可）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
     "price": {
-     "zh": "价格",
+     "zh": "价钱、价格（商品的成本，非商品本身）",
      "pos": "n.",
-     "ipa": "/ˈpɹaɪs/"
+     "ipa": "/praɪs/"
     }
    },
-   "explanation": "**语法**：do 代替 like it，避免重复；but 连接两个分句，表示转折。\n**词组**：certainly「当然、确实」，置于实义动词之前。"
+   "explanation": "**重点单词**：certainly：当然；price：价钱；do：代动词（代替前文出现过的 like）。\n**语法**：\"I certainly do\" 中的 do 是代动词，代替对方刚问到的 like，避免重复，相当于 I certainly like it；don't like 是一般现在时否定式，表示一贯的态度。\n**短语**：like the price = 对价钱满意；注意妻子不满的对象是'价格'而不是商品本身。\n**整句意思**：我当然喜欢这东西，只是嫌它价钱太贵。"
   },
   {
    "en": "You always want the best, but we can't afford it.",
    "zh": "你总是要买最好的，可我们买不起。",
    "words": {
-    "afford": {
-     "zh": "付得起（钱）",
+    "always": {
+     "zh": "总是、老是（表示高频发生，此处带抱怨语气）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "want": {
+     "zh": "想要、希望得到",
      "pos": "v.",
-     "ipa": "/əfˈɔɹd/"
+     "ipa": "/wɒnt/"
+    },
+    "the best": {
+     "zh": "最好的东西（the + 最高级形容词当名词用，指'最好的那件商品'）",
+     "pos": "phr.",
+     "ipa": "/ðə best/"
+    },
+    "can't": {
+     "zh": "不能、买不起（cannot 的缩写，表示能力或条件不够）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "afford": {
+     "zh": "买得起、负担得起（多与 can/can't 连用，指有没有足够的钱）",
+     "pos": "v.",
+     "ipa": "/əˈfɔːd/"
+    },
+    "it": {
+     "zh": "它（代指前文提到的 the best 最好的东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**语法**：the + 最高级可单独作名词「最好的（东西）」；always 为频率副词，置于实义动词之前。\n**词组**：can't afford「负担不起」。"
+   "explanation": "**重点单词**：afford：买得起（常用在 can/can't afford 结构中）；best：最好的（good 的最高级）。\n**短语**：the best = 最好的东西（the + 最高级作名词用）；can't afford it = 买不起它。\n**语法**：want the best 是'the + 形容词最高级'名词化结构，泛指'最好的那类东西'；can't afford 是情态动词否定式，表示没有足够的经济能力。\n**整句意思**：你老是挑最贵最好的买，可我们家里根本出不起这个钱。"
   },
   {
    "en": "Sometimes you think you're a millionaire!",
    "zh": "有时候你认为自己是个百万富翁！",
    "words": {
+    "sometimes": {
+     "zh": "有时候、偶尔（表示偶尔发生，不是经常）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "think": {
+     "zh": "认为、以为（表达自己的想法或看法）",
+     "pos": "v.",
+     "ipa": "/θɪŋk/"
+    },
+    "you're": {
+     "zh": "你是（you are 的缩写形式，后接名词表示身份）",
+     "pos": "phr.",
+     "ipa": "/jʊə/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，用在单数可数名词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "millionaire": {
-     "zh": "百万富翁",
+     "zh": "百万富翁（拥有百万以上财富的富人）",
      "pos": "n.",
-     "ipa": "/ˌmɪljənˈɛɹ/"
+     "ipa": "/ˌmɪljəˈneə/"
     }
    },
-   "explanation": "**语法**：(that) you're a millionaire 作 think 的宾语从句，省略 that。\n**词组**：sometimes「有时」，频率副词，可置于句首。"
+   "explanation": "**重点单词**：sometimes：有时候；think：认为；millionaire：百万富翁。\n**语法**：think 后接宾语从句 \"you're a millionaire\"，省略了连接词 that，表达说话人的看法；全句是感叹句，用句号加感叹号表现妻子对丈夫的调侃和不满。\n**整句意思**：你有时候还真把自己当成大款阔佬了呢！"
   },
   {
    "en": "Millionaires don't buy things on instalments!",
    "zh": "百万富翁是不会分期付款买东西的！",
    "words": {
     "millionaires": {
-     "zh": "百万富翁",
+     "zh": "百万富翁们（millionaire 的复数，泛指这一类富人）",
      "pos": "n.",
-     "ipa": "/ˌmɪljənˈɛɹ/"
+     "ipa": "/ˌmɪljəˈneəz/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成一般现在时否定）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "buy": {
+     "zh": "买、购买",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "things": {
+     "zh": "东西、物品（thing 的复数，泛指各类商品）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "on": {
+     "zh": "以、凭（表示方式，用于固定搭配 on instalments）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "instalments": {
-     "zh": "分期付款",
+     "zh": "分期付款（英国拼写，每期支付一部分货款；固定搭配 on instalments '以分期付款方式'）",
      "pos": "n.",
      "ipa": "/ɪnˈstɔːlmənts/"
     }
    },
-   "explanation": "**语法**：主语 millionaires 为复数，否定式用 don't + 动词原形。\n**词组**：on instalments「以分期付款方式」。"
+   "explanation": "**短语**：buy things on instalments = 分期付款买东西；on instalments = 以分期付款的方式。\n**语法**：millionaires 是复数名词作主语，指百万富翁这一类人；一般现在时否定式在实义动词 buy 前加 don't，表示普遍事实和习惯性行为。\n**课文背景**：分期付款是西方国家常见的消费方式，买东西先付一部分，其余按月慢慢还清，普通家庭常用它来购买电视机等大件商品，而真正的有钱人则能一次付清。\n**整句意思**：真正的阔佬买东西才不用分期付款呢！"
   }
  ]
 }

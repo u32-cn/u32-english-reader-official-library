@@ -4,97 +4,541 @@
   {
    "en": "Why, you may wonder, should spiders be our friends?",
    "zh": "你可能会觉得奇怪，蜘蛛怎么会是我们的朋友呢？",
-   "words": {},
-   "explanation": "**句型**：why 引导的特殊疑问句；you may wonder 为插入语，被两个逗号隔开。\n**语法**：情态动词 should 置于主语 spiders 之前，构成部分倒装。\n**词组**：you may wonder「你也许会觉得奇怪」，常作插入语。"
+   "words": {
+    "why": {
+     "zh": "为什么（疑问副词，此处带惊讶质问的口气）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "may": {
+     "zh": "可能、也许（表示推测的用法）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "wonder": {
+     "zh": "纳闷、感到奇怪（心里琢磨、想弄明白）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndə/"
+    },
+    "should": {
+     "zh": "（用于 why 之后表惊讶反问）怎么会、凭什么",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "spiders": {
+     "zh": "蜘蛛（spider 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪdəz/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "our": {
+     "zh": "我们的（we 的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    }
+   },
+   "explanation": "**重点单词**：wonder：纳闷、感到奇怪；should：此处不是“应该”，而是用于 why 之后表示惊讶的反问语气；spiders：蜘蛛。\n**语法**：you may wonder 是插入语，用两个逗号与句子隔开，相当于“你也许会疑惑”。Why should...? 是表示惊讶的疑问句型，语气上等于“怎么会、凭什么”。\n**整句意思**：你也许会纳闷：蜘蛛凭什么算是我们的朋友呢？"
   },
   {
    "en": "Because they destroy so many insects, and insects include some of the greatest enemies of the human race.",
    "zh": "因为它们能消灭那么多的昆虫，其中包括一些人类的大敌。",
-   "words": {},
-   "explanation": "**句型**：because 从句单独成句，回答上文的 why 问句；and 连接两个并列分句。\n**词组**：so many + 可数名词复数「如此多的……」；the human race「人类」。"
+   "words": {
+    "because": {
+     "zh": "因为（引导表示原因的分句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "so": {
+     "zh": "如此、这么（修饰 many，强调数量之多）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "destroy": {
+     "zh": "消灭、毁灭（彻底杀死或毁坏）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪ/"
+    },
+    "insects": {
+     "zh": "昆虫（insect 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɪnsekts/"
+    },
+    "include": {
+     "zh": "包括、包含（其中含有）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkluːd/"
+    },
+    "greatest": {
+     "zh": "最大的、最危险的（great 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtɪst/"
+    },
+    "enemies": {
+     "zh": "敌人（enemy 的复数，辅音字母+y 结尾变 ies）",
+     "pos": "n.",
+     "ipa": "/ˈenəmiz/"
+    },
+    "human race": {
+     "zh": "人类（全人类的总称）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈreɪs/"
+    }
+   },
+   "explanation": "**重点单词**：destroy：消灭、毁灭；include：包括；enemies：敌人；human race：人类（全人类总称）。\n**短语**：so many 这么多；the greatest enemies of the human race 人类最大的天敌。\n**语法**：because 引导原因分句，回答上一句的疑问。and 连接两个并列分句；第二个 insects 泛指昆虫这一类，复数名词前不加冠词。greatest 是 great 的最高级。\n**整句意思**：因为蜘蛛消灭的昆虫极多，其中恰恰包括人类最危险的几个天敌。"
   },
   {
    "en": "Insects would make it impossible for us to live in the world; they would devour all our crops and kill our flocks and herds, if it were not for the protection we get from insect-eating animals.",
    "zh": "要不是人类受一些食虫动物的保护，昆虫就会使我们无法在地球上生活下去，昆虫会吞食我们的全部庄稼，杀死我们的成群的牛羊。",
-   "words": {},
-   "explanation": "**句型**：it 作形式宾语，真正的宾语是 for us to live in the world，impossible 为宾语补足语；if it were not for... 为虚拟条件从句，位于句末，统辖前面两个分句；we get from insect-eating animals 是省略 that/which 的定语从句，修饰 the protection。\n**语法**：虚拟语气：主句用 would + 动词原形，条件从句用 were，表示与现在事实相反。\n**词组**：if it were not for「要不是，如果没有」；flocks and herds「牛羊，畜群」。"
+   "words": {
+    "make": {
+     "zh": "使、使得（make + it + adj. + for sb. to do 结构）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "impossible": {
+     "zh": "不可能的（使某事无法办到）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "devour": {
+     "zh": "吞食、吞噬（大口吃光，像毁掉一样地吃）",
+     "pos": "v.",
+     "ipa": "/dɪˈvaʊə/"
+    },
+    "crops": {
+     "zh": "庄稼、农作物（crop 的复数）",
+     "pos": "n.",
+     "ipa": "/krɒps/"
+    },
+    "flocks and herds": {
+     "zh": "羊群和牛群（两个词合指成群的牛羊）",
+     "pos": "phr.",
+     "ipa": "/flɒks ənd hɜːdz/"
+    },
+    "protection": {
+     "zh": "保护、庇护",
+     "pos": "n.",
+     "ipa": "/prəˈtekʃn/"
+    },
+    "insect-eating": {
+     "zh": "食虫的（名词+ing 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈɪnsekt ˌiːtɪŋ/"
+    },
+    "if it were not for": {
+     "zh": "要不是、若非（虚拟语气条件句的固定表达）",
+     "pos": "phr.",
+     "ipa": "/ɪf ɪt wɜː nɒt fɔː/"
+    }
+   },
+   "explanation": "**重点单词**：devour：吞食、狼吞虎咽地吃光；crops：庄稼；flocks and herds：成群的牛羊；protection：保护。\n**短语**：make it impossible for sb. to do sth. 使某人无法做某事（it 是形式宾语，真正宾语是 to live...）；if it were not for... 要不是有……；insect-eating animals 食虫动物。\n**语法**：本句是与现在事实相反的虚拟语气：主句用 would make / would devour，条件从句用 if it were not for（be 动词一律用 were，不用 was）。we get from insect-eating animals 是省略了 that/which 的定语从句，修饰 protection。\n**整句意思**：要是没有食虫动物的庇护，昆虫会把庄稼吃光、把牛羊咬死，人类根本没法在地球上活下去。"
   },
   {
    "en": "We owe a lot to the birds and beasts who eat insects but all of them put together kill only a fraction of the number destroyed by spiders.",
    "zh": "我们要十分感谢那些吃昆虫的鸟和兽，然而把它们所杀死的昆虫全部加在一起也只相当于蜘蛛所消灭的一小部分。",
    "words": {
-    "beasts": {
-     "zh": "野兽",
+    "owe": {
+     "zh": "欠、欠情（owe...to... 意为亏欠……的、归功于……）",
+     "pos": "v.",
+     "ipa": "/əʊ/"
+    },
+    "birds": {
+     "zh": "鸟（bird 的复数）",
      "pos": "n.",
-     "ipa": "/ˈbist/"
+     "ipa": "/bɜːdz/"
+    },
+    "beasts": {
+     "zh": "兽、野兽（beast 的复数）",
+     "pos": "n.",
+     "ipa": "/biːsts/"
+    },
+    "put together": {
+     "zh": "加在一起、合计起来",
+     "pos": "phr.",
+     "ipa": "/ˌpʊt təˈɡeðə/"
+    },
+    "only": {
+     "zh": "仅仅、只（强调数量之少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "fraction": {
+     "zh": "一小部分、微量（本义是分数）",
+     "pos": "n.",
+     "ipa": "/ˈfrækʃn/"
+    },
+    "destroyed": {
+     "zh": "消灭、杀死（destroy 的过去分词，此处作定语并含被动义）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪd/"
     }
    },
-   "explanation": "**句型**：who eat insects 为定语从句，修饰 the birds and beasts；but 连接两个并列分句；put together 为过去分词短语作 all of them 的后置定语；destroyed by spiders 为过去分词短语作 the number 的后置定语。\n**词组**：owe a lot to sb「非常感谢某人，欠某人的情」；a fraction of「……的一小部分」。"
+   "explanation": "**重点单词**：owe：欠、归功于；beasts：野兽；fraction：一小部分。\n**短语**：owe a lot to... 深受……之恩、十分感激……；put together 把……加在一起、总共；a fraction of ……中的一小部分。\n**语法**：who eat insects 是定语从句，修饰 the birds and beasts。destroyed by spiders 是过去分词短语作后置定语，修饰 the number，相当于 which are destroyed by spiders，表被动。\n**整句意思**：吃昆虫的鸟兽帮了我们大忙，可它们全部加起来消灭的昆虫，也只是蜘蛛消灭数量的一个零头。"
   },
   {
    "en": "Moreover, unlike some of the other insect eaters, spiders never do any harm to us or our belongings.",
    "zh": "此外，蜘蛛不同于其他食虫动物，它们丝毫不危害我们和我们的财物。",
-   "words": {},
-   "explanation": "**句型**：unlike some of the other insect eaters 为介词短语作状语，表示比较。\n**词组**：do harm to sb/sth「损害……」，never do any harm 为否定用法；belongings「财物，所有物」，名词常用复数。"
+   "words": {
+    "moreover": {
+     "zh": "此外、而且（用来补充更进一层的理由）",
+     "pos": "adv.",
+     "ipa": "/mɔːrˈəʊvə/"
+    },
+    "unlike": {
+     "zh": "不像、与……不同（介词）",
+     "pos": "prep.",
+     "ipa": "/ˌʌnˈlaɪk/"
+    },
+    "insect eaters": {
+     "zh": "食虫动物（以昆虫为食的动物）",
+     "pos": "phr.",
+     "ipa": "/ˈɪnsekt ˌiːtəz/"
+    },
+    "never": {
+     "zh": "从不、绝不（全否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "harm": {
+     "zh": "伤害、危害（do harm to 中的名词）",
+     "pos": "n.",
+     "ipa": "/hɑːm/"
+    },
+    "do harm to": {
+     "zh": "对……有害、危害……",
+     "pos": "phr.",
+     "ipa": "/duː hɑːm tə/"
+    },
+    "belongings": {
+     "zh": "财物、所有物（常用复数，指物品财产）",
+     "pos": "n.",
+     "ipa": "/bɪˈlɒŋɪŋz/"
+    }
+   },
+   "explanation": "**重点单词**：moreover：此外、而且；unlike：与……不同（介词）；belongings：财物（常用复数）。\n**短语**：do harm to... 对……造成伤害；never do any harm 丝毫不伤害；insect eaters 食虫动物。\n**语法**：unlike some of the other insect eaters 是介词短语作比较状语，把蜘蛛与其他食虫动物作对比。never 是全否定副词；any 与 never 呼应，加强否定语气。\n**整句意思**：再说，蜘蛛跟其他食虫动物不一样，它从不伤害我们，也不损坏我们的东西。"
   },
   {
    "en": "Spiders are not insects, as many people think, nor even nearly related to them.",
    "zh": "许多人认为蜘蛛是昆虫，但它们不是昆虫，甚至与昆虫毫无关系。",
-   "words": {},
-   "explanation": "**句型**：as many people think 为 as 引导的非限制性定语从句，as 指代的是表语 insects（即「蜘蛛是昆虫」这一看法），并在从句中作 think 的宾语「正如许多人所认为的」；nor 连接并列分句，承前省略 be 动词（补全为 nor are they even nearly related to them）。\n**词组**：be related to「与……有亲缘关系」；nearly related「近亲的，关系密切的」。"
+   "words": {
+    "spiders": {
+     "zh": "蜘蛛（spider 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪdəz/"
+    },
+    "insects": {
+     "zh": "昆虫（insect 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɪnsekts/"
+    },
+    "as": {
+     "zh": "正如、如同（as many people think 正如许多人以为的那样）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "nor": {
+     "zh": "也不（延续前面的否定）",
+     "pos": "conj.",
+     "ipa": "/nɔː/"
+    },
+    "even": {
+     "zh": "甚至（加强递进语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "related": {
+     "zh": "有亲缘关系的、相关的（be related to 与……有关联）",
+     "pos": "adj.",
+     "ipa": "/rɪˈleɪtɪd/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，指昆虫）",
+     "pos": "pron.",
+     "ipa": "/ðəm/"
+    }
+   },
+   "explanation": "**重点单词**：nor：也不；nearly：几乎；related：有亲缘关系的。\n**短语**：be related to... 与……有亲缘关系/有关联；not...nor... 既不……也不……。\n**语法**：as many people think 是 as 引导的非限制性定语从句，as 指代整个主句内容，意为“正如许多人认为的那样”。nor 引导省略结构，完整说法是 nor are they even nearly related to them（nor 置句首引起部分倒装），此处省略为 nor even nearly related to them，与前文 not 呼应构成双重否定递进。be related to 中 related 相当于形容词。\n**课文背景**：蜘蛛在动物分类上属于蛛形纲，昆虫属于昆虫纲；昆虫有六条腿，蜘蛛有八条腿，两者亲缘关系很远。\n**整句意思**：很多人以为蜘蛛是昆虫，其实它不但不是，简直和昆虫一点都不沾边。"
   },
   {
    "en": "One can tell the difference almost at a glance, for a spider always has eight legs and insect never more than six.",
    "zh": "人们几乎一眼就能看出二者的差异，因为蜘蛛都是8条腿，而昆虫的腿从不超过6条。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，表原因；and 之后承前省略 has（= and an insect never has more than six）。\n**词组**：tell the difference「分辨，区别」；at a glance「一眼，乍一看」；more than「多于，超过」。"
+   "words": {
+    "tell": {
+     "zh": "辨别、分辨（tell the difference 指看出区别）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "difference": {
+     "zh": "差异、不同（指蜘蛛和昆虫之间的区别）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfrəns/"
+    },
+    "glance": {
+     "zh": "一瞥、匆匆一看（强调时间极短）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːns/"
+    },
+    "spider": {
+     "zh": "蜘蛛（八条腿的小动物，不是昆虫）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪdə/"
+    },
+    "legs": {
+     "zh": "腿（leg 的复数，指动物的肢体）",
+     "pos": "n.",
+     "ipa": "/leɡz/"
+    },
+    "insect": {
+     "zh": "昆虫（六条腿的小动物，如蚂蚁、苍蝇）",
+     "pos": "n.",
+     "ipa": "/ˈɪnsekt/"
+    },
+    "eight": {
+     "zh": "八（数词，指蜘蛛的腿数）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    },
+    "six": {
+     "zh": "六（数词，指昆虫腿数的上限）",
+     "pos": "num.",
+     "ipa": "/sɪks/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示没有例外）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    }
+   },
+   "explanation": "**重点单词**：tell：辨别、分辨；difference：差异；glance：一瞥；spider：蜘蛛；insect：昆虫。\n**短语**：at a glance = 一眼就……；tell the difference = 分辨出差别；more than = 超过。\n**语法**：for 是并列连词，表示「因为」，用来补充说明理由；and insect never more than six 后省略了 has legs，完整意思是「昆虫的腿绝不超过六条」。\n**整句意思**：一眼就能看出蜘蛛和昆虫的区别，因为蜘蛛总是八条腿，昆虫的腿绝不超过六条。"
   },
   {
    "en": "How many spiders are engaged in this work on our behalf?",
    "zh": "有多少蜘蛛在为我们效力呢？",
-   "words": {},
-   "explanation": "**句型**：how many 引导的特殊疑问句，谓语为被动语态 are engaged in。\n**词组**：be engaged in「从事于，忙于」；on one's behalf「为了某人，代表某人」。"
+   "words": {
+    "how many": {
+     "zh": "多少（询问可数事物的数量）",
+     "pos": "phr.",
+     "ipa": "/haʊ ˈmeni/"
+    },
+    "spiders": {
+     "zh": "蜘蛛（spider 的复数，指众多蜘蛛）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪdəz/"
+    },
+    "engaged": {
+     "zh": "从事、忙于（engage 的过去分词，指正被某项工作占用着）",
+     "pos": "v.",
+     "ipa": "/ɪnˈɡeɪdʒd/"
+    },
+    "work": {
+     "zh": "工作、差事（此指消灭害虫这件事）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
+    },
+    "behalf": {
+     "zh": "利益、代表（只用于 on behalf of 等搭配中）",
+     "pos": "n.",
+     "ipa": "/bɪˈhɑːf/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    }
+   },
+   "explanation": "**重点单词**：engaged：从事、忙于；behalf：利益；work：工作、差事。\n**短语**：be engaged in = 从事于、正忙着做；on our behalf = 替我们、为了我们。\n**语法**：How many 引导特殊疑问句，后接可数名词复数 spiders；are engaged in 用被动形式表示状态，相当于 are working at。\n**整句意思**：有多少蜘蛛正在替我们干这份差事呢？"
   },
   {
    "en": "One authority on spiders made a census of the spiders in a grass field in the south of England, and he estimated that there were more than 2,250,000 in one acre; that is something like 6,000,000 spiders of different kinds on a football pitch.",
    "zh": "一位研究蜘蛛的权威对英国南部一块草坪上的蜘蛛作了一次调查，他估计每英亩草坪里有225万多只蜘蛛，这就是说，在一个足球场上约有600万只不同种类的蜘蛛。",
    "words": {
-    "census": {
-     "zh": "统计数字",
+    "authority": {
+     "zh": "权威、专家（指在该领域最有发言权的人）",
      "pos": "n.",
-     "ipa": "/ˈsɛnsəs/"
+     "ipa": "/ɔːˈθɒrəti/"
+    },
+    "census": {
+     "zh": "普查、统计调查（原指人口普查，此指蜘蛛数量调查）",
+     "pos": "n.",
+     "ipa": "/ˈsensəs/"
+    },
+    "estimated": {
+     "zh": "估计、估算（estimate 的过去式，指推算大约数量）",
+     "pos": "v.",
+     "ipa": "/ˈestɪmeɪtɪd/"
+    },
+    "field": {
+     "zh": "田地、场地（grass field 指长草的地）",
+     "pos": "n.",
+     "ipa": "/fiːld/"
+    },
+    "south": {
+     "zh": "南部、南方（the south of England 指英格兰南部）",
+     "pos": "n.",
+     "ipa": "/saʊθ/"
     },
     "acre": {
-     "zh": "英亩",
+     "zh": "英亩（英制土地面积单位，约4047平方米）",
      "pos": "n.",
-     "ipa": "/ˈeɪkɚ/"
+     "ipa": "/ˈeɪkə/"
+    },
+    "something like": {
+     "zh": "大约、差不多（用于估算数字）",
+     "pos": "phr.",
+     "ipa": "/ˈsʌmθɪŋ laɪk/"
+    },
+    "kinds": {
+     "zh": "种类（kind 的复数，指各式各样）",
+     "pos": "n.",
+     "ipa": "/kaɪndz/"
+    },
+    "pitch": {
+     "zh": "球场（football pitch 特指足球场地）",
+     "pos": "n.",
+     "ipa": "/pɪtʃ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；that 引导 estimated 的宾语从句；分号后的 that is 用于解释说明，相当于 that is to say「也就是说」。\n**语法**：宾语从句用过去时 there were，与主句谓语 made / estimated 保持时态一致。\n**词组**：an authority on「……方面的权威」；make a census of「对……进行统计调查」；something like「大约」。"
+   "explanation": "**重点单词**：authority：权威（专家）；census：普查、统计；estimated：估计；acre：英亩；pitch：球场。\n**短语**：a census of = 对……的调查；in the south of England = 在英格兰南部；something like = 大约、差不多；of different kinds = 不同种类的。\n**语法**：and 连接两个并列分句；estimated that 后接宾语从句，从句用 there were 引出数量；分号后的 that is 意为「也就是说」，把英亩数换算成足球场来打比方。\n**整句意思**：有位研究蜘蛛的权威对英格兰南部一块草地上的蜘蛛做了次数量普查，估计一英亩就有两百二十五万多只；换句话说，一个足球场上大约有六百万只形形色色的蜘蛛。"
   },
   {
    "en": "Spiders are busy for at least half the year in killing insects.",
    "zh": "蜘蛛至少有半年在忙于消灭昆虫。",
-   "words": {},
-   "explanation": "**句型**：for at least half the year 为时间状语；in killing insects 为介词短语，说明 busy 的具体内容。\n**词组**：be busy (in) doing「忙于做某事」；at least「至少」；half the year「半年」，half 后省略 of。"
+   "words": {
+    "spiders": {
+     "zh": "蜘蛛（spider 的复数，泛指蜘蛛这类动物）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪdəz/"
+    },
+    "busy": {
+     "zh": "忙碌的（be busy 指正忙着做事）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "half": {
+     "zh": "一半（half the year 指半年的时间）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "year": {
+     "zh": "年（指一整年这个时间段）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "killing": {
+     "zh": "杀死、消灭（kill 的动名词形式，作介词 in 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈkɪlɪŋ/"
+    },
+    "insects": {
+     "zh": "昆虫（insect 的复数，泛指各种昆虫）",
+     "pos": "n.",
+     "ipa": "/ˈɪnsekts/"
+    },
+    "at least": {
+     "zh": "至少（表示不低于某个数量或程度）",
+     "pos": "phr.",
+     "ipa": "/ət ˈliːst/"
+    }
+   },
+   "explanation": "**重点单词**：busy：忙碌的；killing：杀死；insects：昆虫；half：一半。\n**短语**：be busy in doing = 忙于做某事；at least = 至少；half the year = 半年。\n**语法**：for at least half the year 表示持续的时间段；in killing insects 中介词 in + 动名词说明忙碌的具体内容，这里的 in 有时也可省略。\n**整句意思**：蜘蛛一年里至少有半年时间都在忙着捕杀昆虫。"
   },
   {
    "en": "It is impossible to make more than the wildest guess at how many they kill, but they are hungry creatures, not content with only three meals a day.",
    "zh": "它们一年中消灭了多少昆虫，我们简直无法猜测，它们是吃不饱的动物，不满足于一日三餐。",
    "words": {
-    "content": {
-     "zh": "满足的",
+    "impossible": {
+     "zh": "不可能的（im- 前缀表否定，指没法做到）",
      "pos": "adj.",
-     "ipa": "/ˈkɑntɛnt/"
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "wildest": {
+     "zh": "最不加约束的、最离谱的（wild 的最高级，修饰 guess 指极粗略的猜想）",
+     "pos": "adj.",
+     "ipa": "/ˈwaɪldɪst/"
+    },
+    "guess": {
+     "zh": "猜测、估计（在毫无把握时的推想）",
+     "pos": "n.",
+     "ipa": "/ɡes/"
+    },
+    "hungry": {
+     "zh": "饥饿的、吃不饱的（指总想吃东西）",
+     "pos": "adj.",
+     "ipa": "/ˈhʌŋɡri/"
+    },
+    "creatures": {
+     "zh": "生物、动物（creature 的复数，此指蜘蛛这类生灵）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃəz/"
+    },
+    "content": {
+     "zh": "满足的、知足的（be content with 指对……感到够了）",
+     "pos": "adj.",
+     "ipa": "/kənˈtent/"
+    },
+    "meals": {
+     "zh": "餐、饭食（meal 的复数，指一日几餐）",
+     "pos": "n.",
+     "ipa": "/miːlz/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，真正主语为 to make more than the wildest guess at...；how many they kill 为介词 at 的宾语从句；but 连接两个并列分句；not content with only three meals a day 为形容词短语，补充说明 hungry creatures。\n**词组**：make a guess at「猜测……」；be content with「满足于……」；three meals a day「一日三餐」。"
+   "explanation": "**重点单词**：impossible：不可能的；guess：猜测；hungry：饥饿的；content：满足的。\n**短语**：make a guess at = 对……作猜测；more than the wildest guess = 只能极粗略地猜想；be content with = 对……感到满足；three meals a day = 一日三餐。\n**语法**：It is impossible to do... 是形式主语句型，it 代替真正主语 to make...guess；how many they kill 是介词 at 的宾语从句，必须用陈述语序；not content with... 是形容词短语，补充说明 creatures 的特点。\n**整句意思**：它们到底消灭了多少昆虫，我们连最粗略地猜都猜不出个数；不过它们是永远吃不饱的家伙，一天三顿可打发不了它们。"
   },
   {
    "en": "It has been estimated that the weight of all the insects destroyed by spiders in Britain in one year would be greater than the total weight of all the human beings in the country.",
    "zh": "据估计，在英国蜘蛛一年里所消灭昆虫的重量超过这个国家人口的总重量。",
-   "words": {},
-   "explanation": "**句型**：it 作形式主语，that 从句为真正主语；主句为现在完成时的被动语态 has been estimated；destroyed by spiders... 为过去分词短语作 insects 的后置定语。\n**语法**：that 从句中用 would be，表示推测。\n**词组**：It has been estimated that...「据估计……」；greater than「超过，多于」。"
+   "words": {
+    "estimated": {
+     "zh": "估计、估算（estimate 的被动形式，指由别人推算得出）",
+     "pos": "v.",
+     "ipa": "/ˈestɪmeɪtɪd/"
+    },
+    "weight": {
+     "zh": "重量、体重（指物体的总重）",
+     "pos": "n.",
+     "ipa": "/weɪt/"
+    },
+    "destroyed": {
+     "zh": "消灭、毁掉（destroy 的过去分词，此指被蜘蛛吃掉的昆虫）",
+     "pos": "v.",
+     "ipa": "/dɪˈstrɔɪd/"
+    },
+    "Britain": {
+     "zh": "英国、不列颠（国家名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈbrɪtn/"
+    },
+    "total": {
+     "zh": "总的、全部的（指加在一起的数量）",
+     "pos": "adj.",
+     "ipa": "/ˈtəʊtl/"
+    },
+    "human beings": {
+     "zh": "人类、人（固定说法，比 people 更书面）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈbiːɪŋz/"
+    },
+    "greater": {
+     "zh": "更大的（great 的比较级，用于两者比较）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtə/"
+    },
+    "country": {
+     "zh": "国家（the country 此指英国）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：estimated：估计；weight：重量；destroyed：消灭；total：全部的；human beings：人类。\n**短语**：It has been estimated that = 据估计；greater than = 比……更大；in the country = 在这个国家。\n**语法**：It has been estimated that... 是现在完成时被动语态的形式主语句型；destroyed by spiders 是过去分词短语作后置定语修饰 insects，含被动意义「被蜘蛛消灭的」；would be 表示委婉的推测语气。\n**整句意思**：据估算，英国蜘蛛一年里消灭掉的昆虫总重量，比全国人口加起来的总重量还要大。"
   }
  ]
 }

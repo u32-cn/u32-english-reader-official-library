@@ -5,121 +5,377 @@
    "en": "In 1929, three years after his flight over the North Pole, American explorer, R.E. Byrd, successfully flew over the South Pole for the first time.",
    "zh": "美国探险家R.E.伯德在飞越北极3年之后，于1929年第一次飞越了南极。",
    "words": {
-    "flight": {
-     "zh": "飞行",
-     "pos": "n.",
-     "ipa": "/ˈflaɪt/"
+    "in": {
+     "zh": "在（表示年份时间，In 1929 即在1929年）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     },
-    "pole": {
-     "zh": "（地球的）极",
+    "flight": {
+     "zh": "飞行、飞越（fly 的名词形式，指乘飞机完成的航程）",
      "pos": "n.",
-     "ipa": "/ˈpoʊl/"
+     "ipa": "/flaɪt/"
     },
     "explorer": {
-     "zh": "探险家",
+     "zh": "探险家（从事探险考察的人）",
      "pos": "n.",
-     "ipa": "/ɪksplˈɔɹɚ/"
+     "ipa": "/ɪkˈsplɔːrə/"
+    },
+    "successfully": {
+     "zh": "成功地（顺利达成了目标）",
+     "pos": "adv.",
+     "ipa": "/səkˈsesfəli/"
+    },
+    "flew": {
+     "zh": "飞、飞越（fly 的过去式，指驾驶飞机跨越）",
+     "pos": "v.",
+     "ipa": "/fluː/"
+    },
+    "over": {
+     "zh": "越过、在……上方（fly over 即从上空飞过）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "north pole": {
+     "zh": "北极（地球最北端，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˌnɔːθ ˈpəʊl/"
+    },
+    "south pole": {
+     "zh": "南极（地球最南端，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˌsaʊθ ˈpəʊl/"
+    },
+    "for the first time": {
+     "zh": "第一次、首次（表示前所未有地做某事）",
+     "pos": "phr.",
+     "ipa": "/fə ðə fɜːst taɪm/"
     }
    },
-   "explanation": "**语法**：three years after his flight over the North Pole 为插入的时间状语，补充说明 In 1929；American explorer 作主语 R.E. Byrd 的同位语，说明其身份。\n**词组**：fly over「飞越」；for the first time「第一次」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **lie** (v.) 处于"
+   "explanation": "**重点单词**：flight：飞行、飞越；explorer：探险家；successfully：成功地；flew：飞（fly 的过去式）。\n**短语**：fly over = 飞越……上空；the North Pole = 北极；the South Pole = 南极；for the first time = 第一次。\n**语法**：three years after his flight over the North Pole 是插入的时间状语，交代背景；真正主语是 American explorer R.E. Byrd，谓语 flew over 用一般过去时叙述已发生的事。\n**课文背景**：R.E. Byrd（理查德·伯德）是美国著名极地探险家，1926年他曾飞越北极，1929年又率先飞越南极。\n**整句意思**：美国探险家伯德飞越北极三年之后，于1929年首次成功飞过了南极上空。"
   },
   {
    "en": "Though, at first, Byrd and his men were able to take a great many photographs of the mountains that lay below, they soon ran into serious trouble.",
    "zh": "虽然开始时伯德和他的助手们拍下了飞机下面连绵群山的大量照片，但他们很快就陷入了困境。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，前后情况形成转折）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "at first": {
+     "zh": "起初、开始时（与后来的情况形成对比）",
+     "pos": "phr.",
+     "ipa": "/ət ˈfɜːst/"
+    },
+    "a great many": {
+     "zh": "大量的、许多（后接可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ˌɡreɪt ˈmeni/"
+    },
+    "photographs": {
+     "zh": "照片（photograph 的复数，take photographs 即拍照）",
+     "pos": "n.",
+     "ipa": "/ˈfəʊtəɡrɑːfs/"
+    },
+    "lay": {
+     "zh": "位于、坐落（lie 的过去式，指群山位于下方）",
+     "pos": "v.",
+     "ipa": "/leɪ/"
+    },
+    "below": {
+     "zh": "在下方（指飞机下面的位置）",
+     "pos": "adv.",
+     "ipa": "/bɪˈləʊ/"
+    },
+    "ran into": {
+     "zh": "陷入、遭遇（run into 的过去式，指意外碰上麻烦）",
+     "pos": "phr.",
+     "ipa": "/ˌræn ˈɪntuː/"
+    },
     "serious": {
-     "zh": "严重的",
+     "zh": "严重的、重大的（指麻烦非同小可）",
      "pos": "adj.",
-     "ipa": "/ˈsɪɹiəs/"
+     "ipa": "/ˈsɪəriəs/"
+    },
+    "trouble": {
+     "zh": "麻烦、困难（此处指飞行途中遇上的险情）",
+     "pos": "n.",
+     "ipa": "/ˈtrʌbl/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句；that 引导定语从句修饰 the mountains（that 作从句主语，lay 为 lie 的过去式）。\n**词组**：at first「起先」；a great many + 复数名词「大量的」；run into trouble「陷入困境」。"
+   "explanation": "**重点单词**：though：虽然；photographs：照片；lay：位于；ran into：陷入。\n**短语**：at first = 起初；a great many + 复数名词 = 大量的；take photographs of = 拍下……的照片；run into trouble = 陷入麻烦。\n**语法**：though 引导让步状语从句，形成\"虽然顺利拍照、但很快遇险\"的转折；that lay below 是定语从句修饰 mountains，lay 是 lie（位于）的过去式；were able to 表示过去\"能够\"，主句用一般过去时。\n**整句意思**：虽然一开始伯德和助手们拍下了下方群山的大量照片，但没过多久他们就遇上了大麻烦。"
   },
   {
    "en": "At one point, it seemed certain that their plane would crash.",
    "zh": "在有个地方，飞机似乎肯定要坠毁了。",
    "words": {
-    "point": {
-     "zh": "地点",
-     "pos": "n.",
-     "ipa": "/ˈpɔɪnt/"
+    "at one point": {
+     "zh": "在某个地点；在某一时刻（指飞行途中的某个位置）",
+     "pos": "phr.",
+     "ipa": "/ət wʌn pɔɪnt/"
     },
     "seemed": {
-     "zh": "似乎",
+     "zh": "似乎、看起来（seem 的过去式，表示表面给人的感觉）",
      "pos": "v.",
-     "ipa": "/ˈsim/"
+     "ipa": "/siːmd/"
+    },
+    "certain": {
+     "zh": "确定的、肯定的（指结局几乎难以避免）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "plane": {
+     "zh": "飞机（airplane/aeroplane 的简称）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "their": {
+     "zh": "他们的（they 的所有格，指伯德一行人的）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "would": {
+     "zh": "将会（will 的过去式，表示过去将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
     },
     "crash": {
-     "zh": "坠毁",
+     "zh": "坠毁、失事（指飞机猛烈坠落）",
      "pos": "v.",
-     "ipa": "/ˈkɹæʃ/"
+     "ipa": "/kræʃ/"
     }
    },
-   "explanation": "**句型**：it 作形式主语，that 从句为真正主语；seem + 形容词 certain 构成系表结构。\n**词组**：at one point「在某一处、在某个时刻」。"
+   "explanation": "**重点单词**：point：地点、时刻；seemed：似乎；certain：肯定的；crash：坠毁。\n**短语**：at one point = 在某个地点/时刻；seem certain = 看来已成定局。\n**语法**：it 是形式主语，真正的主语是 that 从句 their plane would crash；would 是 will 的过去式，表示\"过去将来\"，即从过去那一刻看将要发生的事。\n**整句意思**：有那么一刻，他们的飞机看起来眼看就要坠毁了。"
   },
   {
    "en": "It could only get over the mountains if it rose to 10,000 feet.",
    "zh": "只有在飞至10,000英尺的高度时，它才能飞过这些山头。",
-   "words": {},
-   "explanation": "**句型**：if 引导条件状语从句；only 强调条件，「只有……才……」。\n**词组**：get over「越过、飞过」；rise to「上升到」。"
+   "words": {
+    "could": {
+     "zh": "能、可以（can 的过去式，表示过去的能力或可能）",
+     "pos": "v.",
+     "ipa": "/kəd/"
+    },
+    "only": {
+     "zh": "只有、仅仅（强调这是唯一可行的条件）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "get over": {
+     "zh": "越过、飞过（克服障碍从上方跨过去）",
+     "pos": "phr.",
+     "ipa": "/ˌɡet ˈəʊvə/"
+    },
+    "mountains": {
+     "zh": "山、山脉（mountain 的复数，指下方连绵的群山）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntɪnz/"
+    },
+    "if": {
+     "zh": "如果、只有……才（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "rose": {
+     "zh": "上升、升高（rise 的过去式，指飞机爬升）",
+     "pos": "v.",
+     "ipa": "/rəʊz/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位，约合30.5厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    }
+   },
+   "explanation": "**重点单词**：could：能够；get over：越过；rose：升高；feet：英尺。\n**短语**：get over the mountains = 飞越群山；rise to + 高度 = 爬升到……高度。\n**语法**：if 引导条件状语从句，主句用 could，从句用 rose（一般过去时），表示过去的条件与结果；only 强调\"唯一可行的办法\"。feet 是 foot 的复数，10,000英尺约合3,000米。\n**整句意思**：它只有爬升到一万英尺的高度，才有可能飞过这些大山。"
   },
   {
    "en": "Byrd at once ordered his men to throw out two heavy food sacks.",
    "zh": "伯德马上命令他的助手们把两个沉重的食物袋扔掉。",
    "words": {
-    "sacks": {
-     "zh": "袋子",
+    "at once": {
+     "zh": "立刻、马上（毫不迟延地立即行动）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "ordered": {
+     "zh": "命令、下令（order 的过去式，指上级对下级发出指令）",
+     "pos": "v.",
+     "ipa": "/ˈɔːdəd/"
+    },
+    "men": {
+     "zh": "部下、助手们（man 的复数，此处指同行的机组人员）",
      "pos": "n.",
-     "ipa": "/ˈsæk/"
+     "ipa": "/men/"
+    },
+    "throw out": {
+     "zh": "扔出、丢弃（把东西抛到外面以减轻重量）",
+     "pos": "phr.",
+     "ipa": "/ˌθrəʊ ˈaʊt/"
+    },
+    "two": {
+     "zh": "二、两个（表示数量）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "heavy": {
+     "zh": "沉重的（重量大的，扔掉才能减轻负重）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "food": {
+     "zh": "食物（此处作定语修饰 sacks，即食物袋）",
+     "pos": "n.",
+     "ipa": "/fuːd/"
+    },
+    "sacks": {
+     "zh": "大袋子、麻袋（sack 的复数，指装食物的袋子）",
+     "pos": "n.",
+     "ipa": "/sæks/"
     }
    },
-   "explanation": "**句型**：order sb. to do sth.「命令某人做某事」。\n**词组**：at once「立刻、马上」；throw out「扔掉」。"
+   "explanation": "**重点单词**：ordered：命令；throw out：扔掉；heavy：沉重的；sacks：袋子。\n**短语**：at once = 立刻、马上；order sb. to do sth. = 命令某人做某事；throw out = 扔出去、丢弃。\n**语法**：ordered his men to throw out... 是\"动词 + 宾语 + 不定式\"结构，不定式 to throw out 作宾语补足语，说明命令的具体内容；two heavy food sacks 中 food 是名词作定语修饰 sacks。\n**整句意思**：伯德立即下令，让手下人把两袋沉重的食物扔出机外。"
   },
   {
    "en": "The plane was then able to rise and it cleared the mountains by 400 feet.",
    "zh": "于是飞机可以上升了，它在离山头400英尺的高度飞越了过去。",
    "words": {
-    "cleared": {
-     "zh": "越过",
+    "then": {
+     "zh": "于是、这样一来（指扔掉食物之后出现的结果）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "was able to": {
+     "zh": "得以、能够（表示过去成功地做到了）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈeɪbl tu/"
+    },
+    "rise": {
+     "zh": "上升、爬升（指飞机升高飞行高度）",
      "pos": "v.",
-     "ipa": "/ˈklɪɹ/"
+     "ipa": "/raɪz/"
+    },
+    "cleared": {
+     "zh": "越过、无阻碍地通过（clear 的过去式，指飞越时未被山挡住）",
+     "pos": "v.",
+     "ipa": "/klɪəd/"
+    },
+    "by": {
+     "zh": "相差、以……之差（表示高出的数量）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "mountains": {
+     "zh": "山、山头（mountain 的复数，指先前无法越过的群山）",
+     "pos": "n.",
+     "ipa": "/ˈmaʊntɪnz/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句；clear 此处为及物动词，「越过、飞越」。\n**词组**：by 400 feet「（高出）400 英尺」，by 表示相差的程度。"
+   "explanation": "**重点单词**：rise：爬升；cleared：越过；by：相差；then：于是。\n**短语**：was able to = 得以、终于能够；clear the mountains = 飞越山头；by 400 feet = 高出400英尺。\n**语法**：and 连接两个并列分句；cleared 是动词 clear 的过去式，意为\"无阻碍地越过\"；by 表示相差的数量，cleared the mountains by 400 feet 即\"以高出山顶400英尺的高度飞过\"。全文用一般过去时叙事。\n**整句意思**：这下飞机终于能爬升了，它以高出山顶400英尺的高度飞了过去。"
   },
   {
    "en": "Byrd now knew that he would be able to reach the South Pole which was 300 miles away, for there were no more mountains in sight.",
    "zh": "伯德这时知道他能够顺利飞抵300英里以外的南极了，因为前面再没有山了。",
    "words": {
-    "pole": {
-     "zh": "（地球的）极",
+    "byrd": {
+     "zh": "伯德（美国海军上将、极地探险家，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈpoʊl/"
+     "ipa": "/bɜːd/"
+    },
+    "knew": {
+     "zh": "知道、明白（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "able": {
+     "zh": "能够的、有能力的（常用于 be able to 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪbl/"
+    },
+    "reach": {
+     "zh": "到达、抵达（指成功到达某地）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "pole": {
+     "zh": "极、极点（the South Pole 即南极）",
+     "pos": "n.",
+     "ipa": "/pəʊl/"
+    },
+    "which": {
+     "zh": "那个、该（关系代词，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，长度单位，1英里约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "sight": {
+     "zh": "视野、视线（in sight 指在看得见的范围内）",
+     "pos": "n.",
+     "ipa": "/saɪt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 knew 的宾语；which 引导定语从句修饰 the South Pole；for 为并列连词，表原因。\n**词组**：300 miles away「300 英里之外」；in sight「看得见」，no more... in sight「再也看不到……」。"
+   "explanation": "**重点单词**：knew：知道（know 的过去式）；reach：到达；pole：极点；sight：视野。\n**短语**：be able to = 能够；the South Pole = 南极；no more = 不再有；in sight = 在视野之内、看得见。\n**语法**：knew 后接 that 引导的宾语从句；从句中 would be able to 表示\"过去将来能够\"，即从过去角度看将来；which was 300 miles away 是定语从句，修饰 the South Pole；for 为并列连词，表示\"因为\"，用来补充原因；there were no more mountains 是 there be 句型的过去式。\n**课文背景**：伯德是美国著名极地探险家，1929年首次驾机飞越南极，此处描写他飞越南极途中的心情。\n**整句意思**：这时候伯德心里有数了——眼前已经看不到山，再飞300英里就能顺利抵达南极。"
   },
   {
    "en": "The aircraft was able to fly over the endless white plains without difficulty.",
    "zh": "飞机可以毫无困难地飞过这片茫茫无际的白色原野！",
    "words": {
     "aircraft": {
-     "zh": "飞机",
+     "zh": "飞机、飞行器（单复数同形）",
      "pos": "n.",
-     "ipa": "/ˈɛɹkɹˌæft/"
+     "ipa": "/ˈeəkrɑːft/"
+    },
+    "fly": {
+     "zh": "飞、飞行（fly over 即飞越）",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "over": {
+     "zh": "越过、在……上方（表示从上方跨过）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
     },
     "endless": {
-     "zh": "无尽的",
+     "zh": "无边无际的、没完没了的（end 结尾 + -less 否定后缀）",
      "pos": "adj.",
-     "ipa": "/ˈɛndləs/"
+     "ipa": "/ˈendləs/"
+    },
+    "white": {
+     "zh": "白色的（此指被冰雪覆盖的原野）",
+     "pos": "adj.",
+     "ipa": "/waɪt/"
     },
     "plains": {
-     "zh": "平原",
+     "zh": "平原（plain 的复数，指广阔平坦的陆地）",
      "pos": "n.",
-     "ipa": "/ˈpleɪn/"
+     "ipa": "/pleɪnz/"
+    },
+    "without": {
+     "zh": "没有、不（介词，表示缺乏某种情况）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "difficulty": {
+     "zh": "困难（不可数名词，without difficulty 即毫不费劲）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
     }
    },
-   "explanation": "**词组**：be able to do sth.「能够做某事」；without difficulty「毫无困难地」，without + 名词作状语。"
+   "explanation": "**重点单词**：aircraft：飞机；endless：无边无际的；plains：平原；difficulty：困难。\n**短语**：fly over = 飞越、从……上方飞过；without difficulty = 毫无困难地、轻松地。\n**语法**：was able to 表示过去某次具体能够做到的事，比 could 更强调\"实际办到了\"；without 是介词，后接名词 difficulty 作方式状语，相当于 easily；over 表示\"越过……的上方\"，fly over the plains 即\"从平原上空飞过\"。\n**整句意思**：飞机轻轻松松地飞过了这片一望无际的皑皑平原。"
   }
  ]
 }

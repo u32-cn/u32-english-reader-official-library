@@ -4,96 +4,323 @@
   {
    "en": "The whole village soon learnt that a large sum of money had been lost.",
    "zh": "整个村子很快知道，有一大笔钱丢失了。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 learnt 的宾语。\n**语法**：had been lost 为过去完成时被动语态，发生在 learnt 之前。\n**词组**：a large sum of money「一大笔钱」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **clear** (adj.) 无罪的，不亏心的\n- **conscience** (n.) 良心，道德心"
+   "words": {
+    "whole": {
+     "zh": "整个的、全部的（强调整体一个不落）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
+    "village": {
+     "zh": "村庄、村子（乡村小居民点，此指全体村民）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "soon": {
+     "zh": "很快、不久（指时间不长就发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "learnt": {
+     "zh": "得知、获知（learn 的过去式，此指听到消息）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "large": {
+     "zh": "大的、大量的（指数量多）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "sum": {
+     "zh": "金额、总数（指钱款的数目）",
+     "pos": "n.",
+     "ipa": "/sʌm/"
+    },
+    "lost": {
+     "zh": "丢失、遗失（lose 的过去分词，此指钱不见了）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
+    }
+   },
+   "explanation": "**重点单词**：whole：整个的；learnt：得知；sum：金额；lost：丢失。\n**短语**：a large sum of money = 一大笔钱（后接不可数名词 money）；the whole village = 整个村子。\n**语法**：that 引导宾语从句；从句中 had been lost 是过去完成时被动语态，钱被弄丢发生在全村得知之前，故用过去完成时。\n**整句意思**：没过多久，全村的人就都知道有一大笔钱不见了。"
   },
   {
    "en": "Sam Benton, the local butcher, had lost his wallet while taking his savings to the post office.",
    "zh": "当地的屠户萨姆·本顿在把存款送往邮局的途中把钱包丢了。",
    "words": {
-    "wallet": {
-     "zh": "皮夹，钱夹",
+    "local": {
+     "zh": "当地的、本地的（属于这个地区的）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "butcher": {
+     "zh": "屠户、卖肉的人（以宰杀卖肉为业者）",
      "pos": "n.",
-     "ipa": "/ˈwɔlət/"
+     "ipa": "/ˈbʊtʃə(r)/"
+    },
+    "wallet": {
+     "zh": "钱包（男女皆可用的扁形皮夹）",
+     "pos": "n.",
+     "ipa": "/ˈwɒlɪt/"
+    },
+    "while": {
+     "zh": "当……的时候（引导时间状语）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "taking": {
+     "zh": "拿、送（take 的现在分词，此指带钱去某地）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkɪŋ/"
     },
     "savings": {
-     "zh": "存款",
+     "zh": "存款、积蓄（save 的名词复数形式，指攒下的钱）",
      "pos": "n.",
      "ipa": "/ˈseɪvɪŋz/"
+    },
+    "post office": {
+     "zh": "邮局（办理邮政业务的场所）",
+     "pos": "phr.",
+     "ipa": "/ˈpəʊst ɒfɪs/"
     }
    },
-   "explanation": "**句型**：the local butcher 作 Sam Benton 的同位语；while + 现在分词 taking，为省略主语和 be 动词的时间状语从句。\n**词组**：lose one's wallet「丢了钱包」；take... to...「把……送到……」。"
+   "explanation": "**重点单词**：local：当地的；butcher：屠户；wallet：钱包；savings：存款。\n**短语**：the local butcher 是 Sam Benton 的同位语，补充说明其身份；take ... to ... = 把……送到……；post office = 邮局。\n**语法**：while taking his savings... 是省略结构，完整形式为 while he was taking...，当从句主语与主句一致且谓语含 be 动词时可省略；had lost 用过去完成时，表示丢钱包发生在叙述的过去时间之前。\n**课文背景**：这是新概念英语中著名的「诚实的贼」故事的开头。\n**整句意思**：萨姆·本顿是本地一个卖肉的，他在带积蓄去邮局的路上把钱包弄丢了。"
   },
   {
    "en": "Sam was sure that the wallet must have been found by one of the villagers, but it was not returned to him.",
    "zh": "萨姆确信那钱包一定是被某个村民捡到了，可是却不见有人来送还给他。",
    "words": {
-    "wallet": {
-     "zh": "皮夹，钱夹",
-     "pos": "n.",
-     "ipa": "/ˈwɔlət/"
+    "sure": {
+     "zh": "确信的、肯定的（对某事有充分把握）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
     },
-    "villagers": {
-     "zh": "村民",
+    "must": {
+     "zh": "一定、必定（表示很有把握的推测）",
+     "pos": "aux.",
+     "ipa": "/məst/"
+    },
+    "found": {
+     "zh": "捡到、找到（find 的过去分词）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "villager": {
+     "zh": "村民（住在村子里的人）",
      "pos": "n.",
-     "ipa": "/ˈvɪlɪdʒɚ/"
+     "ipa": "/ˈvɪlɪdʒə(r)/"
+    },
+    "but": {
+     "zh": "但是（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "returned": {
+     "zh": "归还、送还（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，说明 sure 的内容；but 连接两个并列分句，表转折。\n**语法**：must have been found 为 must + 完成式被动语态，表示对过去的肯定推测。\n**词组**：return sth. to sb.「把某物归还给某人」。"
+   "explanation": "**重点单词**：sure：确信；villager：村民；returned：归还。\n**短语**：be sure that... = 确信……；one of the villagers = 村民中的一个；return sth. to sb. = 把某物还给某人。\n**语法**：that 引导表语从句；must have been found 是「情态动词 + have been done」结构，表示对过去已发生事情的有把握的推测（钱一定被捡到了）；was not returned 是一般过去时被动语态。\n**整句意思**：萨姆认定钱包准是让村里什么人捡走了，可就是没人还给他。"
   },
   {
    "en": "Three months passed, and then one morning, Sam found his wallet outside his front door.",
    "zh": "3个月过去了，后来在一天早晨，萨姆在自己的大门外发现了他的钱包。",
    "words": {
-    "wallet": {
-     "zh": "皮夹，钱夹",
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间经过）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "morning": {
+     "zh": "早晨、上午",
      "pos": "n.",
-     "ipa": "/ˈwɔlət/"
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "found": {
+     "zh": "发现、找到（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "outside": {
+     "zh": "在……外面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "front": {
+     "zh": "前面的、正面的",
+     "pos": "adj.",
+     "ipa": "/frʌnt/"
+    },
+    "door": {
+     "zh": "门（房屋的出入口）",
+     "pos": "n.",
+     "ipa": "/dɔː(r)/"
     }
    },
-   "explanation": "**语法**：and then 连接两个并列分句，表时间先后。\n**词组**：pass「（时间）过去」；front door「前门、大门」。"
+   "explanation": "**重点单词**：passed：（时间）过去；found：发现；outside：在……外面。\n**短语**：front door = 前门、大门；outside his front door = 在他家大门外。\n**语法**：pass 作不及物动词表示时间流逝；one morning 中「one + 时间名词」表示不确定的某一天；and then 连接先后发生的两个动作，理清叙事顺序。\n**整句意思**：三个月一晃过去了，一天早上，萨姆在前门外找到了自己的钱包。"
   },
   {
    "en": "It had been wrapped up in newspaper and it contained half of the money he had lost, together with a note which said: \"A thief, yes, but only 50 per cent a thief!\"",
    "zh": "钱包是用报纸包着的，里面有他丢失的钱的一半，而且还附着一张纸条，上面写着：「一个小偷，是的，但只是一个50%的小偷！」",
    "words": {
+    "wrapped": {
+     "zh": "包、裹（wrap 的过去分词，指用纸等包住）",
+     "pos": "v.",
+     "ipa": "/ræpt/"
+    },
+    "contained": {
+     "zh": "包含、装有（contain 的过去式，指里面装着东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "half": {
+     "zh": "一半（二分之一）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "together": {
+     "zh": "一起、连同（与 with 连用表示附带）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə(r)/"
+    },
+    "note": {
+     "zh": "便条、短笺（写有简短留言的纸条）",
+     "pos": "n.",
+     "ipa": "/nəʊt/"
+    },
+    "thief": {
+     "zh": "小偷、贼（偷东西的人，复数 thieves）",
+     "pos": "n.",
+     "ipa": "/θiːf/"
+    },
     "per cent": {
-     "zh": "百分之......",
-     "pos": "",
-     "ipa": "/ˈpɝ ˈsɛnt/"
+     "zh": "百分之……（表示百分比）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "said": {
+     "zh": "写着、说（say 的过去式，此指纸条上写的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
     }
    },
-   "explanation": "**句型**：he had lost 为省略 that 的定语从句，修饰 the money；which 引导定语从句，修饰 a note。\n**语法**：had been wrapped up 为过去完成时被动语态。\n**词组**：wrap up「包起来」；together with「连同」；per cent「百分之……」。"
+   "explanation": "**重点单词**：wrapped：包裹；contained：装有；note：便条；thief：小偷。\n**短语**：wrap up = 包起来；together with = 连同、还有；per cent = 百分之……。\n**语法**：had been wrapped up 是过去完成时被动语态，包裹动作发生在发现钱包之前；he had lost 是省略了关系词的定语从句，修饰 the money；which said 引导定语从句修饰 a note。\n**整句意思**：钱包用报纸包着，里面装着他丢的钱的一半，还附了一张字条，写着：「我是贼，没错，可顶多算半个贼！」"
   },
   {
    "en": "Two months later, some more money was sent to Sam with another note: \"Only 25 per cent a thief now!\"",
    "zh": "又过了两个月，又有一些钱送还给了萨姆，又附了一张字条：「这回只是25%的小偷了！」",
    "words": {
+    "later": {
+     "zh": "以后、后来（表示时间在后）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə(r)/"
+    },
+    "money": {
+     "zh": "钱（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "sent": {
+     "zh": "送、寄（send 的过去分词，此指钱被送来）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "another": {
+     "zh": "又一个、另一（后接单数可数名词）",
+     "pos": "det.",
+     "ipa": "/əˈnʌðə(r)/"
+    },
+    "only": {
+     "zh": "仅仅、只（表示数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
     "per cent": {
-     "zh": "百分之......",
-     "pos": "",
-     "ipa": "/ˈpɝ ˈsɛnt/"
+     "zh": "百分之……（表示百分比）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
     }
    },
-   "explanation": "**语法**：was sent 为被动语态。\n**词组**：send sth. to sb.「把某物送给某人」；two months later「两个月后」。"
+   "explanation": "**重点单词**：later：后来；sent：被送来；another：另一张；only：仅仅。\n**短语**：some more money = 又一些钱（some more + 不可数名词，表示「更多的」）；with another note = 附着另一张字条。\n**语法**：was sent 是一般过去时被动语态，送钱的人不明，故用被动；another 后接单数可数名词 note，指「再一张」。\n**课文背景**：故事仍未结束——后来那位「25%的贼」终于把剩下的钱全部还了回来，自称「100%的贼」也变得诚实了。\n**整句意思**：两个月后，又有一笔钱送到了萨姆手上，还带着另一张字条：「这回只算25%的贼啦！」"
   },
   {
    "en": "In time, all Sam's money was paid back in this way.",
    "zh": "很快，萨姆全部的钱都用同样的方式还了回来。",
-   "words": {},
-   "explanation": "**语法**：was paid back 为被动语态。\n**词组**：in time「经过一段时间、最终」；pay back「偿还」；in this way「以这种方式」。"
+   "words": {
+    "in time": {
+     "zh": "没过多久、最终（指经过一段时间后，此处不是「准时」的意思）",
+     "pos": "phr.",
+     "ipa": "/ɪn taɪm/"
+    },
+    "all": {
+     "zh": "全部的、所有的（修饰 Sam's money，指钱的全部）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "Sam's": {
+     "zh": "萨姆的（人名 Sam 的所有格，指课文中的屠夫萨姆）",
+     "pos": "n.",
+     "ipa": "/sæmz/"
+    },
+    "money": {
+     "zh": "钱（萨姆丢失的积蓄）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处与 paid back 一起构成被动语态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "paid back": {
+     "zh": "归还、偿还（pay back 的过去式，指钱被还了回来）",
+     "pos": "phr.",
+     "ipa": "/peɪd bæk/"
+    },
+    "in this way": {
+     "zh": "以这种方式、用这个办法（指小偷每次附字条还一部分钱的还法）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðɪs weɪ/"
+    }
+   },
+   "explanation": "**重点单词**：in time：没过多久、最终；paid back：还回来、偿还；in this way：用这种方式。\n**短语**：in time = 最终、不久之后（不要与 on time「准时」混淆）；pay back = 偿还、归还；in this way = 以这种方式。\n**语法**：was paid back 是一般过去时的被动语态（be + 过去分词），钱是「被还回来」的，动作执行者是小偷，此处不重要。主语 all Sam's money 中 all 放在名词所有格前，表示「萨姆全部的钱」。\n**整句意思**：就这样过了一段时间，小偷分批把萨姆丢的钱全都还了回来。"
   },
   {
    "en": "The last note said: \"I am 100 per cent honest now!\"",
    "zh": "最后的那张字条上写道：「我现在是一个100%的诚实人了！」",
    "words": {
+    "last": {
+     "zh": "最后的（指一连串字条中的最后一张）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "note": {
+     "zh": "便条、字条（小偷随钱附上的短笺）",
+     "pos": "n.",
+     "ipa": "/nəʊt/"
+    },
+    "said": {
+     "zh": "写着、说（say 的过去式，指字条上写的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
     "per cent": {
-     "zh": "百分之......",
-     "pos": "",
-     "ipa": "/ˈpɝ ˈsɛnt/"
+     "zh": "百分之……（100 per cent 即百分之百、完全）",
+     "pos": "phr.",
+     "ipa": "/pə ˈsent/"
+    },
+    "honest": {
+     "zh": "诚实的、正直的（h 不发音，读音以元音开头）",
+     "pos": "adj.",
+     "ipa": "/ˈɒnɪst/"
+    },
+    "now": {
+     "zh": "现在、如今（强调目前所处的状态）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**词组**：per cent「百分之……」，100 per cent honest「百分之百诚实」。"
+   "explanation": "**重点单词**：note：便条、字条；per cent：百分之……；honest：诚实的（h 不发音）。\n**短语**：the last note = 最后一张字条；100 per cent = 百分之百、完全（per cent 也可写作 percent）。\n**语法**：said 后用冒号引出字条上的直接引语；I am 100 per cent honest 中 100 per cent 作程度状语，修饰形容词 honest，表示「百分之百地诚实」。叙述过去的事，故 said 用一般过去时。\n**课文背景**：小偷前两张字条自称「50% 的小偷」「25% 的小偷」，还的钱越多，「小偷成分」就越低，最后钱全还清了，他便宣布自己是「100% 的诚实人」，幽默地呼应了前文。\n**整句意思**：最后那张字条上写着：「我现在已经是个百分之百诚实的人啦！」"
   }
  ]
 }

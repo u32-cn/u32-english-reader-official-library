@@ -4,179 +4,477 @@
   {
    "en": "William S. hart was, perhaps, the greatest of all Western stars, for unlike Gary Cooper and John Wayne he appeared in nothing but Westerns.",
    "zh": "威廉·S·哈特大概是美国西部电影明星中的佼佼者，他和加里·古柏、约翰·韦恩不同，他只在西部电影中扮演角色。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，连接表原因的分句「因为」；unlike Gary Cooper and John Wayne 为介词短语，作状语，表对比。\n**词组**：appear in「出演，出现在……中」；nothing but「只是，仅仅是」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **disinherit** (v.) 剥夺...继承权\n- **william s. hart and the early 'western' film** () 威廉·S·哈特和早期的「西部」影片"
+   "words": {
+    "perhaps": {
+     "zh": "大概、也许（表示不十分肯定的推测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
+    "greatest": {
+     "zh": "最伟大的、最杰出的（great 的最高级，指众多明星中最出色者）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtɪst/"
+    },
+    "Westerns": {
+     "zh": "西部片（以美国西部拓荒时代为题材的电影；句中 Western stars 里的 Western 则作形容词「西部的」）",
+     "pos": "n.",
+     "ipa": "/ˈwestənz/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引导的分句对前面内容补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "unlike": {
+     "zh": "不像、与……不同（介词，用于对比两个对象）",
+     "pos": "prep.",
+     "ipa": "/ˌʌnˈlaɪk/"
+    },
+    "appeared": {
+     "zh": "出演、露面（appear 的过去式，指在电影中扮演角色）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəd/"
+    },
+    "nothing but": {
+     "zh": "只、仅仅（nothing but = only，起强调限定作用）",
+     "pos": "phr.",
+     "ipa": "/ˈnʌθɪŋ bət/"
+    }
+   },
+   "explanation": "**重点单词**：perhaps：大概、也许；unlike：与……不同；appeared：出演、露面。\n**短语**：nothing but = only「只是、只不过」，加强限定语气；the greatest of all...「所有……中最……的」，用最高级表达。\n**语法**：for 在这里是并列连词，引出原因分句，语气比 because 弱，只作补充说明；unlike Gary Cooper and John Wayne 是介词短语作对比状语；Western 在 Western stars 中是形容词「西部的」，在 Westerns 中是名词「西部片」。\n**课文背景**：威廉·S·哈特是默片时代的西部片巨星，而加里·古柏和约翰·韦恩虽也演过西部片，但戏路更宽，还演过其他类型影片。\n**整句意思**：威廉·S·哈特也许是所有西部片明星中最了不起的一位，因为和加里·古柏、约翰·韦恩不同，他演的片子清一色全是西部片。"
   },
   {
    "en": "From 1914 to 1924 he was supreme and unchallenged.",
    "zh": "在1914年至1924年期间，他首屈一指，独霸影坛。",
    "words": {
+    "from": {
+     "zh": "从、自（表示时间的起点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "to": {
+     "zh": "到、至（表示时间的终点，与 from 搭配使用）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处为系动词，表示所处的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
     "supreme": {
-     "zh": "首屈一指",
+     "zh": "至高无上的、首屈一指的（地位最高、无人能及）",
      "pos": "adj.",
-     "ipa": "/səpɹˈim/"
+     "ipa": "/suːˈpriːm/"
+    },
+    "unchallenged": {
+     "zh": "未受挑战的、无可匹敌的（否定前缀 un- + challenge「挑战」，即无人能撼动）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈtʃælɪndʒd/"
     }
    },
-   "explanation": "**句型**：简单句，from... to... 为时间状语；supreme 和 unchallenged 为并列表语。\n**词组**：unchallenged「无可争议的，没有对手的」。"
+   "explanation": "**重点单词**：supreme：至高无上的；unchallenged：无人挑战的。\n**短语**：from 1914 to 1924「从1914年到1924年」，from...to... 表示时间跨度。\n**语法**：一般过去时 was 作系动词，后面接两个并列形容词 supreme and unchallenged 共同作表语，描绘哈特这十年间在影坛的地位；unchallenged 由否定前缀 un- 加 challenge（挑战）构成，表示「无人能与之抗衡」。\n**整句意思**：1914年到1924年这十年里，他在影坛的地位至高无上，没有任何人能撼动。"
   },
   {
    "en": "It was Hart who created the basic formula of the Western film, and devised the protagonist he played in every film he made, the good-bad man, the accidental-noble outlaw, or the honest-but-framed cowboy, or the sheriff made suspect by vicious gossip; in short, the individual in conflict with himself and his frontier environment.",
    "zh": "正是他创造了西部电影的基调，即在他自己拍摄的影片中他所塑造的主人公形象：被认为是坏人的好人，出人意料的高尚的逃犯，诚实却遭陷害的牛仔或因流言蜚语蒙受嫌疑的司法官，总之，主人公是一个自相矛盾，又与他的拓荒环境相矛盾的人物。",
    "words": {
-    "protagonist": {
-     "zh": "主角",
+    "created": {
+     "zh": "创造、开创（create 的过去式，指首创了西部片的基本模式）",
+     "pos": "v.",
+     "ipa": "/kriˈeɪtɪd/"
+    },
+    "formula": {
+     "zh": "公式、固定套路（此指西部片创作的基本程式）",
      "pos": "n.",
-     "ipa": "/pɹoʊtˈæɡənəst/"
+     "ipa": "/ˈfɔːmjʊlə/"
+    },
+    "devised": {
+     "zh": "设计、构想出（devise 的过去式，指精心设计出角色形象）",
+     "pos": "v.",
+     "ipa": "/dɪˈvaɪzd/"
+    },
+    "protagonist": {
+     "zh": "主人公、主角（故事的中心人物）",
+     "pos": "n.",
+     "ipa": "/prəˈtæɡənɪst/"
     },
     "outlaw": {
-     "zh": "逃犯，亡命之徒",
+     "zh": "逃犯、亡命徒（被官府通缉、流亡在外的人）",
      "pos": "n.",
-     "ipa": "/ˈaʊtlˌɔ/"
+     "ipa": "/ˈaʊtlɔː/"
     },
     "framed": {
-     "zh": "遭到陷害的",
+     "zh": "被陷害的、遭栽赃的（frame 的过去分词作形容词，frame sb 即诬陷某人）",
      "pos": "adj.",
-     "ipa": "/ˈfɹeɪmd/"
+     "ipa": "/freɪmd/"
     },
-    "vicious": {
-     "zh": "恶毒的",
-     "pos": "adj.",
-     "ipa": "/ˈvɪʃəs/"
+    "sheriff": {
+     "zh": "县治安官、警长（美国西部负责一县执法的官员）",
+     "pos": "n.",
+     "ipa": "/ˈʃerɪf/"
+    },
+    "gossip": {
+     "zh": "流言蜚语、闲话（背后传播的不实议论）",
+     "pos": "n.",
+     "ipa": "/ˈɡɒsɪp/"
+    },
+    "in short": {
+     "zh": "简言之、总之（用来概括收束前面的列举）",
+     "pos": "phr.",
+     "ipa": "/ɪn ʃɔːt/"
     }
    },
-   "explanation": "**句型**：It was Hart who... 为强调句型，强调主语 Hart；created 与 devised 为 and 连接的并列谓语；he played in every film he made 为省略关系代词的定语从句，修饰 the protagonist（其内又含修饰 every film 的定语从句 he made）；the good-bad man... the sheriff... 为 the protagonist 的同位语，列举其类型；in short 引出总结性同位语。\n**词组**：the basic formula of「……的基本模式」；be in conflict with「与……相冲突」；made suspect by vicious gossip 为过去分词短语，作 the sheriff 的后置定语（= who was made suspect by vicious gossip）；make + 宾语 + 形容词「使……变得……」，此处 suspect 为形容词「受到怀疑的」（made suspect「使之蒙受嫌疑」）。"
+   "explanation": "**重点单词**：formula：固定套路；protagonist：主人公；outlaw：逃犯；framed：被陷害的。\n**短语**：It was Hart who... 是强调句型「正是哈特……」；in short「简言之、总之」；in conflict with...「与……相冲突、相矛盾」。\n**语法**：It was...who... 强调句，突出强调主语 Hart；he played 和 he made 都是省略了关系代词的定语从句，分别修饰 the protagonist 和 every film；the sheriff made suspect by vicious gossip 中，made suspect 是过去分词短语作后置定语，by 引出「蒙受嫌疑」的缘由。\n**课文背景**：good-bad man（好坏人）指外表像不法之徒、内心正直善良的人物，是哈特为西部片首创的经典银幕形象。\n**整句意思**：正是哈特奠定了西部片的基本套路，还在自己拍的每一部影片里都设计好了同一类主角：看起来是坏蛋的好人、意外显出高贵一面的逃犯、老实巴交却被人栽赃的牛仔，或者因恶毒流言而遭人猜疑的治安官；一句话，就是一个跟自己较劲、又跟身边拓荒环境格格不入的人物。"
   },
   {
    "en": "Unlike most of his contemporaries in Hollywood, Hart actually knew something of the old West.",
    "zh": "哈特与大部分同时代在好莱坞的演员不同，他确实了解西部早期拓荒生活的一些情况。",
-   "words": {},
-   "explanation": "**句型**：unlike most of his contemporaries in Hollywood 为介词短语，作状语，表对比。\n**词组**：know something of「对……有所了解」；contemporaries「同时代的人」。"
+   "words": {
+    "unlike": {
+     "zh": "与……不同、不像（介词，置于句首引出对比对象）",
+     "pos": "prep.",
+     "ipa": "/ˌʌnˈlaɪk/"
+    },
+    "contemporaries": {
+     "zh": "同时代的人、同辈（contemporary 的复数，指与哈特同时期的影人）",
+     "pos": "n.",
+     "ipa": "/kənˈtempərəriz/"
+    },
+    "Hollywood": {
+     "zh": "好莱坞（美国电影工业中心，位于洛杉矶，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈhɒliwʊd/"
+    },
+    "actually": {
+     "zh": "实际上、确实（强调真实情况与一般印象不同）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "knew": {
+     "zh": "知道、了解（know 的过去式，此处指对西部生活的了解）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "something": {
+     "zh": "某些东西、一些情况（something of... 指「一些……方面的东西」）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "the old West": {
+     "zh": "旧西部、拓荒时代的西部（指19世纪美国西部拓荒时期）",
+     "pos": "phr.",
+     "ipa": "/ðə əʊld west/"
+    }
+   },
+   "explanation": "**重点单词**：unlike：与……不同；contemporaries：同时代的人；actually：确实、实际上。\n**短语**：know something of...「对……有些了解」；the old West「旧西部」，指拓荒时代的美国西部。\n**语法**：句首的 Unlike most of his contemporaries in Hollywood 是介词短语作对比状语；knew 是 know 的过去式，全句为一般过去时；actually 放在动词前加强肯定语气，暗示别人的了解是银幕上的，他的却是真实的。\n**课文背景**：好莱坞是美国的电影之都，当时的西部片演员大多没有西部生活经历，靠想象演戏，哈特却童年在西部真实生活过。\n**整句意思**：好莱坞的大多数同辈演员都不了解真正的西部，而哈特不同，他确实知道一些西部拓荒时代的真实情况。"
   },
   {
    "en": "He had lived in it as a child when it was already disappearing, and his hero was firmly rooted in his memories and experiences, and in both the history and the mythology of the vanished frontier.",
    "zh": "作为一个孩子他曾在西部生活过，当时西部拓荒生活正在消失，他塑造的英雄人物深深地扎根于他本人的记忆和经历之中，也扎根于有关已经消失的拓荒生活的历史和神话之中。",
    "words": {
-    "mythology": {
-     "zh": "神话",
+    "had lived": {
+     "zh": "曾生活过、住过（过去完成时 had + lived，表示「在西部消失之前」就已在那里生活）",
+     "pos": "v.",
+     "ipa": "/həd lɪvd/"
+    },
+    "disappearing": {
+     "zh": "消失、逐渐不见（disappear 的现在分词，表示当时正在消亡）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪərɪŋ/"
+    },
+    "firmly": {
+     "zh": "牢牢地、坚定地（firm 的副词，强调根基稳固）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːmli/"
+    },
+    "rooted": {
+     "zh": "扎根的（root 的过去分词作形容词，be rooted in 表示「深深植根于」）",
+     "pos": "adj.",
+     "ipa": "/ˈruːtɪd/"
+    },
+    "memories": {
+     "zh": "记忆、回忆（memory 的复数，指脑海中留存的往事）",
      "pos": "n.",
-     "ipa": "/məθˈɑlədʒˌi/"
+     "ipa": "/ˈmeməriz/"
+    },
+    "experiences": {
+     "zh": "经历、阅历（experience 的复数，指亲身经历过的事）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriənsɪz/"
+    },
+    "mythology": {
+     "zh": "神话、传奇故事（此指围绕西部拓荒形成的种种传说）",
+     "pos": "n.",
+     "ipa": "/mɪˈθɒlədʒi/"
     },
     "vanished": {
-     "zh": "消失了的",
+     "zh": "已消失的、不复存在的（vanish 的过去分词作定语）",
      "pos": "adj.",
      "ipa": "/ˈvænɪʃt/"
+    },
+    "frontier": {
+     "zh": "边疆、拓荒地带（美国不断向西开发的边境地区）",
+     "pos": "n.",
+     "ipa": "/ˈfrʌntɪə/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；and 连接两个并列分句；in his memories and experiences 与 in both the history and the mythology... 为并列的介词短语。\n**语法**：had lived 为过去完成时，表示在过去某时之前已发生的事；was disappearing 为过去进行时，表示当时正在发生的情况。\n**词组**：be rooted in「植根于」；both... and...「既……又……」。"
+   "explanation": "**重点单词**：firmly rooted：牢牢扎根；mythology：神话传说；vanished：已消失的；frontier：边疆。\n**短语**：be rooted in...「扎根于……」；as a child「孩提时代」；both...and...「既……又……」，连接 history 和 mythology。\n**语法**：had lived 是过去完成时，表示「在西部生活」发生在「西部正在消失」这一背景之前；when it was already disappearing 用过去进行时描绘当时正在发生的变化；vanished 是过去分词作定语修饰 frontier，表示「已经消逝的」。\n**整句意思**：他小时候在西部长大，那时拓荒生活已经在渐渐消亡；所以他塑造的英雄形象，既生长在他自己的记忆和亲身经历里，也生长在那段已经消逝的边疆岁月的历史和传说里。"
   },
   {
    "en": "And although no period or place in American history has been more absurdly romanticized, myth and reality did join hands in at least one arena, the conflict between the individual and encroaching civilization.",
    "zh": "虽然在美国历史上没有任何时期或地区像西部拓荒时期那样被荒谬地浪漫主义化了，但神话和事实至少在某一个舞台上共存，也就是存在于个人与渐渐闯入的文明这两者的冲突之中。",
    "words": {
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
+    },
     "absurdly": {
-     "zh": "荒诞地",
+     "zh": "荒谬地、离谱地（absurd 的副词，指美化程度毫无道理）",
      "pos": "adv.",
-     "ipa": "/əbsˈɝdli/"
+     "ipa": "/əbˈsɜːdli/"
+    },
+    "romanticized": {
+     "zh": "被浪漫化、被理想化（romanticize 的过去分词，指把现实美化得脱离真实）",
+     "pos": "v.",
+     "ipa": "/rəʊˈmæntɪsaɪzd/"
+    },
+    "myth": {
+     "zh": "神话、虚构的传说（与 reality「现实」相对）",
+     "pos": "n.",
+     "ipa": "/mɪθ/"
+    },
+    "reality": {
+     "zh": "现实、真实（真实存在的情况）",
+     "pos": "n.",
+     "ipa": "/riˈæləti/"
+    },
+    "join hands": {
+     "zh": "携手、结合（本义「手拉手」，此指神话与现实并存交织）",
+     "pos": "phr.",
+     "ipa": "/dʒɔɪn hændz/"
     },
     "arena": {
-     "zh": "竞技场",
+     "zh": "竞技场、舞台（此处比喻冲突上演的领域）",
      "pos": "n.",
-     "ipa": "/ɚˈinə/"
+     "ipa": "/əˈriːnə/"
+    },
+    "conflict": {
+     "zh": "冲突、矛盾（双方对立、互不相容）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnflɪkt/"
     },
     "encroaching": {
-     "zh": "渐渐渗入的",
+     "zh": "步步侵入的、不断蚕食的（encroach 的现在分词作定语，形容文明不断扩张侵占）",
      "pos": "adj.",
-     "ipa": "/ɪnkɹˈoʊtʃɪŋ/"
+     "ipa": "/ɪnˈkrəʊtʃɪŋ/"
     }
    },
-   "explanation": "**句型**：although 引导让步状语从句；no... has been more absurdly romanticized 用「否定 + 比较级」表达最高级含义（= the most absurdly romanticized）；the conflict between... and... 为 one arena 的同位语。\n**语法**：did join 为「did + 动词原形」强调结构。\n**词组**：join hands「携手，相互结合」；at least「至少」。"
+   "explanation": "**重点单词**：absurdly：荒谬地；romanticized：被浪漫化、被美化；myth：神话；reality：现实。\n**短语**：join hands「携手、相结合」，本义是手拉手；at least「至少」；the conflict between...and...「……与……之间的冲突」。\n**语法**：although 引导让步状语从句；no period or place...has been more absurdly romanticized 用「否定词 + 比较级」表达最高级含义，即「再没有比这更……的了」；主句中 did join hands 用助动词 did 加强语气，强调「确实结合了」；encroaching 是现在分词作定语，形容文明不断扩张、步步逼近。\n**课文背景**：西部题材的作品常把拓荒时代渲染得浪漫离奇，作者指出，唯有「个人与不断侵入的文明的冲突」这一主题是神话与真实历史的交汇之处。\n**整句意思**：虽然美国历史上再没有哪个时期或地方被浪漫化得这么离谱，但神话和现实至少在一个「舞台」上确实走到了一起，那就是个人与步步逼近的文明之间的对抗。"
   },
   {
    "en": "Men accustomed to struggling for survival against the elements and Indians were bewildered by politicians, bankers and businessmen, and unhorsed by fences, laws and alien taboos.",
    "zh": "习惯与大自然和印第安人作斗争以求生存的拓荒者被政客、银行家和商人搞得晕头转向，最后被圈地、法律和外来的清规戒律所击败。",
    "words": {
-    "indians": {
-     "zh": "印第安人",
+    "accustomed": {
+     "zh": "习惯于……的（be accustomed to 习惯于，后接名词或动名词）",
+     "pos": "adj.",
+     "ipa": "/əˈkʌstəmd/"
+    },
+    "struggling": {
+     "zh": "斗争、拼搏（struggle 的动名词形式，指奋力抗争）",
+     "pos": "v.",
+     "ipa": "/ˈstrʌɡlɪŋ/"
+    },
+    "survival": {
+     "zh": "生存、存活（指在危险环境中设法活下来）",
      "pos": "n.",
-     "ipa": "/ˈɪndiən/"
+     "ipa": "/səˈvaɪvl/"
+    },
+    "elements": {
+     "zh": "大自然的力量（element 的复数，此特指风雨严寒等自然力，不是「元素」）",
+     "pos": "n.",
+     "ipa": "/ˈelɪmənts/"
     },
     "bewildered": {
-     "zh": "使手足无措",
+     "zh": "使迷惑、使不知所措（bewilder 的过去分词，形容被搞得晕头转向）",
      "pos": "v.",
-     "ipa": "/bɪwˈɪldɚ/"
+     "ipa": "/bɪˈwɪldəd/"
+    },
+    "unhorsed": {
+     "zh": "把……拉下马（unhorse 的过去分词，本指把人掀下马背，引申为击败、打垮）",
+     "pos": "v.",
+     "ipa": "/ʌnˈhɔːsd/"
+    },
+    "fences": {
+     "zh": "栅栏、围栏（fence 的复数，此指圈占土地的围栏，象征土地被圈占）",
+     "pos": "n.",
+     "ipa": "/ˈfensɪz/"
     },
     "alien": {
-     "zh": "外来的",
+     "zh": "外来的、陌生的（指非本地固有的、令拓荒者不习惯的）",
      "pos": "adj.",
      "ipa": "/ˈeɪliən/"
     },
     "taboos": {
-     "zh": "戒律",
+     "zh": "禁忌、清规戒律（taboo 的复数，指社会强加的种种规矩）",
      "pos": "n.",
-     "ipa": "/tæbˈu/"
+     "ipa": "/təˈbuːz/"
     }
    },
-   "explanation": "**句型**：accustomed to struggling... 为过去分词短语，作后置定语，修饰 Men；were bewildered by... 与 (were) unhorsed by... 为并列的被动结构。\n**词组**：be accustomed to (doing) sth「习惯于……」，to 为介词；struggle for survival「为生存而斗争」；the elements「自然环境（风雨等）」；unhorse 原指「把……摔下马」，此处喻指「使……败下阵来」。"
+   "explanation": "**重点单词**：elements：此指「大自然的力量」（风雨雷电等），不是「元素」；bewildered：被弄得晕头转向；alien：外来的、陌生的；taboos：禁忌。\n**短语**：be accustomed to doing = 习惯于做某事；struggle for survival = 为生存而拼搏；unhorse = 把人拉下马，引申为击败。\n**语法**：Men 后面的形容词短语 accustomed to struggling... 是后置定语，相当于 who were accustomed to...；谓语 were bewildered by... 与 unhorsed by... 并列，均为被动语态，说明拓荒者是被动地被新事物搞垮的。\n**课文背景**：本文讲美国西部片明星威廉·哈特。此句交代时代背景：工业化文明（银行、法律、围栏）涌入西部，让拓荒者无所适从。\n**整句意思**：那些习惯跟大自然和印第安人搏斗求生存的硬汉，被政客、银行家和商人弄得摸不着头脑，最后又被围栏、法律和外来的清规戒律这套东西拉下了马。"
   },
   {
    "en": "Hart's good-bad man was always an outsider, always one of the disinherited, and if he found it necessary to shoot a sheriff or rob a bank along the way, his early audiences found it easy to understand and forgive, especially when it was Hart who, in the end, overcame the attacking Indians.",
    "zh": "哈特扮演的被误认为坏人的好人总是一个局外人，总是一个被剥夺继承权的人，如果他认为在进行过程中有必要枪击一个司法官或抢劫一个银行，他的早期观众很容易接受，觉得应该原谅他，特别是当哈特最后战胜了前来进攻的印第安人时，观众更能原谅他。",
    "words": {
-    "disinherited": {
-     "zh": "剥夺...继承权",
-     "pos": "v.",
-     "ipa": "/ˌdɪsɪnˈhɛrɪtɪd/"
+    "good-bad man": {
+     "zh": "「好-坏」人（复合词，指外表像坏人、实则心地善良的好人）",
+     "pos": "phr.",
+     "ipa": "/ɡʊd bæd mæn/"
     },
-    "indians": {
-     "zh": "印第安人",
+    "outsider": {
+     "zh": "局外人、外来者（指被排斥在主流社会之外的人）",
      "pos": "n.",
-     "ipa": "/ˈɪndiən/"
+     "ipa": "/ˌaʊtˈsaɪdə/"
+    },
+    "disinherited": {
+     "zh": "被剥夺继承权的（disinherit 的过去分词，此处名词化，指失去应得权益的人）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsɪnˈherɪtɪd/"
+    },
+    "necessary": {
+     "zh": "必要的、有必要的（用于 find it necessary to do 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "sheriff": {
+     "zh": "县治安官、司法行政官（美国县一级的执法官员）",
+     "pos": "n.",
+     "ipa": "/ˈʃerɪf/"
+    },
+    "rob": {
+     "zh": "抢劫、抢夺（rob a bank 抢银行，rob 的对象是被抢的处所或人）",
+     "pos": "v.",
+     "ipa": "/rɒb/"
+    },
+    "audiences": {
+     "zh": "观众、听众（audience 的复数，指看电影的人）",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiənsɪz/"
+    },
+    "forgive": {
+     "zh": "原谅、宽恕（指观众不计较角色的越轨行为）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɪv/"
+    },
+    "overcame": {
+     "zh": "战胜、克服（overcome 的过去式，指打退进攻）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈkeɪm/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；if 引导条件状语从句；found it necessary to do 中 it 为形式宾语，真正的宾语是不定式 to shoot... or (to) rob...；when 引导时间状语从句，从句内 it was Hart who... 为强调句型。\n**词组**：find it + 形容词 + to do「觉得做某事是……的」；along the way「在这一过程中」；in the end「最后」；the disinherited「被剥夺继承权的人」，「the + 过去分词」表示一类人。"
+   "explanation": "**重点单词**：outsider：局外人；disinherited：被剥夺继承权的；overcame：战胜、打退。\n**短语**：good-bad man =「好-坏」人，即被误认为坏人的好人；along the way = 在途中、一路上；in the end = 最后。\n**语法**：found it necessary / found it easy 都是「find it + 形容词 + to do」结构，it 是形式宾语，真正宾语是后面的不定式；it was Hart who... 是强调句型，强调主语 Hart；if 引导条件状语从句，especially when 引导时间状语从句。\n**课文背景**：威廉·S·哈特是默片时代的西部片明星，他扮演的角色粗野如匪、内心正直，是西部片「外表坏、心地好」的经典形象。\n**整句意思**：哈特演的这种「貌似坏人、实则好人」总是个局外人、被剥夺继承权的人，哪怕他一路上觉得有必要崩了警长、抢了银行，早期观众也容易理解并原谅他，尤其是最后打退印第安人进攻的正是哈特本人。"
   },
   {
    "en": "Audiences in the second decade of the twentieth century found it pleasant to escape to a time when life, though hard, was relatively simple.",
    "zh": "生活在20世纪20年代的观众认为，逃到一个即使艰苦但比较简朴的时代中去是件愉快的事。",
-   "words": {},
-   "explanation": "**句型**：found it pleasant to escape... 中 it 为形式宾语，真正宾语为不定式 to escape...；when 引导定语从句，修饰 a time；though hard 为省略结构（= though life was hard），作让步状语。\n**词组**：escape to「逃往，遁入」；the second decade of the twentieth century「20 世纪的第二个十年」。"
+   "words": {
+    "decade": {
+     "zh": "十年、十年期（the second decade 第二个十年）",
+     "pos": "n.",
+     "ipa": "/ˈdekeɪd/"
+    },
+    "twentieth": {
+     "zh": "第二十（twentieth century 二十世纪，序数词）",
+     "pos": "num.",
+     "ipa": "/ˈtwentiəθ/"
+    },
+    "found": {
+     "zh": "发现、觉得（find 的过去式，found it pleasant 觉得……很愉快）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "pleasant": {
+     "zh": "令人愉快的、舒服的（指给人带来愉悦感受）",
+     "pos": "adj.",
+     "ipa": "/ˈpleznt/"
+    },
+    "escape": {
+     "zh": "逃离、逃避（此指在幻想中逃回过去的时代）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪp/"
+    },
+    "though": {
+     "zh": "虽然、尽管（引导让步，此句中 though hard 是省略形式）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "relatively": {
+     "zh": "相对地、比较地（指与其他时期相比较而言）",
+     "pos": "adv.",
+     "ipa": "/ˈrelətɪvli/"
+    },
+    "simple": {
+     "zh": "简朴的、简单的（指生活方式单纯，不带贬义）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪmpl/"
+    }
+   },
+   "explanation": "**重点单词**：decade：十年；escape：逃离、逃避；relatively：相对地；simple：简朴的。\n**短语**：the second decade of the twentieth century = 20世纪第二个十年；found it pleasant to do = 觉得做某事很愉快；escape to a time = 逃回到某个年代。\n**语法**：found it pleasant to escape... 中 it 为形式宾语，真正宾语是后面的不定式短语；when 引导定语从句修饰 a time；though hard 是让步状语的省略结构，补全为 though life was hard，作插入成分。\n**整句意思**：20世纪一二十年代的观众觉得，能逃回那个虽然日子艰苦、但相对来说还算简朴单纯的年代，是件挺愉快的事。"
   },
   {
    "en": "We still do; living in a world in which undeclared aggression, war, hypocrisy, chicanery, anarchy and impending immolation are part of our daily lives, we all want a code to live by.",
    "zh": "我们今天仍有这种感觉，如今，不宣而战的侵略、战争、虚伪、诈骗、无政府状态以及即将临头的毁灭成了我们日常生活的一部分，我们都希望有一个赖以生存的行为准则。",
    "words": {
     "undeclared": {
-     "zh": "未经宣布的",
+     "zh": "未经宣布的、不宣而战的（declare 的否定形式，指不正式宣战就发动进攻）",
      "pos": "adj.",
-     "ipa": "/əndɪklˈɛɹd/"
+     "ipa": "/ˌʌndɪˈkleəd/"
+    },
+    "aggression": {
+     "zh": "侵略、侵犯（指对他国的武力进攻）",
+     "pos": "n.",
+     "ipa": "/əˈɡreʃn/"
     },
     "hypocrisy": {
-     "zh": "伪善",
+     "zh": "虚伪、伪善（指表里不一的行为）",
      "pos": "n.",
-     "ipa": "/hɪpˈɑkɹəsi/"
+     "ipa": "/hɪˈpɒkrəsi/"
     },
     "chicanery": {
-     "zh": "诈骗",
+     "zh": "狡诈、诈骗（指用诡计欺骗耍滑）",
      "pos": "n.",
-     "ipa": "/ʃɪkˈeɪnɚi/"
+     "ipa": "/ʃɪˈkeɪnəri/"
+    },
+    "anarchy": {
+     "zh": "无政府状态、混乱（指没有秩序、无法无天的状态）",
+     "pos": "n.",
+     "ipa": "/ˈænəki/"
     },
     "impending": {
-     "zh": "迫近的，近在眉睫的",
+     "zh": "即将来临的、迫近的（只作定语，指坏事逼近）",
      "pos": "adj.",
-     "ipa": "/ˌɪmpˈɛndɪŋ/"
+     "ipa": "/ɪmˈpendɪŋ/"
     },
     "immolation": {
-     "zh": "杀戮",
+     "zh": "毁灭、杀戮（本义为「献祭、焚祭」，此指即将临头的毁灭）",
      "pos": "n.",
-     "ipa": "/ˈɪməlˌeɪʃən/"
+     "ipa": "/ˌɪməˈleɪʃn/"
     },
     "code": {
-     "zh": "准则",
+     "zh": "准则、规范（a code to live by 一套行为准则）",
      "pos": "n.",
-     "ipa": "/ˈkoʊd/"
+     "ipa": "/kəʊd/"
+    },
+    "live by": {
+     "zh": "按照……生活、遵循……（指以某种准则作为处世依据）",
+     "pos": "phr.",
+     "ipa": "/lɪv baɪ/"
     }
    },
-   "explanation": "**句型**：We still do 中 do 代指上文的 found it pleasant to escape...；living in a world... 为现在分词短语，作状语，表原因/背景；in which 引导定语从句，修饰 a world。\n**词组**：a code to live by「赖以生活的准则」，by 置于不定式末尾，与 a code 构成 live by a code 的关系。"
+   "explanation": "**重点单词**：chicanery：狡诈、诈骗；anarchy：无政府状态、混乱；impending：即将来临的；immolation：此指即将临头的毁灭。\n**短语**：undeclared aggression = 不宣而战的侵略；We still do = 我们至今仍如此（do 替代上文的 found it pleasant to escape to a time，避免重复）；a code to live by = 一套赖以遵循的行为准则。\n**语法**：living in a world... 是现在分词短语作原因状语，解释「我们仍有这种感觉」的原因；in which 引导定语从句修饰 a world，相当于 where；分号连接前后两个并列分句。\n**整句意思**：我们今天照样如此——在一个不宣而战的侵略、战争、虚伪、欺诈、混乱和迫在眉睫的毁灭充斥日常生活的世界里，人人都想要一条能拿来安身立命的行为准则。"
   }
  ]
 }

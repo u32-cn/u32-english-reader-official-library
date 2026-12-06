@@ -5,95 +5,371 @@
    "en": "After I had had lunch at a village pub, I looked for my bag.",
    "zh": "我在一家乡村小酒店吃过午饭后，就找我的提包。",
    "words": {
-    "village": {
-     "zh": "乡村",
+    "after": {
+     "zh": "在……之后（引导时间状语从句，表先后顺序）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "had had": {
+     "zh": "吃过了（过去完成时：第一个 had 是助动词，第二个 had 是 have 的过去式，此指\"吃了午饭\"）",
+     "pos": "v.",
+     "ipa": "/hæd hæd/"
+    },
+    "lunch": {
+     "zh": "午餐、午饭（中午吃的一餐）",
      "pos": "n.",
-     "ipa": "/ˈvɪlədʒ/"
+     "ipa": "/lʌntʃ/"
+    },
+    "village": {
+     "zh": "村庄、乡村（指乡下的地方）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
     },
     "pub": {
-     "zh": "小酒店",
+     "zh": "小酒店、酒馆（public house 的缩写，英国乡村常见的喝酒吃饭去处）",
      "pos": "n.",
-     "ipa": "/ˈpʌb/"
+     "ipa": "/pʌb/"
+    },
+    "looked for": {
+     "zh": "寻找（look for 的过去式，强调找的动作过程）",
+     "pos": "phr.",
+     "ipa": "/lʊkt fə/"
+    },
+    "bag": {
+     "zh": "提包、包（此指作者装东西的手提袋）",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
     }
    },
-   "explanation": "**语法**：after 从句用过去完成时 had had：第一个 had 为助动词，第二个为实义动词 have「吃」的过去分词。\n**词组**：have lunch「吃午饭」；look for「寻找」。"
+   "explanation": "**重点单词**：pub：乡村小酒店，是 public house 的缩写，英国人喝酒吃饭的场所；had had：过去完成时，第一个 had 是助动词，第二个 had 是 have（吃）的过去式。\n**短语**：have lunch = 吃午饭；look for = 寻找（强调找的过程，区别于 find 找到）。\n**语法**：after 引导时间状语从句；从句用过去完成时 had had，表示\"吃午饭\"发生在主句动作 looked for 之前，主句用一般过去时，体现\"先吃饭、后找包\"的先后关系。\n**整句意思**：我在乡村一家小酒馆吃完午饭后，便开始找我的提包。"
   },
   {
    "en": "I had left it on a chair beside the door and now it wasn't there!",
    "zh": "我曾把它放在门边的椅子上，可这会儿不见了！",
-   "words": {},
-   "explanation": "**语法**：前半句用过去完成时 had left，表示先于「找包」发生的动作；and 连接两个分句。\n**词组**：leave sth + 地点「把某物留在某处」；beside the door「在门边」。"
+   "words": {
+    "left": {
+     "zh": "放置、搁下（leave 的过去分词，指把包留在某处，不是\"左边\"）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "on": {
+     "zh": "在……上面（表示包放在椅子表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "chair": {
+     "zh": "椅子（带靠背的坐具）",
+     "pos": "n.",
+     "ipa": "/tʃeə/"
+    },
+    "beside": {
+     "zh": "在……旁边（表示位置的邻近）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪd/"
+    },
+    "door": {
+     "zh": "门（房屋出入口）",
+     "pos": "n.",
+     "ipa": "/dɔː/"
+    },
+    "wasn't": {
+     "zh": "不在、没有了（was not 的缩写，此指包不在原来的地方）",
+     "pos": "v.",
+     "ipa": "/ˈwɒznt/"
+    },
+    "there": {
+     "zh": "那里、那儿（指门边椅子的位置）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    }
+   },
+   "explanation": "**重点单词**：left：leave 的过去分词，此处意为\"放、留下\"，切勿理解成\"左边\"；beside：在……旁边，易与 besides（此外）混淆。\n**短语**：on a chair = 在椅子上；beside the door = 在门旁边。\n**语法**：had left 是过去完成时，表示\"放包\"发生在\"发现包不见了\"之前；now it wasn't there 用一般过去时描述当时的状态，wasn't = was not；and 连接前后两个分句，表达从\"放心放着\"到\"惊觉丢失\"的转折。\n**整句意思**：我明明把包放在门边的椅子上了，可这会儿它竟然不在那儿了！"
   },
   {
    "en": "As I was looking for it, the landlord came in.",
    "zh": "当我正在寻找时，酒店老板走了进来。",
    "words": {
+    "as": {
+     "zh": "当……的时候（引导时间状语从句，强调两个动作同时进行）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "looking for": {
+     "zh": "正在寻找（look for 的过去进行时形式，表示找的动作当时正在进行）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ fɔː/"
+    },
+    "it": {
+     "zh": "它（指上文提到的提包）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "landlord": {
-     "zh": "店主",
+     "zh": "店主、老板（此指经营这家乡村小酒店的主人）",
      "pos": "n.",
-     "ipa": "/ˈlændlˌɔɹd/"
+     "ipa": "/ˈlændlɔːd/"
+    },
+    "came in": {
+     "zh": "走了进来（come in 的过去式，指从外面进入屋内）",
+     "pos": "phr.",
+     "ipa": "/keɪm ɪn/"
     }
    },
-   "explanation": "**语法**：as 引导时间状语从句，从句用过去进行时 was looking for，表示背景动作正在进行。\n**词组**：come in「进来」。"
+   "explanation": "**重点单词**：landlord：店主、老板，指这家小酒店的主人；as：当……的时候，引导时间状语从句。\n**短语**：look for = 寻找；come in = 进来。\n**语法**：was looking for 是过去进行时，表示\"找包\"的动作当时正在进行中；came in 用一般过去时，as 强调老板进来时\"我\"正找在半途，两个动作同时发生，进行时为场景渲染了紧张气氛。\n**整句意思**：正当我四处翻找提包的时候，酒店老板走了进来。"
   },
   {
    "en": "\"Did you have a good meal?\" he asked.",
    "zh": "「您吃得好吗？」他问。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的一般疑问句：Did + 主语 + 动词原形。\n**词组**：have a good meal「吃得好、美餐一顿」。"
+   "words": {
+    "did": {
+     "zh": "（助动词，do 的过去式，放在句首帮助构成过去时的疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "have": {
+     "zh": "吃、享用（此处 have 表示\"吃\"，如 have lunch）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "good": {
+     "zh": "好的、令人满意的（此指饭菜可口）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "meal": {
+     "zh": "一餐、一顿饭（指一顿完整的饭食）",
+     "pos": "n.",
+     "ipa": "/miːl/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，引出直接引语）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：meal：一餐饭，a good meal 即\"一顿美餐\"；did：助动词 do 的过去式，本身不译，用于构成疑问句。\n**短语**：have a good meal = 吃得好、吃一顿满意的饭，这里 have 表示\"吃\"而非\"拥有\"。\n**语法**：一般过去时疑问句结构为 Did + 主语 + 动词原形，句首用了 did，后面的动词就要还原成原形 have；这是店主招呼客人的寒暄客套话，为下文作者\"无法付账\"的尴尬做铺垫。\n**整句意思**：他问道：\"您这顿饭吃得还满意吗？\""
   },
   {
    "en": "\"Yes, thank you,\" I answered, \"but I can't pay the bill.",
    "zh": "「很好，谢谢。」我回答，「但我付不了帐，",
    "words": {
+    "answered": {
+     "zh": "回答、答复（answer 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表示感谢的礼貌用语）",
+     "pos": "phr.",
+     "ipa": "/ˈθæŋk juː/"
+    },
+    "but": {
+     "zh": "但是、可是（表示转折，话锋转向问题）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "can't": {
+     "zh": "不能、无法（cannot 的缩写，情态动词 can 的否定式）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "pay": {
+     "zh": "付钱、支付（把应付的钱交给对方）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
     "bill": {
-     "zh": "帐单",
+     "zh": "账单（饭店结账时开列应付金额的单据）",
      "pos": "n.",
-     "ipa": "/ˈbɪl/"
+     "ipa": "/bɪl/"
     }
    },
-   "explanation": "**语法**：直接引语被 I answered 分隔成前后两半；but 表示转折。\n**词组**：pay the bill「付账」。"
+   "explanation": "**重点单词**：pay：付钱；bill：账单，指饭馆结账时开的单据，pay the bill 即\"结账\"。\n**短语**：pay the bill = 付账、买单；thank you = 谢谢，礼貌答谢用语。\n**语法**：can't = cannot，情态动词 can 的否定式，后面必须接动词原形 pay，表示\"没法、不能\"；but 表转折，从夸奖饭菜一下子转到付不了账，制造悬念。\n**课文背景**：这是故事的关键转折点——提包不见了，作者身无分文，眼看要在酒馆里陷入尴尬处境。\n**整句意思**：我回答说饭菜很不错，可是我身上没钱，付不了账。"
   },
   {
    "en": "I haven't got my bag.\"",
    "zh": "我的提包没有了。」",
-   "words": {},
-   "explanation": "**语法**：have got「有」，形式上是现在完成时，意义等同于 have，否定式为 haven't got。\n**词组**：此处说明付不了账的原因。"
+   "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "haven't": {
+     "zh": "没有（have not 的缩写，构成否定）",
+     "pos": "v.",
+     "ipa": "/ˈhævnt/"
+    },
+    "got": {
+     "zh": "得到、拥有（get 的过去分词，与 have 连用构成 have got，表示\"有\"）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "bag": {
+     "zh": "提包、袋子（指作者装着钱的那个手提包）",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    }
+   },
+   "explanation": "**重点单词**：haven't got：没有，英式口语常用 have got 表示\"拥有\"，比 have 更口语化；bag：提包，即文中反复出现的那个装钱的包。\n**短语**：have got = 有、拥有，其否定式 haven't got 相当于 don't have。\n**语法**：本句用现在完成时的否定形式 haven't got 强调\"现在没有\"的现状，补完上一句\"付不了账\"的原因——提包丢了；间接引语中人称 I 保持不变，因为是作者本人说的。\n**整句意思**：因为我的提包不见了，身上一个钱也没有。"
   },
   {
    "en": "The landlord smiled and immediately went out.",
    "zh": "酒店老板笑了笑，马上走了出去。",
    "words": {
     "landlord": {
-     "zh": "店主",
+     "zh": "店主、老板（此指小酒店或旅店的老板）",
      "pos": "n.",
-     "ipa": "/ˈlændlˌɔɹd/"
+     "ipa": "/ˈlændlɔːd/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，表示友善地笑）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    },
+    "and": {
+     "zh": "然后、接着（连接先后发生的两个动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     },
     "immediately": {
-     "zh": "立即，马上",
+     "zh": "立刻、马上（毫不耽搁地）",
      "pos": "adv.",
-     "ipa": "/ˌɪmˈidˌiətli/"
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "went out": {
+     "zh": "走出去（go out 的过去式，指离开屋子到外面去）",
+     "pos": "phr.",
+     "ipa": "/went aʊt/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 smiled 与 went out。\n**词组**：go out「出去」，与 come in 相对；immediately「立刻、马上」。"
+   "explanation": "**重点单词**：landlord：店老板；immediately：立刻；went out：走了出去。\n**短语**：go out = 走出去、出门；smiled and went out = 笑了笑就走出去。\n**语法**：and 连接两个并列谓语 smiled 和 went out，均为一般过去式，表示动作一先一后接连发生；immediately 是副词，修饰 went out，强调毫不耽搁。\n**整句意思**：老板微微一笑，随即马上走了出去。"
   },
   {
    "en": "In a few minutes he returned with my bag and gave it back to me.",
    "zh": "一会儿工夫他拿着我的提包回来了，把它还给了我。",
-   "words": {},
-   "explanation": "**语法**：and 连接并列谓语 returned 与 gave。\n**词组**：in a few minutes「一会儿工夫之后」；return with sth「带着某物回来」；give sth back to sb「把某物还给某人」。"
+   "words": {
+    "in a few minutes": {
+     "zh": "几分钟之后、一会儿工夫（表示时间很短）",
+     "pos": "phr.",
+     "ipa": "/ɪn ə fjuː ˈmɪnɪts/"
+    },
+    "returned": {
+     "zh": "回来、返回（return 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "with": {
+     "zh": "拿着、带着（表示随身携带某物）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "bag": {
+     "zh": "提包、袋子（指作者落下的包）",
+     "pos": "n.",
+     "ipa": "/bæɡ/"
+    },
+    "gave back": {
+     "zh": "归还、还给（give back 的过去式，取回后交还原主）",
+     "pos": "phr.",
+     "ipa": "/ɡeɪv bæk/"
+    },
+    "it": {
+     "zh": "它（代指提包）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：returned：回来；gave back：归还；bag：提包。\n**短语**：in a few minutes = 过了几分钟；return with... = 带着……回来；give sth. back to sb. = 把某物还给某人。\n**语法**：and 连接 returned 和 gave 两个并列谓语；give back 是「动词+副词」短语，宾语为代词 it 时必须放在中间，即 gave it back；with my bag 是介词短语作伴随状语，说明他回来时手里拎着包。\n**整句意思**：没几分钟，他就拎着我的提包回来了，把它还到我手里。"
   },
   {
    "en": "\"I'm very sorry,\" he said.",
    "zh": "「实在抱歉，」他说，",
-   "words": {},
-   "explanation": "**句型**：直接引语 + he said。\n**词组**：be sorry「抱歉」，道歉用语，后文说明原因。"
+   "words": {
+    "i'm": {
+     "zh": "我是……（I am 的缩写，此处 I'm sorry 用于道歉）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "very": {
+     "zh": "很、非常（加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "sorry": {
+     "zh": "抱歉的、对不起的（常用道歉用语）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "he": {
+     "zh": "他（指酒店老板）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出所说内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：抱歉；said：说（say 的过去式，引出所说的话）。\n**短语**：I'm sorry = 对不起、很抱歉，英语最常用的道歉用语；very sorry 加强语气，相当于「实在不好意思」。\n**语法**：I'm 是 I am 的缩写；直接引语放在句首，he said 置于引语之后并用逗号隔开，这是英语引语的常见写法。\n**整句意思**：他开口说：「真是不好意思。」"
   },
   {
    "en": "\"My dog had taken it into the garden. He often does this!\"",
    "zh": "「我的狗把它弄到花园里去了，他常干这种事！」",
-   "words": {},
-   "explanation": "**语法**：had taken 过去完成时，表示在道歉之前已发生；does 替代 takes it into the garden，避免重复。\n**词组**：take sth into + 地点「把某物带到……里」。"
+   "words": {
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "dog": {
+     "zh": "狗（老板养的狗，故事的「主角」）",
+     "pos": "n.",
+     "ipa": "/dɒɡ/"
+    },
+    "had taken": {
+     "zh": "拿走了、叼去了（take 的过去完成时，强调发生在说话之前）",
+     "pos": "phr.",
+     "ipa": "/həd ˈteɪkən/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "garden": {
+     "zh": "花园、园子（狗把提包拖去的地方）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "often": {
+     "zh": "经常、常常（表示习惯性动作）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "does": {
+     "zh": "做、干（do 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "this": {
+     "zh": "这件事、这种事（指把包弄进花园的行为）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    }
+   },
+   "explanation": "**重点单词**：had taken：已经拿去了（过去完成时）；into：进入；often：经常。\n**短语**：take sth. into... = 把某物拿到……里面；do this = 干这种事。\n**语法**：had taken 是过去完成时，表示「把包弄进花园」发生在老板说话这一过去动作之前；He often does this 用一般现在时描述狗的习惯性动作；He 指代 my dog，像称呼人一样用 he，透出老板对狗的宠爱。\n**课文背景**：这是全文的幽默点睛之笔——读者一直以为「他」是某个人，最后才发现是一只狗，出人意料。\n**整句意思**：「是我的狗把包叼到花园里去的，它老爱干这种事！」"
   }
  ]
 }

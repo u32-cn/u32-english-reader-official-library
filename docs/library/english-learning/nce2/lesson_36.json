@@ -4,114 +4,429 @@
   {
    "en": "Debbie Hart is going to swim across the English Channel tomorrow.",
    "zh": "黛比·哈特准备明天横渡英吉利海峡。",
-   "words": {},
-   "explanation": "**语法**：be going to + 动词原形「打算做某事」，表事先的计划。\n**词组**：swim across「横渡」。"
+   "words": {
+    "debbie hart": {
+     "zh": "黛比·哈特（女孩的姓名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdebi hɑːt/"
+    },
+    "be going to": {
+     "zh": "打算、将要（表示计划或打算做的事）",
+     "pos": "phr.",
+     "ipa": "/bi ˈɡəʊɪŋ tu/"
+    },
+    "swim": {
+     "zh": "游泳、横渡（此指游过海峡）",
+     "pos": "v.",
+     "ipa": "/swɪm/"
+    },
+    "across": {
+     "zh": "横过、穿过（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "english channel": {
+     "zh": "英吉利海峡（英国与法国之间的海峡）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ ˈtʃænl/"
+    },
+    "tomorrow": {
+     "zh": "明天（说话之后的第二天）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：swim：游泳、横渡；across：横过；English Channel：英吉利海峡；tomorrow：明天。\n**短语**：swim across = 游过、横渡；be going to = 打算、将要（后接动词原形）。\n**语法**：be going to + 动词原形表示计划好要发生的动作，is going to swim 意为“打算游”；tomorrow 是表示将来的时间状语，与 be going to 呼应。\n**课文背景**：英吉利海峡位于英国和法国之间，最窄处约34公里，水温低、风浪大，横渡海峡被视为游泳运动的极限挑战之一。\n**整句意思**：黛比·哈特打算明天游过英吉利海峡。"
   },
   {
    "en": "She is going to set out from the French coast at five o'clock in the morning.",
    "zh": "她打算早上5点钟从法国海岸出发。",
-   "words": {},
-   "explanation": "**词组**：set out from...「从……出发」；at five o'clock「在 5 点钟」，at + 具体时间点。"
+   "words": {
+    "set out": {
+     "zh": "出发、启程（开始一段旅程）",
+     "pos": "phr.",
+     "ipa": "/set ˈaʊt/"
+    },
+    "french": {
+     "zh": "法国的（法兰西的）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "coast": {
+     "zh": "海岸、海滨（陆地上靠海的边缘地带）",
+     "pos": "n.",
+     "ipa": "/kəʊst/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻前）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "five": {
+     "zh": "五（数字）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "o'clock": {
+     "zh": "……点钟（用于表示整点时间）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    },
+    "morning": {
+     "zh": "早上、上午（日出后到中午的时间）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：set out：出发；coast：海岸；o'clock：……点钟；morning：早上。\n**短语**：set out from = 从……出发；at five o'clock = 在五点钟；in the morning = 在早上。\n**语法**：表示时间的介词有区别：at 用于具体时刻（at five o'clock），in 用于较长时间段（in the morning）；at five o'clock in the morning 整体作时间状语，越具体的时间越靠近动词。\n**整句意思**：她计划清晨五点整从法国那边的海岸动身出发。"
   },
   {
    "en": "Debbie is only eleven years old and she hopes to set up a new world record.",
    "zh": "黛比只有11岁，她希望创一项新的世界纪录。",
    "words": {
-    "record": {
-     "zh": "记录",
+    "only": {
+     "zh": "只有、仅仅（强调年纪小或数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "eleven": {
+     "zh": "十一（数字）",
+     "pos": "num.",
+     "ipa": "/ɪˈlevn/"
+    },
+    "and": {
+     "zh": "和、并且（连接两个并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "hopes": {
+     "zh": "希望、盼望（hope 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/həʊps/"
+    },
+    "set up": {
+     "zh": "创立、创下（此指创下新纪录）",
+     "pos": "phr.",
+     "ipa": "/set ʌp/"
+    },
+    "world record": {
+     "zh": "世界纪录（全世界范围内的最好成绩）",
      "pos": "n.",
-     "ipa": "/ɹəkˈɔɹd/"
+     "ipa": "/ˌwɜːld ˈrekɔːd/"
     }
    },
-   "explanation": "**句型**：hope to do sth.「希望做某事」，不定式作宾语。\n**词组**：set up a record「创造纪录」；eleven years old「11 岁」。"
+   "explanation": "**重点单词**：only：仅仅；hopes：希望；set up：创下；world record：世界纪录。\n**短语**：set up a new world record = 创一项新的世界纪录；eleven years old = 十一岁。\n**语法**：and 连接两个并列分句；hopes 后接动词不定式 to set up 作宾语，构成 hope to do sth「希望做某事」的句型。\n**整句意思**：黛比才十一岁，她想创下一个新的世界纪录。"
   },
   {
    "en": "She is a strong swimmer and many people feel that she is sure to succeed.",
    "zh": "她是一个游泳能手，很多人认为她一定能成功。",
    "words": {
     "strong": {
-     "zh": "强壮的",
+     "zh": "强壮的、有力的（指体格好、力气大）",
      "pos": "adj.",
-     "ipa": "/ˈstɹɔŋ/"
+     "ipa": "/strɒŋ/"
     },
     "swimmer": {
-     "zh": "游泳运动员",
+     "zh": "游泳者、游泳能手（swim 加 -er 构成的名词）",
      "pos": "n.",
-     "ipa": "/ˈswɪmɚ/"
+     "ipa": "/ˈswɪmə/"
+    },
+    "many": {
+     "zh": "许多、很多（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "feel": {
+     "zh": "觉得、认为（表达个人看法）",
+     "pos": "v.",
+     "ipa": "/fiːl/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（肯定会发生的）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
     },
     "succeed": {
-     "zh": "成功",
+     "zh": "成功、达到目的（做成想做的事）",
      "pos": "v.",
-     "ipa": "/səksˈid/"
+     "ipa": "/səkˈsiːd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 feel 的宾语。\n**词组**：be sure to do sth.「一定会做某事」。"
+   "explanation": "**重点单词**：swimmer：游泳能手；feel：觉得；sure：确信；succeed：成功。\n**短语**：be sure to do sth = 一定会做某事、肯定能做成某事。\n**语法**：and 连接两个并列分句；that 引导宾语从句，作 feel 的宾语，说明人们所认为的内容；从句中 is sure to succeed 用不定式表示对将来的肯定推测。\n**整句意思**：她游泳很厉害，许多人都觉得她准能成功。"
   },
   {
    "en": "Debbie's father will set out with her in a small boat.",
    "zh": "黛比的父亲将乘一条小船同她一道出发。",
-   "words": {},
-   "explanation": "**语法**：will + 动词原形，一般将来时。\n**词组**：set out with sb.「和某人一起出发」。"
+   "words": {
+    "father": {
+     "zh": "父亲、爸爸",
+     "pos": "n.",
+     "ipa": "/ˈfɑːðə/"
+    },
+    "will": {
+     "zh": "将、将会（表示将来时的助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "set out": {
+     "zh": "出发、启程（开始一段行程）",
+     "pos": "phr.",
+     "ipa": "/set ˈaʊt/"
+    },
+    "with": {
+     "zh": "和……一起（表示伴随）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "small": {
+     "zh": "小的（体积、规模不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "boat": {
+     "zh": "小船、小艇（水上交通工具）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    }
+   },
+   "explanation": "**重点单词**：will：将会；set out：出发；with：和……一起；boat：小船。\n**短语**：set out with sb = 和某人一道出发；in a small boat = 乘一条小船（用 in 表示待在船里面）。\n**语法**：will + 动词原形构成一般将来时，表示将要发生的动作；Debbie's 是名词所有格，表示「黛比的」。\n**整句意思**：黛比的爸爸会坐在一条小船里陪她一起出发。"
   },
   {
    "en": "Mr. Hart has trained his daughter for years.",
    "zh": "哈特先生训练她的女儿已经多年了。",
    "words": {
+    "mr.": {
+     "zh": "先生（放在男子姓氏前的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
     "trained": {
-     "zh": "训练",
+     "zh": "训练、培养（train 的过去分词，指长期指导练习）",
      "pos": "v.",
-     "ipa": "/ˈtɹeɪn/"
+     "ipa": "/treɪnd/"
+    },
+    "his": {
+     "zh": "他的（he 的形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "daughter": {
+     "zh": "女儿（父母对女孩的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈdɔːtə/"
+    },
+    "for": {
+     "zh": "达、历经（表示动作持续了一段时间）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "years": {
+     "zh": "多年、数年（year 的复数）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
     }
    },
-   "explanation": "**语法**：has trained 为现在完成时，与 for years 连用，表示动作持续至今。\n**词组**：for years「多年」。"
+   "explanation": "**重点单词**：trained：训练；daughter：女儿；for：达；years：多年。\n**短语**：for years = 好多年、多年以来；train sb = 训练某人。\n**语法**：现在完成时 has trained 表示动作从过去开始一直持续到现在，强调训练时间之长；「for + 时间段」是完成时的常用搭配。\n**整句意思**：哈特先生培养训练他女儿已经好多年了。"
   },
   {
    "en": "Tomorrow he will be watching her anxiously as she swims the long distance to England.",
    "zh": "明天他将焦急地注视着女儿游过这段漫长的距离到达英国。",
    "words": {
+    "tomorrow": {
+     "zh": "明天（说话之后的那一天）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    },
+    "watching": {
+     "zh": "注视、盯着看（watch 的现在分词，强调持续观察某事）",
+     "pos": "v.",
+     "ipa": "/ˈwɒtʃɪŋ/"
+    },
     "anxiously": {
-     "zh": "焦急地",
+     "zh": "焦急地、担忧地（心里紧张不安的样子）",
      "pos": "adv.",
      "ipa": "/ˈæŋkʃəsli/"
+    },
+    "as": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "swims": {
+     "zh": "游泳、游过（swim 的第三人称单数，此指横渡海峡）",
+     "pos": "v.",
+     "ipa": "/swɪmz/"
+    },
+    "distance": {
+     "zh": "距离、路程（两点之间的间隔）",
+     "pos": "n.",
+     "ipa": "/ˈdɪstəns/"
+    },
+    "England": {
+     "zh": "英格兰、英国（欧洲国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
     }
    },
-   "explanation": "**语法**：will be watching 为将来进行时「将在注视着」；as 引导时间状语从句「当……时」。\n**词组**：swim the long distance「游过这段漫长的距离」。"
+   "explanation": "**重点单词**：anxiously：焦急地；watching：注视；distance：距离；swims：游泳。\n**短语**：swim the distance = 游完这段距离；watch sb. anxiously = 焦急地注视某人。\n**语法**：will be watching 是将来进行时，表示明天女儿游泳的那段时间里，他会一直在注视。as 引导时间状语从句「当……的时候」，从句用一般现在时 swims 表示将来的动作。\n**课文背景**：本句出自黛比横渡英吉利海峡的故事，父亲在法国一侧岸边关注女儿游向英国。\n**整句意思**：明天女儿朝英国游这一大段路时，他会一直紧张地盯着她看。"
   },
   {
    "en": "Debbie intends to take short rests every two hours.",
    "zh": "黛比计划每两小时休息一下。",
    "words": {
+    "Debbie": {
+     "zh": "黛比（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdebi/"
+    },
     "intends": {
-     "zh": "打算",
+     "zh": "打算、计划（intend 的第三人称单数，表示有意做某事）",
      "pos": "v.",
-     "ipa": "/ˌɪntˈɛnd/"
+     "ipa": "/ɪnˈtendz/"
+    },
+    "take": {
+     "zh": "进行、做（与 rest 搭配表示休息一下）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "short": {
+     "zh": "短的、短暂的（时间不长）",
+     "pos": "adj.",
+     "ipa": "/ʃɔːt/"
+    },
+    "rests": {
+     "zh": "休息（rest 的复数，指多次的休整）",
+     "pos": "n.",
+     "ipa": "/rests/"
+    },
+    "every two hours": {
+     "zh": "每两小时（表示间隔的固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ˈevri tuː ˈaʊəz/"
     }
    },
-   "explanation": "**句型**：intend to do sth.「打算做某事」。\n**词组**：take a rest「休息」；every two hours「每两小时」。"
+   "explanation": "**重点单词**：intends：打算；short：短暂的；rests：休息。\n**短语**：intend to do sth. = 打算做某事；take short rests = 进行短暂休息；every two hours = 每两小时。\n**语法**：intend 后接不定式 to take，构成「intend to do」结构表示计划要做的事。every two hours 作频率状语，意为「每两小时一次」。\n**整句意思**：黛比打算每游两个小时就稍微歇一歇。"
   },
   {
    "en": "She will have something to drink but she will not eat any solid food.",
    "zh": "她将喝些饮料，但不吃固体食物。",
    "words": {
+    "something": {
+     "zh": "某物、一些东西（不确定指明的事物）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "drink": {
+     "zh": "喝、饮（此处修饰 something，指喝的东西）",
+     "pos": "v.",
+     "ipa": "/drɪŋk/"
+    },
+    "eat": {
+     "zh": "吃、进食（把食物吃下去）",
+     "pos": "v.",
+     "ipa": "/iːt/"
+    },
+    "any": {
+     "zh": "任何、一点（常用于否定句中加强语气）",
+     "pos": "det.",
+     "ipa": "/ˈeni/"
+    },
     "solid": {
-     "zh": "固体的，硬的",
+     "zh": "固体的、固态的（不是液体或流质的）",
      "pos": "adj.",
-     "ipa": "/ˈsɑləd/"
+     "ipa": "/ˈsɒlɪd/"
+    },
+    "food": {
+     "zh": "食物、食品（可以吃的东西）",
+     "pos": "n.",
+     "ipa": "/fuːd/"
+    },
+    "but": {
+     "zh": "但是（连接两个意思相对的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
     }
    },
-   "explanation": "**语法**：something to drink「喝的东西」，不定式作不定代词的后置定语；any 用于否定句。\n**词组**：solid food「固体食物」。"
+   "explanation": "**重点单词**：something：一些东西；solid：固体的；food：食物。\n**短语**：something to drink = 一些喝的东西；solid food = 固体食物；not...any = 一点也不。\n**语法**：不定式 to drink 作后置定语修饰 something，合起来表示「喝的东西」。but 连接两个并列分句表转折；否定句中用 not eat any 加强「完全不」的语气。两个分句都用 will + 动词原形表示将来的动作。\n**整句意思**：她会喝点饮料补充体力，但一路上固体食物一口都不吃。"
   },
   {
    "en": "Most of Debbie's school friends will be waiting for her on the English coast.",
    "zh": "黛比的大部分同学将在英国海岸等候她。",
-   "words": {},
-   "explanation": "**语法**：will be waiting 为将来进行时「将在等候」。\n**词组**：most of...「……中的大多数」；wait for sb.「等候某人」。"
+   "words": {
+    "most": {
+     "zh": "大多数、大部分（most of 后接特定范围内的多数）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "school friends": {
+     "zh": "同学、校友（一起上学的朋友）",
+     "pos": "phr.",
+     "ipa": "/skuːl frendz/"
+    },
+    "waiting": {
+     "zh": "等候、等待（wait 的现在分词，强调持续等待的状态）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪŋ/"
+    },
+    "on": {
+     "zh": "在……上（表示位于海岸这一位置）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "English": {
+     "zh": "英国的、英格兰的（属于英国的）",
+     "pos": "adj.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "coast": {
+     "zh": "海岸、海滨（陆地与大海相接的地方）",
+     "pos": "n.",
+     "ipa": "/kəʊst/"
+    }
+   },
+   "explanation": "**重点单词**：most：大部分；waiting：等候；coast：海岸。\n**短语**：wait for sb. = 等候某人；most of... = ……中的大多数；on the coast = 在海岸上。\n**语法**：will be waiting 是将来进行时，表示明天女儿到达时，同学们将正在等候的状态。Most of + 名词所有格表示「黛比同学中的大部分」。\n**整句意思**：到时候黛比的大部分同学都会守在英国那边的海岸上等着迎接她。"
   },
   {
    "en": "Among them will be Debbie's mother, who swam the Channel herself when she was a girl.",
    "zh": "他们当中还会有黛比的母亲，她本人还是个姑娘时，也曾横渡过英吉利海峡！",
-   "words": {},
-   "explanation": "**句型**：Among them will be... 为全倒装，正常语序是 Debbie's mother will be among them；who 引导非限定性定语从句，补充说明 mother。\n**词组**：among them「在他们当中」；swim the Channel「横渡海峡」。"
+   "words": {
+    "among": {
+     "zh": "在……之中、在……中间（指三者或以上的人群里）",
+     "pos": "prep.",
+     "ipa": "/əˈmʌŋ/"
+    },
+    "who": {
+     "zh": "她（关系代词，引导定语从句并指代先行词）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "swam": {
+     "zh": "游过、横渡（swim 的过去式，指游过海峡）",
+     "pos": "v.",
+     "ipa": "/swæm/"
+    },
+    "Channel": {
+     "zh": "英吉利海峡（the Channel 专指英法之间的海峡）",
+     "pos": "n.",
+     "ipa": "/ˈtʃænl/"
+    },
+    "herself": {
+     "zh": "她自己（反身代词，用于强调「本人亲自」）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    },
+    "girl": {
+     "zh": "女孩、姑娘（年轻的女子）",
+     "pos": "n.",
+     "ipa": "/ɡɜːl/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    }
+   },
+   "explanation": "**重点单词**：among：在……之中；swam：横渡；Channel：英吉利海峡；herself：她自己。\n**短语**：swim the Channel = 横渡英吉利海峡；among them = 在他们当中。\n**语法**：Among them will be Debbie's mother 是倒装结构，把介词短语放在句首强调位置。who 引导非限制性定语从句，进一步说明黛比的母亲；when she was a girl 是从句中的时间状语。swam 是 swim 的过去式，表示过去发生过的事。\n**课文背景**：the Channel 即英吉利海峡，位于英国与法国之间，是长距离游泳者心中的经典挑战；母亲年轻时也曾横渡，如今又来支持女儿。\n**整句意思**：到时候人群里还会有黛比的妈妈呢——她年轻时也亲自横渡过英吉利海峡！"
   }
  ]
 }

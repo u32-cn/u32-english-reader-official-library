@@ -4,325 +4,1476 @@
   {
    "en": "I stopped to let the car cool off and to study the map.",
    "zh": "我停下车，让汽车发动机冷却一下，同时查看一下地图。",
-   "words": {},
-   "explanation": "**句型**：stop to do sth「停下来去做另一件事」，两个不定式由 and 并列。\n**词组**：cool off「冷却」；let sb/sth do sth「让……做……」。"
+   "words": {
+    "stopped": {
+     "zh": "停下、停车（stop 的过去式，此指把车停下来）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "let": {
+     "zh": "让、使（使役动词，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "cool off": {
+     "zh": "冷却、凉下来（指发动机温度降下来）",
+     "pos": "phr.",
+     "ipa": "/kuːl ɒf/"
+    },
+    "study": {
+     "zh": "查看、仔细研究（认真地看，不是随便瞄一眼）",
+     "pos": "v.",
+     "ipa": "/ˈstʌdi/"
+    },
+    "map": {
+     "zh": "地图（指路途用的路线图）",
+     "pos": "n.",
+     "ipa": "/mæp/"
+    }
+   },
+   "explanation": "**重点单词**：stopped：停下（stop 的过去式）；cool off：冷却、凉下来；study：查看、仔细研究；map：地图。\n**短语**：stop to do sth = 停下来去做某事；let sb do sth = 让某人做某事；cool off = （温度）降下来。\n**语法**：stopped 后接两个并列的不定式 to let... and to study...，说明停车的两个目的；let 是使役动词，后面直接接动词原形 cool off。\n**整句意思**：我停了车，好让发动机凉快一下，顺便研究研究地图。"
   },
   {
    "en": "I had expected to be near my objective by now, but everything still seemed alien to me.",
    "zh": "我本想离目的地已经不远，但周围一切对我仍很陌生。",
    "words": {
+    "had expected": {
+     "zh": "原以为、本打算（expect 的过去完成时，指出发前的预想）",
+     "pos": "v.",
+     "ipa": "/hæd ɪkˈspektɪd/"
+    },
+    "objective": {
+     "zh": "目的地、目标（此指此行要到达的地方）",
+     "pos": "n.",
+     "ipa": "/əbˈdʒektɪv/"
+    },
+    "by now": {
+     "zh": "到现在、此刻之前（表示到现在为止的时间）",
+     "pos": "phr.",
+     "ipa": "/baɪ naʊ/"
+    },
+    "still": {
+     "zh": "仍然、还（情况没有改变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "seemed": {
+     "zh": "似乎、看起来（seem 的过去式）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
     "alien": {
-     "zh": "异国的，外国的",
+     "zh": "陌生的、格格不入的（像到了异乡一样不熟悉）",
      "pos": "adj.",
      "ipa": "/ˈeɪliən/"
     }
    },
-   "explanation": "**句型**：过去完成时 had expected，表示「原本预期」；seem + 形容词作表语。\n**词组**：by now「到现在」；seem alien to sb「对某人来说很陌生」。"
+   "explanation": "**重点单词**：objective：目的地、目标；alien：陌生的、格格不入的；seemed：似乎、看起来。\n**短语**：by now = 到这时、如今；be alien to sb = 对某人来说很陌生。\n**语法**：had expected 用过去完成时，表示\"原以为\"这个想法早在\"此刻\"之前就已形成；but 表转折，突出预期与现实之间的落差。\n**整句意思**：我原以为这会儿早就该到目的地了，可眼前的一切看起来还是那么陌生。"
   },
   {
    "en": "I was only five when my father had taken me abroad, and that was eighteen years ago.",
    "zh": "我5岁那年，父亲就带我出了国，那是18年前的事了。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；and 连接并列分句，that 指代「父亲带我出国」这件事。\n**词组**：take sb abroad「带某人出国」；eighteen years ago「十八年前」。"
+   "words": {
+    "only": {
+     "zh": "仅仅、只有（强调年纪小）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "five": {
+     "zh": "五（岁）（此指年龄五岁）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "taken": {
+     "zh": "带、带领（take 的过去分词，take sb abroad 带某人出国）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（去往别的国家）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    },
+    "eighteen": {
+     "zh": "十八（指十八年）",
+     "pos": "num.",
+     "ipa": "/ˌeɪˈtiːn/"
+    },
+    "ago": {
+     "zh": "以前（从现在往回推算时间）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：abroad：在国外、到国外；taken：带（take 的过去分词）；ago：以前。\n**短语**：take sb abroad = 带某人出国；eighteen years ago = 十八年前。\n**语法**：when 从句用过去完成时 had taken，因为\"出国\"发生在\"我五岁\"这一过去时间点之前；ago 与一般过去时连用，从现在往回数时间。\n**整句意思**：爸爸带我出国那年我才5岁，算下来已经是18年前的往事了。"
   },
   {
    "en": "When my mother had died after a tragic accident, he did not quickly recover from the shock and loneliness.",
    "zh": "当时我母亲在一次事故中惨死，父亲未能很快从悲痛与孤独中恢复过来。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，从句用过去完成时 had died，先于主句动作发生。\n**词组**：recover from「从……中恢复」；a tragic accident「惨祸」。"
+   "words": {
+    "died": {
+     "zh": "去世、死亡（die 的过去式）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    },
+    "tragic": {
+     "zh": "悲惨的、不幸的（指后果惨痛）",
+     "pos": "adj.",
+     "ipa": "/ˈtrædʒɪk/"
+    },
+    "accident": {
+     "zh": "事故、意外（突发的意外事件）",
+     "pos": "n.",
+     "ipa": "/ˈæksɪdənt/"
+    },
+    "recover": {
+     "zh": "恢复、缓过来（从打击中重新振作）",
+     "pos": "v.",
+     "ipa": "/rɪˈkʌvə/"
+    },
+    "shock": {
+     "zh": "打击、震惊（精神上的沉重打击）",
+     "pos": "n.",
+     "ipa": "/ʃɒk/"
+    },
+    "loneliness": {
+     "zh": "孤独、寂寞（lonely 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ˈləʊnlɪnəs/"
+    }
+   },
+   "explanation": "**重点单词**：tragic：悲惨的；accident：事故；recover：恢复、缓过来；shock：打击；loneliness：孤独。\n**短语**：recover from = 从……中恢复过来；after a tragic accident = 在一场惨痛的事故之后。\n**语法**：when 从句用过去完成时 had died，表明母亲去世发生在\"父亲未能恢复\"之前；did not quickly recover 用否定加副词，强调父亲迟迟走不出阴影。\n**整句意思**：母亲在一场惨祸中丧生后，父亲久久没能从打击和孤独中缓过劲儿来。"
   },
   {
    "en": "Everything around him was full of her presence, continually reopening the wound.",
    "zh": "他身边的一切都是母亲的影子不断勾起他的伤感。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 continually reopening the wound 作伴随/结果状语。\n**词组**：be full of「充满」；reopen the wound「重新勾起伤感」。"
+   "words": {
+    "around": {
+     "zh": "在……周围（指身边的环境）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "full of": {
+     "zh": "充满、满是（到处都是）",
+     "pos": "phr.",
+     "ipa": "/fʊl ɒv/"
+    },
+    "presence": {
+     "zh": "身影、存在（让人感觉到某人在场的气息）",
+     "pos": "n.",
+     "ipa": "/ˈprezns/"
+    },
+    "continually": {
+     "zh": "不断地、一再地（反复发生，没有停歇）",
+     "pos": "adv.",
+     "ipa": "/kənˈtɪnjuəli/"
+    },
+    "reopening": {
+     "zh": "重新揭开（reopen 的现在分词，本义为重新打开伤口）",
+     "pos": "v.",
+     "ipa": "/ˌriːˈəʊpənɪŋ/"
+    },
+    "wound": {
+     "zh": "伤口、创伤（此处比喻心灵的伤痛）",
+     "pos": "n.",
+     "ipa": "/wuːnd/"
+    }
+   },
+   "explanation": "**重点单词**：presence：身影、存在；continually：不断地、一再地；wound：伤口（此处比喻心灵创伤）。\n**短语**：be full of = 充满、满是；reopen the wound = 重揭伤疤、再次揭开伤痛。\n**语法**：was full of 为\"be full of + 名词\"结构，表示\"到处都是\"；reopening the wound 是现在分词短语作结果状语，说明\"处处是她的影子\"所带来的持续伤害。\n**整句意思**：他身边到处都是亡妻的影子，一遍遍撕开他心上的伤口。"
   },
   {
    "en": "So he decided to emigrate.",
    "zh": "于是他决定移居他国。",
    "words": {
-    "emigrate": {
-     "zh": "移居（国外）",
+    "so": {
+     "zh": "于是、所以（承接上文原因，引出结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "he": {
+     "zh": "他（指作者的父亲）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "decided": {
+     "zh": "决定、下定决心（decide 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈɛməɡɹˌeɪt/"
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "emigrate": {
+     "zh": "移居国外、迁居他国（指离开本国到别国定居，区别于 immigrate 移入）",
+     "pos": "v.",
+     "ipa": "/ˈemɪɡreɪt/"
     }
    },
-   "explanation": "**句型**：简单句；decide 后接不定式。\n**词组**：decide to do sth「决定做某事」；emigrate「移居国外」。"
+   "explanation": "**重点单词**：decided：决定（decide 的过去式）；emigrate：移居国外、迁居他国。\n**短语**：decide to do sth = 决定做某事；emigrate from... to... = 从某国移居到某国。\n**语法**：so 是并列连词，承接上文\"触景伤情\"的原因，引出结果\"于是\"；decide 后接不定式 to emigrate 作宾语，说明决定的具体内容。\n**整句意思**：于是他下定决心，搬到别的国家去生活。"
   },
   {
    "en": "In the new country he became absorbed in making a new life for the two of us, so that he gradually ceased to grieve.",
    "zh": "在这个新的国家里，父亲专心致志地为我们俩开创一种新的生活，慢慢地不伤心了。",
    "words": {
-    "absorbed": {
-     "zh": "全神贯注于",
+    "country": {
+     "zh": "国家（此处指父亲移居定居的新的国度）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "became": {
+     "zh": "变得、成为（become 的过去式，became absorbed in 表示进入专注状态）",
      "pos": "v.",
-     "ipa": "/əbzˈɔɹb/"
+     "ipa": "/bɪˈkeɪm/"
+    },
+    "absorbed": {
+     "zh": "全神贯注的、专心致志的（常与 in 搭配使用）",
+     "pos": "adj.",
+     "ipa": "/əbˈzɔːbd/"
+    },
+    "making": {
+     "zh": "创造、开创（make 的现在分词，make a new life 指开创新生活）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "so that": {
+     "zh": "从而、结果（引导结果状语从句）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "gradually": {
+     "zh": "逐渐地、慢慢地（强调缓慢的变化过程）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
+    "ceased": {
+     "zh": "停止、不再（cease 的过去式，比 stop 更正式）",
+     "pos": "v.",
+     "ipa": "/siːst/"
+    },
+    "grieve": {
+     "zh": "悲伤、哀悼（多指为逝去的亲人持续悲痛）",
+     "pos": "v.",
+     "ipa": "/ɡriːv/"
     }
    },
-   "explanation": "**句型**：so that 引导结果状语从句；became absorbed in 为「become + 过去分词」结构。\n**词组**：be absorbed in doing sth「专心致志于……」；cease to do sth「停止做某事」。"
+   "explanation": "**重点单词**：absorbed：专心致志的；gradually：逐渐地；ceased：停止；grieve：伤心、哀悼。\n**短语**：become absorbed in (doing) sth = 专心于（做）某事；make a new life = 开创新生活；the two of us = 我们俩；cease to do sth = 停止/不再做某事。\n**语法**：so that 引导结果状语从句，「专心开创新生活」的结果是「渐渐不再悲伤」；making 是动名词，作介词 in 的宾语。\n**整句意思**：在这个新国度里，父亲一门心思扑在为我们俩重新安家立业上，慢慢地也就从悲伤中走了出来。"
   },
   {
    "en": "He did not marry again and I was brought up without a woman's care; but I lacked for nothing, for he was both father and mother to me.",
    "zh": "父亲没有再娶，因此，我在没有母亲的环境里长大成人。",
-   "words": {},
-   "explanation": "**句型**：分号前后为并列分句；but 表转折；for 并列连词表原因。\n**词组**：bring up「抚养」（此处为被动）；lack for nothing「什么都不缺」；both...and...「既……又……」。"
+   "words": {
+    "marry": {
+     "zh": "结婚、娶（did not marry again 指未再婚/再娶）",
+     "pos": "v.",
+     "ipa": "/ˈmæri/"
+    },
+    "again": {
+     "zh": "再、又（表示重复发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "brought up": {
+     "zh": "抚养、养育（bring up 的过去式，was brought up 即被抚养长大）",
+     "pos": "phr.",
+     "ipa": "/brɔːt ʌp/"
+    },
+    "without": {
+     "zh": "没有、缺乏（表示不具备某种条件）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "care": {
+     "zh": "照料、关怀（此处指母亲般的照顾）",
+     "pos": "n.",
+     "ipa": "/keə/"
+    },
+    "lacked": {
+     "zh": "缺少、缺乏（lack 的过去式；lack for sth 多用于否定句）",
+     "pos": "v.",
+     "ipa": "/lækt/"
+    },
+    "nothing": {
+     "zh": "什么也没有（否定代词，lacked for nothing 即一无所缺）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "both": {
+     "zh": "两者都（both ... and ... 既……又……）",
+     "pos": "conj.",
+     "ipa": "/bəʊθ/"
+    }
+   },
+   "explanation": "**重点单词**：marry：结婚、再娶；care：照料；lacked：缺少；both：两者都。\n**短语**：bring up = 抚养长大；without a woman's care = 没有母亲的照料；lack for nothing = 一无所缺；both ... and ... = 既……又……。\n**语法**：was brought up 是一般过去时的被动语态，即「被抚养长大」；第二个 for 是并列连词表原因，语气比 because 弱，只作补充说明。\n**整句意思**：父亲没有再婚，我从小失去母亲照料、被父亲一手拉扯大；可我什么都不缺，因为他既当爹又当妈。"
   },
   {
    "en": "But I lacked for nothing, for he was both father and mother to me.",
    "zh": "但我却什么都不缺，他既当父亲又当母亲。",
-   "words": {},
-   "explanation": "**句型**：for 并列连词表原因；both...and... 连接两个并列表语。\n**词组**：lack for nothing「什么都不缺」。"
+   "words": {
+    "lacked": {
+     "zh": "缺少（lack 的过去式；lacked for nothing 什么都不缺）",
+     "pos": "v.",
+     "ipa": "/lækt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充原因，一般不放句首）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "nothing": {
+     "zh": "没有什么、毫无（否定代词）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "both": {
+     "zh": "两者都（both father and mother 既当父亲又当母亲）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "father": {
+     "zh": "父亲",
+     "pos": "n.",
+     "ipa": "/ˈfɑːðə/"
+    },
+    "mother": {
+     "zh": "母亲",
+     "pos": "n.",
+     "ipa": "/ˈmʌðə/"
+    },
+    "to": {
+     "zh": "对、对于（to me 对我而言）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    }
+   },
+   "explanation": "**重点单词**：lacked：缺少；for：因为；both：两者都。\n**短语**：lack for nothing = 一无所缺、什么都不缺；both ... and ... = 既……又……。\n**语法**：for 引导的分句表原因，是对前文的补充解释；be both A and B 表示「既是 A 又是 B」，两种身份合于一身。\n**课文背景**：母亲早逝，父亲未再娶，独自一人把父亲的严格与母亲的温柔都给了孩子。\n**整句意思**：不过我什么都不缺——父亲一个人，既给了我父爱，也给了我母爱。"
   },
   {
    "en": "He always meant to go back one day, but not to stay.",
    "zh": "他总想将来回国看看，但却不愿长期住下去。",
-   "words": {},
-   "explanation": "**句型**：mean to do sth「打算做某事」；but not to stay 为承前省略的并列结构。\n**词组**：one day「（此处指将来）总有一天」；go back「回去」。"
+   "words": {
+    "always": {
+     "zh": "总是、一直（表示反复出现的念头）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "meant": {
+     "zh": "打算、意欲（mean 的过去式；mean to do sth 打算做某事）",
+     "pos": "v.",
+     "ipa": "/ment/"
+    },
+    "go back": {
+     "zh": "回去、返回（此处指回故乡）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ bæk/"
+    },
+    "one day": {
+     "zh": "有一天、有朝一日（指将来某个不确定的日子）",
+     "pos": "phr.",
+     "ipa": "/wʌn deɪ/"
+    },
+    "stay": {
+     "zh": "停留、长住（此处指回去定居）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "but": {
+     "zh": "但是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    }
+   },
+   "explanation": "**重点单词**：meant：打算；go back：回去；stay：停留、长住。\n**短语**：mean to do sth = 打算做某事；go back = 返回；one day = 有朝一日。\n**语法**：but not to stay 是省略结构，补全为 but he did not mean to stay，与 to go back 并列共用 meant，避免重复。\n**整句意思**：他一直打算有朝一日回去看看，而不是回去定居。"
   },
   {
    "en": "His roots and mine had become too firmly embedded in the new land.",
    "zh": "因为他与我一样已经把根深深地扎在异国的土地上。",
    "words": {
+    "roots": {
+     "zh": "根、根基（root 的复数，比喻人与土地的深厚联系）",
+     "pos": "n.",
+     "ipa": "/ruːts/"
+    },
+    "mine": {
+     "zh": "我的（名词性物主代词，此处等于 my roots 我的根）",
+     "pos": "pron.",
+     "ipa": "/maɪn/"
+    },
+    "become": {
+     "zh": "变得（此处为过去分词，与 had 构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
+    },
+    "firmly": {
+     "zh": "牢固地、深深地（强调扎得稳）",
+     "pos": "adv.",
+     "ipa": "/ˈfɜːmli/"
+    },
     "embedded": {
-     "zh": "扎牢的",
+     "zh": "嵌入、扎根（embed 的过去分词；be embedded in 深扎于）",
      "pos": "adj.",
-     "ipa": "/ɛmbˈɛdɪd/"
+     "ipa": "/ɪmˈbedɪd/"
+    },
+    "land": {
+     "zh": "土地、国土（the new land 指移居的新国度）",
+     "pos": "n.",
+     "ipa": "/lænd/"
+    },
+    "too": {
+     "zh": "太、过于（此处表程度之深，含「再也离不开」之意）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：过去完成时 had become；mine = my roots，名词性物主代词。\n**词组**：be embedded in「深扎于……」。"
+   "explanation": "**重点单词**：roots：根（喻归属感）；firmly：牢固地；embedded：扎根；mine：我的（= my roots）。\n**短语**：be/become embedded in = 深深扎入、植根于……；the new land = 新的国土。\n**语法**：had become ... embedded 为过去完成时，表示移居多年后早已完成的转变；his roots and mine 中 mine 是名词性物主代词，与 his roots 并列作主语。\n**课文背景**：roots 本指植物的根，此处比喻人对土地的归属感——父子俩早已把新国度当成了真正的家，因此回去只能看看，不能久住。\n**整句意思**：父亲和我都早已在新国度落地生根，深深融入了那片土地。"
   },
   {
    "en": "But he wanted to see the old folk again and to visit my mother's grave.",
    "zh": "但是，他想看一看家乡父老乡亲，为我的母亲扫墓。",
-   "words": {},
-   "explanation": "**句型**：两个不定式 to see 与 to visit 由 and 并列，作 wanted 的宾语。\n**词组**：the old folk「家乡父老」；want to do sth「想做某事」。"
+   "words": {
+    "wanted": {
+     "zh": "想要（want 的过去式；want to do sth 想做某事）",
+     "pos": "v.",
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "see": {
+     "zh": "看望、见到（此处指探望亲友）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "old folk": {
+     "zh": "父老乡亲、老人们（folk 指「人们」，the old folk 指家乡故人）",
+     "pos": "phr.",
+     "ipa": "/əʊld fəʊk/"
+    },
+    "visit": {
+     "zh": "探访、拜访（visit one's grave 即扫墓）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪt/"
+    },
+    "mother's": {
+     "zh": "母亲的（名词所有格's 表示所属关系）",
+     "pos": "n.",
+     "ipa": "/ˈmʌðəz/"
+    },
+    "grave": {
+     "zh": "坟墓、墓穴（mother's grave 指母亲的墓）",
+     "pos": "n.",
+     "ipa": "/ɡreɪv/"
+    },
+    "again": {
+     "zh": "再、又一次（指与故人重逢）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：folk：人们、乡亲；visit：探访；grave：坟墓。\n**短语**：the old folk = 家乡的父老乡亲；see ... again = 再见到……；visit one's grave = 扫墓、祭坟。\n**语法**：wanted 后接两个并列的不定式 to see ... and to visit ... 作宾语；mother's 是名词所有格，表示「母亲的（坟墓）」。\n**课文背景**：母亲安葬在故乡，父亲这次回去的两大心愿就是探望故交旧邻和祭扫亡妻之墓。\n**整句意思**：不过，父亲还是想再见一见家乡的父老乡亲，并且到母亲的坟前祭拜一番。"
   },
   {
    "en": "He became mortally ill a few months before we had planned to go and, when he knew that he was dying, he made me promise to go on my own.",
    "zh": "就在他计划回国的前几个月，他突然身部绝症。",
    "words": {
+    "became": {
+     "zh": "变得、陷入（become 的过去式，指身体状况发生转变）",
+     "pos": "v.",
+     "ipa": "/bɪˈkeɪm/"
+    },
     "mortally": {
-     "zh": "致命地",
+     "zh": "致命地（指病重到危及生命）",
      "pos": "adv.",
-     "ipa": "/ˈmɔɹtəli/"
+     "ipa": "/ˈmɔːtəli/"
+    },
+    "ill": {
+     "zh": "有病的、患病的（mortally ill 即病入膏肓）",
+     "pos": "adj.",
+     "ipa": "/ɪl/"
+    },
+    "planned": {
+     "zh": "计划、打算（plan 的过去完成式 had planned，表示事先安排好）",
+     "pos": "v.",
+     "ipa": "/plænd/"
+    },
+    "dying": {
+     "zh": "垂死的、奄奄一息（die 的现在分词，指临终之际）",
+     "pos": "adj.",
+     "ipa": "/ˈdaɪɪŋ/"
+    },
+    "made": {
+     "zh": "使、让（make 的过去式，make sb do sth 表示促使某人做某事）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "promise": {
+     "zh": "答应、承诺（此作不带 to 的动词原形，后接不定式 to go）",
+     "pos": "v.",
+     "ipa": "/ˈprɒmɪs/"
+    },
+    "on my own": {
+     "zh": "独自、单独地（强调不靠别人陪同）",
+     "pos": "phr.",
+     "ipa": "/ɒn maɪ əʊn/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；when 引导时间状语从句；make sb do sth，不定式不带 to。\n**词组**：mortally ill「患绝症」；on one's own「独自」。"
+   "explanation": "**重点单词**：mortally ill：得了致命的病；dying：垂死的；promise：答应。\n**短语**：a few months before... = 在……之前几个月；on my own = 独自、单独。\n**语法**：before 引导时间状语从句，从句用过去完成时 had planned，表示\"计划\"发生在\"生病\"之前；made me promise 是\"make + 宾语 + 动词原形\"的使役结构，promise 后再接不定式 to go 作宾语。\n**整句意思**：就在我们原计划出发的前几个月，他得了不治之症；他知道自己快不行了，便让我答应独自回去。"
   },
   {
    "en": "When he knew that he was dying, he made me promise to go on my own.",
    "zh": "他知道自己已奄奄一息，于是他要我答应一定单独回故乡一趟。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；make sb do sth，使役动词后接不带 to 的不定式。\n**词组**：be dying「奄奄一息」；on one's own「独自」。"
+   "words": {
+    "knew": {
+     "zh": "知道、明白（know 的过去式，此处指意识到自己的病情）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "dying": {
+     "zh": "奄奄一息的、生命垂危的（die 的现在分词作形容词用）",
+     "pos": "adj.",
+     "ipa": "/ˈdaɪɪŋ/"
+    },
+    "made": {
+     "zh": "让、促使（make 的过去式，后接宾语 + 动词原形）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "promise": {
+     "zh": "答应、许诺（make me promise 即让我保证）",
+     "pos": "v.",
+     "ipa": "/ˈprɒmɪs/"
+    },
+    "go": {
+     "zh": "去、前往（指回故乡之行）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "on my own": {
+     "zh": "独自地、单独（强调一个人去、无他人陪伴）",
+     "pos": "phr.",
+     "ipa": "/ɒn maɪ əʊn/"
+    }
+   },
+   "explanation": "**重点单词**：dying：奄奄一息；made：让、使；promise：答应、承诺。\n**短语**：on my own = 独自、单独；make sb do sth = 让某人做某事。\n**语法**：When 引导时间状语从句；that he was dying 是 knew 后的宾语从句；made me promise 为使役动词结构，动词原形 promise 前省略 to；promise 后接不定式 to go on my own 作宾语。\n**整句意思**：他明白自己生命垂危，于是要我保证，一定要一个人回故乡走一趟。"
   },
   {
    "en": "I hired a car the day after landing and bought a comprehensive book of maps, which I found most helpful on the cross-country journey, but which I did not think I should need on the last stage.",
    "zh": "我下飞机后租了一辆车，并买了一本详尽的地图册。",
    "words": {
+    "hired": {
+     "zh": "租用、租借（hire 的过去式，指临时租车）",
+     "pos": "v.",
+     "ipa": "/ˈhaɪəd/"
+    },
+    "landing": {
+     "zh": "着陆、下飞机（land 的动名词，作介词 after 的宾语）",
+     "pos": "n.",
+     "ipa": "/ˈlændɪŋ/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，与 hired 并列）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
     "comprehensive": {
-     "zh": "广泛的；丰富的",
+     "zh": "全面的、详尽的（指内容包罗广泛）",
      "pos": "adj.",
-     "ipa": "/ˌkɑmpɹihˈɛnsɪv/"
+     "ipa": "/ˌkɒmprɪˈhensɪv/"
+    },
+    "book of maps": {
+     "zh": "地图册（a book of maps 即 atlas）",
+     "pos": "phr.",
+     "ipa": "/bʊk əv mæps/"
+    },
+    "which": {
+     "zh": "（关系代词）它、这（引导非限制性定语从句，指代地图册）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "helpful": {
+     "zh": "有帮助的、有用的（find sth helpful 认为某物有用）",
+     "pos": "adj.",
+     "ipa": "/ˈhelpfl/"
+    },
+    "cross-country": {
+     "zh": "穿越乡间的、越野的（指不走大路的乡间行程）",
+     "pos": "adj.",
+     "ipa": "/ˌkrɒs ˈkʌntri/"
+    },
+    "stage": {
+     "zh": "阶段、（旅程中的）一段路程（the last stage 即最后一段行程）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
     }
    },
-   "explanation": "**句型**：hired 与 bought 为并列谓语；which...but which... 两个并列的定语从句修饰 book of maps；I did not think 为插入语。\n**词组**：the day after landing「抵达后的第二天」；a comprehensive book of maps「一本详尽的地图册」。"
+   "explanation": "**重点单词**：hire：租用；comprehensive：详尽的、全面的；helpful：有用的；stage：（旅程的）一段。\n**短语**：the day after landing = 落地后的第二天；a book of maps = 地图册；cross-country journey = 横穿乡间的旅程；the last stage = 最后一段路程。\n**语法**：两个 which 引导并列的非限制性定语从句，共同修饰 a comprehensive book of maps；landing 是动名词，作介词 after 的宾语。\n**整句意思**：我落地第二天就租了辆车，还买了一本内容很全的地图册。"
   },
   {
    "en": "In the cross-country journey, but which I did not think I should need on the last stage.",
    "zh": "在乡间行车途中，我觉得它非常有用，但快到家了，我倒觉得它没什么用了。",
-   "words": {},
-   "explanation": "**句型**：which 引导非限制性定语从句（修饰 book of maps），I did not think 为插入语，should need 为过去将来时。\n**词组**：cross-country journey「穿越乡间的旅行」；the last stage「最后一段路程」。"
+   "words": {
+    "cross-country": {
+     "zh": "穿越乡间的、越野的（指在乡间小路行驶）",
+     "pos": "adj.",
+     "ipa": "/ˌkrɒs ˈkʌntri/"
+    },
+    "journey": {
+     "zh": "旅程、旅途（此处指乡间行车那段路）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "but": {
+     "zh": "但是、可是（连接前后意思的转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "which": {
+     "zh": "（关系代词）它（继续指代前面的地图册）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "did not think": {
+     "zh": "认为……不（否定转移结构，not 实际否定后面的从句）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt θɪŋk/"
+    },
+    "should": {
+     "zh": "将会（助动词，表示从过去看的将来）",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
+    },
+    "need": {
+     "zh": "需要（指用得着地图册）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "last": {
+     "zh": "最后的、最末的（修饰 stage）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "stage": {
+     "zh": "一段路程、阶段（the last stage 即最后一程）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：journey：旅程；stage：一段路程；need：需要。\n**短语**：cross-country journey = 乡间穿越之旅；the last stage = 最后一程。\n**语法**：I did not think I should need 属于\"否定转移\"，not 形式上否定 think，实际否定的是宾语从句，即\"我认为用不着\"；should 表示以过去为起点的将来。\n**整句意思**：在乡间路上它帮了我大忙，可快到目的地那一段，我倒觉得用不上它了。"
   },
   {
    "en": "It was not that I actually remembered anything at all.",
    "zh": "这倒并非是我背熟了地图。",
-   "words": {},
-   "explanation": "**句型**：It was not that...「并非因为……」，that 引导表语从句。\n**词组**：not...at all「根本不……」。"
+   "words": {
+    "not that": {
+     "zh": "并不是说、并非因为（用于否认某个原因）",
+     "pos": "phr.",
+     "ipa": "/nɒt ðæt/"
+    },
+    "actually": {
+     "zh": "实际上、真的（强调真实情况）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "remembered": {
+     "zh": "记得、记住（remember 的过去式，指凭记忆想起）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembəd/"
+    },
+    "anything": {
+     "zh": "任何事物（用于否定句和疑问句中）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（与否定词连用加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：actually：实际上、真的；remember：记得；at all：根本、丝毫。\n**短语**：not that... = 并不是因为……；anything at all = 丝毫、任何一点。\n**语法**：It was not that... 中 that 引导表语从句，说明\"不是\"的具体内容；not...at all 连用构成极强的全盘否定，意为\"完全没有\"。\n**整句意思**：并不是我真的把那些路线全都记在了脑子里。"
   },
   {
    "en": "But my father had described over and over again what we should see at every milestone, after leaving the nearest town, so that I was positive I should recognize it as familiar territory.",
    "zh": "而是父亲曾详细给我讲了，在过了离故乡最近的那个小镇后，在每一个路标处可见到些什么。",
    "words": {
+    "described": {
+     "zh": "描述、讲述（describe 的过去完成式 had described，指曾多次细致地讲）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "over and over again": {
+     "zh": "一遍又一遍、反复多次（强调重复的次数多）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊvər ənd ˈəʊvər əˈɡen/"
+    },
+    "what": {
+     "zh": "（引导宾语从句）……的事物（指每到一处能见到的东西）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
     "milestone": {
-     "zh": "里程碑",
+     "zh": "里程碑、路标（路边标示里程的石碑）",
      "pos": "n.",
-     "ipa": "/ˈmaɪlstˌoʊn/"
+     "ipa": "/ˈmaɪlstəʊn/"
+    },
+    "nearest": {
+     "zh": "最近的（near 的最高级，the nearest town 即离得最近的小镇）",
+     "pos": "adj.",
+     "ipa": "/ˈnɪərɪst/"
+    },
+    "so that": {
+     "zh": "以致于、因此（引导结果状语从句）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "positive": {
+     "zh": "确信的、有把握的（be positive (that) 表示十分肯定）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒzətɪv/"
+    },
+    "recognize": {
+     "zh": "认出、识别（指见到时能分辨出来）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "familiar": {
+     "zh": "熟悉的（familiar territory 即熟悉的地界）",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪliə/"
     },
     "territory": {
-     "zh": "领地；地区",
+     "zh": "地域、地界（此处指从小熟悉的地方）",
      "pos": "n.",
-     "ipa": "/ˈtɛɹɪtˌɔɹi/"
+     "ipa": "/ˈterətri/"
     }
    },
-   "explanation": "**句型**：what 引导宾语从句；so that 引导结果状语从句；positive 后省略 that；recognize...as... 结构。\n**词组**：over and over again「一遍又一遍」；be positive (that)「确信」。"
+   "explanation": "**重点单词**：describe：描述、讲述；milestone：里程碑、路标；positive：确信的；territory：地界、熟悉的地盘。\n**短语**：over and over again = 一遍又一遍地；so that = 以致于、因此。\n**语法**：had described 是过去完成时，表示\"父亲讲述\"发生在更早的过去；what 引导宾语从句作 described 的宾语；so that 引导结果状语从句；I was positive (that) I should recognize... 宾语从句省略了连词 that。\n**整句意思**：父亲曾一遍又一遍地给我细讲，过了离老家最近的那个小镇以后，每块路标处都能见到些什么，所以我确信一看到就能认出这是从小熟悉的地方。"
   },
   {
    "en": "So that I was positive I should recognize it as familiar territory.",
    "zh": "因此，我相信这段路对我来说会是很熟悉的。",
    "words": {
+    "so that": {
+     "zh": "因此、这样一来（引导表示结果的从句）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "positive": {
+     "zh": "确信的、有把握的（对某事十分肯定）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒzətɪv/"
+    },
+    "recognize": {
+     "zh": "认出、辨认（认出以前见过或知道的事物）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "as": {
+     "zh": "作为（recognize ... as 把……认作是）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "familiar": {
+     "zh": "熟悉的（常见常到、不陌生的）",
+     "pos": "adj.",
+     "ipa": "/fəˈmɪliə(r)/"
+    },
     "territory": {
-     "zh": "领地；地区",
+     "zh": "地方、地带（此处指熟悉的路段、区域）",
      "pos": "n.",
-     "ipa": "/ˈtɛɹɪtˌɔɹi/"
+     "ipa": "/ˈterətri/"
+    },
+    "should": {
+     "zh": "应该、会（表示对将来情况的预期）",
+     "pos": "v.",
+     "ipa": "/ʃʊd/"
     }
    },
-   "explanation": "**句型**：so that 引导结果状语从句（补充上一句）；positive 后接省略 that 的宾语从句。\n**词组**：be positive that「确信」；recognize...as...「把……认作……」；familiar territory「熟悉的地区」。"
+   "explanation": "**重点单词**：positive：确信的；recognize：认出；familiar：熟悉的；territory：地带。\n**短语**：so that 因此；recognize ... as ... 把……认成……；familiar territory 熟悉的地段。\n**语法**：so that 引导结果状语从句；I was positive 后接省略了 that 的宾语从句 I should recognize it...，should 表示对未来的预期；it 指代这段路，as familiar territory 作宾语补足语。\n**整句意思**：这样一来，我就有把握认出这段路，因为它对我来说再熟悉不过了。"
   },
   {
    "en": "Well, I had been wrong, for I was now lost.",
    "zh": "唉，实际我错了，我现在迷路了。",
-   "words": {},
-   "explanation": "**句型**：for 并列连词表原因。\n**词组**：be lost「迷路」。"
+   "words": {
+    "well": {
+     "zh": "唉、唔（语气词，表示惋惜或转折）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "had been": {
+     "zh": "已经是（be 的过去完成时，表示此前一直的状态）",
+     "pos": "v.",
+     "ipa": "/həd biːn/"
+    },
+    "wrong": {
+     "zh": "错误的（判断、想法不对）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
+    },
+    "for": {
+     "zh": "因为（书面语连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "now": {
+     "zh": "现在、此刻（指说话时已处于的境地）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "lost": {
+     "zh": "迷路的（lose 的过去分词转作形容词，指迷失方向）",
+     "pos": "adj.",
+     "ipa": "/lɒst/"
+    }
+   },
+   "explanation": "**重点单词**：wrong：错的；for：因为；lost：迷路的。\n**短语**：had been wrong 想错了；be lost 迷路、迷失方向。\n**语法**：had been wrong 用过去完成时，强调\"我错了\"发生在迷路这个事实被发现之前；for 是并列连词表原因，语气比 because 弱，只对前面的结论作补充解释，一般不回答 why 的提问。\n**整句意思**：唉，我先前想错了，因为此刻我确实迷了路。"
   },
   {
    "en": "I looked at the map and then at the milometer.",
    "zh": "我看了看地图，又查了一下里程表。",
    "words": {
-    "milometer": {
-     "zh": "计程表",
+    "looked at": {
+     "zh": "看了看、查看（look at 的过去式，指注视察看）",
+     "pos": "phr.",
+     "ipa": "/lʊkt æt/"
+    },
+    "map": {
+     "zh": "地图（标示道路和路线的图纸）",
      "pos": "n.",
-     "ipa": "/maɪˈlɑːmɪtər/"
+     "ipa": "/mæp/"
+    },
+    "and": {
+     "zh": "和、又（连接两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "milometer": {
+     "zh": "里程表（汽车上记录行驶英里数的仪表）",
+     "pos": "n.",
+     "ipa": "/maɪˈlɒmɪtə(r)/"
     }
    },
-   "explanation": "**句型**：and 连接并列宾语，then 为副词；第二个 at 短语前承前省略 looked。\n**词组**：look at「看」；milometer「里程表」。"
+   "explanation": "**重点单词**：looked at：看了看；map：地图；milometer：里程表。\n**短语**：look at the map 看地图；then at the milometer = then (looked) at the milometer，省略了重复的动词 looked。\n**语法**：一般过去时 looked 叙述过去发生的动作；and 连接两个并列的 look at 短语，第二处只保留介词短语 at the milometer，避免用词重复，表达简洁。\n**整句意思**：我先看看地图，接着又瞅了瞅里程表，想弄清自己究竟开到了哪里。"
   },
   {
    "en": "I had come ten miles since leaving the town, and at this point, according to my father, I should be looking at farms and cottages in a valley, with the spire of the church of our village showing in the far distance.",
    "zh": "从小镇出来，我走了10英里。",
    "words": {
-    "spire": {
-     "zh": "(教堂的)塔尖",
+    "had come": {
+     "zh": "已走了（come 的过去完成时，指到那时为止已行驶的路程）",
+     "pos": "v.",
+     "ipa": "/həd kʌm/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，英制长度单位，约合1.6公里）",
      "pos": "n.",
-     "ipa": "/ˈspaɪɹ/"
+     "ipa": "/maɪlz/"
+    },
+    "since": {
+     "zh": "自从（介词，后接动名词，表示自离开小镇以来）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "leaving": {
+     "zh": "离开（leave 的动名词，指驶离小镇）",
+     "pos": "v.",
+     "ipa": "/ˈliːvɪŋ/"
+    },
+    "point": {
+     "zh": "地点、地方（指行程中的某一位置）",
+     "pos": "n.",
+     "ipa": "/pɔɪnt/"
+    },
+    "according to": {
+     "zh": "根据、照……的说法（引出说法的来源）",
+     "pos": "phr.",
+     "ipa": "/əˈkɔːdɪŋ tə/"
+    },
+    "valley": {
+     "zh": "山谷（群山之间的低洼地带）",
+     "pos": "n.",
+     "ipa": "/ˈvæli/"
+    },
+    "spire": {
+     "zh": "尖顶（教堂顶部细高的塔尖）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪə(r)/"
     }
    },
-   "explanation": "**句型**：过去完成时 had come 与 since leaving 连用；should be looking 表示「照理应当正在看」；with + 名词 + 现在分词构成独立主格结构。\n**词组**：according to sb「据某人说」；in the far distance「在远处」。"
+   "explanation": "**重点单词**：had come：已走了；according to：照……的说法；spire：尖顶。\n**短语**：since leaving the town 自从离开小镇；at this point 在这个地点；according to my father 照我父亲的说法；in the far distance 在远方。\n**语法**：had come ten miles 用过去完成时，表示\"走了10英里\"发生在查看地图之前；since 后接动名词 leaving；with the spire ... showing 是\"with + 名词 + 现在分词\"的复合结构，作伴随状语，描绘本应看到的远景。\n**整句意思**：出了小镇我已经开了10英里，照父亲的说法，这时候我眼前该是山谷里的农场和村舍，远处还该露出我们村教堂的尖顶。"
   },
   {
    "en": "According to my father, I should be looking at farms and cottages in a valley, with the spire of the church of our village showing in the far distance.",
    "zh": "照父亲的说法，我面前应是一个山谷，有农场与村舍，还可远远望见老家村子里的教堂的尖顶。",
    "words": {
-    "spire": {
-     "zh": "(教堂的)塔尖",
+    "according to": {
+     "zh": "根据、照……的说法（说明消息出自谁口）",
+     "pos": "phr.",
+     "ipa": "/əˈkɔːdɪŋ tə/"
+    },
+    "should be looking": {
+     "zh": "本该正看到（should 加进行式，表示按预期此刻应处的情景）",
+     "pos": "phr.",
+     "ipa": "/ʃʊd bi ˈlʊkɪŋ/"
+    },
+    "farms": {
+     "zh": "农场（farm 的复数，乡村的田庄）",
      "pos": "n.",
-     "ipa": "/ˈspaɪɹ/"
+     "ipa": "/fɑːmz/"
+    },
+    "church": {
+     "zh": "教堂（乡村里做礼拜的建筑）",
+     "pos": "n.",
+     "ipa": "/tʃɜːtʃ/"
+    },
+    "spire": {
+     "zh": "尖顶、塔尖（教堂顶上细高的尖塔）",
+     "pos": "n.",
+     "ipa": "/ˈspaɪə(r)/"
+    },
+    "showing": {
+     "zh": "显现、露出（show 的现在分词，指尖顶在远处隐约可见）",
+     "pos": "v.",
+     "ipa": "/ˈʃəʊɪŋ/"
+    },
+    "in the far distance": {
+     "zh": "在很远的地方（描写远处望见的远景）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə fɑː ˈdɪstəns/"
     }
    },
-   "explanation": "**句型**：should be doing 表「照理应该正在……」；with + 名词 + 现在分词（showing）的复合结构作状语。\n**词组**：according to「据……所说」；in the far distance「在很远的地方」。"
+   "explanation": "**重点单词**：according to：照……的说法；showing：显现；spire：尖顶。\n**短语**：the spire of the church of our village 我们村教堂的尖顶（连用两个 of 表示多层所属关系）；in the far distance 在远处。\n**语法**：should be looking 是\"should + be + 现在分词\"，表示按推测或预期此刻应当正在进行的情景；with the spire ... showing 为 with 复合结构（with + 名词 + 现在分词），作伴随状语补充描绘想象中的景象。\n**整句意思**：照父亲的说法，这会儿我眼前应该是山谷里的农场和村舍，远方还该望得见我们村教堂的尖顶。"
   },
   {
    "en": "I could see no valley, no farms, no cottages and no church spire -- only a lake.",
    "zh": "可现在我却看不出山谷，看不见农舍，也看不见教堂尖顶，看见只是一片湖泊。",
    "words": {
-    "spire": {
-     "zh": "(教堂的)塔尖",
+    "could": {
+     "zh": "能、能够（can 的过去式，表示当时具备的能力）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "see": {
+     "zh": "看见（强调看到的客观结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "no": {
+     "zh": "没有（否定词，直接放在名词前，强调\"全然没有\"）",
+     "pos": "adj.",
+     "ipa": "/nəʊ/"
+    },
+    "only": {
+     "zh": "仅仅、只（强调所见之物的唯一性）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "lake": {
+     "zh": "湖、湖泊（大片静止的水域）",
      "pos": "n.",
-     "ipa": "/ˈspaɪɹ/"
+     "ipa": "/leɪk/"
     }
    },
-   "explanation": "**句型**：四个 no + 名词并列，构成排比否定；破折号引出唯一所见。\n**词组**：church spire「教堂尖顶」。"
+   "explanation": "**重点单词**：no：没有；only：只、仅仅；lake：湖泊。\n**短语**：see no ... 一样也看不见；only a lake 只有一片湖。\n**语法**：see no valley 相当于 didn't see any valley，no 直接否定名词，否定语气更强；no 连用四次并列否定，与上句父亲描绘的景象一一对照；破折号后的 only a lake 与前面的四个 no 形成强烈反差，突显迷路的意外。\n**整句意思**：可眼前既没有山谷，也没有农场、村舍和教堂尖顶——能看见的只有一片湖。"
   },
   {
    "en": "I decided that I must have taken a wrong turning somewhere.",
    "zh": "我想一定是什么地方拐错了弯儿。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句；must have done 表示对过去的肯定推测。\n**词组**：take a wrong turning「拐错弯」。"
+   "words": {
+    "decided": {
+     "zh": "认定、断定（decide 的过去式，此处不是“决定做某事”，而是“得出结论”）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "must have": {
+     "zh": "一定、准是（must have done 结构，表示对过去情况的肯定推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst hæv/"
+    },
+    "taken": {
+     "zh": "走、选（take 的过去分词，take a turning 指拐上某条弯路）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "wrong": {
+     "zh": "错误的、不对的（此指拐错了弯）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
+    },
+    "turning": {
+     "zh": "转弯处、岔路口（turn 加 -ing 变名词，指道路拐弯的地方）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːnɪŋ/"
+    },
+    "somewhere": {
+     "zh": "在某个地方（不确定的具体地点）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmweə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：decided：断定、认定；turning：转弯处；somewhere：在某个地方。\n**短语**：take a wrong turning = 拐错了弯；must have done = 一定做过某事（对过去的肯定推测）。\n**语法**：decided that 引导宾语从句；从句中 must have taken 是“情态动词 + have + 过去分词”结构，表示对已发生之事的肯定推断：一定是拐错了弯。\n**整句意思**：我断定自己准是在哪个地方拐错了弯。"
   },
   {
    "en": "So I drove back to the town and began to retrace the route, taking frequent glances at the map.",
    "zh": "于是我驾车返回小镇，重新按路线行驶。",
    "words": {
-    "retrace": {
-     "zh": "返回，重走",
+    "drove": {
+     "zh": "驾驶、开车（drive 的过去式，drove back 指开车返回）",
      "pos": "v.",
-     "ipa": "/ɹitɹˈeɪs/"
+     "ipa": "/drəʊv/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do 表示开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "retrace": {
+     "zh": "折返、沿原路返回（re- 表示“回、再”，trace 是“追踪路线”）",
+     "pos": "v.",
+     "ipa": "/rɪˈtreɪs/"
+    },
+    "route": {
+     "zh": "路线、路径（指行进所走的道路）",
+     "pos": "n.",
+     "ipa": "/ruːt/"
+    },
+    "taking": {
+     "zh": "进行、做（take 的现在分词，此处构成分词短语作状语）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkɪŋ/"
+    },
+    "frequent": {
+     "zh": "频繁的、经常的（指看地图的次数很多）",
+     "pos": "adj.",
+     "ipa": "/ˈfriːkwənt/"
+    },
+    "glances": {
+     "zh": "一瞥、匆匆一看（glance 的复数，指很快地扫一眼）",
+     "pos": "n.",
+     "ipa": "/ˈɡlɑːnsɪz/"
+    },
+    "map": {
+     "zh": "地图（指纸上标示道路和地形的图）",
+     "pos": "n.",
+     "ipa": "/mæp/"
     }
    },
-   "explanation": "**句型**：drove 与 began 为并列谓语；现在分词短语 taking... 作伴随状语。\n**词组**：retrace the route「原路返回」；take glances at「不时瞥一眼……」。"
+   "explanation": "**重点单词**：retrace：沿原路折返；route：路线；frequent：频繁的；glances：一瞥。\n**短语**：retrace the route = 沿原路返回；take glances at = 匆匆看几眼；drive back to = 开车回到。\n**语法**：taking frequent glances at the map 是现在分词短语作伴随状语，表示与 drove back 同时进行的动作：一边开车一边频频瞄地图。\n**整句意思**：于是我把车开回镇上，按原路往回走，一路上不停地瞄着地图核对。"
   },
   {
    "en": "I ended up at the same corner.",
    "zh": "结果又来到刚才那个拐弯处。",
-   "words": {},
-   "explanation": "**句型**：简单句。\n**词组**：end up (at)「最终来到……」。"
+   "words": {
+    "ended up": {
+     "zh": "结果、最终来到（end up 指最后落到某种地步或地方）",
+     "pos": "phr.",
+     "ipa": "/ˌendɪd ˈʌp/"
+    },
+    "at": {
+     "zh": "在（表示到达或停留的地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指前文提到的那个拐角）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "same": {
+     "zh": "同样的、同一个（指和刚才相同的那个）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "corner": {
+     "zh": "拐角、拐弯处（指道路转弯的地方）",
+     "pos": "n.",
+     "ipa": "/ˈkɔːnə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：ended up：最终来到、结果落到；corner：拐角处。\n**短语**：end up at + 地点 = 最后到达某地；the same corner = 同一个拐弯处。\n**语法**：end up 表示“最终落得某种结果”，暗含“绕了一圈又回到原处”的无奈；at the same corner 是介词短语作地点状语。\n**整句意思**：结果绕来绕去，我又回到了原来那个拐角。"
   },
   {
    "en": "The curious thing was that the lake was not marked on the map.",
    "zh": "奇怪的是那个湖没有在地图上标出。",
-   "words": {},
-   "explanation": "**句型**：that 引导表语从句；从句为被动语态。\n**词组**：be marked on「被标注在……上」。"
+   "words": {
+    "curious": {
+     "zh": "奇怪的、古怪的（the curious thing 指“奇怪之处”）",
+     "pos": "adj.",
+     "ipa": "/ˈkjʊəriəs/"
+    },
+    "thing": {
+     "zh": "事情、情况（此处指让人感到奇怪的事）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
+    },
+    "lake": {
+     "zh": "湖、湖泊（此指途中出现的那个湖）",
+     "pos": "n.",
+     "ipa": "/leɪk/"
+    },
+    "marked": {
+     "zh": "标注、标记（mark 的过去分词，此处表被动“被标出”）",
+     "pos": "v.",
+     "ipa": "/mɑːkt/"
+    },
+    "on the map": {
+     "zh": "在地图上（固定搭配，指地图上标示出来）",
+     "pos": "phr.",
+     "ipa": "/ɒn ðə mæp/"
+    }
+   },
+   "explanation": "**重点单词**：curious：奇怪；lake：湖；marked：标注。\n**短语**：on the map = 在地图上；The curious thing was that... = 奇怪的是……\n**语法**：that the lake was not marked on the map 是表语从句，说明主语 the curious thing 的内容；was not marked 是一般过去时的被动语态，强调“没有被标注”这一状态。\n**整句意思**：奇怪的是，那个湖在地图上根本没有标出来。"
   },
   {
    "en": "I felt as if I had stumbled into a nightmare country, as you sometimes do in dreams.",
    "zh": "我感到自己就像平时作梦那样迷迷糊糊地闯进了恶梦境地。",
    "words": {
-    "stumbled": {
-     "zh": "踉趄地走",
+    "felt": {
+     "zh": "感觉、觉得（feel 的过去式，表示内心的感受）",
      "pos": "v.",
-     "ipa": "/ˈstʌmbəl/"
+     "ipa": "/felt/"
+    },
+    "as if": {
+     "zh": "好像、仿佛（引导表语从句，描述感觉）",
+     "pos": "phr.",
+     "ipa": "/əz ɪf/"
+    },
+    "stumbled": {
+     "zh": "跌跌撞撞地走、懵懂闯入（stumble 的过去式，指不知不觉间进入）",
+     "pos": "v.",
+     "ipa": "/ˈstʌmbld/"
+    },
+    "nightmare": {
+     "zh": "恶梦、梦魇（night 夜 + mare 鬼怪，指可怕恐怖的梦）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪtmeə(r)/"
+    },
+    "country": {
+     "zh": "地区、乡野（此处指一片地带，不是“国家”）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "dreams": {
+     "zh": "梦（dream 的复数，in dreams 指在梦境中）",
+     "pos": "n.",
+     "ipa": "/driːmz/"
     }
    },
-   "explanation": "**句型**：as if 引导方式状语从句，用过去完成时表虚拟；as 引导非限制性定语从句，do 替代 stumbled。\n**词组**：stumble into「跌跌撞撞闯入」。"
+   "explanation": "**重点单词**：stumbled：迷迷糊糊闯入；nightmare：恶梦；country：乡野地带（不是“国家”）。\n**短语**：as if = 好像、仿佛；stumble into = 晕头转向地闯进。\n**语法**：as if 引导表语从句，从句用过去完成时 had stumbled，表示“闯入”发生在 felt 之前；as you sometimes do in dreams 中 as 引导方式状语从句，do 代替前面的动作，意为“就像你有时在梦里那样”。\n**整句意思**：我觉得自己就像平时做梦那样，稀里糊涂地闯进了一片噩梦般的地方。"
   },
   {
    "en": "And, as in a nightmare, there was nobody in sight to help me.",
    "zh": "就像在恶梦里一样，见不到一个人可以帮助我。",
-   "words": {},
-   "explanation": "**句型**：as in a nightmare 为省略的方式状语（= as one is in a nightmare）；there be 句型；不定式 to help me 作 nobody 的后置定语。\n**词组**：in sight「看得见，在眼前」。"
+   "words": {
+    "as in": {
+     "zh": "正如在……中一样（as 引导的省略式比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz ɪn/"
+    },
+    "nightmare": {
+     "zh": "恶梦（与前文呼应，强调情形如同梦魇）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪtmeə(r)/"
+    },
+    "nobody": {
+     "zh": "没有人（不定代词，全盘否定“一个人也没有”）",
+     "pos": "pron.",
+     "ipa": "/ˈnəʊbədi/"
+    },
+    "in sight": {
+     "zh": "看得见、在视野之内（固定搭配，指视野范围内）",
+     "pos": "phr.",
+     "ipa": "/ɪn saɪt/"
+    },
+    "help": {
+     "zh": "帮助（此指没有人出手相助）",
+     "pos": "v.",
+     "ipa": "/help/"
+    }
+   },
+   "explanation": "**重点单词**：nobody：没有任何人；in sight：在视野内；help：帮助。\n**短语**：as in a nightmare = 正如在恶梦中一样；there was nobody in sight = 看不见一个人；to help me = 来帮助我。\n**语法**：there was nobody... 是 there be 句型，表示“存在”的否定：一个人也没有；to help me 是不定式作后置定语修饰 nobody；as in a nightmare 是省略结构，完整的比较逻辑为“正如恶梦中那样（无人相助）”。\n**整句意思**：而且就像噩梦一样，放眼望去四下无人，没有一个能帮我的人。"
   },
   {
    "en": "Fortunately for me, as I was wondering what to do next, there appeared on the horizon a man on horseback, riding in my direction.",
    "zh": "不过，我是幸运的，正当我走投无路之时，从天边出现一个骑马的人向我骑来。",
    "words": {
+    "fortunately": {
+     "zh": "幸运地、好在（庆幸糟糕的局面没有变得更糟）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "as": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "wondering": {
+     "zh": "琢磨、发愁（wonder 的现在分词，指心里盘算不知该怎么办）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndərɪŋ/"
+    },
     "horizon": {
-     "zh": "地平线",
+     "zh": "地平线、天边（远处天与地相接的地方）",
      "pos": "n.",
-     "ipa": "/hɚˈaɪzən/"
+     "ipa": "/həˈraɪzn/"
+    },
+    "appeared": {
+     "zh": "出现、显现（appear 的过去式，指人影从远处进入视野）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəd/"
+    },
+    "on horseback": {
+     "zh": "骑在马上（固定搭配，指以马代步的人）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈhɔːsbæk/"
+    },
+    "riding": {
+     "zh": "骑（马）（ride 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ˈraɪdɪŋ/"
+    },
+    "direction": {
+     "zh": "方向（in my direction 即「朝我这边」）",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃn/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句；what to do 为「疑问词 + 不定式」结构；there appeared... 为倒装句，真正主语是 a man on horseback。\n**词组**：fortunately for sb「幸好对某人来说」；on the horizon「在地平线上」；on horseback「骑着马」。"
+   "explanation": "**重点单词**：fortunately：幸运地、好在；wondering：琢磨、发愁；horizon：天边、地平线；appeared：出现。\n**短语**：on horseback = 骑在马上；in my direction = 朝我这个方向；what to do next = 下一步该怎么办。\n**语法**：as 引导时间状语从句，表示「正当……之时」；主句是 there appeared... 的倒装结构，真正的主语 a man on horseback 被放到句末以突出新出现的信息；riding in my direction 是现在分词短语作伴随状语，说明他一边骑一边朝我来。\n**整句意思**：算我走运，正发愁接下来该怎么办时，天边冒出了一个骑马的人，正朝我这边过来。"
   },
   {
    "en": "I waited till he came near, then I asked him the way to our old village.",
    "zh": "等他走近了，问他去老家的路。",
-   "words": {},
-   "explanation": "**句型**：till 引导时间状语从句；ask + 间接宾语 + 直接宾语，双宾语结构。\n**词组**：ask sb the way to「向某人打听去……的路」。"
+   "words": {
+    "waited": {
+     "zh": "等候、等待（wait 的过去式，停在那里等到对方过来）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪd/"
+    },
+    "till": {
+     "zh": "直到……为止（引导时间状语从句，同 until）",
+     "pos": "conj.",
+     "ipa": "/tɪl/"
+    },
+    "came near": {
+     "zh": "走近、靠近（come 的过去式 + near，指距离变近）",
+     "pos": "phr.",
+     "ipa": "/keɪm nɪə/"
+    },
+    "asked": {
+     "zh": "问、打听（ask 的过去式，ask sb. the way 即向某人问路）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "the way to": {
+     "zh": "去……的路（问路的常用搭配）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈweɪ tuː/"
+    },
+    "old": {
+     "zh": "老的、旧时的（our old village 指作者旧居的那个村子）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "village": {
+     "zh": "村庄、村子（乡村里的小聚落）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：waited：等待；till：直到；asked：问、打听；village：村庄。\n**短语**：came near = 走近；ask sb. the way = 向某人问路；the way to... = 去……的路。\n**语法**：till 引导时间状语从句，表示「等到他走近为止」；asked him the way 是「ask + 人 + 事」的双宾语结构，him 是间接宾语，the way 是直接宾语；then 连接先后两个动作，全句用一般过去时叙述。\n**整句意思**：我一直等到他骑近了，才向他打听回我们老家村子的路。"
   },
   {
    "en": "He said that there was now no village.",
    "zh": "他说那村子已经没有了。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，从句为 there be 句型。\n**词组**：there was no village「没有村庄」；now「现在（已经）」。"
+   "words": {
+    "said": {
+     "zh": "说、讲（say 的过去式，引出他回答的内容）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "there": {
+     "zh": "与 be 连用表「有、存在」（there be 句型的引导词）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "was": {
+     "zh": "有、存在（be 的过去式单数形式，用于 there was 结构）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "now": {
+     "zh": "如今、现在（在过去叙述中表示「那时候已经」）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "no": {
+     "zh": "没有（否定后面的名词，no village 即「没有村子」）",
+     "pos": "adj.",
+     "ipa": "/nəʊ/"
+    },
+    "village": {
+     "zh": "村庄（指作者要寻找的那个老家村子）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：said：说、告诉；no：没有；village：村庄。\n**短语**：there was no... = 没有……（there be 句型的否定式，表示「不存在」）。\n**语法**：that 引导宾语从句，转述他的回答；主句 said 是一般过去时，从句相应用过去时 was，体现时态呼应；now 在过去的叙述语境中指「那时候、如今」。\n**整句意思**：他对我说，那个村子如今已经不在了。"
   },
   {
    "en": "I thought he must have misunderstood me, so I repeated its name.",
    "zh": "我想他一定误解了我的意思，于是又说一遍村庄的名字。",
-   "words": {},
-   "explanation": "**句型**：thought 后省略 that，引导宾语从句；must have done 表示对过去的推测；so 为并列连词，表结果。\n**词组**：misunderstand sb「误解某人」；repeat its name「重复它的名字」。"
+   "words": {
+    "thought": {
+     "zh": "想、认为（think 的过去式，表心里所想）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "must have misunderstood": {
+     "zh": "一定是误解了（must + have + 过去分词，对过去发生的事作有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv ˌmɪsʌndəˈstʊd/"
+    },
+    "so": {
+     "zh": "所以、于是（表结果的连词，引出接下来采取的行动）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "repeated": {
+     "zh": "重复、再说一遍（repeat 的过去式，把村名又报了一次）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪd/"
+    },
+    "its": {
+     "zh": "它的（指村庄的，its name 即「村子的名字」）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    },
+    "name": {
+     "zh": "名字、名称（此处指村庄的名字）",
+     "pos": "n.",
+     "ipa": "/neɪm/"
+    }
+   },
+   "explanation": "**重点单词**：thought：心想、以为；misunderstood：误解；repeated：重复、再说一遍。\n**短语**：must have + 过去分词 = 一定已经……，表示对过去情况很有把握的推测。\n**语法**：thought 后接省略了 that 的宾语从句；must have misunderstood 是「情态动词 + have done」结构，推测他过去误会了我的意思；so 表结果，引出我把村名再说一遍这个动作。\n**整句意思**：我心想他肯定是听岔了，就把村子的名字再报了一遍。"
   },
   {
    "en": "This time he pointed to the lake.",
    "zh": "这次他用手指了一下那个湖。",
-   "words": {},
-   "explanation": "**句型**：简单句，This time 作时间状语。\n**词组**：point to「指向」。"
+   "words": {
+    "this time": {
+     "zh": "这一次（与前一次对话相对，暗示这次他换了回应方式）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
+    },
+    "he": {
+     "zh": "他（主格，指那个骑马的人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "pointed": {
+     "zh": "指、用手指（point 的过去式，point to 即「指向」）",
+     "pos": "v.",
+     "ipa": "/ˈpɔɪntɪd/"
+    },
+    "to": {
+     "zh": "朝、向（表示手指所指的方向）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指眼前那片湖）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "lake": {
+     "zh": "湖、湖泊（村庄如今沉入的那片水面）",
+     "pos": "n.",
+     "ipa": "/leɪk/"
+    }
+   },
+   "explanation": "**重点单词**：pointed：指、用手指；lake：湖。\n**短语**：point to... = 指向……；this time = 这一次。\n**语法**：一般过去时 pointed 叙述刚刚发生的动作；the lake 中的定冠词 the 表特指，指双方眼前都能看到的那片湖。\n**整句意思**：这一回，他抬手朝那片湖指了指。"
   },
   {
    "en": "The village no longer existed because it had been submerged, and all the valley too.",
    "zh": "村庄已不复存在，因为已经为水所淹，山谷也被水淹没了。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句，用过去完成时被动语态；and all the valley too 为省略的并列结构（= and all the valley had been submerged too）。\n**词组**：no longer「不再」；be submerged「被淹没」。"
+   "words": {
+    "no longer": {
+     "zh": "不再（表示以前存在、现在没有了）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈlɒŋɡə/"
+    },
+    "existed": {
+     "zh": "存在、实有（exist 的过去式，指村子已经不在世上）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzɪstɪd/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句，解释村子消失的缘故）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "submerged": {
+     "zh": "淹没、浸没（submerge 的过去分词，此处用于被动语态表「被水淹」）",
+     "pos": "v.",
+     "ipa": "/səbˈmɜːdʒd/"
+    },
+    "valley": {
+     "zh": "山谷、谷地（两山之间的低地，整条谷地都被水淹没）",
+     "pos": "n.",
+     "ipa": "/ˈvæli/"
+    },
+    "too": {
+     "zh": "也、同样（放在句末，表示山谷跟村子一样被淹）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：existed：存在；submerged：淹没；valley：山谷；too：也。\n**短语**：no longer = 不再；had been submerged = 已经被淹没（过去完成时被动语态）。\n**语法**：because 引导原因状语从句，交代村子不复存在的原因；had been submerged 是「had been + 过去分词」的过去完成时被动语态，强调「被淹没」发生在「不复存在」之前；句末 too 表示山谷也同样被水淹掉。\n**课文背景**：作者离乡多年后重返故地，记忆中的村庄连同整条山谷都已沉入湖底，眼前只剩一片湖水，难怪指路人只能指向湖面。\n**整句意思**：村子已经没有了，因为它连同整条山谷都被水淹掉了。"
   },
   {
    "en": "The lake was not a natural one, but a man-made reservoir.",
    "zh": "这不是一个天然湖泊，是一座人工修建的水库。",
    "words": {
-    "reservoir": {
-     "zh": "水库",
+    "lake": {
+     "zh": "湖、湖泊（大片蓄水的水域）",
      "pos": "n.",
-     "ipa": "/ˈɹɛzəvwˌɑɹ/"
+     "ipa": "/leɪk/"
+    },
+    "natural": {
+     "zh": "自然的、天然的（指非人力建造、自然形成的）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
+    },
+    "one": {
+     "zh": "一个（代词，代替前文刚提到的 lake，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "but": {
+     "zh": "而是（与前面的 not 连用，构成“不是……而是……”的转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "man-made": {
+     "zh": "人造的、人工修建的（复合形容词，由 man + made 构成）",
+     "pos": "adj.",
+     "ipa": "/ˌmæn ˈmeɪd/"
+    },
+    "reservoir": {
+     "zh": "水库、蓄水池（人工修建的储水设施）",
+     "pos": "n.",
+     "ipa": "/ˈrezəvwɑː/"
     }
    },
-   "explanation": "**句型**：not...but...「不是……而是……」连接两个并列表语；one 替代 lake。\n**词组**：man-made「人工的」；reservoir「水库」。"
+   "explanation": "**重点单词**：natural：天然的；one：代替 lake 的代词；man-made：人造的；reservoir：水库。\n**短语**：not...but... = 不是……而是……；a man-made reservoir = 一座人工水库。\n**语法**：one 在此处是代词，代替前面刚出现的名词 lake（a natural one = a natural lake），避免重复；not...but... 是并列转折结构，否定前者、肯定后者。was not 表明用一般过去时描述过去的状态。\n**整句意思**：这个湖不是自然形成的，而是靠人工修筑起来蓄水的水库。"
   }
  ]
 }

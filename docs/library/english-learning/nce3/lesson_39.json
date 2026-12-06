@@ -6,309 +6,971 @@
    "zh": "穿越平原的道路高低不平，开车走了不远，路面愈加崎岖。我们想劝说布鲁斯把车开回我们出发的那个村庄去。",
    "words": {
     "rough": {
-     "zh": "崎岖不平的",
+     "zh": "崎岖不平的路面、坎坷之地（the rough 此处作名词，指高低不平的路况）",
+     "pos": "n.",
+     "ipa": "/rʌf/"
+    },
+    "plain": {
+     "zh": "平原（开阔平坦的大片陆地）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "soon": {
+     "zh": "不久、很快（短时间内就发生了）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "bad": {
+     "zh": "糟糕的、恶劣的（指路况很差）",
      "pos": "adj.",
-     "ipa": "/ˈɹʌf/"
+     "ipa": "/bæd/"
+    },
+    "tried": {
+     "zh": "设法、试图（try 的过去式，try to do sth 设法做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "get": {
+     "zh": "使、让（get sb to do sth 劝说/让某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "drive back": {
+     "zh": "开车返回（drive back to + 地点，指把车往回开）",
+     "pos": "phr.",
+     "ipa": "/draɪv bæk/"
+    },
+    "come from": {
+     "zh": "从……来（had come from 用过去完成时，指「此前出发的那个地方」）",
+     "pos": "phr.",
+     "ipa": "/kʌm frɒm/"
     }
    },
-   "explanation": "**句型**：so...that... 引导结果状语从句「如此……以至于」；(that) we had come from 为省略关系词的定语从句，修饰 the village。\n**语法**：get sb to do sth「说服某人做某事」，不定式作宾语补足语；had come from 为过去完成时。\n**词组**：across the plain「穿越平原」；rough 在课本原文中为形容词，修饰 road（The rough road across the plain「穿越平原的崎岖道路」），此处漏掉了 road。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **ground** (v.) 磨擦（过去式）"
+   "explanation": "**重点单词**：rough：崎岖不平的路面（此处作名词）；plain：平原；get：让、使；come from：来自……。\n**短语**：get sb to do sth = 劝说/让某人做某事；drive back to = 开车返回……；so bad that... = 糟糕到……的程度。\n**语法**：so bad that we tried... 中 so...that 引导结果状语从句「太糟糕以至于……」；the village (that) we had come from 是省略了关系代词的定语从句，先行词 the village 在从句中作 from 的宾语，故可省略 that；从句用过去完成时 had come from，表示「在此之前的出发点」。\n**课文背景**：本句出自《新概念英语》第三册第39课 Nothing to worry about《没什么可担心的》，讲司机布鲁斯载着朋友们穿越平原，路况极差他却满不在乎。\n**整句意思**：横穿平原的那段路很快就烂得没法走了，我们只好劝布鲁斯把车开回我们出发的那个村子去。"
   },
   {
    "en": "Even though the road was littered with boulders and pitted with holes, Bruce was not in the least perturbed.",
    "zh": "尽管路面布满石头，坑坑洼洼，但布鲁斯却一点儿不慌乱。",
    "words": {
-    "boulders": {
-     "zh": "大石块",
+    "even though": {
+     "zh": "尽管、虽然（引导让步状语从句，语气比 though 强）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ðəʊ/"
+    },
+    "road": {
+     "zh": "道路、路面",
      "pos": "n.",
-     "ipa": "/ˈboʊldɚ/"
+     "ipa": "/rəʊd/"
+    },
+    "littered": {
+     "zh": "散落着、满是（litter 的过去分词，be littered with 遍布着）",
+     "pos": "v.",
+     "ipa": "/ˈlɪtəd/"
+    },
+    "boulders": {
+     "zh": "巨石、大块石头（boulder 的复数，指很大的石块）",
+     "pos": "n.",
+     "ipa": "/ˈbəʊldəz/"
     },
     "pitted": {
-     "zh": "使得坑坑洼洼",
+     "zh": "坑坑洼洼（pit 的过去分词，pit 作动词「使凹下、起坑」）",
      "pos": "v.",
-     "ipa": "/ˈpɪt/"
+     "ipa": "/ˈpɪtɪd/"
+    },
+    "holes": {
+     "zh": "洞、坑（hole 的复数，此处指路面上的坑洞）",
+     "pos": "n.",
+     "ipa": "/həʊlz/"
+    },
+    "in the least": {
+     "zh": "丝毫、一点儿（常用于否定句：not in the least 一点儿也不）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə liːst/"
     },
     "perturbed": {
-     "zh": "使不安",
-     "pos": "v.",
-     "ipa": "/pɚtˈɝb/"
+     "zh": "不安的、慌乱的（perturb 的过去分词，指心里发慌、烦乱）",
+     "pos": "adj.",
+     "ipa": "/pəˈtɜːbd/"
     }
    },
-   "explanation": "**句型**：even though 引导让步状语从句；was littered with 与 (was) pitted with 并列。\n**语法**：was littered 与 pitted 为一般过去时的被动语态，第二个 was 省略。\n**词组**：be littered with「布满」；be pitted with「坑坑洼洼」；not in the least「一点儿也不」。"
+   "explanation": "**重点单词**：littered：满是、散落着；boulders：大块石头；perturbed：不安的、慌乱的。\n**短语**：be littered with = 到处散落着；be pitted with = 布满坑洼；not in the least = 一点儿也不。\n**语法**：Even though 引导让步状语从句「尽管……」；littered 和 pitted 都是过去分词作表语，带被动含义「被弄得满是……」，and 连接两个并列的表语；主句 not in the least 双重加强否定，语气比单纯 not 强得多。\n**整句意思**：虽然路上净是大石头、坑坑洼洼，布鲁斯却一点儿都不慌。"
   },
   {
    "en": "Glancing at his map, he informed us that the next village was a mere twenty miles away.",
    "zh": "他瞥了一眼地图，告诉我们前面再走不到20英里一个村庄。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 Glancing at his map 作时间状语，逻辑主语为主句主语 he；that 引导宾语从句，作 informed 的直接宾语。\n**语法**：宾语从句用过去时 was，与主句时态保持一致。\n**词组**：inform sb that「告知某人」；a mere + 数量「仅仅」。"
+   "words": {
+    "glancing": {
+     "zh": "瞥了一眼、匆匆一看（glance 的现在分词，此处作状语）",
+     "pos": "v.",
+     "ipa": "/ˈɡlɑːnsɪŋ/"
+    },
+    "map": {
+     "zh": "地图",
+     "pos": "n.",
+     "ipa": "/mæp/"
+    },
+    "informed": {
+     "zh": "告知、告诉（inform 的过去式，inform sb that... 告知某人某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmd/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "mere": {
+     "zh": "仅仅的、只不过的（强调距离之近、数量之少）",
+     "pos": "adj.",
+     "ipa": "/mɪə/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，英制长度单位）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "away": {
+     "zh": "在远处、相距（twenty miles away 二十英里以外）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：glancing：瞥了一眼；informed：告诉我们；mere：仅仅的、只不过。\n**短语**：glance at = 匆匆看一眼；inform sb that... = 告知某人……；a mere twenty miles away = 只有二十英里远。\n**语法**：Glancing at his map 是现在分词短语作时间状语，相当于 When he glanced at his map，表示分词动作与主句动作几乎同时发生；that 引导宾语从句，作 informed 的宾语。\n**整句意思**：他扫了一眼地图就对我们说，再走二十英里就能到下一个村子了。"
   },
   {
    "en": "It was not that Bruce always underestimated difficulties.",
    "zh": "这并不是说布鲁斯总是低估困难。",
    "words": {
+    "it": {
+     "zh": "它（It was not that... 句型中的主语，指「实际情况」）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "not": {
+     "zh": "不、并非（否定后面 that 从句的内容）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "that": {
+     "zh": "（连词，用于 It was not that... 句型，引出被否定的说法）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "underestimated": {
-     "zh": "低估",
+     "zh": "低估（underestimate 的过去式，把困难想得比实际小）",
      "pos": "v.",
-     "ipa": "/ˈʌndɚˈɛstəmˌeɪt/"
+     "ipa": "/ˌʌndərˈestɪmeɪtɪd/"
+    },
+    "difficulties": {
+     "zh": "困难（difficulty 的复数，指路上的种种难题）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəltiz/"
     }
    },
-   "explanation": "**句型**：It was not that...「并不是说……」，that 从句说明 it 的内容。\n**语法**：过去式 was 与下句 He simply had 呼应。\n**词组**：not that...but (that)「不是……而是……」，与下句连用；underestimate「低估」。"
+   "explanation": "**重点单词**：underestimated：低估；difficulties：困难；It was not that...：这并不是说……。\n**短语**：It was not that... = 这并不是说……（先否定一种说法，再引出真正原因，与下句 He simply... 前后呼应）。\n**语法**：that 引导的从句作表语，说明 It 所指「说法」的具体内容；这是「先破后立」的句型：本句否定表面原因「他总是低估困难」，下一句才给出真正原因「他根本没有危险感」。\n**整句意思**：倒不是布鲁斯每次都把困难想得太简单。"
   },
   {
    "en": "He simply had no sense of danger at all.",
    "zh": "而是他压根儿没有一点儿危险感。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾）。\n**词组**：a sense of danger「危险感」；no ... at all「根本没有」。"
+   "words": {
+    "simply": {
+     "zh": "只不过、纯粹是（用来点出真正的原因）",
+     "pos": "adv.",
+     "ipa": "/ˈsimpli/"
+    },
+    "had": {
+     "zh": "有（have 的过去式，had no... 表示「毫无……」）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "sense": {
+     "zh": "感觉、意识（a sense of danger 危险感）",
+     "pos": "n.",
+     "ipa": "/sens/"
+    },
+    "danger": {
+     "zh": "危险（指可能造成伤害的情况）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə/"
+    },
+    "at all": {
+     "zh": "根本、丝毫（与否定词连用加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：simply：只不过、纯粹是；sense：感觉、意识；at all：根本、丝毫。\n**短语**：sense of danger = 危险感、安全意识；no... at all = 完全没有、压根儿不。\n**语法**：no 相当于 not any，had no sense of danger 语气比 did not have a sense 更强；at all 与否定词连用进一步加强否定，指「一点也没有」；simply 承接上句 It was not that...，引出真正原因「问题只在于……」。\n**整句意思**：他就是压根儿没有什么危险意识。"
   },
   {
    "en": "No matter what the conditions were, he believed that a car should be driven as fast as it could possibly go.",
    "zh": "他认为不管路面情况如何，车必须以最高速度前进。",
-   "words": {},
-   "explanation": "**句型**：no matter what 引导让步状语从句「无论什么」；that 引导宾语从句，作 believed 的宾语；从句内 as fast as 引导比较状语从句。\n**语法**：should be driven 为情态动词的被动语态。\n**词组**：no matter + 疑问词「无论……」；as fast as「尽可能快地」。"
+   "words": {
+    "no matter what": {
+     "zh": "无论什么、不管怎样（引导让步状语从句，= whatever）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə wɒt/"
+    },
+    "conditions": {
+     "zh": "条件、状况（此处指路面情况的好坏）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃnz/"
+    },
+    "believed": {
+     "zh": "相信、认为（believe 的过去式，believe that... 认为……）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːvd/"
+    },
+    "driven": {
+     "zh": "驾驶、开（drive 的过去分词，should be driven 应该被开得……）",
+     "pos": "v.",
+     "ipa": "/ˈdrɪvn/"
+    },
+    "as fast as": {
+     "zh": "和……一样快、尽……那么快（as...as 同级比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz ˈfɑːst əz/"
+    },
+    "possibly": {
+     "zh": "尽可能地（用于 as...as 结构中加强「最大程度」的语气）",
+     "pos": "adv.",
+     "ipa": "/ˈpɒsəbli/"
+    }
+   },
+   "explanation": "**重点单词**：conditions：（路面）状况；believed：认为；driven：drive 的过去分词。\n**短语**：no matter what = 不管什么、无论怎样；as fast as it could possibly go = 能开多快就开多快（即 as fast as possible）。\n**语法**：No matter what the conditions were 是让步状语从句「无论条件如何」，从句用一般过去时；主句 that 引导宾语从句作 believed 的宾语；从句谓语 should be driven 是情态动词加被动语态，「应该被驾驶得……」，动作执行者（司机）不必说出；possibly 放在 as...as 之间加强「尽可能」的语气。\n**整句意思**：他认定，不管路况好坏，车就该一路开到最快。"
   },
   {
    "en": "As we bumped over the dusty track, we swerved to avoid large boulders.",
    "zh": "我们在尘土飞扬的道路上颠簸，车子东拐西弯，以躲开那些大圆石。",
    "words": {
-    "swerved": {
-     "zh": "急转变",
+    "as": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "bumped": {
+     "zh": "颠簸而行（bump 的过去式，指车辆在不平路面上上下颠动）",
      "pos": "v.",
-     "ipa": "/ˈswɝv/"
+     "ipa": "/bʌmpt/"
+    },
+    "over": {
+     "zh": "越过、经过（表示在路面上行进）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə(r)/"
+    },
+    "dusty": {
+     "zh": "满是灰尘的、尘土飞扬的（dust 加 -y 构成的形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈdʌsti/"
+    },
+    "track": {
+     "zh": "小路、土路（乡间不平整的小道）",
+     "pos": "n.",
+     "ipa": "/træk/"
+    },
+    "swerved": {
+     "zh": "突然转向、急转弯（swerve 的过去式，指车子突然拐向一边）",
+     "pos": "v.",
+     "ipa": "/swɜːvd/"
+    },
+    "avoid": {
+     "zh": "避开、躲避（后接名词或动名词）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
     },
     "boulders": {
-     "zh": "大石块",
+     "zh": "大圆石、巨石（boulder 的复数，指被水磨圆的大石块）",
      "pos": "n.",
-     "ipa": "/ˈboʊldɚ/"
+     "ipa": "/ˈbəʊldəz/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「当……时」；不定式 to avoid... 作目的状语。\n**词组**：bump over「在……上颠簸行驶」；swerve to do sth「急转向以便……」。"
+   "explanation": "**重点单词**：bumped：颠簸；swerved：急转弯；avoid：避开；boulders：大圆石。\n**短语**：bump over = 在……上颠簸行驶；swerve to avoid = 转弯以躲避；dusty track = 尘土飞扬的土路。\n**语法**：As we bumped over the dusty track 是 as 引导的时间状语从句，表示「当……的时候」；主句中的 to avoid large boulders 是动词不定式作目的状语，说明急转弯的目的。\n**整句意思**：车子在尘土飞扬的土路上颠簸前行，我们只好东拐西拐，好躲开一块块大石头。"
   },
   {
    "en": "The wheels scooped up stones which hammered ominously under the car.",
    "zh": "车轮搅起的石块锤击车身，发出不祥的锤击声。",
    "words": {
-    "scooped": {
-     "zh": "挖出",
-     "pos": "v.",
-     "ipa": "/ˈskup/"
+    "wheels": {
+     "zh": "车轮（wheel 的复数，指汽车的轮子）",
+     "pos": "n.",
+     "ipa": "/wiːlz/"
+    },
+    "scooped up": {
+     "zh": "铲起、搅起（scoop up 固定短语，指车轮把路上的石子卷起来）",
+     "pos": "phr.",
+     "ipa": "/ˌskuːpt ˈʌp/"
+    },
+    "stones": {
+     "zh": "石块、石子（stone 的复数）",
+     "pos": "n.",
+     "ipa": "/stəʊnz/"
+    },
+    "which": {
+     "zh": "（关系代词，指代 stones，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
     },
     "hammered": {
-     "zh": "用锤击打，锤打",
+     "zh": "锤击、连续敲打（hammer 的过去式，本义用锤子敲，此处比喻石块砸击车身）",
      "pos": "v.",
-     "ipa": "/ˈhæmɚ/"
+     "ipa": "/ˈhæməd/"
     },
     "ominously": {
-     "zh": "有预兆的，不祥的",
+     "zh": "不祥地、有凶兆地（ominous 的副词形式，暗示要出坏事）",
      "pos": "adv.",
-     "ipa": "/ˈɑmənəsli/"
+     "ipa": "/ˈɒmɪnəsli/"
+    },
+    "under": {
+     "zh": "在……下面（表示位置在车身之下）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə(r)/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 stones，which 作从句主语。\n**词组**：scoop up「舀起，搅起」；ominously「不祥地」。"
+   "explanation": "**重点单词**：scooped up：铲起、卷起；hammered：锤击；ominously：不祥地。\n**短语**：scoop up = 铲起、卷起；under the car = 车底下。\n**语法**：which hammered ominously under the car 是限定性定语从句，修饰 stones，which 在从句中作主语，不可省略。hammer 本义是「用锤子敲打」，这里生动地写出石块像锤子一样连续砸击车身。\n**整句意思**：车轮把石子卷了起来，石子砸在车底下，发出不祥的哐当哐当声。"
   },
   {
    "en": "We felt sure that sooner or later a stone would rip a hole in our petrol tank or damage the engine.",
    "zh": "我们担心迟早会飞起一个石块把油箱砸开一个窟窿，或者把发动机砸坏。",
    "words": {
-    "rip": {
-     "zh": "划破，撕，扯",
-     "pos": "v.",
-     "ipa": "/ˈɹɪp/"
+    "felt sure": {
+     "zh": "确信、肯定（feel sure 的过去式，后接 that 从句）",
+     "pos": "phr.",
+     "ipa": "/felt ˈʃʊə(r)/"
     },
-    "petrol": {
-     "zh": "汽油",
+    "sooner or later": {
+     "zh": "迟早、早晚（固定短语，指某事终究会发生）",
+     "pos": "phr.",
+     "ipa": "/ˌsuːnər ɔː ˈleɪtə(r)/"
+    },
+    "would": {
+     "zh": "将会（情态动词 will 的过去式，表示过去将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "rip": {
+     "zh": "撕裂、划破（rip a hole in 指猛地砸出/撕出一个洞）",
+     "pos": "v.",
+     "ipa": "/rɪp/"
+    },
+    "hole": {
+     "zh": "洞、窟窿（此处指油箱被砸出的破洞）",
      "pos": "n.",
-     "ipa": "/ˈpɛtɹoʊl/"
+     "ipa": "/həʊl/"
+    },
+    "petrol tank": {
+     "zh": "油箱、汽油箱（petrol 汽油 + tank 箱）",
+     "pos": "phr.",
+     "ipa": "/ˈpetrəl tæŋk/"
+    },
+    "damage": {
+     "zh": "损坏、毁坏（及物动词，直接接宾语）",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒ/"
+    },
+    "engine": {
+     "zh": "发动机、引擎（汽车的动力装置）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪn/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 felt sure 的宾语；从句中 rip 与 damage 由 or 并列。\n**语法**：would rip 为过去将来时，表示从过去看将要发生的事。\n**词组**：feel sure that「确信」；sooner or later「迟早」；rip a hole in「在……上砸开一个洞」。"
+   "explanation": "**重点单词**：rip：撕开、划破；damage：损坏；engine：发动机。\n**短语**：sooner or later = 迟早、早晚；rip a hole in = 在……上撕开一个洞；petrol tank = 油箱。\n**语法**：that 引导宾语从句，作 felt sure 的宾语；从句用 would，表示从过去时间看来将要发生的事（过去将来时）；or 连接 rip 和 damage 两个并列谓语。\n**整句意思**：我们心里很清楚，早晚会有一块石头把油箱砸出个窟窿，要不就把发动机给砸坏。"
   },
   {
    "en": "Because of this, we kept looking back, wondering if we were leaving a trail of oil and petrol behind us.",
    "zh": "因此，我们不时地掉过头，怀疑车后是否留下了机油和汽油的痕迹。",
    "words": {
-    "petrol": {
-     "zh": "汽油",
+    "because of": {
+     "zh": "因为、由于（介词短语，后接名词或代词，不接从句）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "kept": {
+     "zh": "保持、持续（keep 的过去式，keep doing 表示不停地做某事）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "looking back": {
+     "zh": "回头看、向后望（look back 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˌlʊkɪŋ ˈbæk/"
+    },
+    "wondering": {
+     "zh": "纳闷、心里嘀咕（wonder 的现在分词，表示不知是否）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndərɪŋ/"
+    },
+    "leaving": {
+     "zh": "留下（leave 的现在分词，指车后留下痕迹）",
+     "pos": "v.",
+     "ipa": "/ˈliːvɪŋ/"
+    },
+    "trail": {
+     "zh": "痕迹、踪迹（a trail of 指一连串留下的痕迹）",
      "pos": "n.",
-     "ipa": "/ˈpɛtɹoʊl/"
+     "ipa": "/treɪl/"
+    },
+    "oil": {
+     "zh": "机油、润滑油（此处指车漏出的机油）",
+     "pos": "n.",
+     "ipa": "/ɔɪl/"
+    },
+    "petrol": {
+     "zh": "汽油（英式英语，美式多用 gas）",
+     "pos": "n.",
+     "ipa": "/ˈpetrəl/"
+    },
+    "behind": {
+     "zh": "在……后面（behind us 即在我们身后）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
     }
    },
-   "explanation": "**句型**：现在分词短语 wondering... 作伴随状语，逻辑主语为 we；if 引导宾语从句「是否」，作 wondering 的宾语。\n**语法**：were leaving 为过去进行时。\n**词组**：because of + 名词「因为」；keep doing sth「不断做某事」；leave a trail of「留下一道……的痕迹」。"
+   "explanation": "**重点单词**：trail：痕迹；wondering：纳闷、嘀咕；petrol：汽油（英式用法）。\n**短语**：because of = 因为、由于（后接名词短语）；keep doing = 不停地做某事；a trail of = 一道……的痕迹。\n**语法**：kept looking back 用「keep + 动名词」结构表示动作持续不断；wondering if... 是现在分词短语作伴随状语，if 引导的从句意为「是否」；were leaving 是过去进行时，描写当时可能正在发生的情况。\n**整句意思**：正因放心不下，我们一个劲儿地回头看，心里直犯嘀咕：车后是不是漏了一路机油和汽油。"
   },
   {
    "en": "What a relief it was when the boulders suddenly disappeared, giving way to a stretch of plain where the only obstacles were clumps of bushes.",
    "zh": "突然大石块不见了，前面是一片平地，唯一的障碍只有一簇簇灌木丛。这使我们长长地松了口气。",
    "words": {
-    "boulders": {
-     "zh": "大石块",
+    "relief": {
+     "zh": "宽慰、如释重负（what a relief 感叹「总算松了口气」）",
      "pos": "n.",
-     "ipa": "/ˈboʊldɚ/"
+     "ipa": "/rɪˈliːf/"
+    },
+    "disappeared": {
+     "zh": "消失、不见了（disappear 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪəd/"
+    },
+    "giving way to": {
+     "zh": "被……取代、让位于（give way to 的现在分词形式）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɪvɪŋ ˈweɪ tu/"
     },
     "stretch": {
-     "zh": "一大片平地或水",
+     "zh": "一段、一片（指连绵的一片地域）",
      "pos": "n.",
-     "ipa": "/ˈstɹɛtʃ/"
+     "ipa": "/stretʃ/"
+    },
+    "plain": {
+     "zh": "平原、平地（开阔平坦的陆地）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
     },
     "obstacles": {
-     "zh": "障碍",
+     "zh": "障碍（物）（obstacle 的复数，指挡路的东西）",
      "pos": "n.",
-     "ipa": "/ˈɑbstəkəl/"
+     "ipa": "/ˈɒbstəklz/"
     },
     "clumps": {
-     "zh": "丛，簇",
+     "zh": "丛、簇（clump 的复数，指长在一起的一丛植物）",
      "pos": "n.",
-     "ipa": "/ˈklʌmp/"
+     "ipa": "/klʌmps/"
+    },
+    "bushes": {
+     "zh": "灌木丛（bush 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbʊʃɪz/"
     }
    },
-   "explanation": "**句型**：What a relief it was 为 what 引导的感叹句；when 引导时间状语从句；where 引导定语从句，修饰 a stretch of plain。\n**语法**：现在分词短语 giving way to... 作伴随状语，逻辑主语为 the boulders。\n**词组**：give way to「让位于，被……取代」；a stretch of「一片」；a clump of「一簇」。"
+   "explanation": "**重点单词**：relief：宽慰、如释重负；stretch：一片、一段；obstacles：障碍；clumps：一簇簇。\n**短语**：give way to = 被……取代、让位于；a stretch of plain = 一片平地；clumps of bushes = 一簇簇灌木。\n**语法**：What a relief it was 是 what 引导的感叹句（What + a + 名词 + 主语 + 谓语），突出如释重负的心情；when 引导时间状语从句；giving way to a stretch of plain 是分词短语作状语，表示大石块消失后的结果；where the only obstacles were clumps of bushes 是定语从句，修饰 plain。\n**整句意思**：大石头突然没了，眼前换成一片平坦的空地，顶多只有几丛灌木挡道，这下我们总算可以松口气了。"
   },
   {
    "en": "But there was worse to come.",
    "zh": "但是更糟糕的事情在等着我们。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；不定式 to come 作后置定语，修饰 worse。\n**词组**：worse 为 bad 的比较级，此处作名词「更糟的事」；to come「未来的，即将到来的」。"
+   "words": {
+    "but": {
+     "zh": "但是（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "there": {
+     "zh": "（与 be 连用构成 there be 句型，表示「有、存在」）",
+     "pos": "pron.",
+     "ipa": "/ðeə(r)/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，there was 即「当时有」）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "worse": {
+     "zh": "更糟的事（bad 的比较级，此处名词化，指更糟糕的情况）",
+     "pos": "n.",
+     "ipa": "/wɜːs/"
+    },
+    "to come": {
+     "zh": "即将到来的、还在后头的（不定式作后置定语）",
+     "pos": "phr.",
+     "ipa": "/tə ˈkʌm/"
+    }
+   },
+   "explanation": "**重点单词**：worse：更糟的事；to come：还在后头的。\n**语法**：there be 句型表示「存在、有」；worse 是 bad 的比较级名词化用法，指「更糟的事情」；不定式 to come 作后置定语修饰 worse，暗示坏事尚未发生、还在后头等着。\n**课文背景**：这是承上启下的过渡句：虽然躲开了大石头、松了一口气，但作者暗示这次旅途上更大的麻烦还在后面。\n**整句意思**：可谁想到，更倒霉的事还在后面等着我们呢。"
   },
   {
    "en": "Just ahead of us there was a huge fissure.",
    "zh": "离我们不远处，出现一个大裂缝。",
    "words": {
+    "just": {
+     "zh": "就、正好（强调位置就在眼前不远处）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "ahead": {
+     "zh": "在前面、朝前（指前方不远的地方）",
+     "pos": "adv.",
+     "ipa": "/əˈhed/"
+    },
+    "of": {
+     "zh": "（与 ahead 搭配）在……前方",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "there was": {
+     "zh": "有、出现（there be 句型的过去式，指当时存在）",
+     "pos": "phr.",
+     "ipa": "/ðeə wɒz/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（尺寸大得惊人）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
     "fissure": {
-     "zh": "石，地的深缝",
+     "zh": "裂缝、裂隙（地面裂开的长而深的缝）",
      "pos": "n.",
-     "ipa": "/ˈfɪʃɚ/"
+     "ipa": "/ˈfɪʃə/"
     }
    },
-   "explanation": "**句型**：there be 句型，地点状语 Just ahead of us 置于句首。\n**词组**：ahead of「在……前面」；fissure「裂缝」。"
+   "explanation": "**重点单词**：fissure：裂缝；huge：巨大的；ahead of：在……前面。\n**语法**：there was 是 there be 句型的一般过去式，表示\"当时出现/有……\"；just ahead of us 作地点状语，点明裂缝就在车前不远处。\n**整句意思**：就在我们正前方不远的地方，路面裂开了一道大口子。"
   },
   {
    "en": "In response to renewed pleadings, Bruce stopped.",
    "zh": "我们再次央求布鲁斯小心，他这才把车停了下来。",
    "words": {
+    "response": {
+     "zh": "回应、反应（对别人所求作出的答复）",
+     "pos": "n.",
+     "ipa": "/rɪˈspɒns/"
+    },
+    "in response to": {
+     "zh": "作为对……的回应（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɪn rɪˈspɒns tuː/"
+    },
     "renewed": {
-     "zh": "重复",
-     "pos": "v.",
-     "ipa": "/ɹɪnˈu/"
+     "zh": "再次的、又一轮的（重复发生的）",
+     "pos": "adj.",
+     "ipa": "/rɪˈnjuːd/"
     },
     "pleadings": {
-     "zh": "恳求",
+     "zh": "恳求、央求（pleading 的复数，指一再的请求）",
      "pos": "n.",
-     "ipa": "/ˈplidɪŋ/"
+     "ipa": "/ˈpliːdɪŋz/"
+    },
+    "Bruce": {
+     "zh": "布鲁斯（人名，文中开车鲁莽的司机）",
+     "pos": "n.",
+     "ipa": "/bruːs/"
+    },
+    "stopped": {
+     "zh": "停下、停住（stop 的过去式，指把车停下来）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
     }
    },
-   "explanation": "**句型**：介词短语 In response to... 作原因状语。\n**词组**：in response to「响应，作为对……的回应」；renewed「再次的」；pleadings「恳求」。"
+   "explanation": "**短语**：in response to = 应……的要求/作为对……的回应；renewed pleadings = 再三的央求。\n**语法**：介词短语 In response to renewed pleadings 置于句首作状语，说明停车的起因；stopped 为一般过去时。\n**课文背景**：文中布鲁斯开车向来不在乎路况，同伴们只好一遍遍恳求他小心。\n**整句意思**：听我们又一遍苦苦相劝，布鲁斯这才把车停了下来。"
   },
   {
    "en": "Though we all got out to examine the fissure, he remained in the car.",
    "zh": "我们纷纷下车察看那个大裂缝，他却呆在车上。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "all": {
+     "zh": "全都、都（强调每个人无一例外）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "got out": {
+     "zh": "下车、出来（get out 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt aʊt/"
+    },
+    "examine": {
+     "zh": "检查、察看（仔细地查看）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzæmɪn/"
+    },
     "fissure": {
-     "zh": "石，地的深缝",
+     "zh": "裂缝（指路面上裂开的大口子）",
      "pos": "n.",
-     "ipa": "/ˈfɪʃɚ/"
+     "ipa": "/ˈfɪʃə/"
+    },
+    "remained": {
+     "zh": "留在原地、仍然待着（remain 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句。\n**词组**：get out「下车」；remain in「留在……里」。"
+   "explanation": "**重点单词**：though：虽然；examine：察看；remained：留在原地。\n**语法**：Though 引导让步状语从句，与主句形成鲜明对比——我们都下车了，他却不下；注意英语中 though 不能与 but 同时使用。\n**整句意思**：尽管我们全都下车去看那条裂缝了，他却待在车里一动不动。"
   },
   {
    "en": "We informed him that the fissure extended for fifty yards and was two feet wide and four feet deep.",
    "zh": "我们告诉他那个大裂缝长50码，宽2英尺，深4英尺。",
    "words": {
-    "fissure": {
-     "zh": "石，地的深缝",
+    "informed": {
+     "zh": "告诉、告知（inform 的过去式，比 tell 正式）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmd/"
+    },
+    "extended": {
+     "zh": "延伸、绵延（extend 的过去式，指裂缝长达……）",
+     "pos": "v.",
+     "ipa": "/ɪkˈstendɪd/"
+    },
+    "yards": {
+     "zh": "码（英美长度单位，1码≈0.9米）",
      "pos": "n.",
-     "ipa": "/ˈfɪʃɚ/"
+     "ipa": "/jɑːdz/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    },
+    "wide": {
+     "zh": "宽的（描述裂缝的宽度）",
+     "pos": "adj.",
+     "ipa": "/waɪd/"
+    },
+    "deep": {
+     "zh": "深的（描述裂缝的深度）",
+     "pos": "adj.",
+     "ipa": "/diːp/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 informed 的直接宾语；extended 与 was 由 and 并列。\n**语法**：two feet wide and four feet deep 为「数词 + 单位 + 形容词」结构，作表语。\n**词组**：inform sb that「告知某人」；extend for + 距离「延伸……」。"
+   "explanation": "**重点单词**：informed：告知；extended：长达、延伸。\n**语法**：that 引导宾语从句作 informed 的宾语；从句中 extended 与 was 两个谓语并列；\"数词+名词+形容词\"（two feet wide / four feet deep）是英语表示长宽深的固定结构。\n**课文背景**：yard（码）和 foot（英尺）是英美制长度单位，50码约合46米。\n**整句意思**：我们告诉他，这条裂缝足足有50码长、2英尺宽、4英尺深。"
   },
   {
    "en": "Even this had no effect.",
    "zh": "这也没有对他产生任何影响。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾）。\n**词组**：have no effect「不起作用，没有影响」。"
+   "words": {
+    "even": {
+     "zh": "甚至、连……也（加强语气，暗示出乎意料）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "this": {
+     "zh": "这件事（指前面告知的裂缝情况）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "had": {
+     "zh": "有（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "no": {
+     "zh": "没有、毫无（完全否定）",
+     "pos": "adj.",
+     "ipa": "/nəʊ/"
+    },
+    "effect": {
+     "zh": "效果、影响（对人所起的作用）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekt/"
+    },
+    "had no effect": {
+     "zh": "不起作用、毫无影响（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/hæd nəʊ ɪˈfekt/"
+    }
+   },
+   "explanation": "**短语**：have no effect (on sb.) = 对……毫无作用/影响。\n**语法**：Even 置于句首加强语气，强调连这么惊人的消息也没能让布鲁斯改变主意；had 为一般过去时。\n**整句意思**：可是就连这番话也丝毫没能打动他。"
   },
   {
    "en": "Bruce went into a low gear and drove at a terrifying speed, keeping the front wheels astride the crack as he followed its zigzag course.",
    "zh": "布鲁斯挂上慢档，把两只前轮分别搁在裂缝的两边，顺着弯弯曲曲的裂缝，以发疯的速度向前开去。",
    "words": {
+    "went into": {
+     "zh": "挂入（挡位）（go into 的过去式，此处指换挡）",
+     "pos": "phr.",
+     "ipa": "/went ˈɪntə/"
+    },
     "gear": {
-     "zh": "汽车排档",
+     "zh": "排挡、挡位（low gear 即低速挡）",
      "pos": "n.",
-     "ipa": "/ɡˈɪɹ/"
+     "ipa": "/ɡɪə/"
+    },
+    "drove": {
+     "zh": "驾驶、开车（drive 的过去式）",
+     "pos": "v.",
+     "ipa": "/drəʊv/"
+    },
+    "terrifying": {
+     "zh": "吓人的、骇人的（速度快得让人害怕）",
+     "pos": "adj.",
+     "ipa": "/ˈterɪfaɪɪŋ/"
+    },
+    "speed": {
+     "zh": "速度（at a ... speed 以……的速度）",
+     "pos": "n.",
+     "ipa": "/spiːd/"
+    },
+    "keeping": {
+     "zh": "保持、使……一直处于（keep 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkiːpɪŋ/"
     },
     "astride": {
-     "zh": "骑，跨",
+     "zh": "跨在……两侧（一左一右骑跨于其上）",
      "pos": "prep.",
-     "ipa": "/əstɹˈaɪd/"
+     "ipa": "/əˈstraɪd/"
     },
     "crack": {
-     "zh": "缝隙",
+     "zh": "裂缝、裂口（与前文的 fissure 同义）",
      "pos": "n.",
-     "ipa": "/ˈkɹæk/"
+     "ipa": "/kræk/"
     },
     "zigzag": {
-     "zh": "之字形",
-     "pos": "n.",
+     "zh": "弯弯曲曲的、之字形的",
+     "pos": "adj.",
      "ipa": "/ˈzɪɡzæɡ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；现在分词短语 keeping... 作伴随状语；as 引导时间状语从句。\n**语法**：keep + 宾语 + astride the crack「使……保持……状态」。\n**词组**：go into a low gear「换上低速挡」；at a...speed「以……的速度」；astride「跨着，分跨两侧」。"
+   "explanation": "**重点单词**：gear：挡位；astride：跨在两侧；zigzag：弯弯曲曲的。\n**短语**：go into a low gear = 挂上低速挡；at a terrifying speed = 以吓人的速度。\n**语法**：keeping the front wheels astride the crack 是现在分词短语作伴随状语，表示开车的同时一直保持的动作；as 引导时间状语从句，说明\"顺着裂缝弯弯曲曲的走向开的时候\"。\n**整句意思**：布鲁斯挂上低速挡，让两个前轮正好骑在裂缝两边，沿着裂缝弯来弯去的路线，以吓人的速度往前开。"
   },
   {
    "en": "Before we had time to worry about what might happen, we were back on the plain again.",
    "zh": "我们还未来得及担心后果，车已重新开上了平地。",
-   "words": {},
-   "explanation": "**句型**：before 引导时间状语从句；what might happen 为宾语从句，作 worry about 的宾语。\n**词组**：have time to do sth「有时间做某事」；worry about「担心」；be back「回到」。"
+   "words": {
+    "before": {
+     "zh": "在……之前（引导时间状语从句，表示“还没来得及……就……”）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "worry about": {
+     "zh": "担心、忧虑（为可能发生的事操心）",
+     "pos": "phr.",
+     "ipa": "/ˈwʌri əˈbaʊt/"
+    },
+    "might": {
+     "zh": "可能、也许（may 的过去式，表示推测）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "happen": {
+     "zh": "发生（指事情出现、出现某种情况）",
+     "pos": "v.",
+     "ipa": "/ˈhæpən/"
+    },
+    "back": {
+     "zh": "回到原处、重新（指又回到之前的位置）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "plain": {
+     "zh": "平地、平原（平坦开阔的大片土地）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "again": {
+     "zh": "再次、又（表示重复回到原来状态）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：plain：平地、平原；might：可能（表推测）；happen：发生。\n**短语**：had time to do sth = 有时间做某事，had time to worry 即「来得及担心」；worry about = 担心；be back = 回到原处。\n**语法**：before 引导时间状语从句，构成「还没来得及……就……」的结构；主句 we were back on the plain 用一般过去时；what might happen 是介词 about 后的宾语从句，might 表示对未来的推测。\n**整句意思**：还没等我们来得及去想会发生什么糟糕的事，车子已经重新开回了平地上。"
   },
   {
    "en": "Bruce consulted the map once more and told us that the village was now only fifteen miles away.",
    "zh": "布鲁斯又看了一眼地图，告诉我们那座村庄离我们只有15英里了。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；that 引导宾语从句，作 told 的直接宾语。\n**词组**：consult the map「查看地图」；once more「再一次」。"
+   "words": {
+    "consulted": {
+     "zh": "查阅、查看（consult 的过去式，指翻看地图核实路线）",
+     "pos": "v.",
+     "ipa": "/kənˈsʌltɪd/"
+    },
+    "once more": {
+     "zh": "再一次、又一次（强调重复做某事）",
+     "pos": "phr.",
+     "ipa": "/wʌns mɔː/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb that... 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "village": {
+     "zh": "村庄、村子（乡下的居民点）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "only": {
+     "zh": "仅仅、只剩（强调数量或距离之小）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，英制长度单位，约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "away": {
+     "zh": "相距、离（表示空间距离的远近）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：consulted：查阅、查看；village：村庄；away：相距……远。\n**短语**：once more = 再一次；fifteen miles away = 相距十五英里，「距离 + away」是表示远近的常用结构。\n**语法**：told us that... 中 that 引导宾语从句，作 told 的直接宾语；从句 the village was now only fifteen miles away 用一般过去时描述当时的位置，only 强调距离已经很近。\n**整句意思**：布鲁斯又看了一遍地图，然后告诉我们，村子离我们只剩十五英里了。"
   },
   {
    "en": "Our next obstacle was a shallow pool of water about half a mile across.",
    "zh": "下一个障碍是一片约半英里宽的浅水塘。",
    "words": {
     "obstacle": {
-     "zh": "障碍",
+     "zh": "障碍、障碍物（阻挡前进的东西）",
      "pos": "n.",
-     "ipa": "/ˈɑbstəkəl/"
+     "ipa": "/ˈɒbstəkl/"
     },
     "shallow": {
-     "zh": "浅的",
+     "zh": "浅的（指水不深）",
      "pos": "adj.",
-     "ipa": "/ˈʃæloʊ/"
+     "ipa": "/ˈʃæləʊ/"
+    },
+    "pool": {
+     "zh": "水塘、水池（一小片积聚的水）",
+     "pos": "n.",
+     "ipa": "/puːl/"
+    },
+    "water": {
+     "zh": "水（此处指塘里的积水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
+    },
+    "about": {
+     "zh": "大约、差不多（表示估计的数值）",
+     "pos": "adv.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "half": {
+     "zh": "一半、半个（1/2 的量）",
+     "pos": "num.",
+     "ipa": "/hɑːf/"
+    },
+    "mile": {
+     "zh": "英里（英制长度单位，约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪl/"
+    },
+    "across": {
+     "zh": "宽、从一端到另一端（此处表示水面宽度）",
+     "pos": "adv.",
+     "ipa": "/əˈkrɒs/"
     }
    },
-   "explanation": "**句型**：简单句（主系表结构）；about half a mile across 作后置定语，修饰 pool of water。\n**词组**：a pool of water「水塘」；across「宽」，与尺寸连用表宽度。"
+   "explanation": "**重点单词**：obstacle：障碍；shallow：浅的；across：宽、横贯。\n**短语**：a pool of water = 一片水塘；about half a mile across = 宽约半英里，「距离 + across」表示宽度。\n**语法**：本句是主系表结构 Our next obstacle was...；about half a mile across 为后置修饰语，说明水塘的宽度；next 暗示旅途中困难一个接一个。\n**整句意思**：接下来要对付的障碍，是一个大约半英里宽的浅水塘。"
   },
   {
    "en": "Bruce charged at it, but in the middle, the car came to a grinding halt.",
    "zh": "布鲁斯向水塘冲去，但车开到水塘当中，嘎吱一声停住了。",
    "words": {
-    "grinding": {
-     "zh": "磨擦",
+    "charged": {
+     "zh": "猛冲、直冲（charge 的过去式，charge at 指朝目标猛冲过去）",
      "pos": "v.",
-     "ipa": "/ɡɹˈaɪnd/"
+     "ipa": "/tʃɑːdʒd/"
     },
-    "halt": {
-     "zh": "停",
-     "pos": "n.",
-     "ipa": "/ˈhɔlt/"
+    "it": {
+     "zh": "它（指上文中那片浅水塘）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "but": {
+     "zh": "但是、然而（连接前后转折的两个分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "in the middle": {
+     "zh": "在正中间、正当（此处指水塘中央位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɪdl/"
+    },
+    "came to a halt": {
+     "zh": "停住、停下（come to a halt 的过去式，指行进中猛地停下）",
+     "pos": "phr.",
+     "ipa": "/keɪm tə ə hɔːlt/"
+    },
+    "grinding": {
+     "zh": "嘎吱作响的、刺耳摩擦的（grind 的-ing 形式作定语，形容摩擦声）",
+     "pos": "adj.",
+     "ipa": "/ˈɡraɪndɪŋ/"
     }
    },
-   "explanation": "**句型**：but 连接两个转折分句。\n**词组**：charge at「冲向」；come to a halt「停下来」；grinding「嘎吱作响的」。"
+   "explanation": "**重点单词**：charged：猛冲；grinding：嘎吱作响的；halt：停住。\n**短语**：charge at = 冲向、猛扑向；in the middle = 在正当中；come to a halt = 停下来、停住，a grinding halt 形容车卡住时嘎吱刺耳的声响。\n**语法**：but 连接两个转折分句；came to a halt 中 come to + 名词表示「进入某种状态」，比 stopped 更生动，突出车是戛然停住的。\n**整句意思**：布鲁斯驾车直冲进水塘，可刚到塘中央，车子就嘎吱一声猛地停住了。"
   },
   {
    "en": "A yellow light on the dashboard flashed angrily and Bruce cheerfully announced that there was no oil in the engine!",
    "zh": "仪表盘一盏黄灯闪着刺眼的光芒，布鲁斯兴致勃勃地宣布发动机里没油了！",
    "words": {
     "dashboard": {
-     "zh": "汽车上的仪表盘",
+     "zh": "仪表盘、仪表板（车内显示车速、油量等信息的板面）",
      "pos": "n.",
-     "ipa": "/ˈdæʃbˌɔɹd/"
+     "ipa": "/ˈdæʃbɔːd/"
+    },
+    "flashed": {
+     "zh": "闪烁、闪现（flash 的过去式，指灯一亮一灭地闪动）",
+     "pos": "v.",
+     "ipa": "/flæʃt/"
+    },
+    "angrily": {
+     "zh": "愤怒地、恼人地（此处把灯拟人化，形容灯光急促刺眼）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋɡrɪli/"
+    },
+    "cheerfully": {
+     "zh": "高兴地、兴致勃勃地（指轻松愉快的样子，此处含幽默反讽）",
+     "pos": "adv.",
+     "ipa": "/ˈtʃɪəfəli/"
+    },
+    "announced": {
+     "zh": "宣布、宣告（正式地说出某个消息）",
+     "pos": "v.",
+     "ipa": "/əˈnaʊnst/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "oil": {
+     "zh": "油、机油（发动机运转必需的润滑油/燃油）",
+     "pos": "n.",
+     "ipa": "/ɔɪl/"
+    },
+    "engine": {
+     "zh": "发动机、引擎（给汽车提供动力的装置）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪn/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；that 引导宾语从句，作 announced 的宾语，从句为 there be 句型。\n**词组**：on the dashboard 作 light 的后置定语；dashboard「仪表盘」；副词 angrily 与 cheerfully 修饰动词，属拟人手法。"
+   "explanation": "**重点单词**：flashed：闪烁；announced：宣布；engine：发动机。\n**短语**：on the dashboard = 在仪表盘上；there was no oil = 没油了，there be 句型的否定形式。\n**语法**：announced 后接 that 引导的宾语从句；flashed angrily 把警示灯拟人化，angrily（怒气冲冲）与 cheerfully（兴高采烈）形成反差幽默——车出了故障，布鲁斯却乐呵呵地报忧。\n**整句意思**：仪表盘上一盏黄灯闪个不停，像在发火，布鲁斯却乐呵呵地宣布：发动机里没油了！"
   }
  ]
 }

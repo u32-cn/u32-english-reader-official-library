@@ -5,145 +5,295 @@
    "en": "The plane was late and detectives were waiting at the airport all morning.",
    "zh": "飞机误点了，侦探们在机场等了整整一上午。",
    "words": {
-    "detectives": {
-     "zh": "侦探",
+    "plane": {
+     "zh": "飞机（airplane 的口语缩略说法）",
      "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+     "ipa": "/pleɪn/"
+    },
+    "late": {
+     "zh": "迟的、晚点的（比预定时间晚，此指飞机误点）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "detectives": {
+     "zh": "侦探（detective 的复数，负责侦查案件的人员）",
+     "pos": "n.",
+     "ipa": "/dɪˈtektɪvz/"
+    },
+    "waiting": {
+     "zh": "等待、等候（wait 的现在分词，wait for 后接等待的对象）",
+     "pos": "v.",
+     "ipa": "/ˈweɪtɪŋ/"
     },
     "airport": {
-     "zh": "机场",
+     "zh": "机场（air 飞机 + port 港口，即航空港）",
      "pos": "n.",
-     "ipa": "/ˈɛɹpˌɔɹt/"
+     "ipa": "/ˈeəpɔːt/"
+    },
+    "and": {
+     "zh": "和、然后（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "all morning": {
+     "zh": "整个上午（all + 时间词，强调持续了整整一段时间）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ˈmɔːnɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：过去进行时 were waiting，表示过去一段时间内持续进行的动作；all morning 作时间状语。"
+   "explanation": "**重点单词**：late：晚点的、误点的；detectives：侦探；waiting：等候；airport：机场。\n**短语**：at the airport = 在机场；all morning = 整整一上午，all + 时间词表示“整个……”。\n**语法**：and 连接两个并列分句；was late 为一般过去时叙述故事；were waiting 是过去进行时，与 all morning 连用，强调等待的动作持续了整个上午。\n**整句意思**：飞机晚点了，侦探们只好在机场一直守候着，等了整整一个上午。"
   },
   {
    "en": "They were expecting a valuable parcel of diamonds from South Africa.",
    "zh": "他们正期待从南非来的一个装着钻石的贵重包裹。",
    "words": {
     "expecting": {
-     "zh": "期待，等待",
+     "zh": "期待、预料（expect 的现在分词，指料想某事会发生并等着它到来）",
      "pos": "v.",
-     "ipa": "/ɪkspˈɛkt/"
+     "ipa": "/ɪkˈspektɪŋ/"
     },
     "valuable": {
-     "zh": "贵重的",
+     "zh": "贵重的、值钱的（价值很高，此指包裹里的钻石很值钱）",
      "pos": "adj.",
-     "ipa": "/ˈvæljəbəl/"
+     "ipa": "/ˈvæljuəbl/"
     },
     "parcel": {
-     "zh": "包裹",
+     "zh": "包裹（打包运送的一包东西）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹsəl/"
+     "ipa": "/ˈpɑːsl/"
     },
     "diamonds": {
-     "zh": "钻石",
+     "zh": "钻石（diamond 的复数，指多颗钻石）",
      "pos": "n.",
-     "ipa": "/ˈdaɪmənd/"
+     "ipa": "/ˈdaɪəməndz/"
+    },
+    "from": {
+     "zh": "从、来自（表示来源地）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "South Africa": {
+     "zh": "南非（非洲国家，以出产钻石闻名，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˌsaʊθ ˈæfrɪkə/"
     }
    },
-   "explanation": "**语法**：过去进行时 were expecting，表示当时一直在期待。\n**词组**：a parcel of...「一包……；一个装着……的包裹」；from South Africa「来自南非」，作 parcel 的后置定语。"
+   "explanation": "**重点单词**：expecting：期待；valuable：贵重的；parcel：包裹；diamonds：钻石。\n**短语**：a valuable parcel of diamonds = 一个装着钻石的贵重包裹，of 表示“装着……内容的包裹”；from South Africa = 来自南非。\n**语法**：were expecting 是过去进行时，表示故事发生时他们正处于期待之中；a parcel of diamonds 结构为“包裹 + of + 内容物”。\n**课文背景**：南非盛产钻石，这批钻石由飞机运送，正因为包裹贵重，才引来小偷，侦探们才会守候在机场。\n**整句意思**：他们当时正在等一件从南非寄来的贵重包裹，里面装的是钻石。"
   },
   {
    "en": "A few hours earlier, someone had told the police that thieves would try to steal the diamonds.",
    "zh": "数小时以前，有人向警方报告，说有人企图偷走这些钻石。",
    "words": {
-    "steal": {
-     "zh": "偷",
-     "pos": "v.",
-     "ipa": "/ˈstil/"
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数，数量不多但有一些）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
     },
-    "diamonds": {
-     "zh": "钻石",
+    "earlier": {
+     "zh": "更早、在此之前（early 的比较级，指比某个过去时刻更早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːliə/"
+    },
+    "someone": {
+     "zh": "某人、有人（指不确定的某个人）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb. sth. 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "police": {
+     "zh": "警方、警察（集合名词，本身含复数意义，不加 a）",
      "pos": "n.",
-     "ipa": "/ˈdaɪmənd/"
+     "ipa": "/pəˈliːs/"
+    },
+    "thieves": {
+     "zh": "小偷（thief 的复数，f 变 v 加 es）",
+     "pos": "n.",
+     "ipa": "/θiːvz/"
+    },
+    "try to": {
+     "zh": "试图、企图（后接动词原形，表示打算或努力去做某事）",
+     "pos": "phr.",
+     "ipa": "/traɪ tuː/"
+    },
+    "steal": {
+     "zh": "偷、窃取（steal sth. from... 从……偷走某物）",
+     "pos": "v.",
+     "ipa": "/stiːl/"
     }
    },
-   "explanation": "**语法**：过去完成时 had told，表示在过去某时之前已发生的动作；that 引导宾语从句；would try 为过去将来时。\n**词组**：a few hours earlier「几小时前」；try to do sth.「企图做某事」。"
+   "explanation": "**重点单词**：earlier：在更早之前；told：告诉；thieves：小偷；steal：偷。\n**短语**：a few hours earlier = 数小时之前；try to steal = 企图偷；tell sb. sth. = 告诉某人某事。\n**语法**：had told 是过去完成时，表示“过去的过去”——比飞机到达那一刻更早发生的动作；that 引导宾语从句，说明 told 的内容；would try 是过去将来时，站在过去时点说之后将发生的事；thief 的复数是 thieves，属特殊变化。\n**整句意思**：就在几个小时之前，已经有人向警方通风报信，说有小偷打算来偷这些钻石。"
   },
   {
    "en": "When the plane arrived, some of the detectives were waiting inside the main building while others were waiting on the airfield.",
    "zh": "当飞机到达时，一些侦探等候在主楼内，另一些侦探则守候在停机坪上。",
    "words": {
-    "detectives": {
-     "zh": "侦探",
-     "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+    "arrived": {
+     "zh": "到达（arrive 的过去式，arrive at/in 后接地点）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "some of": {
+     "zh": "……中的一些（指整体中的一部分，后接带定冠词的复数名词）",
+     "pos": "phr.",
+     "ipa": "/sʌm əv/"
+    },
+    "inside": {
+     "zh": "在……里面（表示位置处于内部）",
+     "pos": "prep.",
+     "ipa": "/ɪnˈsaɪd/"
     },
     "main": {
-     "zh": "主要的",
+     "zh": "主要的、最重要的（the main building 即机场主楼）",
      "pos": "adj.",
-     "ipa": "/ˈmeɪn/"
+     "ipa": "/meɪn/"
+    },
+    "building": {
+     "zh": "建筑物、大楼",
+     "pos": "n.",
+     "ipa": "/ˈbɪldɪŋ/"
+    },
+    "while": {
+     "zh": "而、然而（此处用于前后对比，不是“当……时候”）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "others": {
+     "zh": "另一些（人/物），泛指其余的部分",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
     },
     "airfield": {
-     "zh": "飞机起落的场地",
+     "zh": "停机坪、飞机场（air + field，飞机起降停放的场地）",
      "pos": "n.",
-     "ipa": "/ˈɛɹfˌild/"
+     "ipa": "/ˈeəfiːld/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；while「而」，连接两个过去进行时的对照。\n**词组**：some... others...「一些……另一些……」；inside the main building「在主楼内」；on the airfield「在停机坪上」。"
+   "explanation": "**重点单词**：arrived：到达；while：而（表对比）；others：另一些人；airfield：停机坪。\n**短语**：some of... while others... = 一些人……而另一些人……，常用的对比句式；the main building = 主楼。\n**语法**：When 引导时间状语从句；主句用过去进行时 were waiting，表示飞机到达那一刻侦探们正在等候；本句中 while 表前后对照，意为“而”“然而”，两个 were waiting 形成地点上的对比（inside... on the airfield）。\n**整句意思**：飞机一到，一部分侦探守在主楼里面，另一部分则候在停机坪上。"
   },
   {
    "en": "Two men took the parcel off the plane and carried it into the Customs House.",
    "zh": "有两个人把包裹拿下飞机，进了海关。",
    "words": {
-    "parcel": {
-     "zh": "包裹",
+    "men": {
+     "zh": "男人（man 的复数形式，指两名男子）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹsəl/"
+     "ipa": "/men/"
+    },
+    "took": {
+     "zh": "拿、取（take 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "parcel": {
+     "zh": "包裹（此指那件装钻石的包裹）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːsl/"
+    },
+    "off": {
+     "zh": "从……下来、离开（took... off the plane 即“从飞机上取下来”）",
+     "pos": "prep.",
+     "ipa": "/ɒf/"
+    },
+    "carried": {
+     "zh": "搬运、提着（carry 的过去式，指用手搬送物品）",
+     "pos": "v.",
+     "ipa": "/ˈkærid/"
+    },
+    "into": {
+     "zh": "到……里面（表示进入某处，与 carried 连用）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "Customs House": {
+     "zh": "海关（检查进出境货物、征收关税的机构，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmz haʊs/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 took 和 carried。\n**词组**：take sth. off...「把某物从……拿下」；carry sth. into...「把某物搬进……」。"
+   "explanation": "**重点单词**：took：拿取；carried：搬运；into：进入；Customs House：海关。\n**短语**：take sth. off + 地点 = 把某物从某处拿下/取下；carry sth. into... = 把某物搬进……。\n**语法**：and 连接 took 和 carried 两个并列谓语，均为一般过去时，顺叙故事的发生经过；it 指代前文的 the parcel，避免重复。\n**课文背景**：海关（Customs House）负责查验进出境的货物，进境包裹必须先送海关，侦探们正是守候在这里。\n**整句意思**：两个男子把包裹从飞机上搬了下来，提着进了海关。"
   },
   {
    "en": "While two detectives were keeping guard at the door, two others opened the parcel.",
    "zh": "这时两个侦探把住门口，另外两个侦探打开了包裹。",
    "words": {
-    "detectives": {
-     "zh": "侦探",
-     "pos": "n.",
-     "ipa": "/dɪtˈɛktɪv/"
+    "while": {
+     "zh": "当……的时候（引导时间状语从句，动作与主句同时发生）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
     },
-    "guard": {
-     "zh": "警戒，守卫",
+    "keeping guard": {
+     "zh": "守望、警戒（keep guard 的现在分词，指站岗防备危险）",
+     "pos": "phr.",
+     "ipa": "/ˌkiːpɪŋ ˈɡɑːd/"
+    },
+    "door": {
+     "zh": "门、门口",
      "pos": "n.",
-     "ipa": "/ɡˈɑɹd/"
+     "ipa": "/dɔː/"
+    },
+    "two others": {
+     "zh": "另外两个（others 前加数词，指另外两名侦探）",
+     "pos": "pron.",
+     "ipa": "/tuː ˈʌðəz/"
+    },
+    "opened": {
+     "zh": "打开（open 的过去式，此指拆开包裹）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
     },
     "parcel": {
      "zh": "包裹",
      "pos": "n.",
-     "ipa": "/ˈpɑɹsəl/"
+     "ipa": "/ˈpɑːsl/"
     }
    },
-   "explanation": "**句型**：while 引导时间状语从句；过去进行时 were keeping guard 作背景，一般过去时 opened 表在此期间发生的动作。\n**词组**：keep guard at the door「把守门口」。"
+   "explanation": "**重点单词**：while：当……时候；keeping guard：警戒、把守；opened：打开。\n**短语**：keep guard at... = 在……处把守、警戒；two others = 另外两个（指其余两名侦探）。\n**语法**：While 引导时间状语从句，从句用过去进行时 were keeping guard，主句用一般过去时 opened，表示“在侦探们把守的同时”包裹被打开了；数词 two + others 可表示“另外几个”，与上一句的 some of... others 呼应。\n**整句意思**：就在两名侦探把守门口的同时，另外两名侦探把包裹拆开了。"
   },
   {
    "en": "To their surprise, the precious parcel was full of stones and sand!",
    "zh": "令他们吃惊的是，那珍贵的包裹里面装的全是石头和沙子！",
    "words": {
+    "to their surprise": {
+     "zh": "令他们吃惊的是（to + 物主代词 + 情感名词的固定结构，作句首状语）",
+     "pos": "phr.",
+     "ipa": "/tə ðeə səˈpraɪz/"
+    },
+    "surprise": {
+     "zh": "惊奇、意外（令人吃惊的事情）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
     "precious": {
-     "zh": "珍贵的",
+     "zh": "珍贵的、贵重的（价值很高，此处指装钻石的包裹）",
      "pos": "adj.",
-     "ipa": "/ˈpɹɛʃəs/"
+     "ipa": "/ˈpreʃəs/"
     },
     "parcel": {
-     "zh": "包裹",
+     "zh": "包裹、邮包（包装好待寄送或寄来的物件）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹsəl/"
+     "ipa": "/ˈpɑːsl/"
+    },
+    "full of": {
+     "zh": "装满、充满（be full of 表示里面满是某物）",
+     "pos": "phr.",
+     "ipa": "/fʊl əv/"
     },
     "stones": {
-     "zh": "石子",
+     "zh": "石头（stone 的复数，此处指冒充钻石的普通石块）",
      "pos": "n.",
-     "ipa": "/ˈstoʊn/"
+     "ipa": "/stəʊnz/"
     },
     "sand": {
-     "zh": "沙子",
+     "zh": "沙、沙子（不可数名词，无复数形式）",
      "pos": "n.",
-     "ipa": "/ˈsænd/"
+     "ipa": "/sænd/"
     }
    },
-   "explanation": "**词组**：to one's surprise「令某人吃惊的是」，作状语；be full of「装满、充满」。\n**语法**：was full of 表状态，主语 parcel 为单数。"
+   "explanation": "**重点单词**：surprise：惊奇、意外；precious：珍贵的；parcel：包裹；sand：沙子。\n**短语**：to their surprise = 令他们吃惊的是；be full of = 装满、充满。\n**语法**：句首 To their surprise 是“to + 物主代词 + 情感名词”结构，作状语，常放句首引出意外结果；主句为一般过去时的主系表结构，was 是系动词，full 是形容词作表语，介词 of 引出装满的东西 stones and sand；句末感叹号加强了惊讶的语气。\n**课文背景**：出自《新概念英语》第二册第7课《Too late（为时太晚）》：侦探们在机场守候一包来自南非的贵重钻石，打开包裹却发现里面全是石头和沙子——钻石早被小偷调包，警方来晚了一步。\n**整句意思**：让他们大吃一惊的是，那个贵重的包裹里装的竟然全是石头和沙子！"
   }
  ]
 }

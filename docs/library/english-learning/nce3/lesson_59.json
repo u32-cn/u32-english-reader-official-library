@@ -5,273 +5,1269 @@
    "en": "People tend to amass possessions, sometimes without being aware of doing so.",
    "zh": "人们喜欢收藏东西，有时并没有意识到自己在这样做。",
    "words": {
-    "amass": {
-     "zh": "积聚",
+    "people": {
+     "zh": "人们、人（person 的复数，泛指人们）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "tend": {
+     "zh": "倾向于、往往会（表示习惯性、普遍性的倾向）",
      "pos": "v.",
-     "ipa": "/əmˈæs/"
+     "ipa": "/tend/"
+    },
+    "amass": {
+     "zh": "积聚、大量收集（逐渐聚集起大量东西）",
+     "pos": "v.",
+     "ipa": "/əˈmæs/"
+    },
+    "possessions": {
+     "zh": "财物、所有物（possession 的复数，指拥有的东西）",
+     "pos": "n.",
+     "ipa": "/pəˈzeʃnz/"
+    },
+    "sometimes": {
+     "zh": "有时、偶尔（不是一直发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "without": {
+     "zh": "没有、无（后面接动名词，表示没有做某事）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "aware": {
+     "zh": "意识到的、觉察到的（常用于 be aware of 结构）",
+     "pos": "adj.",
+     "ipa": "/əˈweə(r)/"
     }
    },
-   "explanation": "**句型**：tend to do sth「往往……」；without + 动名词短语 being aware of 作状语（being 是系动词 be 的动名词形式，表状态，非被动）。\n**词组**：amass possessions「积攒财物」；be aware of「意识到」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **strong-minded** (adj.) 意志坚强的\n- **like-minded** (adj.) 志趣相投的"
+   "explanation": "**重点单词**：tend：往往会；amass：积聚；possessions：财物；aware：意识到的。\n**短语**：tend to do = 往往会做某事；without being aware of = 没有意识到；do so = 这样做（代替前文动作）。\n**语法**：without 是介词，后面接动名词 being aware of；being aware 用被动式 -ing 形式，因为人们是“被意识到”的对象；doing so 指代前文的 amass possessions，避免重复。\n**整句意思**：人们总是喜欢不停地攒东西，有时连自己都没察觉到自己在这么做。"
   },
   {
    "en": "Indeed they can have a delightful surprise when they find something useful which they did not know they owned.",
    "zh": "确实，一旦无意之中从自己的收藏品中找到某件有用的东西时，可以给人一种惊喜的感觉。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；which 引导定语从句修饰 something，从句中 they did not know 为插入语。\n**词组**：a delightful surprise「一个惊喜」；something useful「有用的东西」，形容词后置。"
+   "words": {
+    "indeed": {
+     "zh": "确实、的确（用来加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
+    },
+    "delightful": {
+     "zh": "令人愉快的、可喜的（让人感到高兴的）",
+     "pos": "adj.",
+     "ipa": "/dɪˈlaɪtfl/"
+    },
+    "surprise": {
+     "zh": "惊喜、意外之事（没想到的好事）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
+    "when": {
+     "zh": "当……时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "useful": {
+     "zh": "有用的、有用的东西",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfl/"
+    },
+    "owned": {
+     "zh": "拥有、持有（own 的过去式，指已经拥有某物）",
+     "pos": "v.",
+     "ipa": "/əʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：indeed：确实；delightful：令人愉快的；surprise：惊喜；owned：拥有。\n**短语**：a delightful surprise = 一个令人惊喜的意外；something useful = 某样有用的东西。\n**语法**：when 引导时间状语从句；which they did not know they owned 是定语从句，修饰 something useful，关系代词 which 在从句中作 owned 的宾语；did not know 用过去时表示“此前并不知道”。\n**整句意思**：确实，当他们翻出一件自己早已拥有却忘了的东西时，会感到一阵意外的欣喜。"
   },
   {
    "en": "Those who never have to move house become indiscriminate collectors of what can only be described as clutter.",
    "zh": "那些从来不必搬家的人们成了一种无所不包容的收藏家。",
    "words": {
+    "those": {
+     "zh": "那些人（those 后接定语从句，指那一类人）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "move house": {
+     "zh": "搬家（固定说法，指搬到另一处住所，不说 move home）",
+     "pos": "phr.",
+     "ipa": "/muːv haʊs/"
+    },
     "indiscriminate": {
-     "zh": "不加选择的",
+     "zh": "不加区分的、不分青红皂白的（不加挑选地什么都收）",
      "pos": "adj.",
-     "ipa": "/ˌɪndɪskɹˈɪmənət/"
+     "ipa": "/ˌɪndɪˈskrɪmɪnət/"
+    },
+    "collectors": {
+     "zh": "收藏者、收藏家（collector 的复数）",
+     "pos": "n.",
+     "ipa": "/kəˈlektəz/"
+    },
+    "described": {
+     "zh": "描述、称为（describe 的过去分词，此处用于被动结构）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
     },
     "clutter": {
-     "zh": "一堆杂物",
+     "zh": "杂物、杂乱的东西（无用的东西堆在一起）",
      "pos": "n.",
-     "ipa": "/ˈklʌtɚ/"
+     "ipa": "/ˈklʌtə(r)/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 Those；what 引导宾语从句作介词 of 的宾语。\n**词组**：move house「搬家」；be described as「被形容为……」；clutter「杂乱的东西」。"
+   "explanation": "**重点单词**：indiscriminate：不加区分的；collectors：收藏者；clutter：一堆无用杂物。\n**短语**：move house = 搬家；be described as = 被称为、被说成。\n**语法**：who never have to move house 是定语从句，修饰 those；what can only be described as clutter 是 what 引导的名词性从句，作介词 of 的宾语，what 相当于 the things that；can only be described as 是“情态动词+被动语态”结构。\n**整句意思**：那些从来不用搬家的人，慢慢变成了什么都往家里收的收藏家，他们收的东西只能叫作一堆破烂。\n**课文背景**：本文出自《新概念英语》第四册谈“收藏”的课文，作者指出收藏行为中也有不理性的一面，爱囤积杂物正是其中之一。"
   },
   {
    "en": "They leave unwanted objects in drawers, cupboards and attics for years, in the belief that they may one day need just those very things.",
    "zh": "他们在抽屉里，碗柜中、阁楼上堆放着一些不用的东西，一放就是好几年，相信总有一天需要的正好是那些东西。",
-   "words": {},
-   "explanation": "**句型**：that 引导同位语从句，说明 belief 的内容。\n**词组**：in the belief that「相信……」；one day「总有一天」；those very things「正是那些东西」，very 表强调。"
+   "words": {
+    "leave": {
+     "zh": "留下、搁置（把某物放在某处不再动它）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "unwanted": {
+     "zh": "不需要的、用不着的（不再想要的东西）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈwɒntɪd/"
+    },
+    "objects": {
+     "zh": "物品、东西（object 的复数，泛指物件）",
+     "pos": "n.",
+     "ipa": "/ˈɒbdʒɪkts/"
+    },
+    "drawers": {
+     "zh": "抽屉（drawer 的复数）",
+     "pos": "n.",
+     "ipa": "/drɔːz/"
+    },
+    "cupboards": {
+     "zh": "碗柜、橱柜（cupboard 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈkʌbədz/"
+    },
+    "attics": {
+     "zh": "阁楼、顶楼（attic 的复数，屋顶下的储物空间）",
+     "pos": "n.",
+     "ipa": "/ˈætɪks/"
+    },
+    "belief": {
+     "zh": "信念、看法（心中认为的想法）",
+     "pos": "n.",
+     "ipa": "/bɪˈliːf/"
+    },
+    "may": {
+     "zh": "可能、也许（表示可能性）",
+     "pos": "aux.",
+     "ipa": "/meɪ/"
+    }
+   },
+   "explanation": "**重点单词**：unwanted：用不着的；attics：阁楼；belief：信念；leave：搁置、留下。\n**短语**：in the belief that = 抱着……的想法、相信；one day = 将来某一天；just those very things = 恰恰就是那些东西（very 起强调作用）。\n**语法**：that they may one day need just those very things 是同位语从句，解释 belief 的具体内容；may 表示将来的可能性；very 在此是形容词，意为“正是那个”，加强语气。\n**整句意思**：他们把用不着的东西往抽屉、柜子、阁楼里一塞就是好几年，总想着将来某天说不定偏偏就派上这些用场。"
   },
   {
    "en": "As they grow old, people also accumulate belongings for two other reasons, lack of physical and mental energy, both of which are essential in turning out and throwing away, and sentiment.",
    "zh": "人们年老之后也喜欢收藏东西，不过是出于两个不同的原因。",
-   "words": {},
-   "explanation": "**句型**：as 引导时间状语从句；两个原因由 and 并列，作 reasons 的同位语；both of which 引导非限制性定语从句。\n**词组**：grow old「变老」；lack of「缺乏」；turn out「清理出来」。"
+   "words": {
+    "grow old": {
+     "zh": "变老、上了年纪（grow + 形容词表示渐渐变成某种状态）",
+     "pos": "phr.",
+     "ipa": "/ɡrəʊ əʊld/"
+    },
+    "accumulate": {
+     "zh": "积累、积攒（逐渐堆积增多）",
+     "pos": "v.",
+     "ipa": "/əˈkjuːmjəleɪt/"
+    },
+    "belongings": {
+     "zh": "财物、随身物品（复数名词，指个人拥有的东西）",
+     "pos": "n.",
+     "ipa": "/bɪˈlɒŋɪŋz/"
+    },
+    "reasons": {
+     "zh": "原因、理由（reason 的复数，下文具体列出两个原因）",
+     "pos": "n.",
+     "ipa": "/ˈriːznz/"
+    },
+    "lack": {
+     "zh": "缺乏、不足（缺少某种东西的状态）",
+     "pos": "n.",
+     "ipa": "/læk/"
+    },
+    "physical": {
+     "zh": "身体的、体力的（与身体有关）",
+     "pos": "adj.",
+     "ipa": "/ˈfɪzɪkl/"
+    },
+    "mental": {
+     "zh": "精神的、脑力的（与头脑心智有关）",
+     "pos": "adj.",
+     "ipa": "/ˈmentl/"
+    },
+    "sentiment": {
+     "zh": "感情、恋旧之情（因情感而产生的留恋）",
+     "pos": "n.",
+     "ipa": "/ˈsentɪmənt/"
+    }
+   },
+   "explanation": "**重点单词**：accumulate：积攒；belongings：财物；lack：缺乏；sentiment：恋旧之情。\n**短语**：grow old = 变老；physical and mental energy = 体力和精力；for two other reasons = 出于另外两个原因。\n**语法**：as they grow old 是 as 引导的时间状语从句，as 意为“随着”；句中 for two other reasons 后接两个并列成分 lack of...energy 和 sentiment，分别具体展开为下文两句。\n**整句意思**：人上了年纪还会继续攒东西，不过这回是出于另外两个原因：一个是体力精力都不济了，另一个是感情上的舍不得。"
   },
   {
    "en": "Lack of physical and mental energy, both of which are essential in turning out and throwing away, and sentiment.",
    "zh": "一是体力，精力均告不佳，这二者是清除无用的东西必不可少的因素；另一原因是感情因素。",
-   "words": {},
-   "explanation": "**句型**：两个原因并列（补充上一句）；both of which 引导非限制性定语从句，指 physical and mental energy。\n**词组**：lack of「缺乏……」；be essential in doing sth「在做……方面必不可少」。"
+   "words": {
+    "lack": {
+     "zh": "缺乏、不足（指体力精力不够）",
+     "pos": "n.",
+     "ipa": "/læk/"
+    },
+    "physical": {
+     "zh": "体力的、身体的（与身体相关的）",
+     "pos": "adj.",
+     "ipa": "/ˈfɪzɪkl/"
+    },
+    "mental": {
+     "zh": "精神的、脑力的（与心智相关的）",
+     "pos": "adj.",
+     "ipa": "/ˈmentl/"
+    },
+    "energy": {
+     "zh": "精力、气力（做事所需的体力或心力）",
+     "pos": "n.",
+     "ipa": "/ˈenədʒi/"
+    },
+    "essential": {
+     "zh": "必不可少的、非常重要的（没有它就不行）",
+     "pos": "adj.",
+     "ipa": "/ɪˈsenʃl/"
+    },
+    "turning out": {
+     "zh": "清理、腾出（turn out，指把地方腾空清理）",
+     "pos": "phr.",
+     "ipa": "/ˈtɜːnɪŋ aʊt/"
+    },
+    "throwing away": {
+     "zh": "扔掉、丢弃（throw away，指把不要的东西处理掉）",
+     "pos": "phr.",
+     "ipa": "/ˈθrəʊɪŋ əˈweɪ/"
+    },
+    "sentiment": {
+     "zh": "感情、恋旧之情（舍不得丢弃东西的情感因素）",
+     "pos": "n.",
+     "ipa": "/ˈsentɪmənt/"
+    }
+   },
+   "explanation": "**重点单词**：lack：缺乏；essential：必不可少的；turning out：清理；throwing away：扔掉。\n**短语**：turn out = 腾出、清理；throw away = 扔掉、丢弃；be essential in doing = 对做某事必不可少。\n**语法**：本句是对上句 two other reasons 的具体展开：lack of...energy 和 sentiment 两个并列成分分别说明两个原因；both of which are essential... 是非限制性定语从句，which 指 physical and mental energy；turning out and throwing away 是动名词，作介词 in 的宾语。\n**整句意思**：一是体力和精力都跟不上了——而清理扔东西恰恰离不开这两样；二是出于恋旧的感情因素。"
   },
   {
    "en": "Things owned for a long time are full of associations with the past, perhaps with relatives who are dead, and so they gradually acquire a value beyond their true worth.",
    "zh": "东西搁得时间久了，便会充满着与过去岁月的联系，比方说与死去的亲戚有关。",
-   "words": {},
-   "explanation": "**句型**：owned for a long time 为过去分词短语作后置定语；who 引导定语从句；and so 引导结果分句。\n**词组**：be full of「充满」；association with「与……的联系」；beyond「超出」。"
+   "words": {
+    "owned": {
+     "zh": "被拥有的（own 的过去分词，作后置定语修饰 things）",
+     "pos": "v.",
+     "ipa": "/əʊnd/"
+    },
+    "associations": {
+     "zh": "联系、联想（指旧物勾起的对往事的种种回忆）",
+     "pos": "n.",
+     "ipa": "/əˌsəʊʃiˈeɪʃnz/"
+    },
+    "past": {
+     "zh": "过去、往昔（指已经逝去的岁月）",
+     "pos": "n.",
+     "ipa": "/pɑːst/"
+    },
+    "relatives": {
+     "zh": "亲戚、亲属（relative 的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈrelətɪvz/"
+    },
+    "dead": {
+     "zh": "死去的、已故的（who are dead 作定语修饰 relatives）",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "gradually": {
+     "zh": "逐渐地、渐渐地（指变化缓慢地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
+    "acquire": {
+     "zh": "获得、逐渐拥有（指慢慢具备某种性质或价值）",
+     "pos": "v.",
+     "ipa": "/əˈkwaɪə/"
+    },
+    "beyond": {
+     "zh": "超出、超过（表示程度超出某个范围）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
+    },
+    "worth": {
+     "zh": "价值（指物品实际值多少）",
+     "pos": "n.",
+     "ipa": "/wɜːθ/"
+    }
+   },
+   "explanation": "**重点单词**：associations：联想、联系；acquire：获得；beyond：超出；worth：价值。\n**短语**：be full of = 充满；associations with the past = 与过去的种种联系；a value beyond their true worth = 超出本身价值的价值。\n**语法**：owned for a long time 是过去分词短语作后置定语，修饰 things，相当于 things which have been owned；who are dead 是定语从句修饰 relatives；and so 连接前因后果；beyond their true worth 介词短语作后置定语修饰 a value，表「超出」。\n**整句意思**：一件东西放得久了，就会承载许多对往昔的回忆，也许还牵连着已故的亲人，于是它的价值慢慢超出了本身的实际价值。"
   },
   {
    "en": "Perhaps with relatives who are dead, and so they gradually acquire a value beyond their true worth.",
    "zh": "因此这些东西慢慢获得了一种超出它本身的价值。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句修饰 relatives；and so 表结果（补充上一句）。\n**词组**：acquire a value「获得价值」；beyond their true worth「超出其本身价值」。"
+   "words": {
+    "perhaps": {
+     "zh": "也许、可能（表示不确定的推测）",
+     "pos": "adv.",
+     "ipa": "/pəˈhæps/"
+    },
+    "relatives": {
+     "zh": "亲戚、亲属（relative 的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈrelətɪvz/"
+    },
+    "dead": {
+     "zh": "死去的、已故的（作表语，说明亲戚已不在人世）",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "and so": {
+     "zh": "因此、所以（连接原因与结果的固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ənd səʊ/"
+    },
+    "gradually": {
+     "zh": "逐渐地、慢慢地（指价值一点点地增加）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
+    "acquire": {
+     "zh": "获得、逐渐拥有（此处指东西慢慢获得价值）",
+     "pos": "v.",
+     "ipa": "/əˈkwaɪə/"
+    },
+    "beyond": {
+     "zh": "超出、越过（指价值超过实际水平）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
+    },
+    "worth": {
+     "zh": "价值（true worth 指物品本身真正的价值）",
+     "pos": "n.",
+     "ipa": "/wɜːθ/"
+    }
+   },
+   "explanation": "**语法**：本句是上一句的后半部分，独立成句承接上文；and so 连接因果，引出结论；主语 they 指代前文的 things，谓语 acquire 用一般现在时表示渐进的变化过程；beyond their true worth 介词短语作后置定语修饰 a value。\n**重点单词**：acquire：获得；gradually：逐渐地；beyond：超出；worth：价值。\n**整句意思**：也许还和那些已经去世的亲人有关，于是这些东西渐渐获得了一种比本身价值还要高的价值。"
   },
   {
    "en": "Some things are collected deliberately in the home in an attempt to avoid waste.",
    "zh": "居家度日，有目的地收藏某些东西是为了防止浪费。",
-   "words": {},
-   "explanation": "**句型**：被动语态 are collected；in an attempt to do sth 作目的状语。\n**词组**：in an attempt to do sth「试图……」；avoid waste「避免浪费」。"
+   "words": {
+    "collected": {
+     "zh": "收集、收藏（collect 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪd/"
+    },
+    "deliberately": {
+     "zh": "有意地、特意地（指不是偶然，而是存心去做）",
+     "pos": "adv.",
+     "ipa": "/dɪˈlɪbərətli/"
+    },
+    "home": {
+     "zh": "家、家庭（in the home 指在日常生活中）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
+    },
+    "in an attempt to": {
+     "zh": "试图、为了（表示目的的固定搭配，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/ɪn ən əˈtempt tə/"
+    },
+    "avoid": {
+     "zh": "避免、防止（avoid 后接名词或动名词）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "waste": {
+     "zh": "浪费（此处作名词，指东西白白扔掉）",
+     "pos": "n.",
+     "ipa": "/weɪst/"
+    }
+   },
+   "explanation": "**重点单词**：deliberately：特意地；collected：收藏；avoid：避免；waste：浪费。\n**短语**：in an attempt to do sth = 为了、试图做某事（表目的）；avoid waste = 避免浪费；in the home = 在家中、在日常生活里。\n**语法**：are collected 为一般现在时的被动语态，强调东西「被人收藏」；in an attempt to avoid waste 是介词短语作目的状语，相当于 in order to avoid waste。\n**整句意思**：在家里，有些东西是人们特意收藏起来的，为的就是不浪费。"
   },
   {
    "en": "Among these I would list string and brown paper, kept by thrifty people when a parcel has been opened, to save buying these two requisites.",
    "zh": "这些东西中我想举出线绳和包装纸为例。",
    "words": {
+    "among": {
+     "zh": "在……之中（表示从某类东西中举例）",
+     "pos": "prep.",
+     "ipa": "/əˈmʌŋ/"
+    },
+    "list": {
+     "zh": "列举、举出（像列清单一样逐项提出）",
+     "pos": "v.",
+     "ipa": "/lɪst/"
+    },
     "string": {
-     "zh": "细线",
+     "zh": "线绳、细绳（捆扎包裹用的绳子）",
      "pos": "n.",
-     "ipa": "/ˈstɹɪŋ/"
+     "ipa": "/strɪŋ/"
+    },
+    "brown paper": {
+     "zh": "牛皮纸、包装纸（包包裹用的黄褐色厚纸）",
+     "pos": "phr.",
+     "ipa": "/braʊn ˈpeɪpə/"
+    },
+    "kept": {
+     "zh": "收藏、保存（keep 的过去分词，指留着不扔掉）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "thrifty": {
+     "zh": "节俭的、节约的（形容花钱谨慎、不浪费的人）",
+     "pos": "adj.",
+     "ipa": "/ˈθrɪfti/"
+    },
+    "parcel": {
+     "zh": "包裹、邮包（寄送物品时包好的包裹）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːsl/"
     },
     "requisites": {
-     "zh": "必需品",
+     "zh": "必需品、必备之物（requisite 的复数形式）",
      "pos": "n.",
-     "ipa": "/ˈɹɛkwəzət/"
+     "ipa": "/ˈrekwɪzɪts/"
+    },
+    "save": {
+     "zh": "免去、省去（save buying sth 指省得再去做某事）",
+     "pos": "v.",
+     "ipa": "/seɪv/"
     }
    },
-   "explanation": "**句型**：kept by... 过去分词短语作后置定语；when 引导时间状语从句；不定式 to save... 表目的。\n**词组**：among these「在这些东西中」；save doing sth「省去做某事」。"
+   "explanation": "**重点单词**：string：线绳；thrifty：节俭的；parcel：包裹；requisites：必需品。\n**短语**：brown paper = 牛皮纸/包装纸；save buying = 免得再买（save + doing 表省去）；these two requisites = 这两样必需品。\n**语法**：kept by thrifty people... 是过去分词短语作后置定语，修饰 string and brown paper，相当于 which are kept...；when a parcel has been opened 是时间状语从句，用现在完成时的被动语态，强调包裹「已被拆开」这一结果；to save buying these two requisites 是不定式作目的状语。\n**课文背景**：作者在此列举英国家庭居家节俭收藏的例子——拆开包裹后常把绳子、牛皮纸留着反复使用。\n**整句意思**：在这些东西里，我想举出线绳和牛皮纸：节俭的人拆开包裹后会把它们收好，省得以后再买这两样必备品。"
   },
   {
    "en": "Kept by thrifty people when a parcel has been opened, to save buying these two requisites.",
    "zh": "节俭的人们打开包裹后便把这两样必备的东西收藏起来。",
    "words": {
-    "requisites": {
-     "zh": "必需品",
+    "kept": {
+     "zh": "收藏、保存（keep 的过去分词，此处指被收起来留着）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "thrifty": {
+     "zh": "节俭的、节约的（thrifty people 即节俭的人们）",
+     "pos": "adj.",
+     "ipa": "/ˈθrɪfti/"
+    },
+    "parcel": {
+     "zh": "包裹、邮包（寄来的或收到的包裹）",
      "pos": "n.",
-     "ipa": "/ˈɹɛkwəzət/"
+     "ipa": "/ˈpɑːsl/"
+    },
+    "opened": {
+     "zh": "打开（open 的过去分词，在被动结构中使用）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "requisites": {
+     "zh": "必需品、必备之物（指线绳和牛皮纸这两样东西）",
+     "pos": "n.",
+     "ipa": "/ˈrekwɪzɪts/"
+    },
+    "save": {
+     "zh": "免去、省得（save buying these two requisites 即省得再买这两样东西）",
+     "pos": "v.",
+     "ipa": "/seɪv/"
     }
    },
-   "explanation": "**句型**：过去分词短语 kept by... 作后置定语（修饰 string and brown paper）；不定式 to save... 表目的。\n**词组**：thrifty「节俭的」；save doing sth「省去做某事」；requisite「必需品」。"
+   "explanation": "**语法**：本句承接上句，kept... 是过去分词短语的延续，可理解为（they are）kept by...；when a parcel has been opened 用现在完成时的被动语态，强调包裹被拆开后的状态；to save buying these two requisites 是不定式作目的状语，save 后接动名词 buying 表示「省去做某事」。\n**重点单词**：kept：收藏；thrifty：节俭的；parcel：包裹；requisites：必备品。\n**短语**：save doing sth = 免去做某事、省得做某事。\n**整句意思**：节俭的人拆完包裹后，就把这两样必备的东西收起来留着，省得再买。"
   },
   {
    "en": "Collecting small items can easily become a mania.",
    "zh": "收集小玩艺儿很容易着迷。",
    "words": {
+    "collecting": {
+     "zh": "收集、收藏（collect 的动名词形式，在句中作主语）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪŋ/"
+    },
+    "items": {
+     "zh": "物品、物件（item 的复数，指一件件的小东西）",
+     "pos": "n.",
+     "ipa": "/ˈaɪtəmz/"
+    },
+    "easily": {
+     "zh": "容易地、轻易地（表示很容易就会发生）",
+     "pos": "adv.",
+     "ipa": "/ˈiːzəli/"
+    },
+    "become": {
+     "zh": "变成、成为（表示状态的变化）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
+    },
     "mania": {
-     "zh": "癖好",
+     "zh": "癖好、狂热、痴迷（对某事物近乎疯狂的迷恋）",
      "pos": "n.",
      "ipa": "/ˈmeɪniə/"
     }
    },
-   "explanation": "**句型**：动名词短语 Collecting small items 作主语。\n**词组**：become a mania「成为一种癖好」。"
+   "explanation": "**重点单词**：collecting：收集；items：物品；mania：狂热、痴迷。\n**短语**：small items = 小物件；become a mania = 变成一种痴迷。\n**语法**：动名词短语 Collecting small items 作主语，指「收集小东西」这件事，谓语用第三人称单数形式 can become；easily 修饰 can become，表示「很容易就会变成」。\n**整句意思**：收集小玩意儿这种事，不知不觉就会发展成一种着迷上瘾的癖好。"
   },
   {
    "en": "I know someone who always cuts sketches out from newspapers of model clothes that she would like to buy if she had the money.",
    "zh": "我认识一个人，她总喜欢从报纸上剪下流行服装的图样，等以后有钱时去买服装。",
    "words": {
+    "know": {
+     "zh": "认识、知道（此处指认识某个人）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "someone": {
+     "zh": "某人、一个人（泛指不点名的某个人）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "cuts out": {
+     "zh": "剪下、剪出（cut out 的第三人称单数，把图案从纸上剪下来）",
+     "pos": "phr.",
+     "ipa": "/kʌts aʊt/"
+    },
     "sketches": {
-     "zh": "草图，图样",
+     "zh": "略图、图样（sketch 的复数，此处指服装图样）",
      "pos": "n.",
-     "ipa": "/ˈskɛtʃ/"
+     "ipa": "/sketʃɪz/"
+    },
+    "model": {
+     "zh": "模特的、流行款式的（model clothes 指时装模特穿的那种款式服装）",
+     "pos": "n.",
+     "ipa": "/ˈmɒdl/"
+    },
+    "would like": {
+     "zh": "想要、愿意（语气委婉地表达愿望）",
+     "pos": "phr.",
+     "ipa": "/wʊd laɪk/"
+    },
+    "if": {
+     "zh": "如果、要是（此处引导虚拟条件）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "money": {
+     "zh": "钱、金钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 someone；that 引导定语从句修饰 model clothes；if 引导虚拟条件句，与现在事实相反。\n**词组**：cut...out「剪下」；would like to do sth「想做某事」。"
+   "explanation": "**重点单词**：sketches：图样；model：模特的；would like：想要；cuts out：剪下。\n**短语**：cut...out from... = 从……剪下来；would like to do = 想要做某事。\n**语法**：who always cuts... 是定语从句修饰 someone；that she would like to buy 是定语从句修饰 model clothes；if she had the money 是虚拟语气（用 had 而非 has），表示与现在事实相反的假设——她实际没有钱。\n**整句意思**：我认识一个人，她总爱把报纸上时装模特的服装图样剪下来，想着等自己有钱了就照着去买。"
   },
   {
    "en": "As she is not rich, the chances that she will ever be able to afford such purchases are remote; but she is never sufficiently strong-minded to be able to stop the practice.",
    "zh": "由于她并不富裕，她买得起这些服装的可能性十分渺茫。",
    "words": {
-    "remote": {
-     "zh": "(机会，可能性)少的，小的",
+    "rich": {
+     "zh": "有钱的、富裕的",
      "pos": "adj.",
-     "ipa": "/ɹɪmˈoʊt/"
+     "ipa": "/rɪtʃ/"
+    },
+    "chances": {
+     "zh": "可能性、机会（chance 的复数，此处指事情发生的几率）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɑːnsɪz/"
+    },
+    "ever": {
+     "zh": "曾经、究竟（用于加强语气，此处强调哪怕一次也难）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "afford": {
+     "zh": "买得起、负担得起（常与 can/be able to 连用）",
+     "pos": "v.",
+     "ipa": "/əˈfɔːd/"
+    },
+    "purchases": {
+     "zh": "购买的物品、采购的东西（purchase 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːtʃəsɪz/"
+    },
+    "remote": {
+     "zh": "渺茫的、微乎其微的（形容可能性极小）",
+     "pos": "adj.",
+     "ipa": "/rɪˈməʊt/"
+    },
+    "sufficiently": {
+     "zh": "足够地、充分地",
+     "pos": "adv.",
+     "ipa": "/səˈfɪʃntli/"
+    },
+    "strong-minded": {
+     "zh": "意志坚强的、有主见的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌstrɒŋ ˈmaɪndɪd/"
+    },
+    "practice": {
+     "zh": "习惯做法、惯常行为（此处指她剪图样的习惯）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句；that 引导同位语从句修饰 chances；分号后 but 引导转折分句。\n**词组**：afford「买得起」；the chances...are remote「可能性很小」；stop the practice「改掉这种做法」。"
+   "explanation": "**重点单词**：chances：可能性；afford：买得起；remote：渺茫的；practice：习惯做法。\n**短语**：be able to = 能够；afford such purchases = 买得起这些东西。\n**语法**：As she is not rich 是 as 引导的原因状语从句（\"由于\"）；that she will ever be able to afford such purchases 是同位语从句，具体说明 chances 的内容；are remote 意为\"可能性渺茫\"。\n**整句意思**：她手头并不宽裕，所以真要把这些服装买回家的可能性微乎其微。"
   },
   {
    "en": "But she is never sufficiently strong-minded to be able to stop the practice.",
    "zh": "但她又缺乏足够坚强的意志把这一收集活动停下来。",
-   "words": {},
-   "explanation": "**句型**：「sufficiently + 形容词 + to do」结构，表程度。\n**词组**：strong-minded「意志坚强的」；stop the practice「停止这种做法」。"
+   "words": {
+    "never": {
+     "zh": "从不、从未（表示彻底否定）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "sufficiently": {
+     "zh": "足够地、充分地（修饰形容词表示程度）",
+     "pos": "adv.",
+     "ipa": "/səˈfɪʃntli/"
+    },
+    "strong-minded": {
+     "zh": "意志坚强的、有决心的（strong + minded 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌstrɒŋ ˈmaɪndɪd/"
+    },
+    "be able to": {
+     "zh": "能够、有能力做某事",
+     "pos": "phr.",
+     "ipa": "/bi ˈeɪbl tə/"
+    },
+    "stop": {
+     "zh": "停止、戒除（此处指改掉习惯）",
+     "pos": "v.",
+     "ipa": "/stɒp/"
+    },
+    "practice": {
+     "zh": "习惯做法、惯常行为（此处指剪图样收集的癖好）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    }
+   },
+   "explanation": "**重点单词**：strong-minded：意志坚强的；sufficiently：足够地；practice：习惯做法。\n**短语**：be able to do = 能够做某事；stop the practice = 停止这种习惯做法。\n**语法**：sufficiently...to be able to... 表示\"足够……以至于能够……\"；never 放在 sufficiently 之前加强否定，意为\"从来没有强到能……\"。\n**整句意思**：可她的意志又不够坚定，始终下不了决心改掉这个习惯。"
   },
   {
    "en": "It is a harmless bait, but it litters up her desk to such an extent that every time she opens it, loose bits of paper fall out in every direction.",
    "zh": "这种习惯无害，只把写字台里堆得满满当当，以致每次打开抽屉总能带出许多纸片四处飞扬。",
-   "words": {},
-   "explanation": "**句型**：but 连接并列分句；such...that 引导结果状语从句；every time 引导时间状语从句。\n**词组**：to such an extent that「到如此程度以致……」；fall out「掉出来」；in every direction「四处」。"
+   "words": {
+    "harmless": {
+     "zh": "无害的（harm + less 构成，\"没有坏处的\"）",
+     "pos": "adj.",
+     "ipa": "/ˈhɑːmləs/"
+    },
+    "bait": {
+     "zh": "诱饵、诱惑物（原指钓鱼的饵，此处比喻吸引人的爱好）",
+     "pos": "n.",
+     "ipa": "/beɪt/"
+    },
+    "litters up": {
+     "zh": "把……弄得乱七八糟、乱堆（litter up 的第三人称单数）",
+     "pos": "phr.",
+     "ipa": "/ˈlɪtəz ʌp/"
+    },
+    "desk": {
+     "zh": "书桌、写字台",
+     "pos": "n.",
+     "ipa": "/desk/"
+    },
+    "extent": {
+     "zh": "程度、范围（to such an extent that 到了……的程度）",
+     "pos": "n.",
+     "ipa": "/ɪkˈstent/"
+    },
+    "loose": {
+     "zh": "松散的、散乱的（形容纸片零散易落）",
+     "pos": "adj.",
+     "ipa": "/luːs/"
+    },
+    "bits": {
+     "zh": "小片、碎屑（bit 的复数，指碎纸片）",
+     "pos": "n.",
+     "ipa": "/bɪts/"
+    },
+    "fall out": {
+     "zh": "掉出、落出（fall out 的原形）",
+     "pos": "phr.",
+     "ipa": "/fɔːl aʊt/"
+    },
+    "direction": {
+     "zh": "方向（in every direction 向四面八方）",
+     "pos": "n.",
+     "ipa": "/dəˈrekʃn/"
+    }
+   },
+   "explanation": "**重点单词**：harmless：无害的；bait：诱饵；extent：程度；loose：散乱的。\n**短语**：litter up = 把……弄得杂乱；to such an extent that... = 到了如此……的程度；fall out = 掉出来；in every direction = 向四面八方；every time = 每次。\n**语法**：to such an extent that... 中 that 引导结果状语从句；every time she opens it 是时间状语从句（every time 相当于 whenever），句中 it 指抽屉。\n**整句意思**：这爱好本身倒没什么害处，却把她的写字台塞得乱糟糟，一开抽屉碎纸片就四处乱飞。"
   },
   {
    "en": "Collecting as a serious hobby is quite different and has many advantages.",
    "zh": "作为一种严肃的业余爱好的收藏活动完全是另外一回事，它具有许多益处。",
-   "words": {},
-   "explanation": "**句型**：动名词短语作主语；is 与 has 为并列谓语。\n**词组**：as a serious hobby「作为一种严肃的爱好」；advantage「益处」。"
+   "words": {
+    "collecting": {
+     "zh": "收藏、收集（collect 的动名词形式，此处作主语）",
+     "pos": "n.",
+     "ipa": "/kəˈlektɪŋ/"
+    },
+    "serious": {
+     "zh": "认真的、严肃的（形容当作正经事来做）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪəriəs/"
+    },
+    "hobby": {
+     "zh": "业余爱好、嗜好",
+     "pos": "n.",
+     "ipa": "/ˈhɒbi/"
+    },
+    "quite": {
+     "zh": "相当、完全（此处加强语气，= completely）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "different": {
+     "zh": "不同的、另一样的",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfrənt/"
+    },
+    "advantages": {
+     "zh": "好处、优点（advantage 的复数）",
+     "pos": "n.",
+     "ipa": "/ədˈvɑːntɪdʒɪz/"
+    }
+   },
+   "explanation": "**重点单词**：collecting：收藏；hobby：业余爱好；advantages：好处。\n**短语**：as a serious hobby = 作为一种认真的业余爱好；quite different = 完全不同。\n**语法**：动名词短语 Collecting as a serious hobby 作主语，视为单数，故谓语用 is 和 has；as 表示\"作为\"。\n**整句意思**：要是把收藏当成一门正经的爱好来做，那可就完全是另一回事了，而且好处多多。"
   },
   {
    "en": "It provides relaxation for leisure hours, as just looking at one's treasures is always a joy.",
    "zh": "它可以使人在闲暇中得到休息，因为欣赏自己收藏的珍品总会充满了乐趣。",
    "words": {
+    "provides": {
+     "zh": "提供、给予（provide sth. for... 为……提供某物）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪdz/"
+    },
     "relaxation": {
-     "zh": "休息，娱乐",
+     "zh": "放松、休息（relax 的名词形式）",
      "pos": "n.",
-     "ipa": "/ˌɹilæksˈeɪʃən/"
+     "ipa": "/ˌriːlækˈseɪʃn/"
+    },
+    "leisure": {
+     "zh": "闲暇、空闲时间（leisure hours 指闲暇时光）",
+     "pos": "n.",
+     "ipa": "/ˈleʒə/"
+    },
+    "hours": {
+     "zh": "时间、时光（hour 的复数，字母 h 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "looking at": {
+     "zh": "看、欣赏（look at 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ æt/"
+    },
+    "one's": {
+     "zh": "某人的、自己的（泛指人称的所有格）",
+     "pos": "pron.",
+     "ipa": "/wʌnz/"
+    },
+    "treasures": {
+     "zh": "珍品、宝物（treasure 的复数，此处指收藏品）",
+     "pos": "n.",
+     "ipa": "/ˈtreʒəz/"
+    },
+    "joy": {
+     "zh": "乐趣、乐事（a joy 一件让人高兴的事）",
+     "pos": "n.",
+     "ipa": "/dʒɔɪ/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句；动名词短语 looking at... 作从句主语。\n**词组**：provide relaxation「提供放松」；leisure hours「闲暇时光」。"
+   "explanation": "**重点单词**：relaxation：放松；leisure：闲暇；treasures：珍品；joy：乐趣。\n**短语**：provide sth. for... = 为……提供某物；look at = 看、欣赏。\n**语法**：as 引导原因状语从句，意为\"因为\"；从句主语是动名词短语 looking at one's treasures，动名词作主语视为单数，故谓语用 is。\n**整句意思**：收藏能让人在空闲时放松身心——光是欣赏自己收藏的宝贝，就够让人开心的了。"
   },
   {
    "en": "One does not have to go outside for amusement, since the collection is housed at home.",
    "zh": "人们不必走到户外去寻求娱乐，因为收藏品都是存放在家中。",
-   "words": {},
-   "explanation": "**句型**：since 引导原因状语从句；从句为被动语态。\n**词组**：have to do sth「不得不」；be housed at「存放在……」。"
+   "words": {
+    "one": {
+     "zh": "人、任何人（泛指代词，指任何一个人）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "not have to": {
+     "zh": "不必、无须（表示没有必要性）",
+     "pos": "phr.",
+     "ipa": "/nɒt hæv tə/"
+    },
+    "outside": {
+     "zh": "到外面、户外（指屋子以外的地方）",
+     "pos": "adv.",
+     "ipa": "/ˌaʊtˈsaɪd/"
+    },
+    "amusement": {
+     "zh": "娱乐、消遣（带来乐趣的活动）",
+     "pos": "n.",
+     "ipa": "/əˈmjuːzmənt/"
+    },
+    "since": {
+     "zh": "因为、既然（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "collection": {
+     "zh": "收藏、收藏品（收集起来的同类物品）",
+     "pos": "n.",
+     "ipa": "/kəˈlekʃn/"
+    },
+    "housed": {
+     "zh": "存放、安置（此处 house 作动词，指把东西放置在某处）",
+     "pos": "v.",
+     "ipa": "/haʊzd/"
+    }
+   },
+   "explanation": "**重点单词**：housed：存放（house 在此作动词）；collection：收藏品；amusement：娱乐消遣；since：因为。\n**短语**：not have to do sth = 不必做某事；go outside for amusement = 到户外寻求娱乐；be housed at home = 存放在家中。\n**语法**：since 引导原因状语从句，表示「因为」；is housed 是一般现在时被动语态，house 此处为动词，意为「安置、存放」；have to 的否定式 do not have to 表示「没有必要」。**整句意思**：人们不用跑到外面去找乐子，因为收藏的东西就摆在自己家里。"
   },
   {
    "en": "Whatever it consists of, stamps, records, first editions of books, china, glass, antique furniture, pictures, model cars, stuffed birds, toy animals, there is always something to do in connection with it, from finding the right place for the latest addition, to verifying facts in reference books.",
    "zh": "不管收藏品是什么，邮票、唱片、头版书籍、瓷器、玻璃杯、老式家具、绘画、模型汽车、鸟类标本，还是玩具动物，从为新增添的收藏品寻找摆放位置到核对参考书中的事实，总归有事可做。",
    "words": {
+    "whatever": {
+     "zh": "无论什么（引导让步状语从句）",
+     "pos": "pron.",
+     "ipa": "/wɒtˈevə/"
+    },
+    "consists of": {
+     "zh": "由……组成、包含（说明构成内容）",
+     "pos": "phr.",
+     "ipa": "/kənˈsɪsts əv/"
+    },
+    "china": {
+     "zh": "瓷器、陶瓷制品（小写时指瓷器，并非国家名）",
+     "pos": "n.",
+     "ipa": "/ˈtʃaɪnə/"
+    },
+    "antique furniture": {
+     "zh": "老式家具、古董家具（有收藏价值的旧家具）",
+     "pos": "phr.",
+     "ipa": "/ænˈtiːk ˈfɜːnɪtʃə/"
+    },
+    "stuffed birds": {
+     "zh": "鸟类标本（经剥制填充制成的鸟）",
+     "pos": "phr.",
+     "ipa": "/stʌft bɜːdz/"
+    },
+    "in connection with": {
+     "zh": "与……有关、涉及（表示关联）",
+     "pos": "phr.",
+     "ipa": "/ɪn kəˈnekʃn wɪð/"
+    },
+    "addition": {
+     "zh": "新增加的东西、新增项（指新收到的藏品）",
+     "pos": "n.",
+     "ipa": "/əˈdɪʃn/"
+    },
     "verifying": {
-     "zh": "查证，核实",
+     "zh": "核实、查证（确认信息是否真实准确）",
      "pos": "v.",
-     "ipa": "/ˈvɛɹəfˌaɪ/"
+     "ipa": "/ˈverɪfaɪɪŋ/"
+    },
+    "reference books": {
+     "zh": "参考书、工具书（供查阅资料用的书）",
+     "pos": "phr.",
+     "ipa": "/ˈrefrəns bʊks/"
     }
    },
-   "explanation": "**句型**：whatever 引导让步状语从句；there be 句型；from + 动名词 to + 动名词表示范围。\n**词组**：consist of「由……组成」；in connection with「与……相关」；from...to...「从……到……」。"
+   "explanation": "**重点单词**：consists of：由……组成；addition：新增的东西；verifying：核实；china：瓷器（小写指瓷器，不是中国）。\n**短语**：whatever... = 无论……；in connection with = 与……有关；from...to... = 从……到……；reference books = 参考书、工具书。\n**语法**：Whatever it consists of 是让步状语从句，意为「无论收藏品由什么构成」，其后罗列各种收藏品作举例说明；主句 there is always something to do 为 there be 存在句，不定式 to do 作后置定语修饰 something。**整句意思**：不管你收藏的是邮票、唱片、瓷器、旧家具还是标本玩具，跟收藏有关的事总是做不完：要给新收的东西找地方放，还要到工具书里查证资料。"
   },
   {
    "en": "From finding the right place for the latest addition, to verifying facts in reference books.",
    "zh": "从为新增添的收藏品寻找摆放位置到核对参考书中的事实，总归有事可做。",
    "words": {
-    "verifying": {
-     "zh": "查证，核实",
+    "finding": {
+     "zh": "找到、找出（find 的动名词形式，指寻找合适位置）",
      "pos": "v.",
-     "ipa": "/ˈvɛɹəfˌaɪ/"
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "right": {
+     "zh": "合适的、恰当的（指最合适的位置）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "place": {
+     "zh": "位置、地方（物品安放的处所）",
+     "pos": "n.",
+     "ipa": "/pleɪs/"
+    },
+    "latest": {
+     "zh": "最新的、最近的（指最近刚得到的）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtɪst/"
+    },
+    "addition": {
+     "zh": "新增加的东西、新增项（指新收到的藏品）",
+     "pos": "n.",
+     "ipa": "/əˈdɪʃn/"
+    },
+    "verifying": {
+     "zh": "核实、查证（确认信息是否真实准确）",
+     "pos": "v.",
+     "ipa": "/ˈverɪfaɪɪŋ/"
+    },
+    "facts": {
+     "zh": "事实、真相（真实的情况和信息）",
+     "pos": "n.",
+     "ipa": "/fækts/"
+    },
+    "reference books": {
+     "zh": "参考书、工具书（供查阅资料用的书）",
+     "pos": "phr.",
+     "ipa": "/ˈrefrəns bʊks/"
     }
    },
-   "explanation": "**句型**：from + 动名词短语 to + 动名词短语，列举范围（补充上一句）。\n**词组**：the latest addition「最新增添的藏品」；reference books「参考书」。"
+   "explanation": "**重点单词**：addition：新增的收藏品；verifying：核实；latest：最新的；right：合适的。\n**短语**：from...to... = 从……到……，表示活动范围；the latest addition = 新增添的收藏品；reference books = 参考书。\n**语法**：finding 和 verifying 均为动名词形式，分别作介词 from 和 to 的宾语；本句承接上句，省略了主句 there is always something to do，是对上文的重复强调。**整句意思**：比如给刚到手的新藏品找个合适的位置摆好，或者到参考书里查证相关的事实，这些都算是有事可做。"
   },
   {
    "en": "This hobby educates one not only in the chosen subject, but also in general matters which have some bearing on it.",
    "zh": "这种爱好不仅能使人从选择的专题中受到教育，而且也能从与之有关的一般事物中获得长进。",
    "words": {
-    "bearing": {
-     "zh": "关系，联系",
+    "hobby": {
+     "zh": "爱好、业余爱好（闲暇时乐于从事的活动）",
      "pos": "n.",
-     "ipa": "/ˈbɛɹɪŋ/"
+     "ipa": "/ˈhɒbi/"
+    },
+    "educates": {
+     "zh": "教育、使受教（使人增长知识）",
+     "pos": "v.",
+     "ipa": "/ˈedʒukeɪts/"
+    },
+    "chosen": {
+     "zh": "选定的、选择的（自己挑选好的专题）",
+     "pos": "adj.",
+     "ipa": "/ˈtʃəʊzn/"
+    },
+    "subject": {
+     "zh": "专题、题材（研究或收藏的对象领域）",
+     "pos": "n.",
+     "ipa": "/ˈsʌbdʒɪkt/"
+    },
+    "general": {
+     "zh": "一般的、普遍的（较为宽泛、非专门性的知识）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒenrəl/"
+    },
+    "matters": {
+     "zh": "事情、事务（指各类知识和内容）",
+     "pos": "n.",
+     "ipa": "/ˈmætəz/"
+    },
+    "bearing": {
+     "zh": "关系、关联（用于短语 have some bearing on）",
+     "pos": "n.",
+     "ipa": "/ˈbeərɪŋ/"
+    },
+    "not only...but also": {
+     "zh": "不仅……而且……（表示递进的并列结构）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli bʌt ˈɔːlsəʊ/"
     }
    },
-   "explanation": "**句型**：not only...but also... 连接两个并列的介词短语；which 引导定语从句修饰 general matters。\n**词组**：educate sb in sth「在某方面教育某人」；have some bearing on「与……有关」。"
+   "explanation": "**重点单词**：educates：教育；bearing：关系、关联；subject：专题；general：一般的。\n**短语**：not only...but also... = 不仅……而且……；have some bearing on = 与……有关系；the chosen subject = 所选择的专题。\n**语法**：not only...but also 连接两个并列的介词短语，表示递进关系；which have some bearing on it 是定语从句，修饰 general matters，其中 which 指 matters，it 指前面提到的 subject（专题）。**整句意思**：收藏这个爱好不光能让你在自己选的专题上学到东西，还能在许多相关领域里长见识。"
   },
   {
    "en": "There are also other benefits.",
    "zh": "除此之外，还有其他的益处。",
-   "words": {},
-   "explanation": "**句型**：there be 句型。\n**词组**：benefit「益处」。"
+   "words": {
+    "there are": {
+     "zh": "有、存在（there be 存在句型）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɑː/"
+    },
+    "also": {
+     "zh": "也、此外（表示补充内容）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "other": {
+     "zh": "其他的、另外的（指尚未提到的益处）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə/"
+    },
+    "benefits": {
+     "zh": "益处、好处（收藏带来的好东西）",
+     "pos": "n.",
+     "ipa": "/ˈbenɪfɪts/"
+    }
+   },
+   "explanation": "**重点单词**：benefits：益处、好处；also：此外、还；other：其他的。\n**语法**：there are 为存在句型，表示「有……」；also 暗示前文已提到爱好的好处，此处再作补充；other 修饰 benefits，指上文之外的另一些好处。**整句意思**：除了能长知识，这个爱好还有别的一些好处。"
   },
   {
    "en": "One wants to meet like-minded collectors, to get advice, to compare notes, to exchange articles, to show off the latest find.",
    "zh": "收藏者要会见情趣相投的收藏者，以获取教益，交流经验、交换收藏品，炫耀自己的最新收藏。",
-   "words": {},
-   "explanation": "**句型**：五个不定式短语并列，作 wants 的宾语。\n**词组**：like-minded「志趣相投的」；compare notes「交流经验」；show off「炫耀」；the latest find「最新藏品」。"
+   "words": {
+    "like-minded": {
+     "zh": "情趣相投的、志同道合的（爱好相同的人）",
+     "pos": "adj.",
+     "ipa": "/ˌlaɪk ˈmaɪndɪd/"
+    },
+    "collectors": {
+     "zh": "收藏者、收藏家（以收藏为爱好的人）",
+     "pos": "n.",
+     "ipa": "/kəˈlektəz/"
+    },
+    "advice": {
+     "zh": "建议、意见（别人传授的经验，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/"
+    },
+    "compare notes": {
+     "zh": "交流经验、交换意见（互相切磋讨论）",
+     "pos": "phr.",
+     "ipa": "/kəmˈpeə nəʊts/"
+    },
+    "exchange": {
+     "zh": "交换、互换（彼此拿出东西给对方）",
+     "pos": "v.",
+     "ipa": "/ɪksˈtʃeɪndʒ/"
+    },
+    "articles": {
+     "zh": "物品、物件（此处指收藏品）",
+     "pos": "n.",
+     "ipa": "/ˈɑːtɪklz/"
+    },
+    "show off": {
+     "zh": "炫耀、 displaying（得意地让人观看）",
+     "pos": "phr.",
+     "ipa": "/ʃəʊ ɒf/"
+    },
+    "latest": {
+     "zh": "最新的、最近的（最近刚寻到的）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪtɪst/"
+    },
+    "find": {
+     "zh": "找到的东西、得意的收藏（此处作名词，指新得到的藏品）",
+     "pos": "n.",
+     "ipa": "/faɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：like-minded：志同道合的；compare notes：交流经验；show off：炫耀；find：寻获之物（此处是名词）。\n**短语**：to get advice = 获取建议、请教经验；exchange articles = 交换收藏品；the latest find = 最新得到的收藏品。\n**语法**：to meet... to get... to compare... to exchange... to show off 五个不定式短语并列，共同表示 wants 的多重目的；注意 find 在此是可数名词，意为「找到的物品」，不是动词。**整句意思**：收藏者总想结识志同道合的藏友，向他们讨教经验，互相切磋、交换藏品，还要得意地亮一亮自己最新淘到的宝贝。"
   },
   {
    "en": "So one's circle of friends grows.",
    "zh": "朋友的圈子就这样不断扩大。",
-   "words": {},
-   "explanation": "**句型**：简单句；so 承接上文表结果。\n**词组**：a circle of friends「朋友圈子」。"
+   "words": {
+    "so": {
+     "zh": "于是、就这样（承接上文，表示自然而然的结果）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "one's": {
+     "zh": "某人的、自己的（泛指任何人时用的所有格）",
+     "pos": "pron.",
+     "ipa": "/wʌnz/"
+    },
+    "circle": {
+     "zh": "圈子、范围（此指由朋友构成的人际圈）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːkl/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数，指多位朋友）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "grows": {
+     "zh": "扩大、增长（grow 的第三人称单数，指圈子逐渐变大）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊz/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    }
+   },
+   "explanation": "**重点单词**：circle：圈子；friends：朋友；grows：扩大、增长。\n**短语**：circle of friends = 朋友圈；one's = 某人自己的。\n**语法**：grows 是不及物动词，主语 circle 自己不断扩大，不需带宾语；句首 so 承接上文，表示前述活动带来的自然结果。\n**整句意思**：就这样，自己的朋友圈子不知不觉越变越大。"
   },
   {
    "en": "Soon the hobby leads to travel, perhaps to a meeting in another town, possibly a trip abroad in search of a rare specimen, for collectors are not confined to any one country.",
    "zh": "用不了多久，有这种爱好的人便开始旅行，也许是去另一个城市参加会议，也可能是出国寻找一件珍品，因为收藏家是不分国籍的。",
    "words": {
-    "specimen": {
-     "zh": "标本",
+    "hobby": {
+     "zh": "爱好、业余消遣（指收藏这类业余活动）",
      "pos": "n.",
-     "ipa": "/ˈspɛsəmən/"
+     "ipa": "/ˈhɒbi/"
+    },
+    "leads": {
+     "zh": "导致、引向（lead to 的第三人称单数，指爱好带来某种结果）",
+     "pos": "v.",
+     "ipa": "/liːdz/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（出国时用 go/trip abroad）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    },
+    "in search of": {
+     "zh": "寻找、寻求（固定短语，表示出行目的）",
+     "pos": "phr.",
+     "ipa": "/ɪn sɜːtʃ ɒv/"
+    },
+    "rare": {
+     "zh": "罕见的、珍稀的（指藏品难得一见）",
+     "pos": "adj.",
+     "ipa": "/reə/"
+    },
+    "specimen": {
+     "zh": "标本、样品（收藏活动中的一件藏品）",
+     "pos": "n.",
+     "ipa": "/ˈspesɪmən/"
+    },
+    "confined": {
+     "zh": "局限、限制（be confined to，指被限制在某范围内）",
+     "pos": "v.",
+     "ipa": "/kənˈfaɪnd/"
+    },
+    "collectors": {
+     "zh": "收藏家、收藏者（collector 的复数，泛指这类人）",
+     "pos": "n.",
+     "ipa": "/kəˈlektəz/"
     }
    },
-   "explanation": "**句型**：for 并列连词表原因；perhaps to a meeting in another town 与 possibly a trip abroad 并列（前者为介词短语，后者为名词短语），举例说明 travel。\n**词组**：lead to「导致，引向」；in search of「寻找」；be confined to「局限于」。"
+   "explanation": "**重点单词**：hobby：爱好；specimen：藏品、标本；rare：珍稀的；collectors：收藏家。\n**短语**：lead to = 导致、引向；in search of = 寻找；be confined to = 局限于、被限制在。\n**语法**：perhaps... possibly... 列举旅行的两种可能情形，层层递进；for 在此是并列连词，表示\"因为\"，补充说明收藏家不分国籍的原因。\n**整句意思**：用不了多久，这份爱好就会带着人四处旅行——也许去别的城市参加聚会，甚至远赴国外寻一件珍品，因为收藏家是不分国界的。"
   },
   {
    "en": "Over the years, one may well become an authority on one's hobby and will very probably be asked to give informal one talks to little gatherings and then, if successful, to larger audiences.",
    "zh": "一人积了多年经验会成为自己这种爱好的权威，很可能应邀在小型集会上作非正式的讲话。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；be asked to do sth 被动结构；to little gatherings 与 to larger audiences 由 and then 并列；if successful 为省略的条件状语（= if one is successful）。\n**词组**：over the years「多年以来」；an authority on「……方面的权威」；give talks to「向……作讲话」。"
+   "words": {
+    "may well": {
+     "zh": "很可能、完全能够（may well do，表示可能性很大）",
+     "pos": "phr.",
+     "ipa": "/meɪ wel/"
+    },
+    "authority": {
+     "zh": "权威、专家（指在某一领域学识渊博的人）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrəti/"
+    },
+    "probably": {
+     "zh": "很可能、大概（表示较大的可能性）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "asked": {
+     "zh": "邀请、请求（ask 的过去分词，be asked to 被动结构）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "informal": {
+     "zh": "非正式的、随意的（formal 加否定前缀 in- 构成）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈfɔːml/"
+    },
+    "talks": {
+     "zh": "讲话、演讲（talk 的复数，指作报告、发言）",
+     "pos": "n.",
+     "ipa": "/tɔːks/"
+    },
+    "gatherings": {
+     "zh": "聚会、集会（gathering 的复数，指小型人数不多的集会）",
+     "pos": "n.",
+     "ipa": "/ˈɡæðərɪŋz/"
+    },
+    "audiences": {
+     "zh": "听众、观众（audience 的复数，指听讲话的人）",
+     "pos": "n.",
+     "ipa": "/ˈɔːdiənsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：authority：权威、专家；informal：非正式的；talks：讲话；gatherings：集会。\n**短语**：may well = 很可能、完全可以；be asked to do = 被邀请做某事；give talks to = 向……作演讲。\n**语法**：will be asked to 是被动语态，表示\"被邀请\"而非主动要求；if successful 是条件状语从句的省略形式，补全为 if one is successful；to larger audiences 与前文 to little gatherings 相呼应，由小到大层层递进。\n**整句意思**：多年积累下来，一个人很可能在自己爱好的领域成为行家，也许还会被请去在小型聚会上随便讲几句，讲得好了，听的人就越来越多。"
   },
   {
    "en": "In this way self-confidence grows, first from mastering a subject, then from being able to talk about it.",
    "zh": "这样，你自信心不断增强，先是因为掌握一门学问，接下来是因为能够就此发表见解。",
-   "words": {},
-   "explanation": "**句型**：first from...then from... 两个「介词 + 动名词」短语并列，作原因状语。\n**词组**：in this way「这样」；self-confidence「自信心」；master a subject「掌握一门学问」。"
+   "words": {
+    "in this way": {
+     "zh": "这样、以此方式（总结前文，引出结果）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðɪs weɪ/"
+    },
+    "self-confidence": {
+     "zh": "自信、自信心（self- 自我 + confidence 信心）",
+     "pos": "n.",
+     "ipa": "/ˌselfˈkɒnfɪdəns/"
+    },
+    "grows": {
+     "zh": "增长、增强（grow 的第三人称单数，指自信心逐渐建立）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊz/"
+    },
+    "mastering": {
+     "zh": "掌握、精通（master 的动名词形式，指熟练驾驭一门学问）",
+     "pos": "v.",
+     "ipa": "/ˈmɑːstərɪŋ/"
+    },
+    "subject": {
+     "zh": "学科、学问（指自己钻研的某个领域）",
+     "pos": "n.",
+     "ipa": "/ˈsʌbdʒɪkt/"
+    },
+    "being able to": {
+     "zh": "能够、有能力（be able to 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ ˈeɪbl tə/"
+    },
+    "talk about": {
+     "zh": "谈论、发表见解（指就某话题发表看法）",
+     "pos": "phr.",
+     "ipa": "/tɔːk əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：self-confidence：自信心；mastering：掌握；subject：学问、学科。\n**短语**：in this way = 这样、以此方式；talk about = 谈论、发表见解。\n**语法**：first from... then from... 两个并列的介词短语说明自信心的来源；mastering 和 being able to 都是动名词，作介词 from 的宾语——介词后面接动词要用 -ing 形式。\n**整句意思**：自信心就是这样一点点建立起来的——先是由于掌握了一门学问，接着是由于能够对它侃侃而谈。"
   },
   {
    "en": "Collecting, by occupying spare time so constructively, makes a person contented, with no time for boredom.",
    "zh": "收藏活动通过富有建设性地利用业余时间使人感到心满意足，不再有无聊之日。",
    "words": {
+    "collecting": {
+     "zh": "收藏（collect 的动名词作主语，指收藏这一活动本身）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪŋ/"
+    },
+    "occupying": {
+     "zh": "占用、利用（occupy 的动名词，指占用业余时间）",
+     "pos": "v.",
+     "ipa": "/ˈɒkjupaɪɪŋ/"
+    },
+    "spare": {
+     "zh": "空闲的、业余的（spare time 即闲暇时间）",
+     "pos": "adj.",
+     "ipa": "/speə/"
+    },
     "constructively": {
-     "zh": "有益的，积极的",
+     "zh": "建设性地、有益地（指把时间用在有意义的事情上）",
      "pos": "adv.",
-     "ipa": "/kənstɹˈʌktɪvli/"
+     "ipa": "/kənˈstrʌktɪvli/"
+    },
+    "makes": {
+     "zh": "使、让（make 的第三人称单数，make + 人 + 形容词结构）",
+     "pos": "v.",
+     "ipa": "/meɪks/"
     },
     "contented": {
-     "zh": "心满意足的",
+     "zh": "心满意足的、满足的（指内心充实而愉快）",
      "pos": "adj.",
-     "ipa": "/kəntˈɛntəd/"
+     "ipa": "/kənˈtentɪd/"
     },
     "boredom": {
-     "zh": "烦恼，无聊",
+     "zh": "无聊、厌倦（bore 的名词形式，指空虚烦闷的状态）",
      "pos": "n.",
-     "ipa": "/ˈbɔɹdəm/"
+     "ipa": "/ˈbɔːdəm/"
     }
    },
-   "explanation": "**句型**：动名词 Collecting 作主语；by + 动名词短语作方式状语；make + 宾语 + 形容词（contented）作宾补；with 短语作伴随状语。\n**词组**：spare time「业余时间」；contented「心满意足的」；boredom「无聊」。"
+   "explanation": "**重点单词**：contented：心满意足的；constructively：建设性地；boredom：无聊。\n**短语**：spare time = 业余时间；with no time for = 没有时间去……。\n**语法**：by + 动名词 occupying... 表示方式手段，\"通过利用……\"；makes a person contented 是\"make + 宾语 + 形容词\"结构，意为\"使人感到满足\"；主语 Collecting 与谓语 makes 之间的逗号插入成分起强调作用。\n**整句意思**：收藏活动把业余时间用得又有意义又充实，让人心里踏实满足，无聊自然也就没有容身之处了。"
   }
  ]
 }

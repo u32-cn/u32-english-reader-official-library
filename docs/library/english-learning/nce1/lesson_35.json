@@ -5,215 +5,516 @@
    "en": "This is a photograph of our village.",
    "zh": "这是我们村庄的一张照片。",
    "words": {
+    "this": {
+     "zh": "这、这个（指近处的事物，句中指这张照片）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
     "photograph": {
-     "zh": "照片",
+     "zh": "照片、相片（photo 是它的简写形式）",
      "pos": "n.",
-     "ipa": "/ˈfoʊtəɡɹˌæf/"
+     "ipa": "/ˈfəʊtəɡrɑːf/"
+    },
+    "our": {
+     "zh": "我们的（we 的所有格，表示属于我们）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
     },
     "village": {
-     "zh": "村庄",
+     "zh": "村庄、村子（比城镇小的聚居地）",
      "pos": "n.",
-     "ipa": "/ˈvɪlədʒ/"
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，此处指照片拍摄的对象）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "a": {
+     "zh": "一（张）（不定冠词，泛指随便哪一张照片）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**句型**：指示代词 this 作主语的主系表结构。\n**词组**：a photograph of + 名词「一张……的照片」，of 表示所属关系。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **into** (prep.) 进入"
+   "explanation": "**重点单词**：photograph：照片；village：村庄；of：……的（表所属）。\n**短语**：a photograph of... = 一张……的照片，of 后接照片拍的内容。\n**语法**：This is... 是主系表结构，this 作主语指近处的物；a photograph of our village 作表语，其中 of our village 是介词短语作后置定语修饰 photograph，相当于 our village's photograph。\n**整句意思**：瞧，这张照片上拍的就是我们的村子。"
   },
   {
    "en": "Our village is in a valley.",
    "zh": "我们的村庄坐落在一个山谷之中。",
    "words": {
     "village": {
-     "zh": "村庄",
+     "zh": "村庄（本课围绕它展开介绍的主题词）",
      "pos": "n.",
-     "ipa": "/ˈvɪlədʒ/"
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，此处表所在位置）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "in": {
+     "zh": "在……里（表示处于某个范围之中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     },
     "valley": {
-     "zh": "山谷",
+     "zh": "山谷、溪谷（两侧被山环绕的低洼地带）",
      "pos": "n.",
      "ipa": "/ˈvæli/"
+    },
+    "a": {
+     "zh": "一个（泛指某一个山谷）",
+     "pos": "art.",
+     "ipa": "/ə/"
     }
    },
-   "explanation": "**语法**：主系表结构，介词短语 in a valley 作表语；our 为形容词性物主代词，修饰 village。\n**词组**：in a valley「在山谷里」。"
+   "explanation": "**重点单词**：valley：山谷；in：在……里。\n**语法**：仍是主系表结构，in a valley 是介词短语作表语，说明村庄的位置；in 表示村子「处在」山谷这一范围之中。\n**课文背景**：本课借两张照片介绍一个典型的英式乡村，先总说它在山谷里，再逐步讲到两山之间、临河。\n**整句意思**：我们村坐落在一个山谷里面。"
   },
   {
    "en": "It is between two hills.",
    "zh": "它位于两座小山之间。",
    "words": {
+    "it": {
+     "zh": "它（指代上一句提到的 our village）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的单数形式，此处表位置）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "between": {
-     "zh": "在……之间",
+     "zh": "在（两者）之间（通常用于两个对象之间）",
      "pos": "prep.",
-     "ipa": "/bɪtwˈin/"
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "two": {
+     "zh": "二、两个（数目词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
     },
     "hills": {
-     "zh": "小山",
+     "zh": "小山、山丘（hill 的复数，指不太高的山）",
      "pos": "n.",
-     "ipa": "/ˈhɪl/"
+     "ipa": "/hɪlz/"
     }
    },
-   "explanation": "**语法**：it 代替 our village；介词短语 between two hills 作表语。\n**词组**：between + 两者「在（两者）之间」。"
+   "explanation": "**重点单词**：between：在……之间；hills：小山（复数）。\n**短语**：between two hills = 在两座小山之间；between 常与 and 搭配：between A and B（在 A 和 B 之间）。\n**语法**：it 回指上一句的 our village，避免重复；hill 因前面有 two 修饰而用复数 hills。\n**整句意思**：村子正好夹在两座小山的中间。"
   },
   {
    "en": "The village is on a river.",
    "zh": "它靠近一条小河。",
    "words": {
+    "the": {
+     "zh": "这个（定冠词，特指前文一直在说的那个村庄）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "village": {
      "zh": "村庄",
      "pos": "n.",
-     "ipa": "/ˈvɪlədʒ/"
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "is": {
+     "zh": "是（be 的单数形式，表位置）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "on": {
+     "zh": "在……旁、临着（on 本义「在……上面」，此处引申为紧挨着）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "river": {
+     "zh": "河、江河（比小溪大的天然水流）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə/"
     }
    },
-   "explanation": "**语法**：the village 特指上文提到的村庄；介词短语 on a river 作表语。\n**词组**：on a river「坐落于河边」，on 表示「濒临、靠近」。"
+   "explanation": "**重点单词**：on：在……旁（临着）；river：河流。\n**短语**：be on a river = 坐落在河边、临河而建；类似说法有 on a lake（临湖）、on the coast（临海）。\n**语法**：on 的本义是「在……表面/上面」，接河流、道路这类线状事物时表示「紧靠着、沿着」，此处译作「靠近」。\n**整句意思**：村子就傍在一条小河边上。"
   },
   {
    "en": "Here is another photograph of the village.",
    "zh": "这是我们村庄的另一张照片。",
    "words": {
+    "here": {
+     "zh": "这里（把东西拿给别人看时常用 Here is... 开头）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "is": {
+     "zh": "是（be 的单数形式，与 here 构成展示句型）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "another": {
-     "zh": "另一个",
+     "zh": "另一（张）、再一（个）（an+other 合成，后接单数名词）",
      "pos": "adj.",
-     "ipa": "/ənˈʌðɚ/"
+     "ipa": "/əˈnʌðə/"
     },
     "photograph": {
-     "zh": "照片",
+     "zh": "照片（此处指村里的另一张照片）",
      "pos": "n.",
-     "ipa": "/ˈfoʊtəɡɹˌæf/"
+     "ipa": "/ˈfəʊtəɡrɑːf/"
     },
     "village": {
      "zh": "村庄",
      "pos": "n.",
-     "ipa": "/ˈvɪlədʒ/"
+     "ipa": "/ˈvɪlɪdʒ/"
     }
    },
-   "explanation": "**句型**：here 引导的倒装句：Here is + 单数名词「这儿有一张……」。\n**词组**：another + 单数名词「另一个」；a photograph of the village「村庄的照片」。"
+   "explanation": "**重点单词**：another：另一张、又一个；here：这里。\n**短语**：Here is... = 这是……/请看……，向别人展示东西的常用句型。\n**语法**：Here is another photograph 把 here 提到句首引起新话题，真正的主语是后面的 another photograph；another = an + other，只能接单数可数名词，表示「再一个、另一个」。\n**整句意思**：来，再给大家看一张我们村的照片。"
   },
   {
    "en": "My wife and I are walking along the banks of the river.",
    "zh": "我和妻子沿河岸走着。",
    "words": {
+    "my": {
+     "zh": "我的（I 的所有格形式）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
     "wife": {
-     "zh": "妻子",
+     "zh": "妻子（已婚女性，与 husband「丈夫」相对）",
      "pos": "n.",
-     "ipa": "/ˈwaɪf/"
+     "ipa": "/waɪf/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列的主语）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "are": {
+     "zh": "（be 的复数形式）与 walking 搭配构成现在进行时",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "walking": {
+     "zh": "走、步行（walk 的现在分词，强调正在走）",
+     "pos": "v.",
+     "ipa": "/ˈwɔːkɪŋ/"
     },
     "along": {
-     "zh": "沿着",
+     "zh": "沿着、顺着（沿一条线移动）",
      "pos": "prep.",
-     "ipa": "/əlˈɔŋ/"
+     "ipa": "/əˈlɒŋ/"
     },
     "banks": {
-     "zh": "河岸",
+     "zh": "河岸、堤岸（bank 的复数；河有两岸，故常用复数）",
      "pos": "n.",
-     "ipa": "/ˈbæŋk/"
+     "ipa": "/bæŋks/"
     }
    },
-   "explanation": "**语法**：并列主语 My wife and I 为复数，be 用 are；英语习惯把 I 放在并列主语末位以示礼貌；现在进行时 are walking。\n**词组**：along the banks「沿着河岸」，along 表示「沿着」；the banks of the river「河的两岸」，of 表所属。"
+   "explanation": "**重点单词**：along：沿着；banks：河岸；walking：正在走。\n**短语**：walk along... = 沿着……走；the banks of the river = 河的两岸；bank 既可指「银行」也可指「河岸」。\n**语法**：are walking 是现在进行时（be + 动词-ing），表示说话时或照片定格瞬间正在进行的动作；My wife and I 是并列主语，英语习惯把 I 放在并列末尾以示礼貌；主语为复数，所以 be 动词用 are。\n**课文背景**：本课通过「看照片聊村庄」练习方位介词和现在进行时；描述照片里人物正在做的动作，英语习惯用进行时态。\n**整句意思**：我和我太太正沿着河岸散步呢。"
   },
   {
    "en": "We are on the left.",
    "zh": "我们在河的左侧。",
-   "words": {},
-   "explanation": "**语法**：主系表结构，主语 we 为复数，be 用 are；介词短语 on the left 作表语。\n**词组**：on the left「在左边」。"
+   "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词，此处指说话人和同伴）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，与 we 搭配使用）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "on": {
+     "zh": "在……上面（此处表示位于河的某一侧岸上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指上文提到的这条河）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "left": {
+     "zh": "左边、左侧（方位名词，与 right 相对）",
+     "pos": "n.",
+     "ipa": "/left/"
+    }
+   },
+   "explanation": "**重点单词**：we：我们；on：在……上；left：左边。\n**短语**：on the left = 在左边（本句指在河的左岸一侧）。\n**语法**：主系表结构 We are...，一般现在时；介词短语 on the left 作表语，说明所处的位置。\n**整句意思**：在这张照片里，我们所在的位置是河的左岸。"
   },
   {
    "en": "There is a boy in the water.",
    "zh": "河里面有个男孩。",
    "words": {
-    "water": {
-     "zh": "水",
+    "there": {
+     "zh": "那里（there be 句型中的引导词，本身不单独翻译）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "is": {
+     "zh": "有、是（be 动词第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某一个男孩）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "boy": {
+     "zh": "男孩（男孩子，与 girl 相对）",
      "pos": "n.",
-     "ipa": "/ˈwɔtɚ/"
+     "ipa": "/bɔɪ/"
+    },
+    "in": {
+     "zh": "在……里面（此处指在河水之中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "water": {
+     "zh": "水（此处指村里的河水）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtə/"
     }
    },
-   "explanation": "**句型**：there be 句型，单数主语 a boy，用 is。\n**词组**：in the water「在水里」。"
+   "explanation": "**重点单词**：boy：男孩；water：水、河水。\n**短语**：There is... = 有……（表示某地存在某物）；in the water = 在水里。\n**语法**：There be 句型，there 只是引导词，真正的主语是 is 后面的 a boy，故 be 动词用单数 is；in the water 是介词短语作地点状语。\n**整句意思**：河水里有一个男孩。"
   },
   {
    "en": "He is swimming across the river.",
    "zh": "他正横渡小河。",
    "words": {
-    "swimming": {
-     "zh": "游泳",
+    "he": {
+     "zh": "他（第三人称单数男性主格代词，指上句的男孩）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "is": {
+     "zh": "是（be 动词，与现在分词连用构成进行时）",
      "pos": "v.",
-     "ipa": "/ˈswɪm/"
+     "ipa": "/ɪz/"
+    },
+    "swimming": {
+     "zh": "游泳（swim 的现在分词，此处指正在游水渡河）",
+     "pos": "v.",
+     "ipa": "/ˈswɪmɪŋ/"
+    },
+    "across": {
+     "zh": "横过、穿过（从河的一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "river": {
+     "zh": "河、江（此处指村里那条小河）",
+     "pos": "n.",
+     "ipa": "/ˈrɪvə/"
     }
    },
-   "explanation": "**语法**：现在进行时 is swimming；swim 双写 m 再加 -ing。\n**词组**：swim across「横渡」，across 表示从一边到另一边。"
+   "explanation": "**重点单词**：swimming：游泳；across：横过；river：河。\n**短语**：swim across the river = 游过这条河、横渡小河。\n**语法**：现在进行时 is swimming（be + 动词-ing），表示说话时刻正在发生的动作；across 是介词，后接 the river 表示「从对岸到这边」的方向。\n**整句意思**：他正从河的一边游到对岸去。"
   },
   {
    "en": "Here is another photograph.",
    "zh": "这是另一张照片。",
    "words": {
+    "here": {
+     "zh": "这里（副词，指说话人出示东西的地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "another": {
-     "zh": "另一个",
+     "zh": "另一个、又一（由 an + other 构成，泛指另外的一个）",
      "pos": "adj.",
-     "ipa": "/ənˈʌðɚ/"
+     "ipa": "/əˈnʌðə/"
     },
     "photograph": {
-     "zh": "照片",
+     "zh": "照片、相片（photo 的完整正式说法）",
      "pos": "n.",
-     "ipa": "/ˈfoʊtəɡɹˌæf/"
+     "ipa": "/ˈfəʊtəɡrɑːf/"
     }
    },
-   "explanation": "**句型**：here 引导的倒装句：Here is + 单数名词。\n**词组**：another photograph「另一张照片」，another 后接单数可数名词。"
+   "explanation": "**重点单词**：another：另一个；photograph：照片。\n**短语**：Here is... = 这是……（把 here 提到句首，引出新拿出的事物）。\n**语法**：本句是倒装语序，正常语序为 Another photograph is here；主语 photograph 是单数，故用 is；another 自带「一个」的含义，后面不再加冠词。\n**整句意思**：再来瞧瞧另外一张照片。"
   },
   {
    "en": "This is the school building.",
    "zh": "这是学校大楼。",
    "words": {
+    "this": {
+     "zh": "这、这个（指示代词，指离说话人较近的事物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这栋学校大楼）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "school": {
+     "zh": "学校（名词作定语，修饰 building 表示「学校的」）",
+     "pos": "n.",
+     "ipa": "/skuːl/"
+    },
     "building": {
-     "zh": "大楼，建筑物",
+     "zh": "大楼、建筑物（此处指学校的教学楼）",
      "pos": "n.",
      "ipa": "/ˈbɪldɪŋ/"
     }
    },
-   "explanation": "**语法**：the school building 特指双方都知道的那座学校大楼。\n**词组**：school building「学校大楼」，名词 school 作定语修饰 building。"
+   "explanation": "**重点单词**：this：这个；building：大楼、建筑物。\n**短语**：school building = 学校大楼（school 是名词作定语修饰 building）；This is... = 这是……（用来介绍事物）。\n**语法**：主系表结构 This is + 名词短语，the school building 作表语；this 作主语指近处的东西。\n**整句意思**：照片上这一栋就是学校的大楼。"
   },
   {
    "en": "It is beside a park.",
    "zh": "它位于公园的旁边。",
    "words": {
+    "it": {
+     "zh": "它（第三人称单数代词，指代上句的学校大楼）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词，此处表示「位于」）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "beside": {
+     "zh": "在……旁边（表示紧挨着的方位关系）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪd/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某一座公园）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "park": {
-     "zh": "公园",
+     "zh": "公园（供人们休闲游玩的绿地）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹk/"
+     "ipa": "/pɑːk/"
     }
    },
-   "explanation": "**语法**：it 代替 the school building；介词短语 beside a park 作表语。\n**词组**：beside「在……旁边」，相当于 next to。"
+   "explanation": "**重点单词**：it：它；beside：在……旁边；park：公园。\n**短语**：beside a park = 在一座公园旁边（beside 强调紧挨着）。\n**语法**：主系表结构，介词短语 beside a park 作表语说明位置；it 承接上句，代指 the school building，避免重复。\n**整句意思**：学校大楼就紧挨着一座公园。"
   },
   {
    "en": "The park is on the right.",
    "zh": "公园在右面。",
    "words": {
+    "the": {
+     "zh": "这个、那个（定冠词，特指双方都知道的那个公园）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "park": {
-     "zh": "公园",
+     "zh": "公园（供人们游玩休息的场地，此指村庄里的公园）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹk/"
+     "ipa": "/pɑːk/"
+    },
+    "is": {
+     "zh": "是、在（be 的第三人称单数现在式，此处表位置）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "on": {
+     "zh": "在（表示位于某一方位）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "right": {
+     "zh": "右边、右面（方位词，与 left 左边相对；作形容词时意为「正确的」）",
+     "pos": "n.",
+     "ipa": "/raɪt/"
     }
    },
-   "explanation": "**语法**：the park 特指上句提到的公园；介词短语 on the right 作表语。\n**词组**：on the right「在右边」，与 on the left 相对。"
+   "explanation": "**重点单词**：park：公园；right：右面；on：在。\n**短语**：on the right = 在右边，固定方位表达，与之相对的是 on the left（在左边）。\n**语法**：句型为「主语 + be + 方位介词短语」，on the right 作地点状语，说明公园的位置所在。\n**整句意思**：公园就在右边那个位置。"
   },
   {
    "en": "Some children are coming out of the building.",
    "zh": "一些孩子正从楼里出来。",
    "words": {
+    "some": {
+     "zh": "一些、几个（修饰复数名词，表示不确切的数量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "children": {
+     "zh": "孩子们（child 的不规则复数，指一群小孩）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "are": {
+     "zh": "正在（be 的复数现在式，与现在分词构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ə(r)/"
+    },
+    "coming": {
+     "zh": "来、正在出来（come 的现在分词，表示朝着观察者方向的移动）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "out": {
+     "zh": "出、向外（表示从里向外的方向）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "of": {
+     "zh": "从（与 out 搭配，表示动作的出处）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
     "building": {
-     "zh": "大楼，建筑物",
+     "zh": "楼房、建筑物（此处指照片中的学校教学楼）",
      "pos": "n.",
      "ipa": "/ˈbɪldɪŋ/"
     }
    },
-   "explanation": "**语法**：现在进行时 are coming，主语 some children 为复数。\n**词组**：come out of「从……出来」。"
+   "explanation": "**重点单词**：children：孩子们（child 的复数）；building：楼房；coming：正出来。\n**短语**：come out of... = 从……里出来，表示由内向外移动；some children = 一些孩子。\n**语法**：are coming 是现在进行时（be + 现在分词），描绘此刻正在发生的动作；out of 是固定搭配，out 表方向、of 表出处，合起来即「从……出来」。\n**整句意思**：有几个孩子正从那栋楼里走出来。"
   },
   {
    "en": "Some of them are going to the park.",
    "zh": "他们中有几个正走进公园。",
    "words": {
+    "some": {
+     "zh": "一些、其中一些（此处为不定代词，指他们中的一部分）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "of": {
+     "zh": "……之中的（表示整体中的一部分，some of them 即「他们中的一些」）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "them": {
+     "zh": "他们（they 的宾格，指上文提到的那群孩子）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "are": {
+     "zh": "正在（be 的复数现在式，与 going 构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ə(r)/"
+    },
+    "going": {
+     "zh": "走、前往（go 的现在分词，表示朝某个方向移动）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "到、向（表示移动的目的地）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
     "park": {
-     "zh": "公园",
+     "zh": "公园（承接上文提到的那个公园）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹk/"
+     "ipa": "/pɑːk/"
     }
    },
-   "explanation": "**语法**：some of them「他们中的一些」，of 短语作后置定语，them 代替 some children；现在进行时 are going。\n**词组**：go to the park「去公园」。"
+   "explanation": "**重点单词**：them：他们（指上文那群孩子）；going：正在走、前往；some of：……之中的一些。\n**短语**：some of them = 他们当中有几个；go to... = 去、走向某地，to 后接目的地。\n**语法**：同样是现在进行时 are going to...，to the park 为介词短语作状语，表移动方向；「some of + 宾格代词」表示整体中的一部分，谓语动词随 some of 后的单复数而变化。\n**课文背景**：这几句出自《新概念英语》第一册第 35 课《我们的村庄》，课文像导游一样介绍一张村庄照片里的景物，因此全篇都用现在进行时描述照片中正在发生的场景。\n**整句意思**：那些孩子里，有几个正朝公园那边走过去。"
   }
  ]
 }

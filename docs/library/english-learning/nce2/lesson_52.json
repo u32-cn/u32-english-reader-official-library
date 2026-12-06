@@ -4,78 +4,395 @@
   {
    "en": "We have just moved into a new house and I have been working hard all morning.",
    "zh": "我们刚刚搬进一所新房子，我辛辛苦苦地干了整整一个上午。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：have moved 为现在完成时；have been working 为现在完成进行时，强调动作持续。"
+   "words": {
+    "just": {
+     "zh": "刚刚、刚才（常与完成时连用，表示动作刚完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "moved": {
+     "zh": "搬家、迁入（move 的过去分词，此指搬进新居）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示移动的方向和结果）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "house": {
+     "zh": "房子、住宅（指居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "working": {
+     "zh": "干活、忙碌地做（work 的现在分词，此指收拾整理）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "hard": {
+     "zh": "努力地、辛苦地（此处是副词，修饰 working）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
+    },
+    "all": {
+     "zh": "整个的、全部的（修饰时间表示从头到尾）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "morning": {
+     "zh": "早晨、上午（all morning 即整个上午）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：just：刚刚；moved：搬家；hard：辛苦地（此处是副词，不是“困难”）；all morning：整个上午。\n**短语**：move into = 搬进、迁入；work hard = 辛苦地干活；all morning = 整整一个上午。\n**语法**：have just moved 是现在完成时，just 与完成时连用表示“刚刚完成”；have been working 是现在完成进行时，表示从上午开始一直持续到说话时刻的动作，与 all morning 呼应，强调“一直在干”。\n**整句意思**：我们刚搬进新家，我一上午都在忙着干活。"
   },
   {
    "en": "I have been trying to get my new room in order.",
    "zh": "我试图把我的新房间收拾整齐。",
-   "words": {},
-   "explanation": "**语法**：现在完成进行时 have been trying，表示一直在努力。\n**词组**：get... in order「把……收拾整齐」；try to do sth.「努力做某事」。"
+   "words": {
+    "trying": {
+     "zh": "设法、努力做（try 的现在分词，表示反复尝试）",
+     "pos": "v.",
+     "ipa": "/ˈtraɪɪŋ/"
+    },
+    "get": {
+     "zh": "使、把……弄成（get sth. in order 即把某物整理好）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "new": {
+     "zh": "新的（指刚搬进来的房间）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "room": {
+     "zh": "房间（指作者自己的那个房间）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "in order": {
+     "zh": "整齐、井然有序（固定搭配，常与 get/put 连用）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈɔːdə/"
+    }
+   },
+   "explanation": "**重点单词**：trying：设法、努力；get：使、把；in order：整齐。\n**短语**：get ... in order = 把……收拾整齐、整理好（中间可插入名词，如 get my room in order）。\n**语法**：have been trying 是现在完成进行时，强调“一直在尝试、至今仍在做”；get + 宾语 + in order 是“使……变得井井有条”的常见搭配。\n**整句意思**：我一直在想法子把自己的新房间收拾得整整齐齐。"
   },
   {
    "en": "This has not been easy because I own over a thousand books.",
    "zh": "但这并不容易，因为我有1,000多本书。",
-   "words": {},
-   "explanation": "**句型**：because 引导原因状语从句。\n**词组**：over a thousand「一千多」，over「超过」。"
+   "words": {
+    "this": {
+     "zh": "这、这件事（指代“收拾房间”这件事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "easy": {
+     "zh": "容易的、轻松的（has not been easy 即一直不容易）",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "own": {
+     "zh": "拥有、持有（强调所有权，比 have 更正式）",
+     "pos": "v.",
+     "ipa": "/əʊn/"
+    },
+    "over": {
+     "zh": "超过、多于（相当于 more than）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "thousand": {
+     "zh": "一千（over a thousand 即一千多）",
+     "pos": "num.",
+     "ipa": "/ˈθaʊznd/"
+    },
+    "books": {
+     "zh": "书（book 的复数，指藏书）",
+     "pos": "n.",
+     "ipa": "/bʊks/"
+    }
+   },
+   "explanation": "**重点单词**：own：拥有；over：超过；thousand：一千；easy：容易的。\n**短语**：over a thousand = 一千多、超过一千（over 表数量时相当于 more than）。\n**语法**：because 引导原因状语从句，解释前句“不容易”的原因；主句 This has not been easy 用现在完成时，This 指代收拾房间这件事，说明一直都不容易。\n**整句意思**：这事可不容易，因为我手里有一千多本书呢。"
   },
   {
    "en": "To make matters worse, the room is rather small, so I have temporarily put my books on the floor.",
    "zh": "更糟糕的是房间还非常小，所以我暂时把书放在了地板上。",
    "words": {
-    "temporarily": {
-     "zh": "暂时地",
+    "to make matters worse": {
+     "zh": "更糟糕的是（固定说法，用来引出更不利的情况）",
+     "pos": "phr.",
+     "ipa": "/tə meɪk ˈmætəz wɜːs/"
+    },
+    "worse": {
+     "zh": "更糟的、更坏的（bad/ill 的比较级）",
+     "pos": "adj.",
+     "ipa": "/wɜːs/"
+    },
+    "rather": {
+     "zh": "相当、颇为（修饰形容词，程度比 quite 强）",
      "pos": "adv.",
-     "ipa": "/ˌtɛmpɚˈɛɹəli/"
+     "ipa": "/ˈrɑːðə/"
+    },
+    "small": {
+     "zh": "小的（形容房间空间狭小）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "so": {
+     "zh": "所以、因此（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "temporarily": {
+     "zh": "暂时地、临时地（暗示以后会改变）",
+     "pos": "adv.",
+     "ipa": "/ˈtemprərəli/"
+    },
+    "put": {
+     "zh": "放、搁（put 的过去分词与原形同形）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "floor": {
+     "zh": "地板、地面（书暂放的地方）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
     }
    },
-   "explanation": "**句型**：so 表结果，「因此」。\n**词组**：to make matters worse「更糟糕的是」，不定式固定短语作状语。"
+   "explanation": "**重点单词**：worse：更糟的（bad 的比较级）；rather：相当；temporarily：暂时；put：放。\n**短语**：to make matters worse = 更糟糕的是（写作中常用的过渡语）；put ... on the floor = 把……放在地板上。\n**语法**：to make matters worse 是不定式短语作插入语，引出更不利的情况；so 连接两个分句表示结果；have put 是现在完成时，强调“放”这一动作已完成、书现在就在地上。\n**整句意思**：更糟的是房间还特别小，所以我只好暂时把书堆在地板上。"
   },
   {
    "en": "At the moment, they cover every inch of floor space and I actually have to walk on them to get in or out of the room.",
    "zh": "这会儿，书把地板的每一点空隙都占据了，我实际上是踩着这些书进出房间的。",
    "words": {
+    "at the moment": {
+     "zh": "此刻、眼下（指说话时的这段时间）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈməʊmənt/"
+    },
+    "cover": {
+     "zh": "覆盖、占满（及物动词，书把地板都盖住了）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvə/"
+    },
+    "every": {
+     "zh": "每一、每个（强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
     "inch": {
-     "zh": "英寸（度量单位）",
+     "zh": "英寸（every inch of 指“每一寸地方”，夸张说法）",
      "pos": "n.",
-     "ipa": "/ˈɪntʃ/"
+     "ipa": "/ɪntʃ/"
     },
     "space": {
-     "zh": "空间",
+     "zh": "空间、空地（floor space 即地板上的空隙）",
      "pos": "n.",
-     "ipa": "/ˈspeɪs/"
+     "ipa": "/speɪs/"
     },
     "actually": {
-     "zh": "实际上",
+     "zh": "实际上、事实上（强调真实情况）",
      "pos": "adv.",
-     "ipa": "/ˈæktʃˌuəli/"
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "have to": {
+     "zh": "不得不、必须（表示客观情况所迫）",
+     "pos": "phr.",
+     "ipa": "/ˈhæf tə/"
+    },
+    "walk": {
+     "zh": "走、行走（此处指踩着书走）",
+     "pos": "v.",
+     "ipa": "/wɔːk/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；to get in or out of... 不定式作目的状语。\n**词组**：at the moment「此刻」；every inch of「每一寸……」；get in / out of「进入 / 出去」。"
+   "explanation": "**重点单词**：cover：覆盖、占满；inch：英寸（every inch 指每一寸地方）；actually：实际上。\n**短语**：at the moment = 此刻、眼下；every inch of = 每一寸……；have to = 不得不；get in or out of the room = 进出房间。\n**语法**：cover 是及物动词，主语 they 指书，意为“铺满、占满”；to get in or out of the room 是不定式作目的状语，说明踩着书走的目的；have to 表示“没办法，只能这样”。\n**整句意思**：眼下地板上已经全是书，我实际上得踩着这些书才能进出房间。"
   },
   {
    "en": "A short while ago, my sister helped me to carry one of my old bookcases up the stairs.",
    "zh": "几分钟前，我妹妹帮我把一个旧书橱橱抬上了楼。",
-   "words": {},
-   "explanation": "**句型**：help sb. (to) do sth. 结构，to carry... 作宾语补足语。\n**词组**：a short while ago「刚才、片刻前」；carry... up the stairs「把……抬上楼」。"
+   "words": {
+    "while": {
+     "zh": "一会儿、一段时间（a short while 即一小会儿）",
+     "pos": "n.",
+     "ipa": "/waɪl/"
+    },
+    "ago": {
+     "zh": "以前（用于一段时间之后，表示距现在多久之前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "sister": {
+     "zh": "姐姐或妹妹（英语不区分，此指妹妹）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstə/"
+    },
+    "helped": {
+     "zh": "帮助（help 的过去式，help sb. to do sth. 帮某人做事）",
+     "pos": "v.",
+     "ipa": "/helpt/"
+    },
+    "carry": {
+     "zh": "搬运、抬、扛（指搬动较重的物件）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "bookcase": {
+     "zh": "书橱、书柜（book 书 + case 柜子）",
+     "pos": "n.",
+     "ipa": "/ˈbʊkkeɪs/"
+    },
+    "up": {
+     "zh": "沿……向上（介词，up the stairs 即沿着楼梯往上）",
+     "pos": "prep.",
+     "ipa": "/ʌp/"
+    },
+    "stairs": {
+     "zh": "楼梯（常作复数，指一段楼梯）",
+     "pos": "n.",
+     "ipa": "/steəz/"
+    }
+   },
+   "explanation": "**重点单词**：carry：搬运、抬；bookcase：书橱；stairs：楼梯；ago：以前。\n**短语**：a short while ago = 不久前、刚才；help sb. to do sth. = 帮某人做某事；carry ... up the stairs = 把……抬上楼梯。\n**语法**：helped 是一般过去时，与时间状语 a short while ago 呼应；help 后接不定式 to carry 作宾语补足语（help 后的 to 也可以省略）；up 在此是介词，表示“沿着……向上”，up the stairs 是地点状语。\n**整句意思**：刚才我妹妹帮我把一个旧书橱抬上了楼。"
   },
   {
    "en": "She went into my room and got a big surprise when she saw all those books on the floor.",
    "zh": "她走进我的房间，当她看到地板上的那些书时，大吃一惊。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句。\n**词组**：get a big surprise「大吃一惊」。"
+   "words": {
+    "went": {
+     "zh": "走、走进（go 的过去式，此处指进入房间）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "into": {
+     "zh": "到……里面、进入（表示由外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "got": {
+     "zh": "得到、产生（get 的过去式，get a surprise 表示「吃了一惊」）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "surprise": {
+     "zh": "惊讶、意外之事（常用于 get/have a big surprise 结构）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，指亲眼看到）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "those": {
+     "zh": "那些（that 的复数形式，此处修饰 many books）",
+     "pos": "adj.",
+     "ipa": "/ðəʊz/"
+    },
+    "floor": {
+     "zh": "地板（房间内的地面）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
+    }
+   },
+   "explanation": "**重点单词**：surprise：惊讶；got a big surprise：大吃一惊；saw：看见；floor：地板。\n**短语**：went into = 走进；on the floor = 在地板上；all those books = 所有那些书。\n**语法**：when 引导时间状语从句「当……时」，主句和从句都用一般过去时；went、got、saw 都是不规则动词的过去式。\n**整句意思**：她一走进我的房间，看到满地都是书，吓了一大跳。"
   },
   {
    "en": "\"This is the prettiest carpet I have ever seen,\" she said.",
    "zh": "「这是我见过的最漂亮的地毯，」她说。",
-   "words": {},
-   "explanation": "**句型**：I have ever seen 前省略了关系词 that，作 carpet 的定语从句。\n**词组**：the prettiest 为形容词最高级；have ever seen「曾见过的」，常与最高级连用。"
+   "words": {
+    "this": {
+     "zh": "这、这个（指说话时眼前的事物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "prettiest": {
+     "zh": "最漂亮的（pretty 的最高级，此处指好看而非「很」）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪtiɪst/"
+    },
+    "carpet": {
+     "zh": "地毯（此处是对满地摊开的书本的戏称）",
+     "pos": "n.",
+     "ipa": "/ˈkɑːpɪt/"
+    },
+    "ever": {
+     "zh": "曾经、从来（与完成时连用，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈevə/"
+    },
+    "seen": {
+     "zh": "看见（see 的过去分词，用于完成时 have seen）",
+     "pos": "v.",
+     "ipa": "/siːn/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：prettiest：最漂亮的（pretty 的最高级）；carpet：地毯（实为戏称）；ever：曾经。\n**语法**：the prettiest carpet 是形容词最高级；后面接定语从句 (that) I have ever seen，关系代词 that 被省略；have seen 是现在完成时，表示「到目前为止所见过的」。\n**课文背景**：因为地板上摊满了书，姐姐把书称作「地毯」，这句话是幽默的反话。\n**整句意思**：她说道：「这可是我这辈子见过的最漂亮的地毯！」"
   },
   {
    "en": "She gazed at it for some time then added, \"You don't need bookcases at all. You can sit here in your spare time and read the carpet!\"",
    "zh": "她盯着「地毯」看了一会儿，又说：「你根本用不着书橱。空闲时你可以坐在这儿读地毯！」",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 sit... 与 read...。\n**词组**：gaze at「凝视、盯着看」；not... at all「根本不……」；in one's spare time「在空闲时间」。"
+   "words": {
+    "gazed": {
+     "zh": "凝视、盯着看（gaze 的过去式，指长时间注视）",
+     "pos": "v.",
+     "ipa": "/ɡeɪzd/"
+    },
+    "for some time": {
+     "zh": "一段时间（表示动作持续的时间长度）",
+     "pos": "phr.",
+     "ipa": "/fə səm taɪm/"
+    },
+    "added": {
+     "zh": "补充说、接着说（add 的过去式，此处指继续说话）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    },
+    "bookcases": {
+     "zh": "书橱、书柜（bookcase 的复数，指放书的家具）",
+     "pos": "n.",
+     "ipa": "/ˈbʊkkeɪsɪz/"
+    },
+    "need": {
+     "zh": "需要（实义动词，don't need 表示「不需要」）",
+     "pos": "v.",
+     "ipa": "/niːd/"
+    },
+    "at all": {
+     "zh": "根本、一点也（用于否定句中加强语气）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    },
+    "spare time": {
+     "zh": "空闲时间、业余时间（spare 意为「空余的」）",
+     "pos": "phr.",
+     "ipa": "/speə taɪm/"
+    },
+    "read": {
+     "zh": "读、阅读（此处一语双关：地毯其实就是书）",
+     "pos": "v.",
+     "ipa": "/riːd/"
+    }
+   },
+   "explanation": "**重点单词**：gazed：凝视；added：接着说；bookcases：书橱；spare time：空闲时间。\n**短语**：gazed at = 盯着……看；at all = 根本（与否定词连用加强语气，not...at all 即「根本不」）；in your spare time = 在你的空闲时间；for some time = 有一段时间。\n**语法**：don't need + 名词表示「不需要某物」；can + 动词原形表示建议「可以……」。\n**课文背景**：书摊满地板，看上去就像一块地毯，姐姐幽默地说不用买书橱，直接「读地毯」就行了。\n**整句意思**：她盯着那块「地毯」瞧了好一会儿，又补了一句：「你根本不用要书橱，有空就坐在这儿读地毯好啦！」"
   }
  ]
 }

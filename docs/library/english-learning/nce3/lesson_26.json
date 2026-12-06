@@ -5,289 +5,967 @@
    "en": "No one can avoid being influenced by advertisements.",
    "zh": "没有人能避免受广告的影响。",
    "words": {
-    "influenced": {
-     "zh": "影响",
+    "no one": {
+     "zh": "没有人（否定代词，泛指“没有任何一个人”，作主语时谓语按单数处理）",
+     "pos": "pron.",
+     "ipa": "/nəʊ wʌn/"
+    },
+    "avoid": {
+     "zh": "避免、躲开（后面必须接名词或动名词）",
      "pos": "v.",
-     "ipa": "/ˈɪnfluəns/"
+     "ipa": "/əˈvɔɪd/"
+    },
+    "can": {
+     "zh": "能够、会（情态动词，此处表示客观上存在的可能性）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "being influenced": {
+     "zh": "被影响（influence 的动名词被动式 being done，作 avoid 的宾语）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ ˈɪnfluənst/"
+    },
+    "by": {
+     "zh": "由、被（被动结构中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "advertisements": {
+     "zh": "广告（advertisement 的复数，指各类广告宣传）",
+     "pos": "n.",
+     "ipa": "/ədˈvɜːtɪsmənts/"
     }
    },
-   "explanation": "**句型**：动名词短语 being influenced by advertisements 作 avoid 的宾语。\n**语法**：being influenced 为动名词的被动式，表示「被影响」。\n**词组**：avoid doing sth「避免做某事」，avoid 后接动名词，不接不定式。"
+   "explanation": "**重点单词**：avoid：避免，后面必须接动名词；influence：影响（本句用其被动形式）；advertisements：广告。\n**语法**：avoid doing sth. 意为“避免做某事”；avoid being influenced 是动名词的被动式（being + 过去分词），即“避免被影响”；by advertisements 引出动作执行者，点明影响来自广告。\n**整句意思**：谁也躲不开广告对我们的影响。"
   },
   {
    "en": "Much as we may pride ourselves on our good taste, we are no longer free to choose the things we want, for advertising exerts a subtle influence on us.",
    "zh": "尽管我们可以自夸自己的鉴赏力如何敏锐，但我们已经无法独立自主地选购自己所需的东西了。",
    "words": {
-    "pride": {
-     "zh": "骄傲",
+    "much as": {
+     "zh": "尽管、虽然（much as 引导让步状语从句，语气比 though 更强）",
+     "pos": "phr.",
+     "ipa": "/mʌtʃ əz/"
+    },
+    "may": {
+     "zh": "或许、可以（情态动词，此处带让步意味“即使”）",
      "pos": "v.",
-     "ipa": "/ˈpɹaɪd/"
+     "ipa": "/meɪ/"
     },
-    "taste": {
-     "zh": "鉴赏力力",
-     "pos": "n.",
-     "ipa": "/ˈteɪst/"
+    "pride ourselves on": {
+     "zh": "以……自豪、自夸（pride oneself on sth. 固定搭配，反身代词随主语变化）",
+     "pos": "phr.",
+     "ipa": "/praɪd ˌaʊəˈselvz ɒn/"
     },
-    "exerts": {
-     "zh": "施加",
-     "pos": "v.",
-     "ipa": "/ɪɡzˈɝt/"
+    "good taste": {
+     "zh": "良好的鉴赏力、品味（taste 此处指审美判断力，不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ˌɡʊd ˈteɪst/"
     },
-    "subtle": {
-     "zh": "微妙的，难以捉摸的",
+    "no longer": {
+     "zh": "不再（相当于 not... any longer，多用于书面语）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈlɒŋɡə/"
+    },
+    "free": {
+     "zh": "自由的、自主的（be free to do sth. 可随意做某事）",
      "pos": "adj.",
-     "ipa": "/ˈsʌtəl/"
+     "ipa": "/friː/"
     },
-    "influence": {
-     "zh": "影响",
+    "choose": {
+     "zh": "挑选、选择（名词形式为 choice）",
      "pos": "v.",
-     "ipa": "/ˈɪnfluəns/"
+     "ipa": "/tʃuːz/"
     }
    },
-   "explanation": "**句型**：much as 引导让步状语从句「尽管……」；for 为并列连词，引出原因分句；we want 前省略 that，为定语从句，修饰 the things。\n**词组**：pride oneself on「为……感到自豪」；no longer「不再」；exert a subtle influence on「对……施加微妙的影响」。"
+   "explanation": "**重点单词**：pride ourselves on：自夸、对……感到自豪；taste：此处指鉴赏力、品味，不是“味道”；no longer：不再。\n**短语**：much as + 从句 = 尽管……（让步）；be free to do sth. 自由地做某事；pride oneself on sth. 固定搭配。\n**语法**：Much as 是让步倒装结构（副词 much + as + 主语 + 动词），相当于 Although we may pride ourselves much on...，把 much 提到句首以加强让步语气；the things (that) we want 中 we want 是省略了关系词的定语从句，修饰 the things。\n**整句意思**：哪怕我们再怎么夸自己眼光好、品味高，实际上已经不是想买什么就能买什么了。"
   },
   {
    "en": "Much as we may pride ourselves on our good taste, we are no longer free to choose the things we want, for advertising exerts a subtle influence on us.",
    "zh": "这是因为广告在我们身上施加着一种潜移默化的影响。",
    "words": {
-    "pride": {
-     "zh": "骄傲",
-     "pos": "v.",
-     "ipa": "/ˈpɹaɪd/"
+    "for": {
+     "zh": "因为（并列连词，对前一分句补充原因，不能放在句首回答 why）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
     },
-    "taste": {
-     "zh": "鉴赏力力",
+    "advertising": {
+     "zh": "广告、广告宣传（advertise 的动名词形式，指整个广告活动）",
      "pos": "n.",
-     "ipa": "/ˈteɪst/"
+     "ipa": "/ˈædvətaɪzɪŋ/"
     },
     "exerts": {
-     "zh": "施加",
+     "zh": "施加、发挥（exert 的第三人称单数，常与 influence、pressure 等搭配）",
      "pos": "v.",
-     "ipa": "/ɪɡzˈɝt/"
+     "ipa": "/ɪɡˈzɜːts/"
     },
     "subtle": {
-     "zh": "微妙的，难以捉摸的",
+     "zh": "细微的、不易察觉的（此处译作“潜移默化的”）",
      "pos": "adj.",
-     "ipa": "/ˈsʌtəl/"
+     "ipa": "/ˈsʌtl/"
     },
     "influence": {
-     "zh": "影响",
-     "pos": "v.",
+     "zh": "影响（常用搭配 have/exert an influence on sb.）",
+     "pos": "n.",
      "ipa": "/ˈɪnfluəns/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作介词 on 的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
     }
    },
-   "explanation": "**句型**：much as 引导让步状语从句「尽管……」；for 为并列连词，引出原因分句；we want 前省略 that，为定语从句，修饰 the things。\n**词组**：pride oneself on「为……感到自豪」；no longer「不再」；exert a subtle influence on「对……施加微妙的影响」。"
+   "explanation": "**重点单词**：for：因为（并列连词）；exert：施加；subtle：细微而不易察觉的，即“潜移默化的”。\n**短语**：exert an influence on sb. = 对某人施加影响；subtle influence = 潜移默化的影响。\n**语法**：for 引导的分句是对前一分句的补充说明性原因，属并列连词，不能像 because 那样单独放句首回答 why；exerts a subtle influence on us 用一般现在时，表示广告的影响持续不断地起作用。\n**整句意思**：之所以买什么都不自由了，是因为广告正在不知不觉地左右着我们。"
   },
   {
    "en": "In their efforts to persuade us to buy this or that product, advertisers have made a close study of human nature and have classified all our little weaknesses.",
    "zh": "做广告的人在力图劝说我们买下这种产品或那种产品之前，已经仔细地研究了人的本性，并把人的弱点进行了分类。",
    "words": {
-    "advertisers": {
-     "zh": "做广告的人",
+    "efforts": {
+     "zh": "努力（effort 的复数，in one's efforts to do sth. 力图做某事）",
      "pos": "n.",
-     "ipa": "/ˈædvɚtˌaɪzɚ/"
+     "ipa": "/ˈefəts/"
+    },
+    "persuade": {
+     "zh": "劝说、说服（persuade sb. to do sth. 成功劝某人做某事）",
+     "pos": "v.",
+     "ipa": "/pəˈsweɪd/"
+    },
+    "product": {
+     "zh": "产品、商品（此指广告推销的货物）",
+     "pos": "n.",
+     "ipa": "/ˈprɒdʌkt/"
+    },
+    "advertisers": {
+     "zh": "做广告的人、广告商（advertiser 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈædvətaɪzəz/"
+    },
+    "made a close study of": {
+     "zh": "对……作了仔细研究（make a study of 固定搭配，close 此处意为“细致的”）",
+     "pos": "phr.",
+     "ipa": "/meɪd ə kləʊs ˈstʌdi ɒv/"
+    },
+    "human nature": {
+     "zh": "人性、人的本性（固定说法）",
+     "pos": "phr.",
+     "ipa": "/ˌhjuːmən ˈneɪtʃə/"
     },
     "classified": {
-     "zh": "分类",
+     "zh": "分类、归类（classify 的过去分词，把……按类别整理）",
      "pos": "v.",
-     "ipa": "/ˈklæsəfˌaɪ/"
+     "ipa": "/ˈklæsɪfaɪd/"
+    },
+    "weaknesses": {
+     "zh": "弱点、缺点（weakness 的复数，此处指人性中的种种小毛病）",
+     "pos": "n.",
+     "ipa": "/ˈwiːknəsɪz/"
     }
    },
-   "explanation": "**句型**：In their efforts to... 作状语；have made 与 have classified 为并列谓语。\n**语法**：现在完成时 have made / have classified，表示过去的动作对现在产生的影响。\n**词组**：persuade sb to do sth「说服某人做某事」；make a close study of「对……进行仔细研究」；this or that「这个或那个」。"
+   "explanation": "**重点单词**：persuade：说服、劝得某人去做某事；close：此处为形容词“细致的、周密的”，不是动词“关闭”；classify：把……分类、归类。\n**短语**：in one's efforts to do sth. = 力图做某事；make a close study of = 对……作仔细研究；human nature = 人性；this or that product = 这种或那种产品。\n**语法**：句首 In their efforts to persuade us to buy... 是介词短语作目的状语，交代广告商研究人性的动机；have made... and have classified 用现在完成时，强调研究和分类早已完成、其成果正用于眼下的广告之中。\n**整句意思**：为了劝我们掏钱买这买那，广告商们早就把人性琢磨透了，连我们身上的各种小弱点都分门别类地记了下来。"
   },
   {
    "en": "Advertisers discovered years ago that all of us love to get something for nothing.",
    "zh": "做广告的人们多年前就发现我们大家都喜欢免费得到东西。",
    "words": {
-    "advertisers": {
-     "zh": "做广告的人",
-     "pos": "n.",
-     "ipa": "/ˈædvɚtˌaɪzɚ/"
+    "discovered": {
+     "zh": "发现、察觉（discover 的过去式，后接 that 从句）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "years ago": {
+     "zh": "多年前（表过去时间的短语，与一般过去时连用）",
+     "pos": "phr.",
+     "ipa": "/jɪəz əˈɡəʊ/"
+    },
+    "all of us": {
+     "zh": "我们所有人（all 与人称代词宾格连用时须加 of）",
+     "pos": "phr.",
+     "ipa": "/ɔːl əv ʌs/"
+    },
+    "love": {
+     "zh": "喜爱、喜欢（love to do sth. 喜欢做某事）",
+     "pos": "v.",
+     "ipa": "/lʌv/"
+    },
+    "get something for nothing": {
+     "zh": "不花代价白得东西、不劳而获（固定说法，for nothing = 免费、白白地）",
+     "pos": "phr.",
+     "ipa": "/ɡet ˈsʌmθɪŋ fə ˈnʌθɪŋ/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 discovered 的宾语。\n**词组**：get sth for nothing「免费得到某物」；for nothing「免费，白白地」。"
+   "explanation": "**重点单词**：discover：发现、察觉（指发觉已存在的事物，区别于 invent“发明”）；love to do sth.：喜欢做某事。\n**短语**：get something for nothing = 白得东西、不劳而获（for nothing = 免费）；years ago 多年前，与一般过去时连用；all of us 我们所有人。\n**语法**：that all of us love to get something for nothing 是宾语从句，作 discovered 的宾语，说明“发现”的具体内容；主句用过去时 discovered，从句用一般现在时 love，表示这一心理从过去一直延续到现在。\n**整句意思**：广告商们早就发现了：我们人人都有白得东西、爱占便宜的心理。"
   },
   {
    "en": "An advertisement which begins with the magic word FREE can rarely go wrong.",
    "zh": "凡是用「免费」这个神奇的词开头的广告很少会失败的。",
    "words": {
+    "advertisement": {
+     "zh": "广告（可数名词，英式口语常缩略为 ad）",
+     "pos": "n.",
+     "ipa": "/ədˈvɜːtɪsmənt/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句并在其中作主语，指代前面的 advertisement）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "begins with": {
+     "zh": "以……开头、从……开始（begin 的第三人称单数加介词 with）",
+     "pos": "phr.",
+     "ipa": "/bɪˈɡɪnz wɪð/"
+    },
     "magic": {
-     "zh": "有奇妙作用",
+     "zh": "神奇的、有魔力的（形容词，作定语修饰 word）",
      "pos": "adj.",
      "ipa": "/ˈmædʒɪk/"
+    },
+    "free": {
+     "zh": "免费的（原文大写作 FREE，广告中故意全部大写以醒目抢眼）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "rarely": {
+     "zh": "很少、难得（频率副词，含半否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈreəli/"
+    },
+    "go wrong": {
+     "zh": "出问题、失败、不奏效（go + 形容词表示“变得……”）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈrɒŋ/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 advertisement，which 作从句主语。\n**词组**：begin with「以……开头」；go wrong「出错，失败」；rarely「很少」，含否定意味。"
+   "explanation": "**重点单词**：rarely：很少、难得（半否定副词）；magic word：有魔力般有效的字眼；go wrong：出岔子、失败。\n**短语**：begin with = 以……开头；go wrong = 出问题、不奏效；the magic word FREE 中 FREE 全部大写，模仿广告牌上醒目抢眼的写法。\n**语法**：which begins with the magic word FREE 是限制性定语从句，修饰 an advertisement，which 在从句中作主语，故从句动词用第三人称单数 begins；rarely 表示“几乎不”，虽是肯定形式，意义接近否定。\n**课文背景**：免费赠送最能击中顾客爱占便宜的心理，广告开头只要亮出大大的 FREE（免费）字样，往往就成功了一大半。\n**整句意思**：广告只要拿“免费”这个神奇字眼当开场白，基本就稳操胜券，很少会砸锅。"
   },
   {
    "en": "These days, advertisers not only offer free samples, but free cars, free houses, and free trips round the world as well.",
    "zh": "目前，做广告的人不仅提供免费样品，而且还提供免费汽车，免费住房，免费周游世界。",
    "words": {
+    "these days": {
+     "zh": "目前、如今（指现在这段时期，常与现在时态连用）",
+     "pos": "phr.",
+     "ipa": "/ðiːz deɪz/"
+    },
     "advertisers": {
-     "zh": "做广告的人",
+     "zh": "做广告的人、广告商（advertise 加 -or 构成的施动者名词）",
      "pos": "n.",
-     "ipa": "/ˈædvɚtˌaɪzɚ/"
+     "ipa": "/ˈædvətaɪzəz/"
+    },
+    "offer": {
+     "zh": "提供、主动给予（自愿拿出东西给别人）",
+     "pos": "v.",
+     "ipa": "/ˈɒfə/"
+    },
+    "free": {
+     "zh": "免费的（不需要付钱的）",
+     "pos": "adj.",
+     "ipa": "/friː/"
     },
     "samples": {
-     "zh": "样品",
+     "zh": "样品、试用品（sample 的复数，供人试用的少量产品）",
      "pos": "n.",
-     "ipa": "/ˈsæmpəl/"
+     "ipa": "/ˈsɑːmpəlz/"
+    },
+    "trips": {
+     "zh": "旅行、旅程（trip 的复数，指外出游玩的行程）",
+     "pos": "n.",
+     "ipa": "/trɪps/"
+    },
+    "round": {
+     "zh": "环绕、围绕（英式英语，相当于 around）",
+     "pos": "prep.",
+     "ipa": "/raʊnd/"
+    },
+    "as well": {
+     "zh": "也、同样（放在句尾加强语气，常与 not only 呼应）",
+     "pos": "phr.",
+     "ipa": "/əz wel/"
     }
    },
-   "explanation": "**句型**：not only... but... as well「不仅……而且……」，连接并列宾语。\n**词组**：these days「如今，目前」；round the world「环游世界」，round = around。"
+   "explanation": "**重点单词**：advertisers：做广告的人；offer：提供；free：免费的；samples：样品。\n**短语**：not only ... but ... as well = 不但……而且……；these days = 目前、如今；round the world = 环游世界。\n**语法**：not only A but B as well 是并列结构，这里连接 offer 的四个并列宾语（samples、cars、houses、trips），比单独用 also 语气更强；these days 说明讲的是现在的情况，故谓语用一般现在时 offer。\n**整句意思**：如今广告商不光送免费样品，还送免费汽车、免费房子，甚至让你免费环游世界。"
   },
   {
    "en": "They devise hundreds of competitions which will enable us to win huge sums of money.",
    "zh": "他们设计数以百计的竞赛，竞赛中有人可赢得巨额奖金。",
    "words": {
     "devise": {
-     "zh": "设计，想出",
+     "zh": "设计、想出（巧妙地策划出办法、方案或活动）",
      "pos": "v.",
-     "ipa": "/dɪvˈaɪz/"
+     "ipa": "/dɪˈvaɪz/"
+    },
+    "hundreds of": {
+     "zh": "数以百计的、好几百（表示数量很多）",
+     "pos": "phr.",
+     "ipa": "/ˈhʌndrədz əv/"
+    },
+    "competitions": {
+     "zh": "竞赛、比赛（competition 的复数，比拼取胜的活动）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃənz/"
+    },
+    "which": {
+     "zh": "（关系代词）那些（引导定语从句，指代前面的 competitions）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "enable": {
+     "zh": "使能够、使成为可能（enable sb. to do sth. 使某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbl/"
+    },
+    "huge": {
+     "zh": "巨大的、庞大的（形容数量或规模非常大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "sums": {
+     "zh": "金额、款项（sum 的复数，指一笔一笔的钱）",
+     "pos": "n.",
+     "ipa": "/sʌmz/"
+    },
+    "win": {
+     "zh": "赢得、获得（通过比赛或努力得到）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 competitions，which 作从句主语。\n**词组**：enable sb to do sth「使某人能够做某事」；huge sums of money「巨额钱款」。"
+   "explanation": "**重点单词**：devise：设计、想出；enable：使能够；huge：巨大的；sums：金额。\n**短语**：hundreds of = 数以百计的；huge sums of money = 巨额款项；enable sb. to do sth. = 使某人能够做某事。\n**语法**：which will enable us to win huge sums of money 是定语从句，修饰 competitions，which 在从句中作主语；从句用 will，表示这些竞赛将来可能带来的结果。\n**整句意思**：他们想出几百个竞赛项目，让人们有可能赢到大笔大笔的钱。"
   },
   {
    "en": "Radio and television have made it possible for advertisers to capture the attention of millions of people in this way.",
    "zh": "电台、电视使做广告的人可以用这种手段吸引成百万人的注意力。",
    "words": {
-    "advertisers": {
-     "zh": "做广告的人",
+    "radio": {
+     "zh": "无线电广播、电台（此指广播这一媒体）",
      "pos": "n.",
-     "ipa": "/ˈædvɚtˌaɪzɚ/"
+     "ipa": "/ˈreɪdiəʊ/"
+    },
+    "made": {
+     "zh": "使成为、使得（make 的过去分词；make it possible 表「使……成为可能」）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "possible": {
+     "zh": "可能的、做得到的",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
     },
     "capture": {
-     "zh": "吸引，赢得",
+     "zh": "吸引住、俘获（原义「捕获」，此指把人们的注意力牢牢抓住）",
      "pos": "v.",
-     "ipa": "/ˈkæptʃɚ/"
+     "ipa": "/ˈkæptʃə/"
+    },
+    "attention": {
+     "zh": "注意、注意力",
+     "pos": "n.",
+     "ipa": "/əˈtenʃən/"
+    },
+    "millions of": {
+     "zh": "数以百万计的、成百万的（表示极多）",
+     "pos": "phr.",
+     "ipa": "/ˈmɪljənz əv/"
+    },
+    "in this way": {
+     "zh": "用这种方法、这样（指上文说的竞赛、赠奖等手段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðɪs weɪ/"
     }
    },
-   "explanation": "**句型**：make it + 形容词 + for sb to do sth，it 为形式宾语，真正宾语是不定式短语 for advertisers to capture...。\n**词组**：capture the attention of「吸引……的注意力」；in this way「用这种方式」。"
+   "explanation": "**重点单词**：capture：吸引住、俘获；attention：注意力；possible：可能的。\n**短语**：capture the attention of... = 吸引……的注意力；millions of = 数以百万计的；in this way = 用这种方法。\n**语法**：make it possible for advertisers to capture... 中，it 是形式宾语，真正的宾语是不定式复合结构 for advertisers to capture...，因为真正宾语太长，先用 it 占位，这是英语里很典型的句型；have made 是现在完成时，强调广播、电视造成的影响一直延续到现在。\n**整句意思**：正因为有了广播和电视，广告商才能用这招一下子抓住几百万人的注意力。"
   },
   {
    "en": "During a radio programme, a company of biscuit manufacturers once asked listeners to bake biscuits and send them to their factory.",
    "zh": "有一次，在电台播放的节目里，一个生产饼干的公司请听众烘制饼干送到他们的工厂去。",
    "words": {
-    "manufacturers": {
-     "zh": "生产厂家，制造商",
+    "during": {
+     "zh": "在……期间（表示某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "programme": {
+     "zh": "节目（英式拼写，美式拼作 program，此指电台播出的节目）",
      "pos": "n.",
-     "ipa": "/ˌmænjəfˈæktʃɚɚ/"
+     "ipa": "/ˈprəʊɡræm/"
+    },
+    "manufacturers": {
+     "zh": "制造商、生产商（manufacture 的施动者名词，指生产产品的公司）",
+     "pos": "n.",
+     "ipa": "/ˌmænjuˈfæktʃərəz/"
+    },
+    "once": {
+     "zh": "曾经、有一次（用于叙述过去发生的某一次事情）",
+     "pos": "adv.",
+     "ipa": "/wʌns/"
+    },
+    "asked": {
+     "zh": "请求、请（ask 的过去式；ask sb. to do sth. 请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "listeners": {
+     "zh": "听众、收听广播的人（listen 加 -er 构成的名词）",
+     "pos": "n.",
+     "ipa": "/ˈlɪsnəz/"
+    },
+    "bake": {
+     "zh": "烘、烤（在烤箱里制作糕点、面包等）",
+     "pos": "v.",
+     "ipa": "/beɪk/"
+    },
+    "factory": {
+     "zh": "工厂（批量生产产品的场所）",
+     "pos": "n.",
+     "ipa": "/ˈfæktəri/"
     }
    },
-   "explanation": "**句型**：ask sb to do sth「请某人做某事」，to bake 与 (to) send 为并列不定式，作宾语补足语。\n**词组**：manufacturers「制造商」，名词 biscuit 作定语；once「有一次」，用于一般过去时。"
+   "explanation": "**重点单词**：manufacturers：制造商；bake：烘、烤；once：有一次；listeners：听众。\n**短语**：ask sb. to do sth. = 请某人做某事；during a radio programme = 在电台节目播出期间；send ... to ... = 把……寄/送到……。\n**语法**：asked listeners to bake biscuits and (to) send them to their factory 中，to bake 和 send 是两个并列的不定式作宾语补足语，第二个 to 被省略；once 意为「有一次」，提示这是过去发生的某件事，全句用一般过去时。\n**整句意思**：有一回，一家饼干公司在电台节目里请听众自己烤饼干，然后寄到他们厂里去。"
   },
   {
    "en": "They offered to pay $10 a pound for the biggest biscuit baked by a listener.",
    "zh": "他们愿意以每磅10美元的价钱买下由听众烘制的最大的饼干。",
-   "words": {},
-   "explanation": "**句型**：offer to do sth「主动提出做某事」，不定式作宾语；baked by a listener 为过去分词短语，作 biscuit 的后置定语。\n**词组**：$10 a pound「每磅 10 美元」，a = per「每」；pay... for...「为……支付……」。"
+   "words": {
+    "offered": {
+     "zh": "主动提出、愿意（offer 的过去式；offer to do sth. 主动提出做某事）",
+     "pos": "v.",
+     "ipa": "/ˈɒfəd/"
+    },
+    "pay": {
+     "zh": "付钱、支付（pay + 钱数 + for + 东西）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "pound": {
+     "zh": "磅（英美重量单位，约合454克）",
+     "pos": "n.",
+     "ipa": "/paʊnd/"
+    },
+    "for": {
+     "zh": "以……的价格、为换取（表示买卖中的交换关系）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "biggest": {
+     "zh": "最大的（big 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪɡɪst/"
+    },
+    "baked": {
+     "zh": "烘制的（bake 的过去分词，此处作后置定语，含被动意味）",
+     "pos": "v.",
+     "ipa": "/beɪkt/"
+    },
+    "listener": {
+     "zh": "听众（此指收听节目的某一位听众）",
+     "pos": "n.",
+     "ipa": "/ˈlɪsnə/"
+    }
+   },
+   "explanation": "**重点单词**：offered：主动提出；pay：付钱；biggest：最大的；baked：烘制的。\n**短语**：pay $10 a pound = 每磅付10美元；offer to do sth. = 主动提出做某事；the biggest = 最大的（最高级）。\n**语法**：baked by a listener 是过去分词短语作后置定语，修饰 biscuit，相当于定语从句 which was baked by a listener，分词 baked 自带被动意味（饼干是「被烘制」的）；a pound 中的 a 表示「每一」，即「每磅10美元」。\n**整句意思**：他们答应，谁烤的饼干最大，就按每磅10美元的价钱收购。"
   },
   {
    "en": "The response to this competition was tremendous.",
    "zh": "这次竞赛在听众中引起极其热烈的反响。",
-   "words": {},
-   "explanation": "**句型**：简单句（主系表结构），to this competition 作 response 的后置定语。\n**词组**：the response to「对……的反应」，response 与介词 to 搭配。"
+   "words": {
+    "the": {
+     "zh": "定冠词（特指「这次竞赛」所引起的那份反应）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "response": {
+     "zh": "反应、回应（对某件事做出的答复或反响）",
+     "pos": "n.",
+     "ipa": "/rɪˈspɒns/"
+    },
+    "to": {
+     "zh": "对、对于（表示反应所针对的对象，response 习惯与 to 搭配）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "this": {
+     "zh": "这、这个（指示词，指刚提到的那场竞赛）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "competition": {
+     "zh": "竞赛、比赛（比拼取胜的活动）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃən/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处作系动词）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "tremendous": {
+     "zh": "极大的、惊人的（形容程度非常厉害）",
+     "pos": "adj.",
+     "ipa": "/trəˈmendəs/"
+    }
+   },
+   "explanation": "**重点单词**：response：反应、回应；tremendous：极大的；competition：竞赛。\n**短语**：the response to... = 对……的反应/反响。\n**语法**：主系表结构：The response（主语）+ was（系动词，过去式）+ tremendous（表语）；to this competition 是介词短语作后置定语，说明反应针对的对象；注意 response 后习惯接 to 而不是 of。叙述过去的事，故用 was。\n**整句意思**：大家对这次比赛的反应热烈得不得了。"
   },
   {
    "en": "Before long, biscuits of all shapes and sizes began arriving at the factory.",
    "zh": "不久，形状各异，大小不一的饼干陆续送到工厂。",
-   "words": {},
-   "explanation": "**句型**：began arriving 为 begin + 动名词结构，表示「开始……」。\n**词组**：before long「不久」；of all shapes and sizes「形状各异、大小不一的」，作 biscuits 的后置定语。"
+   "words": {
+    "before long": {
+     "zh": "不久、很快（表示时间过去没多久某事就发生）",
+     "pos": "phr.",
+     "ipa": "/bɪˈfɔː lɒŋ/"
+    },
+    "biscuits": {
+     "zh": "饼干（biscuit 的复数，指送来的多块饼干）",
+     "pos": "n.",
+     "ipa": "/ˈbɪskɪts/"
+    },
+    "shapes": {
+     "zh": "形状（shape 的复数，指各式各样的外形）",
+     "pos": "n.",
+     "ipa": "/ʃeɪps/"
+    },
+    "sizes": {
+     "zh": "大小、尺寸（size 的复数，指不同规格）",
+     "pos": "n.",
+     "ipa": "/ˈsaɪzɪz/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，指某事开始发生）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "arriving": {
+     "zh": "到达、送来（arrive 的现在分词，指物品源源不断地运到）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "at": {
+     "zh": "在、到（表示到达的地点）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "factory": {
+     "zh": "工厂（生产制造物品的地方）",
+     "pos": "n.",
+     "ipa": "/ˈfæktəri/"
+    }
+   },
+   "explanation": "**重点单词**：before long：不久；shapes：形状；sizes：大小；arriving：陆续到达。\n**短语**：before long = 不久以后；of all shapes and sizes = 形状各异、大小不一；begin doing sth = 开始做某事。\n**语法**：began arriving 是 begin + 动名词结构，表示开始陆续到达，-ing 形式强调饼干源源不断地送来；at the factory 是介词短语作状语，表示到达的地点。\n**整句意思**：没过多久，各种形状、各种大小的饼干就源源不断地送到了工厂。"
   },
   {
    "en": "One lady brought in a biscuit on a wheelbarrow.",
    "zh": "一位女士用手推车运来一个饼干。",
    "words": {
-    "wheelbarrow": {
-     "zh": "独轮手推车",
+    "one": {
+     "zh": "一位、有一个（此指其中的某一位）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "lady": {
+     "zh": "女士、夫人（对女性的礼貌称呼）",
      "pos": "n.",
-     "ipa": "/ˈwilbˌɛɹoʊ/"
+     "ipa": "/ˈleɪdi/"
+    },
+    "brought in": {
+     "zh": "带来、运来（bring in 的过去式，指把东西送进来）",
+     "pos": "phr.",
+     "ipa": "/brɔːt ɪn/"
+    },
+    "on": {
+     "zh": "在……上面（表示装放于手推车上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "wheelbarrow": {
+     "zh": "手推车、独轮车（一种单轮推运货物的小车）",
+     "pos": "n.",
+     "ipa": "/ˈwiːlbærəʊ/"
     }
    },
-   "explanation": "**词组**：bring in「带进来，运来」；on a wheelbarrow「用手推车（装着）」，on 表运载工具。"
+   "explanation": "**重点单词**：lady：女士；brought in：运来；wheelbarrow：手推车。\n**短语**：bring in = 带进来、送进来；on a wheelbarrow = 装在手推车上运来。\n**语法**：brought 是 bring 的过去式，全句用一般过去时叙述过去发生的事；on a wheelbarrow 是介词短语作状语，说明饼干是用什么工具运来的。\n**课文背景**：课文中工厂举办比赛征集大饼干，人们送来的饼干一块比一块大，这块已经大到需要用运货的手推车来推了。\n**整句意思**：有一位女士用手推车推着一大块饼干送了过来。"
   },
   {
    "en": "It weighed nearly 500 pounds.",
    "zh": "重达500磅左右。",
-   "words": {},
-   "explanation": "**语法**：weigh 用作不及物动词，表示「重（多少）」，不用被动语态。\n**词组**：weigh + 数量「重达……」；nearly「几乎，接近」。"
+   "words": {
+    "it": {
+     "zh": "它（指前面提到的那块饼干）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "weighed": {
+     "zh": "重达、称得重量（weigh 的过去式，表示重量是多少）",
+     "pos": "v.",
+     "ipa": "/weɪd/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（表示接近某个数目但未达到）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "500": {
+     "zh": "五百（数词，表示重量数值）",
+     "pos": "num.",
+     "ipa": "/ˌfaɪv ˈhʌndrəd/"
+    },
+    "pounds": {
+     "zh": "磅（pound 的复数，英制重量单位，1磅约454克）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    }
+   },
+   "explanation": "**重点单词**：weighed：重达；nearly：几乎、差不多；pounds：磅。\n**短语**：nearly 500 pounds = 差不多五百磅。\n**语法**：weigh 在这里是及物动词，表示重达多少重量，weighed 是它的过去式；nearly 修饰数词 500，表示接近而并非正好五百。\n**整句意思**：它差不多有五百磅那么重。"
   },
   {
    "en": "A little later, a man came along with a biscuit which occupied the whole boot of his car.",
    "zh": "相隔不一会儿，一个男子也带来一个大饼干，那个饼干把汽车的行李箱挤得满满的。",
    "words": {
+    "a little later": {
+     "zh": "稍过一会儿、不久之后（表示时间间隔很短）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl ˈleɪtə/"
+    },
+    "came along": {
+     "zh": "跟着到来、也来了（come along 的过去式，指随后出现）",
+     "pos": "phr.",
+     "ipa": "/keɪm əˈlɒŋ/"
+    },
+    "which": {
+     "zh": "那块（引导定语从句的关系代词，指代饼干）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "occupied": {
+     "zh": "占据、占满（occupy 的过去式，指占满全部空间）",
+     "pos": "v.",
+     "ipa": "/ˈɒkjupaɪd/"
+    },
+    "whole": {
+     "zh": "整个的、全部的（强调一点不剩）",
+     "pos": "adj.",
+     "ipa": "/həʊl/"
+    },
     "boot": {
-     "zh": "（汽车尾部的）行李箱",
+     "zh": "行李箱（英式英语，指汽车尾部的储物箱，美式称 trunk）",
      "pos": "n.",
-     "ipa": "/ˈbut/"
+     "ipa": "/buːt/"
+    },
+    "car": {
+     "zh": "汽车（指该男子开的小汽车）",
+     "pos": "n.",
+     "ipa": "/kɑː/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 biscuit，which 作从句主语。\n**词组**：come along with「带着……前来」；occupy「占满，占据」；boot「（汽车）行李箱」，英式用法。"
+   "explanation": "**重点单词**：occupied：占满；whole：整个的；boot：行李箱。\n**短语**：a little later = 稍过一会儿；come along = 跟着到来、出现；the whole boot of his car = 汽车的整个行李箱。\n**语法**：which occupied the whole boot of his car 是定语从句，修饰先行词 a biscuit，which 在从句中作主语，说明这块饼干占满了整个行李箱。\n**课文背景**：boot 是英式英语的说法，指汽车尾部的行李箱，不要和「靴子」的意思混淆；美式英语中叫 trunk。\n**整句意思**：没过多久，又来了一个男子，他带来的那块饼干把汽车行李箱塞得满满当当。"
   },
   {
    "en": "All the biscuits that were sent were carefully weighed.",
    "zh": "凡送来的饼干都仔细地称量。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句，修饰 biscuits，that 作从句主语。\n**语法**：were sent 与 were weighed 均为一般过去时的被动语态。"
+   "words": {
+    "all": {
+     "zh": "所有的、全部（修饰 biscuits，指没有例外）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "biscuits": {
+     "zh": "饼干（biscuit 的复数，指送来的各块饼干）",
+     "pos": "n.",
+     "ipa": "/ˈbɪskɪts/"
+    },
+    "that": {
+     "zh": "那些（引导定语从句的关系代词，指代饼干）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "sent": {
+     "zh": "寄送、送来（send 的过去分词，此处用于被动语态表示被送来）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "carefully": {
+     "zh": "仔细地、认真地（指称重时一丝不苟）",
+     "pos": "adv.",
+     "ipa": "/ˈkeəfəli/"
+    },
+    "weighed": {
+     "zh": "被称重（weigh 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/weɪd/"
+    }
+   },
+   "explanation": "**重点单词**：sent：送来；weighed：称重；carefully：仔细地。\n**短语**：be carefully weighed = 被仔细称重。\n**语法**：全句用了两处被动语态：that were sent「被送来的」和 were carefully weighed「被仔细称重」，因为关心的重点是饼干的处理结果而不是谁来称；that were sent 是定语从句修饰 biscuits。\n**整句意思**：凡是送来的饼干，都要被仔仔细细地称一遍重量。"
   },
   {
    "en": "The largest was 713 pounds.",
    "zh": "最重的一个达713磅。",
-   "words": {},
-   "explanation": "**句型**：the + 形容词表示名词，the largest = the largest biscuit。\n**词组**：表示重量时，be 后直接接数量，如 was 713 pounds「重 713 磅」。"
+   "words": {
+    "the": {
+     "zh": "这、那（定冠词，用于最高级前）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "largest": {
+     "zh": "最大的（此指最重的，large 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈlɑːdʒɪst/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，连接主语和重量）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "713": {
+     "zh": "七百一十三（数词，表示重量数值）",
+     "pos": "num.",
+     "ipa": "/ˌsevən ˈhʌndrəd ənd ˈθɜːˈtiːn/"
+    },
+    "pounds": {
+     "zh": "磅（pound 的复数，英制重量单位）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    }
+   },
+   "explanation": "**重点单词**：largest：最大的；713：七百一十三；pounds：磅。\n**短语**：the largest = 最大的那一个（the + 形容词最高级）。\n**语法**：The largest 是「the + 形容词最高级」的省略结构，后面省略了名词 biscuit，完整说法是 The largest biscuit；was 后面的数词短语 713 pounds 作表语，说明具体重量。\n**整句意思**：其中最重的那块饼干达到了七百一十三磅。"
   },
   {
    "en": "It seemed certain that this would win the prize.",
    "zh": "看来这个饼干获奖无疑了。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句。\n**语法**：would win 为过去将来时，表示从过去看将要发生的事。\n**词组**：win the prize「获奖」。"
+   "words": {
+    "it": {
+     "zh": "它（此处作形式主语，指代那块饼干的事，真正主语是后面的从句）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "seemed": {
+     "zh": "看来、似乎（seem 的过去式，表示根据表面情况做出的判断）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
+    "certain": {
+     "zh": "确定的、无疑的（表示非常有把握）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "that": {
+     "zh": "（连词）引导主语从句，本身无实义",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "this": {
+     "zh": "这个（指刚送来的那块饼干）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "would": {
+     "zh": "会、将会（will 的过去式，表示从过去看的将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "win": {
+     "zh": "赢得、获胜（后接比赛、奖品等作宾语）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    },
+    "prize": {
+     "zh": "奖品、奖项（比赛获胜得到的东西）",
+     "pos": "n.",
+     "ipa": "/praɪz/"
+    }
+   },
+   "explanation": "**重点单词**：seemed：看来、似乎；certain：无疑的；win：赢得；prize：奖项。\n**语法**：It 是形式主语，真正的主语是 that 引导的从句 that this would win the prize，即\"It seemed certain that...\"句型，意为\"看来……是确定无疑的\"。would 是 will 的过去式，表示站在过去时间点看将要发生的事（过去将来）。\n**整句意思**：看来这块饼干拿奖是十拿九稳的事了。"
   },
   {
    "en": "But just before the competition closed, a lorry arrived at the factory with a truly colossal biscuit which weighed 2,400 pounds.",
    "zh": "但就在竞赛截止时间将到之际，一辆卡车驶进了工厂，运来了一个特大无比、重达2,400磅的饼干。",
-   "words": {},
-   "explanation": "**句型**：before 引导时间状语从句；which 引导定语从句，修饰 biscuit。\n**词组**：just before「就在……之前」，just 加强语气；arrive at「到达」。"
+   "words": {
+    "competition": {
+     "zh": "比赛、竞赛（此处指饼干制作大赛）",
+     "pos": "n.",
+     "ipa": "/ˌkɒmpəˈtɪʃn/"
+    },
+    "closed": {
+     "zh": "结束、截止（close 的过去式，指竞赛收件截止）",
+     "pos": "v.",
+     "ipa": "/kləʊzd/"
+    },
+    "lorry": {
+     "zh": "卡车、货车（英式英语，美式多用 truck）",
+     "pos": "n.",
+     "ipa": "/ˈlɒri/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "factory": {
+     "zh": "工厂（制造产品的场所）",
+     "pos": "n.",
+     "ipa": "/ˈfæktəri/"
+    },
+    "truly": {
+     "zh": "真正地、确实（用于加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈtruːli/"
+    },
+    "colossal": {
+     "zh": "巨大的、庞大的（形容体积大得惊人）",
+     "pos": "adj.",
+     "ipa": "/kəˈlɒsl/"
+    },
+    "which": {
+     "zh": "（关系代词）引导定语从句，指代前面的 biscuit",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "weighed": {
+     "zh": "重达、重量为（weigh 的过去式，后接具体重量）",
+     "pos": "v.",
+     "ipa": "/weɪd/"
+    }
+   },
+   "explanation": "**重点单词**：competition：竞赛；lorry：卡车（英式说法）；colossal：巨大的；weighed：重达。\n**短语**：arrived at = 到达（后接工厂等具体地点）；just before = 就在……之前。\n**语法**：which weighed 2,400 pounds 是定语从句，修饰先行词 biscuit，which 在从句中作主语，不能省略。\n**课文背景**：本课讲一家饼干厂举办比赛，看谁做的饼干最大，就在截止前突然来了一块超乎想象的巨型饼干。\n**整句意思**：可就在比赛快要截止的时候，一辆卡车开到工厂，送来了一块重达2400磅的巨型饼干。"
   },
   {
    "en": "It had been baked by a college student who had used over 1,000 pounds of flour, 800 pounds of sugar, 200 pounds of fat, and 400 pounds of various other ingredients.",
    "zh": "它是由一个大学生烘制的，用去1,000多磅的面粉、800磅食糖、200磅动物脂肪及400磅其他各种原料。",
    "words": {
-    "ingredients": {
-     "zh": "配料",
+    "baked": {
+     "zh": "烘烤（bake 的过去分词，指用烤箱烤制食品）",
+     "pos": "v.",
+     "ipa": "/beɪkt/"
+    },
+    "college": {
+     "zh": "学院、大学（高等教育机构）",
      "pos": "n.",
-     "ipa": "/ˌɪnɡɹˈidiənt/"
+     "ipa": "/ˈkɒlɪdʒ/"
+    },
+    "student": {
+     "zh": "学生（此处指一名大学生）",
+     "pos": "n.",
+     "ipa": "/ˈstjuːdnt/"
+    },
+    "over": {
+     "zh": "超过、多于（over 1,000 pounds 即一千多磅）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "flour": {
+     "zh": "面粉（烘焙饼干的主要原料）",
+     "pos": "n.",
+     "ipa": "/ˈflaʊə/"
+    },
+    "sugar": {
+     "zh": "食糖、糖（增加甜味的原料）",
+     "pos": "n.",
+     "ipa": "/ˈʃʊɡə/"
+    },
+    "fat": {
+     "zh": "脂肪、油脂（烘焙用的动物油脂）",
+     "pos": "n.",
+     "ipa": "/fæt/"
+    },
+    "various": {
+     "zh": "各种各样的、不同种类的（强调种类多）",
+     "pos": "adj.",
+     "ipa": "/ˈveəriəs/"
+    },
+    "ingredients": {
+     "zh": "原料、配料（ingredient 的复数，指组成食品的各种材料）",
+     "pos": "n.",
+     "ipa": "/ɪnˈɡriːdiənts/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 a college student；从句中四个并列宾语由 and 连接。\n**语法**：had been baked 为过去完成时的被动语态，表示「被烘制」发生在过去某时之前。\n**词组**：over + 数词「超过」；ingredients「原料，配料」。"
+   "explanation": "**重点单词**：baked：烘烤的；flour：面粉；various：各种各样的；ingredients：原料、配料。\n**语法**：had been baked 是过去完成时的被动语态，表示\"被烘焙\"这一动作发生在卡车到达之前。who had used over 1,000 pounds of flour... 是定语从句修饰 student，从句中用过去完成时 had used，同样表示动作先于主句发生。\n**整句意思**：这块饼干是一个大学生烤出来的，他用了一千多磅面粉、八百磅糖、两百磅油脂，外加四百磅各种别的配料。"
   },
   {
    "en": "It was so heavy that a crane had to be used to remove it from the lorry.",
    "zh": "饼干份量太重了，用了一台起重机才把它从卡车上卸下。",
    "words": {
+    "heavy": {
+     "zh": "重的、沉重的（形容份量大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "so": {
+     "zh": "如此、这么（与 that 搭配，表示程度带来的结果）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "that": {
+     "zh": "（连词）与 so 搭配，引导结果状语从句",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
     "crane": {
-     "zh": "起重机",
+     "zh": "起重机、吊车（起吊搬运重物的机械）",
      "pos": "n.",
-     "ipa": "/ˈkɹeɪn/"
+     "ipa": "/kreɪn/"
+    },
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式，后接动词原形，表示客观需要）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
+    "used": {
+     "zh": "使用（use 的过去分词，此处用于被动结构，意为\"被使用\"）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "remove": {
+     "zh": "移开、搬走、卸下（把某物从一处弄到另一处）",
+     "pos": "v.",
+     "ipa": "/rɪˈmuːv/"
+    },
+    "from": {
+     "zh": "从、离（表示移动的起点）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
     }
    },
-   "explanation": "**句型**：so + 形容词 + that 从句「如此……以至于……」，that 引导结果状语从句。\n**语法**：had to（不得不）后接被动不定式 be used，意为「不得不被使用」；被动的是 use，have to 本身无被动形式。\n**词组**：remove... from...「把……从……移开」。"
+   "explanation": "**重点单词**：heavy：重的；crane：起重机；remove：移走、卸下。\n**短语**：so...that... = 如此……以至于……；remove...from... = 把……从……移走；had to = 不得不。\n**语法**：so heavy that a crane had to be used 中，so...that 引导结果状语从句，表示\"重到不得不……\"；had to be used 是\"情态动词 + 被动语态\"结构，意为\"不得不被使用\"，因为使用起重机的执行者不重要。\n**整句意思**：这饼干实在太沉了，只好叫来一台起重机，才把它从卡车上卸了下来。"
   },
   {
    "en": "The manufacturers had to pay more money than they had anticipated, for they bought the biscuit from the student for $24,000.",
    "zh": "饼干公司不得不付出比他们预计多得多的钱，因为为买下那学生烘制的饼干他们支付了24,000美元。",
    "words": {
     "manufacturers": {
-     "zh": "生产厂家，制造商",
+     "zh": "制造商、厂商（manufacturer 的复数，此处指饼干公司）",
      "pos": "n.",
-     "ipa": "/ˌmænjəfˈæktʃɚɚ/"
+     "ipa": "/ˌmænjuˈfæktʃərəz/"
+    },
+    "pay": {
+     "zh": "支付、付款（pay money 付钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "more": {
+     "zh": "更多的（much/many 的比较级，修饰 money）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
     },
     "anticipated": {
-     "zh": "预期，预料",
+     "zh": "预料、预计（anticipate 的过去分词，指事先估计）",
      "pos": "v.",
-     "ipa": "/æntˈɪsəpˌeɪt/"
+     "ipa": "/ænˈtɪsɪpeɪtɪd/"
+    },
+    "for": {
+     "zh": "因为（书面语连词，补充说明前句的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，指花钱购得）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
     }
    },
-   "explanation": "**句型**：than 引导比较状语从句；for 为并列连词，引出原因分句。\n**语法**：had anticipated 为过去完成时，表示「预料」发生在付款之前。\n**词组**：buy sth from sb for + 钱「以……价格从某人处买下某物」。"
+   "explanation": "**重点单词**：manufacturers：制造商（这里指饼干公司）；anticipated：预计、预料；bought：买（buy 的过去式）。\n**短语**：had to pay = 不得不支付；more...than... = 比……更多；buy...from... = 从……处购买。\n**语法**：for 是并列连词，表示\"因为\"，用来补充说明理由，语气比 because 弱，且不放在句首回答 why。more money than they had anticipated 中 than 引导比较从句，从句用过去完成时 had anticipated，表示\"预计\"发生在\"付款\"之前。\n**整句意思**：饼干公司花的钱远超预算——他们花了两万四千美元，才从那个学生手里把饼干买了下来。"
   }
  ]
 }

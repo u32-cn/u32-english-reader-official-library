@@ -4,171 +4,758 @@
   {
    "en": "Has it ever happened to you?",
    "zh": "这种事情在你身上出现过吗？",
-   "words": {},
-   "explanation": "**句型**：现在完成时一般疑问句，has 提前；it 指代下文要说的那种倒霉事。\n**词组**：happen to sb「发生在某人身上」；ever「曾经」，用于疑问句。"
+   "words": {
+    "it": {
+     "zh": "它（指代上文所说的那种意外事情）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "ever": {
+     "zh": "曾经、从来（疑问句中加强语气，问是否有过这种经历）",
+     "pos": "adv.",
+     "ipa": "/ˈevə(r)/"
+    },
+    "happened": {
+     "zh": "发生、出现（happen 的过去分词，指事情降临到某人身上）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "to": {
+     "zh": "到、对（与 happen 搭配，happen to sb. 表示发生在某人身上）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：ever：曾经；happened：发生；it：它（指上文提到的倒霉事）。\n**短语**：happen to sb. = 发生在某人身上；ever 用于疑问句表「曾经、到底」。\n**语法**：这是现在完成时的一般疑问句：Has + 主语 + 过去分词（happened），用来询问过去发生的事。\n**整句意思**：这样的事你遇到过没有？"
   },
   {
    "en": "Have you ever put your trousers in the washing machine and then remembered there was a large bank note in your back pocket?",
    "zh": "你有没有把裤子塞进洗衣机，然后又想起在裤子的后兜有一张大面值的纸币？",
-   "words": {},
-   "explanation": "**句型**：现在完成时一般疑问句，put 与 remembered 共用助动词 have，为并列谓语；remembered 后接省略 that 的宾语从句 there was...。\n**词组**：put sth in...「把……放进……」；bank note「纸币」；back pocket「（裤子）后兜」。"
+   "words": {
+    "put": {
+     "zh": "放、塞（put 的过去分词，此指把裤子放进洗衣机）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "trousers": {
+     "zh": "裤子（成双的东西，恒用复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈtraʊzəz/"
+    },
+    "washing machine": {
+     "zh": "洗衣机（washing 洗涤 + machine 机器）",
+     "pos": "n.",
+     "ipa": "/ˈwɒʃɪŋ məˌʃiːn/"
+    },
+    "remembered": {
+     "zh": "想起、记起（remember 的过去式，指突然记起某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembəd/"
+    },
+    "there": {
+     "zh": "有、存在（there be 句型的引导词，表示某处有某物）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "large": {
+     "zh": "大的、大面值的（指纸币金额大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "bank note": {
+     "zh": "纸币、钞票（银行发行的纸质货币）",
+     "pos": "n.",
+     "ipa": "/ˈbæŋk nəʊt/"
+    },
+    "back pocket": {
+     "zh": "后兜、后袋（裤子后面的口袋）",
+     "pos": "n.",
+     "ipa": "/ˌbæk ˈpɒkɪt/"
+    },
+    "then": {
+     "zh": "然后、接着（表示先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    }
+   },
+   "explanation": "**重点单词**：trousers：裤子（只用复数）；bank note：纸币；back pocket：后兜；large：大面值的。\n**短语**：washing machine 洗衣机；put...in... 把……放进……；a large bank note 一张大额纸币。\n**语法**：Have you ever...? 是现在完成时疑问句，问「你是否曾经」；and 并列两个过去分词 put 和 remembered；there was 是 there be 存在句的过去式，表示「过去有」。\n**整句意思**：你有没有干过这种事：裤子扔进洗衣机后，才想起后兜里还揣着张大钞？"
   },
   {
    "en": "When you rescued your trousers, did you find the note in your back pocket?",
    "zh": "当你把裤子抢救出来时，你有没有发现那张纸币已经变得比白纸还白？",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；主句为一般过去时的一般疑问句，did 提前，find 用原形。\n**词组**：find + 宾语 + 地点「发现某物在……」；rescue「抢救」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "rescued": {
+     "zh": "抢救、救出（rescue 的过去式，此指把裤子从洗衣机里取出来）",
+     "pos": "v.",
+     "ipa": "/ˈreskjuːd/"
+    },
+    "find": {
+     "zh": "发现、看到（did 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "note": {
+     "zh": "纸币（bank note 的简称，指前文那张钞票）",
+     "pos": "n.",
+     "ipa": "/nəʊt/"
+    },
+    "in": {
+     "zh": "在……里（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː(r)/"
+    },
+    "back pocket": {
+     "zh": "后兜、后袋（裤子后面的口袋）",
+     "pos": "n.",
+     "ipa": "/ˌbæk ˈpɒkɪt/"
+    }
+   },
+   "explanation": "**重点单词**：rescued：抢救出；find：发现；note：纸币。\n**短语**：rescue... = 救出、抢救出……；in your back pocket 在你的后兜里。\n**语法**：when 引导时间状语从句；主句 did you find... 是一般过去时疑问句，did 后面的动词要用原形 find。\n**整句意思**：等你把裤子「救」出来时，那张钞票还在你后兜里吗？"
   },
   {
    "en": "When you rescued your trousers, did you find the note was whiter than white?",
    "zh": "当你把裤子抢救出来时，你有没有发现那张纸币已经变得比白纸还白？",
-   "words": {},
-   "explanation": "**句型**：find 后接省略 that 的宾语从句 the note was whiter than white。\n**语法**：比较级 whiter than white「比白的还白」，是一种夸张说法。"
+   "words": {
+    "did": {
+     "zh": "助动词（did + 动词原形，构成过去时疑问句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "rescued": {
+     "zh": "抢救、救出（rescue 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈreskjuːd/"
+    },
+    "find": {
+     "zh": "发现、发觉（此处后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "note": {
+     "zh": "纸币（指那张被洗过的钞票）",
+     "pos": "n.",
+     "ipa": "/nəʊt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，宾语从句中的系动词）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "whiter": {
+     "zh": "更白的（white 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈwaɪtə(r)/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "white": {
+     "zh": "白的、洁白的（此处构成习语 whiter than white）",
+     "pos": "adj.",
+     "ipa": "/waɪt/"
+    }
+   },
+   "explanation": "**重点单词**：rescued：抢救出；whiter：更白的；than：比；find：发现。\n**短语**：whiter than white 白上加白（夸张说法，常指洗得褪色发白）。\n**语法**：find 后接宾语从句 the note was whiter than white，省略了引导词 that；whiter than white 用「比较级 + than」表示比较，was 是 be 的过去式。\n**课文背景**：whiter than white 原是英国洗衣粉的著名广告语，作者借它形容钞票被洗衣机洗得褪成了白纸。\n**整句意思**：裤子捞出来时，你有没有发现那张钞票已经白得不能再白了？"
   },
   {
    "en": "People who live in Britain needn't despair when they make mistakes like this (and a lot of people do)!",
    "zh": "当英国人犯这种错误时，他们不必感到绝望（而许多人确实会犯这种错误）。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句修饰 People（who 作从句主语）；when 引导时间状语从句。\n**语法**：needn't + 动词原形「不必」，need 作情态动词；括号中的 do 代替 make mistakes，避免重复。"
+   "words": {
+    "Britain": {
+     "zh": "英国（国家名，此指住在英国的人）",
+     "pos": "n.",
+     "ipa": "/ˈbrɪtn/"
+    },
+    "needn't": {
+     "zh": "不必、没必要（need not 的缩写，情态动词后接动词原形）",
+     "pos": "v.",
+     "ipa": "/ˈniːdnt/"
+    },
+    "despair": {
+     "zh": "绝望、灰心（不及物动词，指失去希望）",
+     "pos": "v.",
+     "ipa": "/dɪˈspeə(r)/"
+    },
+    "who": {
+     "zh": "……的（关系代词，引导定语从句修饰 people）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "live": {
+     "zh": "居住、住在（不及物动词，live in + 地点）",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "make": {
+     "zh": "犯（make mistakes 犯错误，固定搭配）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "mistakes": {
+     "zh": "错误（mistake 的复数；make mistakes 犯错）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪks/"
+    },
+    "like": {
+     "zh": "像、诸如（like this 像这样的）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "a lot of": {
+     "zh": "许多、大量（修饰可数或不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒt əv/"
+    }
+   },
+   "explanation": "**重点单词**：despair：绝望；needn't：不必；mistakes：错误。\n**短语**：make mistakes 犯错误；like this 像这样的；a lot of 许多。\n**语法**：who live in Britain 是定语从句，修饰 people；needn't 是情态动词 need 的否定形式，后接动词原形 despair；括号中的 do 代替前文说过的 make mistakes，避免重复。\n**整句意思**：住在英国的人犯这种错误也不必灰心，因为犯这种错的人可不少！"
   },
   {
    "en": "Fortunately for them, the Bank of England has a team called Mutilated Ladies which deals with claims from people who fed their money to a machine or to their dog.",
    "zh": "对英国人来说，值得庆幸的是英国银行有一个残钞鉴别组，负责处理那些把钱塞进机器或塞给狗的人提出的索赔要求。",
    "words": {
-    "mutilated": {
-     "zh": "使残缺不全",
+    "fortunately": {
+     "zh": "幸运地、幸好（常放句首，引出值得庆幸的事）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "Bank of England": {
+     "zh": "英格兰银行（英国的中央银行，负责发行英镑）",
+     "pos": "n.",
+     "ipa": "/ˌbæŋk əv ˈɪŋɡlənd/"
+    },
+    "team": {
+     "zh": "小组、团队（负责某项工作的一班人）",
+     "pos": "n.",
+     "ipa": "/tiːm/"
+    },
+    "called": {
+     "zh": "名叫、称为（call 的过去分词作后置定语，修饰 team）",
      "pos": "v.",
-     "ipa": "/ˈmjutəlˌeɪt/"
+     "ipa": "/kɔːld/"
+    },
+    "Mutilated Ladies": {
+     "zh": "残钞鉴别组（直译「被损毁的女士们」，因钞票上印着女王头像而得名）",
+     "pos": "n.",
+     "ipa": "/ˈmjuːtɪleɪtɪd ˈleɪdiz/"
+    },
+    "which": {
+     "zh": "……的（关系代词，引导定语从句修饰 team）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "deals": {
+     "zh": "处理、办理（deal 的第三人称单数；deal with 应付、处理）",
+     "pos": "v.",
+     "ipa": "/diːlz/"
+    },
+    "claims": {
+     "zh": "索赔、赔偿要求（claim 的复数，指要求补回损失）",
+     "pos": "n.",
+     "ipa": "/kleɪmz/"
+    },
+    "fed": {
+     "zh": "喂、送进（feed 的过去式，此指钱被塞进机器或被狗吞掉）",
+     "pos": "v.",
+     "ipa": "/fed/"
     }
    },
-   "explanation": "**句型**：called Mutilated Ladies 为过去分词短语作后置定语（= which is called...）；which 引导定语从句修饰 a team；who 引导定语从句修饰 people。\n**词组**：deal with「处理」；feed sth to...「把……喂给／塞进」。"
+   "explanation": "**重点单词**：fortunately：幸好；claims：索赔；fed：喂进（feed 的过去式）。\n**短语**：the Bank of England 英格兰银行；deal with 处理、受理；feed...to... 把……喂给……。\n**语法**：called Mutilated Ladies 是过去分词短语作后置定语，修饰 team，相当于 which is called...；which 引导定语从句修饰 team；who fed their money to... 引导定语从句修饰 people。\n**课文背景**：英镑纸币上印有英国女王的头像，钞票被损毁后上面的「女士」也跟着残缺，因此这个小组被幽默地称为 Mutilated Ladies（残钞鉴别组）。\n**整句意思**：好在这家银行有个叫「残钞鉴别组」的部门，专门受理人们把钱塞进机器或喂给狗这类倒霉事的赔偿申请。"
   },
   {
    "en": "Dogs, it seems, love to chew up money!",
    "zh": "看起来，狗很喜欢咀嚼钱币。",
    "words": {
-    "chew": {
-     "zh": "咀嚼",
+    "dogs": {
+     "zh": "狗（dog 的复数，泛指狗这类动物）",
+     "pos": "n.",
+     "ipa": "/dɒɡz/"
+    },
+    "seems": {
+     "zh": "看起来、似乎（seem 的第三人称单数，表根据迹象作出的推测）",
      "pos": "v.",
-     "ipa": "/ˈtʃu/"
+     "ipa": "/siːmz/"
+    },
+    "love": {
+     "zh": "喜爱、很喜欢（后接 to do 表示喜欢做某事）",
+     "pos": "v.",
+     "ipa": "/lʌv/"
+    },
+    "chew": {
+     "zh": "咀嚼、咬（用牙齿反复咬碎东西）",
+     "pos": "v.",
+     "ipa": "/tʃuː/"
+    },
+    "up": {
+     "zh": "完全地、彻底（chew up 中的 up 强调“嚼得烂烂的”）",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "money": {
+     "zh": "钱、钱币（不可数名词，此处指纸币）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
     }
    },
-   "explanation": "**句型**：it seems 作插入语，置于句中、前后用逗号隔开，不影响主谓结构（Dogs love...）。\n**词组**：love to do sth「喜爱做某事」；chew up「嚼碎」。"
+   "explanation": "**重点单词**：seems：看起来；chew：咀嚼；money：钱（不可数）。\n**短语**：it seems = 看起来、似乎（插入语，表说话人的推测）；chew up = 嚼碎、咬烂（up 强调“彻底嚼烂”）；love to do sth. = 喜欢做某事。\n**语法**：it seems 用两个逗号隔开作插入语，去掉后句子依然完整；主语 dogs 是复数，谓语动词用原形 love。\n**课文背景**：这是课文开头的话题句，由“狗爱啃钱”这一趣谈引出简·巴特林家发生的故事。\n**整句意思**：狗这种动物，好像天生就爱把钱咬得稀巴烂！"
   },
   {
    "en": "A recent case concerns Jane Butlin whose fiancé, John, runs a successful furniture business.",
    "zh": "最近的一个案例与简·巴特林有关，她的未婚夫约翰拥有一家生意兴隆的家具店。",
-   "words": {},
-   "explanation": "**句型**：whose 引导定语从句修饰 Jane Butlin（whose fiancé = her fiancé）；John 是 fiancé 的同位语。\n**词组**：run a business「经营生意」。"
+   "words": {
+    "recent": {
+     "zh": "最近的、新近的（指刚过去不久的时间）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "case": {
+     "zh": "案例、事例（指一件具体发生过的事情）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    },
+    "concerns": {
+     "zh": "与……有关、涉及（concern 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/kənˈsɜːnz/"
+    },
+    "whose": {
+     "zh": "……的（关系代词，引导定语从句并表示所属）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "fiancé": {
+     "zh": "未婚夫（源自法语的词，指已订婚的男子）",
+     "pos": "n.",
+     "ipa": "/fiˈɑːnseɪ/"
+    },
+    "runs": {
+     "zh": "经营、开办（run 的第三人称单数，指管理生意）",
+     "pos": "v.",
+     "ipa": "/rʌnz/"
+    },
+    "successful": {
+     "zh": "成功的、兴旺的（指生意做得红火）",
+     "pos": "adj.",
+     "ipa": "/səkˈsesfl/"
+    },
+    "furniture": {
+     "zh": "家具（不可数名词，指桌椅柜子等）",
+     "pos": "n.",
+     "ipa": "/ˈfɜːnɪtʃə/"
+    }
+   },
+   "explanation": "**重点单词**：case：案例；concerns：与……有关；fiancé：未婚夫；runs：经营。\n**短语**：run a business = 经营生意；a successful furniture business = 一家生意兴隆的家具店。\n**语法**：主句主干是 A case concerns Jane Butlin；whose 引导定语从句 whose fiancé, John, runs...，修饰 Jane Butlin，whose 表示“她的”；fiancé 后面的 John 是同位语，点明未婚夫的名字。\n**整句意思**：最近就出过这么一桩事，主角是简·巴特林——她的未婚夫约翰开着一家生意红火的家具店。"
   },
   {
    "en": "John had a very good day and put his wallet containing £3,000 into the microwave oven for safekeeping.",
    "zh": "有一天约翰的生意很好，他把一只装有3,000英镑的钱包放进微波炉内保存。",
    "words": {
-    "microwave": {
-     "zh": "微波，微波炉",
-     "pos": "n.",
-     "ipa": "/ˈmaɪkɹəwˌeɪv/"
+    "had a very good day": {
+     "zh": "这天生意很好、过得很顺（指当天赚了不少钱）",
+     "pos": "phr.",
+     "ipa": "/hæd ə ˈveri ɡʊd deɪ/"
     },
-    "oven": {
-     "zh": "炉灶",
+    "put": {
+     "zh": "放、放置（put 的过去式与原形同形）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "wallet": {
+     "zh": "钱包、皮夹（装钱和证件的小皮夹子）",
      "pos": "n.",
-     "ipa": "/ˈʌvən/"
+     "ipa": "/ˈwɒlɪt/"
+    },
+    "containing": {
+     "zh": "装有、包含（contain 的现在分词，此处作后置定语）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnɪŋ/"
+    },
+    "into": {
+     "zh": "进入、到……里（表示由外向内的动作）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "microwave oven": {
+     "zh": "微波炉（用微波加热食物的厨房电器）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkrəweɪv ʌvn/"
+    },
+    "for": {
+     "zh": "为了（表示目的）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     },
     "safekeeping": {
-     "zh": "妥善保管",
+     "zh": "妥善保管、安全存放（把贵重物品放在安全处）",
      "pos": "n.",
-     "ipa": "/ˈseɪfkˈipɪŋ/"
+     "ipa": "/ˌseɪfˈkiːpɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接并列谓语 had 和 put；containing £3,000 为现在分词短语作后置定语，修饰 wallet。\n**词组**：put sth into...「把……放进……」；for + 名词表目的，for safekeeping「为了妥善保管」。"
+   "explanation": "**重点单词**：wallet：钱包；containing：装有；safekeeping：妥善保管。\n**短语**：had a very good day = 这天生意很好；put ... into ... = 把……放进……；for safekeeping = 以便安全保存。\n**语法**：containing £3,000 是现在分词短语作后置定语，修饰 wallet，相当于 which contained £3,000；put 的过去式与原形相同。\n**课文背景**：约翰怕大笔现金放在店里不安全，竟想出把钱包藏进微波炉的怪招，为后面的笑话埋下伏笔。\n**整句意思**：那天约翰进账不少，为了保险起见，他索性把装着3000英镑的钱包塞进了微波炉。"
   },
   {
    "en": "Then he and Jane went horse-riding.",
    "zh": "然后，他和简一起去骑马。",
-   "words": {},
-   "explanation": "**词组**：go + doing 表「去做某项活动」，如 go horse-riding「去骑马」，类似 go shopping / go swimming。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示时间上的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "he": {
+     "zh": "他（第三人称单数主格代词，指约翰）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "and": {
+     "zh": "和、然后（连接并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式，go doing 表示去做某事）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "horse-riding": {
+     "zh": "骑马（复合名词，指骑马这项活动）",
+     "pos": "n.",
+     "ipa": "/ˈhɔːs ˌraɪdɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：then：然后；went：去（go 的过去式）；horse-riding：骑马。\n**短语**：go horse-riding = 去骑马（go + 动名词表示“去做某项活动”，类似 go shopping 去购物）。\n**语法**：and 连接 he 和 Jane 两个并列主语；全句用一般过去时叙事，谓语是 went。\n**整句意思**：接着，他俩一起出门骑马去了。"
   },
   {
    "en": "When they got home, Jane cooked their dinner in the microwave oven and without realizing it, cooked her fiancé's wallet as well.",
    "zh": "回家后，简用微波炉煮了晚饭，无意之中把她未婚夫的钱包也一起煮了。",
    "words": {
-    "microwave": {
-     "zh": "微波，微波炉",
-     "pos": "n.",
-     "ipa": "/ˈmaɪkɹəwˌeɪv/"
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     },
-    "oven": {
-     "zh": "炉灶",
+    "got home": {
+     "zh": "到家、回到家（get home 表示抵达家中）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt həʊm/"
+    },
+    "cooked": {
+     "zh": "煮、烹调（cook 的过去式，本文中“煮饭”也“煮钱包”）",
+     "pos": "v.",
+     "ipa": "/kʊkt/"
+    },
+    "dinner": {
+     "zh": "晚饭、正餐（一天中的主餐）",
      "pos": "n.",
-     "ipa": "/ˈʌvən/"
+     "ipa": "/ˈdɪnə/"
+    },
+    "without": {
+     "zh": "没有、无意中（介词，后接动名词表示“没做……”）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "realizing": {
+     "zh": "意识到、察觉（realize 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzɪŋ/"
+    },
+    "as well": {
+     "zh": "也、还（放在句尾，相当于 too）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；主句为 cooked ... and cooked ... 两个并列谓语，第二个 cooked 前插入方式状语 without realizing it。\n**词组**：without doing sth「没有做某事」，without realizing it 即「没意识到就把钱包也煮了」；as well「也」，置于句末。"
+   "explanation": "**重点单词**：cooked：煮；without：没有；realizing：意识到；as well：也。\n**短语**：get home = 到家；without realizing it = 没有察觉、不知不觉中；cook dinner = 做晚饭；as well = 也（常放句尾）。\n**语法**：When they got home 是时间状语从句；without 是介词，后接动名词 realizing；cook 一句中出现两次，“煮晚饭”与“煮钱包”形成幽默对比。\n**整句意思**：回到家，简用微波炉做晚饭，浑然不知未婚夫的钱包也一起进了微波炉。"
   },
   {
    "en": "Imagine their dismay when they found a beautifully-cooked wallet and notes turned to ash!",
    "zh": "可以想像他们发现一只煮得很好的钱包，钞票已化成灰时的沮丧心情。",
-   "words": {},
-   "explanation": "**句型**：祈使句，省略主语 you；when 引导时间状语从句。\n**词组**：turn to ash「化为灰烬」，turned to ash 作 notes 的后置定语；beautifully-cooked「煮得很好的」，副词 + 过去分词构成复合形容词。"
+   "words": {
+    "imagine": {
+     "zh": "想像、设想（祈使用法，请读者设想当时的情景）",
+     "pos": "v.",
+     "ipa": "/ɪˈmædʒɪn/"
+    },
+    "dismay": {
+     "zh": "沮丧、惊慌（又惊又失望的心情）",
+     "pos": "n.",
+     "ipa": "/dɪsˈmeɪ/"
+    },
+    "beautifully-cooked": {
+     "zh": "煮得漂漂亮亮的（复合形容词，幽默地把钱包说成烹制的菜）",
+     "pos": "adj.",
+     "ipa": "/ˈbjuːtɪfli kʊkt/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "notes": {
+     "zh": "钞票、纸币（note 的复数，指纸质货币）",
+     "pos": "n.",
+     "ipa": "/nəʊts/"
+    },
+    "turned": {
+     "zh": "变成、化为（turn to + 名词表示“变成”）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "ash": {
+     "zh": "灰、灰烬（燃烧后剩下的粉末）",
+     "pos": "n.",
+     "ipa": "/æʃ/"
+    }
+   },
+   "explanation": "**重点单词**：imagine：想像；dismay：沮丧、惊慌；notes：钞票；ash：灰烬。\n**短语**：turned to ash = 化成了灰（turn to + 名词表示“变成”）；beautifully-cooked wallet = “煮得漂漂亮亮”的钱包。\n**语法**：Imagine their dismay... 是祈使句，邀请读者设想当时的场面；when they found... 是时间状语从句；turned to ash 是过去分词短语作后置定语，修饰 notes，相当于 which had turned to ash。\n**课文背景**：作者故意借用形容饭菜的 cooked、beautifully 来形容钱包，一本正经的措辞让这场事故显得格外滑稽。\n**整句意思**：想想吧：钱包被“烹制”得恰到好处，钞票全成了一堆灰，两人当时得多崩溃！"
   },
   {
    "en": "John went to see his bank manager who sent the remains of the wallet and the money to the special department of the Bank of England in Newcastle: Mutilated Ladies!",
    "zh": "约翰去找银行经理，经理把约翰的钱包和纸币的残留物送到英国银行在纽卡斯尔的一个专门部门——残钞鉴别组。",
    "words": {
-    "newcastle": {
-     "zh": "纽卡斯尔（英国港市）",
+    "went": {
+     "zh": "去、前往（go 的过去式，went to see 表示去找、去见）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "manager": {
+     "zh": "经理（bank manager 即银行经理，负责处理客户事务）",
      "pos": "n.",
-     "ipa": "/ˈnukˌæsəl/"
+     "ipa": "/ˈmænɪdʒə/"
+    },
+    "sent": {
+     "zh": "送、寄送（send 的过去式，指把东西送交某处）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "remains": {
+     "zh": "残留物、残余部分（指钱包和钞票烧毁后剩下的部分）",
+     "pos": "n.",
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "wallet": {
+     "zh": "钱包（放纸币、卡片的小皮夹）",
+     "pos": "n.",
+     "ipa": "/ˈwɒlɪt/"
+    },
+    "department": {
+     "zh": "部门、司（机构内负责专项事务的单位）",
+     "pos": "n.",
+     "ipa": "/dɪˈpɑːtmənt/"
+    },
+    "special": {
+     "zh": "专门的、特殊的（专办某种业务的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
     },
     "mutilated": {
-     "zh": "使残缺不全",
-     "pos": "v.",
-     "ipa": "/ˈmjutəlˌeɪt/"
+     "zh": "残缺的、损毁的（指钞票被烧坏后不完整）",
+     "pos": "adj.",
+     "ipa": "/ˈmjuːtɪleɪtɪd/"
+    },
+    "who": {
+     "zh": "他（引导定语从句的关系代词，指代 bank manager）",
+     "pos": "pron.",
+     "ipa": "/huː/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 bank manager；冒号后的 Mutilated Ladies 是 the special department 的同位语。\n**词组**：go to see sb「去找某人」；send sth to...「把……送到」；the remains of「……的残留物」。"
+   "explanation": "**重点单词**：sent：送交；remains：残留物；mutilated：残缺的；special department：专门部门。\n**短语**：go to see = 去找、去见；the Bank of England = 英格兰银行（英国的中央银行）；Mutilated Ladies = 残钞鉴别组（字面意为「残损的女士们」）。\n**语法**：who sent... 是定语从句，修饰先行词 bank manager，who 在从句中作主语，代替经理发出 sent 的动作；主句 went 为一般过去时。\n**课文背景**：英格兰银行设有专门鉴定兑付损毁钞票的部门；因英国钞票上印着女王头像，这个部门被幽默地称为 Mutilated Ladies。\n**整句意思**：约翰去找银行经理，经理把钱包和钞票的残余部分寄到了英格兰银行设在纽卡斯尔的专门部门——「残钞鉴别组」。"
   },
   {
    "en": "They examined the remains and John got all his money back.",
    "zh": "他们鉴定了这些残留物，约翰拿回了他损失的全部钱款。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：get sth back「取回某物」，back 为副词。"
+   "words": {
+    "examined": {
+     "zh": "检查、鉴定（examine 的过去式，指专家仔细查验）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzæmɪnd/"
+    },
+    "remains": {
+     "zh": "残留物（此指钞票烧剩的部分，与上句呼应）",
+     "pos": "n.",
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "got": {
+     "zh": "拿到、取回（get 的过去式，got ... back 即拿回）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "back": {
+     "zh": "回、重新（副词，表示钱回到自己手中）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "all": {
+     "zh": "全部的（强调一分不少）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "money": {
+     "zh": "钱、钱款（此处指受损的纸币）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "his": {
+     "zh": "他的（指约翰自己的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    }
+   },
+   "explanation": "**重点单词**：examined：鉴定、查验；remains：残留物；got ... back：取回、失而复得。\n**短语**：get one's money back = 拿回钱款；all one's money = 某人全部的钱。\n**语法**：and 连接两个并列分句，均用一般过去时叙述已发生的事；got 后的 back 是副词，修饰 got，表示回到原处（回到约翰手里）。\n**整句意思**：专家们鉴定了那些残留物，约翰损失的钱一分不少地拿了回来。"
   },
   {
    "en": "'So long as there's something to identify, we will give people their money back,' said a spokeswoman for the Bank.",
    "zh": "「只要有东西可供识别，我们会把钱还给人家的，」银行的一位女发言人说。",
    "words": {
+    "so long as": {
+     "zh": "只要（引导条件状语从句，相当于 as long as）",
+     "pos": "phr.",
+     "ipa": "/səʊ lɒŋ æz/"
+    },
+    "something": {
+     "zh": "某物、一些东西（此处指可辨认的钞票残余）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
     "identify": {
-     "zh": "鉴定，识别",
+     "zh": "辨认、识别（确认残钞的编号与真伪）",
      "pos": "v.",
-     "ipa": "/aɪdˈɛntəfˌaɪ/"
+     "ipa": "/aɪˈdentɪfaɪ/"
+    },
+    "give": {
+     "zh": "给、归还（give ... back 表示退还）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "people": {
+     "zh": "人们（此处指来兑付残钞的客户）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
     },
     "spokeswoman": {
-     "zh": "女发言人",
+     "zh": "女发言人（代表机构对外发言的女性）",
      "pos": "n.",
-     "ipa": "/ˈspoʊkswˌʊmən/"
+     "ipa": "/ˈspəʊkswʊmən/"
     }
    },
-   "explanation": "**句型**：so long as 引导条件状语从句「只要」（= as long as）；直接引语提前，said a spokeswoman 置于其后（主谓倒装）。\n**词组**：give sb sth「给某人某物」；to identify 为不定式作后置定语，修饰 something。"
+   "explanation": "**重点单词**：identify：辨认、识别；spokeswoman：女发言人；give back：归还。\n**短语**：so long as = 只要（引导条件）；give people their money back = 把钱退还给人们；a spokeswoman for the Bank = 银行的一位女发言人。\n**语法**：so long as 引导条件状语从句，主句用 will + 动词原形表示将来；to identify 是不定式作后置定语，修饰 something，相当于 that can be identified；直接引语后用倒装结构 said a spokeswoman，引述动词放在主语前。\n**整句意思**：银行的女发言人说：只要还留有能辨认的东西，我们就会把钱退还给客户。"
   },
   {
    "en": "'Last year, we paid £1.5m on 21,000 claims.",
    "zh": "「去年，我们对21,000起索赔要求支付了150万英镑。」",
-   "words": {},
-   "explanation": "**语法**：一般过去时，与 last year 连用。\n**词组**：pay money on claims「就索赔支付款项」，on 表示「针对」；claim「索赔」，作可数名词。"
+   "words": {
+    "last year": {
+     "zh": "去年（表示过去时间的状语）",
+     "pos": "phr.",
+     "ipa": "/lɑːst jɪə/"
+    },
+    "paid": {
+     "zh": "支付、付给（pay 的过去式，pay ... on ... 表示在某项上支出）",
+     "pos": "v.",
+     "ipa": "/peɪd/"
+    },
+    "on": {
+     "zh": "对、就（表示钱用于或针对某项事务）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "claims": {
+     "zh": "索赔、理赔要求（claim 的复数，指客户申请兑付残钞）",
+     "pos": "n.",
+     "ipa": "/kleɪmz/"
+    },
+    "we": {
+     "zh": "我们（发言人代银行说话）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    }
+   },
+   "explanation": "**重点单词**：paid：支付（pay 的过去式）；claims：索赔要求；last year：去年。\n**短语**：pay ... on ... = 在……方面支出；£1.5m = 150万英镑（m 为 million 的缩写）；21,000 claims = 两万一千起理赔。\n**语法**：一般过去时 paid，last year 明确了过去时间；on 21,000 claims 是介词短语作状语，说明这笔钱所针对的理赔对象。\n**整句意思**：去年一年，银行就为两万一千起残钞理赔总共支付了一百五十万英镑。"
   },
   {
    "en": "Damaged bank notes.",
    "zh": "受损的钞票。",
-   "words": {},
-   "explanation": "**语法**：名词短语（图注），不是完整句子；Damaged 为过去分词作前置定语，含被动意味「被损坏的」。\n**词组**：bank notes「纸币」。"
+   "words": {
+    "damaged": {
+     "zh": "受损的、破损的（damage 的过去分词作形容词，含被动意味）",
+     "pos": "adj.",
+     "ipa": "/ˈdæmɪdʒd/"
+    },
+    "bank": {
+     "zh": "银行（与 notes 连用时指银行发行的）",
+     "pos": "n.",
+     "ipa": "/bæŋk/"
+    },
+    "notes": {
+     "zh": "钞票、纸币（note 的复数，英式英语说法）",
+     "pos": "n.",
+     "ipa": "/nəʊts/"
+    }
+   },
+   "explanation": "**重点单词**：damaged：受损的；notes：钞票。\n**短语**：bank notes = 纸币、钞票（英式英语，也合写作 banknotes）。\n**语法**：这是省略句/名词短语，damaged 为过去分词作定语，表示被动含义——钞票是被损毁的。\n**课文背景**：这句话是对 Mutilated Ladies（残钞鉴别组）名称的注释，说明该组专门处理被烧毁、泡水等受损的纸币。\n**整句意思**：指的就是那些被损毁的钞票。"
   },
   {
    "en": "The Queen's head appears on English bank notes, and 'lady' refers to this.'",
    "zh": "英国纸币上有女王头像，「lady」指的就是这个。」",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：appear on「出现在……上」；refer to「指的就是」；this 指代前文「女王头像出现在纸币上」这件事。"
+   "words": {
+    "queen's": {
+     "zh": "女王的（Queen 的所有格，指英国女王）",
+     "pos": "n.",
+     "ipa": "/kwiːnz/"
+    },
+    "head": {
+     "zh": "头、头像（此处指钞票上印的女王像）",
+     "pos": "n.",
+     "ipa": "/hed/"
+    },
+    "appears": {
+     "zh": "出现、印有（appear 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəz/"
+    },
+    "English": {
+     "zh": "英国的、英格兰的（修饰 bank notes）",
+     "pos": "adj.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
+    },
+    "bank notes": {
+     "zh": "纸币、钞票（bank notes = banknotes）",
+     "pos": "phr.",
+     "ipa": "/bæŋk nəʊts/"
+    },
+    "lady": {
+     "zh": "女士、夫人（此处戏指钞票上的女王头像）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "refers": {
+     "zh": "指、指的是（refer to 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/rɪˈfɜːz/"
+    },
+    "this": {
+     "zh": "这个（代词，指代前文所说的女王头像）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    }
+   },
+   "explanation": "**重点单词**：appears：出现、印有；refers：指；lady：女士（此处戏称女王）。\n**短语**：appear on = 出现在……上；refer to = 指、指的是；English bank notes = 英国纸币。\n**语法**：and 连接两个并列分句，均为一般现在时，陈述客观事实；The Queen's head 中 Queen's 是名词所有格，表示所属关系；this 指代前文所说的钞票上的女王头像。\n**课文背景**：因英国钞票上印有女王（一位 lady）的头像，残钞鉴别组才得了 Mutilated Ladies 这个幽默的绰号。\n**整句意思**：女王头像印在英国的钞票上，所谓 lady 指的就是这个头像。"
   }
  ]
 }

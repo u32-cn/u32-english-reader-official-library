@@ -4,73 +4,343 @@
   {
    "en": "I was having dinner at a restaurant when Tony Steele came in.",
    "zh": "我正在一家饭馆吃饭，托尼·斯蒂尔走了进来。",
-   "words": {},
-   "explanation": "**句型**：be doing sth. when...「正在做某事，这时……」，when 从句表突然发生的动作。\n**词组**：have dinner「吃饭」；come in「走进来」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **turn** (n.) 行为，举止\n- **deserve** (v.) 应得到，值得"
+   "words": {
+    "having": {
+     "zh": "吃、进行（have 的现在分词，have dinner 表示吃饭）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ/"
+    },
+    "dinner": {
+     "zh": "正餐、晚饭（一天中的主餐）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnə/"
+    },
+    "restaurant": {
+     "zh": "饭馆、餐厅（在外就餐的场所）",
+     "pos": "n.",
+     "ipa": "/ˈrestrɒnt/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "came in": {
+     "zh": "进来、走进（come in 的过去式，指人进入室内）",
+     "pos": "phr.",
+     "ipa": "/keɪm ɪn/"
+    },
+    "Tony Steele": {
+     "zh": "托尼·斯蒂尔（人名，课文中的银行职员）",
+     "pos": "n.",
+     "ipa": "/ˈtəʊni ˈstiːl/"
+    }
+   },
+   "explanation": "**重点单词**：dinner：正餐、晚饭；restaurant：饭馆；when：当……的时候。\n**短语**：have dinner = 吃正餐；come in = 进来（came in 是其过去式）。\n**语法**：was having 是过去进行时，表示“正在吃饭”这一持续状态；when 引导时间状语从句，从句用一般过去时 came in，表示动作在吃饭过程中突然发生、打断进行中的事。\n**整句意思**：我正在饭馆里吃饭，这时候托尼·斯蒂尔走了进来。"
   },
   {
    "en": "Tony worked in a lawyer's office years ago, but he is now working at a bank.",
    "zh": "托尼曾在一家律师事务所工作，而现在正在一家银行上班。",
    "words": {
+    "worked": {
+     "zh": "工作、任职（work 的过去式，指过去的工作经历）",
+     "pos": "v.",
+     "ipa": "/wɜːkt/"
+    },
     "lawyer's": {
-     "zh": "律师",
+     "zh": "律师的（lawyer 的所有格；lawyer's office 即律师事务所）",
      "pos": "n.",
-     "ipa": "/ˈlɔjɚ/"
+     "ipa": "/ˈlɔɪəz/"
+    },
+    "office": {
+     "zh": "办公室、事务所（办公的场所）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间词之后，指距今多久之前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "is working": {
+     "zh": "正在上班、现在从事（现在进行时结构）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
     },
     "bank": {
-     "zh": "银行",
+     "zh": "银行（办理存贷款的机构）",
      "pos": "n.",
-     "ipa": "/ˈbæŋk/"
+     "ipa": "/bæŋk/"
     }
    },
-   "explanation": "**语法**：一般过去时 worked 表过去的状况；现在进行时 is now working 表现阶段正在做的事。\n**词组**：years ago「几年前」。"
+   "explanation": "**重点单词**：lawyer's office：律师事务所；bank：银行；ago：……以前。\n**短语**：years ago = 多年以前；work in/at + 地点 = 在某处工作。\n**语法**：worked years ago 是一般过去时，叙述过去的工作；is now working 是现在进行时，描述当前的状态。同一人前后两种时态对比，突出“今昔变化”。\n**整句意思**：托尼多年前在律师事务所干过活，如今却在银行上班了。"
   },
   {
    "en": "He gets a good salary, but he always borrows money from his friends and never pays it back.",
    "zh": "他的薪水很高，但他却总是向朋友借钱，并且从来不还。",
    "words": {
+    "gets": {
+     "zh": "得到、挣得（get 的第三人称单数，指领取薪水）",
+     "pos": "v.",
+     "ipa": "/ɡets/"
+    },
     "salary": {
-     "zh": "工资",
+     "zh": "薪水、工资（按月/年领取的固定报酬）",
      "pos": "n.",
-     "ipa": "/ˈsælɚi/"
+     "ipa": "/ˈsæləri/"
+    },
+    "always": {
+     "zh": "总是、老是（频率副词，表示每次都这样）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "borrows": {
+     "zh": "借入（borrow 的第三人称单数，向别人借钱）",
+     "pos": "v.",
+     "ipa": "/ˈbɒrəʊz/"
+    },
+    "money": {
+     "zh": "钱、金钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "from": {
+     "zh": "从、向（表示借钱的来源）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "never": {
+     "zh": "从不、从未（频率副词，表完全否定）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "pays": {
+     "zh": "支付、偿还（pay 的第三人称单数；pay back 表示归还借款）",
+     "pos": "v.",
+     "ipa": "/peɪz/"
     }
    },
-   "explanation": "**句型**：but 表转折；and 连接 borrows 和 pays 两个谓语。\n**词组**：borrow money from sb.「向某人借钱」；pay back「偿还」。"
+   "explanation": "**重点单词**：salary：薪水；borrows：借入；never：从不；pays：偿还。\n**短语**：borrow ... from ... = 从……借来……；pay back = 归还、偿还（pays it back 中的 it 指所借的钱）。\n**语法**：gets、borrows、pays 均用一般现在时，描述习惯性、反复发生的行为；always 和 never 是频率副词，位于实义动词之前，强调他“有借无还”的做派。\n**课文背景**：课文借此刻画托尼的品行：收入不低却总向朋友借钱不还，为下文“我”反过来向他借钱埋下伏笔。\n**整句意思**：他工资挣得不少，可老是跟朋友伸手借钱，还从来不还。"
   },
   {
    "en": "Tony saw me and came and sat at the same table.",
    "zh": "托尼看见了我，就走过来和我坐到一张桌子前。",
-   "words": {},
-   "explanation": "**语法**：and 连接 saw、came、sat 三个并列谓语，表连续动作。\n**词组**：at the same table「在同一张桌子」。"
+   "words": {
+    "saw": {
+     "zh": "看见（see 的过去式，指注意到、瞧见）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "came": {
+     "zh": "来、走过来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "sat": {
+     "zh": "坐下（sit 的过去式）",
+     "pos": "v.",
+     "ipa": "/sæt/"
+    },
+    "at": {
+     "zh": "在（表示所处的位置、地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "same": {
+     "zh": "同样的、同一的（与 the 连用）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "table": {
+     "zh": "桌子、餐桌（饭馆里用餐的桌台）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    }
+   },
+   "explanation": "**重点单词**：saw：看见；came：走过来；sat：坐下；same：同一的。\n**短语**：sit at the table = 在餐桌旁坐下；the same table = 同一张桌子。\n**语法**：saw、came、sat 三个一般过去时动词并列，按先后顺序交代一连串连贯动作；三个都是不规则动词：see→saw、come→came、sit→sat。\n**整句意思**：托尼一看见我，就走过来在我这张桌子旁坐下了。"
   },
   {
    "en": "He has never borrowed money from me.",
    "zh": "他从未向我借过钱。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has never borrowed，表示从未发生过的经历。\n**词组**：borrow sth. from sb.「向某人借某物」。"
+   "words": {
+    "has": {
+     "zh": "助动词（与过去分词连用构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/həz/"
+    },
+    "never": {
+     "zh": "从未、从来没有（加强否定的频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "borrowed": {
+     "zh": "借、借入（borrow 的过去分词，指把钱拿进来用）",
+     "pos": "v.",
+     "ipa": "/ˈbɒrəʊd/"
+    },
+    "money": {
+     "zh": "钱、金钱",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
+    "from": {
+     "zh": "从、向（表示借钱的来源对象）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词宾语）",
+     "pos": "pron.",
+     "ipa": "/mi/"
+    }
+   },
+   "explanation": "**重点单词**：borrowed：借；never：从未；me：我（宾格）。\n**短语**：borrow money from sb. = 向某人借钱。\n**语法**：has borrowed 是现在完成时（has + 过去分词），表示从过去直到说话此刻，借钱这件事一次也没发生过；never 放在助动词 has 之后、过去分词 borrowed 之前，加强否定语气。\n**课文背景**：正因托尼从没向“我”借过钱，“我”才放心地反过来找他开口借钱。\n**整句意思**：他可从来没跟我借过一分钱。"
   },
   {
    "en": "While he was eating, I asked him to lend me twenty pounds.",
    "zh": "当他吃饭时，我提出向他借20英镑。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句，过去进行时 was eating 作背景。\n**词组**：ask sb. to do sth.「请某人做某事」；lend sb. money「借钱给某人」。"
+   "words": {
+    "while": {
+     "zh": "当……的时候、趁着（引导时间状语从句，强调动作同时进行）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "eating": {
+     "zh": "吃（eat 的现在分词，与 was 构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/ˈiːtɪŋ/"
+    },
+    "asked": {
+     "zh": "请求、要求（ask 的过去式，ask sb. to do sth. 表示请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 asked 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "lend": {
+     "zh": "借给、借出（把钱给对方用，方向与 borrow 相反）",
+     "pos": "v.",
+     "ipa": "/lend/"
+    },
+    "twenty": {
+     "zh": "二十（数词）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "pounds": {
+     "zh": "英镑（pound 的复数，英国货币单位）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
+    }
+   },
+   "explanation": "**重点单词**：while：当……的时候；asked：请求；lend：借给；pounds：英镑。\n**短语**：ask sb. to do sth. = 请求某人做某事；lend sb. sth. = 借给某人某物。\n**语法**：was eating 是过去进行时，表示“吃饭”这一动作正在进行中；asked him to lend me... 是 ask + 宾语 + 动词不定式的结构。注意 borrow 是“借入”，lend 是“借出”，lend me twenty pounds 即“他把20英镑借给我”。\n**整句意思**：趁他正吃着饭，我开口请他借给我20英镑。"
   },
   {
    "en": "To my surprise, he gave me the money immediately.",
    "zh": "令我惊奇的是，他立刻把钱给了我。",
    "words": {
+    "to": {
+     "zh": "使、令（to my surprise 为固定说法，表示“令我……的是”）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "surprise": {
+     "zh": "惊奇、意外（to my surprise 指说话人没想到的事）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
+    "he": {
+     "zh": "他（第三人称单数主格，指托尼）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "gave": {
+     "zh": "给、递给（give 的过去式，指把钱交到对方手上）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作间接宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指刚才要借的那笔钱）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "money": {
+     "zh": "钱、金钱（不可数名词，无复数）",
+     "pos": "n.",
+     "ipa": "/ˈmʌni/"
+    },
     "immediately": {
-     "zh": "立刻",
+     "zh": "立刻、马上（毫不耽搁，动作随即发生）",
      "pos": "adv.",
-     "ipa": "/ˌɪmˈidˌiətli/"
+     "ipa": "/ɪˈmiːdiətli/"
     }
    },
-   "explanation": "**词组**：to one's surprise「令某人惊奇的是」，作状语；give sb. sth.「给某人某物」。"
+   "explanation": "**重点单词**：surprise：惊奇；gave：给；immediately：立刻、马上。\n**短语**：to my surprise = 令我惊讶的是；give sb. sth. = 给某人某物。\n**语法**：一般过去时 gave 表示动作已发生；gave me the money 是双宾语结构，me 是间接宾语，the money 是直接宾语；immediately 作状语放在句末，修饰动词 gave。\n**整句意思**：让我没想到的是，他二话不说马上就把钱递给了我。"
   },
   {
    "en": "\"I have never borrowed any money from you,\" Tony said, \"so now you can pay for my dinner!\"",
    "zh": "「我还从未向你借过钱，」托尼说道，「所以现在你可以替我付饭钱了！」",
-   "words": {},
-   "explanation": "**语法**：现在完成时 have never borrowed，表从未发生的经历；so 引出结果。\n**词组**：pay for sth.「为某物付款」。"
+   "words": {
+    "never": {
+     "zh": "从未、从不（语气最强的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "borrowed": {
+     "zh": "借（入）（borrow 的过去分词，指从别人处借来钱）",
+     "pos": "v.",
+     "ipa": "/ˈbɒrəʊd/"
+    },
+    "any": {
+     "zh": "任何的（常用于否定句，any money = 一点钱）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "from": {
+     "zh": "从、向（borrow...from sb. 表示向某人借）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，引出托尼的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "so": {
+     "zh": "所以、因此（引导表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "pay": {
+     "zh": "付钱、支付（pay for my dinner 指替我付饭钱）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "dinner": {
+     "zh": "正餐、晚餐（指他们正在吃的那顿饭）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnə/"
+    }
+   },
+   "explanation": "**重点单词**：never：从未；borrowed：借（入）；pay：付钱。\n**短语**：borrow sth. from sb. = 向某人借某物；pay for = 付……的钱、替……买单。\n**语法**：have never borrowed 是现在完成时，表示从过去到现在从未发生，never 加强否定；borrow 指“借入”，与 lend“借出”相对；so 引导结果分句，can 后接动词原形 pay。\n**课文背景**：托尼总向朋友借钱却从不归还，这里他反过来理直气壮地让“我”替他付饭钱，俏皮地表现出他爱占便宜、不觉得自己亏欠别人的性格。\n**整句意思**：托尼说他还从来没向我借过一分钱呢，所以这顿饭就归我掏腰包啦！"
   }
  ]
 }

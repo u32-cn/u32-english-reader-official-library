@@ -4,208 +4,817 @@
   {
    "en": "It has never been explained why university students seem to enjoy practical jokes more than anyone else.",
    "zh": "谁也弄不清为什么大学生好像比任何人都更喜欢恶作剧。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是 why 引导的从句。\n**语法**：has never been explained 为现在完成时的被动语态。\n**词组**：seem to do sth「似乎……」；more...than...「比……更……」；practical joke「恶作剧」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **self-respecting** (adj.) 自重的\n- **remonstrate** (v.) 规劝，告诫"
+   "words": {
+    "explained": {
+     "zh": "解释、说明（explain 的过去分词，此处用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪnd/"
+    },
+    "university": {
+     "zh": "大学（高等教育学府，university students 即大学生）",
+     "pos": "n.",
+     "ipa": "/ˌjuːnɪˈvɜːsəti/"
+    },
+    "seem": {
+     "zh": "似乎、好像（表示看起来如此，未必属实）",
+     "pos": "v.",
+     "ipa": "/siːm/"
+    },
+    "enjoy": {
+     "zh": "喜欢、享受（enjoy doing sth 乐于做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "practical jokes": {
+     "zh": "恶作剧（practical joke 的复数，指整人逗乐的把戏）",
+     "pos": "phr.",
+     "ipa": "/ˈpræktɪkl dʒəʊks/"
+    },
+    "anyone": {
+     "zh": "任何人（用于比较中指其他所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    }
+   },
+   "explanation": "**重点单词**：explained：被解释；seem：似乎；enjoy：喜欢；practical jokes：恶作剧。\n**语法**：It 是形式主语，真正的主语是 why 引导的从句；has never been explained 是现在完成时的被动语态，表示「从未被解释过」；more than anyone else 是比较结构，意为「比其他任何人都更……」。\n**整句意思**：为什么大学生好像比谁都爱搞恶作剧，这事儿一直没人能说清楚。"
   },
   {
    "en": "Students specialize in a particular type of practical joke: hoax.",
    "zh": "大学生擅长一种特殊的恶作剧——戏弄人。",
    "words": {
-    "hoax": {
-     "zh": "骗局，戏弄",
+    "specialize": {
+     "zh": "专门从事、擅长于（specialize in 指专攻或专门做某类事）",
+     "pos": "v.",
+     "ipa": "/ˈspeʃəlaɪz/"
+    },
+    "particular": {
+     "zh": "特定的、特别的（强调某一特定种类）",
+     "pos": "adj.",
+     "ipa": "/pəˈtɪkjələ/"
+    },
+    "type": {
+     "zh": "类型、种类（a type of 一种……）",
      "pos": "n.",
-     "ipa": "/ˈhoʊks/"
+     "ipa": "/taɪp/"
+    },
+    "practical joke": {
+     "zh": "恶作剧、整人把戏（以捉弄人取乐的玩笑）",
+     "pos": "phr.",
+     "ipa": "/ˈpræktɪkl dʒəʊk/"
+    },
+    "hoax": {
+     "zh": "骗局、戏弄（指骗人的恶作剧，是本文的核心词）",
+     "pos": "n.",
+     "ipa": "/həʊks/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾）；冒号后的 hoax 为 a particular type of practical joke 的同位语。\n**词组**：specialize in「专攻，擅长」；a type of「一种」；hoax「戏弄，骗局」。"
+   "explanation": "**重点单词**：specialize：擅长、专攻；particular：特殊的；hoax：骗人的恶作剧。\n**短语**：specialize in = 擅长于、专攻；a type of = 一种类型的。\n**语法**：冒号后的 hoax 是对 a particular type of practical joke 的补充说明，起同位解释作用，点明这种恶作剧的名称。\n**整句意思**：大学生最拿手的一种恶作剧就是骗人的把戏。"
   },
   {
    "en": "Inviting the fire brigade to put out a nonexistent fire is a crude form of deception which no self-respecting student would ever indulge in.",
    "zh": "请消防队来扑灭一场根本没有的大火是一种低级骗局，有自尊心的大学生决不会去做。",
    "words": {
-    "deception": {
-     "zh": "欺骗，骗局",
-     "pos": "n.",
-     "ipa": "/dɪsˈɛpʃən/"
+    "fire brigade": {
+     "zh": "消防队（负责救火的专业队伍）",
+     "pos": "phr.",
+     "ipa": "/ˈfaɪə brɪˌɡeɪd/"
     },
-    "indulge": {
-     "zh": "使沉迷",
-     "pos": "v.",
-     "ipa": "/ˌɪndˈʌldʒ/"
+    "put out": {
+     "zh": "扑灭、熄灭（put out a fire 扑灭火）",
+     "pos": "phr.",
+     "ipa": "/ˌpʊt ˈaʊt/"
+    },
+    "nonexistent": {
+     "zh": "不存在的（non- 前缀表否定，即根本没有的）",
+     "pos": "adj.",
+     "ipa": "/ˌnɒnɪɡˈzɪstənt/"
+    },
+    "crude": {
+     "zh": "粗俗的、低级的（指手段拙劣、不高明）",
+     "pos": "adj.",
+     "ipa": "/kruːd/"
+    },
+    "deception": {
+     "zh": "欺骗、骗局（deceive 的名词形式）",
+     "pos": "n.",
+     "ipa": "/dɪˈsepʃn/"
+    },
+    "self-respecting": {
+     "zh": "有自尊心的、自重的（self + respecting 构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌself rɪˈspektɪŋ/"
+    },
+    "indulge in": {
+     "zh": "沉溺于、放任自己去做（常指做不太好的事）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈdʌldʒ ɪn/"
     }
    },
-   "explanation": "**句型**：动名词短语 Inviting... 作主语；which 引导定语从句，修饰 deception，which 作从句末介词 in 的宾语。\n**词组**：invite sb to do sth「请某人做某事」；put out「扑灭」；indulge in「沉溺于，参与」；fire brigade「消防队」。"
+   "explanation": "**重点单词**：nonexistent：不存在的；crude：低级的；deception：骗局；self-respecting：有自尊心的。\n**短语**：fire brigade = 消防队；put out a fire = 扑灭火灾；indulge in = 沉溺于、干（某事）。\n**语法**：动名词短语 Inviting the fire brigade to put out a nonexistent fire 作全句主语；which 引导定语从句修饰 deception；从句中 would ever 用于否定语境，ever 加强「从来」的语气，即「决不会去做」。\n**整句意思**：请消防队来灭一场根本不存在的火，这种骗术太低级了，有自尊的大学生绝不会干这种事。"
   },
   {
    "en": "Students often create amusing situations which are funny to everyone except victims.",
    "zh": "大学生们常常做的是制造一种可笑的局面，使大家笑上一场，当然受害者是笑不出来的。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句，修饰 situations，which 作从句主语。\n**词组**：funny to sb「对某人来说好笑」；except「除……之外」。"
+   "words": {
+    "create": {
+     "zh": "制造、造成（有意做出某种局面）",
+     "pos": "v.",
+     "ipa": "/kriˈeɪt/"
+    },
+    "amusing": {
+     "zh": "有趣的、逗人笑的（amuse 加 -ing 构成的形容词）",
+     "pos": "adj.",
+     "ipa": "/əˈmjuːzɪŋ/"
+    },
+    "situations": {
+     "zh": "情况、局面（situation 的复数，指发生的场面）",
+     "pos": "n.",
+     "ipa": "/ˌsɪtʃuˈeɪʃnz/"
+    },
+    "funny": {
+     "zh": "滑稽的、可笑的（让人发笑的）",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/"
+    },
+    "except": {
+     "zh": "除……之外（不包括在内，此处指受害者除外）",
+     "pos": "prep.",
+     "ipa": "/ɪkˈsept/"
+    },
+    "victims": {
+     "zh": "受害者、被捉弄的对象（victim 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪktɪmz/"
+    }
+   },
+   "explanation": "**重点单词**：create：制造；amusing：逗乐的；except：除……之外；victims：受害者。\n**短语**：be funny to sb = 对某人来说很好笑；everyone except victims = 除受害者之外的所有人。\n**语法**：which 引导定语从句修饰 situations，并在从句中作主语；except victims 是介词短语，补充说明唯一笑不出来的人。\n**整句意思**：大学生们常制造出让大家都哈哈大笑的滑稽场面，唯独被捉弄的人笑不出来。"
   },
   {
    "en": "When a student recently saw two workmen using a pneumatic drill outside his university, he immediately telephoned the police and informed them that two students dressed up as workmen were tearing up the road with a pneumatic drill.",
    "zh": "最近有个学生看见两个工人在学校门外用风钻干活，马上打电话报告警察，说有两个学生装扮成工人，正在用风钻破坏路面。",
    "words": {
-    "pneumatic": {
-     "zh": "气动的",
-     "pos": "adj.",
-     "ipa": "/numˈætɪk/"
+    "recently": {
+     "zh": "最近、近来（常与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
     },
-    "drill": {
-     "zh": "钻",
+    "workmen": {
+     "zh": "工人、工匠（workman 的复数，指干体力活的工人）",
      "pos": "n.",
-     "ipa": "/ˈdɹɪl/"
+     "ipa": "/ˈwɜːkmən/"
+    },
+    "pneumatic drill": {
+     "zh": "风钻、气动钻孔机（用压缩空气驱动的凿路工具）",
+     "pos": "phr.",
+     "ipa": "/njuːˌmætɪk ˈdrɪl/"
+    },
+    "immediately": {
+     "zh": "立刻、马上（毫不耽搁地）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "telephoned": {
+     "zh": "打电话（telephone 作动词用）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    },
+    "informed": {
+     "zh": "通知、报告（inform sb that... 告知某人某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmd/"
+    },
+    "dressed up as": {
+     "zh": "装扮成、化装成（dress up as sb 假扮成某人的模样）",
+     "pos": "phr.",
+     "ipa": "/ˌdrest ˈʌp əz/"
+    },
+    "tearing up": {
+     "zh": "破坏、挖开（tear up 的现在分词，指把路面凿坏）",
+     "pos": "v.",
+     "ipa": "/ˈteərɪŋ ʌp/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；主句由 and 连接两个并列谓语，that 引导宾语从句，作 informed 的直接宾语。\n**语法**：see + 宾语 + 现在分词（workmen using...）「看见某人正在做某事」；dressed up as workmen 为过去分词短语，作 two students 的后置定语；were tearing up 为过去进行时。\n**词组**：dress up as「装扮成」；tear up「挖开，破坏」；inform sb that「通知某人」；pneumatic drill「风钻」。"
+   "explanation": "**重点单词**：workmen：工人；pneumatic drill：风钻；informed：报告、告知。\n**短语**：see sb doing sth = 看见某人正在做某事；dress up as = 装扮成……；tear up = 毁坏、挖开（路面）。\n**语法**：When 引导时间状语从句；saw two workmen using... 中现在分词 using 作宾语补足语；informed them that 后接 that 引导的宾语从句；从句中 were tearing up 是过去进行时，表示当时正在进行；dressed up as workmen 是过去分词短语作后置定语，修饰 two students。\n**整句意思**：最近一个学生看到两个工人在校门外用风钻干活，立刻报警说有两个学生假扮成工人正在用风钻毁路。"
   },
   {
    "en": "As soon as he had hung up, he went over to the workmen and told them that if a policeman ordered them to go away, they were not to take him seriously.",
    "zh": "挂上电话后，他又马上来到工人那儿，告诉他们若有个警察来让他们走开，不要把他当回事。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句；that 引导宾语从句，作 told 的直接宾语；从句内 if 引导条件状语从句。\n**语法**：had hung up 为过去完成时，表示先于 went over 发生；were not to do 为 be to 结构的否定式「不得」。\n**词组**：hang up「挂断电话」；go over to「走到……那里」；take sb/sth seriously「认真对待」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（表示一个动作紧接另一个动作发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "hung up": {
+     "zh": "挂断电话（hang up 的过去式，指结束通话）",
+     "pos": "v.",
+     "ipa": "/ˌhʌŋ ˈʌp/"
+    },
+    "went over to": {
+     "zh": "走到……跟前（went 是 go 的过去式，指走过去到某处）",
+     "pos": "phr.",
+     "ipa": "/ˌwent ˈəʊvə tə/"
+    },
+    "ordered": {
+     "zh": "命令、指示（order sb to do sth 命令某人做某事）",
+     "pos": "v.",
+     "ipa": "/ˈɔːdəd/"
+    },
+    "go away": {
+     "zh": "走开、离开（叫人离开现场的常用语）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ əˈweɪ/"
+    },
+    "seriously": {
+     "zh": "认真地、当真地（take sb seriously 把某人的话当真）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪəriəsli/"
+    }
+   },
+   "explanation": "**重点单词**：hung up：挂断电话；ordered：命令；seriously：当真地。\n**短语**：as soon as = 一……就……；go away = 走开；take sb seriously = 把某人当回事。\n**语法**：As soon as 引导时间状语从句，从句用过去完成时 had hung up，表示挂电话发生在 went over 之前；told them that 后接宾语从句，从句内又含 if 引导的条件句；were not to take 是 be to do 结构的否定式，表示「不得、不许」，带有转述吩咐的意味。\n**整句意思**：他一挂断电话就跑去跟工人说：要是警察命令你们走开，千万别把他的话当真。"
   },
   {
    "en": "He added that a student had dressed up as a policeman and was playing all sorts of silly jokes on people.",
    "zh": "还对工人说，有个学生常装扮成警察无聊地同别人开玩笑。",
    "words": {
+    "added": {
+     "zh": "补充说、接着说（add 的过去式，指在已有内容之外再补充一句）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    },
+    "dressed up": {
+     "zh": "装扮、打扮成（dress up 的过去式，指化装成另一身份）",
+     "pos": "phr.",
+     "ipa": "/drest ʌp/"
+    },
+    "as": {
+     "zh": "作为、扮作（表示装扮成的身份）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "policeman": {
+     "zh": "警察（复数为 policemen）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "all sorts of": {
+     "zh": "各种各样的（sort 指种类）",
+     "pos": "phr.",
+     "ipa": "/ɔːl sɔːts əv/"
+    },
     "silly": {
-     "zh": "无意义的，无聊的",
+     "zh": "无聊的、傻气的（指愚蠢可笑的行为）",
      "pos": "adj.",
      "ipa": "/ˈsɪli/"
+    },
+    "jokes": {
+     "zh": "玩笑、恶作剧（joke 的复数）",
+     "pos": "n.",
+     "ipa": "/dʒəʊks/"
+    },
+    "playing": {
+     "zh": "开（玩笑）、搞（play 的现在分词，play jokes on 捉弄某人）",
+     "pos": "v.",
+     "ipa": "/ˈpleɪɪŋ/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 added 的宾语；had dressed up 与 was playing 由 and 并列。\n**语法**：had dressed up 为过去完成时；was playing 为过去进行时。\n**词组**：play a joke on sb「开某人的玩笑」；all sorts of「各种各样的」。"
+   "explanation": "**重点单词**：added：补充说；dressed up：装扮成；silly：无聊的；jokes：玩笑、恶作剧。\n**短语**：dress up as = 装扮成……的样子；play jokes on sb = 对某人开玩笑、捉弄某人；all sorts of = 各种各样的。\n**语法**：that 引导宾语从句，作 added 的宾语；从句中 had dressed up 用过去完成时，表示「装扮」发生在「说」之前；was playing 用过去进行时，表示当时持续在开玩笑。\n**课文背景**：这段课文是一个幽默故事：一个爱恶作剧的学生假扮成警察，专门戏弄街上的人，连后来赶来的真警察也被蒙在鼓里。\n**整句意思**：他还补充说，有个学生经常扮成警察，搞出各种无聊的恶作剧来捉弄路人。"
   },
   {
    "en": "Both the police and the workmen were so grateful to the student for this piece of advance information.",
    "zh": "警察与工人都对那个学生事先通报情况表示感谢。",
    "words": {
-    "advance": {
-     "zh": "预先的，事先获得的",
+    "both": {
+     "zh": "两者都（both ... and ... 连接「警察」和「工人」两个并列主语）",
+     "pos": "conj.",
+     "ipa": "/bəʊθ/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，无复数形式）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "workmen": {
+     "zh": "工人们（workman 的复数，多指户外干体力活的工人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkmən/"
+    },
+    "so": {
+     "zh": "如此、非常（加强语气）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "grateful": {
+     "zh": "感激的、感谢的（常用搭配 be grateful to sb for sth）",
      "pos": "adj.",
-     "ipa": "/ədvˈæns/"
+     "ipa": "/ˈɡreɪtfl/"
+    },
+    "piece": {
+     "zh": "条、项（不可数名词的计量单位）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "advance": {
+     "zh": "事先、预先（此处作定语，advance information 即「预先的通知」）",
+     "pos": "n.",
+     "ipa": "/ədˈvɑːns/"
+    },
+    "information": {
+     "zh": "信息、消息（不可数名词，表「一条」须说 a piece of information）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfəˈmeɪʃn/"
     }
    },
-   "explanation": "**句型**：both...and... 连接两个并列主语，谓语用复数 were。\n**语法**：the police 为集合名词，表示复数意义。\n**词组**：be grateful to sb for sth「因某事感激某人」；a piece of information「一条信息」（information 不可数）；advance「事先的」。"
+   "explanation": "**重点单词**：grateful：感激的；advance：事先、预先；information：消息、情报（不可数名词）。\n**短语**：both ... and ... = ……和……都；be grateful to sb for sth = 因某事而感激某人；a piece of information = 一条消息；advance information = 预先的通知。\n**语法**：both ... and ... 连接两个并列主语 the police 和 the workmen，谓语用复数 were；so 加强语气，意为「非常」；information 是不可数名词，表示「一条」时要加 a piece of。\n**整句意思**：警察和工人们都非常感激那个学生提前给他们通了气。"
   },
   {
    "en": "The student hid in an archway nearby where he could watch and hear everything that went on.",
    "zh": "那个学生躲在附近一拱形的门廊里，在那儿可以看见、听到现场发生的一切。",
    "words": {
+    "hid": {
+     "zh": "躲藏、藏在（hide 的过去式，过去分词为 hidden）",
+     "pos": "v.",
+     "ipa": "/hɪd/"
+    },
     "archway": {
-     "zh": "拱形门楼",
+     "zh": "拱道、拱形门廊（arch 拱 + way 通道）",
      "pos": "n.",
-     "ipa": "/ˈɑɹtʃwˌeɪ/"
+     "ipa": "/ˈɑːtʃweɪ/"
+    },
+    "nearby": {
+     "zh": "附近的、在附近（此处作后置定语修饰 archway）",
+     "pos": "adj.",
+     "ipa": "/ˌnɪəˈbaɪ/"
+    },
+    "where": {
+     "zh": "在……的地方（此处引导定语从句，修饰 archway）",
+     "pos": "conj.",
+     "ipa": "/weə(r)/"
+    },
+    "watch": {
+     "zh": "观看、注视（强调看的过程）",
+     "pos": "v.",
+     "ipa": "/wɒtʃ/"
+    },
+    "everything": {
+     "zh": "一切、所有事情（不定代词）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "went on": {
+     "zh": "发生、进行（go on 的过去式，指事情正在进行）",
+     "pos": "phr.",
+     "ipa": "/went ɒn/"
     }
    },
-   "explanation": "**句型**：where 引导定语从句，修饰 archway；that 引导定语从句，修饰 everything（先行词为不定代词时只用 that）。\n**词组**：hide in「躲在」；go on「发生，进行」；archway「拱形门廊」。"
+   "explanation": "**重点单词**：hid：躲藏；archway：拱形门廊；went on：发生、进行。\n**短语**：go on = 发生、进行；watch and hear everything = 看到并听到一切。\n**语法**：where 引导定语从句修饰 archway，相当于 in which；that went on 也是定语从句，修饰 everything——先行词是 everything 这类不定代词时，关系代词只能用 that；could 是 can 的过去式，表示能力。\n**整句意思**：那个学生躲进附近的一个拱形门廊里，从那儿他既能看到又能听到现场发生的一切。"
   },
   {
    "en": "Sure enough, a policeman arrived on the scene and politely asked the workmen to go away.",
    "zh": "果然，警察来了，礼貌地请工人离开此地。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；ask sb to do sth「请某人做某事」。\n**词组**：sure enough「果然」；on the scene「在现场」；go away「走开」。"
+   "words": {
+    "sure enough": {
+     "zh": "果然、不出所料（表示事情正如预料的那样发生了）",
+     "pos": "phr.",
+     "ipa": "/ʃʊə ɪˈnʌf/"
+    },
+    "arrived": {
+     "zh": "到达、来到（arrive 的过去式，后接介词 on/at）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "scene": {
+     "zh": "现场、出事地点",
+     "pos": "n.",
+     "ipa": "/siːn/"
+    },
+    "politely": {
+     "zh": "礼貌地、客气地（polite 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/pəˈlaɪtli/"
+    },
+    "asked": {
+     "zh": "请求、要求（ask 的过去式，ask sb to do sth 请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "go away": {
+     "zh": "走开、离开",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ əˈweɪ/"
+    }
+   },
+   "explanation": "**重点单词**：sure enough：果然；scene：现场；politely：礼貌地。\n**短语**：arrive on the scene = 到达现场；ask sb to do sth = 请求某人做某事；go away = 走开、离开。\n**语法**：sure enough 是评注性短语，表示事情不出所料；and 连接两个并列谓语 arrived 和 asked；asked the workmen to go away 是「动词+宾语+不定式」结构，不定式 to go away 作宾语补足语。\n**整句意思**：果然不出所料，一名警察来到了现场，客客气气地请工人们离开。"
   },
   {
    "en": "When he received a very rude reply from one of the workmen, he threatened to remove them by force.",
    "zh": "但其中一个工人粗鲁地回了几句。于是警察威胁要强行使他们离开。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句。\n**词组**：receive a reply from sb「得到某人的答复」；threaten to do sth「威胁要做某事」；by force「用武力」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "received": {
+     "zh": "收到、得到（receive 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "rude": {
+     "zh": "粗鲁的、无礼的（指言语态度不礼貌）",
+     "pos": "adj.",
+     "ipa": "/ruːd/"
+    },
+    "reply": {
+     "zh": "回答、答复（此处作名词）",
+     "pos": "n.",
+     "ipa": "/rɪˈplaɪ/"
+    },
+    "threatened": {
+     "zh": "威胁、恐吓（threaten 的过去式，threaten to do sth 威胁要做某事）",
+     "pos": "v.",
+     "ipa": "/ˈθretnd/"
+    },
+    "remove": {
+     "zh": "移走、清除（此指强行带走、驱离）",
+     "pos": "v.",
+     "ipa": "/rɪˈmuːv/"
+    },
+    "by force": {
+     "zh": "用武力、强行（force 指武力、强制手段）",
+     "pos": "phr.",
+     "ipa": "/baɪ fɔːs/"
+    }
+   },
+   "explanation": "**重点单词**：rude：粗鲁的；reply：回答；threatened：威胁；remove：移走、清除。\n**短语**：a reply from sb = 某人给的答复；threaten to do sth = 威胁要做某事；by force = 用武力、强行。\n**语法**：when 引导时间状语从句，交代主句动作发生的背景；threatened to remove 用「动词+不定式」结构，不定式说明威胁的具体内容；one of the workmen 表示「其中一个工人」。\n**整句意思**：其中一个工人回答得非常粗鲁，警察便威胁说要强行把他们赶走。"
   },
   {
    "en": "The workmen told him to do as he pleased and the policeman telephoned for help.",
    "zh": "工人说，悉听尊便。警察去打电话叫人。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；as he pleased 为方式状语从句「随他的意」。\n**词组**：tell sb to do sth「叫某人做某事」；do as one pleases「悉听尊便」；telephone for help「打电话求助」。"
+   "words": {
+    "told": {
+     "zh": "告诉、吩咐（tell 的过去式，tell sb to do sth 吩咐某人做某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "as": {
+     "zh": "按照、如同（引导方式状语从句）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "pleased": {
+     "zh": "愿意的、高兴的（please 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/pliːzd/"
+    },
+    "telephoned": {
+     "zh": "打电话（telephone 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    },
+    "help": {
+     "zh": "帮助、援助（for help 表示「求援」）",
+     "pos": "n.",
+     "ipa": "/help/"
+    }
+   },
+   "explanation": "**重点单词**：told：吩咐、告诉；pleased：愿意的；telephoned：打电话。\n**短语**：do as one pleases = 随心所欲、悉听尊便；telephone for help = 打电话求援。\n**语法**：told him to do ... 是 tell sb to do sth 结构，不定式作宾语补足语；as he pleased 是方式状语从句，意为「按他高兴的方式」；and 连接两个主语不同的并列分句。\n**整句意思**：工人们对他说：随你的便吧。于是警察就打电话请求支援。"
   },
   {
    "en": "Shortly afterwards, four more policemen arrived and remonstrated with the workmen.",
    "zh": "一会儿工夫，又来了4个警察，规劝工人离开。",
    "words": {
-    "remonstrated": {
-     "zh": "规劝，告诫",
+    "shortly": {
+     "zh": "不久、很快（表示时间间隔很短）",
+     "pos": "adv.",
+     "ipa": "/ˈʃɔːtli/"
+    },
+    "afterwards": {
+     "zh": "之后、后来（指在那件事发生以后）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːftəwədz/"
+    },
+    "more": {
+     "zh": "又、再（用在数词后，表示在原有数量上额外增加）",
+     "pos": "adj.",
+     "ipa": "/mɔː(r)/"
+    },
+    "policemen": {
+     "zh": "警察（policeman 的复数，指多名男性警员）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "arrived": {
+     "zh": "到达、赶到（arrive 的过去式，指来到现场）",
      "pos": "v.",
-     "ipa": "/rɪˈmɑːnstreɪtɪd/"
+     "ipa": "/əˈraɪvd/"
+    },
+    "remonstrated": {
+     "zh": "规劝、告诫（remonstrate 的过去式，正式用语，指严肃地劝阻某人）",
+     "pos": "v.",
+     "ipa": "/rɪˈmɒnstreɪtɪd/"
+    },
+    "remonstrated with": {
+     "zh": "规劝某人（remonstrate with sb. 为正式固定搭配）",
+     "pos": "phr.",
+     "ipa": "/rɪˈmɒnstreɪtɪd wɪð/"
+    },
+    "workmen": {
+     "zh": "工人（workman 的复数，指干体力活的男子工人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkmən/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语。\n**词组**：four more「又有四名」（数词 + more）；remonstrate with sb「规劝某人」；shortly afterwards「不久之后」。"
+   "explanation": "**重点单词**：shortly afterwards：不久之后；remonstrated with：规劝、劝告；workmen：工人。\n**短语**：four more policemen = 又来了四名警察（数词 + more 表示在原有基础上再加）；remonstrate with sb. = 正式地规劝、告诫某人。\n**语法**：and 连接两个并列谓语 arrived 和 remonstrated with，都用一般过去时；shortly afterwards 作时间状语，修饰整个并列结构。\n**课文背景**：本句出自《新概念英语》第 3 册第 40 课 Who's who：一名大学生搞恶作剧报警，谎称有两名学生假扮成工人在用风钻破坏马路，于是警察赶到真正的施工现场来劝阻工人。\n**整句意思**：没过多久，又有四名警察赶到，一本正经地劝工人们停手离开。"
   },
   {
    "en": "As the men refused to stop working, the police attempted to seize the pneumatic drill.",
    "zh": "由于工人拒绝停下手中的活，警察想夺风钻。",
    "words": {
+    "as": {
+     "zh": "由于、因为（引导原因状语从句，语气比 because 轻）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，refuse to do 表示不肯做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "attempted": {
+     "zh": "试图、企图（attempt 的过去式，比 try 更正式）",
+     "pos": "v.",
+     "ipa": "/əˈtemptɪd/"
+    },
+    "seize": {
+     "zh": "抓住、夺取（强行拿走、夺下某物）",
+     "pos": "v.",
+     "ipa": "/siːz/"
+    },
     "pneumatic": {
-     "zh": "气动的",
+     "zh": "风动的、气动的（以压缩空气为动力的）",
      "pos": "adj.",
-     "ipa": "/numˈætɪk/"
+     "ipa": "/njuːˈmætɪk/"
     },
     "drill": {
-     "zh": "钻",
+     "zh": "钻、钻具（此处指风钻，一种凿路施工工具）",
      "pos": "n.",
-     "ipa": "/ˈdɹɪl/"
+     "ipa": "/drɪl/"
+    },
+    "stop working": {
+     "zh": "停止干活、停工（stop 后接动名词表示不再做该动作）",
+     "pos": "phr.",
+     "ipa": "/stɒp ˈwɜːkɪŋ/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句「由于」。\n**语法**：stop doing sth「停止做某事」（stop to do 则表示停下来去做另一件事）。\n**词组**：refuse to do sth「拒绝做某事」；attempt to do sth「试图做某事」。"
+   "explanation": "**重点单词**：refused：拒绝；attempted to seize：企图夺下；pneumatic drill：风钻（用压缩空气驱动的凿路工具）。\n**短语**：refuse to do sth. = 拒绝做某事；attempt to do sth. = 试图做某事（正式用法）；stop working = 停下手里的活。\n**语法**：As 引导原因状语从句「由于……」，主句为一般过去时；refuse 和 attempt 后面都接带 to 的不定式作宾语。\n**整句意思**：见工人们不肯停工，警察便动手要去抢下那把风钻。"
   },
   {
    "en": "The workmen struggled fiercely and one of them lost his temper.",
    "zh": "两个工人奋力抗争，其中一个发了火。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：lose one's temper「发脾气」；struggle「抗争」。"
+   "words": {
+    "struggled": {
+     "zh": "挣扎、奋力抗争（struggle 的过去式，指用力反抗）",
+     "pos": "v.",
+     "ipa": "/ˈstrʌɡld/"
+    },
+    "fiercely": {
+     "zh": "猛烈地、激烈地（形容动作凶猛用力）",
+     "pos": "adv.",
+     "ipa": "/ˈfɪəsli/"
+    },
+    "one of them": {
+     "zh": "他们中的一个（one of 后接复数名词或代词）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv ðem/"
+    },
+    "lost his temper": {
+     "zh": "发脾气、发火（lose one's temper 为固定短语，反义是 keep one's temper 忍住火气）",
+     "pos": "phr.",
+     "ipa": "/lɒst hɪz ˈtempə(r)/"
+    },
+    "temper": {
+     "zh": "脾气、火气（lose one's temper 中的核心名词）",
+     "pos": "n.",
+     "ipa": "/ˈtempə(r)/"
+    },
+    "his": {
+     "zh": "他的（男性所有格代词，回指其中一名工人）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    }
+   },
+   "explanation": "**重点单词**：struggled：奋力挣扎；fiercely：激烈地；lost his temper：发了火。\n**短语**：lose one's temper = 发脾气（固定搭配，反义说法是 keep one's temper「忍住脾气」）；one of them = 他们当中的一个（one of 后接复数）。\n**语法**：and 连接两个并列分句；主语分别是 the workmen 和 one of them，谓语 struggled 与 lost 均为一般过去式，his temper 中的 his 回指发火的那名工人。\n**整句意思**：两个工人拼命反抗，其中一个火气上来了。"
   },
   {
    "en": "He threatened to call the police.",
    "zh": "他威胁说要去叫警察。",
-   "words": {},
-   "explanation": "**句型**：简单句（主谓宾），不定式作 threatened 的宾语。\n**词组**：threaten to do sth「威胁要……」；call the police「叫警察」。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数主格代词，回指上文发火的那名工人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "threatened": {
+     "zh": "威胁、扬言（threaten 的过去式，threaten to do 表示威胁要做某事）",
+     "pos": "v.",
+     "ipa": "/ˈθretnd/"
+    },
+    "call": {
+     "zh": "叫来、召来（指喊人过来或打电话叫人）",
+     "pos": "v.",
+     "ipa": "/kɔːl/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，the police 特指警方这一整体）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，本身含复数意义，不加 s）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    }
+   },
+   "explanation": "**重点单词**：threatened：威胁、扬言；call：叫来。\n**短语**：threaten to do sth. = 威胁要做某事；call the police = 叫警察、报警。\n**语法**：to call the police 是不定式作宾语，交代威胁的具体内容；全句是一般过去时的简单句，He 回指上文发火的那名工人。\n**课文背景**：妙就妙在这个工人是当着眼前几个警察的面喊「要叫警察」，正因如此，下一句警察才能顺势挖苦他。\n**整句意思**：他放话威胁，说要去把警察叫来。"
   },
   {
    "en": "At this, the police pointed out ironically that this would hardly be necessary as the men were already under arrest.",
    "zh": "警察听后讥讽地说，这大可不必，因为他俩已被逮捕了。",
    "words": {
+    "at this": {
+     "zh": "听到这话、见此情形（表示对前面言行作出的反应）",
+     "pos": "phr.",
+     "ipa": "/ət ðɪs/"
+    },
+    "pointed out": {
+     "zh": "指出、点明（point out 的过去式，point out that... 指出某事）",
+     "pos": "phr.",
+     "ipa": "/ˈpɔɪntɪd aʊt/"
+    },
     "ironically": {
-     "zh": "讽刺地",
+     "zh": "讥讽地、话带挖苦地（含讽刺意味地说话）",
      "pos": "adv.",
-     "ipa": "/aɪɹˈɑnɪkli/"
+     "ipa": "/aɪˈrɒnɪkli/"
+    },
+    "hardly": {
+     "zh": "几乎不、简直不（半否定副词，= almost not）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "necessary": {
+     "zh": "必要的、必需的（hardly be necessary = 大可不必）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "already": {
+     "zh": "已经（用于肯定句，一般放在实义动词或 be 动词前）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "under arrest": {
+     "zh": "被逮捕、在押（be under arrest 为固定短语，表示处于被拘捕状态）",
+     "pos": "phr.",
+     "ipa": "/ˌʌndər əˈrest/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 pointed out 的宾语；从句内 as 引导原因状语从句。\n**语法**：would be 为过去将来时，表示从过去看的判断。\n**词组**：at this「听了这话」；point out「指出」；be under arrest「被逮捕」。"
+   "explanation": "**重点单词**：pointed out：指出；ironically：讥讽地；hardly：几乎不；under arrest：被逮捕。\n**短语**：at this = 听到这话／见此情形；point out that... = 指出……；be under arrest = 被捕、在押。\n**语法**：that 引导宾语从句，作 pointed out 的宾语；从句中 would hardly be necessary 用 would 表委婉判断，hardly 是半否定词；句末的 as 又引导一个原因从句，说明「大可不必」的理由。\n**课文背景**：工人说要「叫警察」，警察顺势挖苦：你们已经被我们逮捕了，还叫什么警察——这是全文最讽刺的一笔。\n**整句意思**：警察一听，话里带刺地指出：这就用不着了——因为你们俩已经被捕了。"
   },
   {
    "en": "Pretending to speak seriously, one of the workmen asked if he might make a telephone call before being taken to the station.",
    "zh": "其中一个工人装模作样地问道，在被带往警察局之前，是否可以打一个电话。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 Pretending... 作伴随状语，逻辑主语为主句主语；if 引导宾语从句「是否」。\n**语法**：before being taken 为「介词 + 动名词被动式」，表示「在被带走之前」，动作逻辑主语与主句主语一致。\n**词组**：make a telephone call「打电话」；pretend to do sth「假装做某事」。"
+   "words": {
+    "pretending": {
+     "zh": "假装、装出（pretend 的现在分词，pretend to do 表示装着做某事的样子）",
+     "pos": "v.",
+     "ipa": "/prɪˈtendɪŋ/"
+    },
+    "seriously": {
+     "zh": "严肃地、一本正经地（形容说话的态度郑重其事）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪəriəsli/"
+    },
+    "if": {
+     "zh": "是否（引导间接疑问句/宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "might": {
+     "zh": "可以、能否（may 的过去式，此处表委婉的许可请求，比 can 更客气）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "make a telephone call": {
+     "zh": "打一个电话（「打电话」的固定说法，动词用 make）",
+     "pos": "phr.",
+     "ipa": "/meɪk ə ˈtelɪfəʊn kɔːl/"
+    },
+    "before": {
+     "zh": "在……之前（介词，此处后接动名词被动式）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "taken": {
+     "zh": "带、押送（take 的过去分词，be taken to... 表示被带到某处）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "station": {
+     "zh": "警察局、派出所（此处 the station 是 police station 的简称）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：pretending：假装；make a telephone call：打电话；station：此处指警察局。\n**短语**：pretend to do sth. = 假装做某事；make a telephone call = 打电话；be taken to the station = 被押送到警察局。\n**语法**：句首 Pretending to speak seriously 是现在分词短语作状语，其逻辑主语就是主句主语 one of the workmen；asked if 引导间接疑问句，从句用陈述语序（he might make...），might 使语气委婉；before being taken to the station 是「before + 动名词被动式」，因为工人是「被带走」的承受者，所以用 being taken。\n**课文背景**：工人将计就计，装出一副犯人临走前要求打电话的架势，把这个恶作剧继续演下去。\n**整句意思**：其中一个工人煞有介事地装出正经的样子，问在被押去警察局之前，能不能先让他打个电话。"
   },
   {
    "en": "Permission was granted and a policeman accompanied him to a pay phone.",
    "zh": "警察同意了，陪他来到一个投币电话前。",
    "words": {
     "permission": {
-     "zh": "许可",
+     "zh": "许可、批准（官方或上级同意某人做某事）",
      "pos": "n.",
-     "ipa": "/pɚmˈɪʃən/"
+     "ipa": "/pəˈmɪʃn/"
     },
     "granted": {
-     "zh": "同意，准予",
+     "zh": "准许、同意（grant 的过去分词，此处表示请求被批准）",
      "pos": "v.",
-     "ipa": "/ɡɹˈænt/"
+     "ipa": "/ˈɡrɑːntɪd/"
+    },
+    "and": {
+     "zh": "然后、于是（连接前后两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "policeman": {
+     "zh": "警察、警官（负责维持治安的警员）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "accompanied": {
+     "zh": "陪同、陪伴（accompany 的过去式，指亲自陪某人前往某处）",
+     "pos": "v.",
+     "ipa": "/əˈkʌmpənid/"
+    },
+    "him": {
+     "zh": "他（宾格代词，作陪同的对象）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "pay phone": {
+     "zh": "投币公用电话（需投硬币才能使用的公共电话）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪ fəʊn/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：was granted 为一般过去时的被动语态。\n**词组**：grant permission「准许」；accompany sb to「陪某人去」；pay phone「投币电话」。"
+   "explanation": "**重点单词**：permission：许可；granted：被批准；accompanied：陪同；pay phone：投币电话。\n**短语**：Permission was granted = 请求获得批准；accompany sb. to + 地点 = 陪同某人到某地。\n**语法**：Permission was granted 是一般过去时的被动语态，谁批准的不重要，故省略动作执行者；and 连接两个先后发生的动作：先获准，再被警察陪同前往。\n**整句意思**：警察答应了他的请求，还亲自陪他走到投币公用电话那儿。"
   },
   {
    "en": "Only when he saw that the man was actually telephoning the police did he realize that they had all been the victims of a hoax.",
    "zh": "当他看到那个工人真的是给警察挂电话，才恍然大悟，原来他们都成一场骗局的受害者。",
    "words": {
-    "hoax": {
-     "zh": "骗局，戏弄",
+    "only when": {
+     "zh": "只有当……（才……）（when 引导的状语从句提到句首以示强调）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊnli wen/"
+    },
+    "actually": {
+     "zh": "实际上、真正地（强调事实与表面所见不同）",
+     "pos": "adv.",
+     "ipa": "/ˈæktʃuəli/"
+    },
+    "telephoning": {
+     "zh": "打电话（telephone 的现在分词，telephoning the police 即给警察打电话）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnɪŋ/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，无单复数形式）",
      "pos": "n.",
-     "ipa": "/ˈhoʊks/"
+     "ipa": "/pəˈliːs/"
+    },
+    "realize": {
+     "zh": "意识到、恍然大悟（突然明白真相）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪz/"
+    },
+    "victims": {
+     "zh": "受害者、受骗者（victim 的复数，此处指被愚弄的人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪktɪmz/"
+    },
+    "hoax": {
+     "zh": "骗局、恶作剧（故意制造假象捉弄人的把戏）",
+     "pos": "n.",
+     "ipa": "/həʊks/"
     }
    },
-   "explanation": "**句型**：Only when... 置于句首，主句部分倒装（did he realize）；主句中 that 引导宾语从句，when 从句中 that 也引导宾语从句。\n**语法**：was telephoning 为过去进行时；had been 为过去完成时。\n**词组**：the victims of a hoax「骗局的受害者」。"
+   "explanation": "**重点单词**：actually：实际上；realize：意识到；victims：受害者；hoax：骗局。\n**短语**：only when... = 只有当……才……；telephone the police = 给警察打电话；the victims of a hoax = 一场骗局的受害者。\n**语法**：Only when 引导的状语从句置于句首表强调时，主句须部分倒装——助动词 did 提到主语 he 之前，构成 did he realize；两个 that 从句分别作 saw 和 realize 的宾语；had all been 是过去完成时，表示\"受骗\"发生在\"恍然大悟\"之前。\n**整句意思**：直到亲眼看见那人真的在给警察打电话，他才明白过来——原来大家都被一场骗局给耍了。"
   }
  ]
 }

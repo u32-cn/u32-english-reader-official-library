@@ -5,225 +5,587 @@
    "en": "Technology trends may push Silicon Valley back to the future.",
    "zh": "技术发展趋势有可能把硅谷重新推向未来。",
    "words": {
-    "silicon": {
-     "zh": "硅",
+    "technology": {
+     "zh": "技术、科技（指科学与工程的实际应用）",
      "pos": "n.",
-     "ipa": "/ˈsɪləkən/"
+     "ipa": "/tekˈnɒlədʒi/"
+    },
+    "trends": {
+     "zh": "趋势、动向（trend 的复数，指发展的方向）",
+     "pos": "n.",
+     "ipa": "/trendz/"
+    },
+    "may": {
+     "zh": "可能、也许（情态动词，表示推测）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "push": {
+     "zh": "推、推动（用力使某物向某方向移动）",
+     "pos": "v.",
+     "ipa": "/pʊʃ/"
+    },
+    "Silicon Valley": {
+     "zh": "硅谷（美国加州的高科技产业中心，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌsɪlɪkən ˈvæli/"
+    },
+    "back": {
+     "zh": "回原处、向后（表示返回原来的状态）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "future": {
+     "zh": "未来、将来（指今后的时代）",
+     "pos": "n.",
+     "ipa": "/ˈfjuːtʃə/"
     }
    },
-   "explanation": "**句型**：「push + 宾语 + back to...」结构，back to the future 作宾语补足语。\n**语法**：may 表示可能性「可能」。\n**词组**：push... back to...「把……推回到……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **integrated circuit** (n.) 集成电路\n- **workstation** (n.) 工作站\n- **memory-chip** (n.) 内存条\n- **at&t** (n.) 美国电话电报公司(American Telephone and Telegraph)\n- **start-up** (n.) 新兴公司"
+   "explanation": "**重点单词**：trends：趋势、动向；push：推、推动；back：回原处、向后。\n**短语**：push ... back to ... = 把……推回……；Silicon Valley = 硅谷（美国加州的高科技中心）。\n**语法**：may 是情态动词，后接动词原形 push，表示「有可能」；back to the future 说明 push 的方向。\n**课文背景**：back to the future 借用电影《回到未来》的名字，暗示硅谷将回到早期在车库里白手起家创业的年代。\n**整句意思**：技术发展的风向，说不定会把硅谷带回那个像早期创业时代那样充满活力的「未来」。"
   },
   {
    "en": "Carver Mead, a pioneer in integrated circuits and a professor of computer science at the California Institute of Technology, notes there are now work-stations that enable engineers to design, test and produce chips right on their desks, much the way an editor creates a newsletter on a Macintosh.",
    "zh": "卡弗·米德 -- 集成电路的一位先驱,加州理工学院的计算机教授 -- 注意到,现在有些计算机工作站使工程技术人员可以在他们的办公桌上设计、试验和生产芯片,就像一位编辑在苹果机上编出一份时事通讯一样。",
    "words": {
-    "integrated": {
-     "zh": "综合的,集成的",
-     "pos": "adj.",
-     "ipa": "/ˈɪntəɡɹˌeɪtəd/"
-    },
-    "circuits": {
-     "zh": "线路,电路",
+    "Carver Mead": {
+     "zh": "卡弗·米德（美国物理学家，集成电路专家，人名）",
      "pos": "n.",
-     "ipa": "/ˈsɝkət/"
+     "ipa": "/ˈkɑːvə miːd/"
     },
-    "california": {
-     "zh": "加利福尼亚(美国州名)",
+    "pioneer": {
+     "zh": "先驱、开拓者（最早开创某个领域的人）",
      "pos": "n.",
-     "ipa": "/ˌkæləfˈɔɹnjə/"
+     "ipa": "/ˌpaɪəˈnɪə/"
+    },
+    "integrated circuits": {
+     "zh": "集成电路（把大量电子元件集成到芯片上的技术）",
+     "pos": "phr.",
+     "ipa": "/ˌɪntɪɡreɪtɪd ˈsɜːkɪts/"
+    },
+    "notes": {
+     "zh": "指出、评论道（note 的第三人称单数，引出观点）",
+     "pos": "v.",
+     "ipa": "/nəʊts/"
+    },
+    "work-stations": {
+     "zh": "工作站（性能较强的专业计算机）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkˌsteɪʃənz/"
+    },
+    "enable": {
+     "zh": "使能够（enable sb. to do sth. 让某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbl/"
     },
     "chips": {
-     "zh": "芯片,集成电路片,集成块",
+     "zh": "芯片（chip 的复数，集成电路的核心部件）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/tʃɪps/"
     },
-    "newsletter": {
-     "zh": "时事通讯",
+    "editor": {
+     "zh": "编辑（编写、审改稿件的人）",
      "pos": "n.",
-     "ipa": "/ˈnuzlˌɛtɚ/"
+     "ipa": "/ˈedɪtə/"
     },
-    "macintosh": {
-     "zh": "苹果机,一种个人电脑",
-     "pos": "n.",
-     "ipa": "/ˈmækəntˌɔʃ/"
+    "much the way": {
+     "zh": "差不多就像、正如（用于引出类比）",
+     "pos": "phr.",
+     "ipa": "/mʌtʃ ðə weɪ/"
     }
    },
-   "explanation": "**句型**：a pioneer in... and a professor of... 为 Carver Mead 的同位语；notes 后接省略 that 的宾语从句；that 引导定语从句，修饰 work-stations；much the way an editor creates... 为方式状语（the way 后省略 that）。\n**词组**：enable sb to do「使某人能够做某事」；much the way...「很像……的方式」；right「就在」，起强调作用。"
+   "explanation": "**重点单词**：pioneer：先驱、开拓者；notes：指出、评论道；enable：使能够。\n**短语**：integrated circuits = 集成电路；work-station =（计算机）工作站；much the way = 差不多就像、正如。\n**语法**：a pioneer... 和 a professor... 是主语 Carver Mead 的同位语，补充说明身份；there are now work-stations 是 notes 的宾语从句（省略 that）；that enable engineers to... 是定语从句修饰 work-stations，其中 design, test and produce 三个动词并列。\n**整句意思**：卡弗·米德指出，如今工程师靠桌上的工作站就能自己设计、测试、生产芯片，就像编辑用苹果电脑编一份小报那样轻松。"
   },
   {
    "en": "As the time and cost of making a chip drop to a few days and a few hundred dollars, engineers may soon be free to let their imaginations soar without being penalized by expensive failures.",
    "zh": "由于制造一块芯片的时间已缩短至几天,费用也只有几百美元,因此,工程技术人员可能很快就可充分发挥他们的想像力,而不会因失败而造成经济上的损失。",
    "words": {
-    "chip": {
-     "zh": "芯片,集成电路片,集成块",
+    "cost": {
+     "zh": "成本、费用（做某事所需的花费）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/kɒst/"
+    },
+    "drop": {
+     "zh": "下降、减少（数值变低）",
+     "pos": "v.",
+     "ipa": "/drɒp/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词，数量不多）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "free": {
+     "zh": "自由的、不受限制的（可以放手去做）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "imaginations": {
+     "zh": "想像力（imagination 的复数，指各人的构想能力）",
+     "pos": "n.",
+     "ipa": "/ɪˌmædʒɪˈneɪʃənz/"
+    },
+    "soar": {
+     "zh": "高飞、翱翔（此处比喻尽情发挥、自由驰骋）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
     },
     "penalized": {
-     "zh": "处罚,惩罚",
+     "zh": "使受损失、处罚（penalize 的过去分词，此处用于被动）",
      "pos": "v.",
-     "ipa": "/ˈpɛnəlˌaɪz/"
+     "ipa": "/ˈpiːnəlaɪzd/"
+    },
+    "failures": {
+     "zh": "失败（failure 的复数，指失败的尝试）",
+     "pos": "n.",
+     "ipa": "/ˈfeɪljəz/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句，兼有原因意味；making a chip 为动名词短语，作 of 的宾语；without being penalized... 为「介词 + 动名词被动式」，作状语。\n**词组**：drop to「降至」；be free to do「可以放手做某事」；let one's imaginations soar「充分发挥想象力」。"
+   "explanation": "**重点单词**：drop：下降、减少；soar：高飞，比喻想像力自由驰骋；penalized：使受损失、付出代价。\n**短语**：drop to = 下降到；be free to do sth. = 可以放手做某事；without being penalized by = 不因……而付出代价。\n**语法**：句首 As 引导时间状语从句，表示「随着……」；being penalized 是被动形式的动名词短语，作介词 without 的宾语；may 表推测。\n**整句意思**：等做一块芯片只要几天时间和几百美元时，工程师们很快就能放开胆子大胆想像，就算失败也不会赔上大笔钱。"
   },
   {
    "en": "Mead predicts that inventors will be able to perfect powerful customized chips over a weekend at the office -- spawning a new generation of garage start-ups and giving the U.S. a jump on its foreign rivals in getting new products to market fast.",
    "zh": "米德预言发明者可以在办公室用一个周末的时间生产出完美的、功能很强的、按客户需求设计的芯片 -- 造就新一代从车库里起家的技术人员,在把产品推向市场方面使美国把它的外国对手们打个措手不及。",
    "words": {
-    "customized": {
-     "zh": "按顾客具体需要制造",
+    "predicts": {
+     "zh": "预言、预测（predict 的第三人称单数）",
      "pos": "v.",
-     "ipa": "/ˈkʌstəmˌaɪz/"
+     "ipa": "/prɪˈdɪkts/"
     },
-    "chips": {
-     "zh": "芯片,集成电路片,集成块",
+    "inventors": {
+     "zh": "发明家、发明者（inventor 的复数）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/ɪnˈventəz/"
+    },
+    "perfect": {
+     "zh": "使完善、打磨完美（此处作动词，重音后移）",
+     "pos": "v.",
+     "ipa": "/pəˈfekt/"
+    },
+    "customized": {
+     "zh": "定制的、按客户需求特制的",
+     "pos": "adj.",
+     "ipa": "/ˈkʌstəmaɪzd/"
     },
     "spawning": {
-     "zh": "引起,酿成",
+     "zh": "大量产生、造就（spawn 的现在分词）",
      "pos": "v.",
-     "ipa": "/ˈspɑn/"
+     "ipa": "/ˈspɔːnɪŋ/"
+    },
+    "start-ups": {
+     "zh": "新创办的小公司、初创企业",
+     "pos": "n.",
+     "ipa": "/ˈstɑːtʌps/"
+    },
+    "rivals": {
+     "zh": "对手、竞争者（rival 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈraɪvəlz/"
+    },
+    "a jump on": {
+     "zh": "领先一步（get/have a jump on sb. 抢在某人前面）",
+     "pos": "phr.",
+     "ipa": "/ə ˈdʒʌmp ɒn/"
     }
    },
-   "explanation": "**句型**：that 引导 predicts 的宾语从句；破折号后 spawning... and giving... 为两个并列的现在分词短语，作结果状语。\n**词组**：perfect 在此为动词「使完善」；over a weekend「用一个周末的时间」；get... to market「把……推向市场」；give sb a jump on...「使某人比……抢占先机」。"
+   "explanation": "**重点单词**：predicts：预言；perfect：此处作动词「使完善」；customized：按客户需求定制的。\n**短语**：over a weekend = 用一个周末的时间；garage start-ups = 车库创业公司；get a jump on sb. = 抢先一步、领先于某人。\n**语法**：that inventors will be able to... 是 predicts 的宾语从句；spawning... 和 giving... 是并列的现在分词短语，作结果状语，说明这个预言会带来的两个后果。\n**课文背景**：「车库创业」是美国高科技的传统，惠普、苹果等大公司当年都是从自家车库里起家的。\n**整句意思**：米德预言，发明人以后只要在办公室待一个周末，就能做出功能强大、量身定制的芯片——这会催生一批新的车库创业公司，也让美国在抢先推出新产品上胜过外国对手。"
   },
   {
    "en": "'We've got more garages with smart people,' Mead observes.",
    "zh": "「我们有更多的车库,那里有许多聪明人,」米德说。",
-   "words": {},
-   "explanation": "**句型**：直接引语，引述部分 Mead observes 置于引语之后。\n**词组**：have got = have「有」；observe「评论说」。"
+   "words": {
+    "we've got": {
+     "zh": "我们有（we have got 的缩写，口语中表示拥有）",
+     "pos": "phr.",
+     "ipa": "/wiːv ˈɡɒt/"
+    },
+    "more": {
+     "zh": "更多的（many/much 的比较级）",
+     "pos": "adj.",
+     "ipa": "/mɔː/"
+    },
+    "garages": {
+     "zh": "车库（garage 的复数，美国常指创业起步之地）",
+     "pos": "n.",
+     "ipa": "/ˈɡærɑːʒ/"
+    },
+    "smart": {
+     "zh": "聪明的、机灵的（头脑灵活）",
+     "pos": "adj.",
+     "ipa": "/smɑːt/"
+    },
+    "observes": {
+     "zh": "评论说、指出（observe 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/əbˈzɜːvz/"
+    }
+   },
+   "explanation": "**重点单词**：smart：聪明的、机灵的；observes：评论说、指出。\n**短语**：we've got = we have got，口语中「我们有」；garages with smart people = 藏着聪明人的车库。\n**语法**：with smart people 是介词短语作后置定语，修饰 garages，相当于 garages that have smart people。\n**课文背景**：在美国，年轻人在自家车库里创办公司是一种传统，这里的 garages 代指民间潜藏的创业人才。\n**整句意思**：米德说，我们有更多藏着聪明人的车库——意思是民间还有大批能创业的人才。"
   },
   {
    "en": "'We really thrive on anarchy.'",
    "zh": "「我们确实是靠这种无政府状态发展起来的。」",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "really": {
+     "zh": "真正地、确实（加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈrɪəli/"
+    },
     "thrive": {
-     "zh": "兴旺,繁荣",
+     "zh": "兴旺、蓬勃发展（茂盛生长，此处指事业壮大）",
      "pos": "v.",
-     "ipa": "/θɹˈaɪv/"
+     "ipa": "/θraɪv/"
+    },
+    "on": {
+     "zh": "靠、凭借（与 thrive 构成固定搭配 thrive on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "anarchy": {
-     "zh": "无政府状态,混乱",
+     "zh": "无政府状态、混乱（缺乏组织管束的自由散漫状态）",
      "pos": "n.",
-     "ipa": "/ˈænɚkˌi/"
+     "ipa": "/ˈænəki/"
     }
    },
-   "explanation": "**句型**：简单句，really 为强调副词。\n**词组**：thrive on「靠……蓬勃发展」。"
+   "explanation": "**重点单词**：thrive：兴旺、蓬勃发展；anarchy：无政府状态、没有管束的混乱局面。\n**短语**：thrive on = 靠……而兴旺发展，常指从别人眼中的坏事或混乱局面中获益。\n**语法**：really 加强语气；on anarchy 与 thrive 构成固定搭配 thrive on sth.；一般现在时表示一贯的状态。\n**整句意思**：我们正是靠着这种自由散漫、不受管束的状态才越做越强的。"
   },
   {
    "en": "And on Asians.",
    "zh": "靠的是亚洲人。",
-   "words": {},
-   "explanation": "**句型**：省略句，承接上句，补足 thrive on 的另一个对象（= And we really thrive on Asians）。\n**词组**：and 表递进「而且还」。"
+   "words": {
+    "and": {
+     "zh": "而且、并且（承接上句，补充说明还依靠的对象）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "on": {
+     "zh": "靠、依赖（承接上文动词，引出所依靠的对象）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "Asians": {
+     "zh": "亚洲人（Asian 的复数，此处指亚裔科技人才）",
+     "pos": "n.",
+     "ipa": "/ˈeɪʒənz/"
+    }
+   },
+   "explanation": "**语法**：本句是承前省略的短句，省去了与上句相同的谓语动词（如 depends），完整含义相当于「这一切还取决于亚洲人」，介词 on 引出依赖的对象。\n**重点单词**：on 在此表示「依靠、依赖」；Asians 泛指亚洲人，此处侧重硅谷中的亚裔工程师和科技人才。\n**整句意思**：（这一切发展成就）靠的还是亚洲人。"
   },
   {
    "en": "Already, orientals and Asian Americans constitute the majority of the engineering staffs at many Valley firms.",
    "zh": "硅谷许多公司中工程技术人员的大多数是东方人和亚裔美国人。",
    "words": {
+    "already": {
+     "zh": "已经、早已（表示该状况在此前就已存在）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
     "orientals": {
-     "zh": "东方人",
+     "zh": "东方人（Oriental 的复数，旧时对东亚、东南亚裔人士的称呼）",
      "pos": "n.",
-     "ipa": "/ˌɔɹiˈɛntəl/"
+     "ipa": "/ˌɔːriˈentlz/"
+    },
+    "Asian Americans": {
+     "zh": "亚裔美国人（具有亚洲血统的美国公民）",
+     "pos": "n.",
+     "ipa": "/ˌeɪʒən əˈmerɪkənz/"
     },
     "constitute": {
-     "zh": "构成",
+     "zh": "构成、组成（指整体由哪些部分构成，此处指占了多数）",
      "pos": "v.",
-     "ipa": "/ˈkɑnstətˌut/"
+     "ipa": "/ˈkɒnstɪtjuːt/"
+    },
+    "majority": {
+     "zh": "大多数、过半数（the majority of 指其中的大部分）",
+     "pos": "n.",
+     "ipa": "/məˈdʒɒrəti/"
+    },
+    "engineering": {
+     "zh": "工程、工程技术（设计制造机器与设备的技术工作）",
+     "pos": "n.",
+     "ipa": "/ˌendʒɪˈnɪərɪŋ/"
+    },
+    "staffs": {
+     "zh": "全体员工、技术人员队伍（staff 的复数，指公司职员总体）",
+     "pos": "n.",
+     "ipa": "/stɑːfs/"
+    },
+    "Valley": {
+     "zh": "谷，此特指硅谷（美国加州高科技产业聚集地 Silicon Valley 的简称）",
+     "pos": "n.",
+     "ipa": "/ˈvæli/"
+    },
+    "firms": {
+     "zh": "公司、商行（firm 的复数，指企业）",
+     "pos": "n.",
+     "ipa": "/fɜːmz/"
     }
    },
-   "explanation": "**句型**：orientals and Asian Americans 为并列主语。\n**词组**：constitute the majority of「占……的大多数」；already「已经」，置于句首表强调。"
+   "explanation": "**重点单词**：constitute：构成、成为；majority：大多数；staffs：员工队伍。\n**语法**：主语 orientals and Asian Americans 为并列名词，谓语 constitute 后接宾语 the majority；of the engineering staffs 后置修饰 majority，at many Valley firms 作地点状语。\n**课文背景**：Valley 此处特指美国加州的「硅谷」（Silicon Valley），是全球电子高科技产业的中心。\n**整句意思**：其实如今硅谷许多公司的工程技术队伍里，东方人和亚裔美国人早已占了大多数。"
   },
   {
    "en": "And Chinese, Korean, Filipino and Indian engineers are graduating in droves from California's colleges.",
    "zh": "中国、韩国、菲律宾和印度的工程师一批批地从加州的大学毕业。",
    "words": {
-    "droves": {
-     "zh": "群",
-     "pos": "n.",
-     "ipa": "/ˈdɹoʊv/"
+    "Chinese": {
+     "zh": "中国的（此处作定语，指中国籍的；也可指中国人）",
+     "pos": "adj.",
+     "ipa": "/ˌtʃaɪˈniːz/"
     },
-    "california's": {
-     "zh": "加利福尼亚(美国州名)",
+    "Korean": {
+     "zh": "韩国的、朝鲜的（作定语，指韩国籍的）",
+     "pos": "adj.",
+     "ipa": "/kəˈrɪən/"
+    },
+    "Filipino": {
+     "zh": "菲律宾的、菲律宾人的（作定语修饰 engineers）",
+     "pos": "adj.",
+     "ipa": "/ˌfɪlɪˈpiːnəʊ/"
+    },
+    "Indian": {
+     "zh": "印度的（作定语，指印度籍的）",
+     "pos": "adj.",
+     "ipa": "/ˈɪndiən/"
+    },
+    "engineers": {
+     "zh": "工程师（engineer 的复数，从事工程技术的人员）",
      "pos": "n.",
-     "ipa": "/ˌkæləfˈɔɹnjə/"
+     "ipa": "/ˌendʒɪˈnɪəz/"
+    },
+    "graduating": {
+     "zh": "毕业（graduate 的现在分词，指完成学业离开学校）",
+     "pos": "v.",
+     "ipa": "/ˈɡrædʒueɪtɪŋ/"
+    },
+    "in droves": {
+     "zh": "成群结队地、大批地（drove 原指被驱赶的畜群，喻人数众多）",
+     "pos": "phr.",
+     "ipa": "/ˌɪn ˈdrəʊvz/"
+    },
+    "California's": {
+     "zh": "加利福尼亚州的（美国西海岸的州，专有名词所有格）",
+     "pos": "n.",
+     "ipa": "/ˌkælɪˈfɔːnjəz/"
+    },
+    "colleges": {
+     "zh": "学院、大学（college 的复数，泛指高等学府）",
+     "pos": "n.",
+     "ipa": "/ˈkɒlɪdʒɪz/"
     }
    },
-   "explanation": "**语法**：are graduating 为现在进行时。\n**词组**：in droves「成批地」。"
+   "explanation": "**重点单词**：graduating：毕业；in droves：成批地；colleges：大学。\n**短语**：graduate from = 从……毕业；in droves = 一批一批地、成群结队地。\n**语法**：现在进行时 are graduating 表示动作正在持续发生，暗示毕业人数源源不断；Chinese, Korean, Filipino and Indian 是四个并列形容词，共同修饰 engineers。\n**整句意思**：大批中国、韩国、菲律宾和印度籍工程师正源源不断地从加州各所大学毕业。"
   },
   {
    "en": "As the heads of next-generation start-ups, these Asian innovators can draw on customs and languages to forge tighter links with crucial Pacific Rim markets.",
    "zh": "作为新掘起一代的带头人,亚裔发明家可以凭借他们在习惯和语言上的优势,与关键的太平洋沿岸市场建立起更加牢固的联系。",
    "words": {
-    "innovators": {
-     "zh": "发明者",
+    "heads": {
+     "zh": "首领、负责人（head 的复数，此处指创业公司的带头人）",
      "pos": "n.",
-     "ipa": "/ˈɪnəvˌeɪtɚ/"
+     "ipa": "/hedz/"
+    },
+    "start-ups": {
+     "zh": "新创公司、初创企业（start-up 的复数，指刚创办的高科技公司）",
+     "pos": "n.",
+     "ipa": "/ˈstɑːtʌps/"
+    },
+    "innovators": {
+     "zh": "创新者、发明家（指善于推陈出新的人）",
+     "pos": "n.",
+     "ipa": "/ˈɪnəveɪtəz/"
+    },
+    "draw on": {
+     "zh": "利用、凭借（动用已有的经验、资源或优势）",
+     "pos": "phr.",
+     "ipa": "/ˌdrɔː ˈɒn/"
+    },
+    "customs": {
+     "zh": "习俗、习惯（custom 的复数，指文化传统与生活习惯）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmz/"
     },
     "forge": {
-     "zh": "发展",
+     "zh": "锻造，引申为缔结、建立（此指建立市场联系）",
      "pos": "v.",
-     "ipa": "/ˈfɔɹdʒ/"
+     "ipa": "/fɔːdʒ/"
     },
-    "pacific rim": {
-     "zh": "太平洋沿岸",
+    "tighter": {
+     "zh": "更紧密的、更牢固的（tight 的比较级，形容联系更密切）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪtə/"
+    },
+    "crucial": {
+     "zh": "至关重要的、关键的（对成败起决定作用）",
+     "pos": "adj.",
+     "ipa": "/ˈkruːʃl/"
+    },
+    "Pacific Rim": {
+     "zh": "太平洋沿岸地区（环太平洋的国家和地区，亚太经济圈）",
      "pos": "n.",
-     "ipa": "/pəsˈɪfɪk ˈɹɪm/"
+     "ipa": "/pəˈsɪfɪk rɪm/"
     }
    },
-   "explanation": "**句型**：as the heads of... 为介词短语，作状语「作为……」；to forge... 为不定式，作目的状语。\n**词组**：draw on「利用，凭借」；forge links with「与……建立联系」。"
+   "explanation": "**重点单词**：draw on：凭借、动用；forge：本义锻造金属，引申为缔结、建立；crucial：关键的。\n**短语**：as the heads of = 作为……的带头人；next-generation start-ups = 新一代创业公司；forge tighter links with = 与……建立更紧密的联系；Pacific Rim = 环太平洋地区。\n**语法**：As 引导的介词短语作主语补足语，点明主语身份；不定式 to forge tighter links... 作目的状语，说明凭借优势想要达到的结果。\n**课文背景**：start-up 指刚创办的高科技创业公司，是硅谷经济的典型形态；环太平洋市场指亚太一带快速增长的经济体。\n**整句意思**：这些亚裔创新者身为新一代创业公司的掌门人，能利用自己在习俗和语言上的优势，与关键的环太平洋市场结成更牢固的联系。"
   },
   {
    "en": "For instance, Alex Au, a Stanford Ph.D. from Hong Kong, has set up a Taiwan factory to challenge Japan's near lock on the memory-chip market.",
    "zh": "比如说,亚历克斯·奥,一位来自香港的斯坦福大学博士,已经在台湾建厂,对日本在内存条市场上近似垄断的局面提出了挑战。",
    "words": {
-    "chip": {
-     "zh": "芯片,集成电路片,集成块",
+    "for instance": {
+     "zh": "例如、比如说（引出具体例子的常用表达）",
+     "pos": "phr.",
+     "ipa": "/fə ˈɪnstəns/"
+    },
+    "Ph.D.": {
+     "zh": "博士、博士学位（Doctor of Philosophy 的缩写，大学最高学位）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/ˌpiː eɪtʃ ˈdiː/"
+    },
+    "set up": {
+     "zh": "建立、创办（开办公司、工厂等）",
+     "pos": "phr.",
+     "ipa": "/ˌset ˈʌp/"
+    },
+    "factory": {
+     "zh": "工厂（进行生产制造的场所）",
+     "pos": "n.",
+     "ipa": "/ˈfæktəri/"
+    },
+    "challenge": {
+     "zh": "挑战、向……发起挑战（质疑并试图击败对手）",
+     "pos": "v.",
+     "ipa": "/ˈtʃælɪndʒ/"
+    },
+    "lock": {
+     "zh": "锁，此喻指垄断、牢牢控制（near lock 指近乎垄断的地位）",
+     "pos": "n.",
+     "ipa": "/lɒk/"
+    },
+    "memory-chip": {
+     "zh": "内存芯片、存储芯片（电脑中存储数据的芯片）",
+     "pos": "n.",
+     "ipa": "/ˈmeməri tʃɪp/"
+    },
+    "Stanford": {
+     "zh": "斯坦福大学（美国加州顶尖学府，位于硅谷）",
+     "pos": "n.",
+     "ipa": "/ˈstænfəd/"
+    },
+    "Hong Kong": {
+     "zh": "香港（中国特别行政区，国际金融贸易中心）",
+     "pos": "n.",
+     "ipa": "/ˌhɒŋ ˈkɒŋ/"
     }
    },
-   "explanation": "**句型**：a Stanford Ph.D. from Hong Kong 为 Alex Au 的同位语；to challenge... 为不定式，作目的状语。\n**语法**：has set up 为现在完成时。\n**词组**：set up「建立」；for instance「例如」；a lock on「对……的垄断」。"
+   "explanation": "**重点单词**：set up：创办、建立；challenge：挑战；lock：本义「锁」，此处喻指「垄断、牢固控制」。\n**短语**：for instance = 例如、比如说；near lock on = 对……近乎垄断的地位；a Stanford Ph.D. from Hong Kong 是 Alex Au 的同位语，说明其身份来历。\n**语法**：现在完成时 has set up 强调建厂动作已完成并产生影响；不定式 to challenge... 作目的状语，说明建厂意图。\n**课文背景**：斯坦福大学位于硅谷，是世界顶尖学府；20 世纪 80 年代日本厂商曾几乎垄断存储芯片市场。\n**整句意思**：比如说，来自香港的斯坦福博士亚历克斯·奥已在台湾开办工厂，要向日本对内存芯片市场近乎垄断的地位发起挑战。"
   },
   {
    "en": "India-born N. Damodar Reddy's tiny California company reopened an AT&T chip plant in Kansas City last spring with financing from the state of Missouri.",
    "zh": "印度出生的N.达莫达·雷迪经营的小小的加州公司在堪萨斯城重新启用了美国电话电报公司的一家芯片工厂,并从密苏里州获取了财政上的支持。",
    "words": {
-    "california": {
-     "zh": "加利福尼亚(美国州名)",
-     "pos": "n.",
-     "ipa": "/ˌkæləfˈɔɹnjə/"
+    "India-born": {
+     "zh": "印度出生的（复合形容词，born 表示「出生的」）",
+     "pos": "adj.",
+     "ipa": "/ˈɪndiə bɔːn/"
     },
-    "chip": {
-     "zh": "芯片,集成电路片,集成块",
-     "pos": "n.",
-     "ipa": "/ˈtʃɪp/"
+    "tiny": {
+     "zh": "极小的、小小的（形容规模非常小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
     },
-    "kansas": {
-     "zh": "堪萨斯(美国州名)",
-     "pos": "n.",
-     "ipa": "/ˈkænzəs/"
+    "reopened": {
+     "zh": "重新启用、重新开工（re- 前缀表示「再、重新」）",
+     "pos": "v.",
+     "ipa": "/ˌriːˈəʊpənd/"
     },
-    "missouri": {
-     "zh": "密苏里(美国州名)",
+    "chip plant": {
+     "zh": "芯片工厂（plant 指工厂，尤指制造业工厂）",
+     "pos": "phr.",
+     "ipa": "/ˈtʃɪp plɑːnt/"
+    },
+    "financing": {
+     "zh": "资金、融资（指筹措或提供的钱财支持）",
      "pos": "n.",
-     "ipa": "/məzˈʊɹi/"
+     "ipa": "/ˈfaɪnænsɪŋ/"
+    },
+    "state": {
+     "zh": "州（美国的行政区划单位）",
+     "pos": "n.",
+     "ipa": "/steɪt/"
+    },
+    "Kansas City": {
+     "zh": "堪萨斯城（美国密苏里州西部城市）",
+     "pos": "n.",
+     "ipa": "/ˌkænzəs ˈsɪti/"
+    },
+    "Missouri": {
+     "zh": "密苏里州（美国中部的州）",
+     "pos": "n.",
+     "ipa": "/mɪˈzʊəri/"
+    },
+    "AT&T": {
+     "zh": "美国电话电报公司（American Telephone & Telegraph 的缩写，美国电信业巨头）",
+     "pos": "n.",
+     "ipa": "/ˌeɪ tiː ən ˈtiː/"
     }
    },
-   "explanation": "**句型**：India-born 为复合形容词，作定语；with financing from the state of Missouri 为介词短语，作状语，表示资金来源。\n**词组**：reopen「重新启用」；financing from「来自……的资助」。"
+   "explanation": "**重点单词**：reopened：重新启用；tiny：小小的；financing：资金支持。\n**短语**：India-born = 印度出生的；chip plant = 芯片工厂；with financing from... = 在……的资助下。\n**语法**：last spring 表过去时间，谓语 reopened 用一般过去时；with financing from the state of Missouri 介词短语作状语，说明资金来源；India-born 和 tiny 均作定语修饰 company。\n**课文背景**：AT&T 是美国电话电报公司的缩写，曾是全美最大的电信与科技企业之一；堪萨斯城地处密苏里州。\n**整句意思**：出生在印度的 N. 达莫达·雷迪，他那家小小的加州公司去年春天在密苏里州的资助下，重新启用了 AT&T 在堪萨斯城的一家芯片厂。"
   },
   {
    "en": "Before it becomes a retirement village, Silicon Valley may prove a classroom for building a global business.",
    "zh": "在硅谷变成一个退休村之前,它很可能成为建立全球商业的一个教学场地。",
    "words": {
-    "silicon": {
-     "zh": "硅",
+    "before": {
+     "zh": "在……之前（此句作连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "becomes": {
+     "zh": "变成、成为（become 的第三人称单数，因主语 it 是单数）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌmz/"
+    },
+    "retirement": {
+     "zh": "退休（此指供退休老人安度晚年的）",
      "pos": "n.",
-     "ipa": "/ˈsɪləkən/"
+     "ipa": "/rɪˈtaɪəmənt/"
+    },
+    "village": {
+     "zh": "村庄、村落（retirement village 指老人退休社区）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "silicon valley": {
+     "zh": "硅谷（美国加州高科技产业聚集地，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌsɪlɪkən ˈvæli/"
+    },
+    "prove": {
+     "zh": "证明是、结果是（prove + 名词，表示事实证明为某种状态）",
+     "pos": "v.",
+     "ipa": "/pruːv/"
+    },
+    "classroom": {
+     "zh": "教室（此处为比喻用法，指可供学习借鉴的场所）",
+     "pos": "n.",
+     "ipa": "/ˈklɑːsrʊm/"
+    },
+    "global": {
+     "zh": "全球的、世界性的（范围遍及全世界）",
+     "pos": "adj.",
+     "ipa": "/ˈɡləʊbl/"
+    },
+    "business": {
+     "zh": "商业、生意（global business 指全球性企业/生意）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句；for building a global business 为介词短语，作 classroom 的后置定语。\n**词组**：prove (to be)「结果是，成为」。"
+   "explanation": "**重点单词**：prove：证明是、结果是（此处为系动词用法）；classroom：教室（比喻学习借鉴之地）；global：全球的；business：商业、生意。\n**短语**：retirement village = 退休村（专供退休老人居住的社区）；build a global business = 建立全球性企业。\n**语法**：Before 引导时间状语从句 before it becomes...，表示\"在……之前\"；主句谓语 may prove + 名词 classroom，prove 在此相当于系动词 turn out to be，表示\"事实证明是……\"；for building 中 building 是动名词，作介词 for 的宾语，说明 classroom 的用途。\n**课文背景**：硅谷位于美国加利福尼亚州旧金山湾区南部，聚集了大量计算机和电子高科技公司，是世界科技创新中心；作者用\"退休村\"暗示硅谷的创业热潮可能消退，但在此之前它仍是学习经营全球生意的好\"课堂\"。\n**整句意思**：趁硅谷还没变成老人的退休村，它很可能先成为人们学习如何开创全球生意的一所\"课堂\"。"
   }
  ]
 }

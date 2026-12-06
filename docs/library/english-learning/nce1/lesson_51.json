@@ -4,267 +4,519 @@
   {
    "en": "Where do you come from?",
    "zh": "你是哪国人？",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句：疑问词 where + 助动词 do + 主语 + 动词原形 + 介词 from（介词 from 留在句末）。\n**词组**：come from + 地点「来自……」，此处询问对方是哪里人，相当于 Where are you from?"
+   "words": {
+    "where": {
+     "zh": "哪里、什么地方（用于询问地点或来源）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "come": {
+     "zh": "来（与 from 连用表示来自某地/某国）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "from": {
+     "zh": "从、来自（表示出身地或来源）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    }
+   },
+   "explanation": "**短语**：come from = 来自……、是某国人；Where do you come from? 是询问对方国籍的常用问句。\n**语法**：特殊疑问句结构为「疑问词 where + 助动词 do + 主语 you + 动词原形 come」。一般现在时中主语是 you，变疑问句必须借助助动词 do。\n**课文背景**：本课是一段对话，两位初识的人互相询问来自哪个国家以及当地的气候。\n**整句意思**：你来自哪个国家？"
   },
   {
    "en": "I come from Greece.",
    "zh": "我是希腊人。",
    "words": {
-    "greece": {
-     "zh": "希腊",
+    "i": {
+     "zh": "我（第一人称代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "come": {
+     "zh": "来自（come from 固定搭配，表示籍贯或国籍）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "Greece": {
+     "zh": "希腊（欧洲东南部的国家，专有名词）",
      "pos": "n.",
-     "ipa": "/ɡɹˈis/"
+     "ipa": "/ɡriːs/"
     }
    },
-   "explanation": "**语法**：一般现在时，陈述国籍、事实；主语 I，动词用原形 come。\n**词组**：come from Greece「来自希腊」，国名前不加冠词。"
+   "explanation": "**重点单词**：Greece：希腊，地中海国家，以爱琴海和温暖气候闻名，本课围绕希腊气候展开。\n**短语**：come from = 来自；回答 Where do you come from? 时常用 I come from + 国家名。\n**语法**：一般现在时表示长期不变的籍贯或国籍；主语是 I，动词用原形 come，不需加 s。\n**整句意思**：我的祖国是希腊。"
   },
   {
    "en": "What's the climate like in your country?",
    "zh": "你们的国家的气候是怎么样？",
    "words": {
     "climate": {
-     "zh": "气候",
+     "zh": "气候（一个地区常年整体的天气状况）",
      "pos": "n.",
      "ipa": "/ˈklaɪmət/"
     },
+    "like": {
+     "zh": "像……那样（此处是介词，构成 What's ... like? 询问状况）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "in": {
+     "zh": "在（表示地点范围，此指在国家之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
     "country": {
-     "zh": "国家",
+     "zh": "国家（也可指乡下、地区）",
      "pos": "n.",
-     "ipa": "/ˈkʌntɹi/"
+     "ipa": "/ˈkʌntri/"
+    },
+    "your": {
+     "zh": "你的、你们的（第二人称物主代词）",
+     "pos": "pron.",
+     "ipa": "/jɔː(r)/"
     }
    },
-   "explanation": "**句型**：What's + 名词 + like?「……怎么样？」用于询问状况、性质；What's = What is，like 是介词。\n**词组**：climate「气候」（长期的总体天气状况），与 weather（一时的天气）相对；in your country 作地点状语。"
+   "explanation": "**重点单词**：climate：气候，指某地常年总的天气特点，与指具体某天天气的 weather 相区别。\n**短语**：What's ... like? = ……怎么样？（询问人或事物的特征）；in your country = 在你们国家。\n**语法**：What is the climate like? 是固定句型，like 是介词「像……」，整句直译为「你们国家的气候像什么样」，即询问气候如何；what's = what is。\n**整句意思**：在你们国家，气候是个什么样子？"
   },
   {
    "en": "It's very pleasant.",
    "zh": "气候非常宜人。",
    "words": {
+    "it": {
+     "zh": "它（此处指代上文提到的气候）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "pleasant": {
-     "zh": "宜人的",
+     "zh": "宜人的、令人舒适的（形容气候、天气或人）",
      "pos": "adj.",
-     "ipa": "/ˈplɛzənt/"
+     "ipa": "/ˈpleznt/"
     }
    },
-   "explanation": "**语法**：it 代替 the climate；主系表结构，very 修饰形容词 pleasant。\n**词组**：pleasant「宜人的」，常用于形容气候、天气。"
+   "explanation": "**重点单词**：pleasant：宜人的、令人愉快的，是本课标题词 A pleasant climate 中的关键词，常形容气候、天气或人的性格。\n**短语**：very pleasant = 非常宜人；very 是程度副词，放在形容词前加强语气。\n**语法**：It's = It is；it 指代上文提到的 climate（气候），一般现在时陈述长期气候特点，所以不必再说出 climate 一词。\n**整句意思**：（这里的气候）舒服极了。"
   },
   {
    "en": "What's the weather like in spring?",
    "zh": "春季的天气怎么样？",
    "words": {
     "weather": {
-     "zh": "天气",
+     "zh": "天气（某时某地具体的大气状况）",
      "pos": "n.",
-     "ipa": "/ˈwɛðɚ/"
+     "ipa": "/ˈweðə(r)/"
     },
     "spring": {
-     "zh": "春季",
+     "zh": "春天、春季（四季之一）",
      "pos": "n.",
-     "ipa": "/ˈspɹɪŋ/"
+     "ipa": "/sprɪŋ/"
+    },
+    "like": {
+     "zh": "像……一样（介词，与 What 连用询问状况）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "in": {
+     "zh": "在（表示季节时用 in）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**句型**：What's the weather like + 时间？「……的天气怎么样？」固定句型。\n**语法**：in + 季节（spring 前用 in，不加冠词）。"
+   "explanation": "**重点单词**：weather：天气；与 climate 对比记忆——weather 指短时间内具体的天气，climate 指长期的总体气候。\n**短语**：What's the weather like? = 天气怎么样？；in spring = 在春天，季节名词前用介词 in。\n**语法**：与上句 What's the climate like? 同构，都是「What + be + 名词 + like?」的固定问法；此处的 like 是介词「像……」，不是动词「喜欢」。\n**整句意思**：春天的时候天气怎么样？"
   },
   {
    "en": "It's often windy in March.",
    "zh": "3月里常常刮风。",
    "words": {
+    "often": {
+     "zh": "经常、常常（频度副词，表示情况发生的频率）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
     "windy": {
-     "zh": "有风的",
+     "zh": "刮风的、多风的（wind 加后缀 y 构成的形容词）",
      "pos": "adj.",
      "ipa": "/ˈwɪndi/"
     },
-    "march": {
-     "zh": "3月",
+    "March": {
+     "zh": "三月（一年中的第三个月，月份首字母须大写）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹtʃ/"
+     "ipa": "/mɑːtʃ/"
+    },
+    "in": {
+     "zh": "在（表示月份时用 in）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：it 指天气；频率副词 often 位于 be 动词之后、表语之前。\n**词组**：in + 月份；windy「有风的」= 名词 wind + -y。"
+   "explanation": "**重点单词**：windy：多风的，由名词 wind（风）加后缀 -y 构成形容词，类似的还有 rainy、sunny；often：频度副词，意为「经常」。\n**短语**：in March = 在三月，月份前用介词 in；频度副词 often 在句中要放在 be 动词之后。\n**语法**：一般现在时加频度副词 often，表示经常性、习惯性的天气情况；it 仍指代天气，windy 是表语形容词，说明 it（天气）的状态。\n**整句意思**：三月里经常刮风。"
   },
   {
    "en": "It's always warm in April and May, but it rains sometimes.",
    "zh": "4月和5月的天气总暖洋洋的，但有时下雨。",
    "words": {
+    "always": {
+     "zh": "总是、一直（频率副词，表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "warm": {
-     "zh": "温暖的",
+     "zh": "温暖的、暖和的（天气不冷不热，很舒服）",
      "pos": "adj.",
-     "ipa": "/ˈwɔɹm/"
+     "ipa": "/wɔːm/"
     },
-    "april": {
-     "zh": "4月",
+    "April": {
+     "zh": "四月（一年第四个月，月份首字母须大写）",
      "pos": "n.",
-     "ipa": "/ˈeɪpɹəl/"
+     "ipa": "/ˈeɪprəl/"
     },
-    "may": {
-     "zh": "5月",
+    "May": {
+     "zh": "五月（一年第五个月，注意与情态动词 may「可以」拼写相同）",
      "pos": "n.",
-     "ipa": "/ˈmeɪ/"
+     "ipa": "/meɪ/"
+    },
+    "but": {
+     "zh": "但是（连词，引出与前文不同或相反的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
     },
     "rains": {
-     "zh": "下雨",
+     "zh": "下雨（rain 的第三人称单数形式，it rains = 天下雨）",
      "pos": "v.",
-     "ipa": "/ˈɹeɪn/"
+     "ipa": "/reɪnz/"
     },
     "sometimes": {
-     "zh": "有时",
+     "zh": "有时、偶尔（频率副词，表示不是每次都发生）",
      "pos": "adv.",
-     "ipa": "/səmtˈaɪmz/"
+     "ipa": "/ˈsʌmtaɪmz/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句；后一分句中 it 指天气，rain 是实义动词，第三人称单数加 -s；always 位于 be 动词后，sometimes 可置于句末。\n**词组**：in + 月份；sometimes「有时」。"
+   "explanation": "**重点单词**：always：总是（频率最高）；warm：温暖的；rains：下雨；sometimes：有时（频率较低）。\n**短语**：in April and May = 在四月和五月，月份前用介词 in；it rains = 天下雨。\n**语法**：it 在此泛指天气，不指具体东西；主语 it 是第三人称单数，所以动词 rain 加 s 变成 rains。always 紧跟在 be 动词之后；but 表转折，把「暖和」和「有时下雨」两种情况对比起来。\n**课文背景**：这段对话出自《新概念英语》第一册第51课，说话人正在介绍希腊宜人的地中海气候：春秋温暖，夏季炎热少雨。\n**整句意思**：四月和五月一直挺暖和的，不过偶尔也会下下雨。"
   },
   {
    "en": "What's it like in summer?",
    "zh": "夏季的天气如何呢？",
    "words": {
+    "what's": {
+     "zh": "……是什么（what is 的缩写形式，常用于询问情况）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "it": {
+     "zh": "它（此处泛指天气，而非具体某件东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "like": {
+     "zh": "像、如同（介词，What's it like? 用于询问「……怎么样」）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "in": {
+     "zh": "在（季节、月份等较长时间前用 in）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
     "summer": {
-     "zh": "夏天",
+     "zh": "夏天、夏季（一年中最热的季节）",
      "pos": "n.",
-     "ipa": "/ˈsʌmɚ/"
+     "ipa": "/ˈsʌmə/"
     }
    },
-   "explanation": "**句型**：What's it like + 时间？上文已提到 weather，故用 it 代替 the weather，避免重复。\n**语法**：in + 季节（summer 前用 in，不加冠词）。"
+   "explanation": "**重点单词**：like：介词「像……的样子」；summer：夏天。\n**短语**：What's it like? = 「它怎么样？」是询问天气、情况等的常用句型；in summer = 在夏天。\n**语法**：这里的 like 是介词，不是动词「喜欢」。本句完整说法是 What is the weather like in summer?，用 it 代替 the weather。What's 是 What is 的缩写，is 提到疑问词后构成特殊疑问句。\n**整句意思**：夏天的天气是个什么样呀？"
   },
   {
    "en": "It's always hot in June, July and August.",
    "zh": "6月、7月和8月的天气总是炎热的。",
    "words": {
-    "june": {
-     "zh": "6月",
-     "pos": "n.",
-     "ipa": "/ˈdʒun/"
+    "always": {
+     "zh": "总是、一贯（频率副词，位置在 be 动词之后）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
     },
-    "july": {
-     "zh": "7月",
-     "pos": "n.",
-     "ipa": "/ˌdʒulˈaɪ/"
+    "hot": {
+     "zh": "炎热的、烫的（气温很高，比 warm 更热一层）",
+     "pos": "adj.",
+     "ipa": "/hɒt/"
     },
-    "august": {
-     "zh": "8月",
+    "June": {
+     "zh": "六月（一年第六个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈɑɡəst/"
+     "ipa": "/dʒuːn/"
+    },
+    "July": {
+     "zh": "七月（一年第七个月，首字母大写）",
+     "pos": "n.",
+     "ipa": "/dʒuˈlaɪ/"
+    },
+    "August": {
+     "zh": "八月（一年第八个月，首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɔːɡəst/"
+    },
+    "in": {
+     "zh": "在（月份前用 in，表示时间范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：it 指天气；频率副词 always 位于 be 动词之后、形容词之前。\n**词组**：in + 月份；三项并列写作 A, B and C。"
+   "explanation": "**重点单词**：hot：炎热的；June/July/August：六月、七月、八月（月份首字母要大写）。\n**短语**：in June, July and August = 在六月、七月和八月。\n**语法**：It's = It is，it 依然泛指天气；It's hot in + 月份 表示「某月天气炎热」。频率副词 always 放在 be 动词后面，表示夏天每个月都是热的，无一例外。\n**整句意思**：六月、七月、八月天总是热烘烘的。"
   },
   {
    "en": "The sun shines every day.",
    "zh": "每天都出太阳。",
-   "words": {},
-   "explanation": "**语法**：一般现在时表示经常性动作；主语 the sun 为第三人称单数，shine 加 -s。\n**词组**：every day「每天」，作时间状语，前面不加介词。"
+   "words": {
+    "the": {
+     "zh": "这个、那个（定冠词，特指人人都知道的太阳）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sun": {
+     "zh": "太阳（天空中的恒星，给地球送来光和热）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "shines": {
+     "zh": "照耀、发光（shine 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ʃaɪnz/"
+    },
+    "every": {
+     "zh": "每一个（后接单数名词，强调整体中无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "day": {
+     "zh": "天、一日（every day = 每天）",
+     "pos": "n.",
+     "ipa": "/deɪ/"
+    }
+   },
+   "explanation": "**重点单词**：sun：太阳；shines：照耀、放光；every day：每天。\n**短语**：every day = 每天（作时间状语），注意不要和形容词 everyday「日常的」混淆。\n**语法**：一般现在时；主语 the sun 是第三人称单数，动词 shine 加 s 变成 shines。every 后面必须接单数名词，every day 强调「每一天都如此」，与 always 一样表达习惯性。\n**整句意思**：太阳天天都出来露脸。"
   },
   {
    "en": "Is it cold or warm in autumn?",
    "zh": "秋季的天气是冷还是暖呢？",
    "words": {
-    "warm": {
-     "zh": "温暖的",
+    "is": {
+     "zh": "是（be 动词第三人称单数形式，置于句首构成疑问句）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "it": {
+     "zh": "它（指天气）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "cold": {
+     "zh": "寒冷的、冷的（气温低，与 hot 相对）",
      "pos": "adj.",
-     "ipa": "/ˈwɔɹm/"
+     "ipa": "/kəʊld/"
+    },
+    "or": {
+     "zh": "还是、或者（连词，在选择疑问句中连接两个选项）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "warm": {
+     "zh": "温暖的、暖和的（不冷不热，感觉舒适）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
     },
     "autumn": {
-     "zh": "秋天",
+     "zh": "秋天、秋季（英式说法，美式口语常说 fall）",
      "pos": "n.",
-     "ipa": "/ˈɔtəm/"
+     "ipa": "/ˈɔːtəm/"
     }
    },
-   "explanation": "**句型**：选择疑问句：一般疑问句 + A or B？回答时选其一，不能用 yes/no。\n**语法**：it 指天气；in + 季节（autumn 前用 in，不加冠词）。"
+   "explanation": "**重点单词**：cold：寒冷的；or：还是；autumn：秋天。\n**短语**：cold or warm = 冷还是暖，两个并列的形容词选项用 or 连接。\n**语法**：这是选择疑问句，结构是 Is it + 选项A + or + 选项B?。用 or 提供两个答案供对方挑选，回答时不能只说 Yes/No，而要选其中一项，如 It's warm.\n**整句意思**：秋天到底是冷还是暖和呀？"
   },
   {
    "en": "It's always warm in September and October.",
    "zh": "9月和10月总是很暖和。",
    "words": {
+    "always": {
+     "zh": "总是、一直（表示没有例外，一贯如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "warm": {
-     "zh": "温暖的",
+     "zh": "温暖的、暖和的（天气舒适宜人）",
      "pos": "adj.",
-     "ipa": "/ˈwɔɹm/"
+     "ipa": "/wɔːm/"
     },
-    "september": {
-     "zh": "9月",
+    "September": {
+     "zh": "九月（一年第九个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/sɛptˈɛmbɚ/"
+     "ipa": "/sepˈtembə/"
     },
-    "october": {
-     "zh": "10月",
+    "October": {
+     "zh": "十月（一年第十个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/ɑktˈoʊbɚ/"
+     "ipa": "/ɒkˈtəʊbə/"
+    },
+    "in": {
+     "zh": "在（月份前用 in 表时间）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：it 指天气，主系表结构；always 位于 be 动词之后。\n**词组**：in + 月份；September and October 并列。"
+   "explanation": "**重点单词**：always：总是；warm：暖和的；September/October：九月、十月。\n**短语**：in September and October = 在九月和十月。\n**语法**：It's always warm = It is always warm，it 指天气，be 动词 is 后接形容词 warm，频率副词 always 插在 is 与 warm 之间。本句是对上一句选择疑问句的回答，说明秋天整体上还是温暖的。\n**整句意思**：九月和十月一直是暖乎乎的。"
   },
   {
    "en": "It's often cold in November and it rains sometimes.",
    "zh": "11月常常就冷了，而且有时下雨。",
    "words": {
+    "it": {
+     "zh": "它（英语谈论天气时必须用 it 作主语，指天气）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "often": {
+     "zh": "经常、常常（频率高于 sometimes，表示大多数时候如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "cold": {
+     "zh": "冷的、寒冷的（指气温低）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    },
     "november": {
-     "zh": "11月",
+     "zh": "十一月（一年中的第十一个月，月份首字母要大写）",
      "pos": "n.",
-     "ipa": "/noʊvˈɛmbɚ/"
+     "ipa": "/nəʊˈvembə(r)/"
     },
     "rains": {
-     "zh": "下雨",
+     "zh": "下雨（rain 的第三人称单数形式，作动词指天降雨）",
      "pos": "v.",
-     "ipa": "/ˈɹeɪn/"
+     "ipa": "/reɪnz/"
     },
     "sometimes": {
-     "zh": "有时",
+     "zh": "有时、间或（频率低于 often，表示偶尔发生）",
      "pos": "adv.",
-     "ipa": "/səmtˈaɪmz/"
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "in": {
+     "zh": "在（用于月份、季节等较长时间的前面）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句；前一分句是「主系表」结构，后一分句的 rain 是实义动词，主语 it 为第三人称单数，rain 加 -s。\n**词组**：in + 月份；sometimes「有时」，置于句末。"
+   "explanation": "**重点单词**：often 经常；cold 冷的；rains 下雨；sometimes 有时。\n**短语**：in November = 在11月；it rains = 天下雨。\n**语法**：英语说天气必须用 it 作主语，如 It's cold「天冷」。主语 it 是第三人称单数，所以动词 rain 要加 -s 变成 rains。often 和 sometimes 都是频度副词，often 紧跟 be 动词之后，sometimes 可放在句末。\n**课文背景**：本句出自《新概念英语》第一册第51课 A pleasant climate，Hans 正在询问希腊人 Dimitri 他们国家的气候；聊天气是英语里最常见、最安全的寒暄话题。\n**整句意思**：一进入11月，天气通常就变冷了，而且时不时还会下雨。"
   },
   {
    "en": "Is it very cold in winter?",
    "zh": "冬季的天气很冷吗？",
    "words": {
+    "very": {
+     "zh": "很、非常（修饰形容词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "cold": {
+     "zh": "冷的、寒冷的（指气温低）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    },
     "winter": {
-     "zh": "冬天",
+     "zh": "冬季、冬天（一年中最冷的季节）",
      "pos": "n.",
-     "ipa": "/ˈwɪntɚ/"
+     "ipa": "/ˈwɪntə(r)/"
+    },
+    "it": {
+     "zh": "它（此处指天气）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "in": {
+     "zh": "在（用于季节、月份等时间前面）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**句型**：一般疑问句，be 动词 is 提前，回答用 Yes, it is. / No, it isn't.\n**语法**：it 指天气；in + 季节（winter 前用 in，不加冠词）。"
+   "explanation": "**重点单词**：cold 冷的；winter 冬天；very 非常。\n**短语**：in winter = 在冬天；very cold = 很冷。\n**语法**：一般疑问句，把 be 动词 is 提到主语 it 之前构成，朗读时句末用升调，回答用 Yes, it is. 或 No, it isn't。it 仍然指天气，谈天气离不开它。\n**整句意思**：你们那儿冬天是不是冷得很厉害？"
   },
   {
    "en": "It's often cold in December, January and February.",
    "zh": "12月、1月和2月常常很冷。",
    "words": {
     "december": {
-     "zh": "12月",
+     "zh": "十二月（一年中最后一个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/dɪsˈɛmbɚ/"
+     "ipa": "/dɪˈsembə(r)/"
     },
     "january": {
-     "zh": "1月",
+     "zh": "一月（一年的第一个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈdʒænjuˌɛɹi/"
+     "ipa": "/ˈdʒænjuəri/"
     },
     "february": {
-     "zh": "2月",
+     "zh": "二月（一年的第二个月，首字母大写）",
      "pos": "n.",
-     "ipa": "/ˈfɛbjəwˌɛɹi/"
+     "ipa": "/ˈfebruəri/"
+    },
+    "often": {
+     "zh": "经常、常常（表示大多数时候如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "cold": {
+     "zh": "冷的、寒冷的（指天气气温低）",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    },
+    "in": {
+     "zh": "在（用于月份前面表时间）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：it 指天气；频率副词 often 位于 be 动词之后。\n**词组**：in + 月份；December, January and February 三项并列。"
+   "explanation": "**重点单词**：December 十二月；January 一月；February 二月——这三个月正是冬季的月份。\n**短语**：in December, January and February = 在12月、1月和2月；It's often cold = 天气经常很冷。\n**语法**：多个月份并列时，前两个之间用逗号隔开，最后用 and 连接；月份是专有名词，首字母必须大写，前面用介词 in 表时间。It's cold 与前文句型一致，it 指天气，一般现在时表示常年如此的规律。\n**整句意思**：从12月到2月这几个月里，天气经常都是很冷的。"
   },
   {
    "en": "It snows sometimes.",
    "zh": "有时还下雪。",
    "words": {
+    "it": {
+     "zh": "它（指天气，谈天气的固定主语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "snows": {
-     "zh": "下雪",
+     "zh": "下雪（snow 的第三人称单数形式，作动词指天降雪）",
      "pos": "v.",
-     "ipa": "/ˈsnoʊ/"
+     "ipa": "/snəʊz/"
     },
     "sometimes": {
-     "zh": "有时",
+     "zh": "有时、偶尔（频率副词，表示不是常常发生）",
      "pos": "adv.",
-     "ipa": "/səmtˈaɪmz/"
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "it snows": {
+     "zh": "天下雪（英语描述天气现象的句型：it + 动词，同类如 it rains 下雨）",
+     "pos": "phr.",
+     "ipa": "/ɪt ˈsnəʊz/"
+    },
+    "snow": {
+     "zh": "雪；下雪（snows 的原形，既可作名词「雪」，也可作动词「下雪」）",
+     "pos": "v.",
+     "ipa": "/snəʊ/"
     }
    },
-   "explanation": "**语法**：it 指天气，snow 是实义动词，主语 it 为第三人称单数，snow 加 -s。\n**词组**：sometimes「有时」，置于句末；与 It rains sometimes 结构相同。"
+   "explanation": "**重点单词**：snows 下雪；sometimes 有时。\n**短语**：it snows = 天下雪，和 it rains 下雨是同一个句型。\n**语法**：snow 在这里当动词用，意思是「下雪」；主语 it 指天气，是第三人称单数，所以词尾要加 -s。sometimes 放在句末修饰整个句子，表示降雪只是偶尔发生，频率比 often 低。\n**整句意思**：那儿有时候还会下下雪呢。"
   }
  ]
 }

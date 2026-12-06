@@ -4,221 +4,1044 @@
   {
    "en": "For years, villagers believed that Endley Farm was haunted.",
    "zh": "多年来，村民们一直认为恩得利农场在闹鬼。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句，作 believed 的宾语。\n**语法**：was haunted 为一般过去时的被动语态。\n**词组**：for years「多年来」；be haunted「闹鬼」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **labourer** (n.) 劳动者"
+   "words": {
+    "for": {
+     "zh": "长达（介词，表示动作或状态持续的时间）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "years": {
+     "zh": "年、岁月（year 的复数，for years 指好多年）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "villagers": {
+     "zh": "村民（village 村庄 + -er 表示人，此处为复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒəz/"
+    },
+    "believed": {
+     "zh": "相信、认为（believe 的过去式，后常接 that 从句）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːvd/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "farm": {
+     "zh": "农场（饲养牲畜、种植作物的场地）",
+     "pos": "n.",
+     "ipa": "/fɑːm/"
+    },
+    "haunted": {
+     "zh": "闹鬼的（haunt「（鬼魂）常出没」的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈhɔːntɪd/"
+    }
+   },
+   "explanation": "**重点单词**：villagers：村民；believed：相信、认为；haunted：闹鬼的。\n**短语**：for years = 多年来、好多年；Endley Farm = 恩得利农场（专有名词）。\n**语法**：that 引导宾语从句，作 believed 的宾语；was haunted 是被动结构，表示农场「被鬼缠上、鬼常出没」。\n**课文背景**：西方文化里老宅闹鬼的说法很常见，haunted house「鬼屋」是恐怖故事的经典题材，本文正围绕一个「闹鬼」农场展开。\n**整句意思**：好多年了，村里人都觉得恩得利农场有鬼。"
   },
   {
    "en": "The farm was owned by two brothers, Joe and Bob Cox.",
    "zh": "恩得利农场属于乔.考科斯和鲍勃.考科斯兄弟俩所有。",
-   "words": {},
-   "explanation": "**句型**：被动语态 was owned by；Joe and Bob Cox 为 two brothers 的同位语。\n**词组**：be owned by「归……所有」，主动式为 own sth。"
+   "words": {
+    "owned": {
+     "zh": "拥有、持有（own 的过去式，指东西归谁所有）",
+     "pos": "v.",
+     "ipa": "/əʊnd/"
+    },
+    "by": {
+     "zh": "由、被（被动语态中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "two": {
+     "zh": "二、两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "brothers": {
+     "zh": "兄弟（brother 的复数，此处指兄弟俩）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðəz/"
+    },
+    "Cox": {
+     "zh": "考科斯（英文姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/kɒks/"
+    }
+   },
+   "explanation": "**重点单词**：owned：拥有；brothers：兄弟；Cox：考科斯（姓氏）。\n**短语**：be owned by = 由……所有、归……所有。\n**语法**：一般过去时被动语态 was owned by two brothers，农场是「被拥有」的对象；Joe and Bob Cox 是 two brothers 的同位语，具体说明兄弟俩的名字。\n**整句意思**：农场的主人是乔·考科斯和鲍勃·考科斯两兄弟。"
   },
   {
    "en": "They employed a few farmhands, but no one was willing to work there long.",
    "zh": "他们雇了几个农工，但谁也不愿意在那儿长期工作下去。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句，表转折。\n**词组**：be willing to do sth「愿意做某事」；long「长期」，副词修饰 work。"
+   "words": {
+    "employed": {
+     "zh": "雇用（employ 的过去式，指出钱请人干活）",
+     "pos": "v.",
+     "ipa": "/ɪmˈplɔɪd/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数，语气偏肯定）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "farmhands": {
+     "zh": "农场雇工、帮手（farm + hand 合成的词，此处为复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɑːmhændz/"
+    },
+    "no one": {
+     "zh": "没有一个人（不定代词，作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/nəʊ wʌn/"
+    },
+    "willing": {
+     "zh": "愿意的、乐意的（常用搭配 be willing to do）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪlɪŋ/"
+    },
+    "long": {
+     "zh": "长久地（副词，此指在那儿干很长时间）",
+     "pos": "adv.",
+     "ipa": "/lɒŋ/"
+    }
+   },
+   "explanation": "**重点单词**：employed：雇用；farmhands：农工；willing：愿意的。\n**短语**：a few = 几个（后接可数名词复数）；be willing to do sth = 愿意做某事；no one = 没有人。\n**语法**：but 连接前后两个分句，构成转折；no one 作主语时谓语动词用单数 was；to work there long 是不定式短语，其中 long 是副词，修饰 work，意为「长久地干」。\n**整句意思**：他们雇过几个帮工，可谁也不肯在那儿干得长久。"
   },
   {
    "en": "Every time a worker gave up his job, he told the same story.",
    "zh": "每次雇工辞职后都叙述着同样的故事。",
-   "words": {},
-   "explanation": "**句型**：every time 引导时间状语从句「每当……」。\n**词组**：give up one's job「辞去工作」；the same story「同样的说法」。"
+   "words": {
+    "every time": {
+     "zh": "每次、每当（引导时间状语从句）",
+     "pos": "phr.",
+     "ipa": "/ˈevri taɪm/"
+    },
+    "worker": {
+     "zh": "工人、雇工（work + -er 表示人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkə/"
+    },
+    "gave up": {
+     "zh": "放弃、辞去（give up 的过去式，give up one's job 即辞职）",
+     "pos": "phr.",
+     "ipa": "/ɡeɪv ʌp/"
+    },
+    "job": {
+     "zh": "工作、职业（可数名词）",
+     "pos": "n.",
+     "ipa": "/dʒɒb/"
+    },
+    "told": {
+     "zh": "讲述、告诉（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "same": {
+     "zh": "同样的（常与 the 连用：the same）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "story": {
+     "zh": "故事、说法（此处指每个人讲述的同样经历）",
+     "pos": "n.",
+     "ipa": "/ˈstɔːri/"
+    }
+   },
+   "explanation": "**重点单词**：gave up：辞去；told：讲述；same：同样的。\n**短语**：every time = 每次、每当（引导从句）；give up one's job = 辞职；the same story = 同样的说法。\n**语法**：Every time 引导时间状语从句，相当于 whenever「每当……时」；主从句都用一般过去时，叙述过去反复发生的事。\n**整句意思**：每当有工人辞职走人，他都会讲起同一番经历。"
   },
   {
    "en": "Farm labourers said that they always woke up to find that work had been done overnight.",
    "zh": "雇工们说，常常一早起来发现有人在夜里把活干了。",
    "words": {
     "labourers": {
-     "zh": "劳动者",
+     "zh": "劳工、雇工（英式拼写 labour + -er，指干体力活的人，此处为复数）",
      "pos": "n.",
-     "ipa": "/ˈleɪbərərz/"
+     "ipa": "/ˈleɪbəəz/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，后可接 that 从句）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "always": {
+     "zh": "总是、一向（频率副词，此处译作「常常」）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "woke up": {
+     "zh": "醒来（wake up 的过去式）",
+     "pos": "phr.",
+     "ipa": "/wəʊk ʌp/"
+    },
+    "to find": {
+     "zh": "结果发现（不定式表示醒来后发生的结果）",
+     "pos": "phr.",
+     "ipa": "/tə faɪnd/"
+    },
+    "done": {
+     "zh": "做完、干完（do 的过去分词）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
     },
     "overnight": {
-     "zh": "一夜期间",
+     "zh": "在夜间、一夜之间",
      "pos": "adv.",
-     "ipa": "/ˈoʊvɚnˈaɪt/"
+     "ipa": "/ˌəʊvəˈnaɪt/"
     }
    },
-   "explanation": "**句型**：第一个 that 引导宾语从句，作 said 的宾语；第二个 that 引导宾语从句，作 find 的宾语。\n**语法**：had been done 为过去完成时的被动语态，表示活儿在醒来之前已被干完。\n**词组**：wake up to find...「醒来发现……」，不定式表结果；overnight「在夜里，一夜之间」。"
+   "explanation": "**重点单词**：labourers：雇工；woke up：醒来；overnight：在夜间。\n**短语**：wake up = 醒来；overnight = 在夜里、一夜之间。\n**语法**：第一个 that 引导 said 的宾语从句；woke up 后接不定式 to find 表结果，即「一醒过来就发现」；第二个 that 引导 find 的宾语从句，从句中 had been done 是过去完成时被动语态，表示「在醒来之前活儿就已被干完」。\n**整句意思**：雇工们说，他们常常一觉醒来，就发现夜里的活儿不知被谁干完了。"
   },
   {
    "en": "Hay had been cut and cowsheds had been cleaned.",
    "zh": "干草已切好，牛棚也打扫干净了。",
    "words": {
     "hay": {
-     "zh": "干草",
+     "zh": "干草（割下晒干、用作牲口饲料的草）",
      "pos": "n.",
-     "ipa": "/ˈheɪ/"
+     "ipa": "/heɪ/"
+    },
+    "cut": {
+     "zh": "切、割（过去分词与原形同形，此处指草料被铡好）",
+     "pos": "v.",
+     "ipa": "/kʌt/"
+    },
+    "cowsheds": {
+     "zh": "牛棚（cow 牛 + shed 棚合成的词，此处为复数）",
+     "pos": "n.",
+     "ipa": "/ˈkaʊʃedz/"
+    },
+    "cleaned": {
+     "zh": "打扫干净、清理（clean 的过去分词）",
+     "pos": "v.",
+     "ipa": "/kliːnd/"
+    },
+    "and": {
+     "zh": "和、并且（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：had been cut 与 had been cleaned 均为过去完成时的被动语态，承接上句表示夜里已被完成。"
+   "explanation": "**重点单词**：hay：干草；cowsheds：牛棚；cleaned：打扫干净。\n**短语**：had been cut = 已被切好；had been cleaned = 已被打扫干净。\n**语法**：and 连接两个并列分句，两句都用过去完成时被动语态 had been done，表示「在雇工们醒来之前，活儿早就被人干完了」；cut 的过去分词与原形拼写相同。\n**整句意思**：干草早就铡好了，牛棚也打扫得干干净净了。"
   },
   {
    "en": "A farm worker, who stayed up all night claimed to have seen a figure cutting corn in moonlight.",
    "zh": "有一个彻夜未眠的雇工还声称他看见一个人影在月光下收割庄稼。",
    "words": {
-    "corn": {
-     "zh": "谷物",
+    "farm": {
+     "zh": "农场（种植庄稼、饲养牲口的农业用地）",
      "pos": "n.",
-     "ipa": "/ˈkɔɹn/"
+     "ipa": "/fɑːm/"
+    },
+    "worker": {
+     "zh": "工人、雇工（此处指农场雇来干活的人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkə/"
+    },
+    "stayed up": {
+     "zh": "熬夜、不睡觉（stay up 的过去式，指整晚没睡）",
+     "pos": "phr.",
+     "ipa": "/steɪd ʌp/"
+    },
+    "claimed": {
+     "zh": "声称、宣称（claim 的过去式，表示自己这么说但未经证实）",
+     "pos": "v.",
+     "ipa": "/kleɪmd/"
+    },
+    "figure": {
+     "zh": "人影、身影（远处看到的模糊人形轮廓）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡə/"
+    },
+    "corn": {
+     "zh": "庄稼、谷物（英式英语中泛指小麦等农作物）",
+     "pos": "n.",
+     "ipa": "/kɔːn/"
     },
     "moonlight": {
-     "zh": "月光",
+     "zh": "月光（夜里月亮发出的光）",
      "pos": "n.",
-     "ipa": "/ˈmunlˌaɪt/"
+     "ipa": "/ˈmuːnlaɪt/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 A farm worker；to have seen 为不定式的完成式，表示「看见」发生在「声称」之前。\n**词组**：stay up「不睡觉，熬夜」；claim to do sth「声称做过某事」；see + 宾语 + 现在分词（a figure cutting corn）「看见某人正在做某事」。"
+   "explanation": "**重点单词**：claimed：声称；figure：人影；corn：庄稼；moonlight：月光。\n**短语**：stay up all night = 彻夜未眠；claim to have seen = 声称看见过；in moonlight = 在月光下。\n**语法**：who stayed up all night 是非限制性定语从句，补充说明这位雇工整夜没睡；to have seen 是完成式不定式，表示“看见”这个动作发生在“声称”之前；cutting corn 是现在分词作宾语补足语，强调看见人影“正在”割庄稼。\n**整句意思**：一个整夜没合眼的农场雇工声称，他看见月光下有个人影正在割庄稼。"
   },
   {
    "en": "In time, it became an accepted fact that the Cox brothers employed a conscientious ghost that did most of their work for them.",
    "zh": "随着时间的流逝，考科斯兄弟雇了一个尽心尽责的鬼，他们家的活大部分都让鬼给干了，这件事成了公认的事实。",
    "words": {
-    "conscientious": {
-     "zh": "认真的",
+    "in time": {
+     "zh": "随着时间的推移、最终（也可指“及时”，此处指经过一段时间后）",
+     "pos": "phr.",
+     "ipa": "/ɪn taɪm/"
+    },
+    "became": {
+     "zh": "成为、变成（become 的过去式，此处是系动词）",
+     "pos": "v.",
+     "ipa": "/bɪˈkeɪm/"
+    },
+    "accepted": {
+     "zh": "公认的、被普遍接受的（过去分词作定语修饰 fact）",
      "pos": "adj.",
-     "ipa": "/ˌkɑnʃiˈɛnʃəs/"
+     "ipa": "/əkˈseptɪd/"
+    },
+    "fact": {
+     "zh": "事实（真实存在、被大家认可的事情）",
+     "pos": "n.",
+     "ipa": "/fækt/"
+    },
+    "employed": {
+     "zh": "雇用（employ 的过去式，指雇人/雇“鬼”干活）",
+     "pos": "v.",
+     "ipa": "/ɪmˈplɔɪd/"
+    },
+    "conscientious": {
+     "zh": "尽心尽责的、一丝不苟的（形容做事认真勤恳）",
+     "pos": "adj.",
+     "ipa": "/ˌkɒnʃiˈenʃəs/"
+    },
+    "ghost": {
+     "zh": "鬼、幽灵（传说中的死人魂灵，此处是村民口中的神秘人影）",
+     "pos": "n.",
+     "ipa": "/ɡəʊst/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句，说明 fact 的内容；第二个 that 引导定语从句，修饰 ghost。\n**词组**：in time「随着时间的流逝，最终」；an accepted fact「公认的事实」。"
+   "explanation": "**重点单词**：conscientious：尽心尽责的；employed：雇用；ghost：鬼；accepted：公认的。\n**短语**：in time = 随着时间的推移、渐渐地；an accepted fact = 公认的事实；do most of their work for them = 替他们干大部分活。\n**语法**：it 是形式主语，真正的主语是 that the Cox brothers employed... 这个主语从句；从句内第二个 that 引导定语从句修饰 ghost，说明这个“鬼”干了大部分农活；became 是系动词，全句为一般过去时。\n**整句意思**：渐渐地，村里人都把这事当成了事实：考科斯兄弟雇了个特别勤快的“鬼”，家里的活多半是它干的。"
   },
   {
    "en": "No one suspected that there might be someone else on the farm who had never been seen.",
    "zh": "谁也没想到农场竟会有一个从未露面的人。",
    "words": {
     "suspected": {
-     "zh": "怀疑",
+     "zh": "怀疑、猜想到（suspect 的过去式，此处指脑子里想到某种可能）",
      "pos": "v.",
-     "ipa": "/səspˈɛkt/"
+     "ipa": "/səˈspektɪd/"
+    },
+    "might": {
+     "zh": "可能、也许（情态动词，表示不太确定的推测）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "someone else": {
+     "zh": "另一个人、别的人（指除了已知的人之外的某个人）",
+     "pos": "phr.",
+     "ipa": "/ˈsʌmwʌn els/"
+    },
+    "farm": {
+     "zh": "农场（指故事发生的那座农场）",
+     "pos": "n.",
+     "ipa": "/fɑːm/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，语气比 not 更强）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "been seen": {
+     "zh": "被看见过（被动语态，表示“从来没人见到过他”）",
+     "pos": "phr.",
+     "ipa": "/biːn siːn/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 suspected 的宾语；从句为 there be 句型；who 引导定语从句，修饰 someone else。\n**语法**：might be 表示推测「可能」；had never been seen 为过去完成时的被动语态。\n**词组**：suspect that「想到，怀疑」。"
+   "explanation": "**重点单词**：suspected：猜想到；someone else：另有他人；never：从未。\n**短语**：someone else = 另一个人；had never been seen = 从未被见过。\n**语法**：that there might be... 是宾语从句，作 suspected 的宾语；从句用 there be 句型加 might 表推测“可能有”；who had never been seen 是定语从句修饰 someone else，用过去完成时被动语态，强调在此之前一直没人见过这个人。\n**整句意思**：谁也没想到，农场里可能还藏着另一个大家从来没见过的人。"
   },
   {
    "en": "This was indeed the case.",
    "zh": "但事实上确有此人。",
-   "words": {},
-   "explanation": "**句型**：简单句（主系表结构）。\n**词组**：be the case「情况属实」；indeed「确实」。"
+   "words": {
+    "this": {
+     "zh": "这、此事（指上文“农场里还有一个从未露面的人”）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处是系动词，陈述事实）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "indeed": {
+     "zh": "的确、确实（加强肯定语气的副词）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
+    },
+    "the": {
+     "zh": "这个（定冠词，特指刚才所说的情况）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "case": {
+     "zh": "情况、实情（指真实存在的事实）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    }
+   },
+   "explanation": "**重点单词**：indeed：的确；case：情况、实情。\n**短语**：this is the case = 实际情况确实如此、确有此事。\n**语法**：This 指代上一句“农场里还有一个从未露面的人”这件事；句子是主系表结构 was the case；indeed 放在句中加强肯定语气。\n**整句意思**：事实确实如此——农场里真的有这么一个人。"
   },
   {
    "en": "A short time ago, villagers were astonished to learn that the ghost of Endley had died.",
    "zh": "不久之前，村民们惊悉恩得利农场的鬼死了。",
-   "words": {},
-   "explanation": "**句型**：be astonished to do sth「因……而惊讶」；that 引导宾语从句，作 learn 的宾语。\n**语法**：had died 为过去完成时，表示死去发生在得知之前。\n**词组**：learn that「获悉」。"
+   "words": {
+    "a short time ago": {
+     "zh": "不久之前、不久前（表示过去不久的某个时间点）",
+     "pos": "phr.",
+     "ipa": "/ə ʃɔːt taɪm əˈɡəʊ/"
+    },
+    "villagers": {
+     "zh": "村民（villager 的复数，指住在村子里的所有人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒəz/"
+    },
+    "astonished": {
+     "zh": "震惊的、大为惊讶的（常用 be astonished to do 结构）",
+     "pos": "adj.",
+     "ipa": "/əˈstɒnɪʃt/"
+    },
+    "learn": {
+     "zh": "获悉、得知（此处不是“学习”，指听到消息）",
+     "pos": "v.",
+     "ipa": "/lɜːn/"
+    },
+    "Endley": {
+     "zh": "恩得利（农场名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈendlɪ/"
+    },
+    "ghost": {
+     "zh": "鬼、幽灵（此处带引号，指村里传说干活的那个“鬼”）",
+     "pos": "n.",
+     "ipa": "/ɡəʊst/"
+    },
+    "died": {
+     "zh": "死、去世（die 的过去分词，与 had 连用构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    }
+   },
+   "explanation": "**重点单词**：astonished：震惊的；learn：获悉；died：死了。\n**短语**：a short time ago = 不久之前；be astonished to do sth. = 因……而大为震惊。\n**语法**：were astonished to learn 中不定式说明原因（因获悉……而震惊）；that 引导宾语从句，作 learn 的宾语；从句用过去完成时 had died，表示“鬼死”发生在“村民得知”之前。\n**课文背景**：这是全文的转折点：传说中帮人干活的“鬼”竟然死了，村民们这才开始得知背后的真相。\n**整句意思**：前不久，村民们震惊地得知，恩得利农场那个“鬼”居然死了。"
   },
   {
    "en": "Everyone went to the funeral, for the \"ghost\" was none other than Eric Cox, a third brother who was supposed to have died as a young man.",
    "zh": "大家都去参加了葬礼，因为那「鬼」不是别人，正是农场主的兄弟埃里克.考科斯。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，引出原因分句；a third brother 为 Eric Cox 的同位语，后接 who 引导的定语从句。\n**语法**：be supposed to have done「被认为已经……」，不定式完成式表示动作（died）发生在谓语动词之前。\n**词组**：none other than「不是别人，正是」。"
+   "words": {
+    "everyone": {
+     "zh": "每个人、大家（指村里所有的人）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "funeral": {
+     "zh": "葬礼、丧礼（埋葬死者时举行的仪式）",
+     "pos": "n.",
+     "ipa": "/ˈfjuːnərəl/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出附带说明的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "none other than": {
+     "zh": "不是别人，正是……（用于强调出人意料的人物身份）",
+     "pos": "phr.",
+     "ipa": "/nʌn ˈʌðə ðæn/"
+    },
+    "Eric Cox": {
+     "zh": "埃里克·考科斯（人名，考科斯兄弟中最小的弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈerɪk kɒks/"
+    },
+    "brother": {
+     "zh": "兄弟（此处 a third brother 指排行第三的弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðə/"
+    },
+    "supposed": {
+     "zh": "被认为、本应（be supposed to 表示人们以为或按理应当）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊzd/"
+    }
+   },
+   "explanation": "**重点单词**：funeral：葬礼；for：因为；none other than：正是。\n**短语**：go to the funeral = 去参加葬礼；none other than = 不是别人，正是；be supposed to have died = 本应早已死了；as a young man = 年轻的时候。\n**语法**：for 是并列连词，引出原因分句；a third brother 是 Eric Cox 的同位语；who 引导定语从句修饰 a third brother，其中 was supposed to have died 用“be supposed to + 完成式不定式”，表示人们原以为他年轻时就已去世（事实上并没有）。\n**整句意思**：所有人都去参加了葬礼，因为那个“鬼”不是别人，正是考科斯家的老三埃里克——大家原以为他年纪轻轻就死了。"
   },
   {
    "en": "After the funeral, Joe and Bob revealed a secret which they had kept for over fifty years.",
    "zh": "葬礼之后，乔和鲍勃透露了他们保守了长达50多年的秘密。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句，修饰 a secret，which 作从句宾语。\n**语法**：had kept 为过去完成时，与 for over fifty years 连用。\n**词组**：keep a secret「保守秘密」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（表示时间上的先后）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "funeral": {
+     "zh": "葬礼、丧礼（人去世后举行的告别仪式）",
+     "pos": "n.",
+     "ipa": "/ˈfjuːnərəl/"
+    },
+    "revealed": {
+     "zh": "透露、揭示（reveal 的过去式，指把隐藏已久的事说出来）",
+     "pos": "v.",
+     "ipa": "/rɪˈviːld/"
+    },
+    "secret": {
+     "zh": "秘密、内情（不让人知道的事）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/"
+    },
+    "which": {
+     "zh": "（关系代词）那个、它（引导定语从句，指代 secret）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "kept": {
+     "zh": "保守、守住（keep 的过去分词，keep a secret 即“保密”）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "over": {
+     "zh": "超过、多于（over fifty years 即“五十多年”）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：funeral：葬礼；revealed：透露；secret：秘密；kept：保守。\n**短语**：keep a secret = 保守秘密；over fifty years = 五十多年（over 表“超过”）。\n**语法**：which they had kept for over fifty years 是修饰 secret 的定语从句；从句用过去完成时 had kept，表示在“透露”这一过去动作之前，秘密已被保守了多年。\n**课文背景**：出自《新概念英语》第三册《鬼魂之死》一文：直到长兄埃里克的葬礼之后，乔和鲍勃才对外揭开恩德利农场“闹鬼”之谜。\n**整句意思**：葬礼一过，乔和鲍勃才把一个瞒了五十多年的秘密公开了出来。"
   },
   {
    "en": "Eric had been the eldest son of the family, very much older than his two brothers.",
    "zh": "埃里克是这家长子。",
-   "words": {},
-   "explanation": "**句型**：very much older than... 为形容词比较级短语，作补充说明。\n**语法**：had been 为过去完成时，表示去世前的身份；eldest 为 old 的最高级，表示长幼顺序。\n**词组**：very much 修饰比较级，表「……得多」。"
+   "words": {
+    "Eric": {
+     "zh": "埃里克（人名，考克斯家的长子）",
+     "pos": "n.",
+     "ipa": "/ˈerɪk/"
+    },
+    "had been": {
+     "zh": "过去一直是（be 的过去完成时，暗示说话时人已不在世）",
+     "pos": "phr.",
+     "ipa": "/hæd biːn/"
+    },
+    "eldest": {
+     "zh": "最年长的（old 的最高级，特指兄弟姐妹中年纪最大的）",
+     "pos": "adj.",
+     "ipa": "/ˈeldɪst/"
+    },
+    "son": {
+     "zh": "儿子",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
+    "family": {
+     "zh": "家庭、一家人（此指考克斯家）",
+     "pos": "n.",
+     "ipa": "/ˈfæməli/"
+    }
+   },
+   "explanation": "**重点单词**：eldest：最年长的（old 的最高级）；son：儿子；family：家庭。\n**语法**：had been 为过去完成时，暗示埃里克此时已去世，“是长子”属于他生前的情况；eldest 专用于指家人中年纪最大的那个，比 oldest 更正式。\n**课文背景**：恩德利农场由乔和鲍勃兄弟俩经营，村里传言农场闹鬼，故事最后揭开的正是长兄埃里克的身世。\n**整句意思**：埃里克是考克斯家里的大儿子。"
   },
   {
    "en": "Eric had been the eldest son of the family, very much older than his two brothers.",
    "zh": "年龄比他两个弟弟大很多很多。",
-   "words": {},
-   "explanation": "**句型**：very much older than... 为形容词比较级短语，作补充说明。\n**语法**：had been 为过去完成时，表示去世前的身份；eldest 为 old 的最高级，表示长幼顺序。\n**词组**：very much 修饰比较级，表「……得多」。"
+   "words": {
+    "very much": {
+     "zh": "……得多、大大地（放在比较级前加强程度）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈmʌtʃ/"
+    },
+    "older": {
+     "zh": "更年长的、年纪更大的（old 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊldə(r)/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "his": {
+     "zh": "他的（第三人称男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "two": {
+     "zh": "二、两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "brothers": {
+     "zh": "兄弟们（brother 的复数，指乔和鲍勃）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðəz/"
+    }
+   },
+   "explanation": "**重点单词**：older：更年长的（old 的比较级）；than：比；brothers：兄弟。\n**短语**：older than = 比……年长；very much + 比较级 = “……得多”，用来加强程度。\n**语法**：older than his two brothers 是典型的“比较级 + than”结构；注意 much 可修饰比较级，但不能只说 very older，必须说 very much older。\n**整句意思**：他的岁数比两个弟弟大了足足一大截。"
   },
   {
    "en": "He had been obliged to join the army during the Second World War.",
    "zh": "第二次世界大战期间被迫参军。",
-   "words": {},
-   "explanation": "**句型**：had been obliged to do 为被动语态「被迫做某事」。\n**词组**：be obliged to do sth「被迫，不得不做某事」；join the army「参军」。"
+   "words": {
+    "obliged": {
+     "zh": "被迫、不得不（be obliged to do 的过去分词形式）",
+     "pos": "v.",
+     "ipa": "/əˈblaɪdʒd/"
+    },
+    "join": {
+     "zh": "加入、参加（join the army 即“参军”）",
+     "pos": "v.",
+     "ipa": "/dʒɔɪn/"
+    },
+    "army": {
+     "zh": "军队、陆军",
+     "pos": "n.",
+     "ipa": "/ˈɑːmi/"
+    },
+    "during": {
+     "zh": "在……期间（表示某段持续的时间）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "the Second World War": {
+     "zh": "第二次世界大战（1939—1945，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ðə ˌsekənd wɜːld wɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：obliged：被迫、不得不；join：加入；army：军队；during：在……期间。\n**短语**：be obliged to do sth. = 被迫/不得不做某事；join the army = 参军；during the Second World War = 在二战期间。\n**语法**：had been obliged 用过去完成时，be obliged to 本身带有被动意味，表示“当时已被迫去做”；during 引出时间段作状语。\n**课文背景**：二战期间英国实行义务征兵制，适龄男子必须服役，埃里克正是在这种情况下被征入伍的。\n**整句意思**：二战那会儿，他是不得不去当的兵。"
   },
   {
    "en": "As he hated army life, he decided to desert his regiment.",
    "zh": "他讨厌军旅生活，决定逃离所在部队。",
    "words": {
-    "desert": {
-     "zh": "（军队中）开小差",
+    "as": {
+     "zh": "因为、由于（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "hated": {
+     "zh": "讨厌、厌恶（hate 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈdɛzɚt/"
+     "ipa": "/ˈheɪtɪd/"
+    },
+    "army life": {
+     "zh": "军旅生活、部队生活",
+     "pos": "phr.",
+     "ipa": "/ˈɑːmi laɪf/"
+    },
+    "decided": {
+     "zh": "决定、拿定主意（decide 的过去式，后接 to do）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "desert": {
+     "zh": "擅自逃离、开小差（此为动词，读 /dɪˈzɜːt/，与名词“沙漠” /ˈdezət/ 同形不同音）",
+     "pos": "v.",
+     "ipa": "/dɪˈzɜːt/"
     },
     "regiment": {
-     "zh": "（军队）团",
+     "zh": "（军队编制中的）团、团队",
      "pos": "n.",
-     "ipa": "/ˈɹɛdʒəmənt/"
+     "ipa": "/ˈredʒɪmənt/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句「由于」。\n**词组**：decide to do sth「决定做某事」；desert「擅离（部队），开小差」。"
+   "explanation": "**重点单词**：hated：讨厌；decided：决定；desert：擅离职守、逃离；regiment：（军队的）团。\n**短语**：decide to do sth. = 决定做某事；desert one's regiment = 逃离所在部队（士兵“当逃兵”用 desert）。\n**语法**：As 引导原因状语从句，说明逃跑的动机“因为”；主句谓语 decided 后接不定式 to desert 作宾语。\n**课文背景**：战时士兵擅离职守是重罪，一旦被发现会被严惩，这为下文埃里克被迫躲藏多年埋下伏笔。\n**整句意思**：由于实在受不了部队的日子，他打定主意要当逃兵，跑出自己的团。"
   },
   {
    "en": "When he learnt that he would be sent abroad, he returned to the farm and his father hid him until the end of the war.",
    "zh": "当他了解自己将被派遣出国时，他逃回农场，父亲把他藏了起来，直到战争结束。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，其中 that 引导宾语从句；主句由 and 连接两个并列分句。\n**语法**：would be sent 为过去将来时的被动语态，表示从过去看将被派往国外。\n**词组**：learn that「得知」；until the end of the war「直到战争结束」。"
+   "words": {
+    "learnt": {
+     "zh": "得知、获悉（learn 的过去式，此指“获悉消息”而非“学习”）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "would be sent": {
+     "zh": "将被派往（过去将来时 + 被动语态，站在过去看“将要被派”）",
+     "pos": "phr.",
+     "ipa": "/wʊd bi sent/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（常与 go/be sent 搭配）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    },
+    "returned": {
+     "zh": "返回、回到（return 的过去式，return to + 地点）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "hid": {
+     "zh": "把……藏起来、隐藏（hide 的过去式）",
+     "pos": "v.",
+     "ipa": "/hɪd/"
+    },
+    "until": {
+     "zh": "直到……为止（表示动作持续到某时）",
+     "pos": "prep.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "end": {
+     "zh": "结束、末尾（the end of the war 即“战争结束”）",
+     "pos": "n.",
+     "ipa": "/end/"
+    }
+   },
+   "explanation": "**重点单词**：learnt：得知；abroad：到国外；hid：藏起来；until：直到。\n**短语**：be sent abroad = 被派往国外；return to = 回到；the end of the war = 战争结束。\n**语法**：When 引导时间状语从句；从句中 that he would be sent abroad 是 learnt 后的宾语从句，would be sent 为过去将来时的被动语态（send him abroad → he would be sent abroad）；until the end of the war 表示藏匿一直持续到战争结束。\n**整句意思**：一听说自己要被派去国外，他就跑回了农场；父亲把他藏了起来，一直藏到战争结束。"
   },
   {
    "en": "Fearing the authorities, Eric remained in hiding after the war as well.",
    "zh": "由于害怕当局，埃里克战后继续深藏不露。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 Fearing the authorities 作原因状语，逻辑主语为主句主语 Eric。\n**词组**：remain in hiding「继续躲藏」；as well「也」。"
+   "words": {
+    "fearing": {
+     "zh": "害怕、畏惧（fear 的现在分词，句首作状语表示原因：因为怕……）",
+     "pos": "v.",
+     "ipa": "/ˈfɪərɪŋ/"
+    },
+    "authorities": {
+     "zh": "当局、官方（authority 的复数，指掌握权力的政府机构）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrətiz/"
+    },
+    "remained": {
+     "zh": "保持、依然处于（remain 的过去式，指状态一直未变）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
+    },
+    "in hiding": {
+     "zh": "躲藏、藏匿（藏在别人找不到的地方，不露面）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈhaɪdɪŋ/"
+    },
+    "after": {
+     "zh": "在……之后（表示时间先后）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "war": {
+     "zh": "战争（此处特指第二次世界大战）",
+     "pos": "n.",
+     "ipa": "/wɔː/"
+    },
+    "as well": {
+     "zh": "也、同样（放在句尾，指和战时一样‘也’继续躲藏）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
+    },
+    "Eric": {
+     "zh": "埃里克（人名，Cox 家失踪的大哥，即农场‘鬼魂’的真身）",
+     "pos": "n.",
+     "ipa": "/ˈerɪk/"
+    }
+   },
+   "explanation": "**重点单词**：authorities：当局；remained：保持、依然处于；in hiding：藏匿中；as well：也。\n**短语**：in hiding = 藏身、隐匿不露面；after the war = 战争结束以后；as well = 也、同样，暗示他战时就已经在躲藏，战后照样继续躲。\n**语法**：Fearing the authorities 是现在分词短语作原因状语，相当于 Because he feared the authorities，分词的逻辑主语必须和主句主语一致（都是 Eric）；主句用 remain + 介词短语 in hiding，表示这种状态持续不变。\n**课文背景**：二战期间 Eric 不愿当兵躲了起来，战后害怕被当局当作逃兵追究，所以继续藏身——这个秘密后来让 Endley 农场成了村民眼中的‘鬼屋’。\n**整句意思**：因为怕被当局抓到，埃里克在战争结束后也跟战时一样，继续藏着不露面。"
   },
   {
    "en": "His father told everybody that Eric had been killed in action.",
    "zh": "他的父亲告诉大家，埃里克在战争中被打死了。",
    "words": {
-    "action": {
-     "zh": "战斗",
+    "father": {
+     "zh": "父亲（此处指 Eric 的父亲）",
      "pos": "n.",
-     "ipa": "/ˈækʃən/"
+     "ipa": "/ˈfɑːðə/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb that... 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "everybody": {
+     "zh": "每个人、大家（泛指所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "killed": {
+     "zh": "杀死、使丧生（kill 的过去分词，此处为被动：被杀）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
+    },
+    "in action": {
+     "zh": "在战斗中、在作战时（killed in action 是军事用语，意为‘阵亡’）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈækʃn/"
+    },
+    "Eric": {
+     "zh": "埃里克（人名）",
+     "pos": "n.",
+     "ipa": "/ˈerɪk/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 told 的直接宾语。\n**语法**：had been killed 为过去完成时的被动语态，表示「阵亡」发生在告知之前。\n**词组**：be killed in action「阵亡」。"
+   "explanation": "**重点单词**：told：告诉；everybody：大家；killed：被杀死；in action：在战斗中。\n**短语**：be killed in action = 阵亡、在作战中牺牲；tell sb that + 从句 = 告诉某人某件事。\n**语法**：that 引导宾语从句，作 told 的内容；从句用过去完成时被动语态 had been killed，‘被杀’发生在‘告诉大家’之前，且 Eric 是被动承受者——父亲谎称儿子是光荣牺牲，而非失踪。\n**课文背景**：‘阵亡’是全家人精心编造的谎言，这样外人和官方都不会再追问 Eric 的下落，藏身计划才不会被识破。\n**整句意思**：他的父亲逢人就讲，说埃里克早就在战场上牺牲了。"
   },
   {
    "en": "The only other people who knew the secret were Joe and Bob.",
    "zh": "除此之外，只有乔与鲍知道这个秘密。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句，修饰 people；主句为主系表结构。\n**词组**：the only other「仅有的其他」。"
+   "words": {
+    "only": {
+     "zh": "唯一的、仅有的（修饰 people）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "other": {
+     "zh": "其他的、另外的（与 only 连用：除此之外仅有的）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身即表复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "who": {
+     "zh": "（关系代词，引导定语从句，指代 people 并在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "knew": {
+     "zh": "知道、了解（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "secret": {
+     "zh": "秘密、内情（此处指 Eric 还活着并藏身家中的事）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/"
+    },
+    "Joe": {
+     "zh": "乔（人名，Eric 的弟弟）",
+     "pos": "n.",
+     "ipa": "/dʒəʊ/"
+    },
+    "Bob": {
+     "zh": "鲍（人名，Eric 的弟弟）",
+     "pos": "n.",
+     "ipa": "/bɒb/"
+    }
+   },
+   "explanation": "**重点单词**：only：唯一的；other：其他的；knew：知道；secret：秘密。\n**短语**：the only other people = 除此之外唯一（知情）的人；know the secret = 知道这个秘密。\n**语法**：who knew the secret 是定语从句，修饰 people，who 在从句中作主语；主句是‘主语 + were + 表语’结构，主语 people 表复数，故用 were。only other 连用强调‘除已提到的之外再无别人’。\n**整句意思**：除了父亲，知道这个秘密的就只剩乔和鲍兄弟俩了。"
   },
   {
    "en": "They did not even tell their wives.",
    "zh": "但他俩连自己的妻子都没告诉。",
-   "words": {},
-   "explanation": "**句型**：tell sb sth 结构，此处只带间接宾语 their wives，直接宾语承上省略。\n**词组**：not even「甚至连……都不」，even 加强语气。"
+   "words": {
+    "they": {
+     "zh": "他们（指 Joe 和 Bob 兄弟俩）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "did": {
+     "zh": "（助动词 do 的过去式，此处无实义，用于构成否定句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "not": {
+     "zh": "不（否定词，与 did 搭配构成 did not）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "even": {
+     "zh": "甚至、连（……都）（加强语气，强调程度之深）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "tell": {
+     "zh": "告诉（动词原形，因前面有 did not 所以不变形）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "their": {
+     "zh": "他们的（they 的所有格）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "wives": {
+     "zh": "妻子（wife 的复数，f 变 v 再加 -es）",
+     "pos": "n.",
+     "ipa": "/waɪvz/"
+    }
+   },
+   "explanation": "**重点单词**：even：甚至、连……都；tell：告诉；wives：妻子（wife 的复数）。\n**短语**：not even + 名词 = 连……都不/都没有，用来强调否定程度之深。\n**语法**：一般过去时的否定句结构是 did not + 动词原形（did not tell）；even 插在否定词之后、宾语之前，强调‘连最亲密的妻子都被瞒住了’，突出兄弟俩守密之严。\n**整句意思**：这两人嘴紧得很，连自家老婆都没让知道半个字。"
   },
   {
    "en": "When their father died, they thought it their duty to keep Eric in hiding.",
    "zh": "父亲死后，他们兄弟俩认为有责任继续把埃里克藏起来。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；think + it + 名词 + to do sth，it 为形式宾语，真正宾语是不定式 to keep...，their duty 为宾语补足语。\n**词组**：think it one's duty to do sth「认为做某事是自己的责任」；keep sb in hiding「把某人藏起来」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "died": {
+     "zh": "死、去世（die 的过去式）",
+     "pos": "v.",
+     "ipa": "/daɪd/"
+    },
+    "thought": {
+     "zh": "认为、觉得（think 的过去式）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "it": {
+     "zh": "（形式宾语，真正的宾语是后面的 to keep...）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "duty": {
+     "zh": "责任、义务（指分内应该做的事）",
+     "pos": "n.",
+     "ipa": "/ˈdjuːti/"
+    },
+    "keep": {
+     "zh": "使……保持（某种状态）",
+     "pos": "v.",
+     "ipa": "/kiːp/"
+    },
+    "in hiding": {
+     "zh": "藏匿、不露面（与第 1 句的 in hiding 相呼应）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈhaɪdɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：thought：认为；duty：责任、义务；keep：使保持（某状态）。\n**短语**：think it one's duty to do sth = 认为做某事是自己的责任；keep sb in hiding = 让某人一直藏着。\n**语法**：When their father died 是时间状语从句；主句谓语 thought 后用了‘形式宾语 it + 宾语补足语 their duty + 真正宾语 to keep Eric in hiding’的结构，真正的宾语是不定式短语。\n**整句意思**：父亲去世后，兄弟俩觉得守住这个秘密、让埃里克接着藏下去，是他们义不容辞的责任。"
   },
   {
    "en": "All these years, Eric had lived as a recluse.",
    "zh": "这些年来，埃里克过着隐士生活。",
    "words": {
-    "recluse": {
-     "zh": "隐士",
+    "all": {
+     "zh": "所有的、整整（all these years 整整这些年，强调时间之长）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "these": {
+     "zh": "这些（this 的复数形式）",
+     "pos": "adj.",
+     "ipa": "/ðiːz/"
+    },
+    "years": {
+     "zh": "年、岁月（year 的复数）",
      "pos": "n.",
-     "ipa": "/ɹɪklˈus/"
+     "ipa": "/jɪəz/"
+    },
+    "had": {
+     "zh": "（助动词 have 的过去式，与 lived 一起构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "lived": {
+     "zh": "生活、居住（live 的过去分词，此处指‘过日子’）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "as": {
+     "zh": "作为、以……身份（live as a recluse 以隐士的方式生活）",
+     "pos": "prep.",
+     "ipa": "/æz/"
+    },
+    "recluse": {
+     "zh": "隐士、隐居者（长期离群索居、不与外界来往的人）",
+     "pos": "n.",
+     "ipa": "/ˈrekluːs/"
     }
    },
-   "explanation": "**句型**：as a recluse 为介词短语，表身份「作为隐士」。\n**语法**：had lived 为过去完成时，表示持续到过去某时为止的状态。\n**词组**：all these years「这些年来」；live as a recluse「过隐居生活」。"
+   "explanation": "**重点单词**：recluse：隐士、隐居者；lived：生活；as：作为。\n**短语**：live as a recluse = 过隐士般的生活；all these years = 这些年来、这么多年。\n**语法**：had lived 是过去完成时，表示‘隐居’这一状态从更早的过去一直延续下来，强调藏匿时间之长（前后约二十年）。\n**课文背景**：Eric 藏在 Endley 农场，白天睡觉、夜里偷偷干活，多年不露面，农工们都以为农场闹鬼；直到他去世，兄弟俩才说出真相，这就是本课标题《The death of a ghost》（鬼魂之死）的由来。\n**整句意思**：这么多年下来，埃里克一直像个隐士，过着与世隔绝的日子。"
   },
   {
    "en": "He used to sleep during the day and work at night, quite unaware of the fact that he had become the ghost of Endley.",
    "zh": "白天睡觉，夜里出来干活，一点不知道自己已成了恩得利家场的活鬼。",
-   "words": {},
-   "explanation": "**句型**：used to sleep 与 (used to) work 并列，表示过去的习惯；that 引导同位语从句，说明 the fact 的内容。\n**语法**：unaware of... 为形容词短语，作伴随状语。\n**词组**：used to do sth「过去常常做某事」；be unaware of「没有意识到」。"
+   "words": {
+    "used to": {
+     "zh": "过去常常（表示过去的习惯动作或状态，现在已不再如此）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tu/"
+    },
+    "sleep": {
+     "zh": "睡觉（此处指埃里克白天补觉、躲避他人）",
+     "pos": "v.",
+     "ipa": "/sliːp/"
+    },
+    "during": {
+     "zh": "在……期间（表示动作持续的时间范围）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "work": {
+     "zh": "干活、做活（此处指夜里悄悄干农活）",
+     "pos": "v.",
+     "ipa": "/wɜːk/"
+    },
+    "quite": {
+     "zh": "完全、十分（此处加强语气，相当于 completely）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "unaware": {
+     "zh": "不知道的、未察觉的（un- 否定前缀 + aware，常与 of 搭配）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnəˈweə/"
+    },
+    "fact": {
+     "zh": "事实（the fact that... 中 that 从句说明这一事实的内容）",
+     "pos": "n.",
+     "ipa": "/fækt/"
+    },
+    "ghost": {
+     "zh": "鬼、幽灵（此处指村民眼中夜里出没的“活鬼”）",
+     "pos": "n.",
+     "ipa": "/ɡəʊst/"
+    },
+    "Endley": {
+     "zh": "恩得利（农场名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈendli/"
+    }
+   },
+   "explanation": "**重点单词**：used to：过去常常；unaware：未察觉的；ghost：鬼。\n**短语**：used to do sth = 过去常常做某事；during the day = 在白天；at night = 在夜里；be unaware of = 对……毫无察觉；the fact that... = ……这一事实。\n**语法**：quite unaware of the fact that... 是形容词短语，放在句尾作补充说明，描述他当时的状态；that 引导同位语从句，解释 fact 的具体内容；从句用过去完成时 had become，表示“变成鬼”发生在“不知道”之前。\n**课文背景**：恩得利农场多年“闹鬼”，真相其实是隐居的三哥埃里克白天睡觉、夜里偷偷干活，村民把夜里的动静都当成了鬼，连他自己都不知道自己成了大家口中的“活鬼”。\n**整句意思**：他过去总是白天睡觉、晚上干活，自己却完全没有察觉，自己已经成了恩得利农场的“活鬼”。"
   },
   {
    "en": "When he died, however, his brothers found it impossible to keep the secret any longer.",
    "zh": "他死后，他的弟弟们才觉得无法再保守这个秘密了。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；find + it + 形容词 + to do sth，it 为形式宾语，真正宾语是不定式 to keep...。\n**词组**：find it impossible to do sth「发现无法做某事」；any longer「再也（不）」，需与否定或非肯定词连用，此处由 impossible 引出。"
+   "words": {
+    "however": {
+     "zh": "然而、可是（表转折，常放在句首或句中，用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "brothers": {
+     "zh": "兄弟们（brother 的复数，此处指哥哥埃里克的两个弟弟）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌðəz/"
+    },
+    "found": {
+     "zh": "发现、觉得（find 的过去式，found it impossible to do 认为……不可能）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "impossible": {
+     "zh": "不可能的（im- 否定前缀 + possible）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "keep": {
+     "zh": "保守、守住（keep the secret 保守秘密）",
+     "pos": "v.",
+     "ipa": "/kiːp/"
+    },
+    "secret": {
+     "zh": "秘密（此处指埃里克还活着、夜里干活的真相）",
+     "pos": "n.",
+     "ipa": "/ˈsiːkrət/"
+    },
+    "any longer": {
+     "zh": "再、继续（用于否定含义，not... any longer = 不再，比 no longer 语气更强）",
+     "pos": "phr.",
+     "ipa": "/ˈeni ˈlɒŋɡə/"
+    }
+   },
+   "explanation": "**重点单词**：found：发现、觉得；impossible：不可能的；secret：秘密。\n**短语**：find it + adj. + to do sth = 觉得做某事……；keep the secret = 保守秘密；not... any longer = 不再。\n**语法**：When he died 是时间状语从句；主句用 find it impossible to do 结构，it 是形式宾语，真正的宾语是后面的不定式 to keep the secret，impossible 作宾语补足语；however 表转折，暗示下文有出人意料的变化；any longer 与否定含义连用，加强“再也、不再”的语气。\n**课文背景**：这个秘密就是：村民以为的“鬼”其实是活人埃里克，他多年来一直藏在农场里夜里干活。他一死，弟弟们再也瞒不住，只好公开真相。\n**整句意思**：可他一去世，两个弟弟就发现这个秘密再也守不住了。"
   }
  ]
 }

@@ -4,174 +4,440 @@
   {
    "en": "Where's Sally, Jack?",
    "zh": "杰克，萨莉在哪儿？",
-   "words": {},
-   "explanation": "**句型**：where 引导的特殊疑问句，Where's = Where is，结构为疑问词 + be + 主语。\n**词组**：Jack 为呼语，用逗号与句子主体隔开。"
+   "words": {
+    "where's": {
+     "zh": "在哪里（= where is，询问某人所在位置的常用缩写）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "where": {
+     "zh": "在哪里、到哪儿（疑问副词，引导询问地点的特殊疑问句）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处缩写为 's）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "sally": {
+     "zh": "萨莉（女子人名，本文中在花园里的女孩）",
+     "pos": "n.",
+     "ipa": "/ˈsæli/"
+    },
+    "jack": {
+     "zh": "杰克（男子人名，本文中回答问题的人）",
+     "pos": "n.",
+     "ipa": "/dʒæk/"
+    }
+   },
+   "explanation": "**重点单词**：where's = where is「在哪儿」，where 是专门问地点的疑问词；Sally 萨莉，Jack 杰克。\n**短语**：Where's...? = 询问某人/某物在什么位置的常用句型。\n**语法**：特殊疑问句结构：疑问词 where + is + 主语，即 Where is Sally?。句首的 Jack 是称呼语（呼语），用逗号与句子隔开，不影响语序。\n**整句意思**：哎，杰克，萨莉上哪儿去了？"
   },
   {
    "en": "She's in the garden, Jean.",
    "zh": "她在花园里，琼。",
    "words": {
+    "she's": {
+     "zh": "她（在）……（she is 的缩写，此处表示'她在某地'）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "in": {
+     "zh": "在……里（表示在某个空间范围之内）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指说话双方都知道的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "garden": {
-     "zh": "花园",
+     "zh": "花园（房屋周围种花、草和树木的园子）",
      "pos": "n.",
-     "ipa": "/ɡˈɑɹdən/"
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "jean": {
+     "zh": "琼（女子人名，注意发音与'牛仔裤 jeans'不同）",
+     "pos": "n.",
+     "ipa": "/dʒiːn/"
     }
    },
-   "explanation": "**语法**：She's = She is，主系表结构，介词短语 in the garden 作表语；Jean 为呼语。\n**词组**：in the garden「在花园里」。"
+   "explanation": "**重点单词**：garden 花园；Jean 琼（女子名）。\n**短语**：in the garden = 在花园里；介词 in 表示'在……里面'，后面接地点名词。\n**语法**：She's = She is，is 是系动词，后面接介词短语 in the garden 作表语，说明主语所处的位置。句末的 Jean 同样是称呼语。\n**整句意思**：她在花园里呢，琼。"
   },
   {
    "en": "What's she doing?",
    "zh": "她在干什么？",
-   "words": {},
-   "explanation": "**句型**：现在进行时的特殊疑问句：疑问词 what + is + 主语 + 动词-ing（What's = What is）。\n**词组**：询问某人正在做什么：What's + 人 + doing?"
+   "words": {
+    "what's": {
+     "zh": "……是什么（= what is，此处用来询问正在做的事）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "what": {
+     "zh": "什么（疑问代词，询问事物或动作的内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "is": {
+     "zh": "是（be 动词，此处与 doing 连用构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "she": {
+     "zh": "她（女性第三人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "doing": {
+     "zh": "做、干（do 的现在分词，构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：what 什么；doing 做、干（do 的 -ing 形式）。\n**短语**：What's sb. doing? = 某人正在做什么？是询问此刻动作的常用句型。\n**语法**：现在进行时的特殊疑问句：What + is + 主语 + 动词-ing？'s 是 is 的缩写，is 和 doing 一起表示'此刻正在做'。\n**整句意思**：她这会儿正在做什么呢？"
   },
   {
    "en": "She's sitting under the tree.",
    "zh": "她正在树荫下坐着。",
    "words": {
+    "she's": {
+     "zh": "她正在……（she is 的缩写，is 后接现在分词表示进行）",
+     "pos": "phr.",
+     "ipa": "/ʃiːz/"
+    },
+    "sitting": {
+     "zh": "坐（sit 的现在分词，sit 是重读闭音节，要双写 t 再加 -ing）",
+     "pos": "v.",
+     "ipa": "/ˈsɪtɪŋ/"
+    },
     "under": {
-     "zh": "在……这下",
+     "zh": "在……下面（表示位置在某物的下方）",
      "pos": "prep.",
-     "ipa": "/ˈʌndɚ/"
+     "ipa": "/ˈʌndə(r)/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指那棵双方都看得见的树）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "tree": {
-     "zh": "树",
+     "zh": "树、树木（此处指花园里的那棵树）",
      "pos": "n.",
-     "ipa": "/ˈtɹi/"
+     "ipa": "/triː/"
     }
    },
-   "explanation": "**语法**：现在进行时 is + sitting，表示此刻正在进行的动作；sit 双写 t 再加 -ing。\n**词组**：under the tree「在树下」。"
+   "explanation": "**重点单词**：sitting 坐（sit 的现在分词，需双写 t 再加 -ing）；under 在……下面；tree 树。\n**短语**：sit under the tree = 坐在树下；under the tree 说明'她'所在的位置。\n**语法**：She's sitting 是现在进行时（be + 动词-ing），表示说话时正在进行的动作；under the tree 作地点状语，放在句末。\n**课文背景**：本课是《新概念英语》第一册的现在进行时练习课文：琼找不到萨莉，向杰克打听，两人正在花园边对话。\n**整句意思**：她正坐在那棵树底下呢。"
   },
   {
    "en": "Is Tim in the garden, too?",
    "zh": "蒂姆也在花园里吗？",
    "words": {
-    "garden": {
-     "zh": "花园",
+    "is": {
+     "zh": "是、在（be 动词第三人称单数，一般疑问句中提到句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "tim": {
+     "zh": "蒂姆（男子人名，本文中萨莉的伙伴，正在爬树）",
      "pos": "n.",
-     "ipa": "/ɡˈɑɹdən/"
+     "ipa": "/tɪm/"
+    },
+    "in": {
+     "zh": "在……里（指在花园内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指那个花园）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "garden": {
+     "zh": "花园（本课对话场景发生的地点）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "too": {
+     "zh": "也、还（用于肯定句或疑问句句尾，前面常加逗号）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：一般疑问句，be 动词 is 提至句首；too 放句末表示「也」。\n**词组**：in the garden「在花园里」，介词短语作表语。"
+   "explanation": "**重点单词**：Tim 蒂姆（男子名）；too 也（放在句尾，表示'同样也……'）。\n**短语**：in the garden 在花园里；句尾的 , too 前面常加逗号。\n**语法**：一般疑问句：把 be 动词 is 提到句首构成 Is Tim...?，朗读时用升调；回答用 Yes, he is. 或 No, he isn't.。too 使问句带上'也'的意味，暗示萨莉已经在花园里了。\n**整句意思**：蒂姆是不是也在花园里呀？"
   },
   {
    "en": "Yes, he is.",
    "zh": "是的，他也在花园里。",
-   "words": {},
-   "explanation": "**语法**：一般疑问句的肯定简答，he 代替 Tim；简答句末的 is 不缩写。\n**词组**：Is he...? 的回答为 Yes, he is. / No, he isn't.，答句用代词代替问句中的名词。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（应答词，表示对一般疑问句的肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "he": {
+     "zh": "他（男性第三人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "is": {
+     "zh": "是、在（be 动词，此处代替上文的 is in the garden）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "he is": {
+     "zh": "他也是（简略答语，完整说法是 He is in the garden, too）",
+     "pos": "phr.",
+     "ipa": "/hiː ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：yes 是的（应答词，表示肯定回答）；he 他。\n**短语**：Yes, he is. 是简略答语（肯定回答），完整句子是 Yes, he is in the garden, too。\n**语法**：回答一般疑问句时，可以只用「Yes + 主语 + be 动词」来避免重复，句中的 is 代替上文的 is in the garden。注意：这种简略答语里的 he is 不能缩写成 he's。\n**课文背景**：杰克肯定地回答琼：蒂姆和萨莉一样也在花园里，课文后面会提到他正在爬树。\n**整句意思**：对，他也在花园里呢。"
   },
   {
    "en": "He's climbing the tree.",
    "zh": "他正在爬树。",
    "words": {
+    "he's": {
+     "zh": "他正在（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
     "climbing": {
-     "zh": "爬，攀登",
+     "zh": "爬、攀爬（climb 的现在分词，表示动作正在进行）",
      "pos": "v.",
-     "ipa": "/ˈklaɪm/"
+     "ipa": "/ˈklaɪmɪŋ/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那棵树）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "tree": {
-     "zh": "树",
+     "zh": "树（名词）",
      "pos": "n.",
-     "ipa": "/ˈtɹi/"
+     "ipa": "/triː/"
+    },
+    "climbing the tree": {
+     "zh": "正在爬树（现在进行时动词词组）",
+     "pos": "phr.",
+     "ipa": "/ˈklaɪmɪŋ ðə triː/"
     }
    },
-   "explanation": "**语法**：现在进行时 He's = He is，is + climbing 表示「正在爬」。\n**词组**：climb the tree「爬树」。"
+   "explanation": "**重点单词**：climbing：正在爬（climb 的现在分词）；tree：树；he's：他正在（he is 的缩写）。\n**短语**：climb the tree = 爬树；climbing the tree = 正在爬树。\n**语法**：现在进行时结构为 be（is）+ 动词 ing，表示此刻正在发生的动作；He's 是 He is 的缩写。\n**整句意思**：他此刻正往树上爬。"
   },
   {
    "en": "I beg your pardon?",
    "zh": "你说什么？",
-   "words": {},
-   "explanation": "**语法**：完整的礼貌用语，口语也可简化为 Pardon? 或 Beg your pardon?，读升调。\n**词组**：I beg your pardon「请再说一遍」，用于没听清对方的话。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "beg": {
+     "zh": "请求、恳求（语气礼貌客气）",
+     "pos": "v.",
+     "ipa": "/beɡ/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "pardon": {
+     "zh": "原谅、宽恕（此处指请对方原谅自己没听清）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːdn/"
+    },
+    "i beg your pardon": {
+     "zh": "请再说一遍（没听清时礼貌地请对方重复）",
+     "pos": "phr.",
+     "ipa": "/aɪ beɡ jɔː ˈpɑːdn/"
+    }
+   },
+   "explanation": "**重点单词**：beg：请求；pardon：原谅。\n**短语**：I beg your pardon? = 请再说一遍，是没听清对方话时的固定礼貌用语，也可简化为 Pardon?。\n**语法**：本句字面意思是「我请求你的原谅」，句末用升调表示疑问，实为请对方重复刚说的话。\n**整句意思**：不好意思，麻烦你再说一遍好吗？"
   },
   {
    "en": "Who's climbing the tree?",
    "zh": "谁在爬树？",
    "words": {
     "who's": {
-     "zh": "谁",
-     "pos": "pron.",
-     "ipa": "/ˈhu/"
+     "zh": "谁在（who is 的缩写，用于提问人物）",
+     "pos": "phr.",
+     "ipa": "/huːz/"
     },
     "climbing": {
-     "zh": "爬，攀登",
+     "zh": "爬（climb 的现在分词）",
      "pos": "v.",
-     "ipa": "/ˈklaɪm/"
+     "ipa": "/ˈklaɪmɪŋ/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那棵树）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "tree": {
      "zh": "树",
      "pos": "n.",
-     "ipa": "/ˈtɹi/"
+     "ipa": "/triː/"
+    },
+    "climbing the tree": {
+     "zh": "正在爬树",
+     "pos": "phr.",
+     "ipa": "/ˈklaɪmɪŋ ðə triː/"
     }
    },
-   "explanation": "**句型**：who 对主语提问，用陈述句语序：Who's = Who is，后直接接 climbing。\n**语法**：对主语提问时不必把 be 动词提前倒装。"
+   "explanation": "**重点单词**：who's：谁在（who is 的缩写）；climbing：正在爬。\n**语法**：who 作主语的特殊疑问句，who's climbing = 谁正在爬，仍是现在进行时（is + climbing），用来对人物提问。\n**整句意思**：是谁在爬那棵树呀？"
   },
   {
    "en": "Tim is.",
    "zh": "蒂姆在爬树。",
-   "words": {},
-   "explanation": "**语法**：省略回答，完整形式为 Tim is climbing the tree，省去与问句相同的部分。\n**词组**：主语疑问句可用「主语 + be」简答。"
+   "words": {
+    "tim": {
+     "zh": "蒂姆（男孩名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɪm/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数形式，此处代替 climbing the tree）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "climbing the tree": {
+     "zh": "正在爬树（本句中这部分被省略）",
+     "pos": "phr.",
+     "ipa": "/ˈklaɪmɪŋ ðə triː/"
+    }
+   },
+   "explanation": "**重点单词**：Tim：蒂姆（人名）；is：是。\n**语法**：省略句，回答 who 提问时 is 后面省略了 climbing the tree 以避免重复，完整句子是 Tim is climbing the tree。\n**整句意思**：是蒂姆（在爬树）。"
   },
   {
    "en": "What about the dog?",
    "zh": "那么狗呢？",
-   "words": {},
-   "explanation": "**语法**：省略句，可视为 What is the dog doing? 的简略说法。\n**词组**：What about + 名词/doing?「……呢？」，用于顺势提出另一个对象。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "about": {
+     "zh": "关于（与 what 连用，把话题转到另一事物上）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那条狗）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dog": {
+     "zh": "狗",
+     "pos": "n.",
+     "ipa": "/dɒɡ/"
+    },
+    "what about": {
+     "zh": "那么……呢？（用来追问另一件事）",
+     "pos": "phr.",
+     "ipa": "/wɒt əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：dog：狗。\n**短语**：What about...? = 那么……呢？用于把话题转向另一人或另一件事，追问其情况。\n**课文背景**：这是《新概念英语》第一册的花园对话，说完蒂姆在爬树后，说话人接着问那条狗怎么样了。\n**整句意思**：那条狗怎么样了？"
   },
   {
    "en": "The dog's in the garden, too.",
    "zh": "狗也在花园里。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dog's": {
+     "zh": "狗是（dog is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/dɒɡz/"
+    },
+    "in": {
+     "zh": "在……里面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
     "garden": {
-     "zh": "花园",
+     "zh": "花园（名词）",
      "pos": "n.",
-     "ipa": "/ɡˈɑɹdən/"
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "too": {
+     "zh": "也、还（放在句尾，表示同样如此）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：The dog's = The dog is，主系表结构；too 置于句末表示「也」。\n**词组**：in the garden「在花园里」。"
+   "explanation": "**重点单词**：garden：花园；too：也。\n**短语**：in the garden = 在花园里。\n**语法**：dog's 是 dog is 的缩写，主系表结构说明狗所在的位置；too 放在句尾表示「也」，指狗和蒂姆一样都在花园里。\n**整句意思**：那条狗也待在花园里呢。"
   },
   {
    "en": "It's running across the grass.",
    "zh": "它正在草地上跑。",
    "words": {
+    "it's": {
+     "zh": "它是……（it is 的缩写形式，it 指代那只狗）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "running": {
-     "zh": "跑",
+     "zh": "跑、奔跑（run 的现在分词，构成现在进行时）",
      "pos": "v.",
-     "ipa": "/ˈɹʌn/"
+     "ipa": "/ˈrʌnɪŋ/"
     },
     "across": {
-     "zh": "横过，穿过",
+     "zh": "横过、从一边到另一边（指在草地表面上穿过）",
      "pos": "prep.",
-     "ipa": "/əkɹˈɔs/"
+     "ipa": "/əˈkrɒs/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，指双方都知道的那片草地）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "grass": {
-     "zh": "草，草地",
+     "zh": "草地、草（此处指花园里的草坪）",
      "pos": "n.",
-     "ipa": "/ɡɹˈæs/"
+     "ipa": "/ɡrɑːs/"
     }
    },
-   "explanation": "**语法**：现在进行时 It's = It is，is + running；run 双写 n 再加 -ing。\n**词组**：across the grass「穿过草地」，across 表示从物体表面穿过。"
+   "explanation": "**重点单词**：running：跑；across：横过、穿过；grass：草地。\n**短语**：run across the grass = 在草地上跑过；across 表示“从这一边到另一边”，强调横穿草地。\n**语法**：现在进行时 It's running = It is running，be 动词 + 动词-ing 表示此刻正在发生的动作；across 是介词，后接名词 grass 作地点状语。\n**课文背景**：本句出自《新概念英语》第一册第31课《Where's Sally?》：Jack 和 Jean 在花园里张望，看到小狗正在草地上奔跑。\n**整句意思**：它（那条狗）这会儿正从草地上跑过去呢。"
   },
   {
    "en": "It's running after a cat.",
    "zh": "在追一只猫。",
    "words": {
+    "it's": {
+     "zh": "它是……（it is 的缩写，口语中常用缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "running": {
-     "zh": "跑",
+     "zh": "跑、追逐（run 的现在分词，此处强调追赶的动作）",
      "pos": "v.",
-     "ipa": "/ˈɹʌn/"
+     "ipa": "/ˈrʌnɪŋ/"
     },
     "after": {
-     "zh": "在……之后",
+     "zh": "在……后面追（在 run after 中表示跟在目标后面追赶）",
      "pos": "prep.",
-     "ipa": "/ˈæftɚ/"
+     "ipa": "/ˈɑːftə/"
+    },
+    "a": {
+     "zh": "一只、一个（不定冠词，这只猫是第一次提到）",
+     "pos": "art.",
+     "ipa": "/ə/"
     },
     "cat": {
-     "zh": "猫",
+     "zh": "猫（被狗追赶的对象）",
      "pos": "n.",
-     "ipa": "/ˈkæt/"
+     "ipa": "/kæt/"
     }
    },
-   "explanation": "**语法**：现在进行时 is running，主语 it 指代 the dog。\n**词组**：run after「追赶」，after 在此表示「跟在……后面」。"
+   "explanation": "**重点单词**：after：在……后面追；cat：猫。\n**短语**：run after = 追赶、追捕（跟在目标后面跑）；a cat = 一只猫。\n**语法**：同样是现在进行时 It's running after a cat，running 是谓语动作，after a cat 是介词短语补充说明追赶的对象；不定冠词 a 表示这只猫是首次提及，尚未特指。\n**课文背景**：狗追猫是英国花园里常见的场景。本课对话中 Jack 说完这句后，Jean 惊呼 \"Ah!\"，说明她看到了这一幕。\n**整句意思**：它正追在一只猫后面跑呢。"
   }
  ]
 }

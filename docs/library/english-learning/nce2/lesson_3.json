@@ -6,128 +6,397 @@
    "zh": "明信片总搅得我假日不得安宁。",
    "words": {
     "postcards": {
-     "zh": "明信片",
+     "zh": "明信片（post 信 + card 卡片的合成词，旅行时寄回的带图画卡片）",
      "pos": "n.",
-     "ipa": "/ˈpoʊstkˌɑɹd/"
+     "ipa": "/ˈpəʊstkɑːdz/"
+    },
+    "always": {
+     "zh": "总是、每次都（频率副词，表示一贯如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
     },
     "spoil": {
-     "zh": "使索然无味，损坏",
+     "zh": "破坏、糟蹋（把原本美好的东西弄得扫兴、不痛快）",
      "pos": "v.",
-     "ipa": "/ˈspɔɪl/"
+     "ipa": "/spɔɪl/"
+    },
+    "my": {
+     "zh": "我的（第一人称所有格，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "holidays": {
+     "zh": "假日、假期（holiday 的复数，指度假的时光）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪz/"
     }
    },
-   "explanation": "**语法**：一般现在时 + always，表示经常性、习惯性的情况；主语 Postcards 为复数，动词用原形。\n**词组**：spoil「破坏、糟蹋」，spoil + 名词，此处指明信片搅得假期不得安宁。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **lend** (v.) 借给"
+   "explanation": "**重点单词**：spoil：搅坏、破坏；postcards：明信片；holidays：假日；always：总是。\n**短语**：spoil my holidays = 搅得我假日不得安宁、毁掉我的假期。\n**语法**：always 是频率副词，置于实义动词 spoil 之前；全句用一般现在时，表示写明信片这件事总是、一贯如此，是一种习惯性抱怨。\n**整句意思**：明信片老是扫我的兴，害得我假期都过不安生。"
   },
   {
    "en": "Last summer, I went to Italy.",
    "zh": "去年夏天，我去了意大利。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 went，Last summer 为过去时间状语。\n**词组**：go to + 国名「去某国」，国名前不加冠词。"
+   "words": {
+    "last": {
+     "zh": "上一个的、刚过去的（last summer 指刚过去的那个夏天）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "summer": {
+     "zh": "夏天（一年中最热的季节）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmə(r)/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，不规则的拼写变化）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、向（表示前往的目的地）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "Italy": {
+     "zh": "意大利（欧洲南部国家，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪtəli/"
+    }
+   },
+   "explanation": "**重点单词**：went：去（go 的过去式）；Italy：意大利；last summer：去年夏天。\n**短语**：go to + 地点 = 去某地；last summer = 去年夏天。\n**语法**：last summer 是明确的过去时间状语，因此谓语用一般过去时 went，叙述已经发生的事。\n**课文背景**：作者去意大利度假，这是全文故事的开始，后面学意大利语、被明信片烦扰的情节都发生在这趟旅行中。\n**整句意思**：刚过去的那个夏天，我去了一趟意大利。"
   },
   {
    "en": "I visited museums and sat in public gardens.",
    "zh": "我参观了博物馆，还去了公园。",
    "words": {
+    "visited": {
+     "zh": "参观、游览（visit 的过去式，指到某处观看了解）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
     "museums": {
-     "zh": "博物馆",
+     "zh": "博物馆（museum 的复数，收藏展出文物艺术品的地方）",
      "pos": "n.",
-     "ipa": "/mjuzˈiəm/"
+     "ipa": "/mjuˈziəmz/"
+    },
+    "sat": {
+     "zh": "坐、坐下（sit 的过去式，元音变为 a）",
+     "pos": "v.",
+     "ipa": "/sæt/"
     },
     "public": {
-     "zh": "公共的",
+     "zh": "公共的、公众的（供大家共同使用的）",
      "pos": "adj.",
      "ipa": "/ˈpʌblɪk/"
+    },
+    "gardens": {
+     "zh": "园林、花园（garden 的复数，此指对公众开放的园林）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdnz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语 visited 和 sat，共用主语 I，均为一般过去时。\n**词组**：visit museums「参观博物馆」；public gardens「公园」。"
+   "explanation": "**重点单词**：visited：参观；sat：坐（sit 的过去式）；public：公共的。\n**短语**：public gardens = 公园、公共园林；sat in = 坐在……里面。\n**语法**：and 连接两个并列的过去式动词 visited 和 sat，表示度假期间接连做的两件事，时态一致用一般过去时；sit 过去式 sat 属不规则变化。\n**整句意思**：我逛了逛博物馆，还到公园里坐了坐。"
   },
   {
    "en": "A friendly waiter taught me a few words of Italian.",
    "zh": "一位好客的服务员教了我几句意大利语。",
    "words": {
     "friendly": {
-     "zh": "友好的",
+     "zh": "友好的、好客的（对人热情友善；虽以 -ly 结尾但其实是形容词）",
      "pos": "adj.",
-     "ipa": "/ˈfɹɛndli/"
+     "ipa": "/ˈfrendli/"
     },
     "waiter": {
-     "zh": "服务员，招待员",
+     "zh": "服务员（餐馆里为顾客点菜上菜的人）",
      "pos": "n.",
-     "ipa": "/ˈweɪtɚ/"
+     "ipa": "/ˈweɪtə(r)/"
+    },
+    "taught": {
+     "zh": "教、教会（teach 的过去式，拼写变化较大）",
+     "pos": "v.",
+     "ipa": "/tɔːt/"
+    },
+    "a few": {
+     "zh": "一些、几个（修饰可数名词复数，数量不多但语气肯定）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "words": {
+     "zh": "词语、话（word 的复数，此指能用来交流的几句语言）",
+     "pos": "n.",
+     "ipa": "/wɜːdz/"
+    },
+    "Italian": {
+     "zh": "意大利语（意大利的官方语言，语言名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ɪˈtæliən/"
     }
    },
-   "explanation": "**句型**：teach + 间接宾语 + 直接宾语，teach sb sth「教某人某事」。\n**词组**：a few + 可数名词复数「几个、一些」，含肯定意味；a little + 不可数名词。"
+   "explanation": "**重点单词**：friendly：友好的、好客的；taught：教（teach 的过去式）；Italian：意大利语。\n**短语**：a few words of Italian = 几句意大利语；a few + 可数名词复数，表示\"有几个、一些\"，与表否定的 few（几乎没有）不同。\n**语法**：taught 是双宾语动词，构成 teach sb. sth. 结构：me 是间接宾语（教给谁），a few words of Italian 是直接宾语（教什么内容）。\n**课文背景**：作者在意大利度假时遇到一位热心的餐馆服务员，跟他学了点意大利语，服务员随后又借书给他，情节层层推进。\n**整句意思**：有位挺热情的服务员教会了我几句意大利话。"
   },
   {
    "en": "Then he lent me a book.",
    "zh": "之后他还借给我一本书。",
-   "words": {},
-   "explanation": "**句型**：lend + 间接宾语 + 直接宾语，lend sb sth「借给某人某物」。\n**词组**：lend（借出）与 borrow（借入）方向相反：lend sth to sb / borrow sth from sb。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示紧接着发生的事）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "lent": {
+     "zh": "借出、借给（lend 的过去式，指把自己的东西给别人用）",
+     "pos": "v.",
+     "ipa": "/lent/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，此处作间接宾语）",
+     "pos": "pron.",
+     "ipa": "/mi/"
+    },
+    "a": {
+     "zh": "一（本）（不定冠词，泛指一本书）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "book": {
+     "zh": "书（供阅读的印刷品）",
+     "pos": "n.",
+     "ipa": "/bʊk/"
+    }
+   },
+   "explanation": "**重点单词**：then：然后；lent：借给（lend 的过去式）；book：书。\n**语法**：lent 同样是双宾语动词：lend sb. sth. = 借给某人某物，me 是间接宾语，a book 是直接宾语；lent 与上句 taught 一样是不规则过去式，全文叙述过去经历，动词一律用过去式。\n**短语**：lend sb. sth. = 借给某人某物；注意 lend 表示\"借出\"，borrow 表示\"借入\"，方向相反。\n**整句意思**：接着他又借了一本书给我。"
   },
   {
    "en": "I read a few lines, but I did not understand a word.",
    "zh": "我读了几行，但一个字也不懂。",
-   "words": {},
-   "explanation": "**语法**：but 连接转折并列句；did not + 动词原形 understand 构成过去式否定。\n**词组**：not ... a word「一个字也不」，否定词与 a 连用加强语气；read 此处为过去式，发音同 red。"
+   "words": {
+    "read": {
+     "zh": "读、阅读（read 的过去式，拼写与原形相同但读音变为 /red/）",
+     "pos": "v.",
+     "ipa": "/red/"
+    },
+    "lines": {
+     "zh": "行、行文字（line 的复数，指书页上一行行的字）",
+     "pos": "n.",
+     "ipa": "/laɪnz/"
+    },
+    "but": {
+     "zh": "但是（连词，连接意思相对转折的两个分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "did not": {
+     "zh": "没有（did not 缩写为 didn't，构成一般过去时的否定式）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt/"
+    },
+    "understand": {
+     "zh": "懂、理解（明白意思；此处用原形，因前面已有助动词 did）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "word": {
+     "zh": "字、单词（与 not 连用时 a word 表示\"一个字也（不）\"，起强调作用）",
+     "pos": "n.",
+     "ipa": "/wɜːd/"
+    }
+   },
+   "explanation": "**重点单词**：read：读（过去式读音 /red/）；understand：懂、理解；lines：行。\n**短语**：a few lines = 几行字；not understand a word = 一个字也听不懂，用\"一个字\"强调完全没懂。\n**语法**：but 连接前后两个转折分句；否定句结构为 did not + 动词原形 understand（助动词 did 已承载过去时，动词还原）；read 的过去式与原形拼写完全相同，只能靠读音区分：原形 /riːd/，过去式 /red/。\n**整句意思**：我读了几行，可是一个词都没看明白。"
   },
   {
    "en": "Everyday I thought about postcards.",
    "zh": "我每天都想着明信片的事。",
    "words": {
+    "everyday": {
+     "zh": "每天、天天（此处作时间状语，规范写法为 every day）",
+     "pos": "adv.",
+     "ipa": "/ˈevrideɪ/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格，作句子主语）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "thought": {
+     "zh": "想、惦记（think 的过去式，指反复想着某事）",
+     "pos": "v.",
+     "ipa": "/θɔːt/"
+    },
+    "about": {
+     "zh": "关于（引出所想的对象）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
     "postcards": {
-     "zh": "明信片",
+     "zh": "明信片（postcard 的复数，可邮寄的带图卡片）",
      "pos": "n.",
-     "ipa": "/ˈpoʊstkˌɑɹd/"
+     "ipa": "/ˈpəʊstkɑːdz/"
     }
    },
-   "explanation": "**语法**：think about「考虑、想着」，thought 为 think 的过去式。\n**词组**：think about + 名词/doing；注意「每天」应写作 Every day（副词短语），everyday 是形容词「日常的」。"
+   "explanation": "**重点单词**：thought：想、惦记（think 的过去式）；postcards：明信片。\n**短语**：think about = 想着、惦记某事；everyday（every day）置于句首作时间状语，表示「每天」。\n**语法**：全句为一般过去时，thought 是不规则过去式；about 是介词，后接名词 postcards 作宾语。\n**课文背景**：本句出自《新概念英语》第一册课文《Please Send Me a Card》，作者在意大利度假，本该给朋友们寄明信片，心里却一直只惦记着这事而没动笔。\n**整句意思**：那段时间我满脑子都是明信片这回事。"
   },
   {
    "en": "My holidays passed quickly, but I did not send cards to my friends.",
    "zh": "假期过得真快，可我还没有给我的朋友们寄过一张明信片。",
    "words": {
-    "send": {
-     "zh": "寄，送",
+    "holidays": {
+     "zh": "假期（holiday 的复数，指整个休假期间）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪz/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间不知不觉地过去）",
      "pos": "v.",
-     "ipa": "/ˈsɛnd/"
+     "ipa": "/pɑːst/"
+    },
+    "quickly": {
+     "zh": "很快地、飞快地（修饰 passed，形容时间过得快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折的并列连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "send": {
+     "zh": "寄、发送（否定式 did not 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/send/"
+    },
+    "cards": {
+     "zh": "明信片（此处 cards 简指 postcards）",
+     "pos": "n.",
+     "ipa": "/kɑːdz/"
+    },
+    "friends": {
+     "zh": "朋友们（friend 的复数，指收信的对象）",
+     "pos": "n.",
+     "ipa": "/frendz/"
     }
    },
-   "explanation": "**语法**：but 连接转折并列句，前后均为一般过去时，后半句为否定。\n**词组**：send sth to sb「把某物寄给某人」= send sb sth；pass quickly「过得快」。"
+   "explanation": "**重点单词**：passed：（时间）过去；send：寄、发送。\n**短语**：send sth to sb = 把某物寄给某人；send cards to my friends 即「给朋友们寄明信片」。\n**语法**：but 连接两个并列分句，前句肯定（假期过得快）与后句否定（没寄卡）形成对比；did not send 是一般过去时的否定结构，助动词 did 后动词用原形。\n**整句意思**：假期一晃就过去了，可我一张明信片都没寄给朋友们。"
   },
   {
    "en": "On the last day I made a big decision.",
    "zh": "到了最后一天，我作出了一项重大决定。",
    "words": {
-    "decision": {
-     "zh": "决定",
+    "on": {
+     "zh": "在（具体某一天前用介词 on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "last": {
+     "zh": "最后的、最末的（指假期剩下的最后一天）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "day": {
+     "zh": "天、日子（the last day = 最后一天）",
      "pos": "n.",
-     "ipa": "/dɪsˈɪʒən/"
+     "ipa": "/deɪ/"
+    },
+    "made": {
+     "zh": "作出、做出（make 的过去式，与 decision 固定搭配）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "big": {
+     "zh": "大的、重大的（指这个决定很重要）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "decision": {
+     "zh": "决定、决心（可数名词，前加冠词 a）",
+     "pos": "n.",
+     "ipa": "/dɪˈsɪʒn/"
     }
    },
-   "explanation": "**词组**：make a decision「作出决定」，动词用 make 不用 do；make a big decision「作出重大决定」。\n**词组**：on the last day「在最后一天」，具体某一天用介词 on。"
+   "explanation": "**重点单词**：made：作出；decision：决定；last：最后的。\n**短语**：make a decision = 作出决定（make 与 decision 的固定搭配）；on the last day = 在最后一天。\n**语法**：具体到某一天，介词要用 on（on the last day）；made 是 make 的过去式，全句为一般过去时；a big decision 中不定冠词 a + 形容词 big + 名词 decision 的顺序不能颠倒。\n**整句意思**：到了假期最后一天，我终于下定了决心。"
   },
   {
    "en": "I got up early and bought thirty-seven cards.",
    "zh": "我早早起了床，买来了37张明信片。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列谓语，got up 与 bought（buy 的过去式）均为一般过去时。\n**词组**：get up early「早起」；thirty-seven「37」，十位与个位之间加连字符。"
+   "words": {
+    "got up": {
+     "zh": "起床（get up 的过去式，指早晨从床上起来）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt ʌp/"
+    },
+    "early": {
+     "zh": "早、提早（修饰 got up，比平时起得早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "and": {
+     "zh": "然后、并且（连接先后发生的两个动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，不规则变化）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "thirty-seven": {
+     "zh": "三十七（复合数词，十位与个位之间加连字符）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːti ˈsevn/"
+    },
+    "cards": {
+     "zh": "明信片（card 的复数，指三十多张）",
+     "pos": "n.",
+     "ipa": "/kɑːdz/"
+    }
+   },
+   "explanation": "**重点单词**：got up：起床；bought：买（buy 的过去式）；thirty-seven：三十七。\n**短语**：get up = 起床；and 连接「起床」和「买卡」两个先后发生的动作。\n**语法**：got up 和 bought 是由 and 连接的两个并列谓语，都使用一般过去式；bought 是不规则变化（buy→bought）；thirty-seven cards 中数词直接放在名词前表示数量。\n**整句意思**：那天我一早就爬了起来，一口气买下三十七张明信片。"
   },
   {
    "en": "I spent the whole day in my room, but I did not write a single card!",
    "zh": "我在房间里关了整整一天，然而竟连一张明信片也没写成！",
    "words": {
+    "spent": {
+     "zh": "花费、度过（spend 的过去式，指把时间用在某处）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
     "whole": {
-     "zh": "整个的",
+     "zh": "整个的、全部的（the whole day = 整整一天）",
      "pos": "adj.",
-     "ipa": "/ˈhoʊl/"
+     "ipa": "/həʊl/"
+    },
+    "day": {
+     "zh": "一天、白天（whole 强调从头到尾）",
+     "pos": "n.",
+     "ipa": "/deɪ/"
+    },
+    "room": {
+     "zh": "房间（指作者度假时住的房间）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "but": {
+     "zh": "然而、可是（表转折，引出出人意料的结果）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "write": {
+     "zh": "写（否定式 did not 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/raɪt/"
     },
     "single": {
-     "zh": "唯一的，单一的",
+     "zh": "单个的、仅仅一个的（a single card 强调数量之少，加强否定语气）",
      "pos": "adj.",
-     "ipa": "/ˈsɪŋɡəl/"
+     "ipa": "/ˈsɪŋɡl/"
+    },
+    "card": {
+     "zh": "明信片（单数形式，与 a single 连用）",
+     "pos": "n.",
+     "ipa": "/kɑːd/"
     }
    },
-   "explanation": "**句型**：spend + 时间 + 地点「在某处度过时间」，本句即 spent the whole day in my room；另一常用结构是 spend + 时间 + doing「花时间做某事」；spent 为 spend 的过去式。\n**词组**：the whole day「一整天」；not a single「一个也没有」，加强否定语气。"
+   "explanation": "**重点单词**：spent：花费（时间）；whole：整整的；single：仅仅一个的。\n**短语**：spend + 时间 + 地点 = 把时间花在……（spent the whole day in my room）；not ... a single ... = 连一个也没有，是强调否定的常见表达。\n**语法**：spent 是 spend 的过去式，不规则变化；but 转折引出与预期相反的结果；句末感叹号配合 a single card，突出作者懊恼又自嘲的语气。\n**课文背景**：作者为了寄明信片特意起早买了三十七张，结果在房间里坐了一整天，最后竟一张都没写出来，这正是全文幽默的笑点。\n**整句意思**：我关在屋里耗了一整天，结果居然连一张明信片都没写成！"
   }
  ]
 }

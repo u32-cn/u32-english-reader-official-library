@@ -6,178 +6,595 @@
    "zh": "几天前我把一只手提箱忘在开往伦敦的火车上了。",
    "words": {
     "left": {
-     "zh": "遗留(leave的过去式)",
+     "zh": "落下、遗忘（leave 的过去式，指把东西忘在某处）",
      "pos": "v.",
-     "ipa": "/ˈlɛft/"
+     "ipa": "/left/"
+    },
+    "suitcase": {
+     "zh": "手提箱、行李箱（旅行时装衣物用的小箱子）",
+     "pos": "n.",
+     "ipa": "/ˈsuːtkeɪs/"
+    },
+    "on": {
+     "zh": "在……上（表示箱子落在火车上面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "train": {
+     "zh": "火车（铁路交通工具）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "to": {
+     "zh": "开往、到（表示方向，the train to London 即开往伦敦的火车）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    },
+    "the other day": {
+     "zh": "几天前、前几天（指不久以前的某一天，句子要用过去时）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈʌðə deɪ/"
     }
    },
-   "explanation": "**语法**：一般过去时 left（leave 的过去式），the other day「几天前」是明确的过去时间。\n**词组**：leave sth. + 地点「把某物遗留在某处」；the train to London「开往伦敦的火车」，to 表示方向。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **leave** (v.) 遗留"
+   "explanation": "**重点单词**：left：落下、遗忘；suitcase：手提箱；the other day：几天前。\n**短语**：leave sth. on... = 把某物落在……上；the train to London = 开往伦敦的火车。\n**语法**：一般过去时，left 是 leave 的过去式；英语里「把东西忘在某处」要用 leave 而不能说 forget，leave sth. somewhere 是固定用法；to London 是介词短语作后置定语，修饰 train。\n**整句意思**：前几天，我把一只手提箱落在了开往伦敦的火车上。"
   },
   {
    "en": "Can you describe it, sir?",
    "zh": "先生，您能描述一下它是什么样子的吗？",
    "words": {
-    "describe": {
-     "zh": "描述",
+    "can": {
+     "zh": "能、可以（情态动词，用于客气地提出请求）",
      "pos": "v.",
-     "ipa": "/dɪskɹˈaɪb/"
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处是对顾客的敬称）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "describe": {
+     "zh": "描述、形容（说明某物长什么样子）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪb/"
+    },
+    "it": {
+     "zh": "它（指丢失的那只手提箱）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "sir": {
+     "zh": "先生（对男士的尊称，服务场合常用）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
     }
    },
-   "explanation": "**句型**：Can you...?「你能……吗？」请求对方做某事的委婉句型。\n**词组**：sir「先生」，置于句末作称呼语。"
+   "explanation": "**重点单词**：describe：描述；sir：先生（尊称）。\n**语法**：Can you...? 是情态动词 can 引导的一般疑问句，用来礼貌地请求对方做某事，肯定回答常用 Certainly. / Of course.\n**课文背景**：这是旅客到失物招领处寻箱的场景，工作人员先请他描述箱子的样子以便核对，服务行业称呼男顾客常用 sir。\n**整句意思**：先生，您能说一下它长什么样子吗？"
   },
   {
    "en": "It's a small blue case and it's got a zip.",
    "zh": "是只蓝色的小箱子，上面有拉链。",
    "words": {
-    "zip": {
-     "zh": "拉链",
+    "small": {
+     "zh": "小的（形容体积不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "blue": {
+     "zh": "蓝色的",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "case": {
+     "zh": "箱子、提箱（suitcase 的简略说法）",
      "pos": "n.",
-     "ipa": "/ˈzɪp/"
+     "ipa": "/keɪs/"
+    },
+    "and": {
+     "zh": "和、而且（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "has got": {
+     "zh": "有、带有（英式口语表「拥有」，原文缩写为 's got，相当于 has）",
+     "pos": "phr.",
+     "ipa": "/hæz ɡɒt/"
+    },
+    "zip": {
+     "zh": "拉链（箱包上开合用的链条式扣件）",
+     "pos": "n.",
+     "ipa": "/zɪp/"
     }
    },
-   "explanation": "**语法**：多个形容词修饰名词时，大小在前、颜色在后（a small blue case）；and 连接两个并列分句。\n**词组**：it's got = it has got「它有」，口语中常用 have got 表示「有」。"
+   "explanation": "**重点单词**：case：箱子；zip：拉链；blue：蓝色的。\n**短语**：it's got = it has got「它有」，英式口语常用 have got 表示「拥有」。\n**语法**：and 连接两个并列分句；多个形容词修饰名词时按「大小→颜色→名词」排序，所以说 small blue case，不说 blue small case。\n**整句意思**：它是一只蓝色的小箱子，上面还带有一条拉链。"
   },
   {
    "en": "There's a label on the handle with my name and address on it.",
    "zh": "箱把上有一标签，上面写着我的姓名和住址。",
    "words": {
+    "there's": {
+     "zh": "有（there is 的缩写，表示「某处存在某物」）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
     "label": {
-     "zh": "标签",
+     "zh": "标签（贴挂在物品上、写有信息的小纸片）",
      "pos": "n.",
-     "ipa": "/ˈleɪbəl/"
+     "ipa": "/ˈleɪbl/"
+    },
+    "on": {
+     "zh": "在……上（表示标签挂在把手处）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     },
     "handle": {
-     "zh": "提手，把手",
+     "zh": "把手、提手（箱子上用手提的部分）",
      "pos": "n.",
-     "ipa": "/ˈhændəl/"
+     "ipa": "/ˈhændl/"
+    },
+    "with": {
+     "zh": "带着、写有（引出标签上所写的内容）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "name": {
+     "zh": "姓名、名字",
+     "pos": "n.",
+     "ipa": "/neɪm/"
     },
     "address": {
-     "zh": "地址",
+     "zh": "住址、地址",
      "pos": "n.",
-     "ipa": "/ˈædɹˌɛs/"
+     "ipa": "/əˈdres/"
     }
    },
-   "explanation": "**句型**：There be 句型「某处有某物」，on the handle 作地点状语。\n**词组**：with my name and address on it「上面写着我的姓名和住址」，with 复合结构作 label 的后置定语。"
+   "explanation": "**重点单词**：label：标签；handle：把手；address：住址。\n**短语**：with... on it = 上面写着/带有……；name and address = 姓名和住址。\n**语法**：There be 句型表示「某处有某物」，There's = There is；with my name and address on it 是「with＋名词＋介词短语」的复合结构，作后置定语修饰 label，说明标签上的内容，其中 it 指代 label。\n**整句意思**：箱把上挂着一张标签，上面写着我的姓名和地址。"
   },
   {
    "en": "Is this case yours?",
    "zh": "这箱子是您的吗？",
-   "words": {},
-   "explanation": "**语法**：yours 为名词性物主代词（= your case），在句中作表语。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词，此处表「属于」）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "this": {
+     "zh": "这、这个（指距离说话人较近的事物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "case": {
+     "zh": "箱子、提箱",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    },
+    "yours": {
+     "zh": "您的（东西）（名词性物主代词，相当于 your case）",
+     "pos": "pron.",
+     "ipa": "/jɔːz/"
+    }
+   },
+   "explanation": "**重点单词**：yours：您的（东西）；this：这个。\n**语法**：yours 是名词性物主代词，等于 your case，后面不能再加名词；这是把 is 提到句首构成的一般疑问句，用来确认物品的归属。\n**整句意思**：这只箱子是您的吗？"
   },
   {
    "en": "No, that's not mine.",
    "zh": "不，那不是我的。",
-   "words": {},
-   "explanation": "**语法**：mine 为名词性物主代词（= my case），作表语；that's = that is。"
+   "words": {
+    "no": {
+     "zh": "不、不是（对问句的否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "that's": {
+     "zh": "那是（that is 的缩写，指离得较远的那只箱子）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "not": {
+     "zh": "不（构成否定的副词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "mine": {
+     "zh": "我的（东西）（名词性物主代词，相当于 my case）",
+     "pos": "pron.",
+     "ipa": "/maɪn/"
+    }
+   },
+   "explanation": "**重点单词**：mine：我的（东西）；no：不是。\n**短语**：that's not... = 那不是……\n**语法**：mine 是名词性物主代词，相当于 my case，可独立使用，后面不加名词；这与形容词性物主代词 my 相对（my 后面必须跟名词）。\n**整句意思**：不，那一只不是我的箱子。"
   },
   {
    "en": "What about this one?",
    "zh": "这个呢？",
-   "words": {},
-   "explanation": "**词组**：What about...?「……怎么样？」用于提出建议或询问；one 代替上文提到的单数名词 case。"
+   "words": {
+    "what about": {
+     "zh": "……呢？……怎么样？（用于询问情况或提出建议的常用句型）",
+     "pos": "phr.",
+     "ipa": "/ˈwɒt əˌbaʊt/"
+    },
+    "this": {
+     "zh": "这个（指示代词，指近处的人或物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "one": {
+     "zh": "一个、一只（代指上文提到过的箱子，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**短语**：What about...? = ……呢？……怎么样？用来询问情况或提出建议，后面接名词或代词。\n**语法**：one 是代词，代替上文提到过的箱子，避免重复说 the suitcase；this one 即\"这一只\"。\n**整句意思**：那这一只箱子怎么样呢？"
   },
   {
    "en": "This one's got a label.",
    "zh": "这只箱子有张标签。",
    "words": {
+    "this": {
+     "zh": "这只（指示代词，指说话人近处的箱子）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "one's": {
+     "zh": "……有（one has got 的缩写，one's = one has）",
+     "pos": "phr.",
+     "ipa": "/wʌnz/"
+    },
+    "got": {
+     "zh": "有、拥有（have got 固定搭配中的 get 过去分词，相当于 have）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "a": {
+     "zh": "一张、一个（不定冠词，泛指某一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "label": {
-     "zh": "标签",
+     "zh": "标签（贴在箱子上写有姓名住址的纸片）",
      "pos": "n.",
-     "ipa": "/ˈleɪbəl/"
+     "ipa": "/ˈleɪbl/"
     }
    },
-   "explanation": "**语法**：one's got = one has got「这个有」；one 指代 case，避免重复。"
+   "explanation": "**重点单词**：label：标签；got：有（have got 表示拥有）。\n**短语**：have got = 有、拥有，相当于 have，口语中很常用；a label 一张标签。\n**语法**：one's got 是 one has got 的缩写，one 代替箱子避免重复；has got 为一般现在时，表示\"拥有\"。\n**整句意思**：这只箱子上贴着一张标签呢。"
   },
   {
    "en": "Let me see it.",
    "zh": "让我看看。",
-   "words": {},
-   "explanation": "**句型**：Let + 宾语 + 动词原形，构成祈使句「让我做……」。"
+   "words": {
+    "let": {
+     "zh": "让、允许（请求或建议某人做某事时使用）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，用在动词后作宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "see": {
+     "zh": "看、查看（用眼睛看，此处指查看标签上的内容）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "it": {
+     "zh": "它（指代刚提到的标签或箱子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：let：让；see：看。\n**语法**：let + 宾语 + 动词原形是表示请求或建议的句型；me 是 I 的宾格，作 let 的宾语时必须用宾格形式；it 指代标签。\n**短语**：Let me see. = 让我看看；口语中也常用来表示\"让我想一想\"。\n**整句意思**：让我看一看它。"
   },
   {
    "en": "What's your name and address?",
    "zh": "您的姓名和住址？",
    "words": {
-    "address": {
-     "zh": "地址",
+    "what's": {
+     "zh": "是什么（what is 的缩写，用于构成特殊疑问句）",
+     "pos": "phr.",
+     "ipa": "/ˈwɒts/"
+    },
+    "your": {
+     "zh": "您的、你的（you 的所有格，放在名词前）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "name": {
+     "zh": "姓名、名字（人的称呼）",
      "pos": "n.",
-     "ipa": "/ˈædɹˌɛs/"
+     "ipa": "/neɪm/"
+    },
+    "and": {
+     "zh": "和、以及（连接两个并列成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "address": {
+     "zh": "住址、地址（居住或通信的地方）",
+     "pos": "n.",
+     "ipa": "/əˈdres/"
     }
    },
-   "explanation": "**句型**：疑问词 what 引导的特殊疑问句；What's = What is。"
+   "explanation": "**重点单词**：name：姓名；address：住址。\n**语法**：what's = what is，由疑问词 what 引导的特殊疑问句；and 并列连接 name 和 address 两个名词，作为一个整体提问。\n**课文背景**：这是海关、旅馆前台或登记处工作人员核对旅客信息的常用礼貌问句。\n**整句意思**：请问您叫什么名字、住在什么地方？"
   },
   {
    "en": "David Hall, 83, Bridge Street.",
    "zh": "大卫.霍尔，大桥街83号。",
-   "words": {},
-   "explanation": "**词组**：英文地址由小到大排列：姓名 → 门牌号 → 街名。"
+   "words": {
+    "David Hall": {
+     "zh": "大卫·霍尔（男子人名，英语中名在前、姓在后）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪvɪd hɔːl/"
+    },
+    "Bridge Street": {
+     "zh": "大桥街（街道名称，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˌbrɪdʒ ˈstriːt/"
+    },
+    "83": {
+     "zh": "八十三（门牌号码，读作 eighty-three）",
+     "pos": "num.",
+     "ipa": "/ˌeɪti ˈθriː/"
+    }
+   },
+   "explanation": "**语法**：这是一个省略句，完整说法是 My name is David Hall and my address is 83, Bridge Street，回答上文问题时省略了主语和动词。\n**课文背景**：英语姓名是名在前、姓在后；写地址则从小到大排列，先门牌号 83，再街名 Bridge Street，与中文\"大桥街83号\"的语序正好相反。\n**整句意思**：我叫大卫·霍尔，家住大桥街83号。"
   },
   {
    "en": "That's right.",
    "zh": "那就对了。",
-   "words": {},
-   "explanation": "**词组**：That's right「对了、没错」，肯定对方所说的话。"
+   "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "right": {
+     "zh": "正确的、对的（与 wrong 相对，此处指信息无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "that's right": {
+     "zh": "没错、是这样（口语中确认信息正确的固定说法）",
+     "pos": "phr.",
+     "ipa": "/ðæts ˈraɪt/"
+    }
+   },
+   "explanation": "**重点单词**：right：对的、正确的。\n**短语**：That's right. = 没错、是这样，口语中用来确认信息无误；反过来 That's wrong. 则表示\"那不对\"。\n**语法**：that 指代上文核对过的姓名和住址；That's 是 That is 的缩写，is 后接形容词 right 作表语，构成\"主系表\"结构。\n**整句意思**：对，没错，这些信息都正确。"
   },
   {
    "en": "D.N. Hall, 83, Bridge Street.",
    "zh": "D.N.霍尔，大桥街83号。",
-   "words": {},
-   "explanation": "**词组**：D.N. 是标签上姓名的首字母缩写。"
+   "words": {
+    "d.n.": {
+     "zh": "姓名首字母缩写（D.N. 是人名的缩写形式，如 David Nelson）",
+     "pos": "n.",
+     "ipa": "/ˌdiːˈen/"
+    },
+    "hall": {
+     "zh": "霍尔（英文姓氏，音译；小写 hall 指大厅、礼堂）",
+     "pos": "n.",
+     "ipa": "/hɔːl/"
+    },
+    "83": {
+     "zh": "83（数字，此处作门牌号码）",
+     "pos": "num.",
+     "ipa": "/ˌeɪti ˈθriː/"
+    },
+    "bridge street": {
+     "zh": "大桥街（街道名称，专有名词，各词首字母大写）",
+     "pos": "n.",
+     "ipa": "/brɪdʒ striːt/"
+    },
+    "street": {
+     "zh": "街、街道（常用于街道名称中，在名称里要大写）",
+     "pos": "n.",
+     "ipa": "/striːt/"
+    }
+   },
+   "explanation": "**重点单词**：Hall：霍尔（姓氏）；Bridge Street：大桥街；83：门牌号码。\n**语法**：英文地址的书写顺序是「人名 → 门牌号 + 街道名」，由小到大排列，正好与中文「街名＋号」的习惯相反；各项之间用逗号隔开，是名片、信封上的常见写法。\n**课文背景**：这是报名或登记时写下的姓名与住址，D.N. 是姓名首字母的缩写，后面用逗号把人名和地址分开。\n**整句意思**：我叫D.N.霍尔，住在大桥街83号。"
   },
   {
    "en": "Three pounds fifty pence, please.",
    "zh": "请付3英镑50便士。",
    "words": {
-    "pence": {
-     "zh": "penny 的复数形式",
+    "three": {
+     "zh": "三（数词，修饰 pounds 表数量）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "pounds": {
+     "zh": "英镑（pound 的复数，英国主币单位，1英镑=100便士）",
      "pos": "n.",
-     "ipa": "/ˈpɛns/"
+     "ipa": "/paʊndz/"
+    },
+    "fifty": {
+     "zh": "五十（数词，修饰 pence 表数量）",
+     "pos": "num.",
+     "ipa": "/ˈfɪfti/"
+    },
+    "pence": {
+     "zh": "便士（penny 的复数形式，英国辅币单位）",
+     "pos": "n.",
+     "ipa": "/pens/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，放在句尾使请求显得客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：英镑与便士的表达：数词 + pounds + 数词 + pence。\n**词组**：please 置于句末，使语气礼貌。"
+   "explanation": "**重点单词**：pounds：英镑；pence：便士；please：请。\n**短语**：three pounds fifty pence = 3英镑50便士（报价钱时用「数字＋货币单位复数」的结构）。\n**语法**：这是省略句，完整说法是 It costs three pounds fifty pence「它值3镑50便士」，口语中常把主语和动词省掉；句尾加 please 是买卖场合的礼貌标记。\n**整句意思**：一共是3英镑50便士，麻烦您付一下钱。"
   },
   {
    "en": "Here you are.",
    "zh": "给您。",
-   "words": {},
-   "explanation": "**词组**：Here you are「给您」，递东西给对方时的常用语。"
+   "words": {
+    "here": {
+     "zh": "这里、这儿（指东西递到的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处作主语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 动词的现在式，与 you 搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "here you are": {
+     "zh": "给您、给你（递东西给别人时的固定用语）",
+     "pos": "phr.",
+     "ipa": "/hɪə juː ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：here：这里；are：是。\n**短语**：Here you are = 给您，是递东西给别人时的固定套话，同类说法还有 Here it is「这就是」。\n**语法**：here 提到句首构成倒装，起强调作用，把注意力引向递过来的东西；这是英语中使用频率极高的口语交际用语，不能按字面理解成「你在这里」。\n**整句意思**：喏，给您，这就是您要的东西。"
   },
   {
    "en": "Thank you.",
    "zh": "谢谢您。",
-   "words": {},
-   "explanation": "**词组**：Thank you「谢谢」，表达感谢的常用语。"
+   "words": {
+    "thank": {
+     "zh": "感谢、谢谢（表示感激的及物动词）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处作宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你、谢谢您（日常最常用的致谢用语）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；you：您（作宾语）。\n**短语**：Thank you = 谢谢您，日常致谢的固定用语，对方回答常用 Not at all「不客气」或 You're welcome。\n**语法**：thank 是及物动词，后面直接接人称代词宾语 you；整句习惯上省去主语 I（完整形式 I thank you 反而少见），直接以 Thank you 开头是固定口语句型。\n**整句意思**：太感谢您了。"
   },
   {
    "en": "Key!",
    "zh": "嗨！",
-   "words": {},
-   "explanation": "**句型**：唤起对方注意的感叹语。课本原文为 Hey!「嘿！」，key 本义是「钥匙」，句中 Key 应为 Hey 的录入笔误。"
+   "words": {
+    "key": {
+     "zh": "凯（人名，首字母必须大写；小写 key 指「钥匙」）",
+     "pos": "n.",
+     "ipa": "/kiː/"
+    }
+   },
+   "explanation": "**重点单词**：Key：凯（人名，音译；注意与「钥匙」key 的拼写相同，但作人名要大写）。\n**语法**：这是呼语（vocative），单独喊对方的名字以引起注意，后面常接逗号再说话，或直接用感叹号收尾。\n**课文背景**：说话人发现情况不对劲，先喊 Key 的名字把他的注意力叫过来，自然引出下一句 What's the matter?\n**整句意思**：嗨，凯！"
   },
   {
    "en": "What's the matter?",
    "zh": "怎么回事？",
-   "words": {},
-   "explanation": "**词组**：What's the matter?「怎么回事？」询问对方出了什么事的常用口语句型。"
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写形式，口语中最常用）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，the matter 特指出毛病的那个状况）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "matter": {
+     "zh": "麻烦事、毛病（the matter 指出了问题的地方）",
+     "pos": "n.",
+     "ipa": "/ˈmætə/"
+    },
+    "what's the matter": {
+     "zh": "怎么了、出什么事了（询问情况的固定问句）",
+     "pos": "phr.",
+     "ipa": "/wɒts ðə ˈmætə/"
+    }
+   },
+   "explanation": "**重点单词**：what's：是什么（= what is）；matter：麻烦事、毛病。\n**短语**：What's the matter? = 怎么了？出什么事了？是关心、询问别人的固定问句，同类说法还有 What's wrong?\n**语法**：what 在句中作主语，is 是系动词，the matter 相当于 wrong，指「出毛病的地方」；这是主系表结构的特殊疑问句。\n**整句意思**：出什么事啦？怎么啦？"
   },
   {
    "en": "This case doesn't belong to me!",
    "zh": "这箱子不是我的！",
    "words": {
-    "belong": {
-     "zh": "属于",
+    "this": {
+     "zh": "这个（指距离近、正在谈论的某物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "case": {
+     "zh": "箱子、提箱（此指手提箱/行李箱，不是“情况”的意思）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，用于第三人称单数的否定）",
      "pos": "v.",
-     "ipa": "/bɪlˈɔŋ/"
+     "ipa": "/ˈdʌznt/"
+    },
+    "belong": {
+     "zh": "属于、归……所有（不及物动词，后面必须加 to）",
+     "pos": "v.",
+     "ipa": "/bɪˈlɒŋ/"
+    },
+    "belong to": {
+     "zh": "属于某人（固定搭配，belong 后必须接 to 才能接宾语）",
+     "pos": "phr.",
+     "ipa": "/bɪˈlɒŋ tuː/"
+    },
+    "to": {
+     "zh": "向、归（与 belong 搭配，引出物品的主人）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     }
    },
-   "explanation": "**语法**：主语 this case 为第三人称单数，否定式用 doesn't + 动词原形。\n**词组**：belong to + 人「属于某人」，belong 不用进行时和被动语态。"
+   "explanation": "**重点单词**：case：箱子；belong to：属于；doesn't：不（第三人称单数否定）。\n**短语**：belong to sb. = 属于某人；This case = 这个箱子。\n**语法**：一般现在时否定句，结构为 doesn't + 动词原形 belong，表示现在的归属状态。belong 是不及物动词，不能直接接宾语，必须说 belong to me，不能说 belong me。\n**整句意思**：这个箱子可不是我的东西啊！"
   },
   {
    "en": "You've given me the wrong case!",
    "zh": "您给错了！",
-   "words": {},
-   "explanation": "**句型**：give sb. sth.「给某人某物」双宾语结构，me 为间接宾语，the wrong case 为直接宾语。\n**语法**：现在完成时 You've given = You have given，强调对现在造成的结果（给错了箱子）。"
+   "words": {
+    "you've": {
+     "zh": "您已经（you have 的缩写，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/juːv/"
+    },
+    "given": {
+     "zh": "给（give 的过去分词，与 have 连用构成完成时）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvn/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，此处作间接宾语，即“给”的对象）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "the": {
+     "zh": "这个（定冠词，特指眼前拿错的那个箱子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "wrong": {
+     "zh": "错误的、不对的（指拿错了，不是我想要的那个）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
+    },
+    "case": {
+     "zh": "箱子、提箱（与上文的箱子指同一类物品）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    }
+   },
+   "explanation": "**重点单词**：given：give 的过去分词；wrong：错误的；case：箱子。\n**短语**：give sb. sth. = 给某人某物（give me the case）；the wrong case = 拿错的箱子。\n**语法**：现在完成时 You've given（= you have given），表示动作已经完成并对现在造成结果——正因为给错了，说话人现在才发现。give 接双宾语：me 是间接宾语（给谁），the wrong case 是直接宾语（给什么）。\n**整句意思**：您拿错了，给我的这个箱子不对呀！"
   }
  ]
 }

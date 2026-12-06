@@ -5,142 +5,347 @@
    "en": "As we had had a long walk through one of the markets of old Delhi, we stopped at a square to have a rest.",
    "zh": "当我们穿过旧德里的一个市场时走了很长一段路，我们在一个广场上停下来休息。",
    "words": {
-    "markets": {
-     "zh": "市场，集市",
+    "as": {
+     "zh": "由于、因为（此处引导原因状语从句；as 也可表「当……时」）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "had had": {
+     "zh": "had 的过去完成时形式（第一个 had 是助动词，第二个 had 是实义动词，指「走了/经历了」）",
+     "pos": "phr.",
+     "ipa": "/hæd hæd/"
+    },
+    "walk": {
+     "zh": "步行、走的一段路（此处作名词，指一段路程）",
      "pos": "n.",
-     "ipa": "/ˈmɑɹkət/"
+     "ipa": "/wɔːk/"
+    },
+    "through": {
+     "zh": "穿过、通过（从市场里面穿行过去）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "market": {
+     "zh": "市场、集市（买卖商品的场所）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːkɪt/"
+    },
+    "Delhi": {
+     "zh": "德里（印度城市，old Delhi 指旧德里老城区）",
+     "pos": "n.",
+     "ipa": "/ˈdeli/"
+    },
+    "stopped": {
+     "zh": "停下、停止（stop 的过去式，双写 p 再加 -ed）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "square": {
+     "zh": "广场（城市中开阔的空地）",
+     "pos": "n.",
+     "ipa": "/skweə/"
+    },
+    "have a rest": {
+     "zh": "休息一下（固定搭配，have + a + 名词表一次动作）",
+     "pos": "phr.",
+     "ipa": "/hæv ə rest/"
     }
    },
-   "explanation": "**语法**：as 引导原因状语从句「因为」；从句用过去完成时 had had，表示在 stopped 之前已完成的动作。\n**词组**：have a walk「散步，走一段路」；stop to do sth.「停下来去做某事」；have a rest「休息一下」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **musical** (adj.) 精通音乐的"
+   "explanation": "**重点单词**：as：由于、因为；through：穿过；square：广场；stopped：停下。\n**短语**：have a rest = 休息一下；had a long walk = 走了很长一段路；one of the markets = ……中的一个。\n**语法**：as 引导原因状语从句，说明「为什么停下来」；had had 是过去完成时，第一个 had 是助动词，第二个 had 是实义动词，表示动作发生在「停下」（过去）之前，即「过去的过去」；to have a rest 是动词不定式作目的状语。\n**整句意思**：因为穿过旧德里的市场逛了很远，我们就在一个广场上停下来歇歇脚。"
   },
   {
    "en": "After a time, we noticed a snake charmer with two large baskets at the other side of the square, so we went to have a look at him.",
    "zh": "过了一会儿，我们注意到广场的那一边有一个带着两个大筐的耍蛇人，于是就走过去看看。",
    "words": {
-    "snake": {
-     "zh": "蛇",
-     "pos": "n.",
-     "ipa": "/ˈsneɪk/"
+    "after a time": {
+     "zh": "过了一会儿、过了一段时间",
+     "pos": "phr.",
+     "ipa": "/ˈɑːftə ə taɪm/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（notice 的过去式，指无意间看到）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
     },
     "snake charmer": {
-     "zh": "玩蛇者（通常借音乐控制）",
-     "pos": "",
-     "ipa": "/ˈsneɪk ˈtʃɑɹmɚ/"
+     "zh": "耍蛇人（以吹笛逗蛇卖艺为生的人；charm 意为「使着迷、哄诱」）",
+     "pos": "phr.",
+     "ipa": "/ˈsneɪk ˌtʃɑːmə/"
+    },
+    "with": {
+     "zh": "带着、带有（表示随身携带着什么）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "baskets": {
+     "zh": "篮子、筐（basket 的复数，指装蛇的筐）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪts/"
+    },
+    "other": {
+     "zh": "另一的、其他的（the other side 指广场的对面/另一边）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə/"
+    },
+    "so": {
+     "zh": "所以、于是（表示结果的连词）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "have a look at": {
+     "zh": "看一看、瞧一瞧（look 在此作名词）",
+     "pos": "phr.",
+     "ipa": "/hæv ə lʊk ət/"
     }
    },
-   "explanation": "**句型**：so 为并列连词，表示结果「于是」；with two large baskets 为介词短语，作 snake charmer 的后置定语。\n**词组**：after a time「过了一会儿」；at the other side of...「在……的另一边」；have a look at...「看一看……」。"
+   "explanation": "**重点单词**：noticed：注意到；snake charmer：耍蛇人；so：于是。\n**短语**：after a time = 过了一会儿；at the other side of = 在……的另一边；have a look at = 看一看。\n**语法**：with two large baskets 是介词短语作后置定语，修饰 snake charmer；so 是并列连词，连接两个分句并表示结果；went to have a look 中不定式表目的。\n**课文背景**：耍蛇是印度传统街头表演，艺人以吹笛逗蛇为生。\n**整句意思**：过了一会儿，我们看见广场另一头有个带两只大筐的耍蛇人，就走过去瞧瞧。"
   },
   {
    "en": "As soon as he saw us, he picked up a long pipe which was covered with coins and opened one of the baskets.",
    "zh": "他一见我们，就拿起了一个长长的上面镶有硬币的管乐器，并掀开了一个筐的盖子。",
    "words": {
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，强调动作紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz ˈsuːn əz/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "picked up": {
+     "zh": "拿起、拾起（pick up 的过去式，指把东西拿起来）",
+     "pos": "phr.",
+     "ipa": "/pɪkt ˈʌp/"
+    },
     "pipe": {
-     "zh": "（吹奏的）管乐器",
+     "zh": "管乐器、笛管（耍蛇人吹的细长笛子）",
      "pos": "n.",
-     "ipa": "/ˈpaɪp/"
+     "ipa": "/paɪp/"
+    },
+    "which": {
+     "zh": "（关系代词）那个、该（引导定语从句，指代 pipe）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "covered": {
+     "zh": "覆盖、镶满（cover 的过去分词，be covered with 表示「被……覆盖」）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "coins": {
+     "zh": "硬币（coin 的复数，镶在笛管上作装饰）",
+     "pos": "n.",
+     "ipa": "/kɔɪnz/"
+    },
+    "opened": {
+     "zh": "打开、掀开（open 的过去式，指掀开筐盖）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
     }
    },
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」；which 引导定语从句，修饰 pipe（which = pipe，作从句主语）。\n**词组**：pick up「拿起」；be covered with...「覆盖着……，镶满……」；pipe「管乐器」。"
+   "explanation": "**重点单词**：pipe：笛管、管乐器；picked up：拿起；covered：覆盖、镶满；which：关系代词。\n**短语**：as soon as = 一……就……；pick up = 拿起、拾起；be covered with = 被……覆盖/镶满。\n**语法**：as soon as 引导时间状语从句，表示动作紧接着发生；which was covered with coins 是定语从句，修饰先行词 pipe，which 在从句中作主语，从句用一般过去时被动语态；and 连接 picked up 与 opened 两个并列谓语。\n**整句意思**：他一看到我们，就拿起一根镶满硬币的长笛管，还打开了一只筐。"
   },
   {
    "en": "When he began to play a tune, we had our first glimpse of the snake.",
    "zh": "当他开始吹奏一支曲子时，我们才第一次看到那条蛇。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，begin to do sth 表示「开始做某事」）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "play": {
+     "zh": "吹奏、演奏（此指吹笛子奏乐）",
+     "pos": "v.",
+     "ipa": "/pleɪ/"
+    },
     "tune": {
-     "zh": "曲调",
+     "zh": "曲子、曲调（一段旋律）",
      "pos": "n.",
-     "ipa": "/ˈtun/"
+     "ipa": "/tjuːn/"
+    },
+    "first": {
+     "zh": "第一次的、最初的（此处指「头一回」）",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
     },
     "glimpse": {
-     "zh": "一瞥瞥",
+     "zh": "一瞥、匆匆一看（指时间很短地看一眼）",
      "pos": "n.",
-     "ipa": "/ɡlˈɪmps/"
+     "ipa": "/ɡlɪmps/"
     },
     "snake": {
-     "zh": "蛇",
+     "zh": "蛇（本课指耍蛇人筐里的蛇）",
      "pos": "n.",
-     "ipa": "/ˈsneɪk/"
+     "ipa": "/sneɪk/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句。\n**词组**：play a tune「吹奏一支曲子」；have a glimpse of...「瞥见……」。"
+   "explanation": "**重点单词**：tune：曲子；glimpse：一瞥；first：第一次。\n**短语**：begin to do sth = 开始做某事；play a tune = 吹奏一支曲子；have a glimpse of = 瞥见、匆匆看一眼（glimpse 指时间很短的一看，常与 have/get/catch 连用）。\n**语法**：when 引导时间状语从句；glimpse 是可数名词，our first glimpse 中 of the snake 作后置定语，说明看的是「什么」。\n**整句意思**：等他吹起一支曲子，我们才头一回瞥见了那条蛇。"
   },
   {
    "en": "It rose out of the basket and began to follow the movements of the pipe.",
    "zh": "它从筐里探出身子，随着乐器的摆动而扭动。",
    "words": {
-    "movements": {
-     "zh": "动作",
+    "rose": {
+     "zh": "立起、升起（rise 的过去式，指蛇竖起身子探出筐来）",
+     "pos": "v.",
+     "ipa": "/rəʊz/"
+    },
+    "out of": {
+     "zh": "从……里（出来）（表示由内向外）",
+     "pos": "prep.",
+     "ipa": "/ˈaʊt əv/"
+    },
+    "basket": {
+     "zh": "筐、篮子（装蛇的容器）",
      "pos": "n.",
-     "ipa": "/ˈmuvmənt/"
+     "ipa": "/ˈbɑːskɪt/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "follow": {
+     "zh": "跟随、随着（此指蛇随笛管的动作而动）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊ/"
+    },
+    "movements": {
+     "zh": "动作、晃动（movement 的复数，指笛管的摆动）",
+     "pos": "n.",
+     "ipa": "/ˈmuːvmənts/"
     },
     "pipe": {
-     "zh": "（吹奏的）管乐器",
+     "zh": "管乐器、笛管（上文镶着硬币的那根笛子）",
      "pos": "n.",
-     "ipa": "/ˈpaɪp/"
+     "ipa": "/paɪp/"
     }
    },
-   "explanation": "**语法**：rose 与 began 为并列谓语，均为一般过去时。\n**词组**：rise out of...「从……中探起身来」；follow the movements of...「随着……的摆动」。"
+   "explanation": "**重点单词**：rose：立起、升起；follow：跟随；movements：动作、晃动。\n**短语**：rise out of = 从……里立起身子；follow the movements of = 随着……的动作而动。\n**语法**：rise 是不规则动词，过去式 rose，过去分词 risen；and 连接 rose 和 began 两个并列谓语；it 指代上文的 the snake。\n**课文背景**：蛇听到笛声会立起身子摇摆，看起来就像在跟着音乐「跳舞」。\n**整句意思**：蛇从筐里竖起身子，跟着笛管的晃动左右摇摆。"
   },
   {
    "en": "We were very much surprised when the snake charmer suddenly began to play jazz and modern pop songs.",
    "zh": "当耍蛇人突然又吹奏起爵士乐和现代流行乐曲时，我们感到非常惊奇。",
    "words": {
-    "snake": {
-     "zh": "蛇",
-     "pos": "n.",
-     "ipa": "/ˈsneɪk/"
+    "very much": {
+     "zh": "非常、很（此处修饰形容词 surprised，加强程度）",
+     "pos": "phr.",
+     "ipa": "/ˌveri ˈmʌtʃ/"
     },
-    "snake charmer": {
-     "zh": "玩蛇者（通常借音乐控制）",
-     "pos": "",
-     "ipa": "/ˈsneɪk ˈtʃɑɹmɚ/"
+    "surprised": {
+     "zh": "感到惊讶的、吃惊的（形容人的感受要用 -ed 形式）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "suddenly": {
+     "zh": "突然、冷不丁地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "play": {
+     "zh": "演奏、吹奏（后接乐曲作宾语）",
+     "pos": "v.",
+     "ipa": "/pleɪ/"
+    },
+    "jazz": {
+     "zh": "爵士乐（源于美国的一种音乐风格）",
+     "pos": "n.",
+     "ipa": "/dʒæz/"
+    },
+    "modern": {
+     "zh": "现代的、当代的（modern pop 即当代流行乐）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "pop songs": {
+     "zh": "流行歌曲（pop 是 popular 的缩略）",
+     "pos": "phr.",
+     "ipa": "/pɒp sɒŋz/"
     }
    },
-   "explanation": "**语法**：were surprised 为系表结构，very much 修饰 surprised；when 引导时间状语从句。\n**词组**：be surprised「感到吃惊」；jazz「爵士乐」；pop songs「流行歌曲」。"
+   "explanation": "**重点单词**：surprised：感到惊讶的；jazz：爵士乐；modern：现代的；pop songs：流行歌曲。\n**短语**：be surprised = 感到惊讶；very much surprised = 大为吃惊；play jazz = 演奏爵士乐。\n**语法**：were surprised 是「be + -ed 形容词」结构，表示人的感受，主语须是人；very much 修饰 surprised 加强程度；when 引导时间状语从句。\n**课文背景**：耍蛇人本该吹印度传统曲调，突然改吹爵士和流行乐令游客意外，也暗示蛇未必真能「听懂」音乐。\n**整句意思**：耍蛇人冷不丁吹起了爵士乐和流行歌曲，我们都吃了一惊。"
   },
   {
    "en": "The snake, however, continued to 'dance' slowly.",
    "zh": "然而那蛇却还是缓慢地「舞动」着。",
    "words": {
     "snake": {
-     "zh": "蛇",
+     "zh": "蛇（本课指耍蛇人驯养的印度眼镜蛇）",
      "pos": "n.",
-     "ipa": "/ˈsneɪk/"
+     "ipa": "/sneɪk/"
+    },
+    "however": {
+     "zh": "然而、不过（表示转折，常作插入语用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
     },
     "continued": {
-     "zh": "继续",
+     "zh": "继续、持续（continue 的过去式，指蛇保持原来的动作）",
      "pos": "v.",
-     "ipa": "/kəntˈɪnju/"
+     "ipa": "/kənˈtɪnjuːd/"
     },
     "dance": {
-     "zh": "跳舞",
+     "zh": "跳舞、舞动（加引号表示蛇并非真在跳舞，只是随乐摆动）",
      "pos": "v.",
-     "ipa": "/ˈdæns/"
+     "ipa": "/dɑːns/"
+    },
+    "slowly": {
+     "zh": "缓慢地（形容动作速度慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
     }
    },
-   "explanation": "**语法**：however 为插入语，前后用逗号隔开，表示转折「然而」。\n**词组**：continue to do sth.「继续做某事」；dance 加引号表示「（仿佛在）跳舞」，并非真的跳舞。"
+   "explanation": "**重点单词**：however：然而，表转折；continued：continue 的过去式，继续；slowly：缓慢地。\n**短语**：continued to dance = 继续舞动（continue to + 动词原形，表示接着做某事）；dance 加了引号，暗示蛇并不是真的在跳舞。\n**语法**：however 是插入语，前后用逗号与句子隔开，语气比 but 委婉；continued 后接带 to 的动词不定式作宾语；slowly 为方式副词，修饰 dance。\n**整句意思**：可那条蛇照样慢悠悠地扭个不停，一点也不受影响。"
   },
   {
    "en": "It obviously could not tell the difference between Indian music and jazz!",
    "zh": "显然，它分辨不出印度音乐和爵士乐！",
    "words": {
     "obviously": {
-     "zh": "显然",
+     "zh": "显然、显而易见地（表示结论很明显）",
      "pos": "adv.",
-     "ipa": "/ˈɑbviəsli/"
+     "ipa": "/ˈɒbviəsli/"
+    },
+    "tell": {
+     "zh": "分辨、辨别（本句不是\"告诉\"，而是\"区分\"）",
+     "pos": "v.",
+     "ipa": "/tel/"
     },
     "difference": {
-     "zh": "差别",
+     "zh": "差别、不同之处（常与 between 搭配）",
      "pos": "n.",
-     "ipa": "/ˈdɪfɚəns/"
+     "ipa": "/ˈdɪfrəns/"
     },
-    "indian": {
-     "zh": "印度的",
+    "between": {
+     "zh": "在……之间（用于两者之间，与 and 连用）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "Indian": {
+     "zh": "印度的、印度人的（专有形容词，首字母大写）",
      "pos": "adj.",
      "ipa": "/ˈɪndiən/"
+    },
+    "music": {
+     "zh": "音乐（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈmjuːzɪk/"
+    },
+    "jazz": {
+     "zh": "爵士乐（起源于美国的音乐风格，不可数）",
+     "pos": "n.",
+     "ipa": "/dʒæz/"
     }
    },
-   "explanation": "**语法**：could not + 动词原形，表示「不能」；It 指那条蛇。\n**词组**：tell the difference between A and B「分辨 A 与 B 的区别」；obviously「显然」。"
+   "explanation": "**重点单词**：obviously：显而易见地；tell：此处意为\"分辨、辨别\"，不是\"告诉\"；difference：差别。\n**短语**：tell the difference between A and B = 分辨出A和B之间的差别；Indian music = 印度音乐；jazz = 爵士乐。\n**语法**：could not 是 can not 的过去式，表示\"不能够\"；between...and... 固定搭配，连接 Indian music 和 jazz 两个并列名词；感叹号表达作者的幽默惊讶。\n**课文背景**：本课讲一位印度耍蛇人吹笛弄蛇，后来改吹爵士乐，蛇却依旧摆动——因为蛇根本没有听觉鉴赏力，它只是对耍蛇人的动作做出反应。\n**整句意思**：明摆着，这条蛇压根儿分不清印度音乐和爵士乐有什么两样！"
   }
  ]
 }

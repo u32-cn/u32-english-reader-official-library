@@ -5,399 +5,1219 @@
    "en": "We have been brought up to fear insects.",
    "zh": "我们自幼就在对昆虫的惧怕中长大。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格，此处泛指人们）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "have": {
+     "zh": "已经（助动词，与 been 一起构成完成时）",
+     "pos": "v.",
+     "ipa": "/həv/"
+    },
+    "been": {
+     "zh": "be 的过去分词（用于完成时被动语态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "brought up": {
+     "zh": "抚养、养育（bring up 的过去分词，指自幼被养大并被灌输观念）",
+     "pos": "phr.",
+     "ipa": "/brɔːt ʌp/"
+    },
+    "fear": {
+     "zh": "害怕、惧怕（此指对昆虫怀有恐惧心理）",
+     "pos": "v.",
+     "ipa": "/fɪə/"
+    },
     "insects": {
-     "zh": "昆虫",
+     "zh": "昆虫（insect 的复数，泛指各类虫子）",
      "pos": "n.",
-     "ipa": "/ˈɪnsˌɛkt/"
+     "ipa": "/ˈɪnsekts/"
     }
    },
-   "explanation": "**句型**：现在完成时被动语态 have been brought up；不定式 to fear insects 作主语补足语。\n**词组**：bring up「抚养，教养」；be brought up to do「自幼被教育要……」。"
+   "explanation": "**重点单词**：brought up：被抚养长大；fear：惧怕；insects：昆虫。\n**短语**：bring up = 抚养、养育；be brought up to do sth = 自幼被教导去做某事。\n**语法**：have been brought up 是现在完成时被动语态，强调「从小到大一直如此」；to fear insects 是不定式，说明被教养出来的结果。\n**课文背景**：文章开篇点明人类怕昆虫并非天性，而是后天养成的观念，为下文替昆虫「正名」做铺垫。\n**整句意思**：我们打小就被大人教导要怕虫子，就这样一路长大。"
   },
   {
    "en": "We regard them as unnecessary creatures that do more harm than good.",
    "zh": "我们把昆虫当作害多益少的无用东西。",
-   "words": {},
-   "explanation": "**句型**：regard...as... 结构，as + 名词作宾语补足语；that 引导定语从句修饰 creatures。\n**词组**：regard...as...「把……视为」；do more harm than good「弊大于利」。"
+   "words": {
+    "regard": {
+     "zh": "看待、认为（常用于 regard A as B 结构）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡɑːd/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，指代昆虫）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "as": {
+     "zh": "当作、作为（与 regard 固定搭配）",
+     "pos": "prep.",
+     "ipa": "/əz/"
+    },
+    "unnecessary": {
+     "zh": "不必要的、多余的（un- 否定前缀 + necessary 必要的）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈnesəsəri/"
+    },
+    "creatures": {
+     "zh": "生物、动物（creature 的复数，此指昆虫这类小生物）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃəz/"
+    },
+    "that": {
+     "zh": "（关系代词）引导定语从句，修饰 creatures",
+     "pos": "pron.",
+     "ipa": "/ðət/"
+    },
+    "do more harm than good": {
+     "zh": "害多益少、弊大于利（harm 害处，good 好处）",
+     "pos": "phr.",
+     "ipa": "/duː mɔː hɑːm ðən ɡʊd/"
+    }
+   },
+   "explanation": "**重点单词**：regard：看待；unnecessary：不必要的；creatures：生物。\n**短语**：regard ... as ... = 把……看作……；do more harm than good = 害多益少。\n**语法**：that 引导定语从句修饰 creatures，that 在从句中作主语；more ... than ... 比较结构表示「害处多于好处」。\n**整句意思**：我们把这些小虫子看成没用的东西，觉得它们带来的坏处比好处多。"
   },
   {
    "en": "We continually wage war on them, for they contaminate our food, carry diseases, or devour our crops.",
    "zh": "人类不断同昆虫斗争，因为昆虫弄脏我们的食物，传播疾病，吞噬庄稼。",
    "words": {
-    "wage": {
-     "zh": "进行（斗争）",
-     "pos": "v.",
-     "ipa": "/ˈweɪdʒ/"
+    "continually": {
+     "zh": "不停地、频频地（强调反复发生，中间可有间断）",
+     "pos": "adv.",
+     "ipa": "/kənˈtɪnjuəli/"
+    },
+    "wage war on": {
+     "zh": "向……开战、对……展开斗争（wage 发动，常与 war、campaign 搭配）",
+     "pos": "phr.",
+     "ipa": "/weɪdʒ wɔː ɒn/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明原因，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
     },
     "contaminate": {
-     "zh": "弄脏",
+     "zh": "弄脏、污染（此指昆虫把食物弄脏）",
      "pos": "v.",
-     "ipa": "/kəntˈæmənˌeɪt/"
+     "ipa": "/kənˈtæmɪneɪt/"
+    },
+    "carry": {
+     "zh": "携带、传播（carry diseases 即携带并传播疾病）",
+     "pos": "v.",
+     "ipa": "/ˈkæri/"
+    },
+    "diseases": {
+     "zh": "疾病（disease 的复数，泛指各种病）",
+     "pos": "n.",
+     "ipa": "/dɪˈziːzɪz/"
+    },
+    "devour": {
+     "zh": "吞食、吞噬（大口吃光，比 eat 更生动夸张）",
+     "pos": "v.",
+     "ipa": "/dɪˈvaʊə/"
+    },
+    "crops": {
+     "zh": "庄稼、农作物（crop 的复数，指田里的作物）",
+     "pos": "n.",
+     "ipa": "/krɒps/"
     }
    },
-   "explanation": "**句型**：for 为并列连词表原因，后接完整分句；contaminate、carry、devour 三个动词并列。\n**词组**：wage war on「向……开战」；contaminate「污染」；devour「吞噬」。"
+   "explanation": "**重点单词**：wage war on：向……开战；contaminate：弄脏；devour：吞噬；crops：庄稼。\n**短语**：wage war on sb./sth. = 对……发动战争；carry diseases = 传播疾病。\n**语法**：for 为并列连词，引出原因补充说明前句；contaminate、carry、devour 三个动词短语由 or 连接并列，共同列举昆虫的「罪状」；主语 they 指昆虫。\n**整句意思**：我们不停地跟昆虫「打仗」，因为它们污染食物、传播疾病，还大口啃吃庄稼。"
   },
   {
    "en": "They sting or bite without provocation; they fly uninvited into our rooms on summer nights, or beat against our lighted windows.",
    "zh": "它们无缘无故地又叮又咬；夏天的晚上，它们未经邀请便飞到我们房间里，或者对着露出亮光的窗户乱扑乱撞。",
    "words": {
+    "sting": {
+     "zh": "蜇、刺（指蜂、蚁等用毒刺螫人）",
+     "pos": "v.",
+     "ipa": "/stɪŋ/"
+    },
+    "bite": {
+     "zh": "咬、叮（用嘴咬人或吸血）",
+     "pos": "v.",
+     "ipa": "/baɪt/"
+    },
     "provocation": {
-     "zh": "惹怒",
+     "zh": "挑衅、激怒（without provocation 即无缘无故）",
      "pos": "n.",
-     "ipa": "/ˌpɹɑvəkˈeɪʃən/"
+     "ipa": "/ˌprɒvəˈkeɪʃn/"
+    },
+    "uninvited": {
+     "zh": "未受邀请的、不请自来的（un- 否定前缀 + invited）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnɪnˈvaɪtɪd/"
+    },
+    "fly into": {
+     "zh": "飞进、飞入（fly 飞行 + into 进入）",
+     "pos": "phr.",
+     "ipa": "/flaɪ ˈɪntə/"
+    },
+    "beat against": {
+     "zh": "不停地拍打、撞向（虫子扑打窗户的动作）",
+     "pos": "phr.",
+     "ipa": "/biːt əˈɡenst/"
+    },
+    "lighted": {
+     "zh": "亮着灯的（light 的过去分词作定语，修饰 windows）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪtɪd/"
+    },
+    "windows": {
+     "zh": "窗户（window 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊz/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句；uninvited 为过去分词作方式状语，修饰 fly；lighted 为过去分词作定语，修饰 windows。\n**词组**：without provocation「无缘无故地」；beat against「扑打，撞击」。"
+   "explanation": "**重点单词**：sting：蜇、刺；bite：叮咬；provocation：挑衅；uninvited：不请自来的。\n**短语**：without provocation = 无缘无故地；fly into = 飞进；beat against = 不断拍打、撞向。\n**语法**：分号连接两个并列分句，分别写「叮咬」与「骚扰」两类行为；lighted 是过去分词作定语，修饰 windows，表示「亮着灯的」。\n**整句意思**：你不惹它们它们也照样叮人蜇人；夏夜还自己飞进屋里，对着亮灯的窗户乱撞。"
   },
   {
    "en": "We live in dread not only of unpleasant insects like spiders or wasps, but of quite harmless ones like moths.",
    "zh": "我们在日常生活中，不但憎恶如蜘蛛、黄蜂之类令人讨厌的昆虫，而且憎恶并无大害的飞蛾等。",
    "words": {
-    "insects": {
-     "zh": "昆虫",
+    "dread": {
+     "zh": "恐惧、畏惧（比 fear 更强的持续性不安，in dread of 即处于对……的恐惧中）",
      "pos": "n.",
-     "ipa": "/ˈɪnsˌɛkt/"
+     "ipa": "/dred/"
+    },
+    "not only ... but": {
+     "zh": "不但……而且……（连接两个并列成分，此处连接两个 of 短语）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli bət/"
+    },
+    "unpleasant": {
+     "zh": "令人不快的、讨厌的（un- 否定前缀 + pleasant）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpleznt/"
     },
     "spiders": {
-     "zh": "蜘蛛",
+     "zh": "蜘蛛（spider 的复数）",
      "pos": "n.",
-     "ipa": "/ˈspaɪdɚ/"
+     "ipa": "/ˈspaɪdəz/"
     },
     "wasps": {
-     "zh": "黄蜂",
+     "zh": "黄蜂、马蜂（wasp 的复数）",
      "pos": "n.",
-     "ipa": "/ˈwɑsp/"
+     "ipa": "/wɒps/"
+    },
+    "harmless": {
+     "zh": "无害的（harm + -less 后缀，表「没有……的」）",
+     "pos": "adj.",
+     "ipa": "/ˈhɑːmləs/"
+    },
+    "ones": {
+     "zh": "那些（代替前文复数名词 insects，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌnz/"
     },
     "moths": {
-     "zh": "飞蛾",
+     "zh": "蛾、飞蛾（moth 的复数）",
      "pos": "n.",
-     "ipa": "/ˈmɔθ/"
+     "ipa": "/mɒθs/"
     }
    },
-   "explanation": "**句型**：not only...but... 连接两个 of 介词短语，结构对称；ones 替代 insects，避免重复。\n**词组**：live in dread of「生活在对……的恐惧中」；harmless「无害的」。"
+   "explanation": "**重点单词**：dread：恐惧、畏惧；harmless：无害的；moths：飞蛾。\n**短语**：live in dread of = 惶恐不安、惧怕；not only ... but (also) ... = 不但……而且……。\n**语法**：not only of ... but of ... 两个介词短语并列，把固定搭配 in dread of 分隔开，共用一个 dread；ones 代替 insects 避免重复；like spiders or wasps、like moths 为介词短语作后置定语，用来举例。\n**整句意思**：我们不光怕蜘蛛、黄蜂这类讨厌的虫子，连完全无害的飞蛾也照样害怕。"
   },
   {
    "en": "Reading about them increases our understanding without dispelling our fears.",
    "zh": "阅读有关昆虫的书能增加我们对它们的了解，却不能消除我们的恐惧的心理。",
-   "words": {},
-   "explanation": "**句型**：动名词短语 Reading about them 作主语，谓语用单数 increases；without + 动名词 dispelling 作状语。\n**词组**：read about「阅读有关……的内容」；dispel fears「消除恐惧」。"
+   "words": {
+    "reading": {
+     "zh": "阅读（动名词形式，此处作句子主语）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "about": {
+     "zh": "关于（reading about them 即阅读有关它们的材料）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "increases": {
+     "zh": "增加、增进（increase 的第三人称单数，主语为动名词短语）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkriːsɪz/"
+    },
+    "understanding": {
+     "zh": "了解、理解（名词，指对事物的认识）",
+     "pos": "n.",
+     "ipa": "/ˌʌndəˈstændɪŋ/"
+    },
+    "without": {
+     "zh": "没有、未能（介词，后接动名词表否定）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "dispelling": {
+     "zh": "驱散、消除（dispel 的动名词，介词后的动词须用 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/dɪˈspelɪŋ/"
+    },
+    "fears": {
+     "zh": "恐惧、害怕（fear 的复数，指各种恐惧心理）",
+     "pos": "n.",
+     "ipa": "/fɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：increases：增加；understanding：了解；dispelling：驱散、消除。\n**短语**：Reading about them = 阅读有关它们的书；without doing sth = 却未能做某事。\n**语法**：动名词短语 Reading about them 作主语，故谓语动词用第三人称单数 increases；without + 动名词 dispelling 作状语，与 increases 形成对比——了解增加了，恐惧却没减少。\n**课文背景**：本句是文章过渡句：知识能增进了解，却驱不散从小养成的恐惧，引出下文对昆虫的重新认识。\n**整句意思**：读昆虫的书让我们懂得更多，可心里的害怕却怎么也挥不去。"
   },
   {
    "en": "Knowing that the industrious ant lives in a highly organized society does nothing to prevent us from being filled with revulsion when we find hordes of them crawling over a carefully prepared picnic lunch.",
    "zh": "即使知道勤奋的蚂蚁生活具有高度组织性的社会里，当看到大群蚂蚁在我们精心准备的午间野餐上爬行时，我们也无法抑制对它们的反感。",
    "words": {
-    "ant": {
-     "zh": "蚂蚁",
+    "industrious": {
+     "zh": "勤劳的、勤勉的（形容蚂蚁不停劳作）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdʌstriəs/"
+    },
+    "highly": {
+     "zh": "高度地、非常（修饰 organized 表程度深）",
+     "pos": "adv.",
+     "ipa": "/ˈhaɪli/"
+    },
+    "organized": {
+     "zh": "有组织的、井然有序的（形容社会结构严密）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːɡənaɪzd/"
+    },
+    "society": {
+     "zh": "社会、群居群体（指蚂蚁的社群）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/səˈsaɪəti/"
     },
     "revulsion": {
-     "zh": "厌恶",
+     "zh": "强烈的反感、厌恶（极度憎恶的情绪）",
      "pos": "n.",
-     "ipa": "/ɹɪvˈʌlʃən/"
+     "ipa": "/rɪˈvʌlʃn/"
+    },
+    "prevent": {
+     "zh": "阻止、防止（常用于 prevent sb. from doing 结构）",
+     "pos": "v.",
+     "ipa": "/prɪˈvent/"
     },
     "hordes": {
-     "zh": "群",
+     "zh": "大群、虫群（horde 的复数，强调数量众多）",
      "pos": "n.",
-     "ipa": "/ˈhɔɹd/"
+     "ipa": "/hɔːdz/"
+    },
+    "crawling": {
+     "zh": "爬行、蠕动（crawl 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkrɔːlɪŋ/"
+    },
+    "picnic": {
+     "zh": "野餐、野餐食物（此指带去野餐的午饭）",
+     "pos": "n.",
+     "ipa": "/ˈpɪknɪk/"
     }
    },
-   "explanation": "**句型**：动名词短语 Knowing that... 作主语，谓语用单数 does；that 引导宾语从句；when 引导时间状语从句；find + 宾语 + 现在分词 crawling 作宾语补足语。\n**语法**：prevent...from doing 中 being filled 为动名词的被动式。\n**词组**：do nothing to do sth「对……毫无作用」；prevent sb from doing sth「阻止某人做某事」；be filled with revulsion「充满反感」。"
+   "explanation": "**重点单词**：industrious：勤劳的；revulsion：反感、厌恶；hordes：大群；crawling：爬行。\n**短语**：prevent...from... = 阻止……做……；be filled with revulsion = 心中充满厌恶；hordes of = 成群的；carefully prepared = 精心准备的。\n**语法**：Knowing that... 动名词短语作全句主语，其中 that 引导宾语从句；when 引导时间状语从句；find + them + crawling 为\"动词+宾语+现在分词作宾补\"结构。\n**整句意思**：就算明知道蚂蚁勤快、社会组织得井井有条，可一看到它们成群地爬上我们精心准备的野餐，还是忍不住满心厌恶。"
   },
   {
    "en": "No matter how much we like honey, or how much we have read about the uncanny sense of direction which bees possess, we have a horror of being stung.",
    "zh": "不管我们多么爱吃蜂蜜，或读过多少关于蜜蜂具有神秘的识别方向的灵感的书，我们仍然十分害怕被蜂蜇。",
    "words": {
+    "no matter how": {
+     "zh": "不管多么、无论怎样（引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə haʊ/"
+    },
+    "honey": {
+     "zh": "蜂蜜（蜜蜂酿的甜食）",
+     "pos": "n.",
+     "ipa": "/ˈhʌni/"
+    },
     "uncanny": {
-     "zh": "神秘的，不可思议的",
+     "zh": "神秘的、不可思议的（超出寻常理解）",
      "pos": "adj.",
-     "ipa": "/ənkˈæni/"
+     "ipa": "/ʌnˈkæni/"
+    },
+    "sense of direction": {
+     "zh": "方向感、辨别方向的能力",
+     "pos": "phr.",
+     "ipa": "/sens əv dəˈrekʃn/"
+    },
+    "possess": {
+     "zh": "拥有、具有（较正式的说法）",
+     "pos": "v.",
+     "ipa": "/pəˈzes/"
+    },
+    "horror": {
+     "zh": "恐惧、憎怕（have a horror of 指对……深怀恐惧）",
+     "pos": "n.",
+     "ipa": "/ˈhɒrə/"
+    },
+    "stung": {
+     "zh": "蜇、刺（sting 的过去分词，指蜂用毒针刺人）",
+     "pos": "v.",
+     "ipa": "/stʌŋ/"
     }
    },
-   "explanation": "**句型**：no matter how 引导让步状语从句，两个 how much 从句由 or 并列；which 引导定语从句修饰 sense of direction。\n**语法**：of being stung 为动名词被动式，作介词 of 的宾语。\n**词组**：have a horror of「极其害怕」；sense of direction「方向感」；uncanny「不可思议的」。"
+   "explanation": "**重点单词**：uncanny：神秘莫测的；possess：拥有；horror：恐惧；stung：蜇。\n**短语**：no matter how much = 无论多少/多么；sense of direction = 方向感；a horror of = 对……的强烈恐惧。\n**语法**：No matter how much 引导两个并列的让步状语从句；which bees possess 为定语从句，修饰 sense of direction；being stung 是动名词被动式，作介词 of 的宾语。\n**整句意思**：蜂蜜再香甜、蜜蜂认路本领的书读得再多，我们照样怕被蜇。"
   },
   {
    "en": "Most of our fears are unreasonable, but they are impossible to erase.",
    "zh": "我们的恐惧大部分是没有道理的，但无法消除。",
    "words": {
+    "most": {
+     "zh": "大部分、多数（most of 结构，指我们恐惧中的多数）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "fears": {
+     "zh": "恐惧、害怕的事（fear 的复数）",
+     "pos": "n.",
+     "ipa": "/fɪəz/"
+    },
+    "unreasonable": {
+     "zh": "没道理的、不合情理的（un- 前缀表否定）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈriːznəbl/"
+    },
+    "impossible": {
+     "zh": "不可能的（此指无法做到）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
     "erase": {
-     "zh": "擦，抹去",
+     "zh": "消除、抹去（像擦掉字迹一样去掉）",
      "pos": "v.",
-     "ipa": "/ɪɹˈeɪs/"
+     "ipa": "/ɪˈreɪz/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；主语 fears 是 erase 的逻辑宾语，be impossible to erase 用主动形式表达被动含义。\n**词组**：most of「大多数」；erase fears「消除恐惧」。"
+   "explanation": "**重点单词**：unreasonable：没道理的；erase：消除、抹掉；fears：恐惧。\n**短语**：most of = ……中的大部分；impossible to erase = 无法消除。\n**语法**：but 连接两个并列分句表转折；they are impossible to erase 中 they 是 erase 的逻辑宾语，相当于 it is impossible to erase them 的说法。\n**整句意思**：我们的害怕大多没什么道理，可偏偏就是摆脱不掉。"
   },
   {
    "en": "At the same time, however, insects are strangely fascinating.",
    "zh": "同时，不知为什么昆虫又是迷人的。",
    "words": {
+    "at the same time": {
+     "zh": "同时、与此同时（承接上文表并列）",
+     "pos": "phr.",
+     "ipa": "/ət ðə seɪm taɪm/"
+    },
+    "however": {
+     "zh": "然而、不过（插入句中表转折）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
     "insects": {
-     "zh": "昆虫",
+     "zh": "昆虫（insect 的复数）",
      "pos": "n.",
-     "ipa": "/ˈɪnsˌɛkt/"
+     "ipa": "/ˈɪnsekts/"
+    },
+    "strangely": {
+     "zh": "出奇地、不可思议地（修饰 fascinating 加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈstreɪndʒli/"
+    },
+    "fascinating": {
+     "zh": "迷人的、有极大吸引力的",
+     "pos": "adj.",
+     "ipa": "/ˈfæsɪneɪtɪŋ/"
     }
    },
-   "explanation": "**句型**：主系表结构；however 表转折，前后用逗号隔开；strangely 修饰 fascinating。\n**词组**：at the same time「同时」；fascinating「迷人的」。"
+   "explanation": "**重点单词**：strangely：出奇地；fascinating：迷人的；however：然而。\n**短语**：at the same time = 同时。\n**语法**：however 为插入语，用逗号与句子隔开，表语气的转折；strangely 修饰 fascinating，表示\"出奇地迷人\"。\n**整句意思**：话又说回来，昆虫身上偏偏有种说不出的魅力。"
   },
   {
    "en": "We enjoy reading about them, especially when we find that, like the praying mantis, they lead perfectly horrible lives.",
    "zh": "我们喜欢看有关昆虫的书，尤其是当我们了解螳螂等过着一种令人生畏的生活时，就更加爱读有关昆虫的书了。",
    "words": {
+    "enjoy": {
+     "zh": "喜欢、乐于（后接动名词）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "reading about": {
+     "zh": "读、看（有关……的内容）",
+     "pos": "phr.",
+     "ipa": "/ˈriːdɪŋ əˈbaʊt/"
+    },
+    "especially": {
+     "zh": "尤其、特别",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
+    },
     "praying mantis": {
-     "zh": "螳螂",
-     "pos": "",
-     "ipa": "/ˈpɹeɪɪŋ ˈmæntɪs/"
+     "zh": "螳螂（因前足高举似祈祷而得名）",
+     "pos": "n.",
+     "ipa": "/ˈpreɪɪŋ ˈmæntɪs/"
+    },
+    "lead": {
+     "zh": "过（某种生活）；lead a ... life 为固定搭配",
+     "pos": "v.",
+     "ipa": "/liːd/"
+    },
+    "perfectly": {
+     "zh": "十足地、完全地（加强 horrible 的程度）",
+     "pos": "adv.",
+     "ipa": "/ˈpɜːfɪktli/"
+    },
+    "horrible": {
+     "zh": "可怕的、令人生畏的",
+     "pos": "adj.",
+     "ipa": "/ˈhɒrəbl/"
     }
    },
-   "explanation": "**句型**：enjoy + 动名词；when 引导时间状语从句；that 引导宾语从句，like the praying mantis 为插入语。\n**词组**：enjoy doing sth「喜欢做某事」；lead a ... life「过……的生活」。"
+   "explanation": "**重点单词**：enjoy：喜欢；lead：过（生活）；perfectly：十足地；horrible：可怕的。\n**短语**：enjoy doing = 乐于做某事；lead a ... life = 过着……的生活；reading about = 读关于……的书。\n**语法**：enjoy 后必须接动名词 reading；when 引导时间状语从句；that 引导 find 的宾语从句；like the praying mantis 为介词短语插入，起举例作用。\n**整句意思**：我们爱看讲昆虫的书，尤其像螳螂那样把日子过得够骇人的，越看越带劲。"
   },
   {
    "en": "We enjoy staring at them, entranced as they go about their business, unaware (we hope) of our presence.",
    "zh": "我们喜欢入迷地看它们做事，它们不知道（但愿如此）我们就在它们身边。",
    "words": {
+    "staring at": {
+     "zh": "盯着看、凝视（stare at 的现在分词）",
+     "pos": "phr.",
+     "ipa": "/ˈsteərɪŋ æt/"
+    },
     "entranced": {
-     "zh": "出神的",
+     "zh": "着迷的、看得入神的（过去分词，形容看的人的状态）",
      "pos": "adj.",
-     "ipa": "/ɪntɹˈænst/"
+     "ipa": "/ɪnˈtrɑːnst/"
+    },
+    "as": {
+     "zh": "当……时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "go about": {
+     "zh": "忙于、做（自己的日常事务）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ əˈbaʊt/"
+    },
+    "business": {
+     "zh": "事务、正事（此指昆虫自己的活动）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
+    },
+    "unaware": {
+     "zh": "未察觉的、不知道的（常与 of 连用）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnəˈweə/"
+    },
+    "presence": {
+     "zh": "在场、存在（指我们就在它们身边）",
+     "pos": "n.",
+     "ipa": "/ˈprezns/"
     }
    },
-   "explanation": "**句型**：过去分词 entranced 作状语，逻辑主语为主句的 we（我们看得入迷）；形容词短语 unaware of our presence 也作状语，但其逻辑主语是从句中的 they（昆虫），意为「（希望）它们没察觉到我们在场」，并非 we；as 引导时间状语从句；(we hope) 为插入语。\n**词组**：stare at「盯着看」；go about one's business「忙自己的事」；be unaware of「没有察觉到」。"
+   "explanation": "**重点单词**：entranced：看得入迷；go about：忙于；unaware：未察觉；presence：在场。\n**短语**：stare at = 盯着看；go about one's business = 各干各的事；unaware of = 没有察觉到。\n**语法**：entranced 过去分词作伴随状语，描述我们观看时的状态；as 引导时间状语从句；unaware of our presence 形容词短语作状语，说明昆虫的状态；we hope 为插入语，表说话人的愿望。\n**整句意思**：我们看得入了迷，瞧着它们各忙各的，最好它们根本没发现我们就在旁边。"
   },
   {
    "en": "Who has not stood in awe at the sight of a spider pouncing on a fly, or a column of ants triumphantly bearing home an enormous dead beetle?",
    "zh": "当看到蜘蛛扑向一只苍蝇时，一队蚂蚁抬着一只巨大的死甲虫凯旋归时，谁能不感到敬畏呢？",
    "words": {
-    "spider": {
-     "zh": "蜘蛛",
+    "awe": {
+     "zh": "敬畏、惊叹（对强大或奇异事物既害怕又佩服的感情）",
      "pos": "n.",
-     "ipa": "/ˈspaɪdɚ/"
+     "ipa": "/ɔː/"
     },
-    "ants": {
-     "zh": "蚂蚁",
+    "sight": {
+     "zh": "情景、景象（眼睛看到的场面）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/saɪt/"
+    },
+    "pouncing": {
+     "zh": "猛扑、突袭（pounce 的现在分词，指突然扑向猎物）",
+     "pos": "v.",
+     "ipa": "/ˈpaʊnsɪŋ/"
+    },
+    "column": {
+     "zh": "纵队、一队（此处指蚂蚁排成的长队）",
+     "pos": "n.",
+     "ipa": "/ˈkɒləm/"
+    },
+    "triumphantly": {
+     "zh": "得意洋洋地、凯旋地（像打了胜仗一样兴高采烈）",
+     "pos": "adv.",
+     "ipa": "/traɪˈʌmfəntli/"
+    },
+    "bearing": {
+     "zh": "搬运、扛着（bear 的现在分词，指把东西运回家）",
+     "pos": "v.",
+     "ipa": "/ˈbeərɪŋ/"
+    },
+    "enormous": {
+     "zh": "巨大的、极大的（体积或数量非常庞大）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɔːməs/"
     },
     "beetle": {
-     "zh": "甲虫",
+     "zh": "甲虫（外壳坚硬的昆虫）",
      "pos": "n.",
-     "ipa": "/ˈbitəl/"
+     "ipa": "/ˈbiːtl/"
     }
    },
-   "explanation": "**句型**：Who has not... 反问句，表示「人人都……」；现在分词 pouncing on a fly 与 bearing home... 分别作 spider 和 ants 的后置定语。\n**词组**：stand in awe「肃然起敬」；at the sight of「一看见」；pounce on「扑向」。"
+   "explanation": "**重点单词**：awe：敬畏；pouncing：猛扑；column：一队；bearing：扛着。\n**短语**：stand in awe at the sight of...：看到……肃然起敬；pounce on：猛扑向；a column of ants：一队蚂蚁；bear home：把……搬回家。\n**语法**：Who has not...? 是反问句式，实际含义是“人人都……”；a spider pouncing on a fly 中 pouncing on a fly 是现在分词短语作后置定语，修饰 spider；or 连接 spider 和 a column of ants 两个并列的所见对象。\n**整句意思**：看到蜘蛛猛扑苍蝇、一队蚂蚁扛着大甲虫得意回家的场面，谁会不心生敬畏呢？"
   },
   {
    "en": "Last summer I spent days in the garden watching thousands of ants crawling up the trunk of my prize peach tree.",
    "zh": "去年夏天，我花了好几天时间观察成千只蚂蚁爬上我那棵心爱的桃树的树干。",
    "words": {
-    "ants": {
-     "zh": "蚂蚁",
+    "summer": {
+     "zh": "夏天、夏季（一年中最热的季节）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ˈsʌmə/"
+    },
+    "spent": {
+     "zh": "花费、度过（spend 的过去式，spend time doing 表示花时间做某事）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
+    "garden": {
+     "zh": "花园、园子（房前屋后种花木的场地）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "watching": {
+     "zh": "观看、观察（watch 的现在分词，watch sb doing 指看到正在进行的动作）",
+     "pos": "v.",
+     "ipa": "/ˈwɒtʃɪŋ/"
+    },
+    "thousands of": {
+     "zh": "成千上万的（数以千计，形容数量极多）",
+     "pos": "phr.",
+     "ipa": "/ˈθaʊznz əv/"
+    },
+    "crawling": {
+     "zh": "爬行（crawl 的现在分词，指蚂蚁缓慢地爬）",
+     "pos": "v.",
+     "ipa": "/ˈkrɔːlɪŋ/"
+    },
+    "trunk": {
+     "zh": "树干（树的主体部分）",
+     "pos": "n.",
+     "ipa": "/trʌŋk/"
+    },
+    "prize": {
+     "zh": "优秀的、心爱的（作定语，指作者引以为豪的）",
+     "pos": "adj.",
+     "ipa": "/praɪz/"
+    },
+    "peach": {
+     "zh": "桃子（此处作定语修饰 tree，指桃树）",
+     "pos": "n.",
+     "ipa": "/piːtʃ/"
     }
    },
-   "explanation": "**句型**：spend + 时间 + doing sth；watch + 宾语 + 现在分词 crawling 作宾语补足语。\n**词组**：spend days doing sth「花几天时间做某事」；crawl up「爬上」；prize「珍爱的」，作定语。"
+   "explanation": "**重点单词**：spent：花费（时间）；trunk：树干；prize：心爱的、引以为豪的。\n**短语**：spend time doing sth：花时间做某事；thousands of：成千上万的；watch sb doing sth：观察某人（物）做某事。\n**语法**：watching thousands of ants crawling up... 是现在分词短语作伴随状语，交代“我”在花园里做的事；其中 crawling up the trunk 是宾语补足语，强调观察到蚂蚁正在爬的动作。\n**整句意思**：去年夏天，我一连好几天待在花园里，盯着成千上万只蚂蚁往我心爱的桃树树干上爬。"
   },
   {
    "en": "The tree has grown against a warm wall on a sheltered side of the house.",
    "zh": "那棵树是靠着房子有遮挡的一面暖墙生长的。",
    "words": {
-    "sheltered": {
-     "zh": "伤不着的，无危险的",
+    "grown": {
+     "zh": "生长、长成（grow 的过去分词，has grown 表示已长在那里）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊn/"
+    },
+    "against": {
+     "zh": "靠着、倚着（紧贴在物体表面）",
+     "pos": "prep.",
+     "ipa": "/əˈɡeɪnst/"
+    },
+    "warm": {
+     "zh": "温暖的（墙被阳光晒得暖和）",
      "pos": "adj.",
-     "ipa": "/ˈʃɛltɚd/"
+     "ipa": "/wɔːm/"
+    },
+    "wall": {
+     "zh": "墙壁（房屋的墙体）",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "sheltered": {
+     "zh": "有遮挡的、避风的（不受风吹雨淋的地方）",
+     "pos": "adj.",
+     "ipa": "/ˈʃeltəd/"
+    },
+    "side": {
+     "zh": "面、侧边（房子的一面）",
+     "pos": "n.",
+     "ipa": "/saɪd/"
+    },
+    "house": {
+     "zh": "房子、住宅",
+     "pos": "n.",
+     "ipa": "/haʊs/"
     }
    },
-   "explanation": "**句型**：现在完成时 has grown；against 与 on 两个介词短语作状语。\n**词组**：grow against「靠着……生长」；sheltered「有遮挡的」。"
+   "explanation": "**重点单词**：grown：生长；against：靠着；sheltered：避风的、有遮挡的。\n**短语**：grow against a wall：靠着墙生长；a sheltered side of the house：房子有遮挡的一面。\n**语法**：has grown 是现在完成时，强调树从过去到现在一直长在那里、如今依然存活；against 是介词，表示“倚靠、紧贴”，说明树与墙的位置关系。\n**课文背景**：在英国，果树常种在朝南避风的墙边，墙面白天吸热、夜里放热，能帮果树熬过寒冬——这正是下句作者自豪的原因之一。\n**整句意思**：这棵桃树长在房子背风一面的暖墙旁，紧贴着墙生长。"
   },
   {
    "en": "I am especially proud of it, not only because it has survived several severe winters, but because it occasionally produces luscious peaches.",
    "zh": "我为这棵树感到特别自豪，不仅因为它度过了几个寒冬终于活了下来，而且还因为它有时结出些甘甜的桃子来。",
    "words": {
-    "luscious": {
-     "zh": "甘美的",
+    "especially": {
+     "zh": "尤其、特别（程度比一般更深）",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
+    },
+    "proud": {
+     "zh": "自豪的、骄傲的（对某事物感到得意）",
      "pos": "adj.",
-     "ipa": "/ˈlʌʃɪs/"
+     "ipa": "/praʊd/"
+    },
+    "survived": {
+     "zh": "存活、挺过（经受住恶劣条件而活了下来）",
+     "pos": "v.",
+     "ipa": "/səˈvaɪvd/"
+    },
+    "severe": {
+     "zh": "严酷的、恶劣的（形容冬天格外寒冷难熬）",
+     "pos": "adj.",
+     "ipa": "/sɪˈvɪə/"
+    },
+    "occasionally": {
+     "zh": "偶尔、有时（不是经常发生）",
+     "pos": "adv.",
+     "ipa": "/əˈkeɪʒnəli/"
+    },
+    "produces": {
+     "zh": "结出、产出（此处指树结果实）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːsɪz/"
+    },
+    "luscious": {
+     "zh": "甘美多汁的（形容果实香甜可口）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌʃəs/"
+    },
+    "peaches": {
+     "zh": "桃子（peach 的复数，指结的多个果实）",
+     "pos": "n.",
+     "ipa": "/ˈpiːtʃɪz/"
     }
    },
-   "explanation": "**句型**：not only because...but because... 连接两个原因状语从句。\n**词组**：be proud of「为……自豪」；survive「熬过，幸存」；luscious「甘甜美味的」。"
+   "explanation": "**重点单词**：proud：自豪的；survived：挺过、存活；luscious：甘美多汁的。\n**短语**：be proud of：为……感到自豪；not only... but...：不仅……而且……；severe winters：严冬。\n**语法**：not only because... but (also) because... 连接两个并列的原因状语从句；has survived 用现在完成时，强调树挺过严冬活到了现在；produces 用一般现在时表示习惯性、反复发生的动作。\n**整句意思**：我特别为这棵树骄傲：一是它挺过了好几个寒冬活了下来，二是它时不时还能结出香甜多汁的桃子。"
   },
   {
    "en": "During the summer, I noticed that the leaves of the tree were beginning to wither.",
    "zh": "到了夏天，我发现树叶开始枯萎。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句；从句用过去进行时 were beginning。\n**词组**：begin to do sth「开始做某事」；wither「枯萎」。"
+   "words": {
+    "during": {
+     "zh": "在……期间（表示一段时间内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（find/see 后意识到某种变化）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "leaves": {
+     "zh": "叶子（leaf 的复数，指树上的多片叶子）",
+     "pos": "n.",
+     "ipa": "/liːvz/"
+    },
+    "beginning": {
+     "zh": "开始（begin 的现在分词，begin to do 表示开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "wither": {
+     "zh": "枯萎、凋谢（植物失去水分变得干枯）",
+     "pos": "v.",
+     "ipa": "/ˈwɪðə/"
+    }
+   },
+   "explanation": "**重点单词**：noticed：注意到；leaves：叶子；wither：枯萎。\n**短语**：during the summer：在夏天期间；begin to do sth：开始做某事。\n**语法**：noticed 后接 that 引导的宾语从句，that 在此不可省略位置的从句说明“发现”的内容；从句用过去进行时 were beginning to wither，表示叶子当时“正在开始”枯萎，体现过去某一时期正在发生的变化。\n**整句意思**：夏天的时候，我发觉这棵树的叶子开始打蔫、发枯了。"
   },
   {
    "en": "Clusters of tiny insects called aphids were to be found on the underside of the leaves.",
    "zh": "结果在树叶背面找到成串的叫作蚜虫小虫子。",
    "words": {
     "clusters": {
-     "zh": "一簇",
+     "zh": "串、簇（cluster 的复数，指小虫聚集成串成群）",
      "pos": "n.",
-     "ipa": "/ˈklʌstɚ/"
+     "ipa": "/ˈklʌstəz/"
+    },
+    "tiny": {
+     "zh": "极小的、微小的（体型非常小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
     },
     "insects": {
-     "zh": "昆虫",
+     "zh": "昆虫（insect 的复数）",
      "pos": "n.",
-     "ipa": "/ˈɪnsˌɛkt/"
+     "ipa": "/ˈɪnsekts/"
+    },
+    "called": {
+     "zh": "被称为、名叫（call 的过去分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
     },
     "aphids": {
-     "zh": "蚜虫",
+     "zh": "蚜虫（吸食植物汁液的小害虫）",
      "pos": "n.",
-     "ipa": "/ˈæfəd/"
+     "ipa": "/ˈeɪfɪdz/"
     },
     "underside": {
-     "zh": "底面，下侧",
+     "zh": "下面、底面（此处指叶子的背面）",
      "pos": "n.",
-     "ipa": "/ˈʌndɚsˌaɪd/"
+     "ipa": "/ˈʌndəsaɪd/"
+    },
+    "found": {
+     "zh": "被发现、被找到（find 的过去分词，用于被动结构）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
     }
    },
-   "explanation": "**句型**：called aphids 为过去分词短语作后置定语；were to be found 为 be to do 结构的被动式，表示「可以找到」。\n**词组**：clusters of「成群的」；the underside of「……的背面」。"
+   "explanation": "**重点单词**：clusters：成串、成簇；aphids：蚜虫；underside：背面、底面。\n**短语**：clusters of：一串串的、成群的；be to be found：可以在某处找到；the underside of the leaves：叶子背面。\n**语法**：called aphids 是过去分词短语作后置定语，修饰 insects，相当于 which were called aphids；were to be found 是被动结构，“be to + 被动不定式”表示“能够在某处被发现”。\n**课文背景**：蚜虫吸食树汁导致叶子枯萎，而蚂蚁爱吃蚜虫分泌的蜜露，会像“放牧”一样照料蚜虫，本句为下文蚂蚁与蚜虫的关系埋下伏笔。\n**整句意思**：翻到叶子背面一看，就能发现一串串被称作蚜虫的小虫子聚在那里。"
   },
   {
    "en": "They were visited by a large colony of ants which obtained a sort of honey from them.",
    "zh": "蚜虫遭到一窝蚂蚁的攻击，蚂蚁从它们身上可以获得一种蜜。",
    "words": {
+    "visited": {
+     "zh": "造访、光顾（visit 的过去分词，此处被动语态，指蚂蚁成群来到蚜虫身上）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
     "colony": {
-     "zh": "一群",
+     "zh": "群、群体（聚居在一起的动物群体，如蚁群、蜂群）",
      "pos": "n.",
-     "ipa": "/ˈkɑləni/"
+     "ipa": "/ˈkɒləni/"
     },
     "ants": {
-     "zh": "蚂蚁",
+     "zh": "蚂蚁（ant 的复数）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ænts/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代先行词 ants）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "obtained": {
+     "zh": "获得、得到（obtain 的过去式，比 get 更正式）",
+     "pos": "v.",
+     "ipa": "/əbˈteɪnd/"
+    },
+    "a sort of": {
+     "zh": "一种、某种（sort = 种类，a sort of 表示不确定的某类）",
+     "pos": "phr.",
+     "ipa": "/ə sɔːt əv/"
+    },
+    "honey": {
+     "zh": "蜜、蜜露（此处指蚜虫分泌的含糖甜液，并非真正的蜂蜜）",
+     "pos": "n.",
+     "ipa": "/ˈhʌni/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 were visited by；which 引导定语从句修饰 ants。\n**词组**：a colony of ants「一窝蚂蚁」；a sort of「一种」。"
+   "explanation": "**重点单词**：colony：群、群体，a colony of ants 即\"一窝蚂蚁\"；obtained：获得，较正式的说法；honey：蜜，这里指蚜虫分泌的甜液。\n**短语**：a large colony of ants = 一大群蚂蚁；a sort of = 一种、某种；obtain ... from ... = 从……身上获得……。\n**语法**：一般过去时被动语态 were visited by \"遭到/被……光顾\"，强调蚜虫是动作的承受者；which obtained a sort of honey 是定语从句，修饰先行词 ants，which 在从句中作主语。\n**课文背景**：蚜虫吸食植物汁液后会排出含糖的蜜露，蚂蚁最爱吃，常像\"放牧\"一样看护蚜虫来获取蜜露，这是昆虫界著名的共生现象。\n**整句意思**：它们（蚜虫）被一大群蚂蚁\"光顾\"了，这些蚂蚁从蚜虫身上获取一种蜜。"
   },
   {
    "en": "I immediately embarked on an experiment which, even though it failed to get rid of the ants, kept me fascinated for twenty-four hours.",
    "zh": "我当即动手作了一项试验，这项试验尽管没有使我摆脱这些蚂蚁，却使我着迷了24小时。",
    "words": {
-    "ants": {
-     "zh": "蚂蚁",
+    "immediately": {
+     "zh": "立即、马上（毫不耽搁地）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "embarked on": {
+     "zh": "开始、着手做（embark 本指上船，引申为着手一项事业或试验）",
+     "pos": "phr.",
+     "ipa": "/ɪmˈbɑːkt ɒn/"
+    },
+    "experiment": {
+     "zh": "实验、试验（为验证某事而做的尝试）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ɪkˈsperɪmənt/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代 experiment）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "failed to": {
+     "zh": "未能、没能做成（fail to do sth. 表示没有做到某事）",
+     "pos": "phr.",
+     "ipa": "/feɪld tə/"
+    },
+    "get rid of": {
+     "zh": "摆脱、除掉（把不想要的东西弄走）",
+     "pos": "phr.",
+     "ipa": "/ɡet rɪd əv/"
+    },
+    "kept": {
+     "zh": "使保持（keep 的过去式，keep sb. + 形容词表示\"让某人处于某状态\"）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "fascinated": {
+     "zh": "着迷的、被深深吸引的（keep me fascinated 使我着迷）",
+     "pos": "adj.",
+     "ipa": "/ˈfæsɪneɪtɪd/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 experiment；从句中 even though 引导的让步状语从句作插入语；keep + 宾语 + 过去分词 fascinated 作宾语补足语。\n**词组**：embark on「着手，开始」；get rid of「摆脱」；fail to do sth「未能做某事」。"
+   "explanation": "**重点单词**：immediately：立即；embarked on：着手进行；fascinated：着迷的。\n**短语**：embark on = 开始、着手（做某事）；fail to do = 未能做成；get rid of = 摆脱、除掉；keep sb. fascinated = 使某人着迷。\n**语法**：which 引导定语从句修饰 experiment；从句中插入让步状语从句 even though it failed to get rid of the ants（尽管没能除掉蚂蚁），主干 kept me fascinated 是\"keep + 宾语 + 形容词\"结构，表示\"使我持续处于着迷状态\"。\n**整句意思**：我马上就动手做了一项试验，它虽然没能帮我赶走那些蚂蚁，却让我着迷了整整二十四个小时。"
   },
   {
    "en": "I bound the base of the tree with sticky tape, making it impossible for the ants to reach the aphids.",
    "zh": "我用一条胶带把桃树底部包上，不让蚂蚁接近蚜虫。",
    "words": {
+    "bound": {
+     "zh": "捆、绑、包缠（bind 的过去式，此处指用胶带缠住树干底部）",
+     "pos": "v.",
+     "ipa": "/baʊnd/"
+    },
+    "base": {
+     "zh": "底部、基部（树干靠近地面的部位）",
+     "pos": "n.",
+     "ipa": "/beɪs/"
+    },
     "sticky": {
-     "zh": "粘的",
+     "zh": "黏的、黏性强的（能粘住东西的）",
      "pos": "adj.",
      "ipa": "/ˈstɪki/"
     },
-    "ants": {
-     "zh": "蚂蚁",
+    "tape": {
+     "zh": "胶带、带子（sticky tape 即黏胶带）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/teɪp/"
+    },
+    "making": {
+     "zh": "使、使得（make 的现在分词，此处作结果状语）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "impossible": {
+     "zh": "不可能的（使某事无法发生）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "reach": {
+     "zh": "到达、够到、接近（触及某处或某物）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
     },
     "aphids": {
-     "zh": "蚜虫",
+     "zh": "蚜虫（aphid 的复数，一种吸食植物汁液的小虫）",
      "pos": "n.",
-     "ipa": "/ˈæfəd/"
+     "ipa": "/ˈeɪfɪdz/"
     }
    },
-   "explanation": "**句型**：现在分词短语 making... 作结果状语；making it impossible for sb to do sth 中 it 为形式宾语，真正的宾语是 to reach the aphids。\n**词组**：bind...with...「用……捆扎」；sticky tape「胶带」。"
+   "explanation": "**重点单词**：bound：捆、缠，是 bind 的过去式；sticky tape：黏胶带；reach：够到、接近。\n**短语**：bind ... with ... = 用……包缠……；the base of the tree = 树的底部；make it impossible for sb. to do sth. = 使某人无法做某事。\n**语法**：making it impossible ... 是现在分词短语作结果状语；其中 it 是形式宾语，真正的宾语是 for the ants to reach the aphids 这一不定式复合结构，即\"让蚂蚁接近蚜虫这件事变得不可能\"。\n**整句意思**：我用黏胶带把树干底部缠了一圈，这样一来蚂蚁就再也爬不到蚜虫那儿去了。"
   },
   {
    "en": "The tape was so sticky that they did not dare to cross it.",
    "zh": "胶带极粘，蚂蚁不敢从上面爬过。",
    "words": {
+    "tape": {
+     "zh": "胶带（指上句中缠在树干上的 sticky tape）",
+     "pos": "n.",
+     "ipa": "/teɪp/"
+    },
     "sticky": {
-     "zh": "粘的",
+     "zh": "黏的、粘的（一碰就被粘住）",
      "pos": "adj.",
      "ipa": "/ˈstɪki/"
+    },
+    "so sticky that": {
+     "zh": "如此之黏，以至于……（so + 形容词 + that 引导结果状语从句）",
+     "pos": "phr.",
+     "ipa": "/səʊ ˈstɪki ðæt/"
+    },
+    "dare": {
+     "zh": "敢、敢于（dare to do sth. 敢于做某事，此处用否定式 did not dare）",
+     "pos": "v.",
+     "ipa": "/deə(r)/"
+    },
+    "cross": {
+     "zh": "越过、穿过（从一端到另一端，此处指蚂蚁爬过胶带）",
+     "pos": "v.",
+     "ipa": "/krɒs/"
+    },
+    "it": {
+     "zh": "它（代词，回指前文的 the tape）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：so + 形容词 + that 引导结果状语从句。\n**词组**：dare to do sth「敢做某事」；cross「越过」。"
+   "explanation": "**重点单词**：sticky：黏的；dare：敢；cross：越过、爬过。\n**短语**：so + adj. + that ... = 如此……以至于……；dare to do sth. = 敢于做某事。\n**语法**：so sticky that 引导结果状语从句，说明\"胶带黏到这种程度，其结果就是蚂蚁不敢爬过\"；句末 it 回指 the tape，避免重复。\n**整句意思**：这胶带黏得不得了，蚂蚁压根儿不敢往上爬。"
   },
   {
    "en": "For a long time, I watched them scurrying around the base of the tree in bewilderment.",
    "zh": "在很长一段时间里，我看见蚂蚁围着大树底部来回转悠，不知所措。",
    "words": {
-    "scurrying": {
-     "zh": "小步跑",
+    "for a long time": {
+     "zh": "很长时间、好久（介词短语，表示动作持续的时间段）",
+     "pos": "phr.",
+     "ipa": "/fə(r) ə lɒŋ taɪm/"
+    },
+    "watched": {
+     "zh": "观看、注视（watch 的过去式，常用于 watch sb. doing sth. 结构）",
      "pos": "v.",
-     "ipa": "/ˈskɝi/"
+     "ipa": "/wɒtʃt/"
+    },
+    "them": {
+     "zh": "它们（指代那些蚂蚁）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "scurrying": {
+     "zh": "急匆匆地跑、碎步乱窜（scurry 的现在分词，指小步快速跑动）",
+     "pos": "v.",
+     "ipa": "/ˈskʌriɪŋ/"
+    },
+    "around": {
+     "zh": "围着、在……周围（表示绕着某处活动）",
+     "pos": "prep.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "base": {
+     "zh": "底部、基部（树干靠近地面的部分）",
+     "pos": "n.",
+     "ipa": "/beɪs/"
+    },
+    "in bewilderment": {
+     "zh": "不知所措、茫然困惑（bewilderment 为名词\"困惑\"，in + 名词表示所处的状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn bɪˈwɪldəmənt/"
     }
    },
-   "explanation": "**句型**：watch + 宾语 + 现在分词 scurrying 作宾语补足语，表示动作正在进行。\n**词组**：scurry around「四处乱跑」；in bewilderment「不知所措地」。"
+   "explanation": "**重点单词**：scurrying：急匆匆乱跑；in bewilderment：不知所措；watched：注视、观察。\n**短语**：watch sb. doing sth. = 看见某人（正在）做某事；scurry around = 围着……乱转；in bewilderment = 茫然、不知所措地。\n**语法**：watched them scurrying 采用\"watch + 宾语 + 现在分词\"结构，强调动作正在进行的具体画面；around the base of the tree 和 in bewilderment 都是介词短语作状语，分别说明乱转的地点和蚂蚁的状态。\n**整句意思**：我盯着它们看了好半天，只见那帮蚂蚁围着树干底下转来转去，晕头转向、不知所措。"
   },
   {
    "en": "I even went out at midnight with a torch and noted with satisfaction (and surprise) that the ants were still swarming around the sticky tape without being able to do anything about it.",
    "zh": "半夜，我还拿着电筒来到花园里，满意地（同时惊奇地）发现那些蚂蚁还围着胶带团团转。",
    "words": {
-    "ants": {
-     "zh": "蚂蚁",
+    "midnight": {
+     "zh": "午夜、半夜（夜里十二点前后）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ˈmɪdnaɪt/"
+    },
+    "torch": {
+     "zh": "手电筒（英式英语说法，美式叫 flashlight）",
+     "pos": "n.",
+     "ipa": "/tɔːtʃ/"
+    },
+    "noted": {
+     "zh": "注意到、发现（note 的过去式，较正式的\"观察到\"）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪd/"
+    },
+    "satisfaction": {
+     "zh": "满意、满足（with satisfaction 满意地）",
+     "pos": "n.",
+     "ipa": "/ˌsætɪsˈfækʃn/"
     },
     "swarming": {
-     "zh": "聚集",
+     "zh": "云集、成群团团转（swarm 的现在分词，指昆虫密集地聚集乱动）",
      "pos": "v.",
-     "ipa": "/ˈswɔɹm/"
+     "ipa": "/ˈswɔːmɪŋ/"
     },
-    "sticky": {
-     "zh": "粘的",
-     "pos": "adj.",
-     "ipa": "/ˈstɪki/"
+    "without": {
+     "zh": "没有、无法（介词，后接动名词表示\"没能做成某事\"）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "being able to": {
+     "zh": "能够（be able to 的动名词形式，因前有介词 without 而变形）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ ˈeɪbl tə/"
+    },
+    "it": {
+     "zh": "它（回指 the sticky tape 这件事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：went out 与 noted 为并列谓语；that 引导宾语从句，从句用过去进行时 were swarming；without being able to 为「介词 + 动名词短语」作状语。\n**词组**：note with satisfaction「满意地注意到」；swarm around「成群地围着」；do something about「对……采取措施」。"
+   "explanation": "**重点单词**：torch：手电筒（英式说法）；noted：注意到、发现；swarming：成群团团转。\n**短语**：at midnight = 在半夜；with satisfaction = 满意地；swarm around = 成群围在……周围；without being able to do anything about it = 对此毫无办法。\n**语法**：that 引导宾语从句，作 noted 的宾语；从句用过去进行时 were swarming，描绘当时正持续发生的场景；without 是介词，后接动名词 being able to（be able to 因介词后需用 -ing 形式），表示\"无法做到\"；句末 it 回指 the sticky tape。\n**整句意思**：我甚至半夜里打着手电筒跑到外面，又满意又吃惊地看到，那些蚂蚁还在胶带边上团团打转，一点辙都没有。"
   },
   {
    "en": "I got up early next morning hoping to find that the ants had given up in despair.",
    "zh": "第二天早上，我起床后希望看见蚂蚁已因无望而放弃了尝试。",
    "words": {
+    "got up": {
+     "zh": "起床（get up 的过去式，指早晨起身）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt ʌp/"
+    },
+    "early": {
+     "zh": "早地、很早（比平时起得早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "hoping": {
+     "zh": "希望（hope 的现在分词，此处作伴随状语）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊpɪŋ/"
+    },
+    "find": {
+     "zh": "发现、看到（指起床后所见到的情况）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
     "ants": {
-     "zh": "蚂蚁",
+     "zh": "蚂蚁（ant 的复数，指家中那群蚂蚁）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ænts/"
+    },
+    "given up": {
+     "zh": "放弃（give up 的过去分词，与 had 构成过去完成时）",
+     "pos": "phr.",
+     "ipa": "/ˈɡɪvn ʌp/"
+    },
+    "in despair": {
+     "zh": "绝望地、陷入绝望（因毫无办法而不再尝试）",
+     "pos": "phr.",
+     "ipa": "/ɪn dɪˈspeə/"
     }
    },
-   "explanation": "**句型**：现在分词短语 hoping... 作伴随状语；that 引导宾语从句；从句用过去完成时 had given up，表示「放弃」发生在主句动作 got up（hoping to find）之前。\n**词组**：give up「放弃」；in despair「绝望地」。"
+   "explanation": "**重点单词**：hoping：希望；ants：蚂蚁；despair：绝望。\n**短语**：got up = 起床；give up = 放弃；in despair = 绝望地、走投无路地。\n**语法**：hoping to find... 是现在分词短语作伴随状语，表示「起床」的同时心里怀着希望；had given up 用过去完成时，说明蚂蚁放弃的动作发生在「起床」之前。\n**整句意思**：第二天一早我就起了床，满心指望蚂蚁们已经绝望地收兵了。"
   },
   {
    "en": "Instead, I saw that they had discovered a new route.",
    "zh": "结果却发现它们又找到一条新的路径。",
-   "words": {},
-   "explanation": "**句型**：instead 表转折；that 引导宾语从句，从句用过去完成时 had discovered。\n**词组**：instead「相反，取而代之」；discover a route「发现一条路」。"
+   "words": {
+    "instead": {
+     "zh": "反而、结果却（表示实际情况与预期相反）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈsted/"
+    },
+    "saw": {
+     "zh": "看见、看到（see 的过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "that": {
+     "zh": "（引导宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "discovered": {
+     "zh": "发现、找到（discover 的过去式，指找到新路径）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
+    },
+    "new": {
+     "zh": "新的（之前没有用过、另辟的一条）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "route": {
+     "zh": "路径、路线（行进所走的通道）",
+     "pos": "n.",
+     "ipa": "/ruːt/"
+    }
+   },
+   "explanation": "**重点单词**：instead：反而、结果却；discovered：发现；route：路径、路线。\n**语法**：that 引导宾语从句，作 saw 的宾语；从句用过去完成时 had discovered，表示蚂蚁找到新路发生在「我看见」之前；instead 承接上文，暗示结果与「我」的期望恰恰相反。\n**整句意思**：可它们非但没死心，反而又摸出了一条新路线。"
   },
   {
    "en": "They were climbing up the wall of the house and then on to the leaves of the tree.",
    "zh": "它们正在顺着房子的外墙往上爬，然后爬上树叶。",
-   "words": {},
-   "explanation": "**句型**：过去进行时 were climbing；up the wall 与 on to the leaves 两个介词短语由 and then 连接，后一部分承前省略 climbing。\n**词组**：climb up「爬上」；on to「继续到」。"
+   "words": {
+    "climbing": {
+     "zh": "攀爬（climb 的现在分词，指正在往上爬）",
+     "pos": "v.",
+     "ipa": "/ˈklaɪmɪŋ/"
+    },
+    "wall": {
+     "zh": "墙壁（此处指房子的外墙）",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "then": {
+     "zh": "然后、接着（表示动作先后）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "on to": {
+     "zh": "到……上面（即 onto，强调移动到某个表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn tuː/"
+    },
+    "leaves": {
+     "zh": "叶子（leaf 的复数，指树上的叶片）",
+     "pos": "n.",
+     "ipa": "/liːvz/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，the wall of the house 即房子的墙）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    }
+   },
+   "explanation": "**重点单词**：climbing：攀爬；wall：墙壁；leaves：树叶。\n**短语**：climb up = 往上爬；on to = 到……上面（即 onto，强调「移动到某一表面」）。\n**语法**：过去进行时 were climbing，描绘作者观察时正在进行的一幕；and then 连接先后两个动作：先爬墙、再上树叶。\n**整句意思**：只见它们沿着房子的外墙一路向上爬，然后再爬进树叶里。"
   },
   {
    "en": "I realized sadly that I had been completely defeated by their ingenuity.",
    "zh": "我懊丧地感到败在了足智多谋的蚂蚁的手下。",
    "words": {
+    "realized": {
+     "zh": "意识到、认清（realize 的过去式，指明白了一件事）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzd/"
+    },
+    "sadly": {
+     "zh": "懊丧地、难过地（修饰 realized，带着失望的心情）",
+     "pos": "adv.",
+     "ipa": "/ˈsædli/"
+    },
+    "completely": {
+     "zh": "完全地、彻底地（强调败得一败涂地）",
+     "pos": "adv.",
+     "ipa": "/kəmˈpliːtli/"
+    },
+    "defeated": {
+     "zh": "打败、击败（defeat 的过去分词，与 been 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/dɪˈfiːtɪd/"
+    },
+    "by": {
+     "zh": "被、由（引出动作的执行者，此处是蚂蚁）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
     "ingenuity": {
-     "zh": "机灵",
+     "zh": "足智多谋、心灵手巧（善于想办法解决问题的机灵劲）",
      "pos": "n.",
-     "ipa": "/ˌɪndʒənˈuətˌi/"
+     "ipa": "/ˌɪndʒəˈnjuːəti/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；从句为过去完成时被动语态 had been defeated。\n**词组**：be defeated by「败在……手下」；ingenuity「足智多谋」。"
+   "explanation": "**重点单词**：realized：意识到；defeated：打败；ingenuity：足智多谋、机灵劲。\n**短语**：be defeated by = 被……打败；sadly 修饰 realized，表示「带着懊丧的心情」承认现实。\n**语法**：that 引导宾语从句；had been completely defeated 是过去完成时的被动语态，说明在「我意识到」之前早已败下阵来；by 引出真正的「赢家」——蚂蚁。\n**整句意思**：我只好灰溜溜地承认，自己彻底输给了这群机灵的小家伙。"
   },
   {
    "en": "The ants had been quick to find an answer to my thoroughly unscientific methods!",
    "zh": "蚂蚁已很快找到了相应的对策，来对付我那套完全不科学的办法！",
    "words": {
-    "ants": {
-     "zh": "蚂蚁",
+    "quick": {
+     "zh": "迅速的、快的（反应敏捷、行动及时）",
+     "pos": "adj.",
+     "ipa": "/kwɪk/"
+    },
+    "answer": {
+     "zh": "对策、解决办法（此处不是「回答」，指应对手段）",
      "pos": "n.",
-     "ipa": "/ˈænt/"
+     "ipa": "/ˈɑːnsə/"
+    },
+    "thoroughly": {
+     "zh": "彻底地、十足地（强调程度之深）",
+     "pos": "adv.",
+     "ipa": "/ˈθʌrəli/"
+    },
+    "unscientific": {
+     "zh": "不科学的（scientific 加否定前缀 un- 构成）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnsaɪənˈtɪfɪk/"
+    },
+    "methods": {
+     "zh": "方法、办法（method 的复数，指作者对付蚂蚁的各种招数）",
+     "pos": "n.",
+     "ipa": "/ˈmeθədz/"
     }
    },
-   "explanation": "**句型**：过去完成时 had been；be quick to do sth 结构。\n**词组**：be quick to do sth「很快便做某事」；an answer to「对……的对策」。"
+   "explanation": "**重点单词**：quick：迅速的；unscientific：不科学的；methods：方法、办法。\n**短语**：be quick to do sth. = 很快就做某事；an answer to... = ……的对策、解决办法（answer 这里不是「回答」）。\n**语法**：un- 是常见否定前缀，unscientific 即 scientific（科学的）的反义词；不定式 to find an answer 说明找对策这一行为；句末感叹号带着作者的自嘲与惊叹。\n**课文背景**：课文讲述作者想方设法阻拦家里的蚂蚁，蚂蚁却总能另辟蹊径；作者感叹蚂蚁机智，自嘲自己那套办法毫无科学可言。\n**整句意思**：蚂蚁们反应真快，马上就想出了破解我那套完全不科学招数的办法！"
   }
  ]
 }

@@ -5,303 +5,888 @@
    "en": "Some plays are so successful that they run for years on end.",
    "zh": "有些剧目十分成功，以致连续上演好几年。",
    "words": {
+    "plays": {
+     "zh": "剧目、戏剧（play 的复数，指舞台上演出的戏）",
+     "pos": "n.",
+     "ipa": "/pleɪz/"
+    },
+    "successful": {
+     "zh": "成功的、卖座的（指演出大受欢迎）",
+     "pos": "adj.",
+     "ipa": "/səkˈsesfl/"
+    },
+    "so": {
+     "zh": "如此、这么（表程度，与 that 呼应）",
+     "pos": "adv.",
+     "ipa": "/səʊ/"
+    },
+    "that": {
+     "zh": "以致、以至于（引导结果状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
     "run": {
-     "zh": "（戏剧，电影等）连演，连映",
+     "zh": "连续上演、持续公演（此指剧目长期演出，不是「跑」）",
      "pos": "v.",
-     "ipa": "/ˈɹʌn/"
+     "ipa": "/rʌn/"
+    },
+    "years": {
+     "zh": "年（year 的复数，泛指多年）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "on end": {
+     "zh": "连续地、一个接一个地（常与 for 连用表持续时间）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈend/"
     }
    },
-   "explanation": "**句型**：so + 形容词 + that 从句「如此……以至于……」，that 引导结果状语从句。\n**词组**：run for years「连续上演多年」，run 此处指剧目「上演」；on end「连续地」，置于时间段之后。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **ran** (v.) 连演，连映（过去式）"
+   "explanation": "**重点单词**：successful：成功的；run：（剧目）连续上演；on end：连续地。\n**短语**：so...that... = 如此……以致……；for years on end = 连续好几年。\n**语法**：so + 形容词 + that 引导结果状语从句，表示「成功到了什么程度」；run 在此是不及物动词，指戏剧持续公演，切勿理解为「跑步」。\n**整句意思**：有些戏特别卖座，一连上演好几年都不下档。"
   },
   {
    "en": "In many ways, this is unfortunate for the poor actors who are required to go on repeating the same lines night after night.",
    "zh": "这样一来，可怜的演员们可倒霉了，因为他们需要一夜连着一夜地重复同样的台词。",
    "words": {
-    "lines": {
-     "zh": "（剧本中的）台词",
+    "ways": {
+     "zh": "方面、角度（way 的复数，in many ways 指在许多方面）",
      "pos": "n.",
-     "ipa": "/ˈlaɪnz/"
+     "ipa": "/weɪz/"
+    },
+    "unfortunate": {
+     "zh": "不幸的、倒霉的（un- 为否定前缀，fortunate 意为「幸运的」）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈfɔːtʃənət/"
+    },
+    "poor": {
+     "zh": "可怜的（此处表同情，并非「贫穷」）",
+     "pos": "adj.",
+     "ipa": "/pɔː(r)/"
+    },
+    "actors": {
+     "zh": "演员（actor 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈæktəz/"
+    },
+    "required": {
+     "zh": "被要求、被迫（require 的过去分词，与 are 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪəd/"
+    },
+    "go on": {
+     "zh": "继续（后接动名词，表示不停地做某事）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈɒn/"
+    },
+    "repeating": {
+     "zh": "重复（repeat 的现在分词，接在 go on 后表持续动作）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪŋ/"
+    },
+    "lines": {
+     "zh": "台词（line 的复数，指剧本里分配给演员的词句）",
+     "pos": "n.",
+     "ipa": "/laɪnz/"
+    },
+    "night after night": {
+     "zh": "一夜连着一夜、每夜反复（强调动作重复发生）",
+     "pos": "phr.",
+     "ipa": "/ˌnaɪt ˈɑːftə ˈnaɪt/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 the poor actors；are required 为被动语态。\n**词组**：in many ways「在许多方面」；go on doing sth「继续做某事」；night after night「一夜又一夜」；lines「台词」。"
+   "explanation": "**重点单词**：unfortunate：不幸的；lines：台词；required：被要求。\n**短语**：in many ways = 在许多方面；go on doing = 不断做某事；night after night = 一夜又一夜。\n**语法**：who are required to... 是定语从句修饰 actors，从句用一般现在时被动语态，说明演员是「被迫」反复念台词的；go on 后必须接动名词 repeating。\n**整句意思**：在很多方面这对可怜的演员都是件苦差事，他们得夜复一夜地重复同样的台词。"
   },
   {
    "en": "One would expect them to know their parts by heart and never have cause to falter.",
    "zh": "人们以为，这些演员一定会把台词背得烂熟，绝不会临场结巴的。",
    "words": {
+    "one": {
+     "zh": "人们、任何人（泛指一般人的代词）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "expect": {
+     "zh": "料想、认为（觉得某事理所当然会发生）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspekt/"
+    },
     "parts": {
-     "zh": "剧中的角色，台词",
+     "zh": "角色台词（part 的复数，指演员分到的角色及其词句）",
      "pos": "n.",
-     "ipa": "/ˈpɑɹt/"
+     "ipa": "/pɑːts/"
+    },
+    "by heart": {
+     "zh": "凭记忆、熟记（know... by heart 指把台词背熟）",
+     "pos": "phr.",
+     "ipa": "/ˌbaɪ ˈhɑːt/"
+    },
+    "never": {
+     "zh": "从不、绝不（语气很强的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
+    },
+    "cause": {
+     "zh": "理由、缘由（have cause to do 指有理由做某事）",
+     "pos": "n.",
+     "ipa": "/kɔːz/"
     },
     "falter": {
-     "zh": "支吾，结巴说",
+     "zh": "结巴、支吾（说话时迟疑、卡壳或出错）",
      "pos": "v.",
-     "ipa": "/ˈfɔltɚ/"
+     "ipa": "/ˈfɔːltə(r)/"
     }
    },
-   "explanation": "**句型**：expect sb to do sth「料想某人会做某事」，and 连接两个并列的不定式 to know... 与 (to) have...。\n**词组**：know... by heart「背熟，牢记」；have cause to do sth「有理由做某事」；falter「结巴，支吾」。"
+   "explanation": "**重点单词**：expect：料想；parts：角色台词；falter：结巴、卡壳。\n**短语**：know... by heart = 把……背熟；have cause to do sth. = 有理由做某事。\n**语法**：one 泛指「人们」；would expect 表示推测语气，相当于「按理会认为」；expect them to know 与 (to) have cause 由 and 并列，第二个不定式符号 to 省略。\n**整句意思**：按理说，他们早该把台词背得滚瓜烂熟，根本不该在台上卡壳结巴。"
   },
   {
    "en": "Yet this is not always the case.",
    "zh": "但情况却并不总是这样。",
-   "words": {},
-   "explanation": "**词组**：yet「然而」，置于句首表转折；this is not always the case「情况并不总是这样」。"
+   "words": {
+    "yet": {
+     "zh": "然而、可是（句首转折词）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "this": {
+     "zh": "这、这种情况（指前文所述情形）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "not": {
+     "zh": "不、并非（构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "always": {
+     "zh": "总是、一直（表频率）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "case": {
+     "zh": "情况、实际情况（the case 为固定说法）",
+     "pos": "n.",
+     "ipa": "/keɪs/"
+    }
+   },
+   "explanation": "**重点单词**：yet：然而；case：情况、实际情形。\n**短语**：the case = 实际情况；this is not always the case = 情况并非总是如此。\n**语法**：not always 是部分否定，意为「并不总是」，语气比完全否定缓和；yet 放句首承接上文的推测，引出相反的事实。\n**整句意思**：可惜实际情形并不见得都这样。"
   },
   {
    "en": "A famous actor in a highly successful play was once cast in the role of an aristocrat who had been imprisoned in the Bastille for twenty years.",
    "zh": "有一位名演员曾在一出极为成功的剧目中扮演一个贵族角色，这个贵族已在巴士底狱被关押了20年。",
    "words": {
+    "famous": {
+     "zh": "著名的、有名的",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "highly": {
+     "zh": "非常、极其（修饰形容词，表程度极高）",
+     "pos": "adv.",
+     "ipa": "/ˈhaɪli/"
+    },
     "cast": {
-     "zh": "选派……扮演角色",
+     "zh": "选派角色、让……扮演（cast 的过去分词，be cast 指被分配演某角色）",
      "pos": "v.",
-     "ipa": "/ˈkæst/"
+     "ipa": "/kɑːst/"
     },
     "role": {
-     "zh": "角色",
+     "zh": "角色（剧中人物）",
      "pos": "n.",
-     "ipa": "/ˈɹoʊl/"
+     "ipa": "/rəʊl/"
     },
     "aristocrat": {
-     "zh": "贵族",
+     "zh": "贵族（旧时欧洲的贵族阶层成员）",
      "pos": "n.",
-     "ipa": "/ɚˈɪstəkɹˌæt/"
+     "ipa": "/ˈærɪstəkræt/"
     },
     "imprisoned": {
-     "zh": "关押",
+     "zh": "被监禁、被关押（imprison 的过去分词，im- + prison 监狱）",
      "pos": "v.",
-     "ipa": "/ˌɪmpɹˈɪzən/"
+     "ipa": "/ɪmˈprɪznd/"
     },
     "bastille": {
-     "zh": "巴士底狱",
+     "zh": "巴士底狱（巴黎旧时的堡垒监狱，关押政治犯，法国大革命的象征）",
      "pos": "n.",
-     "ipa": "/ˈbæstɪl/"
+     "ipa": "/bæˈstiːl/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 an aristocrat；had been imprisoned 为过去完成时的被动语态。\n**词组**：be cast in the role of...「被安排扮演……的角色」；be imprisoned in...「被关押在……」。"
+   "explanation": "**重点单词**：cast：选派角色；aristocrat：贵族；imprisoned：被监禁。\n**短语**：be cast in the role of... = 被分派扮演……的角色。\n**语法**：who had been imprisoned... 是定语从句修饰 an aristocrat，用过去完成时被动语态（had been + 过去分词），表示「被关押」发生在剧情开始之前，且贵族是被动承受动作的一方。\n**课文背景**：巴士底狱是巴黎中世纪的堡垒监狱，专关政治犯，1789年法国大革命中被民众攻占，成为专制压迫的象征。\n**整句意思**：一位著名演员在一出大获成功的戏里，扮演一个被关在巴士底狱足足二十年的贵族。"
   },
   {
    "en": "In the last act, a gaoler would always come on to the stage with a letter which he would hand to the prisoner.",
    "zh": "在最后一幕中，狱卒手持一封信上场，然后将信交给狱中那位贵族。",
    "words": {
-    "gaoler": {
-     "zh": "监狱长，看守",
+    "act": {
+     "zh": "幕（戏剧的大段落，the last act 即最后一幕）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ækt/"
+    },
+    "gaoler": {
+     "zh": "狱卒、监狱看守（英式拼法，美式写作 jailer）",
+     "pos": "n.",
+     "ipa": "/ˈdʒeɪlə(r)/"
+    },
+    "come on": {
+     "zh": "上场、登台（come on to the stage 指演员走上舞台）",
+     "pos": "phr.",
+     "ipa": "/ˌkʌm ˈɒn/"
+    },
+    "stage": {
+     "zh": "舞台、戏台",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
+    },
+    "letter": {
+     "zh": "信、书信（此指剧情道具信件）",
+     "pos": "n.",
+     "ipa": "/ˈletə(r)/"
+    },
+    "which": {
+     "zh": "那个（关系代词，引导定语从句并指代 letter）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "hand": {
+     "zh": "递、交给（亲手把东西交到对方手里）",
+     "pos": "v.",
+     "ipa": "/hænd/"
+    },
+    "prisoner": {
+     "zh": "囚犯、犯人（此指剧中被关押的贵族）",
+     "pos": "n.",
+     "ipa": "/ˈprɪznə(r)/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 a letter（which 作 hand 的宾语）。\n**语法**：would 表示过去习惯性的动作「总是会」。\n**词组**：come on to the stage「上台」；hand sth to sb「把某物交给某人」。"
+   "explanation": "**重点单词**：gaoler：狱卒；act：（戏剧的）幕；hand：递给。\n**短语**：come on to the stage = 上场、登台；hand sth. to sb. = 把某物递给某人。\n**语法**：would always do 表示过去习惯性、反复发生的舞台动作；which he would hand to the prisoner 是定语从句修饰 a letter，which 在从句中作 hand 的宾语。\n**整句意思**：每到最后一幕，狱卒总会拿着一封信走上舞台，把信递给那个囚犯。"
   },
   {
    "en": "Even though the noble was expected to read the letter at each performance, he always insisted that it should be written out in full.",
    "zh": "尽管那个贵族每场戏都得念一遍那封信，但他还是坚持要求将信的全文写在信纸上。",
-   "words": {},
-   "explanation": "**句型**：even though 引导让步状语从句；insisted 后接 that 宾语从句，从句用 (should) be written 虚拟语气。\n**语法**：was expected 为被动语态。\n**词组**：at each performance「每场演出」；write out in full「把全文写出来」。"
+   "words": {
+    "even though": {
+     "zh": "尽管、虽然（引导让步状语从句，语气比 though 更强）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ðəʊ/"
+    },
+    "noble": {
+     "zh": "贵族（此处作名词，指出身高贵的人）",
+     "pos": "n.",
+     "ipa": "/ˈnəʊbl/"
+    },
+    "expected": {
+     "zh": "被期望、被要求（expect 的过去分词，此指按安排他得这么做）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspektɪd/"
+    },
+    "performance": {
+     "zh": "演出、表演（剧场里上演的一场戏）",
+     "pos": "n.",
+     "ipa": "/pəˈfɔːməns/"
+    },
+    "insisted": {
+     "zh": "坚持、坚决要求（insist 的过去式，表示态度坚决）",
+     "pos": "v.",
+     "ipa": "/ɪnˈsɪstɪd/"
+    },
+    "written out": {
+     "zh": "写出、誊写出来（write out 的过去分词，指把内容完整写在纸上）",
+     "pos": "phr.",
+     "ipa": "/ˈrɪtn aʊt/"
+    },
+    "in full": {
+     "zh": "全文地、完整地（一字不漏地全部写出）",
+     "pos": "phr.",
+     "ipa": "/ɪn fʊl/"
+    },
+    "letter": {
+     "zh": "信、信件（此指戏中信的内容）",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
+    }
+   },
+   "explanation": "**重点单词**：noble：贵族（此处作名词用）；insisted：坚决要求；in full：全文、一字不漏。\n**短语**：even though = 尽管；at each performance = 在每场演出时；write out in full = 把全文完整写出。\n**语法**：even though 引导让步状语从句；从句中 was expected to read 是被动语态，表示\"按剧情安排他得去念\"；主句 insisted 后接宾语从句，要用虚拟语气 should + 动词原形，即 should be written out，且本身也是被动形式。\n**整句意思**：虽然按安排贵族每场戏都得把这封信念一遍，他却总是坚持要求把信一字不落地完整写在纸上。"
   },
   {
    "en": "One night, the gaoler decided to play a joke on his colleague to find out if, after so many performances, he had managed to learn the contents of the letter by heart.",
    "zh": "一天晚上，狱卒决定与他的同事开一个玩笑，看看他反复演出这么多场之后，是否已将信的内容记熟了。",
    "words": {
     "gaoler": {
-     "zh": "监狱长，看守",
+     "zh": "狱卒、监狱看守（旧时看守囚犯的人）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ˈdʒeɪlə/"
+    },
+    "decided": {
+     "zh": "决定、打定主意（decide 的过去式）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
+    "play a joke on": {
+     "zh": "开……的玩笑、捉弄（固定搭配，介词必须用 on）",
+     "pos": "phr.",
+     "ipa": "/pleɪ ə dʒəʊk ɒn/"
     },
     "colleague": {
-     "zh": "同事",
+     "zh": "同事、同僚（一起工作的人）",
      "pos": "n.",
-     "ipa": "/ˈkɑliɡ/"
+     "ipa": "/ˈkɒliːɡ/"
+    },
+    "find out": {
+     "zh": "查明、弄清楚（指经过了解得知事实）",
+     "pos": "phr.",
+     "ipa": "/faɪnd aʊt/"
+    },
+    "performances": {
+     "zh": "演出（performance 的复数，指演过的多场戏）",
+     "pos": "n.",
+     "ipa": "/pəˈfɔːmənsɪz/"
+    },
+    "managed": {
+     "zh": "设法做到、成功完成（manage 的过去式，强调最终办成了）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒd/"
+    },
+    "contents": {
+     "zh": "内容（content 的复数，指信里所写的东西）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntents/"
+    },
+    "by heart": {
+     "zh": "凭记忆、熟记（不用看原文就能背出）",
+     "pos": "phr.",
+     "ipa": "/baɪ hɑːt/"
     }
    },
-   "explanation": "**句型**：to find out... 为不定式短语，作目的状语；if 引导 find out 的宾语从句（＝ whether）；after so many performances 为从句中插入的时间状语。\n**语法**：had managed 为过去完成时，表示「记住」这一动作在 find out（弄清楚）之前已经完成。\n**词组**：play a joke on sb「开某人的玩笑」；find out「弄清楚」；manage to do sth「设法做成某事」；learn... by heart「记住，背熟」。"
+   "explanation": "**重点单词**：gaoler：狱卒；colleague：同事；managed：成功做到；by heart：熟记、背下来。\n**短语**：play a joke on sb. = 开某人的玩笑、捉弄某人；find out = 查明、弄清楚；learn ... by heart = 把……背熟。\n**语法**：decided to play 用不定式作宾语；to find out ... 是不定式作目的状语，说明开玩笑的意图；if 引导宾语从句，意为\"是否\"；从句用过去完成时 had managed to learn，表示在\"决定开玩笑\"那一刻之前是否已经记住。\n**整句意思**：一天晚上，狱卒打算跟同事开个玩笑，看看演了这么多场之后，他到底能不能不看信就把内容背出来。"
   },
   {
    "en": "The curtain went up on the final act of the play and revealed the aristocrat sitting alone behind bars in his dark cell.",
    "zh": "大幕拉开，最后一幕戏开演，贵族独自一人坐在铁窗后阴暗的牢房里。",
    "words": {
     "curtain": {
-     "zh": "（舞台上的）幕布",
+     "zh": "幕布、帷幕（舞台上遮挡的大幕）",
      "pos": "n.",
-     "ipa": "/ˈkɝtən/"
+     "ipa": "/ˈkɜːtn/"
+    },
+    "went up": {
+     "zh": "升起、拉开（go up 的过去式，专指幕布向上升起）",
+     "pos": "phr.",
+     "ipa": "/went ʌp/"
+    },
+    "final": {
+     "zh": "最后的、最终的（指全剧的最后一个部分）",
+     "pos": "adj.",
+     "ipa": "/ˈfaɪnl/"
+    },
+    "act": {
+     "zh": "（戏剧的）一幕（全剧分成的几个大段落之一）",
+     "pos": "n.",
+     "ipa": "/ækt/"
     },
     "revealed": {
-     "zh": "使显露",
+     "zh": "显露、展现出（reveal 的过去式，指幕布拉开后景象展现出来）",
      "pos": "v.",
-     "ipa": "/ɹɪvˈil/"
+     "ipa": "/rɪˈviːld/"
     },
     "aristocrat": {
-     "zh": "贵族",
+     "zh": "贵族（出身显贵的人，与上文的 noble 同义）",
      "pos": "n.",
-     "ipa": "/ɚˈɪstəkɹˌæt/"
+     "ipa": "/ˈærɪstəkræt/"
+    },
+    "behind bars": {
+     "zh": "在铁栏杆后面、在铁窗后（也可引申指坐牢）",
+     "pos": "phr.",
+     "ipa": "/bɪˈhaɪnd bɑːz/"
     },
     "cell": {
-     "zh": "单人监房，监号",
+     "zh": "牢房、囚室（关押犯人的小房间）",
      "pos": "n.",
-     "ipa": "/ˈsɛl/"
+     "ipa": "/sel/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 went up 与 revealed；revealed 后接复合宾语 the aristocrat sitting...，现在分词表示伴随的状态。\n**词组**：go up「升起」，指幕布拉开；the final act「最后一幕」；behind bars「在牢房里」。"
+   "explanation": "**重点单词**：curtain：幕布；revealed：显现出；aristocrat：贵族；cell：牢房。\n**短语**：go up = （幕布）升起；the final act = 最后一幕；behind bars = 在铁窗后。\n**语法**：went up 与 revealed 由 and 连接，是两个并列谓语；revealed the aristocrat sitting ... 是\"动词 + 宾语 + 现在分词\"结构，sitting alone behind bars 作宾语补足语，描绘幕布拉开时贵族呈现出的姿态。\n**课文背景**：本课讲一出戏里的\"戏中戏\"：贵族扮演被关押的囚犯，幕布拉开后看到的是舞台上的牢房布景，铁栏杆是道具。\n**整句意思**：大幕一升起来，戏的最后一幕就开始了，只见那位贵族孤零零地坐在阴暗牢房的铁栏杆后面。"
   },
   {
    "en": "Just then, the gaoler appeared with the precious letter in his hands.",
    "zh": "这时狱卒上场，手里拿着那封珍贵的信。",
    "words": {
-    "gaoler": {
-     "zh": "监狱长，看守",
+    "just then": {
+     "zh": "就在那时、正在这时（指剧情进行到此刻）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst ðen/"
+    },
+    "appeared": {
+     "zh": "出现、登场（appear 的过去式，此指狱卒在舞台上亮相）",
+     "pos": "v.",
+     "ipa": "/əˈpɪəd/"
+    },
+    "with": {
+     "zh": "带着、拿着（引导表示伴随状态的 with 短语）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "precious": {
+     "zh": "珍贵的、非常重要的（此指那封信对贵族性命攸关）",
+     "pos": "adj.",
+     "ipa": "/ˈpreʃəs/"
+    },
+    "letter": {
+     "zh": "信、信件",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ˈletə/"
+    },
+    "hands": {
+     "zh": "手（hand 的复数，指两只手）",
+     "pos": "n.",
+     "ipa": "/hændz/"
     }
    },
-   "explanation": "**词组**：just then「就在那时」；with sth in one's hands「手里拿着……」，with 复合结构作伴随状语。"
+   "explanation": "**重点单词**：just then：就在这时；appeared：登场、出现；precious：珍贵的、要紧的。\n**短语**：just then = 正在此时；with ... in his hands = 手里拿着……。\n**语法**：with the precious letter in his hands 是\"with + 名词 + 介词短语\"构成的 with 复合结构，作伴随状语，交代狱卒上场时手里所持之物，名词 letter 与 hands 之间省略了 being。\n**整句意思**：正在这个节骨眼上，狱卒上场了，手里还捧着那封对贵族性命攸关的信。"
   },
   {
    "en": "He entered the cell and presented the letter to the aristocrat.",
    "zh": "狱卒走进牢房，将信交给贵族。",
    "words": {
+    "entered": {
+     "zh": "走进、进入（enter 的过去式，指走进牢房）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
     "cell": {
-     "zh": "单人监房，监号",
+     "zh": "牢房、囚室（关押犯人的房间）",
      "pos": "n.",
-     "ipa": "/ˈsɛl/"
+     "ipa": "/sel/"
+    },
+    "presented": {
+     "zh": "呈上、正式递交（present 的过去式，指郑重地把东西交到某人手里）",
+     "pos": "v.",
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "letter": {
+     "zh": "信、信件",
+     "pos": "n.",
+     "ipa": "/ˈletə/"
     },
     "aristocrat": {
-     "zh": "贵族",
+     "zh": "贵族（出身显贵的人）",
      "pos": "n.",
-     "ipa": "/ɚˈɪstəkɹˌæt/"
+     "ipa": "/ˈærɪstəkræt/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语 entered 与 presented。\n**词组**：present sth to sb「把某物递交给某人」，present 此处为动词。"
+   "explanation": "**重点单词**：entered：走进；presented：（郑重地）递上；aristocrat：贵族。\n**短语**：present sth. to sb. = 把某物（正式地）交给某人。\n**语法**：entered 和 presented 由 and 连接，作并列谓语，按先后顺序叙述\"进门—递信\"两个动作；present sth. to sb. 结构与 give sth. to sb. 相同，间接宾语 the aristocrat 由介词 to 引出，放在直接宾语 the letter 之后。\n**整句意思**：狱卒走进囚室，客客气气地把那封信呈给了贵族。"
   },
   {
    "en": "But the copy he gave him had not been written out in full as usual.",
    "zh": "但这回狱卒给贵族的信没有像往常那样把全文写全。",
-   "words": {},
-   "explanation": "**句型**：(that) he gave him 为定语从句，修饰 the copy，关系词省略。\n**语法**：had not been written out 为过去完成时的被动语态。\n**词组**：as usual「像往常一样」；in full「全文，全部」。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，暗示这次与往常不同）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "copy": {
+     "zh": "抄件、副本（照原件誊写的一份，此指递给贵族的那封信）",
+     "pos": "n.",
+     "ipa": "/ˈkɒpi/"
+    },
+    "gave": {
+     "zh": "给（give 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "written out": {
+     "zh": "写出、誊写出来（write out 的过去分词，用于被动结构）",
+     "pos": "phr.",
+     "ipa": "/ˈrɪtn aʊt/"
+    },
+    "in full": {
+     "zh": "全文地、完整地（一字不漏地全部写出）",
+     "pos": "phr.",
+     "ipa": "/ɪn fʊl/"
+    },
+    "as usual": {
+     "zh": "像往常一样、照例（按一贯的做法）",
+     "pos": "phr.",
+     "ipa": "/əz ˈjuːʒuəl/"
+    }
+   },
+   "explanation": "**重点单词**：copy：抄件、誊写的信；written out：写出；in full：全文；as usual：照例。\n**短语**：write out in full = 把全文完整写出；as usual = 像往常一样。\n**语法**：he gave him 是省略了关系代词 that/which 的定语从句，修饰先行词 copy；had not been written out 是过去完成时的被动语态，表示在信被递过去之前它就没被写全；句首 But 表转折，为下文贵族看不懂信埋下伏笔。\n**整句意思**：可这一回他递过去的信，并没有像平时那样一字不落地把全文都写出来。"
   },
   {
    "en": "It was simply a blank sheet of paper.",
    "zh": "而是一张白纸。",
    "words": {
+    "it": {
+     "zh": "它（指代上文提到的那封信）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "simply": {
+     "zh": "仅仅、只不过（强调其实只是……而已）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmpli/"
+    },
     "blank": {
-     "zh": "空白的",
+     "zh": "空白的（纸上一个字也没有）",
      "pos": "adj.",
-     "ipa": "/ˈblæŋk/"
+     "ipa": "/blæŋk/"
+    },
+    "sheet": {
+     "zh": "一张、一页（平整纸张的量词）",
+     "pos": "n.",
+     "ipa": "/ʃiːt/"
+    },
+    "of": {
+     "zh": "……的（表示整体与部分的关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "paper": {
+     "zh": "纸（不可数名词，指纸张材料）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə(r)/"
     }
    },
-   "explanation": "**词组**：a sheet of paper「一张纸」；blank「空白的」；simply「只不过」。"
+   "explanation": "**重点单词**：blank：空白的；sheet：一张；simply：仅仅、只不过。\n**短语**：a sheet of paper = 一张纸；blank sheet = 白纸。\n**语法**：一般过去时的主系表结构 was + a blank sheet of paper；simply 放在表语前加强语气，强调“根本不是别的，就是一张白纸”。\n**整句意思**：它根本就不是什么信，只是一张白纸而已。"
   },
   {
    "en": "The gaoler looked on eagerly, anxious to see if his fellow actor had at last learnt his lines.",
    "zh": "狱卒热切地观察着，急于想了解他的同事是否记熟了台词。",
    "words": {
     "gaoler": {
-     "zh": "监狱长，看守",
+     "zh": "狱卒、监狱看守（负责看管囚犯的人）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ˈdʒeɪlə(r)/"
+    },
+    "looked on": {
+     "zh": "在一旁观看、注视（look on 指站在旁边看事情进行）",
+     "pos": "phr.",
+     "ipa": "/lʊkt ɒn/"
+    },
+    "eagerly": {
+     "zh": "热切地、急切地（满怀渴望地）",
+     "pos": "adv.",
+     "ipa": "/ˈiːɡəli/"
+    },
+    "anxious": {
+     "zh": "急切的、渴望的（此处表迫切想知道结果，非“焦虑”）",
+     "pos": "adj.",
+     "ipa": "/ˈæŋkʃəs/"
+    },
+    "fellow": {
+     "zh": "同伴的、同事的（fellow actor 指同台演出的搭档）",
+     "pos": "adj.",
+     "ipa": "/ˈfeləʊ/"
+    },
+    "actor": {
+     "zh": "演员（在剧中扮演角色的人）",
+     "pos": "n.",
+     "ipa": "/ˈæktə(r)/"
+    },
+    "at last": {
+     "zh": "终于、最终（经过很长时间后终于）",
+     "pos": "phr.",
+     "ipa": "/ət lɑːst/"
+    },
+    "learnt": {
+     "zh": "学会、背熟（learn 的过去分词，英式拼法）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
     },
     "lines": {
-     "zh": "（剧本中的）台词",
+     "zh": "台词（剧本中某个角色要说的话）",
      "pos": "n.",
-     "ipa": "/ˈlaɪnz/"
+     "ipa": "/laɪnz/"
     }
    },
-   "explanation": "**句型**：anxious to see... 为形容词短语，作伴随状语；if 引导 see 的宾语从句。\n**词组**：look on「旁观」；be anxious to do sth「急于做某事」；at last「终于」；learn one's lines「记住台词」。"
+   "explanation": "**重点单词**：gaoler：狱卒；anxious：急切的；lines：台词。\n**短语**：look on = 在一旁观看；anxious to do sth. = 急于做某事；at last = 终于；learn one's lines = 背熟台词。\n**语法**：anxious to see... 是形容词短语作状语，补充说明狱卒看的时候的心理；if 引导宾语从句，意为“是否”；had learnt 是过去完成时，表示在“看”这个过去动作之前已经发生。\n**整句意思**：狱卒在一旁紧张地盯着看，急着想确认这位搭档是不是终于把台词背下来了。"
   },
   {
    "en": "The noble stared at the blank sheet of paper for a few seconds.",
    "zh": "贵族盯着纸看了几秒钟。",
    "words": {
+    "noble": {
+     "zh": "贵族（有爵位的显贵人物）",
+     "pos": "n.",
+     "ipa": "/ˈnəʊbl/"
+    },
+    "stared at": {
+     "zh": "盯着看、凝视（长时间注视某物）",
+     "pos": "phr.",
+     "ipa": "/steəd ət/"
+    },
     "blank": {
-     "zh": "空白的",
+     "zh": "空白的（纸上没有任何字迹）",
      "pos": "adj.",
-     "ipa": "/ˈblæŋk/"
+     "ipa": "/blæŋk/"
+    },
+    "sheet": {
+     "zh": "一张（纸）（纸张的量词）",
+     "pos": "n.",
+     "ipa": "/ʃiːt/"
+    },
+    "for": {
+     "zh": "达、持续（引出动作延续的时间长度）",
+     "pos": "prep.",
+     "ipa": "/fə(r)/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "seconds": {
+     "zh": "秒（second 的复数，表示很短的时间）",
+     "pos": "n.",
+     "ipa": "/ˈsekəndz/"
     }
    },
-   "explanation": "**词组**：stare at...「盯着……看」；for a few seconds「几秒钟」，for + 时间段。"
+   "explanation": "**重点单词**：noble：贵族；stare：盯着看；blank：空白的。\n**短语**：stare at = 盯着……看；a few seconds = 几秒钟。\n**语法**：stare 是不及物动词，必须先接 at 再接宾语；for a few seconds 是由 for 引导的时间状语，表示“看”这个动作持续了多久。\n**整句意思**：贵族对着那张白纸直愣愣地瞪了好几秒。"
   },
   {
    "en": "Then, squinting his eyes, he said: \"The light is dim.",
    "zh": "然后，眼珠一转，说道：「光线太暗，",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示动作先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "squinting": {
-     "zh": "眯着（眼）看，瞄",
+     "zh": "眯起眼睛、斜着眼看（squint 的现在分词，此处指装作看不清的样子）",
      "pos": "v.",
-     "ipa": "/ˈskwɪnt/"
+     "ipa": "/ˈskwɪntɪŋ/"
+    },
+    "eyes": {
+     "zh": "眼睛（eye 的复数，指两只眼睛）",
+     "pos": "n.",
+     "ipa": "/aɪz/"
+    },
+    "he": {
+     "zh": "他（第三人称单数主格代词，指那位贵族）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用来引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "light": {
+     "zh": "光线、灯光（此处指屋里的照明）",
+     "pos": "n.",
+     "ipa": "/laɪt/"
     },
     "dim": {
-     "zh": "昏暗",
+     "zh": "昏暗的、暗淡的（光线不足，看不清楚）",
      "pos": "adj.",
-     "ipa": "/ˈdɪm/"
+     "ipa": "/dɪm/"
     }
    },
-   "explanation": "**语法**：squinting his eyes 为现在分词短语，作伴随状语，逻辑主语为主句主语 he。\n**词组**：squint one's eyes「眯起眼睛」；said 后用冒号引出直接引语。"
+   "explanation": "**重点单词**：squint：眯起眼睛；dim：昏暗的；light：光线。\n**语法**：squinting his eyes 是现在分词短语作状语，表示与主句动作 he said 同时发生的伴随动作，逻辑主语就是主句的 he；The light is dim 是直接引语，用一般现在时描述当下的情形。\n**整句意思**：接着他眯起眼睛说：这里的光线太暗了。"
   },
   {
    "en": "Read the letter to me\".",
    "zh": "请给我读一下这封信。」",
-   "words": {},
-   "explanation": "**句型**：祈使句，省略主语 you；与前一句合为一段直接引语。\n**词组**：read sth to sb「给某人读某物」。"
+   "words": {
+    "read": {
+     "zh": "读、念出声（此为动词原形，构成祈使句）",
+     "pos": "v.",
+     "ipa": "/riːd/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那张充当“信”的白纸）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "letter": {
+     "zh": "信、书信（此处实际指那张白纸）",
+     "pos": "n.",
+     "ipa": "/ˈletə(r)/"
+    },
+    "to": {
+     "zh": "给、对（引出动作的对象）",
+     "pos": "prep.",
+     "ipa": "/tə/"
+    },
+    "me": {
+     "zh": "我（第一人称宾格代词，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：read：朗读；letter：信。\n**短语**：read sth. to sb. = 把某物读给某人听。\n**语法**：祈使句，省略主语 you，直接以动词原形 read 开头，语气像命令又像请求；to me 是介词短语，说明读的对象。\n**课文背景**：贵族其实并不识字，拿到白纸后不动声色，故意把它当信，反过来要求狱卒念给他听，机智地把难题原样推回给了对方。\n**整句意思**：那你就把这封信念给我听吧。"
   },
   {
    "en": "And he promptly handed the sheet of paper to the gaoler.",
    "zh": "说完，他一下子把信递给狱卒。",
    "words": {
-    "gaoler": {
-     "zh": "监狱长，看守",
+    "promptly": {
+     "zh": "迅速地、立刻（毫不耽搁地）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒmptli/"
+    },
+    "handed": {
+     "zh": "递给、交给（hand 的过去式，用手把东西交到别人手里）",
+     "pos": "v.",
+     "ipa": "/ˈhændɪd/"
+    },
+    "sheet": {
+     "zh": "一张（sheet of paper 一张纸）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ʃiːt/"
+    },
+    "paper": {
+     "zh": "纸（不可数名词，指纸张）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə(r)/"
+    },
+    "to": {
+     "zh": "给、递给（表示交付的对象）",
+     "pos": "prep.",
+     "ipa": "/tə/"
+    },
+    "gaoler": {
+     "zh": "狱卒（看守囚犯的人）",
+     "pos": "n.",
+     "ipa": "/ˈdʒeɪlə(r)/"
     }
    },
-   "explanation": "**词组**：hand sth to sb「把某物递给某人」；promptly「立刻，迅速地」。"
+   "explanation": "**重点单词**：promptly：立刻；hand：递给。\n**短语**：hand sth. to sb. = 把某物递给某人；the sheet of paper = 那张纸。\n**语法**：handed the sheet of paper to the gaoler 是“动词+宾语+to+人”的结构，相当于 handed the gaoler the sheet of paper；全句用一般过去时叙述剧情的发展。\n**整句意思**：说完，他马上把那张纸又塞回到狱卒手里。"
   },
   {
    "en": "Finding that he could not remember a word of the letter either, the gaoler replied: \"The light is indeed dim, sire, I must get my glasses.\"",
    "zh": "狱卒发现自己连一个字也记不住，于是便说：「陛下，这儿光线的确太暗了，我得去眼镜拿来。」",
    "words": {
+    "finding": {
+     "zh": "发现、发觉（find 的现在分词，此处放在句首作状语）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪndɪŋ/"
+    },
+    "remember": {
+     "zh": "记得、想起（指能回想起来）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə/"
+    },
+    "either": {
+     "zh": "也（用于否定句句末，not...either 表示「也不」）",
+     "pos": "adv.",
+     "ipa": "/ˈaɪðə/"
+    },
     "gaoler": {
-     "zh": "监狱长，看守",
+     "zh": "狱卒、监狱看守（jailer 的英式旧拼法）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ˈdʒeɪlə/"
+    },
+    "replied": {
+     "zh": "回答、答复（reply 的过去式，引出所说内容）",
+     "pos": "v.",
+     "ipa": "/rɪˈplaɪd/"
+    },
+    "indeed": {
+     "zh": "确实、的确（用来加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈdiːd/"
     },
     "dim": {
-     "zh": "昏暗",
+     "zh": "昏暗的、暗淡的（指光线不足）",
      "pos": "adj.",
-     "ipa": "/ˈdɪm/"
+     "ipa": "/dɪm/"
     },
     "sire": {
-     "zh": "（古用法）陛下/老爷",
+     "zh": "陛下（旧时臣下对国王的尊称）",
      "pos": "n.",
-     "ipa": "/ˈsaɪɚ/"
+     "ipa": "/ˈsaɪə/"
+    },
+    "glasses": {
+     "zh": "眼镜（glass 的复数形式，专指眼镜）",
+     "pos": "n.",
+     "ipa": "/ˈɡlɑːsɪz/"
     }
    },
-   "explanation": "**句型**：Finding that... 为现在分词短语，作原因状语，that 引导 finding 的宾语从句；主句为 The gaoler replied，冒号后为直接引语。\n**词组**：not remember a word「一个字也记不得」；either「也」，用于否定句末。"
+   "explanation": "**重点单词**：gaoler：狱卒、监狱看守（= jailer）；dim：昏暗的；sire：陛下；glasses：眼镜。\n**短语**：not remember a word of... = 连一个字也记不住；not...either = 也不，用于否定句句尾；get my glasses = 去拿我的眼镜。\n**语法**：Finding that... 是现在分词短语作状语，表原因或时间，其逻辑主语是主句主语 the gaoler；finding 后接 that 引导的宾语从句；主句用一般过去时，冒号引出直接引语，引语中的 must 表示「必须」。\n**课文背景**：狱卒想捉弄演贵族的同事，递上一张白纸，想看他是否已把信背得滚瓜烂熟；没想到贵族推说光线昏暗要他念信，狱卒自己也记不住内容，只好借口取眼镜下台去拿真信。\n**整句意思**：狱卒发现自己也一个字都想不起来，只好答道：「陛下，光线实在是暗，我得去把眼镜拿来。」"
   },
   {
    "en": "With this, he hurried off the stage.",
    "zh": "他一边说着，一边匆匆下台。",
-   "words": {},
-   "explanation": "**词组**：with this「说着这个」，作状语；hurry off「匆匆离开」。"
+   "words": {
+    "he": {
+     "zh": "他（指上文提到的狱卒）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "with this": {
+     "zh": "说着这话、这样一说（this 指刚说过的那句话）",
+     "pos": "phr.",
+     "ipa": "/wɪð ðɪs/"
+    },
+    "hurried": {
+     "zh": "匆忙赶做、赶快行动（hurry 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈhʌrid/"
+    },
+    "off": {
+     "zh": "离开、离去（副词，与动词连用表示「走掉」）",
+     "pos": "adv.",
+     "ipa": "/ɒf/"
+    },
+    "stage": {
+     "zh": "舞台、戏台（演员表演的地方）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
+    }
+   },
+   "explanation": "**短语**：with this = 说着这话、这样一说（this 指他刚说的那句话）；hurry off = 匆匆离开；off the stage = 下台。\n**语法**：With this 是介词短语作状语，表示「说完这话就紧接着……」；主句 he hurried off the stage 用一般过去时，off 是副词，修饰 hurried，表示「离去」。\n**课文背景**：狱卒借口去取眼镜下台，实际上是赶紧去拿来那封真正的信，好化解自己看不懂白纸的窘境。\n**整句意思**：说完这句话，他就急匆匆地退下了舞台。"
   },
   {
    "en": "Much to the aristocrat's amusement, the gaoler returned a few moments later with a pair of glasses and the usual copy of the letter which he proceeded to read to the prisoner.",
    "zh": "贵族感到非常好笑的是：一会儿工夫，狱卒重新登台，拿来一副眼镜以及平时使用的那封信，然后为那囚犯念了起来。",
    "words": {
-    "aristocrat's": {
-     "zh": "贵族",
+    "amusement": {
+     "zh": "好笑、逗乐、乐趣（amuse 的名词形式）",
      "pos": "n.",
-     "ipa": "/ɚˈɪstəkɹˌæt/"
+     "ipa": "/əˈmjuːzmənt/"
     },
-    "gaoler": {
-     "zh": "监狱长，看守",
+    "aristocrat": {
+     "zh": "贵族（有爵位的上层人士）",
      "pos": "n.",
-     "ipa": "/ˈdʒeɪlər/"
+     "ipa": "/ˈærɪstəkræt/"
+    },
+    "returned": {
+     "zh": "返回、回来（return 的过去式，此处指重新登台）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "moments": {
+     "zh": "片刻、一会儿（moment 的复数，a few moments later 过了一会儿）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənts/"
+    },
+    "a pair of": {
+     "zh": "一副、一对（眼镜、手套、鞋袜等的量词）",
+     "pos": "phr.",
+     "ipa": "/ə ˈpeə əv/"
+    },
+    "usual": {
+     "zh": "通常的、平常的（和平时一样的）",
+     "pos": "adj.",
+     "ipa": "/ˈjuːʒuəl/"
+    },
+    "copy": {
+     "zh": "一份、副本（此处指信件的正式文本）",
+     "pos": "n.",
+     "ipa": "/ˈkɒpi/"
     },
     "proceeded": {
-     "zh": "继续进行",
+     "zh": "接着做、继而开始（proceed to do sth. 接着开始做某事）",
      "pos": "v.",
-     "ipa": "/pɹəsˈid/"
+     "ipa": "/prəˈsiːdɪd/"
+    },
+    "prisoner": {
+     "zh": "囚犯、被囚禁的人",
+     "pos": "n.",
+     "ipa": "/ˈprɪznə/"
     }
    },
-   "explanation": "**句型**：Much to one's amusement「令某人大为好笑的是」，置于句首作状语；which 引导定语从句，修饰 the usual copy of the letter。\n**词组**：a few moments later「片刻之后」；a pair of glasses「一副眼镜」；proceed to do sth「接着做某事」。"
+   "explanation": "**重点单词**：amusement：好笑、逗乐；aristocrat：贵族；copy：一份、副本（指念信用那封信）；proceeded：接着进行。\n**短语**：much to sb's amusement = 令某人十分好笑的是；a few moments later = 过了一会儿；a pair of glasses = 一副眼镜；proceed to do sth. = 接着开始做某事；read to... = 念给……听。\n**语法**：Much to the aristocrat's amusement 是介词短语作状语，修饰整个句子，表示结果「让贵族感到很好笑」；which he proceeded to read to the prisoner 是定语从句，修饰先行词 copy，which 在从句中作 read 的宾语；全句为一般过去时。\n**课文背景**：狱卒煞有介事地取回眼镜和那封真正的信，把这场玩笑圆了过去；贵族则被同伴急中生智的「救场」逗得非常开心。\n**整句意思**：让贵族大感好笑的是，没过多久，狱卒就带着一副眼镜和平时用的那封信回来了，接着便把它念给囚犯听。"
   }
  ]
 }

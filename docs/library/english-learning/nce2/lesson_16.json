@@ -5,123 +5,329 @@
    "en": "If you park your car in the wrong place, a traffic policeman will soon find it.",
    "zh": "一旦你把汽车停错了地方，交通警很快就会发现。",
    "words": {
+    "if": {
+     "zh": "如果、假如（连词，引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
     "park": {
-     "zh": "停放（汽车）",
+     "zh": "停放（车辆）（把车停在路边或指定处；本课核心词）",
      "pos": "v.",
-     "ipa": "/ˈpɑɹk/"
+     "ipa": "/pɑːk/"
+    },
+    "wrong": {
+     "zh": "错误的、不合适的（指停车的地点不对）",
+     "pos": "adj.",
+     "ipa": "/rɒŋ/"
+    },
+    "place": {
+     "zh": "地方、地点（人或物所在的位置）",
+     "pos": "n.",
+     "ipa": "/pleɪs/"
     },
     "traffic": {
-     "zh": "交通",
+     "zh": "交通（与道路车辆有关；traffic policeman＝交通警）",
      "pos": "n.",
-     "ipa": "/ˈtɹæfɪk/"
+     "ipa": "/ˈtræfɪk/"
+    },
+    "policeman": {
+     "zh": "警察（复数 policemen）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "soon": {
+     "zh": "很快、不久（表示短时间内就会发生）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "find": {
+     "zh": "发现、找到（注意到或找出某人某物）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
     }
    },
-   "explanation": "**语法**：第一类条件句：if 从句用一般现在时 park，主句用 will + 动词原形；从句在前时用逗号隔开。\n**词组**：in the wrong place「在错误的地方」；park a car「停车」。"
+   "explanation": "**重点单词**：park：停车（动词）；wrong：错误的；policeman：警察；find：发现。\n**短语**：in the wrong place＝在不合适的地方；traffic policeman＝交通警察；park your car＝停放你的汽车。\n**语法**：真实条件句：if 从句用一般现在时 park，主句用 will＋动词原形（will find），表示将来很可能发生的事。\n**整句意思**：只要你把车停错了地方，交通警很快就会发现的。"
   },
   {
    "en": "You will be very lucky if he lets you go without a ticket.",
    "zh": "如果他没给你罚单就放你走了，算你走运。",
    "words": {
+    "will": {
+     "zh": "将会（表示将来，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "lucky": {
+     "zh": "幸运的、走运的（luck 加 -y 构成形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    },
+    "let": {
+     "zh": "让、允许（使役动词，let sb. do sth. 让某人做某事）",
+     "pos": "v.",
+     "ipa": "/let/"
+    },
+    "go": {
+     "zh": "走、离开（此处指被放行离开）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "without": {
+     "zh": "没有、不（表示缺少某物）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
     "ticket": {
-     "zh": "交通违规罚款单",
+     "zh": "罚单（本课指交通违章罚款单，并非演出票）",
      "pos": "n.",
-     "ipa": "/ˈtɪkət/"
+     "ipa": "/ˈtɪkɪt/"
     }
    },
-   "explanation": "**语法**：if 条件从句后置，主句在前时不用逗号；从句用一般现在时 lets，主句用 will be。\n**词组**：let sb go「放某人走」；ticket 此处指「违章罚款单」，without a ticket「不给罚单」。"
+   "explanation": "**重点单词**：ticket：罚单（罚款通知单）；lucky：幸运的；let：让；without：没有。\n**短语**：let sb. go＝放某人走；without a ticket＝不开罚单（就放行）。\n**语法**：主句 You will be very lucky 用一般将来时；if 从句用一般现在时 lets 表条件。let 是使役动词，后面接不带 to 的动词原形 go。\n**课文背景**：此处的 ticket 不是门票，而是交警开出的违章罚款通知单。\n**整句意思**：要是他不开罚单就把你放了，那你可真是够幸运的。"
   },
   {
    "en": "However, this does not always happen.",
    "zh": "然而，情况并不都是这样。",
-   "words": {},
-   "explanation": "**语法**：一般现在时否定式 does not + 动词原形 happen；this 指代上句所说的情况。\n**词组**：however「然而」，置于句首，后加逗号；not always「并非总是」，部分否定。"
+   "words": {
+    "however": {
+     "zh": "然而、不过（表示转折，位于句首时后面常加逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "this": {
+     "zh": "这、这件事（指代上文提到的情况）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "does": {
+     "zh": "do（第三人称单数主语构成否定句时用的助动词）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "always": {
+     "zh": "总是、一直（频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "happen": {
+     "zh": "发生、出现（指事情产生、发生）",
+     "pos": "v.",
+     "ipa": "/ˈhæpən/"
+    }
+   },
+   "explanation": "**重点单词**：however：然而；happen：发生；always：总是；does：第三人称单数助动词。\n**短语**：not always＝并非总是（部分否定）。\n**语法**：主语 this 是第三人称单数，否定须借助动词 does，即 does not＋动词原形 happen；not always 属部分否定，意思是「并不总是这样」。\n**整句意思**：不过，事情可并不总是这样发展的。"
   },
   {
    "en": "Traffic police are sometimes very polite.",
    "zh": "交通警有时也很客气。",
    "words": {
     "traffic": {
-     "zh": "交通",
+     "zh": "交通（与道路车辆有关；traffic police＝交通警）",
      "pos": "n.",
-     "ipa": "/ˈtɹæfɪk/"
+     "ipa": "/ˈtræfɪk/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，作主语时谓语动词用复数）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "sometimes": {
+     "zh": "有时、偶尔（频率副词，表示偶尔发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "polite": {
+     "zh": "有礼貌的、客气的（指态度友善和气）",
+     "pos": "adj.",
+     "ipa": "/pəˈlaɪt/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰形容词 polite）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     }
    },
-   "explanation": "**语法**：police 为集合名词，谓语用复数 are；sometimes「有时」位于 be 动词之后。\n**词组**：traffic police「交通警」。"
+   "explanation": "**重点单词**：police：警察（警方）；polite：客气的；sometimes：有时。\n**短语**：traffic police＝交通警察（管理交通秩序的警员）。\n**语法**：police 是集合名词，表示警察整体，作主语时谓语动词用复数 are；sometimes 是频率副词，放在系动词 are 之后、表语之前。\n**整句意思**：交通警有时候态度也是挺客气的。"
   },
   {
    "en": "During a holiday in Sweden, I found this note on my car: \"Sir, we welcome you to our city.",
    "zh": "在瑞典度假期间，我在车上发现了一张便条：「先生，欢迎您来到我们的城市。",
    "words": {
-    "note": {
-     "zh": "便条",
+    "during": {
+     "zh": "在……期间（表示某动作发生在一段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "holiday": {
+     "zh": "假期、假日（go on a holiday＝去度假）",
      "pos": "n.",
-     "ipa": "/ˈnoʊt/"
+     "ipa": "/ˈhɒlədeɪ/"
+    },
+    "Sweden": {
+     "zh": "瑞典（北欧国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈswiːdn/"
+    },
+    "found": {
+     "zh": "发现、找到（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "note": {
+     "zh": "便条、短笺（写有简短内容的纸条）",
+     "pos": "n.",
+     "ipa": "/nəʊt/"
+    },
+    "welcome": {
+     "zh": "欢迎（后接 welcome sb. to＋地点）",
+     "pos": "v.",
+     "ipa": "/ˈwelkəm/"
+    },
+    "on": {
+     "zh": "在……上、贴在（表示在汽车表面上，即贴在车上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     }
    },
-   "explanation": "**语法**：一般过去时 found；冒号引出便条的内容。\n**词组**：during a holiday「度假期间」；welcome sb to + 地点「欢迎某人来到……」。"
+   "explanation": "**重点单词**：during：在……期间；note：便条；welcome：欢迎；found：发现（find 的过去式）。\n**短语**：during a holiday＝在假期里；welcome you to our city＝欢迎您来到我们的城市；on my car＝贴在我的车上。\n**语法**：found 是 find 的过去式，表示发生在过去的事；冒号后引号内是便条上的原文内容；welcome 在此作动词，结构为 welcome sb. to＋地点。\n**整句意思**：我在瑞典度假的时候，发现自己车上贴了张便条，上面写着：先生，欢迎您来到我们的城市。"
   },
   {
    "en": "This is a \"No Parking\" area.",
    "zh": "此处是「禁止停车」区。",
    "words": {
-    "parking": {
-     "zh": "停放（汽车）",
+    "this": {
+     "zh": "这、这个地方（指说话者眼前的这个地点）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词，用于第三人称单数主语）",
      "pos": "v.",
-     "ipa": "/ˈpɑɹk/"
+     "ipa": "/ɪz/"
+    },
+    "parking": {
+     "zh": "停放车辆（动名词，动词用作名词）",
+     "pos": "v.",
+     "ipa": "/ˈpɑːkɪŋ/"
+    },
+    "no parking": {
+     "zh": "「禁止停车」（公共告示用语；no＋动名词表示禁止做某事）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈpɑːkɪŋ/"
     },
     "area": {
-     "zh": "地段",
+     "zh": "地区、区域（此处指划定的特定地带）",
      "pos": "n.",
-     "ipa": "/ˈɛɹiə/"
+     "ipa": "/ˈeəriə/"
     }
    },
-   "explanation": "**句型**：主系表结构，No Parking 作定语修饰 area。\n**词组**：No + 动名词表示禁止，如 No Parking「禁止停车」、No Smoking「禁止吸烟」。"
+   "explanation": "**重点单词**：area：区域、地带；No Parking：禁止停车（告示牌用语）；parking：停放车辆。\n**短语**：No Parking area＝禁止停车区；招牌 No Parking＝此处禁止停车。\n**语法**：no＋动名词（parking）表示禁止某种行为，常见于公共告示，如 No Smoking 禁止吸烟、No Swimming 禁止游泳。\n**整句意思**：这里是划定的禁停区域，不许停车。"
   },
   {
    "en": "You will enjoy your stay here if you pay attention to our street signs.",
    "zh": "如果您对我们街上的标牌稍加注意，您在此会过得很愉快的。",
    "words": {
-    "signs": {
-     "zh": "指示牌",
+    "enjoy": {
+     "zh": "享受、欣赏（此指在这里过得愉快）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "stay": {
+     "zh": "停留、逗留（此处作名词，your stay 指你在此逗留的时光）",
      "pos": "n.",
-     "ipa": "/ˈsaɪn/"
+     "ipa": "/steɪ/"
+    },
+    "will": {
+     "zh": "将会（助动词，构成一般将来时）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "pay attention to": {
+     "zh": "注意、留心（固定短语，to 后接名词）",
+     "pos": "phr.",
+     "ipa": "/peɪ əˈtenʃn tuː/"
+    },
+    "street signs": {
+     "zh": "街上的标牌、告示牌（street sign 的复数）",
+     "pos": "n.",
+     "ipa": "/striːt saɪnz/"
+    },
+    "here": {
+     "zh": "这里、在这里（指说话人所在的地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
     }
    },
-   "explanation": "**语法**：if 从句用一般现在时 pay attention，主句用 will enjoy。\n**词组**：pay attention to「注意」，to 为介词，后接名词或动名词；enjoy one's stay「过得愉快」。"
+   "explanation": "**重点单词**：enjoy：享受、过得愉快；stay：逗留（此处是名词）；pay attention to：注意；signs：标牌。\n**短语**：pay attention to + 名词「注意、留心……」；enjoy your stay「在这里过得愉快」；street signs = 街头标牌。\n**语法**：if 引导条件状语从句，遵循“主将从现”：主句用一般将来时 will enjoy，从句用一般现在时 pay，表示将来才可能实现的条件。\n**课文背景**：课文里小镇街口立着许多告示牌，提醒路人不要做某些事，作者夸这些提示写得友好客气。\n**整句意思**：只要你留心看看街上的标牌，你在这儿就能过得很开心。"
   },
   {
    "en": "This note is only a reminder.\"",
    "zh": "谨此提请注意。」",
    "words": {
+    "this": {
+     "zh": "这、这块（指眼前的告示）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
     "note": {
-     "zh": "便条",
+     "zh": "告示、便条（此处指街头的提示牌，不是私人信条）",
      "pos": "n.",
-     "ipa": "/ˈnoʊt/"
+     "ipa": "/nəʊt/"
+    },
+    "only": {
+     "zh": "仅仅、只不过（强调它算不上命令）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
     },
     "reminder": {
-     "zh": "提示",
+     "zh": "提醒之物、提示（remind 的名词形式，指起提醒作用的东西）",
      "pos": "n.",
-     "ipa": "/ɹimˈaɪndɚ/"
+     "ipa": "/rɪˈmaɪndə/"
     }
    },
-   "explanation": "**句型**：主系表结构，only「只是」修饰名词 a reminder。\n**词组**：reminder「提示、提醒之物」，动词为 remind；remind sb of sth「提醒某人某事」。"
+   "explanation": "**重点单词**：note：告示、便条；reminder：提醒之物；only：仅仅是。\n**短语**：only a reminder「只是个提醒」；note 此处指街头告示，与“便条”的常见义不同。\n**语法**：主系表结构 This note is a reminder，only 是副词，放在表语前强调“不过是个提醒”，使语气委婉柔和。\n**课文背景**：英国街头常见以 Please 开头的礼貌告示，把不许做的事写成温和的提醒，是英语中典型的客套表达方式。\n**整句意思**：这块告示只是提个醒罢了，并不是什么硬性命令。"
   },
   {
    "en": "If you receive a request like this, you cannot fail to obey it!",
    "zh": "如果你收到这样的恳求，你是不会不遵照执行的！",
    "words": {
-    "fail": {
-     "zh": "无视，忘记",
+    "receive": {
+     "zh": "收到、接到（指收到请求或信件）",
      "pos": "v.",
-     "ipa": "/ˈfeɪl/"
+     "ipa": "/rɪˈsiːv/"
+    },
+    "request": {
+     "zh": "请求、要求（较正式、客气的提法）",
+     "pos": "n.",
+     "ipa": "/rɪˈkwest/"
+    },
+    "like": {
+     "zh": "像……这样的（介词，引出例子）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "cannot": {
+     "zh": "不会、不能（can not 的合写形式，语气更强）",
+     "pos": "v.",
+     "ipa": "/ˈkænɒt/"
+    },
+    "fail": {
+     "zh": "未能、没做到（fail to do sth. 没能做成某事）",
+     "pos": "v.",
+     "ipa": "/feɪl/"
     },
     "obey": {
-     "zh": "服从",
+     "zh": "遵守、服从（按告示的要求去做）",
      "pos": "v.",
-     "ipa": "/oʊbˈeɪ/"
+     "ipa": "/əˈbeɪ/"
     }
    },
-   "explanation": "**语法**：if 条件句，主句用 cannot 代替 will not，语气更为肯定。\n**词组**：fail to do sth「未能做某事」，cannot fail to do「必定会、必然」；obey「遵守、服从」；a request like this「这样的请求」。"
+   "explanation": "**重点单词**：receive：收到；request：请求；fail：没能做到；obey：遵照、服从。\n**短语**：a request like this「像这样的请求」（like 是介词）；cannot fail to do sth.「不可能不做……」，双重否定。\n**语法**：if 引导条件状语从句，从句用一般现在时 receive，主句用 cannot fail to obey；cannot + fail to 构成双重否定，语气比肯定句 you must obey 更强烈，强调“必然照办”。\n**整句意思**：要是你收到这样客气的请求，那就没有理由不去照办啦！"
   }
  ]
 }

@@ -5,133 +5,399 @@
    "en": "Do you like coffee, Ann?",
    "zh": "你喜欢咖啡吗，安？",
    "words": {
-    "like": {
-     "zh": "喜欢，想要",
+    "do": {
+     "zh": "（助动词，放在句首构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈlaɪk/"
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，主格宾格同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢（表示对某事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "coffee": {
+     "zh": "咖啡（饮品名，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "ann": {
+     "zh": "安（女子名，句末作称呼语）",
+     "pos": "n.",
+     "ipa": "/æn/"
     }
    },
-   "explanation": "**句型**：一般现在时的一般疑问句：Do + 主语 + 动词原形；like 表示一贯的喜好，用一般现在时。\n**词组**：like + 名词「喜欢……」；coffee 泛指时为不可数名词，不加冠词。"
+   "explanation": "**重点单词**：like：喜欢；coffee：咖啡；Ann：安（女子名）。\n**语法**：一般现在时疑问句：助动词 Do 放句首，主语 you 后接动词原形 like；句末的 Ann 是称呼语，与句子用逗号隔开。\n**整句意思**：安，你喜欢喝咖啡吗？"
   },
   {
    "en": "Yes, I do.",
    "zh": "是的，我喜欢。",
-   "words": {},
-   "explanation": "**句型**：一般疑问句的肯定简答：Yes, 主语 + do；do 为助动词，代替上句的 like。"
+   "words": {
+    "yes": {
+     "zh": "是的、对的（用于肯定回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "（此处代替上句的 like，避免重复，不译作「做」）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    }
+   },
+   "explanation": "**重点单词**：do：此处不表示「做」，而是代替前面问句中的动词 like，避免重复。\n**语法**：以 Do you...? 开头的一般疑问句，简短肯定回答为 Yes, I do；do 在这里叫「替代词」，回答时不能再重复 like。\n**整句意思**：是的，我喜欢（咖啡）。"
   },
   {
    "en": "Do you want a cup?",
    "zh": "你想要一杯吗？",
    "words": {
-    "want": {
-     "zh": "想",
+    "do": {
+     "zh": "（助动词，放在句首构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈwɑnt/"
+     "ipa": "/duː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "a": {
+     "zh": "一（个/杯），不定冠词，用在辅音开头的单数可数名词前",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "cup": {
+     "zh": "杯子；一杯（的量），此处指一杯咖啡",
+     "pos": "n.",
+     "ipa": "/kʌp/"
     }
    },
-   "explanation": "**语法**：want 表示当下的具体愿望，是状态动词，不用进行时。\n**词组**：a cup 后省略了 of coffee；cup 可数，coffee 不可数。"
+   "explanation": "**重点单词**：want：想要；cup：杯子，一杯。\n**短语**：a cup = 一杯（的咖啡），口语中常省略后面的 of coffee。\n**语法**：Do you want...? 是询问对方意愿的常用句型，a cup 作 want 的宾语。\n**整句意思**：你想来一杯（咖啡）吗？"
   },
   {
    "en": "Yes, please, Christine.",
    "zh": "好的，请来一杯，克里斯廷。",
-   "words": {},
-   "explanation": "**词组**：Yes, please 为接受对方提议的答语，please 表示「请给我」；Christine 为呼语。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示同意或接受）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦你（礼貌用语，接受提议时说 Yes, please）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "christine": {
+     "zh": "克里斯廷（女子名，句末作称呼语）",
+     "pos": "n.",
+     "ipa": "/krɪˈstiːn/"
+    }
+   },
+   "explanation": "**重点单词**：please：请（礼貌用语）；Christine：克里斯廷（女子名）。\n**短语**：Yes, please = 好的，麻烦你（礼貌接受对方提议或好意时的固定说法）。\n**课文背景**：克里斯廷问安要不要一杯咖啡，安用 Yes, please 客气地接受了邀请。\n**整句意思**：好的，麻烦来一杯，克里斯廷。"
   },
   {
    "en": "Do you want any sugar?",
    "zh": "你要放些糖吗？",
    "words": {
-    "want": {
-     "zh": "想",
+    "do": {
+     "zh": "（助动词，放在句首构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈwɑnt/"
+     "ipa": "/duː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "any": {
+     "zh": "一些（多用于疑问句和否定句，修饰不可数名词）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "sugar": {
+     "zh": "糖（调味品，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈʃʊɡə/"
     }
    },
-   "explanation": "**语法**：any「一些」用于疑问句和否定句，肯定句用 some；sugar 为不可数名词。\n**词组**：want + 名词「想要……」。"
+   "explanation": "**重点单词**：sugar：糖（不可数名词）；any：一些。\n**语法**：sugar 是不可数名词，没有复数也不能加 a，问「要不要一些」须用 any；any 一般只用在疑问句和否定句中，肯定句则改用 some。\n**整句意思**：你要往咖啡里加些糖吗？"
   },
   {
    "en": "Yes, please.",
    "zh": "好的，请放一些。",
-   "words": {},
-   "explanation": "**句型**：省略的肯定答语，please 表示礼貌地接受；本句两次回答 Do you want...?，相当于 Yes, I want some（糖）/ one（饼干）。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示接受对方提议）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦你（礼貌用语，接受好意时说 Yes, please）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：please：请（表示礼貌的用语）。\n**短语**：Yes, please = 好的，麻烦你（接受提议的礼貌回答；若拒绝则说 No, thank you）。\n**语法**：省略句，完整说法是 Yes, I want some sugar, please，口语中常省略主干只留 Yes, please。\n**整句意思**：好的，麻烦帮我放一些（糖）。"
   },
   {
    "en": "Do you want any milk?",
    "zh": "要放些牛奶吗？",
    "words": {
-    "want": {
-     "zh": "想",
+    "do": {
+     "zh": "（助动词）用于构成疑问句，本身无实际意义",
      "pos": "v.",
-     "ipa": "/ˈwɑnt/"
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处主格）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "any": {
+     "zh": "一些（用于疑问句和否定句，相当于肯定句中的 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "milk": {
+     "zh": "牛奶（不可数名词）",
+     "pos": "n.",
+     "ipa": "/mɪlk/"
     }
    },
-   "explanation": "**语法**：any 用于疑问句，后接不可数名词 milk。\n**词组**：want + 名词「想要……」。"
+   "explanation": "**重点单词**：want：想要；any：一些；milk：牛奶。\n**短语**：any milk「一些牛奶」，any 多用于疑问句和否定句中，肯定句则常用 some。\n**语法**：Do you want...? 是助动词 do 引导的一般疑问句，do 本身无实义，只起构成疑问的作用，回答时也用 do。\n**整句意思**：你的咖啡里要不要加一点牛奶？"
   },
   {
    "en": "No, thank you.",
    "zh": "不了，谢谢。",
-   "words": {},
-   "explanation": "**句型**：否定的简略答语，相当于 No, I don't.，加 thank you 使语气礼貌。"
+   "words": {
+    "no": {
+     "zh": "不、不要（表示拒绝或否定的应答语）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "thank": {
+     "zh": "感谢、谢谢（对别人的好意表示感谢）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你（此处作宾格，指被感谢的人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表达感谢的固定说法）",
+     "pos": "phr.",
+     "ipa": "/ˈθæŋk juː/"
+    },
+    "no, thank you": {
+     "zh": "不了，谢谢（礼貌拒绝别人提供的东西）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈθæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：no：不；thank you：谢谢你。\n**短语**：No, thank you. 是礼貌婉拒别人提供东西的固定用语，口语中也可说 No, thanks.，语气更随意。\n**语法**：这是省略句，完整意思是 No, I don't want any milk, thank you. 口语交际中常把后半部分省略。\n**整句意思**：不用加了，谢谢你的好意。"
   },
   {
    "en": "I don't like milk in my coffee.",
    "zh": "我不喜欢咖啡中放牛奶。",
    "words": {
-    "like": {
-     "zh": "喜欢，想要",
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句的助动词）",
      "pos": "v.",
-     "ipa": "/ˈlaɪk/"
+     "ipa": "/dəʊnt/"
+    },
+    "like": {
+     "zh": "喜欢（表示对某物的喜好，此为一般现在时表长期习惯）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "milk": {
+     "zh": "牛奶（此处指加进咖啡里的奶）",
+     "pos": "n.",
+     "ipa": "/mɪlk/"
+    },
+    "in": {
+     "zh": "在……里（表示牛奶被放进咖啡之中）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
     }
    },
-   "explanation": "**语法**：一般现在时的否定式：主语 + don't + 动词原形，表示一贯的喜好。\n**词组**：milk in one's coffee「咖啡里加的牛奶」，in my coffee 作 milk 的后置定语。"
+   "explanation": "**重点单词**：like：喜欢；milk：牛奶；coffee：咖啡。\n**短语**：milk in my coffee「我咖啡里的牛奶」，in 表示「在……之中」。\n**语法**：一般现在时否定句：主语 + don't（do not）+ 动词原形 like，表达经常性、习惯性的喜好。\n**整句意思**：我不习惯往咖啡里加牛奶喝。"
   },
   {
    "en": "I like black coffee.",
    "zh": "我喜欢黑咖啡。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
     "like": {
-     "zh": "喜欢，想要",
+     "zh": "喜欢（一般现在时，表示长期的口味偏好）",
      "pos": "v.",
-     "ipa": "/ˈlaɪk/"
+     "ipa": "/laɪk/"
+    },
+    "black": {
+     "zh": "黑色的、不加奶的（修饰咖啡时指纯咖啡）",
+     "pos": "adj.",
+     "ipa": "/blæk/"
+    },
+    "coffee": {
+     "zh": "咖啡（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "black coffee": {
+     "zh": "黑咖啡（不加牛奶的纯咖啡）",
+     "pos": "phr.",
+     "ipa": "/ˌblæk ˈkɒfi/"
     }
    },
-   "explanation": "**词组**：black coffee「不加奶的清咖啡」，与 white coffee 相对；black 作定语修饰 coffee。"
+   "explanation": "**重点单词**：black：黑色的；coffee：咖啡。\n**短语**：black coffee「黑咖啡」，指不加牛奶（通常也不加糖）的纯咖啡。\n**语法**：black 作定语修饰 coffee；like 用一般现在时表达长期稳定的喜好。\n**课文背景**：西方人喝咖啡时常被问是否加奶，black coffee（黑咖啡）与 white coffee（加奶咖啡）相对。\n**整句意思**：我喜欢喝什么都不加的纯咖啡。"
   },
   {
    "en": "Do you like biscuits?",
    "zh": "你喜欢饼干吗？",
    "words": {
-    "like": {
-     "zh": "喜欢，想要",
+    "do": {
+     "zh": "（助动词）构成一般疑问句，本身无实义",
      "pos": "v.",
-     "ipa": "/ˈlaɪk/"
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词主格）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢（此处询问对方的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "biscuits": {
+     "zh": "饼干（biscuit 的复数，英式英语；美式英语常说 cookie）",
+     "pos": "n.",
+     "ipa": "/ˈbɪskɪts/"
+    },
+    "do you like": {
+     "zh": "你喜欢……吗？（询问喜好的常用句型）",
+     "pos": "phr.",
+     "ipa": "/duː juː laɪk/"
     }
    },
-   "explanation": "**句型**：一般疑问句：Do + 主语 + 动词原形？\n**语法**：biscuits 用复数泛指这一类东西；biscuit 为可数名词，英式 biscuit 相当于美式 cookie。"
+   "explanation": "**重点单词**：biscuits：饼干（biscuit 的复数形式，英式说法）。\n**短语**：Do you like...?「你喜欢……吗？」是询问对方喜好的最常用句型。\n**语法**：助动词 do 引导一般疑问句；biscuits 用复数表示泛指整类东西，英语中谈论喜好时习惯用复数名词或不可数名词。\n**整句意思**：你平时喜欢吃饼干吗？"
   },
   {
    "en": "Yes. I do.",
    "zh": "是的，我喜欢。",
-   "words": {},
-   "explanation": "**句型**：肯定简答，助动词 do 代替上句的 like biscuits。"
+   "words": {
+    "yes": {
+     "zh": "是的（对一般疑问句的肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "（助动词）代替上文提到的动词 like，避免重复",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "i do": {
+     "zh": "我喜欢（用 do 代替 like 的简短回答）",
+     "pos": "phr.",
+     "ipa": "/aɪ duː/"
+    },
+    "yes, i do": {
+     "zh": "是的，我喜欢（对 Do you like...? 的肯定简答）",
+     "pos": "phr.",
+     "ipa": "/jes aɪ duː/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；do：（助动词）代替动词 like。\n**语法**：回答 Do you like...? 这类由 do 引导的疑问句时，肯定简答是 Yes, I do.，其中 do 代替 like 以避免重复；注意不能说 Yes, I like。\n**短语**：Yes, I do. 是英语简短应答的典型形式，do 后面的宾语省略了。\n**整句意思**：是的，我喜欢吃饼干。"
   },
   {
    "en": "Do you want one?",
    "zh": "你想要一块吗？",
    "words": {
-    "want": {
-     "zh": "想",
+    "do": {
+     "zh": "（助动词）用于构成疑问句，本身无实义",
      "pos": "v.",
-     "ipa": "/ˈwɑnt/"
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处指问对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "one": {
+     "zh": "一个、一块（代词，代替前文提到的那块东西，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "do you want": {
+     "zh": "你想要……吗？（礼貌询问对方意愿的常用句型）",
+     "pos": "phr.",
+     "ipa": "/duː juː wɒnt/"
     }
    },
-   "explanation": "**语法**：one 为代词，代替上文的 a biscuit，指可数名词中的一个。\n**词组**：want one「想要一块」。"
+   "explanation": "**重点单词**：want：想要；one：一个（代词，代替前文提到的东西，这里指一块）。\n**短语**：Do you want...? = 你想要……吗？（主动提供东西时的礼貌问法）。\n**语法**：助动词 do 提到主语前构成一般疑问句，回答用 Yes, I do 或 No, I don't；one 是代词，指代上文提到的那一块，代替名词以免重复。\n**整句意思**：要不要来一块？"
   },
   {
    "en": "Yes, please.",
    "zh": "好的，请来一块。",
-   "words": {},
-   "explanation": "**句型**：省略的肯定答语，please 表示礼貌地接受；本句两次回答 Do you want...?，相当于 Yes, I want some（糖）/ one（饼干）。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示同意对方的提议）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦您（礼貌用语，接受东西或提出请求时用）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "yes, please": {
+     "zh": "好的，麻烦了（礼貌地接受别人提供的物品时的固定回答）",
+     "pos": "phr.",
+     "ipa": "/jes pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：好的（表示同意）；please：请（礼貌用语）。\n**短语**：Yes, please = 好的，麻烦了（接受别人提供的东西时用）；若要拒绝则说 No, thank you。\n**语法**：省略句，完整说法是 Yes, I would like one, please，日常口语中常缩略为 Yes, please，回答简短又礼貌。\n**整句意思**：好啊，那麻烦给我来一块。"
   }
  ]
 }

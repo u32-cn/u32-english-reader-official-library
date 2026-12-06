@@ -4,162 +4,433 @@
   {
    "en": "Are you Swedish?",
    "zh": "你们是瑞典人吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句，be 动词 Are 提到句首（Are + 主语 + 表语？），读升调；you 在此指「你们」；you 无论指「你」还是「你们」，be 动词都用 are。\n**词组**：Swedish「瑞典的；瑞典人的」，表示国籍的形容词，首字母大写；询问国籍还可以说 What nationality are you?\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **customs** (n.) 海关\n- **officer** (n.) 官员\n- **girl** (n.) 女孩，姑娘"
+   "words": {
+    "are": {
+     "zh": "是（be 动词，与 you 或复数主语连用）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，单复数同形，此处指「你们」）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "swedish": {
+     "zh": "瑞典的、瑞典人的（国籍形容词，此处指瑞典人；源自国名 Sweden 瑞典）",
+     "pos": "adj.",
+     "ipa": "/ˈswiːdɪʃ/"
+    }
+   },
+   "explanation": "**重点单词**：swedish：瑞典的/瑞典人；are：be 动词，you 和复数主语后都要用它。\n**短语**：国名变国籍形容词：Sweden（瑞典）→ Swedish；本课同类的还有 Denmark→Danish、Norway→Norwegian。\n**语法**：一般疑问句：把 be 动词 are 提到主语 you 之前构成 Are you...?，朗读时句尾读升调；回答必须用 be 动词应答：肯定 Yes, we are.，否定 No, we are not.。 nationality（国籍）形容词前可省略 people，直接说 You are Swedish = 你们是瑞典人。\n**课文背景**：这是《新概念英语》第一册的经典对话，场景设定在海关入境口岸，检查人员正在询问几位北欧游客的国籍。\n**整句意思**：请问你们是瑞典人吗？"
   },
   {
    "en": "No, we are not.",
    "zh": "不，我们不是瑞典人。",
-   "words": {},
-   "explanation": "**句型**：一般疑问句 Are you...? 的否定简答，结构为 No + 主语 + be + not；主语用 we 对应问句中的 you「你们」。\n**语法**：口语中常缩写为 No, we aren't.；本句用完整形式，否定语气较强。"
+   "words": {
+    "no": {
+     "zh": "不（用于否定回答，与 yes 相对，后面常加逗号）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词，主语 we 后必须用 are）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "not": {
+     "zh": "不（否定词，直接跟在 be 动词后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    }
+   },
+   "explanation": "**重点单词**：no：否定回答的开头词；not：否定词，放在 are 之后表示「不是」。\n**短语**：we are not = we aren't（完整形式），口语中更常说缩写形式 No, we aren't.。\n**语法**：这是对上句 Are you Swedish? 的否定回答。英语一般疑问句的答语要「借用」问句中的 be 动词：肯定回答 Yes, we are.，否定回答 No, we are not.，注意 not 必须紧跟在 are 后面。\n**整句意思**：不，我们不是瑞典人。"
   },
   {
    "en": "We are Danish.",
    "zh": "我们是丹麦人。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词，主语为 we 时用 are）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
     "danish": {
-     "zh": "丹麦的",
+     "zh": "丹麦的、丹麦人的（国籍形容词，此处指丹麦人；源自国名 Denmark 丹麦）",
      "pos": "adj.",
      "ipa": "/ˈdeɪnɪʃ/"
     }
    },
-   "explanation": "**句型**：主系表结构，主语 + are + 国籍形容词，说明「是哪国人」。\n**词组**：Danish「丹麦的；丹麦人的」，对应国名 Denmark；同类词有 Swedish（瑞典）、Norwegian（挪威）。"
+   "explanation": "**重点单词**：danish：丹麦的/丹麦人，来自国名 Denmark（丹麦）。\n**语法**：典型的「主系表」结构：主语 we + be 动词 are + 表语 danish，用来陈述国籍；Danish 前省略了 people，完整说法是 We are Danish people。\n**课文背景**：丹麦是北欧国家，首都哥本哈根，安徒生童话就诞生在这里。\n**整句意思**：我们是丹麦人。"
   },
   {
    "en": "Are your friends Danish, too?",
    "zh": "你们的朋友也是丹麦人吗？",
    "words": {
+    "are": {
+     "zh": "是（be 动词，主语 friends 为复数所以用 are）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "your": {
+     "zh": "你的、你们的（you 的形容词性物主代词，后面必须跟名词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "friends": {
-     "zh": "朋友",
+     "zh": "朋友（friend 的复数，指多位朋友）",
      "pos": "n.",
-     "ipa": "/ˈfɹɛnd/"
+     "ipa": "/frendz/"
     },
     "danish": {
-     "zh": "丹麦的",
+     "zh": "丹麦的、丹麦人的（国籍形容词）",
      "pos": "adj.",
      "ipa": "/ˈdeɪnɪʃ/"
+    },
+    "too": {
+     "zh": "也（用于肯定句句尾，表示「同样、也」）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：一般疑问句，Are + 主语 your friends + 国籍形容词，读升调。\n**词组**：too「也」用于疑问句句末，前面用逗号隔开；your friends 是形容词性物主代词 + 复数名词。"
+   "explanation": "**重点单词**：your：你们的；friends：朋友；too：也（习惯放在句尾）。\n**短语**：Danish, too = 也是丹麦人；too 常置于句尾并用逗号隔开，如 I'm a student, too.\n**语法**：又是 be 动词提前的一般疑问句：Are your friends...?；主语 your friends 是第三人称复数，所以动词用 are。注意 too 只用于肯定句，否定句中表示「也不」要用 either。\n**整句意思**：那你们的朋友也是丹麦人吗？"
   },
   {
    "en": "No, they aren't.",
    "zh": "不，他们不是丹麦人。",
-   "words": {},
-   "explanation": "**句型**：否定简答 No + they + aren't（= are not）；they 代替问句中的 your friends / these。\n**语法**：问句主语是名词（短语）或 these/those 时，答句用 they 代替；否定简答可缩写，肯定简答不缩写。"
+   "words": {
+    "no": {
+     "zh": "不（否定回答用词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格代词，此处回指上句的 your friends）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "aren't": {
+     "zh": "不是（are not 的缩写形式，口语中极为常用）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：aren't：are not 的缩略形式；they：他们，代替上句提到的 your friends，避免重复。\n**语法**：否定简略回答：No, they aren't. = No, they are not (Danish). 注意规则：简短回答中否定可以缩写成 aren't，但肯定不能说 Yes, they're.，必须完整说 Yes, they are.。\n**整句意思**：不，他们不是丹麦人。"
   },
   {
    "en": "They are Norwegian.",
    "zh": "他们是挪威人。",
    "words": {
+    "they": {
+     "zh": "他们（第三人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词，与复数主语 they 搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
     "norwegian": {
-     "zh": "挪威的",
+     "zh": "挪威的、挪威人的（国籍形容词，此处指挪威人；源自国名 Norway 挪威）",
      "pos": "adj.",
-     "ipa": "/ˌnɔɹwˈidʒən/"
+     "ipa": "/nɔːˈwiːdʒən/"
     }
    },
-   "explanation": "**句型**：主系表结构，they 承接上文指「你们的朋友」，Norwegian 作表语说明国籍。\n**词组**：Norwegian「挪威人；挪威的」，对应国名 Norway。"
+   "explanation": "**重点单词**：norwegian：挪威的/挪威人，来自国名 Norway（挪威），注意重音落在第二个音节。\n**语法**：与前句 We are Danish. 结构完全相同：主语 they + are + 国籍形容词，构成「主系表」结构陈述国籍。\n**课文背景**：挪威是北欧国家，以壮丽的峡湾风光闻名；本课对话围绕丹麦人和挪威人两组游客展开，正好练习北欧国家的国籍词。\n**整句意思**：他们是挪威人。"
   },
   {
    "en": "Your passports, please.",
    "zh": "请出示你们的护照。",
    "words": {
+    "your": {
+     "zh": "你们的、你的（第二人称所有格，此指多位旅客的）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "passports": {
-     "zh": "护照",
+     "zh": "护照（passport 的复数，出入境时海关查验的证件）",
      "pos": "n.",
-     "ipa": "/ˈpæspˌɔɹt/"
+     "ipa": "/ˈpɑːspɔːts/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，表示客气地请求）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：省略句，只保留宾语 Your passports，完整形式可理解为 Show me your passports，是请对方出示某物的说法。\n**词组**：please 放句末时前面加逗号，使请求显得客气；passport「护照」，可数名词，复数加 -s。"
+   "explanation": "**重点单词**：passports：护照；please：请；your：你们的。\n**语法**：这是一个省略动词的名词祈使句，完整说法是 \"Show me your passports, please.\"。把要求的东西直接放在句首，是海关、商店等场合常用的礼貌表达方式。\n**课文背景**：本课场景发生在海关，海关官员正在检查旅客证件，要求出示护照核实身份。\n**整句意思**：麻烦把你们的护照拿出来给我看一下。"
   },
   {
    "en": "Here they are.",
    "zh": "给您。",
-   "words": {},
-   "explanation": "**句型**：here 放句首，表示把东西递给对方或指给对方看「在这儿呢」；代词作主语时放在 be 前，不倒装。\n**词组**：they 代替复数名词 passports / cases；东西是单数时说 Here it is."
+   "words": {
+    "here": {
+     "zh": "这里、在这儿（指东西所在或递出的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "they": {
+     "zh": "它们（第三人称复数代词，此指护照）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词，与复数主语搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：here：这里；they：它们（指上句的 passports）。\n**短语**：Here they are. = 递东西或指位置时的常用口语「给您／在这儿」。\n**语法**：正常语序是 \"They are here.\"，把 here 提到句首起强调作用，突出「东西就在这儿」。they 用复数，因为护照不止一本。\n**整句意思**：护照在这儿，这就给您。"
   },
   {
    "en": "Are these your cases?",
    "zh": "这些是你们的箱子吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句，指示代词 these「这些」作主语，be 动词用 are，读升调。\n**词组**：these 是 this 的复数，指离说话人较近的多件东西；case「箱子」，可数名词；回答时主语用 they 代替 these。"
+   "words": {
+    "these": {
+     "zh": "这些（this 的复数，指近处的多个东西）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "your": {
+     "zh": "你们的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "cases": {
+     "zh": "箱子（case 的复数，此指旅行用的行李箱）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：these：这些；cases：箱子（行李箱）。\n**语法**：一般疑问句，把 be 动词 are 提到主语 these 之前构成，朗读时句尾用升调。回答要用 they 来替代，如 \"Yes, they are.\" 或 \"No, they aren't.\"\n**课文背景**：海关官员指着几只行李箱询问旅客，确认箱子的主人。\n**整句意思**：这几只箱子是你们的吗？"
   },
   {
    "en": "No, they aren't.",
    "zh": "不，不是。",
-   "words": {},
-   "explanation": "**句型**：否定简答 No + they + aren't（= are not）；they 代替问句中的 your friends / these。\n**语法**：问句主语是名词（短语）或 these/those 时，答句用 they 代替；否定简答可缩写，肯定简答不缩写。"
+   "words": {
+    "no": {
+     "zh": "不、不是（对一般疑问句作否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "they": {
+     "zh": "它们（代指对方问到的箱子）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "aren't": {
+     "zh": "不是（are not 的缩写形式，口语中常用）",
+     "pos": "v.",
+     "ipa": "/ɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不（否定回答用语）；aren't：不是。\n**语法**：aren't 是 are not 的缩写。回答一般疑问句时，用 they 替代问句中的 these your cases，避免重复。否定回答的固定结构是：No, 主语 + be 动词 + not。\n**整句意思**：不，那些不是我们的。"
   },
   {
    "en": "Our cases are brown.",
    "zh": "我们的箱子是棕色的。",
    "words": {
+    "our": {
+     "zh": "我们的（we 的所有格，表示东西属于我们）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "cases": {
+     "zh": "箱子（case 的复数，指行李箱）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪsɪz/"
+    },
+    "are": {
+     "zh": "是（be 动词，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
     "brown": {
-     "zh": "棕色的",
+     "zh": "棕色的、褐色的（像咖啡或泥土的颜色）",
      "pos": "adj.",
-     "ipa": "/ˈbɹaʊn/"
+     "ipa": "/braʊn/"
     }
    },
-   "explanation": "**句型**：主系表结构，Our cases（形容词性物主代词 + 复数名词）作主语，be 动词用 are。\n**词组**：brown「棕色的」，颜色形容词作表语，前面不加冠词；our「我们的」，对应的主格是 we。"
+   "explanation": "**重点单词**：our：我们的；brown：棕色的。\n**语法**：主系表结构：主语 Our cases + be 动词 are + 形容词 brown 作表语，说明主语的颜色特征。形容词作表语时不用加名词。\n**课文背景**：旅客通过说明箱子颜色，帮海关官员分辨哪些箱子是自己的，而不是刚才问到的那些。\n**整句意思**：我们自己的箱子是棕色的那种。"
   },
   {
    "en": "Here they are.",
    "zh": "在这儿呢。",
-   "words": {},
-   "explanation": "**句型**：here 放句首，表示把东西递给对方或指给对方看「在这儿呢」；代词作主语时放在 be 前，不倒装。\n**词组**：they 代替复数名词 passports / cases；东西是单数时说 Here it is."
+   "words": {
+    "here": {
+     "zh": "这儿、这里（指箱子的所在位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "they": {
+     "zh": "它们（代指上句提到的棕色箱子）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：here：这儿；they：它们（指 brown cases 棕色的箱子）。\n**短语**：Here they are. = 「在这儿呢」，指给别人看东西在哪里。\n**语法**：正常语序为 \"They are here.\"，把 here 提前起强调作用。they 承接上文，指代 our cases，避免重复说名词。\n**整句意思**：瞧，我们那几只棕色箱子就在这儿。"
   },
   {
    "en": "Are you tourists?",
    "zh": "你们是来旅游的吗？",
    "words": {
+    "are": {
+     "zh": "是（be 动词的第二人称/复数形式，一般疑问句中提到主语之前）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，单复数同形，此处指你们几个人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
     "tourists": {
-     "zh": "旅游者",
+     "zh": "游客、旅游者（tourist 的复数，指出门游玩观光的人）",
      "pos": "n.",
-     "ipa": "/ˈtʊɹəst/"
+     "ipa": "/ˈtʊərɪsts/"
     }
    },
-   "explanation": "**句型**：一般疑问句 Are you + 名词？，用于询问对方身份；you 指「你们」，名词用复数 tourists。\n**词组**：tourist「游客、旅行者」，可数名词，复数加 -s。"
+   "explanation": "**重点单词**：tourists：游客，指出门旅游观光的人；are：是，be 动词的复数形式。\n**语法**：一般疑问句，be 动词 are 提到主语 you 之前，构成「Are + 主语 + 表语」的倒装语序，朗读时句末用升调。\n**课文背景**：这类问句常出现在机场或海关入境检查的场景中，工作人员借此确认来访者的身份和来意。\n**整句意思**：请问你们是来这儿旅游的吗？"
   },
   {
    "en": "Yes, we are.",
    "zh": "是的，我们是来旅游的。",
-   "words": {},
-   "explanation": "**句型**：肯定简答 Yes + 主语 + be，主语用 we 对应问句中的 you「你们」，读降调。\n**语法**：简答中的肯定式不缩写（Yes, we are. ✓ / Yes, we're. ✗），否定式可以缩写（No, we aren't.）。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词，此处复指问句中的 are，完整说法是 we are tourists）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的，用于肯定回答；we：我们。\n**语法**：简略回答结构。Yes, we are = Yes, we are tourists，句尾 are 后省略了 tourists 以避免重复，但 are 本身不能省略。\n**整句意思**：对，我们是来旅游的。"
   },
   {
    "en": "Are your friends tourists too?",
    "zh": "你们的朋友也是来旅游的吗？",
    "words": {
+    "are": {
+     "zh": "是（be 动词的复数形式，疑问句中提前）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "your": {
+     "zh": "你的、你们的（you 的所有格形式，后接名词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "friends": {
-     "zh": "朋友",
+     "zh": "朋友（friend 的复数，指不止一个朋友）",
      "pos": "n.",
-     "ipa": "/ˈfɹɛnd/"
+     "ipa": "/frendz/"
     },
     "tourists": {
-     "zh": "旅游者",
+     "zh": "游客、旅游者（tourist 的复数形式）",
      "pos": "n.",
-     "ipa": "/ˈtʊɹəst/"
+     "ipa": "/ˈtʊərɪsts/"
+    },
+    "too": {
+     "zh": "也、还（放在句末，表示和前面所说的情况一样）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：一般疑问句，复数主语 your friends + are + 复数名词 tourists，读升调。\n**词组**：too 放句末表示「也」，通常前面加逗号（本句省略了逗号）；问句主语是名词短语，答句用 they 代替。"
+   "explanation": "**重点单词**：your：你们的；friends：朋友们；too：也。\n**短语**：...too = 也……，用于句末表示「同样如此」。\n**语法**：仍是 are 提前的一般疑问句，结构为「Are + your friends + tourists」；too 置于句末修饰整句。\n**整句意思**：那你们的朋友们也来旅游吗？"
   },
   {
    "en": "Yes, they are.",
    "zh": "是的，他们也是。",
-   "words": {},
-   "explanation": "**句型**：肯定简答 Yes + they + are，they 代替问句中的 your friends，读降调。\n**语法**：简答中的 are 不缩写。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格代词，此处指代问句中的 your friends）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词复数形式，后省略了 tourists）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    }
+   },
+   "explanation": "**重点单词**：they：他们，代替前面提到的人或物。\n**语法**：简略回答。they 回指问句中的 your friends，主语换成第三人称后 be 动词仍用 are；are 后省略 tourists 避免重复。\n**整句意思**：是的，他们也是来旅游的。"
   },
   {
    "en": "That's fine.",
    "zh": "好了。",
-   "words": {},
-   "explanation": "**句型**：主系表结构 That's + 形容词，that 指代前面所说的整个情况；That's = That is。\n**词组**：That's fine.「好了；可以了」，表示认可，与 That's OK. / That's all right. 意思相近。"
+   "words": {
+    "that's": {
+     "zh": "那是、就这样（that is 的缩写，指代前面核实过的情况）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "fine": {
+     "zh": "好的、没问题的（表示认可，一切正常）",
+     "pos": "adj.",
+     "ipa": "/faɪn/"
+    }
+   },
+   "explanation": "**重点单词**：fine：好的、可以的，表示认可、同意。\n**短语**：That's fine. = 可以了、没问题，口语中常用来表示满意或结束一段询问。\n**语法**：that's 是 that is 的缩写，that 指代前面确认过的情况，is 是 be 动词第三人称单数形式。\n**整句意思**：好了，这样就可以了。"
   },
   {
    "en": "Thank you very much.",
    "zh": "非常感谢。",
-   "words": {},
-   "explanation": "**语法**：省略主语 I 的致谢用语；very much 是程度副词短语，修饰 thank you，表示「非常」。\n**词组**：thank sb. for sth./doing sth.「因……感谢某人」；语气比 Thank you. 更重。"
+   "words": {
+    "thank": {
+     "zh": "感谢、道谢（表示感激的礼貌动词）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "thank you": {
+     "zh": "谢谢你（固定礼貌用语，用于表达感谢）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指对方或对方一行人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词或副词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "much": {
+     "zh": "多、很（此处与 very 连用为 very much，加强感谢的程度）",
+     "pos": "adv.",
+     "ipa": "/mʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；very much：非常。\n**短语**：Thank you very much. = 非常感谢，比单独的 Thank you. 语气更强烈、更客气。\n**语法**：thank you 是固定礼貌表达，可理解为 I thank you 的省略；very much 作程度状语修饰 thank，加强感谢的语气。\n**整句意思**：多谢你们了。"
   }
  ]
 }

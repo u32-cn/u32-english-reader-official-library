@@ -4,118 +4,285 @@
   {
    "en": "Come in, Amy.",
    "zh": "进来，艾米。",
-   "words": {},
-   "explanation": "**语法**：祈使句，动词原形 come 开头，省略主语 you；Amy 为呼语，用逗号隔开。\n**词组**：come in「进来」，动词 + 副词构成的短语动词。"
+   "words": {
+    "come": {
+     "zh": "来、过来（朝说话人所在的地方移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "in": {
+     "zh": "进入、往里（表示从外面进到里面）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "come in": {
+     "zh": "进来（招呼或邀请别人进入房间的常用语）",
+     "pos": "phr.",
+     "ipa": "/kʌm ɪn/"
+    },
+    "Amy": {
+     "zh": "艾米（英语女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈeɪmi/"
+    }
+   },
+   "explanation": "**重点单词**：come：来；in：进入；Amy：艾米（女子人名）。\n**短语**：come in = 进来，是邀请他人进屋时最常用的口语。\n**语法**：祈使句，省略主语 you，直接以动词原形 come 开头，表示招呼或指令；句尾的 Amy 是呼语，用逗号与句子隔开。\n**整句意思**：进来吧，艾米。"
   },
   {
    "en": "Shut the door, please.",
    "zh": "请把门关上。",
    "words": {
     "shut": {
-     "zh": "关门",
+     "zh": "关上、关闭（指把开着的门、窗等合上）",
      "pos": "v.",
-     "ipa": "/ˈʃʌt/"
+     "ipa": "/ʃʌt/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的事物，如这扇门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "door": {
+     "zh": "门（房屋的出入口）",
+     "pos": "n.",
+     "ipa": "/dɔː/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求显得客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**语法**：祈使句，动词原形 shut + 宾语 the door；please 放句末，使请求语气委婉。\n**词组**：shut the door = close the door「关门」。"
+   "explanation": "**重点单词**：shut：关上；door：门；please：请（礼貌用语）。\n**短语**：shut the door = 关门，日常高频搭配；please 放在句末同样表示客气，也可放句首 Please shut the door。\n**语法**：祈使句，以动词原形 shut 开头，省略主语 you；shut 的过去式和过去分词也是 shut，属原形不变的不规则动词。\n**整句意思**：麻烦你把门关上。"
   },
   {
    "en": "This bedroom's very untidy.",
    "zh": "这卧室太不整洁了。",
    "words": {
+    "this": {
+     "zh": "这、这个（指近处或正谈论的事物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
     "bedroom's": {
-     "zh": "卧室",
-     "pos": "n.",
-     "ipa": "/ˈbɛdɹˌum/"
+     "zh": "bedroom is 的缩写（'s 为 is 的缩略形式）",
+     "pos": "phr.",
+     "ipa": "/ˈbedruːmz/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     },
     "untidy": {
-     "zh": "乱，不整齐",
+     "zh": "不整洁的、乱糟糟的（un- 否定前缀 + tidy）",
      "pos": "adj.",
-     "ipa": "/əntˈaɪdi/"
+     "ipa": "/ʌnˈtaɪdi/"
     }
    },
-   "explanation": "**语法**：bedroom's = bedroom is，主系表结构；very 为程度副词，修饰形容词 untidy。\n**词组**：untidy「不整洁的」，前缀 un- 表否定，与 tidy「整洁的」相对。"
+   "explanation": "**重点单词**：untidy：不整洁的；bedroom's：= bedroom is；very：非常。\n**语法**：bedroom's 是 bedroom is 的缩写，属\"主语 + be + 表语\"的主系表结构；very 是程度副词，修饰形容词 untidy，加强语气。\n**短语**：untidy = un-（否定前缀）+ tidy（整洁的），构成反义形容词，同类词还有 unhappy（不高兴）、unsafe（不安全）。\n**整句意思**：这个卧室乱七八糟的。"
   },
   {
    "en": "What must I do, Mrs. Jones?",
    "zh": "我应该做些什么呢，琼斯夫人？",
    "words": {
+    "what": {
+     "zh": "什么（疑问代词，询问事物或内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
     "must": {
-     "zh": "必须，应该",
+     "zh": "必须、应该（情态动词，后接动词原形）",
      "pos": "v.",
-     "ipa": "/ˈmʌst/"
+     "ipa": "/mʌst/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "做、干（本句中作实义动词）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "mrs. jones": {
+     "zh": "琼斯夫人（Mrs. 用于已婚女性姓名前，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz ˈdʒəʊnz/"
     }
    },
-   "explanation": "**句型**：情态动词 must 的特殊疑问句：疑问词 what + must + 主语 + 动词原形。\n**词组**：must「必须、应该」，表示义务，无人称变化，后接动词原形；Mrs. Jones 为呼语。"
+   "explanation": "**重点单词**：must：必须、应该（情态动词）；do：做；what：什么。\n**语法**：what 引导的特殊疑问句，what 作 do 的宾语被提到句首；must 是情态动词，后面必须接动词原形 do，没有人称和数的变化。\n**课文背景**：艾米走进房间，琼斯夫人指出卧室太乱，艾米于是询问自己该做哪些事；这里的 must 语气并不生硬，相当于\"该做什么呢\"。\n**整句意思**：琼斯夫人，那我该做点什么呢？"
   },
   {
    "en": "Open the window and air the room.",
    "zh": "打开窗子，给房间通通风。",
    "words": {
     "open": {
-     "zh": "打开",
+     "zh": "打开、张开（使关闭的东西开启）",
      "pos": "v.",
-     "ipa": "/ˈoʊpən/"
+     "ipa": "/ˈəʊpən/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这扇窗子）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "window": {
+     "zh": "窗户（墙上透光通风的开口）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    },
+    "and": {
+     "zh": "然后、并且（连接两个并列的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     },
     "air": {
-     "zh": "使 … 通风，换换空气",
+     "zh": "使通风、换空气（本句中作动词，air 本是名词\"空气\"）",
      "pos": "v.",
-     "ipa": "/ˈɛɹ/"
+     "ipa": "/eə/"
+    },
+    "room": {
+     "zh": "房间（屋内的一个居间）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
     }
    },
-   "explanation": "**语法**：祈使句，and 连接两个并列的动词原形 open 与 air，表示先后动作。\n**词组**：air the room「给房间通风」，air 此处由名词转作动词。"
+   "explanation": "**重点单词**：open：打开；air：通风（此处作动词）；window：窗户。\n**短语**：air the room = 给房间通风换气；open the window = 打开窗子。\n**语法**：and 连接两个并列的祈使动词 open 和 air，表示先后要做的两件事；air 本是名词\"空气\"，这里活用作动词\"使通风\"，属名词作动词的用法。\n**整句意思**：把窗子打开，让房间透透气。"
   },
   {
    "en": "Then put these clothes in the wardrobe.",
    "zh": "然后把这些衣服放进衣橱里去。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "put": {
-     "zh": "放置",
+     "zh": "放、放置（把东西移到某处）",
      "pos": "v.",
-     "ipa": "/ˈpʊt/"
+     "ipa": "/pʊt/"
+    },
+    "these": {
+     "zh": "这些（this 的复数，指近处的多个事物）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
     },
     "clothes": {
-     "zh": "衣服",
+     "zh": "衣服（本身为复数形式，没有单数，不能说 a clothes）",
      "pos": "n.",
-     "ipa": "/ˈkloʊðz/"
+     "ipa": "/kləʊðz/"
+    },
+    "in": {
+     "zh": "放进、在……里面（表示放入的位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     },
     "wardrobe": {
-     "zh": "大衣柜",
+     "zh": "衣橱、衣柜（存放衣服的大柜子）",
      "pos": "n.",
-     "ipa": "/ˈwɔɹdɹˌoʊb/"
+     "ipa": "/ˈwɔːdrəʊb/"
     }
    },
-   "explanation": "**语法**：祈使句；then「然后」表示步骤先后；these + 复数名词 clothes。\n**词组**：put ... in ...「把……放进……里」；clothes「衣服」只有复数形式。"
+   "explanation": "**重点单词**：put：放；wardrobe：衣橱；clothes：衣服（词形恒为复数）。\n**短语**：put ... in ... = 把……放进……；these clothes = 这些衣服，these 是 this 的复数形式，修饰复数名词。\n**语法**：祈使句，以动词原形 put 开头，省略主语 you；then 表示动作顺序\"然后\"；in the wardrobe 作地点状语，说明衣服放置的位置。\n**整句意思**：接着把这些衣服收进衣橱里。"
   },
   {
    "en": "Then make the bed.",
    "zh": "再把床整理一下。",
-   "words": {},
-   "explanation": "**语法**：祈使句，动词原形 make + 宾语 the bed。\n**词组**：make the bed「整理床铺」，固定搭配，make 在此不表示「制作」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作按先后顺序进行）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "make": {
+     "zh": "整理、铺（此处不指“制造”，而是铺床固定用法）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指说话双方都知道的那张床）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bed": {
+     "zh": "床（睡觉用的家具）",
+     "pos": "n.",
+     "ipa": "/bed/"
+    },
+    "make the bed": {
+     "zh": "整理床铺、铺床（英语中固定的家务说法）",
+     "pos": "phr.",
+     "ipa": "/meɪk ðə bed/"
+    }
+   },
+   "explanation": "**重点单词**：then：然后；make：整理、铺；bed：床。\n**短语**：make the bed = 铺床、整理床铺，是英语固定搭配，不能说 do the bed。\n**语法**：祈使句，省略主语 you，直接以动词原形 make 开头，表示指示或吩咐；then 表明这是继上一个动作之后的下一步。\n**整句意思**：接下来把床铺好。"
   },
   {
    "en": "Dust the dressing table.",
    "zh": "掸掉梳妆台上的灰尘。",
    "words": {
     "dust": {
-     "zh": "掸掉灰尘土",
+     "zh": "掸灰、擦灰（本句中作动词；作名词时指“灰尘”）",
      "pos": "v.",
-     "ipa": "/ˈdʌst/"
+     "ipa": "/dʌst/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指那张梳妆台）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dressing": {
+     "zh": "打扮、穿戴（此处修饰 table，指梳妆打扮）",
+     "pos": "n.",
+     "ipa": "/ˈdresɪŋ/"
+    },
+    "table": {
+     "zh": "桌子（带腿的家具）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    },
+    "dressing table": {
+     "zh": "梳妆台（供化妆打扮用的桌子，两个词合成一个名词）",
+     "pos": "phr.",
+     "ipa": "/ˈdresɪŋ teɪbl/"
     }
    },
-   "explanation": "**语法**：祈使句；dust 由名词「灰尘」转化为动词「掸掉灰尘」。\n**词组**：dressing table「梳妆台」，动名词 dressing 作定语。"
+   "explanation": "**重点单词**：dust：掸灰；dressing table：梳妆台。\n**短语**：dusting table 上掸灰尘；dust the dressing table = 给梳妆台掸灰。\n**语法**：祈使句，动词原形 dust 开头，省略主语 you。dust 本是名词“灰尘”，这里活用为动词“掸掉灰尘”，是名词动用的典型例子。\n**整句意思**：把梳妆台上的灰掸一掸。"
   },
   {
    "en": "Then sweep the floor.",
    "zh": "然后扫扫地。",
    "words": {
+    "then": {
+     "zh": "然后、接着（连接前后动作，表顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
     "sweep": {
-     "zh": "扫",
+     "zh": "扫、清扫（用扫帚打扫）",
      "pos": "v.",
-     "ipa": "/ˈswip/"
+     "ipa": "/swiːp/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指屋里的地面）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "floor": {
+     "zh": "地板、地面（指房间内的地面；注意与 ground“室外地面”区分）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
+    },
+    "sweep the floor": {
+     "zh": "扫地（日常家务常用搭配）",
+     "pos": "phr.",
+     "ipa": "/swiːp ðə flɔː/"
     }
    },
-   "explanation": "**语法**：祈使句，then 引出下一步骤。\n**词组**：sweep the floor「扫地」。"
+   "explanation": "**重点单词**：sweep：扫、清扫；floor：地板。\n**短语**：sweep the floor = 扫地，家务劳动的高频表达。\n**语法**：祈使句，动词原形 sweep 开头，省略主语 you；then 呼应前两句，表示这是打扫房间一系列动作的最后一步。\n**整句意思**：接着再把地板扫一扫。"
   }
  ]
 }

@@ -4,126 +4,413 @@
   {
    "en": "Nigel is our new next-door neighbour.",
    "zh": "奈杰尔是我们新搬来的隔壁邻居。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，说明某人的身份。\n**词组**：next-door neighbour「隔壁邻居」，next-door 作定语修饰 neighbour。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **flown** (v.) 飞行（过去分词）"
+   "words": {
+    "Nigel": {
+     "zh": "奈杰尔（英语男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪdʒəl/"
+    },
+    "neighbour": {
+     "zh": "邻居（住在附近或隔壁的人，英式拼写，美式为 neighbor）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbə/"
+    },
+    "next-door": {
+     "zh": "隔壁的（连字符构成的复合形容词，修饰名词）",
+     "pos": "adj.",
+     "ipa": "/ˌnekst ˈdɔː/"
+    },
+    "new": {
+     "zh": "新的（此指新搬来的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    }
+   },
+   "explanation": "**重点单词**：Nigel：奈杰尔（人名）；neighbour：邻居；next-door：隔壁的。\n**短语**：next-door neighbour = 隔壁邻居，用连字符构成复合形容词修饰名词。\n**语法**：主系表结构：Nigel（主语）+ is（系动词）+ our new next-door neighbour（表语），定语按 our→new→next-door 的顺序层层修饰 neighbour。\n**整句意思**：奈杰尔是新搬来、住在我们隔壁的邻居。"
   },
   {
    "en": "He's a pilot.",
    "zh": "他是个飞行员。",
    "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，表示职业身份中的一员）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "pilot": {
-     "zh": "飞行员",
+     "zh": "飞行员（驾驶飞机的人）",
      "pos": "n.",
      "ipa": "/ˈpaɪlət/"
     }
    },
-   "explanation": "**句型**：主系表结构，说明职业；He's = He is，职业前用不定冠词 a。"
+   "explanation": "**重点单词**：pilot：飞行员；he's：他是（he is 的缩写）。\n**语法**：主系表结构，介绍职业常用\"be 动词 + a/an + 职业名词\"；a pilot 中不定冠词 a 表示他是众多飞行员中的一员，不可省略。\n**整句意思**：他的职业是飞行员。"
   },
   {
    "en": "He was in the R.A.F.",
    "zh": "他曾在皇家空军任职。",
-   "words": {},
-   "explanation": "**语法**：用过去式 was，表示过去的经历「曾在……任职」。\n**词组**：R.A.F. = Royal Air Force「（英国）皇家空军」。"
+   "words": {
+    "was": {
+     "zh": "是（is/am 的过去式，表示过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "in": {
+     "zh": "在（表示属于或在某机构任职）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "R.A.F.": {
+     "zh": "（英国）皇家空军（Royal Air Force 的缩写，逐字母读出）",
+     "pos": "n.",
+     "ipa": "/ˌɑː eɪ ˈef/"
+    }
+   },
+   "explanation": "**重点单词**：R.A.F.：皇家空军（Royal Air Force 的缩写）；was：是（is 的过去式）。\n**语法**：一般过去时 was in the R.A.F.，表示他过去曾在空军任职，暗含现在已经不在了。\n**课文背景**：R.A.F. 即英国皇家空军（Royal Air Force），成立于1918年，是英国的空中武装力量。\n**整句意思**：他以前在皇家空军服役过。"
   },
   {
    "en": "He will fly to New York next month.",
    "zh": "下个月他将飞往纽约。",
    "words": {
-    "fly": {
-     "zh": "飞行",
+    "will": {
+     "zh": "将、会（助动词，构成一般将来时）",
      "pos": "v.",
-     "ipa": "/ˈflaɪ/"
+     "ipa": "/wɪl/"
     },
-    "new york": {
-     "zh": "纽约",
+    "fly": {
+     "zh": "飞往、乘飞机去（此指坐飞机前往某地）",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "to": {
+     "zh": "到、向（表示目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "New York": {
+     "zh": "纽约（美国大城市，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈnu ˈjɔɹk/"
+     "ipa": "/ˌnjuː ˈjɔːk/"
+    },
+    "next month": {
+     "zh": "下个月（将来时间短语）",
+     "pos": "phr.",
+     "ipa": "/ˌnekst ˈmʌnθ/"
     }
    },
-   "explanation": "**语法**：will + 动词原形，构成一般将来时。\n**词组**：fly to + 地点「飞往……」；next month「下个月」。"
+   "explanation": "**重点单词**：fly：飞往、乘飞机去；will：将要；next month：下个月。\n**短语**：fly to + 地点 = 飞往某地；next month = 下个月。\n**语法**：will + 动词原形（will fly）构成一般将来时，表示计划中将要发生的动作；next month 作将来时间状语。\n**整句意思**：下个月他会坐飞机去纽约。"
   },
   {
    "en": "The month after next he'll fly to Tokyo.",
    "zh": "再下个月他将飞往东京。",
    "words": {
-    "fly": {
-     "zh": "飞行",
-     "pos": "v.",
-     "ipa": "/ˈflaɪ/"
+    "the month after next": {
+     "zh": "再下个月（即下下个月，比 next month 再晚一个月）",
+     "pos": "phr.",
+     "ipa": "/ðə ˌmʌnθ ˈɑːftə ˈnekst/"
     },
-    "tokyo": {
-     "zh": "东京",
+    "he'll": {
+     "zh": "他将（he will 的缩写，表将来）",
+     "pos": "phr.",
+     "ipa": "/hiːl/"
+    },
+    "fly": {
+     "zh": "飞往、乘飞机去",
+     "pos": "v.",
+     "ipa": "/flaɪ/"
+    },
+    "to": {
+     "zh": "到、往（表示目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "Tokyo": {
+     "zh": "东京（日本首都，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈtoʊkiˌoʊ/"
+     "ipa": "/ˈtəʊkiəʊ/"
     }
    },
-   "explanation": "**语法**：he'll = he will；时间状语置于句首。\n**词组**：the month after next「再下个月」。"
+   "explanation": "**重点单词**：the month after next：再下个月；Tokyo：东京；he'll：他将（he will 的缩写）。\n**短语**：the month after next = 下下个月；fly to Tokyo = 飞往东京。\n**语法**：he'll 是 he will 的缩写，仍为一般将来时；时间状语 the month after next 前置于句首以示强调，与上句 next month 形成时间上的递进对比。\n**整句意思**：下下个月他要飞去东京。"
   },
   {
    "en": "At the moment, he's in Madrid.",
    "zh": "现在他在马德里。",
    "words": {
-    "madrid": {
-     "zh": "马德里",
+    "at the moment": {
+     "zh": "此刻、目前（指说话的当下，相当于 right now）",
+     "pos": "phr.",
+     "ipa": "/ət ðə ˈməʊmənt/"
+    },
+    "he's": {
+     "zh": "他是（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "in": {
+     "zh": "在（表示当前位于某地）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "Madrid": {
+     "zh": "马德里（西班牙首都，专有名词）",
      "pos": "n.",
-     "ipa": "/mədɹˈɪd/"
+     "ipa": "/məˈdrɪd/"
     }
    },
-   "explanation": "**句型**：主系表结构，in Madrid 作表语表示所在地。\n**词组**：at the moment「此刻、现在」，与一般现在时连用。"
+   "explanation": "**重点单词**：at the moment：此刻、眼下；Madrid：马德里；in：在（表示所在地）。\n**短语**：at the moment = 现在、目前，相当于 now / right now。\n**语法**：一般现在时 is in Madrid 表示当前所处的位置状态，时间状语 at the moment 置于句首并常与现在时连用。\n**整句意思**：眼下他人正在马德里。"
   },
   {
    "en": "He flew to Spain a week ago.",
    "zh": "他是一星期以前飞到西班牙的。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
     "flew": {
-     "zh": "飞行（过去式）",
+     "zh": "飞、乘飞机前往（fly 的过去式，此指坐飞机出行）",
      "pos": "v.",
-     "ipa": "/ˈflu/"
+     "ipa": "/fluː/"
+    },
+    "to": {
+     "zh": "到、去（表示前往的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "Spain": {
+     "zh": "西班牙（欧洲国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/speɪn/"
+    },
+    "a": {
+     "zh": "一（不定冠词，修饰 week）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "week": {
+     "zh": "星期、周（七天的时间单位）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    },
+    "ago": {
+     "zh": "以前（放在时间词之后，表示从现在往回推算）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
     }
    },
-   "explanation": "**语法**：a week ago 是明确的过去时间，用一般过去时 flew（fly 的过去式）。\n**词组**：a week ago「一星期前」。"
+   "explanation": "**重点单词**：flew：飞（fly 的过去式）；ago：以前；Spain：西班牙。\n**短语**：fly to + 地点 = 飞往某地；a week ago = 一星期以前。\n**语法**：一般过去时 flew 表示已经完成的动作；ago 意为\"以前\"，只能与过去时连用，且要放在时间词后面（a week ago，不能说 ago a week）。\n**整句意思**：一个星期之前，他坐飞机去了西班牙。"
   },
   {
    "en": "He'll return to London the week after next.",
    "zh": "再下个星期他将返回伦敦。",
    "words": {
+    "he'll": {
+     "zh": "他将（he will 的缩写形式，will 表示将来）",
+     "pos": "phr.",
+     "ipa": "/hiːl/"
+    },
     "return": {
-     "zh": "返回",
+     "zh": "返回、回到（指回到原来出发的地方）",
      "pos": "v.",
-     "ipa": "/ɹɪtˈɝn/"
+     "ipa": "/rɪˈtɜːn/"
+    },
+    "to": {
+     "zh": "到、向（表示返回的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    },
+    "the week after next": {
+     "zh": "再下个星期、下下周（从现在算起的第二个星期）",
+     "pos": "phr.",
+     "ipa": "/ðə ˌwiːk ˈɑːftə nekst/"
     }
    },
-   "explanation": "**语法**：he'll = he will，will + 动词原形表示将来。\n**词组**：return to + 地点「返回……」；the week after next「再下个星期」。"
+   "explanation": "**重点单词**：return：返回；London：伦敦。\n**短语**：return to + 地点 = 回到某地；the week after next = 再下个星期（下下周）。\n**语法**：he'll 是 he will 的缩写，will 表示将来，与 the week after next 连用构成一般将来时，说明动作还没发生。\n**整句意思**：下下周他就会回到伦敦。"
   },
   {
    "en": "He's only forty-one years old.",
    "zh": "他只有41岁。",
-   "words": {},
-   "explanation": "**句型**：数字 + years old 表示年龄；only「只有」，修饰数词。"
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调数量少，有\"不过\"的意味）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "forty-one": {
+     "zh": "四十一（基数词 41）",
+     "pos": "num.",
+     "ipa": "/ˌfɔːtiˈwʌn/"
+    },
+    "years": {
+     "zh": "年（year 的复数，用于年龄表达）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "old": {
+     "zh": "……岁的（在 years old 结构中表示年龄）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    }
+   },
+   "explanation": "**重点单词**：only：只有、仅仅；forty-one：四十一。\n**短语**：...years old = ……岁，\"be + 数字 + years old\" 是表达年龄的固定句型。\n**语法**：he's 是 he is 的缩写；only 修饰年龄，强调\"才41岁\"，暗示他年纪不大却已经去过很多国家，为下一句做铺垫。\n**整句意思**：他才41岁而已，还很年轻。"
   },
   {
    "en": "He has already been to nearly every country in the world.",
    "zh": "但他却去过世界上几乎每一个国家。",
-   "words": {},
-   "explanation": "**语法**：has been to「去过」，现在完成时表示经历；already「已经」，置于 has 与 been 之间。\n**词组**：nearly「几乎」；in the world 作 country 的后置定语。"
+   "words": {
+    "has been to": {
+     "zh": "去过（have been to 表示曾到过某地，强调经历）",
+     "pos": "phr.",
+     "ipa": "/həz biːn tuː/"
+    },
+    "already": {
+     "zh": "已经、早已（常与完成时连用，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "nearly": {
+     "zh": "几乎、差不多（非常接近全部）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "every": {
+     "zh": "每一个、每个（强调无一例外）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "country": {
+     "zh": "国家（可数名词，此指世界各国）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "world": {
+     "zh": "世界（the world 指全世界范围）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    }
+   },
+   "explanation": "**重点单词**：already：已经；nearly：几乎；country：国家。\n**短语**：has been to + 地点 = 去过某地；in the world = 在世界上；nearly every + 单数名词 = 几乎每一个……。\n**语法**：现在完成时 has been to 表示\"曾经去过\"的经历（人已不在那里）；already 通常放在 has 之后、been 之前，与完成时搭配使用；every 后接单数名词，故用 country 而非 countries。\n**整句意思**：世界上差不多每个国家他都去过。"
   },
   {
    "en": "Nigel is a very lucky man.",
    "zh": "奈杰尔是个很幸运的人。",
-   "words": {},
-   "explanation": "**句型**：主系表结构。\n**词组**：very 修饰形容词 lucky。"
+   "words": {
+    "Nigel": {
+     "zh": "奈杰尔（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪdʒəl/"
+    },
+    "a": {
+     "zh": "一（不定冠词，表\"一个\"）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词 lucky，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "lucky": {
+     "zh": "幸运的、运气好的（指有好运相伴）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    },
+    "man": {
+     "zh": "男人、男子（可数名词单数）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    }
+   },
+   "explanation": "**重点单词**：lucky：幸运的；Nigel：奈杰尔（人名）。\n**语法**：主系表结构：Nigel（主语）+ is（系动词）+ a very lucky man（表语），其中冠词 a + 形容词 very lucky + 名词 man 一起作表语。\n**课文背景**：奈杰尔是课文中的新邻居，职业是飞行员，经常飞往世界各地，所以作者感叹他\"很幸运\"。\n**整句意思**：奈杰尔这个人运气真好。"
   },
   {
    "en": "But his wife isn't very lucky.",
    "zh": "但他的妻子运气不很好。",
-   "words": {},
-   "explanation": "**语法**：but 表示转折；主语为第三人称单数，否定式用 isn't。"
+   "words": {
+    "but": {
+     "zh": "但是（连词，引出与前文相反的意思）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "wife": {
+     "zh": "妻子（可数名词，复数为 wives）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "isn't": {
+     "zh": "不是（is not 的缩写，表示否定）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt/"
+    },
+    "very": {
+     "zh": "很、非常（此处与否定连用，表示\"不太\"）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "lucky": {
+     "zh": "幸运的、运气好的（与前句呼应形成对比）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌki/"
+    }
+   },
+   "explanation": "**重点单词**：wife：妻子；lucky：幸运的；but：但是。\n**短语**：isn't = is not；isn't very lucky = 不太幸运（否定 + very 表示\"不很……\"）。\n**语法**：否定句在系动词 is 后直接加 not，缩写为 isn't；\"not very + 形容词\"是委婉否定的常见说法，语气比 not lucky 轻。\n**课文背景**：奈杰尔当飞行员可以周游世界，而他的妻子通常只能待在家里，前句的 lucky 与本句形成鲜明对比。\n**整句意思**：可他妻子的运气就没那么好了。"
   },
   {
    "en": "She usually stays at home!",
    "zh": "她总是呆在家里！",
-   "words": {},
-   "explanation": "**语法**：usually「通常」与一般现在时连用，置于实义动词之前；主语为第三人称单数，stay 加 -s。\n**词组**：stay at home「待在家里」。"
+   "words": {
+    "she": {
+     "zh": "她（第三人称女性代词，作主语）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "usually": {
+     "zh": "通常、一贯（表示习惯性、经常发生的动作）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "stays": {
+     "zh": "呆在、留在（stay 的第三人称单数形式，指待在某处不外出）",
+     "pos": "v.",
+     "ipa": "/steɪz/"
+    },
+    "at": {
+     "zh": "在（介词，表示所在的具体地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "home": {
+     "zh": "家、家中（此指自己住的地方）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：usually：通常、一贯；stays：呆在、留在；home：家。\n**短语**：stay at home = 呆在家里、不出门（固定搭配，at 后接 home 不加冠词）。\n**语法**：一般现在时表示经常性、习惯性的动作；主语 she 是第三人称单数，动词 stay 要加 -s 变成 stays；usually 是频度副词，放在主语之后、动词之前，强调“一贯如此”。\n**整句意思**：她这个人啊，一贯都待在家里不怎么出门！"
   }
  ]
 }

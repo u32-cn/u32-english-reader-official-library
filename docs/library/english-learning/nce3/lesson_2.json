@@ -6,161 +6,691 @@
    "zh": "我们教区的牧师总是为各种各样的事筹集资金，但始终未能筹足资金把教堂的钟修好。",
    "words": {
     "vicar": {
-     "zh": "牧师",
+     "zh": "教区牧师（英国国教中负责一个教区、主持教堂事务的神职人员）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/ˈvɪkə(r)/"
     },
     "raising": {
-     "zh": "募集，筹（款）",
+     "zh": "筹集、筹募（raise 的现在分词，指设法弄到钱款）",
      "pos": "v.",
-     "ipa": "/ˈɹeɪz/"
+     "ipa": "/ˈreɪzɪŋ/"
+    },
+    "cause": {
+     "zh": "事业、目标（值得出钱出力去支持的事情或缘由）",
+     "pos": "n.",
+     "ipa": "/kɔːz/"
+    },
+    "one cause or another": {
+     "zh": "这样或那样的事（one...or another 表示不定哪一件，即各种名目）",
+     "pos": "phr.",
+     "ipa": "/wʌn kɔːz ɔː(r) əˈnʌðə(r)/"
+    },
+    "managed": {
+     "zh": "设法做到、成功办成（manage 的过去分词，常接 to do，指费劲办成了难事，此处与 never 连用指一直没办成）",
+     "pos": "v.",
+     "ipa": "/ˈmænɪdʒd/"
+    },
+    "enough": {
+     "zh": "足够的（数量达到需要，此处置于名词后修饰 money）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnʌf/"
+    },
+    "repaired": {
+     "zh": "修理、修好（repair 的过去分词，have the clock repaired 指请人把钟修好）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeəd/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，加强否定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə(r)/"
     }
    },
-   "explanation": "**句型**：is always raising 为现在进行时与 always 连用，表示一贯的动作（带有感叹色彩）；to have the church clock repaired 为不定式作目的状语，have sth done「请人做某事」。\n**词组**：raise money for「为……筹款」；one cause or another「这样那样的事由」；manage to do「设法做成某事」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **equal** (v.) 等于"
+   "explanation": "**重点单词**：vicar：教区牧师；raising：筹集；cause：事业、缘由；repaired：修好。\n**短语**：raise money for... 为……筹款；one cause or another 这样或那样的事；manage to do sth 设法办成某事；have sth done 请人做某事。\n**语法**：is always raising 用现在进行时与 always 连用，并非真指「此刻正在做」，而是强调牧师反复筹款，带点抱怨的口吻；has never managed 是现在完成时，强调「到目前为止一直没成功」；to have the church clock repaired 中 have sth done 结构表示「请别人修」，repaired 是过去分词作宾语补足语，钟是「被修」的。\n**整句意思**：我们牧师老是为这事那事筹款，可钱一直凑不够，教堂那口钟到现在还没修好。"
   },
   {
    "en": "The big clock which used to strike the hours day and night was damaged many years ago and has been silent ever since.",
    "zh": "教堂的钟很大，以前不分昼夜打点报时，但很多年前遭到毁坏，从此便无声无息了。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句修饰 clock；was damaged 为被动语态；has been silent 为现在完成时，与 ever since 连用，表示状态从过去延续至今。\n**词组**：used to do「过去常常」；strike the hours「打点报时」；day and night「日夜」。"
+   "words": {
+    "big": {
+     "zh": "大的（此处指钟的体积大）",
+     "pos": "adj.",
+     "ipa": "/bɪɡ/"
+    },
+    "used to": {
+     "zh": "过去常常（后接动词原形，表示过去的习惯或状态，现在已不存在）",
+     "pos": "phr.",
+     "ipa": "/ˈjuːst tə/"
+    },
+    "strike": {
+     "zh": "敲、打点（指钟敲响报时，过去式为 struck）",
+     "pos": "v.",
+     "ipa": "/straɪk/"
+    },
+    "hours": {
+     "zh": "整点时刻（hour 的复数，strike the hours 指逢整点敲响报时）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "day and night": {
+     "zh": "日日夜夜、不分昼夜（表示连续不断地）",
+     "pos": "phr.",
+     "ipa": "/ˌdeɪ ənd ˈnaɪt/"
+    },
+    "damaged": {
+     "zh": "损坏、毁坏（damage 的过去式/过去分词，此处为被动：钟被弄坏了）",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒd/"
+    },
+    "silent": {
+     "zh": "无声的、寂静的（指钟不再敲响）",
+     "pos": "adj.",
+     "ipa": "/ˈsaɪlənt/"
+    },
+    "ever since": {
+     "zh": "从那以后一直（强调从过去某时起持续到现在）",
+     "pos": "phr.",
+     "ipa": "/ˌevə(r) ˈsɪns/"
+    }
+   },
+   "explanation": "**重点单词**：strike：敲响报时；damaged：被损坏；silent：无声的；ever since：从那以后。\n**短语**：used to do 过去常常做（现在不了）；strike the hours 打点报时；day and night 日日夜夜；ever since 从那时起一直。\n**语法**：which used to strike the hours 是定语从句，修饰 the big clock，说明这口钟过去的职能；was damaged 是一般过去时的被动语态，钟「被」弄坏；has been silent 是现在完成时，表示从被弄坏那一刻起「一直沉默」到说话的时候，与 ever since 呼应。\n**整句意思**：那口从前日夜报时的大钟，多年前坏掉之后就再也没响过。"
   },
   {
    "en": "One night, however, our vicar woke up with a start: the clock was striking the hours!",
    "zh": "一天夜里，我们的牧师突然被惊醒了，大钟又在「打点」报时了！",
    "words": {
-    "vicar": {
-     "zh": "牧师",
+    "however": {
+     "zh": "然而、可是（表转折，可插在句中，前后常加逗号）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "one night": {
+     "zh": "一天夜里（讲故事时引出过去某个具体的夜晚）",
+     "pos": "phr.",
+     "ipa": "/wʌn naɪt/"
+    },
+    "woke up": {
+     "zh": "醒来（wake up 的过去式）",
+     "pos": "v.",
+     "ipa": "/wəʊk ʌp/"
+    },
+    "start": {
+     "zh": "一惊、惊跳（with a start 指突然受惊、猛地一醒）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/stɑːt/"
+    },
+    "striking": {
+     "zh": "敲响、报时（strike 的现在分词，表示钟正在敲）",
+     "pos": "v.",
+     "ipa": "/ˈstraɪkɪŋ/"
+    },
+    "clock": {
+     "zh": "钟、时钟（此处指教堂里的大钟）",
+     "pos": "n.",
+     "ipa": "/klɒk/"
     }
    },
-   "explanation": "**句型**：冒号后的内容对前文作解释说明；was striking 为过去进行时，表示当时正在进行的动作。\n**词组**：wake up with a start「猛然惊醒」。"
+   "explanation": "**重点单词**：however：然而；start：一惊；striking：敲响报时。\n**短语**：wake up 醒来；with a start 猛地一惊；one night 一天夜里（叙事常用语）。\n**语法**：however 表转折，插在句中，前后用逗号隔开，把「钟一直沉默」和「突然报时」对比起来；冒号后的 the clock was striking the hours 用过去进行时，表示牧师惊醒的那一刻钟正在敲响。\n**课文背景**：大钟已沉默多年，深夜突然报时，事情很反常，牧师才被惊醒，全篇的悬念由此展开——后文交代是杂货店老板比尔半夜偷偷修钟，想给大家一个惊喜。\n**整句意思**：可是一天夜里，牧师猛地惊醒——钟居然又在报时了！"
   },
   {
    "en": "Looking at his watch, he saw that it was one o'clock, but the bell struck thirteen times before it stopped.",
    "zh": "他一看表，才1点钟，可是那钟一连敲了13下才停。",
-   "words": {},
-   "explanation": "**句型**：Looking at his watch 为现在分词短语作时间状语，逻辑主语是 he；that 引导 saw 的宾语从句；before 引导时间状语从句。\n**词组**：before「……才……」，指钟敲了 13 下才停下。"
+   "words": {
+    "looking at": {
+     "zh": "看、瞧（look at 的现在分词，此处作状语，表示「一看表」这个动作）",
+     "pos": "v.",
+     "ipa": "/ˈlʊkɪŋ æt/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，强调「看」的结果）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩写，只用于整点时间）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    },
+    "struck": {
+     "zh": "敲、打（strike 的过去式，指钟敲响）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
+    },
+    "thirteen": {
+     "zh": "十三（此处一点钟本该敲一下，钟却敲了十三下，暗示钟出了毛病）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːˈtiːn/"
+    },
+    "times": {
+     "zh": "次、回（time 的复数形式，表示次数）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    },
+    "before": {
+     "zh": "在……之前（连词，引导时间状语从句，此处含「直到……才」的意味）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "stopped": {
+     "zh": "停止（stop 的过去式，指钟不再敲）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    }
+   },
+   "explanation": "**重点单词**：struck：敲；thirteen：十三；times：次；before：在……之前。\n**短语**：one o'clock 一点钟；thirteen times 十三次（time 加复数表次数）。\n**语法**：Looking at his watch 是现在分词短语作状语，逻辑主语是 he，相当于 When he looked at his watch；saw that... 中 that 引导宾语从句；before it stopped 说明钟停下之前一直在连续地敲。\n**课文背景**：一点钟本该只敲一下，钟却敲了十三下，这个反常细节为后文埋下伏笔——原来是修钟的比尔留下的毛病。\n**整句意思**：他一看表才一点，可钟当当当一连敲了十三下才停下来。"
   },
   {
    "en": "Armed with a torch, the vicar went up into the clock tower to see what was going on.",
    "zh": "牧师拿着一支电筒走上钟楼想去看看究竟发生了什么事情。",
    "words": {
-    "vicar": {
-     "zh": "牧师",
+    "armed": {
+     "zh": "带着、配备着（arm 的过去分词，armed with... 原指「用……武装」，此处指随身带着手电筒）",
+     "pos": "v.",
+     "ipa": "/ɑːmd/"
+    },
+    "torch": {
+     "zh": "手电筒（英式说法，美式英语叫 flashlight）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/tɔːtʃ/"
+    },
+    "went up": {
+     "zh": "上去、登上（go up 的过去式，指向高处走）",
+     "pos": "v.",
+     "ipa": "/went ʌp/"
+    },
+    "into": {
+     "zh": "进入、到……里面（介词，表示由外向内的移动）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "clock tower": {
+     "zh": "钟楼（安放大钟的塔楼）",
+     "pos": "n.",
+     "ipa": "/ˈklɒk ˌtaʊə(r)/"
+    },
+    "what": {
+     "zh": "什么（代词，引导宾语从句 what was going on）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "going on": {
+     "zh": "发生、进行（go on 的现在分词，what was going on 即「正在发生什么事」）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ ɒn/"
     }
    },
-   "explanation": "**句型**：Armed with a torch 为过去分词短语作状语（the vicar 与 arm 是被动关系）；不定式 to see 表目的；what was going on 作 see 的宾语从句。\n**词组**：be armed with「带着，配备有」；go on「发生」。"
+   "explanation": "**重点单词**：armed：带着、配备；torch：手电筒；clock tower：钟楼。\n**短语**：armed with... 带着、配备着；go up 上去、登上；go on 发生；what was going on 发生了什么事。\n**语法**：Armed with a torch 是过去分词短语作状语，逻辑主语是 the vicar，他与 arm 之间是被动关系（「被装备上」手电筒），同时表示上钟楼时的伴随情况；to see what was going on 是不定式作目的状语，其中 what was going on 是宾语从句，用过去进行时指当时正在进行的事。\n**整句意思**：牧师带上手电筒爬上钟楼，想看看里面到底在搞什么名堂。"
   },
   {
    "en": "In the torchlight, he caught sight of a figure whom he immediately recognized as Bill Wilkins, our local grocer.",
    "zh": "借着电筒光，他看见一个人，马上认出那是本地杂货店主比尔·威尔金斯。",
    "words": {
     "torchlight": {
-     "zh": "手电筒光",
+     "zh": "手电筒光（torch（手电筒）+ light（光）构成的合成词）",
      "pos": "n.",
-     "ipa": "/ˈtɔːrtʃlaɪt/"
+     "ipa": "/ˈtɔːtʃlaɪt/"
+    },
+    "caught sight of": {
+     "zh": "看见、瞥见（catch sight of 的过去式，catch 的过去式为 caught，指一眼望见）",
+     "pos": "phr.",
+     "ipa": "/kɔːt ˈsaɪt əv/"
+    },
+    "figure": {
+     "zh": "人影、身影（指暗处或远处看到的模糊人形轮廓）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡə(r)/"
+    },
+    "whom": {
+     "zh": "……的那个人（who 的宾格，引导定语从句并在从句中作宾语）",
+     "pos": "pron.",
+     "ipa": "/huːm/"
+    },
+    "immediately": {
+     "zh": "立刻、马上（强调两件事之间几乎没有间隔）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
+    "recognized": {
+     "zh": "认出、辨认出（recognize 的过去式，recognize sb as... 把某人认作是……）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪzd/"
+    },
+    "local": {
+     "zh": "本地的、当地的（形容人事物就在这个地区、属于这里）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "grocer": {
+     "zh": "杂货店主（经营食品和日用杂货的店主）",
+     "pos": "n.",
+     "ipa": "/ˈɡrəʊsə(r)/"
+    },
+    "Bill Wilkins": {
+     "zh": "比尔·威尔金斯（人名，本地的杂货店主）",
+     "pos": "n.",
+     "ipa": "/bɪl ˈwɪlkɪnz/"
     }
    },
-   "explanation": "**句型**：whom 引导定语从句修饰 figure，在从句中作 recognized 的宾语；our local grocer 是 Bill Wilkins 的同位语。\n**词组**：catch sight of「看见」；recognize... as...「认出……是……」。"
+   "explanation": "**重点单词**：figure：人影；recognized：认出；grocer：杂货店主。\n**短语**：catch sight of 看见、瞥见；recognize sb as... 认出某人是……；in the torchlight 借着手电筒的光。\n**语法**：whom he immediately recognized as Bill Wilkins 是定语从句修饰 a figure，whom 作 recognized 的宾语（先行词指人且在从句中作宾语时用 whom）；our local grocer 是 Bill Wilkins 的同位语，补充说明他的身份。\n**课文背景**：钟楼上深夜出现的人竟是本地杂货店老板比尔·威尔金斯——后文交代，他连着几个星期半夜偷偷爬上钟楼修钟，想给牧师和村民一个惊喜。\n**整句意思**：借着电筒光，他瞅见一个人影，马上就认出是本地开杂货店的比尔·威尔金斯。"
   },
   {
    "en": "'Whatever are you doing up here, Bill?' asked the vicar in surprise.",
    "zh": "「你究竟在这上面干什么，比尔？」牧师惊讶地问。",
    "words": {
-    "vicar": {
-     "zh": "牧师",
+    "whatever": {
+     "zh": "究竟、到底（用于疑问句中加强语气）",
+     "pos": "adv.",
+     "ipa": "/wɒtˈevə/"
+    },
+    "doing": {
+     "zh": "做、干（do 的现在分词，构成进行时态）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "up here": {
+     "zh": "在这上面、在这高处（指爬上了钟楼）",
+     "pos": "phr.",
+     "ipa": "/ʌp hɪə/"
+    },
+    "Bill": {
+     "zh": "比尔（男子名，村里自愿修钟的杂货店主）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/bɪl/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "vicar": {
+     "zh": "牧师（英国国教教区教堂的神职人员）",
+     "pos": "n.",
+     "ipa": "/ˈvɪkə/"
+    },
+    "in surprise": {
+     "zh": "惊讶地、吃惊地（表示伴随的状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn səˈpraɪz/"
     }
    },
-   "explanation": "**句型**：whatever 引导特殊疑问句，加强语气「究竟什么」；直接引语在前，主语为名词 the vicar，故主谓倒装。\n**词组**：in surprise「惊讶地」；up here「在上面这儿」。"
+   "explanation": "**重点单词**：vicar：牧师；whatever：究竟；surprise：惊讶。\n**短语**：in surprise = 惊讶地；up here = 在这上面/高处。\n**语法**：whatever 放在疑问句中加强语气，意为「究竟、到底」；asked the vicar in surprise 是直接引语后置的引述结构，in surprise 作方式状语，说明牧师问话时的神情。\n**整句意思**：牧师惊讶地问：比尔，你到底跑到这么高的地方来干什么？"
   },
   {
    "en": "'I'm trying to repair the bell,' answered Bill.",
    "zh": "「我想把这口钟修好，」比尔回答说。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 I'm trying，表示此刻正在进行的动作；主语为名词 Bill，引语后主谓倒装。\n**词组**：try to do「试图，努力做某事」。"
+   "words": {
+    "trying": {
+     "zh": "设法、努力（try 的现在分词，try to do 表示设法做某事）",
+     "pos": "v.",
+     "ipa": "/ˈtraɪɪŋ/"
+    },
+    "repair": {
+     "zh": "修理、修复（把坏了的东西弄好）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeə/"
+    },
+    "bell": {
+     "zh": "钟、铃（此指教堂里报时用的大钟）",
+     "pos": "n.",
+     "ipa": "/bel/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "Bill": {
+     "zh": "比尔（人名，村里自告奋勇修钟的杂货店主）",
+     "pos": "n.",
+     "ipa": "/bɪl/"
+    }
+   },
+   "explanation": "**重点单词**：repair：修理；bell：钟；trying：设法。\n**短语**：try to do sth. = 设法做某事；repair the bell = 修钟。\n**语法**：am trying 是现在进行时，表示比尔此刻正在做的事；直接引语放在句首时，引述部分 answered Bill 后置，answer 在此指「回答说」。\n**课文背景**：比尔·威尔金斯是当地的杂货店主，听说教堂大钟出了毛病，自告奋勇免费来修。\n**整句意思**：比尔回答说，他正在想办法把这口钟修好。"
   },
   {
    "en": "'I've been coming up here night after night for weeks now.",
    "zh": "「好几个星期了，我天天夜里到钟楼上来。",
-   "words": {},
-   "explanation": "**语法**：现在完成进行时 have been coming，与 for weeks 连用，表示动作从过去持续到现在。\n**词组**：night after night「一夜又一夜，天天夜里」。"
+   "words": {
+    "coming": {
+     "zh": "来（come 的现在分词，与 have been 连用表示一次次反复来）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "up here": {
+     "zh": "上这里来、到这高处（指爬上钟楼）",
+     "pos": "phr.",
+     "ipa": "/ʌp hɪə/"
+    },
+    "night after night": {
+     "zh": "夜复一夜、天天夜里（表示每晚都如此）",
+     "pos": "phr.",
+     "ipa": "/naɪt ˈɑːftə naɪt/"
+    },
+    "for weeks": {
+     "zh": "好几个星期（for + 时间段，表示动作持续多久）",
+     "pos": "phr.",
+     "ipa": "/fɔː wiːks/"
+    },
+    "now": {
+     "zh": "到现在、至今（句末强调延续到说话时刻）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    }
+   },
+   "explanation": "**重点单词**：coming：来；now：到现在为止。\n**短语**：night after night = 夜复一夜、天天夜里；up here = 到这高处；for weeks = 好几个星期。\n**语法**：have been coming 是现在完成进行时，表示从过去某时开始、一直持续到现在且反复发生的动作；for weeks 说明持续的时间长度，句末的 now 起强调作用。\n**整句意思**：这几个星期以来，我每天夜里都爬到这上面来。"
   },
   {
    "en": "You see, I was hoping to give you a surprise.'",
    "zh": "嗯，我是想让你大吃一惊。」",
-   "words": {},
-   "explanation": "**语法**：过去进行时 was hoping，委婉地表示原先的打算。\n**词组**：you see「你知道」；give sb a surprise「给某人一个惊喜」。"
+   "words": {
+    "you see": {
+     "zh": "你知道、是这样的（口语中用来引出解释）",
+     "pos": "phr.",
+     "ipa": "/juː ˈsiː/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，此处与 hoping 连用构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "hoping": {
+     "zh": "希望、打算（hope 的现在分词，拼写时去 e 加 -ing）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊpɪŋ/"
+    },
+    "give": {
+     "zh": "给（give sb. sth. 给某人某物）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "surprise": {
+     "zh": "惊喜、意外之事（此指让人大吃一惊的安排）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    }
+   },
+   "explanation": "**重点单词**：hoping：希望；give：给；surprise：惊喜。\n**短语**：you see = 你知道/是这样的（引出解释）；give sb. a surprise = 给某人一个惊喜。\n**语法**：was hoping 是过去进行时，表示比尔当时心里的打算；hope 后接带 to 的不定式，即 hope to do sth.；give you a surprise 是 give sb. sth. 双宾语结构。\n**整句意思**：是这样的，我原本打算让你惊喜一下的。"
   },
   {
    "en": "'You certainly did give me a surprise!' said the vicar.",
    "zh": "「你确实使我大吃了一惊！」牧师说。",
    "words": {
-    "vicar": {
-     "zh": "牧师",
+    "certainly": {
+     "zh": "确实、当然（加强语气的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "did": {
+     "zh": "（助动词，放在动词原形前强调「确实做了」）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "give": {
+     "zh": "给、使（give sb. a surprise 让某人吃一惊）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "surprise": {
+     "zh": "吃惊、意外（此处带反语意味，实指吓了一跳）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/səˈpraɪz/"
+    },
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "vicar": {
+     "zh": "牧师（负责教堂事务的神职人员）",
+     "pos": "n.",
+     "ipa": "/ˈvɪkə/"
     }
    },
-   "explanation": "**语法**：助动词 did + 动词原形 give，对谓语动词加以强调「确实」。\n**词组**：give sb a surprise「给某人一个惊喜」。"
+   "explanation": "**重点单词**：certainly：确实；did：（强调）真的；vicar：牧师。\n**短语**：give sb. a surprise = 让某人大吃一惊。\n**语法**：did + 动词原形 give 是强调结构，对过去的动作加以肯定，意为「确实、真的」；句中的 surprise 带有反语意味。\n**课文背景**：钟修好后凌晨一点竟连敲了十三下，把牧师从梦中惊醒——比尔想送的「惊喜」其实变成了「惊吓」。\n**整句意思**：你可真把我吓了一大跳！"
   },
   {
    "en": "'You've probably woken up everyone in the village as well.",
    "zh": "「也许同时你把村里所有的人都吵醒了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 have woken up，表示已经发生的动作及其结果。\n**词组**：wake up「吵醒」；as well「也」。"
+   "words": {
+    "probably": {
+     "zh": "大概、很可能（表示推测的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒbəbli/"
+    },
+    "woken up": {
+     "zh": "吵醒、唤醒（wake up 的过去分词，此处用于完成时）",
+     "pos": "v.",
+     "ipa": "/ˈwəʊkən ʌp/"
+    },
+    "everyone": {
+     "zh": "每个人、所有人（= everybody，作主语时动词用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevriwʌn/"
+    },
+    "village": {
+     "zh": "村庄、村子（乡村的居民点）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒ/"
+    },
+    "as well": {
+     "zh": "也、还（放在句末，相当于 too）",
+     "pos": "phr.",
+     "ipa": "/əz ˈwel/"
+    }
+   },
+   "explanation": "**重点单词**：probably：大概；woken up：吵醒；village：村庄。\n**短语**：wake up = 唤醒、吵醒；as well = 也、还。\n**语法**：You've woken up 是现在完成时（have + 过去分词），强调「吵醒」的动作已完成并造成结果——大家已经被吵醒了；everyone in the village 中 in the village 作后置定语修饰 everyone；probably 表示说话人的推测。\n**整句意思**：恐怕你把全村的人都给吵醒了。"
   },
   {
    "en": "Still, I'm glad the bell is working again.'",
    "zh": "不过，钟又能报时了，我还是很高兴的。」",
-   "words": {},
-   "explanation": "**句型**：glad 后接省略 that 的从句 the bell is working again；work 此处表示机器「运转」正常。\n**词组**：still「尽管如此」；work again「又能运转了」。"
+   "words": {
+    "still": {
+     "zh": "尽管如此、还是（用于转折，表示“虽然前面说了那些，但……”）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "glad": {
+     "zh": "高兴的、欣慰的（为某件事感到开心）",
+     "pos": "adj.",
+     "ipa": "/ɡlæd/"
+    },
+    "bell": {
+     "zh": "钟、钟声（此指教堂大钟的报时装置）",
+     "pos": "n.",
+     "ipa": "/bel/"
+    },
+    "working": {
+     "zh": "运转、正常工作（work 的现在分词，指钟恢复正常报时）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "again": {
+     "zh": "再次、又（表示恢复到原先的状态）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：still：尽管如此；glad：高兴的；bell：钟；working：运转。\n**语法**：I'm glad 后接省略了 that 的宾语从句 the bell is working again；is working 用现在进行时，表示钟目前正处于正常运转的状态。\n**课文背景**：教堂大钟损坏多年一直不响，一天夜里突然报时，牧师举着手电筒上钟楼查看，发现是当地杂货商比尔连着好几夜偷偷修钟，想给大家一个惊喜。\n**整句意思**：话虽这么说，钟能重新报时，我心里还是挺高兴的。"
   },
   {
    "en": "\"That's the trouble, vicar,' answered Bill.",
    "zh": "「问题就在这里，牧师，」比尔回答说。",
    "words": {
-    "vicar": {
-     "zh": "牧师",
+    "that's": {
+     "zh": "那是（that is 的缩写，此处 that's the trouble 指“毛病正在于此”）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "trouble": {
+     "zh": "麻烦、问题（指事情出毛病的所在）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/ˈtrʌbl/"
+    },
+    "vicar": {
+     "zh": "教区牧师（英国教区牧师的称呼，此处作呼语）",
+     "pos": "n.",
+     "ipa": "/ˈvɪkə(r)/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，用于转述对话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "bill": {
+     "zh": "比尔（人名，教区的杂货商）",
+     "pos": "n.",
+     "ipa": "/bɪl/"
     }
    },
-   "explanation": "**句型**：主系表结构，That 指上文提到的情况。\n**词组**：That's the trouble「问题就在这里」。"
+   "explanation": "**重点单词**：trouble：麻烦、问题；vicar：牧师；answered：回答。\n**语法**：That's the trouble 为直接引语，vicar 是称呼语；answered Bill 是转述分句的倒装结构，主语 Bill 后置，相当于 Bill answered。\n**整句意思**：问题恰恰就出在这儿呢，牧师——比尔回答道。"
   },
   {
    "en": "'It's working all right, but I'm afraid that at one o'clock it will strike thirteen times and there's nothing I can do about it.'",
    "zh": "「不错，钟能报时了，但是，恐怕每到1点钟，它总要敲13下，对此我已无能为力。」",
-   "words": {},
-   "explanation": "**句型**：I'm afraid that...「恐怕……」，委婉地说出不好的消息；that 从句中 and 连接两个并列分句；nothing 后省略关系代词 that，I can do about it 是定语从句。\n**词组**：all right「情况良好」；do about...「对……想办法」。"
+   "words": {
+    "all right": {
+     "zh": "确实正常、没问题（此处起强调作用，指钟走得挺好）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    "afraid": {
+     "zh": "恐怕、担心（I'm afraid 用于委婉地引出坏消息）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻，at one o'clock 在一点钟）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩略，只用于整点时间）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    },
+    "strike": {
+     "zh": "敲响、报时（指钟敲打报时）",
+     "pos": "v.",
+     "ipa": "/straɪk/"
+    },
+    "thirteen": {
+     "zh": "十三（数词，此处指连敲十三下）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːˈtiːn/"
+    },
+    "times": {
+     "zh": "次、回（time 表“次数”时的复数形式）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
+    },
+    "nothing": {
+     "zh": "什么也没有、毫无（there's nothing... 表示毫无办法）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：strike：敲响；afraid：恐怕；nothing：什么也没有。\n**短语**：all right「确实没问题」；at one o'clock「在一点钟」；thirteen times「十三次」；there's nothing I can do about it「我对此无能为力」。\n**语法**：that 引导的从句作 afraid 的内容说明；it will strike thirteen times 用一般将来时，表示对将要发生的情况的担忧；there's nothing I can do about it 是 there be 句型，I can do about it 为省略关系词的定语从句，修饰 nothing。\n**整句意思**：钟倒是走得挺好，可就怕到一点的时候它会一连敲十三下，这一点我实在拿它没办法。"
   },
   {
    "en": "\"We'll get used to that, Bill,' said the vicar.",
    "zh": "「大家慢慢就习惯了，比尔，」牧师说。",
    "words": {
+    "we'll": {
+     "zh": "我们将（we will 的缩写，表示将来会怎样）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "get used to": {
+     "zh": "习惯于、逐渐适应（get 表示变化的过程）",
+     "pos": "phr.",
+     "ipa": "/ˌɡet ˈjuːst tə/"
+    },
+    "that": {
+     "zh": "那件事（指“钟敲十三下”这件事）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于转述对话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
     "vicar": {
-     "zh": "牧师",
+     "zh": "教区牧师（本课中上钟楼查钟的那位牧师）",
      "pos": "n.",
-     "ipa": "/ˈvɪkɚ/"
+     "ipa": "/ˈvɪkə(r)/"
     }
    },
-   "explanation": "**语法**：will get used to「会慢慢习惯」，to 是介词，后接名词、代词或动名词。\n**词组**：get used to「习惯于」。"
+   "explanation": "**重点单词**：get used to：习惯于；said：说。\n**短语**：get used to + 名词「习惯于……」，其中 get 表示“变得”，强调从“不习惯”到“习惯”的过程。\n**语法**：We'll = We will，用一般将来时表示“大家将来会习惯的”；that 回指上文“钟敲十三下”这件事；said the vicar 是转述分句的倒装，主语 the vicar 置于 said 之后。\n**整句意思**：那个嘛，大家慢慢就会习惯的——牧师说。"
   },
   {
    "en": "'Thirteen is not as good as one, but it's better than nothing.",
    "zh": "「13下是不如1下好，但总比1下也不敲强。",
-   "words": {},
-   "explanation": "**语法**：not as... as「不如……」；better than「比……好」，均为比较结构。\n**词组**：better than nothing「聊胜于无」。"
+   "words": {
+    "thirteen": {
+     "zh": "十三（此处指钟敲十三下这件事）",
+     "pos": "num.",
+     "ipa": "/ˌθɜːˈtiːn/"
+    },
+    "as good as": {
+     "zh": "和……一样好（not as good as 即“不如……好”）",
+     "pos": "phr.",
+     "ipa": "/æz ɡʊd æz/"
+    },
+    "better": {
+     "zh": "更好的（good 的不规则比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈbetə(r)/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较的对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "nothing": {
+     "zh": "什么也没有（better than nothing 指总比完全没有强）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：better：更好的；than：比；nothing：什么都没有。\n**短语**：not as good as「不如……好」；better than nothing「聊胜于无、总比没有强」，英语中的常用说法。\n**语法**：本句对照使用了两种比较结构：not as good as one 是 not as...as 原级比较的否定式；better than nothing 用 good 的不规则比较级 better + than。\n**整句意思**：敲十三下虽然比不上敲一下准，但总比一下都不敲要强。"
   },
   {
    "en": "Now let's go downstairs and have a cup of tea.'",
    "zh": "来，咱们下楼去喝杯茶吧。」",
-   "words": {},
-   "explanation": "**句型**：let's + 动词原形，表示建议；and 连接两个先后动作。\n**词组**：go downstairs「下楼」；have a cup of tea「喝杯茶」。"
+   "words": {
+    "now": {
+     "zh": "来、那么（口语中用于提议或转换话题，不必译作“现在”）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "let's": {
+     "zh": "让我们（let us 的缩写，用于提出建议）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "downstairs": {
+     "zh": "往楼下、到楼下去（副词，前面不加 to）",
+     "pos": "adv.",
+     "ipa": "/ˌdaʊnˈsteəz/"
+    },
+    "have": {
+     "zh": "喝、吃（have a cup of tea 即喝杯茶）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a cup of": {
+     "zh": "一杯（cup 作量词，表示一杯之量）",
+     "pos": "phr.",
+     "ipa": "/ə ˈkʌp əv/"
+    },
+    "tea": {
+     "zh": "茶（英国人日常最爱喝的饮品，喝茶是英式待客与休息方式）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    }
+   },
+   "explanation": "**重点单词**：let's：让我们；downstairs：到楼下去；have：喝；tea：茶。\n**短语**：let's do sth.「咱们做某事吧」，用于提议；go downstairs「下楼」，downstairs 是副词，不能说 go to downstairs；have a cup of tea「喝杯茶」。\n**语法**：let's + 动词原形构成祈使句，表示向对方发出提议；go 和 have 两个动作由 and 并列连接。\n**课文背景**：英国人有喝茶的传统，忙完事情后喝杯茶既是休息也是待客之道，牧师以这句话收尾，透出典型的英式生活气息。\n**整句意思**：走，咱们这就下楼喝杯茶去。"
   }
  ]
 }

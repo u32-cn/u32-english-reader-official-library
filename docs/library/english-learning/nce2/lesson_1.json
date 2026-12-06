@@ -5,173 +5,533 @@
    "en": "Last week I went to the theatre.",
    "zh": "上星期我去看戏。",
    "words": {
-    "theatre": {
-     "zh": "剧场，戏院",
+    "last": {
+     "zh": "上一个的、刚过去的（用于 last week/last year 等时间表达）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一周）",
      "pos": "n.",
-     "ipa": "/θˈiətɚ/"
+     "ipa": "/wiːk/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式，不规则变化）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、向（表示动作的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "theatre": {
+     "zh": "戏院、剧场（英式拼写，美式为 theater）",
+     "pos": "n.",
+     "ipa": "/ˈθɪətə/"
+    },
+    "went to the theatre": {
+     "zh": "去看戏（固定说法，theatre 前须加 the）",
+     "pos": "phr.",
+     "ipa": "/went tə ðə ˈθɪətə/"
     }
    },
-   "explanation": "**语法**：一般过去时 went（go 的过去式），Last week 为明确的过去时间状语。\n**词组**：go to the theatre「去剧场看戏」，与 go to the cinema 同类，表示去从事某项活动。"
+   "explanation": "**重点单词**：went：去（go 的过去式）；theatre：戏院。\n**短语**：last week = 上星期；go to the theatre = 去看戏（固定说法，theatre 前必须加 the，并非指某个具体剧院，而是泛指“看戏”这一活动）。\n**语法**：一般过去时，went 是 go 的不规则过去式；last week 是典型的过去时间状语，提示全句用过去时。\n**整句意思**：上星期我去戏院看了一场戏。"
   },
   {
    "en": "I had a very good seat.",
    "zh": "我的座位很好。",
    "words": {
+    "had": {
+     "zh": "有、拥有（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "very": {
+     "zh": "很、非常（修饰形容词或副词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "good": {
+     "zh": "好的（此指座位位置佳、视野好）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
     "seat": {
-     "zh": "座位",
+     "zh": "座位（指戏院里坐的位子，是名词；注意与动词 sit「坐」区分）",
      "pos": "n.",
-     "ipa": "/ˈsit/"
+     "ipa": "/siːt/"
     }
    },
-   "explanation": "**语法**：一般过去时 had（have 的过去式），表示过去拥有或处于某种状态。\n**词组**：have a good seat「有个好座位」，seat 指剧院里有靠背的固定座位。"
+   "explanation": "**重点单词**：seat：座位；had：有（have 的过去式）。\n**短语**：a very good seat = 一个很好的座位；have a good seat 指座位位置好、看得清楚。\n**语法**：had 是 have 的过去式，表示“拥有”；全句为一般过去时的主谓宾结构。\n**整句意思**：我的座位位置很好，看戏视野很棒。"
   },
   {
    "en": "The play was very interesting.",
    "zh": "戏很有意思。",
    "words": {
+    "the": {
+     "zh": "这个、那个（定冠词，特指那出戏）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "play": {
-     "zh": "戏",
+     "zh": "戏、戏剧（舞台上演出的剧目）",
      "pos": "n.",
-     "ipa": "/ˈpleɪ/"
+     "ipa": "/pleɪ/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "interesting": {
+     "zh": "有趣的、引人入胜的（形容事物本身有意思）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪŋ/"
     }
    },
-   "explanation": "**句型**：主系表结构，主语 The play + 系动词 was + 表语 interesting。\n**语法**：-ing 形容词 interesting 修饰事物，表示「令人感兴趣的」；修饰人的感受用 interested。"
+   "explanation": "**重点单词**：play：戏、戏剧；interesting：有趣的。\n**短语**：very interesting = 非常有趣。\n**语法**：主系表结构（The play + was + 表语），was 是 is 的过去式；interesting 是 -ing 结尾的形容词，形容事物本身有意思，与表示“人感到有趣”的 interested 相对。\n**整句意思**：这出戏内容很吸引人。"
   },
   {
    "en": "I did not enjoy it.",
    "zh": "但我却无法欣赏。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的否定式，did not（didn't）+ 动词原形 enjoy。\n**词组**：enjoy + 名词/代词「欣赏、喜爱」，此处 it 指代 the play。"
+   "words": {
+    "did": {
+     "zh": "（助动词，do 的过去式，用于构成否定句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "not": {
+     "zh": "不、没有（否定词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "enjoy": {
+     "zh": "欣赏、享受（从看戏等活动中获得乐趣）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "it": {
+     "zh": "它（指那出戏）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "did not": {
+     "zh": "没有（过去时否定式，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt/"
+    }
+   },
+   "explanation": "**重点单词**：enjoy：欣赏、享受其中的乐趣。\n**短语**：did not = 没有（助动词 did + not，构成过去时否定）。\n**语法**：一般过去时否定句：主语 + did not + 动词原形（enjoy）；did 是助动词，本身无实义。此句与上句形成转折——戏虽好，“我”却没能好好欣赏。\n**课文背景**：本文 A Private Conversation（《私人谈话》）讲述作者看戏时被邻座年轻人的谈话打扰的故事，此句是故事转折的开始。\n**整句意思**：可惜这出戏我没能好好欣赏。"
   },
   {
    "en": "A young man and a young woman were sitting behind me.",
    "zh": "一青年男子与一青年女子坐在我的身后。",
-   "words": {},
-   "explanation": "**语法**：过去进行时 were sitting，表示过去某时正在进行的动作；主语为两个人，be 动词用复数 were。\n**词组**：sit behind + 人「坐在……后面」，behind me 作地点状语。"
+   "words": {
+    "young": {
+     "zh": "年轻的、年幼的",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "man": {
+     "zh": "男人、男子",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "woman": {
+     "zh": "女人、女子（复数为 women）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "were sitting": {
+     "zh": "正坐着（sit 的过去进行时，表示当时正在进行的动作）",
+     "pos": "phr.",
+     "ipa": "/wə ˈsɪtɪŋ/"
+    },
+    "behind": {
+     "zh": "在……后面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，用在介词 behind 之后）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    }
+   },
+   "explanation": "**重点单词**：young：年轻的；behind：在……后面。\n**短语**：behind me = 在我身后；a young man and a young woman = 一个年轻男子和一个年轻女子。\n**语法**：过去进行时 were sitting（were + 现在分词），表示过去某一时刻正在进行的动作；and 连接两个并列主语。\n**整句意思**：一对年轻男女正坐在我的后面。"
   },
   {
    "en": "They were talking loudly.",
    "zh": "他们大声地说着话。",
    "words": {
+    "they": {
+     "zh": "他们（第三人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "were": {
+     "zh": "（be 的过去式，用于复数主语）",
+     "pos": "v.",
+     "ipa": "/wə/"
+    },
+    "talking": {
+     "zh": "说话、交谈（talk 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
     "loudly": {
-     "zh": "大声地",
+     "zh": "大声地、喧闹地（声音响得引人注意甚至令人反感）",
      "pos": "adv.",
      "ipa": "/ˈlaʊdli/"
+    },
+    "were talking": {
+     "zh": "正在说话（过去进行时，强调动作持续进行）",
+     "pos": "phr.",
+     "ipa": "/wə ˈtɔːkɪŋ/"
     }
    },
-   "explanation": "**语法**：过去进行时 were talking，强调当时正在持续进行的动作。\n**词组**：talk loudly「大声说话」，方式副词 loudly 修饰动词，置于动词后。"
+   "explanation": "**重点单词**：talking：说话；loudly：大声地。\n**短语**：talk loudly = 大声说话；were talking 为过去进行时形式。\n**语法**：过去进行时 were talking，强调“当时一直在”说话，说明打扰是持续不断的；loudly 是副词，修饰动词 talking。\n**课文背景**：这对年轻人的大声谈话正是“我”无法好好看戏的原因，也引出课文标题中“私人谈话”这一幽默说法。\n**整句意思**：他们俩一直在大声地聊天。"
   },
   {
    "en": "I got very angry.",
    "zh": "我非常生气。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "got": {
+     "zh": "变得（get 的过去式，此处不指「拿到」而指状态变化）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "very": {
+     "zh": "非常、很（修饰形容词，加强程度）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "angry": {
-     "zh": "生气的",
+     "zh": "生气的、愤怒的（因被打扰而不快）",
      "pos": "adj.",
-     "ipa": "/ˈæŋɡɹi/"
+     "ipa": "/ˈæŋɡri/"
+    },
+    "got angry": {
+     "zh": "变得生气（get + 形容词表状态转变的常用搭配）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt ˈæŋɡri/"
     }
    },
-   "explanation": "**语法**：一般过去时 got（get 的过去式）；get + 形容词「变得……」，表示状态的变化。\n**词组**：get angry「生气」，very 修饰 angry 表程度；类似 get tired / get better。"
+   "explanation": "**重点单词**：got：变得（get 的过去式）；angry：生气的。\n**语法**：get + 形容词表示「变得……」，got angry 相当于 became angry，是系表结构；全句为一般过去时，叙述过去发生的事。\n**整句意思**：我火冒三丈，气不打一处来。"
   },
   {
    "en": "I could not hear the actors.",
    "zh": "我听不见演员在说什么。",
-   "words": {},
-   "explanation": "**语法**：情态动词 can 的过去式 could，否定式 could not（couldn't）+ 动词原形 hear。\n**词组**：hear + 人「听见……（说话）」，hear 强调听的结果，listen to 强调听的动作。"
+   "words": {
+    "i": {
+     "zh": "我（主格代词，作句子主语）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "could": {
+     "zh": "能、可以（can 的过去式，此处用于否定表示「没能」）",
+     "pos": "v.",
+     "ipa": "/kəd/"
+    },
+    "not": {
+     "zh": "不（否定词，与 could 构成否定式 could not = couldn't）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "hear": {
+     "zh": "听见、听到（强调听的结果，与侧重过程的 listen 不同）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
+    },
+    "actors": {
+     "zh": "演员（actor 的复数，指台上表演的人）",
+     "pos": "n.",
+     "ipa": "/ˈæktəz/"
+    }
+   },
+   "explanation": "**重点单词**：hear：听见；actors：演员。\n**语法**：could not 是 can not 的过去式，表示过去「不能/没能」做到某事；hear 强调听见的「结果」，与侧重「听」这一动作的 listen 不同。\n**整句意思**：台上演员的声音我根本听不到。"
   },
   {
    "en": "I turned round.",
    "zh": "我回过头去。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 turned；turn round 为「动词 + 副词」短语动词。\n**词组**：turn round「转身，回头看」，与后文 turn round again 呼应。"
+   "words": {
+    "i": {
+     "zh": "我（主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "turned": {
+     "zh": "转过、转动（turn 的过去式，此指把头/身体转过去）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "round": {
+     "zh": "朝反方向、转过来（英式英语副词，美式常说 around）",
+     "pos": "adv.",
+     "ipa": "/raʊnd/"
+    },
+    "turn round": {
+     "zh": "回头、转身（固定搭配，round 为副词修饰动词）",
+     "pos": "phr.",
+     "ipa": "/tɜːn raʊnd/"
+    }
+   },
+   "explanation": "**短语**：turn round = 转身、回头（round 为副词，美式英语多说 turn around）。\n**语法**：一般过去时，turned 是 turn 的过去式；round 在句中作副词状语，修饰动词 turned。\n**整句意思**：我把头扭了过去。"
   },
   {
    "en": "I looked at the man and the woman angrily.",
    "zh": "我怒视着那一男一女。",
    "words": {
+    "looked": {
+     "zh": "看、望（look 的过去式，强调「看」的动作本身）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、向（与 look 搭配，引出看的目标）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
     "angrily": {
-     "zh": "生气地",
+     "zh": "生气地、怒气冲冲地（angry 的副词形式，变 y 为 i 再加 -ly）",
      "pos": "adv.",
-     "ipa": "/ˈæŋɡɹəli/"
+     "ipa": "/ˈæŋɡrəli/"
+    },
+    "man": {
+     "zh": "男人、男子",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "woman": {
+     "zh": "女人、女子",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
     }
    },
-   "explanation": "**句型**：主语 + look at + 宾语 + 方式副词 angrily，副词置于句末。\n**词组**：look at「看着……」，与 angrily 连用含「怒视」意味。"
+   "explanation": "**重点单词**：angrily：愤怒地（angry 的副词形式，拼写上变 y 为 i 加 -ly）。\n**短语**：look at + 人 = 看着某人；look at ... angrily = 怒视、生气地盯着。\n**语法**：一般过去时；angrily 是方式副词，放在句尾修饰动词 looked，说明「看」时的神情。\n**整句意思**：我气呼呼地瞪着那一男一女。"
   },
   {
    "en": "They did not pay any attention.",
    "zh": "他们却毫不理会。",
    "words": {
+    "they": {
+     "zh": "他们、她们（第三人称复数主格，指后文那一男一女）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "did": {
+     "zh": "（do 的过去式，此处作助动词构成否定，本身无实义）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "not": {
+     "zh": "不（与 did 连用构成过去时否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "pay": {
+     "zh": "给予、付出（此处不指「付钱」，与 attention 搭配表「注意」）",
+     "pos": "v.",
+     "ipa": "/peɪ/"
+    },
+    "any": {
+     "zh": "任何的（常用于否定句，加强「一点也不」的语气）",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
+    },
     "attention": {
-     "zh": "注意",
+     "zh": "注意、关注（与 pay 构成固定搭配）",
      "pos": "n.",
-     "ipa": "/ətˈɛnʃən/"
+     "ipa": "/əˈtenʃn/"
     }
    },
-   "explanation": "**语法**：否定句中用 any 代替 some，表示「一点也不」。\n**词组**：pay attention「注意、理会」，pay attention to + 名词；not pay any attention = pay no attention「毫不理会」。"
+   "explanation": "**重点单词**：pay：给予、付出；attention：注意、理会。\n**短语**：pay attention (to) = 注意……；not pay any attention = 毫不理会、根本没注意。\n**语法**：一般过去时否定句用 did not + 动词原形 pay；any 用于否定句，表示「一点也没有」，加强否定语气。\n**整句意思**：他们压根儿没把我放在眼里。"
   },
   {
    "en": "In the end, I could not bear it.",
    "zh": "最后，我忍不住了。",
    "words": {
-    "bear": {
-     "zh": "容忍",
+    "in the end": {
+     "zh": "最后、终于（表示经过一番过程后的结局，相当于 finally）",
+     "pos": "phr.",
+     "ipa": "/ɪn ði end/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，与 not 连用表「无法」）",
      "pos": "v.",
-     "ipa": "/ˈbɛɹ/"
+     "ipa": "/kəd/"
+    },
+    "not": {
+     "zh": "不（否定词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "bear": {
+     "zh": "忍受、容忍（多用于否定句，指无法再容忍某情况）",
+     "pos": "v.",
+     "ipa": "/beə/"
+    },
+    "it": {
+     "zh": "它（指代前面提到的吵闹这回事）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**词组**：in the end「最后，终于」，相当于 at last / finally，置于句首用逗号隔开。\n**词组**：bear「忍受」，后接名词或代词，此处 it 指代嘈杂声；could not bear = couldn't stand。"
+   "explanation": "**重点单词**：bear：忍受、容忍；in the end：最后、终于。\n**短语**：in the end = 最后（= finally）；can't/couldn't bear it = 忍受不了。\n**语法**：could not bear 是情态动词过去式的否定形式，表示当时「无法忍受」；it 指代前文吵闹打扰这件事，避免重复。\n**课文背景**：出自《新概念英语》第二册第 1 课「私人谈话」：作者在剧院看戏时被后排一男一女的谈话声打扰，本句是他起身干预前忍无可忍的心理状态。\n**整句意思**：到后来我实在忍无可忍了。"
   },
   {
    "en": "I turned round again.",
    "zh": "我又一次回过头去。",
-   "words": {},
-   "explanation": "**语法**：again「再次」，置于句末，表示动作重复。\n**词组**：turn round again「又一次回过头去」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，指作者自己）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "turned": {
+     "zh": "转、回头（turn 的过去式，指把头转向背后）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "round": {
+     "zh": "转过来、朝反方向（此处与 turn 连用表示“转过去”）",
+     "pos": "adv.",
+     "ipa": "/raʊnd/"
+    },
+    "again": {
+     "zh": "又一次、再（表示动作重复发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "turned round": {
+     "zh": "转过身去、回头（固定短语，指头或身体向后转）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd raʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：turned：转头（turn 的过去式）；round：转过去；again：又一次、再。\n**短语**：turn round = 转过身、回头，指把头或身体转向背后。\n**语法**：一般过去时，turned 是动词过去式，表示已经发生的动作；again 放在句尾，暗示“我”之前已经回过一次头，实在忍无可忍。\n**整句意思**：我忍不住又回过头去看了看。"
   },
   {
    "en": "\"I can't hear a word!\" I said angrily.",
    "zh": "「我一个字也听不见了！」我生气地说。",
    "words": {
+    "can't": {
+     "zh": "不能（can not 的缩写，表示没有能力做到）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "hear": {
+     "zh": "听见（强调听到的结果，声音传进耳朵）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
+    },
+    "a word": {
+     "zh": "一个字、一句话（此处指演员说的台词）",
+     "pos": "phr.",
+     "ipa": "/ə wɜːd/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
     "angrily": {
-     "zh": "生气地",
+     "zh": "生气地、恼火地（由 angry 加 ly 构成的副词）",
      "pos": "adv.",
-     "ipa": "/ˈæŋɡɹəli/"
+     "ipa": "/ˈæŋɡrəli/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主句 I said angrily 在后；主语为人称代词 I 时主谓不倒装（不说 said I）。\n**语法**：can't（cannot）+ 动词原形，表示现在能力的否定；not ... a word「一个字也……」加强否定。\n**词组**：say angrily「生气地说」，方式副词修饰 said。"
+   "explanation": "**重点单词**：hear：听见（强调“听到”这一结果，区别于 listen 表“听”的动作）；angrily：生气地；can't：不能。\n**短语**：can't hear a word = 一个字都听不见；a word 在否定句里加强语气，相当于“一点也（不）”。\n**语法**：can't 是 can not 的缩写，表示“没有能力”；angrily 是副词，修饰动词 said，说明说话时带着怒气。\n**课文背景**：故事发生在剧院里，“我”身后的一对青年男女大声聊天，盖过了台上演员的声音。\n**整句意思**：我气呼呼地说：我一个字都听不到啦！"
   },
   {
    "en": "\"It's none of your business,\" the young man said rudely.",
    "zh": "「不关你的事，」那男的毫不客气地说。",
    "words": {
+    "none": {
+     "zh": "毫无、一点也不（none of ... 表示“……中一点也不”）",
+     "pos": "pron.",
+     "ipa": "/nʌn/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格代词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "business": {
-     "zh": "事",
+     "zh": "事务、正事（此处指“别人的私事”，不是“生意”）",
      "pos": "n.",
      "ipa": "/ˈbɪznəs/"
     },
+    "young": {
+     "zh": "年轻的（young man 常指“小伙子”）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "man": {
+     "zh": "男人、男子（此处指那位说话的青年）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
     "rudely": {
-     "zh": "无礼地，粗鲁地",
+     "zh": "无礼地、粗鲁地（由 rude 加 ly 构成的副词）",
      "pos": "adv.",
-     "ipa": "/ˈɹudli/"
+     "ipa": "/ˈruːdli/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主句 the young man said rudely 在后。\n**词组**：none of your business「不关你的事」，none of + 名词「……中没有一个」；rudely「无礼地」修饰 said。"
+   "explanation": "**重点单词**：business：事务（此处指“别人的私事”，不是“生意”）；rudely：毫不客气地、粗鲁地。\n**短语**：none of your business = 不关你的事，是回绝别人干涉时非常常用的说法。\n**语法**：It's 是 It is 的缩写；引语后接 the young man said rudely，点明说话人及其无礼的语气，是直接引语的典型写法。\n**整句意思**：那小伙子没好气地说：这事跟你没关系！"
   },
   {
    "en": "\"This is a private conversation!\"",
    "zh": "「这是私人间的谈话！」",
    "words": {
+    "this": {
+     "zh": "这、这个（指代眼前正在进行的谈话）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，泛指一次谈话）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "private": {
-     "zh": "私人的",
+     "zh": "私人的、私下的（指只属于个人、不公开的）",
      "pos": "adj.",
-     "ipa": "/ˈpɹaɪvət/"
+     "ipa": "/ˈpraɪvət/"
     },
     "conversation": {
-     "zh": "谈话",
+     "zh": "谈话、交谈（两人或多人的口头交流）",
      "pos": "n.",
-     "ipa": "/ˌkɑnvɚsˈeɪʃən/"
+     "ipa": "/ˌkɒnvəˈseɪʃn/"
     }
    },
-   "explanation": "**句型**：主系表结构，指示代词 This 作主语。\n**词组**：private conversation「私人谈话」，private「私人的」与 public 相对；感叹号加强语气。"
+   "explanation": "**重点单词**：private：私人的、私下的；conversation：谈话、交谈。\n**短语**：private conversation = 私人谈话，正是本课标题 A Private Conversation 的出处。\n**语法**：This is + 名词的判断句型，用来指认“这是什么”；句末感叹号表现出男子理直气壮的语气。\n**课文背景**：这是全课的点睛之笔——那位男士把大声聊天说成是“私人谈话”，借此把“我”排除在外，幽默地讽刺了剧院里不自觉的观众。\n**整句意思**：这是我们私人间的聊天，你管不着！"
   }
  ]
 }

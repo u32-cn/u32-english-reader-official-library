@@ -5,260 +5,886 @@
    "en": "The word justice is usually associated with courts of law.",
    "zh": "「正义」这个词常常是同法庭连在一起的。",
    "words": {
-    "justice": {
-     "zh": "正义，公正，司法",
+    "word": {
+     "zh": "词、单词（此指 justice 这个词本身）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/wɜːd/"
+    },
+    "justice": {
+     "zh": "正义、公正（指法律上的公平合理）",
+     "pos": "n.",
+     "ipa": "/ˈdʒʌstɪs/"
+    },
+    "usually": {
+     "zh": "通常、一般（大多数情况下的惯例）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "associated": {
+     "zh": "联想、联系（associate 的过去分词，常与 with 连用）",
+     "pos": "v.",
+     "ipa": "/əˈsəʊʃieɪtɪd/"
+    },
+    "with": {
+     "zh": "与、同（引出联想的对象）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     },
     "courts": {
-     "zh": "法院",
+     "zh": "法庭、法院（court 的复数，审判的地方）",
      "pos": "n.",
-     "ipa": "/ˈkɔɹt/"
+     "ipa": "/kɔːts/"
     },
     "law": {
-     "zh": "法律",
+     "zh": "法律（由立法机关制定的规则）",
      "pos": "n.",
-     "ipa": "/ˈlɔ/"
+     "ipa": "/lɔː/"
     }
    },
-   "explanation": "**句型**：一般现在时的被动语态 is associated with。\n**词组**：be associated with「与……联系在一起」；courts of law「法庭」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **mete out** () 给予，处置"
+   "explanation": "**重点单词**：justice：正义；usually：通常；courts：法庭。\n**短语**：be associated with = 与……联系在一起；courts of law = 法庭。\n**语法**：is associated with 是一般现在时被动语态，表示「 justice 这个词常被人与法庭联想到一起」。\n**整句意思**：一提到「正义」这个词，人们通常就会想到法庭。"
   },
   {
    "en": "We might say that justice has been done when a man's innocence or guilt has been proved beyond doubt.",
    "zh": "当某人被证据确凿地证明无罪的时候，我们也许会说正义得到了伸张。",
    "words": {
-    "justice": {
-     "zh": "正义，公正，司法",
-     "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+    "might": {
+     "zh": "可能、也许（情态动词，语气比 may 更委婉）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "done": {
+     "zh": "做、办到（do 的过去分词，justice has been done 指正义得到伸张）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
     },
     "innocence": {
-     "zh": "无辜",
+     "zh": "无罪、清白（指没有犯罪）",
      "pos": "n.",
-     "ipa": "/ˈɪnəsəns/"
+     "ipa": "/ˈɪnəsns/"
+    },
+    "guilt": {
+     "zh": "有罪、罪行（指犯罪的事实）",
+     "pos": "n.",
+     "ipa": "/ɡɪlt/"
+    },
+    "proved": {
+     "zh": "证明、证实（prove 的过去分词，用证据表明）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "beyond": {
+     "zh": "超出、越过（表示程度超出某界限）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
+    },
+    "doubt": {
+     "zh": "怀疑、疑虑（beyond doubt 即毫无怀疑）",
+     "pos": "n.",
+     "ipa": "/daʊt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 say 的宾语；when 引导时间状语从句。\n**语法**：has been done 与 has been proved 均为现在完成时的被动语态。\n**词组**：beyond doubt「毫无疑问地」；do justice「伸张正义」，此处为被动式 justice has been done。"
+   "explanation": "**重点单词**：innocence：无罪；guilt：有罪；proved：被证明。\n**短语**：justice has been done = 正义得到伸张；beyond doubt = 毫无疑问、确凿无疑。\n**语法**：that 引导宾语从句作 say 的宾语；从句中 justice has been done 与 when 从句中的 has been proved 都是现在完成时被动语态，强调「已被证明」这一结果。\n**整句意思**：只有当一个人有没有罪被证得清清楚楚、毫无怀疑余地时，我们才能说正义真正得到了伸张。"
   },
   {
    "en": "Justice is part of the complex machinery of the law.",
    "zh": "正义是复杂的法律机器组成部分。",
    "words": {
     "justice": {
-     "zh": "正义，公正，司法",
+     "zh": "正义、公正（本课核心话题词）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/ˈdʒʌstɪs/"
+    },
+    "part": {
+     "zh": "部分、组成部分（整体中的一块）",
+     "pos": "n.",
+     "ipa": "/pɑːt/"
+    },
+    "complex": {
+     "zh": "复杂的、错综的（指结构繁琐难懂）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmpleks/"
+    },
+    "machinery": {
+     "zh": "机器、机械（ machines 的总称，此为比喻用法）",
+     "pos": "n.",
+     "ipa": "/məˈʃiːnəri/"
     },
     "law": {
-     "zh": "法律",
+     "zh": "法律（指整个法律体系）",
      "pos": "n.",
-     "ipa": "/ˈlɔ/"
+     "ipa": "/lɔː/"
     }
    },
-   "explanation": "**句型**：简单句（主系表结构）。\n**词组**：part of「……的一部分」。"
+   "explanation": "**重点单词**：complex：复杂的；machinery：机器；part：部分。\n**短语**：part of = ……的一部分；machinery of the law = 法律机器。\n**语法**：主系表结构 is part of...，两个 of 短语层层限定：法律（the law）的机器（machinery）的一部分（part），此处把法律体系比作一台机器。\n**整句意思**：正义就像是法律这台复杂大机器上的一个零部件。"
   },
   {
    "en": "Those who seek it undertake an arduous journey and can never be sure that they will find it.",
    "zh": "那些寻求正义的人走的是一条崎岖的道路，从来没有把握他们最终将到正义。",
    "words": {
-    "undertake": {
-     "zh": "承担，着手做",
+    "those": {
+     "zh": "那些人（后接 who 引导的定语从句）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "seek": {
+     "zh": "寻求、追求（努力去得到某物）",
      "pos": "v.",
-     "ipa": "/ˈʌndɚtˌeɪk/"
+     "ipa": "/siːk/"
+    },
+    "undertake": {
+     "zh": "承担、着手进行（开始并负责做某件大事）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈteɪk/"
     },
     "arduous": {
-     "zh": "艰苦的，艰难的",
+     "zh": "艰巨的、费力的（需要极大努力才能完成）",
      "pos": "adj.",
-     "ipa": "/ˈɑɹdʒuəs/"
+     "ipa": "/ˈɑːdjuəs/"
+    },
+    "journey": {
+     "zh": "旅程、旅途（此为比喻，指追求正义的漫长过程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（be sure that... 确信……）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
+    },
+    "find": {
+     "zh": "找到（经过寻找后获得）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 Those；and 连接 undertake 与 can never be sure 两个并列谓语；that 引导宾语从句，作 sure 的宾语。\n**词组**：be sure that「确信……」。"
+   "explanation": "**重点单词**：seek：寻求；undertake：承担；arduous：艰巨的；journey：旅程。\n**短语**：undertake a journey = 踏上旅途；be sure that = 确信、有把握。\n**语法**：who seek it 是定语从句修饰 Those；that they will find it 是宾语从句，作 be sure 的宾语；and 连接 undertake 与 can never be sure 两个并列谓语。\n**整句意思**：追求正义的人走的是一条艰难漫长的路，谁也没有把握最后真能找到它。"
   },
   {
    "en": "Judges, however wise or eminent, are human and can make mistakes.",
    "zh": "法官无论如何聪明与有名，毕竟也是人，也会出差错的。",
-   "words": {},
-   "explanation": "**句型**：however + 形容词（however wise or eminent）为让步状语「无论多么……」，被两个逗号隔开作插入语；and 连接两个并列谓语。\n**词组**：make mistakes「犯错误」。"
+   "words": {
+    "judges": {
+     "zh": "法官（judge 的复数，法庭上主持审判的人）",
+     "pos": "n.",
+     "ipa": "/ˈdʒʌdʒɪz/"
+    },
+    "however": {
+     "zh": "无论如何、不管多么（修饰形容词表让步）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə(r)/"
+    },
+    "wise": {
+     "zh": "聪明的、明智的（有智慧和判断力）",
+     "pos": "adj.",
+     "ipa": "/waɪz/"
+    },
+    "eminent": {
+     "zh": "著名的、杰出的（在业内享有盛名）",
+     "pos": "adj.",
+     "ipa": "/ˈemɪnənt/"
+    },
+    "human": {
+     "zh": "人、人类（指有血有肉的普通人）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "mistakes": {
+     "zh": "错误（mistake 的复数，make mistakes 即犯错）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪks/"
+    }
+   },
+   "explanation": "**重点单词**：however：无论如何；eminent：杰出的；human：人；mistakes：错误。\n**短语**：make mistakes = 犯错误；however wise or eminent = 无论多么聪明或有名。\n**语法**：however wise or eminent 是让步插入语，相当于 no matter how wise or eminent they are；and 连接 are human 与 can make mistakes 两个并列谓语。\n**整句意思**：法官再聪明、再有名气，说到底也是普通人，免不了会犯错误。"
   },
   {
    "en": "There are rare instances when a justice almost ceases to be an abstract concept.",
    "zh": "在个别情况下，正义不再是一种抽象概念。",
    "words": {
-    "justice": {
-     "zh": "正义，公正，司法",
+    "rare": {
+     "zh": "少见的、罕见的（不常发生的）",
+     "pos": "adj.",
+     "ipa": "/reə(r)/"
+    },
+    "instances": {
+     "zh": "例子、情况（instance 的复数，指具体的事例）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/ˈɪnstənsɪz/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（非常接近某种状态）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "ceases": {
+     "zh": "停止、不再（cease 的第三人称单数，cease to be 即不再是）",
+     "pos": "v.",
+     "ipa": "/ˈsiːsɪz/"
     },
     "abstract": {
-     "zh": "抽象的",
+     "zh": "抽象的（只存在于观念中、看不见摸不着的）",
      "pos": "adj.",
-     "ipa": "/æbstɹˈækt/"
+     "ipa": "/ˈæbstrækt/"
     },
     "concept": {
-     "zh": "概念，观念",
+     "zh": "概念、观念（头脑中概括出来的想法）",
      "pos": "n.",
-     "ipa": "/ˈkɑnsɛpt/"
+     "ipa": "/ˈkɒnsept/"
     }
    },
-   "explanation": "**句型**：there be 句型；when 引导定语从句，修饰 instances（when = in which）。\n**词组**：cease to be「不再是」。"
+   "explanation": "**重点单词**：rare：罕见的；instances：情况；ceases：停止；abstract：抽象的。\n**短语**：cease to be = 不再是；rare instances = 个别情况、罕见的事例。\n**语法**：There are... 句型表示「存在有……」；when 引导定语从句修饰 instances，具体说明是哪一类情况。\n**课文背景**：正义平日只是人们头脑里的抽象观念，但在某些具体案件中，人们能真切地看到正义得到伸张，它便变得实实在在。\n**整句意思**：在极少数的情况下，正义几乎不再是一种看不见摸不着的抽象说法。"
   },
   {
    "en": "Reward or punishment are meted out quite independent of human interference.",
    "zh": "奖惩的实施是不受人意志支配的。",
    "words": {
-    "interference": {
-     "zh": "干涉",
+    "reward": {
+     "zh": "奖赏、报酬（对善行的回报）",
      "pos": "n.",
-     "ipa": "/ˌɪntɚfˈɪɹəns/"
+     "ipa": "/rɪˈwɔːd/"
+    },
+    "punishment": {
+     "zh": "惩罚、处罚（对恶行的处置）",
+     "pos": "n.",
+     "ipa": "/ˈpʌnɪʃmənt/"
+    },
+    "meted": {
+     "zh": "分配、施与（mete 的过去分词，与 out 连用专指施行奖惩）",
+     "pos": "v.",
+     "ipa": "/ˈmiːtɪd/"
+    },
+    "out": {
+     "zh": "出、向外（与 mete 连用构成固定搭配 mete out）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "quite": {
+     "zh": "完全、相当（加强程度）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
+    "independent": {
+     "zh": "独立的、不受……支配的（后常接 of 表示不依赖于某事物）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈpendənt/"
+    },
+    "human": {
+     "zh": "人的、人类的",
+     "pos": "adj.",
+     "ipa": "/ˈhjuːmən/"
+    },
+    "interference": {
+     "zh": "干涉、干预（介入并左右事情的进程）",
+     "pos": "n.",
+     "ipa": "/ˌɪntəˈfɪərəns/"
     }
    },
-   "explanation": "**句型**：一般现在时的被动语态 are meted out；independent of... 为形容词短语作方式状语。\n**词组**：mete out「给予，施以（奖惩）」；independent of「不受……影响，独立于……之外」。"
+   "explanation": "**重点单词**：reward 奖赏；punishment 惩罚；independent 不受……支配的；interference 干涉。\n**短语**：mete out = 施加、给以（奖惩等）；independent of = 不依赖于、不受……影响。\n**语法**：主语 reward or punishment 由 or 连接，谓语与较近的 punishment 保持一致用复数 are；are meted out 是一般现在时被动语态，表示奖惩「被」施行；quite independent of human interference 是形容词短语，补充说明施行方式——完全不必由人来干预。\n**整句意思**：无论是奖是罚，都会自然而然地降临，人的干预左右不了它。"
   },
   {
    "en": "At such times, a justice acts like a living force.",
    "zh": "在这种时候，正义像一种有生命的力量行使其职能。",
    "words": {
-    "justice": {
-     "zh": "正义，公正，司法",
+    "such": {
+     "zh": "这样的、这种（指前文所说的那种时刻）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "times": {
+     "zh": "时候、时刻（time 的复数，指特定场合）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/taɪmz/"
+    },
+    "justice": {
+     "zh": "正义、公正（此指能主动起作用的正义力量）",
+     "pos": "n.",
+     "ipa": "/ˈdʒʌstɪs/"
+    },
+    "acts": {
+     "zh": "起作用、行动（act 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ækts/"
+    },
+    "like": {
+     "zh": "像、如同（引出比较的对象）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "living": {
+     "zh": "活的、有生命的（live 的现在分词作形容词，修饰 force）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪvɪŋ/"
+    },
+    "force": {
+     "zh": "力量、力（此指看不见但真实存在的力量）",
+     "pos": "n.",
+     "ipa": "/fɔːs/"
     }
    },
-   "explanation": "**句型**：简单句（主谓结构）；like a living force 为介词短语作方式状语。\n**词组**：at such times「在这种时候」；act like「像……一样起作用」。"
+   "explanation": "**重点单词**：justice 正义；acts 起作用；living 有生命的；force 力量。\n**短语**：at such times = 在这种时候；act like = 行动起来像……。\n**语法**：like a living force 是介词短语作方式状语；justice 本是抽象名词，这里被当作可数名词 a justice 使用，并与 living force 搭配，属于拟人手法，强调正义像活物一样主动发挥力量。\n**整句意思**：在这种时刻，正义就像一股活生生的力量，自己出来主持公道。"
   },
   {
    "en": "When we use a phrase like 'it serves him right', we are, in part, admitting that a certain set of circumstances has enabled a justice to act of its own accord.",
    "zh": "当我们说「他罪有应得」这句话的时候，我们部分承认了某种特定的环境使得正义自动地起了作用。",
    "words": {
-    "justice": {
-     "zh": "正义，公正，司法",
+    "phrase": {
+     "zh": "说法、措辞（人们常用的固定表达）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/freɪz/"
     },
-    "accord": {
-     "zh": "一致",
+    "serves": {
+     "zh": "给……以应得的报应（serve 的第三人称单数，serve sb right 意为「活该」）",
+     "pos": "v.",
+     "ipa": "/sɜːvz/"
+    },
+    "in part": {
+     "zh": "部分地、在某种程度上",
+     "pos": "phr.",
+     "ipa": "/ɪn pɑːt/"
+    },
+    "admitting": {
+     "zh": "承认、认可（admit 的现在分词，注意双写 t）",
+     "pos": "v.",
+     "ipa": "/ədˈmɪtɪŋ/"
+    },
+    "certain": {
+     "zh": "某种、特定的（a certain set of circumstances 指某一组特定情况）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "circumstances": {
+     "zh": "环境、境况（circumstance 的复数，指周围的具体情况）",
      "pos": "n.",
-     "ipa": "/əkˈɔɹd/"
+     "ipa": "/ˈsɜːkəmstənsɪz/"
+    },
+    "enabled": {
+     "zh": "使能够（enable 的过去分词，enable sb/sth to do sth 表示使某物能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbld/"
+    },
+    "of its own accord": {
+     "zh": "自动地、自发地（指不受外力推动而自行发生）",
+     "pos": "phr.",
+     "ipa": "/əv ɪts əʊn əˈkɔːd/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句，作 admitting 的宾语。\n**语法**：has enabled 与单数主语 a certain set 保持主谓一致。\n**词组**：serve sb right「某人罪有应得」；of its own accord「自动地」；a set of「一系列」。"
+   "explanation": "**重点单词**：phrase 说法；admitting 承认；circumstances 境况；enabled 使能够。\n**短语**：serve sb right = 某人活该、罪有应得；in part = 部分地、在某种程度上；of its own accord = 自动地、自发地。\n**语法**：When 引导时间状语从句；主句用现在进行时 are admitting 表示当前的论断；that 引导 admit 的宾语从句，从句主语是 a certain set of circumstances（核心词为 set，故谓语 has 用单数），has enabled 用现在完成时；enable sth to do sth 意为「使……能够做……」。\n**整句意思**：当我们说「他活该」时，其实在一定程度上等于承认：某种特定的境况让正义自发地发挥了作用。"
   },
   {
    "en": "When a thief was caught on the premises of a large jewellery store one morning, the shop assistants must have found it impossible to resist the temptation to say 'it serves him right.'",
    "zh": "一天上午，当一个小偷在一家大型珠宝店里被人抓住的时候，店员一定会忍不住说：「他罪有应得。」",
    "words": {
-    "premises": {
-     "zh": "房屋",
+    "thief": {
+     "zh": "小偷、贼（偷东西的人，复数为 thieves）",
      "pos": "n.",
-     "ipa": "/ˈpɹɛməsəz/"
+     "ipa": "/θiːf/"
+    },
+    "caught": {
+     "zh": "抓住、逮住（catch 的过去分词，be caught 表示被抓住）",
+     "pos": "v.",
+     "ipa": "/kɔːt/"
+    },
+    "premises": {
+     "zh": "店堂、经营场所（常用复数，指房屋建筑及其场地）",
+     "pos": "n.",
+     "ipa": "/ˈpremɪsɪz/"
+    },
+    "jewellery": {
+     "zh": "珠宝、首饰（英式拼法，jewellery store 即珠宝店）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːəlri/"
+    },
+    "assistants": {
+     "zh": "店员、售货员（assistant 的复数）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənts/"
+    },
+    "must have found": {
+     "zh": "一定觉得、肯定发现（must have + 过去分词，表示对过去事情的肯定推测）",
+     "pos": "phr.",
+     "ipa": "/məst həv faʊnd/"
+    },
+    "impossible": {
+     "zh": "不可能的（impossible to resist 即「忍不住」）",
+     "pos": "adj.",
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "resist": {
+     "zh": "忍住、抵制（resist the temptation 指克制住不做某事的冲动）",
+     "pos": "v.",
+     "ipa": "/rɪˈzɪst/"
+    },
+    "temptation": {
+     "zh": "诱惑、引诱（吸引人去做某事的强烈冲动）",
+     "pos": "n.",
+     "ipa": "/tempˈteɪʃn/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；find + it + 形容词 + to do sth，it 为形式宾语，真正宾语是不定式 to resist...。\n**语法**：must have found 为 must + 完成式，表示对过去情况的肯定推测。\n**词组**：on the premises「在店内，在场内」；resist the temptation to do sth「抵制做某事的诱惑」。"
+   "explanation": "**重点单词**：thief 小偷；premises 店堂场地；resist 忍住；temptation 诱惑。\n**短语**：on the premises = 在店堂/场所内；resist the temptation to say = 忍住不说（impossible to resist the temptation 即忍不住想说）；serve him right = 他活该。\n**语法**：When 引导时间状语从句，was caught 是被动语态，说明小偷是「被」抓住的；主句 must have found 是「must have + 过去分词」结构，表示对过去情况很有把握的推测；it 是形式宾语，真正宾语是不定式 to resist the temptation，to say... 作后置定语修饰 temptation。\n**课文背景**：这家珠宝店由老房子改建，壁炉废置不用，烟囱又高又窄；夜里潜入店内的小偷躲进烟囱中被卡住，第二天上午才被发现，店员觉得这是正义自动显灵，小偷纯属「活该」。\n**整句意思**：一天早上小偷在珠宝店里被逮个正着，店员们心里准是憋不住想说一句「他活该」。"
   },
   {
    "en": "The shop was an old converted house with many large, disused fireplaces and tall, narrow chimneys.",
    "zh": "那是一座老式的、经过改造的房子，店里有许多废置不用的大壁炉和又高又窄的烟囱。",
    "words": {
     "converted": {
-     "zh": "转变，改变",
-     "pos": "v.",
-     "ipa": "/ˈkɑnvɚt/"
+     "zh": "改建过的、改造过的（convert 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/kənˈvɜːtɪd/"
+    },
+    "house": {
+     "zh": "房子（此指被改建为店铺的老式住宅）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "with": {
+     "zh": "带有、有着（引出房屋的特征）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     },
     "disused": {
-     "zh": "不再用的，废弃的",
+     "zh": "废置不用的、不再使用的",
      "pos": "adj.",
      "ipa": "/dɪsˈjuːzd/"
     },
     "fireplaces": {
-     "zh": "壁炉",
+     "zh": "壁炉（fireplace 的复数）",
      "pos": "n.",
-     "ipa": "/ˈfaɪɚplˌeɪs/"
+     "ipa": "/ˈfaɪəpleɪsɪz/"
+    },
+    "tall": {
+     "zh": "高的（多用于形容细高的物体）",
+     "pos": "adj.",
+     "ipa": "/tɔːl/"
+    },
+    "narrow": {
+     "zh": "窄的、狭窄的",
+     "pos": "adj.",
+     "ipa": "/ˈnærəʊ/"
+    },
+    "chimneys": {
+     "zh": "烟囱（chimney 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪmniz/"
     }
    },
-   "explanation": "**句型**：主系表结构；with... 为介词短语作后置定语，修饰 house。\n**语法**：converted 与 disused 为过去分词作定语，表示被动含义「改造过的」「废弃不用的」。\n**词组**：with + 名词「带有……的」。"
+   "explanation": "**重点单词**：converted 改建过的；disused 废置不用的；chimneys 烟囱。\n**短语**：an old converted house = 一座由旧房子改建的建筑；with + 名词短语 = 带有、有着（描述房屋特征）；tall, narrow chimneys = 又高又窄的烟囱。\n**语法**：主句是主系表结构 The shop was an old converted house；converted 是过去分词作定语修饰 house，表示「被改造过的」；with 引导的介词短语作后置定语，其中 large, disused fireplaces 和 tall, narrow chimneys 由 and 并列，均为两个形容词连用修饰名词。\n**整句意思**：这家店原先是一栋老房子改建的，里面有好几个废弃的大壁炉，还有又高又窄的烟囱。"
   },
   {
    "en": "Towards midday, a girl heard a muffled cry coming from behind one of the walls.",
    "zh": "快到中午的时候，一个女售货员听见从一堵墙里传出一种闷声闷气的叫声。",
    "words": {
-    "muffled": {
-     "zh": "捂住，压抑",
+    "towards": {
+     "zh": "接近、将近（表示时间临近某点）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "midday": {
+     "zh": "中午、正午",
+     "pos": "n.",
+     "ipa": "/ˌmɪdˈdeɪ/"
+    },
+    "heard": {
+     "zh": "听见（hear 的过去式，强调听到的结果）",
      "pos": "v.",
-     "ipa": "/ˈmʌfəl/"
+     "ipa": "/hɜːd/"
+    },
+    "muffled": {
+     "zh": "（声音）压抑的、闷闷的（因被遮挡或隔住而模糊不清）",
+     "pos": "adj.",
+     "ipa": "/ˈmʌfld/"
+    },
+    "cry": {
+     "zh": "叫声、喊声（此指呼喊或惊叫的声音）",
+     "pos": "n.",
+     "ipa": "/kraɪ/"
+    },
+    "coming": {
+     "zh": "传来、正在来（come 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "behind": {
+     "zh": "在……后面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "walls": {
+     "zh": "墙（wall 的复数，one of the walls 指其中一堵墙）",
+     "pos": "n.",
+     "ipa": "/wɔːlz/"
     }
    },
-   "explanation": "**句型**：hear + 宾语 + 现在分词（a cry coming）「听见某物正在……」。\n**词组**：towards midday「临近中午」；come from「来自」。"
+   "explanation": "**重点单词**：towards 将近；muffled 压抑的、闷闷的；cry 叫喊声。\n**短语**：towards midday = 快到中午的时候；hear sth doing = 听见某物正在发出/做……；from behind = 从……的后面（两个介词连用）。\n**语法**：a muffled cry 是 heard 的宾语，coming from behind one of the walls 是现在分词短语作宾语补足语，强调叫声「正在」持续传来；from behind one of the walls 点明声音来源，one of + 复数名词表示「其中一堵墙」。\n**课文背景**：被困在烟囱里的小偷发出的呼救声穿墙传出，显得闷闷的，这正是前文「正义自动显灵」情节的展开。\n**整句意思**：将近中午时，一个女店员听到一堵墙后面隐隐传来一声闷闷的喊叫。"
   },
   {
    "en": "As the cry was repeated several times, she ran to tell the manager who promptly rang up the fire brigade.",
    "zh": "由于这种喊叫声重复了几次，她跑去报告经理，经理当即给消防队挂了电话。",
-   "words": {},
-   "explanation": "**句型**：as 引导原因状语从句；who 引导定语从句，修饰 the manager。\n**语法**：was repeated 为一般过去时的被动语态。\n**词组**：ring up「给……打电话」；fire brigade「消防队」。"
+   "words": {
+    "as": {
+     "zh": "因为、由于（引导原因状语从句，说明她跑去报告的缘由）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "cry": {
+     "zh": "喊叫声、呼救声（此指烟囱里传出的呼喊）",
+     "pos": "n.",
+     "ipa": "/kraɪ/"
+    },
+    "repeated": {
+     "zh": "重复、再次响起（repeat 的过去分词，was repeated 表喊声被一次次重复）",
+     "pos": "v.",
+     "ipa": "/rɪˈpiːtɪd/"
+    },
+    "several": {
+     "zh": "几个、数次（修饰 times，指三次以上但不很多）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "ran": {
+     "zh": "跑、赶去（run 的过去式，指急忙跑去）",
+     "pos": "v.",
+     "ipa": "/ræn/"
+    },
+    "manager": {
+     "zh": "经理（负责管理这家店铺的人）",
+     "pos": "n.",
+     "ipa": "/ˈmænɪdʒə(r)/"
+    },
+    "promptly": {
+     "zh": "立即、 promptly迅速地（强调毫不耽搁、马上行动）",
+     "pos": "adv.",
+     "ipa": "/ˈprɒmptli/"
+    },
+    "rang up": {
+     "zh": "打电话（ring up 的过去式，指给消防队打电话）",
+     "pos": "phr.",
+     "ipa": "/ˌræŋ ˈʌp/"
+    },
+    "fire brigade": {
+     "zh": "消防队（负责救火的专门队伍）",
+     "pos": "phr.",
+     "ipa": "/ˈfaɪə brɪɡeɪd/"
+    }
+   },
+   "explanation": "**重点单词**：cry：喊叫声；repeated：重复响起；promptly：立即；rang up：打了电话。\n**短语**：several times = 好几次；ring up = 打电话（rang up 是过去式）；fire brigade = 消防队。\n**语法**：As the cry was repeated several times 是 as 引导的原因状语从句，was repeated 为一般过去时被动语态，表“喊声被重复”。who promptly rang up the fire brigade 是非限制性定语从句，who 指代 the manager，补充说明经理的举动，前面有逗号隔开。\n**整句意思**：那喊声一连响了好几次，她赶紧跑去告诉经理，经理二话不说立刻给消防队打了电话。"
   },
   {
    "en": "The cry had certainly come from one of the chimneys, but as there were so many of them, the fire fighters could not be certain which one it was.",
    "zh": "喊叫声肯定是从烟囱里传出来的，然而，因为烟囱太多，消防队员无法确定到底是哪一个。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句；as 引导原因状语从句；which one it was 为宾语从句，作 be certain 的宾语。\n**语法**：had come 为过去完成时，表示叫声先于判断。\n**词组**：be certain + 从句「确信……」。"
+   "words": {
+    "certainly": {
+     "zh": "肯定、无疑（表示说话人确信不疑）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "come from": {
+     "zh": "来自、从……传出（表示声音的来源）",
+     "pos": "phr.",
+     "ipa": "/ˌkʌm ˈfrɒm/"
+    },
+    "chimneys": {
+     "zh": "烟囱（chimney 的复数，屋顶上排烟的管子）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪmniz/"
+    },
+    "so many": {
+     "zh": "这么多、如此多（强调数量大）",
+     "pos": "phr.",
+     "ipa": "/ˌsəʊ ˈmeni/"
+    },
+    "fire fighters": {
+     "zh": "消防队员（消防队里救火的人员）",
+     "pos": "phr.",
+     "ipa": "/ˈfaɪə ˌfaɪtəz/"
+    },
+    "certain": {
+     "zh": "确信的、肯定的（be certain = 确定、有把握）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "which": {
+     "zh": "哪一个（引导宾语从句，指众多烟囱中的哪一个）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：certainly：肯定、无疑；chimneys：烟囱；certain：确信的。\n**短语**：come from = 来自、传出；one of the chimneys = 其中一个烟囱；so many = 这么多；be certain + 从句 = 确定……。\n**语法**：had come 用过去完成时，表示“传出”发生在消防队员“无法确定”之前。as there were so many of them 是 as 引导的原因状语从句。which one it was 是 be certain 后的宾语从句，从句用陈述语序，不能写成 which one was it。\n**整句意思**：喊声肯定是从哪个烟囱里传出来的，可烟囱实在太多，消防队员没法弄清到底是哪一个。"
   },
   {
    "en": "They located the right chimney by tapping at the walls and listening for the man's cries.",
    "zh": "他们通过叫击烟囱倾叫声而确定传出声音的那个烟囱。",
-   "words": {},
-   "explanation": "**句型**：by + 动名词（tapping... 与 listening... 并列）作方式状语「通过……」。\n**词组**：listen for「屏息倾听（以期听到）」；tap at「轻敲」。"
+   "words": {
+    "located": {
+     "zh": "确定位置、找出（locate 的过去式，指准确找到目标的位置）",
+     "pos": "v.",
+     "ipa": "/ləʊˈkeɪtɪd/"
+    },
+    "the right": {
+     "zh": "正确的、正是那个（right = 对的，修饰 chimney，指传出喊声的那个）",
+     "pos": "phr.",
+     "ipa": "/ðə raɪt/"
+    },
+    "by": {
+     "zh": "通过、凭借（后接动名词，表示做事的方式方法）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "tapping": {
+     "zh": "轻敲、轻叩（tap 的动名词，指敲击墙壁发出声音试探）",
+     "pos": "v.",
+     "ipa": "/ˈtæpɪŋ/"
+    },
+    "walls": {
+     "zh": "墙壁（wall 的复数，指烟囱四周的砖墙）",
+     "pos": "n.",
+     "ipa": "/wɔːlz/"
+    },
+    "listening for": {
+     "zh": "留神听、等着听清（listen for 强调专注等待某种特定的声音）",
+     "pos": "phr.",
+     "ipa": "/ˈlɪsnɪŋ fə(r)/"
+    },
+    "cries": {
+     "zh": "喊叫声（cry 的复数，指被困者的呼喊）",
+     "pos": "n.",
+     "ipa": "/kraɪz/"
+    }
+   },
+   "explanation": "**重点单词**：located：确定了位置；the right：正确的那个；tapping：轻敲；listening for：留神倾听。\n**短语**：by + 动名词 = 通过……的方式；tap at the walls = 敲打墙壁；listen for = 留神听（某种声音）。\n**语法**：by tapping at the walls and listening for the man's cries 是“介词 by + 两个并列动名词”结构，表示“确定烟囱位置”所用的方法，and 连接 tapping 与 listening 两个动作。全句为一般过去时。\n**整句意思**：他们一边敲敲墙壁，一边留神听里面的呼喊声，就这样找到了那个人所在的那根烟囱。"
   },
   {
    "en": "After chipping through a wall which was eighteen inches thick, they found that a man had been trapped in the chimney.",
    "zh": "他们凿透了18英寸厚的墙壁，发现有个人卡在烟囱里。",
    "words": {
     "chipping": {
-     "zh": "砍，削，凿",
+     "zh": "凿、削（chip 的动名词，指一点一点把墙凿开）",
      "pos": "v.",
-     "ipa": "/ˈtʃɪp/"
+     "ipa": "/ˈtʃɪpɪŋ/"
+    },
+    "through": {
+     "zh": "穿透、凿穿（与 chipping 连用，表示把墙打通）",
+     "pos": "prep.",
+     "ipa": "/θruː/"
+    },
+    "eighteen": {
+     "zh": "十八（数词，修饰 inches）",
+     "pos": "num.",
+     "ipa": "/ˌeɪˈtiːn/"
+    },
+    "inches": {
+     "zh": "英寸（inch 的复数，1英寸约合2.54厘米）",
+     "pos": "n.",
+     "ipa": "/ˈɪntʃɪz/"
+    },
+    "thick": {
+     "zh": "厚的（形容墙的厚度）",
+     "pos": "adj.",
+     "ipa": "/θɪk/"
+    },
+    "found": {
+     "zh": "发现、查明（find 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "that": {
+     "zh": "（引导宾语从句，无实义，引出发现的内容）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "trapped": {
+     "zh": "被困住、卡住（trap 的过去分词，had been trapped 表“已被卡在里面”）",
+     "pos": "v.",
+     "ipa": "/træpt/"
     }
    },
-   "explanation": "**句型**：after + 动名词短语作时间状语；which 引导定语从句，修饰 wall；that 引导宾语从句，作 found 的宾语。\n**语法**：had been trapped 为过去完成时的被动语态，表示「被困」先于「发现」。\n**词组**：chip through「凿穿」。"
+   "explanation": "**重点单词**：chipping：凿开；inches：英寸；thick：厚的；trapped：被困住。\n**短语**：chip through = 凿穿；eighteen inches thick = 十八英寸厚（“数词 + 单位 + thick”表厚度）。\n**语法**：After chipping through a wall 是“介词 after + 动名词短语”，作时间状语，表示凿墙先发生。which was eighteen inches thick 是限制性定语从句，修饰 wall。that a man had been trapped in the chimney 是 found 的宾语从句；had been trapped 是过去完成时被动语态，表示在他们发现之前那人早已被困在里面。\n**整句意思**：他们把一堵足足18英寸厚的墙凿穿，才发现有个男人被卡在烟囱里。"
   },
   {
    "en": "As it was extremely narrow, the man was unable to move, but the fire fighters were eventually able to free him by cutting a huge hole in the wall.",
    "zh": "由于烟囱太窄，那人无法动弹。消防队员在墙上挖了个大洞，才终于把他解救出来。",
-   "words": {},
-   "explanation": "**句型**：as 引导原因状语从句；but 连接两个并列分句；by + 动名词短语作方式状语。\n**词组**：be unable to do sth「不能做某事」；free sb「解救某人」。"
+   "words": {
+    "extremely": {
+     "zh": "极其、非常（表示程度极高）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈstriːmli/"
+    },
+    "narrow": {
+     "zh": "狭窄的（形容烟囱内部空间狭小）",
+     "pos": "adj.",
+     "ipa": "/ˈnærəʊ/"
+    },
+    "unable": {
+     "zh": "不能的、无法的（be unable to do = 不能做某事）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈeɪbl/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表示转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "eventually": {
+     "zh": "最终、终于（表示历经困难之后才达到结果）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "free": {
+     "zh": "解救、使自由（本句作动词用，指把被困者弄出来）",
+     "pos": "v.",
+     "ipa": "/friː/"
+    },
+    "cutting": {
+     "zh": "切、挖（cut 的动名词，指在墙上开洞）",
+     "pos": "v.",
+     "ipa": "/ˈkʌtɪŋ/"
+    },
+    "huge": {
+     "zh": "巨大的（形容洞的尺寸很大）",
+     "pos": "adj.",
+     "ipa": "/hjuːdʒ/"
+    },
+    "hole": {
+     "zh": "洞、孔（在墙上挖出的开口）",
+     "pos": "n.",
+     "ipa": "/həʊl/"
+    }
+   },
+   "explanation": "**重点单词**：extremely：极其；narrow：狭窄；eventually：终于；free：解救（此处作动词）。\n**短语**：be unable to do = 无法做某事；be able to = 能够；by cutting... = 通过挖……的方式；cut a hole = 挖洞。\n**语法**：As it was extremely narrow 是 as 引导的原因状语从句，it 指代前文提到的烟囱。主句由 but 连接两个并列分句，形成对比：那人动弹不得 vs 消防队员最终救出他。by cutting a huge hole in the wall 是“by + 动名词”结构，表示获救的手段。\n**整句意思**：烟囱实在窄得可怜，那人一点儿都动不了；消防队员最后不得不在墙上挖出个大洞，才算把他弄了出来。"
   },
   {
    "en": "The sorry-looking, blackened figure that emerged, admitted at once that he had tried to break into the shop during the night but had got stuck in the chimney.",
    "zh": "那个看来满脸沮丧、浑身漆黑的家伙从烟囱里一出来，就承认头天夜里他企图到店里行窃，但让烟囱卡住了。",
    "words": {
+    "sorry-looking": {
+     "zh": "看上去可怜的、愁容满面的（复合形容词，形容神情沮丧的样子）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri ˌlʊkɪŋ/"
+    },
     "blackened": {
-     "zh": "使变黑",
-     "pos": "v.",
-     "ipa": "/ˈblækən/"
+     "zh": "变黑的、熏黑的（blacken 的过去分词作形容词，被烟灰熏得漆黑）",
+     "pos": "adj.",
+     "ipa": "/ˈblækənd/"
+    },
+    "figure": {
+     "zh": "人影、身影（此处指那个人，带一点调侃意味）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡə(r)/"
     },
     "emerged": {
-     "zh": "从某处出现",
+     "zh": "出现、从……中出来（指从烟囱里钻出来）",
      "pos": "v.",
-     "ipa": "/ɪmˈɝdʒ/"
+     "ipa": "/iˈmɜːdʒd/"
+    },
+    "admitted": {
+     "zh": "承认、坦白（admit 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/ədˈmɪtɪd/"
+    },
+    "at once": {
+     "zh": "立刻、马上（指一出来就承认）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "break into": {
+     "zh": "破门而入、非法闯入（指潜入店铺行窃）",
+     "pos": "phr.",
+     "ipa": "/ˌbreɪk ˈɪntuː/"
+    },
+    "during the night": {
+     "zh": "在夜间（指头天夜里）",
+     "pos": "phr.",
+     "ipa": "/ˈdjʊərɪŋ ðə naɪt/"
+    },
+    "got stuck": {
+     "zh": "被卡住（get stuck = 卡住动不了，had got stuck 是过去完成时）",
+     "pos": "phr.",
+     "ipa": "/ˌɡɒt ˈstʌk/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 figure；第二个 that 引导宾语从句，作 admitted 的宾语，从句内由 but 连接 had tried 与 had got 两个并列谓语。\n**语法**：had tried 与 had got stuck 均为过去完成时，表示动作发生在「承认」之前。\n**词组**：break into「闯入」；get stuck「被卡住」。"
+   "explanation": "**重点单词**：blackened：熏黑的；emerged：钻出来；admitted：承认；figure：家伙、人影。\n**短语**：at once = 立刻、马上；break into the shop = 闯进店铺行窃；get stuck = 被卡住；during the night = 在夜里。\n**语法**：that emerged 是限制性定语从句，修饰 figure。that he had tried... but had got stuck... 是 admitted 的宾语从句；从句中 had tried 与 had got stuck 均用过去完成时，表示这两件事都发生在“承认”之前的主句动作之前，主句 admitted 用一般过去时。\n**课文背景**：这句话揭开了谜底——原来被困的人是个小偷，夜里想从烟囱爬进店铺行窃，结果反而被卡住，还得劳烦消防队员来“救”他，情节令人啼笑皆非。\n**整句意思**：从烟囱里钻出来的那个家伙满脸晦气、浑身黑得像炭，一露面就老实交代：头天晚上他本想爬进店里偷东西，谁知半道儿卡在了烟囱里。"
   },
   {
    "en": "He had been there for nearly ten hours.",
    "zh": "他已经在烟囱里被困了将近10个小时。",
-   "words": {},
-   "explanation": "**句型**：简单句（主系表结构）。\n**语法**：had been 为过去完成时，表示持续到过去某时（获救）的状态。\n**词组**：for + 时间段「长达……」，与完成时连用。"
+   "words": {
+    "had": {
+     "zh": "助动词（与 been 构成过去完成时 had been，表示到过去某时刻为止状态已持续）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "been": {
+     "zh": "be 的过去分词（had been 表示“一直在”的状态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "there": {
+     "zh": "那里（指代上文提到的烟囱里）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "for": {
+     "zh": "达、长达（引导时间段，表示持续了多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "nearly": {
+     "zh": "将近、差不多（接近某个数字但还不到）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "ten": {
+     "zh": "十（基数词）",
+     "pos": "num.",
+     "ipa": "/ten/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    }
+   },
+   "explanation": "**重点单词**：nearly：将近；hours：小时；there：那里（指烟囱里）。\n**短语**：for + 时间段 = 表示持续多久；for nearly ten hours = 长达将近十个小时。\n**语法**：过去完成时 had been，表示在叙述的过去时刻（如被发现、获救时）之前，“待在那儿”的状态已经持续了近十小时。there 指代上文提到的烟囱里，译文补出“被困”两字使处境更明确。\n**课文背景**：句中“他”是个钻进烟囱偷东西的窃贼，中途被卡住动弹不得，救援人员花了将近十个小时才把他弄出来。\n**整句意思**：他已经在里面（烟囱里）困了差不多十个钟头了。"
   },
   {
    "en": "Justice had been done even before the man was handed over to the police.",
    "zh": "甚至在那人还没被送交给警察之前，正义就已得到了伸张。",
    "words": {
     "justice": {
-     "zh": "正义，公正，司法",
+     "zh": "正义、公正（指应得的惩罚得到落实）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌstəs/"
+     "ipa": "/ˈdʒʌstɪs/"
+    },
+    "done": {
+     "zh": "做、执行（do 的过去分词；justice had been done 即“正义得到伸张”）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
+    },
+    "even": {
+     "zh": "甚至、连（加强语气，强调超出预期）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "before": {
+     "zh": "在……之前（此处为连词，引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "handed": {
+     "zh": "交、递（hand 的过去式，与 over 连用表示移交）",
+     "pos": "v.",
+     "ipa": "/ˈhændɪd/"
+    },
+    "over": {
+     "zh": "移交出去（副词，与 hand 搭配构成 hand over 短语动词）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "police": {
+     "zh": "警方、警察（集合名词，前面通常加 the）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
     }
    },
-   "explanation": "**句型**：before 引导时间状语从句。\n**语法**：had been done 为过去完成时的被动语态，was handed over 为一般过去时的被动语态，表示「正义得到伸张」早于「移交」。\n**词组**：hand over「移交」；even 为副词，加强语气。"
+   "explanation": "**重点单词**：justice：正义；handed：移交；police：警方。\n**短语**：hand sb over to the police = 把某人送交警方；be handed over to = 被移交给……；justice be done = 正义得到伸张。\n**语法**：全句连用两个被动语态：主句 had been done 是过去完成时被动语态，表示“伸张正义”在那人被移交之前就已发生；before 引导时间状语从句，从句 was handed over 是一般过去时被动语态。even 放在 before 前加强语气，突出时间之早。\n**课文背景**：窃贼在烟囱里被困近十小时，又冷又饿、狼狈不堪，人们觉得他已经吃够了苦头，这本身就是一种惩罚，所以还没交给警察，正义就已实现。\n**整句意思**：还没等把这家伙移交给警察呢，报应其实早就来了。"
   }
  ]
 }

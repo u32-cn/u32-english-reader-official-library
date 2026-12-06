@@ -5,121 +5,602 @@
    "en": "I crossed the street to avoid meeting him, but he saw me and came running towards me.",
    "zh": "我穿过马路以便避开他，但他看到我并朝我跑过来。",
    "words": {
-    "avoid": {
-     "zh": "避开",
+    "crossed": {
+     "zh": "穿过、横过（cross 的过去式，指从街道一边走到另一边）",
      "pos": "v.",
-     "ipa": "/əvˈɔɪd/"
+     "ipa": "/krɒst/"
+    },
+    "street": {
+     "zh": "街道、马路（两旁有房屋的公共道路）",
+     "pos": "n.",
+     "ipa": "/striːt/"
+    },
+    "avoid": {
+     "zh": "避免、避开（故意躲开不与某人碰面）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "meeting": {
+     "zh": "遇见、碰面（meet 的动名词，作 avoid 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈmiːtɪŋ/"
+    },
+    "saw": {
+     "zh": "看见、看到（see 的过去式，指无意中瞧见）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "running": {
+     "zh": "跑、奔跑（run 的现在分词，表示来时边跑边追）",
+     "pos": "v.",
+     "ipa": "/ˈrʌnɪŋ/"
+    },
+    "towards": {
+     "zh": "朝、向（表示朝某人所在的方向移动）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
     }
    },
-   "explanation": "**句型**：to avoid meeting him 不定式作目的状语；but 连接两个并列分句，表转折。\n**语法**：avoid 后接动名词 meeting 作宾语。\n**词组**：come running towards sb.「朝某人跑过来」，现在分词 running 表示 come 的方式。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **persistent** (adj.) 坚持的，固执的"
+   "explanation": "**重点单词**：avoid：避开、避免；crossed：穿过；saw：看见（see 的过去式）；towards：朝、向。\n**短语**：avoid doing sth = 避免做某事；came running towards me = 朝我这边跑过来。\n**语法**：to avoid meeting him 是动词不定式作目的状语，说明穿马路的目的；avoid 后面必须接动名词 meeting，不能接不定式；came running 是“come + 现在分词”结构，表示一边过来一边跑，强调他追得急。\n**整句意思**：我特意穿过马路想躲开他，没想到还是被他瞧见了，他一路小跑朝我追了过来。"
   },
   {
    "en": "It was no use pretending that I had not seen him, so I waved to him.",
    "zh": "若再装作没看见他已是没有用了，我只好向他招手。",
-   "words": {},
-   "explanation": "**句型**：It 作形式主语，真正主语为动名词短语 pretending...；that 引导宾语从句；so 引导结果状语从句。\n**语法**：从句用过去完成时 had not seen，表示先于主句的动作。\n**词组**：It is no use doing sth.「做……也没有用」；wave to sb.「向某人招手」。"
+   "words": {
+    "it": {
+     "zh": "它（此作形式主语，真正的主语是后面的 pretending 短语）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "no use": {
+     "zh": "没有用、白费（表示做了也达不到目的）",
+     "pos": "phr.",
+     "ipa": "/nəʊ juːs/"
+    },
+    "pretending": {
+     "zh": "假装、佯装（pretend 的动名词，指装出没看见的样子）",
+     "pos": "v.",
+     "ipa": "/prɪˈtendɪŋ/"
+    },
+    "waved": {
+     "zh": "挥手、招手（wave 的过去式，指举手示意打招呼）",
+     "pos": "v.",
+     "ipa": "/weɪvd/"
+    },
+    "so": {
+     "zh": "所以、于是（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    }
+   },
+   "explanation": "**重点单词**：pretending：假装；waved：挥手、招手。\n**短语**：It is no use doing sth = 做某事没有用、白费功夫；wave to sb = 向某人挥手致意。\n**语法**：It was no use pretending that... 是固定句型，it 作形式主语，真正的主语是 pretending 及其后的内容；that 从句用过去完成时 had not seen，表示假装“在那之前没有看见”这一更早发生的动作；so 引出因此采取的行动。\n**整句意思**：装作没看见他已经行不通了，我只好朝他挥了挥手。"
   },
   {
    "en": "I never enjoy meeting Nigel Dykes.",
    "zh": "我就怕遇到奈杰尔·戴克斯。",
-   "words": {},
-   "explanation": "**语法**：enjoy 后接动名词 meeting 作宾语；never「从不」位于实义动词之前。\n**词组**：enjoy doing sth.「喜欢做某事」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "never": {
+     "zh": "从来不、从未（频率为零的否定副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "enjoy": {
+     "zh": "喜欢、乐于（后接动名词表示乐意做某事，此处含反讽）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "meeting": {
+     "zh": "见到、碰上（meet 的动名词，作 enjoy 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈmiːtɪŋ/"
+    },
+    "nigel dykes": {
+     "zh": "奈杰尔·戴克斯（英国人名，课文中爱缠人的角色）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪdʒəl daɪks/"
+    }
+   },
+   "explanation": "**重点单词**：enjoy：喜欢、乐于；never：从来不；meeting：见到、碰上。\n**短语**：enjoy doing sth = 喜欢做某事。\n**语法**：enjoy 后必须接动名词 meeting 作宾语，不能接不定式；never 是否定副词，本句等于 I don't enjoy meeting...，语气更强。\n**课文背景**：奈杰尔·戴克斯是课文中一个无所事事、总爱黏着别人的人，作者一见他就想躲，所以这句带着无奈和讽刺。\n**整句意思**：我一向不喜欢和奈杰尔·戴克斯这种人打交道。"
   },
   {
    "en": "He never has anything to do.",
    "zh": "他从来都是无事可做。",
-   "words": {},
-   "explanation": "**句型**：不定式 to do 作 anything 的后置定语。\n**词组**：have nothing to do「无事可做」；否定句中用 anything 代替 something，never has anything to do 相当于 has nothing to do。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词，指奈杰尔）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "never": {
+     "zh": "从来不、从来没有（强调频率为零）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "has": {
+     "zh": "有、拥有（have 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "anything": {
+     "zh": "任何事情（用于 never 等否定意义的句中）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "to do": {
+     "zh": "要做、可做（不定式作后置定语，修饰 anything）",
+     "pos": "phr.",
+     "ipa": "/tə duː/"
+    }
+   },
+   "explanation": "**重点单词**：never：从来不；anything：任何事情；has：有。\n**语法**：never 本身已含否定意义，所以后面用 anything 而不用 nothing，避免双重否定；to do 是动词不定式作后置定语，修饰 anything，意思是“可做的事”。\n**整句意思**：他这个人从来就没有什么事情可干，整天闲着。"
   },
   {
    "en": "No matter how busy you are, he always insists on coming with you.",
    "zh": "不管你多忙，他总是坚持要跟你去。",
    "words": {
+    "no matter how": {
+     "zh": "无论多么、不管怎样（引导让步从句，后接形容词）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə haʊ/"
+    },
+    "busy": {
+     "zh": "忙碌的、没空的（指手头有事要做）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "always": {
+     "zh": "总是、老是（表示一贯如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
     "insists": {
-     "zh": "坚持做",
+     "zh": "坚持、执意（insist 的第三人称单数形式，指非要这样做不可）",
      "pos": "v.",
-     "ipa": "/ˌɪnsˈɪst/"
+     "ipa": "/ɪnˈsɪsts/"
+    },
+    "on": {
+     "zh": "on（介词，insist on 固定搭配，后接动名词）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "coming": {
+     "zh": "来、跟着去（come 的动名词，作 insist on 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "with": {
+     "zh": "和……一起（表示伴随，跟着某人）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     }
    },
-   "explanation": "**句型**：No matter how + 形容词/副词引导让步状语从句「不管多么……」，相当于 However busy you are。\n**词组**：insist on doing sth.「坚持要做某事」，on 为介词，后接动名词；come with sb.「跟某人一起去」。"
+   "explanation": "**重点单词**：insists：坚持、执意；busy：忙的；always：总是。\n**短语**：no matter how + 形容词 = 不管多么……；insist on doing sth = 坚持要做某事；come with you = 跟你一起去。\n**语法**：No matter how busy you are 是让步状语从句，意为“无论你有多忙”；主句用一般现在时 always insists，描述他一贯的行为习惯；insist on 中的 on 是介词，后必须接动名词 coming。\n**整句意思**：不管你多忙，他老是死活要跟着你一块儿去。"
   },
   {
    "en": "I had to think of a way of preventing him from following me around all morning.",
    "zh": "我得想办法不让他整个上午缠着我。",
-   "words": {},
-   "explanation": "**句型**：of preventing... 介词短语作 way 的后置定语，of 后接动名词。\n**词组**：think of「想出」；prevent sb. from doing sth.「阻止某人做某事」；follow sb. around「到处跟着某人」。"
+   "words": {
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式，表示客观上必须做）",
+     "pos": "phr.",
+     "ipa": "/hæd tə/"
+    },
+    "think of": {
+     "zh": "想出、想到（指动脑筋找出办法）",
+     "pos": "phr.",
+     "ipa": "/θɪŋk əv/"
+    },
+    "way": {
+     "zh": "办法、方法（解决问题的途径）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "preventing": {
+     "zh": "阻止、不让（prevent 的动名词，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/prɪˈventɪŋ/"
+    },
+    "following": {
+     "zh": "跟着、跟随（follow 的动名词，指寸步不离地跟着）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "around": {
+     "zh": "到处、四处（指跟着人转来转去）",
+     "pos": "adv.",
+     "ipa": "/əˈraʊnd/"
+    },
+    "all morning": {
+     "zh": "整个上午（表示持续时间长）",
+     "pos": "phr.",
+     "ipa": "/ɔːl ˈmɔːnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：preventing：阻止、不让；following：跟着、跟随；way：办法、方法。\n**短语**：think of a way of doing sth = 想出做某事的办法；prevent sb from doing sth = 阻止某人做某事；follow sb around = 到处跟着某人转；all morning = 整个上午。\n**语法**：had to 表示“不得不”，指客观情况迫使；介词 of 和 from 后面都要接动名词，即 preventing 和 following，不能接不定式。\n**整句意思**：我得想个法子，免得他一上午都围着我转个不停。"
   },
   {
    "en": "\"Hello, Nigel,\" I said.",
    "zh": "「你好，奈杰尔，」我说。",
-   "words": {},
-   "explanation": "**句型**：直接引语在前，主句 I said 在后；主语为人称代词时主谓不倒装。\n**词组**：Nigel 为呼语，用逗号与引语隔开。"
+   "words": {
+    "hello": {
+     "zh": "你好（见面打招呼的常用语，语气平和通用）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "nigel": {
+     "zh": "奈杰尔（英国男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪdʒəl/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出别人说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好，见面打招呼用语；said：说，say 的过去式，引出引号里的原话。\n**语法**：直接引语结构：引号内是人物原话，引号外 I said 交代说话人；引述动词 said 用一般过去式，逗号要放在引号里面（\"Hello, Nigel,\"）。\n**整句意思**：我向奈杰尔打招呼：你好，奈杰尔。"
   },
   {
    "en": "\"Fancy meeting you here!\"",
    "zh": "「想不到在这儿见到你。」",
-   "words": {},
-   "explanation": "**句型**：Fancy + 动名词，表示惊讶的感叹句「想不到……！」。\n**词组**：fancy doing sth.「想不到会……」。"
+   "words": {
+    "fancy": {
+     "zh": "想不到、没想到（原义“想象”，口语中放句首表示惊讶）",
+     "pos": "v.",
+     "ipa": "/ˈfænsi/"
+    },
+    "meeting": {
+     "zh": "遇见、碰见（meet 的动名词，fancy 后习惯接 -ing 形式）",
+     "pos": "v.",
+     "ipa": "/ˈmiːtɪŋ/"
+    },
+    "you": {
+     "zh": "你（第二人称代词，此处指说话对象）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "here": {
+     "zh": "在这里、在此处（指说话人所在的地点）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "fancy meeting you here": {
+     "zh": "想不到在这儿见到你（英式英语中偶遇熟人时的经典寒暄语）",
+     "pos": "phr.",
+     "ipa": "/ˈfænsi ˈmiːtɪŋ juː hɪə/"
+    }
+   },
+   "explanation": "**重点单词**：fancy：想不到（原义“想象”，口语放句首表示惊讶）；meeting：遇见，meet 的 -ing 形式；here：在这里。\n**短语**：Fancy doing sth! 意为“想不到居然会……”，是表示惊讶的口语套语；Fancy meeting you here! 是英式英语里偶遇熟人的地道招呼语。\n**语法**：fancy 后必须接动名词（doing），不能接不定式；本句是省略句，完整意思相当于 I didn't expect to meet you here，口语中把 fancy 提到句首表达惊喜。\n**课文背景**：这是英国人街头偶遇朋友时最典型的问候方式之一，语气热情随意，多用于熟人之间。\n**整句意思**：真没想到会在这儿碰上你！"
   },
   {
    "en": "\"Hi, Elizabeth,\" Nigel answered.",
    "zh": "「你好，伊丽莎白，」奈杰尔回答说。",
-   "words": {},
-   "explanation": "**句型**：直接引语在前，主句 Nigel answered 在后；Elizabeth 为呼语。\n**词组**：Hi「嗨」，比 Hello 更随意的问候语。"
+   "words": {
+    "hi": {
+     "zh": "嗨（比 hello 更随意亲热的招呼语，用于熟人之间）",
+     "pos": "interj.",
+     "ipa": "/haɪ/"
+    },
+    "elizabeth": {
+     "zh": "伊丽莎白（英国女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ɪˈlɪzəbəθ/"
+    },
+    "nigel": {
+     "zh": "奈杰尔（英国男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈnaɪdʒəl/"
+    },
+    "answered": {
+     "zh": "回答、回应（answer 的过去式，指对对方的话作出应答）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**重点单词**：hi：嗨，比 hello 更轻松随意的问候语；answered：回答，answer 的过去式，表示回应对方刚才说的话。\n**语法**：与第一句结构相同：引语在前，说话人 Nigel answered 在后；用 hi 回应 hello，说明两人关系熟络，语气轻松。\n**整句意思**：奈杰尔应了一声：嗨，伊丽莎白。"
   },
   {
    "en": "\"I was just wondering how to spend the morning -- until I saw you.",
    "zh": "「我正不知道怎么消磨这一上午呢，正好见到你。」",
-   "words": {},
-   "explanation": "**句型**：疑问词 how + 不定式 to spend 作 wondering 的宾语；until 引导时间状语从句。\n**语法**：过去进行时 was wondering，表示当时正在想。\n**词组**：spend the morning「消磨上午的时光」。"
+   "words": {
+    "just": {
+     "zh": "正、恰好（此处加强语气，表示“当时正……”）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "wondering": {
+     "zh": "琢磨、心里盘算（wonder 的现在分词，指心中想着某事拿不定主意）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndərɪŋ/"
+    },
+    "how": {
+     "zh": "怎样、如何（引出方式方法）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "spend": {
+     "zh": "度过、消磨（时间），也可指花钱（spend time/money）",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "morning": {
+     "zh": "上午、早晨（the morning 特指那个上午）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，指亲眼见到）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    }
+   },
+   "explanation": "**重点单词**：wondering：琢磨、心里盘算（wonder 的现在分词）；spend：度过、消磨（时间）；until：直到……；saw：看见，see 的过去式。\n**短语**：spend the morning 消磨／度过上午时光；wonder how to do sth 琢磨该怎样做某事。\n**语法**：was wondering 是过去进行时，表示“当时正在琢磨”；how to spend the morning 是“疑问词 + 不定式”结构，相当于 how I could spend the morning，作 wondering 的内容；until I saw you 是时间状语，表示“（正琢磨着）直到见到你为止”。\n**整句意思**：我正发愁上午该怎么打发呢，一见到你就有主意了。"
   },
   {
    "en": "You're not busy doing anything, are you?\"",
    "zh": "「你不忙，是吗？」",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，遵循「前否后肯」：陈述部分用 not，疑问部分用肯定的 are you。\n**词组**：be busy doing sth.「忙着做某事」。"
+   "words": {
+    "you're": {
+     "zh": "你是／你在（you are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/jʊə/"
+    },
+    "busy": {
+     "zh": "忙的、无空闲的（常用于 be busy doing sth 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    },
+    "doing": {
+     "zh": "做（do 的 -ing 形式，此处作动名词，跟在 busy 后）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "anything": {
+     "zh": "任何事情（多用于否定句和疑问句，not...anything = nothing，意为“什么也不……”）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "are you": {
+     "zh": "是吗？（反意疑问句的附加部分，用以向对方求证）",
+     "pos": "phr.",
+     "ipa": "/ɑː juː/"
+    }
+   },
+   "explanation": "**重点单词**：busy：忙的；doing anything：做什么事，anything 多用于否定句和疑问句，not...anything 相当于 nothing（什么也不做）。\n**短语**：be busy doing sth 忙着做某事，busy 后接动名词。\n**语法**：反意疑问句（附加疑问句）：陈述部分 You're not busy 含否定词 not，附加部分要用肯定式 are you，即“前否后肯”；说话人心中已有倾向（料想对方不忙），用这种问法征求确认。\n**整句意思**：你现在手头没什么事要忙吧？"
   },
   {
    "en": "\"No, not at all,\" I answered.",
    "zh": "「不，不忙，」我回答。",
-   "words": {},
-   "explanation": "**句型**：直接引语在前，主句 I answered 在后。\n**词组**：not at all「一点也不」，此处 No 表示认同对方的否定说法「是的，不忙」。"
+   "words": {
+    "no": {
+     "zh": "不（此处回答“忙不忙”，实际含义是“不忙”）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "not at all": {
+     "zh": "一点儿也不、完全不（此处强调“完全不忙”；回答感谢时则意为“别客气”）",
+     "pos": "phr.",
+     "ipa": "/nɒt ət ɔːl/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "answered": {
+     "zh": "回答（answer 的过去式，引出答话内容）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**重点单词**：No：不（此处指“不忙”）；not at all：一点儿也不；answered：回答，answer 的过去式。\n**短语**：not at all 一点也不；注意它也常用于回答感谢，意为“别客气／哪儿的话”。\n**语法**：回答否定式提问时，英语的 No 按事实作答：实际上不忙，就说 No, not at all；译成中文时要转为“是的，不忙”，中英语气应答方向相反，是学习者易错点。\n**整句意思**：我答道：不忙，一点儿事都没有。"
   },
   {
    "en": "\"I'm going to...\"",
    "zh": "「我打算去......」",
-   "words": {},
-   "explanation": "**语法**：be going to do sth. 表示打算，话未说完，用省略号表示被打断。"
+   "words": {
+    "i'm": {
+     "zh": "我是/我正（I am 的缩写形式）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "going": {
+     "zh": "去、前往（go 的现在分词，此处构成 be going to 结构表打算）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "到、向（后接动词原形或地点）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：going to：打算、准备（be going to 结构，表示事先计划好的打算）；I'm = I am。\n**语法**：be going to + 动词原形，表示“打算/将要”做某事，是口语中表达将来计划最常用的结构。句末的省略号说明话只说了一半，下文那句“去牙医那里”正是要接上的后半句。\n**整句意思**：我正要开口说“我打算去……”"
   },
   {
    "en": "\"Would you mind my coming with you?\" he asked, before I had finished speaking.",
    "zh": "「我跟你一道去行吗？」没等我说完话他就问道。",
-   "words": {},
-   "explanation": "**句型**：Would you mind + 动名词「你介意……吗？」，表示请求许可；before 引导时间状语从句。\n**语法**：my coming 为动名词复合结构，物主代词 my 作逻辑主语；before 从句用过去完成时 had finished，强调主句动作 asked 发生时「说话」尚未完成（没等我说完他就问了）。\n**词组**：mind one's doing sth.「介意某人做某事」；finish doing sth.「做完某事」。"
+   "words": {
+    "would": {
+     "zh": "（用于委婉提问）您会不会（will 的过去式，语气更客气）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "mind": {
+     "zh": "介意、反对（多用于疑问句和否定句）",
+     "pos": "v.",
+     "ipa": "/maɪnd/"
+    },
+    "coming": {
+     "zh": "来、跟着去（come 的动名词形式，作 mind 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "with": {
+     "zh": "和……一起（表示陪伴同行）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "finished": {
+     "zh": "完成、结束（finish 的过去分词，此处构成过去完成时）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "speaking": {
+     "zh": "说话、讲话（speak 的动名词，指说话这件事）",
+     "pos": "v.",
+     "ipa": "/ˈspiːkɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：mind：介意；before：在……之前；had finished：过去完成时，表示“已经说完”。\n**短语**：Would you mind my doing...? = 我做……你介意吗（委婉请求的固定句型）；come with you = 和你一起去。\n**语法**：mind 后接动名词 coming 作宾语，my 是动名词 coming 的逻辑主语（指“我跟着去”这件事）；before 引导时间状语从句，从句用过去完成时 had finished，说明“问”这个动作发生在“说完”之前，所以译作“没等我说完”。\n**整句意思**：我话音未落，他就抢先问道：“带上我一起行不行？”"
   },
   {
    "en": "\"Not at all,\" I lied.",
    "zh": "「没关系，」我说了个谎。",
-   "words": {},
-   "explanation": "**句型**：直接引语在前，主句 I lied 在后。\n**词组**：Not at all「没关系」，是对 Would you mind...? 的应答；lied 为 lie「说谎」的过去式。"
+   "words": {
+    "not at all": {
+     "zh": "一点也不、根本不（对 Would you mind...? 的礼貌回答）",
+     "pos": "phr.",
+     "ipa": "/nɒt ət ˈɔːl/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "lied": {
+     "zh": "撒了谎、说了假话（lie“说谎”的过去式，指嘴上说的与心里想的相反）",
+     "pos": "v.",
+     "ipa": "/laɪd/"
+    }
+   },
+   "explanation": "**重点单词**：Not at all：一点也不（介意），是对 Would you mind...? 的标准礼貌回答；lied：撒了谎。\n**语法**：lie 表示“说谎”时是规则动词，过去式为 lied；而表示“躺、位于”时是不规则动词（lie—lay—lain），注意区分。I lied 直白承认刚才那句“没关系”并非真话，是全文幽默的点睛之笔。\n**整句意思**：我嘴上客客气气地说“没事儿”，其实心里老大不乐意。"
   },
   {
    "en": "\"But I'm going to the dentist.\"",
    "zh": "「但我准备去牙医那里。」",
-   "words": {},
-   "explanation": "**语法**：be going to + 地点「打算去……」，此处 to 为介词，后接名词 the dentist，不同于 be going to do 结构。\n**词组**：go to the dentist「去看牙医」；句首 But 表示话锋一转。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "i'm": {
+     "zh": "我是/我正（I am 的缩写）",
+     "pos": "pron.",
+     "ipa": "/aɪm/"
+    },
+    "going": {
+     "zh": "去、前往（go 的现在分词，表已定的行程）",
+     "pos": "v.",
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，此处 the dentist 代指牙医诊所）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dentist": {
+     "zh": "牙医（the dentist 常指“看牙”这件事或牙医诊所）",
+     "pos": "n.",
+     "ipa": "/ˈdentɪst/"
+    }
+   },
+   "explanation": "**重点单词**：dentist：牙医；going：正要去。\n**短语**：go to the dentist = 去看牙医；the dentist 以“the + 职业”代指牙医诊所。\n**语法**：I'm going to the dentist 用现在进行时表示已安排好的行程（不是“正在路上”，而是“计划要去”）；句首 But 表转折，暗示“去看牙可不是好事，你就别跟了”——说话人想借这个借口把对方吓退。\n**课文背景**：看牙医往往意味着疼痛和不适，说话人以为搬出这件事就能让对方打退堂鼓。\n**整句意思**：可我是去看牙的，你就别跟着了。"
   },
   {
    "en": "\"Then I'll come with you,\" he answered.",
    "zh": "「那我也跟你去，」他回答。",
-   "words": {},
-   "explanation": "**语法**：I'll = I will，will 表示说话时作出的决定。\n**词组**：come with sb.「跟某人一起去」；then「那么」，承接上文。"
+   "words": {
+    "then": {
+     "zh": "那么、既然这样（承接上文引出结论）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写，will 此表意愿和临时决定）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "come": {
+     "zh": "来、跟着去（以对方要去的地方为参照，用 come 不用 go）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "with": {
+     "zh": "和……一起（表示陪伴同行）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    }
+   },
+   "explanation": "**重点单词**：Then：那么；answered：回答；come with you：和你一道去。\n**短语**：I'll = I will；come with sb = 跟某人一起去（说话人把自己算进对方的目的地，故用 come 而非 go）。\n**语法**：will 在此不表示将来预测，而表示临时的决定和意愿——“既然你去看牙医，那我干脆也去”；Then 承接上文，引出这个顺水推舟的回答。\n**整句意思**：他顺杆往上爬：“那太好了，我正好跟你走一趟。”"
   },
   {
    "en": "\"There's always plenty to read in the waiting room!\"",
    "zh": "「候诊室里总有很多东西可供阅读！」",
-   "words": {},
-   "explanation": "**句型**：there be 句型；不定式 to read 作 plenty 的后置定语。\n**词组**：plenty of「大量的」；waiting room「候诊室，等候室」。"
+   "words": {
+    "there's": {
+     "zh": "有（There is 的缩写，“某处有某物”）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
+    "always": {
+     "zh": "总是、任何时候都（强调情况从无例外）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "plenty": {
+     "zh": "大量、充足（plenty of + 名词表示“很多”）",
+     "pos": "n.",
+     "ipa": "/ˈplenti/"
+    },
+    "read": {
+     "zh": "阅读（此处不定式 to read 作后置定语）",
+     "pos": "v.",
+     "ipa": "/riːd/"
+    },
+    "in": {
+     "zh": "在……里（表示地点）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "waiting room": {
+     "zh": "候诊室（医院、诊所里病人等候就诊的房间）",
+     "pos": "n.",
+     "ipa": "/ˈweɪtɪŋ ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：plenty：大量；read：阅读；waiting room：候诊室。\n**短语**：plenty to read = 很多可读的东西（杂志、报刊等）；There's = There is。\n**语法**：There be 句型表示“某处有某物”；不定式 to read 作后置定语修饰 plenty，说明“有的是可以读的”；always 强调任何时候去都不缺读物。这是对方给自己找的台阶：去看牙医反正要等，正好用杂志打发时间。\n**课文背景**：诊所候诊室通常摆放杂志供病人等候时翻阅，对方用这个理由把“陪人看牙”说得轻松又有吸引力。\n**整句意思**：反正候诊室里随时有一堆杂志可看，我才不会无聊呢！"
   }
  ]
 }

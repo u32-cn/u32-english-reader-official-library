@@ -5,102 +5,406 @@
    "en": "Our neighbour, Captain Charles Alison, will sail from Portsmouth tomorrow.",
    "zh": "我们的邻居查尔斯·艾利森船长明天就要从朴次茅斯启航了。",
    "words": {
-    "captain": {
-     "zh": "船长",
+    "our": {
+     "zh": "我们的（第一人称复数物主代词）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "neighbour": {
+     "zh": "邻居、邻人（住在附近的人，英式拼写）",
      "pos": "n.",
-     "ipa": "/ˈkæptən/"
+     "ipa": "/ˈneɪbə/"
+    },
+    "captain": {
+     "zh": "船长、上尉（此指船长，置于姓名前作头衔）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪn/"
     },
     "sail": {
-     "zh": "航行",
+     "zh": "启航、乘船航行（此指驾船出发）",
      "pos": "v.",
-     "ipa": "/ˈseɪl/"
+     "ipa": "/seɪl/"
+    },
+    "from": {
+     "zh": "从（表示出发地点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "Portsmouth": {
+     "zh": "朴次茅斯（英国南部著名军港城市，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtsməθ/"
+    },
+    "tomorrow": {
+     "zh": "明天（指说话之后的第二天）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
     }
    },
-   "explanation": "**语法**：Captain Charles Alison 作 neighbour 的同位语；一般将来时 will sail。\n**词组**：sail from...「从……启航」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **luck** (n.) 运气，幸运"
+   "explanation": "**重点单词**：neighbour：邻居；captain：船长；sail：启航、航行；Portsmouth：朴次茅斯（英国港口）。\n**语法**：Captain Charles Alison 是 neighbour 的同位语，补充说明这位邻居的身份；will sail 是一般将来时，表示计划中的动作；from Portsmouth 说明出发港，tomorrow 作时间状语。\n**课文背景**：本文出自《新概念英语》第12课，讲的是作者为将独自驾船横渡大西洋的邻居艾利森船长送行的故事。\n**整句意思**：我们那位当船长的邻居查尔斯·艾利森，明天就要驾船离开朴次茅斯港了。"
   },
   {
    "en": "We'll meet him at the harbour early in the morning.",
    "zh": "明天一大早我们将在码头为他送行。",
    "words": {
+    "we'll": {
+     "zh": "我们将（we will 的缩写，表将来）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "meet": {
+     "zh": "会面、迎接（此指去码头和他碰头送行）",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "him": {
+     "zh": "他（宾格代词，作 meet 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "at": {
+     "zh": "在（表示具体地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
     "harbour": {
-     "zh": "港口",
+     "zh": "港口、码头（船只停泊的地方，英式拼写）",
      "pos": "n.",
-     "ipa": "/ˈhɑɹbɚ/"
+     "ipa": "/ˈhɑːbə/"
+    },
+    "early": {
+     "zh": "早、提早（时间上很早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "in the morning": {
+     "zh": "在早晨、在上午（固定时间短语）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɔːnɪŋ/"
     }
    },
-   "explanation": "**语法**：will meet 一般将来时。\n**词组**：at the harbour「在港口」；early in the morning「一大早」。"
+   "explanation": "**重点单词**：meet：见面、迎接；harbour：码头。\n**短语**：at the harbour = 在码头（at + 具体地点）；early in the morning = 一大早、清晨时分。\n**语法**：We'll 是 we will 的缩写，一般将来时；at the harbour 作地点状语，early in the morning 作时间状语，地点在前时间在后是英语状语的常见排序。\n**整句意思**：明天一大早，我们就到码头去和他碰头，为他送行。"
   },
   {
    "en": "He will be in his small boat, Topsail.",
    "zh": "他将乘坐他的「涛波赛」号小艇。",
-   "words": {},
-   "explanation": "**词组**：in his small boat「乘坐他的小艇」，in 表乘坐；Topsail 作 boat 的同位语。"
+   "words": {
+    "will": {
+     "zh": "将、将要（情态助动词，构成将来时）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "in": {
+     "zh": "在……里（此指坐在船上、乘船）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "small": {
+     "zh": "小的（体积不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "boat": {
+     "zh": "小船、艇（比 ship 小的船只）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "Topsail": {
+     "zh": "「涛波赛」号（船名，由 top「顶部」+sail「帆」构成，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtɒpseɪl/"
+    }
+   },
+   "explanation": "**重点单词**：boat：小船；Topsail：「涛波赛」号（船名）。\n**短语**：be in his small boat = 坐在他的小船上，引申为「乘坐他的小艇」。\n**语法**：will be 是将来时 + be 动词，表示将来所处的状态；Topsail 是 boat 的同位语，点出这艘船的名字。\n**整句意思**：到时候他就在他那艘叫「涛波赛」号的小船上，也就是说他要驾着这艘船出发。"
   },
   {
    "en": "Topsail is a famous little boat.",
    "zh": "「涛波赛」号是艘有名的小艇。",
-   "words": {},
-   "explanation": "**语法**：famous、little 为形容词作定语，修饰 boat。"
+   "words": {
+    "Topsail": {
+     "zh": "「涛波赛」号（小艇的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtɒpseɪl/"
+    },
+    "famous": {
+     "zh": "著名的、有名气的（被很多人知道）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
+    "little": {
+     "zh": "小的、小巧的（带可爱意味的小）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "boat": {
+     "zh": "小船、小艇",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    }
+   },
+   "explanation": "**重点单词**：famous：有名的；little：小小的。\n**语法**：主系表结构 Topsail is + a famous little boat，说明主语的身份性质；famous（评价）和 little（大小）两个形容词修饰名词时，评价类形容词排在大小类之前。\n**整句意思**：「涛波赛」号虽小，却是条小有名气的小船。"
   },
   {
    "en": "It has sailed across the Atlantic many times.",
    "zh": "它已经多次横渡大西洋。",
    "words": {
-    "sailed": {
-     "zh": "航行",
+    "it": {
+     "zh": "它（指代上文的 Topsail 号小艇）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "has": {
+     "zh": "已经（助动词 have 的第三人称单数形式，构成现在完成时）",
      "pos": "v.",
-     "ipa": "/ˈseɪl/"
+     "ipa": "/hæz/"
+    },
+    "sailed": {
+     "zh": "航行、行驶（sail 的过去分词，此处表已完成的航行经历）",
+     "pos": "v.",
+     "ipa": "/seɪld/"
+    },
+    "across": {
+     "zh": "横穿、横渡（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "the Atlantic": {
+     "zh": "大西洋（the + 形容词转化的专有名词）",
+     "pos": "n.",
+     "ipa": "/ði ətˈlæntɪk/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "times": {
+     "zh": "次、回（time 表「次数」时的复数形式）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
     }
    },
-   "explanation": "**语法**：现在完成时 has sailed，表示至今为止的经历。\n**词组**：across the Atlantic「横渡大西洋」；many times「多次」。"
+   "explanation": "**重点单词**：sailed：航行；across：横渡；times：次数。\n**短语**：sail across + 海洋/水域 = 横渡；many times = 许多次。\n**语法**：has sailed 是现在完成时（has + 过去分词），强调从过去到现在的经历积累；many times 作频度状语，说明动作反复发生。\n**整句意思**:这条小船已经横渡大西洋好多回了。"
   },
   {
    "en": "Captain Alison will set out at eight o'clock, so we'll have plenty of time.",
    "zh": "艾利森船长将于8点钟启航，因此我们有充裕的时间。",
    "words": {
-    "captain": {
-     "zh": "船长",
+    "set out": {
+     "zh": "出发、启程（此指驾船启航）",
+     "pos": "phr.",
+     "ipa": "/set aʊt/"
+    },
+    "at eight o'clock": {
+     "zh": "在八点钟（at + 具体钟点）",
+     "pos": "phr.",
+     "ipa": "/æt eɪt əˈklɒk/"
+    },
+    "so": {
+     "zh": "所以、因此（连接表示结果的分句）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "we'll": {
+     "zh": "我们将（we will 的缩写）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "have": {
+     "zh": "有、拥有",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "plenty of": {
+     "zh": "大量的、充足的（后接名词，此处接不可数名词 time）",
+     "pos": "phr.",
+     "ipa": "/ˈplenti əv/"
+    },
+    "time": {
+     "zh": "时间（不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈkæptən/"
+     "ipa": "/taɪm/"
     }
    },
-   "explanation": "**句型**：so 表结果，「因此」。\n**词组**：set out「出发、启航」；plenty of「充裕的、大量的」。"
+   "explanation": "**重点单词**：set out：启程；plenty of：充裕的；time：时间。\n**短语**：set out = 出发、动身；at eight o'clock = 在八点整；plenty of time = 大把时间、充裕的时间。\n**语法**：so 是并列连词，连接两个分句并表因果关系：前句「8点才启航」是原因，后句「我们时间充裕」是结果；两个分句都用 will 构成一般将来时。\n**整句意思**：船长要到8点钟才出发，所以我们有大把的时间可以安排。"
   },
   {
    "en": "We'll see his boat and then we'll say goodbye to him.",
    "zh": "我们将参观他的船，然后和他告别。",
-   "words": {},
-   "explanation": "**语法**：and then 表顺承，「然后」。\n**词组**：say goodbye to sb.「向某人告别」。"
+   "words": {
+    "we'll": {
+     "zh": "我们将（we will 的缩写形式，will 表将来）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "see": {
+     "zh": "看、参观（此指去看一看他的船）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "his": {
+     "zh": "他的（第三人称男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "boat": {
+     "zh": "小船、艇（比 ship 小的船只）",
+     "pos": "n.",
+     "ipa": "/bəʊt/"
+    },
+    "and": {
+     "zh": "然后、接着（连接两个先后发生的动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "then": {
+     "zh": "然后、那时（表示接下来的时候）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "say goodbye to": {
+     "zh": "向……告别、道别（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/seɪ ˌɡʊdˈbaɪ tə/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：see：参观、看看；boat：小船；say goodbye to：向……告别。\n**短语**：we'll = we will（一般将来时的缩写）；say goodbye to sb. = 向某人道别；and then = 然后就。\n**语法**：and 连接两个并列分句，两个分句都用一般将来时（will + 动词原形），表示即将发生的事；to him 中 him 是 he 的宾格，只能作介词 to 的宾语，不能写成 he。\n**整句意思**：我们要去看看他的那条小船，然后就跟他道别。"
   },
   {
    "en": "He will be away for two months.",
    "zh": "他要离开两个月。",
-   "words": {},
-   "explanation": "**语法**：be away 表状态，「离开、不在」；for two months 表持续时间，与将来时连用。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "will": {
+     "zh": "将、会（构成一般将来时，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be away": {
+     "zh": "外出、不在（指人离开某地一段时间的状态）",
+     "pos": "phr.",
+     "ipa": "/biː əˈweɪ/"
+    },
+    "for": {
+     "zh": "达、长达（引出持续时间有多长）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "two": {
+     "zh": "二、两个（数词）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "months": {
+     "zh": "月、月份（month 的复数，十二个月为一年）",
+     "pos": "n.",
+     "ipa": "/mʌnθs/"
+    }
+   },
+   "explanation": "**重点单词**：be away：外出、不在；for：长达；months：月。\n**短语**：be away for + 时间段 = 离开（外出）多长时间，如 be away for two months 离开两个月。\n**语法**：will + be 构成一般将来时，表示将来持续的状态；away 是副词，在句中作表语，意为「不在家、不在这里」；for two months 说明离开的时长，回答「多久」。\n**课文背景**：本句出自《新概念英语》第12课，邻居查尔斯·艾利森船长明天将驾驶小船从朴次茅斯港出发远航。\n**整句意思**：他这一走就要在外头待上整整两个月。"
   },
   {
    "en": "We are very proud of him.",
    "zh": "我们真为他感到自豪。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 的现在时复数形式，作系动词）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "very": {
+     "zh": "非常、很（加强程度的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "proud": {
-     "zh": "自豪",
+     "zh": "自豪的、骄傲的（因某人或某事感到光荣）",
      "pos": "adj.",
-     "ipa": "/ˈpɹaʊd/"
+     "ipa": "/praʊd/"
+    },
+    "of": {
+     "zh": "……的（与 proud 搭配，引出为之自豪的对象）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "be proud of": {
+     "zh": "为……感到自豪（固定搭配）",
+     "pos": "phr.",
+     "ipa": "/biː ˈpraʊd ɒv/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作介词 of 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**词组**：be proud of sb.「为某人感到自豪」。"
+   "explanation": "**重点单词**：proud：自豪的；very：非常。\n**短语**：be proud of sb. = 为某人感到自豪/骄傲，中间可加程度副词，如 very proud of him 为他感到非常自豪。\n**语法**：主系表结构：We（主语）+ are（系动词）+ proud（形容词作表语）+ of him（介词短语补充说明自豪的对象）；一般现在时表示现在的心情。\n**整句意思**：我们个个都为他感到特别骄傲。"
   },
   {
    "en": "He will take part in an important race across the Atlantic.",
    "zh": "他将参加一次重大的横渡大西洋的比赛。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "will": {
+     "zh": "将、会（构成一般将来时，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "take part in": {
+     "zh": "参加、参与（某项活动或比赛）",
+     "pos": "phr.",
+     "ipa": "/teɪk ˈpɑːt ɪn/"
+    },
+    "an": {
+     "zh": "一（场）（不定冠词，用在以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
     "important": {
-     "zh": "重要的",
+     "zh": "重要的、重大的",
      "pos": "adj.",
-     "ipa": "/ˌɪmpˈɔɹtənt/"
+     "ipa": "/ɪmˈpɔːtnt/"
+    },
+    "race": {
+     "zh": "比赛、竞赛（尤指比速度的比赛）",
+     "pos": "n.",
+     "ipa": "/reɪs/"
+    },
+    "across": {
+     "zh": "横穿、横渡（从一边到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "Atlantic": {
+     "zh": "大西洋（位于欧洲与美洲之间的海洋，专有名词）",
+     "pos": "n.",
+     "ipa": "/ætˈlæntɪk/"
     }
    },
-   "explanation": "**语法**：一般将来时 will take part in。\n**词组**：take part in「参加」；across the Atlantic 作 race 的后置定语。"
+   "explanation": "**重点单词**：take part in：参加；race：比赛；across：横渡。\n**短语**：take part in + 活动/比赛 = 参加……；an important race = 一次重大的比赛；a race across the Atlantic = 一场横渡大西洋的比赛。\n**语法**：will + 动词原形 take part in 构成一般将来时；across the Atlantic 是介词短语作后置定语，修饰 race，说明比赛的路线；important 以元音音素开头，所以前面的不定冠词用 an 而不是 a。\n**课文背景**：艾利森船长将驾驶他那艘出名的小船「托普赛尔」（Topsail）参加横渡大西洋的帆船比赛。\n**整句意思**：他要去参加一场规模很大的横渡大西洋比赛。"
   }
  ]
 }

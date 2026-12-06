@@ -5,161 +5,543 @@
    "en": "Isn't there anyone at home?",
    "zh": "家里没有人吗？",
    "words": {
+    "isn't": {
+     "zh": "不是、没有（is not 的缩写，用于否定句和否定疑问句）",
+     "pos": "v.",
+     "ipa": "/ˈɪznt/"
+    },
+    "there": {
+     "zh": "有（there be 句型中表示'存在'，引出后面的人或物）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
     "anyone": {
-     "zh": "（用于疑问句，否定句）任何人",
+     "zh": "任何人、有人（用于疑问句和否定句，指不确定的某个人）",
      "pos": "pron.",
-     "ipa": "/ˈɛniwˌʌn/"
+     "ipa": "/ˈeniwʌn/"
+    },
+    "at": {
+     "zh": "在（表示所处的地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "home": {
+     "zh": "家、家里（此处与 at 搭配成 at home，表示'在家'）",
+     "pos": "n.",
+     "ipa": "/həʊm/"
     }
    },
-   "explanation": "**句型**：there be 句型的否定疑问句，带有惊讶、怀疑的语气。\n**词组**：anyone「任何人」，用于疑问句和否定句；at home「在家」。"
+   "explanation": "**重点单词**：anyone：有人、任何人；there：表示'有、存在'；at home：在家。\n**短语**：Isn't there...? = 难道没有……吗？；at home = 在家里。\n**语法**：这是 there be 存在句的否定疑问句，Isn't there + 主语，比普通疑问句语气更强，表达说话人惊讶、着急的心情。anyone 多用于疑问句和否定句，肯定句中通常说 someone。\n**整句意思**：难道家里连一个人都没有吗？"
   },
   {
    "en": "I'll knock again, Helen.",
    "zh": "海伦，我再敲一次。",
    "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "I'll": {
+     "zh": "我将、我会（I will 的缩写，will 表示将来要做或愿意做）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
     "knock": {
-     "zh": "敲，打",
+     "zh": "敲、击（指用手敲门发出响声，希望里面的人听见）",
      "pos": "v.",
-     "ipa": "/ˈnɑk/"
+     "ipa": "/nɒk/"
+    },
+    "again": {
+     "zh": "再一次、又（表示动作重复发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "Helen": {
+     "zh": "海伦（女子人名，此处作呼语，称呼同行的伙伴）",
+     "pos": "n.",
+     "ipa": "/ˈhelən/"
     }
    },
-   "explanation": "**语法**：I'll = I will，will 表示临时的决定。\n**词组**：knock「敲门」，不及物动词；again「再、又」。"
+   "explanation": "**重点单词**：knock：敲（门）；again：再、又；I'll：我将（I will 的缩写）。\n**短语**：knock again = 再敲一次；knock (at the door) = 敲门。\n**语法**：I'll knock 用 will + 动词原形，表示说话时临时决定要做的事，带有主动再试一次的语气。Helen 放在句末作呼语，要用逗号与句子隔开。\n**整句意思**：海伦，我再敲一次试试。"
   },
   {
    "en": "Everything's very quiet.",
    "zh": "毫无动静。",
    "words": {
     "everything's": {
-     "zh": "一切事情",
+     "zh": "一切都……（Everything is 的缩写，everything 指所有事物）",
+     "pos": "phr.",
+     "ipa": "/ˈevriθɪŋz/"
+    },
+    "everything": {
+     "zh": "每样东西、一切（指全部事物，作主语时按单数对待）",
      "pos": "pron.",
-     "ipa": "/ˈɛvɹiθˌɪŋ/"
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "'s": {
+     "zh": "是（is 的缩写形式，此处 everything's = everything is）",
+     "pos": "v.",
+     "ipa": "/z/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
     },
     "quiet": {
-     "zh": "宁静的，安静的",
+     "zh": "安静的、没有动静的（指周围一点声音都没有）",
      "pos": "adj.",
      "ipa": "/ˈkwaɪət/"
     }
    },
-   "explanation": "**语法**：everything 作主语，视为单数，be 动词用 is；Everything's = Everything is。\n**词组**：quiet「安静的、毫无动静的」。"
+   "explanation": "**重点单词**：everything：一切、所有东西；quiet：安静的；very：非常。\n**短语**：Everything's = Everything is，'一切都……'。\n**语法**：everything 是不定代词，作主语时谓语动词用第三人称单数，所以用 is（缩写成 's）。quiet 是形容词，跟在 is 后面作表语，说明主语的状态。\n**整句意思**：屋里一点儿动静都没有，安静得很。"
   },
   {
    "en": "I'm sure there's no one at home.",
    "zh": "肯定家里没有人。",
-   "words": {},
-   "explanation": "**句型**：I'm sure (that)...「确信……」，后接宾语从句，省略 that。\n**词组**：no one「没有人」，用肯定形式表达否定意义；there's = there is。"
+   "words": {
+    "I'm": {
+     "zh": "我……（I am 的缩写，此处后接形容词 sure）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（be sure 后可接从句，表示肯定）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "there's": {
+     "zh": "有（there is 的缩写，there be 表示'存在、有'）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
+    "no one": {
+     "zh": "没有人（= nobody，表示对人的完全否定）",
+     "pos": "pron.",
+     "ipa": "/nəʊ wʌn/"
+    },
+    "at home": {
+     "zh": "在家（固定短语，指'在家里'这个状态或地点）",
+     "pos": "phr.",
+     "ipa": "/ət ˈhəʊm/"
+    }
+   },
+   "explanation": "**重点单词**：sure：肯定的、确信的；no one：没有人；at home：在家。\n**短语**：be sure + 从句 = 肯定、确信……；there's no one at home = 家里一个人也没有。\n**语法**：I'm sure (that) there's no one at home，sure 后面接省略了 that 的宾语从句，表达说话人的判断。no one 表示完全否定，作主语时按单数处理，所以用 there's。\n**整句意思**：我敢肯定，屋里根本没有人。"
   },
   {
    "en": "But that's impossible. Carol and Tom invited us to lunch. Look through the window.",
    "zh": "但这是不可能的。卡罗尔和汤姆请我们来吃午饭。从窗子往里看看。",
    "words": {
+    "that's": {
+     "zh": "那是（that is 的缩写，此处 that 指代'家里没人'这件事）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
     "impossible": {
-     "zh": "不可能的",
+     "zh": "不可能的（im- 是否定前缀，与 possible'可能的'意思相反）",
      "pos": "adj.",
-     "ipa": "/ˌɪmpˈɑsəbəl/"
+     "ipa": "/ɪmˈpɒsəbl/"
+    },
+    "Carol": {
+     "zh": "卡罗尔（女子人名，请客的主人之一）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    },
+    "Tom": {
+     "zh": "汤姆（男子人名，请客的主人之一）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
     },
     "invited": {
-     "zh": "邀请",
+     "zh": "邀请（invite 的过去式，常用于 invite sb. to sth. 结构）",
      "pos": "v.",
-     "ipa": "/ˌɪnvˈaɪt/"
+     "ipa": "/ɪnˈvaɪtɪd/"
+    },
+    "us": {
+     "zh": "我们（we 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/ʌs/"
+    },
+    "lunch": {
+     "zh": "午餐、午饭（中午吃的正餐）",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
+    },
+    "look through": {
+     "zh": "透过……看、从……望进去（固定短语）",
+     "pos": "phr.",
+     "ipa": "/lʊk θruː/"
+    },
+    "window": {
+     "zh": "窗、窗户（房屋墙上透光通气的开口）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
     }
    },
-   "explanation": "**语法**：that 指代「家里没人」这一情况；invited 为一般过去时。\n**词组**：invite sb. to lunch「请某人吃午饭」；look through「透过……看」，through 为介词。"
+   "explanation": "**重点单词**：impossible：不可能的；invited：邀请；look through：透过……看。\n**短语**：invite sb. to lunch = 请某人吃午饭；look through the window = 从窗子往里看。\n**语法**：invited 是 invite 的过去式，说明邀请发生在过去（一般过去时）。Look through the window 是祈使句，省略主语 you，用来发出指令。that's impossible 中的 that 指代上一句'家里没人'这件事。\n**课文背景**：说话人夫妇应卡罗尔和汤姆的邀请来吃午饭，敲门却无人应答，所以觉得'家里没人'说不通。\n**整句意思**：可这不可能呀，卡罗尔和汤姆明明请了我们来吃午饭，你从窗户往里瞧瞧。"
   },
   {
    "en": "Can you see anything?",
    "zh": "你能看见什么吗？",
    "words": {
-    "anything": {
-     "zh": "任何东西",
+    "can": {
+     "zh": "能、可以（情态动词，表示能力，后接动词原形，疑问句中提到主语前）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，单复数同形）",
      "pos": "pron.",
-     "ipa": "/ˈɛniθˌɪŋ/"
+     "ipa": "/juː/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看到的结果，不强调有意去看的动作）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "anything": {
+     "zh": "什么东西、任何事物（用于疑问句和否定句，相当于肯定句中的 something）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
     }
    },
-   "explanation": "**句型**：Can you...?「你能……吗？」。\n**词组**：anything「任何东西」，用于疑问句和否定句。"
+   "explanation": "**重点单词**：see：看见；anything：什么东西、任何事物。\n**短语**：Can you...? = 你能……吗？；see anything = 看见什么东西。\n**语法**：情态动词 can 构成一般疑问句时提到主语前面：Can you see...? anything 用于疑问句和否定句，肯定句里要换成 something。\n**整句意思**：你能瞧见里面有什么吗？"
   },
   {
    "en": "Nothing at all.",
    "zh": "什么也看不见。",
    "words": {
     "nothing": {
-     "zh": "什么也没有",
+     "zh": "什么也没有、无物（本身含否定意义，此处指什么都看不见）",
      "pos": "pron.",
      "ipa": "/ˈnʌθɪŋ/"
+    },
+    "at": {
+     "zh": "（与 all 连用构成固定短语 at all）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
+    "all": {
+     "zh": "根本、丝毫（用于否定句加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "at all": {
+     "zh": "根本、全然（常与 nothing 等否定词连用，强调完全不见）",
+     "pos": "phr.",
+     "ipa": "/ət ɔːl/"
     }
    },
-   "explanation": "**语法**：省略句，完整为 I can see nothing at all。\n**词组**：nothing「什么也没有」，代词，表示全部否定；nothing at all「什么也没有、根本不」。"
+   "explanation": "**重点单词**：nothing：什么也没有，这个词本身就带否定意义，不必再加 not；at all：根本、丝毫，用在否定句里加强语气。\n**语法**：本句承前省略了 I can see，完整说法是 I can see nothing at all。nothing 是不定代词，作宾语时谓语动词用肯定形式，否定含义由 nothing 本身表达。\n**整句意思**：什么都看不见，一点儿也瞧不见。"
   },
   {
    "en": "Let's try the back door.",
    "zh": "让我们到后门去试试。",
-   "words": {},
-   "explanation": "**句型**：Let's + 动词原形「让我们……吧」，提出建议；Let's = Let us。\n**词组**：try「尝试」；back door「后门」。"
+   "words": {
+    "let's": {
+     "zh": "让我们（let us 的缩写，用于提出建议）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "try": {
+     "zh": "尝试、试试（try + 名词表示试用某物或去某处碰碰运气）",
+     "pos": "v.",
+     "ipa": "/traɪ/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指他们家的后门）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "back": {
+     "zh": "后面的（作形容词修饰 door，指房子后部的门）",
+     "pos": "adj.",
+     "ipa": "/bæk/"
+    },
+    "door": {
+     "zh": "门（房屋的出入口）",
+     "pos": "n.",
+     "ipa": "/dɔː/"
+    }
+   },
+   "explanation": "**重点单词**：try：试一试；back door：后门，back 在此作形容词修饰 door。\n**短语**：Let's... = 让我们……，let us 的缩写，用来提出建议；try the back door = 试试走后门。\n**语法**：Let's 后接动词原形 try，构成表示建议的祈使句，是口语中提议做某事的常用句型。\n**整句意思**：咱们到后门去碰碰运气吧。"
   },
   {
    "en": "Look! Everyone's in the garden.",
    "zh": "瞧！大家都在花园里。",
-   "words": {},
-   "explanation": "**语法**：everyone 作主语，视为单数，be 动词用 is；Everyone's = Everyone is。\n**词组**：in the garden「在花园里」；Look!「瞧！」提醒对方注意。"
+   "words": {
+    "look": {
+     "zh": "看、瞧（单独使用用于唤起别人注意）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "everyone's": {
+     "zh": "每个人都在（everyone is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ˈevriwʌnz/"
+    },
+    "in": {
+     "zh": "在……里（表示位置在花园内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这个花园）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "garden": {
+     "zh": "花园、园子（房子周围的庭院）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    }
+   },
+   "explanation": "**重点单词**：look：瞧、看，单独使用用来引起对方注意；garden：花园，指住宅周围的院子。\n**语法**：Everyone's 是 Everyone is 的缩写；everyone 等复合不定代词作主语时，谓语动词用第三人称单数。Look! 是祈使句，省略了主语 you。\n**整句意思**：快看呀！大家都到花园里来了。"
   },
   {
    "en": "Hello, Helen. Hello, Jim.",
    "zh": "你好，海伦。你好，吉姆。",
-   "words": {},
-   "explanation": "**句型**：Hello「你好」，打招呼的用语，后接称呼语，用逗号隔开。"
+   "words": {
+    "hello": {
+     "zh": "你好、喂（见面时最常用的问候语）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "helen": {
+     "zh": "海伦（女子名，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈhelən/"
+    },
+    "jim": {
+     "zh": "吉姆（男子名，常作 James 的昵称）",
+     "pos": "n.",
+     "ipa": "/dʒɪm/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好、喂，打招呼用语；Helen 和 Jim 都是人名，英语人名首字母必须大写。\n**课文背景**：英语中熟人见面直接说 Hello + 名字即可，语气轻松自然，比正式问候简单随意。\n**整句意思**：嗨，海伦！嗨，吉姆！"
   },
   {
    "en": "Everybody wants to have lunch in the garden. It's nice and warm out here.",
    "zh": "大家都想在花园里吃午饭。这外面挺暖和。",
-   "words": {},
-   "explanation": "**语法**：everybody 作主语，视为单数，动词用第三人称单数形式 wants。\n**词组**：want to do sth.「想要做某事」；have lunch「吃午饭」；nice and + 形容词「很……」，表示令人满意；out here「在外面这里」。"
+   "words": {
+    "everybody": {
+     "zh": "每个人、大家（与 everyone 同义，谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "wants": {
+     "zh": "想要（want 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/wɒnts/"
+    },
+    "have lunch": {
+     "zh": "吃午饭（have + 三餐名词表示吃饭）",
+     "pos": "phr.",
+     "ipa": "/hæv ˈlʌntʃ/"
+    },
+    "nice": {
+     "zh": "好的、宜人的（在 nice and warm 中起加强语气作用）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "warm": {
+     "zh": "暖和的、温暖的（指天气舒适）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "out": {
+     "zh": "在外（out here 指在户外这里）",
+     "pos": "adv.",
+     "ipa": "/aʊt/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指说话人所在处）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    }
+   },
+   "explanation": "**重点单词**：everybody：每个人；warm：暖和的；nice and warm：挺暖和的。\n**短语**：have lunch = 吃午饭；want to do sth = 想做某事；nice and + 形容词 = 很……（起强调作用）；out here = 在外面这儿。\n**语法**：everybody 作主语时谓语动词用第三人称单数，故用 wants；It's nice and warm 中的 it 指天气，and 连接两个形容词 nice 和 warm 加强语气。\n**整句意思**：大家都乐意在花园里吃午饭，外面这儿天气又舒服又暖和。"
   },
   {
    "en": "Come and have something to drink.",
    "zh": "来喝点什么。",
-   "words": {},
-   "explanation": "**句型**：祈使句，Come and do sth.「来做……吧」，and 连接两个动作。\n**词组**：something to drink「喝的东西」，不定式 to drink 作后置定语。"
+   "words": {
+    "come": {
+     "zh": "来（表示朝说话人所在的地方过来）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "and": {
+     "zh": "然后、就（连接 come 和 have 两个连续的动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "have": {
+     "zh": "喝、吃（have something 表示喝点东西）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "something": {
+     "zh": "某物、一些东西（用于提出建议，期待对方接受）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "drink": {
+     "zh": "喝（与 to 构成不定式 to drink，修饰 something）",
+     "pos": "v.",
+     "ipa": "/drɪŋk/"
+    }
+   },
+   "explanation": "**重点单词**：come：过来；have：喝、吃；something：一些东西。\n**短语**：come and do sth = 来做某事，用 and 连接前后两个动作；something to drink = 喝的东西，不定式 to drink 作后置定语修饰 something。\n**语法**：这是表示邀请的祈使句，省略了主语 you；something 用于向对方提出建议、希望得到肯定回答的场合。\n**整句意思**：过来喝点儿什么吧。"
   },
   {
    "en": "Thanks, Carol. May I have a glass of beer please?",
    "zh": "谢谢，卡罗尔。给我一杯啤酒好吗？",
-   "words": {},
-   "explanation": "**句型**：May I...?「我可以……吗？」请求许可，语气委婉。\n**词组**：a glass of beer「一杯啤酒」，beer 不可数，用容器计量。"
+   "words": {
+    "thanks": {
+     "zh": "谢谢（thank 的复数形式，用作客套语表示感谢）",
+     "pos": "interj.",
+     "ipa": "/θæŋks/"
+    },
+    "carol": {
+     "zh": "卡罗尔（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    },
+    "may": {
+     "zh": "可以、能否（情态动词，用于礼貌地请求许可）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "have": {
+     "zh": "要、喝（此语境指'要/喝'一份饮品，而非'拥有'）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "glass": {
+     "zh": "玻璃杯、一杯（的量）（此处作量词，指一杯的量）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːs/"
+    },
+    "of": {
+     "zh": "……的（连接量词与不可数名词）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "beer": {
+     "zh": "啤酒（麦芽发酵酿制的酒精饮料，不可数名词）",
+     "pos": "n.",
+     "ipa": "/bɪə/"
+    },
+    "please": {
+     "zh": "请（用于使请求更客气的礼貌用语）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：may：可以（表请求）；glass：一杯；beer：啤酒；thanks：谢谢。\n**短语**：a glass of beer = 一杯啤酒；May I have...? = 我能要……吗（礼貌请求句型）。\n**语法**：May I + 动词原形...? 是情态动词 may 表请求许可的句型，语气比 Can I...? 更客气。beer 是不可数名词，不能直接说 a beer，要表达'一杯'需用量词短语 a glass of。\n**整句意思**：谢谢啦卡罗尔，能麻烦给我来一杯啤酒吗？"
   },
   {
    "en": "Beer? There's none left. You can have some lemonade.",
    "zh": "啤酒？一点都不剩了。你可以喝点柠檬水。",
    "words": {
-    "lemonade": {
-     "zh": "柠檬水",
+    "beer": {
+     "zh": "啤酒（前文提到要喝的饮品）",
      "pos": "n.",
-     "ipa": "/ˈlɛmənˈeɪd/"
+     "ipa": "/bɪə/"
+    },
+    "there's": {
+     "zh": "有（there is 的缩写，表示'某处存在某物'）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
+    "none": {
+     "zh": "一点也没有、毫无（代指前文提到的 beer，指不剩任何量）",
+     "pos": "pron.",
+     "ipa": "/nʌn/"
+    },
+    "left": {
+     "zh": "剩下、留下（leave 的过去分词，作后置定语表示'剩下的'）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "can": {
+     "zh": "可以、能够（情态动词，此处表示许可兼提议）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "some": {
+     "zh": "一些（修饰不可数名词，语气委婉，意为'来一点'）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "lemonade": {
+     "zh": "柠檬水（柠檬汁加糖和水制成的甜饮料，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˌleməˈneɪd/"
     }
    },
-   "explanation": "**语法**：none「一点也没有」，代词，代替 no + 不可数名词（beer）；left「剩下的」作后置定语。\n**词组**：There's = There is；none left「一点都不剩了」；have some lemonade「喝点柠檬水」，have 此处意为「喝」。"
+   "explanation": "**重点单词**：none：一点也没有；left：剩下的；lemonade：柠檬水。\n**短语**：none left = 一点都不剩；have some lemonade = 喝点柠檬水。\n**语法**：There's none left 是 there be 句型，none 代替前文的不可数名词 beer；left 是 leave（剩下）的过去分词作后置定语，说明'剩下'的状态。You can have... 中 can 表示许可兼建议。句首 Beer? 是省略形式的疑问句，复述对方的要求以示惊讶。\n**整句意思**：啤酒？一滴都不剩了，你还是喝点柠檬水吧。"
   },
   {
    "en": "Lemonade!",
    "zh": "柠檬水！",
    "words": {
     "lemonade": {
-     "zh": "柠檬水",
+     "zh": "柠檬水（柠檬汁加糖和水制成的甜饮料）",
      "pos": "n.",
-     "ipa": "/ˈlɛmənˈeɪd/"
+     "ipa": "/ˌleməˈneɪd/"
     }
    },
-   "explanation": "**语法**：省略句，以感叹语气重复对方的话，表示惊讶或不满。\n**词组**：lemonade「柠檬水」，不可数名词。"
+   "explanation": "**重点单词**：lemonade：柠檬水。\n**语法**：这是'独词句'，只用一个词加感叹号就构成完整句子，用来表达强烈的情绪。Jim 听说啤酒没了只剩柠檬水，语气里满是惊讶和不情愿。\n**整句意思**：居然只有柠檬水！（表示失望或不满）"
   },
   {
    "en": "Don't believe her, Jim. She's only joking. Have some beer!",
    "zh": "吉姆，别信她的。她只是在开玩笑。喝点啤酒吧！",
    "words": {
-    "joking": {
-     "zh": "开玩笑",
+    "don't": {
+     "zh": "不要（do not 的缩写，用于构成否定祈使句表示劝阻）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "believe": {
+     "zh": "相信（认为某人说的话是真的）",
      "pos": "v.",
-     "ipa": "/ˈdʒoʊk/"
+     "ipa": "/bɪˈliːv/"
+    },
+    "her": {
+     "zh": "她（she 的宾格，作动词宾语）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "jim": {
+     "zh": "吉姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/dʒɪm/"
+    },
+    "only": {
+     "zh": "只是、仅仅（加强语气，指'只不过是'）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "joking": {
+     "zh": "开玩笑（joke 的现在分词，指说笑话逗人）",
+     "pos": "v.",
+     "ipa": "/ˈdʒəʊkɪŋ/"
+    },
+    "have": {
+     "zh": "喝（此处指'喝'饮品）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "some": {
+     "zh": "一些（修饰不可数名词 beer，语气随和）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
     }
    },
-   "explanation": "**句型**：否定祈使句 Don't + 动词原形「别……」。\n**词组**：believe sb.「相信某人的话」；be only joking「只是在开玩笑」，joke 为动词；She's = She is。"
+   "explanation": "**重点单词**：believe：相信；joking：开玩笑；only：只是、仅仅。\n**短语**：Don't believe her = 别信她的话；be joking = 在开玩笑。\n**语法**：Don't + 动词原形构成否定祈使句，表示劝阻。She's only joking 用现在进行时表示此时此刻正在发生的动作，only 加强语气，意为'只不过是'。Have some beer! 是省略主语 you 的肯定祈使句，表示热情的提议。\n**整句意思**：吉姆，别上她的当，她逗你玩呢，来喝点啤酒吧！"
   }
  ]
 }

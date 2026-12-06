@@ -4,61 +4,203 @@
   {
    "en": "Give me some glasses please, Jane.",
    "zh": "请拿给我几只玻璃杯，简。",
-   "words": {},
-   "explanation": "**语法**：祈使句，双宾语结构：give + 间接宾语 me + 直接宾语 some glasses。\n**词组**：some「一些」，修饰复数可数名词或不可数名词，多用于肯定句和请求；glass 作「玻璃杯」讲是可数名词，复数为 glasses（作「玻璃」讲不可数）。"
+   "words": {
+    "give": {
+     "zh": "给、递给（把东西交给别人）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，此处作 give 的间接宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "some": {
+     "zh": "一些、几个（修饰可数名词复数或不可数名词，数量不确切）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "glasses": {
+     "zh": "玻璃杯（glass 的复数；注意本课指水杯，不是\"眼镜\"）",
+     "pos": "n.",
+     "ipa": "/ˈɡlɑːsɪz/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "Jane": {
+     "zh": "简（常见女子名，说话人对听话人的称呼）",
+     "pos": "n.",
+     "ipa": "/dʒeɪn/"
+    }
+   },
+   "explanation": "**重点单词**：glasses：玻璃杯；give：给、递给；some：一些。\n**短语**：give sb. sth. = give sth. to sb.「给某人某物」；some glasses 几只玻璃杯。\n**语法**：祈使句，省略主语 you，以动词原形 give 开头表示请求；me 是 I 的宾格，作 give 的间接宾语；please 放句末加强礼貌语气；Jane 是呼语，用逗号与句子隔开。注意 glasses 此处指\"玻璃杯\"，指\"眼镜\"时常说 a pair of glasses。\n**整句意思**：简，麻烦递给我几个玻璃杯。"
   },
   {
    "en": "Which glasses?",
    "zh": "哪几只？",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 Which glasses do you want?\n**词组**：which + 复数名词「哪些」，指在一定的范围内选择。"
+   "words": {
+    "which": {
+     "zh": "哪、哪些（用于在一定范围内挑选特定的对象）",
+     "pos": "adj.",
+     "ipa": "/wɪtʃ/"
+    },
+    "glasses": {
+     "zh": "玻璃杯（glass 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɡlɑːsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：which：哪、哪些，表示在若干对象中进行选择，后直接跟名词。\n**语法**：特殊疑问句的省略形式，补全为 Which glasses do you want?「你想要哪几只玻璃杯？」口语对话中常省略对方已知的部分。\n**整句意思**：你说的是哪几只玻璃杯呀？"
   },
   {
    "en": "These glasses?",
    "zh": "这几只吗？",
-   "words": {},
-   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want these glasses?，读升调。\n**词组**：these「这些」，this 的复数，指离说话人较近的几只杯子。"
+   "words": {
+    "these": {
+     "zh": "这些（this 的复数形式，指距离说话人较近的人或物）",
+     "pos": "adj.",
+     "ipa": "/ðiːz/"
+    },
+    "glasses": {
+     "zh": "玻璃杯（glass 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈɡlɑːsɪz/"
+    }
+   },
+   "explanation": "**重点单词**：these：这些，与单数 this 相对，复数形式用来指代 glasses 这样的复数名词。\n**语法**：省略句，补全为 Are these the glasses (you want)?；\"陈述语序＋问号\"的结构在口语中很常见，用于向对方确认自己的理解是否正确。\n**整句意思**：你是说这几只玻璃杯吗？"
   },
   {
    "en": "No, not those. The one on the shelf.",
    "zh": "不，不是那几只。是架子上的那几只。",
    "words": {
+    "no": {
+     "zh": "不、不是（对问题或猜测的否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "those": {
+     "zh": "那些（that 的复数形式，指距离较远的人或物，此处单独作代词）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "one": {
+     "zh": "那个、那些（代词，代替上文提到过的名词 glasses，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指某个人或物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "on": {
-     "zh": "在……之上",
+     "zh": "在……上面（表示物体接触在某物的表面上）",
      "pos": "prep.",
-     "ipa": "/ˈɑn/"
+     "ipa": "/ɒn/"
     },
     "shelf": {
-     "zh": "架子，搁板",
+     "zh": "架子、搁板（墙上或柜中用来摆放物品的板子）",
      "pos": "n.",
-     "ipa": "/ˈʃɛlf/"
+     "ipa": "/ʃelf/"
     }
    },
-   "explanation": "**语法**：省略句，not those 表示否定；those 是 that 的复数「那些」。\n**词组**：on the shelf「在架子上」，介词短语作后置定语，修饰前面的 one；one 代替 glasses，此处指多只杯子，规范写法用复数 The ones on the shelf."
+   "explanation": "**重点单词**：those：那些；shelf：架子；one：代替前文提到的玻璃杯。\n**短语**：on the shelf「在架子上」，介词短语放在名词后面作后置定语，修饰 one，相当于 the one which is on the shelf。\n**语法**：两个省略句。not those 补全为 They are not those glasses；The one on the shelf 补全为 (I mean) the one on the shelf。those 与 these 相对，指距离较远的东西。\n**整句意思**：不，不是那些，我要的是摆在架子上的那几只。"
   },
   {
    "en": "These?",
    "zh": "这几只？",
-   "words": {},
-   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want these?，读升调。\n**词组**：these 单独使用，指近处的几只杯子，后面不再接名词。"
+   "words": {
+    "these": {
+     "zh": "这些（复数指示代词，单独使用时代替上文提到的 glasses）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    }
+   },
+   "explanation": "**重点单词**：these：这些。上一句中 these 是形容词修饰 glasses，此处单独使用，是代词，代替\"这几只玻璃杯\"。\n**语法**：单词构成的省略疑问句，补全为 Are these the ones you want?，口语中常一边用手指着东西一边这样问，等对方确认。\n**整句意思**：那，是这几只吗？"
   },
   {
    "en": "Yes, please.",
    "zh": "是的，请拿给我。",
-   "words": {},
-   "explanation": "**语法**：肯定简答的省略形式，please 单独使用，表示客气地接受。\n**词组**：Yes, please.「好的，麻烦你了」用于接受对方的好意；拒绝则说 No, thanks."
+   "words": {
+    "yes": {
+     "zh": "是的、对（对上文问句的肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦你（礼貌用语，此处表示接受对方的好意）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的，回答上文的 These?；please：请，英语中表示客气的高频词。\n**短语**：Yes, please 是接受别人提供的物品或好意时的固定客套说法，与之相对的拒绝说法是 No, thank you。\n**语法**：省略句，补全为 Yes, please give me those，please 后面省略了动词短语，日常口语中这样说自然又礼貌。\n**整句意思**：对，就是这几只，麻烦你拿给我吧。"
   },
   {
    "en": "Here you are.",
    "zh": "给你。",
-   "words": {},
-   "explanation": "**句型**：固定表达，here 放句首，把东西递给对方时说「给你」。\n**词组**：Here you are. 不受单复数限制；同类表达 Here it is.（单数）/ Here they are.（复数）。"
+   "words": {
+    "here": {
+     "zh": "这里、在这里（指东西所在的位置，离说话人近）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，可指一个人或多人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称单复数现在式，与 you 搭配）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "here you are": {
+     "zh": "给你、拿去吧（把东西递给对方时的常用口语，东西就在这儿）",
+     "pos": "phr.",
+     "ipa": "/hɪə juː ɑː(r)/"
+    },
+    "here it is": {
+     "zh": "给你、在这儿（指递给对方要的那件具体东西，it 代替该物品）",
+     "pos": "phr.",
+     "ipa": "/hɪə ɪt ɪz/"
+    }
+   },
+   "explanation": "**短语**：Here you are = 给你，把东西递给别人时的固定用语，东西和说话人都在“这里”，所以用 here。\n**语法**：here 放在句首起强调作用，表示东西就在此处；当主语是代词 you 时，动词不倒装（若主语是名词则要倒装，如 Here comes the bus 公交车来了）。\n**整句意思**：给你，你要的东西就在这儿，拿去吧。"
   },
   {
    "en": "Thanks.",
    "zh": "谢谢。",
-   "words": {},
-   "explanation": "**语法**：Thanks 比 Thank you 更随意，是口语中常用的致谢用语。\n**词组**：可加强为 Thanks a lot. / Many thanks；回应可说 Not at all. / That's all right."
+   "words": {
+    "thanks": {
+     "zh": "谢谢（thank you 的口语简略形式，习惯用复数）",
+     "pos": "interj.",
+     "ipa": "/θæŋks/"
+    },
+    "thank": {
+     "zh": "感谢、道谢（动词，常用于 thank you）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "thanks a lot": {
+     "zh": "多谢、非常感谢（比单独说 thanks 语气更重的道谢方式）",
+     "pos": "phr.",
+     "ipa": "/θæŋks ə lɒt/"
+    },
+    "thanks for": {
+     "zh": "因……而感谢（后接名词或动名词，说明感谢的原因）",
+     "pos": "phr.",
+     "ipa": "/θæŋks fɔː(r)/"
+    },
+    "you're welcome": {
+     "zh": "不客气、不用谢（回答对方道谢时的常用语）",
+     "pos": "phr.",
+     "ipa": "/jʊə(r) ˈwelkəm/"
+    }
+   },
+   "explanation": "**重点单词**：thanks：谢谢，thank you 的缩略说法，口语中非常常用。\n**短语**：Thanks a lot = 多谢；Thanks for... = 因……而感谢；回答感谢要说 You're welcome 不客气。\n**语法**：thanks 以复数形式出现但已固定成感叹语，单独成句使用，前后都可独立，答谢时语气随和自然。\n**课文背景**：英语国家的人接受别人递来的东西或帮助时习惯说 Thanks，对方回应 You're welcome，是日常交际的礼貌用语。\n**整句意思**：谢谢啦。"
   }
  ]
 }

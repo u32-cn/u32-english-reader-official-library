@@ -5,175 +5,499 @@
    "en": "Last week Mrs. Mills went to London.",
    "zh": "上星期米尔斯夫人去了伦敦。",
    "words": {
+    "last": {
+     "zh": "上一个的、最近的（last week 指刚刚过去的那个星期）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
     "week": {
-     "zh": "周",
+     "zh": "星期、周（七天为一个星期）",
      "pos": "n.",
-     "ipa": "/ˈwik/"
+     "ipa": "/wiːk/"
+    },
+    "mrs.": {
+     "zh": "夫人、太太（对已婚女士的称呼，放在姓氏前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "mills": {
+     "zh": "米尔斯（姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/mɪlz/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式，表示动作已发生）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、去（表示方向，后接目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
     },
     "london": {
-     "zh": "伦敦",
+     "zh": "伦敦（英国首都，专有名词）",
      "pos": "n.",
      "ipa": "/ˈlʌndən/"
     }
    },
-   "explanation": "**语法**：last week 表过去时间，谓语用一般过去时 went（go 的过去式）。\n**词组**：go to + 地点「去某地」；Mrs. + 姓氏「……夫人」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **understood** (v.) 懂（过去分词）"
+   "explanation": "**重点单词**：last：上一个的；went：去（go 的过去式）；London：伦敦。\n**短语**：last week「上星期」，典型的过去时间状语；go to + 地点「去某地」。\n**语法**：一般过去时，went 是 go 的不规则过去式，表示上周发生并已结束的动作。\n**课文背景**：本句出自《新概念英语》第一册第 73 课 The Way to King Street；米尔斯夫人不是伦敦本地人，所以对这座城市不熟悉。\n**整句意思**：上个星期，米尔斯夫人去了一趟伦敦。"
   },
   {
    "en": "She does not know London very well, and she lost her way.",
    "zh": "她对伦敦不很熟悉，因此迷了路。",
    "words": {
-    "london": {
-     "zh": "伦敦",
+    "know": {
+     "zh": "知道、熟悉（此指对某个地方很了解）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "very": {
+     "zh": "很、非常（此处修饰副词 well）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "well": {
+     "zh": "好、很好地（此指熟悉的程度深）",
+     "pos": "adv.",
+     "ipa": "/wel/"
+    },
+    "and": {
+     "zh": "和、于是（连接两个分句，表示承接）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "lost": {
+     "zh": "丢失、迷失（lose 的过去式，lose one's way 即迷路）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
+    },
+    "her": {
+     "zh": "她的（she 的所有格）",
+     "pos": "pron.",
+     "ipa": "/hɜː/"
+    },
+    "way": {
+     "zh": "路、路线（the way 指该走的路）",
      "pos": "n.",
-     "ipa": "/ˈlʌndən/"
+     "ipa": "/weɪ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，前因后果。\n**语法**：前句一般现在时 does not know 表现状，后句一般过去时 lost 表过去发生的事。\n**词组**：know + 地点 + well「对……熟悉」；lose one's way「迷路」。"
+   "explanation": "**重点单词**：know：熟悉；lost：迷失（lose 的过去式）；way：路。\n**短语**：know ... very well「对……很熟悉」；lose one's way「迷路」，one's 随主语变化，此处是 her way。\n**语法**：and 连接两个分句：前半句 does not know 是一般现在时，说明「不熟悉」是持续的状态；后半句 lost 是一般过去时，叙述过去发生的事。\n**整句意思**：她对伦敦不太熟，结果就找不着路了。"
   },
   {
    "en": "Suddenly, she saw a man near a bus stop.",
    "zh": "突然，她在公共汽车站附近看到一个男人。",
    "words": {
     "suddenly": {
-     "zh": "突然地",
+     "zh": "突然、猛地（事情出乎意料地发生）",
      "pos": "adv.",
      "ipa": "/ˈsʌdənli/"
     },
-    "bus stop": {
-     "zh": "公共汽车站",
-     "pos": "",
-     "ipa": "/ˈbʌs ˈstɑp/"
+    "saw": {
+     "zh": "看见、看到（see 的过去式，强调看到的结果）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "man": {
+     "zh": "男人（成年男性）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "near": {
+     "zh": "在……附近、靠近（介词，后接地点）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "bus": {
+     "zh": "公共汽车（bus stop 即公交车站）",
+     "pos": "n.",
+     "ipa": "/bʌs/"
+    },
+    "stop": {
+     "zh": "停车站、停靠点（车辆上下客的地方）",
+     "pos": "n.",
+     "ipa": "/stɒp/"
     }
    },
-   "explanation": "**语法**：suddenly 副词置句首修饰全句；saw 为 see 的过去式。\n**词组**：near + 地点「在……附近」；bus stop「公共汽车站」。"
+   "explanation": "**重点单词**：suddenly：突然；saw：看见（see 的过去式）；near：在……附近。\n**短语**：a bus stop「公共汽车站」；near a bus stop「在公交车站附近」，交代看到男人的地点。\n**语法**：saw 是 see 的过去式，表示「看到了」这一结果；near a bus stop 是介词短语作地点状语，放在句尾补充位置信息。\n**整句意思**：忽然，她在一个公交车站旁边瞧见了一个男人。"
   },
   {
    "en": "'I can ask him the way.' she said to herself.",
    "zh": "「我可以向他问路，」她想。",
-   "words": {},
-   "explanation": "**句型**：直接引语置前，后接 she said to herself。\n**词组**：ask sb. the way「向某人问路」（ask + 间宾 + 直宾）；say to oneself「自言自语」。"
+   "words": {
+    "can": {
+     "zh": "能、可以（情态动词，后接动词原形，表示有能力做到）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "ask": {
+     "zh": "问、询问（ask sb. sth. 向某人询问某事）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指问路这件事）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "way": {
+     "zh": "路、路线（ask the way 即问路）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "said": {
+     "zh": "说、讲（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "to": {
+     "zh": "对、向（表示说话的对象）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "herself": {
+     "zh": "她自己（she 的反身代词，指动作回到自身）",
+     "pos": "pron.",
+     "ipa": "/hɜːˈself/"
+    }
+   },
+   "explanation": "**重点单词**：ask：问；him：他（宾格）；herself：她自己。\n**短语**：ask sb. the way「向某人问路」；say to oneself「自言自语、心里想」，此处指她在心里盘算。\n**语法**：ask him the way 是「动词 + 间接宾语 + 直接宾语」的双宾语结构；herself 是反身代词，与主语 she 呼应。\n**整句意思**：她心里盘算着：我可以找他问问路。"
   },
   {
    "en": "'Excuse me,' she said. 'Can you tell me the way to King Street, please?'",
    "zh": "「对不起，您能告诉我到国王街怎么走吗？」她说。",
-   "words": {},
-   "explanation": "**句型**：Can you...? 委婉请求。\n**词组**：excuse me「劳驾/对不起」；tell sb. the way to + 地点「告诉某人去……的路」。"
+   "words": {
+    "excuse": {
+     "zh": "原谅、宽恕（Excuse me 是打扰别人前的客套话）",
+     "pos": "v.",
+     "ipa": "/ɪkˈskjuːz/"
+    },
+    "me": {
+     "zh": "我（I 的宾格）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "can": {
+     "zh": "能、可以（情态动词，此处表示礼貌地请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "tell": {
+     "zh": "告诉（tell sb. sth. 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "way": {
+     "zh": "路、路线（the way to ... 去……的路）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "king street": {
+     "zh": "国王街（伦敦的一条街道名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌkɪŋ ˈstriːt/"
+    },
+    "please": {
+     "zh": "请（表示礼貌的用语，常放在请求句末）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：excuse：原谅；tell：告诉；please：请。\n**短语**：Excuse me「劳驾、对不起」，打扰别人或请人帮忙时的开场客套话；tell sb. the way to ...「告诉某人去……的路」。\n**语法**：Can you ... please? 是用情态动词 can 构成的礼貌请求句型；tell me the way 为双宾语结构，介词短语 to King Street 修饰 way，说明目的地。\n**整句意思**：「劳驾，请问您能告诉我国王街怎么走吗？」她问道。"
   },
   {
    "en": "The man smiled pleasantly.",
    "zh": "这人友好地笑了笑。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指上文出现的那个男人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "man": {
+     "zh": "男人（成年男性）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
     "smiled": {
-     "zh": "微笑",
+     "zh": "微笑（smile 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈsmaɪl/"
+     "ipa": "/smaɪld/"
     },
     "pleasantly": {
-     "zh": "愉快地",
+     "zh": "友好地、和蔼可亲地（形容词 pleasant「讨人喜欢的」加 -ly 构成的副词）",
      "pos": "adv.",
-     "ipa": "/ˈplɛzəntli/"
+     "ipa": "/ˈplezəntli/"
+    },
+    "smiled pleasantly": {
+     "zh": "友好地笑了笑（动词 + 副词的常用搭配）",
+     "pos": "phr.",
+     "ipa": "/smaɪld ˈplezəntli/"
     }
    },
-   "explanation": "**语法**：pleasantly 副词修饰动词 smiled。\n**词组**：pleasantly「愉快地、友好地」；smile 此处作不及物动词，不带宾语。"
+   "explanation": "**重点单词**：smiled：微笑；pleasantly：友好地、和蔼地。\n**语法**：smiled 是 smile 加 -ed 构成的过去式；pleasantly 是副词，修饰动词 smiled，说明「笑」的样子；主语 the man 用定冠词 the，特指上文她看到的那个男人。\n**课文背景**：米尔斯夫人以为这位先生能给她指路，但故事的后面会发现——他其实根本不懂英语，是个说德语的外国游客。\n**整句意思**：那位先生客客气气地朝她笑了笑。"
   },
   {
    "en": "He did not understand English!",
    "zh": "他不懂英语！",
    "words": {
-    "understand": {
-     "zh": "懂，明白",
+    "he": {
+     "zh": "他（第三人称单数男性代词，指那位游客）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "did": {
+     "zh": "助动词，do 的过去式（用于构成否定句）",
      "pos": "v.",
-     "ipa": "/ˌʌndɚstˈænd/"
+     "ipa": "/dɪd/"
+    },
+    "not": {
+     "zh": "不（否定词，与 did 连用构成过去时否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "understand": {
+     "zh": "懂、理解（指听懂某种语言或意思）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "English": {
+     "zh": "英语（英国的语言，专有名词，首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
     }
    },
-   "explanation": "**语法**：一般过去时否定式：did not + 动词原形。\n**词组**：understand + 语言「懂某种语言」。"
+   "explanation": "**重点单词**：understand：懂、听懂；English：英语；did not：did + not 构成过去时否定。\n**语法**：一般过去时的否定句结构为 did not (didn't) + 动词原形，注意用了 did 后 understand 要用原形，不加过去式变化。\n**整句意思**：他根本听不懂英语！"
   },
   {
    "en": "He spoke German.",
    "zh": "他讲德语。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
     "spoke": {
-     "zh": "讲（过去式）",
+     "zh": "说、讲（speak 的过去式，指会说某种语言）",
      "pos": "v.",
-     "ipa": "/ˈspoʊk/"
+     "ipa": "/spəʊk/"
+    },
+    "German": {
+     "zh": "德语（德国的语言，专有名词，首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːmən/"
     }
    },
-   "explanation": "**语法**：一般过去时，spoke 为 speak 的过去式。\n**词组**：speak + 语言「讲某种语言」。"
+   "explanation": "**重点单词**：spoke：说（speak 的过去式，speak-spoke-spoken 不规则变化）；German：德语。\n**语法**：一般过去时陈述句，speak + 语言名，中间不加任何介词，如 speak German / speak English「说德语/说英语」。\n**整句意思**：他说的是德语。"
   },
   {
    "en": "He was a tourist.",
    "zh": "他是个旅游者。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，was 为 be 的过去式。\n**词组**：a tourist「旅游者」。"
+   "words": {
+    "was": {
+     "zh": "是（be 的过去式，用于主语 he/she/it）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某类人或物中的一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "tourist": {
+     "zh": "旅游者、游客（到外地旅行观光的人）",
+     "pos": "n.",
+     "ipa": "/ˈtʊərɪst/"
+    }
+   },
+   "explanation": "**重点单词**：tourist：游客；was：is 的过去式。\n**语法**：主系表结构 He was a tourist，was + 名词表身份，一般过去时说明他「当时是」游客身份。a 为不定冠词，泛指众多游客中的一员。\n**课文背景**：这句揭晓了谜底——他之所以不懂英语，是因为他是位外国游客，所以后面才要靠短语手册来交流。\n**整句意思**：原来他是位游客。"
   },
   {
    "en": "Then he put his hand into his pocket, and took out a phrasebook.",
    "zh": "然后他把手伸进了衣袋，掏出了一本常用语手册。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示动作的先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "put": {
+     "zh": "放、伸（put 的过去式，与原形同形同音）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
     "hand": {
-     "zh": "手",
+     "zh": "手（此指他本人的一只手）",
      "pos": "n.",
-     "ipa": "/ˈhænd/"
+     "ipa": "/hænd/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
     },
     "pocket": {
-     "zh": "衣袋",
+     "zh": "衣袋、口袋（衣服上装小物件的小袋）",
      "pos": "n.",
-     "ipa": "/ˈpɑkət/"
+     "ipa": "/ˈpɒkɪt/"
+    },
+    "took out": {
+     "zh": "掏出、取出（take out 的过去式，指从里面拿出东西）",
+     "pos": "phr.",
+     "ipa": "/tʊk aʊt/"
     },
     "phrasebook": {
-     "zh": "短语手册，常用语手册",
+     "zh": "常用语手册、短语手册（旅行者查常用句子的的小册子）",
      "pos": "n.",
      "ipa": "/ˈfreɪzbʊk/"
     }
    },
-   "explanation": "**语法**：and 连接 put 与 took out 两个过去式谓语，表先后动作。\n**词组**：put...into...「把……放进……」；take out「掏出/取出」。"
+   "explanation": "**重点单词**：put：伸、放；took out：掏出；phrasebook：常用语手册。\n**短语**：put ... into ... = 把……伸进/放进……；take out = 拿出、掏出。\n**语法**：and 连接两个并列的过去式动作 put 和 took out，表示先后发生的动作。注意 put 的过去式与原形拼写、读音完全相同，took 是 take 的过去式（take-took-taken）。\n**整句意思**：接着他把手伸进口袋，掏出了一本短语手册。"
   },
   {
    "en": "He opened the book and found a phrase.",
    "zh": "他翻开书找到了一条短语。",
    "words": {
-    "phrase": {
-     "zh": "短语",
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "opened": {
+     "zh": "翻开、打开（open 的过去式，指打开书页）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənd/"
+    },
+    "book": {
+     "zh": "书、册子（此指那本常用语手册）",
      "pos": "n.",
-     "ipa": "/ˈfɹeɪz/"
+     "ipa": "/bʊk/"
+    },
+    "found": {
+     "zh": "找到、发现（find 的过去式，指经过查找后找到）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "phrase": {
+     "zh": "短语、词组（此指手册里现成的常用语句）",
+     "pos": "n.",
+     "ipa": "/freɪz/"
+    },
+    "and": {
+     "zh": "然后、接着（连接先后发生的两个动作）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：and 连接并列谓语 opened 与 found（find 的过去式）。\n**词组**：open the book「翻开书」。"
+   "explanation": "**重点单词**：opened：翻开；found：找到（find-found-found 不规则变化，强调查找的结果）；phrase：短语。\n**语法**：and 连接两个连续的过去式动作 opened 和 found，表示「翻开书，随后找到了」的先后顺序。\n**整句意思**：他翻开手册，找到了一条想说的话。"
   },
   {
    "en": "He read the phrase slowly.",
    "zh": "他缓慢地读着短语。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "read": {
+     "zh": "读、念（此处是过去式，拼写与原形相同但读作 /red/）",
+     "pos": "v.",
+     "ipa": "/red/"
+    },
+    "the": {
+     "zh": "这个、那条（定冠词，特指刚才找到的那条短语）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "phrase": {
-     "zh": "短语",
+     "zh": "短语、常用语句（手册里查到的现成句子）",
      "pos": "n.",
-     "ipa": "/ˈfɹeɪz/"
+     "ipa": "/freɪz/"
     },
     "slowly": {
-     "zh": "缓慢地",
+     "zh": "缓慢地、慢条斯理地（副词，修饰动词表示动作慢）",
      "pos": "adv.",
-     "ipa": "/ˈsloʊli/"
+     "ipa": "/ˈsləʊli/"
     }
    },
-   "explanation": "**语法**：read 此处为过去式（读音 /red/），与原形拼写相同。\n**词组**：read slowly「缓慢地读」，副词修饰动词。"
+   "explanation": "**重点单词**：read：读（过去式与原形拼写相同，但发音由 /riːd/ 变为 /red/）；slowly：缓慢地。\n**语法**：slowly 是副词，放在动词 read 之后修饰「读」的方式；the 为定冠词，特指手册里刚找到的那条短语。\n**整句意思**：他慢慢地念出了那条短语。"
   },
   {
    "en": "'I am sorry,' he said.",
    "zh": "「很抱歉，」他说。",
-   "words": {},
-   "explanation": "**句型**：直接引语，said 为 say 的过去式。\n**词组**：I am sorry「对不起/很抱歉」，道歉用语。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称单数现在式，用于 I 之后）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "sorry": {
+     "zh": "抱歉的、对不起的（表示歉意或遗憾，最常用的道歉词）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，用于引出直接引语）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：抱歉的、对不起的，是英语中最常用的道歉用语；said：说，say 的过去式。\n**短语**：I am sorry = 我很抱歉，道歉时常用，口语中常缩略为 I'm sorry 或只说 Sorry。\n**语法**：直接引语「I am sorry」置于句首，引语后加逗号，再用 he said 说明说话者，这是引述句的常见语序；引述动词 said 用一般过去时，表示过去发生的话。\n**整句意思**：他说了句「对不起、很抱歉」。"
   },
   {
    "en": "'I do not speak English.'",
    "zh": "「我不会讲英语。」",
    "words": {
-    "speak": {
-     "zh": "讲，说",
+    "i": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "（助动词，本身无实义，用于构成否定句和疑问句）",
      "pos": "v.",
-     "ipa": "/ˈspik/"
+     "ipa": "/duː/"
+    },
+    "not": {
+     "zh": "不（否定词，紧跟在助动词 do 之后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "speak": {
+     "zh": "说、讲（后接某种语言，表示「会说某种语言」）",
+     "pos": "v.",
+     "ipa": "/spiːk/"
+    },
+    "english": {
+     "zh": "英语（语言名称，专有名词，句中首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃ/"
     }
    },
-   "explanation": "**语法**：一般现在时否定式：do not + 动词原形，表能力或事实。"
+   "explanation": "**重点单词**：speak：讲、说，后面可直接跟语言名；do not：不，用于构成否定句。\n**短语**：speak English = 讲英语，speak + 语言名（如 speak Chinese / speak French）表示「会说某种语言」。\n**语法**：一般现在时的否定句不能直接在实义动词前加 not，必须借助助动词 do，构成 do not + 动词原形，即 do not speak，口语中常缩写为 don't speak。\n**课文背景**：这是交流中常见的情景——说话人听不懂对方的话，用这句话表明自己不会英语、无法沟通。\n**整句意思**：我不会说英语。"
   }
  ]
 }

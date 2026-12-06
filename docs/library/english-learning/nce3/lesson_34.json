@@ -6,304 +6,914 @@
    "zh": "古玩店对许多人来说有一种特殊的魅力。",
    "words": {
     "antique": {
-     "zh": "古董，古玩",
+     "zh": "古董、古玩（年代久远、有收藏价值的物品）",
      "pos": "n.",
-     "ipa": "/æntˈik/"
+     "ipa": "/ænˈtiːk/"
+    },
+    "shops": {
+     "zh": "商店（shop 的复数，指古玩店铺）",
+     "pos": "n.",
+     "ipa": "/ʃɒps/"
+    },
+    "exert": {
+     "zh": "施加、发挥（对某人产生某种影响）",
+     "pos": "v.",
+     "ipa": "/ɪɡˈzɜːt/"
+    },
+    "peculiar": {
+     "zh": "特殊的、奇特的（不同寻常的）",
+     "pos": "adj.",
+     "ipa": "/pɪˈkjuːliə(r)/"
     },
     "fascination": {
-     "zh": "魅力，迷惑力",
+     "zh": "魅力、强烈的吸引力（让人着迷的力量）",
      "pos": "n.",
-     "ipa": "/ˌfæsənˈeɪʃən/"
+     "ipa": "/ˌfæsɪˈneɪʃn/"
+    },
+    "on": {
+     "zh": "对（表示影响施加的对象）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "a great many": {
+     "zh": "许多、大量（修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ˌɡreɪt ˈmeni/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）。\n**词组**：exert a fascination on「对……产生魅力」；a great many「许多」，修饰复数名词。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **prise** (v.) 撬开"
+   "explanation": "**重点单词**：exert：施加、发挥；peculiar：特殊的；fascination：魅力、吸引力；antique：古董、古玩。\n**短语**：exert a fascination on sb = 对某人有强烈的吸引力；a great many + 复数名词 = 许多的、大量的。\n**语法**：一般现在时陈述普遍现象；exert sth on sb 是固定句式，fascination 前的 a 表示「一种」魅力。\n**整句意思**：古玩店对许许多多的人都有一种特别的吸引力。"
   },
   {
    "en": "The more expensive kind of antique shop where rare objects are beautifully displayed in glass cases to keep them free from dust is usually a forbidding place.",
    "zh": "高档一点的古玩店为了防尘，把文物漂亮地陈列在玻璃柜子里，那里往往令人望而却步。",
    "words": {
-    "antique": {
-     "zh": "古董，古玩",
+    "expensive": {
+     "zh": "昂贵的、高档的（价格高的一类）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "rare": {
+     "zh": "稀有的、珍贵的（少见而值钱）",
+     "pos": "adj.",
+     "ipa": "/reə(r)/"
+    },
+    "displayed": {
+     "zh": "陈列、摆放（display 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/dɪˈspleɪd/"
+    },
+    "cases": {
+     "zh": "柜子、匣子（case 的复数，此指玻璃陈列柜）",
      "pos": "n.",
-     "ipa": "/æntˈik/"
+     "ipa": "/ˈkeɪsɪz/"
+    },
+    "dust": {
+     "zh": "灰尘、尘土",
+     "pos": "n.",
+     "ipa": "/dʌst/"
+    },
+    "free from": {
+     "zh": "免于、不受……影响（常与 keep 搭配）",
+     "pos": "phr.",
+     "ipa": "/friː frɒm/"
     },
     "forbidding": {
-     "zh": "望而生畏的，望而却步的",
+     "zh": "令人生畏的、望而却步的（让人不敢接近的样子）",
      "pos": "adj.",
-     "ipa": "/fɚbˈɪdɪŋ/"
+     "ipa": "/fəˈbɪdɪŋ/"
     }
    },
-   "explanation": "**句型**：主语为 The more expensive kind of antique shop，where 引导定语从句修饰它；谓语为 is，主谓之间相隔较远。\n**语法**：are displayed 为被动语态；to keep... 为不定式作目的状语。\n**词组**：keep... free from「使……免受……」；glass cases「玻璃柜」。"
+   "explanation": "**重点单词**：rare：稀有的、珍贵的；displayed：陈列；forbidding：令人生畏的。\n**短语**：keep...free from dust = 使……免受灰尘；glass cases = 玻璃陈列柜。\n**语法**：where 引导定语从句修饰 antique shop；从句中 are displayed 是一般现在时被动语态（物品被陈列）；不定式 to keep them free from dust 作目的状语，说明防尘的目的。\n**整句意思**：那种价格更贵的高档古玩店，为了防灰，把珍贵物件漂亮地摆在玻璃柜里，往往给人冷冰冰的感觉，让人不敢贸然进去。"
   },
   {
    "en": "But no one has to muster up courage to enter a less pretentious antique shop.",
    "zh": "而对不太装腔作势的古玩店，无论是谁都不用壮着胆子才敢往里进。",
    "words": {
-    "muster": {
-     "zh": "鼓起",
+    "no one": {
+     "zh": "没有人（作主语时谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈnəʊwʌn/"
+    },
+    "muster up": {
+     "zh": "鼓起、攒足（常与 courage 连用）",
+     "pos": "phr.",
+     "ipa": "/ˌmʌstə ˈʌp/"
+    },
+    "courage": {
+     "zh": "勇气、胆量",
+     "pos": "n.",
+     "ipa": "/ˈkʌrɪdʒ/"
+    },
+    "enter": {
+     "zh": "进入、走进（直接接地点，不加 into）",
      "pos": "v.",
-     "ipa": "/ˈmʌstɚ/"
+     "ipa": "/ˈentə(r)/"
+    },
+    "less": {
+     "zh": "较不、没那么（构成否定意义的比较级）",
+     "pos": "adv.",
+     "ipa": "/les/"
     },
     "pretentious": {
-     "zh": "自命不凡的，矫饰的",
+     "zh": "装腔作势的、摆架子的（显得高傲、让人生畏）",
      "pos": "adj.",
-     "ipa": "/pɹitˈɛnʃəs/"
-    },
-    "antique": {
-     "zh": "古董，古玩",
-     "pos": "n.",
-     "ipa": "/æntˈik/"
+     "ipa": "/prɪˈtenʃəs/"
     }
    },
-   "explanation": "**句型**：has to do sth「必须做某事」；to enter... 为不定式作 courage 的后置定语。\n**词组**：muster up courage「鼓起勇气」。"
+   "explanation": "**重点单词**：muster up：鼓起；courage：勇气；pretentious：装腔作势的。\n**短语**：muster up courage to do sth = 鼓起勇气做某事；have to = 不得不。\n**语法**：no one 作主语视为第三人称单数，故用 has to；不定式 to enter... 表目的；less pretentious 用 less 构成否定比较级，即「不那么装腔作势」。\n**整句意思**：可要进一家不那么摆谱的古玩店，谁都不必硬着头皮壮胆。"
   },
   {
    "en": "There is always hope that in its labyrinth of musty, dark, disordered rooms a real rarity will be found amongst the piles of assorted junk that litter the floors.",
    "zh": "人们还常常有希望在发霉、阴暗、杂乱无章、迷宫般的店堂里，从杂乱地摆放在地面上的、一堆堆各式各样的破烂货里找到一件稀世珍品。",
    "words": {
     "labyrinth": {
-     "zh": "迷宫",
+     "zh": "迷宫（通道复杂、像走迷阵一样的地方）",
      "pos": "n.",
-     "ipa": "/ˈlæbɚˌɪnθ/"
+     "ipa": "/ˈlæbərɪnθ/"
     },
     "musty": {
-     "zh": "陈腐的，发霉的",
+     "zh": "发霉的、有霉味的（久不通风的房间气味）",
      "pos": "adj.",
      "ipa": "/ˈmʌsti/"
     },
+    "disordered": {
+     "zh": "杂乱无章的、凌乱的",
+     "pos": "adj.",
+     "ipa": "/dɪˈsɔːdəd/"
+    },
     "rarity": {
-     "zh": "稀世珍品",
+     "zh": "珍品、稀世之宝（稀少而珍贵的东西）",
      "pos": "n.",
-     "ipa": "/ˈɹɛɹəti/"
+     "ipa": "/ˈreərəti/"
+    },
+    "piles": {
+     "zh": "堆（pile 的复数，指一堆一堆的货物）",
+     "pos": "n.",
+     "ipa": "/paɪlz/"
     },
     "assorted": {
-     "zh": "各式各样的",
+     "zh": "各式各样的、五花八门的",
      "pos": "adj.",
-     "ipa": "/əsˈɔɹtɪd/"
+     "ipa": "/əˈsɔːtɪd/"
     },
     "junk": {
-     "zh": "破烂货，废品",
+     "zh": "破烂货、废旧杂物（不值钱的旧东西）",
      "pos": "n.",
-     "ipa": "/ˈdʒʌŋk/"
+     "ipa": "/dʒʌŋk/"
     },
     "litter": {
-     "zh": "杂乱地布满",
+     "zh": "乱堆、散落（东西杂乱地铺满某处）",
      "pos": "v.",
-     "ipa": "/ˈlɪtɚ/"
+     "ipa": "/ˈlɪtə(r)/"
+    },
+    "amongst": {
+     "zh": "在……之中（= among，较正式）",
+     "pos": "prep.",
+     "ipa": "/əˈmʌŋst/"
     }
    },
-   "explanation": "**句型**：there be 句型；that 引导同位语从句，说明 hope 的内容；从句末的 that 引导定语从句，修饰 junk。\n**语法**：will be found 为一般将来时的被动语态。\n**词组**：a real rarity「真正的珍品」；piles of「成堆的」；litter「散乱地堆满」。"
+   "explanation": "**重点单词**：labyrinth：迷宫；rarity：珍品、稀世之宝；assorted：各式各样的；junk：破烂货。\n**短语**：piles of = 一堆堆的；be found amongst = 在……之中被发现；litter the floors = 散乱地堆满地板。\n**语法**：第一个 that 引导同位语从句，说明 hope 的具体内容；从句谓语 will be found 是一般将来时被动语态；句末 that litter the floors 是定语从句，修饰 junk。\n**课文背景**：这类小店房间又多又乱、货物堆积如山，寻宝人总觉得宝贝就藏在其中，所以说 there is always hope。\n**整句意思**：人们总抱着一丝希望：在这种发霉、昏暗、乱得像迷宫的房间里，说不定能从满地乱堆的各色破烂中淘到一件真正的稀世珍品。"
   },
   {
    "en": "No one discovers a rarity by chance.",
    "zh": "无论是谁都不会一下子就发现一件珍品。",
    "words": {
+    "no one": {
+     "zh": "没有人（泛指任何人都不）",
+     "pos": "pron.",
+     "ipa": "/ˈnəʊwʌn/"
+    },
+    "discovers": {
+     "zh": "发现（discover 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəz/"
+    },
     "rarity": {
-     "zh": "稀世珍品",
+     "zh": "珍品、稀罕之物",
      "pos": "n.",
-     "ipa": "/ˈɹɛɹəti/"
+     "ipa": "/ˈreərəti/"
+    },
+    "chance": {
+     "zh": "机会、偶然（此指不靠本事的运气）",
+     "pos": "n.",
+     "ipa": "/tʃɑːns/"
+    },
+    "by chance": {
+     "zh": "偶然地、碰巧（固定搭配，与故意相对）",
+     "pos": "phr.",
+     "ipa": "/baɪ ˈtʃɑːns/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）。\n**词组**：by chance「偶然，碰巧」。"
+   "explanation": "**重点单词**：discovers：发现；rarity：珍品、稀罕物。\n**短语**：by chance = 偶然地、碰巧（与 on purpose「故意地」相对）。\n**语法**：no one 作主语视为第三人称单数，故谓语用 discovers；一般现在时表示普遍道理。\n**整句意思**：珍品可不是谁光靠运气就能撞上的。"
   },
   {
    "en": "A truly dedicated bargain hunter must have patience, and above all, the ability to recognize the worth of something when he sees it.",
    "zh": "一个到处找便宜的人必须具有耐心，而且最重要的是看到珍品时要有鉴别珍品的能力。",
    "words": {
+    "truly": {
+     "zh": "真正地、确实地（加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈtruːli/"
+    },
     "dedicated": {
-     "zh": "专心致志的",
+     "zh": "一心一意的、执着的（全身心投入某事）",
      "pos": "adj.",
-     "ipa": "/ˈdɛdəkeɪtəd/"
+     "ipa": "/ˈdedɪkeɪtɪd/"
     },
     "bargain hunter": {
-     "zh": "到处找便宜货买的人",
-     "pos": "",
-     "ipa": "/ˈbɑɹɡən ˈhʌntɚ/"
+     "zh": "专找便宜货的人、淘便宜货的人",
+     "pos": "phr.",
+     "ipa": "/ˈbɑːɡən ˌhʌntə(r)/"
+    },
+    "patience": {
+     "zh": "耐心（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃns/"
+    },
+    "above all": {
+     "zh": "最重要的是、首要的是（用于强调最后一点）",
+     "pos": "phr.",
+     "ipa": "/əˌbʌv ˈɔːl/"
+    },
+    "ability": {
+     "zh": "能力、本领（后常接不定式）",
+     "pos": "n.",
+     "ipa": "/əˈbɪləti/"
+    },
+    "recognize": {
+     "zh": "识别、认出（看出某物的真正价值）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "worth": {
+     "zh": "价值（指某物的实际价值）",
+     "pos": "n.",
+     "ipa": "/wɜːθ/"
     }
    },
-   "explanation": "**句型**：and 连接 patience 与 the ability 两个并列宾语；to recognize... 为不定式作 ability 的后置定语；when 引导时间状语从句。\n**词组**：above all「最重要的是」；bargain hunter「专找便宜货的人」。"
+   "explanation": "**重点单词**：dedicated：一心一意的、执着的；bargain hunter：专找便宜货的人；recognize：识别；worth：价值。\n**短语**：above all = 最重要的是；the ability to do sth = 做某事的能力。\n**语法**：must have 表示「必须具有」；不定式 to recognize the worth... 作 ability 的后置定语；when he sees it 是时间状语从句，说明识别的时机。\n**整句意思**：一个真正执着淘便宜货的人，不但得有耐心，最要紧的是东西一入眼就要能看出它值不值钱。"
   },
   {
    "en": "To do this, he must be at least as knowledgeable as the dealer.",
    "zh": "要做到这一点，他至少要像古董商一样懂行。",
    "words": {
+    "do": {
+     "zh": "做、干（此指上文所说的「捡漏」这件事）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "this": {
+     "zh": "这、此事（指代前文提到的做法）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "must": {
+     "zh": "必须（情态动词，表示必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "at least": {
+     "zh": "至少（表示最低限度）",
+     "pos": "phr.",
+     "ipa": "/ət liːst/"
+    },
+    "knowledgeable": {
+     "zh": "懂行的、知识渊博的（对某领域非常在行）",
+     "pos": "adj.",
+     "ipa": "/ˈnɒlɪdʒəbl/"
+    },
+    "as...as": {
+     "zh": "和……一样（同级比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz...əz/"
+    },
     "dealer": {
-     "zh": "商人",
+     "zh": "商人、经销商（此指经营古董的商人）",
      "pos": "n.",
-     "ipa": "/ˈdilɚ/"
+     "ipa": "/ˈdiːlə/"
     }
    },
-   "explanation": "**句型**：To do this 为不定式作目的状语；as + 形容词 + as 为同级比较结构「和……一样……」。\n**词组**：at least「至少」。"
+   "explanation": "**重点单词**：knowledgeable：懂行的、知识渊博的；dealer：商人（此指古董商）；at least：至少。\n**短语**：as...as = 和……一样；at least = 至少；To do this = 为了做到这一点。\n**语法**：句首不定式 To do this 作目的状语。as knowledgeable as the dealer 是「as + 形容词原级 + as」的同级比较结构，比较对象是「他」和「古董商」。must 是情态动词，表示「必须」。\n**整句意思**：想达到这个目的，他肚里的学问起码得跟古董商不相上下。"
   },
   {
    "en": "Like a scientist bent on making a discovery, he must cherish the hope that one day he will be amply rewarded.",
    "zh": "他必须像一个专心致志进行探索的科学家那样抱有这样的希望，即终有一天，他的努力会取得丰硕的成果。",
    "words": {
-    "cherish": {
-     "zh": "期望，渴望",
+    "like": {
+     "zh": "像、如同（介词，引出比较对象）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "scientist": {
+     "zh": "科学家（从事科学研究的人）",
+     "pos": "n.",
+     "ipa": "/ˈsaɪəntɪst/"
+    },
+    "bent on": {
+     "zh": "一心要、专注于（be bent on doing sth 下定决心做某事）",
+     "pos": "phr.",
+     "ipa": "/bent ɒn/"
+    },
+    "making": {
+     "zh": "作出、做出（make 的动名词形式）",
      "pos": "v.",
-     "ipa": "/ˈtʃɛɹɪʃ/"
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "discovery": {
+     "zh": "发现（探索后得到的新成果）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
+    },
+    "cherish": {
+     "zh": "怀有、抱有（希望、想法等）",
+     "pos": "v.",
+     "ipa": "/ˈtʃerɪʃ/"
     },
     "amply": {
-     "zh": "足够地",
+     "zh": "充足地、丰硕地（程度很高，绰绰有余）",
      "pos": "adv.",
      "ipa": "/ˈæmpli/"
+    },
+    "rewarded": {
+     "zh": "得到回报、酬报（reward 的过去分词）",
+     "pos": "v.",
+     "ipa": "/rɪˈwɔːdɪd/"
     }
    },
-   "explanation": "**句型**：Like a scientist... 为介词短语作状语；bent on... 为过去分词短语作后置定语，修饰 scientist；that 引导同位语从句，说明 hope 的内容。\n**语法**：will be rewarded 为一般将来时的被动语态。\n**词组**：be bent on doing sth「一心想做某事」。"
+   "explanation": "**重点单词**：cherish：怀有、抱有（希望）；amply：充足地、丰硕地；rewarded：得到回报。\n**短语**：be bent on doing = 一心要做某事；make a discovery = 作出发现；be rewarded = 得到回报。\n**语法**：Like a scientist bent on making a discovery 是介词短语作方式状语。that one day he will be amply rewarded 是同位语从句，具体说明 hope 的内容；从句用一般将来时被动语态 will be rewarded，表示「他将被丰厚地回报」。\n**整句意思**：他要像铁了心要搞出发现的科学家那样，相信总有一天自己的付出会得到丰厚的回报。"
   },
   {
    "en": "My old friend, Frank Halliday, is just such a person.",
    "zh": "我的老朋友弗兰克·哈利戴正是这样一个人。",
-   "words": {},
-   "explanation": "**句型**：Frank Halliday 为 My old friend 的同位语；such a + 单数名词「这样的一个……」。\n**词组**：such a person「这样的人」。"
+   "words": {
+    "old": {
+     "zh": "老的、相识已久的（old friend 老朋友）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "friend": {
+     "zh": "朋友",
+     "pos": "n.",
+     "ipa": "/frend/"
+    },
+    "Frank Halliday": {
+     "zh": "弗兰克·哈利戴（人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌfræŋk ˈhælɪdeɪ/"
+    },
+    "just": {
+     "zh": "正是、恰恰（加强语气）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "such": {
+     "zh": "这样的、这种的（与 a 连用构成 such a...）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "person": {
+     "zh": "人（指具有某种特点的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɜːsn/"
+    }
+   },
+   "explanation": "**重点单词**：such：这样的；just：正是、恰好；person：人。\n**短语**：such a person = 这样的人；just such a person = 正是这样的人，just 起强调作用。\n**语法**：主系表结构。Frank Halliday 与 my old friend 用逗号隔开构成同位语，补充说明「老朋友」是谁。such a 中的 such 修饰名词短语，语序为 such + a + 形容词 + 名词。\n**整句意思**：我的老朋友弗兰克·哈利戴就是这类人里的一个典型。"
   },
   {
    "en": "He has often described to me how he picked up a masterpiece for a mere $50.",
    "zh": "他多次向我详细讲他如何只花50美元便买到一位名家的杰作。",
    "words": {
+    "often": {
+     "zh": "经常、多次（频率副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "described": {
+     "zh": "描述、讲述（describe 的过去分词，详细说明经过）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "how": {
+     "zh": "如何、怎样（引导宾语从句）",
+     "pos": "conj.",
+     "ipa": "/haʊ/"
+    },
+    "picked up": {
+     "zh": "（偶然、廉价地）买到、淘到",
+     "pos": "phr.",
+     "ipa": "/ˌpɪkt ˈʌp/"
+    },
     "masterpiece": {
-     "zh": "杰作",
+     "zh": "杰作、名作（名家最出色的作品）",
      "pos": "n.",
-     "ipa": "/ˈmæstɚpˌis/"
+     "ipa": "/ˈmɑːstəpiːs/"
     },
     "mere": {
-     "zh": "仅仅的",
+     "zh": "仅仅的、只不过的（强调数量少得出人意料）",
      "pos": "adj.",
-     "ipa": "/ˈmɪɹ/"
+     "ipa": "/mɪə/"
+    },
+    "for": {
+     "zh": "以……的价格（引出花掉的价钱）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
     }
    },
-   "explanation": "**句型**：how 引导宾语从句，作 described 的宾语；to me 为间接宾语。\n**语法**：has described 为现在完成时，与 often 连用表示反复发生。\n**词组**：pick up「（偶然、廉价地）买到」；a mere「仅仅」。"
+   "explanation": "**重点单词**：described：讲述、描述；masterpiece：杰作；mere：仅仅的；picked up：淘到、买到。\n**短语**：pick up = （偶然、廉价地）买到；for a mere $50 = 只花了区区50美元，for 引出价格。\n**语法**：has often described 是现在完成时，表示从过去到说话时「多次讲述」。how 引导宾语从句，作 described 的宾语，交代「如何买到」的经过。\n**整句意思**：他不止一次跟我讲起，自己怎么就花了区区50美元淘到一件大师的杰作。"
   },
   {
    "en": "One Saturday morning, Frank visited an antique shop in my neighbourhood.",
    "zh": "一个星期六的上午，弗兰克去了我家附近的一家古玩店。",
    "words": {
-    "antique": {
-     "zh": "古董，古玩",
+    "one": {
+     "zh": "一、某个（one Saturday morning 某个星期六上午）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "Saturday": {
+     "zh": "星期六",
      "pos": "n.",
-     "ipa": "/æntˈik/"
+     "ipa": "/ˈsætədeɪ/"
+    },
+    "morning": {
+     "zh": "早晨、上午",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "visited": {
+     "zh": "参观、光顾（visit 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
+    },
+    "antique": {
+     "zh": "古董的、古旧的",
+     "pos": "adj.",
+     "ipa": "/ænˈtiːk/"
+    },
+    "shop": {
+     "zh": "店铺、商店",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
+    },
+    "neighbourhood": {
+     "zh": "街区、附近一带（住家周围的地方）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbəhʊd/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾结构）。\n**词组**：in one's neighbourhood「在某人住处附近」。"
+   "explanation": "**重点单词**：visited：光顾、参观；antique：古董的；neighbourhood：街坊、附近一带。\n**短语**：antique shop = 古玩店；in my neighbourhood = 在我家附近；one Saturday morning = 某个星期六的上午。\n**语法**：One Saturday morning 是时间状语，one + 星期几 + morning 表示「某一个……上午」。谓语 visited 用一般过去时，叙述过去发生的一次经历。\n**整句意思**：有个星期六上午，弗兰克去逛了逛我家附近的一家古玩店。"
   },
   {
    "en": "As he had never been there before, he found a great deal to interest him.",
    "zh": "由于他从未去过那儿，结果他发现许多有趣的东西。",
-   "words": {},
-   "explanation": "**句型**：as 引导原因状语从句；to interest him 为不定式作后置定语，修饰 a great deal。\n**语法**：had never been 为过去完成时，表示「从未去过」先于「发现」。\n**词组**：a great deal「许多东西」。"
+   "words": {
+    "never": {
+     "zh": "从未、从来没有（否定的强调说法）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "been": {
+     "zh": "be 的过去分词（had been 表过去的经历）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "before": {
+     "zh": "以前、此前",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "a great deal": {
+     "zh": "大量、很多（此指许多有趣的东西）",
+     "pos": "phr.",
+     "ipa": "/ə ˌɡreɪt ˈdiːl/"
+    },
+    "interest": {
+     "zh": "使感兴趣（动词用法）",
+     "pos": "v.",
+     "ipa": "/ˈɪntrəst/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：never：从来没有；a great deal：许多、大量；interest：使感兴趣。\n**短语**：had never been there before = 以前从未去过那儿；a great deal = 许多（东西）。\n**语法**：As 引导原因状语从句，意为「由于」。从句用过去完成时 had never been，因为「去过」这一经历发生在「逛店」这个过去动作之前。主句中 to interest him 是不定式作后置定语，修饰 a great deal，即「许多使他感兴趣的东西」。\n**整句意思**：因为他以前从没来过这儿，所以看到了好多让他觉得有意思的东西。"
   },
   {
    "en": "The morning passed rapidly and Frank was about to leave when he noticed a large packing case lying on the floor.",
    "zh": "上午很快过去了，弗兰克正准备离去，突然看见地板上放着一只体积很大的货箱。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；when 表示「正要……这时突然……」；notice + 宾语 + 现在分词（a case lying）「注意到某物正……」。\n**词组**：be about to do sth「正要做某事」；packing case「货箱」。"
+   "words": {
+    "morning": {
+     "zh": "上午、早晨（一天开始的时段）",
+     "pos": "n.",
+     "ipa": "/ˈmɔːnɪŋ/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间消逝）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "rapidly": {
+     "zh": "迅速地、飞快地（速度快地）",
+     "pos": "adv.",
+     "ipa": "/ˈræpɪdli/"
+    },
+    "was about to": {
+     "zh": "正要、即将（be about to do sth 表示马上要做某事）",
+     "pos": "phr.",
+     "ipa": "/wəz əˈbaʊt tuː/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（notice 的过去式，指无意间发现）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "packing case": {
+     "zh": "货箱、包装箱（用来装货物运送的大箱子）",
+     "pos": "phr.",
+     "ipa": "/ˈpækɪŋ keɪs/"
+    },
+    "lying": {
+     "zh": "平放、躺着（lie 的现在分词，指箱子搁在地上）",
+     "pos": "v.",
+     "ipa": "/ˈlaɪɪŋ/"
+    },
+    "floor": {
+     "zh": "地板、地面（房间的地面）",
+     "pos": "n.",
+     "ipa": "/flɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：passed：过去；was about to：正要；noticed：注意到；packing case：货箱。\n**短语**：be about to do sth = 正要做某事；lying on the floor = 平放在地板上。\n**语法**：was about to leave when... 是「be about to do sth when...」句型，表示「正要做某事，这时突然……」，when 从句引出意外发生的事。lying on the floor 是现在分词短语作后置定语，修饰 packing case，说明箱子「正躺」在地板上的状态。\n**整句意思**：上午一晃就过去了，弗兰克刚要走，忽然瞅见地板上搁着一只大货箱。"
   },
   {
    "en": "The case had just come in, but the dealer said that he could not be bothered to open it.",
    "zh": "古董商告诉他那只货箱刚到不久，但他嫌麻烦不想把它打开。",
    "words": {
+    "just": {
+     "zh": "刚刚、刚才（不久前才发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "come in": {
+     "zh": "到货、送进来（指货物运到店里）",
+     "pos": "phr.",
+     "ipa": "/kʌm ɪn/"
+    },
     "dealer": {
-     "zh": "商人",
+     "zh": "商人、经销商（本文指古董商）",
      "pos": "n.",
-     "ipa": "/ˈdilɚ/"
+     "ipa": "/ˈdiːlə(r)/"
+    },
+    "that": {
+     "zh": "引导宾语从句的连词（本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "could not be bothered": {
+     "zh": "嫌麻烦、懒得（表示不想费神去做某事）",
+     "pos": "phr.",
+     "ipa": "/kʊd nɒt biː ˈbɒðəd/"
+    },
+    "open": {
+     "zh": "打开（此处指拆开货箱）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpən/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；that 引导宾语从句，作 said 的宾语。\n**语法**：had just come in 为过去完成时，与 just 连用；could not be bothered 为被动语态。\n**词组**：not be bothered to do sth「嫌麻烦而不想做某事」。"
+   "explanation": "**重点单词**：dealer：商人（古董商）；just：刚刚；bothered：费心、劳神。\n**短语**：come in = 货到、送达店里；could not be bothered to do sth = 嫌麻烦不愿做某事。\n**语法**：had just come in 用过去完成时，表示「到货」发生在「说」之前。said 后接 that 引导的宾语从句。could not be bothered 中的 be bothered 是被动形式，意为「不费那个神、犯不着麻烦」。\n**整句意思**：古董商说箱子才刚送到，可他懒得费那番功夫把它拆开。"
   },
   {
    "en": "Frank begged him to do so so and the dealer reluctantly prised it open.",
    "zh": "经弗兰克恳求，古董商才勉强把货箱撬开了。",
    "words": {
-    "dealer": {
-     "zh": "商人",
-     "pos": "n.",
-     "ipa": "/ˈdilɚ/"
+    "begged": {
+     "zh": "恳求、央求（beg 的过去式，态度迫切地请求）",
+     "pos": "v.",
+     "ipa": "/beɡd/"
+    },
+    "do so": {
+     "zh": "这样做（指代前面提到的打开货箱这件事）",
+     "pos": "phr.",
+     "ipa": "/duː səʊ/"
+    },
+    "reluctantly": {
+     "zh": "不情愿地、勉强地（不乐意但还是做了）",
+     "pos": "adv.",
+     "ipa": "/rɪˈlʌktəntli/"
     },
     "prised": {
-     "zh": "撬开",
+     "zh": "撬开、撬动（prize 的过去式，用工具硬撬）",
      "pos": "v.",
      "ipa": "/praɪzd/"
+    },
+    "open": {
+     "zh": "开着的（作宾语补足语，说明撬的结果）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊpən/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；beg sb to do sth「恳求某人做某事」。\n**语法**：do so 替代上文提到的动作 open it（原句「do so so」多出一个 so；教材原文为两句：Frank begged him to do so. The dealer reluctantly prised it open.）。\n**词组**：prise... open「把……撬开」；reluctantly「不情愿地」。"
+   "explanation": "**重点单词**：begged：恳求；reluctantly：勉强地；prised：撬开。\n**短语**：do so = 这样做（指开箱这件事）；prised it open = 把它撬开。\n**语法**：begged him to do so 是「beg sb to do sth」结构，不定式 to do so 作宾语补足语。prised it open 中 open 是形容词作宾语补足语，表示撬的结果——箱子开了。\n**整句意思**：弗兰克再三央求，古董商这才不大情愿地把箱子撬开了。"
   },
   {
    "en": "The contents were disappointing.",
    "zh": "箱内东西令人失望。",
-   "words": {},
-   "explanation": "**句型**：主系表结构；现在分词 disappointing 作表语，表示事物本身「令人失望」。\n**词组**：contents「（容器内的）东西」，常用复数。"
+   "words": {
+    "contents": {
+     "zh": "内容物、所装的东西（content 的复数，指箱内全部物品）",
+     "pos": "n.",
+     "ipa": "/ˈkɒntents/"
+    },
+    "were": {
+     "zh": "是（are 的过去式，主语 contents 为复数）",
+     "pos": "v.",
+     "ipa": "/wɜː(r)/"
+    },
+    "disappointing": {
+     "zh": "令人失望的（指让人感到失望）",
+     "pos": "adj.",
+     "ipa": "/ˌdɪsəˈpɔɪntɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：contents：箱内装的东西；disappointing：令人失望的。\n**语法**：主系表结构，主语 contents 是复数，故用 were。disappointing 是现在分词作形容词，表示「令人失望」；区别于 disappointed「（人自己）感到失望的」。\n**整句意思**：箱子里的东西真叫人失望。"
   },
   {
    "en": "Apart from an interesting-looking carved dagger, the box was full of crockery, much of it broken.",
    "zh": "除了一柄式样别致、雕有花纹的匕首外，货箱内装满陶器，而且大部分都已破碎裂。",
    "words": {
+    "apart from": {
+     "zh": "除……之外（把某物排除在外）",
+     "pos": "phr.",
+     "ipa": "/əˈpɑːt frɒm/"
+    },
+    "interesting-looking": {
+     "zh": "样子别致的、看起来有意思的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪŋ ˈlʊkɪŋ/"
+    },
     "carved": {
-     "zh": "镌刻",
-     "pos": "v.",
-     "ipa": "/ˈkɑɹv/"
+     "zh": "雕刻的、雕有花纹的（carve 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/kɑːvd/"
     },
     "dagger": {
-     "zh": "短剑，匕首",
+     "zh": "匕首、短剑（一种短小的刺杀武器）",
      "pos": "n.",
-     "ipa": "/ˈdæɡɚ/"
+     "ipa": "/ˈdæɡə(r)/"
+    },
+    "full of": {
+     "zh": "装满、充满（be full of = 里面全是）",
+     "pos": "phr.",
+     "ipa": "/fʊl əv/"
+    },
+    "crockery": {
+     "zh": "陶器、瓦器（碗碟杯盘的总称）",
+     "pos": "n.",
+     "ipa": "/ˈkrɒkəri/"
+    },
+    "much of it": {
+     "zh": "其中大部分（much 指代大部分，of it 指那些陶器）",
+     "pos": "phr.",
+     "ipa": "/mʌtʃ əv ɪt/"
+    },
+    "broken": {
+     "zh": "破碎的（break 的过去分词作形容词，指已碎裂）",
+     "pos": "adj.",
+     "ipa": "/ˈbrəʊkən/"
     }
    },
-   "explanation": "**句型**：Apart from... 为介词短语作状语「除……之外」；much of it broken 为独立主格结构（名词 + 过去分词），作补充说明。\n**词组**：apart from「除了……之外」；be full of「装满……」。"
+   "explanation": "**重点单词**：carved：雕有花纹的；dagger：匕首；crockery：陶器；broken：破碎的。\n**短语**：apart from = 除……之外；be full of = 装满；much of it = 其中大部分。\n**语法**：interesting-looking 是「形容词+现在分词」构成的复合形容词。carved 是过去分词作定语，表示被动含义（匕首被雕过）。much of it broken 是独立主格结构，相当于 and much of it was broken，补充说明陶器大半已碎的状态。\n**整句意思**：箱子里除了一把样子有趣、带雕花的短匕首，其余全是陶器，而且大半都碎了。"
   },
   {
    "en": "Frank gently lifted the crockery out of the box and suddenly noticed a miniature painting at the bottom of the packing case.",
    "zh": "弗兰克轻轻地把陶器拿出箱子，突然发现在箱底有一幅微型画。",
    "words": {
+    "gently": {
+     "zh": "轻轻地、小心地（动作轻柔）",
+     "pos": "adv.",
+     "ipa": "/ˈdʒentli/"
+    },
+    "lifted": {
+     "zh": "搬起、拿起（lift 的过去式，指把东西取出）",
+     "pos": "v.",
+     "ipa": "/ˈlɪftɪd/"
+    },
+    "out of": {
+     "zh": "从……里出来（表示由内向外的方向）",
+     "pos": "prep.",
+     "ipa": "/aʊt əv/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "noticed": {
+     "zh": "注意到、发现（notice 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
     "miniature": {
-     "zh": "小巧的，小型的",
+     "zh": "微型的、极小的（指小巧而精致）",
      "pos": "adj.",
-     "ipa": "/ˈmɪniətʃˌʊɹ/"
+     "ipa": "/ˈmɪnətʃə(r)/"
+    },
+    "painting": {
+     "zh": "绘画、画作（一幅画）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪntɪŋ/"
+    },
+    "bottom": {
+     "zh": "底部、最下面（箱子的底端）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtəm/"
     }
    },
-   "explanation": "**句型**：and 连接 lifted 与 noticed 两个并列谓语。\n**词组**：lift... out of「把……从……拿出来」；at the bottom of「在……的底部」。"
+   "explanation": "**重点单词**：gently：轻轻地；lifted：搬出；miniature：微型的；bottom：底部。\n**短语**：lift ... out of ... = 把……从……里搬出来；at the bottom of = 在……的底部；a miniature painting = 一幅微型画。\n**语法**：and 连接两个并列谓语 lifted 和 noticed，全句为一般过去时。out of the box 是介词短语表示动作方向。miniature 作定语修饰 painting，指小而精致的画作。\n**整句意思**：弗兰克小心翼翼地把陶器一件件搬出箱子，忽然瞧见货箱最底下藏着一幅小小的画像。"
   },
   {
    "en": "As its composition and line reminded him of an Italian painting he knew well, he decided to buy it.",
    "zh": "画面构图与纸条使他想起一幅他所熟悉的意大利画，于是他决定将画买了下来。",
    "words": {
+    "as": {
+     "zh": "因为、由于（引导原因状语从句，语气较 because 轻）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
     "composition": {
-     "zh": "构图",
+     "zh": "构图、布局（指画面中各元素的安排方式）",
      "pos": "n.",
-     "ipa": "/ˌkɑmpəzˈɪʃən/"
+     "ipa": "/ˌkɒmpəˈzɪʃn/"
+    },
+    "line": {
+     "zh": "线条（指绘画中勾勒形体的线条）",
+     "pos": "n.",
+     "ipa": "/laɪn/"
+    },
+    "reminded": {
+     "zh": "使想起、提醒（remind 的过去式，常用 remind sb. of sth. 结构）",
+     "pos": "v.",
+     "ipa": "/rɪˈmaɪndɪd/"
+    },
+    "italian": {
+     "zh": "意大利的（专有名词形容词）",
+     "pos": "adj.",
+     "ipa": "/ɪˈtæliən/"
+    },
+    "painting": {
+     "zh": "绘画、油画（指一幅画作）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪntɪŋ/"
+    },
+    "knew": {
+     "zh": "知道、熟悉（know 的过去式，此处指对画作很熟悉）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "decided": {
+     "zh": "决定（decide 的过去式，常用 decide to do sth.）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句；he knew well 为省略关系代词的定语从句，修饰 painting。\n**词组**：remind sb of sth「使某人想起某物」；decide to do sth「决定做某事」。"
+   "explanation": "**重点单词**：composition：构图；line：线条；reminded：使想起；decided：决定。\n**短语**：remind sb. of sth. = 使某人想起某物；decide to do sth. = 决定做某事。\n**语法**：As 引导原因状语从句，表示\"因为/由于\"；\"he knew well\" 是修饰 painting 的定语从句，省略了关系代词 that/which。\n**整句意思**：由于这幅画的构图和线条让他想起一幅他非常熟悉的意大利画，于是他决定把它买下来。"
   },
   {
    "en": "Glancing at it briefly, the dealer told him that it was worth $50.",
    "zh": "古董商漫不经心看了一眼那幅画，告诉弗兰克那画值50美元。",
    "words": {
+    "glancing": {
+     "zh": "瞥一眼、匆匆一看（glance 的现在分词，指快速随便地看）",
+     "pos": "v.",
+     "ipa": "/ˈɡlɑːnsɪŋ/"
+    },
+    "briefly": {
+     "zh": "短暂地、简略地（指时间很短、不注意地）",
+     "pos": "adv.",
+     "ipa": "/ˈbriːfli/"
+    },
     "dealer": {
-     "zh": "商人",
+     "zh": "商人、经销商（文中指经营艺术品的古董商）",
      "pos": "n.",
-     "ipa": "/ˈdilɚ/"
+     "ipa": "/ˈdiːlə(r)/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，常用 tell sb. that...）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，无实际意义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "worth": {
+     "zh": "值……钱的、有……价值的（后接金额，只作表语）",
+     "pos": "adj.",
+     "ipa": "/wɜːθ/"
     }
    },
-   "explanation": "**句型**：现在分词短语 Glancing... 作时间状语，逻辑主语为主句主语 the dealer；that 引导宾语从句。\n**词组**：glance at「瞥一眼」；be worth + 金额「值……」。"
+   "explanation": "**重点单词**：glancing：瞥了一眼；briefly：匆匆地；dealer：古董商；worth：值……钱。\n**短语**：glance at = 匆匆看一眼；be worth + 金额 = 值多少钱。\n**语法**：句首 \"Glancing at it briefly\" 是现在分词短语作时间状语，其逻辑主语就是主句主语 the dealer（相当于 When the dealer glanced at it briefly）；told him that... 中 that 引导宾语从句。\n**整句意思**：古董商匆匆扫了一眼这幅画，随口说这画只值50美元。"
   },
   {
    "en": "Frank could hardly conceal his excitement, for he knew that he had made a real discovery.",
    "zh": "弗兰克几乎无法掩饰自己兴奋的心情，因为他明白自己发现了一件珍品。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，引出原因分句；that 引导宾语从句，作 knew 的宾语。\n**语法**：had made 为过去完成时，表示「发现」先于「知道」。\n**词组**：make a discovery「有所发现」；conceal「掩饰」。"
+   "words": {
+    "hardly": {
+     "zh": "几乎不、简直不（表示否定意味的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈhɑːdli/"
+    },
+    "conceal": {
+     "zh": "隐藏、掩饰（较 hide 正式，指不表露情感）",
+     "pos": "v.",
+     "ipa": "/kənˈsiːl/"
+    },
+    "excitement": {
+     "zh": "兴奋、激动（excite 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ɪkˈsaɪtmənt/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引导表示原因的分句，用于补充说明）",
+     "pos": "conj.",
+     "ipa": "/fə(r)/"
+    },
+    "knew": {
+     "zh": "知道、明白（know 的过去式）",
+     "pos": "v.",
+     "ipa": "/njuː/"
+    },
+    "real": {
+     "zh": "真正的、实实在在的（强调确实如此）",
+     "pos": "adj.",
+     "ipa": "/ˈriːəl/"
+    },
+    "discovery": {
+     "zh": "发现（物）、被发掘的珍品（discover 的名词形式）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
+    }
+   },
+   "explanation": "**重点单词**：conceal：掩饰；hardly：几乎不；excitement：兴奋；discovery：发现、珍品。\n**短语**：make a discovery = 有所发现；can hardly conceal one's excitement = 几乎无法掩饰内心的兴奋。\n**语法**：for 是并列连词，引导表示原因的分句，对前面所述情况作出补充解释；had made 是过去完成时，表示\"发现\"这一动作发生在\"明白\"之前。\n**整句意思**：弗兰克心里乐得快藏不住了，因为他清楚自己这下可是捡到宝了。"
   },
   {
    "en": "The tiny painting proved to be an unknown masterpiece by Correggio and was worth hundreds of thousands of pounds.",
    "zh": "那幅不大的画原来是柯勒乔的一幅未被发现的杰作，价值几十万英镑。",
    "words": {
+    "tiny": {
+     "zh": "极小的、微小的（强调尺寸很小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "proved": {
+     "zh": "证明是、原来是（prove 的过去式，prove to be 表示结果证实）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "unknown": {
+     "zh": "不为人知的、未被发现的（un- 否定前缀 + known）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnˈnəʊn/"
+    },
     "masterpiece": {
-     "zh": "杰作",
+     "zh": "杰作、代表作（指艺术家的最优秀作品）",
      "pos": "n.",
-     "ipa": "/ˈmæstɚpˌis/"
+     "ipa": "/ˈmɑːstəpiːs/"
+    },
+    "correggio": {
+     "zh": "柯勒乔（16世纪意大利文艺复兴时期著名画家，专有名词）",
+     "pos": "n.",
+     "ipa": "/kəˈredʒiəʊ/"
+    },
+    "by": {
+     "zh": "由……（所作）（表示作品的作者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "worth": {
+     "zh": "值……钱的（后接金额）",
+     "pos": "adj.",
+     "ipa": "/wɜːθ/"
+    },
+    "hundreds of thousands": {
+     "zh": "数十万（表示不确定的大数目）",
+     "pos": "phr.",
+     "ipa": "/ˈhʌndrədz əv ˈθaʊznz/"
+    },
+    "pounds": {
+     "zh": "英镑（英国货币单位，pound 的复数）",
+     "pos": "n.",
+     "ipa": "/paʊndz/"
     }
    },
-   "explanation": "**句型**：and 连接 proved 与 was worth 两个并列谓语。\n**词组**：prove to be「原来是，证明是」；hundreds of thousands of「几十万」；by + 画家「出自……之手」。"
+   "explanation": "**重点单词**：proved：证明是、原来是；masterpiece：杰作；unknown：不为人知的；tiny：极小的。\n**短语**：prove to be... = 结果证明是/原来是；be worth + 金额 = 值……钱；hundreds of thousands of = 数十万；by Correggio = 出自柯勒乔之手。\n**语法**：prove to be 中 prove 作系动词用法，表示\"结果证实是\"；and 连接两个并列谓语 proved 和 was worth，均为一般过去时被动陈述；hundreds of thousands of pounds 是模糊大数目的表达法。\n**课文背景**：柯勒乔（Correggio，约1489–1534）是意大利文艺复兴时期的著名画家，以柔美细腻的画风著称，其存世真迹极为稀少珍贵，因此这幅不起眼的小画价值连城。\n**整句意思**：这幅小小的画后来被证实是柯勒乔一幅鲜为人知的杰作，价值高达数十万英镑。"
   }
  ]
 }

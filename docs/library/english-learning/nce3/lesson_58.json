@@ -4,310 +4,1218 @@
   {
    "en": "The old lady was glad to be back at the block of flats where she lived.",
    "zh": "老妇人回到了她居住的公寓楼，心里很高兴。",
-   "words": {},
-   "explanation": "**句型**：be glad to do sth；where 引导定语从句修饰 the block of flats。\n**词组**：be back at「回到……」；block of flats「公寓楼」。"
+   "words": {
+    "lady": {
+     "zh": "女士、妇人（对女性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "glad": {
+     "zh": "高兴的、乐意的（be glad to do 常用搭配）",
+     "pos": "adj.",
+     "ipa": "/ɡlæd/"
+    },
+    "block": {
+     "zh": "大楼、街区（block of flats 指整栋公寓楼）",
+     "pos": "n.",
+     "ipa": "/blɒk/"
+    },
+    "flats": {
+     "zh": "公寓（英式英语，flat 的复数；美式叫 apartment）",
+     "pos": "n.",
+     "ipa": "/flæts/"
+    },
+    "back": {
+     "zh": "回（原处）、回来（be back 表示回到原来的地方）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "lived": {
+     "zh": "居住（live 的过去式）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "where": {
+     "zh": "在……的地方（引导定语从句，修饰地点）",
+     "pos": "conj.",
+     "ipa": "/weə/"
+    }
+   },
+   "explanation": "**重点单词**：glad：高兴的；block：大楼；flats：公寓；lived：居住。\n**短语**：be glad to do sth = 很高兴做某事；be back at = 回到（原处）；block of flats = 公寓楼（英式说法，美式叫 apartment building）。\n**语法**：where she lived 是定语从句，修饰 the block of flats，where 相当于 in which，在从句中作地点状语。\n**整句意思**：老妇人回到了自己住的那栋公寓楼，心里美滋滋的。"
   },
   {
    "en": "Her shopping had tired her and her basket had grown heavier with every step of the way home.",
    "zh": "去商店买东西把她搞得筋疲力尽；在回家的路上，她每走一步，就感到手里的篮子又重了一点。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句，均用过去完成时；grow + 比较级作系表结构。\n**词组**：grow heavier「变得越来越重」；with every step of the way home「回家路上每走一步」。"
+   "words": {
+    "shopping": {
+     "zh": "购物、买东西（此处作名词，指买东西这件事）",
+     "pos": "n.",
+     "ipa": "/ˈʃɒpɪŋ/"
+    },
+    "tired": {
+     "zh": "使疲劳、使劳累（tire 的过去分词，此处是动词，不同于形容词 tired「感到累的」）",
+     "pos": "v.",
+     "ipa": "/ˈtaɪəd/"
+    },
+    "basket": {
+     "zh": "篮子（指老太太拎的购物篮）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪt/"
+    },
+    "grown": {
+     "zh": "变得（grow 的过去分词，指逐渐变得）",
+     "pos": "v.",
+     "ipa": "/ɡrəʊn/"
+    },
+    "heavier": {
+     "zh": "更重的（heavy 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈheviə/"
+    },
+    "step": {
+     "zh": "一步、脚步（with every step 每走一步）",
+     "pos": "n.",
+     "ipa": "/step/"
+    },
+    "way home": {
+     "zh": "回家的路（the way home 中的 home 是副词）",
+     "pos": "phr.",
+     "ipa": "/ˈweɪ həʊm/"
+    }
+   },
+   "explanation": "**重点单词**：tired：使疲惫；basket：篮子；grown：变得；heavier：更重的。\n**短语**：with every step = 每走一步；the way home = 回家的路。\n**语法**：两个并列分句都用过去完成时（had tired / had grown），表示这两件事都发生在回到公寓这一过去时刻之前；grow heavier 是「系动词＋比较级」结构，表示篮子越变越重。\n**整句意思**：买东西把她累得够呛，回家路上每走一步，篮子都好像又沉了几分。"
   },
   {
    "en": "In the lift her thoughts were on lunch and a good rest; but when she got out at her own floor, both were forgotten in her sudden discovery that her front door was open.",
    "zh": "她乘上电梯后，只想着午餐和好好休息一下。",
    "words": {
     "lift": {
-     "zh": "电梯",
+     "zh": "电梯（英式英语，美式常叫 elevator）",
      "pos": "n.",
-     "ipa": "/ˈlɪft/"
+     "ipa": "/lɪft/"
+    },
+    "thoughts": {
+     "zh": "心思、念头（thought 的复数，指心里想的事）",
+     "pos": "n.",
+     "ipa": "/θɔːts/"
+    },
+    "lunch": {
+     "zh": "午餐（指回家后要吃的午饭）",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
+    },
+    "rest": {
+     "zh": "休息（此处是名词，a good rest 好好歇一会儿）",
+     "pos": "n.",
+     "ipa": "/rest/"
+    },
+    "got out": {
+     "zh": "走出、出来（get out 的过去式，此处指走出电梯）",
+     "pos": "phr.",
+     "ipa": "/ˈɡɒt aʊt/"
+    },
+    "floor": {
+     "zh": "楼层（her own floor 她住的那一层）",
+     "pos": "n.",
+     "ipa": "/flɔː/"
+    },
+    "own": {
+     "zh": "自己的（与 her 连用起强调作用）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句；when 引导时间状语从句；that 引导同位语从句，说明 discovery 的内容。\n**词组**：one's thoughts be on「心思集中在……」；get out「出去（走出电梯）」。"
+   "explanation": "**重点单词**：lift：电梯；thoughts：心思；rest：休息。\n**短语**：in the lift = 在电梯里；thoughts were on = 心里想着、心思全在……上；a good rest = 好好休息一下。\n**语法**：主句 her thoughts were on lunch 中的 on 表示「专注于」；分号后 but 引出转折，when she got out at her own floor 是时间状语从句，主句 both were forgotten 用被动语态，both 指「午餐和休息」两件事，that her front door was open 是 discovery 的同位语从句（详见下句）。\n**整句意思**：乘电梯时，她满脑子想的都是午餐和好好歇一会儿。"
   },
   {
    "en": "When she got out at her own floor, both were forgotten in her sudden discovery that her front door was open.",
    "zh": "但她到自己的楼层走出电梯后，就把这两件事忘了个干净，因为她突然发现她家的大门开着。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；that 引导同位语从句修饰 discovery；主句为被动语态。\n**词组**：get out at one's floor「在自己住的楼层出去」；front door「前门」。"
+   "words": {
+    "forgotten": {
+     "zh": "忘记（forget 的过去分词，were forgotten 是被动式「被忘掉」）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
+    },
+    "both": {
+     "zh": "两者都（此处指前文的午餐和休息这两件事）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "sudden": {
+     "zh": "突然的（修饰名词 discovery）",
+     "pos": "adj.",
+     "ipa": "/ˈsʌdn/"
+    },
+    "discovery": {
+     "zh": "发现（此处指猛然察觉家门开着这件事）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
+    },
+    "front door": {
+     "zh": "大门、前门（进入公寓的正门）",
+     "pos": "phr.",
+     "ipa": "/ˌfrʌnt ˈdɔː/"
+    },
+    "open": {
+     "zh": "开着的（形容词作表语，强调门开着的状态）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊpən/"
+    }
+   },
+   "explanation": "**重点单词**：forgotten：忘掉；sudden：突然的；discovery：发现；open：开着的。\n**短语**：front door = 大门、前门；in her sudden discovery = 在她猛然发现之际。\n**语法**：both were forgotten 是被动语态，both 指上文的 lunch 和 a good rest；that her front door was open 是 discovery 的同位语从句，说明发现的具体内容；open 在句中是形容词作表语，表示「开着的状态」。\n**整句意思**：可一出电梯到了自家楼层，她猛然发现家门大开，午餐和休息的事一下子全被抛到了脑后。"
   },
   {
    "en": "She was thinking that she must reprimand her home help next morning for such a monstrous piece of negligence, when she remembered that she had gone shopping after the home help had left and she knew that she had turned both keys in their locks.",
    "zh": "她心想明天上午一定要好好训斥那个干家务的帮手，她竟如此疏忽大意。",
    "words": {
+    "reprimand": {
+     "zh": "训斥、申斥（正式用语，指严厉地批评指责）",
+     "pos": "v.",
+     "ipa": "/ˈreprɪmɑːnd/"
+    },
+    "home help": {
+     "zh": "家务帮手（上门帮忙料理家务的人，英式说法）",
+     "pos": "phr.",
+     "ipa": "/ˌhəʊm ˈhelp/"
+    },
     "monstrous": {
-     "zh": "极大的，可怕的",
+     "zh": "骇人的、离谱的（形容错误大得惊人）",
      "pos": "adj.",
-     "ipa": "/ˈmɑnstɹəs/"
+     "ipa": "/ˈmɒnstrəs/"
     },
     "negligence": {
-     "zh": "粗心大意",
+     "zh": "疏忽、粗心大意",
      "pos": "n.",
-     "ipa": "/ˈnɛɡlədʒəns/"
+     "ipa": "/ˈneɡlɪdʒəns/"
+    },
+    "piece": {
+     "zh": "一桩、一件（a piece of negligence 一桩疏忽）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "next morning": {
+     "zh": "明天上午、次日早上（此处指第二天上午）",
+     "pos": "phr.",
+     "ipa": "/nekst ˈmɔːnɪŋ/"
     }
    },
-   "explanation": "**句型**：be doing...when...「正在……这时……」；that 引导宾语从句；after 引导时间状语从句，had left 先于 had gone shopping。\n**词组**：reprimand sb for sth「因某事训斥某人」；a piece of negligence「疏忽大意」；turn the key in the lock「转动钥匙锁门」。"
+   "explanation": "**重点单词**：reprimand：训斥；home help：家务帮手；monstrous：离谱的；negligence：疏忽大意。\n**短语**：a monstrous piece of negligence = 一桩天大的疏忽；next morning = 明天上午。\n**语法**：was thinking 是过去进行时，表示「当时正想着」；must 表「非……不可」的强烈语气；that she must reprimand... 是 thinking 的宾语从句，for such a monstrous piece of negligence 说明训斥的原因；句末 when she remembered... 与上句呼应，构成「正想着……这时忽然想起」的句型。\n**课文背景**：home help 指英国上门帮人做家务的帮手，常照顾独居老人；故事里老妇人分明记得锁了门，大门却敞开着，悬念由此展开，真相要在后文揭晓。\n**整句意思**：她心里盘算着，明天上午非得狠狠训一顿那个干家务的帮手不可——竟然马虎成这样。"
   },
   {
    "en": "When she remembered that she had gone shopping after the home help had left and she knew that she had turned both keys in their locks.",
    "zh": "但突然记起来了，帮手是在她出去买东西之前走的，她还记得曾用了两把钥匙把大门锁上了。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；两个 that 引导宾语从句；after 从句用过去完成时，表示更早的动作。\n**词组**：go shopping「去买东西」；turn both keys in their locks「用两把钥匙锁门」。"
+   "words": {
+    "remembered": {
+     "zh": "想起、记起（remember 的过去式）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembəd/"
+    },
+    "gone shopping": {
+     "zh": "去买东西（go shopping 的过去分词）",
+     "pos": "phr.",
+     "ipa": "/ɡɒn ˈʃɒpɪŋ/"
+    },
+    "after": {
+     "zh": "在……之后（引导时间从句，点明先后顺序）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "left": {
+     "zh": "离开（leave 的过去式，指帮手先走了）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "turned": {
+     "zh": "转动、拧（turn 的过去式，此处指拧钥匙锁门）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "keys": {
+     "zh": "钥匙（key 的复数，指大门的两把钥匙）",
+     "pos": "n.",
+     "ipa": "/kiːz/"
+    },
+    "locks": {
+     "zh": "锁（lock 的复数，指门上的两道锁）",
+     "pos": "n.",
+     "ipa": "/lɒks/"
+    }
+   },
+   "explanation": "**重点单词**：remembered：想起；left：离开；turned：拧动；locks：锁。\n**短语**：gone shopping = 去买东西；turn keys in their locks = 拧动钥匙把门锁上。\n**语法**：had gone shopping / had left / had turned 三处过去完成时，都表示发生在「想起」之前的动作；after 引导时间从句，点明先后：帮手先走，她才出门购物；when she remembered... 接上句 she was thinking，构成「正想着……这时忽然记起」的句型。\n**整句意思**：可她忽然想起来了：帮手是先走的，自己后来才去买的东西，而且出门时她亲手拧过两把钥匙，把门锁得好好儿的。"
   },
   {
    "en": "She walked slowly into the hall and at once noticed that all the room doors were open, yet following her regular practice she had shut them before going out.",
    "zh": "她慢慢地走进前厅，立即发现所有的房门都敞开着，而她记得在出门买东西前，她按老规矩是把房门一一锁上的。",
-   "words": {},
-   "explanation": "**句型**：and 连接并列谓语；that 引导宾语从句；yet 连接表转折的分句；before + 动名词。\n**词组**：at once「立刻」；follow one's regular practice「按老规矩办」。"
+   "words": {
+    "walked": {
+     "zh": "走、步行（walk 的过去式，指慢慢走进屋内）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "slowly": {
+     "zh": "缓慢地、不慌不忙地（形容脚步小心谨慎）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "hall": {
+     "zh": "前厅、门厅（进门后经过的过道区域）",
+     "pos": "n.",
+     "ipa": "/hɔːl/"
+    },
+    "at once": {
+     "zh": "立刻、马上（表示马上就察觉到，毫不迟疑）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "noticed": {
+     "zh": "注意到、发现（因观察而察觉异常）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "yet": {
+     "zh": "然而、可是（表示转折，与前文“门开着”形成对比）",
+     "pos": "conj.",
+     "ipa": "/jet/"
+    },
+    "regular": {
+     "zh": "例行的、一贯的（形容长期固定不变的做法）",
+     "pos": "adj.",
+     "ipa": "/ˈreɡjələ/"
+    },
+    "practice": {
+     "zh": "惯例、习惯做法（指平时照例要做的事）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    },
+    "shut": {
+     "zh": "关上、锁闭（shut 的过去式，与 had 连用构成过去完成时，表示出门前就已锁门）",
+     "pos": "v.",
+     "ipa": "/ʃʌt/"
+    }
+   },
+   "explanation": "**重点单词**：noticed：注意到；regular：一贯的；practice：惯例；shut：关上。\n**短语**：at once = 立刻；regular practice = 老规矩；following her regular practice = 按她的老习惯；before going out = 在出门之前。\n**语法**：and 与 yet 连接前后两层意思：walked 和 noticed 都是一般过去时；noticed 后接 that 引导的宾语从句；had shut 是过去完成时，表示“锁门”发生在“出门”之前，即“过去的过去”。\n**课文背景**：故事讲一位老太太外出办事后回家，一进门就发现本该锁好的房门全都敞开，由此引出家中进贼的情节。\n**整句意思**：她慢慢走进前厅，立刻就注意到所有的房门都大开着——可按她平日的老习惯，出门前她可是把门都一一关好的。"
   },
   {
    "en": "Looking into the drawing room, she saw a scene of confusion over by her writing desk.",
    "zh": "她往起启室里看去，写字台边一片狼籍。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 Looking into... 作时间状语。\n**词组**：look into「往……里看」；a scene of confusion「一片狼藉」；drawing room「客厅」。"
+   "words": {
+    "looking into": {
+     "zh": "往……里看、张望（look into 的现在分词，指从外面朝房间内看）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ ˈɪntuː/"
+    },
+    "drawing room": {
+     "zh": "起居室、客厅（英式住宅中用来会客的房间）",
+     "pos": "n.",
+     "ipa": "/ˈdrɔːɪŋ ruːm/"
+    },
+    "saw": {
+     "zh": "看见、看到（see 的过去式，指亲眼所见）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "scene": {
+     "zh": "景象、场面（指眼前所见的情景）",
+     "pos": "n.",
+     "ipa": "/siːn/"
+    },
+    "confusion": {
+     "zh": "凌乱、混乱（指东西被翻得乱七八糟）",
+     "pos": "n.",
+     "ipa": "/kənˈfjuːʒn/"
+    },
+    "over by": {
+     "zh": "在……旁边、在……一带（指大致所指的位置）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊvə baɪ/"
+    },
+    "writing desk": {
+     "zh": "写字台、书桌（供读书写字用的桌子）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtɪŋ desk/"
+    }
+   },
+   "explanation": "**重点单词**：drawing room：客厅；scene：景象；confusion：凌乱。\n**短语**：look into = 往……里看；a scene of confusion = 一片狼藉的景象；over by = 在……旁边。\n**语法**：Looking into the drawing room 是现在分词短语作状语，逻辑主语是句子主语 she，表示“看客厅”与“看见狼藉”两个动作几乎同时发生。\n**整句意思**：她往客厅里一瞧，就看见自己的写字台边被翻得乱七八糟。"
   },
   {
    "en": "It was as clear as daylight then that burglars had forced an entry during her absence.",
    "zh": "事情很清楚，在她外出时，窃贼曾闯进家门。",
-   "words": {},
-   "explanation": "**句型**：it 作形式主语，that 引导主语从句；从句用过去完成时。\n**词组**：as clear as daylight「一清二楚」；force an entry「破门而入」；during one's absence「在某人外出期间」。"
+   "words": {
+    "clear": {
+     "zh": "清楚的、明显的（指真相毋庸置疑）",
+     "pos": "adj.",
+     "ipa": "/klɪə/"
+    },
+    "daylight": {
+     "zh": "日光、大白天（as clear as daylight 意为“像白昼一样清楚”）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪlaɪt/"
+    },
+    "burglars": {
+     "zh": "窃贼、入室盗贼（burglar 的复数，指破门入屋行窃的人）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːɡləz/"
+    },
+    "forced": {
+     "zh": "强行闯入（force 的过去式，指撬开门进入）",
+     "pos": "v.",
+     "ipa": "/fɔːst/"
+    },
+    "entry": {
+     "zh": "进入、入内（force an entry = 破门而入）",
+     "pos": "n.",
+     "ipa": "/ˈentri/"
+    },
+    "during": {
+     "zh": "在……期间（指她外出的那段时间里）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "absence": {
+     "zh": "不在、缺席（指人离开家不在场）",
+     "pos": "n.",
+     "ipa": "/ˈæbsəns/"
+    }
+   },
+   "explanation": "**重点单词**：clear：清楚的；burglars：窃贼；forced：强行闯入；absence：不在。\n**短语**：as clear as daylight = 显而易见、一清二楚；force an entry = 破门而入；during her absence = 趁她不在家时。\n**语法**：It 是形式主语，真正的主语是 that 引导的主语从句 burglars had forced an entry...；had forced 是过去完成时，表示“闯入”这一动作发生在“当时看清楚”之前。\n**整句意思**：一切都再明白不过了：趁她不在家的工夫，有窃贼撬门进了屋。"
   },
   {
    "en": "Her first impulse was to go round all the rooms looking for the thieves, but then she decided that at her age it might be more prudent to have someone with her, so she went to fetch the porter from his basement.",
    "zh": "她第一个条件反射是各个房间搜寻一下窃贼，但转念一想，像她这个年纪，最好找个人一起去。",
    "words": {
+    "impulse": {
+     "zh": "冲动、本能反应（脑子里冒出的第一个念头）",
+     "pos": "n.",
+     "ipa": "/ˈɪmpʌls/"
+    },
+    "go round": {
+     "zh": "逐处查看、绕遍（指挨个房间走一圈）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈraʊnd/"
+    },
+    "looking for": {
+     "zh": "搜寻、寻找（look for 的现在分词，此处作伴随动作）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ fɔː/"
+    },
+    "thieves": {
+     "zh": "贼、小偷（thief 的复数，指闯入的窃贼）",
+     "pos": "n.",
+     "ipa": "/θiːvz/"
+    },
+    "decided": {
+     "zh": "决定、拿定主意（decide 的过去式，指考虑后改变主意）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
     "prudent": {
-     "zh": "谨慎的",
+     "zh": "谨慎的、稳妥的（指经过考虑后再行动）",
      "pos": "adj.",
-     "ipa": "/ˈpɹudənt/"
+     "ipa": "/ˈpruːdnt/"
+    },
+    "fetch": {
+     "zh": "去接来、去请来（指去某处把人或物带回来）",
+     "pos": "v.",
+     "ipa": "/fetʃ/"
+    },
+    "porter": {
+     "zh": "门房、看门人（负责楼内门户和杂务的员工）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
+    },
+    "basement": {
+     "zh": "地下室、地下层（位于地面以下的房间，门房住处）",
+     "pos": "n.",
+     "ipa": "/ˈbeɪsmənt/"
     }
    },
-   "explanation": "**句型**：不定式短语作表语；that 引导宾语从句，从句中 it 作形式主语；so 引导结果状语从句。\n**词组**：go round「巡视」；look for「寻找」；fetch sb「去请某人来」。"
+   "explanation": "**重点单词**：impulse：本能的冲动；prudent：谨慎的；fetch：去接来；porter：门房。\n**短语**：go round = 逐个房间查看；look for = 搜寻；have someone with her = 找人陪着自己。\n**语法**：Her first impulse was to... 为“主语 + was + 不定式作表语”结构；looking for... 是现在分词作伴随状语；decided 后接 that 引导的宾语从句，从句中 it might be more prudent to... 用 it 作形式主语，真正主语是不定式 to have someone with her；but 和 so 两个连词串起“想搜查→改变主意→去找人”三层意思。\n**整句意思**：她的第一反应是挨个房间把贼找出来，但转念一想，像她这个岁数，还是找个人陪着一起更稳妥些。"
   },
   {
    "en": "So she went to fetch the porter from his basement.",
    "zh": "于是她到地下室去找看门的人。",
-   "words": {},
-   "explanation": "**句型**：so 引导结果状语分句（补充上一句）；不定式 to fetch... 表目的。\n**词组**：fetch sb from...「从……把某人请来」；porter「看门人」。"
+   "words": {
+    "so": {
+     "zh": "于是、所以（承上启下，表示结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，指动身前往某处）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "fetch": {
+     "zh": "去接来、去请来（去某地把人或物带回来）",
+     "pos": "v.",
+     "ipa": "/fetʃ/"
+    },
+    "porter": {
+     "zh": "门房、看门人（楼里负责门户和杂务的员工）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
+    },
+    "basement": {
+     "zh": "地下室、地下层（门房所住的楼下房间）",
+     "pos": "n.",
+     "ipa": "/ˈbeɪsmənt/"
+    }
+   },
+   "explanation": "**重点单词**：fetch：去接来；porter：门房；basement：地下室。\n**短语**：fetch sb. from... = 从某处把某人找来。\n**语法**：went to fetch 是“went + to do”结构，不定式 to fetch 表示去的目的；so 承接上文，引出结果。\n**整句意思**：于是她下楼到地下室，把看门人请了上来。"
   },
   {
    "en": "By this time her legs were beginning to tremble, so she sat down and accepted a cup of very strong tea, while he telephoned the police.",
    "zh": "这时她两腿累得开始发抖，于是坐了下来，喝了一杯浓茶。",
-   "words": {},
-   "explanation": "**句型**：by this time 与过去进行时连用；so 引导结果状语从句；while 引导时间状语从句，表同时进行。\n**词组**：by this time「这时」；telephone the police「给警察打电话」。"
+   "words": {
+    "by this time": {
+     "zh": "到这时、此时（指事情已发展到这个当口）",
+     "pos": "phr.",
+     "ipa": "/baɪ ðɪs ˈtaɪm/"
+    },
+    "legs": {
+     "zh": "腿、双腿（leg 的复数，指两条腿）",
+     "pos": "n.",
+     "ipa": "/leɡz/"
+    },
+    "beginning": {
+     "zh": "开始（begin 的现在分词，与 were 构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "tremble": {
+     "zh": "颤抖、发抖（因害怕或体力不支而抖动）",
+     "pos": "v.",
+     "ipa": "/ˈtrembl/"
+    },
+    "sat down": {
+     "zh": "坐下（sit down 的过去式，表示坐下来歇息）",
+     "pos": "phr.",
+     "ipa": "/ˌsæt ˈdaʊn/"
+    },
+    "accepted": {
+     "zh": "接过、接受（accept 的过去式，指接受对方端来的茶）",
+     "pos": "v.",
+     "ipa": "/əkˈseptɪd/"
+    },
+    "strong": {
+     "zh": "浓的、烈的（strong tea = 泡得浓的茶）",
+     "pos": "adj.",
+     "ipa": "/strɒŋ/"
+    },
+    "while": {
+     "zh": "与此同时、正当……时（引出同时发生的动作）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "telephoned": {
+     "zh": "打电话、给……打电话（telephone 的过去式，可直接接宾语）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：tremble：发抖；accepted：接过；strong：浓的；telephoned：打电话。\n**短语**：by this time = 到这时；sit down = 坐下；strong tea = 浓茶。\n**语法**：were beginning to tremble 用过去进行时，强调“开始发抖”的渐进过程；so 引出结果；while he telephoned the police 是 while 引导的时间状语从句，表示门房报警与她喝茶同时进行，the police 指“警方”。\n**整句意思**：这会儿她两腿吓得开始发抖，于是坐下来接过一杯很浓的茶，而门房则在一旁给警察打电话。"
   },
   {
    "en": "While he telephoned the police.",
    "zh": "与此同时，看门的人给警察挂了电话。",
-   "words": {},
-   "explanation": "**句型**：while 引导时间状语从句（补充上一句），表示与主句动作同时发生。\n**词组**：telephone the police「给警察打电话」。"
+   "words": {
+    "while": {
+     "zh": "与此同时、当……的时候（引导时间状语从句，表示这一动作与上文情节同时进行）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "he": {
+     "zh": "他（指前文提到的那位看门人）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "telephoned": {
+     "zh": "打电话（telephone 的过去式，telephone sb = 给某人打电话）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
+    },
+    "the": {
+     "zh": "定冠词（此处特指警方这一整体）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，the police 指警察部门整体，而非个别警察）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    }
+   },
+   "explanation": "**重点单词**：while：与此同时；telephoned：打电话；police：警方。\n**语法**：while 引导时间状语从句，表示这一动作与上文情节同时发生；telephoned 是动词 telephone 的过去式，一般过去时叙述已发生的事；the police 中 police 是集合名词，泛指警方整体而非某一名警察。\n**短语**：telephone the police = 给警察打电话；while... 表示“正当……的时候/与此同时”。\n**课文背景**：本句出自《新概念英语》第三册第 58 课 A spot of bother《一点小麻烦》：老太太购物回家，发现公寓被人翻得乱七八糟，看门人随即报警。\n**整句意思**：就在这个当口，看门人给警察打了电话。"
   },
   {
    "en": "Then, her composure regained, she was ready to set off with the porter's assistance to search for any intruders who might still be lurking in her flat.",
    "zh": "此刻老妇人也镇定了下来，准备在看门人的协助下搜寻可能仍躲藏在她房里的窃贼。",
    "words": {
     "composure": {
-     "zh": "镇静，沉着",
+     "zh": "镇定、沉着（指情绪恢复平静的状态）",
      "pos": "n.",
-     "ipa": "/kəmpˈoʊʒɚ/"
+     "ipa": "/ˈkɒmpəʒə/"
+    },
+    "regained": {
+     "zh": "重新获得、恢复（regain 的过去分词，composure regained 即“镇定恢复之后”）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡeɪnd/"
+    },
+    "set off": {
+     "zh": "出发、动身（set off to do sth = 动身去做某事）",
+     "pos": "phr.",
+     "ipa": "/ˌset ˈɒf/"
+    },
+    "porter": {
+     "zh": "看门人、门房（公寓楼里负责开门、搬运、照应住户的工作人员）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
+    },
+    "assistance": {
+     "zh": "协助、帮助（with sb's assistance = 在某人的帮助下）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstəns/"
+    },
+    "search for": {
+     "zh": "搜寻、搜查（search for sb/sth = 寻找某人或某物）",
+     "pos": "phr.",
+     "ipa": "/sɜːtʃ fɔː/"
     },
     "intruders": {
-     "zh": "入侵者（尤指欲行窃者）",
+     "zh": "闯入者、入侵者（指未经允许闯进他人住所的人，此处暗指窃贼）",
      "pos": "n.",
-     "ipa": "/ˌɪntɹˈudɚ/"
+     "ipa": "/ɪnˈtruːdəz/"
     },
     "lurking": {
-     "zh": "潜藏",
+     "zh": "潜藏、暗中躲藏（lurk 的现在分词，指偷偷藏起来伺机而动）",
      "pos": "v.",
-     "ipa": "/ˈlɝk/"
+     "ipa": "/ˈlɜːkɪŋ/"
+    },
+    "flat": {
+     "zh": "公寓、成套住房（英式说法，美式多用 apartment）",
+     "pos": "n.",
+     "ipa": "/flæt/"
     }
    },
-   "explanation": "**句型**：her composure regained 为独立主格结构（名词 + 过去分词）；who 引导定语从句修饰 intruders。\n**词组**：regain one's composure「恢复镇定」；set off「出发」；with sb's assistance「在某人协助下」；search for「搜寻」。"
+   "explanation": "**重点单词**：composure：镇定；intruders：闯入者；lurking：潜藏；porter：看门人。\n**短语**：set off = 出发、动身；with the porter's assistance = 在看门人的协助下；search for = 搜寻、搜查；be ready to do = 准备好去做某事。\n**语法**：her composure regained 是“名词 + 过去分词”的独立主格结构，相当于 after her composure was regained，说明“镇定恢复之后”才出发；who might still be lurking in her flat 是定语从句修饰 intruders，might 表示不肯定的推测。\n**整句意思**：等心情重新平静下来，老太太就打算在门房的帮助下，把可能还藏在自己家里的不速之客搜出来。"
   },
   {
    "en": "They went through the rooms, being careful to touch nothing, as they did not want to hinder the police in their search for fingerprints.",
    "zh": "他俩搜遍这每一个房间，小心翼翼地不接触任何东西，因为他们怕妨碍警察寻找指纹。",
    "words": {
-    "hinder": {
-     "zh": "妨碍",
+    "went through": {
+     "zh": "逐个查看、搜遍（go through = 把每个地方都翻看、检查一遍）",
+     "pos": "phr.",
+     "ipa": "/went θruː/"
+    },
+    "careful": {
+     "zh": "小心的、谨慎的（be careful to do sth = 小心地做某事/注意不做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈkeəfl/"
+    },
+    "touch": {
+     "zh": "触摸、碰（用手接触物体，此处强调一点都不能碰）",
      "pos": "v.",
-     "ipa": "/ˈhɪndɚ/"
+     "ipa": "/tʌtʃ/"
+    },
+    "hinder": {
+     "zh": "阻碍、妨碍（使某项工作进行得不顺利）",
+     "pos": "v.",
+     "ipa": "/ˈhɪndə/"
     },
     "fingerprints": {
-     "zh": "指纹",
+     "zh": "指纹（finger + print 复合名词，警方凭指纹查案）",
      "pos": "n.",
-     "ipa": "/ˈfɪŋɡɚpɹˌɪnt/"
+     "ipa": "/ˈfɪŋɡəprɪnts/"
+    },
+    "as": {
+     "zh": "因为、由于（引导原因状语从句，语气比 because 稍弱）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "want": {
+     "zh": "想要（did not want to do sth = 不想做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
     }
    },
-   "explanation": "**句型**：现在分词短语 being careful... 作伴随状语；as 引导原因状语从句。\n**词组**：go through「搜遍」；hinder sb in sth「妨碍某人做某事」；search for「搜寻」。"
+   "explanation": "**重点单词**：went through：逐屋搜查；hinder：妨碍；fingerprints：指纹；careful：小心的。\n**短语**：go through the rooms = 把房间挨个搜一遍；be careful to touch nothing = 小心翼翼什么都不碰；hinder sb in sth = 在某事上妨碍某人；in their search for... = 在搜寻……的过程中。\n**语法**：being careful to touch nothing 是现在分词短语作伴随状语，描述搜查时的小心状态；as 引导原因状语从句（相当于 because），解释不碰东西的原因；did not want to + 动词原形意为“不想做某事”。\n**整句意思**：两人把每间屋子都搜了一遍，但什么东西都不敢碰，生怕给警察提取指纹添麻烦。"
   },
   {
    "en": "The chaos was inconceivable.",
    "zh": "房间里的紊乱状况是无法想像的。",
    "words": {
+    "the": {
+     "zh": "定冠词（特指屋子里的那片混乱）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "chaos": {
-     "zh": "混乱，无秩序",
+     "zh": "混乱、紊乱（指毫无秩序的状态；in chaos = 一片混乱）",
      "pos": "n.",
-     "ipa": "/ˈkeɪɑs/"
+     "ipa": "/ˈkeɪɒs/"
+    },
+    "was": {
+     "zh": "是（be 的过去式，主语为单数或不可数时用 was）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
     },
     "inconceivable": {
-     "zh": "不可思议的",
+     "zh": "难以想像的、不可思议的（conceive 加否定前缀 in- 构成，语气比 unbelievable 更强）",
      "pos": "adj.",
-     "ipa": "/ˌɪnkənsˈivəbəl/"
+     "ipa": "/ˌɪnkənˈsiːvəbl/"
     }
    },
-   "explanation": "**句型**：简单句，主系表结构。\n**词组**：chaos「混乱」；inconceivable「难以想象的」。"
+   "explanation": "**重点单词**：chaos：混乱、紊乱；inconceivable：难以想像的。\n**语法**：典型的“主系表”结构：The chaos 是主语，was 是系动词过去式，inconceivable 作表语；in- 是否定前缀，inconceivable 由 conceive（构想、想像）加 in- 构成，表示“无法想像”。\n**整句意思**：屋子里的混乱简直让人没法想像。"
   },
   {
    "en": "She had lived in the flat for thirty years and was a veritable magpie at hoarding; and it seemed as though everything she possessed had been tossed out and turned over and over.",
    "zh": "老妇人在这套公寓里住了30年，她又是个名副其实的收藏家。",
    "words": {
+    "had lived": {
+     "zh": "居住（live 的过去完成时 had lived，表示到过去某时为止已住了三十年）",
+     "pos": "v.",
+     "ipa": "/hæd lɪvd/"
+    },
     "veritable": {
-     "zh": "真正的，地地道道的",
+     "zh": "名副其实的、十足的（强调完全当得起某种称号）",
      "pos": "adj.",
-     "ipa": "/ˈvɛɹɪtəbəl/"
+     "ipa": "/ˈverɪtəbl/"
     },
     "magpie": {
-     "zh": "喜欢收藏物品的人",
+     "zh": "喜鹊（西方传说喜鹊爱收集闪亮小物，英语中喻指爱收藏、舍不得扔东西的人）",
      "pos": "n.",
-     "ipa": "/ˈmæɡpˌaɪ/"
+     "ipa": "/ˈmæɡpaɪ/"
     },
-    "tossed": {
-     "zh": "扔",
+    "hoarding": {
+     "zh": "囤积、收藏（hoard 的动名词，指积攒收藏东西的行为；at hoarding 在收藏方面）",
+     "pos": "n.",
+     "ipa": "/ˈhɔːdɪŋ/"
+    },
+    "possessed": {
+     "zh": "拥有、持有（possess 的过去式，she possessed 是修饰 everything 的定语从句）",
      "pos": "v.",
-     "ipa": "/ˈtɔs/"
+     "ipa": "/pəˈzest/"
+    },
+    "as though": {
+     "zh": "好像、仿佛（引导从句，相当于 as if）",
+     "pos": "conj.",
+     "ipa": "/əz ðəʊ/"
+    },
+    "tossed out": {
+     "zh": "被翻扔出来（toss out 的被动形式，指东西被乱扔乱翻出来）",
+     "pos": "phr.",
+     "ipa": "/tɒst aʊt/"
+    },
+    "turned over": {
+     "zh": "被翻个底朝天（turn over 的被动形式，指被翻动检查）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd ˈəʊvə/"
+    },
+    "over and over": {
+     "zh": "一遍又一遍、反复地（强调翻看的次数之多）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊvə ənd ˈəʊvə/"
     }
    },
-   "explanation": "**句型**：过去完成时 had lived 与 for thirty years 连用；分号后 it seemed 后接 as though 引导的表语从句；she possessed 前省略 that，作定语从句。\n**词组**：a magpie at hoarding「爱囤积的喜鹊（比喻收藏家）」；toss out「翻出来」；turn over and over「翻来覆去」。"
+   "explanation": "**重点单词**：veritable：名副其实的；magpie：喜鹊（喻爱收藏的人）；hoarding：囤积、收藏；possessed：拥有。\n**短语**：a veritable magpie at hoarding = 在收藏方面名副其实的“喜鹊”；toss out = 把……翻扔出来；turn over = 翻动、翻查；over and over = 一遍又一遍；as though = 好像（= as if）。\n**语法**：had lived 是过去完成时，表示到过去某一时刻为止已住满三十年；everything she possessed 中省略了关系代词 that；had been tossed out and (had been) turned over 是过去完成时的被动语态，两个过去分词共用一个助动词；it seemed as though... 是“看起来仿佛……”的固定句型。\n**课文背景**：喜鹊在西方传说中爱把亮闪闪的小东西衔回窝里，英语常用 magpie 比喻见什么收什么、舍不得丢东西的人，借此突出老太太三十年攒下的杂物之多。\n**整句意思**：老太太在这里一住就是三十年，攒东西像喜鹊一样来者不拒；看起来她的每件东西都被翻了出来，翻了个底朝天。"
   },
   {
    "en": "It seemed as though everything she possessed had been tossed out and turned over and over.",
    "zh": "看来她的每一件东西都被翻了出来，并且被里里外外看了遍。",
    "words": {
-    "tossed": {
-     "zh": "扔",
+    "seemed": {
+     "zh": "看起来、似乎（seem 的过去式，it seemed as though 是固定句型）",
      "pos": "v.",
-     "ipa": "/ˈtɔs/"
+     "ipa": "/siːmd/"
+    },
+    "as though": {
+     "zh": "好像、仿佛（引导从句，相当于 as if）",
+     "pos": "conj.",
+     "ipa": "/əz ðəʊ/"
+    },
+    "everything": {
+     "zh": "每件东西、一切（she possessed 是修饰它的定语从句）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "possessed": {
+     "zh": "拥有（possess 的过去式，she possessed = 她所拥有的）",
+     "pos": "v.",
+     "ipa": "/pəˈzest/"
+    },
+    "tossed out": {
+     "zh": "被翻扔出来（toss out 的过去分词，被动用法指东西被乱扔翻出）",
+     "pos": "phr.",
+     "ipa": "/tɒst aʊt/"
+    },
+    "turned over": {
+     "zh": "被翻过来、被翻查（turn over 的过去分词，指被翻动检查）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd ˈəʊvə/"
+    },
+    "over and over": {
+     "zh": "一遍又一遍（强调反复多次）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊvə ənd ˈəʊvə/"
     }
    },
-   "explanation": "**句型**：as though 引导表语从句；she possessed 为省略 that 的定语从句；从句用过去完成时被动语态。\n**词组**：toss out「翻出来，扔出来」；turn over and over「翻来覆去」。"
+   "explanation": "**重点单词**：seemed：看起来、似乎；possessed：拥有；tossed out：被翻扔出来；turned over：被翻个遍。\n**语法**：it seemed as though... 意为“看上去仿佛……”；从句用过去完成时被动语态 had been tossed out and turned over，表示在搜查之前东西早就被贼翻乱了；she possessed 是省略 that 的定语从句，修饰 everything。\n**短语**：turn over and over = 翻来覆去；over and over = 反复多次，强调贼把每件东西都反复翻看过。\n**整句意思**：看上去她家里的东西全被翻腾了出来，一件件翻了个遍。"
   },
   {
    "en": "At least sorting out the things she should have discarded years ago was now being made easier for her.",
    "zh": "这样一来，她倒是容易将那些几年前就该扔掉的东西找出来了。",
    "words": {
+    "at least": {
+     "zh": "至少、起码（表示最低限度，此指“这样一来好歹……”）",
+     "pos": "phr.",
+     "ipa": "/ət ˈliːst/"
+    },
+    "sorting out": {
+     "zh": "分类整理、清理（sort out 的动名词形式，指把东西分拣出来）",
+     "pos": "phr.",
+     "ipa": "/ˈsɔːtɪŋ aʊt/"
+    },
+    "things": {
+     "zh": "东西、物品（thing 的复数）",
+     "pos": "n.",
+     "ipa": "/θɪŋz/"
+    },
+    "should have discarded": {
+     "zh": "本应丢弃（should have done 结构，表示过去该做而没做）",
+     "pos": "phr.",
+     "ipa": "/ʃʊd əv dɪˈskɑːdɪd/"
+    },
     "discarded": {
-     "zh": "丢弃",
+     "zh": "丢弃、扔掉（discard 的过去分词）",
      "pos": "v.",
-     "ipa": "/dɪskˈɑɹd/"
+     "ipa": "/dɪˈskɑːdɪd/"
+    },
+    "years ago": {
+     "zh": "多年以前（表示过去的某段时间点之前）",
+     "pos": "phr.",
+     "ipa": "/jɪəz əˈɡəʊ/"
+    },
+    "was being made": {
+     "zh": "正被变得（过去进行时被动语态，make easier 意为“使更容易”）",
+     "pos": "phr.",
+     "ipa": "/wɒz ˈbiːɪŋ meɪd/"
+    },
+    "easier": {
+     "zh": "更容易的（easy 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈiːzɪə/"
     }
    },
-   "explanation": "**句型**：动名词短语 sorting out... 作主语；she should have discarded 前省略 that，should have done 表「本该做而未做」；谓语为过去进行时被动语态 was being made。\n**词组**：at least「至少」；sort out「整理出」；discard「丢弃」。"
+   "explanation": "**重点单词**：sorting out：整理、清理；discarded：扔掉；at least：至少；easier：更容易的。\n**语法**：主语是动名词短语 sorting out the things...，谓语 was being made easier 为过去进行时被动语态，表示“当时正被（变得）更容易”。she should have discarded years ago 是省略关系词的定语从句修饰 things，其中 should have done 表“过去本该做却没做”。\n**整句意思**：至少，把那些几年前就该扔掉的东西清理出来，如今对她来说倒是变得容易了。"
   },
   {
    "en": "Then a police inspector arrived with a constable and she told them of her discovery of the ransacked flat.",
    "zh": "过了一会儿，一位巡官带着一名警察来了。",
    "words": {
+    "then": {
+     "zh": "然后、过了一会儿（指警察随后到场）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "police inspector": {
+     "zh": "巡官（英国警衔，负责勘查案件的警官）",
+     "pos": "phr.",
+     "ipa": "/pəˈliːs ɪnˈspektə/"
+    },
+    "arrived": {
+     "zh": "到达、赶到（arrive 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
     "constable": {
-     "zh": "警察",
+     "zh": "警察、警员（英国级别最低的警员）",
      "pos": "n.",
-     "ipa": "/ˈkɑnstəbəl/"
+     "ipa": "/ˈkʌnstəbl/"
+    },
+    "told": {
+     "zh": "讲述、告知（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "discovery": {
+     "zh": "发现（指发现公寓遭劫这件事）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
     },
     "ransacked": {
-     "zh": "洗劫",
+     "zh": "遭洗劫的（ransack 的过去分词作定语，指被翻得乱七八糟）",
      "pos": "v.",
-     "ipa": "/ˈɹænsˌæk/"
+     "ipa": "/ˈrænsækt/"
+    },
+    "flat": {
+     "zh": "公寓（英式英语的说法，美式用 apartment）",
+     "pos": "n.",
+     "ipa": "/flæt/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；ransacked 为过去分词作 flat 的定语。\n**词组**：tell sb of sth「向某人讲述某事」；ransack「洗劫」。"
+   "explanation": "**重点单词**：inspector：巡官；constable：警员；ransacked：遭洗劫的；flat：公寓。\n**短语**：arrived with = 带着……赶到；told them of = 向他们讲述。\n**语法**：and 连接两个并列谓语 arrived 和 told。tell sb. of sth. 为固定搭配，意为“向某人讲述某事”，of 引出讲述的内容。\n**课文背景**：老妇人回家发现公寓被翻得乱七八糟，报警后警方赶到现场了解案情。\n**整句意思**：随后一位巡官带着一名警员赶到，她把发现公寓遭劫的经过讲给了他们听。"
   },
   {
    "en": "She told them of her discovery of the ransacked flat.",
    "zh": "她向他们讲述了发现公寓遭劫的经过。",
    "words": {
-    "ransacked": {
-     "zh": "洗劫",
+    "she": {
+     "zh": "她（主格，指那位老妇人）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "told": {
+     "zh": "讲述（tell 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈɹænsˌæk/"
+     "ipa": "/təʊld/"
+    },
+    "them": {
+     "zh": "他们（宾格，指巡官和警员两人）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "of": {
+     "zh": "关于（tell of 表示讲述某事）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "discovery": {
+     "zh": "发现（此指发现公寓遭劫这件事）",
+     "pos": "n.",
+     "ipa": "/dɪˈskʌvəri/"
+    },
+    "ransacked": {
+     "zh": "遭洗劫的（过去分词作定语，表被动）",
+     "pos": "v.",
+     "ipa": "/ˈrænsækt/"
+    },
+    "flat": {
+     "zh": "公寓（英式说法）",
+     "pos": "n.",
+     "ipa": "/flæt/"
     }
    },
-   "explanation": "**句型**：简单句；ransacked 过去分词作定语，表被动。\n**词组**：tell sb of sth「向某人讲述某事」；the ransacked flat「遭洗劫的公寓」。"
+   "explanation": "**重点单词**：told：讲述；discovery：发现；ransacked：遭洗劫的；flat：公寓。\n**短语**：told them of = 向他们讲述；her discovery of the ransacked flat = 她发现公寓遭劫这件事。\n**语法**：tell sb. of sth. 是固定搭配，意为“向某人讲述某事”。ransacked 是过去分词作定语修饰 flat，含被动意义“被洗劫过的”。\n**整句意思**：她把发现公寓被人洗劫一空的经过原原本本讲给了两位警察。"
   },
   {
    "en": "The inspector began to look for fingerprints, while the constable checked that the front door locks had not been forced, thereby proving that the burglars had either used skeleton keys or entered over the balcony.",
    "zh": "巡官开始搜寻指纹，警察经检查发现大门锁头并无撬过的迹象。",
    "words": {
+    "look for": {
+     "zh": "寻找、搜寻（强调找的过程）",
+     "pos": "phr.",
+     "ipa": "/lʊk fɔː/"
+    },
     "fingerprints": {
-     "zh": "指纹",
+     "zh": "指纹（fingerprint 的复数，指留在物件上的手印痕迹）",
      "pos": "n.",
-     "ipa": "/ˈfɪŋɡɚpɹˌɪnt/"
+     "ipa": "/ˈfɪŋɡəprɪnts/"
     },
     "constable": {
-     "zh": "警察",
+     "zh": "警察、警员（英国最低级别警员）",
      "pos": "n.",
-     "ipa": "/ˈkɑnstəbəl/"
+     "ipa": "/ˈkʌnstəbl/"
+    },
+    "checked": {
+     "zh": "检查、核查（check 的过去式）",
+     "pos": "v.",
+     "ipa": "/tʃekt/"
+    },
+    "had been forced": {
+     "zh": "被撬过（过去完成时被动语态，force 此指强行撬开门锁）",
+     "pos": "phr.",
+     "ipa": "/həd biːn fɔːst/"
+    },
+    "thereby": {
+     "zh": "因此、由此（引出由此产生的结果）",
+     "pos": "adv.",
+     "ipa": "/ˌðeəˈbaɪ/"
+    },
+    "proving": {
+     "zh": "证明（prove 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈpruːvɪŋ/"
+    },
+    "skeleton keys": {
+     "zh": "万能钥匙（能开多种锁的钥匙，skeleton key 的复数）",
+     "pos": "phr.",
+     "ipa": "/ˈskelɪtn kiːz/"
     },
     "balcony": {
-     "zh": "阳台",
+     "zh": "阳台（楼房的露天平台）",
      "pos": "n.",
      "ipa": "/ˈbælkəni/"
     }
    },
-   "explanation": "**句型**：while 引导时间状语从句，表同时对比；两个 that 引导宾语从句；thereby + 现在分词作结果状语；either...or... 连接并列谓语。\n**词组**：look for「寻找」；skeleton key「万能钥匙」；either...or...「或者……或者……」。"
+   "explanation": "**重点单词**：fingerprints：指纹；forced：（锁）被撬开；skeleton keys：万能钥匙；balcony：阳台。\n**短语**：look for = 寻找；either...or = 要么……要么；enter over the balcony = 翻越阳台进入。\n**语法**：while 连接两个并列分句，表对比，“一个在……与此同时另一个在……”。checked 后 that 引导宾语从句，用过去完成时被动语态 had not been forced，表示在检查之前锁未被撬。thereby proving... 是现在分词短语作结果状语。\n**整句意思**：巡官动手查找指纹，警员则检查大门锁有没有被撬的痕迹——由此推断窃贼要么用了万能钥匙，要么就是从阳台爬进来的。"
   },
   {
    "en": "Thereby proving that the burglars had either used skeleton keys or entered over the balcony.",
    "zh": "由此可以证明，窃贼或者是用万能钥匙，或者是翻越阳台进来的。",
    "words": {
+    "thereby": {
+     "zh": "因此、由此（承接上文推出结论）",
+     "pos": "adv.",
+     "ipa": "/ˌðeəˈbaɪ/"
+    },
+    "proving": {
+     "zh": "证明、证实（prove 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈpruːvɪŋ/"
+    },
+    "burglars": {
+     "zh": "窃贼、入室盗贼（burglar 的复数，指闯入住宅偷窃的人）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːɡləz/"
+    },
+    "either...or": {
+     "zh": "要么……要么……（表示两者中任居其一）",
+     "pos": "conj.",
+     "ipa": "/ˈaɪðə ɔː/"
+    },
+    "skeleton keys": {
+     "zh": "万能钥匙（能开多种锁的钥匙）",
+     "pos": "phr.",
+     "ipa": "/ˈskelɪtn kiːz/"
+    },
+    "entered": {
+     "zh": "进入（enter 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "over": {
+     "zh": "翻过、越过（表示从上方越过）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
     "balcony": {
      "zh": "阳台",
      "pos": "n.",
      "ipa": "/ˈbælkəni/"
     }
    },
-   "explanation": "**句型**：thereby + 现在分词短语作结果状语（补充上一句）；that 引导宾语从句；either...or... 连接两个并列谓语。\n**词组**：thereby「由此」；enter over the balcony「翻越阳台进入」。"
+   "explanation": "**重点单词**：thereby：由此；burglars：窃贼；skeleton keys：万能钥匙；entered：进入。\n**短语**：either...or = 要么……要么；entered over the balcony = 翻越阳台进来。\n**语法**：thereby proving 是现在分词短语作结果状语，承接上句“门锁没有被撬”这一发现。had either used...or entered... 用过去完成时，表示这些动作发生在警察检查之前。\n**课文背景**：锁没有撬痕说明窃贼并非强行开门，警方据此推出两种可能的作案手段。\n**整句意思**：由此看来，窃贼要么是用万能钥匙开的门，要么就是从阳台翻进屋里的。"
   },
   {
    "en": "There was no trace of fingerprints, but the inspector found a dirty red bundle that contained jewellery which the old lady said was not hers.",
    "zh": "巡官没有发现指纹，却发现了一个装有珠宝的、肮脏的红包袱。",
    "words": {
-    "fingerprints": {
-     "zh": "指纹",
+    "trace": {
+     "zh": "痕迹、踪迹（此指留下的指纹痕迹）",
      "pos": "n.",
-     "ipa": "/ˈfɪŋɡɚpɹˌɪnt/"
+     "ipa": "/treɪs/"
+    },
+    "fingerprints": {
+     "zh": "指纹（fingerprint 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɪŋɡəprɪnts/"
+    },
+    "inspector": {
+     "zh": "巡官（负责勘查的警官）",
+     "pos": "n.",
+     "ipa": "/ɪnˈspektə/"
+    },
+    "bundle": {
+     "zh": "包袱、一包东西（指用布包起来的包裹）",
+     "pos": "n.",
+     "ipa": "/ˈbʌndl/"
+    },
+    "contained": {
+     "zh": "装有、盛有（contain 的过去式，指里面装着东西）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "jewellery": {
+     "zh": "珠宝、首饰（英式拼写，美式为 jewelry）",
+     "pos": "n.",
+     "ipa": "/ˈdʒuːəlri/"
+    },
+    "old lady": {
+     "zh": "老太太、老妇人（此指课文中的女主人）",
+     "pos": "phr.",
+     "ipa": "/əʊld ˈleɪdi/"
+    },
+    "hers": {
+     "zh": "她的（名词性物主代词，相当于 her jewellery）",
+     "pos": "pron.",
+     "ipa": "/hɜːz/"
     }
    },
-   "explanation": "**句型**：there be 句型；but 连接并列分句；that 引导定语从句修饰 bundle；which 引导定语从句修饰 jewellery，the old lady said 为插入语。\n**词组**：no trace of「没有……的痕迹」；bundle「一包（东西）；包袱」。"
+   "explanation": "**重点单词**：trace：痕迹；bundle：包袱；contained：装有；jewellery：珠宝；hers：她的（东西）。\n**短语**：no trace of = 没有丝毫……的痕迹。\n**语法**：but 表转折，强调“没找到指纹，却有意外发现”。that contained jewellery 是定语从句修饰 bundle；其中 which the old lady said was not hers 又是修饰 jewellery 的定语从句，the old lady said 为插入语，hers 是名词性物主代词，相当于 her jewellery。\n**整句意思**：现场没找到任何指纹，倒是巡官翻出一个脏兮兮的红包袱，里面装着珠宝——可老太太说这些首饰根本不是她的。"
   },
   {
    "en": "Which the old lady said was not hers.",
    "zh": "老妇司人说那不是她的。",
-   "words": {},
-   "explanation": "**句型**：which 引导限制性定语从句（修饰 jewellery），which 作从句主语，the old lady said 为插入语。\n**词组**：hers「她的东西」，名词性物主代词。"
+   "words": {
+    "which": {
+     "zh": "那个（关系代词，指代前文提到的那把钥匙）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "old": {
+     "zh": "年老的、上了年纪的（礼貌地形容年长者）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "lady": {
+     "zh": "女士、夫人（对女性的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈleɪdi/"
+    },
+    "said": {
+     "zh": "说、讲（say 的过去式，引述别人的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "not": {
+     "zh": "不、不是（否定词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "hers": {
+     "zh": "她的（东西）（名词性物主代词，等于 her + 名词，后面不再接名词）",
+     "pos": "pron.",
+     "ipa": "/hɜːz/"
+    }
+   },
+   "explanation": "**重点单词**：which：关系代词，指代上文提到的那把钥匙；said：说；hers：她的（东西），名词性物主代词，可单独使用。\n**语法**：这是非限定性定语从句，which 指代前文提到的事物，在从句中作主语；the old lady said 是插入成分，把主语和谓语隔开；hers 独立作表语，等于 her key，名词性物主代词后不能再接名词。\n**课文背景**：窃贼是开门闯入公寓的，老妇人声明那把钥匙不是她的，暗示窃贼的钥匙另有来历。\n**整句意思**：那东西，老太太说不是她的。"
   },
   {
    "en": "So their entry into this flat was apparently not the burglars' first job that day and they must have been disturbed.",
    "zh": "很明显，闯进这套公寓的窃贼那天并不是首次作案，而且他一定受了惊吓。",
-   "words": {},
-   "explanation": "**句型**：and 连接并列分句；must have been done 表示对过去的肯定推测（被动式）。\n**词组**：entry into「进入……」；be disturbed「受到惊扰」。"
+   "words": {
+    "entry": {
+     "zh": "进入、闯入（指进入某处这一行为）",
+     "pos": "n.",
+     "ipa": "/ˈentri/"
+    },
+    "flat": {
+     "zh": "公寓、一套住房（英式英语，美式叫 apartment）",
+     "pos": "n.",
+     "ipa": "/flæt/"
+    },
+    "apparently": {
+     "zh": "显然、看样子（根据迹象作出推断）",
+     "pos": "adv.",
+     "ipa": "/əˈpærəntli/"
+    },
+    "burglars": {
+     "zh": "窃贼、入室盗贼（burglar 的复数，指撬门入室行窃的人）",
+     "pos": "n.",
+     "ipa": "/ˈbɜːɡləz/"
+    },
+    "job": {
+     "zh": "活儿、差事（此处把作案戏称为一桩 job）",
+     "pos": "n.",
+     "ipa": "/dʒɒb/"
+    },
+    "must have been": {
+     "zh": "一定是、肯定是（must + have been 表示对过去情况的有把握推测）",
+     "pos": "phr.",
+     "ipa": "/məst əv bɪn/"
+    },
+    "disturbed": {
+     "zh": "被惊扰、受了惊吓（disturb 的过去分词，指行动被打断而慌乱）",
+     "pos": "v.",
+     "ipa": "/dɪˈstɜːbd/"
+    }
+   },
+   "explanation": "**重点单词**：entry：进入、闯入；apparently：显然、看样子；burglars：窃贼；disturbed：受了惊扰、慌了神。\n**短语**：entry into... 进入/闯入……；first job 头一桩「活儿」（把作案戏称为 job）。\n**语法**：must have been disturbed 用「must + have been + 过去分词」结构，表示对过去发生之事的有把握推测：他们一定是（被什么动静）惊动了；and 连接两个并列的推测结论；their entry 用名词短语指代「闯入」这件事。\n**整句意思**：这么说来，窃贼闯进这套公寓之前，那天已经得手过一回了，而且多半是半路受了惊动才慌忙跑掉的。"
   },
   {
    "en": "The inspector then asked the old lady to try to check what was missing by the next day and advised her not to stay alone in the flat for a few nights.",
    "zh": "巡官请老妇人在次日之前设法查清丢了些什么，并劝她几夜之内不要独自一人在公寓过夜。",
-   "words": {},
-   "explanation": "**句型**：asked 与 advised 为并列谓语；what 引导宾语从句；advise sb not to do sth。\n**词组**：by the next day「在次日之前」；stay alone「独自待着」。"
+   "words": {
+    "inspector": {
+     "zh": "巡官、督察（警察职衔，负责调查案情）",
+     "pos": "n.",
+     "ipa": "/ɪnˈspektə/"
+    },
+    "asked": {
+     "zh": "请、要求（ask 的过去式，ask sb to do sth 请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "check": {
+     "zh": "清点、核查（逐项查看确认）",
+     "pos": "v.",
+     "ipa": "/tʃek/"
+    },
+    "missing": {
+     "zh": "丢失的、不见了的（形容词，表示东西找不到）",
+     "pos": "adj.",
+     "ipa": "/ˈmɪsɪŋ/"
+    },
+    "advised": {
+     "zh": "劝告、建议（advise 的过去式，advise sb not to do sth 劝某人别做某事）",
+     "pos": "v.",
+     "ipa": "/ədˈvaɪzd/"
+    },
+    "alone": {
+     "zh": "独自、单独（指身边没有别人陪伴）",
+     "pos": "adj.",
+     "ipa": "/əˈləʊn/"
+    },
+    "for a few nights": {
+     "zh": "一连几个晚上（for + 时间段，表示持续多久）",
+     "pos": "phr.",
+     "ipa": "/fə ə fjuː naɪts/"
+    }
+   },
+   "explanation": "**重点单词**：inspector：巡官；check：清点、核查；missing：丢失的、不见了；advised：劝告。\n**短语**：ask sb to do sth 请某人做某事；advise sb not to do sth 劝某人别做某事；by the next day 到第二天之前（表截止时间）；for a few nights 一连几个晚上。\n**语法**：and 连接 asked 与 advised 两个并列谓语；check 后接宾语从句 what was missing（丢了什么东西），what 在从句中作主语；advised her not to stay 中不定式的否定式为 not to do；missing 是形容词作表语。\n**整句意思**：巡官接着请老太太在明天之前清点一下家里丢了哪些东西，还劝她最近几个晚上别一个人待在公寓里。"
   },
   {
    "en": "The old lady thought he was a fussy creature, but since the porter agreed with him, she rang up her daughter and asked for her help in what she described as a little spot of bother.",
    "zh": "老妇人觉得巡官大惊小怪，但既然看门人也同意他的意见，她只得打电话向女儿求援，说她碰到了一点儿小麻烦。",
    "words": {
     "fussy": {
-     "zh": "大惊小怪的，小题大作的",
+     "zh": "大惊小怪的、过分担忧的（形容人紧张兮兮、小题大做）",
      "pos": "adj.",
      "ipa": "/ˈfʌsi/"
+    },
+    "creature": {
+     "zh": "家伙、人物（本指生物，用来指人时带幽默或轻蔑意味）",
+     "pos": "n.",
+     "ipa": "/ˈkriːtʃə/"
+    },
+    "since": {
+     "zh": "既然、由于（引导原因）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "porter": {
+     "zh": "看门人、门房（负责看管楼门、收发物件的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
+    },
+    "agreed with": {
+     "zh": "同意（某人意见）（agree with sb 的过去式，指看法一致）",
+     "pos": "phr.",
+     "ipa": "/əˈɡriːd wɪð/"
+    },
+    "rang up": {
+     "zh": "打电话（ring up 的过去式，英式常用说法）",
+     "pos": "phr.",
+     "ipa": "/ræŋ ʌp/"
+    },
+    "described": {
+     "zh": "描述、把……说成（describe 的过去式，describe...as 把……形容为）",
+     "pos": "v.",
+     "ipa": "/dɪˈskraɪbd/"
+    },
+    "a spot of": {
+     "zh": "一点儿、少量（英式口语，常用于淡化事情的严重程度）",
+     "pos": "phr.",
+     "ipa": "/ə spɒt əv/"
+    },
+    "bother": {
+     "zh": "麻烦、烦扰（此处作名词，指令人操心的事）",
+     "pos": "n.",
+     "ipa": "/ˈbɒðə/"
     }
    },
-   "explanation": "**句型**：thought 后省略 that；but 连接并列分句；since 引导原因状语从句；what 引导宾语从句，described...as... 结构。\n**词组**：agree with sb「同意某人」；ring up「打电话」；ask for help「寻求帮助」；a spot of「一点儿」。"
+   "explanation": "**重点单词**：fussy：大惊小怪的；creature：家伙（指人时带调侃意味）；porter：看门人；bother：麻烦。\n**短语**：agree with sb 同意某人的意见；ring up 打电话（过去式 rang up）；describe...as... 把……说成/形容为……；a spot of bother 一点儿小麻烦（英式口语，故意轻描淡写）。\n**语法**：since 引导原因状语从句「既然」；thought 后接省略 that 的宾语从句 he was a fussy creature；in what she described as... 中 what 从句作介词 in 的宾语，what 同时充当 described 的宾语。\n**课文背景**：老太太性格要强，把家里遭窃说成「一点小麻烦」，正是轻描淡写、故作镇定的典型口吻，读来幽默。\n**整句意思**：老太太心里嘀咕巡官是小题大做，可既然连看门人也都这么劝，她还是给女儿拨了个电话求援，说自己碰上了「一丁点儿小麻烦」。"
   }
  ]
 }

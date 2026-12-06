@@ -5,300 +5,792 @@
    "en": "There has long been a superstition among mariners that porpoises will save drowning men by pushing them to the surface, or protect them from sharks by surrounding them in defensive formation.",
    "zh": "长期以来,海员中流传着一种迷信的说法,认为海豚会把快要淹死的人托到水面,救人性命,或在人们周围列队保护,使他们免遭鲨鱼伤害。",
    "words": {
-    "mariners": {
-     "zh": "水手",
+    "superstition": {
+     "zh": "迷信、迷信观念（没有事实依据、口口相传的说法）",
      "pos": "n.",
-     "ipa": "/ˈmɛɹənɚ/"
+     "ipa": "/ˌsjuːpəˈstɪʃn/"
+    },
+    "mariners": {
+     "zh": "海员、水手（mariner 的复数，指常年航海的人）",
+     "pos": "n.",
+     "ipa": "/ˈmærɪnəz/"
     },
     "porpoises": {
-     "zh": "海豚",
+     "zh": "海豚（porpoise 的复数，鼠海豚类海洋动物）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˈpɔːpəsɪz/"
+    },
+    "drowning": {
+     "zh": "快淹死的（drown 的现在分词作定语，指正在溺水下沉的人）",
+     "pos": "v.",
+     "ipa": "/ˈdraʊnɪŋ/"
+    },
+    "surface": {
+     "zh": "水面、表面（此处指海面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
     },
     "sharks": {
-     "zh": "鲨鱼",
+     "zh": "鲨鱼（shark 的复数，凶猛的海洋鱼类）",
      "pos": "n.",
-     "ipa": "/ˈʃɑɹk/"
+     "ipa": "/ʃɑːks/"
+    },
+    "surrounding": {
+     "zh": "包围、环绕（surround 的现在分词，表示围成一圈的动作）",
+     "pos": "v.",
+     "ipa": "/səˈraʊndɪŋ/"
+    },
+    "defensive": {
+     "zh": "防御的、防卫性的（用于抵挡攻击的）",
+     "pos": "adj.",
+     "ipa": "/dɪˈfensɪv/"
     },
     "formation": {
-     "zh": "队形",
+     "zh": "队形、编队（按一定阵式排列的形状）",
      "pos": "n.",
-     "ipa": "/fɔɹmˈeɪʃən/"
+     "ipa": "/fɔːˈmeɪʃn/"
     }
    },
-   "explanation": "**句型**：there be 句型；that 引导 superstition 的同位语从句，说明其内容；save... 与 protect... 由 or 连接，为从句的并列谓语；两处 by + 动名词短语均表方式。\n**语法**：has long been 为现在完成时，long 表示持续时间长。\n**词组**：push... to the surface「把……托到水面」；protect... from「保护……免受」。"
+   "explanation": "**重点单词**：superstition：迷信说法；mariners：海员；porpoises：海豚；formation：队形。\n**短语**：push ... to the surface = 把……托推到水面；protect ... from ... = 保护……免受……伤害；in defensive formation = 以防御队形、列队防御。\n**语法**：There has long been ... 是 there be 存在句的现在完成时，long 作副词表示\"长久以来\"；that 引导同位语从句，具体说明 superstition 的内容；句中两个 by + 动名词短语（by pushing... / by surrounding...）表示方式。\n**整句意思**：海员们中间一直流传着一种迷信：海豚会把快淹死的人顶出水面救人，还会围成一圈挡住鲨鱼。"
   },
   {
    "en": "Marine Studio biologists have pointed out that, however intelligent they may be, it is probably a mistake to credit dolphins with any motive of lifesaving.",
    "zh": "海洋摄影室的生物学家指出,无论海豚多么聪明,认为它们有救人的动机可能是错误的。",
    "words": {
-    "dolphins": {
-     "zh": "海豚科动物",
+    "marine": {
+     "zh": "海洋的、海的（与海洋有关的）",
+     "pos": "adj.",
+     "ipa": "/məˈriːn/"
+    },
+    "biologists": {
+     "zh": "生物学家（biologist 的复数，研究生物的科学家）",
      "pos": "n.",
-     "ipa": "/ˈdɑlfən/"
+     "ipa": "/baɪˈɒlədʒɪsts/"
+    },
+    "pointed out": {
+     "zh": "指出（point out 的现在完成时，指明确提出观点）",
+     "pos": "phr.",
+     "ipa": "/ˈpɔɪntɪd aʊt/"
+    },
+    "intelligent": {
+     "zh": "聪明的、有才智的（脑力发达的）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtelɪdʒənt/"
+    },
+    "mistake": {
+     "zh": "错误、失误（看法不对）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/"
+    },
+    "credit ... with": {
+     "zh": "把……归功于、认为……具有（某种动机或品质，常用 credit sb. with sth.）",
+     "pos": "phr.",
+     "ipa": "/ˈkredɪt wɪð/"
+    },
+    "motive": {
+     "zh": "动机、目的（做某事的内在原因）",
+     "pos": "n.",
+     "ipa": "/ˈməʊtɪv/"
+    },
+    "lifesaving": {
+     "zh": "救生、救人（拯救生命的行为）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪfˌseɪvɪŋ/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 pointed out 的宾语；however + 形容词 + 主语 + may be，引导让步状语从句；从句内 it 为形式主语，真正主语为 to credit...。\n**词组**：point out「指出」；credit sb with sth「认为某人具有……」。"
+   "explanation": "**重点单词**：pointed out：指出；intelligent：聪明的；motive：动机；lifesaving：救人、救生。\n**短语**：point out = 指出；credit ... with ... = 认为……具有（某种动机/品质）。\n**语法**：have pointed out 为现在完成时；that 引导宾语从句；however intelligent they may be 是让步状语从句，结构为 however + 形容词 + 主语 + may be，相当于 no matter how intelligent they may be；主句 it is probably a mistake to credit... 中 it 是形式主语，真正主语是不定式短语 to credit dolphins with...。\n**整句意思**：海洋摄影室的生物学家指出：海豚再聪明，若认为它们救人时真有救人的动机，那恐怕是想错了。"
   },
   {
    "en": "On the occasions when they have pushed to shore an unconscious human being they have much more likely done it out of curiosity or for sport, as in riding the bow waves of a ship.",
    "zh": "当它们偶尔把一个失去知觉的人推到岸边时,更大的可能是出于好奇或游戏,就像它们追逐被船首犁开的浪花一样。",
    "words": {
+    "occasions": {
+     "zh": "场合、时机（occasion 的复数，指某类情形发生的时刻）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒnz/"
+    },
+    "pushed": {
+     "zh": "推、推挤（push 的过去分词，此处表示已完成的推顶动作）",
+     "pos": "v.",
+     "ipa": "/pʊʃt/"
+    },
+    "shore": {
+     "zh": "岸、海岸（陆地与水相接之处）",
+     "pos": "n.",
+     "ipa": "/ʃɔː/"
+    },
     "unconscious": {
-     "zh": "不省人事的",
+     "zh": "失去知觉的、不省人事的（昏迷状态的）",
      "pos": "adj.",
-     "ipa": "/ˌʌnkˈɑnʃəs/"
+     "ipa": "/ʌnˈkɒnʃəs/"
+    },
+    "curiosity": {
+     "zh": "好奇心（想知道、想探究的心理）",
+     "pos": "n.",
+     "ipa": "/ˌkjʊəriˈɒsəti/"
+    },
+    "sport": {
+     "zh": "游戏、玩耍（此处指海豚的嬉戏消遣，不是竞技运动）",
+     "pos": "n.",
+     "ipa": "/spɔːt/"
+    },
+    "bow waves": {
+     "zh": "船首浪（船头破水前行时犁开的浪花）",
+     "pos": "phr.",
+     "ipa": "/ˈbaʊ weɪvz/"
+    },
+    "riding": {
+     "zh": "乘浪而行、穿行于（ride 的现在分词，指海豚在浪上嬉游追逐）",
+     "pos": "v.",
+     "ipa": "/ˈraɪdɪŋ/"
     }
    },
-   "explanation": "**句型**：when 引导定语从句，修饰 the occasions；从句中宾语 an unconscious human being 后置，to shore 提前；as in... 为省略结构，举例说明。\n**语法**：have pushed、have done 为现在完成时，表示过去的经历。\n**词组**：out of curiosity「出于好奇」；for sport「为了好玩」。"
+   "explanation": "**重点单词**：unconscious：失去知觉的；curiosity：好奇心；sport：游戏、玩耍；bow waves：船首浪。\n**短语**：on the occasions when... = 在……的场合；out of curiosity = 出于好奇；for sport = 为了玩耍取乐。\n**语法**：when they have pushed... 是修饰 occasions 的定语从句；从句中宾语 an unconscious human being 较长，被后置到状语 to shore 之后，形成\"动词 + 状语 + 宾语\"的语序；much more likely 修饰 done，表示\"更有可能是\"；as in riding the bow waves 是举例，说明玩耍的方式。\n**整句意思**：海豚偶尔把昏迷的人推上岸，多半只是出于好奇或闹着玩，就像它们平时爱在船头犁开的浪花里嬉戏一样。"
   },
   {
    "en": "In 1928 some porpoises were photographed working like beavers to push ashore a waterlogged mattress.",
    "zh": "1928年,有人拍摄到了海豚像海狸一样把浸透水的床垫推上岸的情景。",
    "words": {
-    "porpoises": {
-     "zh": "海豚",
-     "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+    "photographed": {
+     "zh": "拍摄、拍到（photograph 的过去式，此处用于被动\"被拍下\"）",
+     "pos": "v.",
+     "ipa": "/ˈfəʊtəɡrɑːft/"
+    },
+    "working": {
+     "zh": "干活、卖力地做（work 的现在分词，形容海豚像在劳动一样）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "like": {
+     "zh": "像、如同（表示方式相似）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
     },
     "beavers": {
-     "zh": "海狸",
+     "zh": "海狸、河狸（beaver 的复数，以勤劳筑坝闻名的动物）",
      "pos": "n.",
-     "ipa": "/ˈbivɚ/"
+     "ipa": "/ˈbiːvəz/"
+    },
+    "push": {
+     "zh": "推、推挤（用力使物体移动）",
+     "pos": "v.",
+     "ipa": "/pʊʃ/"
     },
     "ashore": {
-     "zh": "上岸",
+     "zh": "向岸、上岸（朝岸边的方向）",
      "pos": "adv.",
-     "ipa": "/əʃˈɔɹ/"
+     "ipa": "/əˈʃɔː/"
     },
     "waterlogged": {
-     "zh": "浸满水的",
+     "zh": "浸透水的、泡透的（吸满了水的）",
      "pos": "adj.",
-     "ipa": "/ˈwɔtɚlˌɑɡd/"
+     "ipa": "/ˈwɔːtəlɒɡd/"
+    },
+    "mattress": {
+     "zh": "床垫（床上铺垫的垫子）",
+     "pos": "n.",
+     "ipa": "/ˈmætrəs/"
     }
    },
-   "explanation": "**句型**：working like beavers... 为现在分词短语，作主语补足语（被拍摄到正在做某事）；to push ashore a waterlogged mattress 为不定式短语，表目的，宾语后置。\n**语法**：were photographed 为被动语态。\n**词组**：work like beavers「像海狸一样卖力干」。"
+   "explanation": "**重点单词**：beavers：海狸（以勤恳搬运筑坝著称）；waterlogged：浸透水的；mattress：床垫；ashore：上岸。\n**短语**：work like beavers = 像海狸一样卖力干活；push ... ashore = 把……推上岸。\n**语法**：were photographed 是被动语态，意思是\"被拍了下来\"；working like beavers 是现在分词作主语补足语，说明海豚被拍到时正在做什么；waterlogged 是过去分词作定语，修饰 mattress，表示床垫已吸饱水。\n**课文背景**：海狸以不辞辛劳地搬运树枝筑坝闻名，文中用它形容海豚推床垫时的卖力劲儿。\n**整句意思**：1928年，有人拍到几只海豚像海狸干活那样起劲，把一个吸饱了水的床垫往岸上推。"
   },
   {
    "en": "If, as has been reported, they have protected humans from sharks, it may have been because curiosity attracted them and because the scent of a possible meal attracted the sharks.",
    "zh": "正如报道中所说,如果海豚保护人不受鲨鱼侵害,那么它们可能是出于好奇,而鲨鱼可能是闻到了可以美食一顿的香味。",
    "words": {
-    "sharks": {
-     "zh": "鲨鱼",
+    "reported": {
+     "zh": "报道、报告（report 的过去分词，此处 as has been reported 表示\"据报道\"）",
+     "pos": "v.",
+     "ipa": "/rɪˈpɔːtɪd/"
+    },
+    "protected": {
+     "zh": "保护、防护（protect 的过去分词）",
+     "pos": "v.",
+     "ipa": "/prəˈtektɪd/"
+    },
+    "humans": {
+     "zh": "人类（human 的复数，指人）",
      "pos": "n.",
-     "ipa": "/ˈʃɑɹk/"
+     "ipa": "/ˈhjuːmənz/"
+    },
+    "curiosity": {
+     "zh": "好奇心（此处指吸引海豚靠近人的原因）",
+     "pos": "n.",
+     "ipa": "/ˌkjʊəriˈɒsəti/"
+    },
+    "attracted": {
+     "zh": "吸引（attract 的过去式，把注意力或兴趣引过来）",
+     "pos": "v.",
+     "ipa": "/əˈtræktɪd/"
     },
     "scent": {
-     "zh": "香味",
+     "zh": "气味、嗅迹（此处指能被鲨鱼闻到的血腥气味）",
      "pos": "n.",
-     "ipa": "/ˈsɛnt/"
+     "ipa": "/sent/"
+    },
+    "possible": {
+     "zh": "可能的、潜在的（此处指可能成为猎物的）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "meal": {
+     "zh": "一餐、一顿饭（此处指鲨鱼眼中的猎物）",
+     "pos": "n.",
+     "ipa": "/miːl/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；as has been reported 为非限制性定语从句（as 指代整个主句），作插入语；because... and because... 为两个并列的表语从句。\n**语法**：may have been 为「情态动词 + 完成式」，表示对过去的推测。\n**词组**：protect... from「保护……免受」。"
+   "explanation": "**重点单词**：reported：据报道；protected：保护；scent：气味；meal：一顿饭。\n**短语**：protect ... from ... = 保护……免受……；as has been reported = 正如报道所说；a possible meal = 可能到口的一顿饭（即潜在猎物）。\n**语法**：if 引导条件从句，其中 as has been reported 是 as 引导的特殊定语从句，as 指代整个主句内容，意为\"正如\"；may have been 是 may have done 结构，表示对过去情况的推测；两个 because 从句并列，分别解释海豚游过来和鲨鱼凑上来的原因。\n**整句意思**：如果真像报道的那样海豚保护了人，那多半是好奇把海豚引了过来，而猎物的气味把鲨鱼引了过去。"
   },
   {
    "en": "Porpoises and sharks are natural enemies.",
    "zh": "海豚和鲨鱼是天然仇敌。",
    "words": {
     "porpoises": {
-     "zh": "海豚",
+     "zh": "海豚（porpoise 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˈpɔːpəsɪz/"
     },
     "sharks": {
-     "zh": "鲨鱼",
+     "zh": "鲨鱼（shark 的复数）",
      "pos": "n.",
-     "ipa": "/ˈʃɑɹk/"
+     "ipa": "/ʃɑːks/"
+    },
+    "natural": {
+     "zh": "天然的、生来的（非人为造成的，出于自然本性）",
+     "pos": "adj.",
+     "ipa": "/ˈnætʃrəl/"
+    },
+    "enemies": {
+     "zh": "敌人、仇敌（enemy 的复数，相互为害的对手）",
+     "pos": "n.",
+     "ipa": "/ˈenəmiz/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数现在时形式，主语为复数时用 are）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列的名词主语）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     }
    },
-   "explanation": "**句型**：简单的主系表结构。\n**词组**：natural enemies「天敌」。"
+   "explanation": "**重点单词**：natural：天然的、生来的；enemies：敌人、仇敌。\n**短语**：natural enemies = 天敌、天然仇敌。\n**语法**：本句是主系表结构的简单句：Porpoises and sharks 是由 and 连接的并列主语，谓语动词相应使用复数形式 are，natural enemies 作表语。\n**整句意思**：海豚和鲨鱼生来就是冤家对头。"
   },
   {
    "en": "It is possible that upon such an occasion a battle ensued, with the sharks being driven away or killed.",
    "zh": "双方可能随之发生搏斗,搏斗结果是海豚赶走或咬死鲨鱼。",
    "words": {
+    "possible": {
+     "zh": "可能的、有可能发生的（表示某事有发生的几率）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "upon": {
+     "zh": "在……之时、在……之际（on 的正式说法，表示时间）",
+     "pos": "prep.",
+     "ipa": "/əˈpɒn/"
+    },
+    "occasion": {
+     "zh": "场合、时刻（指某个特定的时机或情形）",
+     "pos": "n.",
+     "ipa": "/əˈkeɪʒn/"
+    },
+    "battle": {
+     "zh": "战斗、搏斗（指双方激烈地打斗）",
+     "pos": "n.",
+     "ipa": "/ˈbætl/"
+    },
     "ensued": {
-     "zh": "接着发生",
+     "zh": "接着发生、随之而来（ensue 的过去式，指紧随其后发生）",
      "pos": "v.",
-     "ipa": "/ɪnsˈu/"
+     "ipa": "/ɪnˈsjuːd/"
     },
     "sharks": {
-     "zh": "鲨鱼",
+     "zh": "鲨鱼（shark 的复数，凶猛的大鱼）",
      "pos": "n.",
-     "ipa": "/ˈʃɑɹk/"
+     "ipa": "/ʃɑːks/"
+    },
+    "driven": {
+     "zh": "被赶走、被驱赶（drive 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/ˈdrɪvn/"
+    },
+    "killed": {
+     "zh": "被杀死（kill 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，真正主语为 that 从句；with the sharks being driven away or killed 为 with 复合结构，作伴随状语。\n**词组**：upon such an occasion「在这种场合下」；drive away「赶走」。"
+   "explanation": "**语法**：It is possible that... 中 it 是形式主语，真正的主语是后面的 that 从句，意为“……是可能的”。with the sharks being driven away or killed 是 with 构成的独立主格结构，“with + 名词 + being + 过去分词”表示伴随的结果，鲨鱼是被赶走、被咬死的，故用被动。\n**短语**：upon such an occasion = 在这样的时刻；a battle ensued = 随之发生了搏斗；drive away = 赶走、驱赶。\n**重点单词**：occasion：时刻、场合；ensue：接着发生；battle：搏斗、战斗。\n**整句意思**：在这种时刻，双方很可能大打出手，结果是海豚把鲨鱼赶跑，或者干脆把它们咬死。"
   },
   {
    "en": "Whether it be bird, fish or beast, the porpoise is intrigued with anything that is alive.",
    "zh": "海豚对凡是活的东西都感兴趣,不管是鸟、是鱼,还是野兽。",
    "words": {
-    "porpoise": {
-     "zh": "海豚",
+    "whether": {
+     "zh": "是否、不管（引导让步或选择）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə(r)/"
+    },
+    "bird": {
+     "zh": "鸟（泛指禽类）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/bɜːd/"
+    },
+    "beast": {
+     "zh": "野兽、走兽（四足动物的统称）",
+     "pos": "n.",
+     "ipa": "/biːst/"
+    },
+    "porpoise": {
+     "zh": "海豚（一种聪明的海洋哺乳动物）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːpəs/"
     },
     "intrigued": {
-     "zh": "引起兴趣",
-     "pos": "v.",
-     "ipa": "/ˌɪntɹˈiɡ/"
+     "zh": "着迷的、好奇的（be intrigued with 表示被强烈吸引）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈtriːɡd/"
+    },
+    "anything": {
+     "zh": "任何事物（指无论什么东西）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "alive": {
+     "zh": "活着的、有生命的（表语形容词，只能放在动词后）",
+     "pos": "adj.",
+     "ipa": "/əˈlaɪv/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句修饰 anything）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**句型**：whether... or... 引导让步状语从句；从句谓语用动词原形 be，为虚拟语气；that 引导定语从句，修饰 anything。\n**词组**：be intrigued with「对……感兴趣」。"
+   "explanation": "**语法**：Whether it be bird, fish or beast 用虚拟语气 be（而不是 is）表示让步，相当于“无论是鸟、鱼还是野兽”。that is alive 是定语从句修饰 anything。注意 alive 是表语形容词，只能作表语，不能说 an alive fish。\n**短语**：be intrigued with = 对……着迷、对……极感兴趣；whether... or... = 不管是……还是……。\n**重点单词**：porpoise：海豚；intrigued：好奇的、着迷的；alive：活着的；beast：野兽。\n**整句意思**：不管是鸟、鱼还是野兽，只要是活着的东西，海豚都感到好奇、都感兴趣。"
   },
   {
    "en": "They are constantly after the turtles, who peacefully submit to all sorts of indignities.",
    "zh": "它们经常追逐海龟,海龟则温顺地忍受着各种侮辱。",
    "words": {
-    "indignities": {
-     "zh": "侮辱",
+    "constantly": {
+     "zh": "不断地、一再地（强调反复发生不停歇）",
+     "pos": "adv.",
+     "ipa": "/ˈkɒnstəntli/"
+    },
+    "after": {
+     "zh": "追逐、追赶（be after 表示追捕、追求）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "turtles": {
+     "zh": "海龟（turtle 的复数）",
      "pos": "n.",
-     "ipa": "/ˌɪndˈɪɡnətˌi/"
+     "ipa": "/ˈtɜːtlz/"
+    },
+    "peacefully": {
+     "zh": "平静地、温顺地（指不反抗、安然处之）",
+     "pos": "adv.",
+     "ipa": "/ˈpiːsfəli/"
+    },
+    "submit": {
+     "zh": "顺从、忍受（submit to 表示屈服、听任摆布）",
+     "pos": "v.",
+     "ipa": "/səbˈmɪt/"
+    },
+    "all sorts of": {
+     "zh": "各种各样的、形形色色的",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈsɔːts əv/"
+    },
+    "indignities": {
+     "zh": "侮辱、轻慢的对待（indignity 的复数，指伤尊严的事）",
+     "pos": "n.",
+     "ipa": "/ɪnˈdɪɡnətiz/"
     }
    },
-   "explanation": "**句型**：be after 为系表结构；who 引导非限制性定语从句，修饰 the turtles（拟人）。\n**词组**：be after sb「追逐」；submit to「顺从，忍受」。"
+   "explanation": "**语法**：who peacefully submit to all sorts of indignities 是 who 引导的非限制性定语从句，补充说明海龟的情况；从句动词 submit 用复数形式，与先行词 turtles 保持一致。\n**短语**：be after = 追逐、追着……不放；submit to = 顺从于、忍受；all sorts of = 各种各样的。\n**重点单词**：constantly：不断地；submit：顺从、屈服；indignities：侮辱、刁难。\n**整句意思**：海豚老是追着海龟不放，而海龟也乖乖地任凭它们百般捉弄、忍受各种侮辱。"
   },
   {
    "en": "One young calf especially enjoyed raising a turtle to the surface with his snout and then shoving him across the tank like an aquaplane.",
    "zh": "一只小海豚特别喜欢用鼻子把海龟推到水面,然后像滑水板一样把海龟从水池的这一边推到那一边。",
    "words": {
-    "snout": {
-     "zh": "口鼻部",
+    "calf": {
+     "zh": "幼仔、幼兽（calf 本指鲸、象等大动物的幼崽，此指小海豚）",
      "pos": "n.",
-     "ipa": "/ˈsnaʊt/"
+     "ipa": "/kɑːf/"
+    },
+    "especially": {
+     "zh": "尤其、特别（表示程度突出）",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
+    },
+    "raising": {
+     "zh": "举起、使升起（raise 的动名词，指把海龟顶上水面）",
+     "pos": "v.",
+     "ipa": "/ˈreɪzɪŋ/"
+    },
+    "surface": {
+     "zh": "水面、表面（此指水池的水面）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːfɪs/"
+    },
+    "snout": {
+     "zh": "口鼻部、鼻子（动物向前突出的吻部）",
+     "pos": "n.",
+     "ipa": "/snaʊt/"
     },
     "shoving": {
-     "zh": "硬推",
+     "zh": "推、猛推（shove 的动名词，指用力推挤）",
      "pos": "v.",
-     "ipa": "/ˈʃʌv/"
+     "ipa": "/ˈʃʌvɪŋ/"
+    },
+    "tank": {
+     "zh": "水池、水槽（此指水族馆饲养池）",
+     "pos": "n.",
+     "ipa": "/tæŋk/"
     },
     "aquaplane": {
-     "zh": "驾浪滑水板",
+     "zh": "滑水板（由快艇牵引、可在水面滑行的板）",
      "pos": "n.",
      "ipa": "/ˈækwəpleɪn/"
     }
    },
-   "explanation": "**句型**：raising... 与 shoving... 为并列的动名词短语，作 enjoyed 的宾语；like an aquaplane 为介词短语，作方式状语。\n**词组**：enjoy doing「喜欢做某事」；shove... across「把……推过」。"
+   "explanation": "**语法**：enjoy 后必须接动名词作宾语，本句用 raising... and then shoving... 两个并列动名词短语；like an aquaplane 是介词短语作方式状语，描绘推的动作像滑水板滑行一样。\n**短语**：raise... to the surface = 把……顶到水面；shove... across the tank = 把……从水池一边推到另一边。\n**重点单词**：calf：此处指小海豚；snout：口鼻部；shove：推、挤。\n**课文背景**：calf 原指鲸、象等大型动物的幼崽，这里借指小海豚；aquaplane 是人趴着被快艇拖着在水面滑行的滑水板。\n**整句意思**：一只小海豚特别喜欢先用鼻子把海龟顶到水面上，然后像滑水板似的，把它一路猛推过去，横穿整个水池。"
   },
   {
    "en": "Almost any day a young porpoise may be seen trying to turn a 300-pound sea turtle over by sticking his snout under the edge of his shell and pushing up for dear life.",
    "zh": "几乎每天都可以看到一只小海豚把鼻子顶入一只300磅重的海龟的硬壳下面,拼命地把它翻过来。",
    "words": {
     "porpoise": {
-     "zh": "海豚",
+     "zh": "海豚（海洋哺乳动物，生性爱嬉戏）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˈpɔːpəs/"
+    },
+    "turn over": {
+     "zh": "翻过来、使翻转（指把海龟翻个底朝天）",
+     "pos": "phr.",
+     "ipa": "/ˈtɜːn ˈəʊvə/"
+    },
+    "pound": {
+     "zh": "磅（英制重量单位，约454克，300-pound 即300磅重的）",
+     "pos": "n.",
+     "ipa": "/paʊnd/"
+    },
+    "sticking": {
+     "zh": "插入、伸入（stick 的动名词，指把鼻子塞进去）",
+     "pos": "v.",
+     "ipa": "/ˈstɪkɪŋ/"
     },
     "snout": {
-     "zh": "口鼻部",
+     "zh": "口鼻部、鼻子",
      "pos": "n.",
-     "ipa": "/ˈsnaʊt/"
+     "ipa": "/snaʊt/"
+    },
+    "edge": {
+     "zh": "边缘、边沿（指龟壳的边缘）",
+     "pos": "n.",
+     "ipa": "/edʒ/"
+    },
+    "shell": {
+     "zh": "壳、甲壳（海龟坚硬的外壳）",
+     "pos": "n.",
+     "ipa": "/ʃel/"
+    },
+    "for dear life": {
+     "zh": "拼命地、竭尽全力地（形容使出全部力气）",
+     "pos": "phr.",
+     "ipa": "/fə dɪə ˈlaɪf/"
     }
    },
-   "explanation": "**句型**：may be seen 为被动语态，trying to... 为主语补足语（be seen doing）；by sticking... and pushing... 为并列的动名词短语，表方式。\n**词组**：turn... over「把……翻过来」；for dear life「拼命地」。"
+   "explanation": "**语法**：a young porpoise may be seen trying to... 是被动语态，相当于“人们可以看到它在试图……”，主动形式为 see sb. doing sth.；by sticking... and pushing up... 是“by + 动名词”结构，表示实现目标所用的手段。\n**短语**：turn... over = 把……翻过来；by doing sth. = 通过做某事的办法；for dear life = 拼命地、使出吃奶的劲儿。\n**重点单词**：stick：伸入、插入；edge：边缘；shell：龟壳。\n**整句意思**：几乎每天都有一只小海豚把鼻子伸进一只300磅大海龟的壳边底下，拼命往上顶，一心想把龟翻个身。"
   },
   {
    "en": "This is not easy, and may require two porpoises working together.",
    "zh": "这并非易事,可能需要两只海豚合伙干才行。",
    "words": {
+    "easy": {
+     "zh": "容易的、不费力的",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/"
+    },
+    "may": {
+     "zh": "可能、或许（表示推测，语气不确定）",
+     "pos": "v.",
+     "ipa": "/meɪ/"
+    },
+    "require": {
+     "zh": "需要、要求（较正式，指少不了某条件）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪə(r)/"
+    },
+    "two": {
+     "zh": "二、两个",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
     "porpoises": {
-     "zh": "海豚",
+     "zh": "海豚（porpoise 的复数）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˈpɔːpəsɪz/"
+    },
+    "working": {
+     "zh": "干活、协作（work 的现在分词，修饰 porpoises）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
+    "together": {
+     "zh": "一起、共同（表示相互配合行动）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə(r)/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语；working together 为现在分词短语，作 two porpoises 的后置定语。\n**词组**：work together「合作」。"
+   "explanation": "**语法**：working together 是现在分词短语作后置定语，修饰 two porpoises，相当于 two porpoises that work together；may 表推测，意为“可能、或许”。\n**短语**：work together = 合作、齐心协力地干。\n**重点单词**：require：需要；easy：容易的；together：一起。\n**整句意思**：这可不是件容易事，说不定得两只海豚搭伙一起干才行。"
   },
   {
    "en": "In another game, as the turtle swims across the oceanarium, the first porpoise swoops down from above and butts his shell with his belly.",
    "zh": "在另一场游戏中,当海龟游过水族馆时,第一只海豚从上方猛扑下去,用腹部撞击龟壳。",
    "words": {
-    "oceanarium": {
-     "zh": "水族馆",
+    "game": {
+     "zh": "游戏、玩耍（此指海豚和海龟之间反复进行的嬉戏活动）",
      "pos": "n.",
-     "ipa": "/ˌoʊʃəˈnɛriəm/"
+     "ipa": "/ɡeɪm/"
+    },
+    "turtle": {
+     "zh": "海龟（本篇中与海豚玩耍的一方）",
+     "pos": "n.",
+     "ipa": "/ˈtɜːtl/"
+    },
+    "swims": {
+     "zh": "游、游动（swim 的第三人称单数，指海龟在水中游）",
+     "pos": "v.",
+     "ipa": "/swɪmz/"
+    },
+    "across": {
+     "zh": "横过、穿过（从水池一边游到另一边）",
+     "pos": "prep.",
+     "ipa": "/əˈkrɒs/"
+    },
+    "oceanarium": {
+     "zh": "海洋水族馆（大型海洋动物饲养池）",
+     "pos": "n.",
+     "ipa": "/ˌəʊʃəˈneəriəm/"
     },
     "porpoise": {
-     "zh": "海豚",
+     "zh": "海豚（本文指与海龟嬉戏的海洋动物）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˈpɔːpəs/"
     },
     "swoops": {
-     "zh": "猛扑",
+     "zh": "猛扑、俯冲（swoop 的第三人称单数，指从高处快速冲下）",
      "pos": "v.",
-     "ipa": "/ˈswup/"
+     "ipa": "/swuːps/"
     },
     "butts": {
-     "zh": "碰撞",
+     "zh": "顶、撞（butt 的第三人称单数，指用身体猛地撞击）",
      "pos": "v.",
-     "ipa": "/ˈbʌt/"
+     "ipa": "/bʌts/"
     },
     "belly": {
-     "zh": "腹部",
+     "zh": "肚子、腹部（指海豚身体下面的部分）",
      "pos": "n.",
-     "ipa": "/ˈbɛli/"
+     "ipa": "/ˈbeli/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句；swoops down... and butts... 为并列谓语。\n**词组**：swoop down「猛扑下来」；butt「撞击」。"
+   "explanation": "**重点单词**：swoops：猛扑、俯冲；porpoise：海豚；oceanarium：海洋水族馆；belly：腹部。\n**短语**：swoop down from above = 从上方猛扑下来；butt ... with ... = 用……撞击……；swim across = 游过。\n**语法**：as 引导时间状语从句，意思是“当……时”；主句中 and 连接 swoops down 和 butts 两个并列谓语，表示海豚连续做两个动作。全文用一般现在时叙述，说明这类游戏在池中一再发生。\n**整句意思**：在另一场嬉戏中，海龟刚游过海洋池，第一只海豚就从上面俯冲下来，用肚皮狠狠撞它的壳。"
   },
   {
    "en": "This knocks the turtle down several feet.",
    "zh": "这一下子把海龟撞下去好几英尺。",
-   "words": {},
-   "explanation": "**句型**：knock + 宾语 + down 结构，down 为宾语补足语。\n**词组**：knock... down「把……撞倒」。"
+   "words": {
+    "this": {
+     "zh": "这、这一下（指代上文海豚撞击的动作）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "knocks": {
+     "zh": "撞、击打（knock 的第三人称单数，knock down 撞倒）",
+     "pos": "v.",
+     "ipa": "/nɒks/"
+    },
+    "down": {
+     "zh": "向下（指海龟被撞得往下沉）",
+     "pos": "adv.",
+     "ipa": "/daʊn/"
+    },
+    "several": {
+     "zh": "几个的、好几（表示数量不少但不多）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，长度单位，约30厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
+    }
+   },
+   "explanation": "**重点单词**：knocks：撞、击；several：好几；feet：英尺（长度单位）。\n**短语**：knock down = 撞倒、撞下去；several feet = 好几英尺。\n**语法**：this 指代上文海豚撞击这件事，作主语；knock sb down 中 down 是副词，宾语 the turtle 放在 knock 和 down 之间；一般现在时表示每次游戏都会发生这样的结果。\n**整句意思**：就这一下，海龟就被撞得往下沉了好几英尺。"
   },
   {
    "en": "He no sooner recovers his equilibrium than the next porpoise comes along and hits him another crack.",
    "zh": "海龟刚恢复平衡,第二只海豚又冲过来猛击一下。",
    "words": {
-    "equilibrium": {
-     "zh": "平衡",
-     "pos": "n.",
-     "ipa": "/ˌikwəlˈɪbɹiəm/"
+    "recovers": {
+     "zh": "恢复、找回（recover 的第三人称单数，指恢复身体平衡）",
+     "pos": "v.",
+     "ipa": "/rɪˈkʌvəz/"
     },
-    "porpoise": {
-     "zh": "海豚",
+    "equilibrium": {
+     "zh": "平衡、均衡（指身体重心的稳定状态）",
      "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+     "ipa": "/ˌiːkwɪˈlɪbriəm/"
+    },
+    "no sooner...than": {
+     "zh": "刚……就……（固定搭配，前一个动作刚完成，后一个立刻发生）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈsuːnə ðæn/"
+    },
+    "next": {
+     "zh": "下一个的、接着的（指紧随其后的第二只海豚）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "comes along": {
+     "zh": "走过来、出现（come along 的第三人称单数，指海豚游过来）",
+     "pos": "phr.",
+     "ipa": "/kʌmz əˈlɒŋ/"
+    },
+    "hits": {
+     "zh": "打、击（hit 的第三人称单数，指撞击海龟）",
+     "pos": "v.",
+     "ipa": "/hɪts/"
+    },
+    "another": {
+     "zh": "又一次的、再一（修饰 crack，表示再挨一击）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə(r)/"
     },
     "crack": {
-     "zh": "重击",
+     "zh": "猛击、重重的一下（此处为名词，指狠狠的一撞）",
      "pos": "n.",
-     "ipa": "/ˈkɹæk/"
+     "ipa": "/kræk/"
     }
    },
-   "explanation": "**句型**：no sooner... than...「刚……就……」，no sooner 置于句首时需倒装，本句未倒装；comes along 与 hits 为并列谓语。\n**词组**：recover one's equilibrium「恢复平衡」；hit sb a crack「猛击某人一下」。"
+   "explanation": "**重点单词**：equilibrium：平衡；crack：猛击的一下；recovers：恢复。\n**短语**：no sooner ... than ... = 刚……就……；come along = 过来、出现；hit sb another crack = 又给某人猛击一下。\n**语法**：no sooner ... than 是固定句型，表示“一……就……”，本句用一般现在时叙述，强调第二只海豚紧接着就来；hits him another crack 是双宾语结构，him 和 another crack 分别指人和物，即“给它又一记猛撞”。\n**整句意思**：它刚一恢复平衡，第二只海豚就冲上来，又狠狠撞它一下。"
   },
   {
    "en": "Eventually the turtle has been butted all the way down to the floor of the tank.",
    "zh": "这只海龟最终被撞到池底。",
    "words": {
-    "butted": {
-     "zh": "碰撞",
-     "pos": "v.",
-     "ipa": "/ˈbʌt/"
+    "eventually": {
+     "zh": "最终、终于（经过一系列过程后达到的结果）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "has been butted": {
+     "zh": "一直被撞（butt 的现在完成时被动语态，指被一次次顶撞）",
+     "pos": "phr.",
+     "ipa": "/həz biːn ˈbʌtɪd/"
+    },
+    "all the way": {
+     "zh": "一路、一直（强调从头到尾整个过程）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ðə ˈweɪ/"
+    },
+    "floor": {
+     "zh": "底部（此处指水池底，不是楼房的地面）",
+     "pos": "n.",
+     "ipa": "/flɔː(r)/"
+    },
+    "tank": {
+     "zh": "水池、水箱（水族馆中饲养海洋动物的大池子）",
+     "pos": "n.",
+     "ipa": "/tæŋk/"
     }
    },
-   "explanation": "**语法**：has been butted 为现在完成时的被动语态。\n**词组**：all the way down to「一直到底」。"
+   "explanation": "**重点单词**：eventually：最终；tank：（水族馆的）大水池；floor：池底。\n**短语**：all the way down to = 一路被……直到……；the floor of the tank = 水池底部。\n**语法**：has been butted 是现在完成时被动语态（has been + 过去分词），强调从游戏开始到现在海龟不断被撞，被动语态突出海龟只能承受动作、无力反抗。\n**整句意思**：到头来，海龟被一路撞到了水池的最底下。"
   },
   {
    "en": "He is now satisfied merely to try to stand up, but as soon as he does so a porpoise knocks him flat.",
    "zh": "此时的海龟,只要能站起来就满足了,但它刚站起来,就被一只海豚击倒。",
    "words": {
-    "porpoise": {
-     "zh": "海豚",
-     "pos": "n.",
-     "ipa": "/ˈpɔɹpəs/"
+    "satisfied": {
+     "zh": "满足的、满意的（对 merey 要求不高时的心理状态）",
+     "pos": "adj.",
+     "ipa": "/ˈsætɪsfaɪd/"
+    },
+    "merely": {
+     "zh": "仅仅、只不过（强调要求已经降到最低）",
+     "pos": "adv.",
+     "ipa": "/ˈmɪəli/"
+    },
+    "stand up": {
+     "zh": "站起来（指海龟在池底撑起身子）",
+     "pos": "phr.",
+     "ipa": "/ˌstænd ˈʌp/"
+    },
+    "as soon as": {
+     "zh": "一……就……（刚做完一件事，另一件事立刻发生）",
+     "pos": "phr.",
+     "ipa": "/əz ˈsuːn əz/"
+    },
+    "does so": {
+     "zh": "这样做（do so 指代前面“站起来”这个动作，避免重复）",
+     "pos": "phr.",
+     "ipa": "/dʌz ˈsəʊ/"
+    },
+    "knocks": {
+     "zh": "撞、击倒（knock 的第三人称单数，knock sb flat 击倒在地）",
+     "pos": "v.",
+     "ipa": "/nɒks/"
+    },
+    "flat": {
+     "zh": "平倒的、趴倒的（此处作补语，说明被撞倒后的状态）",
+     "pos": "adj.",
+     "ipa": "/flæt/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；as soon as 引导时间状语从句；does so 代替 try to stand up；flat 为宾语补足语。\n**词组**：be satisfied to do「满足于做某事」；knock... flat「把……击倒」。"
+   "explanation": "**重点单词**：merely：仅仅；satisfied：满足的；flat：倒在地上的。\n**短语**：be satisfied to do sth = 做某事就满足了；as soon as = 一……就……；do so = 这样做；knock sb flat = 把某人击倒在地。\n**语法**：but 连接两个分句表示转折；as soon as 引导时间状语从句，“刚一……就……”；knocks him flat 中 flat 是形容词作宾语补足语，补充说明海龟被撞后的状态。\n**整句意思**：现在它只求能撑起身子就心满意足了，可刚一站起来，就有海豚把它撞翻在地。"
   },
   {
    "en": "The turtle at last gives up by pulling his feet under his shell and the game is over.",
    "zh": "海龟终于屈服了,将4条腿缩进壳内,游戏到此结束。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；by pulling... 为介词短语，表方式。\n**词组**：give up「放弃，屈服」；at last「终于」；be over「结束」。"
+   "words": {
+    "at last": {
+     "zh": "终于、最终（经过多次尝试后到达最后）",
+     "pos": "phr.",
+     "ipa": "/ət ˈlɑːst/"
+    },
+    "gives up": {
+     "zh": "放弃、认输（give up 的第三人称单数，指海龟不再挣扎）",
+     "pos": "phr.",
+     "ipa": "/ɡɪvz ˈʌp/"
+    },
+    "pulling": {
+     "zh": "拉、缩回（pull 的现在分词，指把腿收拢进来）",
+     "pos": "v.",
+     "ipa": "/ˈpʊlɪŋ/"
+    },
+    "under": {
+     "zh": "在……下面（指腿缩到龟壳底下）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə(r)/"
+    },
+    "shell": {
+     "zh": "壳、龟壳（海龟身体外部的硬壳）",
+     "pos": "n.",
+     "ipa": "/ʃel/"
+    },
+    "is over": {
+     "zh": "结束了、完了（指活动到此为止）",
+     "pos": "phr.",
+     "ipa": "/ɪz ˈəʊvə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：gives up：放弃、认输；at last：终于；is over：结束了。\n**短语**：give up by doing sth = 以做某事的方式放弃；pull ... under ... = 把……缩到……下面；the game is over = 游戏结束。\n**语法**：by pulling his feet under his shell 是介词 by + 动名词短语作方式状语，说明海龟认输的方式是把腿缩进壳里；and 连接两个并列分句，交代结果和游戏收场。\n**整句意思**：海龟最后认输了，把四条腿缩进壳里不动了，这场游戏也就收场了。"
   }
  ]
 }

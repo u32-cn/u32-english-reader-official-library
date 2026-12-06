@@ -4,200 +4,746 @@
   {
    "en": "Education is one of the key words of our time.",
    "zh": "教育是我们这个时代的关键词之一。",
-   "words": {},
-   "explanation": "**句型**：主系表结构；主语 Education 为不可数名词，谓语用单数 is；one of + 复数名词「……之一」，在此作表语。\n**词组**：key words「关键词」；of our time「我们时代的」，作后置定语。"
+   "words": {
+    "education": {
+     "zh": "教育（本文核心话题）",
+     "pos": "n.",
+     "ipa": "/ˌedʒuˈkeɪʃn/"
+    },
+    "key": {
+     "zh": "关键的、最重要的（形容词，修饰 words）",
+     "pos": "adj.",
+     "ipa": "/kiː/"
+    },
+    "words": {
+     "zh": "词、词语（word 的复数，key words 即关键词）",
+     "pos": "n.",
+     "ipa": "/wɜːdz/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "time": {
+     "zh": "时代、时期（our time 指我们这个时代）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "one": {
+     "zh": "一、一个（与 of 连用构成 one of...，表示「……之一」）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：education：教育；key：关键的（作形容词用）；time：时代。\n**短语**：one of + 复数名词 = 「……之一」；key words 关键词、热词。\n**语法**：主系表结构。真正的主语是 one，谓语用单数 is；of the key words 作后置定语修饰 one，其中 of 表所属关系。\n**整句意思**：教育这个词，称得上是我们当今时代最热门、最核心的词之一。"
   },
   {
    "en": "A man without an education, many of us believe, is an unfortunate victim of adverse circumstances, deprived of one of the greatest twentieth-century opportunities.",
    "zh": "我们许多人都相信，一个没有受过教育的人，是逆境的牺牲品，被剥夺了20世纪的最优越的机会之一。",
    "words": {
-    "adverse": {
-     "zh": "不利的",
+    "without": {
+     "zh": "没有、无（表示缺乏某物）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "unfortunate": {
+     "zh": "不幸的、倒霉的（un- 否定前缀 +fortunate 幸运的）",
      "pos": "adj.",
-     "ipa": "/ædvˈɝs/"
+     "ipa": "/ʌnˈfɔːtʃənət/"
+    },
+    "victim": {
+     "zh": "牺牲品、受害者（常与 of 连用）",
+     "pos": "n.",
+     "ipa": "/ˈvɪktɪm/"
+    },
+    "adverse": {
+     "zh": "不利的、逆境的（adverse circumstances 即逆境）",
+     "pos": "adj.",
+     "ipa": "/ˈædvɜːs/"
+    },
+    "circumstances": {
+     "zh": "环境、境况（circumstance 的复数，指人所处的条件）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːkəmstənsɪz/"
+    },
+    "deprived": {
+     "zh": "被剥夺的（deprive 的过去分词，常与 of 搭配）",
+     "pos": "v.",
+     "ipa": "/dɪˈpraɪvd/"
+    },
+    "opportunities": {
+     "zh": "机会、机遇（opportunity 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈtjuːnətiz/"
+    },
+    "believe": {
+     "zh": "相信、认为（插入语中表达大众的看法）",
+     "pos": "v.",
+     "ipa": "/bɪˈliːv/"
     }
    },
-   "explanation": "**句型**：many of us believe 为插入语，分隔主语 a man 与谓语 is；without an education 作后置定语修饰 a man；deprived of... 为过去分词短语作状语，补充说明 a man 的境遇。\n**词组**：a victim of「……的牺牲品」；adverse circumstances「逆境」；deprive sb of sth「剥夺某人的某物」，此处为被动式 deprived of。"
+   "explanation": "**重点单词**：victim：牺牲品、受害者；adverse：不利的；deprived：被剥夺的。\n**短语**：without an education 没有受过教育；adverse circumstances 逆境；deprived of 被剥夺了……\n**语法**：many of us believe 是插入语（＝正如我们许多人所认为的那样），把主语 A man 与谓语 is 隔开。句末 deprived of ... 是过去分词短语作定语，相当于 who is deprived of，修饰 victim，说明被剥夺的是什么。\n**整句意思**：我们许多人认为，一个人若没受过教育，就成了倒霉环境的牺牲品，白白错过了20世纪最难得的好机会之一。"
   },
   {
    "en": "Convinced of the importance of education, modern states 'invest' in institutions of learning to get back 'interest' in the form of a large group of enlightened young men and women who are potential leaders.",
    "zh": "现代国家深深懂得教育的重要性，对教育机构投资，收回的「利息」便是培养出大批有知识的男女青年，这些人可能成为未来的栋梁。",
-   "words": {},
-   "explanation": "**句型**：convinced of... 为过去分词短语作原因状语，逻辑主语为 modern states；to get back 'interest' 为目的状语；who 引导定语从句修饰 young men and women。\n**词组**：be convinced of「深信……」；invest in「投资于……」；get back「收回」；in the form of「以……的形式」。"
+   "words": {
+    "convinced": {
+     "zh": "深信的、确信的（convince 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/kənˈvɪnst/"
+    },
+    "importance": {
+     "zh": "重要性（important 的名词形式）",
+     "pos": "n.",
+     "ipa": "/ɪmˈpɔːtns/"
+    },
+    "invest": {
+     "zh": "投资（本句加引号，是打比方的用法）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvest/"
+    },
+    "institutions": {
+     "zh": "机构、公共机构（institution 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌɪnstɪˈtjuːʃnz/"
+    },
+    "interest": {
+     "zh": "利息；兴趣（此处引号内指投资的「回报」）",
+     "pos": "n.",
+     "ipa": "/ˈɪntrəst/"
+    },
+    "enlightened": {
+     "zh": "开明的、有知识的、受过启迪的",
+     "pos": "adj.",
+     "ipa": "/ɪnˈlaɪtnd/"
+    },
+    "potential": {
+     "zh": "潜在的、可能的（potential leaders 指未来的领袖）",
+     "pos": "adj.",
+     "ipa": "/pəˈtenʃl/"
+    },
+    "leaders": {
+     "zh": "领导者、领袖（leader 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈliːdəz/"
+    }
+   },
+   "explanation": "**重点单词**：invest：投资；interest：利息（此处打比方）；enlightened：有知识的。\n**短语**：be convinced of 深信、确信；invest in 投资于；institutions of learning 教育机构（即学校）；in the form of 以……的形式。\n**语法**：句首 Convinced of the importance of education 是过去分词短语作原因状语，逻辑主语是 modern states（＝Because they are convinced of...）。who are potential leaders 是定语从句，修饰 young men and women。全句把国家办学比作投资：投钱进去，收回「利息」。\n**课文背景**：作者借用经济学的「投资—利息」作比喻，解释国家为什么舍得在教育上花钱——回报就是培养出未来的人才。\n**整句意思**：现代国家正是认定了教育重要，才肯花钱办学校，指望「连本带息」收回一大批有见识的青年男女，让他们将来成为社会的栋梁。"
   },
   {
    "en": "Education, with its cycles of instruction so carefully worked out, punctuated by textbooks -- those purchasable wells of wisdom-what would civilization be like without its benefits?",
    "zh": "教育，以其教学周期如此精心地安排，并以教科书 —— 那些可以买到的智慧源泉 —— 予以强化，如果不受其惠，文明将会是个什么样子呢？",
    "words": {
+    "cycles": {
+     "zh": "周期、循环（cycle 的复数，指一轮轮的教学安排）",
+     "pos": "n.",
+     "ipa": "/ˈsaɪklz/"
+    },
+    "instruction": {
+     "zh": "教学、讲授（与 teaching 近义）",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌkʃn/"
+    },
+    "worked out": {
+     "zh": "设计出、精心制定出（work out 的过去分词）",
+     "pos": "v.",
+     "ipa": "/ˌwɜːkt ˈaʊt/"
+    },
+    "punctuated": {
+     "zh": "穿插、不时强化（punctuate 的过去分词，此处指教学不时被教科书补充强化）",
+     "pos": "v.",
+     "ipa": "/ˈpʌŋktʃueɪtɪd/"
+    },
     "purchasable": {
-     "zh": "可买到的",
+     "zh": "可以买到的（purchase 购买 + -able 可……的）",
      "pos": "adj.",
-     "ipa": "/ˈpɜːrtʃəsəbəl/"
+     "ipa": "/ˈpɜːtʃəsəbl/"
+    },
+    "wells": {
+     "zh": "井、源泉（well 的复数，此处比喻知识的来源）",
+     "pos": "n.",
+     "ipa": "/welz/"
+    },
+    "wisdom": {
+     "zh": "智慧、才智（不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪzdəm/"
+    },
+    "civilization": {
+     "zh": "文明（人类社会的整体发展成果）",
+     "pos": "n.",
+     "ipa": "/ˌsɪvəlaɪˈzeɪʃn/"
+    },
+    "benefits": {
+     "zh": "益处、好处（benefit 的复数，its benefits 指教育带来的好处）",
+     "pos": "n.",
+     "ipa": "/ˈbenɪfɪts/"
     }
    },
-   "explanation": "**句型**：主句为 what 引导的特殊疑问句（would be 为虚拟语气）；with its cycles...worked out 为 with 复合结构，作非限制性定语修饰 Education；punctuated by textbooks 为过去分词短语，与 with 结构并列；those purchasable wells of wisdom 为 textbooks 的同位语。\n**词组**：work out「制定出，设计出」；be like「是什么样的」。"
+   "explanation": "**重点单词**：punctuated：穿插、强化；purchasable：可以买到的；civilization：文明。\n**短语**：work out 制定出、精心安排；be punctuated by 被……穿插/强化；well of wisdom 智慧的源泉。\n**语法**：主干是 what would civilization be like?（文明会是什么样子？），would 为虚拟语气，假设「失去教育的好处」这种与事实相反的情形。with its cycles ... worked out 是介词短语作状语，说明教育的方式；those purchasable wells of wisdom 是 textbooks 的同位语，补充说明教科书；without its benefits 相当于条件句 if civilization did not have its benefits。\n**整句意思**：请想一想：教育有一整套精心安排的教学进程，又有教科书这样花钱就能买到的智慧宝库来帮衬——要是这一切好处都没有了，文明会变成什么模样？"
   },
   {
    "en": "So much is certain: that we would have doctors and preachers, lawyers and defendants, marriages and births -- but our spiritual outlook would be different.",
    "zh": "至少，这些是可以肯定的：虽然我们还会有医生和牧师、律师和被告、婚姻和生育，但人们的精神面貌将是另一个样子。",
    "words": {
+    "certain": {
+     "zh": "确定的、肯定的（so much is certain 即有一点是肯定的）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
     "preachers": {
-     "zh": "传教士",
+     "zh": "传教士、牧师（preacher 的复数，与 doctors 相对）",
      "pos": "n.",
-     "ipa": "/ˈpɹitʃɚ/"
+     "ipa": "/ˈpriːtʃəz/"
     },
     "defendants": {
-     "zh": "被告",
+     "zh": "被告（defendant 的复数，与 lawyers 相对，暗含讽刺）",
      "pos": "n.",
-     "ipa": "/dɪfˈɛndənt/"
+     "ipa": "/dɪˈfendənts/"
+    },
+    "births": {
+     "zh": "出生、生育（birth 的复数，与 marriages 并列）",
+     "pos": "n.",
+     "ipa": "/bɜːθz/"
+    },
+    "spiritual": {
+     "zh": "精神的、心灵的（与物质相对，修饰 outlook）",
+     "pos": "adj.",
+     "ipa": "/ˈspɪrɪtʃuəl/"
     },
     "outlook": {
-     "zh": "视野",
+     "zh": "看法、精神面貌、世界观（此处指人们看待世界的方式）",
      "pos": "n.",
-     "ipa": "/ˈaʊtlˌʊk/"
+     "ipa": "/ˈaʊtlʊk/"
     }
    },
-   "explanation": "**句型**：that 引导同位语从句，说明 so much 的具体内容；从句用虚拟语气 would have / would be，承接上句「没有教育」的假设；doctors and preachers 等为三组并列的名词对。\n**词组**：so much「这么多；至少这一点」；spiritual outlook「精神面貌」。"
+   "explanation": "**重点单词**：certain：确定的；spiritual：精神的；outlook：精神面貌、世界观。\n**短语**：so much is certain 有一点是肯定的。\n**语法**：冒号后的 that 从句是对 So much 的具体说明，即「肯定」的内容。两个 would 都是虚拟语气，承接上文假设——即便没有教育，医生、牧师、律师等职业和婚姻、生育依然会存在。preachers、defendants 与 doctors、lawyers 一一相对，暗含作者的讽刺：没有教育，社会照样运转，只是变得粗糙。\n**整句意思**：有一点是板上钉钉的：就算没有教育，世上照样有医生、牧师、律师、被告，照样有人结婚生子——只不过人们的精神面貌会完全是另一副样子。"
   },
   {
    "en": "We would lay less stress on 'facts and figures' and more on a good memory, on applied psychology, and on the capacity of a man to get along with his fellow-citizens.",
    "zh": "人们不会重视「资料和数据」，而靠好记性、实用心理学与同伴相处的能力。",
    "words": {
-    "capacity": {
-     "zh": "能力",
+    "lay": {
+     "zh": "放置、施加（lay stress on 中 lay 为固定搭配动词）",
+     "pos": "v.",
+     "ipa": "/leɪ/"
+    },
+    "stress": {
+     "zh": "重点、强调（lay stress on 即「把重点放在……上」）",
      "pos": "n.",
-     "ipa": "/kəpˈæsəti/"
+     "ipa": "/stres/"
+    },
+    "figures": {
+     "zh": "数字、数据（figure 的复数，facts and figures 指资料数据）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡəz/"
+    },
+    "applied": {
+     "zh": "应用的、实用的（apply 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/əˈplaɪd/"
+    },
+    "psychology": {
+     "zh": "心理学（applied psychology 即应用心理学）",
+     "pos": "n.",
+     "ipa": "/saɪˈkɒlədʒi/"
+    },
+    "capacity": {
+     "zh": "能力、才能（后接不定式 to get along with...）",
+     "pos": "n.",
+     "ipa": "/kəˈpæsəti/"
+    },
+    "get along with": {
+     "zh": "与……相处融洽、和睦相处（固定短语）",
+     "pos": "phr.",
+     "ipa": "/ˌɡet əˈlɒŋ wɪð/"
+    },
+    "fellow-citizens": {
+     "zh": "同胞、同国公民（复合名词，指周围的人）",
+     "pos": "n.",
+     "ipa": "/ˌfeləʊ ˈsɪtɪznz/"
     }
    },
-   "explanation": "**句型**：lay less stress on A and more on B 为对比结构，less 与 more 相对；on a good memory / on applied psychology / on the capacity... 三个介词短语并列，均与 stress 搭配；to get along with... 为不定式作后置定语，修饰 the capacity。\n**词组**：lay stress on「重视……」；facts and figures「资料和数据」；get along with「与……相处」。"
+   "explanation": "**重点单词**：stress：重点、强调；applied psychology：应用心理学；capacity：能力、才能。\n**短语**：lay stress on 把重点放在、强调；facts and figures 事实与数据；get along with 与……和睦相处；fellow-citizens 同胞。\n**语法**：would lay 是虚拟语气，继续上文「没有教育」的假设。句中 less ... more ... 构成比较级并列：lay less stress on A and (lay) more on B；后三个 on 引导的介词短语（on a good memory, on applied psychology, and on the capacity...）并列，共同跟在 (lay) more 之后。capacity 后接不定式 to get along with... 作定语。\n**整句意思**：在那样的社会里，人们不会太看重「事实和数据」，反而更看重好记性、实用心理学，以及一个人能不能跟周围的人相处融洽。"
   },
   {
    "en": "If our educational system were fashioned after its bookless past we would have the most democratic form of 'college' imaginable.",
    "zh": "如果我们的教育制度仿效没有书籍的古代教育，我们的学院将具有可以想象得出的最民主的形式了。",
    "words": {
-    "democratic": {
-     "zh": "民主的",
+    "educational": {
+     "zh": "教育的（与教育制度、学校有关的）",
      "pos": "adj.",
-     "ipa": "/ˌdɛməkɹˈætɪk/"
+     "ipa": "/ˌedʒuˈkeɪʃənl/"
+    },
+    "system": {
+     "zh": "制度、体系（此处指一整套教育安排）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstəm/"
+    },
+    "fashioned": {
+     "zh": "仿效、塑造成（fashion 作动词，指按某种样式打造）",
+     "pos": "v.",
+     "ipa": "/ˈfæʃənd/"
+    },
+    "after": {
+     "zh": "依照、仿照（be fashioned after 表示模仿某模式）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "bookless": {
+     "zh": "无书的、没有书籍的（book 加否定后缀 -less 构成）",
+     "pos": "adj.",
+     "ipa": "/ˈbʊkləs/"
+    },
+    "democratic": {
+     "zh": "民主的、人人平等的（指机会对所有人开放）",
+     "pos": "adj.",
+     "ipa": "/ˌdeməˈkrætɪk/"
+    },
+    "imaginable": {
+     "zh": "可想象的、想象得出的（常放在名词后面作后置定语）",
+     "pos": "adj.",
+     "ipa": "/ɪˈmædʒɪnəbl/"
+    },
+    "college": {
+     "zh": "学院、大学（此处加引号泛指教育形式）",
+     "pos": "n.",
+     "ipa": "/ˈkɒlɪdʒ/"
     }
    },
-   "explanation": "**语法**：虚拟语气，表示与现在事实相反的假设：if 从句用 were fashioned（被动语态），主句用 would have。\n**词组**：fashion...after...「仿照……来塑造」；imaginable「可以想象出的」，形容词后置修饰 form。"
+   "explanation": "**语法**：虚拟语气。If + 主语 + were...，主句用 would have...，表示与现在事实相反的假设；were fashioned 是被动形式，即\"被塑造成\"。\n**短语**：be fashioned after = 仿照……的模式；the most democratic form imaginable = 可以想象出的最民主的形式（imaginable 后置修饰 form）。\n**重点单词**：bookless：无书的；democratic：民主的；imaginable：可想象的。\n**整句意思**：假如我们的教育制度照着过去那种没有书本的样子来设计，那我们就会拥有能想象到的最民主的\"大学\"了。"
   },
   {
    "en": "Among tribal people all knowledge inherited by tradition is shared by all; it is taught to every member of the tribe so that in this respect everybody is equally equipped for life.",
    "zh": "在部落中，通过传统继承的知识为所有人共享，并传授给部落中的每一个成员。从这个意义上讲，人人受到的有关生活本领的教育是相等的。",
    "words": {
     "tribal": {
-     "zh": "部落的",
+     "zh": "部落的（由 tribe 派生的形容词）",
      "pos": "adj.",
-     "ipa": "/ˈtɹaɪbəl/"
+     "ipa": "/ˈtraɪbl/"
+    },
+    "inherited": {
+     "zh": "继承、承袭（inherit 的过去分词，指知识靠传统代代相传）",
+     "pos": "v.",
+     "ipa": "/ɪnˈherɪtɪd/"
+    },
+    "tradition": {
+     "zh": "传统、世代相传的做法",
+     "pos": "n.",
+     "ipa": "/trəˈdɪʃn/"
+    },
+    "shared": {
+     "zh": "共享、共有（share 的过去分词，指为大家共同拥有）",
+     "pos": "v.",
+     "ipa": "/ʃeəd/"
     },
     "tribe": {
-     "zh": "部落",
+     "zh": "部落（指原始社会的群体单位）",
      "pos": "n.",
-     "ipa": "/ˈtɹaɪb/"
+     "ipa": "/traɪb/"
+    },
+    "so that": {
+     "zh": "从而、以致（引导结果状语从句）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "respect": {
+     "zh": "方面（in this respect 意为\"在这方面\"）",
+     "pos": "n.",
+     "ipa": "/rɪˈspekt/"
+    },
+    "equipped": {
+     "zh": "装备、使具备（equip 的过去分词，be equipped for 指为某事做好了准备）",
+     "pos": "v.",
+     "ipa": "/ɪˈkwɪpt/"
+    },
+    "equally": {
+     "zh": "平等地、同样地",
+     "pos": "adv.",
+     "ipa": "/ˈiːkwəli/"
     }
    },
-   "explanation": "**句型**：inherited by tradition 为过去分词短语作后置定语，修饰 all knowledge；分号后 so that 引导结果状语从句。\n**语法**：is shared、is taught、is equipped 均为被动语态。\n**词组**：in this respect「在这方面」；be equipped for「为……做好准备」。"
+   "explanation": "**语法**：两处被动语态 is shared（被共享）、is taught（被传授），主语都是知识；so that 引导结果状语从句，说明传授带来的结果。\n**短语**：be shared by all = 为所有人共享；be taught to = 传授给……；in this respect = 在这方面；be equipped for life = 具备生活的本领。\n**重点单词**：inherited：承袭的；shared：共享的；equipped：装备好的。\n**整句意思**：部落里靠传统传下来的知识人人共享，并教给部落的每一个成员，所以在这一点上，大家为生活所做的准备是完全平等的。"
   },
   {
    "en": "It is the ideal condition of the 'equal start' which only our most progressive forms of modern education try to regain.",
    "zh": "这就是我们最进步的现代教育试图恢复的「平等起步」的理想状况。",
-   "words": {},
-   "explanation": "**句型**：it 指代上文部落教育的状况；which 引导定语从句修饰 the ideal condition（which 作不定式 to regain 的宾语）；only 修饰从句主语，意为「唯有……」。\n**词组**：equal start「平等起步」；regain「重新获得，恢复」。"
+   "words": {
+    "ideal": {
+     "zh": "理想的、完美的（指最理想的状况）",
+     "pos": "adj.",
+     "ipa": "/aɪˈdɪəl/"
+    },
+    "condition": {
+     "zh": "状态、状况（指所处的情形）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃn/"
+    },
+    "equal": {
+     "zh": "平等的、相同的（equal start 即\"平等的起点\"）",
+     "pos": "adj.",
+     "ipa": "/ˈiːkwəl/"
+    },
+    "progressive": {
+     "zh": "进步的、先进的（指教育理念领先）",
+     "pos": "adj.",
+     "ipa": "/prəˈɡresɪv/"
+    },
+    "regain": {
+     "zh": "重新获得、恢复（re- 表示\"再、重新\"，指把失去的东西找回来）",
+     "pos": "v.",
+     "ipa": "/rɪˈɡeɪn/"
+    },
+    "which": {
+     "zh": "……的（关系代词，引导定语从句并指代前文的 condition）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    }
+   },
+   "explanation": "**语法**：强调句式 It is... which...，突出\"理想状况\"这一概念；which 引导定语从句，并在从句中作 regain 的宾语。\n**短语**：equal start = 平等起步、起跑线相同；try to regain = 试图恢复。\n**重点单词**：ideal：理想的；progressive：进步的；regain：重新获得。\n**整句意思**：这种\"大家站在同一起跑线上\"的理想状态，如今只有我们最先进的现代教育才想着把它找回来。"
   },
   {
    "en": "In primitive cultures the obligation to seek and to receive the traditional instruction is binding to all.",
    "zh": "在原始文化中，寻求和接受传统教育的义务对全民都有约束力。",
-   "words": {},
-   "explanation": "**句型**：主语为 the obligation，后接两个并列的不定式 to seek and to receive... 作后置定语；谓语为 is binding to all。\n**词组**：be binding to/on sb「对某人有约束力」；primitive cultures「原始文化」。"
+   "words": {
+    "primitive": {
+     "zh": "原始的、早期的（指社会发展最初的阶段）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "cultures": {
+     "zh": "文化（culture 的复数，指各民族的文化形态）",
+     "pos": "n.",
+     "ipa": "/ˈkʌltʃəz/"
+    },
+    "obligation": {
+     "zh": "义务、责任（指必须承担、无法推卸的责任）",
+     "pos": "n.",
+     "ipa": "/ˌɒblɪˈɡeɪʃn/"
+    },
+    "seek": {
+     "zh": "寻求、主动追求（指主动去获取教导）",
+     "pos": "v.",
+     "ipa": "/siːk/"
+    },
+    "receive": {
+     "zh": "接受、领取（指从别人那里接受教导）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːv/"
+    },
+    "instruction": {
+     "zh": "教导、传授（此处指传统的教导内容）",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌkʃn/"
+    },
+    "binding": {
+     "zh": "有约束力的（bind 的形容词用法，指必须遵守、对人起约束作用）",
+     "pos": "adj.",
+     "ipa": "/ˈbaɪndɪŋ/"
+    }
+   },
+   "explanation": "**语法**：不定式 to seek and to receive... 作后置定语修饰 obligation，即\"寻求和接受传统教导的义务\"；句子主干是 the obligation is binding to all。\n**短语**：be binding to/on = 对……有约束力；traditional instruction = 传统的教导。\n**重点单词**：obligation：义务；binding：有约束力的；primitive：原始的。\n**整句意思**：在原始文化里，人人都有义务主动去寻求并接受传统的教导，谁也不能例外。"
   },
   {
    "en": "There are no 'illiterates' -- if the term can be applied to peoples without a script -- while our own compulsory school attendance became law in Germany in 1642, in France in 1806, and in England in 1876, and is still non-existent in a number of 'civilized' nations.",
    "zh": "因而没有「文盲」（如果这个字眼儿可以用于没有文字的民族的话）。而我们的义务教育成为法律在德国是在1642年，在法国是在1806年，在英国是在1876年。今天，在许多「文明」国家里，义务教育迄今尚未实行。",
    "words": {
     "illiterates": {
-     "zh": "文盲",
+     "zh": "文盲（illiterate 的复数，指不识字的人）",
      "pos": "n.",
-     "ipa": "/ˌɪlˈɪtɚət/"
+     "ipa": "/ɪˈlɪtərəts/"
+    },
+    "term": {
+     "zh": "术语、字眼（指某个专门用语，此处指\"文盲\"一词）",
+     "pos": "n.",
+     "ipa": "/tɜːm/"
+    },
+    "applied": {
+     "zh": "应用、适用于（apply 的过去分词，be applied to 指用于某对象）",
+     "pos": "v.",
+     "ipa": "/əˈplaɪd/"
+    },
+    "script": {
+     "zh": "文字、书写系统（指一整套书面文字符号）",
+     "pos": "n.",
+     "ipa": "/skrɪpt/"
     },
     "compulsory": {
-     "zh": "义务的",
+     "zh": "义务的、强制的（指法律规定必须执行的）",
      "pos": "adj.",
-     "ipa": "/kəmpˈʌlsɚi/"
+     "ipa": "/kəmˈpʌlsəri/"
+    },
+    "attendance": {
+     "zh": "出席、到校上课（指上学这件事本身）",
+     "pos": "n.",
+     "ipa": "/əˈtendəns/"
+    },
+    "law": {
+     "zh": "法律（became law 即\"立法、成为法律\"）",
+     "pos": "n.",
+     "ipa": "/lɔː/"
+    },
+    "non-existent": {
+     "zh": "不存在的、尚未实行的（指义务教育还没有建立）",
+     "pos": "adj.",
+     "ipa": "/ˌnɒnɪɡˈzɪstənt/"
+    },
+    "civilized": {
+     "zh": "文明的、开化的（文中加引号，含讽刺意味）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪvəlaɪzd/"
     }
    },
-   "explanation": "**语法**：双破折号之间是插入语，其中 if 引导条件从句「如果……的话」；while 在此表对比转折「而」，并非「当……时候」。\n**词组**：compulsory school attendance「义务教育」；become law「成为法律」；a number of「许多」，后接可数名词复数；non-existent「不存在的」。"
+   "explanation": "**语法**：破折号间 if the term can be applied to... 是插入的条件从句，含被动语态 can be applied；while 引出对比：一边是没有文盲的部落，一边是义务教育迟来的立法史；并列谓语 became law 和 is still non-existent 构成过去与现在的对照。\n**短语**：be applied to = 适用于；compulsory school attendance = 义务教育、强制入学；became law = 成为法律；a number of = 许多。\n**课文背景**：德国 1642 年、法国 1806 年、英国 1876 年先后立法推行义务教育；作者讽刺某些自称\"文明\"的国家反而至今没有义务教育。\n**整句意思**：那里没有\"文盲\"——如果这个词能用在没有文字的民族身上的话——而我们的义务教育，德国 1642 年立法，法国 1806 年，英国 1876 年，不少所谓\"文明\"的国家至今还没有实行。"
   },
   {
    "en": "This shows how long it was before we deemed it necessary to make sure that all our children could share in the knowledge accumulated by the 'happy few' during the past centuries.",
    "zh": "这说明，经过了多么漫长的时间之后，我们才认识到，有必要确保我们的孩子享有多少个世纪以来由「少数幸运者」所积累起来的知识。",
    "words": {
     "deemed": {
-     "zh": "认为",
+     "zh": "认为、视作（deem 的过去式，正式用语，等于 consider）",
      "pos": "v.",
-     "ipa": "/ˈdim/"
+     "ipa": "/diːmd/"
+    },
+    "necessary": {
+     "zh": "必要的、必需的（deem it necessary 即\"认为有必要\"）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "make sure": {
+     "zh": "确保、设法保证（固定搭配，后接 that 从句）",
+     "pos": "phr.",
+     "ipa": "/meɪk ʃʊə/"
+    },
+    "share in": {
+     "zh": "分享、共享（参与分享某样东西）",
+     "pos": "phr.",
+     "ipa": "/ʃeə ɪn/"
+    },
+    "accumulated": {
+     "zh": "积累、积聚（accumulate 的过去分词，指长时间逐渐汇集起来）",
+     "pos": "v.",
+     "ipa": "/əˈkjuːmjəleɪtɪd/"
+    },
+    "centuries": {
+     "zh": "世纪（century 的复数，指几百年的漫长时光）",
+     "pos": "n.",
+     "ipa": "/ˈsentʃəriz/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间从句，it was...before... 表示\"过了多久才……\"）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：how long it was before... 作 shows 的宾语从句（it was...before...「过了多久才……」）；we deemed it necessary 中 it 作形式宾语，真正的宾语为 to make sure...；that 引导 make sure 的宾语从句；accumulated by... 为过去分词短语作后置定语，修饰 the knowledge。\n**词组**：deem it necessary to do sth「认为做某事是必要的」；make sure「确保」；share in「分享，共享」。"
+   "explanation": "**语法**：how long it was before... 是宾语从句，作 shows 的宾语，\"it was + 时间 + before...\"表示\"过了多久才……\"；deemed it necessary 中的 it 是形式宾语，真正宾语是不定式 to make sure...；that 从句作 make sure 的宾语；accumulated by... 是过去分词短语作后置定语修饰 knowledge。\n**短语**：deem it necessary to do = 认为做某事是必要的；make sure that = 确保；share in = 分享；the happy few = 少数幸运者。\n**重点单词**：deemed：认为；accumulated：积累的；before：在……之前。\n**整句意思**：这说明我们花了多么漫长的时间，才终于认识到：必须保证每个孩子都能分享到过去几百年里\"少数幸运者\"积累下来的知识。"
   },
   {
    "en": "Education in the wilderness is not a matter of monetary means.",
    "zh": "荒凉地区的教育不是钱的问题，所有的人都享有平等起步的权利。",
    "words": {
-    "means": {
-     "zh": "方法，手段，财产，资力",
+    "education": {
+     "zh": "教育（指学习与培养，此处为不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈminz/"
+     "ipa": "/ˌedʒuˈkeɪʃn/"
+    },
+    "wilderness": {
+     "zh": "荒野、荒凉地区（人烟稀少的边远地带）",
+     "pos": "n.",
+     "ipa": "/ˈwɪldənəs/"
+    },
+    "matter": {
+     "zh": "问题、事情（a matter of = ……的问题）",
+     "pos": "n.",
+     "ipa": "/ˈmætə/"
+    },
+    "monetary": {
+     "zh": "金钱的、货币的（与钱有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈmʌnɪtri/"
+    },
+    "means": {
+     "zh": "财力、金钱（单复数同形，指经济手段）",
+     "pos": "n.",
+     "ipa": "/miːnz/"
     }
    },
-   "explanation": "**句型**：主系表结构的否定式；in the wilderness 作后置定语，修饰 Education。\n**词组**：a matter of「一个……的问题」；monetary means「财力」。"
+   "explanation": "**重点单词**：wilderness：荒凉地区；matter：问题；monetary means：金钱、财力。\n**短语**：a matter of = ……的问题；monetary means = 金钱手段、财力。\n**语法**：主系表结构，is not 否定表语；in the wilderness 是介词短语作后置定语，修饰 education，即「荒凉地区的教育」。\n**整句意思**：在偏远荒凉的地方，受不受教育并不是有没有钱的问题。"
   },
   {
    "en": "All are entitled to an equal start.",
    "zh": "所有的人都享有平等起步的权利。",
-   "words": {},
-   "explanation": "**句型**：all 指人作主语，谓语用复数 are。\n**词组**：be entitled to sth「有权享有……」。"
+   "words": {
+    "all": {
+     "zh": "所有人、人人（指全体的人）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "entitled": {
+     "zh": "使有权、使有资格（entitle 的过去分词，常用被动语态）",
+     "pos": "v.",
+     "ipa": "/ɪnˈtaɪtld/"
+    },
+    "to": {
+     "zh": "（与 entitled 搭配，引出有权享有的东西）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "equal": {
+     "zh": "平等的、同等的（机会或条件相同）",
+     "pos": "adj.",
+     "ipa": "/ˈiːkwəl/"
+    },
+    "start": {
+     "zh": "起点、开端（equal start = 平等的起点）",
+     "pos": "n.",
+     "ipa": "/stɑːt/"
+    }
+   },
+   "explanation": "**重点单词**：all：所有人；entitled：有权享有的；equal：平等的；start：起点。\n**短语**：be entitled to = 有权享有、有资格得到；an equal start = 平等的起点。\n**语法**：被动语态 are entitled to，entitle 常用于被动结构 be entitled to sth.，表示「有权得到某物」，主语 all 指所有人。\n**整句意思**：每个人都有权拥有一个平等的起点。"
   },
   {
    "en": "There is none of the hurry which, in our society, often hampers the full development of a growing personality.",
    "zh": "那里没有我们今天社会中的匆忙生活，而匆忙的生活常常妨碍个性的全面发展。",
    "words": {
+    "none": {
+     "zh": "毫无、一点也没有（none of + 名词表示完全没有）",
+     "pos": "pron.",
+     "ipa": "/nʌn/"
+    },
+    "hurry": {
+     "zh": "匆忙、急忙（指快节奏、赶时间的状态）",
+     "pos": "n.",
+     "ipa": "/ˈhʌri/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代前面的 hurry）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "society": {
+     "zh": "社会（指我们所生活的现代社会）",
+     "pos": "n.",
+     "ipa": "/səˈsaɪəti/"
+    },
     "hampers": {
-     "zh": "妨碍",
+     "zh": "妨碍、阻碍（hamper 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ˈhæmpɚ/"
+     "ipa": "/ˈhæmpəz/"
+    },
+    "full": {
+     "zh": "完全的、充分的（full development = 全面发展）",
+     "pos": "adj.",
+     "ipa": "/fʊl/"
+    },
+    "development": {
+     "zh": "发展、成长（指个性的形成与发展）",
+     "pos": "n.",
+     "ipa": "/dɪˈveləpmənt/"
+    },
+    "personality": {
+     "zh": "个性、人格（一个人独有的性格特征）",
+     "pos": "n.",
+     "ipa": "/ˌpɜːsəˈnæləti/"
     }
    },
-   "explanation": "**句型**：There be 句型；which 引导定语从句修饰 the hurry，which 在从句中作主语；in our society 为插入语，分隔从句的主语和谓语。\n**词组**：none of「毫无，没有」；hamper「妨碍，阻碍」。"
+   "explanation": "**重点单词**：none：毫无；hurry：匆忙；hampers：妨碍；personality：个性。\n**短语**：none of the hurry = 完全没有那种匆忙；full development = 全面发展；in our society = 在我们的社会里。\n**语法**：There is... 存在句；which 引导定语从句修饰 hurry，从句中的 in our society 是插入语，被两个逗号隔开；从句主语 which（=hurry）是单数，故谓语用第三人称单数 hampers。\n**整句意思**：那里完全没有那种匆忙，而在我们的社会里，这种匆忙常常妨碍孩子个性的全面发展。"
   },
   {
    "en": "There, a child grows up under the ever-present attention of his parent; therefore the jungles and the savannahs know of no 'juvenile delinquency'.",
    "zh": "荒凉地区的孩子无时无刻不在父母关怀下成长。因此，丛林和荒凉地区不知道什么叫「青少年犯罪」。",
    "words": {
-    "savannahs": {
-     "zh": "大草原",
+    "grows up": {
+     "zh": "长大、成长（grow up 指孩子逐渐长成）",
+     "pos": "phr.",
+     "ipa": "/ˌɡrəʊz ˈʌp/"
+    },
+    "ever-present": {
+     "zh": "无时不在的、始终存在的（-ever- 构成复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌevəˈpreznt/"
+    },
+    "attention": {
+     "zh": "关心、照料（此处指父母对孩子的看护）",
      "pos": "n.",
-     "ipa": "/səvˈænə/"
+     "ipa": "/əˈtenʃn/"
+    },
+    "therefore": {
+     "zh": "因此、所以（表示因果关系的连接副词）",
+     "pos": "adv.",
+     "ipa": "/ˈðeəfɔː/"
+    },
+    "savannahs": {
+     "zh": "热带草原、稀树草原（savannah 的复数，指荒凉的开阔地带）",
+     "pos": "n.",
+     "ipa": "/səˈvænəz/"
+    },
+    "know of": {
+     "zh": "知道有、听说过（指知道某种事物的存在）",
+     "pos": "phr.",
+     "ipa": "/ˌnəʊ əv/"
     },
     "juvenile": {
-     "zh": "青少年",
+     "zh": "青少年的、未成年的（与 delinquency 搭配）",
      "pos": "adj.",
-     "ipa": "/ˈdʒuvənəl/"
+     "ipa": "/ˈdʒuːvənaɪl/"
     },
     "delinquency": {
-     "zh": "犯罪",
+     "zh": "犯罪、违法行为（juvenile delinquency = 青少年犯罪）",
      "pos": "n.",
-     "ipa": "/dɪlˈɪŋkwənsi/"
+     "ipa": "/dɪˈlɪŋkwənsi/"
     }
    },
-   "explanation": "**句型**：there 为句首地点状语「在那里」；分号后 therefore 引出表结果的分句。\n**词组**：grow up「成长」；under the attention of「在……的关注下」；know of「知道有，听说」；juvenile delinquency「青少年犯罪」。"
+   "explanation": "**重点单词**：ever-present：无时不在的；attention：关心、照料；juvenile delinquency：青少年犯罪。\n**短语**：grow up = 长大、成长；under the attention of = 在……的关怀之下；know of = 知道有、听说过。\n**语法**：分号连接两个并列分句；therefore 引出结果；后半句 knows of no... 用 no 直接否定宾语，语气比 doesn't know of any 更强，表示「根本不存在」。\n**课文背景**：作者用丛林和热带草原指代荒凉地区，那里孩子整天和父母在一起，受到时刻的看护，因而不会有「青少年犯罪」这类社会问题。\n**整句意思**：在那里，孩子总是在父母无时无刻的看护下长大，所以丛林和草原上压根儿不知道什么叫「青少年犯罪」。"
   },
   {
    "en": "No necessity of making a living away from home results in neglect of children, and no father is confronted with his inability to 'buy' an education for his child.",
    "zh": "人们没有必要离家谋生，所以不会产生孩子无人管的问题，也不存在父亲无力为孩子支付教育费用而犯难的问题。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句，均为 no 构成的否定结构；of making a living away from home 作后置定语，修饰 no necessity；第一分句主语较长，谓语为 results in。\n**词组**：make a living「谋生」；result in「导致」；be confronted with「面临，面对」。"
+   "words": {
+    "necessity": {
+     "zh": "必要、必要性（no necessity = 没有必要）",
+     "pos": "n.",
+     "ipa": "/nəˈsesəti/"
+    },
+    "making a living": {
+     "zh": "谋生、挣钱糊口（make a living 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˌmeɪkɪŋ ə ˈlɪvɪŋ/"
+    },
+    "away from home": {
+     "zh": "离家在外（指离开家乡去别处）",
+     "pos": "phr.",
+     "ipa": "/əˈweɪ frəm ˈhəʊm/"
+    },
+    "results in": {
+     "zh": "导致、造成（result in 指引起某种结果）",
+     "pos": "phr.",
+     "ipa": "/rɪˈzʌlts ɪn/"
+    },
+    "neglect": {
+     "zh": "忽视、疏于照顾（此处指孩子无人照管）",
+     "pos": "n.",
+     "ipa": "/nɪˈɡlekt/"
+    },
+    "confronted": {
+     "zh": "面对、面临（confront 的过去分词，常用于被动语态）",
+     "pos": "v.",
+     "ipa": "/kənˈfrʌntɪd/"
+    },
+    "inability": {
+     "zh": "无力、不能（able 的否定名词形式，指没有能力做某事）",
+     "pos": "n.",
+     "ipa": "/ˌɪnəˈbɪləti/"
+    },
+    "buy": {
+     "zh": "购买（此处加引号，引申指花钱换取教育机会）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    }
+   },
+   "explanation": "**重点单词**：necessity：必要；neglect：疏于照顾；inability：无力、没有能力。\n**短语**：make a living = 谋生；away from home = 离家在外；result in = 导致；be confronted with = 面临、面对。\n**语法**：No necessity... results in... 用 no 否定主语，表示「没有……就不会导致……」；and 连接两个并列分句；后半句是被动语态 is confronted with，表示父亲「不得不面对」；'buy' 加引号表示引申义，即花钱换取教育。\n**整句意思**：人们不必背井离乡外出谋生，孩子也就不会没人照管；当父亲的也不必因为没钱给孩子「买」教育而犯难。"
   }
  ]
 }

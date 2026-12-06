@@ -5,285 +5,799 @@
    "en": "Future historians will be in a unique position when they come to record the history of our own times.",
    "zh": "未来的历史学家在写我们这一段历史的时候会别具一格。",
    "words": {
+    "future": {
+     "zh": "未来的、将来的（修饰后面的历史学家）",
+     "pos": "adj.",
+     "ipa": "/ˈfjuːtʃə(r)/"
+    },
     "historians": {
-     "zh": "历史学家",
+     "zh": "历史学家（historian 的复数，专门研究历史的人）",
      "pos": "n.",
-     "ipa": "/hɪstˈɔɹiən/"
+     "ipa": "/hɪˈstɔːriənz/"
     },
     "unique": {
-     "zh": "无与伦比的",
+     "zh": "独特的、别具一格的（独一无二的，与常人不同）",
      "pos": "adj.",
-     "ipa": "/junˈik/"
+     "ipa": "/juˈniːk/"
+    },
+    "position": {
+     "zh": "处境、地位（指所处的状况）",
+     "pos": "n.",
+     "ipa": "/pəˈzɪʃn/"
+    },
+    "come to": {
+     "zh": "开始、着手做某事（come to do sth 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/kʌm tu/"
+    },
+    "record": {
+     "zh": "记录、记载（此处作动词，指把历史写下来）",
+     "pos": "v.",
+     "ipa": "/rɪˈkɔːd/"
+    },
+    "own": {
+     "zh": "自己的（加强语气，our own = 我们自己的）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "times": {
+     "zh": "时代、时期（time 的复数，指历史阶段）",
+     "pos": "n.",
+     "ipa": "/taɪmz/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句。\n**语法**：will be 为一般将来时，表示对未来的判断。\n**词组**：be in a...position「处于……的位置」；come to do sth「开始做某事」；record the history of our own times「记载我们时代的历史」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **cd-rom** (n.) 只读光盘驱动器"
+   "explanation": "**重点单词**：historians：历史学家；unique：独特的、别具一格的；position：处境、地位；record：记录、记载。\n**短语**：be in a unique position = 处于独特地位；come to do sth = 开始着手做某事；our own times = 我们这个时代。\n**语法**：when 引导时间状语从句「当……的时候」；主句用一般将来时 will be，表示对未来的推测。\n**整句意思**：将来写我们这个时代历史的人，处境会非常特别。"
   },
   {
    "en": "They will hardly know which facts to select from the great mass of evidence that steadily accumulates.",
    "zh": "对于逐渐积累起来的庞大材料，他们几乎不知道选取哪些好。",
    "words": {
-    "steadily": {
-     "zh": "不断地",
+    "hardly": {
+     "zh": "几乎不、简直不（半否定副词）",
      "pos": "adv.",
-     "ipa": "/ˈstɛdəli/"
+     "ipa": "/ˈhɑːdli/"
+    },
+    "facts": {
+     "zh": "事实、史实（fact 的复数）",
+     "pos": "n.",
+     "ipa": "/fækts/"
+    },
+    "select": {
+     "zh": "挑选、选取（从众多中仔细挑出）",
+     "pos": "v.",
+     "ipa": "/sɪˈlekt/"
+    },
+    "mass": {
+     "zh": "大量、一大堆（a mass of 表示很多）",
+     "pos": "n.",
+     "ipa": "/mæs/"
+    },
+    "evidence": {
+     "zh": "证据、材料（此处指史料依据，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈevɪdəns/"
+    },
+    "steadily": {
+     "zh": "稳步地、不断地（持续而不间断地）",
+     "pos": "adv.",
+     "ipa": "/ˈstedɪli/"
+    },
+    "accumulates": {
+     "zh": "积累、堆积（accumulate 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/əˈkjuːmjəleɪts/"
     }
    },
-   "explanation": "**句型**：which facts to select 为「疑问词 + 不定式」结构，作 know 的宾语；that 引导定语从句，修饰 evidence。\n**语法**：hardly「几乎不」，本身含否定意义。\n**词组**：a great mass of「大量的」；select...from...「从……中选取」。"
+   "explanation": "**重点单词**：hardly：几乎不；select：挑选；evidence：材料、证据；accumulates：积累。\n**短语**：a great mass of = 大量的；select ... from ... = 从……中挑选；which facts to select = 该挑选哪些事实（疑问词 + 不定式）。\n**语法**：which facts to select 是「疑问词 + 动词不定式」结构，作 know 的宾语；that steadily accumulates 是定语从句，修饰 evidence，说明材料在不断堆积。\n**整句意思**：材料源源不断地堆积起来，多得让他们不知道该挑哪些才好。"
   },
   {
    "en": "What is more, they will not have to rely solely on the written word.",
    "zh": "而且，也不必完全依赖文字材料。",
    "words": {
+    "what is more": {
+     "zh": "而且、更重要的是（用来补充递进的固定说法）",
+     "pos": "phr.",
+     "ipa": "/wɒt ɪz mɔː(r)/"
+    },
+    "have to": {
+     "zh": "不得不、必须（not have to = 不必）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    },
+    "rely": {
+     "zh": "依赖、依靠（常与 on 搭配使用）",
+     "pos": "v.",
+     "ipa": "/rɪˈlaɪ/"
+    },
     "solely": {
-     "zh": "唯一地",
+     "zh": "仅仅、只、完全（强调除此以外没有别的）",
      "pos": "adv.",
-     "ipa": "/ˈsoʊəli/"
+     "ipa": "/ˈsəʊlli/"
+    },
+    "written": {
+     "zh": "书面的、用文字写的（write 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈrɪtn/"
+    },
+    "word": {
+     "zh": "文字、字（the written word 指文字记载）",
+     "pos": "n.",
+     "ipa": "/wɜːd/"
     }
    },
-   "explanation": "**句型**：What is more 为插入语「而且，此外」。\n**语法**：will not have to 为 have to 的将来时否定式。\n**词组**：rely on「依靠」；solely「仅仅」；the written word「文字」。"
+   "explanation": "**重点单词**：rely：依赖、依靠；solely：仅仅、只；the written word：文字（书面材料）。\n**短语**：What is more = 而且、更重要的是；rely on = 依赖；not have to = 不必；the written word = 文字记载。\n**语法**：will not have to do sth 表示将来「不必做某事」，与 must（必须）构成否定区别，意为「没有义务做」；solely 修饰 rely on，强调「只靠一种途径」。\n**整句意思**：不仅如此，他们将不必只依靠书面文字来了解历史。"
   },
   {
    "en": "Films, videos, CDs and CD-ROMS are just some of the bewildering amount of information they will have.",
    "zh": "电影、录像、光盘和光盘驱动器只是能为他们提供令人眼花缭乱的大量信息的几种手段。",
    "words": {
-    "videos": {
-     "zh": "录像",
+    "films": {
+     "zh": "电影、影片（film 的复数）",
      "pos": "n.",
-     "ipa": "/ˈvɪdioʊ/"
+     "ipa": "/fɪlmz/"
+    },
+    "videos": {
+     "zh": "录像、录像带（video 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪdiəʊz/"
+    },
+    "cds": {
+     "zh": "激光唱片、光盘（CD 的复数，compact disc 的缩写）",
+     "pos": "n.",
+     "ipa": "/ˌsiː ˈdiːz/"
+    },
+    "cd-roms": {
+     "zh": "只读光盘（CD-ROM 的复数，存储大量数据的电子光盘）",
+     "pos": "n.",
+     "ipa": "/ˌsiː diː ˈrɒmz/"
     },
     "bewildering": {
-     "zh": "令人眼花缭乱",
-     "pos": "v.",
-     "ipa": "/bɪwˈɪldɚ/"
+     "zh": "令人眼花缭乱的、使人迷惑的（数量多得让人不知所措）",
+     "pos": "adj.",
+     "ipa": "/bɪˈwɪldərɪŋ/"
+    },
+    "amount": {
+     "zh": "数量、量（与不可数名词连用）",
+     "pos": "n.",
+     "ipa": "/əˈmaʊnt/"
+    },
+    "information": {
+     "zh": "信息、资料（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/ˌɪnfəˈmeɪʃn/"
     }
    },
-   "explanation": "**句型**：and 连接四个并列主语；they will have 为省略关系词的定语从句，修饰 information。\n**词组**：some of「……中的一部分」；a bewildering amount of「多得令人眼花缭乱的」。"
+   "explanation": "**重点单词**：bewildering：令人眼花缭乱的；amount：数量；information：信息（不可数名词）。\n**短语**：an amount of + 不可数名词 = 一定数量的；some of ... = ……中的一部分。\n**语法**：films, videos, CDs and CD-ROMS 四个名词并列作主语；they will have 前省略了关系代词 that，是修饰 information 的定语从句，意为「他们将拥有的信息」。\n**整句意思**：电影、录像、光盘和光驱只是他们将要掌握的海量信息中的几种形式而已。"
   },
   {
    "en": "They will be able, as it were, to see and hear us in action.",
    "zh": "他们能够身临其境般地观看我们做事，倾听我们讲话。",
-   "words": {},
-   "explanation": "**句型**：as it were 为插入语「可以说，仿佛」，把 be able to 与不定式隔开；in action 作 us 的后置定语「活动中的」。\n**词组**：be able to do sth「能够」；in action「在活动中」。"
+   "words": {
+    "be able to": {
+     "zh": "能够、有能力做（will be able to 表将来能够）",
+     "pos": "phr.",
+     "ipa": "/biː ˈeɪbl tu/"
+    },
+    "as it were": {
+     "zh": "仿佛、可以说（插入语，表示打比方，并非真有其事）",
+     "pos": "phr.",
+     "ipa": "/æz ɪt wɜː(r)/"
+    },
+    "see": {
+     "zh": "看见、观看（指亲眼目睹）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "hear": {
+     "zh": "听见、听（指亲耳听到）",
+     "pos": "v.",
+     "ipa": "/hɪə(r)/"
+    },
+    "in action": {
+     "zh": "在活动中、正在做事（指人在实际行动中）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈækʃn/"
+    }
+   },
+   "explanation": "**重点单词**：as it were：仿佛、可以说；in action：在活动、在做事；be able to：能够。\n**短语**：as it wear 是固定插入语，表示「宛如、可以说」；see and hear us in action = 亲眼看到我们做事、亲耳听到我们讲话。\n**语法**：will be able to do sth 表示将来有能力做某事；插入语 as it were 把 be able 和 to see and hear 隔开了，阅读时可以先跳过它。\n**整句意思**：他们就好像能亲眼目睹、亲耳听见我们的一言一行一样。"
   },
   {
    "en": "But the historian attempting to reconstruct the distant past is always faced with a difficult task.",
    "zh": "但是，历史学家企图重现遥远的过去可是一项艰巨的任务。",
    "words": {
     "historian": {
-     "zh": "历史学家",
+     "zh": "历史学家（研究并撰写历史的人）",
      "pos": "n.",
-     "ipa": "/hɪstˈɔɹiən/"
+     "ipa": "/hɪˈstɔːriən/"
+    },
+    "attempting": {
+     "zh": "企图、尝试（attempt 的现在分词，后接 to do）",
+     "pos": "v.",
+     "ipa": "/əˈtemptɪŋ/"
+    },
+    "reconstruct": {
+     "zh": "重现、复原（re- 重新 + construct 建造，指把过去拼还原貌）",
+     "pos": "v.",
+     "ipa": "/ˌriːkənˈstrʌkt/"
+    },
+    "distant": {
+     "zh": "遥远的（指时间上久远的）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪstənt/"
+    },
+    "past": {
+     "zh": "过去、往昔（the past 固定用法）",
+     "pos": "n.",
+     "ipa": "/pɑːst/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示情况始终如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "faced with": {
+     "zh": "面对、面临（be faced with 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ˈfeɪst wɪð/"
+    },
+    "task": {
+     "zh": "任务、工作（指需要完成的艰难事情）",
+     "pos": "n.",
+     "ipa": "/tɑːsk/"
     }
    },
-   "explanation": "**句型**：现在分词短语 attempting to reconstruct the distant past 作后置定语，修饰 the historian，相当于 who attempts to...。\n**语法**：is faced with 为一般现在时的被动语态。\n**词组**：be faced with「面临」；attempt to do sth「试图做某事」。"
+   "explanation": "**重点单词**：reconstruct：重现、复原；distant：遥远的；be faced with：面对；task：任务。\n**短语**：attempt to do sth = 企图做某事；the distant past = 遥远的过去；be faced with = 面临、面对。\n**语法**：attempting to reconstruct ... 是现在分词短语作后置定语，修饰 the historian，相当于 who attempts ...；主句用一般现在时，表示普遍存在的情况。\n**整句意思**：可是，想重现遥远过去的历史学家，总是面对着一项艰巨的任务。"
   },
   {
    "en": "He has to deduce what he can from the few scanty clues available.",
    "zh": "他们必须根据现有的不充分的线索进行推理。",
    "words": {
     "deduce": {
-     "zh": "推断，推理",
+     "zh": "推理、推断（根据线索经思考得出结论）",
      "pos": "v.",
-     "ipa": "/dɪdˈus/"
+     "ipa": "/dɪˈdjuːs/"
     },
     "scanty": {
-     "zh": "不足的，贫乏的",
+     "zh": "缺乏的、少得可怜的（数量不足、不充分）",
      "pos": "adj.",
      "ipa": "/ˈskænti/"
     },
     "clues": {
-     "zh": "线索",
+     "zh": "线索（clue 的复数，帮助查明真相的信息）",
      "pos": "n.",
-     "ipa": "/ˈklu/"
+     "ipa": "/kluːz/"
+    },
+    "available": {
+     "zh": "可获得的、现有的（能找到并加以利用的）",
+     "pos": "adj.",
+     "ipa": "/əˈveɪləbl/"
+    },
+    "has to": {
+     "zh": "不得不、必须（客观情况要求这样做）",
+     "pos": "phr.",
+     "ipa": "/hæz tə/"
+    },
+    "few": {
+     "zh": "很少的（修饰可数名词，强调数量极少）",
+     "pos": "adj.",
+     "ipa": "/fjuː/"
     }
    },
-   "explanation": "**句型**：what he can 为宾语从句，作 deduce 的宾语，can 后省略 deduce。\n**词组**：deduce...from...「从……推断出」；available「现有的，可得到的」，作后置定语修饰 clues。"
+   "explanation": "**重点单词**：deduce：推理、推断；scanty：少得可怜的；clues：线索；available：现有的。\n**短语**：has to = 不得不、必须；the few scanty clues available = 现有的为数不多的线索。\n**语法**：what he can 是宾语从句，作 deduce 的宾语，从句中 can 后省略了动词（完整为 what he can deduce「他能推断出的」）；available 是形容词后置定语，修饰 clues，相当于 available clues。\n**整句意思**：他只能根据现有的少得可怜的线索尽量进行推断。"
   },
   {
    "en": "Even seemingly insignificant remains can shed interesting light on the history of early man.",
    "zh": "即使看起来微不足道的遗物，也可能揭示人类早期历史的一些有趣的内容。",
    "words": {
-    "insignificant": {
-     "zh": "不重要的",
-     "pos": "adj.",
-     "ipa": "/ˌɪnsɪɡnjˈɪfɪkənt/"
+    "even": {
+     "zh": "甚至（连……都，加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
     },
-    "shed": {
-     "zh": "流出，散发",
-     "pos": "v.",
-     "ipa": "/ˈʃɛd/"
+    "seemingly": {
+     "zh": "表面上、看上去（从外表看来似乎如此）",
+     "pos": "adv.",
+     "ipa": "/ˈsiːmɪŋli/"
+    },
+    "insignificant": {
+     "zh": "微不足道的、不重要的（in- 表示否定）",
+     "pos": "adj.",
+     "ipa": "/ˌɪnsɪɡˈnɪfɪkənt/"
+    },
+    "remains": {
+     "zh": "遗物、遗迹（古代留存下来的东西，常用复数）",
+     "pos": "n.",
+     "ipa": "/rɪˈmeɪnz/"
+    },
+    "shed light on": {
+     "zh": "揭示、阐明（像光照亮黑暗一样使某事清楚明白）",
+     "pos": "phr.",
+     "ipa": "/ʃed laɪt ɒn/"
+    },
+    "history": {
+     "zh": "历史（指过去的发展过程）",
+     "pos": "n.",
+     "ipa": "/ˈhɪstri/"
+    },
+    "early": {
+     "zh": "早期的（指时间上处于开端阶段）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
     }
    },
-   "explanation": "**语法**：remains「遗物，遗迹」，名词常用复数；can shed 为情态动词 + 原形。\n**词组**：shed light on「阐明，使……清楚」；seemingly「表面上，看似」。"
+   "explanation": "**重点单词**：seemingly：表面上、看似；insignificant：微不足道的；remains：遗物、遗迹；shed light on：揭示、阐明。\n**短语**：shed light on = 阐明、揭示（shed 原义「洒下光」，比喻像光照亮黑暗一样让人明白某事）；the history of early man = 人类早期历史。\n**语法**：even 置于句首加强语气，表示「连……也」；can 表可能性，语气委婉，译作「可能、也能」。\n**整句意思**：哪怕是看上去毫无价值的遗物，也能为了解早期人类的历史提供有趣的线索。"
   },
   {
    "en": "Up to now, historians have assumed that calendars came into being with the advent of agriculture, for then man was faced with a real need to understand something about the seasons.",
    "zh": "历史学家迄今认为日历是随农业的问世而出现的，因为当时人们面临着了解四季的实际需要。",
    "words": {
+    "up to now": {
+     "zh": "迄今为止（到现在为止一直如此）",
+     "pos": "phr.",
+     "ipa": "/ʌp tə naʊ/"
+    },
     "historians": {
-     "zh": "历史学家",
+     "zh": "历史学家（研究历史的人，historian 的复数）",
      "pos": "n.",
-     "ipa": "/hɪstˈɔɹiən/"
+     "ipa": "/hɪˈstɔːriənz/"
+    },
+    "assumed": {
+     "zh": "假定、认为（assume 的过去分词，未经证实就认定）",
+     "pos": "v.",
+     "ipa": "/əˈsjuːmd/"
     },
     "calendars": {
-     "zh": "历法，日历",
+     "zh": "历法、日历（calendar 的复数，此指记录时间的历法）",
      "pos": "n.",
-     "ipa": "/ˈkæləndɚ/"
+     "ipa": "/ˈkælɪndəz/"
+    },
+    "came into being": {
+     "zh": "产生、问世、形成（come into being 的过去式）",
+     "pos": "phr.",
+     "ipa": "/keɪm ˈɪntuː ˈbiːɪŋ/"
     },
     "advent": {
-     "zh": "出现，到来，来临",
+     "zh": "出现、到来（重要事物或时代的来临）",
      "pos": "n.",
-     "ipa": "/ˈædvˌɛnt/"
+     "ipa": "/ˈædvent/"
     },
     "agriculture": {
-     "zh": "农业",
+     "zh": "农业、农耕（种植庄稼和饲养牲畜的产业）",
      "pos": "n.",
-     "ipa": "/ˈæɡɹɪkˌʌltʃɚ/"
+     "ipa": "/ˈæɡrɪkʌltʃə/"
+    },
+    "was faced with": {
+     "zh": "面临、面对（be faced with 的过去式，遇到必须处理的问题）",
+     "pos": "phr.",
+     "ipa": "/wəz feɪst wɪð/"
+    },
+    "seasons": {
+     "zh": "季节（season 的复数，指春夏秋冬四季）",
+     "pos": "n.",
+     "ipa": "/ˈsiːznz/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 assumed 的宾语；for 为并列连词，引出原因分句。\n**语法**：have assumed 为现在完成时，与 up to now 连用；宾语从句用一般过去时。\n**词组**：come into being「形成，产生」；with the advent of「随着……的出现」；be faced with a need to do sth「面临做某事的需要」。"
+   "explanation": "**重点单词**：assumed：认为、假定；advent：出现、问世；came into being：产生、形成；was faced with：面临。\n**短语**：up to now = 迄今为止；come into being = 问世、产生；be faced with = 面临。\n**语法**：have assumed 用现在完成时，与 up to now 呼应，表示「从过去到现在一直认为」；that 引导宾语从句，作 assumed 的宾语；for 是并列连词表原因，语气比 because 弱，起补充说明作用。\n**整句意思**：直到现在，历史学家们都认为历法是随着农业的出现才产生的，因为那时候人们确实需要了解季节变化。"
   },
   {
    "en": "Recent scientific evidence seems to indicate that this assumption is incorrect.",
    "zh": "但近期科学研究发现，好像这种假设是不正确的。",
    "words": {
-    "assumption": {
-     "zh": "假定，设想",
+    "recent": {
+     "zh": "最近的、近来的（刚发生不久的）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
+    },
+    "scientific": {
+     "zh": "科学的（与科学研究有关的）",
+     "pos": "adj.",
+     "ipa": "/ˌsaɪənˈtɪfɪk/"
+    },
+    "evidence": {
+     "zh": "证据、依据（证明某事真实性的材料，不可数）",
      "pos": "n.",
-     "ipa": "/əsˈʌmpʃən/"
+     "ipa": "/ˈevɪdəns/"
+    },
+    "seems": {
+     "zh": "似乎、好像（seem 的第三人称单数，表示不完全确定）",
+     "pos": "v.",
+     "ipa": "/siːmz/"
+    },
+    "indicate": {
+     "zh": "表明、指出（暗示某种结论）",
+     "pos": "v.",
+     "ipa": "/ˈɪndɪkeɪt/"
+    },
+    "assumption": {
+     "zh": "假设、假定（assume 的名词形式，未经证实的看法）",
+     "pos": "n.",
+     "ipa": "/əˈsʌmpʃn/"
+    },
+    "incorrect": {
+     "zh": "不正确的、错误的（in- 表示否定）",
+     "pos": "adj.",
+     "ipa": "/ˌɪnkəˈrekt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 indicate 的宾语。\n**词组**：seem to do sth「似乎……」；evidence「证据」，不可数名词；assumption「假设」。"
+   "explanation": "**重点单词**：evidence：证据；indicate：表明；assumption：假设（正是上句 assumed 的名词形式）；incorrect：不正确的。\n**短语**：seem to do = 似乎、好像……；scientific evidence = 科学证据。\n**语法**：that 引导宾语从句，作 indicate 的宾语；seem + 不定式构成「似乎……」句型，语气委婉，不把话说绝对；本句 yet/but 的转折意味由上下文体现，与前句构成「以前认为 vs 现在发现」的对比。\n**整句意思**：最新的科学证据似乎表明，这个假设是站不住脚的。"
   },
   {
    "en": "Historians have long been puzzled by dots, lines and symbols which have been engraved on walls, bones, and ivory tusks of mammoths.",
    "zh": "长期以来，历史学家一直对雕刻在墙壁上、骨头上、古代长毛象的象牙上的点、线和形形色色的符号感到困惑不解。",
    "words": {
-    "historians": {
-     "zh": "历史学家",
-     "pos": "n.",
-     "ipa": "/hɪstˈɔɹiən/"
+    "long": {
+     "zh": "长久地、长期地（have long been = 长期以来一直）",
+     "pos": "adv.",
+     "ipa": "/lɒŋ/"
+    },
+    "puzzled": {
+     "zh": "感到困惑的（puzzle 的过去分词，be puzzled by 被……难住）",
+     "pos": "adj.",
+     "ipa": "/ˈpʌzld/"
     },
     "dots": {
-     "zh": "小圆点",
+     "zh": "点、圆点（dot 的复数，指刻下的小点）",
      "pos": "n.",
-     "ipa": "/ˈdɑt/"
+     "ipa": "/dɒts/"
+    },
+    "lines": {
+     "zh": "线条（line 的复数，指刻下的划痕）",
+     "pos": "n.",
+     "ipa": "/laɪnz/"
     },
     "symbols": {
-     "zh": "符号",
+     "zh": "符号、记号（symbol 的复数，代表某种意义的标记）",
      "pos": "n.",
-     "ipa": "/ˈsɪmbəl/"
+     "ipa": "/ˈsɪmblz/"
     },
     "engraved": {
-     "zh": "雕刻",
+     "zh": "雕刻（engrave 的过去分词，在硬物表面刻出图案）",
      "pos": "v.",
-     "ipa": "/ɪnɡɹˈeɪv/"
+     "ipa": "/ɪnˈɡreɪvd/"
     },
     "ivory": {
-     "zh": "象牙制品",
+     "zh": "象牙（象的长牙制成的材料）",
      "pos": "n.",
-     "ipa": "/ˈaɪvɚi/"
+     "ipa": "/ˈaɪvəri/"
     },
     "tusks": {
-     "zh": "獠牙，长牙，象牙",
+     "zh": "长牙、獠牙（tusk 的复数，指象等动物外露的长牙）",
      "pos": "n.",
-     "ipa": "/ˈtʌsk/"
+     "ipa": "/tʌsks/"
     },
     "mammoths": {
-     "zh": "古长毛象",
+     "zh": "猛犸象、长毛象（已灭绝的巨大象类，mammal 的复数）",
      "pos": "n.",
-     "ipa": "/ˈmæməθ/"
+     "ipa": "/ˈmæməθs/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 dots, lines and symbols。\n**语法**：have long been puzzled 为现在完成时的被动语态「长期感到困惑」；have been engraved 为现在完成时的被动语态。\n**词组**：be puzzled by「对……感到困惑」；engrave...on...「把……刻在……上」。"
+   "explanation": "**重点单词**：puzzled：困惑不解；engraved：雕刻；ivory tusks：象牙；mammoths：猛犸象。\n**短语**：be puzzled by = 对……感到困惑；engrave ... on ... = 把……刻在……上。\n**语法**：have long been puzzled by 是现在完成时被动语态，long 强调「长期以来一直」；which 引导定语从句修饰 dots, lines and symbols，从句中同样用了现在完成时被动语态 have been engraved，表示这些刻痕至今仍在。\n**课文背景**：这些点、线和符号正是史前人类留下的刻画记号，可能是人类最早的历法记录，也是本课要探讨的核心问题。\n**整句意思**：很久以来，历史学家一直弄不明白那些刻在墙上、骨头和猛犸象牙上的点、线和各种符号到底是什么意思。"
   },
   {
    "en": "The nomads who made these markings lived by hunting and fishing during the last Ice Age which began about 35,000 B.C. and ended about 10,000 B.C.",
    "zh": "这些痕迹是游牧人留下的，他们生活在从公元前约35，000年到公元前10，000年的冰川期的末期，以狩猎、捕鱼为生。",
    "words": {
     "nomads": {
-     "zh": "游牧民",
+     "zh": "游牧民、游牧部落的人（nomad 的复数，随水草迁徙而居）",
      "pos": "n.",
-     "ipa": "/ˈnoʊmˌæd/"
+     "ipa": "/ˈnɒmædz/"
+    },
+    "markings": {
+     "zh": "记号、刻痕（marking 的复数，指上句所说的点和线等符号）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːkɪŋz/"
+    },
+    "lived by": {
+     "zh": "以……为生、靠……过活（live by + 动名词的过去式）",
+     "pos": "phr.",
+     "ipa": "/lɪvd baɪ/"
+    },
+    "hunting": {
+     "zh": "打猎、狩猎（hunt 的动名词，捕杀野兽）",
+     "pos": "n.",
+     "ipa": "/ˈhʌntɪŋ/"
+    },
+    "fishing": {
+     "zh": "捕鱼、打鱼（fish 的动名词，此指捕捞而非垂钓）",
+     "pos": "n.",
+     "ipa": "/ˈfɪʃɪŋ/"
+    },
+    "Ice Age": {
+     "zh": "冰川期、冰河时代（地球被大面积冰川覆盖的时期）",
+     "pos": "phr.",
+     "ipa": "/ˈaɪs eɪdʒ/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "ended": {
+     "zh": "结束（end 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈendɪd/"
+    },
+    "B.C.": {
+     "zh": "公元前（Before Christ 的缩写，指公元纪年之前）",
+     "pos": "phr.",
+     "ipa": "/ˌbiː ˈsiː/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 The nomads；which 引导定语从句，修饰 the last Ice Age，从句中 began 与 ended 由 and 并列。\n**语法**：lived 为一般过去时。\n**词组**：live by doing sth「以做某事为生」；B.C.「公元前」；markings「刻痕，标记」。"
+   "explanation": "**重点单词**：nomads：游牧民；markings：记号、刻痕；Ice Age：冰川期；B.C.：公元前。\n**短语**：live by + 动名词 = 靠……为生；the last Ice Age = 最近一次冰川期。\n**语法**：who 引导定语从句修饰 nomads，说明「这些记号是什么人留下的」；which 引导定语从句修饰 the last Ice Age，从句内 began 和 ended 两个过去式并列，交代冰川期的起止时间。\n**课文背景**：B.C. 是 Before Christ 的缩写，表示「公元前」，数字越大年代越早；末次冰川期约始于公元前35,000年，对应旧石器时代晚期，当时人类尚无文字，只能靠刻画记号记事。\n**整句意思**：刻下这些记号的游牧民族生活在大约公元前3万5千年开始、公元前1万年结束的最近一次冰川期，靠打猎和捕鱼过活。"
   },
   {
    "en": "By correlating the markings made in various parts of the world, historians have been able to read this difficult code.",
    "zh": "历史学家通过把世界各地留下的这种痕迹放在一起研究，终于弄懂了这种费解的代码。",
    "words": {
+    "by": {
+     "zh": "通过、凭借（表示借助某种方式或手段）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
     "correlating": {
-     "zh": "使相互联系",
+     "zh": "对照、使相互关联（correlate 的现在分词，指把多份材料放在一起比较研究）",
      "pos": "v.",
-     "ipa": "/ˈkɔɹəlˌeɪt/"
+     "ipa": "/ˈkɒrəleɪtɪŋ/"
+    },
+    "markings": {
+     "zh": "刻痕、记号（marking 的复数，指远古人类在骨头或岩壁上留下的刻线）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːkɪŋz/"
+    },
+    "made": {
+     "zh": "留下、做出（make 的过去分词，此处分词作后置定语修饰 markings）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "various": {
+     "zh": "各种各样的、不同地区的",
+     "pos": "adj.",
+     "ipa": "/ˈveəriəs/"
     },
     "historians": {
-     "zh": "历史学家",
+     "zh": "历史学家（historian 的复数，专门研究历史的人）",
      "pos": "n.",
-     "ipa": "/hɪstˈɔɹiən/"
+     "ipa": "/hɪˈstɔːriənz/"
+    },
+    "code": {
+     "zh": "代码、密码（此指有待破译的记号系统）",
+     "pos": "n.",
+     "ipa": "/kəʊd/"
     }
    },
-   "explanation": "**句型**：By + 动名词 correlating... 作方式状语「通过……」；made in various parts of the world 为过去分词短语，作 markings 的后置定语。\n**语法**：have been able to 为现在完成时。\n**词组**：correlate「使相互关联，对照」；read a code「解读密码」。"
+   "explanation": "**重点单词**：correlating：对照比较；markings：刻痕、记号；historians：历史学家；code：代码、密码。\n**短语**：by + doing = 通过做某事的方式；various parts of the world = 世界各地；have been able to = 已经能够。\n**语法**：made in various parts of the world 是过去分词短语作后置定语，修饰 markings，相当于 which were made...；have been able to read 用现在完成时，表示破译成功且结果延续至今。\n**整句意思**：历史学家把世界各地留下来的这些刻痕汇集起来对照研究，最终破解了这个难懂的密码。"
   },
   {
    "en": "They have found that it is connected with the passage of days and the phases of the moon.",
    "zh": "他们发现代码与昼夜更迭和月亮圆缺有关。",
    "words": {
-    "phases": {
-     "zh": "月相，天相",
+    "found": {
+     "zh": "发现、查明（find 的过去分词，构成现在完成时 have found）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "connected": {
+     "zh": "有联系的、相关的（connect 的过去分词，be connected with 表示与……相关）",
+     "pos": "adj.",
+     "ipa": "/kəˈnektɪd/"
+    },
+    "passage": {
+     "zh": "（时间的）流逝、推移（the passage of days 指日子的更迭）",
      "pos": "n.",
-     "ipa": "/ˈfeɪz/"
+     "ipa": "/ˈpæsɪdʒ/"
+    },
+    "phases": {
+     "zh": "阶段、月相（phase 的复数，此指月亮圆缺变化的各个阶段）",
+     "pos": "n.",
+     "ipa": "/ˈfeɪzɪz/"
+    },
+    "moon": {
+     "zh": "月亮、月球",
+     "pos": "n.",
+     "ipa": "/muːn/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 found 的宾语。\n**词组**：be connected with「与……有关」；the passage of days「日子的推移，昼夜更迭」；the phases of the moon「月相，月亮的圆缺」。"
+   "explanation": "**重点单词**：found：发现；passage：流逝；phases：阶段（月相）；connected：相关的。\n**短语**：be connected with = 与……有关联；the passage of days = 昼夜更迭、日子的推移；the phases of the moon = 月亮的圆缺变化（月相）。\n**语法**：have found + that 引导的宾语从句，现在完成时强调研究成果已经取得；从句内是一般现在时的系表结构 is connected with。\n**整句意思**：他们发现这套记号跟日子的更迭、月亮的圆缺是有关系的。"
   },
   {
    "en": "It is, in fact, a primitive type of calendar.",
    "zh": "事实上是一种最原始的日历。",
    "words": {
+    "in fact": {
+     "zh": "事实上、实际上（用来补充或强调事实的插入语）",
+     "pos": "phr.",
+     "ipa": "/ɪn fækt/"
+    },
     "primitive": {
-     "zh": "原始的",
+     "zh": "原始的、简陋的（指发展处于很早期、尚未成熟的阶段）",
      "pos": "adj.",
-     "ipa": "/ˈpɹɪmətɪv/"
+     "ipa": "/ˈprɪmətɪv/"
+    },
+    "type": {
+     "zh": "类型、种类",
+     "pos": "n.",
+     "ipa": "/taɪp/"
     },
     "calendar": {
-     "zh": "历法，日历",
+     "zh": "日历、历法（用来记录和推算日期的系统）",
      "pos": "n.",
-     "ipa": "/ˈkæləndɚ/"
+     "ipa": "/ˈkælɪndə/"
     }
    },
-   "explanation": "**句型**：简单句（主系表结构）。\n**词组**：in fact 为插入语「事实上」；a primitive type of「一种原始的」。"
+   "explanation": "**重点单词**：primitive：原始的；calendar：历法；type：类型。\n**短语**：in fact = 事实上、其实；a type of = 一种……。\n**语法**：in fact 是插入语，前后用逗号与句子隔开，起强调补充作用；a primitive type of calendar 是名词短语作表语，与 It is 构成主系表结构。\n**整句意思**：说白了，这其实就是一种最原始的历法。"
   },
   {
    "en": "It has long been known that the hunting scenes depicted on walls were not simply a form of artistic expression.",
    "zh": "大家早就知道，画在墙上的狩猎图景并不是单纯的艺术表现形式。",
    "words": {
-    "depicted": {
-     "zh": "描画，描绘",
+    "long": {
+     "zh": "长久地、早已（修饰谓语，表示这种认识由来已久）",
+     "pos": "adv.",
+     "ipa": "/lɒŋ/"
+    },
+    "known": {
+     "zh": "知道、了解（know 的过去分词，has been known 构成被动语态）",
      "pos": "v.",
-     "ipa": "/dɪpˈɪkt/"
+     "ipa": "/nəʊn/"
+    },
+    "hunting": {
+     "zh": "打猎、狩猎（hunt 的动名词形式，作定语修饰 scenes）",
+     "pos": "n.",
+     "ipa": "/ˈhʌntɪŋ/"
+    },
+    "scenes": {
+     "zh": "场景、图景（scene 的复数，此指壁画上描绘的画面）",
+     "pos": "n.",
+     "ipa": "/siːnz/"
+    },
+    "depicted": {
+     "zh": "描绘、刻画（depict 的过去分词，作后置定语修饰 scenes）",
+     "pos": "v.",
+     "ipa": "/dɪˈpɪktɪd/"
+    },
+    "simply": {
+     "zh": "仅仅、只不过（表示不止于此、暗含转折）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmpli/"
+    },
+    "artistic": {
+     "zh": "艺术的、美术的",
+     "pos": "adj.",
+     "ipa": "/ɑːˈtɪstɪk/"
+    },
+    "expression": {
+     "zh": "表达、表现（此指艺术上的表现形式）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspreʃn/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；depicted on walls 为过去分词短语，作 hunting scenes 的后置定语。\n**语法**：has long been known 为现在完成时的被动语态；从句用一般过去时 were。\n**词组**：a form of artistic expression「一种艺术表现形式」；not simply「不仅仅是」。"
+   "explanation": "**重点单词**：depicted：描绘；scenes：图景；simply：仅仅；expression：表现形式。\n**短语**：It has long been known that... = 人们早就知道……；a form of = 一种……的形式；artistic expression = 艺术表现。\n**语法**：It 是形式主语，真正的主语是 that 从句，主句用现在完成时被动语态 has long been known，表示「早已为人所知」；depicted on walls 是过去分词短语作后置定语，修饰 scenes，相当于 which were depicted on walls。\n**整句意思**：人们早就明白，画在墙壁上的那些狩猎场面，并不是单纯为了艺术表现而画的。"
   },
   {
    "en": "They had a definite meaning, for they were as near as early man could get to writing.",
    "zh": "它们有着一定的含义，因为它们已接近古代人的文字形式。",
-   "words": {},
-   "explanation": "**句型**：for 为并列连词，引出原因分句；as near as early man could get 为「as + 原级 + as」比较结构。\n**语法**：could get 为情态动词过去式，表示当时的能力。\n**词组**：get to「接近，达到」；a definite meaning「明确的含义」。"
+   "words": {
+    "definite": {
+     "zh": "明确的、一定的（指含义清楚确定、并非随意为之）",
+     "pos": "adj.",
+     "ipa": "/ˈdefɪnət/"
+    },
+    "meaning": {
+     "zh": "含义、意义",
+     "pos": "n.",
+     "ipa": "/ˈmiːnɪŋ/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引出补充说明的理由，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "near": {
+     "zh": "接近的、靠近的（be near to 表示离……很近）",
+     "pos": "adj.",
+     "ipa": "/nɪə(r)/"
+    },
+    "early": {
+     "zh": "早期的、远古的（early man 指原始人类）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "writing": {
+     "zh": "文字、书写（指人类记录信息的书面符号系统）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：definite：确定的；for：因为；early man：原始人；writing：文字。\n**短语**：as near as ... could get to = 尽……所能接近……；early man = 早期人类、原始人。\n**语法**：for 是并列连词，连接两个分句表示原因，它补充的是上文已隐含的推断理由，而不是直接回答 why；as near as early man could get to writing 中 as...as 构成同级比较，后一个 as 引导比较状语从句，get to writing 表示「达到文字的水平」。\n**课文背景**：本课讨论冰河时期洞穴壁画的含义——画面与刻痕记号其实是原始人类迈向文字的雏形。\n**整句意思**：这些图画是有明确含义的，因为它们差不多就是原始人所能达到的最接近文字的东西了。"
   },
   {
    "en": "It is possible that there is a definite relation between these paintings and the markings that sometimes accompany them.",
    "zh": "有时，这种图画与墙壁上的刻痕共存，它们之间可能有一定的联系。",
-   "words": {},
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；从句为 there be 句型；that 引导定语从句，修饰 the markings。\n**词组**：It is possible that「可能……」；a relation between A and B「A 与 B 之间的关系」；accompany「伴随」。"
+   "words": {
+    "possible": {
+     "zh": "可能的（It is possible that... 是表示推测的常用句型）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    },
+    "relation": {
+     "zh": "关系、联系（常与 between...and... 搭配）",
+     "pos": "n.",
+     "ipa": "/rɪˈleɪʃn/"
+    },
+    "between": {
+     "zh": "在……（两者）之间（表示两者之间的相互关系）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    },
+    "paintings": {
+     "zh": "绘画、图画（painting 的复数，此指洞穴墙壁上的画）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪntɪŋz/"
+    },
+    "markings": {
+     "zh": "刻痕、记号（marking 的复数，指刻在画旁的线条符号）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːkɪŋz/"
+    },
+    "accompany": {
+     "zh": "伴随、陪伴（指刻痕常常出现在图画旁边、与之共存）",
+     "pos": "v.",
+     "ipa": "/əˈkʌmpəni/"
+    },
+    "sometimes": {
+     "zh": "有时、偶尔（表示频率不高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    }
+   },
+   "explanation": "**重点单词**：possible：可能的；relation：联系；accompany：伴随。\n**短语**：It is possible that... = 有可能……；relation between A and B = A 与 B 之间的关系。\n**语法**：It 是形式主语，真正主语是 that there is a definite relation... 主语从句；markings 之后是 that sometimes accompany them 引导的定语从句，that 在从句中作主语，修饰先行词 markings，them 指代 paintings。\n**整句意思**：既然这些刻痕常常伴着图画一起出现，两者之间说不定存在着某种确切的联系。"
   },
   {
    "en": "It seems that man was making a real effort to understand the seasons 20,000 years earlier than has been supposed.",
    "zh": "看来人类早就致力于探索四季变迁了，比人们想像的要早20,000年。",
-   "words": {},
-   "explanation": "**句型**：It seems that「看来……」，it 为形式主语；than 引导比较成分，has been supposed 为现在完成时的被动语态。\n**语法**：was making 为过去进行时，表示当时正在进行的努力。\n**词组**：make an effort to do sth「努力做某事」；earlier than「比……早」。"
+   "words": {
+    "seems": {
+     "zh": "似乎、看来（seem 的第三人称单数，it seems that... 为常用句型）",
+     "pos": "v.",
+     "ipa": "/siːmz/"
+    },
+    "man": {
+     "zh": "人类（泛指全人类，前面不加冠词）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "making": {
+     "zh": "做出、进行（make 的现在分词，was making 表示当时正在持续进行）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "effort": {
+     "zh": "努力、尝试（常与 make 搭配：make an effort to do sth.）",
+     "pos": "n.",
+     "ipa": "/ˈefət/"
+    },
+    "understand": {
+     "zh": "理解、弄清（此指掌握季节变化的规律）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "seasons": {
+     "zh": "季节、四季（season 的复数，指春夏秋冬的更替）",
+     "pos": "n.",
+     "ipa": "/ˈsiːzənz/"
+    },
+    "earlier": {
+     "zh": "更早地（early 的比较级，表示比某个时间点早）",
+     "pos": "adv.",
+     "ipa": "/ˈɜːliə/"
+    },
+    "supposed": {
+     "zh": "推测、认为（suppose 的过去分词，has been supposed 为被动语态，指人们原先的估计）",
+     "pos": "v.",
+     "ipa": "/səˈpəʊzd/"
+    }
+   },
+   "explanation": "**重点单词**：effort：努力；understand：理解、弄清；seasons：季节；supposed：推测、以为。\n**短语**：It seems that... = 看来……；make an effort to do sth. = 努力做某事，此处 a real effort = 真正的努力；20,000 years earlier than... = 比……早两万年。\n**语法**：was making 是过去进行时，强调史前人类当时正持续不断地做出努力；the seasons 作 understand 的宾语；earlier than has been supposed 是比较结构，than 后省略了 what，has been supposed 是被动语态，指\"人们一直认为的（时间）\"，实际比较的是两个时间点。\n**课文背景**：课文讲考古学家在史前骨器上发现刻痕，推测冰河时代的人类已通过记录月相来跟踪季节变化，这一发现把人类探索四季的历史向前推了约两万年。\n**整句意思**：看来早在两万年前，人类就已经在努力弄清四季变化的规律了，这比人们原本估计的时间要早得多。"
   }
  ]
 }

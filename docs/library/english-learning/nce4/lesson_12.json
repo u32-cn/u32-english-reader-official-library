@@ -5,205 +5,431 @@
    "en": "When anyone opens a current account at a bank, he is lending the bank money, repayment of which he may demand at any time, either in cash or by drawing a cheque in favour of another person.",
    "zh": "任何人在银行开一个活期账户,就等于把钱借给了银行,这笔钱他可以随时提取,提取的方式可以是取现金,也可以是开一张以他人为收款人的支票。",
    "words": {
-    "current": {
-     "zh": "通用的,流行的",
-     "pos": "adj.",
-     "ipa": "/ˈkɝənt/"
+    "current account": {
+     "zh": "活期账户（可随时存取的银行账户，与定期账户相对）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌrənt əˈkaʊnt/"
     },
-    "account": {
-     "zh": "账户",
-     "pos": "n.",
-     "ipa": "/əkˈaʊnt/"
+    "lending": {
+     "zh": "借出、贷给（lend 的现在分词，指把钱借给银行）",
+     "pos": "v.",
+     "ipa": "/ˈlendɪŋ/"
     },
-    "cash": {
-     "zh": "现金",
+    "repayment": {
+     "zh": "偿还、归还（repay 的名词形式，指归还所借的钱）",
      "pos": "n.",
-     "ipa": "/ˈkæʃ/"
+     "ipa": "/rɪˈpeɪmənt/"
+    },
+    "demand": {
+     "zh": "要求、索要（强硬地提出要求）",
+     "pos": "v.",
+     "ipa": "/dɪˈmɑːnd/"
+    },
+    "at any time": {
+     "zh": "随时、任何时候（强调没有时间限制）",
+     "pos": "phr.",
+     "ipa": "/æt ˈeni taɪm/"
+    },
+    "in cash": {
+     "zh": "用现金（以现金方式提取或支付）",
+     "pos": "phr.",
+     "ipa": "/ɪn kæʃ/"
+    },
+    "drawing": {
+     "zh": "开具、签发（draw a cheque 即开支票，此处为动名词）",
+     "pos": "v.",
+     "ipa": "/ˈdrɔːɪŋ/"
     },
     "cheque": {
-     "zh": "支票",
+     "zh": "支票（英式拼写，美式拼作 check）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛk/"
-    },
-    "current account": {
-     "zh": "活期账户",
-     "pos": "n.",
-     "ipa": "/ˈkɝənt əkˈaʊnt/"
+     "ipa": "/tʃek/"
     },
     "in favour of": {
-     "zh": "以...为收款人",
-     "pos": "prep.",
-     "ipa": "/ɪn ˈfeɪvɚ ˈʌv/"
+     "zh": "以……为收款人、付给某人（支票开给某人即用此短语）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfeɪvə ɒv/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；repayment of which 引导非限制性定语从句，修饰 money；either... or... 连接两种取款方式。\n**语法**：is lending 为现在进行时，表示「开账户即等于在借钱给银行」；从句中 demand 的宾语 repayment of which 整体提到从句句首。\n**词组**：current account「活期账户」；in cash「以现金」；in favour of「以……为收款人」。"
+   "explanation": "**重点单词**：current account：活期账户；lending：借出；repayment：偿还；demand：要求。\n**短语**：at any time = 随时；in cash = 用现金；draw a cheque = 开支票；in favour of = 以……为收款人。\n**语法**：主句 he is lending the bank money 用现在进行时表示开户即形成借贷关系；repayment of which 引导非限制性定语从句，which 指代 money，介词 of 提到关系代词前；either...or... 连接两种提取方式（in cash 与 by drawing a cheque）。\n**整句意思**：谁去银行开了活期账户，谁就等于把钱借给了银行，这笔钱想什么时候取都行，可以取现金，也可以开支票转给别人。"
   },
   {
    "en": "Primarily, the banker-customer relationship is that of debtor and creditor -- who is which depending on whether the customer's account is in credit or is overdrawn.",
    "zh": "银行与储户的关系主要是债务人和债权人的关系,究竟谁是债务人谁是债权人,要看储户是有结余还是透支。",
    "words": {
-    "debtor": {
-     "zh": "借方,债务人",
+    "primarily": {
+     "zh": "首先、主要地（引出最核心的看法）",
+     "pos": "adv.",
+     "ipa": "/ˈpraɪmərəli/"
+    },
+    "relationship": {
+     "zh": "关系、往来（指双方之间的关联）",
      "pos": "n.",
-     "ipa": "/ˈdɛtɚ/"
+     "ipa": "/rɪˈleɪʃnʃɪp/"
+    },
+    "debtor": {
+     "zh": "债务人、欠债的人（欠别人钱的一方）",
+     "pos": "n.",
+     "ipa": "/ˈdetə/"
     },
     "creditor": {
-     "zh": "贷方,债权人",
+     "zh": "债权人、债主（别人欠他钱的一方）",
      "pos": "n.",
-     "ipa": "/ˈkɹɛdətɚ/"
+     "ipa": "/ˈkredɪtə/"
     },
-    "account": {
-     "zh": "账户",
-     "pos": "n.",
-     "ipa": "/əkˈaʊnt/"
+    "depending on": {
+     "zh": "取决于、视……而定（后面的情况决定前面的结果）",
+     "pos": "phr.",
+     "ipa": "/dɪˈpendɪŋ ɒn/"
     },
-    "overdrawn": {
-     "zh": "透支的",
-     "pos": "adj.",
-     "ipa": "/ˈoʊvɚdɹˈɔn/"
+    "whether": {
+     "zh": "是否、是……还是（引导带选择的从句）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
     },
     "in credit": {
-     "zh": "有结余的",
+     "zh": "有结余、账上有存款（账户余额为正的状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈkredɪt/"
+    },
+    "overdrawn": {
+     "zh": "透支的（overdraw 的过去分词，指取出超过存款的钱）",
      "pos": "adj.",
-     "ipa": "/ɪn ˈkɹɛdət/"
+     "ipa": "/ˌəʊvəˈdrɔːn/"
     }
    },
-   "explanation": "**句型**：that 代替前面的 relationship，避免重复；破折号后为独立主格结构：who is which 作逻辑主语，depending on 为现在分词。\n**语法**：whether... or... 引导的从句作介词 on 的宾语。\n**词组**：debtor and creditor「债务人与债权人」；depend on「取决于」；in credit「有结余」。"
+   "explanation": "**重点单词**：debtor：债务人；creditor：债权人；in credit：有结余；overdrawn：透支的。\n**短语**：banker-customer relationship = 银行与储户的关系；depending on = 取决于。\n**语法**：that of debtor and creditor 中 that 代替 relationship，避免重复；who is which depending on... 是独立主格结构，who is which 作 depending on 的逻辑主语；whether...or... 引导从句，表示「是……还是……」两种情况。\n**课文背景**：储户账上有余额时，是银行欠储户钱，银行是债务人、储户是债权人；一旦储户透支，双方身份正好对调。\n**整句意思**：银行和储户的关系说白了就是欠钱人和债主的关系——到底谁欠谁，就看你账户里是剩着钱还是欠着钱。"
   },
   {
    "en": "But, in addition to that basically simple concept, the bank and its customer owe a large number of obligations to one another.",
    "zh": "除了这一基本的简单的概念外,银行和储户彼此还需承担大量义务。",
    "words": {
-    "obligations": {
-     "zh": "义务",
+    "in addition to": {
+     "zh": "除……之外（还有，表示在此之外额外增加）",
+     "pos": "phr.",
+     "ipa": "/ɪn əˈdɪʃn tə/"
+    },
+    "basically": {
+     "zh": "基本上、根本上（修饰形容词，强调其本质）",
+     "pos": "adv.",
+     "ipa": "/ˈbeɪsɪkli/"
+    },
+    "concept": {
+     "zh": "概念、观念（指抽象的想法）",
      "pos": "n.",
-     "ipa": "/ˌɑbləɡˈeɪʃən/"
+     "ipa": "/ˈkɒnsept/"
+    },
+    "owe": {
+     "zh": "欠、负有（欠钱或负有义务，常与 to 连用）",
+     "pos": "v.",
+     "ipa": "/əʊ/"
+    },
+    "customer": {
+     "zh": "顾客、客户（此处指银行储户）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmə/"
+    },
+    "a large number of": {
+     "zh": "大量的、许多（修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə lɑːdʒ ˈnʌmbə ɒv/"
+    },
+    "obligations": {
+     "zh": "义务、责任（obligation 的复数，指必须做的事）",
+     "pos": "n.",
+     "ipa": "/ˌɒblɪˈɡeɪʃnz/"
+    },
+    "one another": {
+     "zh": "彼此、互相（用于两者以上的相互关系）",
+     "pos": "phr.",
+     "ipa": "/wʌn əˈnʌðə/"
     }
    },
-   "explanation": "**句型**：owe sth to sb「对某人承担……」结构，主语为 the bank and its customer。\n**词组**：in addition to「除……之外（还）」；a large number of「大量的」；one another「彼此」。"
+   "explanation": "**重点单词**：concept：概念；owe：欠、负有；obligations：义务；one another：彼此。\n**短语**：in addition to = 除……之外；a large number of = 大量的；owe obligations to one another = 彼此承担义务。\n**语法**：in addition to that basically simple concept 是介词短语作状语，其中 basically 是副词修饰形容词 simple；owe sth to sb 结构表示「向某人负有某物/义务」；主语由 the bank and its customer 两者并列构成，故用 one another 表相互。\n**整句意思**：不过除了「谁借谁钱」这个简单的基本概念之外，银行和储户之间还有一大堆彼此都要尽的责任。"
   },
   {
    "en": "Many of these obligations can give rise to problems and complications but a bank customer, unlike, say, a buyer of goods, cannot complain that the law is loaded against him.",
    "zh": "其中许多义务往往引起问题和纠纷,但是储户不能像货物的买主那样来抱怨法律对自己不利。",
    "words": {
-    "obligations": {
-     "zh": "义务",
-     "pos": "n.",
-     "ipa": "/ˌɑbləɡˈeɪʃən/"
+    "give rise to": {
+     "zh": "引起、导致（使某种情况产生）",
+     "pos": "phr.",
+     "ipa": "/ɡɪv raɪz tə/"
     },
     "complications": {
-     "zh": "纠纷",
+     "zh": "纠纷、复杂问题（complication 的复数，指使事情变麻烦的因素）",
      "pos": "n.",
-     "ipa": "/ˌkɑmpləkˈeɪʃən/"
+     "ipa": "/ˌkɒmplɪˈkeɪʃnz/"
+    },
+    "unlike": {
+     "zh": "不像、与……不同（介词，引出对比对象）",
+     "pos": "prep.",
+     "ipa": "/ˌʌnˈlaɪk/"
+    },
+    "say": {
+     "zh": "比如说、例如（口语插入语，举例子用）",
+     "pos": "adv.",
+     "ipa": "/seɪ/"
+    },
+    "buyer": {
+     "zh": "买主、买家（购买货物的人）",
+     "pos": "n.",
+     "ipa": "/ˈbaɪə/"
+    },
+    "goods": {
+     "zh": "商品、货物（只用复数形式）",
+     "pos": "n.",
+     "ipa": "/ɡʊdz/"
+    },
+    "complain": {
+     "zh": "抱怨、投诉（对不满的事提出意见）",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪn/"
+    },
+    "loaded against": {
+     "zh": "对……不利、偏袒对方（load 本义装载，loaded 比喻天平偏向一边）",
+     "pos": "phr.",
+     "ipa": "/ˈləʊdɪd əˈɡenst/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；unlike, say, a buyer of goods 为插入语，表示比较；that 引导 complain 的宾语从句。\n**语法**：is loaded against him 为被动语态。\n**词组**：give rise to「引起，导致」；be loaded against sb「对某人不利」；say「比如说」。"
+   "explanation": "**重点单词**：complications：纠纷；unlike：不像；goods：商品；complain：抱怨。\n**短语**：give rise to = 引起、导致；be loaded against = 对……不利（loaded 原指「装载」，此处比喻法律这杆秤偏向另一边）。\n**语法**：unlike, say, a buyer of goods 是介词短语作插入语，say 是口语「比如说」，两个逗号隔开；complain 后接 that 引导的宾语从句；but 连接前后两个分句，构成转折。\n**整句意思**：这些义务很多都会惹出麻烦和纠纷，可储户跟买东西的顾客不一样，没法去抱怨法律偏向别人、亏待自己。"
   },
   {
    "en": "The bank must obey its customer's instructions, and not those of anyone else.",
    "zh": "银行必须遵照储户的嘱托办事,不能听从其他人的指令。",
-   "words": {},
-   "explanation": "**句型**：those 代替 instructions，避免重复；and not... 对宾语作排除性补充。\n**词组**：obey instructions「遵照指令」。"
+   "words": {
+    "must": {
+     "zh": "必须、一定（情态动词，表示不可推卸的义务）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "obey": {
+     "zh": "服从、遵照（按命令或指示行事）",
+     "pos": "v.",
+     "ipa": "/əˈbeɪ/"
+    },
+    "instructions": {
+     "zh": "指示、嘱托（instruction 的复数，指储户下达的指令）",
+     "pos": "n.",
+     "ipa": "/ɪnˈstrʌkʃnz/"
+    },
+    "those": {
+     "zh": "那些（此处指代前文的 instructions，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "anyone else": {
+     "zh": "其他任何人（else 用于疑问词/不定代词后表「另外的」）",
+     "pos": "phr.",
+     "ipa": "/ˈeniwʌn els/"
+    }
+   },
+   "explanation": "**重点单词**：obey：遵照；instructions：嘱托、指令；those：那些（指代 instructions）。\n**短语**：anyone else = 其他任何人；not those of anyone else = 不是其他任何人的（指令）。\n**语法**：those of anyone else 中 those 代替复数名词 instructions，of anyone else 作其后置定语；and not those... 是并列省略结构，补全为 and the bank must (obey) not those of anyone else；情态动词 must 强调银行负有的法定义务。\n**整句意思**：银行只听储户本人的吩咐，其他任何人说的话都不算数。"
   },
   {
    "en": "When, for example, a customer first opens an account, he instructs the bank to debit his account only in respect of cheques drawn by himself.",
    "zh": "比如,储户首次在银行开户时,嘱咐银行他的存款只能凭本世人签字的支票来提取。",
    "words": {
-    "account": {
-     "zh": "账户",
-     "pos": "n.",
-     "ipa": "/əkˈaʊnt/"
+    "for example": {
+     "zh": "例如、比如（举出具体事例说明）",
+     "pos": "phr.",
+     "ipa": "/fə ɪɡˈzɑːmpl/"
+    },
+    "first": {
+     "zh": "第一次、首次（表示动作第一次发生）",
+     "pos": "adv.",
+     "ipa": "/fɜːst/"
+    },
+    "opens": {
+     "zh": "开设、开立（指在银行开立账户）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpənz/"
+    },
+    "instructs": {
+     "zh": "嘱咐、指示（正式地告知并要求某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɪnˈstrʌkts/"
     },
     "debit": {
-     "zh": "把...记入借方",
+     "zh": "把……记入借方、从（账户）中扣款（会计术语，指支取款项）",
      "pos": "v.",
-     "ipa": "/ˈdɛbɪt/"
+     "ipa": "/ˈdebɪt/"
+    },
+    "in respect of": {
+     "zh": "就……而言、凭……（正式用语，限定范围）",
+     "pos": "phr.",
+     "ipa": "/ɪn rɪˈspekt ɒv/"
     },
     "cheques": {
-     "zh": "支票",
+     "zh": "支票（cheque 的复数）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛk/"
+     "ipa": "/tʃeks/"
+    },
+    "drawn": {
+     "zh": "签发、开出（draw 的过去分词，指支票被开出）",
+     "pos": "v.",
+     "ipa": "/drɔːn/"
+    },
+    "by himself": {
+     "zh": "由他本人、亲自（强调签发人是储户自己）",
+     "pos": "phr.",
+     "ipa": "/baɪ hɪmˈself/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，for example 为插入语；instruct sb to do 结构；drawn by himself 为过去分词短语，作 cheques 的后置定语。\n**词组**：in respect of「就……而言，凭……」；debit one's account「从账户中支取」。"
+   "explanation": "**重点单词**：instructs：嘱咐、指示；debit：从账户扣款；drawn：签发（draw 的过去分词）。\n**短语**：for example = 例如；in respect of = 就……而言、凭……；by himself = 由他本人。\n**语法**：when 引导时间状语从句，for example 是插入语；instruct sb to do sth 表示「嘱咐某人做某事」；cheques drawn by himself 中 drawn by himself 是过去分词短语作后置定语，表被动，即「由本人签发的支票」；only 强调唯一的支款凭据。\n**课文背景**：储户开户时对银行作出授权，此后银行只能凭储户本人签字的支票动用其账户，这是前文「银行必须执行储户指令」这一义务的具体体现。\n**整句意思**：比方说储户头一回开户时，就会交代银行：只有他亲自签的支票，才能从他的账户里取钱。"
   },
   {
    "en": "He gives the bank specimens of his signature, and there is a very firm rule that the bank has no right or authority to pay out a customer's money on cheques on which its customer's signature has been forged.",
    "zh": "他把自己签名的样本交给银行,对此有一条非常严格的规定:银行没有任何权利或理由把储户的钱让伪造储户签名的支票取走。",
    "words": {
+    "gives": {
+     "zh": "给、交给（give 的第三人称单数，指把签名样本交存银行）",
+     "pos": "v.",
+     "ipa": "/ˈɡɪvz/"
+    },
     "specimens": {
-     "zh": "样本",
+     "zh": "样本、样张（specimen 的复数，此处指留存在银行的签名字样）",
      "pos": "n.",
-     "ipa": "/ˈspɛsəmən/"
+     "ipa": "/ˈspesɪmənz/"
     },
     "signature": {
-     "zh": "签名",
+     "zh": "签名、签字（本人亲手写下的姓名笔迹）",
      "pos": "n.",
-     "ipa": "/ˈsɪɡnətʃɚ/"
+     "ipa": "/ˈsɪɡnətʃə/"
+    },
+    "firm": {
+     "zh": "严格的、不容更改的（形容规定非常坚定）",
+     "pos": "adj.",
+     "ipa": "/fɜːm/"
+    },
+    "rule": {
+     "zh": "规定、规则（必须遵守的条例）",
+     "pos": "n.",
+     "ipa": "/ruːl/"
+    },
+    "authority": {
+     "zh": "权限、授权（被正式赋予的行事资格）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrəti/"
+    },
+    "pay out": {
+     "zh": "支付、付出（指银行把钱款付出去）",
+     "pos": "phr.",
+     "ipa": "/ˌpeɪ ˈaʊt/"
     },
     "cheques": {
-     "zh": "支票",
+     "zh": "支票（cheque 的复数，英式拼写，凭以取款的票据）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛk/"
+     "ipa": "/tʃeks/"
     },
     "forged": {
-     "zh": "伪造",
+     "zh": "伪造的、假冒的（forge 的过去分词，指签名被人假冒）",
      "pos": "v.",
-     "ipa": "/ˈfɔɹdʒ/"
+     "ipa": "/fɔːdʒd/"
     }
    },
-   "explanation": "**句型**：that 引导 rule 的同位语从句；to pay out... 为不定式，作 right or authority 的后置定语；on which 引导定语从句，修饰 cheques。\n**语法**：has been forged 为现在完成时的被动语态。\n**词组**：pay out「支付」；have no right or authority to do「无权做某事」。"
+   "explanation": "**重点单词**：specimens：样本；signature：签名；firm：严格的；authority：权限；forged：被伪造的。\n**短语**：pay out = 支付、付出钱款；specimens of his signature = 签名样本；no right or authority to do sth = 没有权利或权限做某事。\n**语法**：that the bank has no right... 是同位语从句，具体说明 rule 的内容；on which its customer's signature has been forged 是「介词 + which」引导的定语从句，修饰 cheques，其中 has been forged 为现在完成时被动语态，表示签名「已被伪造」。\n**整句意思**：他把自己的签名字样存档给银行；银行有一条铁的规定：只要支票上的储户签名是伪造的，银行就无权把钱付出去。"
   },
   {
    "en": "It makes no difference that the forgery may have been a very skilful one: the bank must recognize its customer's signature.",
    "zh": "即使伪造得很巧妙,也不能付款,因为银行有责任辨认出其储户的签名。",
    "words": {
-    "forgery": {
-     "zh": "伪造(文件,签名等)",
-     "pos": "n.",
-     "ipa": "/ˈfɔɹdʒɚi/"
+    "makes no difference": {
+     "zh": "没有影响、无关紧要（make no difference 的第三人称单数形式）",
+     "pos": "phr.",
+     "ipa": "/meɪks nəʊ ˈdɪfrəns/"
     },
-    "signature": {
-     "zh": "签名",
+    "difference": {
+     "zh": "差别、影响（此指对结果产生的影响）",
      "pos": "n.",
-     "ipa": "/ˈsɪɡnətʃɚ/"
+     "ipa": "/ˈdɪfrəns/"
+    },
+    "forgery": {
+     "zh": "伪造、伪造品（此处指被伪造出来的签名）",
+     "pos": "n.",
+     "ipa": "/ˈfɔːdʒəri/"
+    },
+    "skilful": {
+     "zh": "巧妙的、娴熟的（形容伪造手法高明）",
+     "pos": "adj.",
+     "ipa": "/ˈskɪlfl/"
+    },
+    "recognize": {
+     "zh": "辨认出、识别（凭经验认出是本人笔迹）",
+     "pos": "v.",
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "customer": {
+     "zh": "储户、客户（在银行开户的人）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmə/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，真正主语为 that 从句；one 代替 forgery；冒号后为补充说明，交代原因（银行有责任辨认签名，故伪造得再巧妙也无影响）。\n**语法**：may have been 为「情态动词 + 完成式」，表示对已发生情况的推测。\n**词组**：make no difference「没有影响，无关紧要」。"
+   "explanation": "**重点单词**：forgery：伪造的签名；skilful：手法巧妙的；recognize：辨认出；customer：储户。\n**短语**：make no difference = 无关紧要、不起作用；a very skilful one = 一次手法非常高明的伪造（one 代替 forgery 以避免重复）。\n**语法**：It makes no difference that... 中 it 为形式主语，真正的主语是 that 引导的从句；may have been 表示对过去情况的推测，意为「也许是」。\n**整句意思**：就算那次伪造的手法再高明也白搭——银行必须能认出储户的亲笔签名。"
   },
   {
    "en": "For this reason there is no risk to the customer in the practice, adopted by banks, of printing the customer's name on his cheques.",
    "zh": "因此,某些银行已采用把储户名字印在支票上的做法,这种做法对储户毫无风险。",
    "words": {
+    "risk": {
+     "zh": "风险、危险（蒙受损失的可能性）",
+     "pos": "n.",
+     "ipa": "/rɪsk/"
+    },
+    "practice": {
+     "zh": "做法、惯例（长期实行的惯常做法）",
+     "pos": "n.",
+     "ipa": "/ˈpræktɪs/"
+    },
     "adopted": {
-     "zh": "采用",
+     "zh": "采用、采纳（adopt 的过去分词，此处作后置定语）",
      "pos": "v.",
-     "ipa": "/ədˈɑpt/"
+     "ipa": "/əˈdɒptɪd/"
+    },
+    "printing": {
+     "zh": "印上、印刷（print 的动名词形式）",
+     "pos": "v.",
+     "ipa": "/ˈprɪntɪŋ/"
     },
     "cheques": {
-     "zh": "支票",
+     "zh": "支票（cheque 的复数，储户开出的取款票据）",
      "pos": "n.",
-     "ipa": "/ˈtʃɛk/"
+     "ipa": "/tʃeks/"
     }
    },
-   "explanation": "**句型**：there be 句型；adopted by banks 为过去分词短语，作 the practice 的后置定语；of printing... 说明 practice 的内容，被插入语隔开。\n**词组**：for this reason「因此」；risk to sb「对某人的风险」。"
+   "explanation": "**重点单词**：risk：风险；practice：做法；adopted：被采用的；printing：印上。\n**短语**：for this reason = 因此、出于这个原因；adopted by banks = 由银行所采用的（修饰 practice）；print A on B = 把 A 印在 B 上。\n**语法**：adopted by banks 是过去分词短语作插入语，补充说明 practice；of printing the customer's name on his cheques 是介词短语作后置定语，说明 practice 的具体内容；主句用 there be 句型 there is no risk to the customer「对储户毫无风险」。\n**整句意思**：正因为如此，银行把储户的名字直接印在支票上这种做法，对储户来说一点风险都没有。"
   },
   {
    "en": "If this facilitates forgery, it is the bank which will lose, not the customer.",
    "zh": "如果因这种作法出现了伪造的话,受损失的将不是储户,而是银行。",
    "words": {
+    "if": {
+     "zh": "如果、假如（引导条件状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
     "facilitates": {
-     "zh": "使便利",
+     "zh": "使便利、助长（facilitate 的第三人称单数，使某事更容易发生）",
      "pos": "v.",
-     "ipa": "/fəsˈɪlətˌeɪt/"
+     "ipa": "/fəˈsɪlɪteɪts/"
     },
     "forgery": {
-     "zh": "伪造(文件,签名等)",
+     "zh": "伪造、伪造行为（假冒他人签名）",
      "pos": "n.",
-     "ipa": "/ˈfɔɹdʒɚi/"
+     "ipa": "/ˈfɔːdʒəri/"
+    },
+    "lose": {
+     "zh": "损失、吃亏（蒙受金钱上的损失）",
+     "pos": "v.",
+     "ipa": "/luːz/"
+    },
+    "customer": {
+     "zh": "储户、客户（此处与 the bank 相对）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəmə/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；it is... which... 为强调句型，强调主语 the bank；not the customer 为排除性补充。\n**词组**：facilitate「使便利，促成」。"
+   "explanation": "**重点单词**：facilitates：使便利、助长；forgery：伪造行为；lose：蒙受损失。\n**短语**：not the customer = 而不是储户（与 the bank 形成对比的省略结构）。\n**语法**：if 引导条件状语从句，表示假设；主句 it is the bank which will lose 是强调句型，用 it is...which 结构突出「吃亏的是银行」；not the customer 是省略结构，补全应为 not the customer which will lose。\n**整句意思**：假如这种做法反而方便了伪造签名，那吃亏的也只是银行自己，储户不会受损失。"
   }
  ]
 }

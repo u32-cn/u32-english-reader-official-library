@@ -6,78 +6,186 @@
    "zh": "请拿本书给我，简。",
    "words": {
     "give": {
-     "zh": "给",
+     "zh": "给、递给（把东西交到别人手里）",
      "pos": "v.",
-     "ipa": "/ɡˈɪv/"
+     "ipa": "/ɡɪv/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/mi/"
+    },
+    "a": {
+     "zh": "一本（不定冠词，泛指一本书中的任意一本）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "book": {
+     "zh": "书、书本（可数名词）",
+     "pos": "n.",
+     "ipa": "/bʊk/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，表示客气地请求）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "jane": {
+     "zh": "简（女子名，专有名词，此处是说话人在叫对方的名字）",
+     "pos": "n.",
+     "ipa": "/dʒeɪn/"
     }
    },
-   "explanation": "**语法**：祈使句，省略主语 you，动词原形 give 开头。\n**词组**：give sb. sth.「给某人某物」，双宾语结构，相当于 give sth. to sb.（Give a book to me.）；please 可放句中或句末，本句位于句末且前不加逗号，其后逗号隔开的是呼语 Jane。"
+   "explanation": "**重点单词**：give：给、递给；me：我（宾格）；please：请。\n**短语**：give sb. sth. = 给某人某物，如 give me a book 给我一本书；please 放句尾同样表示礼貌。\n**语法**：祈使句，以动词原形 give 开头，表示请求。give 后接双宾语：me 是间接宾语（给谁），a book 是直接宾语（给什么）。\n**整句意思**：简，麻烦你把一本书递给我。"
   },
   {
    "en": "Which book?",
    "zh": "哪一本？",
    "words": {
     "which": {
-     "zh": "哪一个",
+     "zh": "哪一个、哪本（疑问词，用于在一定范围内挑选）",
      "pos": "pron.",
-     "ipa": "/ˈwɪtʃ/"
+     "ipa": "/wɪtʃ/"
+    },
+    "book": {
+     "zh": "书（可数名词，此处特指眼前这些书中的某一本）",
+     "pos": "n.",
+     "ipa": "/bʊk/"
     }
    },
-   "explanation": "**语法**：省略句，完整形式为 Which book do you want?；which 引导的特殊疑问句。\n**词组**：which「哪一个」，在已知的范围内加以选择，后面直接接名词；what 则泛指「什么」。"
+   "explanation": "**重点单词**：which：哪一个，用于有明确选择范围时（比如眼前有几本书）。\n**语法**：特殊疑问句的省略形式，完整可理解为 Which book (do you want)?「你要哪本书？」。which 放句首提问，后面直接跟名词 book。\n**整句意思**：你要的是哪一本呀？"
   },
   {
    "en": "This one?",
    "zh": "是这本吗？",
    "words": {
-    "one": {
-     "zh": "一个",
+    "this": {
+     "zh": "这、这个（指近处的事物，与 that 相对）",
      "pos": "pron.",
-     "ipa": "/ˈwʌn/"
+     "ipa": "/ðɪs/"
+    },
+    "one": {
+     "zh": "一个、一本（代词，代替前面提到过的 book，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
     }
    },
-   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want this one?，读升调。\n**词组**：one 是代词，代替上文出现过的单数可数名词 book，避免重复；this 指近处的那本。"
+   "explanation": "**重点单词**：this：这个；one：一本（代词，代替 book）。\n**语法**：省略句，完整说法是 Is it this one?「是这个吗？」。口语中直接说 This one? 并用升调就能表达疑问。one 在这里替代前文提到的可数名词 book，不能指不可数名词。\n**整句意思**：你说的是这一本吗？"
   },
   {
    "en": "No, not that one. The red one.",
    "zh": "不，不是那本。是那本红皮的。",
    "words": {
-    "one": {
-     "zh": "一个",
+    "no": {
+     "zh": "不、不是（表示否定的回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "not": {
+     "zh": "不、没有（构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "that": {
+     "zh": "那、那个（指较远处的事物，与 this 相对）",
      "pos": "pron.",
-     "ipa": "/ˈwʌn/"
+     "ipa": "/ðæt/"
+    },
+    "red": {
+     "zh": "红色的（形容词，修饰 one，指红色封皮的书）",
+     "pos": "adj.",
+     "ipa": "/red/"
+    },
+    "one": {
+     "zh": "一本（代词，代替 book；the red one = 红色的那本）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
     }
    },
-   "explanation": "**语法**：省略句，not that one 表示否定，The red one 补充说明；that 指离说话人较远的那本。\n**词组**：one 代替 book；形容词修饰 one 时前面需加限定词（the / a / this 等），本句 the red one 用 the 特指双方都清楚的那本。"
+   "explanation": "**重点单词**：no：不；that：那个；red：红色的。\n**短语**：not that one = 不是那一个；the red one = 红色的那本（the + 形容词 + one，锁定特定的一本）。\n**语法**：两个省略句，完整为 It is not that one. It is the red one.。one 代替 book；形容词 red 放在 one 前面修饰它，说明是红皮的那一本。\n**整句意思**：不对，不是那本，我要的是那本红色的。"
   },
   {
    "en": "This one?",
    "zh": "这本吗？",
    "words": {
-    "one": {
-     "zh": "一个",
+    "this": {
+     "zh": "这、这个（指近处的事物）",
      "pos": "pron.",
-     "ipa": "/ˈwʌn/"
+     "ipa": "/ðɪs/"
+    },
+    "one": {
+     "zh": "一本（代词，代替前面提到的 book）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
     }
    },
-   "explanation": "**语法**：省略的一般疑问句，完整形式为 Do you want this one?，读升调。\n**词组**：one 是代词，代替上文出现过的单数可数名词 book，避免重复；this 指近处的那本。"
+   "explanation": "**重点单词**：this：这个；one：一本（代指 book）。\n**语法**：同样是省略句 This one?，完整为 Is it this one?，用升调表示疑问。因为简又拿起了一本书递过去，所以再问一遍「这本吗？」。\n**整句意思**：那……是这一本吗？"
   },
   {
    "en": "Yes, please.",
    "zh": "是的，请给我。",
-   "words": {},
-   "explanation": "**语法**：肯定简答的省略形式，please 单独使用，表示客气地接受。\n**词组**：Yes, please.「好的，麻烦你了」用于接受对方的好意；拒绝则说 No, thanks."
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定的回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦了（此处表示客气地接受对方递来的东西）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；please：请（客气地接受帮助时使用）。\n**短语**：Yes, please. = 是的，麻烦你了，礼貌接受对方好意的固定说法，与拒绝时的 No, thank you. 相对应。\n**语法**：日常口语的固定应答句，yes 回应对方的疑问，please 表达谢意与客气，两词即可构成完整回答，无需补全句子。\n**整句意思**：对啦，就是这本，麻烦你了。"
   },
   {
    "en": "Here you are.",
    "zh": "给你。",
-   "words": {},
-   "explanation": "**句型**：固定表达，here 放句首，把东西递给对方时说「给你」。\n**词组**：Here you are. 不受单复数限制；同类表达 Here it is.（单数）/ Here they are.（复数）。"
+   "words": {
+    "here": {
+     "zh": "这里、这儿（指东西所在的位置，此处在句首起强调作用）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 动词，用于第二人称 you）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "here you are": {
+     "zh": "给你、拿去吧（把东西递给别人时的固定口头用语）",
+     "pos": "phr.",
+     "ipa": "/ˌhɪə juː ˈɑː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：here：这里；are：是（be 动词）；here you are：给你。\n**短语**：Here you are. = 给你（递东西时的常用口语）；反义场景是接东西的人说 Thank you. 表感谢。\n**语法**：这是日常交际中的倒装句，正常语序是 You are here「你在这里」，但递东西时习惯把 Here 提到句首，强调\"东西就在这儿\"，句子重心从人转移到物上。\n**整句意思**：这就是你要的东西，拿去吧。"
   },
   {
    "en": "Thank you.",
    "zh": "谢谢。",
-   "words": {},
-   "explanation": "**语法**：省略主语 I 的致谢用语，完整形式为 (I) thank you.\n**词组**：回应可用 Not at all. / That's all right. / You're welcome."
+   "words": {
+    "thank": {
+     "zh": "感谢、谢谢（后面直接跟被感谢的人作宾语）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（此处作 thank 的宾语，指被感谢的人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（最常见的道谢用语，接受别人帮助或东西后使用）",
+     "pos": "phr.",
+     "ipa": "/ˌθæŋk ˈjuː/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；you：你。\n**短语**：Thank you. = 谢谢你，回答常用 You're welcome.「不客气」或 Not at all.「不用谢」。\n**语法**：thank 是及物动词，you 是它的宾语；这个句子省略了主语，完整形式相当于 I thank you，属于口语中主语省略的礼貌表达。\n**整句意思**：多谢你啦。"
   }
  ]
 }

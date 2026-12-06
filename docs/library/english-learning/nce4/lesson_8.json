@@ -5,161 +5,584 @@
    "en": "Chickens slaughtered in the United States, claim officials in Brussels, are not fit to grace European tables.",
    "zh": "布鲁塞尔的官员说,在美国屠宰的鸡不适于用来装点欧洲的餐桌。",
    "words": {
+    "chickens": {
+     "zh": "鸡（chicken 的复数，此指供食用的肉鸡）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪkɪnz/"
+    },
     "slaughtered": {
-     "zh": "屠宰",
+     "zh": "屠宰、宰杀（slaughter 的过去分词，此指鸡被宰杀加工，含被动意味）",
      "pos": "v.",
-     "ipa": "/ˈslɔtɚ/"
+     "ipa": "/ˈslɔːtəd/"
+    },
+    "claim": {
+     "zh": "声称、宣称（断言某事属实，常用于引述官方说法）",
+     "pos": "v.",
+     "ipa": "/kleɪm/"
+    },
+    "officials": {
+     "zh": "官员（official 的复数，指政府机构工作人员）",
+     "pos": "n.",
+     "ipa": "/əˈfɪʃəlz/"
+    },
+    "Brussels": {
+     "zh": "布鲁塞尔（比利时首都，欧盟总部所在地，文中代指欧盟官方）",
+     "pos": "n.",
+     "ipa": "/ˈbrʌsəlz/"
     },
     "fit": {
-     "zh": "适合",
+     "zh": "适合的、够格的（此指够得上摆上餐桌的标准）",
      "pos": "adj.",
-     "ipa": "/ˈfɪt/"
+     "ipa": "/fɪt/"
     },
     "grace": {
-     "zh": "给...增光",
+     "zh": "为……增色、装点（作动词，指使餐桌显得体面讲究）",
      "pos": "v.",
-     "ipa": "/ɡɹˈeɪs/"
+     "ipa": "/ɡreɪs/"
+    },
+    "tables": {
+     "zh": "餐桌（table 的复数，此处借代欧洲人的用餐）",
+     "pos": "n.",
+     "ipa": "/ˈteɪblz/"
     }
    },
-   "explanation": "**句型**：slaughtered in the United States 为过去分词短语，作 chickens 的后置定语；claim officials in Brussels 为倒装的插入语（= officials in Brussels claim），把主语 chickens 与谓语 are 隔开。\n**词组**：be fit to do「适合做……」；grace「给……增光，装点」。"
+   "explanation": "**重点单词**：slaughtered：被屠宰；claim：声称；fit：适合的；grace：装点、为……增色。\n**短语**：be not fit to do sth = 不适合做某事；grace the table = 摆上餐桌、为餐桌增色。\n**语法**：slaughtered in the United States 是过去分词短语作后置定语，修饰 Chickens（鸡是“被宰杀”的，表被动）；claim officials in Brussels 是倒装的插入语，正常语序为 officials in Brussels claim，作用相当于 as officials in Brussels claim。\n**课文背景**：布鲁塞尔是欧盟总部所在地，文中用“布鲁塞尔的官员”代指欧盟的官僚机构，暗讽欧盟繁琐的检验法规。\n**整句意思**：布鲁塞尔（欧盟）的官员们声称，在美国宰杀处理的鸡，根本不配摆上欧洲人的餐桌。"
   },
   {
    "en": "No, say the American: our fowl are fine, we simply clean them in a different way.",
    "zh": "不,美国人说,我们的家禽很好,只是我们使用了另一种清洗方式。",
-   "words": {},
-   "explanation": "**句型**：say the American 为倒装的引述句（= the American says）；冒号后是引语，由逗号连接两个分句。\n**词组**：in a different way「以另一种方式」；simply「只是，只不过」。"
+   "words": {
+    "say": {
+     "zh": "说、声称（此处主谓倒装作引述语，相当于 the American says）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "American": {
+     "zh": "美国人（此为 the American，指美国人这一方）",
+     "pos": "n.",
+     "ipa": "/əˈmerɪkən/"
+    },
+    "fowl": {
+     "zh": "家禽（此指供食用的鸡、鸭等禽类）",
+     "pos": "n.",
+     "ipa": "/faʊl/"
+    },
+    "fine": {
+     "zh": "好的、优质的（表示质量完全没问题）",
+     "pos": "adj.",
+     "ipa": "/faɪn/"
+    },
+    "simply": {
+     "zh": "仅仅、只是（用来弱化分歧，表示“只不过”）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmpli/"
+    },
+    "clean": {
+     "zh": "清洗、清洁（此处作动词，指对家禽的加工处理）",
+     "pos": "v.",
+     "ipa": "/kliːn/"
+    },
+    "in a different way": {
+     "zh": "用不同的方式（way 指做事的方法、手段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ə ˈdɪfrənt weɪ/"
+    }
+   },
+   "explanation": "**重点单词**：fowl：家禽；simply：只是、仅仅；clean：清洗（动词）。\n**短语**：in a different way = 用另一种方式。\n**语法**：say the American 是引述语的倒装（正常语序为 the American says），置于句首使对话更生动；冒号引出美国人反驳的具体内容；clean 在此是动词“清洗、加工处理”，而非形容词“干净的”；simply 带有“没那么复杂”的辩解语气。\n**整句意思**：美国人反驳说：不对，我们的家禽好得很，只不过清洗加工的方法和你们不一样罢了。"
   },
   {
    "en": "These days, it is differences in national regulations, far more than tariffs, that put sand in the wheels of trade between rich countries.",
    "zh": "当前,是各国管理条例上的差异,而不是关税阻碍了发达国家之间的贸易。",
    "words": {
-    "regulations": {
-     "zh": "管理条例",
+    "these days": {
+     "zh": "如今、现在（指当前这个时期）",
+     "pos": "phr.",
+     "ipa": "/ðiːz deɪz/"
+    },
+    "differences": {
+     "zh": "差异、差别（difference 的复数，指条例之间的不一致）",
      "pos": "n.",
-     "ipa": "/ˌɹɛɡjəlˈeɪʃən/"
+     "ipa": "/ˈdɪfrənsɪz/"
+    },
+    "regulations": {
+     "zh": "条例、规章（regulation 的复数，指官方制定的管理规定）",
+     "pos": "n.",
+     "ipa": "/ˌreɡjuˈleɪʃənz/"
+    },
+    "far more than": {
+     "zh": "远甚于、远远超过（强调比较双方差距悬殊）",
+     "pos": "phr.",
+     "ipa": "/fɑː mɔː ðæn/"
     },
     "tariffs": {
-     "zh": "关税",
+     "zh": "关税（tariff 的复数，指对进出口商品征收的税）",
      "pos": "n.",
-     "ipa": "/ˈtɛɹəf/"
+     "ipa": "/ˈtærɪfs/"
+    },
+    "sand": {
+     "zh": "沙子（撒进车轮会使车轮卡滞，比喻阻碍）",
+     "pos": "n.",
+     "ipa": "/sænd/"
+    },
+    "wheels": {
+     "zh": "车轮（wheel 的复数，此处是比喻用法）",
+     "pos": "n.",
+     "ipa": "/wiːlz/"
+    },
+    "trade": {
+     "zh": "贸易（指国家之间的商业往来）",
+     "pos": "n.",
+     "ipa": "/treɪd/"
     }
    },
-   "explanation": "**句型**：it is... that... 强调句型，强调主语 differences in national regulations；far more than tariffs 为插入语，表示比较。\n**词组**：these days「当前」；far more than「远超」；put sand in the wheels of「阻碍……的进展」。"
+   "explanation": "**重点单词**：differences：差异；regulations：管理条例；tariffs：关税；trade：贸易。\n**短语**：these days = 如今、眼下；far more than = 远不止、远甚于；put sand in the wheels of trade = 往贸易的车轮里撒沙子，比喻使贸易停滞受阻。\n**语法**：it is differences in national regulations... that put sand... 是强调句型 It is + 被强调部分 + that + 其余部分，此处强调主语 differences，暗示“真正阻碍贸易的是条例差异而非关税”；far more than tariffs 是程度上的比较补充，否定传统上认为关税是主要障碍的看法。\n**整句意思**：如今，让发达国家之间贸易陷入停滞的，主要是各国管理条例上的分歧，而不是关税。"
   },
   {
    "en": "It is not just farmers who are complaining.",
    "zh": "并不仅仅是农民在抱怨。",
-   "words": {},
-   "explanation": "**句型**：it is... who... 强调句型，强调 not just farmers；被强调部分是人，故用 who。\n**语法**：are complaining 为现在进行时。\n**词组**：not just「不仅仅是」。"
+   "words": {
+    "it": {
+     "zh": "它（强调句 It is... who... 中的形式主语，本身无实义）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "not just": {
+     "zh": "不只是、不仅仅是（表示范围不止于此）",
+     "pos": "phr.",
+     "ipa": "/nɒt dʒʌst/"
+    },
+    "farmers": {
+     "zh": "农民（farmer 的复数，此指养殖家禽的农户）",
+     "pos": "n.",
+     "ipa": "/ˈfɑːməz/"
+    },
+    "who": {
+     "zh": "谁、……的人（关系代词，此处是强调句型中指人的引导词，相当于 that）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "complaining": {
+     "zh": "抱怨、发牢骚（complain 的现在分词，表示动作正在进行）",
+     "pos": "v.",
+     "ipa": "/kəmˈpleɪnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：not just：不仅仅是；complaining：抱怨（正在进行）。\n**短语**：not just... = 不只是……，暗示后面还会提到别的抱怨者。\n**语法**：It is not just farmers who are complaining 是强调句型，强调主语 farmers；强调“人”时从句用 who 引导（也可用 that）；are complaining 用现在进行时，表示抱怨正在持续发生。\n**整句意思**：发牢骚的可不只有农民。"
   },
   {
    "en": "An electric razor that meets the European Union's safety standards must be approved by American testers before it can be sold in the United States, and an American-made dialysis machine needs the EU's okay before it hits the market in Europe.",
    "zh": "一把符合欧洲联盟安全标准的电动剃须刀必须得到美国检测人员的认可,方可在美国市场上销售;而美国制造的透析仪也要得到欧盟的首肯才能进入欧洲市场。",
    "words": {
-    "standards": {
-     "zh": "标准",
+    "electric razor": {
+     "zh": "电动剃须刀（electric 指用电驱动的）",
      "pos": "n.",
-     "ipa": "/ˈstændɚd/"
+     "ipa": "/ɪˌlektrɪk ˈreɪzə/"
     },
-    "dialysis": {
-     "zh": "分离,分解;透析,渗析",
+    "meets": {
+     "zh": "符合、达到（meet 的第三人称单数，与标准、要求搭配）",
+     "pos": "v.",
+     "ipa": "/miːts/"
+    },
+    "safety standards": {
+     "zh": "安全标准（safety 作定语修饰 standards，指安全方面的技术规范）",
      "pos": "n.",
-     "ipa": "/daɪˈæləsəs/"
+     "ipa": "/ˈseɪfti ˈstændədz/"
+    },
+    "approved": {
+     "zh": "批准、认可（approve 的过去分词，与 must be 构成被动语态）",
+     "pos": "v.",
+     "ipa": "/əˈpruːvd/"
+    },
+    "testers": {
+     "zh": "检测人员、测试员（tester 的复数，此指美国的检测机构）",
+     "pos": "n.",
+     "ipa": "/ˈtestəz/"
+    },
+    "dialysis machine": {
+     "zh": "透析仪（治疗肾功能衰竭的医疗设备）",
+     "pos": "n.",
+     "ipa": "/daɪˈæləsɪs məˈʃiːn/"
+    },
+    "okay": {
+     "zh": "同意、首肯（口语词用作名词，指许可、批准）",
+     "pos": "n.",
+     "ipa": "/ˌəʊˈkeɪ/"
+    },
+    "hits the market": {
+     "zh": "上市、进入市场（hit 本义“击中”，此处比喻产品投放市场）",
+     "pos": "phr.",
+     "ipa": "/hɪts ðə ˈmɑːkɪt/"
+    },
+    "American-made": {
+     "zh": "美国制造的（名词+过去分词构成的复合形容词）",
+     "pos": "adj.",
+     "ipa": "/əˌmerɪkən ˈmeɪd/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句，修饰 an electric razor；and 连接两个并列分句，每个分句各含一个 before 引导的时间状语从句。\n**语法**：must be approved 与 can be sold 为被动语态；American-made 为「名词 + 过去分词」构成的复合形容词。\n**词组**：meet the safety standards「符合安全标准」；hit the market「上市」。"
+   "explanation": "**重点单词**：approved：获得批准；okay：首肯、许可（口语词作名词）；hits the market：上市。\n**短语**：meet the safety standards = 符合安全标准；be approved by... = 经……批准；the EU's okay = 欧盟的首肯；hit the market = 上市、投放市场。\n**语法**：that meets the European Union's safety standards 是定语从句，修饰 razor；must be approved by American testers 是“情态动词 + 被动语态”结构，表示“必须被认可”；before 引导时间状语从句，表示“在……之前”；全句由 and 连接两个结构对称的并列分句，对比欧美互相设置的市场准入门槛。\n**整句意思**：符合欧盟安全标准的电动剃须刀，得先拿到美国检测机构的认可才能在美国出售；反过来，美国产的透析机也必须得到欧盟点头，才能打进欧洲市场。"
   },
   {
    "en": "As it happens, a razor that is safe in Europe is unlikely to electrocute Americans.",
    "zh": "碰巧在欧洲使用安全的剃须刀不大可能使美国人触电身亡。",
    "words": {
+    "as it happens": {
+     "zh": "碰巧、事实上（固定表达，作插入语，引出与预期不同的事实）",
+     "pos": "phr.",
+     "ipa": "/æz ɪt ˈhæpənz/"
+    },
+    "razor": {
+     "zh": "剃须刀（razor 的单数形式，指上文提到的电动剃须刀）",
+     "pos": "n.",
+     "ipa": "/ˈreɪzə/"
+    },
+    "safe": {
+     "zh": "安全的（指使用时不会造成危险）",
+     "pos": "adj.",
+     "ipa": "/seɪf/"
+    },
+    "unlikely": {
+     "zh": "不大可能的（un- 否定前缀 + likely，表示可能性很小）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈlaɪkli/"
+    },
     "electrocute": {
-     "zh": "使触电身亡",
+     "zh": "使触电身亡（electric + execute 的合成词，指电击致死）",
      "pos": "v.",
-     "ipa": "/ˌɪlˈɛktɹəkjˌut/"
+     "ipa": "/ɪˈlektrəkjuːt/"
+    },
+    "Europe": {
+     "zh": "欧洲（欧洲大陆，此指欧洲市场）",
+     "pos": "n.",
+     "ipa": "/ˈjʊərəp/"
     }
    },
-   "explanation": "**句型**：that is safe in Europe 为定语从句，修饰 a razor；as it happens 为固定插入语「碰巧，事实上」。\n**词组**：be unlikely to do「不大可能做……」。"
+   "explanation": "**重点单词**：unlikely：不大可能的；electrocute：使触电身亡；safe：安全的。\n**短语**：as it happens = 碰巧、其实；be unlikely to do sth = 不太可能做某事。\n**语法**：As it happens 是固定插入语，意为“事实上/碰巧”；that is safe in Europe 是定语从句修饰 razor；be unlikely to electrocute... 是对可能性的委婉否定推测，暗示同一把剃须刀换个国家并不会突然变得致命，讽刺欧美双重检测标准并无实际意义。\n**整句意思**：其实说白了，在欧洲用着安全的剃须刀，到了美国也不太可能把人电死。"
   },
   {
    "en": "So, ask businesses on both sides of the Atlantic, why have two lots of tests where one would do?",
    "zh": "因此,大西洋两岸的企业都在问,当一套测试可以解决问题时,为什么需要两套呢?",
-   "words": {},
-   "explanation": "**句型**：ask businesses on both sides of the Atlantic 为倒装的插入语（= businesses ... ask）；why have... 为省略主语的疑问句（why + 动词原形）；where 引导状语从句「在……的情况下」。\n**词组**：on both sides of the Atlantic「大西洋两岸」；lot 在此指「一套（测试）」（two lots of tests「两套测试」）；do「够用，行得通」。"
+   "words": {
+    "businesses": {
+     "zh": "企业、公司（business 的复数，指各家公司）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəsɪz/"
+    },
+    "sides": {
+     "zh": "边、侧（side 的复数，指大西洋的两岸）",
+     "pos": "n.",
+     "ipa": "/saɪdz/"
+    },
+    "Atlantic": {
+     "zh": "大西洋（欧洲与美洲之间的海洋，专有名词）",
+     "pos": "n.",
+     "ipa": "/ətˈlæntɪk/"
+    },
+    "lots": {
+     "zh": "套、组（lot 的复数，two lots of 表示「两套」）",
+     "pos": "n.",
+     "ipa": "/lɒts/"
+    },
+    "tests": {
+     "zh": "测试、检验（test 的复数，指对产品的检测）",
+     "pos": "n.",
+     "ipa": "/tests/"
+    },
+    "where": {
+     "zh": "在……的情形下（引导从句，相当于 in which）",
+     "pos": "conj.",
+     "ipa": "/weə/"
+    },
+    "would": {
+     "zh": "会、将（表委婉假设的助动词）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "do": {
+     "zh": "足够、行得通（此处 do 不指「做」，而是「够用」）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    }
+   },
+   "explanation": "**重点单词**：lots：套、份；tests：测试；do：（此处）足够、行得通。\n**短语**：both sides of the Atlantic = 大西洋两岸；two lots of tests = 两套测试；one would do = 一套就够了。\n**语法**：why have... 是口语化的省略疑问句，完整可理解为 why should they have...；where one would do 中 where 引导从句，相当于 in which；do 在此意为「足够、适用」，是本句的关键熟词生义。\n**整句意思**：所以大西洋两岸的企业都在问：一套测试明明够用了，为什么还要搞两套呢？"
   },
   {
    "en": "Politicians agree, in principle, so America and the EU have been trying to reach a deal which would eliminate the need to double-test many products.",
    "zh": "政治家在原则上同意了,因此,美国和欧盟一直在寻求达成协议,以便为许多产品取消双重检查。",
    "words": {
-    "eliminate": {
-     "zh": "消灭,消除",
+    "politicians": {
+     "zh": "政治家、政界人士（politician 的复数）",
+     "pos": "n.",
+     "ipa": "/ˌpɒləˈtɪʃnz/"
+    },
+    "agree": {
+     "zh": "同意、赞成（对某事看法一致）",
      "pos": "v.",
-     "ipa": "/ɪlˈɪmənˌeɪt/"
+     "ipa": "/əˈɡriː/"
+    },
+    "in principle": {
+     "zh": "原则上、大体上（指大方向同意，细节未定）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈprɪnsəpl/"
+    },
+    "EU": {
+     "zh": "欧盟（European Union 的缩写，欧洲国家联盟）",
+     "pos": "n.",
+     "ipa": "/ˌiː ˈjuː/"
+    },
+    "reach": {
+     "zh": "达成、达到（reach a deal 为固定搭配）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
+    "deal": {
+     "zh": "协议、交易（此处指贸易协定）",
+     "pos": "n.",
+     "ipa": "/diːl/"
+    },
+    "eliminate": {
+     "zh": "消除、取消（正式用语，彻底去掉）",
+     "pos": "v.",
+     "ipa": "/ɪˈlɪmɪneɪt/"
+    },
+    "double-test": {
+     "zh": "双重检验（对同一产品检测两次）",
+     "pos": "v.",
+     "ipa": "/ˌdʌbl ˈtest/"
+    },
+    "products": {
+     "zh": "产品、商品（product 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈprɒdʌkts/"
     }
    },
-   "explanation": "**句型**：in principle 为插入语；so 引导结果状语从句；which 引导定语从句，修饰 a deal。\n**语法**：have been trying 为现在完成进行时，表示一直在进行的动作；would eliminate 表示设想中协议将带来的结果。\n**词组**：in principle「原则上」；reach a deal「达成协议」；the need to do「做……的必要」。"
+   "explanation": "**重点单词**：in principle：原则上；deal：协议；eliminate：消除；double-test：双重检测。\n**短语**：agree in principle = 原则上同意；reach a deal = 达成协议；eliminate the need to do = 消除做某事的必要。\n**语法**：have been trying 是现在完成进行时，表示从过去持续到现在一直在努力；which would eliminate... 是定语从句修饰 a deal，would 表示协议达成后将产生的结果。\n**整句意思**：政治家们原则上都同意，于是美国和欧盟一直在努力谈成一份协议，好让许多产品免于被检测两次。"
   },
   {
    "en": "They hope to finish in time for a trade summit between America and the EU on May 28TH.",
    "zh": "他们希望尽早达成协议,为5月28日举行的美国和欧盟贸易的最高级会议作准备。",
-   "words": {},
-   "explanation": "**句型**：不定式 to finish 作 hope 的宾语。\n**词组**：in time for「及时赶上……」；trade summit「贸易峰会」。"
+   "words": {
+    "hope": {
+     "zh": "希望、期望（盼望某事能实现）",
+     "pos": "v.",
+     "ipa": "/həʊp/"
+    },
+    "finish": {
+     "zh": "完成、结束（此处指谈完协议）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/"
+    },
+    "in time": {
+     "zh": "及时、来得及（赶在期限之前）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈtaɪm/"
+    },
+    "trade": {
+     "zh": "贸易、买卖（国家之间的商业往来）",
+     "pos": "n.",
+     "ipa": "/treɪd/"
+    },
+    "summit": {
+     "zh": "峰会、最高级会议（国家首脑参加的会议）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmɪt/"
+    },
+    "between": {
+     "zh": "在……之间（表示两者之间的关系）",
+     "pos": "prep.",
+     "ipa": "/bɪˈtwiːn/"
+    }
+   },
+   "explanation": "**重点单词**：in time：及时；summit：峰会；trade：贸易；finish：完成。\n**短语**：hope to do = 希望做某事；in time for = 赶在……之前及时完成；trade summit = 贸易峰会。\n**语法**：hope to finish 用不定式作宾语，表示希望实现的目标；具体日期前用介词 on，即 on May 28TH。\n**课文背景**：美欧贸易峰会指美国与欧盟首脑级会谈，文中谈判方希望赶在峰会前敲定取消双重检测的协议。\n**整句意思**：他们希望赶在5月28日美欧贸易峰会开幕之前把事情办完。"
   },
   {
    "en": "Although negotiators are optimistic, the details are complex enough that they may be hard-pressed to get a deal at all.",
    "zh": "虽然谈判代表持乐观态度,但协议细节如此复杂,他们所面临的困难很可能使他们无法取得一致。",
-   "words": {},
-   "explanation": "**句型**：although 引导让步状语从句；that 引导结果状语从句，与 enough 相呼应（complex enough that... = so complex that...）。\n**词组**：be hard-pressed to do「难以做到……」；at all「根本」（加强语气）。"
+   "words": {
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
+    },
+    "negotiators": {
+     "zh": "谈判代表（由 negotiate 派生，指参加谈判的人）",
+     "pos": "n.",
+     "ipa": "/nɪˈɡəʊʃieɪtəz/"
+    },
+    "optimistic": {
+     "zh": "乐观的（对结果抱积极期待）",
+     "pos": "adj.",
+     "ipa": "/ˌɒptɪˈmɪstɪk/"
+    },
+    "details": {
+     "zh": "细节、详情（detail 的复数，指协议的具体条款）",
+     "pos": "n.",
+     "ipa": "/ˈdiːteɪlz/"
+    },
+    "complex": {
+     "zh": "复杂的（组成部分多、难以处理）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmpleks/"
+    },
+    "hard-pressed": {
+     "zh": "处境艰难的、压力很大的（常用于 be hard-pressed to do）",
+     "pos": "adj.",
+     "ipa": "/ˌhɑːd ˈprest/"
+    },
+    "at all": {
+     "zh": "根本、全然（加强语气，常与否定意义连用）",
+     "pos": "phr.",
+     "ipa": "/ət ˈɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：although：尽管；optimistic：乐观的；complex：复杂的；hard-pressed：处境艰难的。\n**短语**：be hard-pressed to do = 很难做成某事；at all = 根本、丝毫（加强语气）。\n**语法**：although 引导让步状语从句，主句中不可再加 but；complex enough that... 意为「复杂到……的程度」，enough 后接 that 从句表结果；may be hard-pressed 表示对未来的推测。\n**整句意思**：虽然谈判代表们态度乐观，但协议细节实在太复杂，他们很可能压根就谈不成协议。"
   },
   {
    "en": "Why?",
    "zh": "为什么呢?",
-   "words": {},
-   "explanation": "**句型**：省略疑问句，承接上文设问，引出下文的解释。\n**语法**：why 后省略了句子的其他成分，完整的疑问形式为「Why + 助动词 + 主语 + 动词」。"
+   "words": {
+    "why": {
+     "zh": "为什么（询问原因的疑问副词）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    }
+   },
+   "explanation": "**重点单词**：why：为什么（询问原因的疑问副词）。\n**语法**：这是一个单词疑问句，属于省略句，完整形式可以是 Why is that? 或 Why are the details so complex?，口语中很常见。\n**整句意思**：这是为什么呢？"
   },
   {
    "en": "One difficulty is to construct the agreements.",
    "zh": "困难之一是起草这些协议。",
-   "words": {},
-   "explanation": "**句型**：不定式 to construct the agreements 作表语，说明主语 one difficulty 的具体内容。\n**词组**：construct an agreement「起草协议」。"
+   "words": {
+    "one": {
+     "zh": "一、其中一个（此处指困难之一）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "difficulty": {
+     "zh": "困难、难题（指难以做到的事）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数现在式，连接主语与表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "construct": {
+     "zh": "起草、制定（本义为「建造」，此处指拟定协议）",
+     "pos": "v.",
+     "ipa": "/kənˈstrʌkt/"
+    },
+    "agreements": {
+     "zh": "协议、协定（agreement 的复数，指双方商定的文件）",
+     "pos": "n.",
+     "ipa": "/əˈɡriːmənts/"
+    }
+   },
+   "explanation": "**重点单词**：difficulty：困难；construct：起草、制定；agreements：协议。\n**短语**：construct the agreements = 起草协议（construct 本义为「建造」，此处用于拟定文件）。\n**语法**：不定式短语 to construct the agreements 作表语，与 is 构成主系表结构，说明主语 difficulty 的具体内容。\n**整句意思**：难处之一就在于怎么把这些协议起草出来。"
   },
   {
    "en": "The Americans would happily reach one accord on standards for medical devices and then hammer out different pacts covering, say, electronic goods and drug manufacturing.",
    "zh": "美国人很愿意就医疗器械的标准达成一个协议,然后推敲出不同的合同,用以涵盖 -- 比如说 -- 电子产品和药品的生产。",
    "words": {
+    "happily": {
+     "zh": "愿意地、乐意地（表示乐于做某事的态度）",
+     "pos": "adv.",
+     "ipa": "/ˈhæpɪli/"
+    },
+    "reach": {
+     "zh": "达成、实现（经过协商而取得某种结果）",
+     "pos": "v.",
+     "ipa": "/riːtʃ/"
+    },
     "accord": {
-     "zh": "协议",
+     "zh": "协议、一致（正式达成的共识，常与 reach 搭配）",
      "pos": "n.",
-     "ipa": "/əkˈɔɹd/"
+     "ipa": "/əˈkɔːd/"
     },
     "standards": {
-     "zh": "标准",
+     "zh": "标准（复数；为产品规定的统一规范）",
      "pos": "n.",
-     "ipa": "/ˈstændɚd/"
+     "ipa": "/ˈstændədz/"
     },
     "devices": {
-     "zh": "仪器,器械",
+     "zh": "器械、装置（复数；此处指医疗仪器设备）",
      "pos": "n.",
-     "ipa": "/dɪvˈaɪs/"
-    },
-    "pacts": {
-     "zh": "合同,条约,公约",
-     "pos": "n.",
-     "ipa": "/ˈpækt/"
+     "ipa": "/dɪˈvaɪsɪz/"
     },
     "hammer out": {
-     "zh": "推敲",
-     "pos": "v.",
-     "ipa": "/ˈhæmɚ ˈaʊt/"
+     "zh": "推敲出、敲定（像锤打成型一样，指经反复磋商而最终确定）",
+     "pos": "phr.",
+     "ipa": "/ˌhæmə ˈaʊt/"
+    },
+    "pacts": {
+     "zh": "协定、合同（复数；正式达成的协议）",
+     "pos": "n.",
+     "ipa": "/pækts/"
+    },
+    "say": {
+     "zh": "比如说、假定（插入语，用于举例）",
+     "pos": "adv.",
+     "ipa": "/seɪ/"
+    },
+    "manufacturing": {
+     "zh": "制造、生产（指制作产品的行业或过程）",
+     "pos": "n.",
+     "ipa": "/ˌmænjʊˈfæktʃərɪŋ/"
     }
    },
-   "explanation": "**句型**：and then 连接两个并列谓语；covering... 为现在分词短语，作 pacts 的后置定语；say 为插入语。\n**词组**：reach an accord on...「就……达成协议」；hammer out「反复推敲而定，敲定」；say「比如说」。"
+   "explanation": "**重点单词**：accord：协议、一致；standards：标准；hammer out：反复推敲后敲定；pacts：协定。\n**短语**：reach one accord on... = 就……达成一个协议；hammer out =（像锤打成型般）反复推敲出、敲定；covering... = 涵盖……；say = 比如说（插入语）。\n**语法**：本句有两个并列谓语 would happily reach... and then hammer out...，would 表示意愿“很乐意会”；covering, say, electronic goods and drug manufacturing 是现在分词短语作 pacts 的后置定语，相当于 which cover...，say 是插入语，意为“比如说”，前后用逗号隔开。\n**课文背景**：课文讨论国际贸易标准谈判中两种风格的差异：美国人偏爱就具体产品逐项签订协议，欧洲人则倾向先确立大原则，本句正是美方做法的写照。\n**整句意思**：美国人很乐意先就医疗器械的标准统一达成一项协议，然后再仔细推敲，分别为诸如电子产品和药品生产等领域敲定各自的协定。"
   },
   {
    "en": "The EU -- following fine continental traditions -- wants agreement on general principles, which could be applied to many types of products and perhaps extended to other countries.",
    "zh": "欧洲人遵循优良的大陆传统,则希望就普遍的原则取得一致,而这些原则适用于许多不同产品,同时可能延伸到其它国家。",
-   "words": {},
-   "explanation": "**句型**：破折号之间 following fine continental traditions 为现在分词短语，作方式状语；which 引导非限制性定语从句，修饰 agreement on general principles。\n**语法**：从句为被动语态 could be applied... and (could be) extended...，第二个助动词省略。\n**词组**：apply to「适用于」；extend to「扩展到」。"
+   "words": {
+    "eu": {
+     "zh": "欧盟（欧洲联盟的缩写，欧洲国家的联合组织）",
+     "pos": "n.",
+     "ipa": "/ˌiː ˈjuː/"
+    },
+    "following": {
+     "zh": "遵循、依照（follow 的现在分词，此处指沿袭、秉承）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "fine": {
+     "zh": "优良的、出色的（指传统品质很高，值得继承）",
+     "pos": "adj.",
+     "ipa": "/faɪn/"
+    },
+    "continental": {
+     "zh": "大陆的、欧洲大陆的（此处特指欧洲大陆）",
+     "pos": "adj.",
+     "ipa": "/ˌkɒntɪˈnentl/"
+    },
+    "traditions": {
+     "zh": "传统（复数；长期沿袭下来的习惯做法）",
+     "pos": "n.",
+     "ipa": "/trəˈdɪʃənz/"
+    },
+    "agreement": {
+     "zh": "一致、协议（双方或多方达成的共识）",
+     "pos": "n.",
+     "ipa": "/əˈɡriːmənt/"
+    },
+    "general principles": {
+     "zh": "总的原则、普遍原则（适用面广的基本准则）",
+     "pos": "phr.",
+     "ipa": "/ˈdʒenrəl ˈprɪnsəplz/"
+    },
+    "applied": {
+     "zh": "应用、适用（apply 的过去分词；be applied to = 被应用于……）",
+     "pos": "v.",
+     "ipa": "/əˈplaɪd/"
+    },
+    "extended": {
+     "zh": "延伸、扩展（extend 的过去分词；be extended to = 被延伸至……）",
+     "pos": "v.",
+     "ipa": "/ɪkˈstendɪd/"
+    }
+   },
+   "explanation": "**重点单词**：general principles：普遍原则；applied：应用于；extended：延伸至。\n**短语**：following fine continental traditions = 遵循优良的大陆传统；be applied to = 被应用于；be extended to = 被延伸至。\n**语法**：following fine continental traditions 是现在分词短语作插入成分，对主语 the EU 作补充说明；which 引导非限制性定语从句，先行词是 agreement on general principles；从句内 could be applied to... and perhaps (could be) extended to... 是两个并列的被动结构，could 表示“有可能”。\n**整句意思**：欧洲人沿袭欧洲大陆的优良传统，希望先在一些普遍原则上达成一致，这些原则能适用于多种产品，将来或许还能推广到别的国家。"
   }
  ]
 }

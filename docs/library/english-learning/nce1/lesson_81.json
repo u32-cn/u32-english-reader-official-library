@@ -4,173 +4,515 @@
   {
    "en": "Hi, Carol! Where's Tom?",
    "zh": "你好，卡罗尔！汤姆在哪儿？",
-   "words": {},
-   "explanation": "**句型**：where 引导特殊疑问句；Where's = Where is。"
+   "words": {
+    "hi": {
+     "zh": "嗨、你好（熟人间非正式的打招呼用语）",
+     "pos": "interj.",
+     "ipa": "/haɪ/"
+    },
+    "Carol": {
+     "zh": "卡罗尔（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    },
+    "where's": {
+     "zh": "……在哪儿（where is 的缩写，用来询问地点）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "Tom": {
+     "zh": "汤姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    }
+   },
+   "explanation": "**重点单词**：hi：嗨，熟人之间的非正式招呼；where's：……在哪儿，用来问地点。\n**语法**：Where's = Where is，疑问词 where 放在句首构成特殊疑问句，is 与单数主语 Tom 搭配。\n**整句意思**：嗨，卡罗尔！汤姆在什么地方？"
   },
   {
    "en": "He's upstairs. He's having a bath.",
    "zh": "他在楼上。他正在洗澡。",
    "words": {
+    "he's": {
+     "zh": "他正在/他在（he is 的缩写，is 后接现在分词构成进行时）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "upstairs": {
+     "zh": "在楼上、往楼上（指楼上的位置，此处作副词）",
+     "pos": "adv.",
+     "ipa": "/ˌʌpˈsteəz/"
+    },
+    "having": {
+     "zh": "进行、从事（have 的现在分词，have a bath 即洗澡）",
+     "pos": "v.",
+     "ipa": "/ˈhævɪŋ/"
+    },
+    "a": {
+     "zh": "一（泛指冠词，a bath 指洗一次澡）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "bath": {
-     "zh": "洗澡",
+     "zh": "洗澡、沐浴（英式英语指泡澡，美式常说 take a bath）",
      "pos": "n.",
-     "ipa": "/ˈbæθ/"
+     "ipa": "/bɑːθ/"
     }
    },
-   "explanation": "**语法**：现在进行时 be + doing，表正在进行的动作。\n**词组**：upstairs「在楼上」；have a bath「洗澡」。"
+   "explanation": "**重点单词**：upstairs：在楼上；bath：洗澡、泡澡。\n**短语**：have a bath = 洗澡（英式说法，美式英语常说 take a bath）。\n**语法**：He's having = he is having，现在进行时（be + 动词-ing），表示说话此刻正在发生的动作。\n**整句意思**：他在楼上，正在洗澡呢。"
   },
   {
    "en": "Tom.",
    "zh": "汤姆。",
-   "words": {},
-   "explanation": "**用法**：呼语，直接称呼对方以引起注意。"
+   "words": {
+    "Tom": {
+     "zh": "汤姆（男子名，专有名词，此处单独成句作呼语唤人）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    }
+   },
+   "explanation": "**重点单词**：Tom：汤姆（男子名），此处一个名字单独成句，是呼唤人的用法。\n**课文背景**：口语中直接喊对方名字，表示叫某人过来或引起他的注意。\n**整句意思**：喂，汤姆！（叫他过来）"
   },
   {
    "en": "Yes?",
    "zh": "什么事？",
-   "words": {},
-   "explanation": "**用法**：Yes? 用升调，意为「什么事？」。"
+   "words": {
+    "yes": {
+     "zh": "哎、什么事（应答别人的呼唤，表示「我在听，请说」）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    }
+   },
+   "explanation": "**重点单词**：yes：此处不是回答「对」，而是应答别人的呼唤，意为「什么事？请讲」。\n**语法**：单独一个 Yes? 用升调读，是口语中回应别人喊自己时的习惯说法，相当于 What is it?\n**整句意思**：哎，怎么了？什么事？"
   },
   {
    "en": "Sam's here.",
    "zh": "萨姆来了。",
-   "words": {},
-   "explanation": "**句型**：Sam's = Sam is；here「在这儿」。"
+   "words": {
+    "Sam's": {
+     "zh": "萨姆来了/萨姆在（= Sam is，'s 是 is 的缩写）",
+     "pos": "phr.",
+     "ipa": "/sæmz/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指说话人所在的地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    }
+   },
+   "explanation": "**重点单词**：here：在这里、到这儿，指说话人所在的地方。\n**语法**：Sam's = Sam is，'s 是 is 的缩写；here 在句中作表语说明位置，Sam's here 即「萨姆在这儿」。\n**整句意思**：萨姆来了，就在这儿呢。"
   },
   {
    "en": "I'm nearly ready.",
    "zh": "我马上就好。",
    "words": {
+    "I'm": {
+     "zh": "我……（I am 的缩写，am 后接形容词作表语）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
     "nearly": {
-     "zh": "几乎，将近",
+     "zh": "差不多、几乎（表示快要达到某种程度）",
      "pos": "adv.",
-     "ipa": "/ˈnɪɹli/"
+     "ipa": "/ˈnɪəli/"
     },
     "ready": {
-     "zh": "准备好的，完好的",
+     "zh": "准备好的、就绪的（指一切准备完毕）",
      "pos": "adj.",
-     "ipa": "/ˈɹɛdi/"
+     "ipa": "/ˈredi/"
     }
    },
-   "explanation": "**语法**：nearly「几乎/快要」修饰形容词 ready。\n**词组**：be ready「准备好」。"
+   "explanation": "**重点单词**：nearly：差不多、快要；ready：准备好的。\n**短语**：be ready = 准备好了、就绪；nearly ready = 快准备好了。\n**语法**：I'm = I am；be 动词后接形容词 ready 作表语，nearly 修饰 ready 表示程度，说明还差一点点。\n**整句意思**：我差不多准备好了，马上就好。"
   },
   {
    "en": "Hello, Sam. Have a cigarette.",
    "zh": "你好，萨姆。请抽烟。",
-   "words": {},
-   "explanation": "**句型**：祈使句：动词原形 have + 名词，表邀请「请……」。\n**词组**：have a cigarette「抽支烟」。"
+   "words": {
+    "hello": {
+     "zh": "你好、喂（见面打招呼的常用语）",
+     "pos": "interj.",
+     "ipa": "/həˈləʊ/"
+    },
+    "sam": {
+     "zh": "萨姆（男子名，汤姆的朋友）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    },
+    "have": {
+     "zh": "来、享用（此处用于递给对方东西，表示请对方接受）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "a": {
+     "zh": "一支、一个（不定冠词，泛指一根）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "cigarette": {
+     "zh": "香烟、卷烟（复数 cigarettes）",
+     "pos": "n.",
+     "ipa": "/ˌsɪɡəˈret/"
+    }
+   },
+   "explanation": "**重点单词**：hello：你好，打招呼用语；have：来一支，请对方享用；cigarette：香烟。\n**短语**：Have a cigarette = 来支烟（have + a + 名词是递东西给别人的常用句型）。\n**语法**：Have a cigarette 是省略了主语 you 的祈使句，用来主动提供东西；Hello, Sam 是称呼语，先打招呼再发出邀请。\n**整句意思**：你好呀萨姆，来抽支烟吧。"
   },
   {
    "en": "No, thanks, Tom.",
    "zh": "不，谢谢，汤姆。",
-   "words": {},
-   "explanation": "**词组**：No, thanks「不，谢谢」，委婉拒绝。"
+   "words": {
+    "no": {
+     "zh": "不、不用（礼貌地拒绝对方的提议）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "thanks": {
+     "zh": "谢谢（thank you 的口语说法，表示感谢）",
+     "pos": "n.",
+     "ipa": "/θæŋks/"
+    },
+    "tom": {
+     "zh": "汤姆（男子名，此处是递烟的主人）",
+     "pos": "n.",
+     "ipa": "/tɒm/"
+    }
+   },
+   "explanation": "**重点单词**：no：表示拒绝、不要；thanks：谢谢，表示领情；Tom：汤姆，称呼对方。\n**短语**：No, thanks = 不用了，谢谢，是谢绝别人提供东西时的固定客套话。\n**语法**：先说 no 拒绝，再补上 thanks 表示领情，语气礼貌又不伤对方。\n**整句意思**：不用了，谢谢你，汤姆（礼貌地婉拒了递过来的烟）。"
   },
   {
    "en": "Have a glass of whisky then.",
    "zh": "那么，来杯威士忌吧。",
-   "words": {},
-   "explanation": "**句型**：祈使句；then「那么」承接上文。\n**词组**：a glass of「一杯……」。"
+   "words": {
+    "have": {
+     "zh": "喝、来（此处指喝一杯酒）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "glass": {
+     "zh": "玻璃杯、一杯（作量词，一杯液体）",
+     "pos": "n.",
+     "ipa": "/ɡlɑːs/"
+    },
+    "of": {
+     "zh": "……的（连接量词和不可数名词）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "whisky": {
+     "zh": "威士忌（一种烈性酒，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪski/"
+    },
+    "then": {
+     "zh": "那么、那就（用来提出新建议）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    }
+   },
+   "explanation": "**重点单词**：glass：玻璃杯，作量词；whisky：威士忌酒；then：那么，转换建议。\n**短语**：a glass of = 一杯……；have a glass of whisky = 来一杯威士忌。\n**语法**：whisky 是不可数名词，要借 a glass of 这样的量词短语来表示数量；句子同样省略主语 you，是递东西的祈使句。\n**整句意思**：那不如来一杯威士忌吧。"
   },
   {
    "en": "OK. Thanks.",
    "zh": "好的，谢谢。",
-   "words": {},
-   "explanation": "**词组**：OK「好的」，表示同意；Thanks「谢谢」。"
+   "words": {
+    "ok": {
+     "zh": "好、行（表示同意或接受）",
+     "pos": "interj.",
+     "ipa": "/ˌəʊˈkeɪ/"
+    },
+    "thanks": {
+     "zh": "谢谢（比 thank you 更随意的口语说法）",
+     "pos": "n.",
+     "ipa": "/θæŋks/"
+    }
+   },
+   "explanation": "**重点单词**：OK：好的、行，表示接受；thanks：谢谢。\n**短语**：OK. Thanks = 口语中接受别人提议并道谢的常用表达。\n**语法**：OK 可作形容词（好的）或感叹词（行）；thanks 相当于 thank you，属非正式口语。\n**整句意思**：好的，谢谢你（萨姆接受了汤姆递来的威士忌）。"
   },
   {
    "en": "Is dinner ready, Carol?",
    "zh": "卡罗尔，饭好了吗？",
    "words": {
+    "is": {
+     "zh": "是（be 的第三人称单数形式，此处用于疑问句）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
     "dinner": {
-     "zh": "正餐，晚餐",
+     "zh": "正餐、晚饭（一天中较正式的一餐，通常晚上吃）",
      "pos": "n.",
-     "ipa": "/ˈdɪnɚ/"
+     "ipa": "/ˈdɪnə/"
     },
     "ready": {
-     "zh": "准备好的，完好的",
+     "zh": "准备好的、做好的（指准备工作已完成）",
      "pos": "adj.",
-     "ipa": "/ˈɹɛdi/"
+     "ipa": "/ˈredi/"
+    },
+    "carol": {
+     "zh": "卡罗尔（女子名，正在做饭的汤姆的妻子）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
     }
    },
-   "explanation": "**句型**：主系表结构疑问句。\n**词组**：be ready「准备好了」。"
+   "explanation": "**重点单词**：dinner：正餐、晚饭；ready：准备好的、做好了。\n**短语**：be ready = 准备好、完成；dinner ready = 饭做好了。\n**语法**：由系动词 is 提到主语 dinner 之前构成一般疑问句，回答用 Yes 或 No；句末的 Carol 是称呼语，指明问的对象。\n**整句意思**：卡罗尔，饭做好了没有呀？"
   },
   {
    "en": "It's nearly ready.",
    "zh": "马上就好。",
    "words": {
+    "it's": {
+     "zh": "it is 的缩写（it 指做饭这件事，口语中常用缩略形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "nearly": {
-     "zh": "几乎，将近",
+     "zh": "几乎、快要（表示程度接近）",
      "pos": "adv.",
-     "ipa": "/ˈnɪɹli/"
+     "ipa": "/ˈnɪəli/"
     },
     "ready": {
-     "zh": "准备好的，完好的",
+     "zh": "准备好的、马上能吃的",
      "pos": "adj.",
-     "ipa": "/ˈɹɛdi/"
+     "ipa": "/ˈredi/"
     }
    },
-   "explanation": "**语法**：nearly 修饰 ready，意为「快好了」。"
+   "explanation": "**重点单词**：nearly：几乎、快要，表程度；ready：准备好、完成。\n**短语**：nearly ready = 快好了、马上就好。\n**语法**：It's 是 It is 的缩写；系动词 is 加形容词 ready 构成表语结构；nearly 是程度副词，修饰 ready，说明还没完全好但差得不多了。\n**整句意思**：马上就做好了，就差一点点。"
   },
   {
    "en": "We can have dinner at seven o'clock.",
    "zh": "7点钟我们可以吃饭。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格，包括说话人在内）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "can": {
+     "zh": "能够、可以（情态动词，表示具备可能性）",
+     "pos": "v.",
+     "ipa": "/kən/"
+    },
+    "have": {
+     "zh": "吃、进行（此处与 dinner 搭配表示'吃饭'）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
     "dinner": {
-     "zh": "正餐，晚餐",
+     "zh": "正餐、晚饭（一天中的主餐）",
      "pos": "n.",
-     "ipa": "/ˈdɪnɚ/"
+     "ipa": "/ˈdɪnə(r)/"
+    },
+    "at": {
+     "zh": "在（用于具体时刻前，如 at seven）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "seven": {
+     "zh": "七（基数词，此处指七点钟）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
+    },
+    "o'clock": {
+     "zh": "……点钟（of the clock 的缩写，只能用于整点时间）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
     }
    },
-   "explanation": "**语法**：情态动词 can + 动词原形；at + 钟点。\n**词组**：have dinner「吃饭」。"
+   "explanation": "**重点单词**：dinner：正餐、晚饭；o'clock：……点钟；can：能够。\n**短语**：have dinner = 吃晚饭；at seven o'clock = 在七点钟。\n**语法**：can 是情态动词，后接动词原形 have，表示'可以做某事'；at 用于具体时刻前（at seven），时间点用 at 不用 in。\n**整句意思**：我们七点就可以吃晚饭了。"
   },
   {
    "en": "Sam and I had lunch together today. We went to a restaurant.",
    "zh": "我和萨姆今天一起吃的午饭。我们去了一家饭店。",
-   "words": {},
-   "explanation": "**语法**：had/went 为过去式，today 里已发生的事仍用一般过去时。\n**词组**：have lunch「吃午饭」；go to a restaurant「去饭店」。"
+   "words": {
+    "Sam": {
+     "zh": "萨姆（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    },
+    "had": {
+     "zh": "吃了（have 的过去式，表示'进行/吃'这一动作）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "lunch": {
+     "zh": "午餐、午饭",
+     "pos": "n.",
+     "ipa": "/lʌntʃ/"
+    },
+    "together": {
+     "zh": "一起、共同（表示和某人一道做某事）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə(r)/"
+    },
+    "today": {
+     "zh": "今天（此处作时间状语）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "went": {
+     "zh": "去（go 的过去式，指前往某处）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "to": {
+     "zh": "到、向（表示前往的目的地）",
+     "pos": "prep.",
+     "ipa": "/tu/"
+    },
+    "restaurant": {
+     "zh": "餐馆、饭店（外出就餐的地方）",
+     "pos": "n.",
+     "ipa": "/ˈrestrɒnt/"
+    }
+   },
+   "explanation": "**重点单词**：had：吃（have 的过去式）；together：一起；went：去（go 的过去式）；restaurant：饭店。\n**短语**：have lunch = 吃午饭；go to a restaurant = 去饭店下馆子。\n**语法**：全句用一般过去时叙述今天已发生的事：had 是 have 的过去式，went 是 go 的过去式，二者都是不规则变化，须单独记忆。\n**整句意思**：今天我和萨姆一块儿吃了顿午饭，是去一家饭馆吃的。"
   },
   {
    "en": "What did you have?",
    "zh": "你们吃了什么？",
-   "words": {},
-   "explanation": "**句型**：一般过去时特殊疑问句：What + did + 主语 + 动词原形。\n**词组**：have 在此意为「吃」。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，询问事物内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "did": {
+     "zh": "（do 的过去式，构成过去时疑问句的助动词，本身无实义）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "you": {
+     "zh": "你们、你（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "have": {
+     "zh": "吃、用（此处作实义动词'吃'）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；did：do 的过去式助动词；have：吃。\n**语法**：特殊疑问句结构为 What + did + 主语 + 动词原形；did 已表明动作发生在过去，所以后面的动词用原形 have，不再变过去式。\n**整句意思**：你们刚才吃的是什么呀？"
   },
   {
    "en": "We had roast beef and potatoes.",
    "zh": "我们吃的是烤牛肉和土豆。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "had": {
+     "zh": "吃了（have 的过去式，此处指'吃'）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
     "roast": {
-     "zh": "烤的",
+     "zh": "烤的、烤制的（作定语修饰名词，也可作动词'烘烤'）",
      "pos": "adj.",
-     "ipa": "/ˈɹoʊst/"
+     "ipa": "/rəʊst/"
+    },
+    "beef": {
+     "zh": "牛肉（不可数名词）",
+     "pos": "n.",
+     "ipa": "/biːf/"
+    },
+    "and": {
+     "zh": "和、以及（连接两个并列名词）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "potatoes": {
+     "zh": "土豆（potato 的复数，以 o 结尾加 -es）",
+     "pos": "n.",
+     "ipa": "/pəˈteɪtəʊz/"
     }
    },
-   "explanation": "**词组**：roast beef「烤牛肉」；have「吃」，过去式 had。"
+   "explanation": "**重点单词**：roast：烤的；beef：牛肉；potatoes：土豆。\n**短语**：roast beef = 烤牛肉。\n**语法**：had 是 have 的过去式，表示'吃了'；roast 作形容词修饰 beef；and 连接 beef 和 potatoes 两个并列宾语。\n**课文背景**：roast beef and potatoes 是英国传统的家常菜，常用来待客，也体现课文中的英国饮食文化。\n**整句意思**：我们吃的是烤牛肉配土豆。"
   },
   {
    "en": "Oh.",
    "zh": "噢。",
-   "words": {},
-   "explanation": "**用法**：语气词，表应声，此处暗示失望。"
+   "words": {
+    "oh": {
+     "zh": "哦、噢（感叹词，此处表示突然明白或有点惊讶、失望）",
+     "pos": "interj.",
+     "ipa": "/əʊ/"
+    }
+   },
+   "explanation": "**重点单词**：oh：语气感叹词，声调下降时常表示失望、无奈或'原来如此'。\n**语法**：感叹词独立成句，不带主语和谓语，靠语气传达情绪。\n**整句意思**：哦……（卡罗尔听到又是烤牛肉和土豆，有点无奈地应了一声）"
   },
   {
    "en": "What's the matter, Carol?",
    "zh": "怎么了，卡罗尔？",
-   "words": {},
-   "explanation": "**词组**：What's the matter?「怎么了？」用于询问情况。"
+   "words": {
+    "what's": {
+     "zh": "= what is（'怎么了'固定问法的一部分）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这个（定冠词，the matter 是固定搭配，the 不能省）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "matter": {
+     "zh": "问题、麻烦事（指不对劲的地方）",
+     "pos": "n.",
+     "ipa": "/ˈmætə(r)/"
+    },
+    "Carol": {
+     "zh": "卡罗尔（女子名，作称呼语，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærəl/"
+    }
+   },
+   "explanation": "**重点单词**：matter：问题、麻烦事；Carol：卡罗尔（人名）。\n**短语**：What's the matter? = 怎么了？出什么事了？（关心询问对方的固定句型）。\n**语法**：What's 是 What is 的缩写；'the matter' 前必须带定冠词 the，不能说 What's matter；Carol 放在句末作称呼语，用逗号隔开。\n**整句意思**：卡罗尔，你怎么了？是不是哪儿不对劲？"
   },
   {
    "en": "Well, you're going to have roast beef and potatoes again tonight.",
    "zh": "唉，今晚你们又要吃烤牛肉和土豆了。",
    "words": {
+    "well": {
+     "zh": "唉、哎呀（感叹词，表示无奈或叹息的语气）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "going to": {
+     "zh": "将要、打算（be going to 结构，表示即将发生或计划好的事）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "have": {
+     "zh": "吃、享用（have + 食物，表示吃某种食物）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
     "roast": {
-     "zh": "烤的",
+     "zh": "烤的、烧烤的（此作形容词修饰 beef，指烤制而成）",
      "pos": "adj.",
-     "ipa": "/ˈɹoʊst/"
+     "ipa": "/rəʊst/"
+    },
+    "beef": {
+     "zh": "牛肉（源自法语借词，专指牛的肉）",
+     "pos": "n.",
+     "ipa": "/biːf/"
+    },
+    "potatoes": {
+     "zh": "土豆、马铃薯（potato 的复数，以 o 结尾加 -es）",
+     "pos": "n.",
+     "ipa": "/pəˈteɪtəʊz/"
+    },
+    "again": {
+     "zh": "又、再（表示同样的事情再次发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    },
+    "tonight": {
+     "zh": "今晚、今夜（指说话当晚，前面不加介词）",
+     "pos": "adv.",
+     "ipa": "/təˈnaɪt/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形，表即将发生的事；tonight 与将来连用。\n**词组**：again「又/再」。"
+   "explanation": "**重点单词**：roast：烤的；beef：牛肉；potatoes：土豆；again：又、再；tonight：今晚。\n**短语**：be going to + 动词原形「将要、即将做某事」；have + 食物「吃、吃某样东西」，如 have lunch、have roast beef；roast beef and potatoes = 烤牛肉和土豆，英国传统家常菜。\n**语法**：you're going to have 是 be going to 结构，you're 是 you are 的缩写，表示今晚将要发生的事。again 放在动词短语之后，表明这种吃法此前已发生过，带出「又要重复」的无奈感。tonight 是时间副词，直接放在句末，前面不加 in/on。\n**课文背景**：萨姆中午刚吃过烤牛肉和土豆，晚上受邀留下吃晚饭，得知晚饭还是这两样菜，于是他无奈地感叹一天要吃两顿同样的饭，语气幽默。\n**整句意思**：唉，今晚你们又得吃烤牛肉加土豆啦。"
   }
  ]
 }

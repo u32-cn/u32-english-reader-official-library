@@ -5,204 +5,625 @@
    "en": "Two return tickets to London, please.",
    "zh": "买两张到伦敦的往返票。",
    "words": {
+    "two": {
+     "zh": "二、两个（数词，修饰 tickets 表示数量）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
     "return": {
-     "zh": "往返",
+     "zh": "往返的、来回的（此处作定语修饰 tickets，指来回票）",
+     "pos": "adj.",
+     "ipa": "/rɪˈtɜːn/"
+    },
+    "tickets": {
+     "zh": "票、车票（ticket 的复数，指两张车票）",
      "pos": "n.",
-     "ipa": "/ɹɪtˈɝn/"
+     "ipa": "/ˈtɪkɪts/"
+    },
+    "to": {
+     "zh": "到、往（表示目的地，去伦敦的车票）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "london": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
+    },
+    "please": {
+     "zh": "请、劳驾（礼貌用语，放在句尾使请求更客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：名词短语 + please 构成的省略句，购票、购物时的常用说法。\n**词组**：a return ticket「往返票」；to London 作 tickets 的后置定语。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **porter** (n.) 收票员\n- **caught** (v.) 赶上（过去式/过去分词）"
+   "explanation": "**重点单词**：return：往返的；tickets：车票；to：到、去；please：请、劳驾。\n**短语**：return tickets = 往返票；to London = 去伦敦；... , please = 劳驾/请（客气地提出请求）。\n**语法**：省略句，完整说法是 \"(I'd like) two return tickets to London, please.\"。购票、点餐等场合常用\"数字 + 名词 + please\"句式。\n**课文背景**：这是乘客在英国火车站售票处购票的经典场景；\"往返票\"英式英语说 return ticket，美式英语常说 round-trip ticket。\n**整句意思**：劳驾，我要买两张去伦敦的往返车票。"
   },
   {
    "en": "What time will the next train leave?",
    "zh": "下一班火车什么时候开？",
    "words": {
+    "what time": {
+     "zh": "几点、什么时候（用于询问具体时刻的疑问词组）",
+     "pos": "phr.",
+     "ipa": "/wɒt taɪm/"
+    },
+    "will": {
+     "zh": "将、会（助动词，构成一般将来时）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指下一班火车）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "next": {
+     "zh": "下一个的、紧接着的（指紧接着要发的那一班）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
     "train": {
-     "zh": "火车",
+     "zh": "火车、列车（车站里按时发车的交通工具）",
      "pos": "n.",
-     "ipa": "/ˈtɹeɪn/"
+     "ipa": "/treɪn/"
+    },
+    "leave": {
+     "zh": "离开、出发（指火车驶离车站）",
+     "pos": "v.",
+     "ipa": "/liːv/"
     }
    },
-   "explanation": "**语法**：What time 引导的特殊疑问句：疑问词 + will + 主语 + 动词原形。"
+   "explanation": "**重点单词**：next：下一班；train：火车；leave：出发、开走。\n**短语**：What time...? = 几点、什么时候（问具体时刻）；the next train = 下一班火车。\n**语法**：一般将来时 will + 动词原形 leave，询问将来发生的动作。特殊疑问句结构：What time + will + 主语 + 动词原形？\n**整句意思**：下一班火车几点发车？"
   },
   {
    "en": "At nineteen minutes past eight.",
    "zh": "8点19分。",
-   "words": {},
-   "explanation": "**句型**：省略回答，只说出时刻。\n**词组**：分钟 + past + 小时「几点过几分」，用于 30 分钟以内；at + 时刻「在几点」。"
+   "words": {
+    "at": {
+     "zh": "在（用于具体时刻之前，如 at eight）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "nineteen": {
+     "zh": "十九（数词，指19分钟）",
+     "pos": "num.",
+     "ipa": "/ˌnaɪnˈtiːn/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "past": {
+     "zh": "过、超过（表示时间过了某一整点）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "eight": {
+     "zh": "八（数词，指八点钟）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    }
+   },
+   "explanation": "**重点单词**：past：过、超过；minutes：分钟；eight：八。\n**短语**：at + 时刻「在某一时刻」；分钟 + past + 点钟 = 几点过几分。\n**语法**：时间表达法：nineteen minutes past eight 字面是\"八点过十九分\"，即8点19分。半小时内的时间常用\"分 + past + 点\"表示。\n**整句意思**：八点十九分（发车）。"
   },
   {
    "en": "Which platform?",
    "zh": "在哪个站台？",
    "words": {
+    "which": {
+     "zh": "哪一个、哪一（在一定范围内进行选择的疑问词）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "platform": {
-     "zh": "站台",
+     "zh": "站台、月台（车站里乘客上下车的地方）",
      "pos": "n.",
-     "ipa": "/ˈplætfˌɔɹm/"
+     "ipa": "/ˈplætfɔːm/"
     }
    },
-   "explanation": "**句型**：省略句，只保留疑问词 + 名词。"
+   "explanation": "**重点单词**：which：哪一个；platform：站台。\n**语法**：which 开头的特殊疑问句，口语中省略了谓语部分，完整为 \"Which platform will it leave from?\"（从哪个站台发车？）。\n**整句意思**：请问是哪个站台？"
   },
   {
    "en": "Platform Two.",
    "zh": "2号站台。",
    "words": {
     "platform": {
-     "zh": "站台",
+     "zh": "站台、月台（指车站内上车的固定位置并标有编号）",
      "pos": "n.",
-     "ipa": "/ˈplætfˌɔɹm/"
+     "ipa": "/ˈplætfɔːm/"
+    },
+    "two": {
+     "zh": "二（数词，此处作站台编号，放在名词后）",
+     "pos": "num.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**句型**：省略回答，只说站台编号；编号首字母大写。"
+   "explanation": "**重点单词**：platform：站台；two：二。\n**短语**：Platform Two = 2号站台（名词 + 编号数字，编号后置，前面不加冠词）。\n**语法**：省略句，回答上句 Which platform?，完整可补为 \"(It leaves from) Platform Two.\"。\n**整句意思**：在2号站台上车。"
   },
   {
    "en": "Over the bridge.",
    "zh": "过天桥。",
-   "words": {},
-   "explanation": "**句型**：省略句，用介词短语指路：「过天桥就到」。"
+   "words": {
+    "over": {
+     "zh": "越过、跨过（从……上方经过，指走天桥过去）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指车站里的那座天桥）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "bridge": {
+     "zh": "桥（此处指车站内供行人跨越铁轨的天桥）",
+     "pos": "n.",
+     "ipa": "/brɪdʒ/"
+    }
+   },
+   "explanation": "**重点单词**：over：越过、跨过；bridge：桥。\n**短语**：over the bridge = 过桥、穿过天桥。\n**语法**：介词短语独立成句，是指路的省略说法，完整可理解为 \"(Go) over the bridge.\"。\n**课文背景**：英国火车站常设行人天桥（footbridge），要到对面站台换乘就得跨过天桥。\n**整句意思**：走过天桥就到了。"
   },
   {
    "en": "What time will the next train leave?",
    "zh": "下一班火车什么时候开？",
    "words": {
+    "what time": {
+     "zh": "几点、什么时间（专门询问钟点的疑问词组）",
+     "pos": "phr.",
+     "ipa": "/wɒt taɪm/"
+    },
+    "will": {
+     "zh": "将、会（助动词，构成一般将来时）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "next": {
+     "zh": "下一个的（时间或顺序上紧随其后的）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
     "train": {
-     "zh": "火车",
+     "zh": "火车、列车",
      "pos": "n.",
-     "ipa": "/ˈtɹeɪn/"
+     "ipa": "/treɪn/"
+    },
+    "leave": {
+     "zh": "离开、发车（此指火车驶离车站）",
+     "pos": "v.",
+     "ipa": "/liːv/"
     }
    },
-   "explanation": "**语法**：What time 引导的特殊疑问句：疑问词 + will + 主语 + 动词原形。"
+   "explanation": "**重点单词**：next：下一个的；train：火车；leave：离开、发车（火车驶出车站用 leave）。\n**短语**：what time = 几点、什么时间（专门问钟点，比 when 更具体）。\n**语法**：特殊疑问句语序为「疑问词 + will + 主语 + 动词原形」；will + leave 构成一般将来时，询问尚未发生的动作。\n**课文背景**：这是旅客在火车站向售票员或工作人员打听班次时刻的典型对话场景。\n**整句意思**：请问下一趟火车几点钟开？"
   },
   {
    "en": "At eight nineteen.",
    "zh": "8点19分。",
-   "words": {},
-   "explanation": "**句型**：省略回答，只说出时刻。\n**词组**：时刻的另一种读法：直接按数字读「几点几分」，与 minutes past 的读法相对。"
+   "words": {
+    "at": {
+     "zh": "在（用于具体时刻前，如 at eight）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "eight": {
+     "zh": "八（数字，此处指8点钟）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    },
+    "nineteen": {
+     "zh": "十九（数字，此处指19分）",
+     "pos": "num.",
+     "ipa": "/ˌnaɪnˈtiːn/"
+    },
+    "eight nineteen": {
+     "zh": "八点十九分（英语时刻说法：钟点 + 分钟，中间不用 past/to）",
+     "pos": "phr.",
+     "ipa": "/eɪt ˌnaɪnˈtiːn/"
+    }
+   },
+   "explanation": "**重点单词**：at：在（某一时刻）；eight：八；nineteen：十九。\n**短语**：at + 时刻 = 在几点几分；eight nineteen = 8点19分的读法，先说钟点再说分钟。\n**语法**：本句是省略句，完整形式为 The next train will leave at eight nineteen. 口语对话中双方都已知主语和动词，直接回答时刻即可。\n**整句意思**：下一班车8点19分开出。"
   },
   {
    "en": "We've got plenty of time.",
    "zh": "我们时间还很宽裕。",
    "words": {
-    "plenty": {
-     "zh": "大量",
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "we've got": {
+     "zh": "有、拥有（we have got 的缩写，英式口语常用说法）",
+     "pos": "phr.",
+     "ipa": "/wiːv ɡɒt/"
+    },
+    "plenty of": {
+     "zh": "大量的、充足的（后接不可数名词或复数名词）",
+     "pos": "phr.",
+     "ipa": "/ˈplenti əv/"
+    },
+    "time": {
+     "zh": "时间（不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈplɛnti/"
+     "ipa": "/taɪm/"
     }
    },
-   "explanation": "**语法**：have got = have，表示「有」；We've = We have。\n**词组**：plenty of + 不可数名词或复数名词「大量的、充足的」。"
+   "explanation": "**短语**：we've got = we have got，英式口语中表示「有、拥有」；plenty of = 大量的、足够的。\n**语法**：time 在此为不可数名词，故用 plenty of time 表示「充裕的时间」；have got 强调目前拥有的状态，相当于 have。\n**整句意思**：咱们的时间还多得很，不用着急。"
   },
   {
    "en": "It's only three minutes to eight.",
    "zh": "现在才7点57分。",
-   "words": {},
-   "explanation": "**句型**：It's + 时刻「现在是几点」。\n**词组**：分钟 + to + 小时「差几分几点」，用于超过 30 分钟的时间；only「才」，强调时间还早。"
+   "words": {
+    "only": {
+     "zh": "仅仅、才（强调时间还早、程度轻）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "three": {
+     "zh": "三（数字，此处指3分钟）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，超过1分钟时用复数）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "to": {
+     "zh": "差（用于「差几分到几点」结构）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "eight": {
+     "zh": "八（此处指8点钟）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    }
+   },
+   "explanation": "**重点单词**：only：仅仅、才；minutes：分钟；to：差（不到某点钟）。\n**短语**：three minutes to eight = 差3分钟到8点，也就是7点57分；「分钟 + to + 钟点」表示「差几分到几点」。\n**语法**：英语表时刻有两种说法：几点过几分用 past（如 ten past seven 7点10分）；差几分到几点用 to（如本句）。分钟数超过1时 minute 用复数 minutes。\n**整句意思**：现在离8点还差3分钟呢，时间还早。"
   },
   {
    "en": "Let's go and have a drink.",
    "zh": "让我们去喝点东西吧。",
-   "words": {},
-   "explanation": "**句型**：Let's + 动词原形，表示建议；and 连接先后发生的两个动作。\n**词组**：have a drink「喝一杯、喝点东西」。"
+   "words": {
+    "let's": {
+     "zh": "让我们（let us 的缩写，用于提议大家一起做某事）",
+     "pos": "phr.",
+     "ipa": "/lets/"
+    },
+    "go": {
+     "zh": "去（前往某处）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "and": {
+     "zh": "然后、接着（连接先后发生的两个动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "have": {
+     "zh": "喝、进行（have + a + 名词可表示一个短暂动作）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "drink": {
+     "zh": "一杯饮料、喝的东西（此处为名词）",
+     "pos": "n.",
+     "ipa": "/drɪŋk/"
+    }
+   },
+   "explanation": "**重点单词**：let's：让我们……吧；drink：一杯饮料。\n**短语**：Let's... 用于向对方提议一起做某事；have a drink = 喝点东西、喝一杯；go and do sth. = 去做某事。\n**语法**：Let's 后接动词原形 go、have；go and have 是连动结构，and 连接「去」和「喝」两个先后动作。\n**整句意思**：咱们先去喝点儿什么吧。"
   },
   {
    "en": "There's a bar next door to the station.",
    "zh": "车站旁有一个酒吧。",
    "words": {
+    "there's": {
+     "zh": "有、存在着（there is 的缩写，There be 句型）",
+     "pos": "phr.",
+     "ipa": "/ðeəz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某一家酒吧）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "bar": {
-     "zh": "酒吧",
+     "zh": "酒吧（卖酒水和饮料的场所）",
      "pos": "n.",
-     "ipa": "/ˈbɑɹ/"
+     "ipa": "/bɑː/"
+    },
+    "next door to": {
+     "zh": "在……隔壁、紧挨着（next door 指隔壁，to 引出参照的地点）",
+     "pos": "phr.",
+     "ipa": "/ˌnekst ˈdɔː tə/"
     },
     "station": {
-     "zh": "车站，火车站",
+     "zh": "车站（此指火车站）",
      "pos": "n.",
-     "ipa": "/ˈsteɪʃən/"
+     "ipa": "/ˈsteɪʃn/"
     }
    },
-   "explanation": "**句型**：there be 句型，表示「有」。\n**词组**：next door to + 地点「在……隔壁」。"
+   "explanation": "**重点单词**：bar：酒吧；station：车站；next door：隔壁。\n**短语**：next door to... = 在……隔壁、紧挨着……；There's = There is，表示「有、存在」。\n**语法**：There be 句型表示「某处有某物」；主语 a bar 为单数可数名词，故用 There's；next door to the station 说明酒吧的位置。\n**整句意思**：就在车站隔壁，有一家酒吧。"
   },
   {
    "en": "We had better go back to the station now, Ken.",
    "zh": "肯，我们现在最好回车站去。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词，指说话人一方）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "had better": {
+     "zh": "最好、还是……为好（表示建议劝告，后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/ˌhæd ˈbetə/"
+    },
+    "go back": {
+     "zh": "回去、返回（回到原来的地方）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈbæk/"
+    },
     "station": {
-     "zh": "车站，火车站",
+     "zh": "车站（火车停靠、旅客上下车的地方）",
      "pos": "n.",
-     "ipa": "/ˈsteɪʃən/"
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "now": {
+     "zh": "现在、此刻（指说话时的当下时间）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "Ken": {
+     "zh": "肯（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ken/"
     }
    },
-   "explanation": "**语法**：had better + 动词原形「最好做某事」，没有人称和时态变化。\n**词组**：go back to + 地点「回到……」；Ken 为句末称呼语。"
+   "explanation": "**重点单词**：had better：最好；go back：回去；station：车站；now：现在。\n**短语**：had better do sth = 最好做某事；go back to + 地点 = 回到某地。\n**语法**：had better 后接动词原形，表示建议或劝告「最好……」，形式上虽是过去式 had，谈的却是现在的事。to the station 是介词短语，说明回去的目的地。\n**整句意思**：肯，咱们现在最好还是回车站去吧。"
   },
   {
    "en": "Tickets, please.",
    "zh": "请把车票拿出来。",
-   "words": {},
-   "explanation": "**句型**：名词 + please 构成的省略句，请对方出示车票。"
+   "words": {
+    "tickets": {
+     "zh": "车票（ticket 的复数，乘车乘车的凭证）",
+     "pos": "n.",
+     "ipa": "/ˈtɪkɪts/"
+    },
+    "please": {
+     "zh": "请（表示礼貌的请求用语）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：tickets：车票；please：请（礼貌用语）。\n**语法**：省略句，完整说法类似 May I see your tickets, please?，查票时只需说 Tickets, please.，简洁干脆。\n**课文背景**：这是英国车站检票员或车上查票员的常用语，乘坐火车须持票并接受验票。\n**整句意思**：麻烦出示一下车票。"
   },
   {
    "en": "We want to catch the eight nineteen to London.",
    "zh": "我们要乘8点19分的车去伦敦。",
    "words": {
-    "catch": {
-     "zh": "赶上",
+    "want": {
+     "zh": "想要、希望（表示打算做某事）",
      "pos": "v.",
-     "ipa": "/ˈkætʃ/"
+     "ipa": "/wɒnt/"
+    },
+    "to": {
+     "zh": "到、向、开往（表示方向；want to 中的 to 则引导不定式）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "catch": {
+     "zh": "赶上、搭乘（及时赶到乘上火车等交通工具）",
+     "pos": "v.",
+     "ipa": "/kætʃ/"
+    },
+    "eight nineteen": {
+     "zh": "八点十九分（此处指8:19发车的那班火车）",
+     "pos": "phr.",
+     "ipa": "/ˌeɪt naɪnˈtiːn/"
+    },
+    "London": {
+     "zh": "伦敦（英国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈlʌndən/"
     }
    },
-   "explanation": "**语法**：the eight nineteen 用时刻代替车次，意为「8 点 19 分的那班车」。\n**词组**：catch the + 车次 + to + 地点「赶上开往某地的……车」。"
+   "explanation": "**重点单词**：want：想要；catch：赶上；London：伦敦。\n**短语**：catch the train = 赶火车；the eight nineteen = 8点19分开出的那班车，用发车时间代指车次。\n**语法**：want to do sth 表示「想做某事」，to catch 是不定式作宾语；句末 to London 是介词短语作后置定语，修饰这班车，意思是「开往伦敦的」。\n**课文背景**：英国铁路习惯按发车时间称呼车次，the eight nineteen 即指 8:19 发车的列车。\n**整句意思**：我们想赶那趟8点19分开往伦敦的火车。"
   },
   {
    "en": "You've just missed it!",
    "zh": "你们刚好错过了那班车。",
    "words": {
+    "you've": {
+     "zh": "你（们）已经……（you have 的缩写，构成现在完成时）",
+     "pos": "phr.",
+     "ipa": "/juːv/"
+    },
+    "just": {
+     "zh": "刚刚、恰好（强调动作刚发生或情况正好如此）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
     "missed": {
-     "zh": "错过",
+     "zh": "错过、未赶上（miss 的过去分词，指没能搭上车）",
      "pos": "v.",
-     "ipa": "/ˈmɪs/"
+     "ipa": "/mɪst/"
+    },
+    "it": {
+     "zh": "它（此处代指上文提到的那班火车）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**语法**：现在完成时 have missed，表示「已经错过」的结果。\n**词组**：miss the train「错过火车」，与 catch 相对；just「刚刚」，常与现在完成时连用。"
+   "explanation": "**重点单词**：just：刚刚；missed：错过；it：它（指那班车）。\n**短语**：miss the train = 没赶上火车；You've = You have 的缩写。\n**语法**：现在完成时 have just missed，just 夹在 have 与过去分词之间，强调动作刚刚发生且影响延续到现在——车已经开走了，赶不上了。\n**整句意思**：你们刚刚把那班车给错过了！"
   },
   {
    "en": "What!",
    "zh": "什么！",
-   "words": {},
-   "explanation": "**句型**：单独成句，表示惊讶、不敢相信。"
+   "words": {
+    "what": {
+     "zh": "什么（此处用作感叹词，表示惊讶、难以置信）",
+     "pos": "interj.",
+     "ipa": "/wɒt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么（此处是感叹词，不是疑问词）。\n**语法**：What 单独成句并非提问，而是表示吃惊、不敢相信的感叹，相当于中文的「什么？！」。\n**整句意思**：什么？！（听说误了车，非常意外）"
   },
   {
    "en": "It's only eight fifteen.",
    "zh": "现在只有8点15分。",
-   "words": {},
-   "explanation": "**句型**：It's + 时刻「现在是几点」。\n**词组**：only「才」，强调时间还早。"
+   "words": {
+    "it's": {
+     "zh": "（现在时间是）……（it is 的缩写，it 指代时间）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "only": {
+     "zh": "只、才、仅仅（强调时间还早或程度有限）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "eight fifteen": {
+     "zh": "八点十五分（即8:15，直接用数字表达时间）",
+     "pos": "phr.",
+     "ipa": "/ˌeɪt fɪfˈtiːn/"
+    }
+   },
+   "explanation": "**重点单词**：only：只、才；eight fifteen：8点15分。\n**短语**：It's + 时间 = 现在是几点；整点过几分直接说「数字 + 分钟」，如 eight fifteen = 8:15。\n**语法**：it 指代时间，是英语报时的惯用主语；only 放在时间前表示「才……而已」，暗示时间还早，按理车不应该开走。\n**整句意思**：现在才8点15分呢（照理车不该这么早就没了）。"
   },
   {
    "en": "I'm sorry, sir.",
    "zh": "对不起，先生。",
-   "words": {},
-   "explanation": "**词组**：I'm sorry「对不起、很遗憾」，常用来委婉地说出坏消息。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称形式，常缩写为 'm）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "i'm": {
+     "zh": "我是/我……（I am 的缩写形式，口语中最常用）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉的、对不起的（表示歉意或遗憾的常用形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "sir": {
+     "zh": "先生（对男性的尊称，常用于服务场合称呼陌生男士）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：对不起、抱歉；sir：先生（尊称）。\n**语法**：I'm 是 I am 的缩写；本句是省略句，完整说法为 I am sorry（我很抱歉），口语中单独说 I'm sorry 即可表达道歉。\n**课文背景**：这是车站服务人员对乘客说话的场景，先说 sorry 道歉以示礼貌。\n**整句意思**：真不好意思，先生。"
   },
   {
    "en": "That clock's ten minutes slow.",
    "zh": "那个钟慢了10分钟。",
-   "words": {},
-   "explanation": "**句型**：主系表结构；clock's = clock is。\n**词组**：ten minutes slow「慢了十分钟」，名词短语表示程度；相对的说法是 fast「快了」。"
+   "words": {
+    "that": {
+     "zh": "那个（指离说话人较远的事物，与 this 相对）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "clock": {
+     "zh": "钟、挂钟（指车站的大钟；戴在手上的手表是 watch）",
+     "pos": "n.",
+     "ipa": "/klɒk/"
+    },
+    "clock's": {
+     "zh": "那个钟是……（clock is 的缩写，'s 相当于动词 is）",
+     "pos": "phr.",
+     "ipa": "/klɒks/"
+    },
+    "ten": {
+     "zh": "十（数词，后接复数名词 minutes）",
+     "pos": "num.",
+     "ipa": "/ten/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "slow": {
+     "zh": "慢的（指钟走得比标准时间慢，反义词是 fast）",
+     "pos": "adj.",
+     "ipa": "/sləʊ/"
+    }
+   },
+   "explanation": "**重点单词**：clock：钟；slow：慢的；minutes：分钟。\n**短语**：ten minutes slow = 慢了十分钟（描述钟表走时快慢的说法，走快了则说 fast）。\n**语法**：clock's 即 clock is，'s 是 is 的缩写；slow 作表语，放在 is 后面说明钟的状态：这钟慢十分钟。\n**整句意思**：那个钟比正确时间慢了十分钟。"
   },
   {
    "en": "When's the next train?",
    "zh": "下一班车是什么时候？",
    "words": {
+    "when": {
+     "zh": "什么时候（用于询问时间的疑问词）",
+     "pos": "adv.",
+     "ipa": "/wen/"
+    },
+    "when's": {
+     "zh": "……是什么时候（when is 的缩写，疑问句常用）",
+     "pos": "phr.",
+     "ipa": "/wenz/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指接下来的那一班车）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "next": {
+     "zh": "下一个的、紧接着的（指时间或顺序上最近的下一个）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
     "train": {
-     "zh": "火车",
+     "zh": "火车、列车（此处指即将开出的下一班车）",
      "pos": "n.",
-     "ipa": "/ˈtɹeɪn/"
+     "ipa": "/treɪn/"
     }
    },
-   "explanation": "**句型**：When's = When is；when 为疑问副词，在句中作时间状语，询问下一班车的发车时间。"
+   "explanation": "**重点单词**：when：什么时候；next：下一个的；train：火车。\n**短语**：the next train = 下一班火车；when's = when is。\n**语法**：这是特殊疑问句，结构为“疑问词(when) + 一般疑问句语序(is the next train)”，用 when 提问时间，回答常用 in/at 引出的时间状语。\n**整句意思**：请问下一班车几点开？"
   },
   {
    "en": "In five hours' time!",
    "zh": "5个小时以后！",
-   "words": {},
-   "explanation": "**词组**：in + 时间段「……之后」，对应将来时间；five hours' time 为名词所有格，意为「五个小时之后」。"
+   "words": {
+    "in": {
+     "zh": "在……之后（in + 时间段，表示“过多久以后”，多用于将来）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "five": {
+     "zh": "五（数词，后接复数名词 hours）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "hours'": {
+     "zh": "小时的（hour 的复数所有格：复数已以 s 结尾，所有格只加撇号 '）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "time": {
+     "zh": "时间（此处指“……以后的那段时间”）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "in five hours' time": {
+     "zh": "五个小时以后（固定表达，用来回答 when 的提问）",
+     "pos": "phr.",
+     "ipa": "/ɪn faɪv ˈaʊəz taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：in：在……之后；hours'：小时的（所有格）；time：时间。\n**短语**：in five hours' time = 五个小时以后；同类说法如 in two days' time（两天以后）。\n**语法**：in + 时间段 + 's time 表示“多久之后”，说明将来的时间，回答 when 的提问；hours 已是复数，所有格只在词尾加撇号 '，不再加 s。\n**课文背景**：乘客急着赶车，服务人员却答要等五个小时，答话的省略和感叹号透着抱歉与无奈。\n**整句意思**：还得等上整整五个小时呢！"
   }
  ]
 }

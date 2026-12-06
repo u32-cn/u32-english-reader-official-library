@@ -5,182 +5,562 @@
    "en": "When he had killed the guard, the prisoner of war quickly dragged him into the bushes.",
    "zh": "那个战俘杀死卫兵以后，迅速地把尸体拖进了灌木丛。",
    "words": {
-    "prisoner": {
-     "zh": "囚犯",
+    "killed": {
+     "zh": "杀死、弄死（kill 的过去式，此指杀掉卫兵）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
+    },
+    "guard": {
+     "zh": "卫兵、看守（负责警戒看管的人）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ɡɑːd/"
+    },
+    "prisoner": {
+     "zh": "俘虏、囚犯（被关押的人，本课指战俘）",
+     "pos": "n.",
+     "ipa": "/ˈprɪznə/"
+    },
+    "quickly": {
+     "zh": "迅速地、飞快地（动作快，怕被人发现）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "dragged": {
+     "zh": "拖、拽（drag 的过去式，指费力地把重物拉走）",
+     "pos": "v.",
+     "ipa": "/dræɡd/"
+    },
+    "him": {
+     "zh": "他（宾格代词，此指被杀死的卫兵尸体）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示拖往的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
     },
     "bushes": {
-     "zh": "灌木丛",
+     "zh": "灌木丛（bush 的复数，矮树密集的地方，便于藏尸）",
      "pos": "n.",
-     "ipa": "/ˈbʊʃ/"
+     "ipa": "/ˈbʊʃɪz/"
     }
    },
-   "explanation": "**语法**：when 从句用过去完成时 had killed，表示动作先于主句的 dragged；主句用一般过去时。\n**词组**：the prisoner of war「战俘」；drag... into...「把……拖进……」。"
+   "explanation": "**重点单词**：prisoner：战俘；guard：卫兵；dragged：拖；bushes：灌木丛。\n**短语**：prisoner of war = 战俘（缩写 POW）；drag ... into ... = 把……拖进……。\n**语法**：when 引导时间状语从句，从句用过去完成时 had killed，主句用一般过去时 dragged——「杀死」发生在「拖」之前，属于「过去的过去」。\n**整句意思**：杀掉卫兵之后，这个战俘手脚麻利地把尸体拖进了灌木丛里。"
   },
   {
    "en": "Working rapidly in the darkness, he soon changed into the dead man's clothes.",
    "zh": "他在黑暗中忙活了一阵儿，很快就换上了死者的衣服。",
    "words": {
+    "working": {
+     "zh": "干、忙活（work 的现在分词，此指忙着换装的动作）",
+     "pos": "v.",
+     "ipa": "/ˈwɜːkɪŋ/"
+    },
     "rapidly": {
-     "zh": "迅速地",
+     "zh": "迅速地、飞快地（比 quickly 更书面，强调速度快）",
      "pos": "adv.",
-     "ipa": "/ˈɹæpədli/"
+     "ipa": "/ˈræpɪdli/"
+    },
+    "darkness": {
+     "zh": "黑暗、漆黑（形容词 dark 加后缀 -ness 构成的名词）",
+     "pos": "n.",
+     "ipa": "/ˈdɑːknəs/"
+    },
+    "soon": {
+     "zh": "很快、不久（表示动作在短时间内完成）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    },
+    "changed": {
+     "zh": "更换、换上（change 的过去式，此指换衣服）",
+     "pos": "v.",
+     "ipa": "/tʃeɪndʒd/"
+    },
+    "dead": {
+     "zh": "死的、已死的（形容词，修饰 man 指被杀的卫兵）",
+     "pos": "adj.",
+     "ipa": "/ded/"
+    },
+    "clothes": {
+     "zh": "衣服（只有复数形式，泛指穿戴的衣物）",
+     "pos": "n.",
+     "ipa": "/kləʊðz/"
+    },
+    "into": {
+     "zh": "换上、变成（change into 表穿着上的更换）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
     }
    },
-   "explanation": "**句型**：Working rapidly... 为现在分词短语作状语，表方式/背景，逻辑主语为主句主语 he。\n**词组**：in the darkness「在黑暗中」；change into...「换上……（衣服）」。"
+   "explanation": "**重点单词**：rapidly：迅速地；darkness：黑暗；changed：换上；dead：死的。\n**短语**：change into = 换上（衣服）；the dead man's clothes = 死者的衣服（名词所有格 's 表示所属）。\n**语法**：Working rapidly in the darkness 是现在分词短语作状语，逻辑主语就是主句主语 he，表示他一边忙活一边换装；后缀 -ness 把形容词 dark 变成名词 darkness。\n**整句意思**：他借着黑暗手脚麻利地忙了一阵，很快就把死者的衣服换到了自己身上。"
   },
   {
    "en": "Now, dressed in a blue uniform and with a rifle over his shoulder, the prisoner marched boldly up and down in front of the camp.",
    "zh": "现在他身穿蓝军装，肩扛步枪，在军营门前大胆地来回走看。",
    "words": {
+    "dressed": {
+     "zh": "穿着、打扮（dress 的过去分词，be dressed in 表穿着状态）",
+     "pos": "v.",
+     "ipa": "/drest/"
+    },
     "uniform": {
-     "zh": "制服",
+     "zh": "制服、军装（同类人统一穿的服装，此处指军服）",
      "pos": "n.",
-     "ipa": "/ˈjunəfˌɔɹm/"
+     "ipa": "/ˈjuːnɪfɔːm/"
     },
     "rifle": {
-     "zh": "来福枪，步枪",
+     "zh": "步枪（士兵用的长枪）",
      "pos": "n.",
-     "ipa": "/ˈɹaɪfəl/"
+     "ipa": "/ˈraɪfl/"
     },
     "shoulder": {
-     "zh": "肩",
+     "zh": "肩、肩膀（rifle over his shoulder 即枪扛在肩上）",
      "pos": "n.",
-     "ipa": "/ˈʃoʊldɚ/"
-    },
-    "prisoner": {
-     "zh": "囚犯",
-     "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ˈʃəʊldə/"
     },
     "marched": {
-     "zh": "行进",
+     "zh": "齐步行进、大步走（march 的过去式，像士兵行军那样走）",
      "pos": "v.",
-     "ipa": "/ˈmɑɹtʃ/"
+     "ipa": "/mɑːtʃt/"
     },
     "boldly": {
-     "zh": "大胆地",
+     "zh": "大胆地、无所畏惧地（装成卫兵毫不心虚的样子）",
      "pos": "adv.",
-     "ipa": "/ˈboʊldli/"
+     "ipa": "/ˈbəʊldli/"
+    },
+    "up and down": {
+     "zh": "来回地、上上下下（表示来回走动）",
+     "pos": "phr.",
+     "ipa": "/ˌʌp ənd ˈdaʊn/"
+    },
+    "in front of": {
+     "zh": "在……前面（指军营大门外那一带）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt əv/"
+    },
+    "camp": {
+     "zh": "军营、营地（关押战俘的地方）",
+     "pos": "n.",
+     "ipa": "/kæmp/"
     }
    },
-   "explanation": "**句型**：dressed in a blue uniform 为过去分词短语作状语，表状态「穿着……」；with a rifle over his shoulder 为 with 复合结构，作伴随状语。\n**词组**：be dressed in「穿着」；up and down「来回，四处」。"
+   "explanation": "**重点单词**：uniform：军装；rifle：步枪；marched：行进；boldly：大胆地。\n**短语**：be dressed in = 穿着……；up and down = 来回地；in front of = 在……前面；with a rifle over his shoulder = 步枪扛在肩上（with 复合结构表伴随）。\n**语法**：dressed in a blue uniform 是过去分词短语作状语，与 with 短语并列，描写主语 the prisoner 的穿着和装备；march up and down 表示像哨兵一样来回走动。\n**整句意思**：此刻他穿上蓝军装、扛着步枪，神气大胆地在军营门前走来走去，活像在巡逻。"
   },
   {
    "en": "He could hear shouting in the camp itself.",
    "zh": "他听得见军营里面的喧闹声。",
-   "words": {},
-   "explanation": "**句型**：shouting 此处作名词「喧闹声」，作 hear 的宾语；itself 反身代词置于名词后起强调作用，指「军营本身（里面）」。\n**词组**：hear + 名词/动名词「听见……」，hear shouting「听见喧闹声」。"
+   "words": {
+    "could": {
+     "zh": "能、可以（can 的过去式，表示当时能听得到）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    },
+    "hear": {
+     "zh": "听见、听到（强调听的结果，不是主动去听）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
+    },
+    "shouting": {
+     "zh": "喊叫声、喧闹声（shout 的动名词，指一片乱喊乱叫）",
+     "pos": "n.",
+     "ipa": "/ˈʃaʊtɪŋ/"
+    },
+    "camp": {
+     "zh": "军营（与前文的 camp 同指这处营地）",
+     "pos": "n.",
+     "ipa": "/kæmp/"
+    },
+    "itself": {
+     "zh": "它自己、本身（反身代词，强调就在军营内部）",
+     "pos": "pron.",
+     "ipa": "/ɪtˈself/"
+    }
+   },
+   "explanation": "**重点单词**：could：能（can 的过去式）；hear：听见；shouting：喧闹声；itself：本身。\n**短语**：hear sth. doing = 听见某物正在……；in the camp itself = 就在军营里面。\n**语法**：could hear 表示过去能听到；shouting 是动名词作 hear 的宾语，指那片喊叫声；itself 是反身代词，起强调作用，说明声音来自军营内部而非外围。\n**整句意思**：他能听到军营里头乱哄哄的喊叫声。"
   },
   {
    "en": "Lights were blazing and men were running here and there: they had just discovered that a prisoner had escaped.",
    "zh": "那里灯米通明，人们在东奔西跑：他们刚刚发现有一个俘虏跑了。",
    "words": {
-    "blazing": {
-     "zh": "闪耀；火焰；v. 燃烧，闪耀",
+    "lights": {
+     "zh": "灯、灯光（light 的复数，指营房各处的灯）",
      "pos": "n.",
-     "ipa": "/ˈbleɪz/"
+     "ipa": "/laɪts/"
+    },
+    "blazing": {
+     "zh": "熊熊燃烧、大放光明（blaze 的现在分词，形容灯光大亮）",
+     "pos": "v.",
+     "ipa": "/ˈbleɪzɪŋ/"
+    },
+    "running": {
+     "zh": "奔跑（run 的现在分词，run 双写 n 加 -ing）",
+     "pos": "v.",
+     "ipa": "/ˈrʌnɪŋ/"
+    },
+    "here and there": {
+     "zh": "到处、四处（表示方向零乱，东奔西跑）",
+     "pos": "phr.",
+     "ipa": "/ˌhɪər ənd ˈðeə/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（与完成时连用表示动作刚发生）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "discovered": {
+     "zh": "发现、发觉（discover 的过去式，指察觉到俘虏不见了）",
+     "pos": "v.",
+     "ipa": "/dɪˈskʌvəd/"
     },
     "prisoner": {
-     "zh": "囚犯",
+     "zh": "俘虏、囚犯（与前文的 prisoner of war 呼应）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ˈprɪznə/"
+    },
+    "escaped": {
+     "zh": "逃跑、逃脱（escape 的过去分词，指从关押处跑掉）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪpt/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
     }
    },
-   "explanation": "**句型**：冒号后的分句对前面的场面作解释说明；that 引导宾语从句，作 discovered 的宾语。\n**语法**：were blazing / were running 为过去进行时，描绘当时的场景；had just discovered / had escaped 为过去完成时，表示在此之前刚发生的事。\n**词组**：here and there「到处，四处」。"
+   "explanation": "**重点单词**：blazing：灯火通明；here and there：到处；discovered：发现；escaped：逃脱。\n**短语**：here and there = 四处、到处；just + 完成时 = 刚刚……。\n**语法**：Lights were blazing 和 men were running 是并列的过去进行时，描写眼前正在发生的混乱场面；冒号后 they had just discovered 用过去完成时，that 引导宾语从句，从句中 had escaped 也是过去完成时——先逃跑、后被发现。\n**整句意思**：营房里灯火通明，人们跑来跑去乱作一团：他们刚刚才发现有个俘虏逃掉了。"
   },
   {
    "en": "At that moment, a large black car with four officers inside it, stopped at the camp gates.",
    "zh": "正在此时，一辆黑色大轿车在军营门口停了下来，里面坐了4个军官。",
-   "words": {},
-   "explanation": "**句型**：with four officers inside it 为 with 复合结构，作 a large black car 的后置定语。\n**词组**：at that moment「正在那时」；stop at...「停在……」。"
+   "words": {
+    "moment": {
+     "zh": "时刻、瞬间（at that moment 指正当那个时候）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "large": {
+     "zh": "大的、巨大的（形容轿车体积大）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "black": {
+     "zh": "黑色的（修饰 car，指车身颜色）",
+     "pos": "adj.",
+     "ipa": "/blæk/"
+    },
+    "car": {
+     "zh": "汽车、轿车（此指军官乘坐的小汽车）",
+     "pos": "n.",
+     "ipa": "/kɑː/"
+    },
+    "with": {
+     "zh": "带有、里面坐着（表示伴随，引出车内的人）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "officers": {
+     "zh": "军官（officer 的复数，军队里有官职的人）",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪsəz/"
+    },
+    "inside": {
+     "zh": "在……里面（指军官坐在车里面）",
+     "pos": "prep.",
+     "ipa": "/ɪnˈsaɪd/"
+    },
+    "stopped": {
+     "zh": "停下、停住（stop 的过去式，双写 p 加 -ed）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "gates": {
+     "zh": "大门（gate 的复数，军营的门常有多扇）",
+     "pos": "n.",
+     "ipa": "/ɡeɪts/"
+    }
+   },
+   "explanation": "**重点单词**：moment：时刻；officers：军官；stopped：停下；gates：大门。\n**短语**：at that moment = 正在那时；with four officers inside it = 车里坐着四个军官；at the camp gates = 在军营大门口。\n**语法**：with four officers inside it 是「with + 名词 + 副词」结构作后置定语，修饰 a large black car；主语是 car，谓语 stopped，stop 以重读闭音节结尾故双写 p 再加 -ed。\n**整句意思**：就在这个节骨眼上，一辆黑色大轿车在军营大门前停了下来，车里坐着四名军官。"
   },
   {
    "en": "The officers got out and the prisoner stood to attention and saluted as they passed.",
    "zh": "军官们下了车，战俘立正站好，并在他们从他面前经过时敬了礼。",
    "words": {
-    "prisoner": {
-     "zh": "囚犯",
+    "officers": {
+     "zh": "军官（officer 的复数，指军队里的军官）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ˈɒfɪsəz/"
+    },
+    "got out": {
+     "zh": "下车、出来（get out 的过去式，指从车里出来）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt aʊt/"
+    },
+    "prisoner": {
+     "zh": "战俘、囚犯（此处指被俘的士兵）",
+     "pos": "n.",
+     "ipa": "/ˈprɪzənə/"
+    },
+    "stood to attention": {
+     "zh": "立正站好（stand to attention 的过去式，军队口令用语）",
+     "pos": "phr.",
+     "ipa": "/stʊd tu əˈtenʃn/"
     },
     "saluted": {
-     "zh": "行礼",
+     "zh": "敬礼、行军礼（军队中抬手示意的礼节）",
      "pos": "v.",
-     "ipa": "/səlˈut/"
+     "ipa": "/səˈluːtɪd/"
+    },
+    "as": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "passed": {
+     "zh": "经过、走过（pass 的过去式，指从面前走过）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
     }
    },
-   "explanation": "**句型**：第一个 and 连接两个并列分句；后一分句含两个并列谓语 stood to attention 和 saluted；as 引导时间状语从句「当他们经过时」。\n**词组**：get out「下车」；stand to attention「立正」。"
+   "explanation": "**重点单词**：officers：军官；prisoner：战俘；saluted：敬礼；passed：经过。\n**短语**：got out = 下车；stood to attention = 立正站好（军队口令用语）。\n**语法**：and 把 got out、stood、saluted 三个动作连接起来，表示接连发生的一般过去动作；as they passed 是 as 引导的时间状语从句，意为「当他们经过时」。\n**整句意思**：军官们下了车，战俘立正站好，在他们走过面前时敬了个礼。"
   },
   {
    "en": "When they had gone, the driver of the car came towards him.",
    "zh": "他们走后，汽车司机向他走来。",
-   "words": {},
-   "explanation": "**语法**：when 从句用过去完成时 had gone，表示「走了之后」才发生主句动作。\n**词组**：come towards sb.「朝某人走来」。"
+   "words": {
+    "when": {
+     "zh": "当……时、之后（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "had gone": {
+     "zh": "已经走了、已经离开（go 的过去完成时，表示此前已发生）",
+     "pos": "phr.",
+     "ipa": "/hæd ɡɒn/"
+    },
+    "driver": {
+     "zh": "司机、驾驶员（drive 驾驶 + er 表人）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvə(r)/"
+    },
+    "car": {
+     "zh": "汽车、小轿车",
+     "pos": "n.",
+     "ipa": "/kɑː(r)/"
+    },
+    "came": {
+     "zh": "来（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "towards": {
+     "zh": "朝、向（表示移动的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，指那位战俘）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    }
+   },
+   "explanation": "**重点单词**：driver：司机；came：来；towards：朝、向。\n**短语**：the driver of the car = 汽车司机（of 表示所属关系）；came towards him = 朝他走来。\n**语法**：had gone 是过去完成时，表示「走」这一动作发生在主句动作 came 之前，即「过去的过去」；when 引导时间状语从句。\n**整句意思**：等军官们走远之后，开车的司机朝战俘走了过来。"
   },
   {
    "en": "The man obviously wanted to talk.",
    "zh": "这人显然是想聊天。",
-   "words": {},
-   "explanation": "**句型**：want to do sth.「想要做某事」；obviously 为副词，修饰整个句子「显然」。"
+   "words": {
+    "man": {
+     "zh": "男人、这个人（此处指那位司机）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "obviously": {
+     "zh": "显然、明摆着（从外表就能清楚看出）",
+     "pos": "adv.",
+     "ipa": "/ˈɒbviəsli/"
+    },
+    "wanted": {
+     "zh": "想要（want 的过去式，want to do sth. 想做某事）",
+     "pos": "v.",
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "to talk": {
+     "zh": "聊天、说话（动词不定式，指想开口交谈）",
+     "pos": "phr.",
+     "ipa": "/tə tɔːk/"
+    }
+   },
+   "explanation": "**重点单词**：obviously：显然、明摆着；wanted：想要；talk：聊天。\n**语法**：want to do sth. 表示「想做某事」，to talk 是动词不定式作 wanted 的宾语；全句为一般过去时的简单句。\n**整句意思**：看得出来，这个人明显是想找他聊聊天。"
   },
   {
    "en": "He was rather elderly with grey hair and clear blue eyes.",
    "zh": "他上了年纪，有着灰白的头发和明亮的蓝眼睛。",
    "words": {
+    "rather": {
+     "zh": "相当、颇为（表示程度较高）",
+     "pos": "adv.",
+     "ipa": "/ˈrɑːðə(r)/"
+    },
     "elderly": {
-     "zh": "上了年纪的",
+     "zh": "上了年纪的、年长的（委婉说法，比 old 更礼貌）",
      "pos": "adj.",
-     "ipa": "/ˈɛldɚli/"
+     "ipa": "/ˈeldəli/"
+    },
+    "with": {
+     "zh": "有着、带有（表示具有某种外貌特征）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     },
     "grey": {
-     "zh": "灰白的",
+     "zh": "灰白的、灰色的（头发花白）",
      "pos": "adj.",
-     "ipa": "/ɡɹˈeɪ/"
+     "ipa": "/ɡreɪ/"
+    },
+    "hair": {
+     "zh": "头发",
+     "pos": "n.",
+     "ipa": "/heə(r)/"
+    },
+    "clear": {
+     "zh": "明亮的、清澈的（形容眼睛有神）",
+     "pos": "adj.",
+     "ipa": "/klɪə(r)/"
+    },
+    "blue": {
+     "zh": "蓝色的",
+     "pos": "adj.",
+     "ipa": "/bluː/"
+    },
+    "eyes": {
+     "zh": "眼睛（eye 的复数，指两只眼睛）",
+     "pos": "n.",
+     "ipa": "/aɪz/"
     }
    },
-   "explanation": "**句型**：with + 名词短语作状语，补充说明外貌特征「长着……」。\n**词组**：rather + 形容词「相当……」；elderly「年长的」，比 old 委婉。"
+   "explanation": "**重点单词**：elderly：上了年纪的（委婉语）；grey：灰白的；clear：明亮的。\n**短语**：rather elderly = 年纪相当大了；with + 外貌 = 有着……的外貌。\n**语法**：with grey hair and clear blue eyes 是介词短语，对主语 He 作外貌补充描写；grey 修饰 hair，clear 与 blue 共同修饰 eyes。\n**课文背景**：英语中委婉说人「年老」时常用 elderly，避免直接说 old 显得不礼貌。\n**整句意思**：他年纪不小了，头发灰白，一双蓝眼睛清亮有神。"
   },
   {
    "en": "The prisoner felt sorry for him, but there was nothing else he could do.",
    "zh": "战俘为他感到惋惜，但却没有别的选择。",
    "words": {
     "prisoner": {
-     "zh": "囚犯",
+     "zh": "战俘、囚犯（此处指被俘的士兵）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ˈprɪzənə(r)/"
+    },
+    "felt sorry for": {
+     "zh": "为……感到惋惜、同情（feel sorry for 的过去式）",
+     "pos": "phr.",
+     "ipa": "/felt ˈsɒri fə(r)/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "nothing": {
+     "zh": "什么也没有、没有任何办法（不定代词）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "else": {
+     "zh": "别的、其他的（常放在不定代词之后）",
+     "pos": "adv.",
+     "ipa": "/els/"
+    },
+    "could do": {
+     "zh": "能做（can 的过去式 could，此处指能做到的事）",
+     "pos": "phr.",
+     "ipa": "/kəd duː/"
     }
    },
-   "explanation": "**句型**：but 连接表转折的并列分句；he could do 为定语从句，修饰 nothing else，省略了关系代词 that。\n**词组**：feel sorry for sb.「同情某人，为某人感到惋惜」。"
+   "explanation": "**重点单词**：felt sorry for：为……感到惋惜；nothing：什么也没有；else：别的。\n**短语**：feel sorry for sb. = 同情/为某人感到惋惜；nothing else = 再没有别的（办法）。\n**语法**：he could do 是省略了关系代词 that 的定语从句，修饰不定代词 nothing（先行词为 nothing、something 等不定代词时，关系词常省略）；but 连接两个分句表转折。\n**整句意思**：战俘心里替这位老人难过，可他实在没有别的路可走。"
   },
   {
    "en": "As the man came near, the prisoner knocked him to the ground with a sharp blow.",
    "zh": "当这个人走近时，战俘一拳把他打倒在地。",
    "words": {
-    "prisoner": {
-     "zh": "囚犯",
+    "as": {
+     "zh": "当……的时候、正当（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "near": {
+     "zh": "靠近、走近（此处作副词，指走近过来）",
+     "pos": "adv.",
+     "ipa": "/nɪə(r)/"
+    },
+    "knocked": {
+     "zh": "打、击倒（knock 的过去式，此处指一拳打倒）",
+     "pos": "v.",
+     "ipa": "/nɒkt/"
+    },
+    "ground": {
+     "zh": "地面（knock sb. to the ground 把某人打倒在地）",
      "pos": "n.",
-     "ipa": "/ˈpɹɪzənɚ/"
+     "ipa": "/ɡraʊnd/"
     },
     "sharp": {
-     "zh": "猛烈的",
+     "zh": "又快又狠的、猛的（形容出手利落有力）",
      "pos": "adj.",
-     "ipa": "/ˈʃɑɹp/"
+     "ipa": "/ʃɑːp/"
     },
     "blow": {
-     "zh": "打击",
+     "zh": "一击、重击（此处作名词，指打的那一下）",
      "pos": "n.",
-     "ipa": "/ˈbloʊ/"
+     "ipa": "/bləʊ/"
     }
    },
-   "explanation": "**句型**：as 引导时间状语从句「当……时」；with a sharp blow 为方式状语。\n**词组**：knock sb. to the ground「把某人打倒在地」；come near「走近」。"
+   "explanation": "**重点单词**：knocked：击、打倒；sharp：又快又狠的；blow：一击。\n**短语**：knock sb. to the ground = 把某人打倒在地；with a sharp blow = 狠狠一击。\n**语法**：As the man came near 是 as 引导的时间状语从句，表示「正当那人走近时」；with a sharp blow 是介词短语作方式状语，说明击打的手段。\n**整句意思**：就在那人走近的一刹那，战俘一记猛拳把他撂倒在地。"
   },
   {
    "en": "Then, jumping into the car, he drove off as quickly as he could.",
    "zh": "然后跳进车里，以最快的速度把车开走了。",
-   "words": {},
-   "explanation": "**句型**：jumping into the car 为现在分词短语作时间状语，动作先于主句的 drove off，逻辑主语为 he。\n**词组**：drive off「开车离开」；as quickly as he could「尽可能快地」（as + 副词 + as one can）。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示动作先后顺序）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "jumping": {
+     "zh": "跳、跃（jump 的现在分词，此指跳进车里）",
+     "pos": "v.",
+     "ipa": "/ˈdʒʌmpɪŋ/"
+    },
+    "into": {
+     "zh": "进入、到……里（表示由外向内的动作方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "car": {
+     "zh": "汽车、轿车（此指他驾驶的车）",
+     "pos": "n.",
+     "ipa": "/kɑː(r)/"
+    },
+    "drove": {
+     "zh": "驾驶、开车（drive 的过去式）",
+     "pos": "v.",
+     "ipa": "/drəʊv/"
+    },
+    "off": {
+     "zh": "离开、走掉（与 drive 连用表示开车离去）",
+     "pos": "adv.",
+     "ipa": "/ɒf/"
+    },
+    "quickly": {
+     "zh": "迅速地、飞快地（强调速度之快）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，此指他所能达到的速度）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
+    }
+   },
+   "explanation": "**重点单词**：jumping：跳；drove：开车（drive 的过去式）；quickly：飞快地；off：离去。\n**短语**：jumping into the car = 跳进车里；drove off = 把车开走、驶离；as quickly as he could = 尽他所能地快（as...as one can/could 表示\"尽可能……\"）。\n**语法**：jumping into the car 是现在分词短语作状语，其逻辑主语是主句主语 he，表示与 drove off 紧接着发生的动作；drove 是 drive 的不规则过去式；as quickly as he could 为同级比较结构，意为\"以他能达到的最快速度\"。\n**整句意思**：接着他一跳上车，便拼命把车开走了。"
   }
  ]
 }

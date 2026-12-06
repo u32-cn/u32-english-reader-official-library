@@ -5,151 +5,570 @@
    "en": "It is eight o'clock.",
    "zh": "现在是8点钟。",
    "words": {
+    "it": {
+     "zh": "它（此处指时间，不译出）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，用于陈述时间）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "eight": {
+     "zh": "八（数字）",
+     "pos": "num.",
+     "ipa": "/eɪt/"
+    },
     "o'clock": {
-     "zh": "点钟",
+     "zh": "……点钟（of the clock 的缩写，只用于整点时间）",
      "pos": "adv.",
-     "ipa": "/əklˈɑk/"
+     "ipa": "/əˈklɒk/"
+    },
+    "eight o'clock": {
+     "zh": "八点钟（表示整点的固定说法）",
+     "pos": "phr.",
+     "ipa": "/eɪt əˈklɒk/"
     }
    },
-   "explanation": "**句型**：it 作无人称主语表示时间：It is + 时刻。\n**词组**：o'clock「……点钟」，只用于整点；eight o'clock「八点」。"
+   "explanation": "**重点单词**：o'clock：……点钟，专门用于整点，如 five o'clock 五点；eight：八。\n**语法**：It is + 钟点，表示“现在是几点”；it 在这里指时间，不能翻译成“它”，八点整要说 eight o'clock，整点之外的分钟数不能加 o'clock。\n**整句意思**：现在的时间是八点整。"
   },
   {
    "en": "The children go to school by car every day.",
    "zh": "孩子们每天都乘小汽车去上学。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + every day，表示经常性、习惯性的动作；the children 为复数，go 用原形。\n**词组**：by car「乘小汽车」，by + 交通工具，不加冠词；go to school「去上学」。"
+   "words": {
+    "children": {
+     "zh": "孩子们（child 的不规则复数，不直接加 s）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "go": {
+     "zh": "去、前往（一般现在时动词原形）",
+     "pos": "v.",
+     "ipa": "/ɡəʊ/"
+    },
+    "go to school": {
+     "zh": "去上学（固定搭配，不加 the）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə skuːl/"
+    },
+    "by car": {
+     "zh": "乘小汽车（by + 交通工具表示出行方式）",
+     "pos": "phr.",
+     "ipa": "/baɪ kɑː/"
+    },
+    "car": {
+     "zh": "小汽车、轿车",
+     "pos": "n.",
+     "ipa": "/kɑː/"
+    },
+    "every day": {
+     "zh": "每天（时间状语，表明是天天发生的习惯）",
+     "pos": "phr.",
+     "ipa": "/ˈevri deɪ/"
+    }
+   },
+   "explanation": "**重点单词**：children：孩子们，是 child 的不规则复数形式；car：小汽车。\n**短语**：go to school“去上学”，表示上学这件事时不加 the；by car“乘小汽车”，by + 交通工具中间不加冠词，同类还有 by bus、by train；every day“每天”，作时间状语。\n**语法**：一般现在时，与 every day 连用，表示经常性、习惯性的动作，主语 The children 是复数，动词用原形 go。\n**整句意思**：孩子们平时天天都是坐小汽车去上学的。"
   },
   {
    "en": "But today, they are going to school on foot.",
    "zh": "而今天，他们正步行上学。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 are going，表示今天正在发生的动作，与上句的一般现在时形成对比；but 表转折。\n**词组**：on foot「步行」，固定短语，foot 前不加冠词。"
+   "words": {
+    "but": {
+     "zh": "但是、而（引出转折，与平时的做法对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "today": {
+     "zh": "今天（特指今天这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "they": {
+     "zh": "他们（指上句的孩子们）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are going": {
+     "zh": "正在去（go 的现在进行时，are + 现在分词）",
+     "pos": "v.",
+     "ipa": "/ə ˈɡəʊɪŋ/"
+    },
+    "on foot": {
+     "zh": "步行、走路（固定搭配，不能说 by foot）",
+     "pos": "phr.",
+     "ipa": "/ɒn fʊt/"
+    }
+   },
+   "explanation": "**重点单词**：on foot：步行，与上句的 by car 相对；but：但是，提示今天和平常不一样。\n**短语**：on foot“步行、走路”，注意它是 on + 名词的结构，没有 by foot 的说法；are going to school“正在去上学”。\n**语法**：现在进行时 are going，表示说话时正在进行的动作；这里 are going 后面接的是地点 school，表示“正走向某处”，不要和表示“打算做某事”的 be going to do 结构混淆。\n**整句意思**：可是今天不一样，他们这回是走路去上学的。"
   },
   {
    "en": "It is ten o'clock.",
    "zh": "现在是10点钟。",
    "words": {
+    "it": {
+     "zh": "它（此处指时间）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "ten": {
+     "zh": "十（数字）",
+     "pos": "num.",
+     "ipa": "/ten/"
+    },
     "o'clock": {
-     "zh": "点钟",
+     "zh": "……点钟（只用于整点时间）",
      "pos": "adv.",
-     "ipa": "/əklˈɑk/"
+     "ipa": "/əˈklɒk/"
+    },
+    "ten o'clock": {
+     "zh": "十点钟（整点的说法）",
+     "pos": "phr.",
+     "ipa": "/ten əˈklɒk/"
     }
    },
-   "explanation": "**语法**：it 作无人称主语表示时间，It is + 时刻。\n**词组**：ten o'clock「十点」；非整点用 past / to 表达。"
+   "explanation": "**重点单词**：ten：十；o'clock：……点钟，整点专用。\n**语法**：与句首的 It is eight o'clock 句型完全相同，It is + 钟点表示报时；ten o'clock 指十点整。\n**整句意思**：时间已经到了十点整。"
   },
   {
    "en": "Mrs. Sawyer usually stays at home in the morning.",
    "zh": "上午，索耶夫人通常是呆在家里的。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + usually，表示习惯性动作；Mrs. Sawyer 为第三人称单数，stay 加 -s。\n**词组**：in the morning「在上午」；stay at home「待在家里」。"
+   "words": {
+    "mrs. sawyer": {
+     "zh": "索耶夫人（Mrs. 是对已婚女性的称呼“夫人、太太”）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz ˈsɔːjə/"
+    },
+    "usually": {
+     "zh": "通常、平常（频率副词，表示这是习惯做法）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "stays": {
+     "zh": "呆、留、待（stay 的第三人称单数形式，词尾加 s）",
+     "pos": "v.",
+     "ipa": "/steɪz/"
+    },
+    "at home": {
+     "zh": "在家里（固定搭配，不加 the）",
+     "pos": "phr.",
+     "ipa": "/ət həʊm/"
+    },
+    "in the morning": {
+     "zh": "在上午、在早上（泛指每天的上午时段）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ˈmɔːnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：usually：通常，频率副词，说明“呆在家”是索耶夫人的常态；stays：呆着，主语是第三人称单数所以加 s。\n**短语**：stay at home“呆在家里”，home 前不加 the；in the morning“在上午”，泛指上午用 in，如果特指“今天上午”说 this morning 就不再加 in。\n**语法**：一般现在时表示习惯性动作；主语 Mrs. Sawyer 是第三人称单数，动词 stay 要变成 stays；usually 这类频率副词一般放在主语之后、实义动词之前。\n**课文背景**：索耶一家是本课（《新概念英语》第一册 An unusual day“不寻常的一天”）中的人物，课文通过“平时如何、今天如何”的对比来练习两种时态。\n**整句意思**：往常上午这段时间，索耶夫人都是待在自己家里的。"
   },
   {
    "en": "But this morning, she is going to the shops.",
    "zh": "但今天上午，她正去商店买东西。",
    "words": {
+    "but": {
+     "zh": "但是（转折连词，与上句“通常呆在家”形成对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "this morning": {
+     "zh": "今天上午（特指今天，前面不加 in）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ˈmɔːnɪŋ/"
+    },
+    "she": {
+     "zh": "她（指索耶夫人，第三人称单数女性代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "is going": {
+     "zh": "正去、正在走（go 的现在进行时，is + 现在分词）",
+     "pos": "v.",
+     "ipa": "/ɪz ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "到、向（表示去的方向、目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
     "shops": {
-     "zh": "商店",
+     "zh": "商店（shop 的复数，英式英语用 shop 表示美语的 store）",
      "pos": "n.",
-     "ipa": "/ˈʃɑp/"
+     "ipa": "/ʃɒps/"
     }
    },
-   "explanation": "**语法**：现在进行时 is going，表示今天上午正在进行的动作，与上句 usually + 一般现在时形成对比。\n**词组**：go to the shops「去商店购物」；this morning「今天上午」，与 in the morning（泛指上午）相对。"
+   "explanation": "**重点单词**：is going：正去，是 go 的现在进行时；shops：商店，英式英语中 shop 就是“商店”。\n**短语**：go to the shops“去商店买东西”，是英式英语的常用说法，相当于 go shopping；this morning“今天上午”，有 this 限定时前面不再加 in。\n**语法**：现在进行时 is going to the shops，表示此刻正在进行的动作，与上句一般现在时的 usually stays 形成鲜明对比：平时呆在家，今天却出门了，正体现课文“不寻常的一天”这一主题。\n**整句意思**：可今天上午她没在家待着，正上商店买东西去呢。"
   },
   {
    "en": "It is four o'clock.",
    "zh": "现在是4点钟。",
    "words": {
+    "it": {
+     "zh": "它（此句中 it 不指具体东西，而是用来指时间）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式，此句表示时间“是”几点）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "four": {
+     "zh": "四（数字4）",
+     "pos": "num.",
+     "ipa": "/fɔː/"
+    },
     "o'clock": {
-     "zh": "点钟",
+     "zh": "……点钟（of the clock 的缩写，只用于整点时间）",
      "pos": "adv.",
-     "ipa": "/əklˈɑk/"
+     "ipa": "/əˈklɒk/"
     }
    },
-   "explanation": "**语法**：it 作无人称主语表示时间，It is + 时刻。\n**词组**：four o'clock「四点」，时刻前用介词 at（at four o'clock）。"
+   "explanation": "**重点单词**：o'clock：……点钟；four：四；it：它（指时间）。\n**语法**：报整点时间的句型是 It is + 数字 + o'clock，这里的 it 不指具体事物，而是指时间。\n**短语**：o'clock 只能用于整点，来源于 of the clock「按钟点算」。\n**整句意思**：现在的时间是4点整。"
   },
   {
    "en": "In the afternoon, Mrs. Sawyer usually drinks tea in the living room.",
    "zh": "下午，索耶夫人通常是在客厅里喝茶。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + usually 表示习惯；Mrs. Sawyer 为第三人称单数，drink 加 -s。\n**词组**：in the living room「在客厅里」；drink tea「喝茶」。"
+   "words": {
+    "in": {
+     "zh": "在（表示时间段或地点范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "afternoon": {
+     "zh": "下午（中午到傍晚之间的时间）",
+     "pos": "n.",
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
+    "mrs.": {
+     "zh": "夫人、太太（对已婚女性的称呼，放在姓氏前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
+    },
+    "usually": {
+     "zh": "通常（表示习惯性、经常发生的动作）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "drinks": {
+     "zh": "喝（drink 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/drɪŋks/"
+    },
+    "tea": {
+     "zh": "茶、喝茶（此处指下午喝的茶点）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "living room": {
+     "zh": "客厅（家里会客、休息的房间）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：usually：通常；drinks：喝；living room：客厅。\n**短语**：in the afternoon 在下午；drink tea 喝茶；in the living room 在客厅里。\n**语法**：usually 是一般现在时的标志词，表示平时的习惯；主语 Mrs. Sawyer 是第三人称单数，动词 drink 要加 s 变成 drinks。\n**整句意思**：索耶夫人习惯每天下午在客厅里喝茶。"
   },
   {
    "en": "But this afternoon, she is drinking tea in the garden.",
    "zh": "但今天下午，她正在花园里喝茶。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 is drinking，表示今天下午正在进行的动作，与上句的习惯性动作形成对比。\n**词组**：this afternoon「今天下午」；in the garden「在花园里」。"
+   "words": {
+    "but": {
+     "zh": "但是（表示转折，引出与前面不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "this": {
+     "zh": "这、今（this afternoon 指今天这个下午，特指今天）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "drinking": {
+     "zh": "喝（drink 的现在分词，与 is 连用表示正在进行）",
+     "pos": "v.",
+     "ipa": "/ˈdrɪŋkɪŋ/"
+    },
+    "garden": {
+     "zh": "花园（房屋周围种花草的园子）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    }
+   },
+   "explanation": "**重点单词**：but：但是；this afternoon：今天下午；garden：花园。\n**短语**：in the garden 在花园里；this afternoon 今天下午（特指今天这一天）。\n**语法**：is drinking 是现在进行时（be + 动词-ing），表示此刻正在进行；but 表转折，把「今天下午」与平时 usually 的习惯作对比。\n**整句意思**：可今天下午不一样，她正坐在花园里喝茶，没待在平常的客厅。"
   },
   {
    "en": "It is six o'clock.",
    "zh": "现在是6点钟。",
    "words": {
+    "it": {
+     "zh": "它（此句中用来指时间）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "six": {
+     "zh": "六（数字6）",
+     "pos": "num.",
+     "ipa": "/sɪks/"
+    },
     "o'clock": {
-     "zh": "点钟",
+     "zh": "……点钟（只用于整点时间）",
      "pos": "adv.",
-     "ipa": "/əklˈɑk/"
+     "ipa": "/əˈklɒk/"
     }
    },
-   "explanation": "**语法**：it 作无人称主语表示时间，It is + 时刻。\n**词组**：six o'clock「六点」。"
+   "explanation": "**重点单词**：six：六；o'clock：……点钟。\n**语法**：与前面的 It is four o'clock 结构相同，It is + 数字 + o'clock 表示整点时刻，it 指代时间。\n**整句意思**：现在到6点了。"
   },
   {
    "en": "In the evening, the children usually do their homework.",
    "zh": "晚上，孩子们通常是做作业。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + usually 表示习惯性动作；the children 为复数，do 用原形。\n**词组**：in the evening「在晚上」；do one's homework「做作业」。"
+   "words": {
+    "evening": {
+     "zh": "晚上、傍晚（一天中吃晚饭前后的时间）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "children": {
+     "zh": "孩子们（child 的不规则复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "usually": {
+     "zh": "通常（表示平时的习惯）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "do": {
+     "zh": "做、干（do 的原形，主语为复数时用原形）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "their": {
+     "zh": "他们的（they 的所有格，对应复数主语）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "homework": {
+     "zh": "作业、功课（不可数名词，没有复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈhəʊmwɜːk/"
+    }
+   },
+   "explanation": "**重点单词**：children：孩子们；homework：作业；evening：晚上。\n**短语**：do one's homework 做作业（one's 随主语变化，此处为 do their homework）；in the evening 在晚上。\n**语法**：一般现在时表示平时的习惯；children 是 child 的不规则复数，主语为复数所以动词用原形 do，不用第三人称单数。\n**整句意思**：到了晚上，孩子们照例要写作业。"
   },
   {
    "en": "But this evening, they are not doing their homework.",
    "zh": "而今天晚上，他们没做作业。",
-   "words": {},
-   "explanation": "**语法**：现在进行时的否定式：are + not + doing；与上句的习惯性动作形成对比。\n**词组**：this evening「今天晚上」。"
+   "words": {
+    "but": {
+     "zh": "但是、而（表示转折对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "this": {
+     "zh": "这、今（this evening 特指今天这个晚上）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "not": {
+     "zh": "不（否定词，放在 be 动词后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "doing": {
+     "zh": "做（do 的现在分词，与 are not 连用表示此刻没有在做）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：not：不（否定）；doing：做；they：他们。\n**短语**：do one's homework 做作业；this evening 今天晚上。\n**语法**：are not doing 是现在进行时的否定式（be not + 动词-ing），口语中缩写为 aren't doing，表示此刻没有进行这个动作；与前句 usually do 的习惯形成对比。\n**整句意思**：但今晚这个时候，他们并没有在写作业。"
   },
   {
    "en": "At the moment, they are playing in the garden.",
    "zh": "此刻，他们正在花园里玩。",
    "words": {
+    "at the moment": {
+     "zh": "此刻、现在（指说话的这个时候，常与进行时连用）",
+     "pos": "phr.",
+     "ipa": "/æt ðə ˈməʊmənt/"
+    },
     "moment": {
-     "zh": "片刻，瞬间",
+     "zh": "时刻、瞬间（很短的一段时间）",
      "pos": "n.",
-     "ipa": "/ˈmoʊmənt/"
+     "ipa": "/ˈməʊmənt/"
+    },
+    "they": {
+     "zh": "他们、她们（第三人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are playing": {
+     "zh": "正在玩（play 的现在进行时形式，表示此刻正在进行）",
+     "pos": "v.",
+     "ipa": "/ɑː ˈpleɪɪŋ/"
+    },
+    "in": {
+     "zh": "在……里（表示位置在某范围内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "garden": {
+     "zh": "花园（屋旁种花种草的园子）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
     }
    },
-   "explanation": "**语法**：现在进行时 are playing，表示此刻正在进行的动作。\n**词组**：at the moment「此刻」，常与现在进行时连用；play in the garden「在花园里玩」。"
+   "explanation": "**重点单词**：moment：时刻；are playing：正在玩；garden：花园。\n**短语**：at the moment = 此刻、眼下；in the garden = 在花园里。\n**语法**：现在进行时 are playing（be 动词 + 动词-ing），表示说话此刻正在发生的动作；at the moment 是进行时的典型时间标志。\n**整句意思**：这个时候，他们正在花园里玩耍呢。"
   },
   {
    "en": "It is nine o'clock.",
    "zh": "现在是9点钟。",
    "words": {
+    "it": {
+     "zh": "它（此处指时间，是无人称用法，不译作“它”）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "nine": {
+     "zh": "九（数字9，此处指9点钟）",
+     "pos": "num.",
+     "ipa": "/naɪn/"
+    },
     "o'clock": {
-     "zh": "点钟",
+     "zh": "……点钟（of the clock 的缩写，只能用于整点时间）",
      "pos": "adv.",
-     "ipa": "/əklˈɑk/"
+     "ipa": "/əˈklɒk/"
     }
    },
-   "explanation": "**语法**：it 作无人称主语表示时间，It is + 时刻。\n**词组**：nine o'clock「九点」。"
+   "explanation": "**重点单词**：o'clock：点钟；nine：九。\n**短语**：nine o'clock = 九点整；o'clock 只用于整点，几点几分时不能用它。\n**语法**：英语报时间常用句型 It is + 时间，it 指时间而非具体事物，翻译时通常省略。\n**整句意思**：现在的时间是九点整。"
   },
   {
    "en": "Mr. Sawyer usually reads his newspaper at night.",
    "zh": "索耶先生通常是在晚上看报。",
-   "words": {},
-   "explanation": "**语法**：一般现在时 + usually 表示习惯；Mr. Sawyer 为第三人称单数，read 加 -s。\n**词组**：at night「在夜里」；read one's newspaper「看报」。"
+   "words": {
+    "Mr. Sawyer": {
+     "zh": "索耶先生（Mr. 是对男子的尊称，后加姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə ˈsɔːjə/"
+    },
+    "usually": {
+     "zh": "通常、平常（频度副词，表示大部分时候都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈjuːʒuəli/"
+    },
+    "reads": {
+     "zh": "阅读、看（read 的第三人称单数形式，此指看书报）",
+     "pos": "v.",
+     "ipa": "/riːdz/"
+    },
+    "newspaper": {
+     "zh": "报纸（news 新闻 + paper 纸构成的合成词）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːzpeɪpə/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "at night": {
+     "zh": "在夜里、在晚上（固定搭配，中间不加 the）",
+     "pos": "phr.",
+     "ipa": "/æt naɪt/"
+    }
+   },
+   "explanation": "**重点单词**：usually：通常；reads：读；newspaper：报纸。\n**短语**：at night = 在夜里（习惯说法，不加 the）；read one's newspaper = 看报。\n**语法**：usually 是频度副词，表示一贯的习惯，故用一般现在时；主语 Mr. Sawyer 是第三人称单数，动词 read 要加 -s 变成 reads。\n**课文背景**：本课讲索耶（Sawyer）一家平日的生活规律，与“今天这个不寻常的日子”形成对比。\n**整句意思**：索耶先生平时都习惯在晚上看报纸。"
   },
   {
    "en": "But he's not reading his newspaper tonight.",
    "zh": "但今天晚上他没看报。",
-   "words": {},
-   "explanation": "**语法**：现在进行时的否定式 he's not reading（= he is not reading）；tonight 与上句的 at night（泛指夜里）相对。\n**词组**：tonight「今天夜里」，前面不加介词。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折关系的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "he's": {
+     "zh": "他是（he is 的缩写，后接现在分词构成进行时）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "not": {
+     "zh": "不（否定词，放在 be 动词后表示没在做某事）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "reading": {
+     "zh": "阅读（read 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "tonight": {
+     "zh": "今晚、今夜（指今天晚上这个特定时间，前面不加介词）",
+     "pos": "adv.",
+     "ipa": "/təˈnaɪt/"
+    }
+   },
+   "explanation": "**重点单词**：but：但是；tonight：今晚；not：不。\n**短语**：tonight = 今晚（副词，前面不加介词）；be not doing = 没在做某事。\n**语法**：现在进行时的否定形式 he's not reading = he is not reading，在 be 动词后加 not；上句 usually 表习惯用一般现在时，本句 tonight 指今晚这一特定时刻，故改用进行时，形成对比。\n**整句意思**：可是今天晚上他没在看报纸。"
   },
   {
    "en": "At the moment, he's reading an interesting book.",
    "zh": "此刻，他正在看一本有趣的书。",
    "words": {
-    "moment": {
-     "zh": "片刻，瞬间",
+    "at the moment": {
+     "zh": "此刻、眼下（指现在这个时候，与进行时连用）",
+     "pos": "phr.",
+     "ipa": "/æt ðə ˈməʊmənt/"
+    },
+    "he's": {
+     "zh": "他正（he is 的缩写，后接动词-ing 表示正在做）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "reading": {
+     "zh": "阅读（read 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈriːdɪŋ/"
+    },
+    "an": {
+     "zh": "一本（不定冠词，用在以元音音素开头的单词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "interesting": {
+     "zh": "有趣的、引人入胜的（形容内容吸引人）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪŋ/"
+    },
+    "book": {
+     "zh": "书、书本（供阅读的印刷品）",
      "pos": "n.",
-     "ipa": "/ˈmoʊmənt/"
+     "ipa": "/bʊk/"
     }
    },
-   "explanation": "**语法**：现在进行时 he's reading（= he is reading）。\n**词组**：at the moment「此刻」，与现在进行时连用；read an interesting book「看一本有趣的书」。"
+   "explanation": "**重点单词**：at the moment：此刻；interesting：有趣的；book：书。\n**短语**：an interesting book = 一本有趣的书（interesting 以元音音素开头，冠词用 an 而不用 a）。\n**语法**：he's reading 是现在进行时（be + 动词-ing），at the moment 是进行时的标志词，说明动作此刻正在进行，与上句 usually 的一般现在时形成今昔对比。\n**整句意思**：这会儿，他正看一本挺有意思的书。"
   }
  ]
 }

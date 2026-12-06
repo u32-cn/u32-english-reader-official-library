@@ -5,196 +5,664 @@
    "en": "I am an art student and I paint a lot of pictures.",
    "zh": "我是个学艺术的学生，画了很多画。",
    "words": {
+    "am": {
+     "zh": "是（be 动词的第一人称单数现在式，用于介绍身份）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
     "art": {
-     "zh": "艺术",
+     "zh": "艺术、美术（指绘画等创作活动）",
      "pos": "n.",
-     "ipa": "/ˈɑɹt/"
+     "ipa": "/ɑːt/"
+    },
+    "student": {
+     "zh": "学生（正在学习某专业的人）",
+     "pos": "n.",
+     "ipa": "/ˈstjuːdnt/"
+    },
+    "and": {
+     "zh": "并且、和（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     },
     "paint": {
-     "zh": "画",
+     "zh": "画、绘制（用颜料作画）",
      "pos": "v.",
-     "ipa": "/ˈpeɪnt/"
+     "ipa": "/peɪnt/"
+    },
+    "a lot of": {
+     "zh": "许多、大量（既可修饰可数也可修饰不可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə lɒt əv/"
+    },
+    "pictures": {
+     "zh": "画、图画（picture 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃəz/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句，前半句用系动词 am，后半句用实义动词 paint。\n**词组**：art student「艺术专业学生」；a lot of + 名词「许多」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **critic** (n.) 评论家\n- **painted** (v.) 画(过去式和过去分词)\n- **hung** (v.) 悬挂，吊(过去式和过去分词)\n- **come into** () 进入"
+   "explanation": "**重点单词**：art：艺术、美术；paint：画画；pictures：图画。\n**短语**：a lot of = 许多、大量；art student = 学艺术的学生。\n**语法**：and 连接两个并列分句 I am an art student 和 I paint a lot of pictures；均为一般现在时，前者介绍身份，后者表示经常性动作。\n**整句意思**：我是学艺术的学生，平时画很多画。"
   },
   {
    "en": "Many people pretend that they understand modern art.",
    "zh": "有很多人装成很懂现代艺术的样子，",
    "words": {
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身即复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
     "pretend": {
-     "zh": "假装",
+     "zh": "假装、装作（做出并非真实的模样）",
      "pos": "v.",
-     "ipa": "/pɹitˈɛnd/"
+     "ipa": "/prɪˈtend/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "understand": {
+     "zh": "懂、理解（明白其中的含义）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "modern": {
+     "zh": "现代的、当代的（与传统的相对）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
     },
     "art": {
-     "zh": "艺术",
+     "zh": "艺术（此处特指现代艺术）",
      "pos": "n.",
-     "ipa": "/ˈɑɹt/"
+     "ipa": "/ɑːt/"
     }
    },
-   "explanation": "**句型**：pretend 后接 that 引导的宾语从句，that 可省略。\n**词组**：pretend that / to do「假装……」；modern art「现代艺术」。"
+   "explanation": "**重点单词**：pretend：假装；understand：懂、理解；modern：现代的。\n**短语**：modern art = 现代艺术；pretend that ... = 装作……的样子。\n**语法**：pretend 后接 that 引导的宾语从句，that 可省略；主句和从句均用一般现在时，表示这些人一贯自称的状态。\n**整句意思**：很多人其实并不真懂，却装出一副很懂现代艺术的样子。"
   },
   {
    "en": "They always tell you what a picture is 'about'.",
    "zh": "总是告诉你一幅画的「意思」是什么。",
-   "words": {},
-   "explanation": "**句型**：what 引导宾语从句，作 tell 的直接宾语；what 在从句中作介词 about 的宾语。\n**词组**：tell sb sth「告诉某人某事」；be about「关于、讲的是」。"
+   "words": {
+    "they": {
+     "zh": "他们（指前文那些假装懂现代艺术的人）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示频率极高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "tell": {
+     "zh": "告诉、告知（向某人讲述信息）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "you": {
+     "zh": "你、你们（此处泛指任何人）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "what": {
+     "zh": "什么（引导宾语从句，指画所表达的内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "picture": {
+     "zh": "画、图画",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə/"
+    },
+    "about": {
+     "zh": "关于（指画的题材、主题）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：always：总是；tell：告诉；about：关于。\n**短语**：tell sb. sth. = 告诉某人某事；be about = 主题是……、内容是关于……。\n**语法**：tell 接双宾语：you 是间接宾语，what a picture is 'about' 是 what 引导的宾语从句，作直接宾语。\n**整句意思**：他们总要告诉你某幅画讲的是什么「意思」。"
   },
   {
    "en": "Of course, many pictures are not 'about' anything.",
    "zh": "当然，有很多画是什么「意思」也没有的。",
    "words": {
     "of course": {
-     "zh": "当然",
-     "pos": "",
-     "ipa": "/ˈʌv ˈkɔɹs/"
+     "zh": "当然（口语中常用作插入语，表示理所当然）",
+     "pos": "phr.",
+     "ipa": "/əv kɔːs/"
+    },
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
+     "pos": "adj.",
+     "ipa": "/ˈmeni/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数现在式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "not": {
+     "zh": "不（构成否定，此句 not 与 anything 连用）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "anything": {
+     "zh": "任何东西（用于否定句，意为「什么内容也没有」）",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
     }
    },
-   "explanation": "**语法**：否定句用 anything，不用 something；of course 为插入语。\n**词组**：of course「当然」。"
+   "explanation": "**重点单词**：of course：当然；anything：任何东西。\n**短语**：not ... anything = 什么……都没有（相当于 nothing）；be about anything = 表现任何主题内容。\n**语法**：本句为否定句，anything 用于否定句中加强否定语气，强调这些画根本不表现任何主题。\n**整句意思**：当然了，很多画压根儿就没什么「内容」可言。"
   },
   {
    "en": "They are just pretty patterns.",
    "zh": "它们就是些好看的图案，",
    "words": {
+    "they": {
+     "zh": "它们（指前文提到的那些画）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数现在式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "just": {
+     "zh": "只是、仅仅（强调不过如此）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "pretty": {
+     "zh": "漂亮的、好看的（此指图案悦目）",
+     "pos": "adj.",
+     "ipa": "/ˈprɪti/"
+    },
     "patterns": {
-     "zh": "图案",
+     "zh": "图案、花样（有规则的装饰性花纹）",
      "pos": "n.",
-     "ipa": "/ˈpætɚn/"
+     "ipa": "/ˈpætnz/"
     }
    },
-   "explanation": "**语法**：just「只是、仅仅是」，副词，修饰名词短语 pretty patterns。\n**词组**：pretty pattern「好看的图案」。"
+   "explanation": "**重点单词**：just：只是；pretty：好看的；patterns：图案。\n**语法**：主系表结构，are 后接名词复数 patterns 作表语；just 放在表语前强调这些画仅仅是图案而已，别无深意。\n**整句意思**：这些画只不过是一些好看的图案罢了。"
   },
   {
    "en": "We like them in the same way that we like pretty curtain material.",
    "zh": "我们喜爱它们就像我们喜欢漂亮的窗帘布一样。",
    "words": {
+    "like": {
+     "zh": "喜欢（对……有好感）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "them": {
+     "zh": "它们（指那些图案画，宾格形式）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "in the same way": {
+     "zh": "以同样的方式（表示比较，引出相似之处）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə seɪm weɪ/"
+    },
+    "that": {
+     "zh": "（引导比较从句，相当于 as，与 the same way 呼应）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "pretty": {
+     "zh": "漂亮的、好看的",
+     "pos": "adj.",
+     "ipa": "/ˈprɪti/"
+    },
     "curtain": {
-     "zh": "窗帘，幕布",
+     "zh": "窗帘（挂在窗前遮挡的布）",
      "pos": "n.",
-     "ipa": "/ˈkɝtən/"
+     "ipa": "/ˈkɜːtn/"
     },
     "material": {
-     "zh": "材料",
+     "zh": "布料、材料（指做窗帘的织物）",
      "pos": "n.",
-     "ipa": "/mətˈɪɹiəl/"
+     "ipa": "/məˈtɪəriəl/"
     }
    },
-   "explanation": "**句型**：in the same way that ...「以与……同样的方式」，that 引导定语从句修饰 way，可省略。\n**词组**：in the same way「同样地」；curtain material「窗帘布料」。"
+   "explanation": "**重点单词**：like：喜欢；curtain：窗帘；material：布料。\n**短语**：in the same way that ... = 就像……一样；curtain material = 窗帘布。\n**语法**：in the same way that 引导方式状语从句，将「欣赏这些画」与「喜欢漂亮的窗帘布」作类比，说明喜欢的原因一样——只图好看，不求含义。\n**课文背景**：本文作者借自己画画的经历讽刺那些故作高深解读现代艺术的人；在他看来，许多现代画只是装饰性图案，喜欢它就像喜欢花布一样，不必非要谈出个「意思」。\n**整句意思**：我们喜欢这些画，就跟喜欢漂亮窗帘布是一回事——纯粹觉得好看而已。"
   },
   {
    "en": "I think that young children often appreciate modern pictures better than anyone else.",
    "zh": "我觉得小孩子们往往比任何人都更能欣赏现代绘画，",
    "words": {
-    "appreciate": {
-     "zh": "鉴赏",
+    "think": {
+     "zh": "认为、觉得（表达个人看法，后常接 that 从句）",
      "pos": "v.",
-     "ipa": "/əpɹˈiʃiˌeɪt/"
+     "ipa": "/θɪŋk/"
+    },
+    "young": {
+     "zh": "年幼的、年纪小的（young children 即小孩子）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "children": {
+     "zh": "孩子们（child 的复数，专指小孩）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɪldrən/"
+    },
+    "often": {
+     "zh": "经常、往往（表示某情况常常发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "appreciate": {
+     "zh": "欣赏、鉴赏（指能看懂并真心喜爱艺术作品）",
+     "pos": "v.",
+     "ipa": "/əˈpriːʃieɪt/"
+    },
+    "modern": {
+     "zh": "现代的、当代的（modern pictures 即现代绘画）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "pictures": {
+     "zh": "图画、画作（本文指绘画作品）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃəz/"
+    },
+    "better": {
+     "zh": "更好地（well 的比较级，指欣赏能力更强）",
+     "pos": "adv.",
+     "ipa": "/ˈbetə/"
+    },
+    "else": {
+     "zh": "其他的、别的（只能用在 anyone/something 等词之后）",
+     "pos": "adv.",
+     "ipa": "/els/"
     }
    },
-   "explanation": "**句型**：think 后接 that 引导的宾语从句，that 可省略；从句含比较级 better than。\n**词组**：appreciate「欣赏、鉴赏」；better than anyone else「比其他任何人都更……」。"
+   "explanation": "**重点单词**：appreciate：欣赏、鉴赏（比 look 更强调“看懂并喜爱”）；modern：现代的；better：更好（well 的比较级）；else：其他的（跟在 anyone 后）。\n**短语**：anyone else = 任何其他人；better than... = 比……更……。\n**语法**：that 引导宾语从句，作 think 的宾语；better than anyone else 是比较级结构，把小孩的欣赏能力和所有其他人作比较；appreciate 是及物动词，直接带宾语 modern pictures。\n**课文背景**：本文出自《新概念英语》第二册第26课《最佳艺术评论家》，说话人是个美术学生，他甚至认为小孩比大人更懂现代画。\n**整句意思**：依我看，小孩子往往比谁都更能欣赏现代绘画。"
   },
   {
    "en": "They notice more.",
    "zh": "他们观察到的东西更多。",
    "words": {
+    "they": {
+     "zh": "他们（指上一句所说的小孩子们）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
     "notice": {
-     "zh": "注意到",
+     "zh": "注意到、察觉到（强调看出别人容易忽略的细节）",
      "pos": "v.",
-     "ipa": "/ˈnoʊtəs/"
+     "ipa": "/ˈnəʊtɪs/"
+    },
+    "more": {
+     "zh": "更多（much/many 的比较级，此处修饰动词 notice）",
+     "pos": "adv.",
+     "ipa": "/mɔː/"
+    },
+    "notice more": {
+     "zh": "注意到更多（指孩子从画里看到的东西比别人多）",
+     "pos": "phr.",
+     "ipa": "/ˈnəʊtɪs mɔː/"
     }
    },
-   "explanation": "**语法**：more 为 much / many 的比较级「更多」，作 notice 的宾语。\n**词组**：notice「注意到、观察到」。"
+   "explanation": "**重点单词**：notice：注意到、看出；more：更多（much 的比较级）。\n**语法**：more 修饰动词 notice，意为“观察得更多”；句中省略了 than other people，比较对象由上一句补出，暗指孩子观察力比谁都强。\n**整句意思**：他们能看出更多的东西，观察力更敏锐。"
   },
   {
    "en": "My sister is only seven, but she always tells me whether my pictures are good or not.",
    "zh": "我的妹妹只有7岁，但她总能说出我的画是好还是坏。",
    "words": {
+    "sister": {
+     "zh": "姐妹（英语不区分，本文语境指妹妹）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstə/"
+    },
+    "only": {
+     "zh": "仅仅、只有（强调年纪还小）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "seven": {
+     "zh": "七（此处指七岁，后面省略了 years old）",
+     "pos": "num.",
+     "ipa": "/ˈsevn/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "tells": {
+     "zh": "告诉、说出（tell 的第三人称单数，此处指能判断并说出来）",
+     "pos": "v.",
+     "ipa": "/telz/"
+    },
     "whether": {
-     "zh": "是否",
+     "zh": "是否（引导从句，常与 or not 连用）",
      "pos": "conj.",
-     "ipa": "/ˈwɛðɚ/"
+     "ipa": "/ˈweðə/"
+    },
+    "or not": {
+     "zh": "与否（跟在 whether 引导的从句后，表示“是不是”）",
+     "pos": "phr.",
+     "ipa": "/ɔː nɒt/"
+    },
+    "good": {
+     "zh": "好的、不错的（此处用来评价画得好不好）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
     }
    },
-   "explanation": "**句型**：whether ... or not「是否……」引导宾语从句，作 tell 的直接宾语；but 连接两个并列分句。\n**词组**：be + 数词「……岁」；tell sb whether ...「告诉某人是否……」。"
+   "explanation": "**重点单词**：whether：是否；tells：告诉、说出；only：仅仅。\n**短语**：whether... or not = 是……还是不……；tell sb. sth. = 告诉某人某事。\n**语法**：whether my pictures are good or not 是宾语从句，作 tells 的直接宾语；me 是间接宾语，构成 tell sb. sth. 双宾语结构；whether... or not 意为“是否”，也可换成 if，但 if 后不能直接跟 or not。\n**整句意思**：妹妹虽然只有七岁，却总能一语道破我的画画得好不好。"
   },
   {
    "en": "She came into my room yesterday.",
    "zh": "昨天她到我房里来了。",
-   "words": {},
-   "explanation": "**语法**：一般过去时，yesterday 为过去时间标志。\n**词组**：come into「走进」。"
+   "words": {
+    "she": {
+     "zh": "她（指作者的妹妹）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "came": {
+     "zh": "来、来到（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "into": {
+     "zh": "到……里面、进入（表示由外向内的动作）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "room": {
+     "zh": "房间（本文指作者自己的房间）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "yesterday": {
+     "zh": "昨天（一般过去时的典型时间标志词）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    }
+   },
+   "explanation": "**重点单词**：came：来（come 的过去式）；into：进入；yesterday：昨天。\n**短语**：come into + 地点 = 走进、来到某处。\n**语法**：一般过去时，came 是 come 的不规则过去式；yesterday 是过去时间的标志词；into 强调“由外进入”的动作，而 come in 只表示“进来”，后面不能接地点。\n**整句意思**：昨天她走进了我的房间。"
   },
   {
    "en": "\"What are you doing?\" she asked.",
    "zh": "「你在做什么？」她问。",
-   "words": {},
-   "explanation": "**语法**：现在进行时的一般疑问句：Be + 主语 + 现在分词；直接引语后接 she asked，主语为代词，不倒装。\n**词组**：ask「问」。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，在句中作 doing 的宾语）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词，与 doing 连用构成现在进行时）",
+     "pos": "v.",
+     "ipa": "/ə(r)/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doing": {
+     "zh": "做、干（do 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈduːɪŋ/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，用于引出直接引语）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；doing：做；asked：问。\n**语法**：What are you doing? 是现在进行时的特殊疑问句，语序为“疑问词 + be + 主语 + doing”，询问说话时刻正在进行的动作；引号内是直接引语，后面用 she asked 点明说话人，asked 用过去式。\n**整句意思**：她问我在忙些什么。"
   },
   {
    "en": "\"I'm hanging this picture on the wall,\" I answered.",
    "zh": "「我在把这幅画挂到墙上，」我回答。",
    "words": {
     "hanging": {
-     "zh": "悬挂，吊",
+     "zh": "挂、悬挂（hang 的现在分词，指把画挂上墙）",
      "pos": "v.",
-     "ipa": "/ˈhæŋ/"
+     "ipa": "/ˈhæŋɪŋ/"
+    },
+    "this": {
+     "zh": "这、这个（指示词，指作者刚画的那幅画）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "picture": {
+     "zh": "图画、画（本文指作者自己画的画）",
+     "pos": "n.",
+     "ipa": "/ˈpɪktʃə/"
+    },
+    "on": {
+     "zh": "在……上（表示挂在墙的表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "wall": {
+     "zh": "墙、墙壁",
+     "pos": "n.",
+     "ipa": "/wɔːl/"
+    },
+    "answered": {
+     "zh": "回答（answer 的过去式，与上文的 asked 相呼应）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
     }
    },
-   "explanation": "**语法**：现在进行时 am hanging，表示说话时正在进行的动作。\n**词组**：hang sth on the wall「把某物挂在墙上」。"
+   "explanation": "**重点单词**：hanging：挂；wall：墙；answered：回答。\n**短语**：hang... on the wall = 把……挂在墙上；on the wall 在墙上。\n**语法**：I'm hanging 是现在进行时（be + 现在分词），表示说话时正在进行的动作；hang 的 -ing 形式为 hanging；引号内是直接引语，I answered 与上文的 she asked 相呼应。\n**课文背景**：这句回答为课文结尾的笑点埋下伏笔——妹妹端详片刻后指出，这幅画其实是倒着挂的。\n**整句意思**：我答道，我正把这张画往墙上挂呢。"
   },
   {
    "en": "\"It's a new one.",
    "zh": "「这是幅新画。",
-   "words": {},
-   "explanation": "**语法**：one 替代前文的 picture，避免重复，前面可加冠词。\n**词组**：It's = It is。"
+   "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 代指刚提到的那幅画）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一（幅）（不定冠词，泛指一件东西）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "new": {
+     "zh": "新的（指刚画好或刚挂上的）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "one": {
+     "zh": "一个、一幅（不定代词，代替上文名词 picture，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：new：新的；one：不定代词，代替前文提过的名词（此处指「一幅画」），避免重复。\n**语法**：it's = it is，属于「主语 + 系动词 + 表语」的陈述句结构。\n**整句意思**：这幅可是新画的哦。"
   },
   {
    "en": "Do you like it?\"",
    "zh": "你喜欢吗？」",
-   "words": {},
-   "explanation": "**语法**：一般现在时的一般疑问句：Do + 主语 + 动词原形；it 指代这幅画。\n**词组**：like sth「喜欢某物」。"
+   "words": {
+    "do": {
+     "zh": "（助动词，本身无实义，用于构成疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢（对事物有好感、中意）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "it": {
+     "zh": "它（代指那幅画）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：like：喜欢；do：助动词，帮助构成问句，本身不翻译。\n**语法**：一般现在时的一般疑问句：助动词 Do 提到句首，主语 you 后面用动词原形 like。\n**整句意思**：你觉得怎么样，喜欢这幅画吗？"
   },
   {
    "en": "She looked at it critically for a moment.",
    "zh": "她仔细地看了一会儿。",
    "words": {
+    "she": {
+     "zh": "她（指来看画的那个人）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "looked": {
+     "zh": "看、端详（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着（look at 表示「看某物」）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "it": {
+     "zh": "它（代指那幅画）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
     "critically": {
-     "zh": "批评地",
+     "zh": "挑剔地、带着评判眼光地（仔细审视好坏）",
      "pos": "adv.",
-     "ipa": "/ˈkɹɪtɪkəli/"
+     "ipa": "/ˈkrɪtɪkli/"
+    },
+    "for a moment": {
+     "zh": "一会儿、片刻（表示很短的一段时间）",
+     "pos": "phr.",
+     "ipa": "/fə ˈməʊmənt/"
     }
    },
-   "explanation": "**语法**：一般过去时；critically 为副词，修饰动词短语 looked at。\n**词组**：look at sth critically「挑剔地看某物」；for a moment「一会儿」。"
+   "explanation": "**重点单词**：critically：挑剔地、评判性地，说明她不是随便看看，而是在找毛病；moment：片刻。\n**短语**：look at = 看、端详；for a moment = 一会儿。\n**语法**：looked 是 look 的过去式，一般过去时叙述过去发生的动作。\n**整句意思**：她端详了好一会儿，在琢磨这画到底画得怎么样。"
   },
   {
    "en": "\"It's all right,\" she said, \"but isn't it upside down?\"",
    "zh": "「还可以，」她说，「不过是不是挂倒了？」",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 代指那幅画）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "all right": {
+     "zh": "还不错、可以（表示勉强认可，不算太满意）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    "said": {
+     "zh": "说（say 的过去式）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "but": {
+     "zh": "但是（表示转折，引出不同意见）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "isn't": {
+     "zh": "不是（is not 的缩写，用于否定疑问）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt/"
+    },
     "upside down": {
-     "zh": "上下颠倒地",
-     "pos": "",
-     "ipa": "/ˈʌpsˈaɪd ˈdaʊn/"
+     "zh": "上下颠倒、倒着（指画挂反了）",
+     "pos": "phr.",
+     "ipa": "/ˌʌpsaɪd ˈdaʊn/"
     }
    },
-   "explanation": "**句型**：直接引语被 she said 分隔成前后两半；isn't it ...? 否定疑问句，表示惊讶或请求确认。\n**词组**：all right「还可以、还行」；upside down「上下颠倒」。"
+   "explanation": "**重点单词**：all right：还行、可以；upside down：上下颠倒，是本句最关键的表达。\n**短语**：isn't it...? = 否定疑问句「难道不……吗？」，暗含说话人已经看出问题。\n**语法**：she said 是插入语，表示「她说」，前后引号内是她的原话；but 连接转折；isn't it upside down 中 it 指那幅画。\n**整句意思**：还算可以吧，不过这画是不是给挂倒了？"
   },
   {
    "en": "I looked at it again.",
    "zh": "我又看了看。",
-   "words": {},
-   "explanation": "**语法**：一般过去时。\n**词组**：look at「看」；again「又、再」。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "looked": {
+     "zh": "看（look 的过去式）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着（与 look 搭配）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "it": {
+     "zh": "它（代指那幅画）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "again": {
+     "zh": "又一次、再（表示动作重复发生）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：again：再次，暗示之前已经看过一次，这次是重新检查。\n**短语**：look at = 看着、端详。\n**语法**：一般过去时，looked 表示过去发生的动作；it 代指那幅画，避免重复。\n**整句意思**：我又凑过去瞧了一遍。"
   },
   {
    "en": "She was right!",
    "zh": "她是对的！",
-   "words": {},
-   "explanation": "**语法**：一般过去时，right「对的」作表语。\n**词组**：be right「正确」。"
+   "words": {
+    "she": {
+     "zh": "她（指那位看画的女士）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "was": {
+     "zh": "是（be 动词 is/am 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "right": {
+     "zh": "正确的、说得对的（判断无误）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：right：正确的，指她刚才的判断没有错。\n**语法**：主系表结构：she（主语）+ was（系动词 is 的过去式）+ right（表语）；句末感叹号加强语气，表达「我」发现画真的挂倒时的惊讶。\n**整句意思**：果然被她说中了，画真的挂反了！"
   },
   {
    "en": "It was!",
    "zh": "确实挂倒了！",
-   "words": {},
-   "explanation": "**语法**：省略句，完整为 It was upside down；用 It was! 强调承认对方说得对。"
+   "words": {
+    "it": {
+     "zh": "它（指代上文提到的事物，此处指那幅被挂倒的画）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "was": {
+     "zh": "是（be 的过去式；此处重读，不译作\"曾经是\"，而表强烈肯定\"确实如此\"）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    }
+   },
+   "explanation": "**重点单词**：was：是，be 的过去式，本句中重读以加强语气，相当于\"确实、正是\"；it：它，指上文谈到的画。\n**短语**：It was! = 强调式简短肯定答语，重读 was，相当于汉语\"确实是！/可不嘛！\"。\n**语法**：这是省略形式的强调答句，完整说法如 It was hung upside down!（它确实被挂倒了！）。口语中略去其余部分，只保留主语和 be 动词，再以重读和感叹号表达斩钉截铁的肯定语气；was 在此处并非单纯陈述过去，而是承担强调功能。\n**课文背景**：上文有人发现画被挂倒了，此句是对\"画是不是挂倒了\"这一问题的强烈肯定回答。\n**整句意思**：没错——它就是被挂倒了！"
   }
  ]
 }

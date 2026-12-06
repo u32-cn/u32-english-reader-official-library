@@ -5,235 +5,1009 @@
    "en": "Whether we find a joke funny or not largely depends on where we have been brought up.",
    "zh": "我们觉得一则笑话是否好笑，很大程度取决于我们是在哪儿长大的。",
    "words": {
+    "whether": {
+     "zh": "是否（引导从句，表示两种可能中的哪一种）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə(r)/"
+    },
+    "find": {
+     "zh": "觉得、认为（常用 find + 宾语 + 形容词结构）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "joke": {
+     "zh": "笑话（逗人发笑的故事或话语）",
+     "pos": "n.",
+     "ipa": "/dʒəʊk/"
+    },
+    "funny": {
+     "zh": "好笑的、滑稽的（能引人发笑的）",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/"
+    },
     "largely": {
-     "zh": "在很大程度上",
+     "zh": "在很大程度上、主要地（表示程度很大）",
      "pos": "adv.",
-     "ipa": "/ˈlɑɹdʒli/"
+     "ipa": "/ˈlɑːdʒli/"
+    },
+    "depends": {
+     "zh": "取决于、视……而定（depend 的第三人称单数，常与 on 连用）",
+     "pos": "v.",
+     "ipa": "/dɪˈpendz/"
+    },
+    "brought up": {
+     "zh": "被抚养长大（bring up 的过去分词，指从小被养育成人）",
+     "pos": "phr.",
+     "ipa": "/ˌbrɔːt ˈʌp/"
+    },
+    "where": {
+     "zh": "在哪里（引导地点从句，作介词 on 的宾语）",
+     "pos": "conj.",
+     "ipa": "/weə(r)/"
     }
    },
-   "explanation": "**句型**：whether... or not 引导主语从句；find + 宾语 + 形容词（find a joke funny）「觉得某物……」；where 引导宾语从句，作 depends on 的宾语。\n**语法**：have been brought up 为现在完成时的被动语态，表示「被抚养长大」。\n**词组**：depend on「取决于」；bring up「抚养，养育」。"
+   "explanation": "**重点单词**：whether：是否；largely：在很大程度上；depends on：取决于；brought up：被抚养长大。\n**短语**：whether...or not：是……还是不……；depend on：取决于；be brought up：被抚养长大。\n**语法**：whether we find a joke funny or not 是主语从句，作全句主语；find + 宾语 + 形容词表示「觉得……怎么样」；where we have been brought up 是介词 on 的宾语从句，用现在完成时被动语态，强调从小的成长经历。\n**整句意思**：我们会不会觉得一个笑话好笑，很大程度上要看我们从小是在哪里长大的。"
   },
   {
    "en": "The sense of humour is mysteriously bound up with national characteristics.",
    "zh": "幽默感与民族有着神秘莫测的联系。",
-   "words": {},
-   "explanation": "**句型**：简单句，主系表结构；be bound up with 为固定短语，bound 为过去分词作表语，此处表状态而非动作。\n**词组**：be bound up with「与……有密切联系」；a sense of humour「幽默感」。"
+   "words": {
+    "sense": {
+     "zh": "感觉、意识（sense of humour 幽默感）",
+     "pos": "n.",
+     "ipa": "/sens/"
+    },
+    "humour": {
+     "zh": "幽默、诙谐（英式拼写，美式拼作 humor）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmə(r)/"
+    },
+    "mysteriously": {
+     "zh": "神秘地、不可思议地（说不清原因地）",
+     "pos": "adv.",
+     "ipa": "/mɪˈstɪəriəsli/"
+    },
+    "bound up with": {
+     "zh": "与……密切相关（bind up 的被动形式，比喻紧紧捆绑在一起）",
+     "pos": "phr.",
+     "ipa": "/ˌbaʊnd ˈʌp wɪð/"
+    },
+    "national": {
+     "zh": "民族的、国家的（与整个民族有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈnæʃnəl/"
+    },
+    "characteristics": {
+     "zh": "特点、特性（characteristic 的复数，指民族独有的品质）",
+     "pos": "n.",
+     "ipa": "/ˌkærəktəˈrɪstɪks/"
+    }
+   },
+   "explanation": "**重点单词**：sense of humour：幽默感；mysteriously：神秘地；national characteristics：民族特性。\n**短语**：be bound up with：与……密切相关、和……密不可分。\n**语法**：is bound up with 是系表结构，bound 是 bind（捆绑）的过去分词，比喻「紧紧绑在一起」；mysteriously 是副词，修饰整个谓语，说明这种联系难以解释。\n**课文背景**：本句点明全文主题——幽默感是一种民族现象，不同民族的人笑点不同。\n**整句意思**：幽默感这种东西，和民族特性之间有着说不清道不明的紧密联系。"
   },
   {
    "en": "A Frenchman, for instance, might find it hard to laugh at a Russian joke.",
    "zh": "譬如，法国人听完一则俄国笑话可能很难发笑。",
-   "words": {},
-   "explanation": "**句型**：find it + 形容词 + to do sth，it 为形式宾语，真正宾语是不定式 to laugh at...。\n**语法**：might 表示可能性「可能」。\n**词组**：for instance「例如」；laugh at「因……而发笑」。"
+   "words": {
+    "Frenchman": {
+     "zh": "法国人（法国男性，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈfrentʃmən/"
+    },
+    "for instance": {
+     "zh": "例如、譬如（用来举例说明）",
+     "pos": "phr.",
+     "ipa": "/fə(r) ˈɪnstəns/"
+    },
+    "might": {
+     "zh": "可能、也许（may 的过去式，语气更委婉）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "it": {
+     "zh": "它（此处作形式宾语，真正宾语是后面的 to laugh at...）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "hard": {
+     "zh": "困难的（不容易做到的）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "laugh": {
+     "zh": "笑、发笑（laugh at 因……而笑）",
+     "pos": "v.",
+     "ipa": "/lɑːf/"
+    },
+    "Russian": {
+     "zh": "俄国的、俄国人的（形容词，此处修饰 joke）",
+     "pos": "adj.",
+     "ipa": "/ˈrʌʃn/"
+    }
+   },
+   "explanation": "**重点单词**：for instance：例如；might：可能；hard：困难的；laugh：笑。\n**短语**：for instance：例如（= for example）；laugh at：因……而笑；find it hard to do sth：觉得做某事很难。\n**语法**：find it hard to laugh... 中 it 是形式宾语，真正的宾语是不定式短语 to laugh at a Russian joke；might 表示委婉的推测「也许会」。\n**整句意思**：比如说，一个法国人可能很难被俄国笑话逗笑。"
   },
   {
    "en": "In the same way, a Russian might fail to see anything amusing in a joke which would make an Englishman laugh to tears.",
    "zh": "同样的道理，一则可以令英国人笑出泪来的笑话，俄国人听了可能觉得没有什么可笑之处。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句，修饰 a joke；make + 宾语 + 不带 to 的不定式（make an Englishman laugh）。\n**词组**：in the same way「同样地」；fail to do sth「没能做某事」；laugh to tears「笑出眼泪」。"
+   "words": {
+    "in the same way": {
+     "zh": "同样地、以同样的方式（引出同类情况）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə seɪm weɪ/"
+    },
+    "fail": {
+     "zh": "未能、没能做到（fail to do sth 没能做成某事）",
+     "pos": "v.",
+     "ipa": "/feɪl/"
+    },
+    "anything": {
+     "zh": "任何事物（常用于否定含义的句中：什么都（不））",
+     "pos": "pron.",
+     "ipa": "/ˈeniθɪŋ/"
+    },
+    "amusing": {
+     "zh": "有趣的、逗人笑的（令人觉得好笑的）",
+     "pos": "adj.",
+     "ipa": "/əˈmjuːzɪŋ/"
+    },
+    "which": {
+     "zh": "（关系代词，引导定语从句，指代前面的 a joke）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "make": {
+     "zh": "使、让（make + 宾语 + 动词原形，使役用法）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "tears": {
+     "zh": "眼泪（tear 的复数，laugh to tears 笑出眼泪）",
+     "pos": "n.",
+     "ipa": "/tɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：fail to do：未能做到；amusing：逗人笑的；make：使、令。\n**短语**：in the same way：同样地；fail to see：看不出、未能看出；laugh to tears：笑出眼泪。\n**语法**：which 引导定语从句修饰 a joke；would 表示假设语气「会」；make an Englishman laugh 是「make + 宾语 + 动词原形」的使役结构；fail to see anything 即「什么可笑之处也看不出」，anything 与否定意味的 fail 呼应。\n**整句意思**：同样的道理，一个能让英国人笑出眼泪的笑话，俄国人可能完全看不出哪里好笑。"
   },
   {
    "en": "Most funny stories are based on comic situations.",
    "zh": "大部分令人发笑的故事都是根据喜剧情节编写的。",
    "words": {
-    "comic": {
-     "zh": "喜剧的，可笑的",
+    "most": {
+     "zh": "大多数的、绝大部分的（修饰复数名词）",
      "pos": "adj.",
-     "ipa": "/ˈkɑmɪk/"
+     "ipa": "/məʊst/"
+    },
+    "funny": {
+     "zh": "好笑的、令人发笑的",
+     "pos": "adj.",
+     "ipa": "/ˈfʌni/"
+    },
+    "stories": {
+     "zh": "故事（story 的复数，指叙述性作品）",
+     "pos": "n.",
+     "ipa": "/ˈstɔːriz/"
+    },
+    "based": {
+     "zh": "以……为根据（base 的过去分词，be based on 固定搭配）",
+     "pos": "v.",
+     "ipa": "/beɪst/"
+    },
+    "comic": {
+     "zh": "喜剧的、滑稽的（与喜剧表演相关的）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmɪk/"
+    },
+    "situations": {
+     "zh": "情节、情境（situation 的复数，指故事中的场面）",
+     "pos": "n.",
+     "ipa": "/ˌsɪtʃuˈeɪʃnz/"
     }
    },
-   "explanation": "**句型**：are based on 为一般现在时的被动语态。\n**词组**：be based on「根据……，以……为基础」；comic situations「喜剧情节」。"
+   "explanation": "**重点单词**：based：以……为根据；comic：喜剧的、滑稽的；situations：情节、情境。\n**短语**：be based on：根据……、以……为基础。\n**语法**：一般现在时被动语态 are based on；base 是及物动词，多用被动形式，强调「故事是依据喜剧情节编写出来的」，动作执行者不必说出。\n**整句意思**：大多数好笑的故事都是按照滑稽的情节来编写的。"
   },
   {
    "en": "In spite of national differences, certain funny situations have a universal appeal.",
    "zh": "尽管民族不同，有些滑稽的情节却能产生普遍的效果。",
    "words": {
-    "universal": {
-     "zh": "普通的",
+    "in spite of": {
+     "zh": "尽管、虽然（介词短语，后面只能接名词，不能接从句）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈspaɪt əv/"
+    },
+    "national": {
+     "zh": "民族的、国家的",
      "pos": "adj.",
-     "ipa": "/ˌjunəvˈɝsəl/"
+     "ipa": "/ˈnæʃnəl/"
+    },
+    "differences": {
+     "zh": "差异、不同之处（difference 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfrənsɪz/"
+    },
+    "certain": {
+     "zh": "某些、某个（不指明具体是哪些）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "universal": {
+     "zh": "普遍的、全世界的（人人都能感受到的）",
+     "pos": "adj.",
+     "ipa": "/ˌjuːnɪˈvɜːsl/"
+    },
+    "appeal": {
+     "zh": "吸引力、感染力（此处是名词，指吸引人的力量）",
+     "pos": "n.",
+     "ipa": "/əˈpiːl/"
     }
    },
-   "explanation": "**句型**：简单句；in spite of... 为让步状语。\n**词组**：in spite of + 名词「尽管」，区别于引导从句的 although；have a universal appeal「具有普遍的感染力」。"
+   "explanation": "**重点单词**：certain：某些；universal：普遍的；appeal：吸引力。\n**短语**：in spite of：尽管（后接名词或名词短语）；national differences：民族差异；universal appeal：普遍的吸引力。\n**语法**：In spite of + 名词短语表示让步「尽管如此」；主语 certain funny situations 是复数，故谓语用 have。\n**课文背景**：本句是全段的结论：虽然笑点因民族而异，但有些滑稽情节全世界的人都能看懂、都会发笑。\n**整句意思**：虽然各民族有所不同，但某些滑稽的情节却能打动所有人。"
   },
   {
    "en": "No matter where you live, you would find it difficult not to laugh at, say, Charlie Chaplin's early films.",
    "zh": "比如说，不管你生活在哪里，你看查理.卓别林的早期电影很难不发笑。",
-   "words": {},
-   "explanation": "**句型**：no matter where 引导让步状语从句「无论住在哪儿」；find it + 形容词 + to do sth，it 为形式宾语，真正宾语为 not to laugh at...。\n**词组**：say「比如说」，作插入语；laugh at「因……而发笑」。"
+   "words": {
+    "no matter where": {
+     "zh": "无论在哪里（引导让步状语从句，不管在什么地方）",
+     "pos": "phr.",
+     "ipa": "/nəʊ ˈmætə weə/"
+    },
+    "would": {
+     "zh": "会、总会（表示推测或一般情况下必然的反应）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "find": {
+     "zh": "觉得、发现（此指产生某种感受）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "difficult": {
+     "zh": "困难的（难以做到的）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "laugh at": {
+     "zh": "因……而发笑；嘲笑（at 后接引人发笑的对象）",
+     "pos": "phr.",
+     "ipa": "/lɑːf ət/"
+    },
+    "say": {
+     "zh": "比如说（此处不作「说」讲，是举例时的插入语）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "Charlie Chaplin": {
+     "zh": "查理·卓别林（英国著名喜剧电影演员，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɑːli ˈtʃæplɪn/"
+    },
+    "early": {
+     "zh": "早期的（指其职业生涯初期创作的）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "films": {
+     "zh": "电影（film 的复数，指多部影片）",
+     "pos": "n.",
+     "ipa": "/fɪlmz/"
+    }
+   },
+   "explanation": "**重点单词**：no matter where：无论在哪里；find：觉得；difficult：困难的；laugh at：因……而发笑。\n**短语**：laugh at = 看……就发笑/嘲笑；say = 比如说（插入语，用于举例）。\n**语法**：No matter where you live 是让步状语从句，意为「无论你住在哪」；would 表示一贯如此的推测；find it difficult not to laugh 中 it 是形式宾语，真正的宾语是不定式 not to laugh at...，difficult 作宾语补足语，即「要不笑很难」。\n**整句意思**：比如说，不管你住在哪儿，看卓别林的早期电影时想憋住不笑都很难。"
   },
   {
    "en": "However, a new type of humour, which stems largely from the U.S., has recently come into fashion.",
    "zh": "然而，近来一种新式幽默流行了起来，这种幽默主要来自美国。",
    "words": {
-    "largely": {
-     "zh": "在很大程度上",
+    "however": {
+     "zh": "然而、可是（表示转折，常放句首并用逗号隔开）",
      "pos": "adv.",
-     "ipa": "/ˈlɑɹdʒli/"
+     "ipa": "/haʊˈevə/"
+    },
+    "type": {
+     "zh": "类型、种类",
+     "pos": "n.",
+     "ipa": "/taɪp/"
+    },
+    "humour": {
+     "zh": "幽默、诙谐（英式拼写，美式写作 humor）",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmə/"
+    },
+    "stems": {
+     "zh": "起源于、来自（stem 的第三人称单数，固定搭配 stem from）",
+     "pos": "v.",
+     "ipa": "/stemz/"
+    },
+    "largely": {
+     "zh": "主要地、在很大程度上",
+     "pos": "adv.",
+     "ipa": "/ˈlɑːdʒli/"
+    },
+    "recently": {
+     "zh": "最近、近来（常与现在完成时连用）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "come into fashion": {
+     "zh": "流行起来、成为时尚（固定词组）",
+     "pos": "phr.",
+     "ipa": "/kʌm ˈɪntə ˈfæʃn/"
+    },
+    "U.S.": {
+     "zh": "美国（the United States 的缩写，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌjuː ˈes/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 a new type of humour；主句谓语为 has come into fashion。\n**语法**：has recently come 为现在完成时，与 recently 连用。\n**词组**：stem from「源于」；come into fashion「流行起来」。"
+   "explanation": "**重点单词**：however：然而；humour：幽默；largely：主要地；recently：近来。\n**短语**：stem from = 起源于、出自；come into fashion = 流行起来。\n**语法**：has recently come into fashion 是现在完成时，recently 这类时间副词常与完成时搭配，表示「直到最近发生并对现在有影响」；which stems largely from the U.S. 是非限制性定语从句，前后有逗号，补充说明先行词 a new type of humour 的来源。\n**整句意思**：不过，一种主要源自美国的新型幽默最近流行了起来。"
   },
   {
    "en": "It is called \"sick humour\".",
    "zh": "它被叫作「病态幽默」。",
-   "words": {},
-   "explanation": "**句型**：一般现在时的被动语态 be called「被称为」。\n**词组**：be called...「被叫作……」。"
+   "words": {
+    "it": {
+     "zh": "它（指上句提到的那种新型幽默）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "called": {
+     "zh": "称为、叫做（call 的过去分词，此处构成被动语态）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
+    "sick": {
+     "zh": "病态的、有病的（此处指专拿疾病死亡当笑料，心态不健康）",
+     "pos": "adj.",
+     "ipa": "/sɪk/"
+    },
+    "humour": {
+     "zh": "幽默、诙谐",
+     "pos": "n.",
+     "ipa": "/ˈhjuːmə/"
+    },
+    "sick humour": {
+     "zh": "病态幽默（以悲惨事件为笑料的一种幽默，相当于黑色幽默）",
+     "pos": "phr.",
+     "ipa": "/sɪk ˈhjuːmə/"
+    }
+   },
+   "explanation": "**短语**：be called = 被称为、被叫做；sick humour = 病态幽默。\n**语法**：一般现在时被动语态 is called，说明这种幽默的名称；it 承接上文，指 a new type of humour。\n**课文背景**：「sick humour」直译是「有病的幽默」，因为这种幽默专拿死亡、疾病、事故等悲惨事情开玩笑，显得心理不正常，故得此名，类似今天的黑色幽默。\n**整句意思**：这种新式幽默有个名字，人们管它叫「病态幽默」。"
   },
   {
    "en": "Comedians base their jokes on tragic situations like violent death or serious accidents.",
    "zh": "喜剧演员根据悲剧情节诸如暴死，重大事故等来编造笑话。",
    "words": {
     "comedians": {
-     "zh": "滑稽演员，喜剧演员",
+     "zh": "喜剧演员（comedian 的复数，指靠逗笑为业的演员）",
      "pos": "n.",
-     "ipa": "/kəmˈidiən/"
+     "ipa": "/kəˈmiːdiənz/"
+    },
+    "base": {
+     "zh": "以……为基础、把……建立在（常与 on 搭配）",
+     "pos": "v.",
+     "ipa": "/beɪs/"
+    },
+    "jokes": {
+     "zh": "笑话（joke 的复数）",
+     "pos": "n.",
+     "ipa": "/dʒəʊks/"
+    },
+    "tragic": {
+     "zh": "悲惨的、悲剧性的",
+     "pos": "adj.",
+     "ipa": "/ˈtrædʒɪk/"
+    },
+    "situations": {
+     "zh": "情况、场面（situation 的复数，此指故事情节）",
+     "pos": "n.",
+     "ipa": "/ˌsɪtʃuˈeɪʃnz/"
+    },
+    "violent": {
+     "zh": "暴力的、猛烈的（violent death 指暴力致死、横死）",
+     "pos": "adj.",
+     "ipa": "/ˈvaɪələnt/"
+    },
+    "death": {
+     "zh": "死亡",
+     "pos": "n.",
+     "ipa": "/deθ/"
+    },
+    "serious": {
+     "zh": "严重的、重大的",
+     "pos": "adj.",
+     "ipa": "/ˈsɪəriəs/"
+    },
+    "accidents": {
+     "zh": "事故（accident 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈæksɪdənts/"
     }
    },
-   "explanation": "**句型**：base... on...「把……建立在……基础上」，主动语态；like violent death or serious accidents 举例说明 situations。\n**词组**：base A on B「以 B 为 A 的依据」，被动式为 A be based on B；tragic situations「悲剧情节」。"
+   "explanation": "**重点单词**：comedians：喜剧演员；tragic：悲惨的；violent：暴力的；accidents：事故。\n**短语**：base...on... = 把……建立在……之上/根据……来编；violent death = 暴力致死、横死。\n**语法**：base their jokes on tragic situations 是「base A on B」结构，意为「把笑话建立在悲惨事件的基础上」；like violent death or serious accidents 中 like 引出举例，具体说明是哪类悲惨事件。\n**整句意思**：喜剧演员们编笑话时，拿的竟是暴死、重大事故这类悲惨事件当素材。"
   },
   {
    "en": "Many people find this sort of joke distasteful.",
    "zh": "许多人认为这种笑话是低级庸俗的。",
    "words": {
-    "distasteful": {
-     "zh": "讨厌的",
+    "many": {
+     "zh": "许多的（修饰可数名词复数）",
      "pos": "adj.",
-     "ipa": "/dɪstˈeɪstfəl/"
+     "ipa": "/ˈmeni/"
+    },
+    "people": {
+     "zh": "人们（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "find": {
+     "zh": "觉得、认为（表示主观感受和看法）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "sort": {
+     "zh": "种类、类型（this sort of = 这种）",
+     "pos": "n.",
+     "ipa": "/sɔːt/"
+    },
+    "joke": {
+     "zh": "笑话",
+     "pos": "n.",
+     "ipa": "/dʒəʊk/"
+    },
+    "distasteful": {
+     "zh": "令人反感的、低级庸俗的（dis- 否定前缀 + tasteful 有味的，合起来即「倒胃口的」）",
+     "pos": "adj.",
+     "ipa": "/dɪsˈteɪstfl/"
     }
    },
-   "explanation": "**句型**：find + 宾语 + 形容词「觉得某物……」，distasteful 作宾语补足语。\n**词组**：this sort of「这种」；distasteful「令人反感的，讨厌的」。"
+   "explanation": "**重点单词**：find：觉得、认为；sort：种类；distasteful：低俗的、令人反感的。\n**短语**：this sort of = 这种、这类。\n**语法**：find + 宾语 + 形容词构成复合宾语：find this sort of joke distasteful，其中 distasteful 作宾语补足语，说明对宾语的看法，相当于 think that this sort of joke is distasteful。\n**整句意思**：不少人觉得这种拿悲惨事开玩笑的做法格调太低，让人心里不舒服。"
   },
   {
    "en": "The following example of \"sick humour\" will enable you to judge for yourself.",
    "zh": "下面是个「病态幽默」的实例，你可据此自己作出判断。",
-   "words": {},
-   "explanation": "**句型**：enable sb to do sth「使某人能够做某事」，不定式作宾语补足语。\n**词组**：the following「下面的」，形容词作定语；judge for oneself「自行判断」。"
+   "words": {
+    "following": {
+     "zh": "下面的、接下来的（常与 the 连用，指紧随其后的内容）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "example": {
+     "zh": "例子、实例",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɑːmpl/"
+    },
+    "enable": {
+     "zh": "使能够（enable sb. to do sth. 使某人能做某事）",
+     "pos": "v.",
+     "ipa": "/ɪˈneɪbl/"
+    },
+    "judge": {
+     "zh": "判断、评价（此处指对这种幽默的好坏下结论）",
+     "pos": "v.",
+     "ipa": "/dʒʌdʒ/"
+    },
+    "for yourself": {
+     "zh": "亲自、独立地（强调不靠别人、自己下判断）",
+     "pos": "phr.",
+     "ipa": "/fə jɔːˈself/"
+    },
+    "sick humour": {
+     "zh": "病态幽默（上文提到的以悲惨事件为笑料的幽默）",
+     "pos": "phr.",
+     "ipa": "/sɪk ˈhjuːmə/"
+    }
+   },
+   "explanation": "**重点单词**：following：下面的；example：实例；enable：使能够；judge：判断。\n**短语**：enable sb. to do sth. = 使某人能够做某事；judge for yourself = 自己作出判断、自行评判。\n**语法**：will enable you to judge 中 to judge 是不定式作宾语补足语；for yourself 强调「靠你自己」，别受旁人评价左右。此句起承上启下的作用，引出下文的实例。\n**整句意思**：接下来这个「病态幽默」的例子，能让你亲自评判一下这种幽默究竟怎么样。"
   },
   {
    "en": "A man who had broken his right leg was taken to a hospital a few weeks before Christmas.",
    "zh": "圣诞节前几周，某人摔断了右腿被送进医院。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句，修饰 A man。\n**语法**：had broken 为过去完成时，表示摔断腿发生在被送进医院之前；was taken 为一般过去时的被动语态。\n**词组**：be taken to hospital「被送进医院」。"
+   "words": {
+    "who": {
+     "zh": "……的那个人（关系代词，引导定语从句修饰 man）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "broken": {
+     "zh": "摔断、折断（break 的过去分词，此指腿骨断裂）",
+     "pos": "v.",
+     "ipa": "/ˈbrəʊkən/"
+    },
+    "taken": {
+     "zh": "送、带（take 的过去分词，此指被人送到医院）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "hospital": {
+     "zh": "医院（受伤后住院治疗的地方）",
+     "pos": "n.",
+     "ipa": "/ˈhɒspɪtl/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词复数，数量不多）",
+     "pos": "phr.",
+     "ipa": "/ə ˈfjuː/"
+    },
+    "before": {
+     "zh": "在……之前（表示时间上的先后）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "Christmas": {
+     "zh": "圣诞节（西方每年12月25日的重大节日）",
+     "pos": "n.",
+     "ipa": "/ˈkrɪsməs/"
+    },
+    "right": {
+     "zh": "右边的（与 left 相对，此指右腿）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：broken：摔断（break 的过去分词）；taken：被送往（take 的过去分词）；a few：几个。\n**短语**：be taken to a hospital = 被送进医院；a few weeks before Christmas = 圣诞节前几周。\n**语法**：who had broken his right leg 是定语从句，修饰 a man；从句用过去完成时 had broken，表示「摔断腿」发生在「被送医院」之前；主句 was taken 是一般过去时被动语态，说明这个人是「被送」去的。\n**整句意思**：圣诞节前几个星期，一个摔断了右腿的男人被送进了医院。"
   },
   {
    "en": "From the moment he arrived there, he kept on pestering his doctor to tell him when he would be able to go home.",
    "zh": "从他进医院那一刻时，他就缠住医生，让医生告诉他什么时候能回家。",
    "words": {
-    "pestering": {
-     "zh": "一再要求，纠缠",
+    "moment": {
+     "zh": "时刻、瞬间（此指他到达的那一刻）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "arrived": {
+     "zh": "到达（arrive 的过去式，arrive at/in + 地点）",
      "pos": "v.",
-     "ipa": "/ˈpɛstɚ/"
+     "ipa": "/əˈraɪvd/"
+    },
+    "kept on": {
+     "zh": "不停地、不断（keep on doing sth. 反复做某事）",
+     "pos": "phr.",
+     "ipa": "/kept ɒn/"
+    },
+    "pestering": {
+     "zh": "缠着、烦扰（pester 的动名词，指一次次打扰别人）",
+     "pos": "v.",
+     "ipa": "/ˈpestərɪŋ/"
+    },
+    "doctor": {
+     "zh": "医生（医院里给人治病的人）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    },
+    "would be able to": {
+     "zh": "将能够（would 表过去将来，即「那时候能不能」）",
+     "pos": "phr.",
+     "ipa": "/wʊd bi ˈeɪbl tuː/"
+    },
+    "go home": {
+     "zh": "回家（go 不加 to，直接接副词 home）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ həʊm/"
     }
    },
-   "explanation": "**句型**：From the moment (that) he arrived there 为时间状语，the moment 后省略 that；when 引导宾语从句，作 tell 的直接宾语。\n**词组**：keep on doing sth「不停地做某事」；pester sb to do sth「缠着某人做某事」。"
+   "explanation": "**重点单词**：pestering：缠着、不断打扰；kept on：不停地做。\n**短语**：from the moment... = 从……那一刻起；keep on doing = 不断做某事；pester sb. to do sth. = 缠着某人要他做某事；be able to = 能够。\n**语法**：when he would be able to go home 是宾语从句，作 tell 的直接宾语；主句是过去时，从句表示「当时问的将来的事」，所以用 would 构成过去将来时。\n**整句意思**：他一进医院，就不停地缠着医生，追问自己到底什么时候才能回家。"
   },
   {
    "en": "He dreaded having to spend Christmas in hospital.",
    "zh": "他十分害怕在医院过圣诞。",
    "words": {
     "dreaded": {
-     "zh": "惧怕",
+     "zh": "害怕、担忧（dread 的过去式，指非常不希望某事发生）",
      "pos": "v.",
-     "ipa": "/ˈdɹɛd/"
+     "ipa": "/ˈdredɪd/"
+    },
+    "having to": {
+     "zh": "不得不（have to 的动名词形式，表示被迫做某事）",
+     "pos": "phr.",
+     "ipa": "/ˈhævɪŋ tuː/"
+    },
+    "spend": {
+     "zh": "度过、花（时间），此指「过」圣诞节",
+     "pos": "v.",
+     "ipa": "/spend/"
+    },
+    "in hospital": {
+     "zh": "住院（hospital 前不加 the，指「住院」这一状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈhɒspɪtl/"
     }
    },
-   "explanation": "**句型**：动名词短语 having to spend... 作 dread 的宾语。\n**词组**：dread doing sth「害怕做某事」，dread 后接动名词；in hospital「住院」，英式用法不加冠词。"
+   "explanation": "**重点单词**：dreaded：害怕、担心（比 be afraid 更强调「一想到就发愁」）。\n**短语**：have to = 不得不；in hospital = 住院（注意不加冠词 the，加了 the in the hospital 就只是「在医院里」）。\n**语法**：dread 后接动名词 having to...，即 dread doing sth. 结构，表示「害怕不得不做某事」。\n**整句意思**：一想到要在医院里过圣诞节，他就愁得不行。"
   },
   {
    "en": "Though the doctors did his best, the patient's recovery was slow.",
    "zh": "尽管医生竭力医治，但病人恢复缓慢。",
    "words": {
-    "recovery": {
-     "zh": "康复",
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不能与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "doctors": {
+     "zh": "医生（doctor 的复数，指治疗他的医生们）",
      "pos": "n.",
-     "ipa": "/ɹɪkˈʌvɹi/"
+     "ipa": "/ˈdɒktəz/"
+    },
+    "did his best": {
+     "zh": "尽了最大努力、竭尽全力（do one's best 的固定说法）",
+     "pos": "phr.",
+     "ipa": "/dɪd hɪz best/"
+    },
+    "patient": {
+     "zh": "病人（此为名词；作形容词时 patient 是「有耐心的」）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃnt/"
+    },
+    "recovery": {
+     "zh": "恢复、痊愈（recover 的名词形式，指身体逐渐好转）",
+     "pos": "n.",
+     "ipa": "/rɪˈkʌvəri/"
+    },
+    "slow": {
+     "zh": "缓慢的（指伤势好转的速度很慢）",
+     "pos": "adj.",
+     "ipa": "/sləʊ/"
     }
    },
-   "explanation": "**句型**：though 引导让步状语从句「尽管」；主句为「主系表」结构，recovery 作主语。\n**词组**：do one's best「尽全力」。"
+   "explanation": "**重点单词**：recovery：恢复、痊愈；patient：病人。\n**短语**：do one's best = 尽最大努力。\n**语法**：Though 引导让步状语从句「尽管……」，主句交代结果「恢复缓慢」；注意中文说「尽管……但……」，英文里 though 和 but 不能同时出现。\n**整句意思**：虽然医生已经全力以赴地治疗，这位病人还是好得很慢。"
   },
   {
    "en": "On Christmas Day, the man still had his right leg in plaster.",
    "zh": "圣诞节那天，他的右腿还上着石膏。",
    "words": {
-    "plaster": {
-     "zh": "熟石膏",
+    "Christmas Day": {
+     "zh": "圣诞节当天（即12月25日这一天）",
+     "pos": "phr.",
+     "ipa": "/ˈkrɪsməs deɪ/"
+    },
+    "still": {
+     "zh": "仍然、还（表示情况没有改变，还在持续）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "had": {
+     "zh": "使……处于（have 的过去式，have sth. in... 指某物处于某状态）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "right": {
+     "zh": "右边的（此指右腿）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "leg": {
+     "zh": "腿（人体的下肢）",
      "pos": "n.",
-     "ipa": "/ˈplæstɚ/"
+     "ipa": "/leɡ/"
+    },
+    "plaster": {
+     "zh": "石膏（固定骨折部位用的熟石膏绷带）",
+     "pos": "n.",
+     "ipa": "/ˈplɑːstə/"
     }
    },
-   "explanation": "**句型**：have + 宾语 + 介词短语（his right leg in plaster），表示「某物处于某种状态」。\n**词组**：have... in plaster「打着石膏」；具体某一天用介词 on。"
+   "explanation": "**重点单词**：plaster：石膏；still：仍然、还。\n**短语**：on Christmas Day = 在圣诞节当天；have sth. in plaster = 某处打着石膏。\n**语法**：had his right leg in plaster 是「have + 宾语 + 介词短语」结构，表示使某物处于某种状态，即右腿还被石膏固定着。\n**课文背景**：圣诞节是西方家人团聚、外出庆祝的日子，腿上打着石膏意味着他哪儿也去不了，所以后面才会闷闷不乐。\n**整句意思**：到了圣诞节那天，他的右腿还打着石膏呢。"
   },
   {
    "en": "He spent a miserable day in bed thinking of all the fun he was missing.",
    "zh": "他在床上郁郁不乐地躺了一天，想着他错过的种种欢乐。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 thinking of... 作伴随状语；he was missing 前省略 that，为定语从句，修饰 the fun。\n**词组**：spend + 时间 + doing sth「花时间做某事」；in bed「躺在床上」。"
+   "words": {
+    "spent": {
+     "zh": "度过（spend 的过去式，spend + 时间表示怎么打发时间）",
+     "pos": "v.",
+     "ipa": "/spent/"
+    },
+    "miserable": {
+     "zh": "痛苦的、闷闷不乐的（形容心情非常糟糕）",
+     "pos": "adj.",
+     "ipa": "/ˈmɪzrəbl/"
+    },
+    "in bed": {
+     "zh": "躺在床上、卧床（bed 前不加冠词）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
+    "thinking of": {
+     "zh": "想着、惦记（think of 的现在分词，此作伴随状语）",
+     "pos": "phr.",
+     "ipa": "/ˈθɪŋkɪŋ əv/"
+    },
+    "fun": {
+     "zh": "乐趣、好玩的事（不可数名词，没有复数）",
+     "pos": "n.",
+     "ipa": "/fʌn/"
+    },
+    "missing": {
+     "zh": "错过、失去（miss 的现在分词，指没能赶上享受）",
+     "pos": "v.",
+     "ipa": "/ˈmɪsɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：miserable：痛苦的、闷闷不乐的；fun：乐趣、乐事；missing：错过。\n**短语**：spend a day in bed = 在床上躺了一天；think of = 想到、惦记着。\n**语法**：thinking of... 是现在分词短语作伴随状语，表示他躺着的同时在想事情；he was missing 是省略了关系词 that 的定语从句，修饰 fun；was missing 用过去进行时，强调那些乐趣是他「当时正在错过的」。\n**整句意思**：他闷闷不乐地在床上躺了一整天，满脑子都是那些自己没法享受的节日欢乐。"
   },
   {
    "en": "The following day, however, the doctor consoled him by telling him that his chances of being able to leave hospital in time for New Year celebrations were good.",
    "zh": "然而，第二天，医生安慰他说，出院欢度新年的可能性还是很大的。",
    "words": {
+    "following": {
+     "zh": "接着的、其次的（the following day 指刚提到的那一天之后的第二天）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "however": {
+     "zh": "然而、不过（插入句中，前后常有逗号隔开，表示转折）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
     "consoled": {
-     "zh": "安慰，慰问",
+     "zh": "安慰、抚慰（console 的过去式，指宽慰灰心的人）",
      "pos": "v.",
-     "ipa": "/ˈkɑnsoʊl/"
+     "ipa": "/kənˈsəʊld/"
+    },
+    "telling": {
+     "zh": "告诉（tell 的现在分词，by telling him 意为通过告诉他）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪŋ/"
+    },
+    "chances": {
+     "zh": "可能性、把握（chance 的复数，此处指出院过年的希望）",
+     "pos": "n.",
+     "ipa": "/ˈtʃɑːnsɪz/"
+    },
+    "being able to": {
+     "zh": "能够（be able to 的动名词形式，因前面是介词 of）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ ˈeɪbl tə/"
+    },
+    "leave hospital": {
+     "zh": "出院（英式说法，hospital 前不加冠词）",
+     "pos": "phr.",
+     "ipa": "/liːv ˈhɒspɪtl/"
+    },
+    "in time for": {
+     "zh": "赶上、来得及（正好赶上某事或某个时刻）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈtaɪm fə/"
+    },
+    "celebrations": {
+     "zh": "庆祝、庆典（celebration 的复数，指新年的庆祝活动）",
+     "pos": "n.",
+     "ipa": "/ˌselɪˈbreɪʃnz/"
     }
    },
-   "explanation": "**句型**：by + 动名词短语作方式状语；that 引导宾语从句，作 telling 的直接宾语。\n**词组**：console sb by doing sth「通过做某事安慰某人」；chances of doing sth「做某事的可能性」；in time for「赶得上」。"
+   "explanation": "**重点单词**：consoled：安慰；chances：可能性；celebrations：庆祝活动；following：接着的。\n**短语**：the following day = 第二天；console sb by doing sth = 通过做某事安慰某人；leave hospital = 出院；in time for = 赶上；chances of doing sth = 做某事的可能性。\n**语法**：telling him that... 中 that 引导宾语从句，作 telling 的宾语；从句主语中心词是复数 chances，故谓语用 were；of being able to... 介词短语修饰 chances，因介词 of 后接动词须用 -ing 形式，故 be able to 变为 being able to。\n**整句意思**：不过到了第二天，医生安慰他说，他很有希望及时出院、赶得上庆祝新年的活动。"
   },
   {
    "en": "The man took heart and, sure enough, on New Year's Eve he was able to hobble along to a party.",
    "zh": "那人听后振作了精神。",
    "words": {
+    "took heart": {
+     "zh": "振作精神、鼓起勇气（take heart 的过去式，指重拾信心）",
+     "pos": "phr.",
+     "ipa": "/tʊk ˈhɑːt/"
+    },
+    "sure enough": {
+     "zh": "果然、果不其然（事情果然像预料的那样发生了）",
+     "pos": "phr.",
+     "ipa": "/ˌʃʊə ɪˈnʌf/"
+    },
+    "new year's eve": {
+     "zh": "新年前夜、除夕（一年里最后一天的晚上）",
+     "pos": "phr.",
+     "ipa": "/ˌnjuː jɪəz ˈiːv/"
+    },
+    "was able to": {
+     "zh": "能够、得以（be able to 的过去式，指身体恢复到能做某事）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈeɪbl tə/"
+    },
     "hobble": {
-     "zh": "瘸着腿走",
+     "zh": "跛行、一瘸一拐地走（腿脚不便，走起来摇摇晃晃）",
      "pos": "v.",
-     "ipa": "/ˈhɑbəl/"
+     "ipa": "/ˈhɒbl/"
+    },
+    "along": {
+     "zh": "向前、一路（与 hobble 连用，表示蹒跚着往前走）",
+     "pos": "adv.",
+     "ipa": "/əˈlɒŋ/"
+    },
+    "party": {
+     "zh": "晚会、聚会（指庆祝新年的社交聚会）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句（后一分句重复主语 he）；sure enough 为插入语。\n**词组**：take heart「振作精神」；sure enough「果然」；hobble along「一瘸一拐地走」。"
+   "explanation": "**重点单词**：took heart：振作精神；hobble：一瘸一拐地走；party：晚会。\n**短语**：take heart = 振作起来、鼓起勇气；sure enough = 果然；New Year's Eve = 除夕；hobble along to = 一瘸一拐地走向。\n**语法**：and 连接两个并列分句，前半句写他精神上的转变，后半句写行动上的结果；was able to 表示过去具备了某种能力，说明腿伤好转后已经能走路了；along 为副词修饰 hobble，to a party 介词短语表示方向。\n**整句意思**：病人听了这话重新鼓起了勇气；果然到除夕那天，他真的能一瘸一拐地去参加聚会了。"
   },
   {
    "en": "The man took heart and, sure enough, on New Year's Eve he was able to hobble along to a party.",
    "zh": "果然，除夕时他可以一瘸一拐地去参加晚会了。",
    "words": {
+    "took heart": {
+     "zh": "振作精神、受到鼓舞（take heart 的过去式）",
+     "pos": "phr.",
+     "ipa": "/tʊk ˈhɑːt/"
+    },
+    "sure enough": {
+     "zh": "果然、不出所料（证实之前预料的事真的发生了）",
+     "pos": "phr.",
+     "ipa": "/ˌʃʊə ɪˈnʌf/"
+    },
+    "eve": {
+     "zh": "前夜、前夕（eve 指节日或重大事件的前一晚，New Year's Eve 即除夕）",
+     "pos": "n.",
+     "ipa": "/iːv/"
+    },
+    "able": {
+     "zh": "能够的、有能力的（be able to do sth = 能做某事）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪbl/"
+    },
     "hobble": {
-     "zh": "瘸着腿走",
+     "zh": "一瘸一拐地走（因腿伤行走困难的样子）",
      "pos": "v.",
-     "ipa": "/ˈhɑbəl/"
+     "ipa": "/ˈhɒbl/"
+    },
+    "along": {
+     "zh": "向前、沿着（此处为副词，与 hobble 连用）",
+     "pos": "adv.",
+     "ipa": "/əˈlɒŋ/"
+    },
+    "party": {
+     "zh": "晚会（节日场合的聚会活动）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句（后一分句重复主语 he）；sure enough 为插入语。\n**词组**：take heart「振作精神」；sure enough「果然」；hobble along「一瘸一拐地走」。"
+   "explanation": "**重点单词**：sure enough：果然；hobble：一瘸一拐地走；Eve：前夜。\n**短语**：take heart = 振作精神；sure enough = 果然不出所料；on New Year's Eve = 在除夕夜；hobble along to a party = 一瘸一拐地去参加晚会。\n**语法**：具体某一天的晚上用介词 on；was able to hobble... 用一般过去时表示\"当时已经能够\"；along 是副词修饰 hobble，to a party 为介词短语表示去的方向。\n**课文背景**：前文医生预言他能及时出院过新年，此处\"果然\"说明医生的预言应验了。\n**整句意思**：果不其然，到了除夕那天，他已经可以一瘸一拐地去参加晚会了。"
   },
   {
    "en": "To compensate for his unpleasant experiences in hospital, the man drank a little more than was good for him.",
    "zh": "为了补偿住院这一段不愉快的经历，那人喝得稍许多了一点。",
    "words": {
     "compensate": {
-     "zh": "补偿",
+     "zh": "补偿、弥补（compensate for sth 指以某种方式抵偿损失）",
      "pos": "v.",
-     "ipa": "/ˈkɑmpənsˌeɪt/"
+     "ipa": "/ˈkɒmpenseɪt/"
+    },
+    "unpleasant": {
+     "zh": "不愉快的、令人不快的（un- 前缀表否定，加在 pleasant 前）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpleznt/"
+    },
+    "experiences": {
+     "zh": "经历、遭遇（experience 的复数，指住院期间一件件不愉快的事）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriənsɪz/"
+    },
+    "hospital": {
+     "zh": "医院（in hospital 表示住院状态，不加冠词）",
+     "pos": "n.",
+     "ipa": "/ˈhɒspɪtl/"
+    },
+    "drank": {
+     "zh": "喝、饮（drink 的过去式，此处指喝酒）",
+     "pos": "v.",
+     "ipa": "/dræŋk/"
+    },
+    "more": {
+     "zh": "更多地、再多一些（此处修饰 drank，指喝得更多）",
+     "pos": "adv.",
+     "ipa": "/mɔː/"
+    },
+    "than": {
+     "zh": "比（引出比较的对象，与 more 连用）",
+     "pos": "conj.",
+     "ipa": "/ðən/"
+    },
+    "was good for": {
+     "zh": "对……有益、有好处（be good for 的过去式，此处指对身体合适的量）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈɡʊd fə/"
     }
    },
-   "explanation": "**句型**：不定式短语 To compensate for... 作目的状语；than 引导比较状语从句，从句中省略主语 it（than (it) was good for him）。\n**词组**：compensate for「补偿」；be good for sb「对某人有好处」。"
+   "explanation": "**重点单词**：compensate：补偿；unpleasant：不愉快的；drank：喝（酒）。\n**短语**：compensate for = 弥补、补偿；in hospital = 住院；a little more = 稍多一点；be good for = 对……有益。\n**语法**：句首 To compensate for... 是不定式短语作目的状语；more than was good for him 是比较结构，than 后省略了主语 what，即 more than (what) was good for him，指喝的量超过了对身体有益的限度。\n**整句意思**：为了弥补住院期间那些不痛快，这人喝的酒比对身体合适的量稍稍多了一点。"
   },
   {
    "en": "In the process, he enjoyed himself thoroughly and kept telling everybody how much he hated hospitals.",
    "zh": "在晚会上他尽情娱乐，一再告诉大家他是多么讨厌医院。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语；how much 引导宾语从句，作 telling 的直接宾语。\n**词组**：in the process「在此过程中」；enjoy oneself「玩得开心」；keep doing sth「不停地做某事」。"
+   "words": {
+    "process": {
+     "zh": "过程、进程（in the process 指在喝酒取乐的整个过程中）",
+     "pos": "n.",
+     "ipa": "/ˈprəʊses/"
+    },
+    "enjoyed": {
+     "zh": "享受、过得快乐（enjoy 的过去式，enjoy oneself = 玩得开心）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪd/"
+    },
+    "himself": {
+     "zh": "他自己（反身代词，与 enjoy 搭配表示尽兴）",
+     "pos": "pron.",
+     "ipa": "/hɪmˈself/"
+    },
+    "thoroughly": {
+     "zh": "彻底地、非常（此处指玩得非常尽兴）",
+     "pos": "adv.",
+     "ipa": "/ˈθʌrəli/"
+    },
+    "kept": {
+     "zh": "使继续、不断（keep 的过去式，keep doing sth = 反复做某事）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "telling": {
+     "zh": "告诉（tell 的现在分词，与 kept 连用表示不停地说）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪŋ/"
+    },
+    "everybody": {
+     "zh": "每个人、大家（指晚会在场的所有人）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "hated": {
+     "zh": "讨厌、憎恨（hate 的过去式，语气比 dislike 强）",
+     "pos": "v.",
+     "ipa": "/ˈheɪtɪd/"
+    },
+    "how much": {
+     "zh": "多么、何等（引导宾语从句，表示程度之深）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ ˈmʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：process：过程；thoroughly：尽情地、彻底地；hated：讨厌。\n**短语**：in the process = 在此过程中；enjoy oneself = 玩得开心；keep doing sth = 不停地做某事；how much = 多么。\n**语法**：enjoyed himself 用反身代词，enjoy oneself 表示\"过得愉快\"；kept telling 表示动作反复持续；how much he hated hospitals 是带感叹语气的从句，作 telling 的宾语，how much 修饰动词 hated，说明程度极深。\n**整句意思**：在这个过程中他玩得非常尽兴，还一个劲儿地跟大家说他有多讨厌医院。"
   },
   {
    "en": "He was still mumbling something about hospitals at the end of the party when he slipped on a piece of ice and broke his left leg.",
    "zh": "晚会结束时，他嘴里还在嘟哝着医院的事，突然踩到一块冰上滑倒了，摔断了左腿。",
    "words": {
+    "still": {
+     "zh": "仍然、还（表示动作到某一时刻还没有停止）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
     "mumbling": {
-     "zh": "喃喃而语",
+     "zh": "咕哝、嘟哝（mumble 的现在分词，指含糊不清地小声念叨）",
      "pos": "v.",
-     "ipa": "/ˈmʌmbəl/"
+     "ipa": "/ˈmʌmblɪŋ/"
+    },
+    "at the end of": {
+     "zh": "在……结束时、在……末尾",
+     "pos": "phr.",
+     "ipa": "/ət ði ˈend əv/"
+    },
+    "slipped": {
+     "zh": "滑倒、失足（slip 的过去式，指脚下一滑摔倒）",
+     "pos": "v.",
+     "ipa": "/slɪpt/"
+    },
+    "on": {
+     "zh": "在……上面（slip on a piece of ice 指踩在冰上滑倒）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "a piece of": {
+     "zh": "一块、一片（用于 ice 这类不可数名词的计量）",
+     "pos": "phr.",
+     "ipa": "/ə ˈpiːs əv/"
+    },
+    "ice": {
+     "zh": "冰（此处指地上结的一块冰，踩上去易滑倒）",
+     "pos": "n.",
+     "ipa": "/aɪs/"
+    },
+    "broke": {
+     "zh": "折断、摔断（break 的过去式，broke his left leg 即摔断了左腿）",
+     "pos": "v.",
+     "ipa": "/brəʊk/"
     }
    },
-   "explanation": "**句型**：过去进行时 was still mumbling + when + 一般过去时，when 表示「这时，突然」；slipped 与 broke 为并列谓语。\n**词组**：mumble about「咕哝着说……」；slip on「在……上滑倒」。"
+   "explanation": "**重点单词**：mumbling：嘟哝；slipped：滑倒；broke：摔断；still：仍然。\n**短语**：at the end of = 在……结束时；mumble about = 嘟哝关于……的事；slip on = 踩着……滑倒；a piece of ice = 一块冰。\n**语法**：was still mumbling 用过去进行时表示当时动作还在持续；when 在此意为\"就在这时（突然）\"，引出意外情况；slipped 和 broke 是并列谓语，两个动作接连发生，交代滑倒的后果。\n**整句意思**：晚会快结束时他嘴里还在念叨医院的事，冷不防踩到一块冰上滑倒了，把左腿给摔断了。"
   }
  ]
 }

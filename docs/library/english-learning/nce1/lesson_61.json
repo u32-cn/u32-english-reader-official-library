@@ -4,187 +4,462 @@
   {
    "en": "Where's Jimmy?",
    "zh": "吉米在哪儿？",
-   "words": {},
-   "explanation": "**句型**：Where + be + 主语？特殊疑问句，询问某人所在的位置；Where's = Where is。"
+   "words": {
+    "where's": {
+     "zh": "在哪里（where is 的缩写形式，用来询问地点）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "where": {
+     "zh": "在哪里、到哪儿（疑问副词，提问地点）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "is": {
+     "zh": "是（be 动词第三人称单数，句中缩写为 's）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "jimmy": {
+     "zh": "吉米（男孩英文名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɪmi/"
+    }
+   },
+   "explanation": "**重点单词**：where's：在哪里（where is 的缩写）；jimmy：吉米，男孩英文名。\n**语法**：特殊疑问句，语序是「疑问词 where + be 动词 is + 主语 Jimmy」；主语是第三人称单数，所以 be 动词用 is 并缩写成 's。\n**整句意思**：吉米这会儿在什么地方呢？"
   },
   {
    "en": "He's in bed.",
    "zh": "他躺在床上。",
-   "words": {},
-   "explanation": "**语法**：主系表结构，介词短语 in bed 作表语；He's = He is。\n**词组**：in bed「卧床、躺在床上」，bed 前不加冠词，同类 go to bed / stay in bed。"
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写，此处的 's 不是所有格）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "he": {
+     "zh": "他（第三人称单数阳性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "in": {
+     "zh": "在……里面、处于（表示位置或状态）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "bed": {
+     "zh": "床（睡觉用的家具）",
+     "pos": "n.",
+     "ipa": "/bed/"
+    },
+    "in bed": {
+     "zh": "躺在床上、卧床（固定搭配，习惯上不加冠词）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈbed/"
+    }
+   },
+   "explanation": "**重点单词**：in：在……里；bed：床。\n**短语**：in bed = 躺在床上/卧床，固定说法，习惯上不加 the（in bed 指卧床休息；in the bed 多指在床里面或床上的某物）。\n**语法**：he's = he is，这里的 's 是 is 的缩写，不是所有格「他的」；介词短语 in bed 作表语，说明他现在的位置状态。\n**整句意思**：他这会儿正卧床休息呢。"
   },
   {
    "en": "What's the matter with him?",
    "zh": "他怎么啦？",
-   "words": {},
-   "explanation": "**句型**：What's the matter with + 人？「某人怎么啦？」固定句型，询问状况；him 为宾格。\n**词组**：the matter「毛病、问题」，相当于 wrong（What's wrong with him?）。"
+   "words": {
+    "what's": {
+     "zh": "是什么（what is 的缩写）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "what": {
+     "zh": "什么（疑问代词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "matter": {
+     "zh": "毛病、麻烦、问题（此处指身体不适的状况）",
+     "pos": "n.",
+     "ipa": "/ˈmætə(r)/"
+    },
+    "with": {
+     "zh": "关于、对于（与 matter 搭配，指某人出了什么事）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作介词宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "the": {
+     "zh": "这个（定冠词，特指他的情况）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    }
+   },
+   "explanation": "**重点单词**：matter：毛病、麻烦、问题；him：他（he 的宾格）。\n**短语**：What's the matter with...? = ……怎么啦？/……出什么事了？询问人或物状况的高频口语句型。\n**语法**：what's = what is；him 是宾格代词，作介词 with 的宾语，介词后面必须用宾格，所以不能说 with he。\n**整句意思**：他出了什么状况、哪儿不舒服呀？"
   },
   {
    "en": "He feels ill.",
    "zh": "他觉得不舒服。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数阳性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
     "feels": {
-     "zh": "感觉",
+     "zh": "感觉、觉得（feel 的第三人称单数形式，此处作系动词）",
      "pos": "v.",
-     "ipa": "/ˈfil/"
+     "ipa": "/fiːlz/"
+    },
+    "ill": {
+     "zh": "不舒服的、生病的（此处作表语）",
+     "pos": "adj.",
+     "ipa": "/ɪl/"
     }
    },
-   "explanation": "**语法**：feel 作系动词，后接形容词 ill 作表语，不用副词；主语第三人称单数，feel 加 -s。\n**词组**：feel ill「感觉不舒服」。"
+   "explanation": "**重点单词**：feels：感觉、觉得；ill：不舒服的、有病的。\n**语法**：一般现在时；主语 he 是第三人称单数，动词 feel 要加 -s 变成 feels；这里的 feel 是系动词，不是「触摸」，后面直接接形容词 ill 作表语，表示身体自身的感觉。\n**短语**：feel ill = 觉得不舒服、感觉生病了。\n**整句意思**：他自己觉得身体不舒服，像生病了。"
   },
   {
    "en": "He looks ill.",
    "zh": "他看上去是病了。",
    "words": {
+    "he": {
+     "zh": "他（第三人称单数阳性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
     "looks": {
-     "zh": "看（起来）",
+     "zh": "看上去、显得（look 的第三人称单数，此处作系动词）",
      "pos": "v.",
-     "ipa": "/ˈlʊk/"
+     "ipa": "/lʊks/"
+    },
+    "ill": {
+     "zh": "生病的、气色不好的（此处作表语）",
+     "pos": "adj.",
+     "ipa": "/ɪl/"
     }
    },
-   "explanation": "**语法**：look「看起来」作系动词，后接形容词 ill 作表语，与上句 feel ill 句型相同。\n**词组**：look ill「看上去病了」；look / feel / sound + 形容词是常见搭配。"
+   "explanation": "**重点单词**：looks：看上去、显得；ill：生病的、气色不好的。\n**语法**：look 在这句里是系动词，意思是「看起来」，后面接形容词 ill 作表语；主语 he 是第三人称单数，动词加 -s 变 looks。\n**短语**：look ill = 看上去病了；与上句 feel ill 对比：feel ill 是自己感觉生病，look ill 是别人从他的外表看出病态。\n**整句意思**：从他的脸色看，是真生病了。"
   },
   {
    "en": "We must call the doctor.",
    "zh": "我们得去请医生。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
     "must": {
-     "zh": "必须",
+     "zh": "必须、得（情态动词，表示有必要做某事）",
      "pos": "v.",
-     "ipa": "/ˈmʌst/"
+     "ipa": "/mʌst/"
     },
     "call": {
-     "zh": "叫，请",
+     "zh": "请来、叫来（喊人或联系人来）",
      "pos": "v.",
-     "ipa": "/ˈkɔl/"
+     "ipa": "/kɔːl/"
+    },
+    "the": {
+     "zh": "这个（定冠词，特指要请的那位医生）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "doctor": {
-     "zh": "医生",
+     "zh": "医生（给人看病的人）",
      "pos": "n.",
-     "ipa": "/ˈdɑktɚ/"
+     "ipa": "/ˈdɒktə(r)/"
     }
    },
-   "explanation": "**语法**：情态动词 must + 动词原形，表示「必须」，无人称变化。\n**词组**：call the doctor「请医生」，call 此处意为「找……来」。"
+   "explanation": "**重点单词**：must：必须、得（情态动词）；call：请来、叫来；doctor：医生。\n**短语**：call the doctor = 去请医生/叫医生来。\n**语法**：must 是情态动词，表示「必须、有必要」，后面直接接动词原形 call，没有人称和数的变化；句型是「主语 + must + 动词原形」。\n**课文背景**：本课出自《新概念英语》第一册：Jimmy 生病卧床，家人看他脸色不好，商量着要去请医生。\n**整句意思**：咱们得赶紧把医生请来。"
   },
   {
    "en": "Yes, we must.",
    "zh": "是的，一定得请。",
    "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
     "must": {
-     "zh": "必须",
+     "zh": "必须、一定要（表示必要和义务的情态动词）",
      "pos": "v.",
-     "ipa": "/ˈmʌst/"
+     "ipa": "/mʌst/"
     }
    },
-   "explanation": "**语法**：情态动词的简短回答，重复 must，不再接动词原形；否定回答用 No, we needn't。"
+   "explanation": "**语法**：must 是情态动词，此处后面省略了动词 call the doctor，用来回答前文「要不要请医生」的问题，避免重复。\n**整句意思**：是的，我们必须把医生请来。"
   },
   {
    "en": "Can you remember the doctor's telephone number?",
    "zh": "你记得医生的电话号码吗？",
    "words": {
-    "remember": {
-     "zh": "记得，记住",
+    "can": {
+     "zh": "能、会（表示能力的情态动词）",
      "pos": "v.",
-     "ipa": "/ɹɪmˈɛmbɚ/"
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "remember": {
+     "zh": "记得、想起（把信息记在脑子里并能回想起来）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə/"
+    },
+    "the": {
+     "zh": "这个（定冠词，特指他们家请的那位医生）",
+     "pos": "art.",
+     "ipa": "/ðə/"
     },
     "doctor's": {
-     "zh": "医生",
+     "zh": "医生的（名词加 's 构成所有格，表示所属）",
      "pos": "n.",
-     "ipa": "/ˈdɑktɚ/"
+     "ipa": "/ˈdɒktəz/"
     },
-    "telephone": {
-     "zh": "电话",
-     "pos": "n.",
-     "ipa": "/ˈtɛləfˌoʊn/"
+    "telephone number": {
+     "zh": "电话号码（telephone 电话 + number 号码）",
+     "pos": "phr.",
+     "ipa": "/ˈtelɪfəʊn ˈnʌmbə/"
     }
    },
-   "explanation": "**句型**：Can + 主语 + 动词原形？一般疑问句，can 表示能力「能、会」。\n**词组**：名词所有格 the doctor's「医生的」；telephone number「电话号码」。"
+   "explanation": "**重点单词**：remember：记得；doctor's：医生的；telephone number：电话号码。\n**短语**：doctor's telephone number = 医生的电话号码，名词加 's 构成所有格表示所属关系。\n**语法**：Can you remember...? 是 can 引导的一般疑问句，情态动词 can 后接动词原形 remember，询问对方「能不能记得」。\n**整句意思**：你还记得医生的电话号码是多少吗？"
   },
   {
    "en": "Yes. It's 09754.",
    "zh": "记得。是09754。",
-   "words": {},
-   "explanation": "**语法**：It 指代上句的 the doctor's telephone number，避免重复。\n**词组**：电话号码逐位读出，0 可读作 oh 或 zero。"
+   "words": {
+    "yes": {
+     "zh": "记得、是的（此处表示肯定回答上文的问题）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "pron.",
+     "ipa": "/ɪts/"
+    }
+   },
+   "explanation": "**重点单词**：it's：it is 的缩写，it 在此指代上句问到的电话号码。\n**语法**：回答「Can you remember...?」时用 It's + 号码，it 代替 the doctor's telephone number，避免重复。\n**整句意思**：记得，号码就是09754。"
   },
   {
    "en": "Open your mouth, Jimmy. Show me your tongue. Say, 'Ah'.",
    "zh": "把嘴张开，吉米。让我们看看你的舌头。说「啊——」",
    "words": {
+    "open": {
+     "zh": "张开、打开（使闭合的东西打开）",
+     "pos": "v.",
+     "ipa": "/ˈəʊpən/"
+    },
+    "your": {
+     "zh": "你的（第二人称所有格代词）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
     "mouth": {
-     "zh": "嘴",
+     "zh": "嘴、口腔",
      "pos": "n.",
-     "ipa": "/ˈmaʊθ/"
+     "ipa": "/maʊθ/"
+    },
+    "show": {
+     "zh": "给……看、出示（展示给某人看）",
+     "pos": "v.",
+     "ipa": "/ʃəʊ/"
+    },
+    "me": {
+     "zh": "我（第一人称单数宾格代词）",
+     "pos": "pron.",
+     "ipa": "/miː/"
     },
     "tongue": {
-     "zh": "舌头",
+     "zh": "舌头（口腔内的器官，医生看病时常检查）",
      "pos": "n.",
-     "ipa": "/ˈtʌŋ/"
+     "ipa": "/tʌŋ/"
+    },
+    "say": {
+     "zh": "说（发出声音、说出话语）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
     }
    },
-   "explanation": "**句型**：三个祈使句，动词原形开头，省略主语 you；Jimmy 为称呼语。\n**词组**：show + 人 + 物「给某人看某物」，双宾语结构；open your mouth「张开嘴」。"
+   "explanation": "**重点单词**：open：张开；show：给……看；tongue：舌头。\n**短语**：show me your tongue = 把舌头伸给我看看，show 后接双宾语（间接宾语 me + 直接宾语 your tongue）。\n**语法**：三个祈使句，动词原形开头、省略主语 you，是医生下达的指令；Jimmy 是称呼语。\n**课文背景**：这些是医生检查病人时的常用语，看病时听到 Open your mouth 和 Say 'Ah' 就是要检查喉咙。\n**整句意思**：吉米，把嘴张开，伸出舌头让我瞧瞧，说「啊——」。"
   },
   {
    "en": "What's the matter with him, doctor?",
    "zh": "他得了什么病，医生？",
    "words": {
-    "doctor": {
-     "zh": "医生",
+    "what's": {
+     "zh": "……是什么（what is 的缩写，用于提问）",
+     "pos": "pron.",
+     "ipa": "/wɒts/"
+    },
+    "the": {
+     "zh": "这个（定冠词，与 the matter 连用）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "matter": {
+     "zh": "毛病、问题（the matter 指出毛病、麻烦事）",
      "pos": "n.",
-     "ipa": "/ˈdɑktɚ/"
+     "ipa": "/ˈmætə/"
+    },
+    "with": {
+     "zh": "关于、对于（引出有毛病的人或物）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作介词宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "doctor": {
+     "zh": "医生（此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
     }
    },
-   "explanation": "**句型**：What's the matter with + 人？询问病情，与上文同一句型；句末 doctor 为称呼语，直接称呼对方。\n**词组**：the matter「毛病、问题」，相当于 wrong。"
+   "explanation": "**重点单词**：matter：毛病、问题；doctor：医生。\n**短语**：What's the matter with...? = ……怎么了？/……得了什么病？是询问身体状况的常用句型。\n**语法**：what 作主语的特殊疑问句；him 是宾格代词，作介词 with 的宾语；句尾 doctor 是称呼语。\n**整句意思**：医生，他到底哪里不舒服呀？"
   },
   {
    "en": "He has a bad cold, Mr. Williams, so he must stay in bed for a week.",
    "zh": "他得了重感冒，威廉斯先生，因此他必须卧床一周。",
    "words": {
+    "has": {
+     "zh": "得（病）、患（have 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
     "bad": {
-     "zh": "坏的，严重的",
+     "zh": "严重的、厉害的（此处形容感冒程度重，而非「坏」）",
      "pos": "adj.",
-     "ipa": "/ˈbæd/"
+     "ipa": "/bæd/"
     },
     "cold": {
-     "zh": "感冒",
+     "zh": "感冒、着凉（此处是名词，指一种疾病）",
      "pos": "n.",
-     "ipa": "/ˈkoʊld/"
+     "ipa": "/kəʊld/"
     },
-    "must": {
-     "zh": "必须",
+    "so": {
+     "zh": "所以、因此（连接原因和结果的连词）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "stay": {
+     "zh": "待、停留（保持在某个地方或状态）",
      "pos": "v.",
-     "ipa": "/ˈmʌst/"
+     "ipa": "/steɪ/"
+    },
+    "in bed": {
+     "zh": "卧床、躺在床上（in bed 中不加冠词，指躺着养病的状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
+    "for a week": {
+     "zh": "长达一周（for + 时间段，表示持续多久）",
+     "pos": "phr.",
+     "ipa": "/fɔː ə wiːk/"
     }
    },
-   "explanation": "**语法**：so 并列连词「所以」，连接两个分句表示结果；Mr. Williams 为插入的称呼语，用逗号隔开，不充当句子成分；must + 动词原形。\n**词组**：have a bad cold「患重感冒」，cold 作「感冒」讲是可数名词；stay in bed「卧床」；for + 时间段（for a week「一周」）。"
+   "explanation": "**重点单词**：bad cold：重感冒；stay：待着；so：所以。\n**短语**：have a cold = 患感冒；stay in bed = 卧床休息；for a week = 持续一星期。\n**语法**：so 是并列连词，连接原因（得了重感冒）和结果（必须卧床）；must 表示「必须」，语气较强；for a week 中 for 引出时间段。\n**课文背景**：本课讲小吉米得了重感冒，妈妈请来医生诊治，医生诊断后叮嘱他卧床一周还不能上学。\n**整句意思**：他得了重感冒，威廉斯先生，所以这一星期他都得躺在床上养病。"
   },
   {
    "en": "That's good news for Jimmy.",
    "zh": "对吉米来说，这可是个好消息。",
    "words": {
+    "that's": {
+     "zh": "那是、这是（that is 的缩写形式，口语中很常用）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "good": {
+     "zh": "好的、令人高兴的（形容消息内容让人开心）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
     "news": {
-     "zh": "消息",
+     "zh": "消息、新闻（不可数名词，没有复数形式，不说 a news）",
      "pos": "n.",
-     "ipa": "/ˈnuz/"
+     "ipa": "/njuːz/"
+    },
+    "for": {
+     "zh": "对……来说、为（介词，引出消息涉及的对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "jimmy": {
+     "zh": "吉米（男孩名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɪmi/"
     }
    },
-   "explanation": "**语法**：That 指代上文「卧床一周」这件事；news 为不可数名词，前面不加 a。\n**词组**：good news for sb.「对某人是好消息」。"
+   "explanation": "**重点单词**：news：消息（不可数名词，形式上永远是单数）；good news：好消息；for：对……而言。\n**语法**：That's 是 That is 的缩写，口语中常用紧缩形式。for Jimmy 是介词短语，表示“对吉米来说”，放在句尾补充说明。\n**整句意思**：听到这个消息，吉米该高兴坏了。"
   },
   {
    "en": "Good news? Why?",
    "zh": "好消息？为什么？",
    "words": {
+    "good": {
+     "zh": "好的（这里重复对方刚说的话，表怀疑或追问）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
     "news": {
-     "zh": "消息",
+     "zh": "消息（不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈnuz/"
+     "ipa": "/njuːz/"
+    },
+    "good news": {
+     "zh": "好消息（固定搭配，news 前不加 a，也没有复数）",
+     "pos": "phr.",
+     "ipa": "/ɡʊd ˈnjuːz/"
+    },
+    "why": {
+     "zh": "为什么（疑问副词，单独用来追问原因）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
     }
    },
-   "explanation": "**句型**：省略句，只保留关键词表示反问和追问，是口语常见说法。"
+   "explanation": "**短语**：Good news? = (Is it) good news? 口语中的省略问句，把主语和系动词省掉了，直接重复关键词表示疑问。\n**语法**：Why 单独成句是省略用法，完整形式是 Why is it good news?，专门用来追问原因，下文通常用 because 来回答。\n**整句意思**：好消息？为什么这么说呀？"
   },
   {
    "en": "Because he doesn't like school!",
    "zh": "因为他不喜欢上学。",
-   "words": {},
-   "explanation": "**语法**：because 引导原因状语从句，单独成句回答 Why?；主语第三人称单数，否定用 doesn't + 动词原形。\n**词组**：like school「喜欢上学」，school 前不加冠词。"
+   "words": {
+    "because": {
+     "zh": "因为（连词，专门用来回答 why 的提问）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性代词，这里指吉米）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，用于第三人称单数的否定）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "like": {
+     "zh": "喜欢（动词，后面直接接名词表示喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "school": {
+     "zh": "学校（不加冠词时指“上学”这件事，不是具体某所学校）",
+     "pos": "n.",
+     "ipa": "/skuːl/"
+    }
+   },
+   "explanation": "**重点单词**：because：因为；like：喜欢；school：学校（go to school / like school 中不加冠词表示“上学”）。\n**语法**：一般现在时的否定句：主语 he 是第三人称单数，否定要用 doesn't（= does not）+ 动词原形 like，不能说 he doesn't likes。because 引导原因，正好呼应上句的 Why 提问。\n**课文背景**：吉米生病请假在家不用上学，医生说他好转、可以起床活动，反而成了他的“好消息”——幽默就在于此：他本来就讨厌上学。\n**整句意思**：因为他不喜欢上学呀！"
   }
  ]
 }

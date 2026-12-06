@@ -4,212 +4,562 @@
   {
    "en": "Where do you come from?",
    "zh": "你是哪国人？",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句，where 询问籍贯；助动词 do 后接动词原形 come。\n**词组**：come from + 国家/地点「来自……」，用于询问对方是哪里人。"
+   "words": {
+    "where": {
+     "zh": "哪里、何处（用于询问地点或来源）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "do": {
+     "zh": "助动词，无实义（构成疑问句，主语是 you 等复数时用 do）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "come": {
+     "zh": "来（与 from 连用即 come from，表示来自某地）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "from": {
+     "zh": "从、自（表示来源出处）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    }
+   },
+   "explanation": "**重点单词**：where：哪里；come：来；from：从。\n**短语**：come from = 来自、是某国人；Where do you come from? 是询问对方国籍的常用句。\n**语法**：特殊疑问句结构：疑问词 where + 助动词 do + 主语 you + 动词原形 come。一般现在时，主语是 you，所以要借助动词 do 构成疑问语序。\n**整句意思**：你从哪个国家来？也就是问你是哪国人。"
   },
   {
    "en": "I come from England.",
    "zh": "我是英国人。",
-   "words": {},
-   "explanation": "**语法**：一般现在时，陈述国籍、事实；主语 I，动词用原形。\n**词组**：come from England「来自英国」，国名首字母大写。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "come": {
+     "zh": "来（主语是 I 时动词用原形）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "come from": {
+     "zh": "来自、出生于（固定搭配，回答籍贯或国籍时使用）",
+     "pos": "phr.",
+     "ipa": "/kʌm frɒm/"
+    },
+    "from": {
+     "zh": "从、自（表示来源地）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "england": {
+     "zh": "英格兰、英国（西欧国家，专有名词首字母大写）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlənd/"
+    }
+   },
+   "explanation": "**重点单词**：England：英国；come from：来自。\n**短语**：come from + 国家名 = 来自某国、是某国人。\n**语法**：一般现在时陈述句，主语 I 后动词用原形 come；一般现在时表示国籍这种长期不变的事实。\n**整句意思**：我来自英国，换句话说我是英国人。"
   },
   {
    "en": "What's the climate like in your country?",
    "zh": "你们国家的气候怎么样？",
-   "words": {},
-   "explanation": "**句型**：What's + 名词 + like?「……怎么样？」What's = What is，like 是介词。\n**语法**：in your country 作地点状语；climate 用 the 特指「贵国的气候」。"
+   "words": {
+    "what's": {
+     "zh": "……是什么（what is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "climate": {
+     "zh": "气候（一个地区常年总的天气特点，与某天的 weather 不同）",
+     "pos": "n.",
+     "ipa": "/ˈklaɪmət/"
+    },
+    "like": {
+     "zh": "像……的样子（介词，此处不是动词「喜欢」）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "in": {
+     "zh": "在（表示范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "your": {
+     "zh": "你的、你们的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː(r)/"
+    },
+    "country": {
+     "zh": "国家（此指对方所在的国家）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：climate：气候；country：国家。\n**短语**：What's...like? = ……怎么样？（询问人或事物性质、特点的固定句型）；in your country = 在你们国家。\n**语法**：What be ... like? 固定句型，What's = What is；句中 like 是介词「像」，问「气候像什么样子」，不要误当作动词「喜欢」。\n**整句意思**：你们国家的气候是什么样的？"
   },
   {
    "en": "It's mild, but it's not always pleasant.",
    "zh": "气候温和，但也不总是宜人的。",
    "words": {
+    "it's": {
+     "zh": "它是……（it is 的缩写，it 指气候）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
     "mild": {
-     "zh": "温和的，温暖的",
+     "zh": "温和的、温和宜人的（形容气候不冷不热、不猛烈）",
      "pos": "adj.",
-     "ipa": "/ˈmaɪld/"
+     "ipa": "/maɪld/"
+    },
+    "but": {
+     "zh": "但是（连接分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "not": {
+     "zh": "不（构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
     },
     "always": {
-     "zh": "总是",
+     "zh": "总是、一直（频率副词，表示全部时间）",
      "pos": "adv.",
-     "ipa": "/ˈɔlwˌeɪz/"
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "pleasant": {
+     "zh": "宜人的、令人舒服的（形容天气让人愉快）",
+     "pos": "adj.",
+     "ipa": "/ˈpleznt/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句，表转折；not always「并不总是」，部分否定。\n**词组**：mild「温和的」，常用于形容气候；it 代替 the climate。"
+   "explanation": "**重点单词**：mild：温和的；pleasant：宜人的。\n**短语**：not always = 不总是、并非时时如此。\n**语法**：but 连接前后两个分句，表示转折；it's = it is，it 指气候；mild 和 pleasant 都是形容词作表语；always 是频率副词，放在 be 动词之后；not always 是部分否定，意为「并非总是」。\n**整句意思**：气候挺温和的，不过也不是时时刻刻都那么舒服。"
   },
   {
    "en": "The weather's often cold in North and windy in the East.",
    "zh": "北部的天气常常寒冷，东部则常常刮风。",
    "words": {
-    "north": {
-     "zh": "北方",
+    "weather's": {
+     "zh": "天气（weather is 的缩写，'s 是 is 的缩写）",
      "pos": "n.",
-     "ipa": "/ˈnɔɹθ/"
+     "ipa": "/ˈweðəz/"
+    },
+    "often": {
+     "zh": "常常、经常（频率副词，表示多数时候）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "cold": {
+     "zh": "寒冷的、冷的",
+     "pos": "adj.",
+     "ipa": "/kəʊld/"
+    },
+    "windy": {
+     "zh": "风大的、刮风的（wind 的形容词形式，y 结尾）",
+     "pos": "adj.",
+     "ipa": "/ˈwɪndi/"
+    },
+    "north": {
+     "zh": "北方、北部（方位名词，首字母大写指具体地区）",
+     "pos": "n.",
+     "ipa": "/nɔːθ/"
     },
     "east": {
-     "zh": "东方",
+     "zh": "东、东部（方位名词，指英国东部地区）",
      "pos": "n.",
-     "ipa": "/ˈist/"
+     "ipa": "/iːst/"
+    },
+    "and": {
+     "zh": "而且、则（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     }
    },
-   "explanation": "**语法**：weather's = weather is；cold 和 windy 两个并列表语共用 is；频率副词 often 位于 be 动词之后。\n**词组**：in the East「在东部」，方位名词与 the 连用（原句作 in North，标准写法是 in the North）。"
+   "explanation": "**重点单词**：weather：天气；windy：刮风的。\n**短语**：in the North / in the East = 在北部/在东部。\n**语法**：weather's = weather is；cold 和 windy 都是形容词作表语，描述天气状况；and 连接两个并列分句，后一分句省略了 it's often，避免重复。\n**课文背景**：North、East 首字母大写，特指英国的北部地区和东部地区。\n**整句意思**：北部天气常常很冷，东部则经常刮大风。"
   },
   {
    "en": "It's often wet in the West and sometimes warm in the south.",
    "zh": "西部常下雨，南部有时则很暖和。",
    "words": {
     "wet": {
-     "zh": "潮湿的",
+     "zh": "湿的、多雨的（此指西部地区经常下雨）",
      "pos": "adj.",
-     "ipa": "/ˈwɛt/"
+     "ipa": "/wet/"
+    },
+    "sometimes": {
+     "zh": "有时、间或（频率副词，频率低于 often）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmtaɪmz/"
+    },
+    "warm": {
+     "zh": "温暖的、暖和的（比 hot 温度低）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
     },
     "west": {
-     "zh": "西方",
+     "zh": "西、西部（方位名词，指英国西部地区）",
      "pos": "n.",
-     "ipa": "/ˈwɛst/"
+     "ipa": "/west/"
     },
     "south": {
-     "zh": "南方",
+     "zh": "南、南部（方位名词，指英国南部地区）",
      "pos": "n.",
-     "ipa": "/ˈsaʊθ/"
+     "ipa": "/saʊθ/"
     }
    },
-   "explanation": "**语法**：it 指天气；and 连接两个并列表语 wet / warm，各自带频率副词和地点状语。\n**词组**：in the West「在西部」；in the south「在南部」，方位名词前加 the。"
+   "explanation": "**重点单词**：wet：潮湿多雨的；warm：温暖的。\n**短语**：in the West = 在西部；in the south = 在南部。\n**语法**：句型与上句一致：it 指天气，wet 和 warm 作表语；often（经常）和 sometimes（有时）都是频率副词，sometimes 表示的频率更低。\n**课文背景**：本句继续介绍英国各地气候特点：西部受海洋影响雨水多，南部相对暖和。\n**整句意思**：西部经常下雨，南部有时还挺暖和。"
   },
   {
    "en": "Which seasons do you like best?",
    "zh": "你最喜欢哪些季节？",
    "words": {
+    "which": {
+     "zh": "哪些、哪一个（疑问词，用于在一定范围内作出选择）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "seasons": {
-     "zh": "季节",
+     "zh": "季节（season 的复数，一年分春夏秋冬四季）",
      "pos": "n.",
-     "ipa": "/ˈsizən/"
+     "ipa": "/ˈsiːzənz/"
+    },
+    "do": {
+     "zh": "（助动词，本身无实义，放在主语前帮助构成疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢、喜爱（表示对某事物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
     },
     "best": {
-     "zh": "最",
+     "zh": "最、最好地（well 的最高级，修饰 like 表示「最喜欢」）",
      "pos": "adv.",
-     "ipa": "/ˈbɛst/"
+     "ipa": "/best/"
     }
    },
-   "explanation": "**句型**：特殊疑问句：which + 名词 seasons + do + 主语 + 动词原形？which seasons 对宾语提问。\n**词组**：like ... best「最喜欢……」，best 是副词，修饰 like。"
+   "explanation": "**重点单词**：which：哪些；seasons：季节；like：喜欢；best：最。\n**语法**：which 引导特殊疑问句，作定语修饰 seasons，表示在一定范围内挑选；do 是助动词，提到主语 you 之前构成疑问语序；like best 即「最喜欢」，best 为 well 的最高级。\n**整句意思**：所有季节里头，你最喜欢的是哪几个呀？"
   },
   {
    "en": "I like spring and summer.",
    "zh": "我最喜欢春季和夏季。",
-   "words": {},
-   "explanation": "**语法**：一般现在时表示喜好；and 连接两个并列宾语。\n**词组**：like + 名词「喜欢……」；季节名前不加冠词。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词，书写时永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "like": {
+     "zh": "喜欢、喜爱（表达对季节等的偏好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "spring": {
+     "zh": "春天、春季（一年中的第一个季节，万物复苏）",
+     "pos": "n.",
+     "ipa": "/sprɪŋ/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列的词或成分）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "summer": {
+     "zh": "夏天、夏季（一年中最热的季节）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmə/"
+    }
+   },
+   "explanation": "**重点单词**：spring：春季；summer：夏季；like：喜欢。\n**语法**：一般现在时陈述个人喜好；and 连接两个并列名词 spring and summer，共同作 like 的宾语。\n**整句意思**：一年四季当中，我喜欢的是春天和夏天。"
   },
   {
    "en": "The days are long and the night are short.",
    "zh": "因为此时白天长而夜晚短。",
    "words": {
-    "night": {
-     "zh": "夜晚",
+    "the": {
+     "zh": "这、那（定冠词，特指上文谈及的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "days": {
+     "zh": "白天、日间（day 的复数，与夜晚相对）",
      "pos": "n.",
-     "ipa": "/ˈnaɪt/"
+     "ipa": "/deɪz/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "long": {
+     "zh": "长的、漫长的（指白天持续时间久）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "and": {
+     "zh": "而、并且（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "night": {
+     "zh": "夜晚、夜间（与 day 白天相对）",
+     "pos": "n.",
+     "ipa": "/naɪt/"
+    },
+    "short": {
+     "zh": "短的、短暂的（指夜晚持续时间不长）",
+     "pos": "adj.",
+     "ipa": "/ʃɔːt/"
     }
    },
-   "explanation": "**语法**：and 连接两个「主系表」并列分句；主语为复数，be 动词用 are（标准写法为 the nights are short，night 应用复数）。\n**词组**：the days are long and the nights are short「昼长夜短」。"
+   "explanation": "**重点单词**：days：白天；long：长的；night：夜晚；short：短的。\n**语法**：and 连接两个「主语 + be + 形容词」的分句，long 和 short 作表语说明主语特征；一般现在时描述季节的客观规律；译文补出「因为此时」，把本句与上一句的喜好衔接成因果关系。\n**整句意思**：这个时节白天拖得很长，夜晚却很短。"
   },
   {
    "en": "The sun rises early and sets late.",
    "zh": "太阳升得早而落得晚。",
    "words": {
+    "sun": {
+     "zh": "太阳（天空中发光发热的恒星）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
     "rises": {
-     "zh": "升起",
+     "zh": "升起、上升（rise 的第三人称单数形式，指太阳从地平线升起）",
      "pos": "v.",
-     "ipa": "/ˈɹaɪz/"
+     "ipa": "/ˈrɪzɪz/"
     },
     "early": {
-     "zh": "早",
+     "zh": "早地、提早（修饰动词，表示时间早）",
      "pos": "adv.",
-     "ipa": "/ˈɝli/"
+     "ipa": "/ˈɜːli/"
+    },
+    "and": {
+     "zh": "而、并且（连接两个并列谓语）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
     },
     "sets": {
-     "zh": "（太阳）落下去",
+     "zh": "落下、西沉（set 的第三人称单数形式，指太阳落山）",
      "pos": "v.",
-     "ipa": "/ˈsɛt/"
+     "ipa": "/sets/"
     },
     "late": {
-     "zh": "晚，迟",
+     "zh": "晚地、迟（修饰动词，表示时间晚）",
      "pos": "adv.",
-     "ipa": "/ˈleɪt/"
+     "ipa": "/leɪt/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语，共用主语 the sun；主语为第三人称单数，rise 和 set 均加 -s。\n**词组**：rise「升起」、set「落下」，均为不及物动词；early / late 作副词修饰动词。"
+   "explanation": "**重点单词**：rises：升起；sets：落下；early：早；late：晚。\n**语法**：主语 the sun 是第三人称单数，一般现在时中动词 rises、sets 都要加 -s；and 连接两个并列谓语 rises early 和 sets late；early 和 late 是副词，分别修饰两个动词，表示自然规律。\n**整句意思**：太阳出来得早，落山落得晚。"
   },
   {
    "en": "I don't like autumn and winter.",
    "zh": "我不喜欢秋季和冬季。",
-   "words": {},
-   "explanation": "**语法**：一般现在时的否定句：don't + 动词原形 like；and 连接并列宾语 autumn 和 winter。\n**词组**：not ... A and B 在否定句中表示 A、B 都不包括。"
+   "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写形式，用来构成否定句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "like": {
+     "zh": "喜欢、喜爱（本句中用于否定，表示不喜欢）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "autumn": {
+     "zh": "秋天、秋季（英式常用说法，美式多说 fall）",
+     "pos": "n.",
+     "ipa": "/ˈɔːtəm/"
+    },
+    "and": {
+     "zh": "和、与（连接两个并列宾语）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "winter": {
+     "zh": "冬天、冬季（一年中最冷的季节）",
+     "pos": "n.",
+     "ipa": "/ˈwɪntə/"
+    }
+   },
+   "explanation": "**重点单词**：autumn：秋季；winter：冬季；like：喜欢。\n**短语**：don't = do not。\n**语法**：一般现在时否定句结构为「主语 + don't + 动词原形」，即 don't like；and 连接并列宾语 autumn and winter，两个季节一起被否定。\n**整句意思**：秋天和冬天这两个季节我可不喜欢。"
   },
   {
    "en": "The days are short and the nights are long.",
    "zh": "因为此时白天短而夜晚长。",
    "words": {
-    "nights": {
-     "zh": "夜晚",
+    "the": {
+     "zh": "这、那（定冠词，特指所谈论的时段）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "days": {
+     "zh": "白天、日间（day 的复数）",
      "pos": "n.",
-     "ipa": "/ˈnaɪt/"
+     "ipa": "/deɪz/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "short": {
+     "zh": "短的、短暂的（指白天持续时间不长）",
+     "pos": "adj.",
+     "ipa": "/ʃɔːt/"
+    },
+    "and": {
+     "zh": "而、并且（连接两个并列分句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "nights": {
+     "zh": "夜晚（night 的复数，指夜间的时段）",
+     "pos": "n.",
+     "ipa": "/naɪts/"
+    },
+    "long": {
+     "zh": "长的、漫长的（指夜晚持续时间久）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列分句；主语 the days / the nights 均为复数，be 动词用 are。\n**词组**：the days are short and the nights are long「昼短夜长」，与上文的「昼长夜短」相对。"
+   "explanation": "**重点单词**：nights：夜晚；short：短的；long：长的。\n**语法**：句型与第3句完全一致，用「the days / the nights are + 形容词」的主系表结构；short 与 long 互为反义词，和春夏的「long days, short nights」形成鲜明对比；译文补出「因为此时」，说明这是不喜欢秋冬的原因。\n**整句意思**：这个时节白天短得很，夜晚却拖得老长。"
   },
   {
    "en": "The sun rises late and sets early.",
    "zh": "太阳升得迟而落得早。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指独一无二的天体太阳）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "sun": {
+     "zh": "太阳（发光发热、给地球带来白天和温暖的星球）",
+     "pos": "n.",
+     "ipa": "/sʌn/"
+    },
     "rises": {
-     "zh": "升起",
+     "zh": "升起、上升（rise 的第三人称单数，指太阳从地平线升起）",
      "pos": "v.",
-     "ipa": "/ˈɹaɪz/"
+     "ipa": "/ˈrɪzɪz/"
     },
     "late": {
-     "zh": "晚，迟",
+     "zh": "迟、晚（指升起来的时间比平常晚）",
      "pos": "adv.",
-     "ipa": "/ˈleɪt/"
+     "ipa": "/leɪt/"
+    },
+    "and": {
+     "zh": "和、而（连接两个并列的动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
     },
     "sets": {
-     "zh": "（太阳）落下去",
+     "zh": "落下、沉没（set 的第三人称单数，指太阳落到地平线以下）",
      "pos": "v.",
-     "ipa": "/ˈsɛt/"
+     "ipa": "/sets/"
     },
     "early": {
-     "zh": "早",
+     "zh": "早、提早（指落下的时间早）",
      "pos": "adv.",
-     "ipa": "/ˈɝli/"
+     "ipa": "/ˈɜːli/"
     }
    },
-   "explanation": "**语法**：and 连接两个并列谓语，共用主语 the sun；主语为第三人称单数，动词加 -s。\n**词组**：rise late / set early「升得迟、落得早」，与 rises early and sets late 相对。"
+   "explanation": "**重点单词**：rises：升起；sets：落下；late：迟、晚；early：早。\n**短语**：rise late = 升得迟；set early = 落得早（副词 late / early 分别修饰两个动词）。\n**语法**：一般现在时表示经常发生、有规律的自然现象；and 连接 rises 和 sets 两个并列谓语，共用主语 The sun。\n**课文背景**：这句描写英国冬天的昼夜情况——冬季昼短夜长，太阳升得晚、落得早。\n**整句意思**：太阳很晚才升起来，很早就落下去了。"
   },
   {
    "en": "Our climate is not very good, but it's certainly interesting.",
    "zh": "虽然我们国家的气候并不很好，但又确实很有意思。",
    "words": {
-    "interesting": {
-     "zh": "有趣的，有意思的",
+    "our": {
+     "zh": "我们的（第一人称复数所有格，此指我们国家的）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "climate": {
+     "zh": "气候（一个地区长年总的天气状况，与指某天天气的 weather 不同）",
+     "pos": "n.",
+     "ipa": "/ˈklaɪmət/"
+    },
+    "good": {
+     "zh": "好的（指天气条件令人满意）",
      "pos": "adj.",
-     "ipa": "/ˈɪntɹəstɪŋ/"
+     "ipa": "/ɡʊd/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，此处缓和否定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "but": {
+     "zh": "但是、可是（表示转折，前后意思相对）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "certainly": {
+     "zh": "确实、无疑（加强肯定语气的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "interesting": {
+     "zh": "有趣的、有意思的（指天气多变、值得谈论）",
+     "pos": "adj.",
+     "ipa": "/ˈɪntrəstɪŋ/"
     }
    },
-   "explanation": "**语法**：but 连接转折并列分句；前一分句为 be 动词的否定式 is not。\n**词组**：certainly「确实」，副词修饰形容词 interesting；not very good「不太好」。"
+   "explanation": "**重点单词**：climate：气候（指一个地区长年的天气状况，与指某天天气的 weather 不同）；certainly：确实、无疑；interesting：有趣的。\n**短语**：not very good = 不太好（very 让否定的口气更委婉）；it's = it is 的缩写。\n**语法**：but 连接两个并列分句，前后意思发生转折；it 代指前面的 climate，避免重复；副词 certainly 紧跟在 is 之后加强肯定语气。\n**整句意思**：我们这儿的气候虽然算不上好，但确实变化多端、挺有意思。"
   },
   {
    "en": "It's our favourite subject of conversation.",
    "zh": "天气是我们最喜欢谈论的话题。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写，it 指代上文谈到的天气）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格，修饰 subject）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
+    "favourite": {
+     "zh": "最喜欢的（英式拼写，美式写作 favorite）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪvərɪt/"
+    },
     "subject": {
-     "zh": "话题",
+     "zh": "话题、主题（谈话所谈论的内容）",
      "pos": "n.",
-     "ipa": "/səbdʒˈɛkt/"
+     "ipa": "/ˈsʌbdʒɪkt/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系，连接 subject 和 conversation）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
     },
     "conversation": {
-     "zh": "谈话",
+     "zh": "谈话、交谈（人与人之间的对话交流）",
      "pos": "n.",
-     "ipa": "/ˌkɑnvɚsˈeɪʃən/"
+     "ipa": "/ˌkɒnvəˈseɪʃn/"
     }
    },
-   "explanation": "**语法**：it 代替上文的 our climate（即谈论天气）；主系表结构。\n**词组**：favourite「最喜欢的」，形容词；subject of conversation「话题」，of 表示所属。"
+   "explanation": "**重点单词**：favourite：最喜欢的；subject：话题、主题；conversation：交谈、谈话。\n**短语**：subject of conversation = 谈论的话题；favourite subject = 最喜欢的话题。\n**语法**：It 指代上文提到的天气；句子主干是 It's our favourite subject，介词短语 of conversation 作后置定语修饰 subject，说明是什么样的话题；our 是形容词性物主代词作定语。\n**课文背景**：英国天气多变、难以预测，英国人习惯以谈天气来寒暄、打开话匣子，所以天气成了他们最常聊、最爱聊的话题。\n**整句意思**：天气是我们大家最爱聊的话题。"
   }
  ]
 }

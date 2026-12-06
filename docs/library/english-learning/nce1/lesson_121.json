@@ -4,140 +4,507 @@
   {
    "en": "I bought two expensive dictionaries here half an hour ago.",
    "zh": "半小时以前我在这里买了两本很贵的辞典。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 bought（buy 的过去式）；ago「以前」与一般过去时连用。\n**词组**：half an hour ago「半小时前」；here 作地点状语，置于宾语之后。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **customer** (n.) 顾客\n- **forget** (v.) 忘记\n- **forgotten** (v.) 忘记（过去分词）\n- **manager** (n.) 经理"
+   "words": {
+    "bought": {
+     "zh": "买（buy 的过去式，指已经买好了）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "expensive": {
+     "zh": "昂贵的、价格高的（花钱多的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "dictionaries": {
+     "zh": "辞典、词典（dictionary 的复数，指两本辞典）",
+     "pos": "n.",
+     "ipa": "/ˈdɪkʃənriz/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指说话人所在的这家店）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "half": {
+     "zh": "一半、半个（半小时即三十分钟）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "hour": {
+     "zh": "小时（时间单位，六十分钟）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə(r)/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间词后面，表示距今多久之前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：bought：买（buy 的过去式）；expensive：昂贵的；dictionaries：辞典（复数）；ago：……以前。\n**短语**：half an hour = 半小时；half an hour ago = 半小时以前。\n**语法**：一般过去时。bought 是 buy 的不规则过去式；ago 必须与过去时连用，并放在时间词组末尾：half an hour ago「半小时前」。\n**整句意思**：我半个小时前在这家店里买了两本价格不菲的辞典。"
   },
   {
    "en": "But I forgot to take them with me.",
    "zh": "但是我忘了拿走。",
    "words": {
+    "but": {
+     "zh": "但是（表示转折，前后情况相反）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
     "forgot": {
-     "zh": "忘记（过去式）",
+     "zh": "忘记（forget 的过去式，指该做却没做）",
      "pos": "v.",
-     "ipa": "/fɚɡˈɑt/"
+     "ipa": "/fəˈɡɒt/"
+    },
+    "take": {
+     "zh": "拿、带走（随身拿着离开）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，指前句那两本辞典）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "with": {
+     "zh": "带着、和……一起（take...with me「随身带上」）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     }
    },
-   "explanation": "**句型**：forget to do sth.「忘记去做某事」（事情还没做）。\n**词组**：take sth. with sb.「随身带上某物」，主语是 I 故用 with me；them 代替 two dictionaries。"
+   "explanation": "**重点单词**：forgot：忘了（该做却没做）；take：拿走、带走；them：它们（指辞典）。\n**短语**：forget to do sth = 忘记去做某事；take...with sb = 随身携带……。\n**语法**：一般过去时。forget to take 中不定式表示「要拿」这个动作没有发生；them 作 take 的宾语，回指上句的两本辞典。\n**整句意思**：可是我忘了把那两本书随身带走了。"
   },
   {
    "en": "Who served you, sir?",
    "zh": "是谁接待您的，先生？",
    "words": {
+    "who": {
+     "zh": "谁（疑问代词，用来问人）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
     "served": {
-     "zh": "照应，服务，接待",
+     "zh": "接待、服务（serve 的过去式，指店员为顾客服务）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/sɜːvd/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，此处对顾客表尊称）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "sir": {
+     "zh": "先生（英语中对男性顾客的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/sɜː(r)/"
     }
    },
-   "explanation": "**句型**：who 引导特殊疑问句，who 作主语，用陈述句语序。\n**词组**：serve sb.「接待某人」；sir「先生」，称呼语置于句末。"
+   "explanation": "**重点单词**：served：接待、服务（serve 的过去式）；sir：先生（对男顾客的尊称）；who：谁。\n**语法**：who 作主语的特殊疑问句。疑问词 who 本身就是主语，故不用助动词 did 提前，语序不倒装，谓语 served 直接用过去式。\n**课文背景**：顾客说忘了拿辞典，店员追问「是谁接待您的」，想帮他认出当时的接待人，好找回那两本书。\n**整句意思**：先生，刚才是哪位店员接待您的？"
   },
   {
    "en": "The lady who is standing behind the counter.",
    "zh": "站在柜台后面的那位女士。",
    "words": {
-    "counter": {
-     "zh": "柜台",
+    "lady": {
+     "zh": "女士、小姐（对女性的礼貌称呼，此指女店员）",
      "pos": "n.",
-     "ipa": "/ˈkaʊntɚ/"
+     "ipa": "/ˈleɪdi/"
+    },
+    "who": {
+     "zh": "……的那位（关系代词，引导从句修饰 lady）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "standing": {
+     "zh": "站着（stand 的现在分词，表示此刻正站着）",
+     "pos": "v.",
+     "ipa": "/ˈstændɪŋ/"
+    },
+    "behind": {
+     "zh": "在……后面（位置在后方）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "counter": {
+     "zh": "柜台（商店里售货结账用的长台子）",
+     "pos": "n.",
+     "ipa": "/ˈkaʊntə(r)/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 the lady（who = the lady，作从句主语）；简略回答，只保留主语部分，谓语省略。\n**语法**：is standing 为现在进行时。\n**词组**：behind the counter「在柜台后面」。"
+   "explanation": "**重点单词**：lady：女士；standing：正站着；behind：在……后面；counter：柜台。\n**短语**：behind the counter = 在柜台后面（店员工作时的位置）。\n**语法**：who is standing behind the counter 是定语从句，修饰先行词 lady；who 在从句中作主语，从句用现在进行时 is standing，强调「此刻正站在那儿」。本句是省略式回答，补全为 The lady who is standing behind the counter served me.\n**整句意思**：是正站在柜台后面的那位女士接待的。"
   },
   {
    "en": "Which books did you buy?",
    "zh": "您买的是两本什么书？",
-   "words": {},
-   "explanation": "**句型**：which + 名词 构成特殊疑问句，which books 作 buy 的宾语；did + 主语 + 动词原形。\n**词组**：which「哪些」，在已知范围内选择。"
+   "words": {
+    "which": {
+     "zh": "哪、哪些（在一定范围内挑选询问）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "books": {
+     "zh": "书（book 的复数，此指那两本辞典）",
+     "pos": "n.",
+     "ipa": "/bʊks/"
+    },
+    "did": {
+     "zh": "助动词（do 的过去式，用来构成过去时的疑问句）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    },
+    "buy": {
+     "zh": "买、购买（did 提前后动词用原形）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    }
+   },
+   "explanation": "**重点单词**：which：哪些、哪一个；did：do 的过去式（构成疑问）；buy：买。\n**语法**：特殊疑问句。did 是助动词，提到主语 you 前构成过去时疑问，后面动词还原为原形 buy；which books 是疑问词组，作 buy 的宾语；which 暗示是在已知范围内挑选辨认。\n**整句意思**：您当时买的是哪两本书？"
   },
   {
    "en": "The books which are on the counter.",
    "zh": "就是柜台上的那两本。",
    "words": {
-    "counter": {
-     "zh": "柜台",
+    "books": {
+     "zh": "书（book 的复数，指那两本辞典）",
      "pos": "n.",
-     "ipa": "/ˈkaʊntɚ/"
+     "ipa": "/bʊks/"
+    },
+    "which": {
+     "zh": "……的那些（关系代词，引导从句修饰 books）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "are": {
+     "zh": "是、在（be 的复数形式，表示所处的位置状态）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "on": {
+     "zh": "在……上面（物体贴放在表面上）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "counter": {
+     "zh": "柜台（商店里售货结账的长台子）",
+     "pos": "n.",
+     "ipa": "/ˈkaʊntə(r)/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 the books（which = the books，作从句主语）；简略回答，只保留宾语部分。\n**语法**：先行词 books 为复数，从句 be 动词用 are。"
+   "explanation": "**重点单词**：which：那些（引导从句的关系代词）；on：在……上面；counter：柜台。\n**短语**：on the counter = 在柜台上。\n**语法**：which are on the counter 是定语从句，修饰先行词 books；which 指物并在从句中作主语，故从句谓语用复数 are；be + 介词短语表示「摆在柜台上」的状态。本句同为省略式回答，指认就是柜台上的那两本。\n**整句意思**：就是摆在柜台上的那两本书。"
   },
   {
    "en": "Did you serve this gentleman half an hour ago, Caroline?",
    "zh": "卡罗琳，半小时前你接待过这位先生吗？",
    "words": {
-    "serve": {
-     "zh": "照应，服务，接待",
+    "did": {
+     "zh": "（助动词 do 的过去式，构成过去时疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/dɪd/"
+    },
+    "serve": {
+     "zh": "接待、服务（指店员为顾客服务）",
+     "pos": "v.",
+     "ipa": "/sɜːv/"
+    },
+    "this": {
+     "zh": "这位、这个（指近处的某人某物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "gentleman": {
+     "zh": "先生、绅士（对男子的礼貌称呼）",
+     "pos": "n.",
+     "ipa": "/ˈdʒentlmən/"
+    },
+    "half": {
+     "zh": "半、一半（half an hour 即半小时）",
+     "pos": "num.",
+     "ipa": "/hɑːf/"
+    },
+    "an": {
+     "zh": "一（不定冠词，用于以元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "hour": {
+     "zh": "小时（h 不发音，故前面用 an）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间词后面，与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "caroline": {
+     "zh": "卡罗琳（女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈkærəlaɪn/"
     }
    },
-   "explanation": "**句型**：一般疑问句 Did + 主语 + 动词原形；称呼语 Caroline 置于句末。\n**词组**：serve sb.「接待某人」；gentleman「先生」，复数为 gentlemen。"
+   "explanation": "**重点单词**：serve：接待（顾客）；gentleman：先生、绅士；ago：……以前（放在时间词后）。\n**短语**：half an hour = 半小时（hour 的 h 不发音，冠词用 an 不用 a）；half an hour ago = 半小时前。\n**语法**：一般过去时的一般疑问句结构为 Did + 主语 + 动词原形？did 是助动词 do 的过去式，提问时已体现过去时态，后面的 serve 用原形。\n**课文背景**：这是商店里的对话，店长正在向店员 Caroline 核实眼前这位顾客是否来过。\n**整句意思**：卡罗琳，半个小时之前你是不是接待过这位先生？"
   },
   {
    "en": "He says he's the man who bought these books.",
    "zh": "他说他就是买这两本书的人。",
-   "words": {},
-   "explanation": "**句型**：says 后接省略 that 的宾语从句；从句中 who 引导定语从句修饰 the man（who 作从句主语）。\n**语法**：bought 用一般过去时，指已经发生的动作。"
+   "words": {
+    "says": {
+     "zh": "说（say 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/sez/"
+    },
+    "he's": {
+     "zh": "他是（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "man": {
+     "zh": "男人、人（此处指那位顾客）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "who": {
+     "zh": "……的那个人（关系代词，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式，因买书发生在过去）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "these": {
+     "zh": "这些（this 的复数，修饰复数名词）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "books": {
+     "zh": "书（book 的复数，指两本书）",
+     "pos": "n.",
+     "ipa": "/bʊks/"
+    }
+   },
+   "explanation": "**重点单词**：bought：买（buy 的过去式）；who：引导定语从句的关系代词，指人。\n**短语**：the man who bought these books = 买这两本书的那个人。\n**语法**：says 后面接宾语从句 he's the man...，说明「说」的具体内容；who bought these books 是定语从句，修饰 the man，who 在从句中作主语，不能省略；bought 用过去式是因为买书这个动作已发生在过去。\n**整句意思**：他说他就是刚才买了这两本书的那个人。"
   },
   {
    "en": "I can't remember. The man who I served was wearing a hat.",
    "zh": "我记不起来了。我接待的那个人戴着一顶帽子。",
    "words": {
-    "served": {
-     "zh": "照应，服务，接待",
+    "can't": {
+     "zh": "不能（cannot 的缩写，此处指无法想起）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/kɑːnt/"
+    },
+    "remember": {
+     "zh": "记得、想起（指回忆起过去的事）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə/"
+    },
+    "served": {
+     "zh": "接待（serve 的过去式，指当时为顾客服务）",
+     "pos": "v.",
+     "ipa": "/sɜːvd/"
+    },
+    "who": {
+     "zh": "……的那个人（关系代词，在从句中作宾语）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "was": {
+     "zh": "是/正在（be 的过去式，与 wearing 连用）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "wearing": {
+     "zh": "戴着、穿着（wear 的现在分词，强调穿戴的状态）",
+     "pos": "v.",
+     "ipa": "/ˈweərɪŋ/"
+    },
+    "hat": {
+     "zh": "帽子（通常指有边的帽子）",
+     "pos": "n.",
+     "ipa": "/hæt/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 the man，who 作从句中 served 的宾语（也可用 whom/that 或省略）。\n**语法**：was wearing 过去进行时，表示当时正戴着。\n**词组**：can't remember「记不起来」（can't = cannot）；wear a hat「戴着帽子」。"
+   "explanation": "**重点单词**：remember：记得、想起；served：接待；wearing：戴着（强调状态）。\n**短语**：can't remember = 记不起来；wear a hat = 戴着帽子。\n**语法**：The man who I served 中 who I served 是定语从句，修饰 the man，who 在从句中作 served 的宾语（也可用 whom 或省略）；was wearing 是过去进行时，表示当时正戴着帽子。Caroline 想用「戴帽子」这个特征核对眼前的人是不是当时那位顾客。\n**整句意思**：我想不起来了，不过我接待的那个人当时头上是戴着帽子的。"
   },
   {
    "en": "Have you got a hat, sir?",
    "zh": "先生，您有帽子吗？",
-   "words": {},
-   "explanation": "**句型**：Have you got...?「你有……吗？」相当于 Do you have...?\n**语法**：have got = have「有」，got 不再变化。"
+   "words": {
+    "have": {
+     "zh": "有（此处既表「拥有」，又提前构成疑问句）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "got": {
+     "zh": "得到（get 的过去分词，与 have 连用表「拥有」）",
+     "pos": "v.",
+     "ipa": "/ɡɒt/"
+    },
+    "a": {
+     "zh": "一顶（不定冠词，用于辅音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "hat": {
+     "zh": "帽子（指这位先生随身带的帽子）",
+     "pos": "n.",
+     "ipa": "/hæt/"
+    },
+    "sir": {
+     "zh": "先生（对不相识男子的尊称，单独使用）",
+     "pos": "n.",
+     "ipa": "/sɜː/"
+    }
+   },
+   "explanation": "**重点单词**：got：与 have 连用表示「拥有」；sir：先生（对男顾客的礼貌称呼）。\n**短语**：have got = 有（英式口语说法，相当于 have）。\n**语法**：Have you got...? 是英式英语询问「有没有」的常用句型，相当于 Do you have...?；have 在句中提前构成疑问，回答时也要用 have 呼应。\n**课文背景**：店员请顾客出示帽子，想借此核对是不是半小时前接待过的那位客人。\n**整句意思**：先生，您身上带着帽子吗？"
   },
   {
    "en": "Yes, I have.",
    "zh": "有的，我有帽子。",
-   "words": {},
-   "explanation": "**语法**：对 Have you got...? 的肯定简略回答，助动词 have 与问句保持一致。"
+   "words": {
+    "yes": {
+     "zh": "是的、有的（表示肯定的应答语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "have": {
+     "zh": "有（此处重复问句中的 have 作简略回答）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的（肯定回答用语）；have：有（回应问句的助动词）。\n**短语**：Yes, I have = 有的（对 Have you got...? / Have you...? 的标准简略肯定回答）。\n**语法**：简略答语须重复问句开头的助动词：问句以 Have 开头，回答就用 Yes, I have，不能说 Yes, I do（do 与 have 不对应），也要避免重复整句 Yes, I have got a hat。\n**整句意思**：是的，我带着帽子呢。"
   },
   {
    "en": "Would you put it on, please?",
    "zh": "请您把帽子戴上好吗？",
-   "words": {},
-   "explanation": "**句型**：Would you...?「请你……好吗？」委婉请求。\n**词组**：put on「戴上、穿上」；宾语是代词 it 时须放在 put 和 on 之间。"
+   "words": {
+    "would": {
+     "zh": "愿意（用于礼貌请求，不表「将来」）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "put": {
+     "zh": "放、使戴上（put on 表示穿戴的动作）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的帽子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "on": {
+     "zh": "穿上、戴上（副词，与 put 搭配成短语动词）",
+     "pos": "adv.",
+     "ipa": "/ɒn/"
+    },
+    "please": {
+     "zh": "请（表示礼貌的用语）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：would：愿意（礼貌请求用语）；put：放；on：穿上、戴上。\n**短语**：put on = 穿上、戴上；宾语是代词 it 时必须放在中间，说 put it on，不能说 put on it；Would you...please? = 请您……好吗？\n**语法**：Would you + 动词原形是委婉请求的固定句型，比 Will you 更客气；it 回指上句的 hat，避免重复名词。\n**整句意思**：麻烦您把这顶帽子戴上看一下好吗？"
   },
   {
    "en": "All right.",
    "zh": "好吧。",
-   "words": {},
-   "explanation": "**词组**：All right.「好吧」，表示同意。"
+   "words": {
+    "all right": {
+     "zh": "好吧、行、可以（表示同意或接受对方的提议）",
+     "pos": "phr.",
+     "ipa": "/ˌɔːl ˈraɪt/"
+    },
+    "all": {
+     "zh": "完全、全部（与 right 连用加强语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːl/"
+    },
+    "right": {
+     "zh": "合适的、可以的（此处指'没问题、可以接受'）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**短语**：all right = 好吧、行、没问题，常用来表示同意对方的说法或安排。\n**语法**：这是一个省略句，完整意思相当于 It's all right. / That's all right.，口语中常省略主语和动词，直接说 All right.。\n**整句意思**：行吧，就这么办。"
   },
   {
    "en": "Is this the man that you served, Caroline?",
    "zh": "卡罗琳，这就是你接待过的那个人吗？",
    "words": {
-    "served": {
-     "zh": "照应，服务，接待",
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此处构成一般疑问句）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/ɪz/"
+    },
+    "this": {
+     "zh": "这个（指眼前正在看的这个人）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "man": {
+     "zh": "男人（此指曾来店里的那位顾客）",
+     "pos": "n.",
+     "ipa": "/mæn/"
+    },
+    "that": {
+     "zh": "（关系代词）那个、……的（引导定语从句，修饰 the man）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "you": {
+     "zh": "你（此处指听话人卡罗琳）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "served": {
+     "zh": "接待、服务（serve 的过去式，指商店里为顾客服务、卖货给顾客）",
+     "pos": "v.",
+     "ipa": "/sɜːvd/"
+    },
+    "Caroline": {
+     "zh": "卡罗琳（女子名，专有名词，此处作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈkærəlaɪn/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句修饰 the man，that 作从句中 served 的宾语，可省略。\n**语法**：先行词是人、关系代词在从句中作宾语时，可用 that（也可用 who/whom）。"
+   "explanation": "**重点单词**：served：接待（过去式）；man：男人；that：这里引导定语从句。\n**短语**：serve a customer = 接待顾客；句中 the man that you served = 你接待过的那个人。\n**语法**：that you served 是定语从句，修饰先行词 the man，that 作关系代词指人，在从句中充当 served 的宾语。Is this...? 是 be 动词提前构成的一般疑问句。句末的 Caroline 是称呼语（呼语），用逗号与句子隔开。\n**整句意思**：卡罗琳，你看看，这就是你那天接待过的那个男人吗？"
   },
   {
    "en": "Yes. I recognize him now.",
    "zh": "是他。我现在认出他来了。",
    "words": {
+    "yes": {
+     "zh": "是的、是他（表示肯定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
     "recognize": {
-     "zh": "认出",
+     "zh": "认出、辨认出（指认出以前见过或接触过的人或物）",
      "pos": "v.",
-     "ipa": "/ˈɹɛkəɡnˌaɪz/"
+     "ipa": "/ˈrekəɡnaɪz/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 recognize 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "now": {
+     "zh": "现在（表示此刻才认出来的时间副词）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**词组**：recognize sb.「认出某人」，him 作宾语。\n**语法**：一般现在时 + now，强调此刻认出来了。"
+   "explanation": "**重点单词**：recognize：认出（强调辨认出以前见过的人）；him：他（宾格）；now：现在。\n**语法**：I recognize him now. 用一般现在时描述此刻的状态。recognize 是及物动词，后面直接跟宾语 him（宾格代词作宾语）；now 是时间副词，放在句末。注意 recognize 表示'认出原来认识/见过的人'，与 see（看见）不同。\n**整句意思**：没错，就是他，我现在把他认出来了。"
   }
  ]
 }

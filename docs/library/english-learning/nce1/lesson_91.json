@@ -4,193 +4,656 @@
   {
    "en": "Has Ian sold his house yet?",
    "zh": "伊恩已经把他的房子卖掉了吗？",
-   "words": {},
-   "explanation": "**语法**：现在完成时的一般疑问句：Has + 主语 + 过去分词 + yet，yet 表示「已经」。\n**词组**：sell one's house「卖房子」，sold 为 sell 的过去分词。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **neighbor** (n.) 邻居"
+   "words": {
+    "has": {
+     "zh": "已经（助动词，构成现在完成时的疑问句）",
+     "pos": "aux.",
+     "ipa": "/həz/"
+    },
+    "ian": {
+     "zh": "伊恩（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈiːən/"
+    },
+    "sold": {
+     "zh": "卖、售出（sell 的过去分词，指房子已被卖掉）",
+     "pos": "v.",
+     "ipa": "/səʊld/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "house": {
+     "zh": "房子、住宅（指伊恩住的那处房产）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "yet": {
+     "zh": "还、已经（用于疑问句和否定句句尾，问到现在为止的情况）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    }
+   },
+   "explanation": "**重点单词**：sold：卖掉；yet：还（没）、已经；house：房子；has：助动词\"已经\"。\n**短语**：sell one's house = 卖掉某人的房子；yet 放在疑问句末尾，意思是\"（到现在）……了吗\"。\n**语法**：现在完成时疑问句结构：Has + 主语 + 过去分词？sold 是 sell 的过去分词（sell-sold-sold）。现在完成时强调动作对现在的影响——房子现在已经不归他了。\n**整句意思**：伊恩的房子到现在卖掉了没有？"
   },
   {
    "en": "Yes, he has.",
    "zh": "是的，卖掉了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时的简略肯定回答：Yes, 主语 + has。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（肯定回答用语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "has": {
+     "zh": "已经（助动词，此处独立代表前面问句中的动作\"卖掉了\"）",
+     "pos": "aux.",
+     "ipa": "/həz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；he：他；has：助动词，此处单独用来回答，代表\"已经卖掉了\"。\n**语法**：这是对现在完成时疑问句的简短肯定回答，结构为 \"Yes, 主语 + have/has\"。句中 has 后面省略了 sold his house，避免重复，完整说法是 Yes, he has sold his house。\n**整句意思**：对，他已经把房子卖掉了。"
   },
   {
    "en": "He sold it last week.",
    "zh": "他上星期卖掉的。",
-   "words": {},
-   "explanation": "**语法**：last week 是明确的过去时间，所以用一般过去时 sold。\n**词组**：last week「上星期」，与一般过去时连用。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "sold": {
+     "zh": "卖掉（sell 的过去式，表示过去发生的动作）",
+     "pos": "v.",
+     "ipa": "/səʊld/"
+    },
+    "it": {
+     "zh": "它（代词，指代前面提到的房子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "last": {
+     "zh": "上一个的（与 week 连用指\"刚刚过去的那一周\"）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "week": {
+     "zh": "星期、周（七天为一个星期）",
+     "pos": "n.",
+     "ipa": "/wiːk/"
+    }
+   },
+   "explanation": "**重点单词**：sold：卖（过去式）；it：它（代指房子）；last week：上星期。\n**短语**：last week = 上周，是明确的过去时间状语。\n**语法**：一般过去时：句中有 last week 这样具体的过去时间，必须用过去式 sold，不能再使用现在完成时。it 回指上文提到的 house。\n**整句意思**：他是上个星期把房子卖掉的。"
   },
   {
    "en": "Has he moved to his new house yet?",
    "zh": "他已经迁进新居了吗？",
    "words": {
+    "has": {
+     "zh": "已经（助动词，构成现在完成时的疑问句）",
+     "pos": "aux.",
+     "ipa": "/həz/"
+    },
     "moved": {
-     "zh": "搬家",
+     "zh": "搬迁、搬入（move 的过去分词，指搬家、迁居）",
      "pos": "v.",
-     "ipa": "/ˈmuv/"
+     "ipa": "/muːvd/"
+    },
+    "to": {
+     "zh": "到、向（表示搬迁的目的地）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "new": {
+     "zh": "新的（与旧的相对，指刚买的房子）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "house": {
+     "zh": "房子、住宅（此处指新买的那处住房）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "yet": {
+     "zh": "还、已经（疑问句句尾，问到现在为止是否发生）",
+     "pos": "adv.",
+     "ipa": "/jet/"
     }
    },
-   "explanation": "**语法**：现在完成时的一般疑问句，yet 置于句末。\n**词组**：move to + 地点「搬到……」。"
+   "explanation": "**重点单词**：moved：搬、迁居；new：新的；yet：还、已经。\n**短语**：move to + 地点 = 搬到某地、迁入某处；new house = 新居。\n**语法**：现在完成时疑问句：Has + 主语 + 过去分词？moved 是 move 的过去分词（move-moved-moved）。yet 仍放在句尾，强调\"到此刻为止\"动作是否完成。\n**整句意思**：到现在为止，他已经搬进新房子了吗？"
   },
   {
    "en": "No, not yet.",
    "zh": "不，还没有。",
-   "words": {},
-   "explanation": "**句型**：简略否定回答，not yet 意为「还没有」。"
+   "words": {
+    "no": {
+     "zh": "不、不是（否定回答用语）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "not": {
+     "zh": "不（构成否定的副词）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "yet": {
+     "zh": "还（没有）（与 not 连用，表示\"到现在还没……\"）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    }
+   },
+   "explanation": "**重点单词**：no：不；not yet：还没有；yet：还（没）。\n**短语**：not yet = \"还没有\"，是对现在完成时疑问句最常用的简短否定回答。\n**语法**：省略句：完整形式应为 No, he has not moved yet，口语中省去主语和助动词，只保留 not yet，简洁自然。\n**整句意思**：不，他到现在还没搬过去呢。"
   },
   {
    "en": "He's still here.",
    "zh": "他仍在这里。",
    "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写形式，'s 代表 is）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
     "still": {
-     "zh": "还，仍旧",
+     "zh": "仍然、还（表示状态一直在持续，没有改变）",
      "pos": "adv.",
-     "ipa": "/ˈstɪl/"
+     "ipa": "/stɪl/"
+    },
+    "here": {
+     "zh": "这里、在这里（指说话人所在之处）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
     }
    },
-   "explanation": "**语法**：He's = He is；still「仍然」置于 be 动词之后。\n**词组**：here 为地点副词，作表语。"
+   "explanation": "**重点单词**：still：仍然；here：这里；he's：他是（he is 的缩写）。\n**短语**：still here = 还在这里、还没走。\n**语法**：he's 是 he is 的缩写，主语 + be 动词 + 地点副词的简单主系表结构。still 修饰整句，暗示\"他本该搬走却还没搬走\"这一状态在持续，与前句 not yet 相呼应。\n**整句意思**：他现在还住在这儿没搬走呢。"
   },
   {
    "en": "He's going to move tomorrow.",
    "zh": "他打算明天搬家。",
    "words": {
-    "move": {
-     "zh": "搬家",
+    "he's": {
+     "zh": "他是（he is 的缩写，后接 going to 表打算）",
+     "pos": "pron.",
+     "ipa": "/hiːz/"
+    },
+    "going": {
+     "zh": "去、前往（go 的现在分词，与 to 连用构成 be going to 结构）",
      "pos": "v.",
-     "ipa": "/ˈmuv/"
+     "ipa": "/ˈɡəʊɪŋ/"
+    },
+    "to": {
+     "zh": "（与 going 连用，引出动词原形，表示打算要做的事）",
+     "pos": "prep.",
+     "ipa": "/tə/"
+    },
+    "move": {
+     "zh": "搬家、搬迁（指搬到另一处住所居住）",
+     "pos": "v.",
+     "ipa": "/muːv/"
+    },
+    "tomorrow": {
+     "zh": "明天（时间副词，说明动作发生的时间）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
     }
    },
-   "explanation": "**语法**：be going to + 动词原形，表示打算或计划；He's = He is。\n**词组**：tomorrow「明天」，用于将来时间。"
+   "explanation": "**重点单词**：move：搬家；tomorrow：明天；going：go 的 -ing 形式。\n**短语**：be going to do sth. = 打算、将要去做某事，指事先已经决定或计划好的事。\n**语法**：he's = he is，后接 going to move 构成 be going to 结构，表示按计划将要发生的动作；tomorrow 作时间状语放在句末。\n**整句意思**：他已经计划好了，明天就搬家。"
   },
   {
    "en": "When? Tomorrow afternoon.",
    "zh": "什么时候？明天上午吗？",
-   "words": {},
-   "explanation": "**句型**：When? 单独成句，追问时间；后一句省略主语和谓语，只保留时间状语，用升调读出表示揣测。"
+   "words": {
+    "when": {
+     "zh": "什么时候（疑问词，用来询问时间）",
+     "pos": "adv.",
+     "ipa": "/wen/"
+    },
+    "tomorrow": {
+     "zh": "明天（此处单独作省略式的回答）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    },
+    "afternoon": {
+     "zh": "下午（中午到傍晚之间的时段）",
+     "pos": "n.",
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
+    "tomorrow afternoon": {
+     "zh": "明天下午（给出具体时间的回答短语）",
+     "pos": "phr.",
+     "ipa": "/təˈmɒrəʊ ˌɑːftəˈnuːn/"
+    }
+   },
+   "explanation": "**重点单词**：when：什么时候；afternoon：下午。\n**语法**：两句都是口语省略句。When? 补全为 When is he going to move?；Tomorrow afternoon. 补全为 He's going to move tomorrow afternoon.，省去主谓，只保留关键的时间信息。\n**整句意思**：什么时候搬？——明天下午搬。"
   },
   {
    "en": "No. Tomorrow afternoon.",
    "zh": "不，明天下午。",
-   "words": {},
-   "explanation": "**句型**：省略句，先否定再更正。"
+   "words": {
+    "no": {
+     "zh": "不、不是（否定或纠正对方所说的话）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "tomorrow": {
+     "zh": "明天（此处指更正后的搬家日期）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    },
+    "afternoon": {
+     "zh": "下午（中午至傍晚的时段）",
+     "pos": "n.",
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
+    "tomorrow afternoon": {
+     "zh": "明天下午（纠正对方猜测后给出的正确时间）",
+     "pos": "phr.",
+     "ipa": "/təˈmɒrəʊ ˌɑːftəˈnuːn/"
+    }
+   },
+   "explanation": "**重点单词**：no：不（用来纠正对方）；tomorrow afternoon：明天下午。\n**语法**：No. 是否定回答的省略说法，此处用于纠正上一句的时间猜测；Tomorrow afternoon. 同样省略了主语和动词，只说出正确的时间。\n**整句意思**：不对，是明天下午才搬。"
   },
   {
    "en": "I'll miss him.",
    "zh": "我会想念他的。",
    "words": {
+    "I'll": {
+     "zh": "我会（I will 的缩写，will 表示将来）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
     "miss": {
-     "zh": "想念，思念",
+     "zh": "想念、惦记（因人离开而感到舍不得）",
      "pos": "v.",
-     "ipa": "/ˈmɪs/"
+     "ipa": "/mɪs/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**语法**：I'll = I will，will + 动词原形构成一般将来时。\n**词组**：miss sb「想念某人」。"
+   "explanation": "**重点单词**：miss：想念；him：他（宾格）。\n**语法**：I'll = I will，will 表示将来，构成一般将来时，表达说话人今后的情感；miss 是及物动词，后面的宾语要用宾格 him。\n**整句意思**：等他搬走了，我会想他的。"
   },
   {
    "en": "He has always been a good neighbour.",
    "zh": "他一直是个好邻居。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has been，表示从过去持续到现在的状态；always 置于助动词与过去分词之间。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性主格代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "has been": {
+     "zh": "一直是（现在完成时结构 has+been，状态从过去延续到现在）",
+     "pos": "phr.",
+     "ipa": "/həz biːn/"
+    },
+    "been": {
+     "zh": "是、处于（be 的过去分词）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "always": {
+     "zh": "一直、总是（表示从过去到现在从无例外）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "good": {
+     "zh": "好的、品行好的（夸赞人的品质）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "neighbour": {
+     "zh": "邻居（住在隔壁或附近的人，英式拼写）",
+     "pos": "n.",
+     "ipa": "/ˈneɪbə/"
+    }
+   },
+   "explanation": "**重点单词**：always：一直、总是；neighbour：邻居；good：好的。\n**语法**：现在完成时 has been，表示「一直是」的状态从过去持续到现在；always 放在助动词 has 之后、been 之前，强调从未改变。\n**课文背景**：说话人借这句话夸赞即将搬走的老邻居，表达不舍之情。\n**整句意思**：从以前到现在，他都称得上是个好邻居。"
   },
   {
    "en": "He's a very nice person.",
    "zh": "他是个非常好的人。",
    "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写，构成主系表结构）",
+     "pos": "pron.",
+     "ipa": "/hiːz/"
+    },
+    "a": {
+     "zh": "一个（不定冠词，泛指某类人中的一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "nice": {
+     "zh": "友善的、讨人喜欢的（夸人品格好）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
     "person": {
-     "zh": "人",
+     "zh": "人（强调作为个体的品性为人）",
      "pos": "n.",
-     "ipa": "/ˈpɝsən/"
+     "ipa": "/ˈpɜːsn/"
     }
    },
-   "explanation": "**句型**：主系表结构，说明他是什么样的人。\n**词组**：very 修饰形容词 nice。"
+   "explanation": "**重点单词**：nice：友善的、很好的；person：人；very：非常。\n**语法**：主系表结构：He's（=He is）+ a very nice person；不定冠词 a 表泛指；very 是程度副词，修饰形容词 nice，说明程度很深。\n**整句意思**：他这个人特别好，是个很讨人喜欢的人。"
   },
   {
    "en": "We'll all miss him.",
    "zh": "我们大家都会想念他的。",
    "words": {
+    "we'll": {
+     "zh": "我们将会（we will 的缩写，will 表将来）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "all": {
+     "zh": "全部、都（此处作 we 的同位语，指我们每一个人都）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
     "miss": {
-     "zh": "想念，思念",
+     "zh": "想念、怀念（因某人即将离开而舍不得）",
      "pos": "v.",
-     "ipa": "/ˈmɪs/"
+     "ipa": "/mɪs/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词 miss 的宾语，指伊恩）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**语法**：We'll = We will；all 作主语的同位语，置于助动词 will 之后。\n**词组**：miss sb「想念某人」。"
+   "explanation": "**重点单词**：miss 想念；all 全部、都。miss 是本句核心动词，表示因离别而怀念。\n**语法**：we'll = we will，will 表将来，后接动词原形 miss；all 紧跟在主语后作同位语，即 we all「我们大家」，不能写成 all we。\n**课文背景**：邻居伊恩已卖掉房子即将搬走，莉兹感叹他是个好人，大家都舍不得他。\n**整句意思**：我们每一个人都会舍不得他、想念他的。"
   },
   {
    "en": "When will the new people move into this house?",
    "zh": "新住户什么时候搬进这所房子？",
    "words": {
+    "when": {
+     "zh": "什么时候（疑问副词，询问时间）",
+     "pos": "adv.",
+     "ipa": "/wen/"
+    },
+    "will": {
+     "zh": "将会、就要（助动词，构成一般将来时，疑问句中提到主语前）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "new": {
+     "zh": "新的（指即将搬来的、接替伊恩住进来的人家）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
     "people": {
-     "zh": "人们",
+     "zh": "人们、住户（集合名词，本身即复数，此处指新搬来的一家人）",
      "pos": "n.",
-     "ipa": "/ˈpipəl/"
+     "ipa": "/ˈpiːpl/"
     },
     "move": {
-     "zh": "搬家",
+     "zh": "搬家、迁移（指变换住处）",
      "pos": "v.",
-     "ipa": "/ˈmuv/"
+     "ipa": "/muːv/"
+    },
+    "into": {
+     "zh": "进入、到……里面（强调由外向内的移动）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntə/"
+    },
+    "house": {
+     "zh": "房子、住宅（指伊恩卖掉的那栋房子）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
     }
    },
-   "explanation": "**语法**：when 引导的特殊疑问句：疑问词 + will + 主语 + 动词原形。\n**词组**：move into + 房子「搬进」。"
+   "explanation": "**重点单词**：people 此处不泛指「人们」，而是指「搬来的一家人、新住户」。\n**短语**：move into + 地点 = 搬进……；the new people = 新住户。\n**语法**：when 引导的特殊疑问句，语序为 When + will + 主语 + 动词原形，will 提到主语之前表将来。\n**整句意思**：新搬来的那家人什么时候会搬进这栋房子呢？"
   },
   {
    "en": "I think that they'll move in the day after tomorrow.",
    "zh": "我想他们将会在后天搬进来吧。",
    "words": {
-    "move": {
-     "zh": "搬家",
+    "think": {
+     "zh": "认为、想（表示个人的看法或猜测，语气不确定）",
      "pos": "v.",
-     "ipa": "/ˈmuv/"
+     "ipa": "/θɪŋk/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，本身没有实际意义，常可省略）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "they'll": {
+     "zh": "他们将会（they will 的缩写，they 指新住户）",
+     "pos": "phr.",
+     "ipa": "/ðeɪl/"
+    },
+    "move in": {
+     "zh": "搬进来、迁入（不及物用法，后面不直接接地点宾语）",
+     "pos": "phr.",
+     "ipa": "/muːv ɪn/"
+    },
+    "the day after tomorrow": {
+     "zh": "后天（今天之后的第二天）",
+     "pos": "phr.",
+     "ipa": "/ðə deɪ ˈɑːftə təˈmɒrəʊ/"
     }
    },
-   "explanation": "**句型**：I think + that 从句，that 引导宾语从句；they'll = they will。\n**词组**：move in「搬进去」；the day after tomorrow「后天」。"
+   "explanation": "**重点单词**：think 表示「我估计、我猜想」，说明只是个人猜测而非确切消息。\n**短语**：move in 搬进来；the day after tomorrow 后天。\n**语法**：I think that + 从句是表达观点的常用句型，that 可以省略；从句用 will 表将来。注意 move in（搬进来，不接宾语）与 move into（搬进某处，接宾语）的差别，所以第二句说 move into this house，这句说 move in。\n**整句意思**：我猜他们大概后天就搬进来了。"
   },
   {
    "en": "Will you see Ian today, Jenny?",
    "zh": "詹尼，您今天会见到伊恩吗？",
-   "words": {},
-   "explanation": "**句型**：一般将来时的一般疑问句：Will + 主语 + 动词原形。\n**词组**：Jenny 为句末称呼语，用逗号隔开。"
+   "words": {
+    "will": {
+     "zh": "会、将（助动词，提到句首构成一般疑问句）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处指被提问的詹尼）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "see": {
+     "zh": "见到、与……见面（指和某人碰面）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "Ian": {
+     "zh": "伊恩（男子名，指即将搬走的邻居）",
+     "pos": "n.",
+     "ipa": "/ˈiːən/"
+    },
+    "today": {
+     "zh": "今天（说话的这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "Jenny": {
+     "zh": "詹尼（女子名，句末称呼语，用逗号与句子隔开）",
+     "pos": "n.",
+     "ipa": "/ˈdʒeni/"
+    }
+   },
+   "explanation": "**重点单词**：see 此处不是「看见」，而是「见面、见到（某人）」的意思。\n**语法**：will 开头的一般疑问句，把 will 提到主语 you 之前，询问将来某事是否会发生；句末的 Jenny 是称呼语，须用逗号与句子隔开，相当于中文里放在开头的「詹尼」。伊恩还没搬走，所以能问「今天会不会见到他」。\n**整句意思**：詹尼，问你一下，你今天能见到伊恩本人吗？"
   },
   {
    "en": "Yes, I will.",
    "zh": "是的，我会见到他。",
-   "words": {},
-   "explanation": "**语法**：will 的简略肯定回答：Yes, 主语 + will。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "will": {
+     "zh": "会（此处代替前文的 see Ian，避免重复）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    }
+   },
+   "explanation": "**重点单词**：yes 用于对一般疑问句作出肯定回应。\n**语法**：这是 will 一般疑问句的肯定简短回答，句型为 Yes, 主语 + will；句末的 will 后省略了 see Ian，用助动词代替整个动词短语。\n**整句意思**：对，我今天就会去看他。"
   },
   {
    "en": "Please give him my regards.",
    "zh": "请代我问候他。",
-   "words": {},
-   "explanation": "**句型**：祈使句；give + 间接宾语 him + 直接宾语 my regards。\n**词组**：give sb one's regards「代某人向某人问候」，用于请人转达问候。"
+   "words": {
+    "please": {
+     "zh": "请（礼貌用语，使请求显得客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "give": {
+     "zh": "给、转达（此处指把问候转交给伊恩）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作间接宾语，指伊恩）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格，修饰 regards）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "regards": {
+     "zh": "问候、致意（常用复数形式，表示礼貌的祝愿）",
+     "pos": "n.",
+     "ipa": "/rɪˈɡɑːdz/"
+    }
+   },
+   "explanation": "**重点单词**：regards 问候、致意，习惯用复数形式，是英语中表达祝愿的常用礼貌用语。\n**短语**：give sb. one's regards = 代某人向……问候；give him my regards 即「代我问候他」。\n**语法**：祈使句，省略主语 you，以动词原形 give 开头；Please 置于句首加强礼貌语气。give 带双宾语：him 是间接宾语（给谁），my regards 是直接宾语（给什么）。\n**整句意思**：麻烦你替我向他问个好。"
   },
   {
    "en": "Poor Ian!",
    "zh": "可怜的伊恩！",
    "words": {
     "poor": {
-     "zh": "可怜的",
+     "zh": "可怜的、值得同情的（此处表示怜悯惋惜，并非「贫穷」）",
      "pos": "adj.",
-     "ipa": "/ˈpuɹ/"
+     "ipa": "/pɔː(r)/"
+    },
+    "ian": {
+     "zh": "伊恩（常见英语男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈiːən/"
     }
    },
-   "explanation": "**句型**：Poor + 人名，构成感叹句，表示同情。"
+   "explanation": "**重点单词**：poor：可怜的（此处表示同情怜悯，不是「贫穷」）；Ian：伊恩（男子人名）。\n**语法**：「形容词 + 人名」的感叹句，Poor Ian! 即「伊恩真可怜！」，用感叹语气表达同情惋惜。\n**课文背景**：伊恩刚卖掉了自己的房子、不得不搬家，说话人正为他感到惋惜。\n**整句意思**：伊恩真是可怜啊！"
   },
   {
    "en": "He didn't want to leave this house.",
    "zh": "他本不想离开这幢房子。",
-   "words": {},
-   "explanation": "**语法**：一般过去时的否定：didn't + 动词原形 want。\n**词组**：want to do sth「想做某事」；leave + 地点「离开」。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数男性代词，此句指伊恩）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "didn't": {
+     "zh": "没有、不（did not 的缩写，用于构成过去时否定）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "want": {
+     "zh": "想要、愿意（表示心里的愿望）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "leave": {
+     "zh": "离开、搬离（离开某地或舍弃住处）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    },
+    "this": {
+     "zh": "这、这幢（指离说话人较近的人或物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "house": {
+     "zh": "房子、住宅（供一家人居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    }
+   },
+   "explanation": "**重点单词**：didn't：不（did not 的缩写）；want：想要；leave：离开；house：房子。\n**短语**：want to leave = 想要离开；want to do sth. 想做某事。\n**语法**：一般过去时的否定句：主语 + didn't + 动词原形。to leave 是动词不定式作 want 的宾语，表示「想要离开」这件事。\n**课文背景**：伊恩把房子卖掉了、不得不搬走，可他本人并不情愿。\n**整句意思**：他其实并不愿意搬离这座房子。"
   },
   {
    "en": "No, he didn't want to leave.",
    "zh": "是啊，他是不想离开。",
-   "words": {},
-   "explanation": "**句型**：附和上面的否定句；英语用 No 与否定保持一致（中文说「是的」）。"
+   "words": {
+    "no": {
+     "zh": "是啊、可不是嘛（用于附和对方的否定说法，此处并不表示拒绝）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "didn't": {
+     "zh": "不、没有（did not 的缩写，构成否定）",
+     "pos": "v.",
+     "ipa": "/ˈdɪdnt/"
+    },
+    "want": {
+     "zh": "想要、愿意（表示愿望）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "leave": {
+     "zh": "离开、搬走（离开住的地方）",
+     "pos": "v.",
+     "ipa": "/liːv/"
+    }
+   },
+   "explanation": "**重点单词**：no：是啊（此处附和对方的否定说法，不是表示「不」）；didn't：不；want：想要；leave：离开。\n**语法**：回答否定陈述句时，英语用 No + 否定句表示同意对方，中文习惯译作「是啊、没错」。didn't want 用过去时，指当时的情况。\n**整句意思**：对啊，他自己是不想搬走的。"
   },
   {
    "en": "But his wife did!",
    "zh": "可是他妻子要离开。",
-   "words": {},
-   "explanation": "**语法**：did 代替 wanted to leave，避免重复；but 表示转折。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，引出相反的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "his": {
+     "zh": "他的（第三人称单数男性所有格，指伊恩的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    },
+    "wife": {
+     "zh": "妻子、太太（相对于丈夫的称呼）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "did": {
+     "zh": "要、的确（助动词，代替上文的 wanted to leave）",
+     "pos": "v.",
+     "ipa": "/dɪd/"
+    }
+   },
+   "explanation": "**重点单词**：but：可是（表转折）；wife：妻子；did：要（代替前面的 wanted to leave）。\n**语法**：did 是助动词，代替上文的 wanted to leave 以避免重复；用 did 而不重说动词还起强调作用，朗读时要重读，突出「他妻子却想离开」的对比。\n**整句意思**：可是他妻子倒是想搬走。"
   }
  ]
 }

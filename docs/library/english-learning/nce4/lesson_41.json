@@ -6,337 +6,1039 @@
    "zh": "驯象有两种主要的方法，我们分别称之为强硬法和温柔法。",
    "words": {
     "techniques": {
-     "zh": "技术",
+     "zh": "技巧、方法（此处指驯象的两种方法）",
      "pos": "n.",
-     "ipa": "/tɛknˈik/"
+     "ipa": "/tekˈniːks/"
+    },
+    "main": {
+     "zh": "主要的、最重要的（修饰 techniques）",
+     "pos": "adj.",
+     "ipa": "/meɪn/"
+    },
+    "used": {
+     "zh": "使用、采用（use 的过去分词，此为被动语态）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "training": {
+     "zh": "训练（train 的动名词，作介词 for 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "elephants": {
+     "zh": "大象（elephant 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈelɪfənts/"
+    },
+    "which": {
+     "zh": "这、它们（关系代词，指代前面提到的两种方法）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "respectively": {
+     "zh": "分别地、各自地（按前面提到的顺序一一对应）",
+     "pos": "adv.",
+     "ipa": "/rɪˈspektɪvli/"
     },
     "tough": {
-     "zh": "强硬的",
+     "zh": "强硬的、严厉的（指对待动物手段狠）",
      "pos": "adj.",
-     "ipa": "/ˈtʌf/"
+     "ipa": "/tʌf/"
     },
-    "training elephants": {
-     "zh": "训练大象",
-     "pos": "",
-     "ipa": "/ˈtɹeɪnɪŋ ˈɛləfənts/"
-    },
-    "the tough and the gentle": {
-     "zh": "强硬法和温柔法",
-     "pos": "",
-     "ipa": "/ðə ˈtʌf ənd ðə ˈdʒɛntəl/"
+    "gentle": {
+     "zh": "温柔的、温和的（指对待动物态度和缓）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentl/"
     }
    },
-   "explanation": "**句型**：现在完成时被动语态 have been used；which 引导非限制性定语从句，修饰 Two main techniques，which 作 call 的宾语；call 后接「宾语 + 名词」的复合宾语结构。\n**词组**：call... respectively...「分别称之为……」；the + 形容词表示一类事物，the tough and the gentle 指「强硬法与温柔法」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **set an elephant to work** () 驱象去干活"
+   "explanation": "**重点单词**：techniques：方法、技巧；respectively：分别地；tough：强硬的；gentle：温柔的。\n**短语**：be used for + 动名词 = 被用来做某事；the tough and the gentle = 形容词前加 the 指代两种方法，即「强硬法」和「温柔法」。\n**语法**：have been used 是现在完成时被动语态，强调到目前为止人们一直在用这两种方法；which 引导非限制性定语从句，指代前面的 two main techniques；从句中 call 是「宾语+宾补」结构，the tough 和 the gentle 作宾语补足语。\n**整句意思**：驯象主要有两种方法，我们可以把它们分别叫做强硬法和温柔法。"
   },
   {
    "en": "The former method simply consists of setting an elephant to work and beating him until he does what is expected of him.",
    "zh": "强硬法就是驱象去干活，把它打至顺从为止。",
-   "words": {},
-   "explanation": "**句型**：consist of 后接两个并列的动名词短语 setting... 与 beating...；until 引导时间状语从句；what is expected of him 为宾语从句，作 does 的宾语，what 作从句主语。\n**词组**：consist of「由……组成」；set sb to work「使……干活」；expect sth of sb「期望某人做到某事」，此处为被动式。"
+   "words": {
+    "former": {
+     "zh": "前者的（the former 指两者中的前者，与 the latter 相对）",
+     "pos": "adj.",
+     "ipa": "/ˈfɔːmə/"
+    },
+    "method": {
+     "zh": "方法、办法（此指强硬的驯象法）",
+     "pos": "n.",
+     "ipa": "/ˈmeθəd/"
+    },
+    "simply": {
+     "zh": "仅仅、只是、说白了（表示方法简单粗暴）",
+     "pos": "adv.",
+     "ipa": "/ˈsɪmpli/"
+    },
+    "consists of": {
+     "zh": "在于、由……构成（固定搭配，不用于被动语态）",
+     "pos": "phr.",
+     "ipa": "/kənˈsɪsts əv/"
+    },
+    "setting": {
+     "zh": "使、驱使（set 的动名词，set sb. to work 派某人干活）",
+     "pos": "v.",
+     "ipa": "/ˈsetɪŋ/"
+    },
+    "beating": {
+     "zh": "打、鞭打（beat 的动名词，指抽打大象）",
+     "pos": "v.",
+     "ipa": "/ˈbiːtɪŋ/"
+    },
+    "until": {
+     "zh": "直到……为止（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈtɪl/"
+    },
+    "expected": {
+     "zh": "期望、要求（expect 的过去分词，be expected of sb. 对某人的要求）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspektɪd/"
+    }
+   },
+   "explanation": "**重点单词**：former：前者的；consists of：在于、由……构成；beating：打；until：直到……为止。\n**短语**：the former method = 前一种方法（对应上句的 the tough）；set sb. to work = 派某人去干活；do what is expected of him = 做要求他做的事。\n**语法**：until 引导时间状语从句，表示动作持续到某时为止；what is expected of him 是宾语从句作 does 的宾语，what 在从句中作主语，is expected 为被动语态，of him 表示「对他的要求」。\n**整句意思**：前一种方法说白了就是让大象干活，一直打到它乖乖照办才罢手。"
   },
   {
    "en": "Apart from moral considerations this is a stupid method of training, for it produces a resentful animal who at a later stage may well turn man-killer.",
    "zh": "且不说道义问题，这本身就是一种愚蠢的训练方法，因为这种方法会使动物反感，在以后某个时期可能会变成伤人的动物。",
    "words": {
-    "resentful": {
-     "zh": "忿恨不满的",
-     "pos": "adj.",
-     "ipa": "/ɹɪzˈɛntfəl/"
+    "apart from": {
+     "zh": "除……之外、撇开……不谈（此处指先不讨论道德问题）",
+     "pos": "phr.",
+     "ipa": "/əˈpɑːt frɒm/"
     },
-    "turn man-killer": {
-     "zh": "变成伤人的动物",
-     "pos": "",
-     "ipa": "/ˈtɝn ˈmæn ˈkɪlɚ/"
+    "moral": {
+     "zh": "道德的、道义的（moral considerations 道义上的考虑）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒrəl/"
+    },
+    "considerations": {
+     "zh": "考虑、需要考虑的因素（consideration 的复数）",
+     "pos": "n.",
+     "ipa": "/kənˌsɪdəˈreɪʃənz/"
+    },
+    "stupid": {
+     "zh": "愚蠢的、不明智的（作者批评这种方法的用词）",
+     "pos": "adj.",
+     "ipa": "/ˈstjuːpɪd/"
+    },
+    "produces": {
+     "zh": "造成、产生（指这种方法带来某种后果）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːsɪz/"
+    },
+    "resentful": {
+     "zh": "心怀怨恨的、不满的（指大象被打后积怨）",
+     "pos": "adj.",
+     "ipa": "/rɪˈzentfl/"
+    },
+    "may well": {
+     "zh": "很可能、完全有可能（后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/meɪ wel/"
+    },
+    "turn": {
+     "zh": "变成（系动词，后接名词表示身份的转变）",
+     "pos": "v.",
+     "ipa": "/tɜːn/"
+    },
+    "man-killer": {
+     "zh": "伤人者、杀人者（复合名词，此指会伤人的大象）",
+     "pos": "n.",
+     "ipa": "/ˈmænˌkɪlə/"
     }
    },
-   "explanation": "**句型**：for 为并列连词，引导表原因的分句；who 引导定语从句，修饰 animal（who 作从句主语）。\n**词组**：apart from「且不说，撇开……不谈」；may well「很可能」；turn + 名词「变成……」，turn 后的名词不加冠词。"
+   "explanation": "**重点单词**：apart from：撇开……不谈；resentful：心怀怨恨的；turn：变成；man-killer：伤人的动物。\n**短语**：apart from = 且不说、除……之外；at a later stage = 在以后的阶段；may well = 很有可能；turn man-killer = 变成伤人的猛兽。\n**语法**：for 是并列连词，表原因，语气比 because 弱，用来补充说明理由；who 引导定语从句修饰 animal，从句谓语为 may well turn，中间插入了状语 at a later stage。\n**整句意思**：先不说道德问题，这种训象法本身就够蠢的，因为它会招来大象的怨恨，日后很可能变成伤人的猛兽。"
   },
   {
    "en": "The gentle method requires more patience in the early stages, but produces a cheerful, good-tempered elephant who will give many years of loyal service.",
    "zh": "温柔法要求在最初阶段保持较大的耐心，但这种方法可以训练出性情愉快、脾气温顺，能忠实为人服务多年的大象。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列谓语 requires 与 produces；who 引导定语从句，修饰 elephant。\n**词组**：in the early stages「在初期」；give service「提供服务」。"
+   "words": {
+    "gentle": {
+     "zh": "温柔的、温和的（指温柔的驯象法）",
+     "pos": "adj.",
+     "ipa": "/ˈdʒentl/"
+    },
+    "requires": {
+     "zh": "需要、要求（第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/rɪˈkwaɪəz/"
+    },
+    "patience": {
+     "zh": "耐心（不可数名词，more patience 更多的耐心）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪʃəns/"
+    },
+    "stages": {
+     "zh": "阶段、时期（stage 的复数，in the early stages 在早期阶段）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪdʒɪz/"
+    },
+    "cheerful": {
+     "zh": "快乐的、开朗的（形容大象性情愉快）",
+     "pos": "adj.",
+     "ipa": "/ˈtʃɪəfl/"
+    },
+    "good-tempered": {
+     "zh": "脾气好的、性情温和的（复合形容词）",
+     "pos": "adj.",
+     "ipa": "/ˌɡʊdˈtempəd/"
+    },
+    "loyal": {
+     "zh": "忠诚的、忠心的（指大象忠心为主人效劳）",
+     "pos": "adj.",
+     "ipa": "/ˈlɔɪəl/"
+    },
+    "service": {
+     "zh": "服务、效劳（give ... years of loyal service 忠实服务多年）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs/"
+    }
+   },
+   "explanation": "**重点单词**：requires：需要；patience：耐心；cheerful：开朗愉快的；loyal：忠诚的。\n**短语**：in the early stages = 在最初阶段；good-tempered = 脾气好的（复合形容词）；give ... years of loyal service = 忠心耿耿地效劳多年。\n**语法**：but 连接两个并列谓语 requires 和 produces，共用主语 The gentle method，表转折；who 引导定语从句修饰 elephant；will 表示对将来的预测，说明这种大象日后能长年效力。\n**整句意思**：温柔法虽然开头要多花点耐心，但训出来的大象性格开朗、脾气温顺，能忠心耿耿为主人干上许多年。"
   },
   {
    "en": "The first essential in elephant training is to assign to the animal a single mahout who will be entirely responsible for the job.",
    "zh": "驯象中至关重要的一点是指派一名专门的驯象员，全面负责这项工作。",
    "words": {
+    "essential": {
+     "zh": "要点、必不可少的东西（此处作名词，the first essential 首要之点）",
+     "pos": "n.",
+     "ipa": "/ɪˈsenʃl/"
+    },
+    "training": {
+     "zh": "训练、驯养（elephant training 驯象这件事）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnɪŋ/"
+    },
     "assign": {
-     "zh": "分配，指派",
+     "zh": "指派、分配（assign sb. to ... 把某人指派给……）",
      "pos": "v.",
-     "ipa": "/əsˈaɪn/"
+     "ipa": "/əˈsaɪn/"
+    },
+    "single": {
+     "zh": "单一的、专一的（a single mahout 一名专属的驯象员）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪŋɡl/"
     },
     "mahout": {
-     "zh": "驯象人",
+     "zh": "驯象员、象夫（专门照料和驾驭一头大象的人）",
      "pos": "n.",
      "ipa": "/məˈhaʊt/"
+    },
+    "entirely": {
+     "zh": "完全地、全然地（修饰 responsible，强调全权负责）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtaɪəli/"
+    },
+    "responsible": {
+     "zh": "负责的、尽责的（be responsible for 对……负责）",
+     "pos": "adj.",
+     "ipa": "/rɪˈspɒnsəbl/"
+    },
+    "job": {
+     "zh": "工作、任务（此指驯象这项工作）",
+     "pos": "n.",
+     "ipa": "/dʒəʊb/"
     }
    },
-   "explanation": "**句型**：不定式短语 to assign... 作表语；assign 的间接宾语 to the animal 提前，直接宾语 a single mahout 后置；who 引导定语从句，修饰 mahout。\n**词组**：assign sth to sb「把……分配给」；be responsible for「对……负责」。"
+   "explanation": "**重点单词**：essential：要点、关键（此作名词）；assign：指派；mahout：驯象员；entirely：完全地。\n**短语**：be responsible for = 对……负全责；a single mahout = 一名专属的驯象员。\n**语法**：动词不定式 to assign ... 作表语；assign to the animal a single mahout 是双宾语结构，指人的直接宾语 a single mahout 较长，被放到介词短语 to the animal 之后；who 引导定语从句修饰 mahout。\n**课文背景**：mahout 一词源自印地语，指从小照料、训练并终身驾驭同一头大象的驯象人。\n**整句意思**：驯象的头等要事，就是给大象指派一名专职驯象员，由他对这项工作全权负责。"
   },
   {
    "en": "Elephants like to have one master just as dogs do, and are capable of a considerable degree of personal affection.",
    "zh": "大象和狗一样，喜欢有一个专一的主人，而且会对主人产生相当深厚的私人感情。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 like to have 与 are capable of；just as 引导方式状语从句「正如」，do 代替 like to have one master。\n**词组**：just as... do「正如……一样」；be capable of「能够，有……的能力」；a degree of「一定程度的」。"
+   "words": {
+    "master": {
+     "zh": "主人（指大象认定的唯一主人）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːstə/"
+    },
+    "just as": {
+     "zh": "正如、就像（引导方式状语从句，do 代替前文的 like）",
+     "pos": "phr.",
+     "ipa": "/dʒʌst æz/"
+    },
+    "capable": {
+     "zh": "有能力的、能够的（be capable of 能做到……）",
+     "pos": "adj.",
+     "ipa": "/ˈkeɪpəbl/"
+    },
+    "considerable": {
+     "zh": "相当大的、可观的（修饰 degree，指感情深厚）",
+     "pos": "adj.",
+     "ipa": "/kənˈsɪdərəbl/"
+    },
+    "degree": {
+     "zh": "程度（a considerable degree of 相当程度的）",
+     "pos": "n.",
+     "ipa": "/dɪˈɡriː/"
+    },
+    "personal": {
+     "zh": "私人的、个人之间的（personal affection 私人感情）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːsənl/"
+    },
+    "affection": {
+     "zh": "感情、喜爱（指对主人深厚的依恋之情）",
+     "pos": "n.",
+     "ipa": "/əˈfekʃn/"
+    }
+   },
+   "explanation": "**重点单词**：master：主人；considerable：相当大的；personal：私人间的；affection：感情、喜爱。\n**短语**：just as ... do = 正如……一样；be capable of = 能够、有……的能力；a considerable degree of = 相当程度的。\n**语法**：just as dogs do 是方式状语从句，do 代替前文的 like，避免重复；and 连接 like to have 和 are capable of 两个并列谓语，主语都是 Elephants。\n**整句意思**：大象跟狗一样，也只认一个主人，而且还能对主人产生相当深厚的感情。"
   },
   {
    "en": "There are even stories of half-trained elephant calves who have refused to feed and pined to death when by some unavoidable circumstance they have been deprived of their own trainer.",
    "zh": "甚至有这样的故事：训练了一半的小象，由于不可避免的情况与它们的主人分离后，竟拒绝吃食，消瘦至死。",
    "words": {
+    "even": {
+     "zh": "甚至（加强语气，表示超出预期）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "half-trained": {
+     "zh": "训练了一半的、未完成训练的（复合形容词，half+过去分词）",
+     "pos": "adj.",
+     "ipa": "/ˌhɑːf ˈtreɪnd/"
+    },
     "calves": {
-     "zh": "幼仔",
+     "zh": "幼兽、小象（calf 的复数，指象、牛、鲸的幼崽）",
      "pos": "n.",
-     "ipa": "/ˈkæf/"
+     "ipa": "/kɑːvz/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去分词，refuse to do sth 拒绝做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
+    },
+    "feed": {
+     "zh": "进食、吃食（此句中作不及物动词，指动物吃东西）",
+     "pos": "v.",
+     "ipa": "/fiːd/"
     },
     "pined": {
-     "zh": "消瘦",
+     "zh": "消瘦、憔悴（pine 的过去式，常指因思念或忧伤而日渐消瘦）",
      "pos": "v.",
-     "ipa": "/ˈpaɪn/"
+     "ipa": "/paɪnd/"
+    },
+    "unavoidable": {
+     "zh": "不可避免的（un-否定前缀+avoid 避免+able）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnəˈvɔɪdəbl/"
+    },
+    "deprived": {
+     "zh": "剥夺、使失去（deprive 的过去分词，deprive sb of sth 夺走某人的东西）",
+     "pos": "v.",
+     "ipa": "/dɪˈpraɪvd/"
+    },
+    "trainer": {
+     "zh": "训练员、驯养者（train 训练+er 表人）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnə(r)/"
     }
    },
-   "explanation": "**句型**：there be 句型；who 引导定语从句，修饰 calves，两个谓语 have refused to feed 与 pined to death 并列，共用助动词 have；when 引导时间状语从句，从句为现在完成时被动语态 have been deprived of；by some unavoidable circumstance 为原因状语。\n**词组**：refuse to do「拒绝做某事」；pine to death「消瘦至死」；deprive sb of sth「剥夺某人的……」，此处为被动式。"
+   "explanation": "**重点单词**：calves：小象；feed：进食；pined：消瘦憔悴；deprived：被夺走。\n**短语**：refuse to feed：拒绝进食；deprive sb of sth：夺走某人（某物）；pine to death：消瘦而死。\n**语法**：There be 句型引出故事；who 引导定语从句修饰 calves；have refused 与 (have) pined 是并列谓语，均用现在完成时；when 引导时间状语从句，其中 have been deprived of 是现在完成时被动语态。\n**整句意思**：甚至有传言说，有些小象才训练到一半，一旦因无法避免的情况被迫和驯养它的人分开，就肯不吃东西，一天天瘦下去，最后竟然死了。"
   },
   {
    "en": "Such extreme cases must probably be taken with a grain of salt, but they do underline the general principle that the relationship between elephant and mahout is the key to successful training.",
    "zh": "这种极端的事例虽不可全信，但强调了一项基本原则：象和驯象员之间的关系是驯象成功与否的关键。",
    "words": {
-    "underline": {
-     "zh": "着重说明，强调",
+    "extreme": {
+     "zh": "极端的、极度的",
+     "pos": "adj.",
+     "ipa": "/ɪkˈstriːm/"
+    },
+    "cases": {
+     "zh": "事例、实例（case 的复数，指具体发生的事）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪsɪz/"
+    },
+    "taken": {
+     "zh": "对待、接受（take 的过去分词，用于固定说法 be taken with a grain of salt）",
      "pos": "v.",
-     "ipa": "/ˈʌndɚlˌaɪn/"
+     "ipa": "/ˈteɪkən/"
+    },
+    "grain": {
+     "zh": "一粒、一点点（a grain of salt 一粒盐）",
+     "pos": "n.",
+     "ipa": "/ɡreɪn/"
+    },
+    "underline": {
+     "zh": "强调、突出（本义\"在……下画线\"，引申为强调）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈlaɪn/"
+    },
+    "principle": {
+     "zh": "原则、原理（注意与 principal\"主要的\"拼写区分）",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəpl/"
+    },
+    "relationship": {
+     "zh": "关系、感情联系",
+     "pos": "n.",
+     "ipa": "/rɪˈleɪʃnʃɪp/"
     },
     "mahout": {
-     "zh": "驯象人",
+     "zh": "驯象员、象夫（源自印地语，专指饲养驾驭大象的人）",
      "pos": "n.",
      "ipa": "/məˈhaʊt/"
+    },
+    "key": {
+     "zh": "关键、要害（the key to... ……的关键）",
+     "pos": "n.",
+     "ipa": "/kiː/"
     }
    },
-   "explanation": "**句型**：but 连接并列分句；do 为助动词，强调谓语 underline；that 引导同位语从句，说明 principle 的内容。\n**词组**：take sth with a grain of salt「对某事不可全信」；the key to「……的关键」，to 为介词。"
+   "explanation": "**重点单词**：underline：强调；principle：原则；mahout：驯象员；key：关键。\n**短语**：take ... with a grain of salt：对……持保留态度、不可全信；the key to + 名词：……的关键。\n**语法**：must be taken with a grain of salt 是\"情态动词+被动语态\"，表示\"必须打折扣地看待\"；they do underline 中的 do 用于强调肯定语气，意为\"确实\"；that 引导同位语从句，解释 principle 的具体内容。\n**课文背景**：mahout 一词来自印地语，指南亚地区骑象、养象、驯象的人，与象常年相伴。\n**整句意思**：这类极端的例子听的时候得打个折扣、别全当真，但它们确实点出了一个总的道理：驯象能不能成功，关键就看大象和驯象员之间的感情深不深。"
   },
   {
    "en": "The most economical age to capture an elephant for training is between fifteen and twenty years, for it is then almost ready to undertake heavy work and can begin to earn its keep straight away.",
    "zh": "捕捉15至20岁之间年龄的大象进行驯象最为经济，因为这个年龄的象差不多已能干重活，可以很快挣回饲养它的开支。",
    "words": {
-    "keep": {
-     "zh": "生计",
-     "pos": "n.",
-     "ipa": "/ˈkip/"
+    "economical": {
+     "zh": "经济的、划算的（指省钱合算，注意与 economic\"经济上的\"区分）",
+     "pos": "adj.",
+     "ipa": "/ˌiːkəˈnɒmɪkl/"
     },
-    "earn its keep": {
-     "zh": "挣回饲养它的开支",
-     "pos": "",
-     "ipa": "/ˈɝn ˈɪts ˈkip/"
+    "capture": {
+     "zh": "捕捉、捕获（指活捉动物）",
+     "pos": "v.",
+     "ipa": "/ˈkæptʃə(r)/"
+    },
+    "for": {
+     "zh": "因为（书面语连词，表原因，用于补充说明理由）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "undertake": {
+     "zh": "承担、着手做（undertake work 承担工作）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈteɪk/"
+    },
+    "heavy": {
+     "zh": "繁重的、重的（heavy work 重活）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "earn": {
+     "zh": "挣得、赚取",
+     "pos": "v.",
+     "ipa": "/ɜːn/"
+    },
+    "keep": {
+     "zh": "口粮、饲养费用（此处为名词，earn its keep 挣回自己的饲养费）",
+     "pos": "n.",
+     "ipa": "/kiːp/"
+    },
+    "straight away": {
+     "zh": "立刻、马上（副词短语，也可写作 straightaway）",
+     "pos": "adv.",
+     "ipa": "/ˌstreɪt əˈweɪ/"
     }
    },
-   "explanation": "**句型**：不定式短语 to capture an elephant for training 作 age 的后置定语；for 为并列连词，引导原因分句；原因分句中两个谓语 is ready to... 与 can begin... 由 and 连接。\n**词组**：be ready to do「准备好做某事」；earn one's keep「挣回饲养开销，自食其力」；straight away「立刻」。"
+   "explanation": "**重点单词**：economical：划算的；capture：捕捉；undertake：承担；earn its keep：挣回自己的饲养费。\n**短语**：earn one's keep：挣得自己的食宿/饲养开支；straight away：立刻、马上；undertake heavy work：承担重活。\n**语法**：不定式 to capture an elephant for training 作后置定语修饰 age，说明\"用来捉象训练的\"最合算年龄；for 是并列连词，引导表原因的分句，语气比 because 弱，只是补充解释前面的判断。\n**整句意思**：要逮象来训练，挑十五到二十岁的大象最划算，因为这岁数的象差不多马上就能干重活，一上手就能自己\"挣饭钱\"了。"
   },
   {
    "en": "But animals of this age do not easily become subservient to man, and a very firm hand must be employed in the early stages.",
    "zh": "但这个年龄的象不易驯服，因此开始阶段需要有一位强有力的老手。",
    "words": {
     "subservient": {
-     "zh": "屈从的",
+     "zh": "顺从的、屈从的（subservient to sb 对某人唯命是从）",
      "pos": "adj.",
-     "ipa": "/səbsˈɝviənt/"
+     "ipa": "/səbˈsɜːviənt/"
     },
-    "a very firm hand": {
-     "zh": "强有力的老手",
-     "pos": "",
-     "ipa": "/ə ˈvɛɹi ˈfɝm ˈhænd/"
+    "easily": {
+     "zh": "容易地（not easily 不轻易、不容易）",
+     "pos": "adv.",
+     "ipa": "/ˈiːzəli/"
+    },
+    "firm": {
+     "zh": "强硬的、坚决的（a firm hand 指铁腕手段或强硬的管教者）",
+     "pos": "adj.",
+     "ipa": "/fɜːm/"
+    },
+    "hand": {
+     "zh": "人手、管教者（此处借代\"动手管教的人\"，a firm hand 即强硬的老手）",
+     "pos": "n.",
+     "ipa": "/hænd/"
+    },
+    "employed": {
+     "zh": "动用、雇用（employ 的过去分词，此处指\"需要动用\"）",
+     "pos": "v.",
+     "ipa": "/ɪmˈplɔɪd/"
+    },
+    "stages": {
+     "zh": "阶段、时期（stage 的复数，in the early stages 在最初阶段）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪdʒɪz/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；must be employed 为情态动词被动语态。\n**词组**：become subservient to「变得顺从于」；a very firm hand「强有力的老手」（hand 此处指人，与课文译文一致）。"
+   "explanation": "**重点单词**：subservient：服帖顺从的；firm：强硬的；hand：此处指\"管教的能手\"；employed：动用。\n**短语**：become subservient to：变得服从于……；a firm hand：铁腕人物/强硬手段；in the early stages：在最初阶段。\n**语法**：must be employed 是\"情态动词+被动语态\"，表示\"必须动用/雇请\"；主语 a very firm hand 用借代手法，以\"手\"指代管教者本人；not easily 否定 become 的过程，即\"不容易变得顺从\"。\n**整句意思**：不过这个岁数的象可不好制服，所以在训练刚开头的时候，非得有一位手腕强硬的行家来管它不可。"
   },
   {
    "en": "The captive elephant, still roped to a tree, plunges and screams every time a man approaches, and for several days will probably refuse all food through anger and fear.",
    "zh": "捕来拴在树上的大象，每当有人走近它时，就会向前猛冲并发出尖叫，甚至一连几天都由于愤怒和恐惧而拒绝进食。",
    "words": {
-    "plunges": {
-     "zh": "向前冲",
+    "captive": {
+     "zh": "被捕获的、被抓住的（captive elephant 指刚被捉住的象）",
+     "pos": "adj.",
+     "ipa": "/ˈkæptɪv/"
+    },
+    "roped": {
+     "zh": "用绳子拴住（rope 的过去分词，此处作插入成分说明状态）",
      "pos": "v.",
-     "ipa": "/ˈplʌndʒ/"
+     "ipa": "/rəʊpt/"
+    },
+    "plunges": {
+     "zh": "猛冲、纵身向前扑（plunge 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/plʌndʒɪz/"
+    },
+    "screams": {
+     "zh": "尖叫、嘶叫（scream 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/skriːmz/"
+    },
+    "approaches": {
+     "zh": "靠近、走近（approach 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/əˈprəʊtʃɪz/"
+    },
+    "refuse": {
+     "zh": "拒绝（refuse all food 拒绝一切食物）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːz/"
+    },
+    "anger": {
+     "zh": "愤怒、怒气",
+     "pos": "n.",
+     "ipa": "/ˈæŋɡə(r)/"
+    },
+    "fear": {
+     "zh": "恐惧、害怕",
+     "pos": "n.",
+     "ipa": "/fɪə(r)/"
     }
    },
-   "explanation": "**句型**：still roped to a tree 为过去分词短语，作非限制性后置定语，修饰 elephant；plunges and screams 为并列谓语；every time 引导时间状语从句「每当」；and 连接并列谓语 will probably refuse。\n**词组**：rope... to...「把……拴在……上」；through anger and fear「由于愤怒和恐惧」，through 表原因。"
+   "explanation": "**重点单词**：captive：被捉住的；plunges：猛冲；screams：尖叫；approaches：走近。\n**短语**：be roped to：被绳子拴在……上；every time + 从句：每当……；through anger and fear：出于愤怒和恐惧。\n**语法**：still roped to a tree 是过去分词短语作插入语，补充说明象被拴着的状态；every time 引导时间状语从句，作用相当于 whenever；and 连接两个并列分句，第二个分句的主语省略，谓语 will probably refuse 用一般将来时。\n**整句意思**：那头刚被抓住的象还被绳子拴在树上，一看见有人靠近就又蹦又扑、大声嘶叫，又气又怕，一连好几天都不肯吃东西。"
   },
   {
    "en": "Sometimes a tame elephant is tethered nearby to give the wild one confidence, and in most cases the captive gradually quietens down and begins to accept its food.",
    "zh": "有时，把一头已驯服的象拴在旁边能给野象以信心。在大多数情况下，刚捕来的象会慢慢静下来，接着开始吃食。",
    "words": {
     "tame": {
-     "zh": "养驯服了的",
+     "zh": "驯服的、温顺的（指动物经驯养后不怕人、听人使唤）",
      "pos": "adj.",
-     "ipa": "/ˈteɪm/"
+     "ipa": "/teɪm/"
     },
     "tethered": {
-     "zh": "（用绳）拴",
+     "zh": "拴住、系住（tether 的过去分词，特指用绳索拴住牲畜）",
      "pos": "v.",
-     "ipa": "/ˈtɛðɚ/"
+     "ipa": "/ˈteðəd/"
     },
-    "tame elephant": {
-     "zh": "已驯服的象",
-     "pos": "",
-     "ipa": "/ˈteɪm ˈɛləfənt/"
+    "nearby": {
+     "zh": "在附近（副词，修饰 tethered）",
+     "pos": "adv.",
+     "ipa": "/ˌnɪəˈbaɪ/"
+    },
+    "confidence": {
+     "zh": "信心、安心感（give sb confidence 给某人壮胆）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnfɪdəns/"
+    },
+    "gradually": {
+     "zh": "逐渐地、慢慢地",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
+    "quietens down": {
+     "zh": "安静下来、平静下来（quieten down 固定短语，英式英语用法）",
+     "pos": "phr.",
+     "ipa": "/ˈkwaɪətnz daʊn/"
+    },
+    "accept": {
+     "zh": "接受（accept its food 开始接受喂给的食物）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；第一个分句为被动语态 is tethered，to give... 为目的状语；one 代替 elephant；第二个分句中 quietens down 与 begins 为并列谓语。\n**词组**：give sb confidence「给某人信心」；in most cases「在大多数情况下」；quiet down「安静下来」。"
+   "explanation": "**重点单词**：tame：驯熟的；tethered：拴住的；confidence：信心；quietens down：安静下来。\n**短语**：give sb confidence：给某人以信心；in most cases：在大多数情况下；quieten down：平静下来。\n**语法**：is tethered 是一般现在时被动语态，表示\"被拴在附近\"；不定式 to give the wild one confidence 作目的状语，说明拴驯象的目的；and 连接两个并列分句，第二个分句中 quietens down 与 begins 是并列谓语，均用一般现在时。\n**整句意思**：有时人们会在旁边拴一头驯熟的象给野象壮壮胆，这样一来，大多数情况下这头被捉的象就会渐渐安静下来，然后开始肯吃东西了。"
   },
   {
    "en": "The next stage is to get the elephant to the training establishment, a ticklish business which is achieved with the aid of two tame elephants roped to the captive on either side.",
    "zh": "下一步就是把象带到训练场所，这是一件棘手的事，需要在它两侧拴上两头驯服的大象才能完成。",
    "words": {
+    "stage": {
+     "zh": "阶段、步骤（事情进行过程中的一个环节）",
+     "pos": "n.",
+     "ipa": "/steɪdʒ/"
+    },
+    "establishment": {
+     "zh": "机构、场所（此处指驯象的训练基地）",
+     "pos": "n.",
+     "ipa": "/ɪˈstæblɪʃmənt/"
+    },
     "ticklish": {
-     "zh": "难对付的，棘手的",
+     "zh": "棘手的、难对付的（本义“怕痒的”，此处引申为难办的）",
      "pos": "adj.",
-     "ipa": "/ˈtɪkəlɪʃ/"
+     "ipa": "/ˈtɪklɪʃ/"
+    },
+    "business": {
+     "zh": "事情、差事（此处指一项任务，而非“生意”）",
+     "pos": "n.",
+     "ipa": "/ˈbɪznəs/"
+    },
+    "achieved": {
+     "zh": "完成、办成（achieve 的过去分词，从句中表被动）",
+     "pos": "v.",
+     "ipa": "/əˈtʃiːvd/"
+    },
+    "with the aid of": {
+     "zh": "在……的帮助下、借助……（固定介词短语）",
+     "pos": "phr.",
+     "ipa": "/wɪð ði eɪd əv/"
     },
     "tame": {
-     "zh": "养驯服了的",
+     "zh": "驯服的、温顺的（指动物经人工驯养不再凶猛）",
      "pos": "adj.",
-     "ipa": "/ˈteɪm/"
+     "ipa": "/teɪm/"
     },
-    "training establishment": {
-     "zh": "训练场所",
-     "pos": "",
-     "ipa": "/ˈtɹeɪnɪŋ ɪstˈæblɪʃmənt/"
+    "roped": {
+     "zh": "用绳子拴住、系牢（rope 作动词的过去分词）",
+     "pos": "v.",
+     "ipa": "/rəʊpt/"
+    },
+    "captive": {
+     "zh": "被捕获的动物、俘虏（此处指刚被抓来受训的野象）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪv/"
     }
    },
-   "explanation": "**句型**：不定式短语作表语；a ticklish business 为同位语，补充说明 to get... 这件事；which 引导定语从句，修饰 business，谓语为被动语态 is achieved；roped to the captive 为过去分词短语作后置定语，修饰 two tame elephants。\n**词组**：with the aid of「在……的帮助下」；on either side「在两侧」。"
+   "explanation": "**重点单词**：ticklish：棘手的、难办的（本义“怕痒的”，此处是引申用法）；captive：被捕获的动物，指刚抓来的野象；tame：驯服的。\n**短语**：with the aid of = 在……的帮助下；on either side = 在两侧（either 表示“两侧中的每一侧”）；a ticklish business = 一件棘手的事。\n**语法**：to get the elephant to... 是不定式作表语；a ticklish business 是前面整个分句的同位语；which is achieved... 是定语从句修饰 business，从句用被动语态；roped to the captive 为过去分词短语作后置定语，修饰 two tame elephants。\n**整句意思**：下一步是把象弄到训练基地去——这活儿很棘手，得靠两头驯服的大象拴在这头被捕获的象两旁帮忙才能办成。"
   },
   {
    "en": "When several elephants are being trained at one time, it is customary for the new arrival to be placed between the stalls of two captives whose training is already well advanced.",
    "zh": "几只象同时训练时，通常是把新到的安置在两头训练得很好的大象的象厩中间。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，从句为现在进行时被动语态 are being trained；it 为形式主语，真正主语为 for the new arrival to be placed...；whose 引导定语从句，修饰 two captives。\n**词组**：at one time「同时」；it is customary for sb to do「按惯例某人会……」。"
+   "words": {
+    "are being trained": {
+     "zh": "正在被训练（现在进行时被动语态）",
+     "pos": "phr.",
+     "ipa": "/ɑː ˈbiːɪŋ ˈtreɪnd/"
+    },
+    "at one time": {
+     "zh": "同时、一起（固定时间短语）",
+     "pos": "phr.",
+     "ipa": "/ət wʌn taɪm/"
+    },
+    "customary": {
+     "zh": "习惯上的、照惯例的（指通常的做法）",
+     "pos": "adj.",
+     "ipa": "/ˈkʌstəməri/"
+    },
+    "new arrival": {
+     "zh": "新来的（者）、新到的成员（此处指新捕来的象）",
+     "pos": "phr.",
+     "ipa": "/njuː əˈraɪvl/"
+    },
+    "placed": {
+     "zh": "安置、安放（place 的过去分词，表被动）",
+     "pos": "v.",
+     "ipa": "/pleɪst/"
+    },
+    "stall": {
+     "zh": "厩、牲口隔间（此处指象厩）",
+     "pos": "n.",
+     "ipa": "/stɔːl/"
+    },
+    "whose": {
+     "zh": "……的（关系代词，引导定语从句并表示所属）",
+     "pos": "pron.",
+     "ipa": "/huːz/"
+    },
+    "advanced": {
+     "zh": "程度高的、领先的（指训练已进行到很深的阶段）",
+     "pos": "adj.",
+     "ipa": "/ədˈvɑːnst/"
+    }
+   },
+   "explanation": "**重点单词**：customary：习惯上的、照惯例的；stall：厩、牲口隔间；well advanced：训练进度已经很深的。\n**短语**：at one time = 同时；the new arrival = 新来的（象）；be placed = 被安置。\n**语法**：When 引导时间状语从句，are being trained 是现在进行时被动语态，表示“正在被训练”；主句为 it is customary for... to do 句型，it 是形式主语，真正主语是不定式 for the new arrival to be placed...（不定式的被动式）；whose training is already well advanced 是 whose 引导的定语从句，修饰 two captives。\n**整句意思**：要是好几头象一起训练，通常会把新来的那头安置在两头训练已经很到位的大象的厩位中间。"
   },
   {
    "en": "It is then left completely undisturbed with plenty of food and water so that it can absorb the atmosphere of its new home and see that nothing particularly alarming is happening to its companions.",
    "zh": "然后给它以充足的食物和水，一定不要惊扰它，以便让它能适应新居的气氛，并且看到自己的同伴身上没有发生让自己担惊受怕的事。",
    "words": {
-    "alarming": {
-     "zh": "引起惊恐的",
+    "left": {
+     "zh": "让、使……保持（leave 的过去分词，leave+宾语+形容词结构）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "undisturbed": {
+     "zh": "不受打扰的、平静的（un- 否定前缀+disturb）",
      "pos": "adj.",
-     "ipa": "/əlˈɑɹmɪŋ/"
+     "ipa": "/ˌʌndɪˈstɜːbd/"
+    },
+    "plenty of": {
+     "zh": "大量的、充足的（修饰不可数名词或复数名词）",
+     "pos": "phr.",
+     "ipa": "/ˈplenti əv/"
+    },
+    "absorb": {
+     "zh": "吸收、接纳（此处指慢慢熟悉、融入周围的气氛）",
+     "pos": "v.",
+     "ipa": "/əbˈzɔːb/"
+    },
+    "atmosphere": {
+     "zh": "气氛、氛围（此处指新环境的环境气氛）",
+     "pos": "n.",
+     "ipa": "/ˈætməsfɪə/"
+    },
+    "alarming": {
+     "zh": "令人惊恐的、吓人的（alarm 的现在分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/əˈlɑːmɪŋ/"
+    },
+    "companions": {
+     "zh": "同伴、伙伴（指一起受训的其他象）",
+     "pos": "n.",
+     "ipa": "/kəmˈpænjənz/"
+    },
+    "so that": {
+     "zh": "以便、为的是（引导目的状语从句）",
+     "pos": "conj.",
+     "ipa": "/səʊ ðæt/"
     }
    },
-   "explanation": "**句型**：被动语态 is left + 形容词 undisturbed；so that 引导目的状语从句；从句中 absorb 与 see 为并列谓语；that 引导宾语从句，作 see 的宾语。\n**词组**：leave... undisturbed「使……不受打扰」；plenty of「充足的」；so that「以便」。"
+   "explanation": "**重点单词**：undisturbed：不受打扰的；absorb：吸收，这里指让它慢慢熟悉、接受周围气氛；alarming：令人惊慌的。\n**短语**：plenty of = 大量的、充足的；so that = 以便、为的是（引导目的从句）；happen to sb/sth = 发生在……身上。\n**语法**：left 是 leave 的过去分词，“leave + 宾语 + 形容词”表示“使……保持某种状态”，全句为被动结构 it is left completely undisturbed；so that 引导目的状语从句；see 后接 that 宾语从句，从句主语是 nothing，nothing particularly alarming 意为“没有什么特别吓人的事”。\n**整句意思**：然后就让它安安静静地待着，给它足够吃的喝的，好让它慢慢习惯新家的气氛，也亲眼看到同伴身上没出什么吓人的事。"
   },
   {
    "en": "When it is eating normally, its own training begins.",
    "zh": "当它进食正常了，训练就开始。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，用现在进行时 is eating 表示正在进行的动作。\n**词组**：eat normally「进食正常」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "eating": {
+     "zh": "吃（eat 的现在分词，构成进行时态）",
+     "pos": "v.",
+     "ipa": "/ˈiːtɪŋ/"
+    },
+    "normally": {
+     "zh": "正常地、有规律地（形容进食恢复正常）",
+     "pos": "adv.",
+     "ipa": "/ˈnɔːməli/"
+    },
+    "own": {
+     "zh": "自己的（用在所有格后加强“本身”的语气）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "training": {
+     "zh": "训练、驯化（train 加 -ing 构成的名词）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnɪŋ/"
+    },
+    "begins": {
+     "zh": "开始（begin 的第三人称单数形式，词尾加 -s）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪnz/"
+    }
+   },
+   "explanation": "**重点单词**：normally：正常地、规律地；training：训练；begins：开始（主语单数，动词加 -s）。\n**短语**：its own training = 它自己的训练（own 加强“它自己的”语气）。\n**语法**：When 引导时间状语从句，is eating 用现在进行时表示“正处在正常进食的状态”；主句 its own training begins 用一般现在时陈述事实；结构为“时间从句在前，主句在后”。\n**整句意思**：等它吃食恢复正常了，对它自己的训练才算正式开始。"
   },
   {
    "en": "The trainer stands in front of the elephant holding a long stick with a sharp metal point.",
    "zh": "驯练员手持一根有锋利金属尖头的长棒，站在象前。",
-   "words": {},
-   "explanation": "**句型**：holding a long stick... 为现在分词短语作伴随状语；with a sharp metal point 为介词短语，作 stick 的后置定语。\n**词组**：in front of「在……前面」；a stick with...「带有……的棒」。"
+   "words": {
+    "trainer": {
+     "zh": "训练员、驯兽师（train 加 -er 表“做……的人”）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnə/"
+    },
+    "in front of": {
+     "zh": "在……前面（表示位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt əv/"
+    },
+    "holding": {
+     "zh": "拿着、握着（hold 的现在分词，表伴随动作）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊldɪŋ/"
+    },
+    "stick": {
+     "zh": "棍、棒（细长的木棍或杆子）",
+     "pos": "n.",
+     "ipa": "/stɪk/"
+    },
+    "sharp": {
+     "zh": "锋利的、尖锐的（形容金属尖头）",
+     "pos": "adj.",
+     "ipa": "/ʃɑːp/"
+    },
+    "metal": {
+     "zh": "金属（此处作定语修饰 point）",
+     "pos": "n.",
+     "ipa": "/ˈmetl/"
+    },
+    "point": {
+     "zh": "尖端、尖头（此处指棒的顶端，而非“观点”）",
+     "pos": "n.",
+     "ipa": "/pɔɪnt/"
+    }
+   },
+   "explanation": "**重点单词**：trainer：驯兽师（由动词 train 加 -er 构成）；sharp：锋利的；point：此处指“尖端”，不是“观点”。\n**短语**：in front of = 在……前面；a stick with a sharp metal point = 一根带有锋利金属尖头的棒子（with 表示“带有、配有”）。\n**语法**：holding a long stick... 是现在分词短语作伴随状语，说明训练员站着的同时手里的动作；with a sharp metal point 是介词短语作后置定语，修饰 stick。\n**整句意思**：驯象人站在大象跟前，手里握着一根顶端装有锋利金属尖的长棒子。"
   },
   {
    "en": "Two assistants, mounted on tame elephants, control the captive from either side, while others rub their hands over his skin to the accompaniment of a monotonous and soothing chant.",
    "zh": "两位助手骑在驯服的象的背上，从两侧控制新捕的象，其他人唱着单调的歌用手抚摸象的皮肤。",
    "words": {
-    "tame": {
-     "zh": "养驯服了的",
-     "pos": "adj.",
-     "ipa": "/ˈteɪm/"
-    },
-    "accompaniment": {
-     "zh": "伴奏",
+    "assistants": {
+     "zh": "助手、助理（assistant 的复数）",
      "pos": "n.",
-     "ipa": "/əkˈʌmpnɪmənt/"
+     "ipa": "/əˈsɪstənts/"
+    },
+    "mounted": {
+     "zh": "骑在……上的（mount 的过去分词，表“骑坐于”的状态）",
+     "pos": "v.",
+     "ipa": "/ˈmaʊntɪd/"
+    },
+    "tame": {
+     "zh": "驯服的、温顺的",
+     "pos": "adj.",
+     "ipa": "/teɪm/"
+    },
+    "control": {
+     "zh": "控制、管住（此处指限制象的行动）",
+     "pos": "v.",
+     "ipa": "/kənˈtrəʊl/"
+    },
+    "rub": {
+     "zh": "摩擦、抚摩（rub their hands over... 用手在……上摩挲）",
+     "pos": "v.",
+     "ipa": "/rʌb/"
+    },
+    "monotonous": {
+     "zh": "单调的、无变化的（形容调子没有起伏）",
+     "pos": "adj.",
+     "ipa": "/məˈnɒtənəs/"
     },
     "soothing": {
-     "zh": "镇定",
-     "pos": "v.",
-     "ipa": "/ˈsuð/"
+     "zh": "抚慰性的、能使人（动物）安静下来的",
+     "pos": "adj.",
+     "ipa": "/ˈsuːðɪŋ/"
     },
     "chant": {
-     "zh": "单调的歌",
+     "zh": "单调反复的歌、吟唱（此处指哼唱的调子）",
      "pos": "n.",
-     "ipa": "/ˈtʃænt/"
+     "ipa": "/tʃɑːnt/"
     },
-    "monotonous and soothing chant": {
-     "zh": "单调而令人镇定的歌声",
-     "pos": "",
-     "ipa": "/mənˈɑtənəs ənd ˈsuðɪŋ ˈtʃænt/"
+    "to the accompaniment of": {
+     "zh": "伴随着……、在……的伴奏下（固定介词短语）",
+     "pos": "phr.",
+     "ipa": "/tə ði əˈkʌmpənɪmənt əv/"
     }
    },
-   "explanation": "**句型**：mounted on tame elephants 为过去分词短语，作插入式后置定语，修饰 Two assistants；while 为并列连词，表对比「而」；to the accompaniment of... 为介词短语作状语。\n**词组**：be mounted on「骑在……上」；rub... over...「在……上摩擦」；to the accompaniment of「伴随着……」。"
+   "explanation": "**重点单词**：mounted：骑在……上的；monotonous：单调的；soothing：起安抚作用的；chant：单调反复的吟唱。\n**短语**：from either side = 从两侧（either 指“两侧中的任一侧”）；to the accompaniment of = 伴随着……。\n**语法**：mounted on tame elephants 是过去分词短语作非限定性定语，相当于 who are mounted on tame elephants，说明助手的处境；while 连接两组人同时进行的动作，表“与此同时”；to the accompaniment of a monotonous and soothing chant 是介词短语作状语，修饰 rub their hands。\n**整句意思**：两名助手骑着驯服的大象，一左一右把被捕获的象夹在中间管住；与此同时，其他人一边哼着单调却能安抚象的调子，一边用手轻轻抚摩它的皮肤。"
   },
   {
    "en": "This is supposed to induce pleasurable sensations in the elephant, and its effects are reinforced by the use of endearing epithets.",
    "zh": "据说这是为了使象产生愉快的感觉，为了加强这种效果，人们还按象的年龄性别，给以亲切的称呼。",
    "words": {
-    "reinforced": {
-     "zh": "加强",
+    "supposed": {
+     "zh": "被认为、据说（be supposed to 固定搭配，表示传闻中的说法）",
      "pos": "v.",
-     "ipa": "/ˌɹiɪnfˈɔɹs/"
+     "ipa": "/səˈpəʊzd/"
+    },
+    "induce": {
+     "zh": "诱发、引起（正式用词，指引发某种感觉或反应）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdjuːs/"
+    },
+    "pleasurable": {
+     "zh": "令人愉快的、舒适的（pleasure 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ˈpleʒərəbl/"
+    },
+    "sensations": {
+     "zh": "感觉、感受（sensation 的复数，指身体或心理上的感受）",
+     "pos": "n.",
+     "ipa": "/senˈseɪʃnz/"
+    },
+    "effects": {
+     "zh": "效果、作用（effect 的复数，指做法产生的结果）",
+     "pos": "n.",
+     "ipa": "/ɪˈfekts/"
+    },
+    "reinforced": {
+     "zh": "加强、增强（reinforce 的过去分词，指使效果更明显）",
+     "pos": "v.",
+     "ipa": "/ˌriːɪnˈfɔːst/"
     },
     "endearing": {
-     "zh": "惹人喜爱的",
+     "zh": "亲切的、惹人喜爱的（endear 的现在分词作定语，指讨人喜欢的）",
      "pos": "adj.",
-     "ipa": "/ɛndˈiɹɪŋ/"
+     "ipa": "/ɪnˈdɪərɪŋ/"
     },
     "epithets": {
-     "zh": "称呼",
+     "zh": "称号、称呼语（epithet 的复数，指描述性或亲昵的称呼）",
      "pos": "n.",
-     "ipa": "/ˈɛpəθˌɛt/"
-    },
-    "endearing epithets": {
-     "zh": "亲切的称呼",
-     "pos": "",
-     "ipa": "/ɛndˈiɹɪŋ ˈɛpəθˌɛts/"
+     "ipa": "/ˈepɪθets/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；be supposed to do「被认为，据说是」；are reinforced 为被动语态。\n**词组**：be supposed to do「据说会，应该」；induce... in...「在……身上引起」；by the use of「通过使用」。"
+   "explanation": "**重点单词**：induce：诱发；pleasurable sensations：愉快的感觉；reinforced：被加强；endearing epithets：亲昵的称呼。\n**短语**：be supposed to do「据说/被期望做」；reinforce the effects「加强效果」；the use of「使用……」。\n**语法**：is supposed to 表传闻，主动形式表达被动含义「据说这是为了……」；are reinforced 是一般现在时被动语态，by the use of 引出动作方式，说明效果是靠什么手段加强的。\n**整句意思**：据说这样做能让大象产生舒服的感觉，而且靠使用亲昵的称呼，这种效果还能得到进一步强化。"
   },
   {
    "en": "The elephant is addressed as 'ho! my son', or 'ho! my father', or 'my mother', according to the age and sex of the captive.",
    "zh": "如「嗬！我的孩子」、「嗬！我的爸爸」、「嗬！我的妈妈」。",
-   "words": {},
-   "explanation": "**句型**：被动语态 is addressed as「被称为」；according to 引导的介词短语作状语。\n**词组**：address sb as...「称呼某人为……」；according to「根据」。"
+   "words": {
+    "addressed": {
+     "zh": "称呼、对……说话（address 的过去分词，此处指如何称呼大象）",
+     "pos": "v.",
+     "ipa": "/əˈdrest/"
+    },
+    "ho": {
+     "zh": "嗬（感叹词，呼喊大象时发出的声音）",
+     "pos": "interj.",
+     "ipa": "/həʊ/"
+    },
+    "my son": {
+     "zh": "我的孩子（像对待晚辈一样亲昵的称呼）",
+     "pos": "phr.",
+     "ipa": "/maɪ sʌn/"
+    },
+    "my father": {
+     "zh": "我的爸爸（对年长公象的敬称）",
+     "pos": "phr.",
+     "ipa": "/maɪ ˈfɑːðə/"
+    },
+    "my mother": {
+     "zh": "我的妈妈（对母象或年长象的称呼）",
+     "pos": "phr.",
+     "ipa": "/maɪ ˈmʌðə/"
+    },
+    "according to": {
+     "zh": "根据、按照（介词短语，后接判断依据）",
+     "pos": "phr.",
+     "ipa": "/əˈkɔːdɪŋ tu/"
+    },
+    "age": {
+     "zh": "年龄（指大象岁数大小）",
+     "pos": "n.",
+     "ipa": "/eɪdʒ/"
+    },
+    "sex": {
+     "zh": "性别（指公象还是母象）",
+     "pos": "n.",
+     "ipa": "/seks/"
+    },
+    "captive": {
+     "zh": "被捕获的动物、俘虏（此处指被捉来受训的大象）",
+     "pos": "n.",
+     "ipa": "/ˈkæptɪv/"
+    }
+   },
+   "explanation": "**重点单词**：addressed：被称呼；according to：根据；captive：被捕获的动物，这里幽默地把受训大象称作「俘虏」。\n**短语**：be addressed as「被称为……」；according to the age and sex「根据年龄和性别」。\n**语法**：is addressed 是一般现在时被动语态，主语 the elephant 是称呼的接受者；according to 后接名词短语作方式状语，说明称呼的选择标准。\n**课文背景**：驯象人把大象当作家人来称呼，孩子、爸爸或妈妈视其年龄性别而定，这种拟亲属称呼是驯象传统中拉近距离的手段。\n**整句意思**：驯象人会看这头被捕获大象的岁数和性别，分别叫它「嗬！我的孩子」、「嗬！我的爸爸」或者「我的妈妈」。"
   },
   {
    "en": "The elephant is not immediately susceptible to such blandishments, however, and usually lashes fiercely with its trunk in all directions.",
    "zh": "然而大象不会立刻被这些讨好的话感动，而往往是用鼻子朝各个方向猛烈地甩动。",
    "words": {
+    "immediately": {
+     "zh": "立刻、马上（表示时间上毫无延迟）",
+     "pos": "adv.",
+     "ipa": "/ɪˈmiːdiətli/"
+    },
     "susceptible": {
-     "zh": "易受感动的",
+     "zh": "易受影响的、容易被打动的（常与 to 搭配）",
      "pos": "adj.",
-     "ipa": "/səsˈɛptəbəl/"
+     "ipa": "/səˈseptəbl/"
     },
     "blandishments": {
-     "zh": "奉承",
+     "zh": "讨好话、奉承（正式用词，指哄诱性的甜言蜜语）",
      "pos": "n.",
-     "ipa": "/ˈblændɪʃmənt/"
+     "ipa": "/ˈblændɪʃmənts/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折，常插入句中并用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
     },
     "lashes": {
-     "zh": "猛烈地甩",
+     "zh": "猛甩、抽打（lash 的第三人称单数，指鼻子用力挥甩）",
      "pos": "v.",
-     "ipa": "/ˈlæʃ/"
+     "ipa": "/ˈlæʃɪz/"
+    },
+    "fiercely": {
+     "zh": "猛烈地、凶狠地（fiercely 修饰 lashes，强调甩动力度）",
+     "pos": "adv.",
+     "ipa": "/ˈfɪəsli/"
+    },
+    "trunk": {
+     "zh": "象鼻（大象的长鼻子）",
+     "pos": "n.",
+     "ipa": "/trʌŋk/"
+    },
+    "in all directions": {
+     "zh": "朝四面八方、向各个方向（方位短语）",
+     "pos": "phr.",
+     "ipa": "/ɪn ɔːl dəˈrekʃnz/"
     }
    },
-   "explanation": "**句型**：and 连接并列谓语；however 为插入语，表转折。\n**词组**：be susceptible to「易受……影响，容易被……打动」；lash with「用……抽打」；in all directions「朝各个方向」。"
+   "explanation": "**重点单词**：susceptible to：易受……打动；blandishments：讨好话；lashes：猛甩；trunk：象鼻。\n**短语**：be susceptible to「对……敏感/容易被……打动」；in all directions「朝四面八方」。\n**语法**：however 插入句中表转折，暗示前文那套亲昵称呼并非总是有效；not immediately susceptible 中 not 否定的是 immediately，即「不会立刻被打动」，并非「完全不动」。\n**整句意思**：不过大象可不会马上就吃这套奉承，它通常会用鼻子朝四面八方猛烈地甩来甩去。"
   },
   {
    "en": "These movements are controlled by the trainer with the metal-pointed stick, and the trunk eventually becomes so sore that the elephant curls it up and seldom afterwards uses it for offensive purposes.",
    "zh": "训练员要用有锋利金属尖的长棒控制它的这种举动，象鼻子最后疼得卷了起来，以后它就很少用鼻子去进攻了。",
    "words": {
-    "curls": {
-     "zh": "使卷曲",
+    "controlled": {
+     "zh": "控制、驾驭（control 的过去分词，指被训练员管住）",
      "pos": "v.",
-     "ipa": "/ˈkɝl/"
+     "ipa": "/kənˈtrəʊld/"
     },
-    "offensive purposes": {
-     "zh": "进攻的目的",
-     "pos": "",
-     "ipa": "/əfˈɛnsɪv ˈpɝpəsəz/"
+    "trainer": {
+     "zh": "训练员、驯兽师（train 加 -er，指教大象的人）",
+     "pos": "n.",
+     "ipa": "/ˈtreɪnə/"
+    },
+    "metal-pointed": {
+     "zh": "金属尖头的（复合形容词，metal 加名词 pointed 作定语）",
+     "pos": "adj.",
+     "ipa": "/ˌmetl ˈpɔɪntɪd/"
+    },
+    "stick": {
+     "zh": "棍、棒（指驯象用的长棒）",
+     "pos": "n.",
+     "ipa": "/stɪk/"
+    },
+    "eventually": {
+     "zh": "最终、最后（强调经过一段时间后的结果）",
+     "pos": "adv.",
+     "ipa": "/ɪˈventʃuəli/"
+    },
+    "sore": {
+     "zh": "疼痛的、一碰就痛的（指鼻子被戳得发痛）",
+     "pos": "adj.",
+     "ipa": "/sɔː/"
+    },
+    "curls": {
+     "zh": "卷、蜷缩（curl 的第三人称单数，指鼻子卷起来）",
+     "pos": "v.",
+     "ipa": "/kɜːlz/"
+    },
+    "seldom": {
+     "zh": "很少、难得（表频率极低的否定意味副词）",
+     "pos": "adv.",
+     "ipa": "/ˈseldəm/"
+    },
+    "offensive": {
+     "zh": "进攻性的、攻击性的（与防御 defensive 相对）",
+     "pos": "adj.",
+     "ipa": "/əˈfensɪv/"
     }
    },
-   "explanation": "**句型**：and 连接并列分句；第一个分句为被动语态 are controlled；so... that... 结构，that 引导结果状语从句；从句中 curls it up 与 uses 为并列谓语。\n**词组**：curl up「卷起来」；for offensive purposes「用于进攻」。"
+   "explanation": "**重点单词**：controlled：被控制；sore：疼痛的；seldom：很少；offensive：进攻性的。\n**短语**：curl up「卷起、蜷缩」；for offensive purposes「用于进攻目的」；so...that「如此……以至于」。\n**语法**：are controlled by the trainer 是被动语态，by 引出施动者；so sore that... 是 so...that 结果状语从句，说明鼻子痛到卷起来的程度；seldom 后置修饰 uses，且否定意味使它相当于「几乎不再用鼻子进攻」。\n**课文背景**：驯象传统中，训练员用带锋利金属尖的长棒戳痛乱甩的象鼻，让大象因疼痛而放弃用鼻子反抗，这是驯服过程里较为残酷的一面。\n**整句意思**：这些乱甩的动作由训练员用带金属尖的棍棒来管住，到最后象鼻疼得只好卷起来，往后它就很少再拿鼻子去主动进攻了。"
   }
  ]
 }

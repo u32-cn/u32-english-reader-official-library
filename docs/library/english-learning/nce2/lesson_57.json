@@ -5,114 +5,458 @@
    "en": "A woman in jeans stood at the window of an expensive shop.",
    "zh": "一位穿着牛仔裤的妇女站在一家高档商店的橱窗前。",
    "words": {
-    "jeans": {
-     "zh": "牛仔裤",
+    "woman": {
+     "zh": "妇女、女人（成年女性）",
      "pos": "n.",
-     "ipa": "/ˈdʒinz/"
+     "ipa": "/ˈwʊmən/"
+    },
+    "in": {
+     "zh": "穿着、戴着（in + 衣物表示穿着状态）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "jeans": {
+     "zh": "牛仔裤（一条裤子也用复数形式）",
+     "pos": "n.",
+     "ipa": "/dʒiːnz/"
+    },
+    "stood": {
+     "zh": "站立、站着（stand 的过去式）",
+     "pos": "v.",
+     "ipa": "/stʊd/"
+    },
+    "window": {
+     "zh": "橱窗、窗户（此指商店临街的展示窗）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    },
+    "expensive": {
+     "zh": "昂贵的、高档的（价格很高）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈspensɪv/"
+    },
+    "shop": {
+     "zh": "商店、店铺（英国英语常用说法）",
+     "pos": "n.",
+     "ipa": "/ʃɒp/"
     }
    },
-   "explanation": "**句型**：in jeans 介词短语作后置定语修饰 woman，「穿着牛仔裤的」。\n**词组**：in + 衣服「穿着……」；stand at the window「站在橱窗前」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **madam** (n.) （对妇女的尊称）太太，夫人"
+   "explanation": "**重点单词**：in：穿着；jeans：牛仔裤；stood：站立；expensive：昂贵的。\n**短语**：in jeans = 穿着牛仔裤；at the window of = 在……的橱窗前；an expensive shop = 一家高档商店。\n**语法**：in jeans 是介词短语作定语，修饰 woman，相当于 wearing jeans，即「穿着牛仔裤的妇女」。谓语 stood 是 stand 的过去式，全句为一般过去时。\n**整句意思**：一位穿着牛仔裤的女士站在一家价格不菲的商店橱窗前。"
   },
   {
    "en": "Though she hesitated for a moment, she finally went in and asked to see a dress that was in the window.",
    "zh": "她虽然犹豫了片刻，但终于还是走进了商店，要求把陈列在橱窗里的一件衣服拿给她看。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
     "hesitated": {
-     "zh": "犹豫，迟缓",
+     "zh": "犹豫、迟疑（hesitate 的过去式，指拿不定主意）",
      "pos": "v.",
-     "ipa": "/ˈhɛzətˌeɪt/"
+     "ipa": "/ˈhezɪteɪtɪd/"
+    },
+    "moment": {
+     "zh": "片刻、一会儿（for a moment 固定搭配）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "finally": {
+     "zh": "最终、终于（经过一番犹豫后）",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
+    },
+    "went in": {
+     "zh": "走进去（go in 的过去式，此指走进商店）",
+     "pos": "phr.",
+     "ipa": "/went ɪn/"
+    },
+    "asked": {
+     "zh": "要求、请求（ask 的过去式，ask to do sth 要求做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "dress": {
+     "zh": "连衣裙、衣服（女式服装）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    },
+    "that": {
+     "zh": "（关系代词，引导定语从句修饰 a dress，在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句；and 连接两个并列谓语；that 引导定语从句修饰 dress。\n**词组**：hesitate for a moment「犹豫了片刻」；ask to do sth.「要求做某事」；go in「走进去」。"
+   "explanation": "**重点单词**：though：虽然；hesitated：犹豫；finally：终于；dress：连衣裙。\n**短语**：for a moment = 片刻、一会儿；went in = 走进去；asked to see = 要求看……。\n**语法**：Though 引导让步状语从句，与主句中的 finally 相呼应，构成「虽然……但终于……」的逻辑。that was in the window 是定语从句，修饰 a dress，that 在从句中作主语。asked to see 为 ask to do sth 结构，表示「要求做某事」。\n**整句意思**：她虽然犹豫了一下，但最后还是走进了店里，要求看一看橱窗里的那件衣服。"
   },
   {
    "en": "The assistant who served her did not like the way she was dressed.",
    "zh": "接待她的售货员不喜欢她的那副打扮。",
    "words": {
+    "assistant": {
+     "zh": "店员、售货员（商店里接待顾客的助手）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənt/"
+    },
     "served": {
-     "zh": "接待（顾客）",
+     "zh": "接待、服务（serve 的过去式，指店员为顾客服务）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/sɜːvd/"
+    },
+    "who": {
+     "zh": "（关系代词，引导定语从句修饰 assistant，指人并在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "did not": {
+     "zh": "没有（助动词 did + not，构成过去时的否定）",
+     "pos": "phr.",
+     "ipa": "/dɪd nɒt/"
+    },
+    "like": {
+     "zh": "喜欢（此处是否定 did not like，不喜欢）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "way": {
+     "zh": "方式、样子（the way she was dressed 她的穿着方式）",
+     "pos": "n.",
+     "ipa": "/weɪ/"
+    },
+    "dressed": {
+     "zh": "穿着、打扮（dress 的过去分词，be dressed 表示穿着状态）",
+     "pos": "v.",
+     "ipa": "/drest/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 assistant；the way she was dressed 中省略了引导词（that / in which），作 like 的宾语。\n**词组**：serve sb.「接待某人」；the way sb. is dressed「某人的穿着打扮」。"
+   "explanation": "**重点单词**：assistant：店员；served：接待；way：方式、样子；dressed：穿着打扮。\n**短语**：serve sb = 接待某人；the way + 从句 = ……的样子/方式；be dressed = 穿着（强调状态）。\n**语法**：who served her 是定语从句，修饰 assistant，who 指人并在从句中作主语。the way (that) she was dressed 中省略了关系词，she was dressed 说明 the way，即「她穿衣打扮的样子」；谓语用一般过去时。\n**整句意思**：接待这位女士的那个店员看不惯她那一身打扮。"
   },
   {
    "en": "Glancing at her scornfully, he told her that the dress was sold.",
    "zh": "轻蔑地看了她一眼后，便告诉她那件衣服已经卖出去了。",
    "words": {
+    "glancing": {
+     "zh": "瞥、匆匆一看（glance 的现在分词，指很快地看一眼）",
+     "pos": "v.",
+     "ipa": "/ˈɡlɑːnsɪŋ/"
+    },
+    "at": {
+     "zh": "朝、向（glance at 朝……看一眼）",
+     "pos": "prep.",
+     "ipa": "/ət/"
+    },
     "scornfully": {
-     "zh": "轻蔑地",
+     "zh": "轻蔑地、不屑地（带着看不起的神情）",
      "pos": "adv.",
-     "ipa": "/ˈskɔːrnfəli/"
+     "ipa": "/ˈskɔːnfəli/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb (that)... 告诉某人……）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "that": {
+     "zh": "（连词，引导宾语从句，无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "sold": {
+     "zh": "卖出、售出（sell 的过去分词，be sold 表示已被卖掉）",
+     "pos": "v.",
+     "ipa": "/səʊld/"
     }
    },
-   "explanation": "**句型**：Glancing at... 现在分词短语作状语（时间、伴随），逻辑主语为 he；that 引导宾语从句。\n**词组**：glance at「瞥了一眼」；scornfully「轻蔑地」。"
+   "explanation": "**重点单词**：glancing：瞥了一眼；scornfully：轻蔑地；told：告诉；sold：卖出。\n**短语**：glance at = 朝……看一眼；be sold = 已被卖掉、售完了。\n**语法**：Glancing at her scornfully 是现在分词短语作时间状语，相当于 After he glanced at her scornfully，其逻辑主语就是主句的 he。that the dress was sold 是宾语从句，作 told 的直接宾语；从句中 was sold 是一般过去时的被动语态，表示「被卖掉了」。\n**整句意思**：他轻蔑地瞟了她一眼，然后说她要的那件衣服已经卖掉了。"
   },
   {
    "en": "The woman walked out of the shop angrily and decided to punish the assistant next day.",
    "zh": "这位妇女怒气冲冲地走出了商店，决定第二天教训一下那个售货员。",
    "words": {
+    "walked": {
+     "zh": "走、行走（walk 的过去式，walk out of 走出）",
+     "pos": "v.",
+     "ipa": "/wɔːkt/"
+    },
+    "out of": {
+     "zh": "从……里出来（表示由内向外的方向）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv/"
+    },
+    "angrily": {
+     "zh": "生气地、怒气冲冲地（angry 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋɡrɪli/"
+    },
+    "decided": {
+     "zh": "决定（decide 的过去式，decide to do sth 决定做某事）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪdɪd/"
+    },
     "punish": {
-     "zh": "惩罚",
+     "zh": "惩罚、教训（此处指那位妇女想给店员一点颜色看）",
      "pos": "v.",
      "ipa": "/ˈpʌnɪʃ/"
+    },
+    "next day": {
+     "zh": "第二天（以过去某天为基准的下一天，常与过去时连用）",
+     "pos": "phr.",
+     "ipa": "/nekst deɪ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列谓语。\n**词组**：walk out of「走出」；decide to do sth.「决定做某事」；punish sb.「惩罚、教训某人」；next day「第二天」。"
+   "explanation": "**重点单词**：angrily：怒气冲冲地；decided：决定；punish：惩罚、教训。\n**短语**：walk out of = 从……走出去；decide to do sth = 决定做某事；next day = 第二天。\n**语法**：walked 和 decided 由 and 连接，构成并列谓语，均为一般过去时。decide 后接不定式 to punish 作宾语，即 decide to do sth 结构。next day（第二天）以过去的某一天为基准，故与过去时连用；下文 the following morning 与之呼应。\n**整句意思**：这位女士气冲冲地离开了商店，打算第二天好好收拾一下那个店员。"
   },
   {
    "en": "She returned to the shop the following morning dressed in a fur coat, with a handbag in one hand and a long umbrella in the other.",
    "zh": "第二天上午，她又来到这家商店，穿了一件裘皮大衣，一只手拎着一只手提包，另一只手拿着一把长柄伞。",
    "words": {
-    "fur": {
-     "zh": "裘皮",
+    "returned": {
+     "zh": "返回、再次来到（return 的过去式，return to + 地点）",
+     "pos": "v.",
+     "ipa": "/rɪˈtɜːnd/"
+    },
+    "following": {
+     "zh": "接着的、其次的（the following morning 第二天上午）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "dressed": {
+     "zh": "穿着（dress 的过去分词，dressed in... 穿着……）",
+     "pos": "v.",
+     "ipa": "/drest/"
+    },
+    "fur coat": {
+     "zh": "裘皮大衣、毛皮外套（价格昂贵的服装）",
+     "pos": "phr.",
+     "ipa": "/fɜː kəʊt/"
+    },
+    "handbag": {
+     "zh": "手提包、手袋（女士随身携带的包）",
      "pos": "n.",
-     "ipa": "/ˈfɝ/"
+     "ipa": "/ˈhændbæɡ/"
+    },
+    "umbrella": {
+     "zh": "伞、雨伞（a long umbrella 一把长柄伞）",
+     "pos": "n.",
+     "ipa": "/ʌmˈbrelə/"
+    },
+    "with": {
+     "zh": "带着、拿着（with 复合结构，表示伴随状态）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
     }
    },
-   "explanation": "**句型**：dressed in... 过去分词短语作方式状语；with + 名词 + 介词短语 构成 with 复合结构，作伴随状语；in one hand... in the other「一只手……另一只手……」。\n**词组**：return to「回到」；the following morning「第二天上午」；be dressed in「穿着」；fur coat「裘皮大衣」。"
+   "explanation": "**重点单词**：returned：再次来到；following：接下来的；fur coat：裘皮大衣；umbrella：长柄伞。\n**短语**：the following morning = 第二天上午；dressed in = 穿着；in one hand... in the other = 一只手……另一只手……。\n**语法**：dressed in a fur coat 是过去分词短语作伴随状语，说明她来时的穿着，逻辑主语是 she。with a handbag in one hand and a long umbrella in the other 是 with 复合结构（with + 名词 + 介词短语），描绘两只手各拿一样东西的伴随状态。the following morning 意为「第二天上午」，以过去时间为基准，故全句用一般过去时。\n**整句意思**：第二天早上她又来到这家店，这次她穿着裘皮大衣，一手拎着手提包，另一手拿着一把长柄伞。"
   },
   {
    "en": "After seeking out the rude assistant, she asked for the same dress.",
    "zh": "找到那个无礼的售货员后，她还要看昨天的那件衣服。",
-   "words": {},
-   "explanation": "**语法**：after 为介词，后接动名词 seeking；the same + 名词「同一个……」。\n**词组**：seek out「找到、找出」；ask for「要求得到」。"
+   "words": {
+    "after": {
+     "zh": "在……之后（介词，此处后接动名词）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "seeking out": {
+     "zh": "找出、找到（seek out 的动名词形式，指特意找到某个人）",
+     "pos": "phr.",
+     "ipa": "/ˈsiːkɪŋ aʊt/"
+    },
+    "rude": {
+     "zh": "无礼的、粗鲁的（指待人态度恶劣）",
+     "pos": "adj.",
+     "ipa": "/ruːd/"
+    },
+    "assistant": {
+     "zh": "售货员、店员（也可泛指助手，此处指商店店员）",
+     "pos": "n.",
+     "ipa": "/əˈsɪstənt/"
+    },
+    "asked for": {
+     "zh": "要求得到、索要（ask for sth，此处指提出要看那件衣服）",
+     "pos": "phr.",
+     "ipa": "/ɑːskt fɔː(r)/"
+    },
+    "same": {
+     "zh": "同一的、相同的（the same + 名词，指昨天看过的那件）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "dress": {
+     "zh": "连衣裙、服装（此处指她要看的那件衣服）",
+     "pos": "n.",
+     "ipa": "/dres/"
+    }
+   },
+   "explanation": "**重点单词**：rude：无礼的；assistant：售货员；seek out：找出。\n**短语**：seeking out = 找到、寻出；ask for = 要求得到、索要；the same dress = 同一件衣服。\n**语法**：After 是介词，后面接动名词 seeking out，构成「找到……之后」；asked 用一般过去时叙述过去的动作，the same dress 中的 same 前必须加 the。\n**整句意思**：她先找到了昨天那个态度恶劣的店员，然后提出还要看昨天那件衣服。"
   },
   {
    "en": "Not realizing who she was, the assistant was eager to serve her this time.",
    "zh": "那个售货员没有认出她是谁，这一回接待她的态度非常殷勤。",
    "words": {
+    "not": {
+     "zh": "不、没有（此处否定后面的分词 realizing）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "realizing": {
+     "zh": "意识到、认出（realize 的现在分词，此处指认出对方是谁）",
+     "pos": "v.",
+     "ipa": "/ˈriːəlaɪzɪŋ/"
+    },
     "eager": {
-     "zh": "热切的，热情的",
+     "zh": "热切的、殷勤的（be eager to do 表示非常乐意做某事）",
      "pos": "adj.",
-     "ipa": "/ˈiɡɚ/"
+     "ipa": "/ˈiːɡə(r)/"
     },
     "serve": {
-     "zh": "接待（顾客）",
+     "zh": "接待、服务（指店员招待顾客）",
      "pos": "v.",
-     "ipa": "/ˈsɝv/"
+     "ipa": "/sɜːv/"
+    },
+    "who she was": {
+     "zh": "她是谁（who 引导的宾语从句，用陈述语序）",
+     "pos": "phr.",
+     "ipa": "/huː ʃiː wɒz/"
+    },
+    "this time": {
+     "zh": "这一次（暗指与上一次的态度形成对比）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
     }
    },
-   "explanation": "**句型**：Not realizing... 现在分词短语的否定式作状语（原因），逻辑主语为 the assistant；who 引导宾语从句。\n**词组**：be eager to do sth.「急于、热衷于做某事」。"
+   "explanation": "**重点单词**：realizing：认出、意识到；eager：殷勤热切的；serve：接待。\n**短语**：be eager to do sth = 急于/非常乐意做某事；this time = 这一次。\n**语法**：Not realizing who she was 是现在分词短语（否定词 not 放在分词前）作原因状语，相当于 Because he did not realize who she was；who she was 是 realizing 引出的宾语从句，用陈述语序。\n**整句意思**：店员没认出她就是昨天那位顾客，所以这一回格外殷勤地招待她。"
   },
   {
    "en": "With great difficulty, he climbed into the shop window to get the dress.",
    "zh": "费了好大劲儿，他爬进橱窗去取那件衣服。",
-   "words": {},
-   "explanation": "**句型**：with great difficulty 介词短语作状语；to get the dress 不定式作目的状语。\n**词组**：with (great) difficulty「费了很大劲」，反义 with ease「轻而易举地」；climb into「爬进」。"
+   "words": {
+    "with": {
+     "zh": "带着、以（with + 名词表示伴随的状况）",
+     "pos": "prep.",
+     "ipa": "/wɪð/"
+    },
+    "great": {
+     "zh": "巨大的、非常的（修饰 difficulty 表示程度深）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "difficulty": {
+     "zh": "困难、费劲（with great difficulty 意为「非常费力地」）",
+     "pos": "n.",
+     "ipa": "/ˈdɪfɪkəlti/"
+    },
+    "climbed": {
+     "zh": "爬、攀爬（climb 的过去式，指费力地爬进）",
+     "pos": "v.",
+     "ipa": "/klaɪmd/"
+    },
+    "into": {
+     "zh": "进入（表示从外面进到里面的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "shop window": {
+     "zh": "橱窗（商店临街展示商品的玻璃窗）",
+     "pos": "n.",
+     "ipa": "/ʃɒp ˈwɪndəʊ/"
+    },
+    "get": {
+     "zh": "取、拿到（指把那件衣服取出来）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    }
+   },
+   "explanation": "**重点单词**：difficulty：困难、费劲；climbed：爬；get：取。\n**短语**：with great difficulty = 费了好大劲儿；climb into = 爬进；shop window = 橱窗。\n**语法**：with great difficulty 是介词短语作状语，描写爬橱窗的狼狈情形；to get the dress 是动词不定式作目的状语，说明爬进去的目的。\n**整句意思**：他非常吃力地爬进商店橱窗里，去把那件衣服拿出来。"
   },
   {
    "en": "As soon as she saw it, the woman said she did not like it.",
    "zh": "这位妇女对那件衣服只看一眼，就说不喜欢。",
-   "words": {},
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」；said 后为省略 that 的宾语从句。\n**词组**：as soon as「一……就……」。"
+   "words": {
+    "as soon as": {
+     "zh": "一……就……（连词，表示两个动作紧接着发生）",
+     "pos": "conj.",
+     "ipa": "/əz suːn əz/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "woman": {
+     "zh": "妇女、女人（指这位女顾客）",
+     "pos": "n.",
+     "ipa": "/ˈwʊmən/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，后可接宾语从句）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "like": {
+     "zh": "喜欢（表示对事物的喜爱）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "it": {
+     "zh": "它（指那件衣服）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：as soon as：一……就……；saw：看见；like：喜欢。\n**短语**：as soon as = 一……就……，连接两个紧接着发生的动作。\n**语法**：as soon as she saw it 是时间状语从句；主句 said 后接省略了 that 的宾语从句 she did not like it；主句和从句都用一般过去时。\n**整句意思**：她一看到那件衣服，就立刻说自己不喜欢。"
   },
   {
    "en": "She enjoyed herself making the assistant bring almost everything in the window before finally buying the dress she had first asked for.",
    "zh": "她开心地迫使那位售货员把橱窗里几乎所有的东西都拿了出来，最后才买下了她最先要看的那一件。",
-   "words": {},
-   "explanation": "**句型**：making... 现在分词短语作伴随状语；make sb. do sth.「使某人做某事」，宾补为不带 to 的不定式；she had first asked for 前省略 that，作 dress 的定语从句。\n**词组**：enjoy oneself「玩得开心」；ask for「要求得到」；before 为介词，后接动名词 buying；had asked 为过去完成时，表示先于 buying 发生。"
+   "words": {
+    "enjoyed herself": {
+     "zh": "玩得开心、过得愉快（enjoy oneself，反身代词与主语呼应）",
+     "pos": "phr.",
+     "ipa": "/ɪnˈdʒɔɪd hɜːˈself/"
+    },
+    "making": {
+     "zh": "使、迫使（make sb do sth 的现在分词，让某人做某事）",
+     "pos": "v.",
+     "ipa": "/ˈmeɪkɪŋ/"
+    },
+    "bring": {
+     "zh": "拿来、取来（make 后接不带 to 的动词原形）",
+     "pos": "v.",
+     "ipa": "/brɪŋ/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（强调拿出来的东西之多）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "everything": {
+     "zh": "每样东西、所有东西（指橱窗里陈列的全部商品）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "before": {
+     "zh": "在……之前（介词，后面接动名词）",
+     "pos": "prep.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "finally": {
+     "zh": "最后、终于（经过一系列动作之后）",
+     "pos": "adv.",
+     "ipa": "/ˈfaɪnəli/"
+    },
+    "buying": {
+     "zh": "买（buy 的动名词，用在介词 before 之后）",
+     "pos": "v.",
+     "ipa": "/ˈbaɪɪŋ/"
+    },
+    "had first asked for": {
+     "zh": "最初要求要的（过去完成时，ask for 表示索要，动作发生在买之前）",
+     "pos": "phr.",
+     "ipa": "/həd fɜːst ɑːskt fɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：enjoyed herself：玩得开心；making：迫使；finally：最后。\n**短语**：enjoy oneself doing sth = 开心地做某事；make sb do sth = 使/迫使某人做某事；ask for = 索要。\n**语法**：making... 是现在分词短语作伴随状语；make the assistant bring 中 bring 是不带 to 的动词原形；before 是介词，后接动名词 buying；the dress (that) she had first asked for 是定语从句，从句用过去完成时，表示「索要」发生在「买」之前。\n**课文背景**：这是顾客「教训」无礼店员的巧妙办法：她不明说，而是让店员来回搬遍橱窗里的商品、吃尽苦头，最后仍只买最初要的那件，既出了气又让对方挑不出毛病。\n**整句意思**：她痛快地让店员把橱窗里的东西差不多都搬出来了一遍，最后才买下自己一开始点名要的那一件。"
   }
  ]
 }

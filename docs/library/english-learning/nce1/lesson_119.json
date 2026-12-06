@@ -5,173 +5,580 @@
    "en": "Do you like stories?",
    "zh": "你喜欢听故事吗？",
    "words": {
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "like": {
+     "zh": "喜欢、喜爱（此指喜欢听故事）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
     "stories": {
-     "zh": "故事",
+     "zh": "故事（story 的复数，指讲述的事情）",
      "pos": "n.",
-     "ipa": "/ˈstɔɹi/"
+     "ipa": "/ˈstɔːrɪz/"
+    },
+    "do you like": {
+     "zh": "你喜欢……吗？（询问对方喜好的常用句型，后接名词或动名词）",
+     "pos": "phr.",
+     "ipa": "/duː juː laɪk/"
     }
    },
-   "explanation": "**句型**：一般疑问句 Do + 主语 + 动词原形？询问对方的喜好。\n**词组**：like + 名词「喜欢……」；story「故事」，复数为 stories（变 y 为 i 加 -es）。"
+   "explanation": "**重点单词**：like：喜欢；stories：故事（story 的复数）。\n**语法**：一般现在时的一般疑问句，助动词 do 提到句首，主语 you 之后动词用原形 like；这是课文的开场白，用来引出下面要讲的故事。\n**整句意思**：你平时爱听故事吗？"
   },
   {
    "en": "I want to tell you a true story.",
    "zh": "我要告诉你一个真实的故事。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要、想（表示心里的愿望）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "tell": {
+     "zh": "告诉、讲述（tell sb. sth. 告诉某人某事）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "true": {
+     "zh": "真实的、真有其事的（不是虚构编造的）",
+     "pos": "adj.",
+     "ipa": "/truː/"
+    },
     "story": {
-     "zh": "故事",
+     "zh": "故事（此指真实发生过的经历）",
      "pos": "n.",
-     "ipa": "/ˈstɔɹi/"
+     "ipa": "/ˈstɔːrɪ/"
+    },
+    "want to": {
+     "zh": "想要做……（后接动词原形，构成不定式）",
+     "pos": "phr.",
+     "ipa": "/wɒnt tu/"
     }
    },
-   "explanation": "**句型**：want to do sth.「想要做某事」；tell sb. sth.「给某人讲某事」。\n**词组**：a true story「一个真实的故事」。"
+   "explanation": "**重点单词**：true：真实的、不是编的；tell：讲述、告诉。\n**短语**：want to do sth. 想要做某事；tell sb. sth. 告诉某人某事（双宾语结构：you 是间接宾语，a true story 是直接宾语）。\n**语法**：want 后接带 to 的不定式 to tell，表示\"想要去做\"；true 是形容词修饰名词 story。\n**整句意思**：我想给你讲一个真事儿。"
   },
   {
    "en": "It happened to a friend of mine a year ago.",
    "zh": "这是一年前发生在我的一个朋友身上的故事。",
    "words": {
     "happened": {
-     "zh": "发生",
+     "zh": "发生（happen 的过去式，指事情出现、发生）",
      "pos": "v.",
-     "ipa": "/ˈhæpən/"
+     "ipa": "/ˈhæpənd/"
+    },
+    "friend": {
+     "zh": "朋友（指关系好的人）",
+     "pos": "n.",
+     "ipa": "/frend/"
+    },
+    "mine": {
+     "zh": "我的（名词性物主代词，相当于 my + 名词）",
+     "pos": "pron.",
+     "ipa": "/maɪn/"
+    },
+    "year": {
+     "zh": "年（时间单位）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间段之后，只与过去时连用）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "happened to": {
+     "zh": "发生在……身上（to 后接某人）",
+     "pos": "phr.",
+     "ipa": "/ˈhæpənd tu/"
+    },
+    "a friend of mine": {
+     "zh": "我的一个朋友（双重所有格，相当于 one of my friends）",
+     "pos": "phr.",
+     "ipa": "/ə frend əv maɪn/"
     }
    },
-   "explanation": "**语法**：一般过去时 happened，表示过去发生的事（happen 直接加 -ed，词尾原本就是双写 p，无需再双写）。\n**词组**：happen to sb.「发生在某人身上」；a friend of mine「我的一个朋友」，of + 名词性物主代词；a year ago「一年前」。"
+   "explanation": "**重点单词**：happened：发生；mine：我的（名词性物主代词）；ago：……以前。\n**短语**：happen to sb. 发生在某人身上；a friend of mine 我的一位朋友（\"of + 名词性物主代词\"构成双重所有格）；a year ago 一年前。\n**语法**：一般过去时 happened 叙述过去发生的事；ago 必须放在时间名词之后（a year ago），并且只用于过去时态。\n**整句意思**：一年前，这件事出在我一个朋友身上。"
   },
   {
    "en": "While my friend, George, was reading in bed,",
    "zh": "当我的朋友乔治在床上看书时。",
-   "words": {},
-   "explanation": "**语法**：while 引导时间状语从句，过去进行时 was reading，表示过去某段时间正在进行的动作。\n**词组**：read in bed「在床上看书」；George 作 my friend 的同位语，用逗号隔开。"
+   "words": {
+    "while": {
+     "zh": "当……的时候（引导时间状语从句，从句常用进行时）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "my": {
+     "zh": "我的（形容词性物主代词，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "george": {
+     "zh": "乔治（男子名，作 my friend 的同位语，说明\"朋友\"是谁）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    },
+    "was reading": {
+     "zh": "正在读（过去进行时：was + 现在分词）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈriːdɪŋ/"
+    },
+    "bed": {
+     "zh": "床（睡觉、躺着的地方）",
+     "pos": "n.",
+     "ipa": "/bed/"
+    },
+    "in bed": {
+     "zh": "在床上、卧床（固定搭配，习惯上不加冠词）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    }
+   },
+   "explanation": "**重点单词**：while：当……的时候；bed：床。\n**短语**：in bed 在床上（习惯上说 in bed，不说 in the bed）；read in bed 躺在床上看书。\n**语法**：while 引导时间状语从句，从句用过去进行时 was reading，表示过去某一时刻正在进行的动作；George 是 my friend 的同位语；本句是从句，逗号后接下一句主句才构成完整句子。\n**整句意思**：我的朋友乔治正躺在床上看书的时候。"
   },
   {
    "en": "Two thieves climbed into his kitchen.",
    "zh": "两个小偷爬进了他的厨房。",
    "words": {
+    "two": {
+     "zh": "二、两个（数目）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
     "thieves": {
-     "zh": "贼",
+     "zh": "小偷（thief 的复数，f 变为 ves）",
      "pos": "n.",
-     "ipa": "/θˈif/"
+     "ipa": "/θiːvz/"
+    },
+    "climbed": {
+     "zh": "爬、攀爬（climb 的过去式，字母 b 不发音）",
+     "pos": "v.",
+     "ipa": "/klaɪmd/"
+    },
+    "into": {
+     "zh": "到……里面（强调从外向内移动的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "kitchen": {
+     "zh": "厨房（做饭的房间）",
+     "pos": "n.",
+     "ipa": "/ˈkɪtʃɪn/"
+    },
+    "climbed into": {
+     "zh": "爬进……里（climb 与 into 搭配，表示爬着进入）",
+     "pos": "phr.",
+     "ipa": "/klaɪmd ˈɪntuː/"
+    },
+    "his": {
+     "zh": "他的（形容词性物主代词，指乔治的）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
     }
    },
-   "explanation": "**语法**：一般过去时 climbed，与上文的过去进行时搭配，表示「正在看书时，小偷爬了进来」。\n**词组**：climb into「爬进」；thief「小偷」，复数为 thieves（f 变 v 加 -es）。"
+   "explanation": "**重点单词**：thieves：小偷（thief 的复数）；climbed：爬；kitchen：厨房。\n**短语**：climb into 爬进……里；into 强调\"由外到里\"的方向变化，与 in 不同。\n**语法**：一般过去时 climbed 讲述已发生的事；thief 变复数时 f 改为 ves，读 /θiːvz/；climb 的 b 不发音；本句是上一句 while 从句的主句，两句合起来意思是\"当他正在床上看书时，两个小偷爬进了厨房\"。\n**整句意思**：两个贼爬进了他家的厨房。"
   },
   {
    "en": "After they had entered the house,",
    "zh": "他们进到屋里后。",
    "words": {
+    "after": {
+     "zh": "在……之后（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "they": {
+     "zh": "他们（第三人称复数主格，指两个小偷）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "had entered": {
+     "zh": "已经进入（过去完成时：had + 过去分词）",
+     "pos": "phr.",
+     "ipa": "/həd ˈentəd/"
+    },
     "entered": {
-     "zh": "进入",
+     "zh": "进入（enter 的过去分词；enter 是及物动词，后直接接地点）",
      "pos": "v.",
-     "ipa": "/ˈɛntɚ/"
+     "ipa": "/ˈentəd/"
+    },
+    "house": {
+     "zh": "房子、住宅（指整栋住处）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
     }
    },
-   "explanation": "**语法**：after 引导时间状语从句，从句用过去完成时 had entered，表示动作在主句动作之前已完成。\n**词组**：enter the house「进入屋子」，enter 为及物动词，直接接宾语。"
+   "explanation": "**重点单词**：after：在……之后；entered：进入；house：房子。\n**短语**：enter the house 进入屋子（enter 是及物动词，后面直接加地点，不加 into）。\n**语法**：过去完成时 had entered 表示\"进入\"发生在过去另一个动作之前，即\"过去的过去\"；after 引导时间状语从句，本句是从句，逗号后要接主句才完整。\n**整句意思**：等他们一进到屋里之后。"
   },
   {
    "en": "They went into the dining room.",
    "zh": "走进了饭厅。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 went（go 的不规则过去式），表示 after 从句之后的动作。\n**词组**：go into「走进」；dining room「饭厅、餐厅」。"
+   "words": {
+    "they": {
+     "zh": "他们（指上文提到的人，复数代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "went": {
+     "zh": "走、去（go 的过去式，此处指走进某处）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "into": {
+     "zh": "进入、到……里面（表示由外向内的动态方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指那间饭厅）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "dining room": {
+     "zh": "饭厅、餐厅（专门吃饭的房间）",
+     "pos": "phr.",
+     "ipa": "/ˈdaɪnɪŋ ruːm/"
+    }
+   },
+   "explanation": "**重点单词**：went：走进去；into：进入；dining room：饭厅。\n**短语**：go into = 走进、进入；dining room = 饭厅。\n**语法**：went 是 go 的过去式，叙述过去发生的事。into 与 in 不同：into 强调\"从外面进到里面\"的动作方向，in 只表静态位置。\n**整句意思**：他们走进了饭厅里面。"
   },
   {
    "en": "It was very dark, so they turned on a torch.",
    "zh": "饭厅很暗，于是他们打开了手电筒。",
    "words": {
+    "was": {
+     "zh": "是（is/am 的过去式，此处描述饭厅当时的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
     "dark": {
-     "zh": "黑暗的",
+     "zh": "黑暗的、昏暗的（指光线不足看不清东西）",
      "pos": "adj.",
-     "ipa": "/ˈdɑɹk/"
+     "ipa": "/dɑːk/"
+    },
+    "so": {
+     "zh": "所以、于是（连接原因和结果的连词）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "turned on": {
+     "zh": "打开（turn on 的过去式，指打开手电筒等电器）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd ɒn/"
     },
     "torch": {
-     "zh": "手电筒",
+     "zh": "手电筒（英式英语用法，美式英语常说 flashlight）",
      "pos": "n.",
-     "ipa": "/ˈtɔɹtʃ/"
+     "ipa": "/tɔːtʃ/"
     }
    },
-   "explanation": "**句型**：so 连接两个分句，表示结果「所以」。\n**词组**：turn on「打开」（灯、手电筒等），反义为 turn off「关上」；torch「手电筒」。"
+   "explanation": "**重点单词**：dark：黑暗的；so：于是；torch：手电筒。\n**短语**：turn on = 打开（灯、电器、水龙头等），反义为 turn off；turn on a torch = 打开手电筒。\n**语法**：so 是并列连词，前半句\"很暗\"是原因，后半句\"打开手电筒\"是结果。整句为一般过去时。\n**课文背景**：torch 在英式英语中指手电筒，本义是\"火把\"；美式英语中 torch 指火把，手电筒说 flashlight。\n**整句意思**：饭厅里黑乎乎的，于是他们打开了手电筒来照明。"
   },
   {
    "en": "Suddenly, they heard a voice behind them. 'What's up? What's up?' someone called.",
    "zh": "突然他们听到身后有声音。「什么事？什么事？」有人叫着。",
    "words": {
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 的过去式，强调听到声音这个结果）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
     "voice": {
-     "zh": "（说话的）声音",
+     "zh": "说话声、嗓音（专指人发出的声音）",
      "pos": "n.",
-     "ipa": "/ˈvɔɪs/"
+     "ipa": "/vɔɪs/"
+    },
+    "behind": {
+     "zh": "在……后面（表示位置的方位介词）",
+     "pos": "prep.",
+     "ipa": "/bɪˈhaɪnd/"
+    },
+    "what's up": {
+     "zh": "怎么了、什么事（口语中询问出了什么事，也可作打招呼用语）",
+     "pos": "phr.",
+     "ipa": "/wɒts ʌp/"
+    },
+    "someone": {
+     "zh": "有人、某人（不确定是哪个人的代词）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "called": {
+     "zh": "叫喊、呼喊（call 的过去式，指大声喊出声来）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
     }
    },
-   "explanation": "**语法**：heard 为 hear 的不规则过去式；Suddenly 置于句首，表示事情突然发生；called 同为一般过去时。\n**词组**：What's up?「什么事？怎么了？」口语用语；behind them「在他们身后」；call「叫喊」。"
+   "explanation": "**重点单词**：voice：人声；behind：在……后面；called：喊叫。\n**短语**：What's up? = 怎么了/出什么事了（很地道的口语）；hear a voice = 听到有人说话的声音。\n**语法**：behind them 是介词短语作后置定语，修饰 voice，即\"他们身后的声音\"。What's 是 What is 的缩写，直接引语原样保留。\n**整句意思**：突然，他们听见背后有人说话：\"怎么回事？怎么回事？\"有人在喊。"
   },
   {
    "en": "The thieves dropped the torch and ran away as quickly as they could.",
    "zh": "小偷扔下了手电筒，飞快地逃走了。",
    "words": {
     "thieves": {
-     "zh": "贼",
+     "zh": "小偷（thief 的复数，f 变 v 再加 es）",
      "pos": "n.",
-     "ipa": "/θˈif/"
+     "ipa": "/θiːvz/"
     },
-    "torch": {
-     "zh": "手电筒",
-     "pos": "n.",
-     "ipa": "/ˈtɔɹtʃ/"
+    "dropped": {
+     "zh": "扔下、丢下（drop 的过去式，指手里东西松手掉落或故意扔掉）",
+     "pos": "v.",
+     "ipa": "/drɒpt/"
+    },
+    "ran away": {
+     "zh": "逃走、跑掉（run away 的过去式，指慌忙跑开）",
+     "pos": "phr.",
+     "ipa": "/ræn əˈweɪ/"
+    },
+    "as quickly as they could": {
+     "zh": "尽可能快地、拼命地（as...as they can/could 结构的固定表达）",
+     "pos": "phr.",
+     "ipa": "/əz ˈkwɪkli əz ðeɪ kʊd/"
+    },
+    "could": {
+     "zh": "能、能够（can 的过去式，用于过去语境）",
+     "pos": "v.",
+     "ipa": "/kʊd/"
     }
    },
-   "explanation": "**语法**：as + 副词原级 + as one can「尽可能地……」，as...as 中间用原级 quickly。\n**词组**：run away「逃跑」；and 连接 dropped 和 ran 两个并列谓语。"
+   "explanation": "**重点单词**：thieves：小偷（复数）；dropped：扔下；ran away：逃走。\n**短语**：run away = 逃跑；as...as one can/could = 尽可能地……。\n**语法**：as quickly as they could 即\"以他们能做到的最快速度\"，是比较结构 as + 副词原级 + as 的用法。dropped 和 ran away 是并列谓语，都用一般过去式。\n**整句意思**：小偷们把手电筒一扔，撒腿飞快地逃跑了。"
   },
   {
    "en": "George heard the noise and came downstairs quickly.",
    "zh": "乔治听到了响声，迅速地下了楼。",
-   "words": {},
-   "explanation": "**语法**：and 连接 heard 和 came 两个并列谓语，均为一般过去时。\n**词组**：come downstairs「下楼」，downstairs 为副词，前面不加介词；noise「响声、噪音」。"
+   "words": {
+    "george": {
+     "zh": "乔治（男子名，专有名词，指文中的人物）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    },
+    "heard": {
+     "zh": "听见、听到（hear 的过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "noise": {
+     "zh": "响声、嘈杂声（指不悦耳或突然传来的声响）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
+    },
+    "came": {
+     "zh": "来、来到（come 的过去式）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "downstairs": {
+     "zh": "往楼下、到楼下（副词，指下到楼的下面一层）",
+     "pos": "adv.",
+     "ipa": "/ˌdaʊnˈsteəz/"
+    },
+    "quickly": {
+     "zh": "迅速地、快地（修饰动作的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈkwɪkli/"
+    }
+   },
+   "explanation": "**重点单词**：noise：响声；downstairs：往楼下；quickly：迅速地。\n**短语**：come downstairs = 下楼；hear a noise = 听到响声。\n**语法**：and 连接两个并列谓语 heard 和 came，都是过去式。downstairs 本身是副词，前面不能加 to、down 等介词，直接说 came downstairs。\n**整句意思**：乔治听到楼下的动静，赶紧跑了下来。"
   },
   {
    "en": "He turned on the light, but he couldn't see anyone. The thieves had already gone.",
    "zh": "他开了灯，但不见一个人。小偷逃走了。",
    "words": {
-    "thieves": {
-     "zh": "贼",
+    "turned on": {
+     "zh": "打开（turn on 的过去式，指接通电源开灯）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd ɒn/"
+    },
+    "light": {
+     "zh": "灯（此处是名词，指电灯）",
      "pos": "n.",
-     "ipa": "/θˈif/"
+     "ipa": "/laɪt/"
+    },
+    "couldn't": {
+     "zh": "不能（could not 的缩写，can 的过去式否定形式）",
+     "pos": "v.",
+     "ipa": "/ˈkʊdnt/"
+    },
+    "anyone": {
+     "zh": "任何人（用于否定句中表示\"一个人也（不）……\"）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "already": {
+     "zh": "已经（表示动作在此之前已发生）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "gone": {
+     "zh": "走了、离开了（go 的过去分词，此处表示\"已经不在了\"）",
+     "pos": "v.",
+     "ipa": "/ɡɒn/"
     }
    },
-   "explanation": "**语法**：过去完成时 had gone，表示在他开灯之前小偷已经离开；couldn't + 动词原形。\n**词组**：turn on the light「开灯」；anyone 用于否定句，see anyone「看见任何人」。"
+   "explanation": "**重点单词**：light：灯；couldn't：不能；gone：已经走了。\n**短语**：turn on the light = 开灯；not see anyone = 一个人也看不见。\n**语法**：had already gone 是过去完成时（had + 过去分词），表示小偷在\"他开灯\"之前就已经跑掉了，强调动作发生在更早的过去。couldn't see anyone 中 anyone 用于否定句，意思是\"连一个人都没看见\"。\n**整句意思**：他打开灯一看，屋里连个人影都没有——小偷早就跑掉了。"
   },
   {
    "en": "But George's parrot, Henry, was still there.",
    "zh": "但是乔治的鹦鹉亨利仍在那里。",
    "words": {
-    "parrot": {
-     "zh": "鹦鹉",
+    "but": {
+     "zh": "但是、可是（表转折，引出与前文情况相反的内容）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "george's": {
+     "zh": "乔治的（人名 George 加 ’s 构成名词所有格，表示“乔治的”）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹət/"
+     "ipa": "/ˈdʒɔːdʒɪz/"
+    },
+    "parrot": {
+     "zh": "鹦鹉（羽毛鲜艳、会模仿人说话的鸟）",
+     "pos": "n.",
+     "ipa": "/ˈpærət/"
+    },
+    "henry": {
+     "zh": "亨利（这只鹦鹉的名字，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈhenri/"
+    },
+    "was": {
+     "zh": "是（be 动词的过去式，is 的过去式，陈述过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "still": {
+     "zh": "仍然、还（表示情况继续保持不变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "there": {
+     "zh": "在那里、那儿（指处所）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
     }
    },
-   "explanation": "**语法**：George's 为名词所有格「乔治的」；was 为一般过去时。\n**词组**：Henry 作 parrot 的同位语；still「仍然」，位于 be 动词之后；there「在那里」。"
+   "explanation": "**重点单词**：parrot：鹦鹉，一种会学人说话的鸟；still：仍然，强调状态没有改变；there：那里。\n**语法**：全句用一般过去时叙述故事，was 是 is 的过去式；George's 是名词所有格，表示“乔治的”；Henry 是 parrot 的同位语，补充说明这只鹦鹉叫什么名字；was still there 意为“仍然在那儿”。\n**课文背景**：鹦鹉亨利是乔治养的宠物，鹦鹉最大的本领就是模仿人说话，课文里它像老朋友一样守在乔治身边，还会开口“聊天”。\n**整句意思**：不过，乔治那只叫亨利的鹦鹉还待在那儿没走。"
   },
   {
    "en": "What's up, George?",
    "zh": "「什么事，乔治？」",
-   "words": {},
-   "explanation": "**句型**：What's up?「怎么了？什么事？」常用口语问候语，此处说话的正是鹦鹉亨利，小偷刚才听到的声音就是它发出的。\n**词组**：What's = What is；George 为称呼语。"
+   "words": {
+    "what's": {
+     "zh": "what is 的缩写（疑问词 what 与 is 缩合而成，用于提问）",
+     "pos": "phr.",
+     "ipa": "/wɒts/"
+    },
+    "up": {
+     "zh": "向上；在 What's up 中与 what's 搭配，泛指“发生的事情”",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "george": {
+     "zh": "乔治（男子名，鹦鹉这样称呼自己的主人）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    },
+    "what's up": {
+     "zh": "怎么了、有什么事（口语中打招呼或询问近况的常用语）",
+     "pos": "phr.",
+     "ipa": "/wɒts ˈʌp/"
+    }
+   },
+   "explanation": "**短语**：What's up? 是口语中打招呼、问情况的常用语，意思是“怎么了？出什么事了？”，相当于 What's the matter?\n**语法**：What's 是 What is 的缩写，属于省略式的疑问句；鹦鹉亨利把人常说的这句问候语模仿了出来，像人一样发问。\n**课文背景**：鹦鹉最擅长模仿人声，亨利半夜“开口”问话，模仿的正是主人平时说话的语气，显得滑稽又亲切。\n**整句意思**：亨利像人一样发问：出什么事啦，乔治？"
   },
   {
    "en": "Nothing, Henry.",
    "zh": "「没事，亨利。」",
-   "words": {},
-   "explanation": "**语法**：省略句，完整为 Nothing is up「没事」。\n**词组**：nothing「没事、没什么」。"
+   "words": {
+    "nothing": {
+     "zh": "没有什么、没事（由 no + thing 合成，此处作答语表示“没发生什么”）",
+     "pos": "pron.",
+     "ipa": "/ˈnʌθɪŋ/"
+    },
+    "henry": {
+     "zh": "亨利（鹦鹉的名字，乔治像对朋友一样称呼它）",
+     "pos": "n.",
+     "ipa": "/ˈhenri/"
+    }
+   },
+   "explanation": "**重点单词**：nothing：什么也没有、没事；被问到“出了什么事”时，用一个词 Nothing 回答，就是“没什么事”的意思。\n**语法**：这是省略的答语，完整说法可以是 It's nothing. 或 There is nothing (wrong). 口语中常把主语和谓语都省掉，只留一个词作答，显得随意又自然。\n**整句意思**：（乔治对鹦鹉说）没啥事呀，亨利。"
   },
   {
    "en": "George said and smiled.",
    "zh": "乔治笑着说。",
-   "words": {},
-   "explanation": "**语法**：said 和 smiled 为并列谓语，均为一般过去时。\n**词组**：smile「微笑」，不及物动词。"
+   "words": {
+    "george": {
+     "zh": "乔治（男子名，鹦鹉的主人）",
+     "pos": "n.",
+     "ipa": "/dʒɔːdʒ/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，指说出那句话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "and": {
+     "zh": "然后、并且（连接 said 和 smiled 两个动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，指露出笑容）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
+    }
+   },
+   "explanation": "**重点单词**：said：说，say 的过去式；smiled：微笑，smile 的过去式。\n**语法**：and 连接两个并列谓语 said 和 smiled，都使用一般过去式，描写乔治回答时边说边笑的样子。\n**整句意思**：乔治回答了一句，脸上带着笑意。"
   },
   {
    "en": "Go back to sleep.",
    "zh": "「接着睡觉吧。」",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形开头，表示命令或建议。\n**词组**：go back to sleep「回去睡觉、接着睡」。"
+   "words": {
+    "go back": {
+     "zh": "回去、返回（返回原来的地方或状态）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ bæk/"
+    },
+    "back": {
+     "zh": "回、返回（表示回到原来的地方或状态）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
+    },
+    "to": {
+     "zh": "到、向（go back to 后接名词，表示“回到……”）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "sleep": {
+     "zh": "睡觉（此处作名词，作 to 的宾语；sleep 也可作动词）",
+     "pos": "n.",
+     "ipa": "/sliːp/"
+    },
+    "go back to sleep": {
+     "zh": "接着睡、重新入睡（哄人继续睡觉的常用说法）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ bæk tə sliːp/"
+    }
+   },
+   "explanation": "**短语**：go back to sleep = 接着睡觉、重新入睡；go back to + 名词表示“回到……”。\n**语法**：这是一个祈使句，省略了主语 you，动词 Go 用原形放在句首，语气是安抚、叮嘱。\n**整句意思**：（乔治像哄孩子一样安慰鹦鹉）继续睡你的觉吧。"
   }
  ]
 }

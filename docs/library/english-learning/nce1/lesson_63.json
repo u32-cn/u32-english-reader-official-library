@@ -4,154 +4,544 @@
   {
    "en": "How's Jimmy today?",
    "zh": "吉米今天怎么样了？",
-   "words": {},
-   "explanation": "**句型**：How + be + 主语？询问某人身体状况「……怎么样了？」；How's = How is。"
+   "words": {
+    "how's": {
+     "zh": "怎么样了（how is 的缩写，询问近况或身体状况）",
+     "pos": "phr.",
+     "ipa": "/haʊz/"
+    },
+    "jimmy": {
+     "zh": "吉米（男孩人名，威廉斯夫人的儿子）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɪmi/"
+    },
+    "today": {
+     "zh": "今天（说话时的这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    }
+   },
+   "explanation": "**重点单词**：how's：怎么样了（how is 的缩写）；today：今天。\n**语法**：How's Jimmy today? 是 how 开头的特殊疑问句，完整形式是 How is Jimmy today?，用来询问某人的近况或身体状况。\n**课文背景**：吉米前几天得了重感冒卧床在家，这是医生上门来复查病情。\n**整句意思**：吉米今天身体怎么样啦？"
   },
   {
    "en": "Better. Thank you, Doctor.",
    "zh": "他好些了。谢谢您，医生。",
    "words": {
     "better": {
-     "zh": "形容词well的比较级",
+     "zh": "好些了、更好（well 的比较级，指病情好转）",
      "pos": "adj.",
-     "ipa": "/ˈbɛtɚ/"
+     "ipa": "/ˈbetə/"
+    },
+    "thank": {
+     "zh": "感谢、谢谢（向人表达感激）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处尊称医生）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "doctor": {
+     "zh": "医生（给人看病的人，也可直接作称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
     }
    },
-   "explanation": "**语法**：省略句，完整形式为 He's better today.；better 是 well / good 的比较级「好些了」。\n**词组**：Thank you「谢谢」；Doctor 作称呼语，指「医生」；作呼语时大小写不固定（本句大写，课文中也有小写的 doctor）。"
+   "explanation": "**重点单词**：better：好些了；Doctor：医生。\n**短语**：Thank you. = 谢谢您（对医生用尊称「您」）。\n**语法**：Better 是省略式回答，完整句子是 He is better.，better 是 well（身体好）的比较级，表示病情比之前好转。\n**整句意思**：（他）比之前好多了。谢谢您，医生。"
   },
   {
    "en": "Can I see him please, Mrs. Williams?",
    "zh": "我可以看看他吗，威廉斯夫人？",
-   "words": {},
-   "explanation": "**句型**：Can I + 动词原形？请求许可「我可以……吗？」；please 使语气委婉。\n**词组**：Mrs. + 姓氏，称呼已婚女性；see him「看他」。"
+   "words": {
+    "can": {
+     "zh": "能、可以（情态动词，表示请求许可）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "see": {
+     "zh": "看、探望（此指探视病人）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作动词 see 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    },
+    "mrs. williams": {
+     "zh": "威廉斯夫人（Mrs. 是对已婚女士的称呼，加在姓氏前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz ˈwɪljəmz/"
+    }
+   },
+   "explanation": "**重点单词**：can：可以；see：看、探望；him：他（宾格）。\n**短语**：Can I... please? = 请问我可以……吗？（礼貌请求的常用句型）。\n**语法**：Can I see him? 是情态动词 can 引导的一般疑问句，表示礼貌地请求许可；him 是 he 的宾格，放在动词 see 后面作宾语。\n**整句意思**：请问，我现在可以看看他了吗，威廉斯夫人？"
   },
   {
    "en": "Certainly, doctor. Come upstairs.",
    "zh": "当然可以，医生。上楼吧。",
    "words": {
     "certainly": {
-     "zh": "当然",
+     "zh": "当然可以、没问题（爽快地表示同意）",
      "pos": "adv.",
-     "ipa": "/ˈsɝtənli/"
+     "ipa": "/ˈsɜːtnli/"
+    },
+    "doctor": {
+     "zh": "医生（此处作为称呼语）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    },
+    "come": {
+     "zh": "来（朝说话人所在的方向移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "upstairs": {
+     "zh": "往楼上、到楼上（副词，前面不加 to）",
+     "pos": "adv.",
+     "ipa": "/ˌʌpˈsteəz/"
     }
    },
-   "explanation": "**句型**：祈使句 Come upstairs.，动词原形开头。\n**词组**：certainly「当然可以」，用于答应请求；come upstairs「上楼」，upstairs 是副词，前面不加介词。"
+   "explanation": "**重点单词**：certainly：当然可以；upstairs：到楼上。\n**短语**：come upstairs = 上楼来。\n**语法**：Come upstairs. 是祈使句，省略了主语 you，表示邀请或指示对方做某事；upstairs 是副词，前面不加介词 to，直接说 come upstairs。\n**整句意思**：当然可以，医生。请上楼来吧。"
   },
   {
    "en": "You look very well, Jimmy. You are better now, but you mustn't get up yet.",
    "zh": "你看上去很好，吉米。你现在好些了，但你不应该起床。",
    "words": {
-    "better": {
-     "zh": "形容词well的比较级",
-     "pos": "adj.",
-     "ipa": "/ˈbɛtɚ/"
+    "look": {
+     "zh": "看起来、显得（系动词，后接形容词）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
     },
-    "yet": {
-     "zh": "还，仍",
-     "pos": "adv.",
-     "ipa": "/ˈjɛt/"
+    "well": {
+     "zh": "健康的、气色好的（指身体状态好）",
+     "pos": "adj.",
+     "ipa": "/wel/"
+    },
+    "better": {
+     "zh": "更好、好些了（well 的比较级，指病情好转）",
+     "pos": "adj.",
+     "ipa": "/ˈbetə/"
+    },
+    "but": {
+     "zh": "但是（连接两个意思相对的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "mustn't": {
+     "zh": "不许、不应该（must not 的缩写，表示禁止）",
+     "pos": "v.",
+     "ipa": "/ˈmʌsnt/"
     },
     "get up": {
-     "zh": "起床",
-     "pos": "",
-     "ipa": "/ɡˈɛt ˈʌp/"
+     "zh": "起床、下床（从床上起来）",
+     "pos": "phr.",
+     "ipa": "/ˌɡet ˈʌp/"
+    },
+    "yet": {
+     "zh": "还、尚（用于否定句末，表示还没到做某事的时候）",
+     "pos": "adv.",
+     "ipa": "/jet/"
     }
    },
-   "explanation": "**语法**：but 并列连词表转折；mustn't = must not「不准、不应该」，表示禁止。\n**词组**：look well「气色好」，well 此处是形容词「健康的」；get up「起床」；yet「还」，用于否定句句末。"
+   "explanation": "**重点单词**：look：看起来；well：气色好、健康；better：好些了；mustn't：不许、不应该。\n**短语**：look very well = 看上去气色很好；get up = 起床、下床。\n**语法**：look 是系动词，后面接形容词 well 作表语；mustn't = must not，表示「禁止、千万别」，语气很强；not ... yet 表示「还不……」，yet 常放在否定句末尾；but 连接前后两个意思转折的分句。\n**课文背景**：医生上楼检查后发现吉米恢复得不错，但仍需继续休养，还不能下床活动。\n**整句意思**：吉米，你气色真不错。你虽然好多了，但还不能下床哦。"
   },
   {
    "en": "You must stay in bed for another two days.",
    "zh": "你必须再卧床两天。",
-   "words": {},
-   "explanation": "**语法**：must + 动词原形，表示「必须」。\n**词组**：another + 数词 + 复数名词「再、又……」（another two days「再两天」）；stay in bed「卧床」；for + 时间段。"
+   "words": {
+    "must": {
+     "zh": "必须（表示必要性，语气强烈）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "stay": {
+     "zh": "待着、留在（此指一直卧床）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "in bed": {
+     "zh": "卧床、在床上躺着（bed 前不加冠词，表示养病状态）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
+    "for": {
+     "zh": "达、共（引出持续的时间长度）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "another": {
+     "zh": "再、又（与数词和复数名词连用，如 another two days 再两天）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "two": {
+     "zh": "二、两",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "days": {
+     "zh": "天、日子（day 的复数形式）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须；stay：待着；another：再、又。\n**短语**：stay in bed = 卧床休息；for another two days = 再（待）两天。\n**语法**：must 是情态动词，后面接动词原形 stay，表示必须做的事；for + 时间段表示动作持续多久；another + 数词 + 复数名词（another two days）表示「再两天、又两天」。\n**整句意思**：你还得乖乖在床上多躺两天才行。"
   },
   {
    "en": "The boy mustn't go to school yet, Mr. Williams. And he mustn't eat rich food.",
    "zh": "这孩子还不能去上学，威廉斯先生，而且不能吃油腻的食物。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指说话双方都知道的那个男孩）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "boy": {
+     "zh": "男孩、男童（指生病的孩子）",
+     "pos": "n.",
+     "ipa": "/bɔɪ/"
+    },
+    "mustn't": {
+     "zh": "不可以、禁止（must not 的缩写，表示强烈禁止）",
+     "pos": "v.",
+     "ipa": "/ˈmʌsnt/"
+    },
     "yet": {
-     "zh": "还，仍",
+     "zh": "还、尚且（用于否定句句末，暗示以后可以）",
      "pos": "adv.",
-     "ipa": "/ˈjɛt/"
+     "ipa": "/jet/"
+    },
+    "go to school": {
+     "zh": "上学、去学校上课（go to school 强调去上课这一活动，不加 the）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə skuːl/"
     },
     "rich": {
-     "zh": "油腻的",
+     "zh": "油腻的、丰盛的（rich food 指多油多脂、难消化的食物）",
      "pos": "adj.",
-     "ipa": "/ˈɹɪtʃ/"
+     "ipa": "/rɪtʃ/"
     },
     "food": {
-     "zh": "食物",
+     "zh": "食物、食品（泛指吃的东西）",
      "pos": "n.",
-     "ipa": "/ˈfud/"
+     "ipa": "/fuːd/"
+    },
+    "eat": {
+     "zh": "吃、食用",
+     "pos": "v.",
+     "ipa": "/iːt/"
     }
    },
-   "explanation": "**语法**：And 位于句首，连接两个分句表示补充；两处 mustn't + 动词原形，表示禁止。\n**词组**：go to school「去上学」，school 前不加冠词；rich food「油腻的食物」。"
+   "explanation": "**重点单词**：mustn't：禁止、不可以；yet：还（暗示以后可以）；rich：油腻的（指食物）；go to school：上学。\n**短语**：mustn't do sth. = 不许做某事；rich food = 油腻食物；go to school = 上学。\n**语法**：mustn't 是情态动词 must 的否定式，表示\"禁止、千万别\"；yet 常放在否定句末尾，表示\"还没有\"，暗示过些天就可以上学了。\n**课文背景**：本课出自《新概念英语》第一册，男孩吉米（Jimmy）之前得了重感冒，这里医生正在向威廉斯先生交代孩子康复期间的注意事项。\n**整句意思**：这孩子暂时还不能去上学，也不许吃油腻的东西。"
   },
   {
    "en": "Does he have a temperature, doctor?",
    "zh": "他还发烧吗，医生？",
-   "words": {},
-   "explanation": "**句型**：一般现在时疑问句，主语第三人称单数，助动词 Does 提前，动词 have 用原形。\n**词组**：have a temperature「发烧」，相当于 have a fever。"
+   "words": {
+    "does": {
+     "zh": "助动词 do 的第三人称单数形式（用于一般现在时提问）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性代词，指那个男孩）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "have": {
+     "zh": "有、处于（某种状态），have a temperature 即\"发烧\"",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "temperature": {
+     "zh": "体温、发烧（have a temperature 是固定说法，指体温超出正常）",
+     "pos": "n.",
+     "ipa": "/ˈtemprətʃə/"
+    },
+    "doctor": {
+     "zh": "医生（呼语，用来称呼给自己孩子看病的医生）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    }
+   },
+   "explanation": "**重点单词**：temperature：体温（have a temperature = 发烧）；doctor：医生；does：提问用的助动词。\n**短语**：have a temperature = 发烧（体温高于正常值）。\n**语法**：一般现在时的一般疑问句：主语 he 是第三人称单数，助动词须用 Does 提到句首，后面的实义动词 have 用原形，即\"Does he have...?\"。\n**整句意思**：他烧退了吗，还发不发烧？"
   },
   {
    "en": "No, he doesn't.",
    "zh": "不，他不发烧了。",
-   "words": {},
-   "explanation": "**语法**：简短回答，用 does 的否定形式 doesn't，与问句助动词保持一致。"
+   "words": {
+    "no": {
+     "zh": "不、不是（对一般疑问句作否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "doesn't": {
+     "zh": "不……（does not 的缩写，答语中代指整个谓语部分）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    }
+   },
+   "explanation": "**重点单词**：No：不（否定回答）；doesn't：does not 的缩写。\n**语法**：回答\"Does he...?\"开头的一般疑问句，否定回答用\"No, he doesn't.\"；这里 doesn't 代替了完整的 he doesn't have a temperature，避免重复，属替代用法。\n**整句意思**：不，他已经不发烧了。"
   },
   {
    "en": "Must he stay in bed?",
    "zh": "他还必须卧床吗？",
-   "words": {},
-   "explanation": "**句型**：情态动词 Must 置于句首，构成一般疑问句「必须……吗？」。"
+   "words": {
+    "must": {
+     "zh": "必须、一定要（此处用于提问，询问是否有必要）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "he": {
+     "zh": "他（第三人称单数男性代词）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "stay": {
+     "zh": "停留、保持（某种状态），stay in bed 即\"待在床上\"",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "in bed": {
+     "zh": "卧床、躺在床上（固定搭配，bed 前不加冠词，指因病卧床休息）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须（这里用来询问必要性）；stay：保持、停留；in bed：卧床。\n**短语**：stay in bed = 卧床休息（固定搭配，bed 前不加 the）。\n**语法**：情态动词 must 构成疑问句时直接把 must 放到句首，后接主语和动词原形，即\"Must he stay...?\"，这是带有 must 的一般疑问句的基本语序。\n**整句意思**：他还得继续卧床吗？"
   },
   {
    "en": "Yes. He must remain in bed for another two days.",
    "zh": "是的，他还必须卧床两天。",
    "words": {
-    "remain": {
-     "zh": "保持，继续",
+    "yes": {
+     "zh": "是的（对一般疑问句作肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "must": {
+     "zh": "必须、得（表示必要性）",
      "pos": "v.",
-     "ipa": "/ɹɪmˈeɪn/"
+     "ipa": "/mʌst/"
+    },
+    "remain": {
+     "zh": "保持、继续处于（某种状态），与 stay 同义但更正式",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪn/"
+    },
+    "in bed": {
+     "zh": "卧床（固定搭配，指因病待在床上）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
+    "for": {
+     "zh": "达、持续（引出一段时间）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "another": {
+     "zh": "再、又（another two days = 再多两天）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "two days": {
+     "zh": "两天（two 为数词，days 是 day 的复数）",
+     "pos": "phr.",
+     "ipa": "/tuː deɪz/"
     }
    },
-   "explanation": "**语法**：must + 动词原形；remain 与 stay 同义，更正式，是状态动词。\n**词组**：remain in bed「继续卧床」；for another two days「再两天」。"
+   "explanation": "**重点单词**：remain：保持、继续（与上句 stay 同义，但更正式）；another：再、又。\n**短语**：remain in bed = 卧床；another two days = 再两天；for + 时间段 = \"长达……\"。\n**语法**：for another two days 作时间状语，for 引出持续时间；another 修饰 two days，表示\"在原有基础上再加两天\"；must 是情态动词，后接动词原形 remain。\n**整句意思**：是的，他还得再卧床休养两天。"
   },
   {
    "en": "He can get up for about two hours each day.",
    "zh": "他每天可以起来两个小时。",
    "words": {
+    "can": {
+     "zh": "可以、能够（表示许可，即医生允许他这样做）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
     "get up": {
-     "zh": "起床",
-     "pos": "",
-     "ipa": "/ɡˈɛt ˈʌp/"
+     "zh": "起床、起身（指从床上起来活动）",
+     "pos": "phr.",
+     "ipa": "/ɡet ʌp/"
+    },
+    "for": {
+     "zh": "达、持续（表示时间段）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "about": {
+     "zh": "大约、左右（表示约数，two hours 前后均可用）",
+     "pos": "adv.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "two hours": {
+     "zh": "两个小时（hours 是 hour 的复数）",
+     "pos": "phr.",
+     "ipa": "/tuː ˈaʊəz/"
+    },
+    "each day": {
+     "zh": "每天（each 强调\"每一天都如此\"）",
+     "pos": "phr.",
+     "ipa": "/iːtʃ deɪ/"
     }
    },
-   "explanation": "**语法**：can 表示许可「可以」，后接动词原形。\n**词组**：for about two hours「大约两小时」，for + 时间段，about「大约」；each day「每天」，each 后接单数名词。"
+   "explanation": "**重点单词**：can：可以（表许可，相当于 may，医生允许他起床）；get up：起床；each day：每天。\n**短语**：get up = 起床、下床活动；for about two hours = 大约两个小时；each day = 每天。\n**语法**：can 表示许可\"可以、获准\"；for about two hours 表示持续时间，紧跟在 get up 后说明起床时长；about 表示约数，语气比精确数字委婉。\n**整句意思**：他每天获准起床活动大约两个小时。"
   },
   {
    "en": "But you must keep the room warm.",
    "zh": "但您必须保持房间温暖。",
-   "words": {},
-   "explanation": "**句型**：keep + 宾语 + 形容词「使……保持某状态」，warm 作宾语补足语。\n**词组**：keep the room warm「保持房间温暖」。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，引出不同的情况）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处表尊称）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "must": {
+     "zh": "必须、一定要（表示义务或必要，后面接动词原形）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "keep": {
+     "zh": "保持、使维持（某种状态）",
+     "pos": "v.",
+     "ipa": "/kiːp/"
+    },
+    "room": {
+     "zh": "房间（指家里某个屋子）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
+    },
+    "warm": {
+     "zh": "温暖的、暖和的（指屋内温度舒适）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    }
+   },
+   "explanation": "**重点单词**：must：必须；keep：保持；warm：温暖的；room：房间。\n**短语**：keep + 宾语 + 形容词 = 使……保持某种状态；keep the room warm = 让房间保持温暖。\n**语法**：must 是情态动词，后面必须接动词原形 keep；the room 是 keep 的宾语，形容词 warm 作宾语补足语，说明房间要保持的状态；句首 but 表示转折。\n**整句意思**：不过你得让屋里一直暖和着才行。"
   },
   {
    "en": "Where's Mr. Williams this evening?",
    "zh": "威廉斯先生今晚去哪儿了？",
-   "words": {},
-   "explanation": "**句型**：Where + be + 主语？询问某人所在的位置；this evening 为时间状语。\n**词组**：this evening「今天晚上」，this 前不加介词。"
+   "words": {
+    "where's": {
+     "zh": "在哪儿（where is 的缩写，用于询问地点）",
+     "pos": "phr.",
+     "ipa": "/weəz/"
+    },
+    "mr.": {
+     "zh": "先生（对男性的尊称，放在姓氏前面）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "williams": {
+     "zh": "威廉斯（英文姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪljəmz/"
+    },
+    "this": {
+     "zh": "这个、本（this evening 即今晚这个时间）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "evening": {
+     "zh": "傍晚、晚上（白天结束后到睡觉前的时间）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：where's：在哪儿；Mr.：先生；evening：晚上。\n**短语**：Mr. + 姓氏 = ……先生；this evening = 今晚。\n**语法**：where's 是 where is 的缩写，构成特殊疑问句，询问某人此刻在什么地方；this evening 是时间状语，点明问的是今晚这个时间。\n**整句意思**：今晚威廉斯先生人在哪儿呢？"
   },
   {
    "en": "He's in bed, doctor. Can you see him please?",
    "zh": "他在床上呢，医生。您能看看他吗？",
-   "words": {},
-   "explanation": "**句型**：Can you + 动词原形？表示请求「您能……吗？」。\n**词组**：in bed「躺在床上」，bed 前不加冠词。"
+   "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "in bed": {
+     "zh": "在床上、卧床（指因病躺在床上休息）",
+     "pos": "phr.",
+     "ipa": "/ɪn bed/"
+    },
+    "doctor": {
+     "zh": "医生、大夫（对医生的称呼）",
+     "pos": "n.",
+     "ipa": "/ˈdɒktə/"
+    },
+    "can": {
+     "zh": "能、可以（用于礼貌地提出请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "see": {
+     "zh": "看、诊治（此处指医生给病人看病）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "him": {
+     "zh": "他（he 的宾格形式，作动词的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更客气）",
+     "pos": "adv.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：in bed：卧床；doctor：医生；see：看、诊治；please：请。\n**短语**：in bed = 躺在床上、卧床（生病卧床时不加 the，不说 in the bed）；Can you... please? = 麻烦您……好吗？\n**语法**：Can you see him? 是用情态动词 can 提出的礼貌请求，句尾再加 please 语气更客气；him 是 he 的宾格形式，在句中作 see 的宾语。\n**整句意思**：他正躺着呢，大夫。劳驾您给他看一看吧？"
   },
   {
    "en": "He has a bad cold, too!",
    "zh": "他也得了重感冒！",
-   "words": {},
-   "explanation": "**语法**：has 为 have 的第三人称单数形式。\n**词组**：have a bad cold「患重感冒」；too「也」，用于肯定句句末，前面常用逗号。"
+   "words": {
+    "he": {
+     "zh": "他（第三人称单数主格代词，指威廉斯先生）",
+     "pos": "pron.",
+     "ipa": "/hiː/"
+    },
+    "has": {
+     "zh": "得了、患了（have 的第三人称单数形式，此处指患病）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "bad": {
+     "zh": "严重的、厉害的（形容病情比较重）",
+     "pos": "adj.",
+     "ipa": "/bæd/"
+    },
+    "cold": {
+     "zh": "感冒（此处是名词，指感冒这种疾病）",
+     "pos": "n.",
+     "ipa": "/kəʊld/"
+    },
+    "too": {
+     "zh": "也（表示和另一个人一样，同样如此）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    }
+   },
+   "explanation": "**重点单词**：has：得了、患了；bad：严重的；cold：感冒；too：也。\n**短语**：have a cold = 感冒；a bad cold = 重感冒。\n**语法**：主语 he 是第三人称单数，所以 have 要变成 has；cold 这里是名词，前面必须加冠词 a；too 放在句末，常用逗号与前面隔开，表示「也」。\n**课文背景**：本课出自《新概念英语》第一册「重感冒」一课：医生上门看病，嘱咐家人保持房间温暖；这里的 too 说明威廉斯先生和家里另一个病人一样，也得了重感冒。\n**整句意思**：这回他也患上重感冒啦！"
   }
  ]
 }

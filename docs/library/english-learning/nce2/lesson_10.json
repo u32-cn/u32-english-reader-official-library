@@ -5,147 +5,365 @@
    "en": "We have an old musical instrument.",
    "zh": "我家有件古乐器。",
    "words": {
-    "musical": {
-     "zh": "音乐的",
+    "we": {
+     "zh": "我们（第一人称复数主格代词，此处指说话人一家）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "have": {
+     "zh": "拥有、有（表示某物归自己所有）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "an": {
+     "zh": "一件（不定冠词，用在元音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ən/"
+    },
+    "old": {
+     "zh": "古老的、旧的（年代久远的）",
      "pos": "adj.",
-     "ipa": "/ˈmjuzɪkəl/"
+     "ipa": "/əʊld/"
+    },
+    "musical": {
+     "zh": "音乐的、与音乐有关的",
+     "pos": "adj.",
+     "ipa": "/ˈmjuːzɪkl/"
     },
     "instrument": {
-     "zh": "乐器",
+     "zh": "乐器、器械（此处指演奏音乐用的器具）",
      "pos": "n.",
-     "ipa": "/ˈɪnstɹəmənt/"
+     "ipa": "/ˈɪnstrəmənt/"
     }
    },
-   "explanation": "**词组**：musical instrument「乐器」。"
+   "explanation": "**重点单词**：musical：音乐的；instrument：乐器；old：古老的。\n**短语**：musical instrument = 乐器（固定搭配）；have an old... = 有一件旧的……。\n**语法**：一般现在时 have 表示\"拥有\"这一状态，不用进行时。冠词用 an 是因为后面的 instrument 以元音音素开头。\n**整句意思**：我们家有一件年头很久的乐器。"
   },
   {
    "en": "It is called a clavichord.",
    "zh": "被称作古钢琴。",
    "words": {
+    "it": {
+     "zh": "它（代词，指上一句提到的乐器）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "called": {
+     "zh": "被叫做、被称为（call 的过去分词，此处表名称）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
+    },
     "clavichord": {
-     "zh": "古钢琴",
+     "zh": "古钢琴（欧洲古代键盘乐器，现代钢琴的前身）",
      "pos": "n.",
-     "ipa": "/ˈklævəkˌɔɹd/"
+     "ipa": "/ˈklævɪkɔːd/"
     }
    },
-   "explanation": "**语法**：一般现在时被动语态 is called，「被称作」。"
+   "explanation": "**重点单词**：called：被称为；clavichord：古钢琴（钢琴的前身）。\n**语法**：一般现在时被动语态 is called「被称为」，主语 it 是动作的承受者，谁\"叫它\"不重要，故用被动。\n**课文背景**：clavichord（击弦古钢琴）流行于16—18世纪的欧洲，音量轻柔，是本文介绍的家传古物。\n**整句意思**：它的名字叫古钢琴。"
   },
   {
    "en": "It was made in Germany in 1681.",
    "zh": "是1681年德国造的。",
-   "words": {},
-   "explanation": "**语法**：一般过去时被动语态 was made；in Germany 表地点，in 1681 表时间。"
+   "words": {
+    "made": {
+     "zh": "制作、制造（make 的过去分词，此指乐器被造出来）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "Germany": {
+     "zh": "德国（欧洲国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːməni/"
+    },
+    "in": {
+     "zh": "在（表示地点/时间范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    }
+   },
+   "explanation": "**语法**：一般过去时被动语态 was made in Germany「由德国制造」，动作执行者不重要故用被动。句中两个 in：in Germany 表地点，in 1681 表年份。\n**短语**：be made in + 地点「由某地制造」；in + 年份 表时间。\n**整句意思**：它是1681年在德国制造的。"
   },
   {
    "en": "Our clavichord is kept in the living room.",
    "zh": "我们的这架古钢琴存放在起居室里。",
    "words": {
+    "our": {
+     "zh": "我们的（第一人称复数形容词性物主代词，后接名词）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
     "clavichord": {
-     "zh": "古钢琴",
+     "zh": "古钢琴（欧洲古代键盘乐器）",
      "pos": "n.",
-     "ipa": "/ˈklævəkˌɔɹd/"
+     "ipa": "/ˈklævɪkɔːd/"
+    },
+    "kept": {
+     "zh": "存放、保存（keep 的过去分词，指东西被放置在某处）",
+     "pos": "v.",
+     "ipa": "/kept/"
+    },
+    "living room": {
+     "zh": "起居室、客厅（家中休息待客的房间）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ ruːm/"
+    },
+    "in": {
+     "zh": "在……里（表示所处的位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**语法**：一般现在时被动语态 is kept，「被存放在」。\n**词组**：living room「起居室」。"
+   "explanation": "**重点单词**：kept：存放；living room：起居室。\n**短语**：be kept in + 地点「被存放在某处」；living room = 起居室。\n**语法**：一般现在时被动语态 is kept，强调钢琴\"被放置\"的状态，由谁保管并不重要，故用被动语态。\n**整句意思**：我们那架古钢琴一直摆放在起居室里。"
   },
   {
    "en": "It has belonged to our family for a long time.",
    "zh": "我们家有这件乐器已经很久了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 has belonged to，与 for a long time 连用。\n**词组**：belong to「属于」，不用被动语态。"
+   "words": {
+    "belonged": {
+     "zh": "属于（belong 的过去分词，指所有权归属某人）",
+     "pos": "v.",
+     "ipa": "/bɪˈlɒŋd/"
+    },
+    "family": {
+     "zh": "家庭、家人（此处指说话人一家）",
+     "pos": "n.",
+     "ipa": "/ˈfæməli/"
+    },
+    "for": {
+     "zh": "长达、历经（表示持续时间，常与完成时连用）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "a long time": {
+     "zh": "很长时间、许久（表示时间段的短语）",
+     "pos": "phr.",
+     "ipa": "/ə lɒŋ taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：belonged：属于；family：家庭。\n**短语**：belong to = 属于；for a long time = 长达很久。\n**语法**：现在完成时 has belonged（has + 过去分词），表示\"属于我们家\"这一状态从过去一直延续到现在；for a long time 是完成时常见的时间状语。belong 是状态动词，不用于进行时。\n**整句意思**：这件乐器归我们家所有已经很久了。"
   },
   {
    "en": "The instrument was bought by my grandfather many years ago.",
    "zh": "是我祖父在很多年以前买的。",
    "words": {
     "instrument": {
-     "zh": "乐器",
+     "zh": "乐器（此处指那架古钢琴）",
      "pos": "n.",
-     "ipa": "/ˈɪnstɹəmənt/"
+     "ipa": "/ˈɪnstrəmənt/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式/过去分词，指花钱购买）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "by": {
+     "zh": "由、被（被动语态中引出动作执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "grandfather": {
+     "zh": "祖父、爷爷（父亲的父亲）",
+     "pos": "n.",
+     "ipa": "/ˈɡrænfɑːðə/"
+    },
+    "many years ago": {
+     "zh": "很多年以前（表过去时间的短语，与过去时连用）",
+     "pos": "phr.",
+     "ipa": "/ˈmeni jɪəz əˈɡəʊ/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数形容词性物主代词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     }
    },
-   "explanation": "**语法**：一般过去时被动语态 was bought，by 引出动作执行者。\n**词组**：many years ago「许多年前」。"
+   "explanation": "**重点单词**：bought：买（buy 的过去分词）；grandfather：祖父；by：由。\n**短语**：be bought by sb. = 由某人买下；many years ago = 许多年前。\n**语法**：一般过去时被动语态 was bought，用 by 引出动作执行者 my grandfather（是谁买的）。many years ago 是明确的过去时间状语，所以用一般过去时。\n**整句意思**：这件乐器是很多年前我爷爷买回来的。"
   },
   {
    "en": "Recently it was damaged by a visitor.",
    "zh": "可它最近被一个客人弄坏了。",
    "words": {
     "recently": {
-     "zh": "最近",
+     "zh": "最近、近来（指不久前发生的事）",
      "pos": "adv.",
-     "ipa": "/ˈɹisəntli/"
+     "ipa": "/ˈriːsntli/"
+    },
+    "it": {
+     "zh": "它（指上文提到的古钢琴）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     },
     "damaged": {
-     "zh": "损坏",
+     "zh": "损坏、弄坏（damage 的过去分词，指物品受到损伤）",
      "pos": "v.",
-     "ipa": "/ˈdæmədʒ/"
+     "ipa": "/ˈdæmɪdʒd/"
+    },
+    "by": {
+     "zh": "被、由（引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "visitor": {
+     "zh": "客人、来访者（到家里做客的人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtər/"
     }
    },
-   "explanation": "**语法**：一般过去时被动语态 was damaged by。\n**词组**：Recently「最近」。"
+   "explanation": "**重点单词**：recently：最近；damaged：被弄坏；visitor：客人。\n**短语**：be damaged by…… = 被……损坏。\n**语法**：一般过去时被动语态 was damaged by a visitor，受损的钢琴作主语，by 引出弄坏它的人（动作执行者不是重点，故用被动）。\n**课文背景**：it 指上文那架 1681 年德国制造的击弦古钢琴，是家中珍藏多年的祖传之物。\n**整句意思**：可是最近，一位来家里的客人把这件乐器给弄坏了。"
   },
   {
    "en": "She tried to play jazz on it!",
    "zh": "她试图用它弹奏爵士乐！",
    "words": {
+    "tried": {
+     "zh": "尝试、试图（try 的过去式，指努力去做某事）",
+     "pos": "v.",
+     "ipa": "/traɪd/"
+    },
+    "play": {
+     "zh": "弹奏、演奏（此指弹琴）",
+     "pos": "v.",
+     "ipa": "/pleɪ/"
+    },
     "jazz": {
-     "zh": "爵士音乐",
+     "zh": "爵士乐（起源于美国的一种节奏自由的流行音乐）",
      "pos": "n.",
-     "ipa": "/ˈdʒæz/"
+     "ipa": "/dʒæz/"
+    },
+    "on": {
+     "zh": "在……上（此处表示在某种乐器上演奏）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
     }
    },
-   "explanation": "**词组**：try to do sth.「试图做某事」；play jazz on it「在它上面弹爵士乐」，on 表接触面。"
+   "explanation": "**重点单词**：tried：试图；jazz：爵士乐；play：弹奏。\n**短语**：try to do sth. = 尝试做某事；play + 乐器 = 弹奏某种乐器。\n**语法**：tried 是 try 的过去式，try to play jazz 意为“试着弹爵士乐”；on it 中的 it 指那架古钢琴，on 表示弹奏所用乐器。\n**课文背景**：课文标题是 Not for Jazz“不适于弹爵士乐”，古钢琴音量小、结构精细，只适合弹古典乐曲，客人这种弹法让父亲非常恼火。\n**整句意思**：她竟然想用这架琴来弹爵士乐！"
   },
   {
    "en": "She struck the keys too hard and two of the strings were broken.",
    "zh": "她在击琴键时用力过猛，损坏了两根琴弦。",
    "words": {
+    "struck": {
+     "zh": "击、敲打（strike 的过去式，指用力敲击）",
+     "pos": "v.",
+     "ipa": "/strʌk/"
+    },
     "keys": {
-     "zh": "琴键",
+     "zh": "琴键（key 的复数，指琴上供按压的按键）",
      "pos": "n.",
-     "ipa": "/ˈki/"
+     "ipa": "/kiːz/"
+    },
+    "too": {
+     "zh": "太、过于（表示程度过了头）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "hard": {
+     "zh": "用力地、狠狠地（修饰 struck，指敲击力度大）",
+     "pos": "adv.",
+     "ipa": "/hɑːd/"
     },
     "strings": {
-     "zh": "（乐器的）弦",
+     "zh": "琴弦（string 的复数，乐器上振动发声的弦线）",
      "pos": "n.",
-     "ipa": "/ˈstɹɪŋ/"
+     "ipa": "/strɪŋz/"
+    },
+    "were broken": {
+     "zh": "被弄断了（break 的过去式被动形式，指琴弦断了）",
+     "pos": "phr.",
+     "ipa": "/wə ˈbrəʊkən/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：were broken 为被动语态；too hard「太用力」。\n**词组**：two of the strings「其中的两根琴弦」。"
+   "explanation": "**重点单词**：struck：击打；keys：琴键；strings：琴弦。\n**短语**：strike the keys = 击打琴键；too hard = 用力过猛；two of the strings = 两根琴弦（表示部分与整体）。\n**语法**：and 连接两个并列分句；后半句 two of the strings were broken 是一般过去时被动语态，主语 two of the strings 是动作的承受者。\n**整句意思**：她敲琴键敲得太猛，结果把两根琴弦都弄断了。"
   },
   {
    "en": "My father was shocked.",
    "zh": "我父亲大为吃惊。",
    "words": {
+    "my": {
+     "zh": "我的（第一人称所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "father": {
+     "zh": "父亲（口语中常用 dad）",
+     "pos": "n.",
+     "ipa": "/ˈfɑːðər/"
+    },
     "shocked": {
-     "zh": "使不悦或生气，震惊",
-     "pos": "v.",
-     "ipa": "/ˈʃɑk/"
+     "zh": "震惊的、大为吃惊的（be shocked 表示人受到强烈冲击后的反应）",
+     "pos": "adj.",
+     "ipa": "/ʃɒkt/"
+    },
+    "was shocked": {
+     "zh": "大为吃惊（shock 本义“使震惊”，人作主语用 be shocked 表“感到震惊”）",
+     "pos": "phr.",
+     "ipa": "/wəz ʃɒkt/"
     }
    },
-   "explanation": "**语法**：was shocked 中过去分词作表语，表示「大为吃惊」的状态。"
+   "explanation": "**重点单词**：shocked：大为吃惊的。\n**语法**：was shocked 是被动语态形式的表达：shock 意为“使（某人）震惊”，句子主语是人时用 be shocked 表示“被吓到、感到震惊”。\n**语境提示**：父亲见祖传古钢琴被人弄断琴弦，自然又惊又气。\n**整句意思**：我父亲简直气坏了，非常震惊。"
   },
   {
    "en": "Now we are not allowed to touch it.",
    "zh": "不许我们再动它。",
    "words": {
+    "now": {
+     "zh": "现在、如今（表示从现在起的状况）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
     "allowed": {
-     "zh": "允许，让",
+     "zh": "允许、准许（allow 的过去分词，be allowed to do sth. 表示获准做某事）",
      "pos": "v.",
-     "ipa": "/əlˈaʊ/"
+     "ipa": "/əˈlaʊd/"
     },
     "touch": {
-     "zh": "触摸",
+     "zh": "触碰、摸（用手接触物品）",
      "pos": "v.",
-     "ipa": "/ˈtʌtʃ/"
+     "ipa": "/tʌtʃ/"
+    },
+    "are not allowed to": {
+     "zh": "不被允许做……（allow sb. to do sth. 的被动否定形式）",
+     "pos": "phr.",
+     "ipa": "/ɑː nɒt əˈlaʊd tə/"
     }
    },
-   "explanation": "**语法**：被动语态 are not allowed to do sth.，「不被允许做某事」。"
+   "explanation": "**重点单词**：allowed：被允许；touch：碰、摸。\n**短语**：be allowed to do sth. = 被允许做某事。\n**语法**：一般现在时被动语态的否定式 are not allowed，字面是“不被允许”，即“不许我们碰”；allow 常用于 allow sb. to do sth.，变被动后即 sb. be allowed to do sth.。\n**整句意思**：现在爸爸下了禁令，我们再也不许碰这架琴了。"
   },
   {
    "en": "It is being repaired by a friend of my father's.",
    "zh": "父亲的一个朋友正在修理这件乐器。",
-   "words": {},
-   "explanation": "**语法**：现在进行时的被动语态 is being repaired，「正在被修理」。\n**词组**：a friend of my father's 为双重所有格，「父亲的一位朋友」。"
+   "words": {
+    "repaired": {
+     "zh": "修理、修复（repair 的过去分词，指把坏的东西修好）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeəd/"
+    },
+    "being": {
+     "zh": "be 的现在分词（用于构成进行时态，此处表“正在”被修）",
+     "pos": "v.",
+     "ipa": "/ˈbiːɪŋ/"
+    },
+    "by": {
+     "zh": "由、被（引出修理的人）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "friend": {
+     "zh": "朋友",
+     "pos": "n.",
+     "ipa": "/frend/"
+    },
+    "a friend of my father's": {
+     "zh": "我父亲的一位朋友（of + 名词所有格构成双重所有格，表示“父亲众多朋友中的一个”）",
+     "pos": "phr.",
+     "ipa": "/ə frend əv maɪ ˈfɑːðəz/"
+    }
+   },
+   "explanation": "**重点单词**：repaired：修理；being：构成进行时。\n**短语**：a friend of my father's = 父亲的一位朋友，双重所有格强调“众多朋友中的一个”。\n**语法**：is being repaired 是现在进行时的被动语态（is + being + 过去分词），表示“正在被修理”，琴是动作承受者，by a friend of my father's 引出修理者。\n**整句意思**：父亲的一位朋友正在帮我们把这件乐器修好。"
   }
  ]
 }

@@ -4,156 +4,472 @@
   {
    "en": "Can't you come in and have tea now, Peter?",
    "zh": "彼得，你现在能进来喝茶吗？",
-   "words": {},
-   "explanation": "**句型**：否定疑问句 Can't you...?「难道你不能……吗？」带责备或惊讶的语气；come in 和 have tea 由 and 并列。\n**词组**：come in「进来」；have tea「喝茶」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **meant** (v.) 意味着，意思是（过去式/过去分词）"
+   "words": {
+    "can't": {
+     "zh": "不能（can not 的缩写，否定疑问中带邀请、催促语气）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "come in": {
+     "zh": "进来（指从外面进入屋内）",
+     "pos": "phr.",
+     "ipa": "/kʌm ɪn/"
+    },
+    "have tea": {
+     "zh": "喝茶（have 在此表示「喝」，英语习惯说 have tea 而非 drink tea）",
+     "pos": "phr.",
+     "ipa": "/hæv tiː/"
+    },
+    "now": {
+     "zh": "现在、此刻（指马上、这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "Peter": {
+     "zh": "彼得（男孩人名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpiːtə/"
+    }
+   },
+   "explanation": "**重点单词**：can't = can not「不能」；come in：进来；have tea：喝茶；Peter：彼得，人名。\n**短语**：come in = 进来（进屋）；have tea = 喝茶（英语习惯用 have 表示「喝、吃」，如 have a drink、have lunch）。\n**语法**：Can't you...? 是否定疑问句，字面为「你不能……吗？」，实际带邀请和催促语气，相当于「进来喝杯茶吧，行不行？」；can 是情态动词，后面接动词原形 come。\n**整句意思**：彼得，你现在不进来喝杯茶吗？"
   },
   {
    "en": "Not yet. I must water the garden first.",
    "zh": "还不能。我得先给花园浇水。",
    "words": {
-    "water": {
-     "zh": "浇水",
+    "yet": {
+     "zh": "还、尚未（用于否定句，表示事情还没发生）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "must": {
+     "zh": "必须、一定得（情态动词，表示必要性）",
      "pos": "v.",
-     "ipa": "/ˈwɔtɚ/"
+     "ipa": "/mʌst/"
+    },
+    "water": {
+     "zh": "浇水、灌溉（本句作动词用，由名词「水」转化而来）",
+     "pos": "v.",
+     "ipa": "/ˈwɔːtə/"
+    },
+    "garden": {
+     "zh": "花园、园子（种植花草的院子）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "first": {
+     "zh": "先、首先（表示次序在先，然后才做别的）",
+     "pos": "adv.",
+     "ipa": "/fɜːst/"
     }
    },
-   "explanation": "**句型**：Not yet.「还不行」，省略回答。\n**语法**：must「必须」，情态动词后接动词原形 water。\n**词组**：water the garden「给花园浇水」，water 在此作动词；first「首先」。"
+   "explanation": "**重点单词**：yet：还（没）、尚未，常用于否定句末；water：此处作动词「浇水」；first：先、首先。\n**短语**：Not yet = 还不行、还没到时间；water the garden = 给花园浇水。\n**语法**：must 是情态动词，表示「必须、一定得」，后接动词原形 water；water 由名词「水」转用作动词「浇水」，是名词动用的典型例子；first 修饰动词，说明做事的先后顺序。\n**整句意思**：还不到时候呢，我得先把花园的水浇了。"
   },
   {
    "en": "Do you have to water it now?",
    "zh": "你一定得现在浇吗？",
    "words": {
-    "water": {
-     "zh": "浇水",
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
      "pos": "v.",
-     "ipa": "/ˈwɔtɚ/"
+     "ipa": "/duː/"
+    },
+    "have to": {
+     "zh": "不得不、必须（表示客观条件要求，与主观上的 must 略有不同）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    },
+    "water": {
+     "zh": "浇水（动词用法，给……浇水）",
+     "pos": "v.",
+     "ipa": "/ˈwɔːtə/"
+    },
+    "it": {
+     "zh": "它（代指前文提到的花园 garden）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "now": {
+     "zh": "现在、眼下（强调这个时间点）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**句型**：have to「不得不、必须」是实义动词，疑问句要用 do 构成（must 则不用）。\n**词组**：have to do sth.「不得不做某事」。"
+   "explanation": "**重点单词**：have to：不得不、必须；water：浇水（动词）；now：现在。\n**短语**：have to do sth = 必须做某事；water it = 给它（花园）浇水。\n**语法**：Do you have to...? 是一般现在时疑问句，借助于动词 do 提问；have to 强调客观情况使然，与表示主观责任的 must 相比，更突出「外界条件逼着这么做」；it 代指 garden，避免重复。\n**整句意思**：你非得现在就去浇水吗？"
   },
   {
    "en": "I'm afraid I must. Look at it! It's terribly dry.",
    "zh": "恐怕我得现在浇。你看看，干得厉害。",
    "words": {
+    "afraid": {
+     "zh": "恐怕（I'm afraid 是客套说法，并非真的「害怕」，用于委婉表态）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "must": {
+     "zh": "必须（此处后省略了动词 water）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "look at": {
+     "zh": "看、瞧（look at + 宾语，表示朝某物看）",
+     "pos": "phr.",
+     "ipa": "/lʊk æt/"
+    },
     "terribly": {
-     "zh": "非常",
+     "zh": "非常、极其（程度副词，相当于 very）",
      "pos": "adv.",
-     "ipa": "/ˈtɛɹəbli/"
+     "ipa": "/ˈterəbli/"
     },
     "dry": {
-     "zh": "干燥的，干的",
+     "zh": "干燥的、干的（指土壤、天气缺少水分）",
      "pos": "adj.",
-     "ipa": "/ˈdɹaɪ/"
+     "ipa": "/draɪ/"
     }
    },
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」后接省略 that 的从句；I must 后省略了 water it。\n**词组**：look at「看」；terribly「非常、厉害」，修饰形容词 dry。"
+   "explanation": "**重点单词**：afraid：恐怕（I'm afraid 是委婉客套的固定表达）；terribly：非常、厉害地；dry：干燥的。\n**短语**：I'm afraid = 恐怕、很遗憾地说；look at = 看、瞧一瞧；terribly dry = 干得厉害。\n**语法**：I must 后省略了 water，避免与前文重复；Look at it! 是祈使句，以动词原形开头，语气直接；terribly 是副词，修饰形容词 dry 表示程度，相当于 very。\n**整句意思**：恐怕我现在必须浇了，你瞧瞧，这地干得不像样了。"
   },
   {
    "en": "What a nuisance!",
    "zh": "真讨厌！",
    "words": {
+    "what": {
+     "zh": "多么（用于感叹句，构成 What a/an + 名词 结构）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "a": {
+     "zh": "一（不定冠词，感叹句结构中一般不可省略）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "nuisance": {
-     "zh": "讨厌的东西或人",
+     "zh": "讨厌的人或事、麻烦事（指让人厌烦的东西）",
      "pos": "n.",
-     "ipa": "/ˈnusəns/"
+     "ipa": "/ˈnjuːsns/"
+    },
+    "what a": {
+     "zh": "真是一个……（感叹句型 What a + 名词，表示强烈情绪）",
+     "pos": "phr.",
+     "ipa": "/wɒt ə/"
     }
    },
-   "explanation": "**句型**：What + a + 名词！what 引导的感叹句。\n**词组**：nuisance「令人讨厌的事或人」。"
+   "explanation": "**重点单词**：nuisance：讨厌的人或事、麻烦事；what：用于感叹句，表示「多么」。\n**短语**：What a + 名词 = 感叹句型「真是一个……！」；What a nuisance! = 真讨厌！/真烦人！\n**语法**：what 引导的感叹句，完整形式是 What a nuisance it is!，口语中常省略主语和谓语，语气更干脆强烈；名词 nuisance 是可数名词单数，前面的不定冠词 a 不可省。\n**整句意思**：真是件烦人的事！"
   },
   {
    "en": "Last summer it was very dry, too.",
    "zh": "去年夏天也是干得很。",
    "words": {
-    "dry": {
-     "zh": "干燥的，干的",
+    "last": {
+     "zh": "上一个的、刚过去的（last summer 即「去年夏天」）",
      "pos": "adj.",
-     "ipa": "/ˈdɹaɪ/"
+     "ipa": "/lɑːst/"
+    },
+    "summer": {
+     "zh": "夏天、夏季（一年中最热的季节）",
+     "pos": "n.",
+     "ipa": "/ˈsʌmə/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，描述过去的状态）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "dry": {
+     "zh": "干燥的、干的（本句指天气或土壤干旱）",
+     "pos": "adj.",
+     "ipa": "/draɪ/"
+    },
+    "too": {
+     "zh": "也、同样（放句末，前面常加逗号）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：last summer「去年夏天」与一般过去时 was 连用。\n**词组**：too「也」，用于肯定句句末。"
+   "explanation": "**重点单词**：last：上一个的、刚过去的；dry：干燥的；too：也，放在句末。\n**短语**：last summer = 去年夏天；very dry = 很干燥；句末的 too 用逗号与前面隔开，表示「也、同样」。\n**语法**：一般过去时，was 是 is 的过去式，描述去年夏天的天气状态；句末 too 呼应上文的「terribly dry」，暗示「今年干，去年也干」。\n**整句意思**：去年夏天天气也是干燥得要命。"
   },
   {
    "en": "Don't you remember?",
    "zh": "你记得了吗？",
-   "words": {},
-   "explanation": "**句型**：否定疑问句 Don't + 主语 + 动词原形？「难道你不记得吗？」\n**语法**：助动词后用动词原形 remember。"
+   "words": {
+    "don't": {
+     "zh": "不、不要（do not 的缩写，用于否定或否定疑问）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处指对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "remember": {
+     "zh": "记得、想起（脑子里还留有印象）",
+     "pos": "v.",
+     "ipa": "/rɪˈmembə/"
+    }
+   },
+   "explanation": "**重点单词**：remember：记得；don't：do not 的缩写，构成否定。\n**语法**：Don't you remember? 是否定疑问句（Don't + 主语 + 动词原形），比 You don't remember? 语气更强，带有“难道你不记得了”的惊讶与提醒意味。\n**整句意思**：难道你不记得了吗？"
   },
   {
    "en": "I had to water it every day.",
    "zh": "我不得不每天浇水。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "had to": {
+     "zh": "不得不、必须（have to 的过去式，指客观上非做不可的事）",
+     "pos": "phr.",
+     "ipa": "/ˈhæd tə/"
+    },
     "water": {
-     "zh": "浇水",
+     "zh": "浇水、给……浇水（此处作动词，water 本义是名词“水”）",
      "pos": "v.",
-     "ipa": "/ˈwɔtɚ/"
+     "ipa": "/ˈwɔːtə/"
+    },
+    "it": {
+     "zh": "它（指代上文提到的事物，此处指需要浇水的东西）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "every": {
+     "zh": "每一、每个（强调无一例外，后接单数名词）",
+     "pos": "adj.",
+     "ipa": "/ˈevri/"
+    },
+    "day": {
+     "zh": "天、一日（every day 连用即“每天”）",
+     "pos": "n.",
+     "ipa": "/deɪ/"
     }
    },
-   "explanation": "**语法**：have to 的过去式为 had to；must 没有过去式，过去「不得不」用 had to。\n**词组**：every day「每天」。"
+   "explanation": "**重点单词**：water：此处作动词“浇水”；had to：不得不；every day：每天。\n**短语**：had to do sth. = 不得不做某事（have to 的过去式）；water it = 给它浇水；every day = 每天，作时间状语。\n**语法**：had to 是 have to（必须）的过去式，表示过去一段时间里持续不得不做的事；water 由名词“水”转作动词“浇水”，是“名词动用”的典型用法。\n**整句意思**：那阵子我每天都不得不给它浇水。"
   },
   {
    "en": "Well, I'll have tea by myself.",
    "zh": "好吧，我一个喝茶了。",
-   "words": {},
-   "explanation": "**句型**：I'll = I will，will + 动词原形表示打算。\n**词组**：by oneself「独自、单独」，主语 I 对应 myself；Well「好吧」，语气词。"
+   "words": {
+    "well": {
+     "zh": "嗯、好吧（语气词，表示让步、无奈或转折）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "i'll": {
+     "zh": "我将、我会（I will 的缩写，表示将来要做或主动提出做某事）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "have": {
+     "zh": "喝、吃（have tea 即“喝茶”，此处不是“拥有”）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "tea": {
+     "zh": "茶、茶水（也可指下午茶时间）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "by myself": {
+     "zh": "独自、我一个人（by + 反身代词，强调单独一人）",
+     "pos": "phr.",
+     "ipa": "/ˌbaɪ maɪˈself/"
+    }
+   },
+   "explanation": "**重点单词**：well：语气词“好吧”；have：这里表示“喝”而非“拥有”；tea：茶。\n**短语**：have tea = 喝茶；by myself = 独自、一个人；I'll = I will 的缩写。\n**语法**：I'll（I will）中的 will 表示将来的动作或自己主动提出的打算；myself 是反身代词，by myself 强调“没有别人陪、自己一个人”。\n**整句意思**：好吧，那我就自己一个人喝茶了。"
   },
   {
    "en": "That was quick! Have you finished already?",
    "zh": "好快啊！你已经浇完了？",
-   "words": {},
-   "explanation": "**语法**：Have you finished 是现在完成时：have + 过去分词，询问动作是否已完成。\n**词组**：already「已经」，用于疑问句时带惊讶语气。"
+   "words": {
+    "that": {
+     "zh": "那、那件事（指代刚刚发生的浇水这件事）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "was": {
+     "zh": "是（be 动词的过去式，指刚才的情况）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "quick": {
+     "zh": "快的、迅速的（花的时间少）",
+     "pos": "adj.",
+     "ipa": "/kwɪk/"
+    },
+    "have": {
+     "zh": "助动词，与过去分词连用构成现在完成时（此处不表示“有”）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "finished": {
+     "zh": "完成、做完（finish 的过去分词）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "already": {
+     "zh": "已经（多用于完成时，放在问句末尾时带惊讶语气）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    }
+   },
+   "explanation": "**重点单词**：quick：快的；finished：完成的；already：已经。\n**短语**：That was quick! = 这可真快！；Have you finished? = 你做完了吗（现在完成时疑问句）？\n**语法**：Have you finished already? 是现在完成时（have + 过去分词 finished），already 置于句末时含有“居然这么快”的惊讶口气；That was quick 用一般过去时 was，评论刚才那件事办得快。\n**整句意思**：这么快就好啦？你居然已经浇完了？"
   },
   {
    "en": "Yes. Look out of the window.",
    "zh": "是的。你看看窗外。",
-   "words": {},
-   "explanation": "**句型**：祈使句，以动词原形开头。\n**词组**：look out of the window「向窗外看」。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定的回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "look": {
+     "zh": "看、瞧（不及物动词，需借助介词连接宾语）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "out of": {
+     "zh": "从……里向外（表示由内到外的方向）",
+     "pos": "phr.",
+     "ipa": "/aʊt əv/"
+    },
+    "the": {
+     "zh": "这个、那个（定冠词，特指双方都知道的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "window": {
+     "zh": "窗、窗户",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：look：看；out of：从……往外；window：窗户。\n**短语**：look out of the window = 朝窗外看；look 是不及物动词，靠介词 out of 引出宾语 the window。\n**语法**：祈使句，省略主语 you，动词用原形 look，表示叫对方做某事；out of 强调“从房间里面朝外面”的方向。\n**整句意思**：对呀，你往窗外看看就知道了。"
   },
   {
    "en": "It's raining!",
    "zh": "下雨了！",
-   "words": {},
-   "explanation": "**语法**：现在进行时 is raining，表示此刻正在下雨。\n**词组**：It's raining「下雨了」，It's = It is。"
+   "words": {
+    "it's": {
+     "zh": "此处 it 指天气（it is 的缩写，谈天气必须用 it 作主语）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "raining": {
+     "zh": "正在下雨（rain 的现在分词，与 is 连用表示此刻正发生）",
+     "pos": "v.",
+     "ipa": "/ˈreɪnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：raining：正在下雨；it's：it is 的缩写，it 在此指天气。\n**语法**：现在进行时 is raining（be + 现在分词），表示说话此刻正在发生的动作；英语描述天气一律用 it 作主语，如 It's raining. / It's snowing.\n**课文背景**：结合上文，说话人本来每天都要亲自浇水，现在天开始下雨，雨水正好替他完成了“浇水”任务，所以他才能“这么快”完事——这正是这段对话的幽默之处。\n**整句意思**：你看，正下雨呢！"
   },
   {
    "en": "That means you don't need to water the garden.",
    "zh": "这就是说，你不必给花园浇水了。",
    "words": {
+    "that": {
+     "zh": "那、那件事（指刚说到的那个情况，作主语）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
     "means": {
-     "zh": "意味着，意思是",
+     "zh": "意味着、表明（mean 的第三人称单数形式，说明某情况带来的结果）",
      "pos": "v.",
-     "ipa": "/ˈmin/"
+     "ipa": "/miːnz/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，指说话的对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "need": {
+     "zh": "需要、有必要（need to do 表示有必要做某事）",
+     "pos": "v.",
+     "ipa": "/niːd/"
     },
     "water": {
-     "zh": "浇水",
+     "zh": "给……浇水（本句中 water 由名词活用作动词，指给花草浇水）",
      "pos": "v.",
-     "ipa": "/ˈwɔtɚ/"
+     "ipa": "/ˈwɔːtə/"
+    },
+    "garden": {
+     "zh": "花园、园子（房前屋后种花种草的园地）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdən/"
     }
    },
-   "explanation": "**句型**：means 后接省略 that 的宾语从句。\n**语法**：don't need to do「不必做某事」，need 作实义动词，相当于 needn't do。"
+   "explanation": "**重点单词**：means：意味着；need：需要；water：浇水；garden：花园。\n**短语**：need to do sth.「需要做某事」；water the garden「给花园浇水」。\n**语法**：water 本是名词，在本句活用作动词「浇水」；don't need to do 表示「不必做某事」，need 后接带 to 的不定式，否定式由助动词 do 构成。\n**课文背景**：英国天气多变、雨水频繁，一下雨园子自然得水，就不必人工浇灌了，说话人为省了这桩活儿而高兴。\n**整句意思**：这么说来，你就用不着给花园浇水啦。"
   },
   {
    "en": "That was a pleasant surprise.",
    "zh": "这是意想不到的好事。",
    "words": {
+    "that": {
+     "zh": "那件事（指「不必浇花园」这个刚知道的消息）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "was": {
+     "zh": "是（is/am 的过去式，指刚才得知的情况）",
+     "pos": "v.",
+     "ipa": "/wɒz/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，用在辅音音素开头的单词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "pleasant": {
+     "zh": "令人愉快的、可喜的（形容让人高兴的事物）",
+     "pos": "adj.",
+     "ipa": "/ˈplezənt/"
+    },
     "surprise": {
-     "zh": "惊奇，意外的事",
+     "zh": "意外之事、惊喜（预料之外发生的事，本句指好的意外）",
      "pos": "n.",
-     "ipa": "/sɚpɹˈaɪz/"
+     "ipa": "/səˈpraɪz/"
     }
    },
-   "explanation": "**语法**：一般过去时 was，指刚刚发生的事。\n**词组**：a pleasant surprise「意想不到的好事」，形容词 pleasant 修饰名词 surprise。"
+   "explanation": "**重点单词**：pleasant：令人愉快的；surprise：意外之事；was：is 的过去式。\n**短语**：a pleasant surprise「意想不到的好事、惊喜」，固定搭配。\n**语法**：用一般过去时 was，指刚听到「不用浇花园」这个消息时的感受；That 概括刚发生的那件事，相当于「这可真是件让人高兴的意外事」。\n**整句意思**：这可真是个意外的惊喜，让人心里一喜。"
   },
   {
    "en": "It means I can have tea, instead.",
    "zh": "这意味着我反倒可以喝茶了。",
    "words": {
     "means": {
-     "zh": "意味着，意思是",
+     "zh": "意味着、说明（mean 的第三人称单数形式）",
      "pos": "v.",
-     "ipa": "/ˈmin/"
+     "ipa": "/miːnz/"
+    },
+    "can": {
+     "zh": "能、可以（情态动词，后接动词原形）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "have": {
+     "zh": "喝、享用（have tea 即喝茶，have 用于吃喝类搭配）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "tea": {
+     "zh": "茶；（英国的）下午茶、茶点（英国人日常爱饮的饮品）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "instead": {
+     "zh": "代替、反倒（放在句末，表示不去做原定的事而改做另一件事）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈsted/"
     }
    },
-   "explanation": "**句型**：means 后接省略 that 的宾语从句。\n**词组**：instead「代替、反而」，置于句末，指「转而去做另一件事」。"
+   "explanation": "**重点单词**：instead：反倒、代替；have：喝；tea：茶。\n**短语**：have tea「喝茶」；句末的 instead 表示「不做原来打算的事，而改做另一件事」，这里指不用浇水，反倒能喝茶。\n**语法**：It means... 中的 It 指代前面说的「下雨、不用浇花园」这件事；can 是情态动词，后接动词原形 have，表示「可以、能够」。\n**课文背景**：喝茶是英国人重要的日常习惯，闲下来喝杯茶再惬意不过，下午茶更是传统生活方式。\n**整句意思**：这么一来，我正好可以喝杯茶了。"
   }
  ]
 }

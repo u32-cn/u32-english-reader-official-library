@@ -5,130 +5,342 @@
    "en": "I am always amazed when I hear people saying that sport creates goodwill between the nations, and that if only the common peoples of the world could meet one another at football or cricket, they would have no inclination to meet on the battlefield.",
    "zh": "当我听人们说体育运动可创造国家之间的友谊，还说各国民众若在足球场或板球场上交锋，就不愿在战场上残杀的时候，我总是惊愕不已。",
    "words": {
+    "amazed": {
+     "zh": "惊愕的、大为惊讶的（amaze 的形容词，指非常吃惊）",
+     "pos": "adj.",
+     "ipa": "/əˈmeɪzd/"
+    },
+    "saying": {
+     "zh": "说、宣称（say 的现在分词，用于 hear sb doing 结构）",
+     "pos": "v.",
+     "ipa": "/ˈseɪɪŋ/"
+    },
     "goodwill": {
-     "zh": "友好",
+     "zh": "友好、善意（指国家之间的友好感情）",
      "pos": "n.",
-     "ipa": "/ɡˈʊdwˈɪl/"
+     "ipa": "/ˌɡʊdˈwɪl/"
     },
     "cricket": {
-     "zh": "板球",
+     "zh": "板球（英国流行的球类运动）",
      "pos": "n.",
-     "ipa": "/ˈkɹɪkət/"
+     "ipa": "/ˈkrɪkɪt/"
+    },
+    "if only": {
+     "zh": "只要、要是……就好了（引导条件，语气比 if 更强）",
+     "pos": "phr.",
+     "ipa": "/ɪf ˈəʊnli/"
+    },
+    "peoples": {
+     "zh": "各国民众、民族（people 表'民族/各国人民'时可加 s）",
+     "pos": "n.",
+     "ipa": "/ˈpiːplz/"
+    },
+    "one another": {
+     "zh": "彼此、互相（指多方之间的相互）",
+     "pos": "phr.",
+     "ipa": "/wʌn əˈnʌðə/"
     },
     "inclination": {
-     "zh": "意愿",
+     "zh": "意愿、倾向（想做某事的心情）",
      "pos": "n.",
-     "ipa": "/ˌɪnklənˈeɪʃən/"
+     "ipa": "/ˌɪnklɪˈneɪʃn/"
+    },
+    "battlefield": {
+     "zh": "战场（打仗交战的地方）",
+     "pos": "n.",
+     "ipa": "/ˈbætlfiːld/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；saying 后接 that 引导的两个并列宾语从句，由 and 连接；第二个宾语从句中含 if only 引导的条件从句。\n**语法**：could meet... would have... 为虚拟语气，表示与事实相反的假设。\n**词组**：hear sb doing「听见某人在做某事」；if only「要是……就好了，只要」；have no inclination to do「不愿做某事」。"
+   "explanation": "**重点单词**：amazed：惊愕不已；goodwill：友好善意；inclination：意愿；battlefield：战场。\n**短语**：hear people saying 听到人们说；if only 只要/要是；meet one another 彼此见面交锋；have no inclination to do 无意做某事。\n**语法**：when 引导时间状语从句，主句用一般现在时表习惯；hear sb doing sth 表示'听见某人正在做某事'；that 引导两个并列的宾语从句，说明人们所'说'的内容；第二个从句中 if only 引导虚拟条件句（could meet...would have），表示与现在事实相反的假设。\n**整句意思**：每当听到人们说什么体育运动能增进国家之间的友谊，说什么各国老百姓只要在足球场或板球场上碰一碰，就不想再上战场厮杀了，我总是大吃一惊。"
   },
   {
    "en": "Even if one didn't know from concrete examples (the 1936 Olympic Games, for instance) that international sporting contests lead to orgies of hatred, one could deduce it from general principles.",
    "zh": "一个人即使不能从具体的事例（例如1936年的奥林匹克运动会）了解到国际运动比赛会导致疯狂的仇恨，也可以从常理中推断出结论。",
    "words": {
+    "even if": {
+     "zh": "即使、纵然（引导让步状语从句）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "concrete": {
+     "zh": "具体的、确实的（指实实在在存在的事例）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒŋkriːt/"
+    },
+    "for instance": {
+     "zh": "例如、比如说（举例子时的插入语）",
+     "pos": "phr.",
+     "ipa": "/fɔː ˈɪnstəns/"
+    },
     "contests": {
-     "zh": "比赛",
+     "zh": "比赛、竞赛（contest 的复数，指对抗性赛事）",
      "pos": "n.",
-     "ipa": "/ˈkɑntɛst/"
+     "ipa": "/ˈkɒntests/"
+    },
+    "lead to": {
+     "zh": "导致、引起（造成某种结果，to 为介词）",
+     "pos": "phr.",
+     "ipa": "/liːd tuː/"
     },
     "orgies": {
-     "zh": "无节制的，放荡",
+     "zh": "无节制的放纵、疯狂的发泄（orgy 的复数，指狂热失控的行为）",
      "pos": "n.",
-     "ipa": "/ˈɔɹdʒi/"
+     "ipa": "/ˈɔːdʒiz/"
+    },
+    "hatred": {
+     "zh": "仇恨、憎恨（强烈的恨意）",
+     "pos": "n.",
+     "ipa": "/ˈheɪtrɪd/"
     },
     "deduce": {
-     "zh": "推断",
+     "zh": "推断、推论（根据道理推出结论）",
      "pos": "v.",
-     "ipa": "/dɪdˈus/"
+     "ipa": "/dɪˈdjuːs/"
+    },
+    "principles": {
+     "zh": "原理、原则（general principles 指常理、普遍道理）",
+     "pos": "n.",
+     "ipa": "/ˈprɪnsəplz/"
     }
    },
-   "explanation": "**句型**：even if 引导让步状语从句「即使」；that 引导 know 的宾语从句，被 from concrete examples... 隔开；主句为 one could deduce it from general principles。\n**语法**：从句 didn't know 与主句 could deduce 均用过去式形式，为虚拟语气，表示假设。\n**词组**：lead to「导致」；deduce... from...「从……推断出……」；for instance「例如」，作插入语。"
+   "explanation": "**重点单词**：concrete：具体的；orgies：疯狂的发泄；hatred：仇恨；deduce：推断。\n**短语**：even if 即使；for instance 例如；lead to 导致；from general principles 从常理出发。\n**语法**：even if 引导让步状语从句，主句 one could deduce it 用 could 表委婉推断；从句中 that 引导宾语从句，是 know 的内容；括号内 for instance 为插入语举例；deduce it from... 意为'从……中推断出它'，it 指前文'比赛引发仇恨'这一结论。\n**课文背景**：1936年柏林奥运会处于纳粹统治时期，被利用来宣扬政治仇恨，故作者以此为'具体事例'。\n**整句意思**：就算举不出具体事例（比如1936年那届奥运会）来证明国际体育比赛会引发疯狂的仇恨，单凭常理也能推出这个结论。"
   },
   {
    "en": "Nearly all the sports practised nowadays are competitive.",
    "zh": "现在开展的体育运动几乎都是竞争性的。",
    "words": {
+    "nearly": {
+     "zh": "几乎、差不多（程度接近全部）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "sports": {
+     "zh": "体育运动（sport 的复数，指各类运动项目）",
+     "pos": "n.",
+     "ipa": "/spɔːts/"
+    },
+    "practised": {
+     "zh": "从事、开展（practise 的过去分词，此作后置定语表被动）",
+     "pos": "v.",
+     "ipa": "/ˈpræktɪst/"
+    },
+    "nowadays": {
+     "zh": "现今、如今（与现在对比的时间副词）",
+     "pos": "adv.",
+     "ipa": "/ˈnaʊədeɪz/"
+    },
     "competitive": {
-     "zh": "竞争性的",
+     "zh": "竞争性的、比赛性质的（强调分出胜负）",
      "pos": "adj.",
-     "ipa": "/kəmpˈɛtətɪv/"
+     "ipa": "/kəmˈpetətɪv/"
     }
    },
-   "explanation": "**句型**：practised nowadays 为过去分词短语作 the sports 的后置定语，相当于 which are practised nowadays。\n**词组**：nearly all「几乎全部」。"
+   "explanation": "**重点单词**：nearly：几乎；practised：开展的；nowadays：如今；competitive：竞争性的。\n**语法**：practised nowadays 是过去分词短语作后置定语修饰 sports，相当于定语从句 which are practised nowadays，含被动意义（被人们开展的）；谓语用一般现在时 are，陈述普遍事实。\n**整句意思**：如今人们开展的体育运动，几乎全都带有竞争色彩。"
   },
   {
    "en": "You play to win, and the game has little meaning unless you do your utmost to win.",
    "zh": "参加比赛就是为了取胜，如果不拼命去赢，比赛就没有什么意义了。",
-   "words": {},
-   "explanation": "**句型**：to win 为不定式作目的状语；and 连接两个并列分句；unless 引导条件状语从句（= if... not）。\n**词组**：do one's utmost to do「尽全力做某事」；little「几乎没有」，本身含否定意味。"
+   "words": {
+    "win": {
+     "zh": "赢、获胜（指在比赛中取胜）",
+     "pos": "v.",
+     "ipa": "/wɪn/"
+    },
+    "game": {
+     "zh": "比赛、球赛（指一场竞技活动）",
+     "pos": "n.",
+     "ipa": "/ɡeɪm/"
+    },
+    "little": {
+     "zh": "很少的、几乎没有的（含否定意味的'少'）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "meaning": {
+     "zh": "意义、价值（指存在的意义）",
+     "pos": "n.",
+     "ipa": "/ˈmiːnɪŋ/"
+    },
+    "unless": {
+     "zh": "除非、如果不（引导否定条件从句）",
+     "pos": "conj.",
+     "ipa": "/ənˈles/"
+    },
+    "do your utmost": {
+     "zh": "竭尽全力、全力以赴（utmost 指极限、最大程度）",
+     "pos": "phr.",
+     "ipa": "/duː jɔː ˈʌtməʊst/"
+    }
+   },
+   "explanation": "**重点单词**：little：几乎没有什么（含否定）；unless：除非；utmost：极限、最大程度。\n**短语**：play to win 为赢而比赛；do your utmost to do sth 竭尽全力做某事。\n**语法**：不定式 to win 作目的状语，说明'打比赛是为了什么'；unless 引导条件状语从句，相当于 if you don't...（如果不全力以赴）；has little meaning 中 little 表否定，意为'没什么意义'。\n**整句意思**：比赛嘛，本来就是为了赢；你要是不拿出全部本事去争胜，这场球赛就没什么意思了。"
   },
   {
    "en": "On the village green, where you pick up sides and no feeling of local patriotism is involved, it is possible to play simply for the fun and exercise: but as soon as the question of prestige arises, as soon as you feel that you and some larger unit will be disgraced if you lose, the most savage combative instincts are aroused.",
    "zh": "在乡间的草坪上，当你随意组成两个队，并且不涉及任何地方情绪时，那才可能是单纯的为了娱乐和锻炼而进行比赛，可是一旦涉及到荣誉问题，一旦你想到你和某一团体会因为你输而丢脸时，那么最野蛮的争斗天性便会激发起来。",
    "words": {
-    "patriotism": {
-     "zh": "地方观念，爱国主义",
+    "green": {
+     "zh": "草地、公共绿地（village green 指乡村公用草坪）",
      "pos": "n.",
-     "ipa": "/ˈpeɪtɹiətˌɪzəm/"
+     "ipa": "/ɡriːn/"
+    },
+    "pick up sides": {
+     "zh": "临时分队、组队（随意挑选人员分成两队）",
+     "pos": "phr.",
+     "ipa": "/pɪk ʌp saɪdz/"
+    },
+    "patriotism": {
+     "zh": "爱国情绪、乡土观念（此处指地方性的集体荣誉情绪）",
+     "pos": "n.",
+     "ipa": "/ˈpætriətɪzəm/"
+    },
+    "involved": {
+     "zh": "涉及、牵涉在内的（involve 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvɒlvd/"
+    },
+    "prestige": {
+     "zh": "威望、体面（关系到面子的荣誉）",
+     "pos": "n.",
+     "ipa": "/preˈstiːʒ/"
     },
     "disgraced": {
-     "zh": "使丢脸",
+     "zh": "使丢脸、使蒙羞（disgrace 的过去分词，用于被动语态）",
      "pos": "v.",
-     "ipa": "/dɪsɡɹˈeɪs/"
+     "ipa": "/dɪsˈɡreɪst/"
     },
     "savage": {
-     "zh": "野性的",
+     "zh": "野蛮的、凶猛的（形容原始而激烈）",
      "pos": "adj.",
-     "ipa": "/ˈsævədʒ/"
+     "ipa": "/ˈsævɪdʒ/"
     },
-    "combative": {
-     "zh": "好斗的",
-     "pos": "adj.",
-     "ipa": "/kəmbˈætɪv/"
+    "instincts": {
+     "zh": "本能、天性（instinct 的复数，指与生俱来的冲动）",
+     "pos": "n.",
+     "ipa": "/ˈɪnstɪŋkts/"
+    },
+    "aroused": {
+     "zh": "激起、唤起（arouse 的过去分词，此处表被动'被激发'）",
+     "pos": "v.",
+     "ipa": "/əˈraʊzd/"
     }
    },
-   "explanation": "**句型**：where 引导非限制性定语从句，修饰 the village green；it 作形式主语，真正主语为 to play simply for the fun and exercise；冒号后 but 引出转折分句；两个 as soon as 引导时间状语从句，第二个的 feel 后接 that 宾语从句，其中又含 if 条件从句。\n**语法**：末尾分句为被动语态 are aroused。\n**词组**：pick up sides「随意组队」；be involved「被牵涉进来」；as soon as「一……就……」。"
+   "explanation": "**重点单词**：prestige：威望、荣誉；disgraced：丢脸；savage：野蛮的；instincts：本能天性。\n**短语**：village green 乡村草坪；pick up sides 随意分队；be involved 涉及、牵涉；as soon as 一旦/刚一……就。\n**语法**：where 引导定语从句修饰 the village green；it is possible to play 中 it 为形式主语，真正主语是不定式；冒号后由 but 转折，两个 as soon as 引导并列的时间状语从句；feel 后 that 引导宾语从句，从句内又含 if you lose 条件句，且 will be disgraced 为被动语态；句末 the most savage combative instincts are aroused 同样是被动语态，表示本能'被激发'。\n**整句意思**：在乡下草地上临时凑两队人马、不牵扯地方面子时，大家还能纯粹图个乐子、锻炼锻炼身体；可一旦扯到荣誉问题，一旦觉得输了自己和整个集体就要脸上无光，人身上最凶野的好斗本能立刻就被点燃了。"
   },
   {
    "en": "Anyone who has played even in a school football match knows this.",
    "zh": "即使是仅仅参加过学校足球赛的人也有这种体会。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句修饰 anyone；从句用现在完成时 has played，表示至今为止的经历。\n**词组**：even「甚至」，起强调作用。"
+   "words": {
+    "anyone": {
+     "zh": "任何人（指不限定的某个人）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "played": {
+     "zh": "参加（比赛）、踢（球）（play 的过去分词，此处用于完成时表经历）",
+     "pos": "v.",
+     "ipa": "/pleɪd/"
+    },
+    "even": {
+     "zh": "甚至、连……都（加强语气的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "match": {
+     "zh": "比赛、竞赛（指一场球赛）",
+     "pos": "n.",
+     "ipa": "/mætʃ/"
+    },
+    "knows": {
+     "zh": "知道、体会（know 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/nəʊz/"
+    }
+   },
+   "explanation": "**重点单词**：even：甚至；match：比赛；knows：知道、体会。\n**语法**：who has played even in a school football match 是定语从句修饰 anyone；从句用现在完成时 has played，强调过去的经历；even 加强语气，表示'哪怕只参加过'；主句谓语 knows 用第三人称单数与 anyone 呼应。\n**整句意思**：哪怕只参加过一次学校里的足球赛，谁都能明白这个道理。"
   },
   {
    "en": "At the international level, sport is frankly mimic warfare.",
    "zh": "在国际比赛中，体育简直是一场模拟战争。",
    "words": {
-    "mimic warfare": {
-     "zh": "模拟战争",
-     "pos": "",
-     "ipa": "/ˈmɪmɪk ˈwɔɹfˌɛɹ/"
+    "international": {
+     "zh": "国际的（指国家之间、跨国界的）",
+     "pos": "adj.",
+     "ipa": "/ˌɪntəˈnæʃnəl/"
+    },
+    "level": {
+     "zh": "水平、层面（此处指国际级别的比赛场合）",
+     "pos": "n.",
+     "ipa": "/ˈlevl/"
+    },
+    "sport": {
+     "zh": "体育运动、竞技（指有组织的体育比赛）",
+     "pos": "n.",
+     "ipa": "/spɔːt/"
+    },
+    "frankly": {
+     "zh": "坦率地、简直（坦白说来，用于直截了当地表达观点）",
+     "pos": "adv.",
+     "ipa": "/ˈfræŋkli/"
+    },
+    "mimic": {
+     "zh": "模拟的、模仿的（mimic warfare 即模拟战争，此处作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈmɪmɪk/"
+    },
+    "warfare": {
+     "zh": "战争、交战（指国家之间的武装冲突）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːfeə/"
     }
    },
-   "explanation": "**句型**：主句为「主系表」结构，frankly 为评注性副词「坦率地说」。\n**词组**：at the international level「在国际范围内」；mimic warfare「模拟战争」，mimic 作形容词「模拟的」。"
+   "explanation": "**重点单词**：frankly：坦率地、简直；mimic：模拟的、模仿的；warfare：战争、交战。\n**短语**：at the international level = 在国际层面/国际比赛中；mimic warfare = 模拟战争。\n**语法**：主系表结构：sport（主语）+ is（系动词）+ mimic warfare（表语）；frankly 是句副词，修饰整个句子，相当于 speaking frankly「坦白说」，起强调和表态作用。\n**课文背景**：本句出自《新概念英语》第四册 The sporting spirit（体育的精神），原作者为英国作家乔治·奥威尔，他在文中尖锐指出国际体育比赛会激起国与国之间的敌对情绪。\n**整句意思**：说句实在话，一旦上升到国际赛场，体育就成了货真价实的模拟战争。"
   },
   {
    "en": "But the significant thing is not the behaviour of the players but the attitude of the spectators: and, behind the spectators, of the nations who work themselves into furies over these absurd contests, and seriously believe -- at any rate for short periods -- that running, jumping and kicking a ball are tests of national virtue.",
    "zh": "但是，要紧的还不是运动员的行为，而是观众的态度，以及观众身后各个国家的态度，面对着这些荒唐的比赛，参赛的各个国家会如痴如狂，甚至煞有介事地相信至少在短期内如此跑跑、跳跳、踢踢球是对一个民族品德素质的检验。",
    "words": {
+    "significant": {
+     "zh": "重要的、要紧的（指有重大意义、值得关注的）",
+     "pos": "adj.",
+     "ipa": "/sɪɡˈnɪfɪkənt/"
+    },
     "behaviour": {
-     "zh": "行动，举止",
+     "zh": "行为、举止（指运动员在场上的表现）",
      "pos": "n.",
-     "ipa": "/bɪhˈeɪvjɚ/"
+     "ipa": "/bɪˈheɪvjə/"
+    },
+    "attitude": {
+     "zh": "态度、心态（指对比赛的心理倾向）",
+     "pos": "n.",
+     "ipa": "/ˈætɪtjuːd/"
+    },
+    "spectators": {
+     "zh": "观众（spectator 的复数，指现场观看比赛的人）",
+     "pos": "n.",
+     "ipa": "/spekˈteɪtəz/"
+    },
+    "furies": {
+     "zh": "狂怒、极度激愤（fur 的复数，此处指狂热的激动情绪）",
+     "pos": "n.",
+     "ipa": "/ˈfjʊəriz/"
     },
     "absurd": {
-     "zh": "荒唐的",
+     "zh": "荒唐的、荒谬的（指不合理、近乎可笑的）",
      "pos": "adj.",
-     "ipa": "/əbsˈɝd/"
+     "ipa": "/əbˈsɜːd/"
     },
     "contests": {
-     "zh": "比赛",
+     "zh": "比赛、竞赛（contest 的复数，指竞技对抗）",
      "pos": "n.",
-     "ipa": "/ˈkɑntɛst/"
+     "ipa": "/ˈkɒntests/"
+    },
+    "virtue": {
+     "zh": "美德、品德（指一个民族的道德素质）",
+     "pos": "n.",
+     "ipa": "/ˈvɜːtʃuː/"
     }
    },
-   "explanation": "**句型**：not... but... 连接两个并列的表语；冒号后的 of the nations... 与 of the spectators 并列，承接 the attitude；who work... and believe... 为定语从句，修饰 the nations；that 引导 believe 的宾语从句，其中 running, jumping and kicking a ball 为三个并列的动名词短语作主语。\n**语法**：破折号之间的 at any rate for short periods 为插入语「至少在短期内」。\n**词组**：not... but...「不是……而是……」；work oneself into furies over...「对……变得狂热」；at any rate「至少，无论如何」。"
+   "explanation": "**重点单词**：significant：重要的、要紧的；spectators：观众；absurd：荒唐的；virtue：美德、品德。\n**短语**：not...but... = 不是……而是……；work oneself into furies = 使自己狂怒/如痴如狂；at any rate = 无论如何、至少；over these absurd contests 中的 over 表示「因为、就……而言」。\n**语法**：主语为 the significant thing，表语用 not the behaviour of the players but the attitude of the spectators 的对比结构；冒号后 of the nations 与前文 of the spectators 并列，共同补充说明 the attitude；who work themselves into furies over these absurd contests 是定语从句，修饰 the nations；believe 后接 that 引导的宾语从句，从句主语是三个并列的动名词短语 running, jumping and kicking a ball，故谓语用复数 are；-- at any rate for short periods -- 为插入语，限定时间范围。\n**课文背景**：此句继续阐发奥威尔的观点：观众以及观众身后的各个国家把荒唐的体育比赛当作民族尊严的较量，煽动起近乎战争的狂热情绪。\n**整句意思**：关键其实不在运动员表现如何，而在观众的态度——以及观众背后各个国家的态度：他们会为这些荒唐的比赛气得发狂，还真把跑跑跳跳踢踢球当成检验一个民族品德的大事来认真对待。"
   }
  ]
 }

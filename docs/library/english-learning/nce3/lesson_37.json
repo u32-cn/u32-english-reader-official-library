@@ -5,286 +5,969 @@
    "en": "We have learnt to expect that trains will be punctual.",
    "zh": "我们已经习惯于相信火车总是准点的。",
    "words": {
+    "we": {
+     "zh": "我们（第一人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "learnt": {
+     "zh": "学会、习惯于（learn 的过去分词，learn to do 指习得某种心态或做法）",
+     "pos": "v.",
+     "ipa": "/lɜːnt/"
+    },
+    "expect": {
+     "zh": "预料、指望（自然而然地认为某事会发生）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspekt/"
+    },
+    "that": {
+     "zh": "（连接词，引导 expect 后面的宾语从句）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "trains": {
+     "zh": "火车（train 的复数，泛指各类列车）",
+     "pos": "n.",
+     "ipa": "/treɪnz/"
+    },
+    "will": {
+     "zh": "将会（表示将来的助动词）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
     "punctual": {
-     "zh": "准时的",
+     "zh": "准时的、不迟到的（强调按时刻表准时到达）",
      "pos": "adj.",
      "ipa": "/ˈpʌŋktʃuəl/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 expect 的宾语。\n**语法**：have learnt 为现在完成时；learn to do sth「学会做某事」。\n**词组**：expect that「预期，相信」；be punctual「准点的」。"
+   "explanation": "**重点单词**：learnt：习惯于；expect：预料、认定；punctual：准点的。\n**短语**：learn to do sth. = 学会/习惯于做某事；expect that + 从句 = 预料、认定……\n**语法**：have learnt 是现在完成时，表示从过去一直延续到现在养成的习惯性心态；that 引导宾语从句，作 expect 的宾语；从句中 will be 是一般将来时，指火车“将会”准点。\n**整句意思**：我们早就习以为常，认定火车总会一分不差地准点到达。"
   },
   {
    "en": "After years of conditioning, most of us have developed an unshakable faith in railway timetables.",
    "zh": "经过多年的适应，大多数人对火车时刻表产生了一种不可动摇的信念。",
    "words": {
+    "after": {
+     "zh": "在……之后（表示经历了一段时间）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
     "conditioning": {
-     "zh": "使习惯于",
+     "zh": "条件反射训练、熏陶（长期反复经历后形成的心理习惯）",
+     "pos": "n.",
+     "ipa": "/kənˈdɪʃənɪŋ/"
+    },
+    "most": {
+     "zh": "大多数的、绝大部分的（most of us = 我们中的大多数人）",
+     "pos": "adj.",
+     "ipa": "/məʊst/"
+    },
+    "developed": {
+     "zh": "养成、形成（develop 的过去分词，指逐渐培养出某种心态）",
      "pos": "v.",
-     "ipa": "/kəndˈɪʃən/"
+     "ipa": "/dɪˈveləpt/"
     },
     "unshakable": {
-     "zh": "不可动摇的",
+     "zh": "不可动摇的、坚定不移的（un- 否定前缀 + shake 摇动）",
      "pos": "adj.",
-     "ipa": "/ənʃˈeɪkəbəl/"
+     "ipa": "/ʌnˈʃeɪkəbl/"
     },
     "faith": {
-     "zh": "信任",
+     "zh": "信心、信念（对某事深信不疑）",
      "pos": "n.",
-     "ipa": "/ˈfeɪθ/"
+     "ipa": "/feɪθ/"
+    },
+    "timetables": {
+     "zh": "时刻表（timetable 的复数，此处指火车时刻表）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmteɪblz/"
     }
    },
-   "explanation": "**句型**：After years of conditioning 为介词短语，作时间状语。\n**语法**：have developed 为现在完成时。\n**词组**：develop a faith in「对……产生信念」；a faith in + 名词「对……的信任」；conditioning「条件反射式的适应」。"
+   "explanation": "**重点单词**：conditioning：熏陶、习惯化；developed：养成；unshakable：不可动摇的；faith：信念。\n**短语**：after years of... = 经过多年的……；faith in... = 对……的信念；develop a faith in... = 对……产生信念。\n**语法**：have developed 是现在完成时，表示这种信念现在已经牢固形成；most of us 结构中 of us 修饰 most，指“我们当中的大多数人”。\n**整句意思**：年复一年被火车准点“训练”下来，绝大多数人都对火车时刻表深信不疑。"
   },
   {
    "en": "Ships may be delayed by storms; flights may be cancelled because of bad weather, but trains must be on time.",
    "zh": "轮船船期可能因风暴而推延，飞机航班可能因恶劣天气而取消，唯有火车必然是准点的。",
    "words": {
-    "cancelled": {
-     "zh": "取消",
+    "ships": {
+     "zh": "轮船（ship 的复数，泛指航运）",
+     "pos": "n.",
+     "ipa": "/ʃɪps/"
+    },
+    "delayed": {
+     "zh": "延误、推迟（delay 的过去分词，指被耽搁）",
      "pos": "v.",
-     "ipa": "/ˈkænsəl/"
+     "ipa": "/dɪˈleɪd/"
+    },
+    "storms": {
+     "zh": "风暴、暴风雨（storm 的复数）",
+     "pos": "n.",
+     "ipa": "/stɔːmz/"
+    },
+    "flights": {
+     "zh": "航班（flight 的复数，指定期客运班机）",
+     "pos": "n.",
+     "ipa": "/flaɪts/"
+    },
+    "cancelled": {
+     "zh": "取消（cancel 的过去分词，指航班被撤销）",
+     "pos": "v.",
+     "ipa": "/ˈkænsld/"
+    },
+    "because of": {
+     "zh": "因为、由于（后接名词或名词短语表示原因）",
+     "pos": "phr.",
+     "ipa": "/bɪˈkɒz əv/"
+    },
+    "must": {
+     "zh": "必定、必然（情态动词，语气最强的推测）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "on time": {
+     "zh": "准点、按时（按时刻表准时，不早不晚）",
+     "pos": "phr.",
+     "ipa": "/ɒn taɪm/"
     }
    },
-   "explanation": "**句型**：分号连接两个并列分句，but 再引出转折分句，形成对比。\n**语法**：may be delayed 与 may be cancelled 为情态动词的被动语态；must 表示必然「必定」。\n**词组**：because of + 名词「因为」；be on time「准时」。"
+   "explanation": "**重点单词**：delayed：延误；cancelled：取消；must：必定；on time：准点。\n**短语**：be delayed by... = 因……而延误；because of = 因为、由于；be on time = 准点。\n**语法**：may be delayed 和 may be cancelled 都是“情态动词 + 被动语态”，表示轮船、飞机“被动地”受到外界因素影响；分号连接两个并列分句；but 表转折，与前面的“可能延误、可能取消”形成对比；must be on time 用 must 表达几乎绝对的肯定语气。\n**课文背景**：英国铁路以守时著称，人们普遍把火车准点当作理所当然的事。\n**整句意思**：轮船碰上风暴可以推迟，飞机遇上坏天气可以取消，唯独火车是绝不会晚点的。"
   },
   {
    "en": "Only an exceptionally heavy snowfall might temporarily dislocate railway services.",
    "zh": "只有非同寻常的大雪才可能暂时打乱铁路运行。",
    "words": {
-    "exceptionally": {
-     "zh": "例外地",
+    "only": {
+     "zh": "只有、唯独（强调唯一性）",
      "pos": "adv.",
-     "ipa": "/ɪksˈɛpʃənəli/"
+     "ipa": "/ˈəʊnli/"
+    },
+    "exceptionally": {
+     "zh": "异常地、特别地（超出寻常程度）",
+     "pos": "adv.",
+     "ipa": "/ɪkˈsepʃənəli/"
+    },
+    "heavy": {
+     "zh": "大的、猛烈的（形容雪量很大）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "snowfall": {
+     "zh": "降雪、下雪（snow 下雪 + fall 落下，指一场降雪）",
+     "pos": "n.",
+     "ipa": "/ˈsnəʊfɔːl/"
+    },
+    "might": {
+     "zh": "可能、或许（may 的过去式形式，语气较弱）",
+     "pos": "v.",
+     "ipa": "/maɪt/"
+    },
+    "temporarily": {
+     "zh": "暂时地、临时地（短时间的、非永久性的）",
+     "pos": "adv.",
+     "ipa": "/ˈtemprərəli/"
     },
     "dislocate": {
-     "zh": "打乱计划等",
+     "zh": "打乱、使混乱（原指关节脱位，此指交通运行被打乱）",
      "pos": "v.",
-     "ipa": "/ˈdɪsloʊkeɪt/"
+     "ipa": "/ˈdɪsləkeɪt/"
+    },
+    "services": {
+     "zh": "服务、运营（service 的复数，指铁路的运行班次）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪsɪz/"
     }
    },
-   "explanation": "**语法**：might 表示可能性较小的推测「可能」；Only 仅修饰主语，置于句首不引起倒装。\n**词组**：dislocate「打乱，使混乱」；railway services「铁路运行」。"
+   "explanation": "**重点单词**：exceptionally：异常地；snowfall：降雪；temporarily：暂时地；dislocate：打乱。\n**短语**：heavy snowfall = 大雪；railway services = 铁路运营、列车班次。\n**语法**：might 表示可能性较小的推测，语气比 may 弱；only 置于句首强调“唯独”特大的雪才有这种影响；temporarily 作状语修饰 dislocate，说明打乱只是暂时的。\n**整句意思**：只有碰上罕见的大雪，铁路运行才有可能被打乱一阵子。"
   },
   {
    "en": "It is all too easy to blame the railway authorities when something does go wrong.",
    "zh": "因此，一旦铁路上真出了问题，人们便不加思索地责备铁路当局。",
    "words": {
+    "easy": {
+     "zh": "容易的、轻松的（指做某事毫不费力）",
+     "pos": "adj.",
+     "ipa": "/ˈiːzi/"
+    },
     "blame": {
-     "zh": "责怪",
+     "zh": "责备、归咎于（把过错推到某人身上）",
      "pos": "v.",
-     "ipa": "/ˈbleɪm/"
+     "ipa": "/bleɪm/"
+    },
+    "authorities": {
+     "zh": "当局、管理部门（authority 的复数，指负责管理的机构）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrətiz/"
+    },
+    "something": {
+     "zh": "某事、某种情况（不具体说明的事物）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmθɪŋ/"
+    },
+    "does": {
+     "zh": "确实、真的（助动词 do 的第三人称单数，用于强调）",
+     "pos": "v.",
+     "ipa": "/dʌz/"
+    },
+    "go wrong": {
+     "zh": "出毛病、出问题（固定短语，指事情出差错）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ rɒŋ/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 to blame...；when 引导时间状语从句。\n**语法**：does go wrong 中 does 为助动词，强调谓语「确实出错」。\n**词组**：all too「实在太」；go wrong「出毛病，出错」；blame sb「责备某人」（blame sb for sth「因某事责备某人」）。"
+   "explanation": "**重点单词**：blame：责备；authorities：当局；go wrong：出问题；does：真的（强调）。\n**短语**：It is easy to do sth. = 做某事很容易；all too easy = 太容易了（too 带有“未免太”的意味）；blame sb. = 责怪某人；go wrong = 出差错。\n**语法**：It 是形式主语，真正的主语是不定式 to blame the railway authorities；does 是助动词的强调用法，does go wrong 表示“真出了问题”；when 引导时间状语从句。\n**整句意思**：所以只要铁路上真出了岔子，人们张口就把责任推给铁路当局。"
   },
   {
    "en": "The truth is that when mistakes occur, they are more likely to be ours than theirs.",
    "zh": "事实上，差错很可能是我们自己，而不是铁路当局的。",
-   "words": {},
-   "explanation": "**句型**：that 引导表语从句，说明 the truth 的内容；从句内含 when 引导的时间状语从句。\n**词组**：be likely to do sth「可能……」；more...than...「是……而不是……」；ours 与 theirs 为名词性物主代词。"
+   "words": {
+    "truth": {
+     "zh": "真相、事实（the truth is that... 是引出事实的常用句型）",
+     "pos": "n.",
+     "ipa": "/truːθ/"
+    },
+    "occur": {
+     "zh": "发生、出现（较正式的说法，指某事发生）",
+     "pos": "v.",
+     "ipa": "/əˈkɜː/"
+    },
+    "mistakes": {
+     "zh": "错误、差错（mistake 的复数）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪks/"
+    },
+    "likely": {
+     "zh": "很可能的（be likely to do 表示某事发生的可能性大）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "ours": {
+     "zh": "我们的（名词性物主代词，此处指“我们的过错”）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "theirs": {
+     "zh": "他们的（名词性物主代词，此处指“铁路当局的过错”）",
+     "pos": "pron.",
+     "ipa": "/ðeəz/"
+    }
+   },
+   "explanation": "**重点单词**：truth：事实；occur：发生；ours：我们的（过错）；theirs：他们的（过错）。\n**短语**：be likely to do = 很可能……；more...than... = 与其说……不如说……；the truth is that... = 事实是……\n**语法**：that 引导表语从句，说明 truth 的具体内容；when mistakes occur 是插入表语从句中的时间状语从句；ours 和 theirs 是名词性物主代词，分别相当于 our mistakes 和 their mistakes；more likely to be ours than theirs 是比较结构，比较差错究竟属于哪一方。\n**整句意思**：说穿了，一旦出了差错，问题多半出在我们自己身上，而不是铁路公司那边。"
   },
   {
    "en": "After consulting my railway timetable, I noted with satisfaction that there was an express train to Westhaven.",
    "zh": "我查看了列车时刻表，满意地了解到有一趟去威斯特海温的快车。",
    "words": {
     "consulting": {
-     "zh": "请教，查阅",
+     "zh": "查阅、查看（consult 的动名词，此指翻阅时刻表）",
      "pos": "v.",
-     "ipa": "/kənsˈʌlt/"
+     "ipa": "/kənˈsʌltɪŋ/"
     },
-    "express": {
-     "zh": "快车",
+    "railway": {
+     "zh": "铁路、铁道（供火车行驶的交通线路）",
      "pos": "n.",
-     "ipa": "/ɪkspɹˈɛs/"
+     "ipa": "/ˈreɪlweɪ/"
+    },
+    "timetable": {
+     "zh": "时刻表、时间表（列出各车次发车时间的小册子）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmteɪbl/"
+    },
+    "noted": {
+     "zh": "注意到、了解到（note 的过去式，此指获知某个信息）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪd/"
+    },
+    "satisfaction": {
+     "zh": "满意、满足（愿望达成后的愉悦心情）",
+     "pos": "n.",
+     "ipa": "/ˌsætɪsˈfækʃn/"
+    },
+    "express train": {
+     "zh": "快车、特快列车（停站少、速度快的火车）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspres treɪn/"
+    },
+    "Westhaven": {
+     "zh": "威斯特海温（英格兰地名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌwestˈheɪvn/"
+    },
+    "there was": {
+     "zh": "有、存在（there be 句型的一般过去式）",
+     "pos": "phr.",
+     "ipa": "/ðeə wəz/"
     }
    },
-   "explanation": "**句型**：After + 动名词 consulting... 作时间状语，逻辑主语为主句主语 I；that 引导宾语从句，作 noted 的宾语，从句为 there be 句型。\n**词组**：note that「注意到」；with satisfaction「满意地」；an express train to + 地点「开往……的快车」。"
+   "explanation": "**重点单词**：consulting：查阅；timetable：时刻表；noted：了解到；express train：快车。\n**短语**：After consulting... = 在查阅……之后；with satisfaction = 满意地；express train to + 地点 = 开往某地的快车。\n**语法**：After consulting my railway timetable 是介词短语作时间状语，介词 after 后的动词须用动名词形式；that 引导宾语从句作 noted 的宾语，从句用了 there be 句型的一般过去式 there was。\n**整句意思**：我翻了翻火车时刻表，很高兴地发现确实有一班开往威斯特海温的特快列车。"
   },
   {
    "en": "It went direct from my local station and the journey lasted a mere hour and seventeen minutes.",
    "zh": "这是趟直达车，旅途总共才需1小时17分钟。",
    "words": {
     "direct": {
-     "zh": "径直地",
+     "zh": "直达地、中途不停（adv.，指火车不换车、一路开到终点）",
      "pos": "adv.",
-     "ipa": "/dɚˈɛkt/"
+     "ipa": "/dəˈrekt/"
+    },
+    "local": {
+     "zh": "当地的、附近的（指离家近的车站）",
+     "pos": "adj.",
+     "ipa": "/ˈləʊkl/"
+    },
+    "station": {
+     "zh": "车站（火车停靠供人上下车的地方）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "journey": {
+     "zh": "旅程、行程（从一地到另一地的路程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "lasted": {
+     "zh": "持续、历时（last 的过去式，表示延续了某段时间）",
+     "pos": "v.",
+     "ipa": "/ˈlɑːstɪd/"
+    },
+    "mere": {
+     "zh": "仅仅的、只不过的（强调数量少、时间短）",
+     "pos": "adj.",
+     "ipa": "/mɪə/"
+    },
+    "hour": {
+     "zh": "小时（时间单位，等于60分钟）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：direct 作副词修饰 went「直达」，相当于 directly；last「持续」为不及物动词。\n**词组**：a mere + 数量「仅仅……」。"
+   "explanation": "**重点单词**：direct：直达；journey：旅程；lasted：持续；mere：仅仅的。\n**短语**：go direct from... = 从……直达；a mere + 时间 = 仅仅、才……（强调时间短得惊人）。\n**语法**：and 连接两个并列分句；It 指代上文的 express train；went direct 中 direct 作副词修饰动词 went；lasted 后接时间段 a mere hour and seventeen minutes，说明行程所花的时间。\n**整句意思**：这趟车从我附近的车站一路直达，全程只需短短的一小时十七分钟。"
   },
   {
    "en": "When I boarded the train, I could not help noticing that a great many local people got on as well.",
    "zh": "上车后，我不禁注意到许多当地人也上了车。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句，作 noticing 的宾语。\n**词组**：could not help doing sth「不禁做某事」；a great many + 复数名词「许许多多」；get on「上车」；as well「也」。"
+   "words": {
+    "boarded": {
+     "zh": "登上、上车（board 的过去式，指上火车、船或飞机）",
+     "pos": "v.",
+     "ipa": "/ˈbɔːdɪd/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "could not help": {
+     "zh": "禁不住、忍不住（help 后接动名词，表示情不自禁做某事）",
+     "pos": "phr.",
+     "ipa": "/kəd nɒt help/"
+    },
+    "noticing": {
+     "zh": "注意到、察觉（notice 的动名词，用于 help doing 结构）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪsɪŋ/"
+    },
+    "a great many": {
+     "zh": "很多、大量（后接可数名词复数，语气比 many 更强）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
+    "got on": {
+     "zh": "上车（get on 的过去式，指登上交通工具）",
+     "pos": "phr.",
+     "ipa": "/ɡɒt ɒn/"
+    },
+    "as well": {
+     "zh": "也、同样（放在句尾，相当于 too）",
+     "pos": "phr.",
+     "ipa": "/əz wel/"
+    }
+   },
+   "explanation": "**重点单词**：boarded：登上；could not help：禁不住；got on：上车；as well：也。\n**短语**：could not help doing sth. = 禁不住做某事；a great many + 复数名词 = 很多；as well = 也。\n**语法**：When 引导时间状语从句，主句是 I could not help noticing...；that 引导宾语从句作 noticing 的宾语，从句主语 a great many local people 中 many 修饰可数名词复数，got on 是 get on 的过去式。\n**整句意思**：我一上车就忍不住发现，居然有好多本地人也跟着上了车。"
   },
   {
    "en": "At time, this did not strike me as odd.",
    "zh": "一开始，我并不感到奇怪。",
    "words": {
+    "at time": {
+     "zh": "当时、起初（此处相当于 at the time，指当时那一刻）",
+     "pos": "phr.",
+     "ipa": "/ət taɪm/"
+    },
+    "this": {
+     "zh": "这、这件事（指上文提到的许多本地人也上车一事）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "strike": {
+     "zh": "给……印象、使觉得（strike sb. as + 形容词，表示给某人的感觉）",
+     "pos": "v.",
+     "ipa": "/straɪk/"
+    },
+    "as": {
+     "zh": "作为、如同（与 strike 搭配成 strike sb. as... 结构）",
+     "pos": "prep.",
+     "ipa": "/əz/"
+    },
     "odd": {
-     "zh": "奇怪的，异常的",
+     "zh": "奇怪的、反常的（不合常理、出乎意料）",
      "pos": "adj.",
-     "ipa": "/ˈɑd/"
+     "ipa": "/ɒd/"
     }
    },
-   "explanation": "**句型**：strike + 宾语 + as + 形容词「给某人……的感觉」。\n**语法**：did not 为一般过去时的否定式，did 后接动词原形 strike。\n**词组**：strike sb as odd「使某人觉得奇怪」；At time 课本原文为 At first「起初」，此处系录入时漏掉 first。"
+   "explanation": "**重点单词**：strike：让人觉得；odd：奇怪；this：指当地人也上车这件事。\n**短语**：strike sb. as + 形容词 = 给某人……的感觉；(not) strike me as odd = （不）让我觉得奇怪。\n**语法**：strike sb. as... 是常用句型，意为“给某人留下……的印象”；did not 构成一般过去时的否定式，strike 用原形；this 作主语，指代上文的情况。\n**课文背景**：作者本以为自己乘坐的是乘客稀少的快车，看到这么多本地人上车本该觉得反常，但当时他并没有起疑。\n**整句意思**：当时我并没觉得这有什么不对劲。"
   },
   {
    "en": "I reflected that there must be a great many local people besides myself who wished to take advantage of this excellent service.",
    "zh": "我想除我之外，想利用快车之便的也一定大有人在。",
    "words": {
     "reflected": {
-     "zh": "细想",
+     "zh": "思考、琢磨（reflect 的过去式，指心里认真细想）",
      "pos": "v.",
-     "ipa": "/ɹɪflˈɛkt/"
+     "ipa": "/rɪˈflektɪd/"
     },
-    "advantage": {
-     "zh": "优势",
+    "must be": {
+     "zh": "一定、必定（must 表示有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/məst biː/"
+    },
+    "besides": {
+     "zh": "除……之外（还有）（表示包括在内，区别于 except）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪdz/"
+    },
+    "myself": {
+     "zh": "我自己（反身代词，起强调作用）",
+     "pos": "pron.",
+     "ipa": "/maɪˈself/"
+    },
+    "wished": {
+     "zh": "想、希望（wish 的过去式，表示想要做某事）",
+     "pos": "v.",
+     "ipa": "/wɪʃt/"
+    },
+    "take advantage of": {
+     "zh": "利用、趁……之便（此指利用快车带来的便利）",
+     "pos": "phr.",
+     "ipa": "/teɪk ədˈvɑːntɪdʒ əv/"
+    },
+    "excellent": {
+     "zh": "极好的、优秀的（质量或水准很高）",
+     "pos": "adj.",
+     "ipa": "/ˈeksələnt/"
+    },
+    "service": {
+     "zh": "服务（此指铁路提供的交通服务）",
      "pos": "n.",
-     "ipa": "/ædvˈæntɪdʒ/"
+     "ipa": "/ˈsɜːvɪs/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 reflected 的宾语；从句为 there be 句型；who 引导定语从句，修饰 local people。\n**语法**：must be 表示有把握的推测「一定有」。\n**词组**：reflect that「想到，思量」；take advantage of「利用」；besides「除……之外」。"
+   "explanation": "**重点单词**：reflected：心想、琢磨；besides：除……之外（还有）；take advantage of：利用；excellent：极好的。\n**短语**：take advantage of... = 利用……；besides myself = 除了我以外。\n**语法**：that 引导宾语从句作 reflected 的宾语；从句中 must be 表示有把握的推测“一定有”；who 引导定语从句修饰 local people，先行词被 a great many... besides myself 隔开，从句用一般过去时 wished。\n**整句意思**：我心想，除了我，肯定还有一大批本地人也想沾光，好好享用这么棒的快车服务。"
   },
   {
    "en": "Neither was I surprised when the train stopped at Widley, a tiny station a few miles along the line.",
    "zh": "火车开出几英里即在一个小站威德里停了下来。对此，我不觉得奇怪。",
-   "words": {},
-   "explanation": "**句型**：否定词 Neither 置于句首，引起部分倒装（was I surprised），意为「我也不」；when 引导时间状语从句。\n**词组**：a tiny station... 作 Widley 的同位语；stop at「在（某站）停靠」；along the line「沿铁路线」。"
+   "words": {
+    "neither": {
+     "zh": "也不（adv.，放句首时句子须部分倒装，承接前文的否定）",
+     "pos": "adv.",
+     "ipa": "/ˈnaɪðə/"
+    },
+    "surprised": {
+     "zh": "感到惊讶的（形容人吃惊的状态）",
+     "pos": "adj.",
+     "ipa": "/səˈpraɪzd/"
+    },
+    "stopped": {
+     "zh": "停下、停靠（stop 的过去式，指火车进站停车）",
+     "pos": "v.",
+     "ipa": "/stɒpt/"
+    },
+    "tiny": {
+     "zh": "极小的、很小的（强调规模小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
+    "a few": {
+     "zh": "几个、一些（修饰可数名词，数量不多）",
+     "pos": "phr.",
+     "ipa": "/ə fjuː/"
+    },
+    "miles": {
+     "zh": "英里（长度单位，约1.6公里）",
+     "pos": "n.",
+     "ipa": "/maɪlz/"
+    },
+    "along the line": {
+     "zh": "沿着线路（此指沿铁路线）",
+     "pos": "phr.",
+     "ipa": "/əˈlɒŋ ðə laɪn/"
+    },
+    "Widley": {
+     "zh": "威德里（英格兰小地名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈwɪdli/"
+    }
+   },
+   "explanation": "**重点单词**：neither：也不；tiny：极小的；surprised：感到惊讶的。\n**短语**：Neither was I = 我也不……；a few miles = 几英里；along the line = 沿着铁路线。\n**语法**：neither 表示“也不”，放句首时句子须部分倒装，助动词 was 提到主语 I 之前，相当于 I was not surprised either；when 引导时间状语从句；a tiny station a few miles along the line 是 Widley 的同位语，说明这个小站的位置。\n**课文背景**：快车本应一路不停、直抵终点，火车竟在小小的威德里站停车，作者用倒装的 Neither was I surprised 承接上文，说明他当时仍未起疑。\n**整句意思**：火车开出才几英里，就沿线在一个叫威德里的小站停了车，这也没让我觉得意外。"
   },
   {
    "en": "Even a mighty express train can be held up by signals.",
    "zh": "因为即便是特别快车也可能被信号拦住。",
    "words": {
+    "even": {
+     "zh": "甚至、连（放在句首加强语气，暗示连快车也不例外）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
     "mighty": {
-     "zh": "强大的，有力的",
+     "zh": "强大的、威力十足的（形容列车力量与速度惊人）",
      "pos": "adj.",
      "ipa": "/ˈmaɪti/"
     },
     "express": {
-     "zh": "快车",
+     "zh": "特快列车、快车（中途很少停站的快速列车）",
      "pos": "n.",
-     "ipa": "/ɪkspɹˈɛs/"
+     "ipa": "/ɪkˈspres/"
+    },
+    "train": {
+     "zh": "火车、列车",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "held up": {
+     "zh": "被拦住、被耽误（hold up 的被动式，指受阻而延误）",
+     "pos": "phr.",
+     "ipa": "/held ʌp/"
+    },
+    "signals": {
+     "zh": "信号、信号灯（铁路上指示列车停行或通行的装置）",
+     "pos": "n.",
+     "ipa": "/ˈsɪɡnəlz/"
+    },
+    "by": {
+     "zh": "被、由（被动语态中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
     }
    },
-   "explanation": "**语法**：can be held up 为情态动词的被动语态「可能被拦住」。\n**词组**：hold up「使停顿，阻延」；mighty「强大的，了不起的」。"
+   "explanation": "**重点单词**：mighty：强大的；express：快车；held up：被拦住、被耽误；signals：信号。\n**短语**：hold up = 阻挡、使延误；be held up by... = 被……拦住/耽误。\n**语法**：can be held up by signals 是「情态动词 + 被动语态」结构，by 引出动作执行者，表示「可能被信号拦住」；even 放句首加强语气。\n**整句意思**：就连威力十足的特快列车，也可能因信号而被拦停误点。"
   },
   {
    "en": "But when the train dawdled at station after station, I began to wonder.",
    "zh": "但是，当火车一站接着一站往前蠕动时，我便产生了怀疑。",
    "words": {
+    "but": {
+     "zh": "但是（表转折，与前文形成对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "dawdled": {
-     "zh": "慢吞吞地动或做",
+     "zh": "磨蹭、慢吞吞地行进（dawdle 的过去式，形容动作拖沓缓慢）",
      "pos": "v.",
-     "ipa": "/ˈdɔdəl/"
+     "ipa": "/ˈdɔːdld/"
+    },
+    "station": {
+     "zh": "车站",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "after": {
+     "zh": "一个接一个（station after station 中表示「接着」）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "wonder": {
+     "zh": "纳闷、感到疑惑（心里嘀咕，想弄清缘由）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndə/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句。\n**词组**：dawdle at「在……磨蹭，迟迟不开」；station after station「一站又一站」（名词 + after + 名词）；begin to do sth「开始……」；wonder「感到疑惑」。"
+   "explanation": "**重点单词**：dawdled：磨蹭、慢行；wonder：纳闷、起疑；began：开始。\n**短语**：station after station = 一站接一站（名词重复表示接连不断）；begin to do = 开始做某事。\n**语法**：when 引导时间状语从句；主句 I began to wonder 用一般过去时叙述过去的心理变化。\n**整句意思**：可是火车一站一站慢吞吞地往前挪，我心里开始犯嘀咕了。"
   },
   {
    "en": "It suddenly dawned on me that this express was not roaring down the line at ninety miles an hour, but barely chugging along at thirty.",
    "zh": "我突然感到这趟快车并没以时速90英里的速度呼啸前进，而是卟哧卟哧地向前爬行，时速仅30英里。",
    "words": {
-    "express": {
-     "zh": "快车",
-     "pos": "n.",
-     "ipa": "/ɪkspɹˈɛs/"
+    "suddenly": {
+     "zh": "突然、猛地（情况一下子明朗起来）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "dawned on": {
+     "zh": "使恍然大悟（it dawned on me = 我突然意识到，dawn 本义为「天亮」）",
+     "pos": "phr.",
+     "ipa": "/dɔːnd ɒn/"
+    },
+    "roaring": {
+     "zh": "呼啸飞驰、轰鸣疾驶（roar 的现在分词，形容高速行驶的声响）",
+     "pos": "v.",
+     "ipa": "/ˈrɔːrɪŋ/"
+    },
+    "down the line": {
+     "zh": "沿铁轨、沿线（down 表示「沿着……向前」）",
+     "pos": "phr.",
+     "ipa": "/daʊn ðə laɪn/"
+    },
+    "miles an hour": {
+     "zh": "英里每小时（时速单位，ninety miles an hour 即时速90英里）",
+     "pos": "phr.",
+     "ipa": "/maɪlz ən ˈaʊə/"
+    },
+    "barely": {
+     "zh": "仅仅、勉强（强调程度之低，「才只有」）",
+     "pos": "adv.",
+     "ipa": "/ˈbeəli/"
     },
     "chugging": {
-     "zh": "咔嚓咔嚓地响",
+     "zh": "发出噗噗声缓慢前行（chug 的现在分词，像老式火车的「卟哧」声）",
      "pos": "v.",
-     "ipa": "/ˈtʃʌɡ/"
+     "ipa": "/ˈtʃʌɡɪŋ/"
+    },
+    "along": {
+     "zh": "向前、一路（表示沿路行进）",
+     "pos": "adv.",
+     "ipa": "/əˈlɒŋ/"
     }
    },
-   "explanation": "**句型**：It 为形式主语，真正主语是 that 从句；not...but...「不是……而是……」连接两个并列成分。\n**语法**：was roaring 与 (was) chugging 为过去进行时，表示当时正在进行的动作；at thirty 后省略 miles an hour。\n**词组**：dawn on sb「某人恍然大悟」；roar down「呼啸着驶过」；chug along「突突地缓慢行驶」；at ninety miles an hour「以每小时九十英里的速度」。"
+   "explanation": "**重点单词**：dawned on：使恍然明白；roaring：呼啸飞驰；barely：仅仅、勉强；chugging：卟哧卟哧地缓慢行进。\n**短语**：it dawned on sb that... = 某人突然意识到……；not...but... = 不是……而是……；down the line = 沿铁轨前行；miles an hour = 英里每小时。\n**语法**：that 引导从句，说明 dawned on me 的具体内容；was roaring / was chugging 为过去进行时，把两种速度的对比生动地呈现出来。\n**整句意思**：我这才恍然大悟：这趟快车根本不是以90英里的时速呼啸飞驰，而是慢吞吞地以区区30英里的时速往前蹭。"
   },
   {
    "en": "One hour and seventeen minutes passed, and we had not even covered half of the distance.",
    "zh": "1小时17分过去了，走了还不到一半路程。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句。\n**语法**：had not covered 为过去完成时，以「时间过去」这一过去时刻为参照，表示到那时仍未走完一半。\n**词组**：cover the distance「走完路程」；not even「甚至没有」。"
+   "words": {
+    "hour": {
+     "zh": "小时（one hour and seventeen minutes 即1小时17分）",
+     "pos": "n.",
+     "ipa": "/ˈaʊə/"
+    },
+    "seventeen": {
+     "zh": "十七（数词）",
+     "pos": "num.",
+     "ipa": "/ˌsevnˈtiːn/"
+    },
+    "passed": {
+     "zh": "过去、流逝（pass 的过去式，指时间消逝）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "covered": {
+     "zh": "走完、行经（cover 的过去分词，此指「走过」一段路程）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "half": {
+     "zh": "一半",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "distance": {
+     "zh": "距离、路程",
+     "pos": "n.",
+     "ipa": "/ˈdɪstəns/"
+    },
+    "even": {
+     "zh": "甚至、连（加强否定语气，「连一半都没走到」）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    }
+   },
+   "explanation": "**重点单词**：passed：（时间）流逝、过去；covered：走完（路程）；distance：距离。\n**短语**：cover half of the distance = 走完一半路程（cover 在此指「行经」距离，不是「覆盖」）。\n**语法**：had not covered 用过去完成时，表示到「过去某一时刻（1小时17分过去之时）」为止尚未完成的动作，即到那时还差得远。\n**整句意思**：一个多小时都过去了，可我们连一半路程还没走到。"
   },
   {
    "en": "I asked a passenger if this was the Westhaven Express, but he had not even heard of it.",
    "zh": "我问一位乘客，这是不是开往威斯特海温的那趟快车，他说从未听说过有这么一趟快车。",
    "words": {
-    "express": {
-     "zh": "快车",
+    "asked": {
+     "zh": "问、询问（ask 的过去式，ask sb if... = 向某人打听是否……）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "passenger": {
+     "zh": "乘客、旅客",
      "pos": "n.",
-     "ipa": "/ɪkspɹˈɛs/"
+     "ipa": "/ˈpæsɪndʒə/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，此处不作「如果」讲）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "Westhaven Express": {
+     "zh": "威斯特海温快车（作者所乘列车的名称，Westhaven 为虚构的英国滨海小站）",
+     "pos": "n.",
+     "ipa": "/ˌwestheɪvn ˈekspres/"
+    },
+    "heard of": {
+     "zh": "听说过（hear of = 知道有……的存在，此处为 had not even heard of）",
+     "pos": "phr.",
+     "ipa": "/hɜːd ɒv/"
+    },
+    "even": {
+     "zh": "甚至、连（连……都没有，加强否定语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
     }
    },
-   "explanation": "**句型**：if 引导宾语从句「是否」，相当于 whether；but 连接转折分句。\n**语法**：was 与主句 asked 时态保持一致；had not heard of 为过去完成时。\n**词组**：hear of「听说」。"
+   "explanation": "**重点单词**：passenger：乘客；if：是否；heard of：听说过。\n**短语**：hear of = 听说、知道有……的存在；not even heard of it = 连听都没听说过。\n**语法**：if 引导宾语从句，作 asked 的内容，意为「是否」（从句用陈述语序 this was）；had not heard 是过去完成时，强调在我发问之前他就从未听说。\n**整句意思**：我向一位乘客打听这是不是那趟威斯特海温快车，没想到他压根儿就没听说过这趟车。"
   },
   {
    "en": "I determined to lodge a complaint as soon as we arrived.",
    "zh": "我决定到目的地就给铁路部门提意见。",
    "words": {
-    "lodge": {
-     "zh": "提出",
+    "determined": {
+     "zh": "决定、下定决心（determine 的过去式，determine to do = 决心做某事）",
      "pos": "v.",
-     "ipa": "/ˈlɑdʒ/"
+     "ipa": "/dɪˈtɜːmɪnd/"
+    },
+    "lodge": {
+     "zh": "正式提出（多与 complaint 搭配，指正式提交投诉、申诉）",
+     "pos": "v.",
+     "ipa": "/lɒdʒ/"
     },
     "complaint": {
-     "zh": "抱怨",
+     "zh": "投诉、抱怨、意见",
      "pos": "n.",
-     "ipa": "/kəmplˈeɪnt/"
+     "ipa": "/kəmˈpleɪnt/"
+    },
+    "as soon as": {
+     "zh": "一……就……（引导时间状语从句，表示动作紧接着发生）",
+     "pos": "phr.",
+     "ipa": "/əz suːn əz/"
+    },
+    "arrived": {
+     "zh": "到达（arrive 的过去式，此处为不及物用法）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
     }
    },
-   "explanation": "**句型**：as soon as 引导时间状语从句「一……就……」。\n**词组**：determine to do sth「决意做某事」；lodge a complaint「提出投诉」。"
+   "explanation": "**重点单词**：determined：下定决心；lodge：正式提出；complaint：投诉、意见。\n**短语**：lodge a complaint = 提出投诉、提意见（固定搭配）；as soon as = 一……就……。\n**语法**：determine to do sth 表示「决定做某事」，后接不定式 to lodge；as soon as we arrived 是时间状语从句，主从句均用一般过去时，动作紧密相连。\n**整句意思**：我打定主意，车一到站就去（向铁路部门）投诉。"
   },
   {
    "en": "Two hours later, I was talking angrily to the station master at Westhaven.",
    "zh": "两小时后，我气呼呼地同威斯特海温站站长说起此事。",
-   "words": {},
-   "explanation": "**语法**：was talking 为过去进行时，表示当时正在进行的动作。\n**词组**：talk to sb「同某人谈话」；station master「站长」。"
+   "words": {
+    "two": {
+     "zh": "二、两个（用于表示小时的数目）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，表示时间段的量）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "later": {
+     "zh": "……之后、后来（置于时间词后，表示从那时起往后推）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "talking": {
+     "zh": "说话、交谈（talk 的现在分词，表示正在进行的动作）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "angrily": {
+     "zh": "气愤地、怒气冲冲地（带着恼怒的情绪）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋɡrəli/"
+    },
+    "station master": {
+     "zh": "站长（火车站的负责人）",
+     "pos": "n.",
+     "ipa": "/ˌsteɪʃn ˈmɑːstə/"
+    },
+    "Westhaven": {
+     "zh": "威斯特海温（地名，火车站名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌwestˈheɪvn/"
+    }
+   },
+   "explanation": "**重点单词**：later：……之后；angrily：气呼呼地；station master：站长。\n**语法**：was talking 是过去进行时，表示过去某一时刻正在进行的争论动作，暗示这场谈话持续了一段时间；two hours later 放在句首作时间状语，交代事情发生的时间。\n**整句意思**：过了两个小时，我正在威斯特海温站气呼呼地跟站长理论这件事。"
   },
   {
    "en": "When he denied the train's existence, I borrowed his copy of the timetable.",
    "zh": "他说根本没有这趟车。于是我借他本人的列车时刻表。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句。\n**语法**：the train's 为名词所有格，作 existence 的定语。\n**词组**：deny one's existence（即 deny the existence of）「否认……的存在」；a copy of「一份……」。"
+   "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "denied": {
+     "zh": "否认、不承认（deny 的过去式，指说某事物不存在）",
+     "pos": "v.",
+     "ipa": "/dɪˈnaɪd/"
+    },
+    "existence": {
+     "zh": "存在（事物实际存在这一事实）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
+    },
+    "borrowed": {
+     "zh": "借（borrow 的过去式，从他人处暂借某物）",
+     "pos": "v.",
+     "ipa": "/ˈbɒrəʊd/"
+    },
+    "copy": {
+     "zh": "一本、一份（同类物品中的一件，此指他手头的那本时刻表）",
+     "pos": "n.",
+     "ipa": "/ˈkɒpi/"
+    },
+    "timetable": {
+     "zh": "时刻表、时间表（列出火车班次时间的表）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmteɪbl/"
+    }
+   },
+   "explanation": "**重点单词**：denied：否认；existence：存在；timetable：时刻表。\n**短语**：deny the train's existence 否认这趟车的存在；his copy of…… 他本人的那份……。\n**语法**：when 引导时间状语从句，交代借时刻表的情境；the train's 是名词所有格，相当于 the existence of the train；主从句都用一般过去时叙述过去发生的事。\n**整句意思**：在他一口咬定根本没有这趟车的时候，我把他那本时刻表借了过来。"
   },
   {
    "en": "There was a note of triumph in my voice when I told him that it was there in black and white.",
    "zh": "我带着一种胜利者的调子告诉他那趟车白纸黑字，明明白白印在时刻表上。",
    "words": {
-    "triumph": {
-     "zh": "胜利",
+    "note": {
+     "zh": "音调、口气（话语中透露出的情绪色彩）",
      "pos": "n.",
-     "ipa": "/ˈtɹaɪəmf/"
+     "ipa": "/nəʊt/"
+    },
+    "triumph": {
+     "zh": "胜利、得意（获胜后的得意洋洋）",
+     "pos": "n.",
+     "ipa": "/ˈtraɪʌmf/"
+    },
+    "voice": {
+     "zh": "嗓音、说话声（人说话时发出的声音）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，常用于 tell sb. that…… 结构）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "there": {
+     "zh": "那里（指时刻表上的那个位置）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "in black and white": {
+     "zh": "白纸黑字、明明白白（指白纸黑字写印出来的东西，确凿无疑）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˌblæk ənd ˈwaɪt/"
     }
    },
-   "explanation": "**句型**：there be 句型；when 引导时间状语从句，其中 that 引导宾语从句，作 told 的直接宾语。\n**词组**：a note of triumph「得意的口气」；in black and white「白纸黑字」。"
+   "explanation": "**重点单词**：a note of triumph：胜利的口吻；in black and white：白纸黑字（明明白白）。\n**短语**：a note of…… 带有……的口吻；in my voice 在我的话音里；tell sb. that…… 告诉某人……。\n**语法**：There was…… 是 there be 存在句型，表示我的话音里带着胜利的调子；when 引导时间状语从句；that 引导宾语从句作 told 的宾语；it 指那趟车。\n**课文背景**：作者自以为时刻表是铁证，便以胜利者的姿态说话，没想到真相恰恰相反，这里的\"得意\"极具讽刺意味。\n**整句意思**：我得意洋洋地告诉他，那趟车明明白白地印在时刻表上呢。"
   },
   {
    "en": "Glancing at it briefly, he told me to look again.",
    "zh": "他迅速地扫视了一眼，让我再看一遍。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 Glancing at it briefly 作时间状语，逻辑主语为主句主语 he；tell sb to do sth「叫某人做某事」。\n**词组**：glance at「瞥视」；briefly「匆匆地」。"
+   "words": {
+    "glancing": {
+     "zh": "扫视、匆匆一看（glance 的现在分词，指很快地看一眼）",
+     "pos": "v.",
+     "ipa": "/ˈɡlɑːnsɪŋ/"
+    },
+    "briefly": {
+     "zh": "短暂地、简略地（只花很短时间）",
+     "pos": "adv.",
+     "ipa": "/ˈbriːfli/"
+    },
+    "told": {
+     "zh": "让、叫（tell 的过去式，tell sb. to do sth. 结构）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "look": {
+     "zh": "看、瞧（此处为不及物动词，后接 again 表示再看一遍）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "again": {
+     "zh": "再、又（重复此前的动作）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：glancing：扫了一眼；briefly：匆匆地；again：再一遍。\n**短语**：glance at…… 匆匆扫一眼……；tell sb. to do sth. 让某人做某事；look again 再看一遍。\n**语法**：现在分词短语 Glancing at it briefly 放在句首作时间和伴随状语，逻辑主语是 he；told me to look 中的 to look 是不定式作宾语补足语；it 指时刻表。\n**整句意思**：他飞快地扫了一眼，然后叫我再好好看看。"
   },
   {
    "en": "A tiny asterisk conducted me to a footnote at the bottom of the page.",
    "zh": "一个小小的星形符号把我的目光引到了那页底部一个说明上。",
    "words": {
+    "tiny": {
+     "zh": "极小的、微小的（形容非常小）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪni/"
+    },
     "asterisk": {
-     "zh": "星号（*）",
+     "zh": "星号（即*号，用于标记注释）",
      "pos": "n.",
-     "ipa": "/ˈæstɚɪsk/"
+     "ipa": "/ˈæstərɪsk/"
     },
     "conducted": {
-     "zh": "指引，引导",
+     "zh": "引导、带领（conduct 的过去式，领人去某处）",
      "pos": "v.",
-     "ipa": "/ˈkɑndəkt/"
+     "ipa": "/kənˈdʌktɪd/"
+    },
+    "footnote": {
+     "zh": "脚注、附注（印在书页底部的注释文字）",
+     "pos": "n.",
+     "ipa": "/ˈfʊtnəʊt/"
+    },
+    "bottom": {
+     "zh": "底部（物体的最下端）",
+     "pos": "n.",
+     "ipa": "/ˈbɒtəm/"
+    },
+    "page": {
+     "zh": "页、页面（书刊的一张）",
+     "pos": "n.",
+     "ipa": "/peɪdʒ/"
     }
    },
-   "explanation": "**句型**：简单句（主谓宾）；at the bottom of the page 作后置定语，修饰 a footnote。\n**词组**：conduct sb to「把某人引到」；asterisk「星形符号」；footnote「脚注」。"
+   "explanation": "**重点单词**：conducted：引导（此处比喻指引目光）；footnote：注释；asterisk：星号。\n**短语**：conduct sb. to…… 把某人引向……；at the bottom of the page 在那页的底部。\n**语法**：一般过去时；conduct 在此属拟人用法，把星号写成一位\"领路人\"，把我的目光引向脚注，使句子生动形象。\n**整句意思**：一个小小的星号牵着我的目光，落到了页面底端的一行小注上。"
   },
   {
    "en": "It said: 'This service has been suspended.'",
    "zh": "上面写着：「此趟列车暂停运行。」",
-   "words": {},
-   "explanation": "**句型**：冒号后为直接引语，说明 said 的内容。\n**语法**：has been suspended 为现在完成时的被动语态「已被停开」。\n**词组**：suspend a service「暂停运行」。"
+   "words": {
+    "it": {
+     "zh": "它（指时刻表那一页）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "said": {
+     "zh": "写着、写着说（say 的过去式，指书面内容表示）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "this": {
+     "zh": "这趟、这项（指示代词，指这趟列车）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "service": {
+     "zh": "服务、班车（此处指按时刻表运行的列车班次）",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs/"
+    },
+    "has been suspended": {
+     "zh": "已被暂停（现在完成时被动语态，表示停运至今仍成立）",
+     "pos": "phr.",
+     "ipa": "/həz biːn səˈspendɪd/"
+    }
+   },
+   "explanation": "**重点单词**：service：班次（此处指列车运行服务）；suspended：暂停、中止。\n**短语**：has been suspended 已经被暂停。\n**语法**：has been suspended 是现在完成时被动语态（has been + 过去分词 suspended），强调\"停运\"发生在过去且对现在仍有影响，这正解释了为何找不到那趟车；said 此处指书面\"写道\"，而非某人在说话。\n**课文背景**：这是故事的点睛之笔：作者坚信时刻表不会错，脚注却表明班次早已停运，先前的\"胜利口吻\"顿时成了尴尬。\n**整句意思**：上面清清楚楚地写着：这趟车已经停开了。"
   }
  ]
 }

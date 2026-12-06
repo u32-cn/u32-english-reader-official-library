@@ -4,83 +4,259 @@
   {
    "en": "Mr. James Scott has a garage in Silbury and now he has just bought another garage in Pinhurst.",
    "zh": "詹姆斯·斯科特先生在锡尔伯里有一个汽车修理部，现在他刚在平赫斯特买了另一个汽车修理部。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列分句：前句一般现在时 has，后句现在完成时 has just bought。\n**词组**：another + 单数名词「另一个」；garage「汽车修理部、车库」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **spare part** () 备件"
+   "words": {
+    "garage": {
+     "zh": "汽车修理部、车库（此处指修车的店铺）",
+     "pos": "n.",
+     "ipa": "/ˈɡærɑːʒ/"
+    },
+    "Silbury": {
+     "zh": "锡尔伯里（英国地名，第一家修理部所在地）",
+     "pos": "n.",
+     "ipa": "/ˈsɪlbəri/"
+    },
+    "now": {
+     "zh": "现在、如今（与以前的情况对比）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "has": {
+     "zh": "有、拥有；已（前一个 has 表示「拥有」，后一个与 bought 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/hæz/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（常放在 have/has 之后，与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式及过去分词，此指买下修理部）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "another": {
+     "zh": "另一个的、再一个的（表示在已有基础上新增一个）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "Pinhurst": {
+     "zh": "平赫斯特（英国地名，新修理部所在地）",
+     "pos": "n.",
+     "ipa": "/ˈpɪnhɜːst/"
+    }
+   },
+   "explanation": "**重点单词**：garage：汽车修理部；just：刚刚；bought：买（buy 的过去式）；another：另一个。\n**语法**：and 连接两个并列分句。前一个 has 表示「拥有」，用一般现在时；后一个 has just bought 是现在完成时（has+过去分词），just 说明动作刚完成并对现在产生影响。\n**课文背景**：斯科特先生同时经营两家汽车修理部，两家相距不远，为下文用鸽子在两店之间传递信息埋下伏笔。\n**整句意思**：斯科特先生在锡尔伯里本来就有一家汽车修理部，如今又刚在平赫斯特买下了第二家。"
   },
   {
    "en": "Pinhurst is only five miles from Silbury, but Mr. Scott cannot get a telephone for his new garage, so he has just bought twelve pigeons.",
    "zh": "平赫特离锡尔伯里只有5英里，但詹姆斯·斯科特先生未能为他新的汽车修理部搞到一部电话机，所以他买了12只鸽子。",
    "words": {
-    "pigeons": {
-     "zh": "鸽子",
+    "only": {
+     "zh": "仅仅、只有（强调距离之近）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "miles": {
+     "zh": "英里（mile 的复数，英制长度单位，1 英里约 1.6 公里）",
      "pos": "n.",
-     "ipa": "/ˈpɪdʒən/"
+     "ipa": "/maɪlz/"
+    },
+    "cannot": {
+     "zh": "不能、无法（can not 的合写，表示没法做到）",
+     "pos": "v.",
+     "ipa": "/ˈkænɒt/"
+    },
+    "get": {
+     "zh": "搞到、弄到、获得（设法得到某物）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "telephone": {
+     "zh": "电话、电话机",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "so": {
+     "zh": "所以、因此（引出结果）",
+     "pos": "conj.",
+     "ipa": "/səʊ/"
+    },
+    "twelve": {
+     "zh": "十二（数目）",
+     "pos": "num.",
+     "ipa": "/twelv/"
+    },
+    "pigeons": {
+     "zh": "鸽子（pigeon 的复数，此处指用来送信的信鸽）",
+     "pos": "n.",
+     "ipa": "/ˈpɪdʒɪnz/"
     }
    },
-   "explanation": "**句型**：but 与 so 连接三个分句，先转折后因果。\n**语法**：cannot + 动词原形；so 前可用逗号。\n**词组**：be + 距离 + from + 地点「离……多远」；get sth for sb/sth「为……弄到某物」。"
+   "explanation": "**重点单词**：only：仅仅、只有；get：搞到、弄到；pigeons：鸽子；so：所以。\n**短语**：five miles from Silbury = 离锡尔伯里五英里；get a telephone for... = 为……搞到一部电话。\n**语法**：but 表转折、so 表结果，把三个分句串成因果链。cannot 是情态动词 can 的否定式；has just bought 再现现在完成时，强调鸽子是刚买回来的。\n**整句意思**：两地相隔才五英里，可新修理部一直装不上电话，斯科特先生干脆买来十二只鸽子当「通信员」。"
   },
   {
    "en": "Yesterday, a pigeon carried the first message from Pinhurst to Silbury.",
    "zh": "昨天，一只鸽子把第一封信从平赫特带到锡尔伯里。",
    "words": {
+    "yesterday": {
+     "zh": "昨天（一般过去时的典型时间标志）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
     "pigeon": {
-     "zh": "鸽子",
+     "zh": "鸽子（此处指负责送信的信鸽）",
      "pos": "n.",
-     "ipa": "/ˈpɪdʒən/"
+     "ipa": "/ˈpɪdʒɪn/"
+    },
+    "carried": {
+     "zh": "携带、运送（carry 的过去式，指把信带去某地）",
+     "pos": "v.",
+     "ipa": "/ˈkærid/"
+    },
+    "first": {
+     "zh": "第一的、首次的（指第一封信）",
+     "pos": "adj.",
+     "ipa": "/fɜːst/"
     },
     "message": {
-     "zh": "信息",
+     "zh": "消息、信件、便条（此处指捎带的信）",
      "pos": "n.",
-     "ipa": "/ˈmɛsədʒ/"
+     "ipa": "/ˈmesɪdʒ/"
+    },
+    "from": {
+     "zh": "从、由（表示出发的起点）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "to": {
+     "zh": "到、向（表示送达的终点）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：一般过去时 carried（carry 以辅音 + y 结尾，变 y 为 i 再加 -ed）。\n**词组**：carry sth from ... to ...「把……从……带到……」。"
+   "explanation": "**重点单词**：carried：携带、运送；message：消息、信件；first：第一。\n**短语**：from...to... = 从……到……（点明起点和终点）；the first message = 第一封信。\n**语法**：yesterday 是一般过去时的标志词，谓语因此用过去式 carried；a pigeon 作主语，是送信的执行者。\n**课文背景**：信鸽天生会认路归巢、飞行速度快，历史上常被训练来传递信件，本课正是利用这一习性。\n**整句意思**：昨天，一只鸽子完成了首次送信任务，把信从平赫特带到了锡尔伯里。"
   },
   {
    "en": "The bird covered the distance in three minutes.",
    "zh": "这只鸟只用了3分钟就飞完了全程。",
    "words": {
+    "bird": {
+     "zh": "鸟（此处承接上文的鸽子）",
+     "pos": "n.",
+     "ipa": "/bɜːd/"
+    },
     "covered": {
-     "zh": "越过",
+     "zh": "走完、飞完（一段路程）；覆盖（cover 的过去式）",
      "pos": "v.",
-     "ipa": "/ˈkʌvɚ/"
+     "ipa": "/ˈkʌvəd/"
     },
     "distance": {
-     "zh": "距离",
+     "zh": "距离、路程",
      "pos": "n.",
      "ipa": "/ˈdɪstəns/"
+    },
+    "in": {
+     "zh": "在……之内（in three minutes 表示用了三分钟）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "three": {
+     "zh": "三（数目）",
+     "pos": "num.",
+     "ipa": "/θriː/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
     }
    },
-   "explanation": "**语法**：一般过去时 covered；in + 时间段「用……时间、在……之内」。\n**词组**：cover the distance「走完这段路程」，cover 此处表示「行过（路程）」。"
+   "explanation": "**重点单词**：covered：走完、飞完；distance：距离、路程。\n**短语**：cover the distance = 走完/飞完这段路程；in three minutes = 只用三分钟（in+时间段，表示「在……时间内完成」）。\n**语法**：一般过去时 covered 叙述昨天发生的事；the bird 中的 the 特指上句那只送信的鸽子，避免重复 pigeon。\n**整句意思**：这只鸟只花了三分钟就把五英里的全程飞完了，速度快得惊人。"
   },
   {
    "en": "Up to now, Mr. Scott has sent a great many requests for spare parts and other urgent messages from one garage to the other.",
    "zh": "到目前为止，斯科特先生从一个汽车修理部向另一个发送了大量索取备件的信件和其他紧急函件。",
    "words": {
+    "up to now": {
+     "zh": "到目前为止、迄今（多与现在完成时连用）",
+     "pos": "phr.",
+     "ipa": "/ʌp tə naʊ/"
+    },
+    "sent": {
+     "zh": "寄出、发送（send 的过去分词）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "a great many": {
+     "zh": "大量的、许许多多（修饰可数名词复数）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
     "requests": {
-     "zh": "要求，请求",
+     "zh": "请求、要求（request 的复数，此处指索要备件的函件）",
      "pos": "n.",
-     "ipa": "/ɹɪkwˈɛst/"
+     "ipa": "/rɪˈkwests/"
+    },
+    "spare parts": {
+     "zh": "备件、零配件（修理用的备用零件）",
+     "pos": "phr.",
+     "ipa": "/speə pɑːts/"
+    },
+    "urgent": {
+     "zh": "紧急的、急迫的",
+     "pos": "adj.",
+     "ipa": "/ˈɜːdʒənt/"
     },
     "messages": {
-     "zh": "信息",
+     "zh": "消息、信函（message 的复数）",
      "pos": "n.",
-     "ipa": "/ˈmɛsədʒ/"
+     "ipa": "/ˈmesɪdʒɪz/"
+    },
+    "the other": {
+     "zh": "（两者中的）另一个（one...the other... 一个……另一个……）",
+     "pos": "pron.",
+     "ipa": "/ði ˈʌðə/"
     }
    },
-   "explanation": "**语法**：现在完成时 has sent；Up to now「到目前为止」，与完成时连用。\n**词组**：a great many + 可数名词复数「大量的」；request for「对……的请求」；spare parts「备件」。\n**词组**：from one ... to the other「从一个……到另一个」，指两者之间。"
+   "explanation": "**重点单词**：sent：寄、发送；a great many：大量、许多；requests：请求、索要；urgent：紧急的。\n**短语**：up to now = 到目前为止；requests for spare parts = 索要备件的请求；from one garage to the other = 从一家修理部到另一家。\n**语法**：has sent 是现在完成时，up to now 是完成时的标志性时间状语，表示动作从过去持续累计到现在。a great many 后接可数名词复数，比 many 语气更强。\n**整句意思**：到目前为止，斯科特先生已经靠鸽子在两家修理部之间寄送了大量催要备件的函件和紧急消息。"
   },
   {
    "en": "In this way, he has begun his own private 'telephone' service.",
    "zh": "就这样，他开始自己的私人「电话」业务。",
    "words": {
-    "service": {
-     "zh": "业务，服务",
+    "in this way": {
+     "zh": "就这样、用这种方法（总结前文的做法）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðɪs weɪ/"
+    },
+    "begun": {
+     "zh": "开始（begin 的过去分词，begin—began—begun）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡʌn/"
+    },
+    "own": {
+     "zh": "自己的（用在所有格后加强调，his own 即「他自己的」）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "private": {
+     "zh": "私人的、私有的（非公家的）",
+     "pos": "adj.",
+     "ipa": "/ˈpraɪvət/"
+    },
+    "telephone": {
+     "zh": "电话（加引号表示比喻，指鸽子送信像打电话一样便捷）",
      "pos": "n.",
-     "ipa": "/ˈsɝvəs/"
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "service": {
+     "zh": "服务、业务",
+     "pos": "n.",
+     "ipa": "/ˈsɜːvɪs/"
     }
    },
-   "explanation": "**语法**：现在完成时 has begun（begin → begun）；In this way「就这样、用这种方法」置于句首。\n**词组**：begin sth「开始某事」；'telephone' 加引号表示特殊含义（并非真正的电话）。"
+   "explanation": "**重点单词**：begun：开始（begin 的过去分词）；private：私人的；service：业务、服务。\n**短语**：in this way = 就这样、用这种方法；his own = 他自己的；telephone service = 电话业务。\n**语法**：has begun 是现在完成时（begin—began—begun），表示新业务已经开始并延续至今；his own 中的 own 加强「属于他自己」的语气。\n**课文背景**：课文末尾点题：因为装不了电话，斯科特先生用鸽子送信，速度又快又可靠，所以戏称这是自己的私人「电话」业务。\n**整句意思**：就这样，斯科特先生办起了自己的私人「电话」业务——用鸽子替他传递消息。"
   }
  ]
 }

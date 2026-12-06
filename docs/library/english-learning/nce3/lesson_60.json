@@ -6,271 +6,1384 @@
    "zh": "准时是文明社会中进行一切社交活动时必须养成的习惯。",
    "words": {
     "punctuality": {
-     "zh": "准时",
+     "zh": "守时、准时（严格遵守约定时间的品质）",
      "pos": "n.",
-     "ipa": "/ˌpʌŋktʃuˈælɪti/"
+     "ipa": "/ˌpʌŋktʃuˈæləti/"
+    },
+    "necessary": {
+     "zh": "必需的、必要的（不可缺少的）",
+     "pos": "adj.",
+     "ipa": "/ˈnesəsəri/"
+    },
+    "habit": {
+     "zh": "习惯（长期养成、固定的行为方式）",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/"
+    },
+    "public affairs": {
+     "zh": "公共事务、社交活动（此指公开的社会交往事务）",
+     "pos": "phr.",
+     "ipa": "/ˈpʌblɪk əˈfeəz/"
+    },
+    "civilized": {
+     "zh": "文明的、开化的（指社会发达有序）",
+     "pos": "adj.",
+     "ipa": "/ˈsɪvəlaɪzd/"
+    },
+    "society": {
+     "zh": "社会（人们共同生活的群体）",
+     "pos": "n.",
+     "ipa": "/səˈsaɪəti/"
+    },
+    "in": {
+     "zh": "在……中（表示范围、领域）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**句型**：简单句，主系表结构；两个 in 介词短语作 habit 的后置定语。\n**词组**：punctuality「准时」；public affairs「公共事务」；civilized society「文明社会」（句末的 fancysociety 并非英语单词，是 society 前混入的录入杂质，应按 civilized society 理解）。"
+   "explanation": "**重点单词**：punctuality：守时；necessary：必需的；habit：习惯；civilized society：文明社会。\n**短语**：public affairs = 公共事务、社交活动；a necessary habit = 必须养成的习惯。\n**语法**：主系表结构：Punctuality（主语）+ is（系动词）+ a necessary habit（表语）；in all public affairs 和 in civilized society 均为介词短语作状语，限定习惯适用的范围。\n**课文背景**：本句开篇点题，作者把守时上升为文明社会的基本行为准则，为下文的论证做铺垫。\n**整句意思**：在文明社会里，不管办什么公共事务都得守时，这是一种必备的习惯。"
   },
   {
    "en": "Without it, nothing could ever be brought to a conclusion; everything would be in a state of chaos.",
    "zh": "不准时将一事无成，事事都会陷入混乱不堪的境地。",
-   "words": {},
-   "explanation": "**句型**：介词短语 Without it 表假设条件，主句用 could/would；分号连接两个并列分句。\n**词组**：bring...to a conclusion「使……了结」；in a state of chaos「处于混乱状态」。"
+   "words": {
+    "without": {
+     "zh": "没有、缺乏（表示假设条件：若无守时）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    },
+    "brought": {
+     "zh": "使达到、促成（bring 的过去分词，bring sth to a conclusion 使某事完结）",
+     "pos": "v.",
+     "ipa": "/brɔːt/"
+    },
+    "conclusion": {
+     "zh": "结束、终结（事情的完结、收尾）",
+     "pos": "n.",
+     "ipa": "/kənˈkluːʒn/"
+    },
+    "everything": {
+     "zh": "每件事、一切（所有的事物）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "would": {
+     "zh": "会、将要（表示假设情况下的结果）",
+     "pos": "aux.",
+     "ipa": "/wʊd/"
+    },
+    "state": {
+     "zh": "状态、状况（所处的情形）",
+     "pos": "n.",
+     "ipa": "/steɪt/"
+    },
+    "chaos": {
+     "zh": "混乱、无秩序（一片乱糟糟的局面）",
+     "pos": "n.",
+     "ipa": "/ˈkeɪɒs/"
+    }
+   },
+   "explanation": "**重点单词**：conclusion：结束；chaos：混乱；state：状态。\n**短语**：be brought to a conclusion = 被办完、告一段落；in a state of chaos = 处于混乱状态；without it = 没有它（指不守时）。\n**语法**：含蓄条件句的虚拟语气：Without it 相当于 If there were no punctuality，故主句用 could be brought 和 would be 表示假设的结果；be brought to a conclusion 为被动语态；分号连接两个并列分句，前后对照。\n**整句意思**：要是不守时，那就什么事都办不成，一切都会乱成一团。"
   },
   {
    "en": "Only in a sparsely-populated rural community is it possible to disregard it.",
    "zh": "只有在人口稀少的农村，才可以忽视准时的习惯。",
    "words": {
-    "rural": {
-     "zh": "农村的",
+    "only": {
+     "zh": "只有、仅仅（强调唯一的条件）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "sparsely-populated": {
+     "zh": "人口稀少的（人烟稀少、居民分散）",
      "pos": "adj.",
-     "ipa": "/ˈɹʊɹəl/"
+     "ipa": "/ˌspɑːsli ˈpɒpjuleɪtɪd/"
+    },
+    "rural": {
+     "zh": "农村的、乡下的（与城市相对）",
+     "pos": "adj.",
+     "ipa": "/ˈrʊərəl/"
+    },
+    "community": {
+     "zh": "社区、聚居地（共同生活的人群）",
+     "pos": "n.",
+     "ipa": "/kəˈmjuːnəti/"
+    },
+    "possible": {
+     "zh": "可能的、办得到的（有实现余地）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
     },
     "disregard": {
-     "zh": "不顾，无视",
+     "zh": "不理会、忽视（对某事不当回事）",
      "pos": "v.",
-     "ipa": "/ˌdɪsɹɪɡˈɑɹd/"
+     "ipa": "/ˌdɪsrɪˈɡɑːd/"
+    },
+    "it": {
+     "zh": "它（句末的 it 指代上文的守时 punctuality）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：Only + 介词短语置于句首引起部分倒装，系动词 is 提到主语 it 之前；it 作形式主语，真正主语为 to disregard it。\n**词组**：sparsely-populated「人口稀少的」；rural community「农村社区」。"
+   "explanation": "**重点单词**：sparsely-populated：人口稀少的；rural：农村的；disregard：忽视。\n**短语**：rural community = 乡村社区；be possible to do sth = 有可能做某事。\n**语法**：Only + 介词短语位于句首时，句子须部分倒装：正常语序为 It is possible to disregard it only in...，倒装后 is 提前至主语 it 之前；句首 it 是形式主语，真正主语是不定式 to disregard it；句末的 it 指代 punctuality。\n**整句意思**：只有在人烟稀少的乡下了，才可能不把守时当回事。"
   },
   {
    "en": "In ordinary living, there can be some tolerance of unpunctuality.",
    "zh": "在日常生活中人们可以容忍一定程度的不准时。",
-   "words": {},
-   "explanation": "**句型**：there be 句型的变体 there can be，表可能性。\n**词组**：in ordinary living「在日常生活中」；tolerance of「对……的容忍」。"
+   "words": {
+    "ordinary": {
+     "zh": "普通的、平常的（日常的、非特殊场合）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːdnri/"
+    },
+    "living": {
+     "zh": "生活、日常生活（平时的生活状态）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ/"
+    },
+    "there": {
+     "zh": "（与 be 连用构成 there be 句型，表示存在）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "tolerance": {
+     "zh": "容忍、宽容（能接受不合规矩的地方）",
+     "pos": "n.",
+     "ipa": "/ˈtɒlərəns/"
+    },
+    "unpunctuality": {
+     "zh": "不守时、不准时（punctuality 加否定前缀 un- 构成）",
+     "pos": "n.",
+     "ipa": "/ʌnˌpʌŋktʃuˈæləti/"
+    },
+    "some": {
+     "zh": "一些、某种程度的（数量不确切）",
+     "pos": "det.",
+     "ipa": "/sʌm/"
+    }
+   },
+   "explanation": "**重点单词**：ordinary living：日常生活；tolerance：容忍；unpunctuality：不守时。\n**短语**：there can be... = 可能会出现……；tolerance of unpunctuality = 对不准时的容忍。\n**语法**：there be 存在句型，can be 表示「有时可能存在」；名词 tolerance 后接介词 of 引出容忍的对象；un- 为否定前缀，unpunctuality 即 punctuality（守时）的反义词。本句与上句形成对照：公共事务必须守时，日常生活则可放宽。\n**整句意思**：日常生活里，偶尔不准时还是能被人容忍的。"
   },
   {
    "en": "The intellectual, who is working on some abstruse problem, has everything coordinated and organized for the matter in hand.",
    "zh": "一个专心钻研某个复杂问题的知识分子，为了搞好手头的研究，要把一切都协调一致，组织周密。",
    "words": {
     "intellectual": {
-     "zh": "知识分子",
+     "zh": "知识分子、脑力劳动者（以脑力工作为业的人）",
      "pos": "n.",
-     "ipa": "/ˌɪntəlˈɛktʃuəl/"
+     "ipa": "/ˌɪntəˈlektʃuəl/"
+    },
+    "work on": {
+     "zh": "从事于、钻研（致力于某项工作或问题）",
+     "pos": "phr.",
+     "ipa": "/ˌwɜːk ˈɒn/"
     },
     "abstruse": {
-     "zh": "深奥的",
+     "zh": "深奥的、复杂的（难懂难解的）",
      "pos": "adj.",
-     "ipa": "/əbstɹˈus/"
+     "ipa": "/əbˈstruːs/"
+    },
+    "problem": {
+     "zh": "问题、难题（需要解决的研究课题）",
+     "pos": "n.",
+     "ipa": "/ˈprɒbləm/"
     },
     "coordinated": {
-     "zh": "协调",
-     "pos": "v.",
-     "ipa": "/koʊˈɔɹdənət/"
+     "zh": "协调好的（使各方面配合一致的）",
+     "pos": "adj.",
+     "ipa": "/kəʊˈɔːdɪneɪtɪd/"
+    },
+    "organized": {
+     "zh": "组织好的、有条理的（安排周密的）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːɡənaɪzd/"
+    },
+    "in hand": {
+     "zh": "手头的、正在处理的（眼前的、进行中的）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈhænd/"
     }
    },
-   "explanation": "**句型**：who 引导非限制性定语从句；has everything coordinated and organized 为「have + 宾语 + 过去分词」结构。\n**词组**：work on「钻研」；abstruse「深奥的」；the matter in hand「手头的事情」。"
+   "explanation": "**重点单词**：intellectual：知识分子；abstruse：深奥的；coordinated：协调好的；organized：有条理的。\n**短语**：work on = 从事、钻研；the matter in hand = 手头的事务；have sth done = 使某事被做好。\n**语法**：who is working on some abstruse problem 为非限制性定语从句，修饰 the intellectual，补充说明其身份特点；has everything coordinated and organized 是 have + 宾语 + 过去分词结构，过去分词作宾语补足语，含被动意义，表示「使一切都得到协调与安排」。\n**整句意思**：专心钻研深奥难题的知识分子，为了手头的研究，得把一切都安排得井井有条。"
   },
   {
    "en": "He is therefore forgiven if late for a dinner party.",
    "zh": "因此，他要是赴宴迟到了会得到谅解。",
-   "words": {},
-   "explanation": "**句型**：被动语态 is forgiven；if late 为条件状语从句的省略（= if he is late）。\n**词组**：be late for「迟到」；dinner party「宴会」。"
+   "words": {
+    "therefore": {
+     "zh": "因此、所以（承接上文的推论）",
+     "pos": "adv.",
+     "ipa": "/ˈðeəfɔː/"
+    },
+    "forgiven": {
+     "zh": "被原谅、得到宽恕（forgive 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɪvn/"
+    },
+    "if": {
+     "zh": "如果、要是（引导条件从句）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "late": {
+     "zh": "迟的、晚的（be late for 迟到）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "dinner party": {
+     "zh": "宴会、晚宴（受邀出席的社交聚会）",
+     "pos": "phr.",
+     "ipa": "/ˈdɪnə ˈpɑːti/"
+    }
+   },
+   "explanation": "**重点单词**：therefore：因此；forgiven：被原谅；late：迟到。\n**短语**：be late for = 做……迟到；be forgiven = 得到谅解；dinner party = 宴会。\n**语法**：if 引导的条件状语从句省略了主语和 be 动词，完整形式为 if he is late for a dinner party（从句主语与主句相同且含 be 动词时可省略）；主句 He is forgiven 为一般现在时被动语态；therefore 承接上句，表因果推论。\n**整句意思**：所以他赴宴要是迟到了，人家也会原谅他的。"
   },
   {
    "en": "But people are often reproached for unpunctuality when their only fault is cutting things fine.",
    "zh": "但有些人不准时常常因为掐钟点所致，他们常常受到责备。",
    "words": {
     "reproached": {
-     "zh": "责备",
+     "zh": "责备、指责（reproach 的过去分词，此处用被动语态“受到责备”）",
      "pos": "v.",
-     "ipa": "/ɹipɹˈoʊtʃ/"
+     "ipa": "/rɪˈprəʊtʃt/"
+    },
+    "unpunctuality": {
+     "zh": "不守时、不准时（un- 否定前缀 + punctuality 守时，指迟到误点）",
+     "pos": "n.",
+     "ipa": "/ˌʌnpʌŋktʃuˈæləti/"
+    },
+    "fault": {
+     "zh": "过错、缺点（此处指“唯一的毛病”）",
+     "pos": "n.",
+     "ipa": "/fɔːlt/"
+    },
+    "cutting things fine": {
+     "zh": "把时间掐得很紧（固定短语，指时间安排得几乎不留余地）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌtɪŋ θɪŋz faɪn/"
+    },
+    "often": {
+     "zh": "经常、常常（表示动作频繁发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɒfn/"
+    },
+    "only": {
+     "zh": "仅仅、只是（强调毛病很小）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     }
    },
-   "explanation": "**句型**：被动语态 are reproached；when 引导时间状语从句；动名词短语 cutting things fine 作表语。\n**词组**：reproach sb for sth「因某事责备某人」；cut things fine「掐着时间做事」。"
+   "explanation": "**重点单词**：reproached：受责备；unpunctuality：不守时；fault：过错。\n**短语**：be reproached for + 名词「因……而受责备」；cut things fine「把时间掐得很紧，不留富余」。\n**语法**：主句 people are often reproached 是一般现在时的被动语态，动作执行者（责备者）不必说出；when 引导时间状语从句，其表语是动名词短语 cutting things fine。\n**整句意思**：有些人被指责不守时，其实他们唯一的毛病只是把时间算得太紧、掐着钟点出门。"
   },
   {
    "en": "It is hard for energetic, quick-minded people to waste time, so they are often tempted to finish a job before setting out to keep an appointment.",
    "zh": "精力充沛、头脑敏捷的人极不愿意浪费时间，因此他们常想做完一件事后再去赴约。",
-   "words": {},
-   "explanation": "**句型**：it 作形式主语，for sb to do sth 为真正主语；so 引导结果状语从句；before + 动名词。\n**词组**：be tempted to do sth「很想做某事」；set out「出发」；keep an appointment「赴约」。"
+   "words": {
+    "hard": {
+     "zh": "困难的、难忍受的（此指“很难做到”）",
+     "pos": "adj.",
+     "ipa": "/hɑːd/"
+    },
+    "energetic": {
+     "zh": "精力充沛的、充满活力的",
+     "pos": "adj.",
+     "ipa": "/ˌenəˈdʒetɪk/"
+    },
+    "quick-minded": {
+     "zh": "头脑敏捷的、反应快的（复合形容词：quick + minded）",
+     "pos": "adj.",
+     "ipa": "/ˌkwɪkˈmaɪndɪd/"
+    },
+    "waste": {
+     "zh": "浪费（此指白白耗费时间）",
+     "pos": "v.",
+     "ipa": "/weɪst/"
+    },
+    "tempted": {
+     "zh": "很受诱惑、很想（be tempted to do 忍不住想做某事）",
+     "pos": "v.",
+     "ipa": "/ˈtemptɪd/"
+    },
+    "setting out": {
+     "zh": "动身、出发（set out 的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈsetɪŋ aʊt/"
+    },
+    "keep an appointment": {
+     "zh": "赴约、守约（固定搭配，如约见面）",
+     "pos": "phr.",
+     "ipa": "/ˌkiːp ən əˈpɔɪntmənt/"
+    }
+   },
+   "explanation": "**重点单词**：energetic：精力充沛的；quick-minded：头脑敏捷的；tempted：很想、受诱惑。\n**短语**：be tempted to do sth「很想做某事」；set out「动身、出发」；keep an appointment「赴约」。\n**语法**：It is hard for sb to do sth 句型，it 是形式主语，真正的主语是不定式 to waste time；介词 before 后接动名词 setting out；so 连接两个分句，表示因果关系。\n**整句意思**：精力旺、脑子快的人最受不了闲着浪费时间，所以他们往往想先把事情干完，再出门去赴约。"
   },
   {
    "en": "If no accidents occur on the way, like punctured tires, diversions of traffic, sudden descent of fog, they will be on time.",
    "zh": "要是路上没有发生如爆胎、改道、突然起雾等意外事故，他们决不会迟到。",
    "words": {
-    "punctured": {
-     "zh": "刺破（轮胎）",
+    "occur": {
+     "zh": "发生（尤指意外事件的发生）",
      "pos": "v.",
-     "ipa": "/ˈpʌŋktʃɚ/"
+     "ipa": "/əˈkɜː(r)/"
+    },
+    "punctured": {
+     "zh": "被扎破的、爆了的（puncture 的过去分词作定语）",
+     "pos": "adj.",
+     "ipa": "/ˈpʌŋktʃəd/"
+    },
+    "tires": {
+     "zh": "轮胎（tire 的复数，英式也拼作 tyre）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪəz/"
     },
     "diversions": {
-     "zh": "改道，绕道",
+     "zh": "改道、绕行（diversion 的复数，指交通被迫改走别的路）",
      "pos": "n.",
-     "ipa": "/daɪvˈɝʒən/"
+     "ipa": "/daɪˈvɜːʃnz/"
+    },
+    "traffic": {
+     "zh": "交通、车流",
+     "pos": "n.",
+     "ipa": "/ˈtræfɪk/"
+    },
+    "descent": {
+     "zh": "降临、下来（此指大雾突然笼罩下来）",
+     "pos": "n.",
+     "ipa": "/dɪˈsent/"
+    },
+    "fog": {
+     "zh": "雾",
+     "pos": "n.",
+     "ipa": "/fɒɡ/"
+    },
+    "on time": {
+     "zh": "准时、按时（固定短语，与 in time“及时”不同）",
+     "pos": "phr.",
+     "ipa": "/ˌɒn ˈtaɪm/"
     }
    },
-   "explanation": "**句型**：if 引导真实条件状语从句；like 引出三个并列的举例。\n**词组**：on the way「在路上」；be on time「准时」；diversion of traffic「交通改道」。"
+   "explanation": "**重点单词**：occur：发生；punctured：被扎破的；diversions：改道；descent：（雾）突然降临。\n**短语**：on the way「在路上」；be on time「准时到达、不迟到」。\n**语法**：if 引导真实条件句，从句用一般现在时 occur，主句用 will be 表将来结果；like 引出三个并列名词短语作插入语，列举意外事故的例子。\n**课文背景**：作者开车赴约的语境，列举了三种典型路途意外：车胎扎破、交通改道、大雾突然弥漫。\n**整句意思**：只要半路上不出岔子——比如车胎爆了、道路改道、大雾突然罩下来——他们就能准点到。"
   },
   {
    "en": "They are often more industrious, useful citizens than those who are never late.",
    "zh": "他们与那些从不迟到的人相比，常常是更勤奋有用的公民。",
-   "words": {},
-   "explanation": "**句型**：more...than 比较结构；those 替代 citizens（指那类从不迟到的人），who 引导定语从句。\n**词组**：industrious「勤奋的」；those who...「……的人」。"
+   "words": {
+    "industrious": {
+     "zh": "勤奋的、勤劳的（注意与 industrial“工业的”拼写相近）",
+     "pos": "adj.",
+     "ipa": "/ɪnˈdʌstriəs/"
+    },
+    "useful": {
+     "zh": "有用的、能干的",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfl/"
+    },
+    "citizens": {
+     "zh": "公民、市民（citizen 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈsɪtɪznz/"
+    },
+    "those": {
+     "zh": "那些人（指示代词，后接定语从句指代某类人）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "late": {
+     "zh": "迟到、晚（be never late 从不迟到）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "than": {
+     "zh": "比（用于比较级结构）",
+     "pos": "conj.",
+     "ipa": "/ðən/"
+    }
+   },
+   "explanation": "**重点单词**：industrious：勤奋的；citizens：公民；late：迟到。\n**短语**：more...than...「比……更……」比较结构；never late「从不迟到」。\n**语法**：more 同时修饰并列的两个形容词 industrious 和 useful，构成比较级 more industrious, useful citizens than...；who are never late 是定语从句，修饰先行词 those。\n**整句意思**：比起那些从不迟到的人，这些掐点赶约的人往往更勤奋、更顶用。"
   },
   {
    "en": "The over-punctual can be as much a trial to others as the unpunctual.",
    "zh": "早到的人同迟到的人一样令人讨厌。",
    "words": {
+    "over-punctual": {
+     "zh": "过分守时的、到得过早的（over- 前缀表“过于”，加 the 指早到的人）",
+     "pos": "adj.",
+     "ipa": "/ˌəʊvəˈpʌŋktʃuəl/"
+    },
     "trial": {
-     "zh": "讨厌的事，人",
+     "zh": "令人恼火的人或事、磨人的麻烦（此处不是“审判”，而是口语用法）",
      "pos": "n.",
-     "ipa": "/ˈtɹaɪəl/"
+     "ipa": "/ˈtraɪəl/"
+    },
+    "others": {
+     "zh": "别人、他人（other 的复数代词形式）",
+     "pos": "pron.",
+     "ipa": "/ˈʌðəz/"
+    },
+    "unpunctual": {
+     "zh": "不守时的（加 the 指迟到的人）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈpʌŋktʃuəl/"
+    },
+    "as much...as": {
+     "zh": "和……一样多、同……一样（同级比较结构）",
+     "pos": "phr.",
+     "ipa": "/əz ˈmʌtʃ əz/"
     }
    },
-   "explanation": "**句型**：「the + 形容词」表示一类人（over-punctual / unpunctual）；as much...as 同级比较。\n**词组**：a trial to sb「令某人头疼的事」。"
+   "explanation": "**重点单词**：over-punctual：过分早到的人；trial：（此处）讨人嫌的麻烦；unpunctual：不守时的人。\n**短语**：as much a trial to others as...「给别人带来的烦恼和……一样多」；前缀 over- 表“过于”，如 over-punctual。\n**语法**：\"the + 形容词\"表示一类人：the over-punctual「早到的人」，the unpunctual「迟到的人」；as...as 是同级比较，much 修饰名词 trial，表示程度相当。\n**整句意思**：到得太早的人和到得太晚的人一样，都会让别人不好受。"
   },
   {
    "en": "The guest who arrives half an hour too soon is the greatest nuisance.",
    "zh": "客人提前半小时到达是令人讨厌的。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句修饰 guest。\n**词组**：too soon「太早」；nuisance「令人讨厌的人或事」。"
+   "words": {
+    "guest": {
+     "zh": "客人、宾客（受邀来访的人）",
+     "pos": "n.",
+     "ipa": "/ɡest/"
+    },
+    "arrives": {
+     "zh": "到达（arrive 的第三人称单数，指抵达某地）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvz/"
+    },
+    "half an hour": {
+     "zh": "半小时（固定数量词组）",
+     "pos": "phr.",
+     "ipa": "/ˌhɑːf ən ˈaʊə(r)/"
+    },
+    "too soon": {
+     "zh": "过早、太早（too 修饰 soon，指超出合适的早）",
+     "pos": "phr.",
+     "ipa": "/ˌtuː ˈsuːn/"
+    },
+    "greatest": {
+     "zh": "最厉害的、最甚的（great 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtɪst/"
+    },
+    "nuisance": {
+     "zh": "讨厌的人、烦人的事（常用 it is a nuisance 句型）",
+     "pos": "n.",
+     "ipa": "/ˈnjuːsns/"
+    },
+    "who": {
+     "zh": "……的（关系代词，引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    }
+   },
+   "explanation": "**重点单词**：guest：客人；nuisance：讨厌的人或事；greatest：（此处）最叫人受不了的。\n**短语**：half an hour too soon「提前半小时（到达）」；a nuisance「讨厌鬼、麻烦」。\n**语法**：who arrives half an hour too soon 是定语从句，修饰先行词 the guest；is the greatest nuisance 用了形容词最高级 greatest，\"the + 最高级 + 名词\"结构表示“最……的”，主从句均用一般现在时陈述普遍现象。\n**整句意思**：要是客人提前半个钟头就到了，那是最让人头疼的一种。"
   },
   {
    "en": "Some friends of my family had this irritating habit.",
    "zh": "我家有几个朋友就有这有令人恼火的习惯。",
-   "words": {},
-   "explanation": "**句型**：简单句；现在分词 irritating 作定语。\n**词组**：irritating habit「令人恼火的习惯」。"
+   "words": {
+    "some": {
+     "zh": "某些、几个（不确指的一些）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "friends": {
+     "zh": "朋友（friend 的复数）",
+     "pos": "n.",
+     "ipa": "/frendz/"
+    },
+    "family": {
+     "zh": "家庭、家人（此指作者家里来往的熟人）",
+     "pos": "n.",
+     "ipa": "/ˈfæməli/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/ɒv/"
+    },
+    "had": {
+     "zh": "有、带有（have 的过去式）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "this": {
+     "zh": "这、这种（指那种令人恼火的习惯）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "irritating": {
+     "zh": "令人恼火的、烦人的（irritate 恼怒的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ˈɪrɪteɪtɪŋ/"
+    },
+    "habit": {
+     "zh": "习惯（长期养成的行为方式）",
+     "pos": "n.",
+     "ipa": "/ˈhæbɪt/"
+    }
+   },
+   "explanation": "**重点单词**：irritating：令人恼火的；habit：习惯；friends：朋友。\n**语法**：had 是 have 的过去式，用一般过去时讲述过去的情况；Some friends of my family 字面是「我家朋友当中的一些」，用 of 短语表示所属关系。\n**整句意思**：我们家里有几个朋友，他们就带着这种让人恼火的习惯。"
   },
   {
    "en": "The only thing to do was ask them to come half an hour later than the other guests.",
    "zh": "唯一的办法就是请他们他们比别的客人晚来半小时。",
-   "words": {},
-   "explanation": "**句型**：不定式 to do 作 thing 的后置定语；was 后接不带 to 的不定式 ask 作表语；ask sb to do sth 结构。\n**词组**：ask sb to do sth「请某人做某事」；half an hour later「晚半小时」。"
+   "words": {
+    "only": {
+     "zh": "唯一的、仅有的",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "thing": {
+     "zh": "事情、办法（此处指能做的事）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
+    },
+    "ask": {
+     "zh": "请、让（ask sb to do sth 请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːsk/"
+    },
+    "come": {
+     "zh": "来、到来（指客人赴约前来）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "half an hour": {
+     "zh": "半小时（half 一半，an hour 一小时）",
+     "pos": "phr.",
+     "ipa": "/hɑːf ən ˈaʊə/"
+    },
+    "later": {
+     "zh": "更晚、较晚（late 的比较级）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "than": {
+     "zh": "比（用于比较级之后，引出比较对象）",
+     "pos": "conj.",
+     "ipa": "/ðæn/"
+    },
+    "guests": {
+     "zh": "客人、宾客（guest 的复数）",
+     "pos": "n.",
+     "ipa": "/ɡests/"
+    }
+   },
+   "explanation": "**重点单词**：only：唯一的；ask：请、让；guests：客人。\n**短语**：ask sb to do sth「请/让某人做某事」；half an hour「半小时」；later than「比……晚」。\n**语法**：The only thing to do 中不定式 to do 作后置定语修饰 thing；表语 ask them... 前省略了不定式符号 to，即 was (to) ask。\n**整句意思**：唯一能想的办法，就是叫他们比其他客人晚到半个小时。"
   },
   {
    "en": "Then they arrived just when we wanted them.",
    "zh": "这样，他们可以恰好在我们要求的时间到达。",
-   "words": {},
-   "explanation": "**句型**：when 引导时间状语从句，just 修饰从句表「恰好」。\n**词组**：just when...「恰在……的时候」。"
+   "words": {
+    "then": {
+     "zh": "这样、那么（承接上文，表示结果）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "arrived": {
+     "zh": "到达、抵达（arrive 的过去式）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvd/"
+    },
+    "just": {
+     "zh": "恰好、正好（强调时间分毫不差）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "wanted": {
+     "zh": "想要、希望（want 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈwɒntɪd/"
+    },
+    "them": {
+     "zh": "他们（they 的宾格，作从句宾语）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    }
+   },
+   "explanation": "**重点单词**：arrived：到达；just：恰好、正好；then：这样一来。\n**短语**：just when「恰好在……的时候」。\n**语法**：when 引导时间状语从句，说明到达的时间点，主从句都用一般过去时；wanted them 后省略了 to come（want sb (to come) 想要他们来）。\n**整句意思**：这样一来，他们就会正好在我们希望的时间到达。"
   },
   {
    "en": "If you are catching a train, it is always better to be comfortably early than even a fraction of a minute too late.",
    "zh": "如果赶火车，早到总比晚到好，哪怕早到一会儿也好。",
    "words": {
-    "fraction": {
-     "zh": "很小一点儿",
+    "catching": {
+     "zh": "赶、搭乘（catch 的现在分词；catch a train 赶火车）",
+     "pos": "v.",
+     "ipa": "/ˈkætʃɪŋ/"
+    },
+    "train": {
+     "zh": "火车",
      "pos": "n.",
-     "ipa": "/ˈfɹækʃən/"
+     "ipa": "/treɪn/"
+    },
+    "always": {
+     "zh": "总是、一贯（表示在任何情况下都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "better": {
+     "zh": "更好的（good 的比较级，better than 比……好）",
+     "pos": "adj.",
+     "ipa": "/ˈbetə/"
+    },
+    "comfortably": {
+     "zh": "舒适地、从容不迫地",
+     "pos": "adv.",
+     "ipa": "/ˈkʌmftəbli/"
+    },
+    "early": {
+     "zh": "早、提早",
+     "pos": "adv.",
+     "ipa": "/ˈɜːli/"
+    },
+    "fraction": {
+     "zh": "一小部分、一点点（a fraction of……的一小部分）",
+     "pos": "n.",
+     "ipa": "/ˈfrækʃn/"
+    },
+    "minute": {
+     "zh": "分钟",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪt/"
+    },
+    "late": {
+     "zh": "晚、迟（too late 太晚）",
+     "pos": "adv.",
+     "ipa": "/leɪt/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句；it 作形式主语，真正主语为 to be comfortably early；better...than 比较结构，than 后省略了 to be（= than to be even a fraction of a minute too late）。\n**词组**：catch a train「赶火车」；a fraction of a minute「一分钟的一小部分，片刻」。"
+   "explanation": "**重点单词**：fraction：一点点；comfortably：从容地；better：更好的。\n**短语**：catch a train「赶火车」；a fraction of a minute「不到一分钟、极短的时间」。\n**语法**：If 引导条件状语从句，用现在进行时 are catching 表示即将发生的动作；主句用 it is better to do...than... 比较句型，it 作形式主语，真正的主语是不定式 to be comfortably early。\n**整句意思**：要赶火车的话，哪怕只晚那么一丁点儿都不如提前早到，早到了还能从容自在。"
   },
   {
    "en": "Although being early may mean wasting a little time, this will be less than if you miss the train and have to wait an hour or more for the next one; and you avoid the frustration of arriving at the very moment when the train is drawing out of the station and being unable to get on it.",
    "zh": "虽然早到可能意味着浪费一点时间，但这比误了火车等上一个多小时坐下班车浪费的时间要少。",
-   "words": {},
-   "explanation": "**句型**：although 引导让步状语从句；than 后接 if 从句作比较对象；分号后 and 引导并列分句；of 后接 arriving 与 being 两个并列的动名词短语；when 引导定语从句修饰 the very moment。\n**词组**：mean doing sth「意味着」；draw out of the station「驶出车站」；get on「上车」。"
+   "words": {
+    "although": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ɔːlˈðəʊ/"
+    },
+    "being early": {
+     "zh": "早到（动名词短语，作从句主语）",
+     "pos": "phr.",
+     "ipa": "/ˈbiːɪŋ ˈɜːli/"
+    },
+    "mean": {
+     "zh": "意味着（mean doing sth 意味着做某事）",
+     "pos": "v.",
+     "ipa": "/miːn/"
+    },
+    "wasting": {
+     "zh": "浪费（waste 的动名词，作 mean 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈweɪstɪŋ/"
+    },
+    "a little": {
+     "zh": "一点儿、少量（修饰不可数时间）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
+    },
+    "miss": {
+     "zh": "错过、未赶上（火车等）",
+     "pos": "v.",
+     "ipa": "/mɪs/"
+    },
+    "have to": {
+     "zh": "不得不、必须（表示客观上必须做）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    },
+    "wait": {
+     "zh": "等待、等候",
+     "pos": "v.",
+     "ipa": "/weɪt/"
+    },
+    "less": {
+     "zh": "更少的（little 的比较级，此处指浪费的时间更少）",
+     "pos": "adj.",
+     "ipa": "/les/"
+    }
+   },
+   "explanation": "**重点单词**：although：虽然；mean：意味着；miss：错过；less：更少。\n**短语**：mean doing sth「意味着做某事」；miss the train「误了火车」；wait an hour or more「等上一个多小时」；the next one「下一班车」。\n**语法**：Although 引导让步状语从句，主语是动名词短语 being early，wasting a little time 作 mean 的动名词宾语；主句 this will be less than... 是比较结构，less 指「（浪费的时间）更少」，than 后接 if 从句作比较对象。\n**整句意思**：虽然早到会稍微浪费一点时间，但比起误了火车再苦等一个多小时坐下一班，这点浪费要少得多。"
   },
   {
    "en": "And you avoid the frustration of arriving at the very moment when the train is drawing out of the station and being unable to get on it.",
    "zh": "而且可以避免那种正好在火车驶出站时赶到车站，因上不去车而感到的沮丧。",
-   "words": {},
-   "explanation": "**句型**：of 后接 arriving... 与 being... 两个并列的动名词短语；when 引导定语从句修饰 the very moment。\n**词组**：avoid the frustration of「避免……的沮丧」；draw out of「驶出」；get on it「上车」。"
+   "words": {
+    "avoid": {
+     "zh": "避免、躲开（avoid doing sth 避免做某事）",
+     "pos": "v.",
+     "ipa": "/əˈvɔɪd/"
+    },
+    "frustration": {
+     "zh": "沮丧、懊恼（上不去车时的懊恼情绪）",
+     "pos": "n.",
+     "ipa": "/frʌˈstreɪʃn/"
+    },
+    "arriving": {
+     "zh": "到达（arrive 的动名词，作介词 of 的宾语）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "very": {
+     "zh": "正是的、恰恰（the very moment 正是那一刻，very 加强语气）",
+     "pos": "adj.",
+     "ipa": "/ˈveri/"
+    },
+    "moment": {
+     "zh": "时刻、瞬间",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "drawing out": {
+     "zh": "驶出、缓缓开出（draw out 指火车驶离站台）",
+     "pos": "phr.",
+     "ipa": "/ˈdrɔːɪŋ aʊt/"
+    },
+    "station": {
+     "zh": "车站",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "unable": {
+     "zh": "不能的、无法的（be unable to do sth 无法做某事）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈeɪbl/"
+    },
+    "get on": {
+     "zh": "上（车）、登上",
+     "pos": "phr.",
+     "ipa": "/ɡet ɒn/"
+    }
+   },
+   "explanation": "**重点单词**：avoid：避免；frustration：沮丧、懊恼；very：正是（表强调）。\n**短语**：at the very moment「就在那一刻」；draw out of the station「（火车）驶出车站」；be unable to do「无法做某事」；get on「上车」。\n**语法**：when 引导定语从句修饰 moment，说明是哪个时刻；介词 of 后接两个并列的动名词短语 arriving... 和 being unable... 作宾语；is drawing 用现在进行时描绘火车正缓缓驶离的画面。\n**课文背景**：本句与上一句分号后的内容相同，是课文原文单独分出的句子。\n**整句意思**：这样就免得你正好在火车开出站台的那一刻赶到，眼睁睁上不去车，懊恼不已。"
   },
   {
    "en": "An even harder situation is to be on the platform in good time for a train and still to see it go off without you.",
    "zh": "更难堪的情况是虽然及时赶到站台上，却眼睁睁地看着那趟火车启动，把你抛下。",
-   "words": {},
-   "explanation": "**句型**：to be... 与 to see... 两个不定式短语并列作表语；see + 宾语 + 不带 to 的不定式（go off）。\n**词组**：in good time「及早地」；go off「离开，开走」。"
+   "words": {
+    "even": {
+     "zh": "甚至、更加（放在比较级前加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "harder": {
+     "zh": "更难的、更让人难堪的（hard 的比较级）",
+     "pos": "adj.",
+     "ipa": "/ˈhɑːdə/"
+    },
+    "situation": {
+     "zh": "情况、处境（此指让人尴尬为难的境地）",
+     "pos": "n.",
+     "ipa": "/ˌsɪtʃuˈeɪʃn/"
+    },
+    "platform": {
+     "zh": "站台、月台（车站里上下车的地方）",
+     "pos": "n.",
+     "ipa": "/ˈplætfɔːm/"
+    },
+    "in good time": {
+     "zh": "提前、及时（到达的时间足够充裕）",
+     "pos": "phr.",
+     "ipa": "/ɪn ɡʊd taɪm/"
+    },
+    "go off": {
+     "zh": "离开、开走（此处指火车启动驶离）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ ˈɒf/"
+    },
+    "still": {
+     "zh": "仍然、还是（表转折：本想赶上却没赶上）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "without": {
+     "zh": "没有、不带（此处指火车开走了却没带上你）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：situation 情况、处境；platform 站台；in good time 提前、及时；go off 开走。\n**短语**：in good time for a train = 及时赶到正好等车；go off without you = 车开走了却没带上你。\n**语法**：两个不定式 to be... 和 to see... 由 and 并列，共同作表语，说明 situation 的具体内容；see it go off 是「see + 宾语 + 动词原形」结构，表示眼看着动作的全过程；even 放在比较级 harder 前，加强语气意为「更加」。\n**整句意思**：还有一种更难堪的情形：你早早赶到站台候车，却眼睁睁看着火车启动开走，把你一个人撇在站台上。"
   },
   {
    "en": "Such an experience befell a certain young girl the first time she was traveling alone.",
    "zh": "一个小姑娘第一次单独出门就碰到了这种情况。",
-   "words": {},
-   "explanation": "**句型**：the first time 引导时间状语从句。\n**词组**：befall sb「降临到某人身上」；a certain「某个」；travel alone「独自出行」。"
+   "words": {
+    "such": {
+     "zh": "这样的、这种（指前文提到的那种情况）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "experience": {
+     "zh": "经历、遭遇（此处指亲身碰到的事）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "befell": {
+     "zh": "降临、发生在……身上（befall 的过去式，较文雅的书面用词）",
+     "pos": "v.",
+     "ipa": "/bɪˈfel/"
+    },
+    "certain": {
+     "zh": "某个、某一位（不点明姓名的某个人）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "the first time": {
+     "zh": "第一次（此处相当于连词，引导时间状语从句）",
+     "pos": "phr.",
+     "ipa": "/ðə fɜːst taɪm/"
+    },
+    "traveling": {
+     "zh": "旅行、出行（travel 的现在分词，指正在旅途中）",
+     "pos": "v.",
+     "ipa": "/ˈtrævəlɪŋ/"
+    },
+    "alone": {
+     "zh": "独自、单独（强调没有别人陪伴）",
+     "pos": "adv.",
+     "ipa": "/əˈləʊn/"
+    }
+   },
+   "explanation": "**重点单词**：experience 经历；befell 降临；certain 某个；alone 独自。\n**短语**：such an experience = 这样一段经历；a certain young girl = 某个小姑娘；the first time + 从句 = 第一次……的时候。\n**语法**：befell 是 befall 的过去式，主语是 experience，即「经历降临到某人身上」，比 happen 更文雅；the first time 相当于连词，引导时间状语从句 she was traveling alone；alone 是副词，修饰 traveling。\n**整句意思**：一个小姑娘头一回单独出远门，就碰上了前面说的这种倒霉事。"
   },
   {
    "en": "She entered the station twenty minutes before the train was due, since her parents had impressed upon her that it would be unforgivable to miss it and cause the friends with whom she was going to stay to make two journeys to meet her.",
    "zh": "在火车进站20分钟前她就进了车站。",
-   "words": {},
-   "explanation": "**句型**：since 引导原因状语从句；that 引导宾语从句，从句中 it 作形式主语，真正主语为 to miss it and cause...；with whom 引导定语从句修饰 friends。\n**词组**：be due「到预定时间」；impress (up)on sb that...「使某人牢记」；make two journeys「跑两趟」。"
+   "words": {
+    "entered": {
+     "zh": "进入、走进（enter 的过去式，及物动词直接接宾语）",
+     "pos": "v.",
+     "ipa": "/ˈentəd/"
+    },
+    "station": {
+     "zh": "车站（乘火车的场所）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "twenty": {
+     "zh": "二十（数词，修饰 minutes）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "minutes": {
+     "zh": "分钟（minute 的复数，表示时间段）",
+     "pos": "n.",
+     "ipa": "/ˈmɪnɪts/"
+    },
+    "before": {
+     "zh": "在……之前（此处引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "train": {
+     "zh": "火车、列车（此处指她要乘坐的那趟车）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "due": {
+     "zh": "预定的、到点的（此处指火车预定到达的时间）",
+     "pos": "adj.",
+     "ipa": "/djuː/"
+    }
+   },
+   "explanation": "**重点单词**：entered 进入；before 在……之前；due 预定到达的。\n**短语**：twenty minutes before... = 比……早二十分钟；be due = （火车、飞机等）预定到达。\n**语法**：before 引导时间状语从句 the train was due，说明她进站的时间比火车预定到站时间早二十分钟；due 是形容词，was due 表示「按规定时间该到」。\n**整句意思**：她比火车预定到站的时间提前二十分钟就到了车站。"
   },
   {
    "en": "Since. her parents had impressed upon her that it would be unforgivable to miss it and cause the friends with whom she was going to stay to make two journeys to meet her.",
    "zh": "因为她的父母再三跟她说，如果误了这趟车，她的东道主朋友就得接她两趟，这是不应该的。",
-   "words": {},
-   "explanation": "**句型**：since 引导原因状语从句（补充上一句）；that 引导宾语从句，it 作形式主语；with whom 引导定语从句修饰 the friends。\n**词组**：impress (up)on sb that...「再三叮嘱某人」；unforgivable「不可原谅的」。"
+   "words": {
+    "since": {
+     "zh": "因为、既然（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "parents": {
+     "zh": "父母（parent 的复数，指双亲）",
+     "pos": "n.",
+     "ipa": "/ˈpeərənts/"
+    },
+    "impressed upon": {
+     "zh": "反复向……强调、再三叮嘱（impress sth upon sb 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/ɪmˈprest əˈpɒn/"
+    },
+    "unforgivable": {
+     "zh": "不可原谅的（un- 否定前缀 + forgivable 可原谅的）",
+     "pos": "adj.",
+     "ipa": "/ˌʌnfəˈɡɪvəbl/"
+    },
+    "miss": {
+     "zh": "错过、没赶上（此处指误了火车）",
+     "pos": "v.",
+     "ipa": "/mɪs/"
+    },
+    "cause": {
+     "zh": "导致、使发生（引起某种结果）",
+     "pos": "v.",
+     "ipa": "/kɔːz/"
+    },
+    "journeys": {
+     "zh": "行程、路途（journey 的复数，此处指来回接送两趟）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːniz/"
+    },
+    "whom": {
+     "zh": "谁（who 的宾格，用于介词后引导定语从句）",
+     "pos": "pron.",
+     "ipa": "/huːm/"
+    }
+   },
+   "explanation": "**重点单词**：impressed upon 再三叮嘱；unforgivable 不可原谅的；miss 错过；cause 导致。\n**短语**：impress upon sb that... = 反复向某人强调……；be going to stay = 打算寄住；make two journeys to meet her = 跑两趟去接她。\n**语法**：since 引导原因状语从句；that 宾语从句中 it 是形式主语，真正主语是不定式 to miss it and cause...；with whom she was going to stay 是「介词 + whom」引导的定语从句，修饰 the friends；had impressed 用过去完成时，表示「叮嘱」发生在「进站」之前。\n**课文背景**：父母反复叮嘱，是怕女儿误了车，害得要接待她的朋友白跑一趟、再跑第二趟。\n**整句意思**：因为父母再三叮嘱过她：要是误了这趟车，让要接待她的朋友得来接两趟，那就太说不过去了。"
   },
   {
    "en": "She gave her luggage to a porter and showed him her ticket.",
    "zh": "她把行李交给搬运工并给他看了车票。",
-   "words": {},
-   "explanation": "**句型**：gave 与 showed 为并列谓语；show + 间接宾语 + 直接宾语，双宾语结构。\n**词组**：give sth to sb「把某物交给某人」；porter「搬运工」。"
+   "words": {
+    "gave": {
+     "zh": "交给、给（give 的过去式，give sth to sb 结构）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "luggage": {
+     "zh": "行李（不可数名词，前面不加 a）",
+     "pos": "n.",
+     "ipa": "/ˈlʌɡɪdʒ/"
+    },
+    "porter": {
+     "zh": "搬运工、行李员（车站里帮旅客搬运行李的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə/"
+    },
+    "showed": {
+     "zh": "给……看、出示（show 的过去式）",
+     "pos": "v.",
+     "ipa": "/ʃəʊd/"
+    },
+    "him": {
+     "zh": "他（he 的宾格，作 showed 的间接宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "ticket": {
+     "zh": "车票、票（乘车的凭证）",
+     "pos": "n.",
+     "ipa": "/ˈtɪkɪt/"
+    }
+   },
+   "explanation": "**重点单词**：luggage 行李；porter 搬运工；showed 出示。\n**短语**：give sth to sb = 把某物交给某人；show sb sth = 给某人看某物。\n**语法**：gave... to a porter 用介词 to 引出接受者；showed him her ticket 是「动词 + 间接宾语 + 直接宾语」的双宾语结构，相当于 showed her ticket to him；gave 和 showed 两个谓语动词由 and 并列，均为一般过去时。\n**整句意思**：她把行李交给一个搬运工，还把车票拿给他看。"
   },
   {
    "en": "To her horror he said that she was two hours too soon.",
    "zh": "搬运工说她早到了两个小时，她听后大吃一惊。",
-   "words": {},
-   "explanation": "**句型**：to her horror 置于句首作状语；that 引导宾语从句。\n**词组**：to one's horror「令某人惊恐的是」；two hours too soon「早到了两个小时」。"
+   "words": {
+    "horror": {
+     "zh": "惊恐、震惊（此处指大吃一惊的心情）",
+     "pos": "n.",
+     "ipa": "/ˈhɒrə/"
+    },
+    "said": {
+     "zh": "说、告知（say 的过去式，said that... 说……）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "two": {
+     "zh": "二、两个（与 hours 连用表示时间量）",
+     "pos": "num.",
+     "ipa": "/tuː/"
+    },
+    "hours": {
+     "zh": "小时（hour 的复数，此处作数量状语）",
+     "pos": "n.",
+     "ipa": "/ˈaʊəz/"
+    },
+    "too": {
+     "zh": "太、过于（too soon = 过早）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
+    },
+    "soon": {
+     "zh": "早、提前（此处指到达的时间太早）",
+     "pos": "adv.",
+     "ipa": "/suːn/"
+    }
+   },
+   "explanation": "**重点单词**：horror 惊恐；hours 小时；too 太；soon 早。\n**短语**：to her horror = 令她大惊失色的是；two hours too soon = 早到了两个小时。\n**语法**：that 引导宾语从句，作 said 的宾语；too 修饰 soon 表示「过于早」，two hours 是数量状语，说明早了多少；to one's + 情感名词（如 horror、surprise）是表示「令某人……的是」的固定句式。\n**整句意思**：让她吓一跳的是，搬运工告诉她，她提前了整整两个小时就到了。"
   },
   {
    "en": "She felt in her handbag for a piece of paper on which her father had written down all the details of the journey and gave it to the porter.",
    "zh": "她从钱包里摸出一张纸条，那上面有她父亲对这次旅行详细说明，她把这张纸条交给了搬运工。",
-   "words": {},
-   "explanation": "**句型**：「介词 + which」引导定语从句修饰 a piece of paper；felt 与 gave 为并列谓语。\n**词组**：feel for「摸索着找」；write down「写下」。"
+   "words": {
+    "felt": {
+     "zh": "摸索、伸手探找（feel 的过去式，此指在包里翻找东西）",
+     "pos": "v.",
+     "ipa": "/felt/"
+    },
+    "handbag": {
+     "zh": "（女用）手提包、手袋",
+     "pos": "n.",
+     "ipa": "/ˈhændbæɡ/"
+    },
+    "paper": {
+     "zh": "纸条、纸张（a piece of paper 一张纸条）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə(r)/"
+    },
+    "on which": {
+     "zh": "在……上面（介词 on + 关系代词 which，引导定语从句修饰 paper）",
+     "pos": "phr.",
+     "ipa": "/ɒn wɪtʃ/"
+    },
+    "written": {
+     "zh": "写下（write 的过去分词，had written down 表示早已写好）",
+     "pos": "v.",
+     "ipa": "/ˈrɪtn/"
+    },
+    "details": {
+     "zh": "细节、详情（detail 的复数，指旅行的各项具体安排）",
+     "pos": "n.",
+     "ipa": "/ˈdiːteɪlz/"
+    },
+    "journey": {
+     "zh": "旅行、旅程（多指陆上的行程）",
+     "pos": "n.",
+     "ipa": "/ˈdʒɜːni/"
+    },
+    "porter": {
+     "zh": "搬运工、行李员（车站里帮旅客搬运行李的人）",
+     "pos": "n.",
+     "ipa": "/ˈpɔːtə(r)/"
+    },
+    "gave": {
+     "zh": "交给（give 的过去式，gave it to... 把它交给……）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    }
+   },
+   "explanation": "**重点单词**：felt：摸索、探找；details：细节；journey：旅程；porter：搬运工。\n**短语**：feel in ... for ... = 在……里摸索寻找……；a piece of paper = 一张纸条；write down = 写下、记下；give sth. to sb. = 把某物交给某人。\n**语法**：on which her father had written down... 是“介词 + which”引导的定语从句，修饰 paper，意为“父亲在上面写下旅行细节的那张纸”；had written 用过去完成时，写纸条发生在摸出纸条之前；felt 与 gave 由 and 连接作并列谓语。\n**整句意思**：她在手提包里摸索出一张纸条——上面是父亲写下的这次旅行的全部细节——然后把它交给了搬运工。"
   },
   {
    "en": "He agreed that a train did come into the station at the time on the paper and that it did stop, but only to take on mail, not passengers.",
    "zh": "搬运工说，正如纸条所说，而确有一趟火车在那个时刻到站，但它只停站装邮件，不载旅客。",
-   "words": {},
-   "explanation": "**句型**：两个 that 引导并列的宾语从句；did come / did stop 用助动词 did 表强调；不定式 to take on... 表目的。\n**词组**：come into the station「进站」；take on「装载，接收（乘客）」。"
+   "words": {
+    "agreed": {
+     "zh": "证实、认可（agree 的过去式，此指搬运工承认纸条上说的属实）",
+     "pos": "v.",
+     "ipa": "/əˈɡriːd/"
+    },
+    "did": {
+     "zh": "的确、确实（do 的过去式，放在动词前强调动作真的发生了）",
+     "pos": "aux.",
+     "ipa": "/dɪd/"
+    },
+    "come into": {
+     "zh": "驶入、开进（come into the station 火车进站）",
+     "pos": "phr.",
+     "ipa": "/kʌm ˈɪntuː/"
+    },
+    "at the time": {
+     "zh": "在（纸条上写的）那个时刻",
+     "pos": "phr.",
+     "ipa": "/ət ðə taɪm/"
+    },
+    "stop": {
+     "zh": "停车、停靠（火车在站内短暂停留）",
+     "pos": "v.",
+     "ipa": "/stɒp/"
+    },
+    "take on": {
+     "zh": "装上、装载（此处指列车装载邮件）",
+     "pos": "phr.",
+     "ipa": "/teɪk ɒn/"
+    },
+    "mail": {
+     "zh": "邮件、信件（列车专门运送的邮包信件）",
+     "pos": "n.",
+     "ipa": "/meɪl/"
+    },
+    "passengers": {
+     "zh": "旅客、乘客（passenger 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈpæsɪndʒəz/"
+    }
+   },
+   "explanation": "**重点单词**：agreed：证实、承认；did：确实（强调）；mail：邮件；passengers：旅客。\n**短语**：come into the station = （火车）进站；at the time on the paper = 纸条上写的那个时刻；take on = 装上、载上。\n**语法**：agreed 后接两个并列的 that 宾语从句；did come、did stop 中的 did 是强调结构，表示“的确、千真万确”；only to take on mail 是不定式短语，说明停车的目的，并与 not passengers 形成对照。\n**课文背景**：当年的小站并不都停靠客车，有些班次只停一两分钟专门装卸邮件，时刻表上会加标记注明。\n**整句意思**：搬运工证实说，纸条上写的那个时刻确实有一趟车进站，也确实停车——但只为装邮件，不载旅客。"
   },
   {
    "en": "The girl asked to see a timetable, feeling sure that her father could not have made such a mistake.",
    "zh": "姑娘要求看到时刻表，因为她相信父亲不能把这么大的事弄错。",
-   "words": {},
-   "explanation": "**句型**：现在分词短语 feeling sure... 作伴随状语；that 引导宾语从句；could not have done 表示对过去的否定推测。\n**词组**：feel sure that「确信」；make a mistake「犯错误」。"
+   "words": {
+    "asked": {
+     "zh": "要求（ask 的过去式，ask to do sth. 要求做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "timetable": {
+     "zh": "时刻表（列车班次和到发时间的表）",
+     "pos": "n.",
+     "ipa": "/ˈtaɪmteɪbl/"
+    },
+    "feeling": {
+     "zh": "感到（feel 的现在分词，此处作状语，说明她要求看表时的心态）",
+     "pos": "v.",
+     "ipa": "/ˈfiːlɪŋ/"
+    },
+    "sure": {
+     "zh": "确信的、肯定的（feeling sure that... 深信……）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
+    },
+    "such": {
+     "zh": "这样的、如此的（such a mistake 这样的错误）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "could not have made": {
+     "zh": "不可能已经犯（情态动词 + have + 过去分词，对过去的否定推测）",
+     "pos": "phr.",
+     "ipa": "/kəd nɒt həv meɪd/"
+    },
+    "mistake": {
+     "zh": "错误、差错（make a mistake 犯错误的固定搭配）",
+     "pos": "n.",
+     "ipa": "/mɪˈsteɪk/"
+    }
+   },
+   "explanation": "**重点单词**：timetable：时刻表；sure：确信；mistake：错误。\n**短语**：ask to do sth. = 要求做某事；make a mistake = 犯错误；such a mistake = 这么大的错。\n**语法**：feeling sure that... 是现在分词短语作状语，交代她要看时刻表的心理原因；that 引导 sure 的宾语从句；could not have made 属“情态动词 + have + 过去分词”结构，表示对过去情况的否定推测——“不可能弄错”。\n**整句意思**：姑娘要求看一看时刻表，她深信父亲绝不可能出这么大的错。"
   },
   {
    "en": "The porter went to fetch one and arrived back with the station master, who produced it with a flourish and pointed out a microscopic 'o' beside the time of the arrival of the train at his station; this little 'o' indicated that the train only stopped for mail.",
    "zh": "搬运工跑回去取时刻表，同时请来了站长。站长拿着时刻表一挥手，指着那趟列车到站时刻旁边一个很小的圆圈标记。",
    "words": {
-    "flourish": {
-     "zh": "挥舞（打手势）",
+    "fetch": {
+     "zh": "去取来、去拿来（去别处把东西取回来）",
+     "pos": "v.",
+     "ipa": "/fetʃ/"
+    },
+    "station master": {
+     "zh": "站长（负责管理车站事务的人）",
      "pos": "n.",
-     "ipa": "/ˈflɝɪʃ/"
+     "ipa": "/ˈsteɪʃn ˌmɑːstə(r)/"
+    },
+    "produced": {
+     "zh": "拿出、出示（produce 的过去式，此指掏出时刻表）",
+     "pos": "v.",
+     "ipa": "/prəˈdjuːst/"
+    },
+    "flourish": {
+     "zh": "（夸张显摆的）一挥、花哨动作（with a flourish 神气地一挥手）",
+     "pos": "n.",
+     "ipa": "/ˈflʌrɪʃ/"
+    },
+    "pointed out": {
+     "zh": "指出、指给……看（point out 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ˌpɔɪntɪd ˈaʊt/"
     },
     "microscopic": {
-     "zh": "微小的",
+     "zh": "极小的、微小的（原意“显微镜下才能看见的”，形容记号小得几乎看不见）",
      "pos": "adj.",
-     "ipa": "/ˌmaɪkɹəskˈɑpɪk/"
+     "ipa": "/ˌmaɪkrəˈskɒpɪk/"
+    },
+    "beside": {
+     "zh": "在……旁边（紧挨着到站时刻处）",
+     "pos": "prep.",
+     "ipa": "/bɪˈsaɪd/"
+    },
+    "arrival": {
+     "zh": "到达、到站（arrive 的名词形式）",
+     "pos": "n.",
+     "ipa": "/əˈraɪvl/"
+    },
+    "indicated": {
+     "zh": "表示、标示（indicate 的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈɪndɪkeɪtɪd/"
     }
    },
-   "explanation": "**句型**：who 引导非限制性定语从句修饰 the station master，从句内 produced 与 pointed out 并列；分号后为并列分句；that 引导宾语从句。\n**词组**：with a flourish「夸张地一挥手」；point out「指出」；stop for mail「为装邮件而停车」。"
+   "explanation": "**重点单词**：fetch：去取来；produced：拿出、出示；flourish：神气的一挥手；microscopic：极小的。\n**短语**：go to fetch one = 去取一个（one 代指 timetable）；with a flourish = 神气地一挥手；point out = 指出；stop for mail = 为装邮件而停车。\n**语法**：who produced... and pointed out... 是非限制性定语从句，补充说明站长做了什么；one 代替上文的 timetable，避免重复；分号后 this little 'o' indicated that... 中 that 引导宾语从句。\n**课文背景**：老式火车时刻表里，在到站时间旁印一个小圆圈“o”，表示该趟列车在此站“只停装邮件”，不办理客运业务。\n**整句意思**：搬运工跑去取时刻表，还顺路请来了站长；站长潇洒地一挥手亮出时刻表，指着列车到站时刻旁一个针眼大小的“o”——这个小圆圈表示这趟车只停站装邮件。"
   },
   {
    "en": "Just at that moment the train came into the station.",
    "zh": "这个标记表示列车是为装邮件而停车。",
-   "words": {},
-   "explanation": "**句型**：简单句；时间状语置于句首。\n**词组**：just at that moment「正在那时」；come into the station「进站」。"
+   "words": {
+    "just": {
+     "zh": "正好、恰恰（加强语气，just at that moment 就在那一刻）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "moment": {
+     "zh": "时刻、瞬间（at that moment 在那一刻）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "train": {
+     "zh": "火车、列车（此处指那趟运邮的列车）",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "came": {
+     "zh": "来（come 的过去式，came into 驶进、开进）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "station": {
+     "zh": "车站（火车停靠的地点）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：moment：时刻；train：列车；station：车站。\n**短语**：just at that moment = 就在那时、恰在此时；come into the station = （火车）进站。\n**语法**：just at that moment 是放在句首的时间状语，强调事情发生的时机并承接上文；主句为一般过去时的简单句。\n**课文背景**：站长刚指明“o”表示只停装邮件，话音未落，这趟运邮列车果真按纸条上写的时刻进站了，姑娘眼看就要明白事情真相。\n**整句意思**：说话间，那趟火车正好开进了车站。"
   },
   {
    "en": "Just at that moment the train came into the station.",
    "zh": "正在这时，火车进站了。",
-   "words": {},
-   "explanation": "**句型**：简单句；时间状语置于句首。\n**词组**：just at that moment「正在那时」；come into the station「进站」。"
+   "words": {
+    "just": {
+     "zh": "恰好、就在（修饰时间，强调凑巧）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "moment": {
+     "zh": "时刻、片刻（that moment 那个时刻）",
+     "pos": "n.",
+     "ipa": "/ˈməʊmənt/"
+    },
+    "into": {
+     "zh": "到……里面、进入（表示从外向内的方向）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
+    },
+    "train": {
+     "zh": "火车、列车",
+     "pos": "n.",
+     "ipa": "/treɪn/"
+    },
+    "came": {
+     "zh": "来（come 的过去式，叙述已经发生的事）",
+     "pos": "v.",
+     "ipa": "/keɪm/"
+    },
+    "station": {
+     "zh": "车站",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：just：恰好、就在；moment：时刻；into：进入。\n**短语**：just at that moment = 正在此时；come into the station = 进站。\n**语法**：时间状语 just at that moment 置于句首，突出“偏偏赶在这个节骨眼上”；came 为 come 的过去式，全句是一般过去时的简单句。\n**整句意思**：偏偏就在这个节骨眼上，火车驶进了车站。"
   },
   {
    "en": "The girl, tears streaming down her face, begged to be allowed to slip into the guard's van.",
    "zh": "女孩泪流满面，央求让她不声不响地到押车员车厢里去算了。",
-   "words": {},
-   "explanation": "**句型**：tears streaming down her face 为独立主格结构（名词 + 现在分词），作伴随状语；beg 后接不定式被动式 to be allowed to do。\n**词组**：beg to do sth「恳求做某事」；slip into「溜进」；guard's van「押车员车厢」。"
+   "words": {
+    "tears": {
+     "zh": "眼泪（tear 的复数，指两行泪水）",
+     "pos": "n.",
+     "ipa": "/tɪəz/"
+    },
+    "streaming": {
+     "zh": "流淌、涌流（stream 的现在分词，形容泪水不断往下淌）",
+     "pos": "v.",
+     "ipa": "/ˈstriːmɪŋ/"
+    },
+    "down": {
+     "zh": "沿着……向下（表示泪水顺着脸往下流）",
+     "pos": "prep.",
+     "ipa": "/daʊn/"
+    },
+    "begged": {
+     "zh": "央求、苦苦哀求（beg 的过去式，语气比 ask 更急切）",
+     "pos": "v.",
+     "ipa": "/beɡd/"
+    },
+    "allowed": {
+     "zh": "允许、准许（allow 的过去分词，此处用在被动不定式 to be allowed 中）",
+     "pos": "v.",
+     "ipa": "/əˈlaʊd/"
+    },
+    "slip": {
+     "zh": "溜进、悄悄移动（指不引人注意地进去）",
+     "pos": "v.",
+     "ipa": "/slɪp/"
+    },
+    "guard": {
+     "zh": "押车员、列车员（旧时英国火车上负责查票与管理车厢的工作人员）",
+     "pos": "n.",
+     "ipa": "/ɡɑːd/"
+    },
+    "van": {
+     "zh": "车厢、货车厢（此处指押车员所在的行李/公务车厢）",
+     "pos": "n.",
+     "ipa": "/væn/"
+    }
+   },
+   "explanation": "**重点单词**：begged：央求，比 ask 更急切卑微；allowed：被允许；slip：悄悄溜进；tears：眼泪。\n**短语**：streaming down her face = 顺着她的脸流下；slip into = 溜进、悄悄进入；guard's van = 押车员车厢（名词所有格）。\n**语法**：tears streaming down her face 是独立主格结构，名词 tears + 现在分词 streaming，作伴随状语描写人物神态，相当于 with tears streaming down her face；begged to be allowed 中 to be allowed 是被动不定式，表示「被允许」，动作对象是她自己。\n**整句意思**：女孩满脸泪水，苦苦哀求让自己悄悄溜进押车员的车厢里去。"
   },
   {
    "en": "But the station master was adamant: rules could not be broken and she had to watch that train disappear towards her destination while she was left behind.",
    "zh": "但站长态度坚决，规章制度不能破坏，姑娘只得眼看那趟火车消逝在她要去的方向而撇下了她。",
    "words": {
+    "station master": {
+     "zh": "站长（火车站的负责人，固定说法）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn ˌmɑːstə/"
+    },
     "adamant": {
-     "zh": "坚定的，不动摇的",
+     "zh": "坚决的、坚定不移的（态度强硬，绝不妥协让步）",
      "pos": "adj.",
      "ipa": "/ˈædəmənt/"
+    },
+    "rules": {
+     "zh": "规章、规则（rule 的复数，指必须遵守的制度）",
+     "pos": "n.",
+     "ipa": "/ruːlz/"
+    },
+    "broken": {
+     "zh": "打破、违反（break 的过去分词，与 rules 搭配指破坏规定）",
+     "pos": "v.",
+     "ipa": "/ˈbrəʊkən/"
+    },
+    "watch": {
+     "zh": "注视、眼看着（感官动词，后接宾语加不带 to 的动词原形）",
+     "pos": "v.",
+     "ipa": "/wɒtʃ/"
+    },
+    "disappear": {
+     "zh": "消失、看不见（dis- 表示否定 + appear 出现）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪə/"
+    },
+    "destination": {
+     "zh": "目的地（她本来要去的终点站）",
+     "pos": "n.",
+     "ipa": "/ˌdestɪˈneɪʃn/"
+    },
+    "towards": {
+     "zh": "朝、向（表示火车行驶的方向）",
+     "pos": "prep.",
+     "ipa": "/təˈwɔːdz/"
+    },
+    "left behind": {
+     "zh": "撇下、把……留下（leave behind 的过去分词，此处被动指她被丢下）",
+     "pos": "phr.",
+     "ipa": "/left bɪˈhaɪnd/"
     }
    },
-   "explanation": "**句型**：冒号后的分句解释 adamant 的内容；watch + 宾语 + 不带 to 的不定式（disappear）；while 引导时间状语从句。\n**词组**：be adamant「态度坚决」；be left behind「被撇下」。"
+   "explanation": "**重点单词**：adamant：态度坚决、不容商量；rules：规章制度；disappear：消失；destination：目的地。\n**短语**：station master = 站长；be left behind = 被撇下、被落下；watch sb/sth do sth = 看着……做某事。\n**语法**：冒号后引出站长的两个理由；rules could not be broken 是「情态动词 + 被动语态」，强调规定不能被人破坏；watch that train disappear 是感官动词 watch + 宾语 + 省略 to 的不定式结构；while she was left behind 是 while 引导的时间状语从句，其中 was left behind 又是被动语态，与主句 her destination 形成对照——火车奔向她的目的地，人却被丢下。\n**课文背景**：这是《新概念英语》中姑娘误车的故事，站长按章办事不肯破例，凸显规则与人情的冲突。\n**整句意思**：可是站长毫不动摇：规定就是规定，不能破例，姑娘只好眼睁睁看着火车朝她要去的目的地远去，自己却被丢在了站台上。"
   }
  ]
 }

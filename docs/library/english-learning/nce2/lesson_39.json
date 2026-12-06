@@ -5,131 +5,312 @@
    "en": "While John Gilbert was in hospital, he asked his doctor to tell him whether his operation had been successful, but the doctor refused to do so.",
    "zh": "当约翰·吉尔伯特住院的时候，他问医生他的手术是否成功，但医生拒绝告诉他。",
    "words": {
-    "operation": {
-     "zh": "手术",
+    "while": {
+     "zh": "当……的时候（引导时间状语从句，强调一段时间内）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "hospital": {
+     "zh": "医院（in hospital 特指住院治疗，前面不加 the）",
      "pos": "n.",
-     "ipa": "/ˌɑpɚˈeɪʃən/"
+     "ipa": "/ˈhɒspɪtl/"
+    },
+    "asked": {
+     "zh": "请求、要求（ask 的过去式，ask sb. to do sth. 表示请某人做某事）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，表示两种可能中的哪一种）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "operation": {
+     "zh": "手术（由动词 operate 加名词后缀 -ion 构成）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈreɪʃn/"
     },
     "successful": {
-     "zh": "成功的",
+     "zh": "成功的（名词为 success，副词为 successfully）",
      "pos": "adj.",
-     "ipa": "/səksˈɛsfəl/"
+     "ipa": "/səkˈsesfl/"
+    },
+    "refused": {
+     "zh": "拒绝（refuse 的过去式，后接 to do 表示不肯做某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈfjuːzd/"
     }
    },
-   "explanation": "**句型**：while 引导时间状语从句；whether 引导宾语从句「是否」，作 tell 的直接宾语；but 连接表转折的并列分句。\n**语法**：宾语从句用过去完成时 had been successful，表示手术结果先于 asked 发生。\n**词组**：ask sb. to do sth.「请求某人做某事」；be in hospital「住院」；refuse to do sth.「拒绝做某事」；do so 指代上文的动作。"
+   "explanation": "**重点单词**：whether：是否；operation：手术；successful：成功的；refused：拒绝。\n**短语**：be in hospital = 住院；ask sb. to do sth. = 请某人做某事；refuse to do sth. = 拒绝做某事。\n**语法**：whether his operation had been successful 是宾语从句，作 tell 的直接宾语；手术发生在“问”之前，所以用过去完成时 had been；but 表转折，句尾 do so 指代前文的 tell him，避免重复。\n**整句意思**：约翰·吉尔伯特住院期间，请医生告诉他手术做得成不成功，可医生说什么也不肯讲。"
   },
   {
    "en": "The following day, the patient asked for a bedside telephone.",
    "zh": "第二天，这位病人要了一部床头电话。",
    "words": {
     "following": {
-     "zh": "下一个",
+     "zh": "接着的、其次的（the following day 相当于 the next day）",
      "pos": "adj.",
-     "ipa": "/ˈfɑloʊɪŋ/"
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "day": {
+     "zh": "天、一日（the following day 指住院的第二天）",
+     "pos": "n.",
+     "ipa": "/deɪ/"
     },
     "patient": {
-     "zh": "病人",
+     "zh": "病人（此处就是吉尔伯特本人，作者换词避免与前文重复）",
      "pos": "n.",
-     "ipa": "/ˈpeɪʃənt/"
+     "ipa": "/ˈpeɪʃnt/"
+    },
+    "asked for": {
+     "zh": "索要、要求得到（ask for + 物，表示要某样东西）",
+     "pos": "phr.",
+     "ipa": "/ɑːskt fə/"
+    },
+    "bedside": {
+     "zh": "床边的（名词转作定语，修饰 telephone）",
+     "pos": "adj.",
+     "ipa": "/ˈbedsaɪd/"
+    },
+    "telephone": {
+     "zh": "电话、电话机（本课中也作动词表示打电话）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
     }
    },
-   "explanation": "**语法**：The following day「第二天」，作时间状语。\n**词组**：ask for...「要求得到……」；bedside「床边的」，作 telephone 的定语。"
+   "explanation": "**重点单词**：patient：病人；bedside：床边的；telephone：电话机。\n**短语**：the following day = 第二天；ask for = 索要、要来；bedside telephone = 床头电话。\n**语法**：asked for a bedside telephone 中 ask for 接名词表示“要某物”；bedside 本是名词，此处作定语修饰 telephone。\n**课文背景**：医生不肯当面告诉他结果，吉尔伯特便想出主意——先要一部床头电话，为后面自己打电话打听做铺垫。\n**整句意思**：到了第二天，这位病人就要来了一部装在床头的电话机。"
   },
   {
    "en": "When he was alone, he telephoned the hospital exchange and asked for Doctor Millington.",
    "zh": "当房里只剩他一个人时，他挂通了医院的交换台，要求与米灵顿医生讲话。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "alone": {
-     "zh": "独自的",
+     "zh": "独自的、单独的（此处作表语，指房里没有别人）",
      "pos": "adj.",
-     "ipa": "/əlˈoʊn/"
+     "ipa": "/əˈləʊn/"
+    },
+    "telephoned": {
+     "zh": "打电话给（telephone 名词转作动词的过去式）",
+     "pos": "v.",
+     "ipa": "/ˈtelɪfəʊnd/"
     },
     "exchange": {
-     "zh": "（电话的）交换台",
+     "zh": "电话交换台、总机（旧时由话务员人工转接电话的地方）",
      "pos": "n.",
-     "ipa": "/ɪkstʃˈeɪndʒ/"
+     "ipa": "/ɪksˈtʃeɪndʒ/"
+    },
+    "asked for": {
+     "zh": "指名要找（ask for + 人，打电话时表示要求与某人通话）",
+     "pos": "phr.",
+     "ipa": "/ɑːskt fə/"
+    },
+    "millington": {
+     "zh": "米灵顿（医生的姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmɪlɪŋtən/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；telephoned 与 asked for 为并列谓语。\n**词组**：telephone + 地点/人「给……打电话」，此处作动词；ask for sb.「找某人（接电话）」；exchange「（电话）交换台」。"
+   "explanation": "**重点单词**：alone：独自；telephoned：打电话；exchange：（电话）交换台。\n**短语**：ask for sb. = 要求找某人接电话、指名与某人通话。\n**语法**：when he was alone 是时间状语从句，alone 作表语说明“只有他一人”的状态；and 连接 telephoned 和 asked 两个并列谓语。\n**课文背景**：早年医院的电话不能直拨到科室，要先打到医院交换台（总机），由话务员转接，所以说 he telephoned the hospital exchange。\n**整句意思**：等病房里只剩下他一个人时，他打电话到医院总机，指名要和米灵顿医生通话。"
   },
   {
    "en": "When the doctor answered the phone, Mr. Gilbert said he was inquiring about a certain patient, a Mr. John Gilbert.",
    "zh": "当这位医生接过电话时，吉尔伯特先生说他想询问一个病人的情况，是一位名叫约翰·吉尔伯特的先生。",
    "words": {
-    "inquiring": {
-     "zh": "询问，打听",
+    "answered": {
+     "zh": "接听、回答（answer 的过去式，answer the phone 指接电话）",
      "pos": "v.",
-     "ipa": "/ˌɪnkwˈaɪɹ/"
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "phone": {
+     "zh": "电话（telephone 的简称）",
+     "pos": "n.",
+     "ipa": "/fəʊn/"
+    },
+    "said": {
+     "zh": "说（say 的过去式，后接宾语从句）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "inquiring": {
+     "zh": "询问、打听（inquire 的现在分词，构成过去进行时）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkwaɪərɪŋ/"
+    },
+    "about": {
+     "zh": "关于（inquire about = 打听……的情况）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
     },
     "certain": {
-     "zh": "某个",
+     "zh": "某个、某一（故意不点明是谁，显得与己无关）",
      "pos": "adj.",
-     "ipa": "/ˈsɝtən/"
-    },
-    "patient": {
-     "zh": "病人",
-     "pos": "n.",
-     "ipa": "/ˈpeɪʃənt/"
+     "ipa": "/ˈsɜːtn/"
     }
    },
-   "explanation": "**句型**：said 后为省略 that 的宾语从句；a Mr. John Gilbert 作 a certain patient 的同位语。\n**词组**：answer the phone「接电话」；inquire about...「询问……的情况」；a certain...「某个……」；a Mr. ...「一位姓……的先生」。"
+   "explanation": "**重点单词**：answered：接（电话）；inquiring：打听；certain：某个。\n**短语**：answer the phone = 接电话；inquire about = 询问、打听；a certain patient = 某一位病人。\n**语法**：said 后接省略了 that 的宾语从句；was inquiring 是过去进行时，表示打电话那一刻正在进行的动作；a Mr. John Gilbert 在人名前加不定冠词 a，表示“一位名叫约翰·吉尔伯特的先生”，暗示说话人好像并不认识此人。\n**课文背景**：本句是全文的关键——吉尔伯特假装成不相干的来电者，用第三人称打听“某位病人”，实际打听的正是他自己的手术结果。\n**整句意思**：医生一接起电话，吉尔伯特先生就装作陌生人，说自己想打听一位病人——一位叫约翰·吉尔伯特的先生（其实就是他本人）。"
   },
   {
    "en": "He asked if Mr. Gilbert's operation had been successful and the doctor told him that it had been.",
    "zh": "他问吉尔伯特先生的手术是否成功，医生告诉他手术很成功。",
    "words": {
+    "asked": {
+     "zh": "问、询问（ask + if/whether 从句，表示问是否……）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
     "operation": {
-     "zh": "手术",
+     "zh": "手术（指吉尔伯特动过的那次手术）",
      "pos": "n.",
-     "ipa": "/ˌɑpɚˈeɪʃən/"
+     "ipa": "/ˌɒpəˈreɪʃn/"
     },
     "successful": {
-     "zh": "成功的",
+     "zh": "成功的（be successful 表示结果很好）",
      "pos": "adj.",
-     "ipa": "/səksˈɛsfəl/"
+     "ipa": "/səkˈsesfl/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去式，tell sb. + that 从句）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "had been": {
+     "zh": "（过去完成时）已经……（it had been 后省略了 successful）",
+     "pos": "phr.",
+     "ipa": "/həd biːn/"
     }
    },
-   "explanation": "**句型**：if 引导宾语从句「是否」；that 引导 told 的宾语从句，it had been 后省略了 successful，避免重复。\n**词组**：tell sb. that...「告诉某人……」。"
+   "explanation": "**重点单词**：if：是否；told：告诉；had been：（过去完成时）已经……。\n**短语**：ask if... = 问是否……；tell sb. that... = 告诉某人……。\n**语法**：if Mr. Gilbert's operation had been successful 是 if 引导的宾语从句；手术在“问”之前已经做完，故用过去完成时 had been；句尾 it had been 是省略说法，补全为 it had been successful，以避免重复。\n**整句意思**：他问吉尔伯特先生的手术到底成没成功，医生答复说：手术很成功。"
   },
   {
    "en": "He then asked when Mr. Gilbert would be allowed to go home and the doctor told him that he would have to stay in hospital for another two weeks.",
    "zh": "然后他又问吉尔伯特先生什么时候可以回家，医生说他在医院还必须再住上两个星期。",
-   "words": {},
-   "explanation": "**句型**：when 引导宾语从句，从句谓语为过去将来时的被动语态 would be allowed to；and 连接两个并列分句。\n**词组**：be allowed to do sth.「获准做某事」；have to do sth.「不得不做某事」；another + 数词 + 复数名词「再……」。"
+   "words": {
+    "then": {
+     "zh": "然后、接着（表示接着上一个问题又提问）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "would be allowed": {
+     "zh": "将被允许（would 是转述时 will 的对应形式；be allowed to do 为被动语态）",
+     "pos": "phr.",
+     "ipa": "/wʊd biː əˈlaʊd/"
+    },
+    "go home": {
+     "zh": "回家（home 此处是副词，前面不加 to）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ həʊm/"
+    },
+    "have to": {
+     "zh": "必须、不得不（would have to 表示当时非……不可）",
+     "pos": "phr.",
+     "ipa": "/ˈhæftə/"
+    },
+    "stay": {
+     "zh": "待、住（stay in hospital = 住院）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "another": {
+     "zh": "再、又（another two weeks = 在已住时间之外再加两个星期）",
+     "pos": "adj.",
+     "ipa": "/əˈnʌðə/"
+    }
+   },
+   "explanation": "**重点单词**：allowed：被允许；stay：待、住；another：再、又。\n**短语**：be allowed to do sth. = 被允许做某事；have to = 必须；stay in hospital = 住院；go home = 回家；another two weeks = 再两个星期。\n**语法**：asked when... 是 when 引导的宾语从句，从句用被动语态 would be allowed（回家要经院方批准）；he would have to stay 是过去将来时，would 是转述医生原话中 will 的相应形式；another two weeks 表示在已经住的日子之上再延长两周。\n**整句意思**：接着他又问什么时候能获准出院回家，医生告诉他还得在医院再住上两个星期。"
   },
   {
    "en": "Then Dr. Millington asked the caller if he was a relative of the patient.",
    "zh": "之后，米灵顿医生问打电话的人是否是病人的亲属。",
    "words": {
+    "then": {
+     "zh": "然后、接着（表示动作先后发生）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，表示向对方提出问题）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
     "caller": {
-     "zh": "打电话的人",
+     "zh": "打电话的人、来电者（由 call + er 构成，指打电话的一方）",
      "pos": "n.",
-     "ipa": "/ˈkɔlɚ/"
+     "ipa": "/ˈkɔːlə/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
     },
     "relative": {
-     "zh": "亲戚",
+     "zh": "亲属、亲戚（有血缘或婚姻关系的人）",
      "pos": "n.",
-     "ipa": "/ˈɹɛlətɪv/"
+     "ipa": "/ˈrelətɪv/"
     },
     "patient": {
-     "zh": "病人",
+     "zh": "病人（此处为名词，指接受医生治疗的人）",
      "pos": "n.",
-     "ipa": "/ˈpeɪʃənt/"
+     "ipa": "/ˈpeɪʃnt/"
+    },
+    "millington": {
+     "zh": "米灵顿（英国人姓氏，前有 Dr. 表示医生）",
+     "pos": "n.",
+     "ipa": "/ˈmɪlɪŋtən/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
     }
    },
-   "explanation": "**句型**：if 引导宾语从句「是否」，作 asked 的直接宾语。\n**词组**：the caller「打电话的人」；a relative of the patient「病人的亲属」，of 短语作后置定语。"
+   "explanation": "**重点单词**：caller：打电话的人；if：是否；relative：亲属；patient：病人。\n**短语**：a relative of the patient = 病人的亲属（of 表所属）；ask sb. if... = 问某人是否……。\n**语法**：if 引导宾语从句，作 asked 的宾语，意思是「是否」，相当于 whether；从句必须用陈述语序，且因主句是过去时 asked，从句也用过去式 was（时态前后一致）。注意这里的 if 不是「如果」，而是「是否」。\n**整句意思**：接着，米灵顿医生又问那位打电话来的人，他是不是病人的亲戚。"
   },
   {
    "en": "\"No,\" the patient answered, \"I am Mr. John Gilbert.\"",
    "zh": "「不，」病人回答说，「我就是约翰·吉尔伯特先生。」",
    "words": {
-    "patient": {
-     "zh": "病人",
+    "no": {
+     "zh": "不、不是（表示否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "answered": {
+     "zh": "回答、答复（answer 的过去式，指对问题作出回应）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称单数形式）",
+     "pos": "v.",
+     "ipa": "/æm/"
+    },
+    "mr.": {
+     "zh": "先生（用于男性姓名前的尊称）",
      "pos": "n.",
-     "ipa": "/ˈpeɪʃənt/"
+     "ipa": "/ˈmɪstə/"
+    },
+    "gilbert": {
+     "zh": "吉尔伯特（英文姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈɡɪlbət/"
     }
    },
-   "explanation": "**句型**：主句 the patient answered 插在直接引语中间，前后两部分引语共用这个主句。\n**词组**：No「不」，是对上句 if 引导的一般疑问句的简短否定回答；answer「回答说」。"
+   "explanation": "**重点单词**：no：不、不是；answered：回答；Mr.：先生（放在姓名前表尊称）。\n**语法**：the patient answered 是插在引语中间的引述语，前后两段都是直接引语，保持说话人的原话形式；引语内 I am 用一般现在时，表示说话当下作自我介绍。\n**课文背景**：打电话的人原来就是病人吉尔伯特本人。他打电话询问病情时没有报出姓名，医生便以为他只是位亲属，于是他在此处亮明了自己的身份。\n**整句意思**：病人回答说：「不用问啦，我就是约翰·吉尔伯特先生本人。」"
   }
  ]
 }

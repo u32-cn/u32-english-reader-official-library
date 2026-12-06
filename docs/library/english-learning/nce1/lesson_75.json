@@ -4,162 +4,537 @@
   {
    "en": "Do you have any shoes like these?",
    "zh": "像这样的鞋子你们有吗？",
-   "words": {},
-   "explanation": "**句型**：Do you have...? 一般现在时疑问句，询问「有……吗」。\n**词组**：any 用于疑问句；like these「像这样的」，作 shoes 的后置定语。"
+   "words": {
+    "do": {
+     "zh": "（助动词，构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（此指店里的售货员一方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "have": {
+     "zh": "有、拥有（此指店里有没有货）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "any": {
+     "zh": "一些、任何（用于疑问句，相当于疑问句中的 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "shoes": {
+     "zh": "鞋子（shoe 的复数，鞋总以成双计）",
+     "pos": "n.",
+     "ipa": "/ʃuːz/"
+    },
+    "like": {
+     "zh": "像、如同（介词，表示相似）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "these": {
+     "zh": "这些（this 的复数，指顾客脚上/手上的这双鞋）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    }
+   },
+   "explanation": "**重点单词**：any：一些（用于疑问句）；shoes：鞋子；like：像；these：这些。\n**短语**：like these = 像这样的；any shoes = 有没有鞋子。\n**语法**：Do you have...? 是把助动词 do 提到主语 you 前构成的一般疑问句，用来询问“有没有”；any 多用于疑问句和否定句，相当于肯定句中的 some。\n**整句意思**：你们店里有像这种款式的鞋子吗？"
   },
   {
    "en": "What size?",
    "zh": "什么尺码的？",
-   "words": {},
-   "explanation": "**句型**：省略句，完整形式为 What size do you want?\n**词组**：size「尺码」。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问词，询问尺码）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "size": {
+     "zh": "尺码、号码（鞋子、衣服的大小规格）",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    }
+   },
+   "explanation": "**重点单词**：size：尺码、号码；what：什么。\n**语法**：省略句，完整说法是 What size (do you want)?，口语中店家常这样简短发问。\n**课文背景**：这是售货员在接待顾客、询问对方要买的鞋码。\n**整句意思**：您要多大尺码的？"
   },
   {
    "en": "Size five.",
    "zh": "5号的。",
-   "words": {},
-   "explanation": "**句型**：省略回答，基数词置于 size 之后。"
+   "words": {
+    "size": {
+     "zh": "尺码、号码",
+     "pos": "n.",
+     "ipa": "/saɪz/"
+    },
+    "five": {
+     "zh": "五（此指鞋码5号，即英国的35—36码左右）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    }
+   },
+   "explanation": "**重点单词**：five：五（此指5号尺码）。\n**语法**：省略句，完整为 (I want) size five (shoes)。表示尺码、号码时，数字直接跟在 size 后面。\n**整句意思**：我要5码的。"
   },
   {
    "en": "I'm sorry. We don't have any.",
    "zh": "对不起，我们没有。",
-   "words": {},
-   "explanation": "**语法**：any 作代词，在否定句中代指 shoes，避免重复。\n**词组**：I'm sorry「对不起」。"
+   "words": {
+    "i'm": {
+     "zh": "我是、我……（I am 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "sorry": {
+     "zh": "抱歉、对不起（委婉告知坏消息时的客气话）",
+     "pos": "adj.",
+     "ipa": "/ˈsɒri/"
+    },
+    "we": {
+     "zh": "我们（此指店方、售货员一方）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "don't": {
+     "zh": "不、没有（do not 的缩写，构成否定）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "have": {
+     "zh": "有、备有（指店里存货）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "any": {
+     "zh": "一些（这里代替 any shoes like these，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
+    }
+   },
+   "explanation": "**重点单词**：sorry：抱歉、对不起；any：一些（这里代指任何这种鞋）。\n**短语**：I'm sorry = 对不起、很抱歉，常用作委婉拒绝的开场白。\n**语法**：don't = do not，助动词 do 后加 not 构成否定句，实义动词 have 用原形；句尾的 any 代替 any shoes like these，指“任何这样的鞋”。\n**整句意思**：很抱歉，这种鞋我们一双也没有了。"
   },
   {
    "en": "But my sister bought this pair last month.",
    "zh": "但是，我姐姐上个月买到了这样的一双。",
    "words": {
+    "but": {
+     "zh": "但是、可是（表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "my": {
+     "zh": "我的（第一人称单数所有格）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
+    "sister": {
+     "zh": "姐姐、妹妹（英文不区分大小，靠语境判断）",
+     "pos": "n.",
+     "ipa": "/ˈsɪstə(r)/"
+    },
     "bought": {
-     "zh": "买（过去式/过去分词）",
+     "zh": "买（buy 的过去式，不规则变化）",
      "pos": "v.",
-     "ipa": "/ˈbɑt/"
+     "ipa": "/bɔːt/"
+    },
+    "this": {
+     "zh": "这、这样的（指代与前文同款的鞋）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
     },
     "pair": {
-     "zh": "双，对",
+     "zh": "一双、一对（鞋、袜、手套等成双物品的量词）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹ/"
+     "ipa": "/peə(r)/"
+    },
+    "last": {
+     "zh": "上个的、最近的（last month 即上个月）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "month": {
+     "zh": "月、月份",
+     "pos": "n.",
+     "ipa": "/mʌnθ/"
     }
    },
-   "explanation": "**语法**：last month 表过去时间，bought 为 buy 的过去式。\n**词组**：a pair（of shoes）「一双」，this pair 代指鞋。"
+   "explanation": "**重点单词**：bought：买（buy 的过去式）；pair：一双；sister：姐姐/妹妹。\n**短语**：this pair = 这一双；last month = 上个月，一般过去时常用的时间状语。\n**语法**：bought 是 buy 的不规则过去式（buy—bought）；句中有 last month 表明动作发生在过去，所以谓语要用一般过去时。\n**整句意思**：可是我姐姐上个月确实买到过这样一双呀。"
   },
   {
    "en": "Did she buy them here?",
    "zh": "她是在这儿买的吗？",
    "words": {
-    "buy": {
-     "zh": "买",
+    "did": {
+     "zh": "（助动词 do 的过去式，构成过去时疑问句）",
      "pos": "v.",
-     "ipa": "/ˈbaɪ/"
+     "ipa": "/dɪd/"
+    },
+    "she": {
+     "zh": "她（第三人称单数女性主格）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "buy": {
+     "zh": "买（did 后面须用动词原形）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "them": {
+     "zh": "它们、他们（宾格，此指那双鞋）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指本店）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
     }
    },
-   "explanation": "**句型**：一般过去时疑问句：Did + 主语 + 动词原形。\n**词组**：them 代指 shoes；here「在这儿」。"
+   "explanation": "**重点单词**：buy：买；them：它们（指那双鞋）；here：这里。\n**语法**：一般过去时的疑问句要把助动词 did 放在主语前，did 之后的动词必须用原形 buy，不能再出现 bought。\n**整句意思**：她那双鞋是不是在我们这儿买的？"
   },
   {
    "en": "No, she bought them in the U.S.",
    "zh": "不。她是在美国买的。",
    "words": {
+    "no": {
+     "zh": "不、不是（对问句的否定回答用语）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "she": {
+     "zh": "她（指前文提到的那位女士的妹妹）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
     "bought": {
-     "zh": "买（过去式/过去分词）",
+     "zh": "买（buy 的过去式，指已完成的购买动作）",
      "pos": "v.",
-     "ipa": "/ˈbɑt/"
+     "ipa": "/bɔːt/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，此处指那双鞋）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "in": {
+     "zh": "在（表示地点范围）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "u.s.": {
+     "zh": "美国（the United States 的缩写，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌjuː ˈes/"
     }
    },
-   "explanation": "**语法**：否定简答 No 后接过去式叙述。\n**词组**：in the U.S.「在美国」。"
+   "explanation": "**重点单词**：bought：买（buy 的过去式）；them：它们（指鞋）；U.S.：美国。\n**短语**：in the U.S. = 在美国；bought them = 买了它们。\n**语法**：一般过去时 bought，buy 是不规则动词，过去式为 bought；them 是 they 的宾格，指代前文提到的那双鞋；在回答 Did she buy them here? 时用 No 开头作否定回答。\n**整句意思**：不是在这儿买的，这双鞋是她在美国买的。"
   },
   {
    "en": "We had some shoes like those a month ago, but we don't have any now.",
    "zh": "一个月前我们有这样的鞋。但是现在没有了。",
    "words": {
-    "ago": {
-     "zh": "以前",
+    "had": {
+     "zh": "有、拥有（have 的过去式，表示过去曾经有）",
+     "pos": "v.",
+     "ipa": "/hæd/"
+    },
+    "some": {
+     "zh": "一些（若干数量的鞋，用于肯定句）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "shoes": {
+     "zh": "鞋（shoe 的复数，指成双的鞋子）",
+     "pos": "n.",
+     "ipa": "/ʃuːz/"
+    },
+    "like": {
+     "zh": "像、与……相似（介词，此处引出比较对象）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "those": {
+     "zh": "那些（that 的复数，指顾客要找的那类鞋）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "a month ago": {
+     "zh": "一个月前（表示过去的短语）",
+     "pos": "phr.",
+     "ipa": "/ə mʌnθ əˈɡəʊ/"
+    },
+    "but": {
+     "zh": "但是（表示前后情况的转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "any": {
+     "zh": "任何、一点也（不），用于否定句代替 some",
+     "pos": "pron.",
+     "ipa": "/ˈeni/"
+    },
+    "now": {
+     "zh": "现在（指当前的时间）",
      "pos": "adv.",
-     "ipa": "/əɡˈoʊ/"
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**语法**：had（过去）与 don't have（现在）形成对比，but 表转折。\n**词组**：a month ago「一个月前」；like those「像那样的」。"
+   "explanation": "**重点单词**：had：有（过去式）；like：像；ago：……以前；any：任何（用于否定句）。\n**短语**：a month ago = 一个月前；shoes like those = 像那样的鞋；don't have any = 一点都没有。\n**语法**：前半句用一般过去时 had 表示过去拥有；后半句 don't have 是一般现在时的否定，形成“过去有、现在没有”的对比；否定句中用 any 代替 some；like those 是介词短语作后置定语，修饰 shoes。\n**整句意思**：一个月前我们进过和那双一样的鞋，可是现在一双都不剩了。"
   },
   {
    "en": "Can you get a pair for me, please?",
    "zh": "您能为我找一双吗？",
    "words": {
-    "pair": {
-     "zh": "双，对",
-     "pos": "n.",
-     "ipa": "/ˈpɛɹ/"
+    "can": {
+     "zh": "能、可以（情态动词，此处用于礼貌请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "get": {
+     "zh": "弄到、拿到、找到（指设法获得商品）",
+     "pos": "v.",
+     "ipa": "/ɡet/"
+    },
+    "a pair": {
+     "zh": "一双、一对（鞋袜等成双物品的量词短语）",
+     "pos": "phr.",
+     "ipa": "/ə peə/"
+    },
+    "for": {
+     "zh": "为、给（表示动作的对象或受益者）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词 for 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "please": {
+     "zh": "请（表示礼貌的用语）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：Can you...? 表请求。\n**词组**：get sth. for sb.「为某人取来/买到某物」。"
+   "explanation": "**重点单词**：get：弄到、找到；pair：一双；for：为、给。\n**短语**：a pair for me = 给我的一双；Can you..., please? = 请问您能不能……（礼貌请求句型）。\n**语法**：can 是情态动词，后接动词原形 get，构成表请求的疑问句；for me 说明动作是为谁做的，me 是 I 的宾格形式。\n**整句意思**：麻烦您帮我进（弄）一双这样的鞋好吗？"
   },
   {
    "en": "I'm afraid that I can't.",
    "zh": "恐怕不行。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，委婉表否定；that 引导从句作形容词 afraid 的内容（that 可省略）。\n**词组**：I can't 后省略动词 get a pair。"
+   "words": {
+    "i'm": {
+     "zh": "我是（I am 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "afraid": {
+     "zh": "恐怕、很遗憾（委婉表达拒绝或歉意的客套话）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "that": {
+     "zh": "（连词，引导后面的从句，本身不翻译）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can't": {
+     "zh": "不能（cannot 的缩写，口语常用形式）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：恐怕；that：引导从句；can't：不能。\n**短语**：I'm afraid (that)... = 恐怕……（委婉表示不同意的客套说法）。\n**语法**：I'm afraid 后接 that 引导的从句，说明“恐怕”的具体内容；can't 后省略了 get a pair，避免与前句重复；用 I'm afraid 比直接说 No 更委婉礼貌。\n**整句意思**：恐怕我帮不上这个忙（弄不到那样的鞋）。"
   },
   {
    "en": "They were in fashion last year and the year before last.",
    "zh": "这鞋在去年和前年时兴。",
    "words": {
-    "fashion": {
-     "zh": "（服装的）流行式样",
-     "pos": "n.",
-     "ipa": "/ˈfæʃən/"
+    "they": {
+     "zh": "它们（此处指那款鞋）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "were": {
+     "zh": "是（be 的过去式，主语为复数时用 are 的过去式）",
+     "pos": "v.",
+     "ipa": "/wɜː/"
+    },
+    "in fashion": {
+     "zh": "流行、时兴、合于时尚",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfæʃn/"
+    },
+    "last year": {
+     "zh": "去年",
+     "pos": "phr.",
+     "ipa": "/lɑːst jɪə/"
+    },
+    "and": {
+     "zh": "和、而且（连接两个并列的时间状语）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "the year before last": {
+     "zh": "前年（比去年再早一年的固定说法）",
+     "pos": "phr.",
+     "ipa": "/ðə jɪə bɪˈfɔː lɑːst/"
     }
    },
-   "explanation": "**语法**：were 与 last year 呼应，用过去式。\n**词组**：be in fashion「流行」；the year before last「前年」。"
+   "explanation": "**重点单词**：were：是（are 的过去式）；fashion：时尚、流行。\n**短语**：in fashion = 流行、时兴；last year = 去年；the year before last = 前年。\n**语法**：一般过去时，were 是 are 的过去式（主语 they 为复数）；last year 和 the year before last 是两个并列的过去时间状语。\n**课文背景**：本句出自《新概念英语》第一册“Uncomfortable shoes（不舒适的鞋）”一课，店员解释这款鞋前两年很流行，为后面“今年不流行、进不到货”作铺垫。\n**整句意思**：这种鞋去年、前年那阵子还挺时兴的。"
   },
   {
    "en": "But they're not in fashion this year.",
    "zh": "而今年已不流行了。",
    "words": {
-    "fashion": {
-     "zh": "（服装的）流行式样",
-     "pos": "n.",
-     "ipa": "/ˈfæʃən/"
+    "but": {
+     "zh": "但是（表转折，与上句“以前流行”形成对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "they're": {
+     "zh": "它们是（they are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə/"
+    },
+    "not": {
+     "zh": "不（加在 be 动词后构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "in fashion": {
+     "zh": "流行、时兴",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfæʃn/"
+    },
+    "this year": {
+     "zh": "今年（指说话时的这一年）",
+     "pos": "phr.",
+     "ipa": "/ðɪs jɪə/"
     }
    },
-   "explanation": "**语法**：this year 与一般现在时连用。\n**词组**：not in fashion「不流行」；they're = they are。"
+   "explanation": "**重点单词**：not：不；fashion：时尚、流行。\n**短语**：not in fashion = 不流行、过时了；this year = 今年。\n**语法**：一般现在时，they're not = they aren't，be 动词后直接加 not 构成否定；与上句的过去时 were 相对比，突出“以前流行、现在不流行”的变化。\n**课文背景**：出自《新概念英语》第一册“Uncomfortable shoes”一课，店员以此说明为什么现在进不到这种鞋。\n**整句意思**：可是到了今年，这种鞋就已经过时了。"
   },
   {
    "en": "These shoes are in fashion now.",
    "zh": "现在流行的是这种鞋子。",
    "words": {
-    "fashion": {
-     "zh": "（服装的）流行式样",
+    "these": {
+     "zh": "这些（this 的复数，指示近处或刚提到的多个事物）",
+     "pos": "pron.",
+     "ipa": "/ðiːz/"
+    },
+    "shoes": {
+     "zh": "鞋子（shoe 的复数，鞋成双使用，惯用复数形式）",
      "pos": "n.",
-     "ipa": "/ˈfæʃən/"
+     "ipa": "/ʃuːz/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数现在时形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "in fashion": {
+     "zh": "流行的、时髦的（介词短语作表语，指款式正时兴）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈfæʃn/"
+    },
+    "fashion": {
+     "zh": "时尚、流行款式（in fashion 时髦，out of fashion 过时）",
+     "pos": "n.",
+     "ipa": "/ˈfæʃn/"
+    },
+    "now": {
+     "zh": "现在、目前（说明状态存在的时间）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
     }
    },
-   "explanation": "**语法**：these + 复数名词，指近处的鞋；now 与一般现在时连用。\n**词组**：be in fashion「正流行」。"
+   "explanation": "**重点单词**：fashion：时尚、流行款式；in fashion：正流行；these：这些；now：现在。\n**短语**：in fashion = 流行的、时髦的（反义说法 out of fashion 过时的）。\n**语法**：主系表结构：These shoes（主语）+ are（系动词）+ in fashion（介词短语作表语），now 是时间状语，说明当前正流行的状态。\n**整句意思**：眼下市面上正流行的就是这种款式的鞋子。"
   },
   {
    "en": "They look very uncomfortable.",
    "zh": "这种鞋子看上去很不舒适。",
    "words": {
+    "they": {
+     "zh": "它们、他们（此处指代上文提到的那种鞋子）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "look": {
+     "zh": "看起来、显得（此处是系动词，不是「看」的动作）",
+     "pos": "v.",
+     "ipa": "/lʊk/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "uncomfortable": {
-     "zh": "不舒服的",
+     "zh": "不舒适的、难受的（否定前缀 un- + comfortable 舒适的）",
      "pos": "adj.",
-     "ipa": "/ənkˈʌmfɚtəbəl/"
+     "ipa": "/ʌnˈkʌmftəbl/"
+    },
+    "look uncomfortable": {
+     "zh": "看上去不舒适（look + 形容词表示外观印象的常用结构）",
+     "pos": "phr.",
+     "ipa": "/lʊk ʌnˈkʌmftəbl/"
     }
    },
-   "explanation": "**句型**：look 为系动词，后接形容词作表语「看上去……」。\n**词组**：look + 形容词「看起来……」。"
+   "explanation": "**重点单词**：uncomfortable：不舒适的，由否定前缀 un- 加 comfortable（舒适的）构成；look：看起来；very：非常，修饰形容词表程度。\n**短语**：look + 形容词 = 看起来……，如 look very uncomfortable 看上去很不舒适。\n**语法**：look 是系动词，后接形容词 uncomfortable 作表语，描写主语 they（鞋子）给人的外观印象，very 修饰 uncomfortable。\n**整句意思**：这种鞋子光看着就让人觉得穿起来会很难受。"
   },
   {
    "en": "They are very uncomfortable. But women always wear uncomfortable shoes!",
    "zh": "的确很不舒适。可是女人们总是穿不舒适的鞋子！",
    "words": {
+    "are": {
+     "zh": "是（be 动词的复数现在时形式，此处表示状态）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
     "uncomfortable": {
-     "zh": "不舒服的",
+     "zh": "不舒适的、难受的（un- 否定前缀 + comfortable，句中出现两次前后呼应）",
      "pos": "adj.",
-     "ipa": "/ənkˈʌmfɚtəbəl/"
+     "ipa": "/ʌnˈkʌmftəbl/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折关系的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "women": {
+     "zh": "女人、妇女（woman 的复数，属 man→men 类不规则变化）",
+     "pos": "n.",
+     "ipa": "/ˈwɪmɪn/"
+    },
+    "always": {
+     "zh": "总是、一直（频率副词，位于实义动词之前）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
     },
     "wear": {
-     "zh": "穿着",
+     "zh": "穿、戴着（强调穿在身上的状态，区别于 put on 穿上的动作）",
      "pos": "v.",
-     "ipa": "/ˈwɛɹ/"
+     "ipa": "/weə(r)/"
+    },
+    "shoes": {
+     "zh": "鞋子（shoe 的复数）",
+     "pos": "n.",
+     "ipa": "/ʃuːz/"
     }
    },
-   "explanation": "**语法**：always 与一般现在时连用；but 表转折。\n**词组**：wear + 鞋/衣「穿着」；women 为 woman 的复数。"
+   "explanation": "**重点单词**：wear：穿、戴（强调穿着的状态，区别于 put on 穿上的动作）；always：总是；uncomfortable：不舒适的。\n**短语**：wear uncomfortable shoes = 穿不舒服的鞋；But 表转折，把「鞋不舒服」和「女人偏要穿」对照起来。\n**语法**：一般现在时表示习惯性行为；频率副词 always 置于实义动词 wear 之前；第一句是主系表结构，第二句是主谓宾结构。\n**课文背景**：这是《新概念英语》第一册谈流行鞋的一课，说话人感叹女性为赶时髦宁可牺牲脚上的舒适。\n**整句意思**：这种鞋确实不舒服，可女人们偏偏总是穿着不舒服的鞋子！"
   }
  ]
 }

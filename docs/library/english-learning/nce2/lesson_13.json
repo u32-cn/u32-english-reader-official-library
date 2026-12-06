@@ -5,85 +5,366 @@
    "en": "The Greenwood Boys are a group of pop singers.",
    "zh": "「绿林少年」是一个流行歌曲演唱团。",
    "words": {
-    "group": {
-     "zh": "小组，团体",
+    "greenwood": {
+     "zh": "绿林、青翠的树林（英国传说中好汉出没之地，用作团名）",
      "pos": "n.",
-     "ipa": "/ɡɹˈup/"
+     "ipa": "/ˈɡriːnwʊd/"
+    },
+    "boys": {
+     "zh": "男孩们、少年们（boy 的复数，此处为演唱团名称的一部分）",
+     "pos": "n.",
+     "ipa": "/bɔɪz/"
+    },
+    "group": {
+     "zh": "团体、组合（由成员组成的小队伍）",
+     "pos": "n.",
+     "ipa": "/ɡruːp/"
+    },
+    "pop": {
+     "zh": "流行的、通俗的（popular 的缩略，指流行音乐）",
+     "pos": "adj.",
+     "ipa": "/pɒp/"
+    },
+    "singers": {
+     "zh": "歌手、歌唱演员（singer 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈsɪŋəz/"
     }
    },
-   "explanation": "**句型**：主系表结构，a group of pop singers 作表语；The Greenwood Boys 为团体名，谓语用复数 are。\n**词组**：a group of + 复数名词「一组/一群……」；pop singers「流行歌手」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **pop singer** () 流行歌手"
+   "explanation": "**重点单词**：group：团体、组合；pop：流行的（popular 的缩略）；singers：歌手。\n**短语**：a group of = 一队/一组；pop singers = 流行歌手。\n**语法**：主语 The Greenwood Boys 是复数性质的团体名，所以用 be 动词 are；表语 a group of pop singers 说明这个团体的性质。\n**课文背景**：greenwood 意为「绿林」，英国传说中罗宾汉一伙好汉就藏身于绿林之中，用它作乐队名字显得风趣。\n**整句意思**：这个叫「绿林少年」的组合是一帮唱流行歌曲的歌手。"
   },
   {
    "en": "At present, they are visiting all parts of the country.",
    "zh": "目前他们正在全国各地巡回演出。",
-   "words": {},
-   "explanation": "**语法**：现在进行时 are visiting，表示现阶段正在进行（而非仅此刻）的动作。\n**词组**：at present「目前、现在」，置于句首；all parts of the country「全国各地」。"
+   "words": {
+    "at present": {
+     "zh": "目前、眼下（比 now 稍正式的说法）",
+     "pos": "phr.",
+     "ipa": "/ət ˈpreznt/"
+    },
+    "present": {
+     "zh": "现在、目前（the present 指当前这段时间）",
+     "pos": "n.",
+     "ipa": "/ˈpreznt/"
+    },
+    "visiting": {
+     "zh": "到访、巡回演出（visit 的现在分词，此处指到各地演出而非参观）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪŋ/"
+    },
+    "all": {
+     "zh": "全部的、所有的（强调范围之广）",
+     "pos": "adj.",
+     "ipa": "/ɔːl/"
+    },
+    "parts": {
+     "zh": "地区、地方（part 的复数，指国家的各个地方）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
+    },
+    "country": {
+     "zh": "国家（此处指全国范围）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    }
+   },
+   "explanation": "**重点单词**：at present：目前；visiting：巡回到访；parts：地区；country：国家。\n**短语**：at present = 现今、目前（相当于 now）；all parts of the country = 全国各地。\n**语法**：现在进行时 are visiting，表示目前这段时间正在进行的活动；visit 在这里不是「参观」，而是「到各地巡回演出」，所以译作「巡回演出」。\n**整句意思**：眼下，他们正在全国各个地方跑场子演出。"
   },
   {
    "en": "They will be arriving here tomorrow.",
    "zh": "明天就要到达此地。",
-   "words": {},
-   "explanation": "**语法**：将来进行时 will be + 现在分词，表示按计划将要发生的动作，比 will arrive 语气更自然委婉。\n**词组**：arrive here「到达此地」，here 为副词，前面不加介词。"
+   "words": {
+    "they": {
+     "zh": "他们（指上文的 The Greenwood Boys）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "will be arriving": {
+     "zh": "将要到达（将来进行时，表示按计划即将发生）",
+     "pos": "phr.",
+     "ipa": "/wɪl bi əˈraɪvɪŋ/"
+    },
+    "arriving": {
+     "zh": "到达、抵达（arrive 的现在分词）",
+     "pos": "v.",
+     "ipa": "/əˈraɪvɪŋ/"
+    },
+    "here": {
+     "zh": "这里、此地（地点副词）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
+    "tomorrow": {
+     "zh": "明天（时间状语）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    }
+   },
+   "explanation": "**重点单词**：arriving：到达；tomorrow：明天；here：这里。\n**短语**：arrive here = 到达这里（here 是副词，前面不能加 to、in 等介词）。\n**语法**：将来进行时 will be arriving，比单纯的 will arrive 更强调「按计划、眼看就要」到达，带有一种期待感；tomorrow 是时间状语。\n**整句意思**：明天他们就要到这儿啦。"
   },
   {
    "en": "They will be coming by train and most of the young people in the town will be meeting them at the station.",
    "zh": "他们将乘火车来，镇上的大部分青年人将到车站迎接他们。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列分句，谓语均为将来进行时 will be coming / will be meeting；in the town 作 young people 的后置定语。\n**词组**：by train「乘火车」，by + 交通工具，不加冠词；most of + 名词「大部分……」；meet sb at the station「到车站迎接某人」。"
+   "words": {
+    "coming": {
+     "zh": "来、过来（come 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈkʌmɪŋ/"
+    },
+    "by train": {
+     "zh": "乘火车（by + 交通工具，表示出行方式）",
+     "pos": "phr.",
+     "ipa": "/baɪ treɪn/"
+    },
+    "most": {
+     "zh": "大多数、大部分（指其中的多数）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "young": {
+     "zh": "年轻的（修饰 people，指青年人）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
+    "people": {
+     "zh": "人们（集合名词，词形单数、意义复数）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "town": {
+     "zh": "城镇（指故事发生的那个镇子）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    },
+    "meeting": {
+     "zh": "迎接、会面（meet 的现在分词，此处指到车站迎接）",
+     "pos": "v.",
+     "ipa": "/ˈmiːtɪŋ/"
+    },
+    "station": {
+     "zh": "车站（此处指火车站）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    }
+   },
+   "explanation": "**重点单词**：meeting：迎接；station：车站；most：大部分；young：年轻的。\n**短语**：by train = 乘火车（by + 交通工具中间不加冠词）；most of the... = ……当中的大多数；at the station = 在车站。\n**语法**：and 连接两个并列分句，都用将来进行时 will be coming / will be meeting，表示已安排好的将来活动；people 是集合名词，形式单数、意义复数，所以直接说 most of the young people。\n**整句意思**：他们坐火车过来，镇上大多数年轻人到时候会去车站迎接。"
   },
   {
    "en": "Tomorrow evening they will be singing at the Workers' Club.",
    "zh": "明晚他们将在工人俱乐部演出。",
    "words": {
-    "club": {
-     "zh": "俱乐部",
+    "tomorrow": {
+     "zh": "明天（与 evening 连用指明晚）",
+     "pos": "adv.",
+     "ipa": "/təˈmɒrəʊ/"
+    },
+    "evening": {
+     "zh": "傍晚、晚上（tomorrow evening 即明天晚上）",
      "pos": "n.",
-     "ipa": "/ˈklʌb/"
+     "ipa": "/ˈiːvnɪŋ/"
+    },
+    "singing": {
+     "zh": "演唱、唱歌（sing 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsɪŋɪŋ/"
+    },
+    "workers'": {
+     "zh": "工人们的（worker 的复数所有格，s 后只加撇号）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkəz/"
+    },
+    "club": {
+     "zh": "俱乐部（供会员活动、演出的场所）",
+     "pos": "n.",
+     "ipa": "/klʌb/"
     }
    },
-   "explanation": "**语法**：将来进行时 will be singing；时间状语 Tomorrow evening 置于句首。\n**词组**：以 -s 结尾的复数名词所有格只加撇点：the Workers' Club「工人俱乐部」。"
+   "explanation": "**重点单词**：evening：晚上；singing：演唱；club：俱乐部。\n**短语**：tomorrow evening = 明天晚上；at the Workers' Club = 在工人俱乐部。\n**语法**：将来进行时 will be singing 表示明晚计划中的演出活动；Workers' 是复数名词所有格，直接在词尾 s 后加撇号，表示「工人们的」。\n**整句意思**：明天晚上，他们会在工人俱乐部里给大家唱歌。"
   },
   {
    "en": "The Greenwood Boys will be staying for five days.",
    "zh": "「绿林少年」准备在此逗留5天。",
-   "words": {},
-   "explanation": "**语法**：将来进行时 will be staying，表示已计划好、将持续一段时间的动作。\n**词组**：stay for + 时间段「逗留……（多久）」。"
+   "words": {
+    "will be staying": {
+     "zh": "将要停留（将来进行时，表示将来持续的状态）",
+     "pos": "phr.",
+     "ipa": "/wɪl bi ˈsteɪɪŋ/"
+    },
+    "staying": {
+     "zh": "停留、逗留（stay 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈsteɪɪŋ/"
+    },
+    "for": {
+     "zh": "长达、共（介词，引出持续的时间段）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "five": {
+     "zh": "五（数词，修饰 days）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "days": {
+     "zh": "天、日子（day 的复数）",
+     "pos": "n.",
+     "ipa": "/deɪz/"
+    }
+   },
+   "explanation": "**重点单词**：staying：逗留；for：长达；five days：五天。\n**短语**：stay for + 时间段 = 停留多久；for five days = 一连五天。\n**语法**：将来进行时 will be staying 可表示将来一段时间内持续的状态，比 will stay 更突出「这五天里会一直待在这儿」的意思。\n**整句意思**：「绿林少年」会在这儿一连待上五天。"
   },
   {
    "en": "During this time, they will give five performances.",
    "zh": "在此期间，他们将演出5场。",
    "words": {
-    "performances": {
-     "zh": "演出",
+    "during": {
+     "zh": "在……期间（表示动作发生在某段时间之内）",
+     "pos": "prep.",
+     "ipa": "/ˈdjʊərɪŋ/"
+    },
+    "time": {
+     "zh": "时间、时期（此指一段特定的时间）",
      "pos": "n.",
-     "ipa": "/pɚfˈɔɹməns/"
+     "ipa": "/taɪm/"
+    },
+    "they": {
+     "zh": "他们、她们、它们（第三人称复数代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "give": {
+     "zh": "举行、进行（give a performance 指上演节目，并非「给」）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "five": {
+     "zh": "五（基数词，修饰复数名词表数量）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "performances": {
+     "zh": "演出、表演（performance 的复数，指一场场演出）",
+     "pos": "n.",
+     "ipa": "/pəˈfɔːmənsɪz/"
     }
    },
-   "explanation": "**语法**：一般将来时 will give，表示将来会发生的既定事实；During this time 作时间状语。\n**词组**：during + 名词「在……期间」；give a performance「演出一场」。"
+   "explanation": "**重点单词**：during：在……期间；give：举行；performances：演出。\n**短语**：during this time = 在此期间；give a performance / give performances = 演出、进行表演（give 在此不指「给」，而指「上演」）。\n**语法**：will give 是一般将来时，用「will + 动词原形」表示将来要做的事；five performances 中数词 five 修饰复数名词，说明演出场次。\n**整句意思**：在这段时间里，他们要上演五场节目。"
   },
   {
    "en": "As usual, the police will have a difficult time.",
    "zh": "同往常一样，警察的日子将不好过。",
-   "words": {},
-   "explanation": "**语法**：the police 为集合名词，指警察全体，作主语时按复数对待（如 the police are...）；本句谓语为 will have，情态动词 will 后接动词原形，不体现单复数。\n**词组**：as usual「照例、像往常一样」；have a difficult time「日子不好过」，对应 have a good time。"
+   "words": {
+    "as usual": {
+     "zh": "像往常一样、照例（固定搭配，作状语）",
+     "pos": "phr.",
+     "ipa": "/əz ˈjuːʒuəl/"
+    },
+    "the": {
+     "zh": "定冠词，特指（the police 特指警察这一群体）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "police": {
+     "zh": "警察、警方（集合名词，本身含复数意义）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "have": {
+     "zh": "度过、经历（have a difficult time 指日子不好过）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "difficult": {
+     "zh": "困难的、艰难的（此指处境难熬）",
+     "pos": "adj.",
+     "ipa": "/ˈdɪfɪkəlt/"
+    },
+    "time": {
+     "zh": "时光、日子（此指一段经历，是可数用法）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：police：警察；difficult：困难的；time：日子、时光。\n**短语**：as usual = 同往常一样；have a difficult time = 日子不好过、处境艰难。\n**语法**：police 是集合名词，前面加 the、词尾不加 s，本身就表示复数「警察们」，谓语也按复数处理；will have 用一般将来时预测将来会出现的情况。\n**整句意思**：跟往常一样，到时警察们又要忙得够呛。"
   },
   {
    "en": "They will be trying to keep order.",
    "zh": "他们将设法维持秩序。",
-   "words": {},
-   "explanation": "**语法**：将来进行时 will be trying；try to do sth「设法、努力做某事」。\n**词组**：keep order「维持秩序」，order 此处为不可数名词。"
+   "words": {
+    "they": {
+     "zh": "他们（指上文提到的警察）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "will": {
+     "zh": "将、将要（助动词，构成将来时态）",
+     "pos": "v.",
+     "ipa": "/wɪl/"
+    },
+    "be": {
+     "zh": "（与 will 及现在分词连用，构成将来进行时）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
+    "trying": {
+     "zh": "设法、努力（try 的现在分词，try to do 努力做某事）",
+     "pos": "v.",
+     "ipa": "/ˈtraɪɪŋ/"
+    },
+    "keep": {
+     "zh": "保持、维持（keep order 使秩序不乱）",
+     "pos": "v.",
+     "ipa": "/kiːp/"
+    },
+    "order": {
+     "zh": "秩序、治安（指人群井然有序的状态）",
+     "pos": "n.",
+     "ipa": "/ˈɔːdə/"
+    }
+   },
+   "explanation": "**重点单词**：trying：设法、努力；keep：维持；order：秩序。\n**短语**：try to do sth = 设法/努力做某事；keep order = 维持秩序。\n**语法**：will be trying 是将来进行时（will + be + 现在分词），表示将来某段时间内持续进行的动作——演出期间警察会一直忙着维持秩序，而不是只做一次。\n**整句意思**：到时候他们会一直忙着维持秩序。"
   },
   {
    "en": "It is always the same on these occasions.",
    "zh": "每逢这种场合，情况都是这样。",
    "words": {
+    "it": {
+     "zh": "它（此处指整体情况、局面）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，与 always 连用表一贯状态）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "always": {
+     "zh": "总是、一贯（频率副词，每次都如此）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "same": {
+     "zh": "同样的（常与 the 连用，the same 指情况照旧不变）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "on": {
+     "zh": "在……时候（on + 场合为固定介词搭配）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "these": {
+     "zh": "这些（this 的复数形式，此处作定语修饰 occasions）",
+     "pos": "adj.",
+     "ipa": "/ðiːz/"
+    },
     "occasions": {
-     "zh": "场合",
+     "zh": "场合、时刻（occasion 的复数，指特定的场合）",
      "pos": "n.",
-     "ipa": "/əkˈeɪʒən/"
+     "ipa": "/əˈkeɪʒnz/"
     }
    },
-   "explanation": "**句型**：主系表结构，It 指代情况，the same 作表语；always 位于 be 动词之后。\n**词组**：on these occasions「在这些场合」，occasion 搭配介词 on。"
+   "explanation": "**重点单词**：always：总是；the same：同样、老一套；occasions：场合。\n**短语**：on these occasions = 在这类场合；the same = 情况照旧。\n**语法**：It 指代「情况、局面」；always 是频率副词，与一般现在时 is 连用，表示每次都如此、已成惯例；介词 on 与场合搭配，类似 on this occasion。\n**整句意思**：每到这种场合，情形都是老样子。"
   }
  ]
 }

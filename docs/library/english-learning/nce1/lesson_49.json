@@ -5,193 +5,523 @@
    "en": "Do you want any meat today, Mrs. Bird?",
    "zh": "您今天要买点肉吗，伯德夫人？",
    "words": {
+    "do": {
+     "zh": "助动词，本身无实义（放在句首帮助构成疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，店主礼貌地询问顾客）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到或购买某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "any": {
+     "zh": "一些、任何（多用于疑问句和否定句中）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
     "meat": {
-     "zh": "（食用）肉",
+     "zh": "肉、肉类（供食用的动物肉的总称）",
      "pos": "n.",
-     "ipa": "/ˈmit/"
+     "ipa": "/miːt/"
+    },
+    "today": {
+     "zh": "今天（指说话时的这一天）",
+     "pos": "adv.",
+     "ipa": "/təˈdeɪ/"
+    },
+    "Mrs. Bird": {
+     "zh": "伯德夫人（Mrs. 是对已婚女士的尊称「夫人、太太」，Bird 是她的姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz bɜːd/"
     }
    },
-   "explanation": "**句型**：一般现在时的一般疑问句，助动词 do 提前：Do you want + 宾语？\n**语法**：any 用在疑问句中，修饰不可数名词 meat；Mrs. Bird 是呼语，用逗号与句子隔开。\n**词组**：want + 名词「想要……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **butcher** (n.) 卖肉的"
+   "explanation": "**重点单词**：want：想要；any：一些；meat：肉；today：今天。\n**短语**：any meat「一些肉」，any 常用于疑问句和否定句中。\n**语法**：一般现在时的一般疑问句：Do you want...? 助动词 do 提到句首帮助构成问句，主语是 you。\n**课文背景**：故事发生在肉店里，卖肉的店主正在招呼顾客伯德夫人买菜。\n**整句意思**：伯德夫人，您今天想买点肉吗？"
   },
   {
    "en": "Yes, please.",
    "zh": "是的，我买一点。",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 Yes, I want some.\n**词组**：Yes, please.「好的，请给我」，用于接受对方的提议，与 No, thank you. 相对；please 置于句尾。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示肯定回答或接受对方提议）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请、麻烦您（表示礼貌；此处表示乐意接受）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "yes, please": {
+     "zh": "好的，麻烦您了（礼貌地接受提议或服务的固定说法）",
+     "pos": "phr.",
+     "ipa": "/jes ˈpliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的、好的；please：请（表示礼貌）。\n**语法**：省略句，完整意思是 Yes, please, I want some meat。接受别人的提议或服务时，用 Yes, please 回答既肯定又礼貌。\n**整句意思**：好的，麻烦您了，我要买一点。"
   },
   {
    "en": "Do you want beef or lamb?",
    "zh": "您要牛肉还是要羔羊肉？",
    "words": {
+    "do": {
+     "zh": "助动词（放在句首构成疑问句，本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "want": {
+     "zh": "想要（此指想买哪一种肉）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
     "beef": {
-     "zh": "牛肉",
+     "zh": "牛肉（成年牛的肉，常见肉类）",
      "pos": "n.",
-     "ipa": "/ˈbif/"
+     "ipa": "/biːf/"
+    },
+    "or": {
+     "zh": "还是、或者（连接两个供对方挑选的选项）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
     },
     "lamb": {
-     "zh": "羔羊肉",
+     "zh": "羔羊肉（小羊的肉，质地细嫩）",
      "pos": "n.",
-     "ipa": "/ˈlæm/"
+     "ipa": "/læm/"
     }
    },
-   "explanation": "**句型**：选择疑问句：一般疑问句 + A or B？回答时选其一，不能用 yes/no。\n**语法**：beef、lamb 均为不可数名词，指肉类时不加冠词。"
+   "explanation": "**重点单词**：beef：牛肉；or：还是；lamb：羔羊肉。\n**语法**：选择疑问句 Do you want A or B? 用 or 连接两个选项供对方挑选，回答时不能只说 yes 或 no，要直接说出选哪一样。\n**短语**：beef or lamb「牛肉还是羔羊肉」。\n**课文背景**：店主正在向伯德夫人推荐肉类，询问她想买哪一种。\n**整句意思**：您想要牛肉，还是要羔羊肉？"
   },
   {
    "en": "Beef, please.",
    "zh": "请给我牛肉。",
    "words": {
     "beef": {
-     "zh": "牛肉",
+     "zh": "牛肉（此处直接说出所选的一项作为回答）",
      "pos": "n.",
-     "ipa": "/ˈbif/"
+     "ipa": "/biːf/"
+    },
+    "please": {
+     "zh": "请、麻烦您（放在句末使请求更客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "Beef, please": {
+     "zh": "请给我牛肉（购物点单时礼貌说法的固定格式）",
+     "pos": "phr.",
+     "ipa": "/biːf ˈpliːz/"
     }
    },
-   "explanation": "**语法**：省略句，完整形式为 I want beef, please；回答选择疑问句时可直接说出所选项。\n**词组**：名词 + please「请给我……」，购物、点餐时的常用说法。"
+   "explanation": "**重点单词**：beef：牛肉；please：请。\n**语法**：回答选择疑问句时直接说出所选的一项即可，这是省略句，完整为 I want beef, please。please 放在句末表示客气。\n**整句意思**：麻烦您给我牛肉吧。"
   },
   {
    "en": "This lamb's very good.",
    "zh": "这羔羊肉很好。",
    "words": {
+    "this": {
+     "zh": "这、这个（指眼前正谈到的这份羔羊肉）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
     "lamb's": {
-     "zh": "羔羊肉",
-     "pos": "n.",
-     "ipa": "/ˈlæm/"
+     "zh": "羔羊肉是（lamb is 的缩写，'s 代表 is）",
+     "pos": "phr.",
+     "ipa": "/læmz/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰形容词加强语气）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "good": {
+     "zh": "好的、不错的（指肉质新鲜、品质好）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
     }
    },
-   "explanation": "**语法**：主系表结构，lamb's = lamb is；very 修饰形容词 good。\n**词组**：this lamb 指眼前正在谈论的这（块）羊肉，this 表示「近处的」。"
+   "explanation": "**重点单词**：very：很、非常；good：好的；this：这个。\n**语法**：lamb's 是 lamb is 的缩写，is 是系动词，后接形容词 good 作表语，构成「主语+系动词+表语」结构；very 是副词，修饰 good 加强程度。\n**短语**：very good「很好、很不错」，日常夸赞事物品质的常用表达。\n**整句意思**：这块羔羊肉很不错。"
   },
   {
    "en": "I like lamb, but my husband doesn't.",
    "zh": "我喜欢羔羊肉，可我丈夫不喜欢。",
    "words": {
+    "I": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "like": {
+     "zh": "喜欢（表示对某物的喜好）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
     "lamb": {
-     "zh": "羔羊肉",
+     "zh": "羔羊肉（小羊的肉）",
      "pos": "n.",
-     "ipa": "/ˈlæm/"
+     "ipa": "/læm/"
+    },
+    "but": {
+     "zh": "但是、可是（表示转折，前后意思相对）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "my": {
+     "zh": "我的（表示所属关系，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
     },
     "husband": {
-     "zh": "丈夫",
+     "zh": "丈夫（已婚女性的配偶）",
      "pos": "n.",
      "ipa": "/ˈhʌzbənd/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，此处代替前文的 like lamb，避免重复）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
     }
    },
-   "explanation": "**语法**：but 连接两个并列分句，表转折；doesn't 代替 doesn't like lamb，避免重复（助动词 do 的替代用法）。\n**词组**：like + 名词「喜欢……」；主语 my husband 为第三人称单数，否定用 doesn't。"
+   "explanation": "**重点单词**：like：喜欢；husband：丈夫；but：但是。\n**语法**：but 连接前后两个意思转折的分句；doesn't 是 does not 的缩写，用于第三人称单数的否定，其后省略了 like lamb，避免重复，补全为 my husband doesn't like lamb。\n**短语**：doesn't = does not，第三人称单数否定形式。\n**整句意思**：我喜欢吃羔羊肉，可是我丈夫不喜欢。"
   },
   {
    "en": "What about some steak?",
    "zh": "来点牛排吗？",
    "words": {
+    "what": {
+     "zh": "什么（疑问词，此处与 about 连用构成提建议句型）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "about": {
+     "zh": "关于（与 what 连用，表示「……怎么样」）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    },
+    "what about": {
+     "zh": "……怎么样？来点……吗？（用来提出建议或征询意见的口语句型）",
+     "pos": "phr.",
+     "ipa": "/wɒt əˈbaʊt/"
+    },
+    "some": {
+     "zh": "一些（放在名词前，不指明具体数量）",
+     "pos": "art.",
+     "ipa": "/sʌm/"
+    },
     "steak": {
-     "zh": "牛排",
+     "zh": "牛排（切成块或片供煎烤食用的牛肉）",
      "pos": "n.",
-     "ipa": "/ˈsteɪk/"
+     "ipa": "/steɪk/"
     }
    },
-   "explanation": "**句型**：What about + 名词？用于提出建议或征求对方意见「……怎么样？」，相当于 How about...?\n**语法**：表示请求、建议的疑问句中用 some 而不用 any；steak 为不可数名词。"
+   "explanation": "**重点单词**：steak：牛排；what about：来点……怎么样；some：一些。\n**短语**：What about...? = 提建议常用句型，后面直接接名词，相当于「……好吗？」；some steak = 一些牛排。\n**语法**：这是一个省略句，完整意思相当于「（要）来点牛排怎么样？」，about 后省略了 having/buying 等动作，直接以名词收尾。\n**课文背景**：本课讲的是伯德夫人在肉店里买肉，这句是店员向她推荐牛排时的常用口语。\n**整句意思**：来点牛排怎么样？要不要买些牛排？"
   },
   {
    "en": "This is a nice piece.",
    "zh": "这块很好。",
-   "words": {},
-   "explanation": "**语法**：this 指近处的这块肉；a piece 后省略了 of steak，避免重复。\n**词组**：a piece of + 不可数名词「一块……」，如 a piece of steak / meat / bread。"
+   "words": {
+    "this": {
+     "zh": "这、这块（指示代词，指眼前正在说的这块牛排）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，连接主语和表语）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "a": {
+     "zh": "一（不定冠词，指众多中的一块）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "nice": {
+     "zh": "好的、不错的（表示质量好，令人满意）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    },
+    "piece": {
+     "zh": "块、片（肉的量词，一块切好的肉）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    }
+   },
+   "explanation": "**重点单词**：piece：块、片；nice：好的；this：这个。\n**短语**：a piece of... = 一块/一片……，如 a piece of steak 一块牛排。\n**语法**：主系表结构（主语 + be + 表语），this 作主语，is 是 be 动词，nice 作表语说明这块肉质量好；piece 是名词，前面加冠词 a 表示「一块」。\n**整句意思**：这块（牛排）很不错。"
   },
   {
    "en": "Give me that piece, please.",
    "zh": "就请给我那块吧。",
-   "words": {},
-   "explanation": "**句型**：祈使句，省略主语 you，以动词原形 give 开头；give + 间接宾语 me + 直接宾语 that piece（双宾语）。\n**语法**：that 指离说话人稍远的那块，与 this 相对；please 置于句尾时前面加逗号。"
+   "words": {
+    "give": {
+     "zh": "给、递给（把某物交给某人）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，作动词的宾语时使用）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "that": {
+     "zh": "那个、那块（指示词，指顾客看中的那块肉）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "piece": {
+     "zh": "块（指那一份切好的牛排）",
+     "pos": "n.",
+     "ipa": "/piːs/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，让请求显得客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：give：给；me：我；that：那个。\n**短语**：give sb. sth. = 给某人某物，双宾语结构，如 give me that piece；please 常放在句末表示客气。\n**语法**：祈使句，省略主语 you，直接用动词原形 give 开头表示请求；me 是 I 的宾格，作间接宾语；that piece 是直接宾语。\n**整句意思**：麻烦把那块给我吧。"
   },
   {
    "en": "And a pound of mince, too.",
    "zh": "再来一磅绞肉。",
    "words": {
-    "mince": {
-     "zh": "肉馅，绞肉",
+    "and": {
+     "zh": "和、而且（承接上文，表示另外再要一样东西）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "a": {
+     "zh": "一（不定冠词，用在量词 pound 前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "pound": {
+     "zh": "磅（英制重量单位，约合454克）",
      "pos": "n.",
-     "ipa": "/ˈmɪns/"
+     "ipa": "/paʊnd/"
+    },
+    "of": {
+     "zh": "……的（连接 pound 和 mince，表示「一磅的」）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "mince": {
+     "zh": "肉馅、绞肉（英式说法，指绞碎的牛肉，即牛肉末）",
+     "pos": "n.",
+     "ipa": "/mɪns/"
+    },
+    "too": {
+     "zh": "也、还（放在句末，表示除牛排外还想要一样）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：省略句，完整形式为 And give me a pound of mince, too；句首 and 承接上文，表示追加。\n**词组**：a pound of + 不可数名词「一磅……」；too「也」置于句末，前面常用逗号。"
+   "explanation": "**重点单词**：pound：磅；mince：肉馅；too：也、还。\n**短语**：a pound of... = 一磅……，是「数词+计量单位+of+不可数名词」的表达；and..., too = 还要……。\n**语法**：省略句，省去了 I want 之类的动词部分，是购物时追加物品的常见说法；mince 是不可数名词，所以要用 a pound of 来表示数量。\n**课文背景**：mince 是英式英语说法，美式英语叫 ground beef；pound 是英国常用的重量单位，缩写为 lb。\n**整句意思**：另外还要一磅绞好的肉馅。"
   },
   {
    "en": "Do you want a chicken, Mrs. Bird?",
    "zh": "您要买只鸡吗，伯德夫人？",
    "words": {
+    "do": {
+     "zh": "（助动词，本身无实义，放在句首构成一般疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "您、你（第二人称代词，店员称呼顾客）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要（表示希望买到或得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "a": {
+     "zh": "一只（不定冠词，指鸡中的一只）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
     "chicken": {
-     "zh": "鸡",
+     "zh": "鸡（此处指店里出售的整鸡）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪkən/"
+     "ipa": "/ˈtʃɪkɪn/"
+    },
+    "Mrs. Bird": {
+     "zh": "伯德夫人（Mrs. 是对已婚女性的称呼「夫人/太太」，加在姓前；Bird 是这位顾客的姓）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz bɜːd/"
     }
    },
-   "explanation": "**语法**：chicken 指「鸡（整只）」时是可数名词，故用 a chicken；指「鸡肉」时是不可数名词。\n**词组**：want a chicken「想要一只鸡」。"
+   "explanation": "**重点单词**：want：想要；chicken：鸡；do：构成疑问句的助动词。\n**短语**：Do you want...? = 「您想要……吗？」，是购物、招待顾客时的常用句型。\n**语法**：一般疑问句，助动词 Do 提到句首，后面接主语 you + 动词原形 want，朗读时读升调；句末的 Mrs. Bird 是称呼语，用逗号与句子隔开。\n**课文背景**：这是肉店店员向顾客伯德夫人推荐商品的话；Mrs. 读作 /ˈmɪsɪz/，是对已婚女士的尊称。\n**整句意思**：伯德夫人，您要不要买一只鸡？"
   },
   {
    "en": "They 're very nice.",
    "zh": "这些鸡很好。",
-   "words": {},
-   "explanation": "**语法**：they 指肉店里的那些鸡（复数，不是指上句单数的 a chicken）；'re = are，主系表结构，复数主语用 are（标准写法为 They're，中间不留空格）。"
+   "words": {
+    "they": {
+     "zh": "它们（第三人称复数代词，指店里的那些鸡）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，句中常缩写成 're）",
+     "pos": "v.",
+     "ipa": "/ə/"
+    },
+    "they're": {
+     "zh": "它们是（they are 的缩写形式，口语中常用）",
+     "pos": "phr.",
+     "ipa": "/ðeɪə/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰后面的形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "nice": {
+     "zh": "好的、不错的（指鸡的品质好、新鲜）",
+     "pos": "adj.",
+     "ipa": "/naɪs/"
+    }
+   },
+   "explanation": "**重点单词**：they：它们；nice：好的；very：很。\n**短语**：they're = they are 的缩写，口语中常见；very nice = 很好。\n**语法**：主系表结构；they 回指上一句提到的鸡，是复数，所以 be 动词用 are（缩写为 're），主语和 be 动词在数上保持一致。\n**整句意思**：这些鸡都很不错、很新鲜。"
   },
   {
    "en": "No, thank you.",
    "zh": "不要了，谢谢。",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 No, I don't；用于婉拒对方的提议。\n**词组**：No, thank you.「不了，谢谢」，与 Yes, please. 相对。"
+   "words": {
+    "no": {
+     "zh": "不、不要（用于否定回答或礼貌地拒绝）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "thank": {
+     "zh": "感谢、谢谢（表示谢意的常用动词）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，此处泛指对方）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（日常客套用语，常用于道谢或婉拒）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**重点单词**：no：不要、不用（礼貌拒绝）；thank：感谢；thank you：谢谢你。\n**短语**：No, thank you. = 不了，谢谢（婉拒对方好意或提议时的固定客套话）。\n**语法**：No 用于否定回答，与 Yes 相对；thank you 是日常礼貌用语，与 No 连用时表示“不用了”，语气委婉客气。\n**整句意思**：不用了，多谢你的好意。"
   },
   {
    "en": "My husband likes steak, but he doesn't like chicken.",
    "zh": "我丈夫喜欢牛排，但他不喜欢鸡。",
    "words": {
+    "my": {
+     "zh": "我的（第一人称单数所有格，后接名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
     "husband": {
-     "zh": "丈夫",
+     "zh": "丈夫（已婚男子的称呼）",
      "pos": "n.",
      "ipa": "/ˈhʌzbənd/"
     },
+    "likes": {
+     "zh": "喜欢（like 的第三人称单数形式，指一贯的爱好）",
+     "pos": "v.",
+     "ipa": "/laɪks/"
+    },
     "steak": {
-     "zh": "牛排",
+     "zh": "牛排、肉排（切成厚块煎烤的大块肉）",
      "pos": "n.",
-     "ipa": "/ˈsteɪk/"
+     "ipa": "/steɪk/"
+    },
+    "but": {
+     "zh": "但是、可是（连接意思相反或转折的分句）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "doesn't": {
+     "zh": "不（does not 的缩写，用于第三人称单数否定）",
+     "pos": "v.",
+     "ipa": "/ˈdʌznt/"
+    },
+    "like": {
+     "zh": "喜欢（doesn't 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
     },
     "chicken": {
-     "zh": "鸡",
+     "zh": "鸡、鸡肉（此指作为食物的鸡肉）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪkən/"
+     "ipa": "/ˈtʃɪkɪn/"
     }
    },
-   "explanation": "**语法**：but 连接转折并列分句；前一分句主语为第三人称单数，likes 加 -s；后一分句用 doesn't like 构成否定，doesn't 后动词用原形。\n**词组**：like + 名词「喜欢……」；he 代替 my husband。"
+   "explanation": "**重点单词**：husband：丈夫；steak：牛排；chicken：鸡、鸡肉。\n**语法**：一般现在时表示习惯性喜好；主语 he 是第三人称单数，肯定用 likes，否定用 doesn't like（does not 的缩写 + 动词原形）；but 连接前后两个意思相反的并列分句。\n**短语**：likes steak = 喜欢牛排；doesn't like chicken = 不喜欢鸡肉。\n**整句意思**：我先生爱吃牛排，可他不爱吃鸡肉。"
   },
   {
    "en": "To tell you the truth, Mrs. Bird,",
    "zh": "说老实话，伯德夫人。",
    "words": {
+    "to tell you the truth": {
+     "zh": "说老实话、说实话（口语中引出真心话的固定表达）",
+     "pos": "phr.",
+     "ipa": "/tə tel juː ðə truːθ/"
+    },
     "tell": {
-     "zh": "告诉",
+     "zh": "告诉、对……讲（把话说给别人听）",
      "pos": "v.",
-     "ipa": "/ˈtɛl/"
+     "ipa": "/tel/"
     },
     "truth": {
-     "zh": "实情",
+     "zh": "真相、实话（真实的情况，the truth 固定搭配）",
      "pos": "n.",
-     "ipa": "/ˈtɹuθ/"
+     "ipa": "/truːθ/"
+    },
+    "Mrs.": {
+     "zh": "夫人、太太（对已婚女性的尊称，置于姓前）",
+     "pos": "n.",
+     "ipa": "/ˈmɪsɪz/"
     }
    },
-   "explanation": "**词组**：to tell you the truth「老实说、说实在的」，固定短语作插入语，用来引出真心话。\n**语法**：Mrs. Bird 是呼语；句子以逗号结尾，与下一句连成一个完整句。"
+   "explanation": "**重点单词**：truth：实话、真相；Mrs.：夫人、太太（已婚女性称谓，注意缩写点）。\n**短语**：to tell you the truth = 说老实话、说实话（口语中坦白表露真实想法时的常用开场白）。\n**语法**：这个不定式短语是独立成分（插入语），不充当句子主干成分；句末用逗号收尾，说明真正要说的话在后面一句。\n**整句意思**：跟您说实话吧，伯德夫人（我有句心里话要讲）。"
   },
   {
    "en": "I don't like chicken either!",
    "zh": "我也不喜欢鸡！",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句的助动词）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "like": {
+     "zh": "喜欢（don't 后接动词原形）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
     "chicken": {
-     "zh": "鸡",
+     "zh": "鸡、鸡肉（此指作为食物的鸡肉）",
      "pos": "n.",
-     "ipa": "/ˈtʃɪkən/"
+     "ipa": "/ˈtʃɪkɪn/"
     },
     "either": {
-     "zh": "也（用于否定句）",
+     "zh": "也（不）（用于否定句句末，表示“也不”）",
      "pos": "adv.",
-     "ipa": "/ˈiðɚ/"
+     "ipa": "/ˈaɪðə/"
     }
    },
-   "explanation": "**语法**：否定句 don't like；either 用于否定句句末，表示「也（不）」。\n**词组**：not ... either「也不……」，与肯定句句末的 too 相对。"
+   "explanation": "**重点单词**：don't：不（do not 的缩写）；either：（否定句中）也。\n**语法**：一般现在时否定句用 don't + 动词原形 like；either 放在否定句句末表示“也不”，若肯定句表“也”则用 too，这是 either 与 too 的关键区别。\n**课文背景**：这段对话发生在肉店里，伯德夫人介绍丈夫的口味后，屠夫坦言自己和伯德先生一样不爱吃鸡。\n**整句意思**：说实话，我跟您先生一样，也不爱吃鸡肉！"
   }
  ]
 }

@@ -6,108 +6,366 @@
    "zh": "这是一个怀疑一切的时代，可是虽然我们对我们祖先笃信的许多事物已不太相信，我们对瓶装药品疗效的信心仍与祖辈一样坚定。",
    "words": {
     "sceptical": {
-     "zh": "怀疑的",
+     "zh": "怀疑的、将信将疑的（对事物不轻易相信）",
      "pos": "adj.",
-     "ipa": "/ˈskɛptɪkəl/"
+     "ipa": "/ˈskeptɪkl/"
+    },
+    "faith": {
+     "zh": "信心、信任（对某事物的坚定相信）",
+     "pos": "n.",
+     "ipa": "/feɪθ/"
     },
     "forefathers": {
-     "zh": "祖先",
+     "zh": "祖先、先人（fore- 前缀表示'前面的'）",
      "pos": "n.",
-     "ipa": "/ˈfɔɹfˌɑðɚz/"
+     "ipa": "/ˈfɔːfɑːðəz/"
     },
     "fervently": {
-     "zh": "热情地",
+     "zh": "热切地、虔诚地（感情强烈地）",
      "pos": "adv.",
-     "ipa": "/ˈfɝvəntli/"
+     "ipa": "/ˈfɜːvəntli/"
+    },
+    "weakened": {
+     "zh": "减弱、变弱（weaken 的过去分词，表完成）",
+     "pos": "v.",
+     "ipa": "/ˈwiːkənd/"
+    },
+    "confidence": {
+     "zh": "信心、信赖（con- 共同 + fid 相信）",
+     "pos": "n.",
+     "ipa": "/ˈkɒnfɪdəns/"
     },
     "curative": {
-     "zh": "治病的",
+     "zh": "有疗效的、治病的（cur- 词根表示'照料、治疗'）",
      "pos": "adj.",
-     "ipa": "/ˈkjʊɹətɪv/"
+     "ipa": "/ˈkjʊərətɪv/"
+    },
+    "properties": {
+     "zh": "特性、性质（property 指事物的属性，此处复数）",
+     "pos": "n.",
+     "ipa": "/ˈprɒpətiz/"
+    },
+    "remains": {
+     "zh": "保持、仍然是（主语是单数 confidence，故加 s）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnz/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句；although 引导让步状语从句；in which 引导定语从句，修饰 the things（believe in 的介词 in 提前）。\n**词组**：faith in「对……的信念」；the same as「与……相同」；theirs 代指祖辈的信心。"
+   "explanation": "**重点单词**：sceptical：怀疑的；faith：信任；fervently：热切地；curative properties：疗效。\n**短语**：faith in = 对……的信心；remains the same as = 与……保持一致；the bottle of medicine = 瓶装药品。\n**语法**：although 引导让步状语从句；in which our forefathers fervently believed 是介词提前的定语从句，修饰 the things；主句主干为 our confidence remains the same as theirs，theirs = their confidence。\n**整句意思**：这个时代的人什么都要打个问号，老一辈笃信的许多东西我们已不再相信，唯独对药瓶疗效的那份信任，一点儿没变。"
   },
   {
    "en": "This modern faith in medicines is proved by the fact that the annual drug bill of the Health Services is mounting to astronomical figures and shows no signs at present of ceasing to rise.",
    "zh": "卫生部门的药费年度账单上升到了天文数字，并且目前尚无停止上升的迹象，这个事实证实了现代人对药物的依赖。",
    "words": {
-    "astronomical": {
-     "zh": "天文数字的",
+    "faith": {
+     "zh": "信赖、依赖（此处指对药物的迷信式信任）",
+     "pos": "n.",
+     "ipa": "/feɪθ/"
+    },
+    "proved": {
+     "zh": "证明、证实（prove 的过去分词，构成被动语态）",
+     "pos": "v.",
+     "ipa": "/pruːvd/"
+    },
+    "annual": {
+     "zh": "每年的、年度的（每年发生一次的）",
      "pos": "adj.",
-     "ipa": "/ˌæstɹənˈɑmɪkəl/"
+     "ipa": "/ˈænjuəl/"
+    },
+    "bill": {
+     "zh": "账单、费用清单（此处指药费开支）",
+     "pos": "n.",
+     "ipa": "/bɪl/"
+    },
+    "mounting": {
+     "zh": "攀升、上涨（mount 的现在分词，数字持续增大）",
+     "pos": "v.",
+     "ipa": "/ˈmaʊntɪŋ/"
+    },
+    "astronomical": {
+     "zh": "天文数字般的、极其巨大的（原义'天文学的'）",
+     "pos": "adj.",
+     "ipa": "/ˌæstrəˈnɒmɪkl/"
+    },
+    "figures": {
+     "zh": "数字（figure 指具体数值，此处复数）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡəz/"
+    },
+    "ceasing": {
+     "zh": "停止（cease 的动名词，cease to do = 停止做某事）",
+     "pos": "v.",
+     "ipa": "/ˈsiːsɪŋ/"
     }
    },
-   "explanation": "**句型**：主句为被动语态 is proved by...；that 引导同位语从句，说明 the fact 的内容；从句中 is mounting 与 shows 为并列谓语。\n**词组**：mount to「上升到」；show no signs of「没有……的迹象」。"
+   "explanation": "**重点单词**：faith：信赖；mounting：攀升；astronomical figures：天文数字；ceasing：停止。\n**短语**：faith in = 对……的信赖；mount to = 上升到；show no signs of = 毫无……的迹象；cease to rise = 停止上涨。\n**语法**：is proved by 是被动语态，动作执行者由 by 引出；that the annual drug bill... 是同位语从句，具体说明 fact 的内容；从句内 is mounting 和 shows 两个谓语并列，均用现在时态描述持续状态。\n**整句意思**：现代人迷信药物，证据就是卫生部门的年度药费账单已经涨到天文数字，而且眼下还看不出有停下来的意思。"
   },
   {
    "en": "The majority of the patients attending the medical out-patients departments of our hospitals feel that they have not received adequate treatment unless they are able to carry home with them some tangible remedy in the shape of a bottle of medicine, a box of pills, or a small jar of ointment, and the doctor in charge of the department is only too ready to provide them with these requirements.",
    "zh": "在医院门诊部看病的大多数人觉得，如果不能带回一些看得见、摸得着的药物，如一瓶药水、一盒药丸、一小瓶药膏回家的话，就没算得到了充分的治疗，负责门诊的医生也非常乐意为前来看病的人提供他们想要得到的药物。",
    "words": {
-    "tangible": {
-     "zh": "实实在在的",
+    "majority": {
+     "zh": "大多数、大部分（major 的大名词形式）",
+     "pos": "n.",
+     "ipa": "/məˈdʒɒrəti/"
+    },
+    "attending": {
+     "zh": "就诊、上（门诊）（attend 的现在分词，作后置定语）",
+     "pos": "v.",
+     "ipa": "/əˈtendɪŋ/"
+    },
+    "adequate": {
+     "zh": "充分的、足够的（达到应有程度）",
      "pos": "adj.",
-     "ipa": "/ˈtændʒəbəl/"
+     "ipa": "/ˈædɪkwət/"
+    },
+    "tangible": {
+     "zh": "有形的、看得见摸得着的（实际可触的）",
+     "pos": "adj.",
+     "ipa": "/ˈtændʒəbl/"
     },
     "remedy": {
-     "zh": "药物",
+     "zh": "药物、药剂（治病之物，也指疗法）",
      "pos": "n.",
-     "ipa": "/ˈɹɛmədi/"
+     "ipa": "/ˈremədi/"
     },
     "ointment": {
-     "zh": "药膏",
+     "zh": "药膏、软膏（外用涂抹的药剂）",
      "pos": "n.",
-     "ipa": "/ˈɔɪntmənt/"
+     "ipa": "/ˈɔɪtmənt/"
+    },
+    "in charge of": {
+     "zh": "负责、主管（掌管某部门或事务）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈtʃɑːdʒ əv/"
+    },
+    "only too ready": {
+     "zh": "非常乐意、巴不得（only too 加强语气 = 很、极其）",
+     "pos": "phr.",
+     "ipa": "/ˈəʊnli tuː ˈredi/"
     }
    },
-   "explanation": "**句型**：attending the medical out-patients departments... 为现在分词短语，作后置定语，修饰 the patients；feel 后接 that 引导的宾语从句；unless 引导条件状语从句；and 连接另一并列分句。\n**词组**：in the shape of「以……的形式」；in charge of「负责」；only too ready to do sth「非常乐意做某事」；provide sb with sth「向某人提供某物」。"
+   "explanation": "**重点单词**：adequate：充分的；tangible：看得见摸得着的；remedy：药物；ointment：药膏。\n**短语**：in the shape of = 以……的形式（此指药的形状）；carry home with them = 随身带回家；in charge of = 负责；only too ready to = 非常乐意；provide sb with sth = 向某人提供某物。\n**语法**：attending the medical out-patients departments 是现在分词短语作后置定语，修饰 patients；that they have not received... 是 feel 的宾语从句；从句中 unless 引导条件状语从句；and 连接前后两个并列分句。\n**整句意思**：去医院门诊看病的人，大多数都觉得手里不拎回点实实在在的药——一瓶药水、一盒药丸或一小罐药膏——就不算得到了充分治疗，而主管医生也巴不得满足这个要求。"
   },
   {
    "en": "There is no quicker method of disposing of patients than by giving them what they are asking for, and since most medical men in the Health Services are overworked and have little time for offering time-consuming and little-appreciated advice on such subjects as diet, right living, and the need for abandoning bad habits etc., the bottle, the box, and the jar are almost always granted them.",
    "zh": "病人要什么就给什么，没有比这样处理病人更快的方法了，因为卫生部门的大多数医生超负荷工作，所以没有多少时间提出一些既费时而又不受人欢迎的忠告，如注意饮食、生活有规律，需要克服坏习惯等等，结果就是把瓶药、盒药、罐药开给看病的人而完事大吉。",
-   "words": {},
-   "explanation": "**句型**：there be 句型的否定形式，含比较结构 no quicker ... than ...；what they are asking for 为宾语从句；since 引导原因状语从句；主句为被动语态 are granted them。\n**词组**：dispose of「处理，打发」；ask for「要求得到」；grant sb sth「给予某人某物」。"
+   "words": {
+    "disposing of": {
+     "zh": "打发、处理（dispose of 指把人或事处置掉）",
+     "pos": "phr.",
+     "ipa": "/dɪˈspəʊzɪŋ əv/"
+    },
+    "method": {
+     "zh": "方法、办法（处理问题的途径）",
+     "pos": "n.",
+     "ipa": "/ˈmeθəd/"
+    },
+    "overworked": {
+     "zh": "工作过度的、超负荷的（over- 前缀表示'过度'）",
+     "pos": "adj.",
+     "ipa": "/ˌəʊvəˈwɜːkt/"
+    },
+    "time-consuming": {
+     "zh": "费时的、耗时间的（复合形容词：consume time 倒装构成）",
+     "pos": "adj.",
+     "ipa": "/ˈtaɪm kənsjuːmɪŋ/"
+    },
+    "advice": {
+     "zh": "忠告、建议（不可数名词，一条建议为 a piece of advice）",
+     "pos": "n.",
+     "ipa": "/ədˈvaɪs/"
+    },
+    "diet": {
+     "zh": "饮食、日常伙食（通常与注意健康相关）",
+     "pos": "n.",
+     "ipa": "/ˈdaɪət/"
+    },
+    "abandoning": {
+     "zh": "抛弃、戒除（abandon 的动名词，abandon bad habits = 戒掉坏习惯）",
+     "pos": "v.",
+     "ipa": "/əˈbændənɪŋ/"
+    },
+    "granted": {
+     "zh": "准予、给予（grant 的过去分词，此处被动：药被开给病人）",
+     "pos": "v.",
+     "ipa": "/ˈɡrɑːntɪd/"
+    }
+   },
+   "explanation": "**重点单词**：disposing of：打发、处置；overworked：超负荷的；time-consuming：费时的；granted：被给予。\n**短语**：ask for = 要求、索要；such... as = 诸如……之类的；advice on = 关于……的忠告。\n**语法**：There is no quicker method... than by giving... 是'没有比……更……'的比较结构，实表最高级含义；since 引导原因状语从句；what they are asking for 是介词 by 后的宾语从句；are granted 是被动语态，grant sb sth 的被动形式。\n**整句意思**：要打发病人，最快的办法就是他们要什么就给什么；医生们忙得团团转，没工夫讲注意饮食、生活规律、戒掉坏毛病这类又费时又不讨好的忠告，于是药瓶药盒药罐子几乎总是照开不误。"
   },
   {
    "en": "Nor is it only the ignorant and ill-educated person who has such faith in the bottle of medicine.",
    "zh": "并不只是那些无知和没受过良好教育的人才迷信药瓶子。",
-   "words": {},
-   "explanation": "**句型**：nor 置于句首，引起部分倒装（is 提到主语 it 之前）；It is ... who ... 为强调句型，强调主语 the ignorant and ill-educated person。\n**词组**：have faith in「相信……」；the + 形容词（the ignorant）表示一类人。"
+   "words": {
+    "nor": {
+     "zh": "也不（否定词置于句首引起倒装）",
+     "pos": "conj.",
+     "ipa": "/nɔː/"
+    },
+    "ignorant": {
+     "zh": "无知的、愚昧的（不知道的、缺乏知识的）",
+     "pos": "adj.",
+     "ipa": "/ˈɪɡnərənt/"
+    },
+    "ill-educated": {
+     "zh": "未受过良好教育的（ill- 前缀表示'不良'）",
+     "pos": "adj.",
+     "ipa": "/ˌɪlˈedʒʊkeɪtɪd/"
+    },
+    "such": {
+     "zh": "这样的、如此的（指上文的 faith in medicine）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "faith": {
+     "zh": "迷信、深信（此处带讽刺意味的盲目信任）",
+     "pos": "n.",
+     "ipa": "/feɪθ/"
+    }
+   },
+   "explanation": "**重点单词**：nor：也不；ignorant：无知的；ill-educated：没受过良好教育的；faith：迷信。\n**短语**：such faith in = 对……如此迷信；only = 仅仅、只是。\n**语法**：Nor 置于句首表'也不'，引起部分倒装（nor is it...）；It is... who 是强调句型，被强调部分为 only the ignorant and ill-educated person。\n**整句意思**：迷信药瓶子的，还不光是那些没文化、没受过好教育的人呢。"
   },
   {
    "en": "It is recounted of Thomas Carlyle that when he found in his pocket what remained of a bottle of medicine formerly prescribed for an indisposition of Mrs. Carlyle's, Carlyle was entirely ignorant of what the bottle in his pocket contained, of the nature of the illness from which his friend was suffering, and of what had previously been wrong with his wife, but a medicine that had worked so well in one form of illness would surely be of equal benefit in another, and comforted by the thought of the help he was bringing to his friend, he hastened to Henry Taylor's house.",
    "zh": "据说托马斯·卡莱尔有过这么一件事：他听说朋友亨利·泰勒病了，就立刻跑去看他，衣袋里装上了他妻子不舒服时吃剩下的一瓶药，卡莱尔不知道药瓶子里装的是什么药，不知道他的朋友得的是什么病，也不知道妻子以前得的是什么病，只知道一种药对一种病有好处，肯定对另一种病也会有好处，想到能对朋友有所帮助，他感到很欣慰，于是急急忙忙来到了亨利·泰勒的家里。",
    "words": {
-    "prescribed": {
-     "zh": "开药方",
+    "recounted": {
+     "zh": "讲述、流传（recount 的过去分词，It is recounted that = 据说）",
      "pos": "v.",
-     "ipa": "/pɹəskɹˈaɪb/"
+     "ipa": "/rɪˈkaʊntɪd/"
+    },
+    "remained": {
+     "zh": "剩下、剩余（remain 的过去分词，what remained of = ……剩下的部分）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
+    },
+    "prescribed": {
+     "zh": "开（药方）（prescribe 的过去分词，医生开处方）",
+     "pos": "v.",
+     "ipa": "/prɪˈskraɪbd/"
     },
     "indisposition": {
-     "zh": "小病",
+     "zh": "小病、不舒服（轻微的身体不适）",
      "pos": "n.",
-     "ipa": "/ˌɪndɪspəˈzɪʃən/"
+     "ipa": "/ˌɪndɪspəˈzɪʃn/"
+    },
+    "entirely": {
+     "zh": "完全地、彻底地（entire 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtaɪəli/"
+    },
+    "ignorant": {
+     "zh": "不知道的、不了解的（be ignorant of = 对……一无所知）",
+     "pos": "adj.",
+     "ipa": "/ˈɪɡnərənt/"
+    },
+    "benefit": {
+     "zh": "好处、益处（be of benefit = 有益处）",
+     "pos": "n.",
+     "ipa": "/ˈbenɪfɪt/"
+    },
+    "hastened": {
+     "zh": "急忙赶往、赶快去（hasten 的过去式，表匆忙行动）",
+     "pos": "v.",
+     "ipa": "/ˈheɪsnd/"
     }
    },
-   "explanation": "**句型**：it 为形式主语，真正主语为 that 引导的从句；从句内 when 引导时间状语从句（what remained of... 作 found 的宾语从句）；be ignorant of 后接三个并列的 of 介词短语：第一、三个的宾语是 what 引导的从句（what the bottle in his pocket contained / what had previously been wrong with his wife），第二个的宾语是名词短语 the nature of the illness，其中 from which 引导定语从句，修饰 the illness；but 引出转折分句，comforted by... 为过去分词短语，作原因状语。\n**语法**：the help he was bringing to his friend 省略了关系代词 that；formerly prescribed 为过去分词短语，作后置定语。\n**词组**：be ignorant of「对……一无所知」；be of benefit「有好处」；hasten to「赶往」。"
+   "explanation": "**重点单词**：recounted：据说、流传；prescribed：开（药）；indisposition：小恙；hastened：急忙赶往。\n**短语**：It is recounted of sb that... = 据说某人……；be ignorant of = 对……一无所知；suffer from = 患（病）；be of equal benefit = 同样有益；comforted by = 受到……的安慰。\n**语法**：It is recounted... that... 中 it 为形式主语，真正主语是 that 从句；what remained of... 与 what the bottle contained 是名词性从句；the nature of the illness from which his friend was suffering 中 from which 是介词提前的定语从句；would surely be 表委婉推测；comforted by... 是过去分词短语作原因状语。\n**课文背景**：Thomas Carlyle（1795–1881）是苏格兰著名散文家、历史学家，Henry Taylor 是他的好友、英国剧作家；这则轶事讽刺了人们对药物的盲目信任——药效如何、治的什么病一概不知，却照样坚信药到病除。\n**整句意思**：据说卡莱尔有一次发现衣袋里还剩着太太之前不舒服时吃剩的一瓶药，他既不知道瓶里装的是什么，也不知道朋友得的是什么病、太太当初哪里不舒服，但心想：一种药治好过一种病，对别的病肯定也管用。一想到能帮上朋友的忙，他心里很欣慰，便急急忙忙奔亨利·泰勒家去了。"
   },
   {
    "en": "History does not relate whether his friend accepted his medical help, but in all probability he did.",
    "zh": "他的朋友是否接受了他的药物治疗，历史没有记载，但很可能接受了。",
-   "words": {},
-   "explanation": "**句型**：whether 引导宾语从句；but 连接转折分句，he did 中的 did 代替 accepted his medical help。\n**词组**：in all probability「很可能」。"
+   "words": {
+    "history": {
+     "zh": "历史（此指历史记载、史料，拟人化作主语）",
+     "pos": "n.",
+     "ipa": "/ˈhɪstri/"
+    },
+    "relate": {
+     "zh": "讲述、记载（书面语，指史料记述某事）",
+     "pos": "v.",
+     "ipa": "/rɪˈleɪt/"
+    },
+    "whether": {
+     "zh": "是否（引导宾语从句，表两种可能中哪一种）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə(r)/"
+    },
+    "accepted": {
+     "zh": "接受、采纳（accept 的过去式，指同意接受治疗）",
+     "pos": "v.",
+     "ipa": "/əkˈseptɪd/"
+    },
+    "medical": {
+     "zh": "医学的、医疗的（与诊治、药物有关的）",
+     "pos": "adj.",
+     "ipa": "/ˈmedɪkl/"
+    },
+    "probability": {
+     "zh": "可能性、概率（某事很可能发生）",
+     "pos": "n.",
+     "ipa": "/ˌprɒbəˈbɪləti/"
+    },
+    "in all probability": {
+     "zh": "十有八九、非常可能（固定短语，表有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/ɪn ɔːl ˌprɒbəˈbɪləti/"
+    }
+   },
+   "explanation": "**重点单词**：relate：记载、讲述；whether：是否；accepted：接受；probability：可能性。\n**短语**：in all probability = 十有八九、很可能；medical help = 药物治疗、医治。\n**语法**：whether 引导宾语从句 whether his friend accepted his medical help，作 relate 的宾语；主句用一般现在时 does not relate，从句用一般过去时 accepted；but 分句中的 he did 用助动词 did 替代前文的 accepted his medical help，避免重复。\n**课文背景**：作者故意用 history does not relate 这种史书笔法来记述朋友吃药的小事，一本正经地说\"史无记载\"，庄词谐用，带有幽默色彩。\n**整句意思**：史书上没写他朋友到底吃没吃那些药，不过十有八九是吃了。"
   },
   {
    "en": "The great advantage of taking medicine is that it makes no demands on the taker beyond that of putting up with for a moment with a disgusting taste, and that is what all patients demand of their doctors -- to be cured at no inconvenience to themselves.",
    "zh": "服药的最大优点是：除了暂时忍受一下令人作呕的味道外，对服药人别无其他要求，这也正是病人对医生的要求——病要治好，但不要太麻烦。",
    "words": {
-    "inconvenience": {
-     "zh": "不便",
+    "advantage": {
+     "zh": "优点、有利之处（某事物带来的好处）",
      "pos": "n.",
-     "ipa": "/ˌɪnkənvˈinjəns/"
+     "ipa": "/ədˈvɑːntɪdʒ/"
+    },
+    "taking medicine": {
+     "zh": "服药（take medicine 固定搭配，take 表示服用）",
+     "pos": "phr.",
+     "ipa": "/ˈteɪkɪŋ ˈmedsn/"
+    },
+    "makes no demands on": {
+     "zh": "对……不作任何要求（make demands on sb 固定搭配，此处加 no 表完全无要求）",
+     "pos": "phr.",
+     "ipa": "/meɪks nəʊ dɪˈmɑːndz ɒn/"
+    },
+    "taker": {
+     "zh": "服用者、接受者（take 加 -er 构成的名词，此指服药的人）",
+     "pos": "n.",
+     "ipa": "/ˈteɪkə(r)/"
+    },
+    "beyond": {
+     "zh": "超出、除……之外（再无别的）",
+     "pos": "prep.",
+     "ipa": "/bɪˈjɒnd/"
+    },
+    "putting up with": {
+     "zh": "忍受、容忍（put up with 固定短语的动名词形式）",
+     "pos": "phr.",
+     "ipa": "/ˈpʌtɪŋ ʌp wɪð/"
+    },
+    "disgusting": {
+     "zh": "令人作呕的、恶心的（形容味道极难闻、难以下咽）",
+     "pos": "adj.",
+     "ipa": "/dɪsˈɡʌstɪŋ/"
+    },
+    "cured": {
+     "zh": "治愈、治好（cure 的过去分词，to be cured 表被治好）",
+     "pos": "v.",
+     "ipa": "/kjʊəd/"
+    },
+    "inconvenience": {
+     "zh": "不便、麻烦（给自己带来的困扰）",
+     "pos": "n.",
+     "ipa": "/ˌɪnkənˈviːniəns/"
     }
    },
-   "explanation": "**句型**：that 引导表语从句；that of putting up with... 中的 that 代替 demand；and 后分句中 what 引导表语从句；破折号后的不定式 to be cured... 作补充说明。\n**词组**：make demands on「对……提出要求」；put up with「忍受」；demand sth of sb「向某人要求某物」；at no inconvenience to oneself「不给自己带来麻烦」。"
+   "explanation": "**重点单词**：advantage：优点；taker：服药者；beyond：除……之外；disgusting：令人作呕的。\n**短语**：make no demands on = 对……不作任何要求；put up with = 忍受；demand sth of sb = 向某人要求某事（demand of their doctors）；at no inconvenience = 毫无麻烦。\n**语法**：第一个 that 引导表语从句，说明 The great advantage 的具体内容；beyond that of... 中的 that 替代前面的 the demand，避免重复；what all patients demand of their doctors 是表语从句；破折号后的 to be cured at no inconvenience to themselves 是不定式（被动语态），具体说明病人要求的内容。\n**课文背景**：作者借\"吃药最省事\"这一点调侃病人只想被动治病、自己一点不受罪的心态，语带讽刺。\n**整句意思**：吃药的好处就在于：服药的人除了忍一下那股难闻的味道，别的什么都不用付出；而病人对医生的期望也正是如此——病要治好，自己还不受一点罪。"
   }
  ]
 }

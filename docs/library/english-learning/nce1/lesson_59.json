@@ -5,156 +5,518 @@
    "en": "I want some envelopes, please.",
    "zh": "请给我拿几个信封。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要、要买（购物时表示想得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "some": {
+     "zh": "一些、几个（用于肯定句，修饰复数或不可数名词）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "envelopes": {
-     "zh": "信封",
+     "zh": "信封（envelope 的复数，指寄信用的封套）",
      "pos": "n.",
-     "ipa": "/ˈɛnvəlˌoʊp/"
+     "ipa": "/ˈenvələʊps/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，放句尾使请求更客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
     }
    },
-   "explanation": "**句型**：I want + 物品 + please，陈述句表达请求，口语中相当于 Please give me...\n**语法**：some 用于肯定句，修饰复数可数名词 envelopes；please 置于句尾，前面加逗号。\n**词组**：want + 名词「想要……」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **shop assistant** () 售货员"
+   "explanation": "**重点单词**：want：想要；some：一些；envelopes：信封（复数）；please：请。\n**短语**：some envelopes = 一些信封；I want ..., please = 我想要……，劳驾（购物常用句式）。\n**语法**：一般现在时陈述句，结构为「主语 I + 谓语 want + 宾语 some envelopes」，please 放在句尾使语气客气。\n**课文背景**：这是顾客走进文具店向店员提出购买请求的开场白。\n**整句意思**：劳驾，我想买几个信封。"
   },
   {
    "en": "Do you want the large size or the small size?",
    "zh": "您要大号的还是小号的？",
    "words": {
+    "do": {
+     "zh": "助动词，构成疑问句（本身无实义）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指某个）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "large": {
+     "zh": "大的、大号的（指尺寸型号）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
     "size": {
-     "zh": "尺寸，尺码，大小",
+     "zh": "尺寸、号码、型号（指商品的规格）",
      "pos": "n.",
-     "ipa": "/ˈsaɪz/"
+     "ipa": "/saɪz/"
+    },
+    "or": {
+     "zh": "还是、或者（连接选择疑问句中的两个选项）",
+     "pos": "conj.",
+     "ipa": "/ɔː/"
+    },
+    "small": {
+     "zh": "小的、小号的（指尺寸型号）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
     }
    },
-   "explanation": "**句型**：选择疑问句：一般疑问句 + A or B？回答时选其一，不能用 yes/no。\n**语法**：the large size / the small size 用 the 特指店里的大号/小号。\n**词组**：size「尺码、号」。"
+   "explanation": "**重点单词**：size：尺寸、号码；large：大的；or：还是（引出另一选项）；small：小的。\n**短语**：the large size = 大号；the small size = 小号。\n**语法**：选择疑问句，结构是「一般疑问句 + or + 另一选项」。回答时不能用 Yes 或 No，要直接说出所选的一项，如 The large size, please。\n**整句意思**：您是想要大号的，还是小号的呢？"
   },
   {
    "en": "The large size, please.",
    "zh": "请拿大号的。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指前文提到的型号）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "large": {
+     "zh": "大的、大号的",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
     "size": {
-     "zh": "尺寸，尺码，大小",
+     "zh": "尺寸、号码、型号",
      "pos": "n.",
-     "ipa": "/ˈsaɪz/"
+     "ipa": "/saɪz/"
+    },
+    "please": {
+     "zh": "请（表示客气的请求语气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "the large size": {
+     "zh": "大号（指大尺寸的那种商品）",
+     "pos": "phr.",
+     "ipa": "/ðə ˈlɑːdʒ saɪz/"
     }
    },
-   "explanation": "**语法**：省略句，完整形式为 I want the large size, please；回答选择疑问句时直接说出所选项。\n**词组**：the large size「大号的」；please 置于句尾表示礼貌。"
+   "explanation": "**短语**：The large size, please. = 请给我拿大号的；please 置于句尾同样表示客气。\n**语法**：省略句，完整形式为「I want the large size, please.」。回答选择疑问句时，通常省去与问句重复的部分，只保留所选项。\n**整句意思**：麻烦您，给我拿大号的。"
   },
   {
    "en": "Do you have any writing paper?",
    "zh": "您有信纸吗？",
    "words": {
+    "do": {
+     "zh": "助动词，构成一般疑问句",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "have": {
+     "zh": "有、拥有（指店里备有某货品）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "any": {
+     "zh": "一些、任何（多用于疑问句和否定句）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "writing": {
+     "zh": "书写（write 的动名词，此处作定语修饰 paper）",
+     "pos": "n.",
+     "ipa": "/ˈraɪtɪŋ/"
+    },
+    "paper": {
+     "zh": "纸（不可数名词，一张纸要说 a piece of paper）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə/"
+    },
     "writing paper": {
-     "zh": "信纸",
-     "pos": "",
-     "ipa": "/ˈɹaɪtɪŋ ˈpeɪpɚ/"
+     "zh": "信纸（写信用的纸张）",
+     "pos": "phr.",
+     "ipa": "/ˈraɪtɪŋ ˈpeɪpə/"
     }
    },
-   "explanation": "**句型**：一般疑问句，助动词 do 提前；have 是实义动词「有」。\n**语法**：any 用于疑问句，修饰不可数名词 writing paper。\n**词组**：writing paper「信纸」，paper 作「纸」讲不可数。"
+   "explanation": "**重点单词**：have：有；any：一些（常用于疑问句）；paper：纸（不可数名词）。\n**短语**：writing paper = 信纸（writing 作定语修饰 paper）；Do you have ...? = 你有……吗（询问是否备有某物）。\n**语法**：借助动词 do 构成的一般疑问句；paper 是不可数名词，疑问句中用 any 修饰，肯定句才多用 some。\n**整句意思**：请问你们这儿有信纸卖吗？"
   },
   {
    "en": "Yes, we do.",
    "zh": "有。",
-   "words": {},
-   "explanation": "**语法**：Do you have...? 的肯定简答：Yes, 主语 + do；店员以 we（本店）作答。\n**词组**：简答时不重复 writing paper。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "we": {
+     "zh": "我们（第一人称复数主格代词，此处指店员一方）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "do": {
+     "zh": "助动词，此处代替上句中的动词 have，避免重复",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "we do": {
+     "zh": "我们有（代词加助动词的简答结构，do 替代 have）",
+     "pos": "phr.",
+     "ipa": "/wiː duː/"
+    },
+    "yes, we do": {
+     "zh": "是的，我们有（一般疑问句的肯定简略回答）",
+     "pos": "phr.",
+     "ipa": "/jes wiː duː/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的；we：我们（指店员一方）；do：此处代替上句中的动词 have，避免重复。\n**短语**：Yes, we do. = 是的，我们有——一般疑问句的肯定简略回答，结构为「Yes, 主语 + do」。\n**语法**：简略回答句。完整说法是 Yes, we have some writing paper.，口语中用助动词 do 代替整个动词部分，使回答简洁。\n**整句意思**：有的，我们这儿有。"
   },
   {
    "en": "I don't have any small pads. I only have large one. Do you want a pad?",
    "zh": "我没有小本的信纸，只有大本的。您要一本吗？",
    "words": {
+    "don't": {
+     "zh": "不（do not 的缩写，用于构成否定句）",
+     "pos": "v.",
+     "ipa": "/dəʊnt/"
+    },
+    "have": {
+     "zh": "有、备有（指店里存货）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "any": {
+     "zh": "一些、任何（用于否定句，常译作「一点也（不）」）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "small": {
+     "zh": "小的、小号的",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
     "pads": {
-     "zh": "信纸簿",
+     "zh": "便笺本、本子（pad 的复数，指一叠可撕的本子）",
      "pos": "n.",
-     "ipa": "/ˈpæd/"
+     "ipa": "/pædz/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "one": {
+     "zh": "一个（代替前面提到的同类可数名词，避免重复）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
     },
     "pad": {
-     "zh": "信纸簿",
+     "zh": "本子、便笺本（指一叠装订好的纸）",
      "pos": "n.",
-     "ipa": "/ˈpæd/"
+     "ipa": "/pæd/"
+    },
+    "want": {
+     "zh": "想要、要（询问对方的需求）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
     }
    },
-   "explanation": "**语法**：否定句用 any 修饰复数可数名词 pads；only「只」位于实义动词 have 之前；标准写法为 large ones，ones 代替 pads（原句作 large one）。\n**词组**：pad「信笺簿、便笺本」，可数名词。"
+   "explanation": "**重点单词**：pad：便笺本、本子；only：只、仅仅；one：一个（代替前文提到的同类名词）；any：一些（用于否定句）。\n**短语**：don't have any = 一点也没有；only have = 只有；a pad = 一本。\n**语法**：don't 是 do not 的缩写，构成一般现在时否定句，否定句中用 any 修饰复数名词 pads；large one 中的 one 代替可数名词 pad，避免重复；末句 Do you want a pad? 是一般疑问句，a 表示「一本」。\n**整句意思**：小本的我这儿没有，只有大本的，您要买一本吗？"
   },
   {
    "en": "Yes, please.",
    "zh": "好，请拿一本。",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 Yes, I want a pad, please；用于接受对方的提议。\n**词组**：Yes, please.「好的，请给我」，与 No, thank you. 相对。"
+   "words": {
+    "yes": {
+     "zh": "是的、好的（表示同意或接受对方提议）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，用于客气地请求或接受服务）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的、好的；please：请（礼貌用语）。\n**短语**：Yes, please = 好的，麻烦您（礼貌地接受对方的服务或提议），与拒绝时说的 No, thank you 相对应。\n**语法**：省略句，please 后省略了具体的请求内容，完整意思是 Yes, please give me one。\n**整句意思**：好的，那就请给我拿一本。"
   },
   {
    "en": "And I want some glue.",
    "zh": "我还要些胶水。",
    "words": {
+    "and": {
+     "zh": "而且、还（连接前后句子，补充另一件事）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要（希望得到某样东西）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "some": {
+     "zh": "一些（修饰不可数名词，表示不确切的量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
     "glue": {
-     "zh": "胶水",
+     "zh": "胶水（用来粘贴东西的黏性物质，不可数名词）",
      "pos": "n.",
-     "ipa": "/ɡlˈu/"
+     "ipa": "/ɡluː/"
     }
    },
-   "explanation": "**语法**：句首 and 承接上文，表示追加；some 修饰不可数名词 glue。\n**词组**：glue「胶水」，不可数名词。"
+   "explanation": "**重点单词**：want：想要；some：一些；glue：胶水。\n**语法**：一般现在时，want + 名词表示「想要某物」；glue 是不可数名词，用 some 修饰表示「一些」；句首的 And 承接上文，意思是「另外我还要……」。\n**整句意思**：我还想买一些胶水。"
   },
   {
    "en": "A bottle of glue.",
    "zh": "一瓶胶水。",
    "words": {
-    "glue": {
-     "zh": "胶水",
+    "a": {
+     "zh": "一（个）（不定冠词，泛指一个）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "bottle": {
+     "zh": "瓶子（盛装液体的容器，此处作量词）",
      "pos": "n.",
-     "ipa": "/ɡlˈu/"
+     "ipa": "/ˈbɒtl/"
+    },
+    "of": {
+     "zh": "……的（与前面的名词构成数量词组）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "a bottle of": {
+     "zh": "一瓶（用容器计量胶水这类不可数名词的词组）",
+     "pos": "phr.",
+     "ipa": "/ə ˈbɒtl əv/"
     }
    },
-   "explanation": "**语法**：省略句，只保留名词短语 a bottle of glue；此处是店员复述顾客的要求，可理解为 (You want) a bottle of glue?；用容器 a bottle of 表达不可数名词 glue 的数量。\n**词组**：a bottle of + 不可数名词「一瓶……」。"
+   "explanation": "**短语**：a bottle of glue = 一瓶胶水；英语中不可数名词常用「容器 + of + 名词」表示数量，如 a bottle of milk（一瓶牛奶）、a cup of tea（一杯茶）。\n**语法**：省略句，完整形式是 (I want) a bottle of glue，购物口语中常省略主语和动词，简洁自然。\n**整句意思**：请给我来一瓶胶水。"
   },
   {
    "en": "And I want a large box of chalk, too.",
    "zh": "我还要一大盒粉笔。",
    "words": {
-    "chalk": {
-     "zh": "粉笔",
+    "and": {
+     "zh": "而且、还（承接上文，引出另一件要买的东西）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "want": {
+     "zh": "想要（希望得到某样东西）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "large": {
+     "zh": "大的、大号的（指尺寸大，比 big 稍正式）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "box": {
+     "zh": "盒子（此处作量词，指一盒）",
      "pos": "n.",
-     "ipa": "/ˈtʃɑk/"
+     "ipa": "/bɒks/"
+    },
+    "chalk": {
+     "zh": "粉笔（在黑板上写字用，不可数名词）",
+     "pos": "n.",
+     "ipa": "/tʃɔːk/"
+    },
+    "too": {
+     "zh": "也、还（放在句末，表示在已有基础上再添加）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：句首 and 表示追加；too「也」置于句末，前面常用逗号。\n**词组**：a box of chalk「一盒粉笔」；chalk「粉笔」不可数。"
+   "explanation": "**重点单词**：large：大的；chalk：粉笔；too：也。\n**短语**：a large box of chalk = 一大盒粉笔；too 放在句末表示「也、还」。\n**语法**：chalk 是不可数名词，不能说 a chalk，要借助量词说 a box of chalk；句首的 And 和句末的 too 前后呼应，都表示在已买东西的基础上「再添加一样」。\n**整句意思**：我另外还想要一大盒粉笔。"
   },
   {
    "en": "I only have small boxes. Do you want one?",
    "zh": "我只有小盒的。您要一盒吗？",
-   "words": {},
-   "explanation": "**语法**：one 代替 a small box（单数可数名词），避免重复；only 位于实义动词 have 之前。\n**词组**：small boxes「小盒的」；Do you want one?「您要一盒吗？」"
+   "words": {
+    "only": {
+     "zh": "只、仅仅（表示没有别的，限于这个程度）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "have": {
+     "zh": "有（拥有某物）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "small": {
+     "zh": "小的（尺寸不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "boxes": {
+     "zh": "盒子（box 的复数，以 x 结尾的词加 -es）",
+     "pos": "n.",
+     "ipa": "/ˈbɒksɪz/"
+    },
+    "do": {
+     "zh": "（助动词）本身无实义，提到句首构成疑问句",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，主格宾格同形）",
+     "pos": "pron.",
+     "ipa": "/ju/"
+    },
+    "want": {
+     "zh": "想要（希望得到某样东西）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "one": {
+     "zh": "一个（代词，代替上文提到的同类事物）",
+     "pos": "pron.",
+     "ipa": "/wʌn/"
+    }
+   },
+   "explanation": "**重点单词**：only：只、仅仅；one：一个（代词）。\n**语法**：Do you want one? 是一般现在时的一般疑问句，要把助动词 do 提到句首；one 在这里代替上文的 a box of chalk，避免重复名词；boxes 是 box 的复数，box 以 x 结尾，变复数要加 -es。\n**整句意思**：我这里只有小盒装的，您要不要来一盒？"
   },
   {
    "en": "No, thank you.",
    "zh": "不了，谢谢。",
-   "words": {},
-   "explanation": "**语法**：省略句，完整形式为 No, I don't；用于婉拒。\n**词组**：No, thank you.「不了，谢谢」，与 Yes, please. 相对。"
+   "words": {
+    "no": {
+     "zh": "不、不用（表示拒绝或作否定回答）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "thank": {
+     "zh": "感谢（对别人的好意表示谢意）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/ju/"
+    },
+    "thank you": {
+     "zh": "谢谢你（表达谢意的固定礼貌用语）",
+     "pos": "phr.",
+     "ipa": "/θæŋk juː/"
+    }
+   },
+   "explanation": "**短语**：No, thank you = 不了，谢谢（礼貌地谢绝对方的提议，比生硬的 No 更客气）。\n**课文背景**：这是文具店购物对话的收尾，店员问顾客要不要小盒粉笔，顾客婉言谢绝。\n**整句意思**：不用了，谢谢你。"
   },
   {
    "en": "Is that all?",
    "zh": "就要这些吗？",
-   "words": {},
-   "explanation": "**句型**：一般疑问句，be 动词 is 提前；that 指顾客所要的全部东西。\n**词组**：Is that all?「就要这些吗？」购物、点餐时的常用语。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式，构成疑问句时提到句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that": {
+     "zh": "那、那个（指代刚刚提到的货物）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "all": {
+     "zh": "全部、所有（此指所买的东西是否都在内）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    }
+   },
+   "explanation": "**重点单词**：all：全部、所有，此处指所买的东西；that：那个，指代要买的货物。\n**短语**：Is that all? = 就这些吗？购物时店员或顾客常用这句话确认是否还需要别的。\n**语法**：一般疑问句，be 动词 is 提到主语 that 之前构成问句，朗读时句尾用升调。\n**整句意思**：您要买的就这些了吗？"
   },
   {
    "en": "That's all, thank you.",
    "zh": "就这些，谢谢。",
-   "words": {},
-   "explanation": "**语法**：That's = That is；主系表结构，all 是代词作表语，that 指所要的东西。\n**词组**：That's all.「就这些」，表示没有别的了。"
+   "words": {
+    "that's": {
+     "zh": "那是……（that is 的缩写形式，口语中常用）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "all": {
+     "zh": "全部、就这么些（此指要买的东西到此为止）",
+     "pos": "pron.",
+     "ipa": "/ɔːl/"
+    },
+    "thank": {
+     "zh": "感谢、谢谢（对别人的帮助或服务表示感谢）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，购物时对店员用「您」更礼貌）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：all：全部；thank：感谢。\n**短语**：That's all = 就这些、完了，常用来结束购物或谈话；thank you = 谢谢你。\n**语法**：That's 是 That is 的缩写，撇号加 s 代表 is，英语对话中习惯用缩写形式使语气更自然。\n**整句意思**：我要买的就是这些了，谢谢您。"
   },
   {
    "en": "What else do you want?",
    "zh": "您还要什么吗？",
-   "words": {},
-   "explanation": "**句型**：特殊疑问句：what else + do + 主语 + 动词原形？else 修饰疑问词 what。\n**词组**：what else「还有什么」，else 放在疑问词之后。"
+   "words": {
+    "what": {
+     "zh": "什么（用于询问事物的疑问词）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "else": {
+     "zh": "别的、其他的（放在疑问词后，表示「还……」）",
+     "pos": "adv.",
+     "ipa": "/els/"
+    },
+    "do": {
+     "zh": "（助动词，构成疑问句，本身没有「做」的意思）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "want": {
+     "zh": "想要、要（表示希望得到某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    }
+   },
+   "explanation": "**重点单词**：else：别的、另外的；want：想要。\n**短语**：What else...? = 还要什么？else 必须紧跟在疑问词 what 后面。\n**语法**：特殊疑问句结构：疑问词 What else + 助动词 do + 主语 you + 动词原形 want。do 在此只起构成疑问句的作用，本身没有实义。\n**整句意思**：您还需要别的什么东西吗？"
   },
   {
    "en": "I want my change.",
    "zh": "我要找的零钱。",
    "words": {
+    "i": {
+     "zh": "我（第一人称单数代词，任何时候都要大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "want": {
+     "zh": "想要、要（此指要求对方给出某物）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
+    },
+    "my": {
+     "zh": "我的（形容词性物主代词，后面必须跟名词）",
+     "pos": "pron.",
+     "ipa": "/maɪ/"
+    },
     "change": {
-     "zh": "零钱，找给的钱",
+     "zh": "零钱、找头（付款后找回的钱；change 更常见的意思是「改变」）",
      "pos": "n.",
-     "ipa": "/ˈtʃeɪndʒ/"
+     "ipa": "/tʃeɪndʒ/"
     }
    },
-   "explanation": "**语法**：my 为形容词性物主代词，修饰名词 change。\n**词组**：change「零钱、找头」，不可数；my change「该找给我的零钱」。"
+   "explanation": "**重点单词**：change：此处指「零钱、找头」，注意它更常见的意思是「改变」，要结合语境判断。\n**短语**：my change = 找给我的零钱。\n**语法**：my 是形容词性物主代词，放在名词 change 前表示「我的」。\n**课文背景**：这是一段商店购物对话：顾客付完钱后，店员问还买不买别的东西，顾客提醒店员还没找零钱。\n**整句意思**：您还得找给我零钱呢。"
   }
  ]
 }

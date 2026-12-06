@@ -4,160 +4,550 @@
   {
    "en": "I was being tested for a driving licence for the third time.",
    "zh": "我第3次接受驾驶执照考试。",
-   "words": {},
-   "explanation": "**语法**：过去进行时的被动语态 was being tested，表示动作当时正在进行。\n**词组**：test sb. for sth.「考核某人……」；for the third time「第三次」，for 表示第几次。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **murder** (n.) 谋杀\n- **instruct** (v.) 命令，指示"
+   "words": {
+    "tested": {
+     "zh": "测试、考核（test 的过去分词，此处指被考驾照）",
+     "pos": "v.",
+     "ipa": "/ˈtestɪd/"
+    },
+    "driving": {
+     "zh": "驾驶、开车（drive 的动名词，修饰 licence 指驾驶技能）",
+     "pos": "n.",
+     "ipa": "/ˈdraɪvɪŋ/"
+    },
+    "licence": {
+     "zh": "执照、许可证（英式拼写，美式为 license，此处指驾照）",
+     "pos": "n.",
+     "ipa": "/ˈlaɪsəns/"
+    },
+    "third": {
+     "zh": "第三（序数词，表示次数排序）",
+     "pos": "num.",
+     "ipa": "/θɜːd/"
+    },
+    "time": {
+     "zh": "次、回（此处不是指时间，而是指做事的次数）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    },
+    "for": {
+     "zh": "为了、为（表示考试的目的）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：licence：执照；tested：被考核；third：第三。\n**短语**：driving licence = 驾驶执照；for the third time = 第三次；be tested for... = 为获得……而接受考试。\n**语法**：was being tested 是过去进行时的被动语态，表示“当时正在被考核”，结构为 was/were + being + 过去分词。\n**整句意思**：我当时正在为考驾照接受第三次考试。"
   },
   {
    "en": "I had been asked to drive in heavy traffic and had done so successfully.",
    "zh": "按照要求在车辆拥挤的路上驾驶，我圆满地完成了。",
-   "words": {},
-   "explanation": "**语法**：过去完成时的被动语态 had been asked，表示先于当时发生的动作；had been asked 与 had done 为并列谓语。\n**词组**：ask sb. to do sth.「要求某人做某事」；heavy traffic「拥挤的车流」；do so「照做」，so 指代前文 to drive in heavy traffic。"
+   "words": {
+    "asked": {
+     "zh": "要求、请求（ask 的过去分词，此处用于被动结构，指被要求做某事）",
+     "pos": "v.",
+     "ipa": "/ˈɑːskt/"
+    },
+    "heavy": {
+     "zh": "大量的、密集的（修饰交通时指车流量大，而非重量重）",
+     "pos": "adj.",
+     "ipa": "/ˈhevi/"
+    },
+    "traffic": {
+     "zh": "交通、路上来往的车辆",
+     "pos": "n.",
+     "ipa": "/ˈtræfɪk/"
+    },
+    "done": {
+     "zh": "做、完成（do 的过去分词，指按要求完成了驾驶任务）",
+     "pos": "v.",
+     "ipa": "/dʌn/"
+    },
+    "so": {
+     "zh": "这样、如此（指代前文提到的“在拥挤路上开车”这件事）",
+     "pos": "pron.",
+     "ipa": "/səʊ/"
+    },
+    "successfully": {
+     "zh": "成功地、顺利地（指圆满完成任务）",
+     "pos": "adv.",
+     "ipa": "/səkˈsesfəli/"
+    }
+   },
+   "explanation": "**重点单词**：heavy：此处指“繁忙的、拥挤的”，不是“重的”；successfully：成功地。\n**短语**：heavy traffic = 繁忙拥挤的交通；do so = 这样做、照着做。\n**语法**：had been asked 和 had done 都用过去完成时（had + 过去分词），表示这些动作发生在“开始有信心”等过去动作之前；had been asked 是过去完成时的被动语态，指“被考官要求”。\n**整句意思**：考官要求我在车多的路上开车，我顺利地照办了。"
   },
   {
    "en": "After having been instructed to drive out of town, I began to acquire confidence.",
    "zh": "在接到把车开出城的指令后，我开始有了信心。",
    "words": {
     "instructed": {
-     "zh": "被命令（过去分词）",
+     "zh": "指示、指令（instruct 的过去分词，指考官正式下指令）",
      "pos": "v.",
-     "ipa": "/ˌɪnstɹˈʌktəd/"
+     "ipa": "/ɪnˈstrʌktɪd/"
+    },
+    "after": {
+     "zh": "在……之后（引导时间顺序）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，后接 to do 表示开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
     },
     "acquire": {
-     "zh": "取得，获得",
+     "zh": "获得、逐渐养成（多与信心、技能等抽象名词搭配，强调慢慢得到）",
      "pos": "v.",
-     "ipa": "/əkwˈaɪɚ/"
+     "ipa": "/əˈkwaɪə(r)/"
     },
     "confidence": {
-     "zh": "信心",
+     "zh": "信心、自信（指对自己驾驶能力的把握）",
      "pos": "n.",
-     "ipa": "/ˈkɑnfədəns/"
+     "ipa": "/ˈkɒnfɪdəns/"
+    },
+    "town": {
+     "zh": "城镇、城区（out of town 指离开城区）",
+     "pos": "n.",
+     "ipa": "/taʊn/"
     }
    },
-   "explanation": "**语法**：after 为介词，后接完成式被动语态的动名词 having been instructed，其逻辑主语为主句主语 I，动作先于 began 发生。\n**词组**：instruct sb. to do sth.「指示某人做某事」；begin to do sth.「开始做某事」；acquire confidence「树立信心」。"
+   "explanation": "**重点单词**：instruct：指令、指示；acquire：获得；confidence：信心。\n**短语**：drive out of town = 把车开出城；acquire confidence = 获得信心（acquire 常与 knowledge、confidence 等抽象名词搭配）。\n**语法**：After having been instructed 是完成式被动动名词短语，having been + 过去分词表示“在被下指令之后”，该动作先于主句动作 began 发生。\n**整句意思**：接到把车开出城的指令之后，我渐渐有了信心。"
   },
   {
    "en": "Sure that I had passed, I was almost beginning to enjoy my test.",
    "zh": "确信我已通过考试，所以我几乎开始喜欢起这次考试。",
-   "words": {},
-   "explanation": "**句型**：Sure that... 形容词短语作状语，说明主语 I 的状态（相当于 Being sure that...）；that 从句说明 sure 的内容。\n**语法**：that 从句用过去完成时 had passed，表示已经完成的动作。\n**词组**：be sure that...「确信……」。"
+   "words": {
+    "sure": {
+     "zh": "确信的、有把握的（表示主观上很肯定）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə(r)/"
+    },
+    "passed": {
+     "zh": "通过、及格（pass 的过去分词，此处指通过考试）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "almost": {
+     "zh": "几乎、差不多（表示接近某种程度）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlməʊst/"
+    },
+    "beginning": {
+     "zh": "开始（begin 的现在分词，用于进行时）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡɪnɪŋ/"
+    },
+    "enjoy": {
+     "zh": "享受、喜欢（表示从中感到乐趣）",
+     "pos": "v.",
+     "ipa": "/ɪnˈdʒɔɪ/"
+    },
+    "test": {
+     "zh": "考试、测试（此处指驾照路考）",
+     "pos": "n.",
+     "ipa": "/test/"
+    }
+   },
+   "explanation": "**重点单词**：sure：确信；passed：通过；enjoy：享受、喜欢。\n**短语**：sure that... = 确信……；begin to do = 开始做某事。\n**语法**：Sure that I had passed 是形容词短语作状语，置于句首描述主语“我”的心理状态，相当于 Being sure that...；had passed 用过去完成时，表示“确信已通过”发生在“开始享受考试”之前。\n**整句意思**：我认定自己肯定过关了，所以甚至开始觉得这场考试还挺有意思。"
   },
   {
    "en": "The examiner must have been pleased with my performance, for he smiled and said.",
    "zh": "主考人对我的驾驶想必是满意的，因为他微笑着说：",
    "words": {
     "examiner": {
-     "zh": "主考人",
+     "zh": "主考人、考官（examine 的名词形式，指负责考核驾照的人）",
      "pos": "n.",
-     "ipa": "/ɪɡzˈæmənɚ/"
+     "ipa": "/ɪɡˈzæmɪnə(r)/"
+    },
+    "must have been": {
+     "zh": "想必是、一定是（must have done 结构，对过去情况的肯定推测）",
+     "pos": "phr.",
+     "ipa": "/məst həv biːn/"
+    },
+    "pleased": {
+     "zh": "满意的、高兴的（be pleased with 表示对……感到满意）",
+     "pos": "adj.",
+     "ipa": "/pliːzd/"
+    },
+    "performance": {
+     "zh": "表现、发挥（此处指作者在路考中的驾驶表现）",
+     "pos": "n.",
+     "ipa": "/pəˈfɔːməns/"
+    },
+    "for": {
+     "zh": "因为（并列连词，引导补充说明的理由分句）",
+     "pos": "conj.",
+     "ipa": "/fɔː(r)/"
+    },
+    "smiled": {
+     "zh": "微笑（smile 的过去式，表示友好的神情）",
+     "pos": "v.",
+     "ipa": "/smaɪld/"
     }
    },
-   "explanation": "**语法**：must have been「想必……」，must have + 过去分词表示对已发生情况的肯定推测。\n**句型**：for 为并列连词，连接并列分句表示原因；smiled 与 said 为并列谓语。\n**词组**：be pleased with sth.「对……满意」。"
+   "explanation": "**重点单词**：examiner：考官；performance：表现；pleased：满意的。\n**短语**：be pleased with... = 对……感到满意；must have been = 想必是（对过去的推测）。\n**语法**：must have been pleased 是“情态动词 + have + 过去分词”结构，表示对过去情况的肯定推测；for 是并列连词，表示“因为”，用来补充推断的依据，语气比 because 弱。\n**整句意思**：考官对我的表现想必相当满意，因为他笑眯眯地说："
   },
   {
    "en": "\"Just one more thing, Mr. Eames.",
    "zh": "「埃姆斯先生，只剩1项了。",
-   "words": {},
-   "explanation": "**句型**：省略句，完整形式为 There is just one more thing；Mr. Eames 为呼语。\n**词组**：one more thing「还有一件事」。"
+   "words": {
+    "just": {
+     "zh": "只是、仅仅（强调数量少）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "one": {
+     "zh": "一（个）",
+     "pos": "num.",
+     "ipa": "/wʌn/"
+    },
+    "more": {
+     "zh": "再一个的、又一个的（one more 表示在原有基础上再加一项）",
+     "pos": "adj.",
+     "ipa": "/mɔː(r)/"
+    },
+    "thing": {
+     "zh": "事情、项目（此处指考试中的考核项目）",
+     "pos": "n.",
+     "ipa": "/θɪŋ/"
+    },
+    "mr.": {
+     "zh": "先生（mister 的缩写，置于男子姓氏前的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə(r)/"
+    },
+    "eames": {
+     "zh": "埃姆斯（作者姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/iːmz/"
+    }
+   },
+   "explanation": "**重点单词**：just：只是；more：又一个；thing：事项。\n**短语**：one more thing = 还有一件事/一项（数词 + more + 名词，表示“再来一个”）。\n**语法**：本句是省略句，完整意思相当于 \"There is just one more thing\"，口语中省去 there be 结构，直接点明还剩一项考核。\n**课文背景**：考官说这句话时语气平和，看起来只剩最后一项，但实际上他要提出的“最后一项”出乎意料，为下文的情节转折埋下伏笔。\n**整句意思**：埃姆斯先生，就剩最后一项了。"
   },
   {
    "en": "Let us suppose that a child suddenly crosses the road in front of you.",
    "zh": "让我们假设一个小孩子突然在你前面穿过马路。",
    "words": {
     "suppose": {
-     "zh": "假设",
+     "zh": "假设、设想（假定某种情况以便讨论）",
      "pos": "v.",
-     "ipa": "/səpˈoʊz/"
+     "ipa": "/səˈpəʊz/"
+    },
+    "that": {
+     "zh": "无实义（引导 suppose 的宾语从句，通常不翻译）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "child": {
+     "zh": "小孩子、儿童（复数为 children）",
+     "pos": "n.",
+     "ipa": "/tʃaɪld/"
+    },
+    "suddenly": {
+     "zh": "突然地（强调事情来得快、出乎意料）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "crosses": {
+     "zh": "穿过、横过（cross 的第三人称单数，指从路一边走到另一边）",
+     "pos": "v.",
+     "ipa": "/ˈkrɒsɪz/"
+    },
+    "road": {
+     "zh": "马路、道路（供车辆行人通行）",
+     "pos": "n.",
+     "ipa": "/rəʊd/"
+    },
+    "in front of": {
+     "zh": "在……前面（指正前方的位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt ɒv/"
     }
    },
-   "explanation": "**句型**：Let us + 动词原形，祈使句表示提议；that 引导宾语从句，作 suppose 的宾语。\n**词组**：cross the road「过马路」；in front of sb.「在某人前面」。"
+   "explanation": "**重点单词**：suppose：假设、设想；crosses：穿过；in front of：在……前面。\n**短语**：Let us suppose that...「让我们假设……」是提出假定情况的常用句式；cross the road = 过马路。\n**语法**：Let us + 动词原形表示提议「让我们……」；suppose 后接 that 引导的宾语从句（that 可省略）；从句用一般现在时 crosses，把假想的画面当作正在发生的情景来描绘。\n**课文背景**：这是驾考中考官临时加的一项应急测试：他假设前方有孩子横穿马路，看考生多快能把车刹住。\n**整句意思**：咱们来做个假设：万一有个小孩突然在你车前头横穿马路，你该怎么办？"
   },
   {
    "en": "As soon as I tap on the window, you must stop within five feet.\"",
    "zh": "我一敲车窗，你必须把车停在5英尺之内。」",
    "words": {
+    "as soon as": {
+     "zh": "一……就……（表示两件事紧接着发生）",
+     "pos": "conj.",
+     "ipa": "/əz suːn əz/"
+    },
     "tap": {
-     "zh": "轻敲",
+     "zh": "轻敲、叩（此处指敲车窗发出信号）",
      "pos": "v.",
-     "ipa": "/ˈtæp/"
+     "ipa": "/tæp/"
+    },
+    "window": {
+     "zh": "窗、车窗（此处指驾驶座旁的车窗）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
+    },
+    "must": {
+     "zh": "必须（情态动词，表示强制的义务）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "stop": {
+     "zh": "停下、停止（此处指把车停住）",
+     "pos": "v.",
+     "ipa": "/stɒp/"
+    },
+    "within": {
+     "zh": "在……之内（表示距离或时间范围）",
+     "pos": "prep.",
+     "ipa": "/wɪˈðɪn/"
+    },
+    "five": {
+     "zh": "五（数词，修饰 feet 表距离）",
+     "pos": "num.",
+     "ipa": "/faɪv/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位，约30.5厘米）",
+     "pos": "n.",
+     "ipa": "/fiːt/"
     }
    },
-   "explanation": "**句型**：As soon as 引导时间状语从句「一……就……」，从句用一般现在时表示将来。\n**词组**：tap on the window「敲车窗」；within five feet「在五英尺之内」，within 表示范围。"
+   "explanation": "**重点单词**：tap：轻敲；must：必须；within：在……之内；feet：英尺。\n**短语**：as soon as「一……就……」；tap on the window = 敲车窗；within five feet = 在五英尺之内。\n**语法**：as soon as 引导时间状语从句，主句用情态动词 must 表示硬性要求；注意从句用一般现在时 tap 而不用将来时，即时间状语从句的「主将从现」规则。\n**课文背景**：真实驾考中，考官会突然敲车窗模拟紧急情况，专门考察考生的急刹反应速度。\n**整句意思**：我的指头一敲到车窗，你就得在五英尺之内把车稳稳停住。"
   },
   {
    "en": "I continued driving and after some time, the examiner tapped loudly.",
    "zh": "我继续往前开着。过了一会儿，主考人砰砰地敲了起来。",
    "words": {
+    "continued": {
+     "zh": "继续（continue 的过去式，后接动名词）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuːd/"
+    },
+    "driving": {
+     "zh": "开车（drive 的-ing形式，作 continue 的宾语）",
+     "pos": "v.",
+     "ipa": "/ˈdraɪvɪŋ/"
+    },
+    "after some time": {
+     "zh": "过了一段时间（表示过了若干时间之后）",
+     "pos": "phr.",
+     "ipa": "/ˈɑːftə sʌm taɪm/"
+    },
     "examiner": {
-     "zh": "主考人",
+     "zh": "主考人、考官（主持考试并评分的人）",
      "pos": "n.",
-     "ipa": "/ɪɡzˈæmənɚ/"
+     "ipa": "/ɪɡˈzæmɪnə/"
     },
     "tapped": {
-     "zh": "轻敲",
+     "zh": "敲、叩（tap 的过去式；tap 本义轻敲，此处与 loudly 连用指连续用力敲）",
      "pos": "v.",
-     "ipa": "/ˈtæp/"
+     "ipa": "/tæpt/"
+    },
+    "loudly": {
+     "zh": "大声地、响亮地（修饰 tapped，指敲的声音大）",
+     "pos": "adv.",
+     "ipa": "/ˈlaʊdli/"
     }
    },
-   "explanation": "**语法**：continue 后接动名词 driving 作宾语（也可接不定式），表示继续做某事；and 连接两个并列分句。\n**词组**：after some time「过了一会儿」。"
+   "explanation": "**重点单词**：continued：继续；examiner：主考人；tapped：敲；loudly：大声地。\n**短语**：continue doing sth.「继续做某事」，continue driving = 继续开车；after some time = 过了一会儿。\n**语法**：全句用一般过去时叙述已发生的事；and 连接「继续开车」和「考官敲窗」两个先后动作；loudly 修饰 tapped，说明这次敲得又重又响，与先前「轻敲即停」的约定形成反差。\n**整句意思**：我不紧不慢地接着往前开，等了好一阵，主考人才开始砰砰砰地猛敲车窗。"
   },
   {
    "en": "Though the sound could be heard clearly, it took me a long time to react.",
    "zh": "虽然声音听得很清楚，但我过了好一会儿才作出反应。",
    "words": {
-    "react": {
-     "zh": "反应",
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "sound": {
+     "zh": "声音（此处指敲车窗的声音）",
+     "pos": "n.",
+     "ipa": "/saʊnd/"
+    },
+    "could": {
+     "zh": "能够（can 的过去式，此处与 be heard 连用表「能被听见」）",
      "pos": "v.",
-     "ipa": "/ɹiˈækt/"
+     "ipa": "/kʊd/"
+    },
+    "heard": {
+     "zh": "听见（hear 的过去分词，构成被动语态）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "clearly": {
+     "zh": "清楚地（修饰 heard，指听得真切）",
+     "pos": "adv.",
+     "ipa": "/ˈklɪəli/"
+    },
+    "took": {
+     "zh": "花费（时间）（take 的过去式，用于 it takes sb. time to do sth. 句型）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "a long time": {
+     "zh": "很长时间、好一阵子（表示时间久）",
+     "pos": "phr.",
+     "ipa": "/ə lɒŋ taɪm/"
+    },
+    "react": {
+     "zh": "反应、作出反应（指对信号做出应对动作）",
+     "pos": "v.",
+     "ipa": "/riˈækt/"
     }
    },
-   "explanation": "**句型**：Though 引导让步状语从句；It took me a long time to react 为「It takes sb. + 时间 + to do sth.」句型，it 作形式主语。\n**语法**：could be heard 为带情态动词的被动语态。\n**词组**：react「作出反应」，不及物动词。"
+   "explanation": "**重点单词**：though：虽然；heard：听见；react：作出反应。\n**短语**：could be heard「能被听见」；it took sb. a long time to do sth.「某人过了很久才做成某事」。\n**语法**：Though 引导让步状语从句，与主句构成「虽然……但……」的转折；the sound could be heard 是含情态动词的被动语态（could + be + 过去分词），只说声音能被听见，不提是谁听见的；主句中 it 是形式主语，真正的主语是不定式 to react，took 表示「花费（时间）」。\n**整句意思**：那敲窗声我明明听得一清二楚，可愣是隔了好半天才回过神来踩刹车。"
   },
   {
    "en": "I suddenly pressed the brake pedal and we were both thrown forward.",
    "zh": "我突然用力踩紧刹车踏板，结果我俩的身体都向前冲去。",
    "words": {
+    "suddenly": {
+     "zh": "突然地（指动作来得又急又猛）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "pressed": {
+     "zh": "按、压、用力踩下（press 的过去式，此处指猛踩刹车）",
+     "pos": "v.",
+     "ipa": "/prest/"
+    },
     "brake": {
-     "zh": "刹车",
+     "zh": "刹车、制动器（使车辆减速停下的装置）",
      "pos": "n.",
-     "ipa": "/ˈbɹeɪk/"
+     "ipa": "/breɪk/"
     },
     "pedal": {
-     "zh": "踏板",
+     "zh": "踏板（用脚踩的板状部件）",
      "pos": "n.",
-     "ipa": "/ˈpɛdəl/"
+     "ipa": "/ˈpedl/"
+    },
+    "both": {
+     "zh": "两者都（此处作同位语，指考官和我两个人）",
+     "pos": "pron.",
+     "ipa": "/bəʊθ/"
+    },
+    "thrown": {
+     "zh": "扔、甩（throw 的过去分词，此处用于被动，指身体被惯性甩向前）",
+     "pos": "v.",
+     "ipa": "/θrəʊn/"
+    },
+    "forward": {
+     "zh": "向前（修饰 thrown，指身体前冲的方向）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːwəd/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，后一分句为被动语态，both 位于 were 之后。\n**词组**：press the brake pedal「踩刹车踏板」；throw sb. forward「把某人向前抛出」。"
+   "explanation": "**重点单词**：pressed：用力踩下；brake pedal：刹车踏板；thrown：被甩；forward：向前。\n**短语**：press the brake pedal = 踩刹车踏板；be thrown forward = 被甩向前方。\n**语法**：and 连接「踩刹车」和「身体前冲」两个连续动作；were thrown 是一般过去时的被动语态（be 的过去式 + 过去分词），说明人是「被」惯性甩出去的，而非主动动作；both 置于 were 之后，强调考官和考生两人都没能幸免。\n**课文背景**：急刹车时人会因惯性前倾；这位考生刹得太迟又太猛，等于把考官假设的那个孩子「撞死」了。\n**整句意思**：我突然一脚把刹车踩到底，车子猛地一顿，我俩整个人都朝前扑了过去。"
   },
   {
    "en": "The examiner looked at me sadly.",
    "zh": "主考人伤心地看着我。",
    "words": {
+    "the": {
+     "zh": "这、那（定冠词，特指前文提到的那位主考人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "examiner": {
-     "zh": "主考人",
+     "zh": "主考人、考官（驾考中坐在副驾评分的人）",
      "pos": "n.",
-     "ipa": "/ɪɡzˈæmənɚ/"
+     "ipa": "/ɪɡˈzæmɪnə/"
+    },
+    "looked": {
+     "zh": "看（look 的过去式，与 at 搭配表示「看着」）",
+     "pos": "v.",
+     "ipa": "/lʊkt/"
+    },
+    "at": {
+     "zh": "朝、对着（与 look 构成固定搭配，引出看的对象）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作介词 at 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "sadly": {
+     "zh": "伤心地、难过地（修饰 looked，写出主考人的神情）",
+     "pos": "adv.",
+     "ipa": "/ˈsædli/"
     }
    },
-   "explanation": "**词组**：look at sb.「看着某人」；sadly「伤心地」，方式副词修饰 looked。"
+   "explanation": "**重点单词**：examiner：主考人；looked at：看着；sadly：伤心地。\n**短语**：look at sb. = 看着某人；looked at me sadly = 伤心地看着我。\n**语法**：一般过去时 looked 叙述刚发生的一幕；sadly 是方式副词，放在句末修饰 looked，刻画主考人既痛心又无奈的表情；全句是「主语 + look at + 宾语 + 副词」的简单句。\n**课文背景**：本课出自《新概念英语》第二册第 69 课（But not murder!），这是考生第三次考驾照；接着主考人悲哀地说：「Eames 先生，你刚刚撞死了那个孩子！」\n**整句意思**：主考人一脸难过地望着我——这场考试这下算是彻底黄了。"
   },
   {
    "en": "\"Mr. Eames,\" he said, in a mournful voice.",
    "zh": "「埃姆斯先生，」他以悲伤的声调说，",
    "words": {
+    "mr.": {
+     "zh": "先生（置于男子姓氏前的尊称）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə/"
+    },
+    "eames": {
+     "zh": "埃姆斯（男子姓氏，专有名词）",
+     "pos": "n.",
+     "ipa": "/iːmz/"
+    },
+    "said": {
+     "zh": "说、说道（say 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
     "mournful": {
-     "zh": "悲哀的",
+     "zh": "悲伤的、哀痛的（声音低沉悲痛，像遇到丧事一样）",
      "pos": "adj.",
-     "ipa": "/ˈmɔɹnfəl/"
+     "ipa": "/ˈmɔːnfl/"
+    },
+    "voice": {
+     "zh": "嗓音、声调（指人说话时的声音和语气）",
+     "pos": "n.",
+     "ipa": "/vɔɪs/"
+    },
+    "in": {
+     "zh": "以、用（in a ... voice 表示“以……的声音/语气”）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
     }
    },
-   "explanation": "**句型**：直接引语在前，主句 he said 在后；Mr. Eames 为呼语。\n**词组**：in a mournful voice「以悲伤的声音」，in a ... voice「以……的声音」。"
+   "explanation": "**重点单词**：mournful：悲伤的；voice：声调；said：说（say 的过去式）。\n**短语**：in a mournful voice = 用悲伤的声调；“in + a + 形容词 + voice”是描写说话语气的固定说法。\n**语法**：直接引语「Mr. Eames」前置，he said 为引述分句；in a mournful voice 是介词短语作方式状语，修饰动词 said，说明说话时的语气。\n**课文背景**：这是驾照路考中的一幕，考官故意压低声音、装出一副悲痛的样子，为下一句“你压死了那个小孩”的假情境做铺垫，其实是在吓唬考生。\n**整句意思**：他用一种悲伤低沉的声调说道：“埃姆斯先生。”"
   },
   {
    "en": "\"You have just killed that child!\"",
    "zh": "「你刚刚把那个小孩压死了！」",
-   "words": {},
-   "explanation": "**语法**：现在完成时 have killed 与 just 连用，表示刚刚发生的动作。\n**词组**：just「刚刚」，位于助动词与过去分词之间。"
+   "words": {
+    "you": {
+     "zh": "你（第二人称代词，主格宾格同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "have": {
+     "zh": "已经（助动词，与过去分词连用构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（强调动作发生在不久之前）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "killed": {
+     "zh": "杀死、压死（kill 的过去分词，此处指开车撞死）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
+    },
+    "that": {
+     "zh": "那个（指示词，修饰 child，指设想中横穿马路的那个小孩）",
+     "pos": "adj.",
+     "ipa": "/ðæt/"
+    },
+    "child": {
+     "zh": "小孩、儿童（单数名词，此处指考官假想出来的小孩）",
+     "pos": "n.",
+     "ipa": "/tʃaɪld/"
+    }
+   },
+   "explanation": "**重点单词**：killed：杀死；just：刚刚；child：小孩。\n**短语**：have just done sth. = 刚刚做了某事（现在完成时的常见搭配，just 紧跟在助动词后）。\n**语法**：现在完成时 have + killed（kill 的过去分词），just 夹在助动词与分词之间，强调动作刚刚发生且已造成后果；that child 中的 that 为指示词，特指考官设想中的那个小孩。\n**课文背景**：路考时考官让考生设想前方突然有个小孩横穿马路，听到敲车窗声必须在五英尺内停车；考生没能及时刹车，考官便装出悲痛的样子“宣判”他压死了那个假想的小孩，并非真的出了人命。\n**整句意思**：你刚才可是把那个小孩给撞死了！"
   }
  ]
 }

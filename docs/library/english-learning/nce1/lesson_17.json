@@ -5,126 +5,463 @@
    "en": "Come and meet our employees, Mr.Richards.",
    "zh": "来见见我们的雇员。",
    "words": {
+    "come": {
+     "zh": "来、过来（朝说话人的方向移动，祈使句常用）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "meet": {
+     "zh": "见面、认识（此指向别人引见、结识）",
+     "pos": "v.",
+     "ipa": "/miːt/"
+    },
+    "and": {
+     "zh": "然后、接着（连接 come 和 meet 两个先后动作）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "our": {
+     "zh": "我们的（第一人称复数所有格）",
+     "pos": "pron.",
+     "ipa": "/ˈaʊə/"
+    },
     "employees": {
-     "zh": "雇员",
+     "zh": "雇员、员工（employee 的复数，指在公司上班的人）",
      "pos": "n.",
-     "ipa": "/ɛmplˈɔɪi/"
+     "ipa": "/ɪmˈplɔɪiːz/"
+    },
+    "mr. richards": {
+     "zh": "理查兹先生（Mr. 是加在男性姓氏前的尊称，Richards 是姓氏）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə ˈrɪtʃədz/"
     }
    },
-   "explanation": "**语法**：祈使句，省略主语 you，动词原形 come 开头；and 连接 come 与 meet 两个并列动作。\n**词组**：meet sb.「会见、认识某人」；employee「雇员」，可数名词，复数加 -s；Mr.Richards 是呼语，用逗号隔开（Mr.「先生」后接姓氏，两者之间应有空格）。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **hard-working** (adj.) 勤奋的"
+   "explanation": "**重点单词**：meet：见面、认识；employees：雇员；our：我们的。\n**短语**：Come and meet = 来见见……，and 连接两个先后动作，口语中常用 come and do sth. 邀请别人做某事。\n**语法**：祈使句，省略主语 you，直接以动词原形 come 开头，表示邀请；句末的 Mr. Richards 是称呼语，用逗号与句子主体隔开。\n**课文背景**：这是《新概念英语》第一册第17课的办公室场景，Jackson 先生正向新来的 Richards 先生逐一介绍公司的员工。\n**整句意思**：来认识一下我们的员工吧，理查兹先生。"
   },
   {
    "en": "Thank you, Mr. Jackson.",
    "zh": "谢谢，杰克逊先生。",
-   "words": {},
-   "explanation": "**语法**：省略主语 I 的致谢用语；Mr. Jackson 是呼语，用逗号与句子隔开。\n**词组**：Mr.「先生」，用于成年男性，后接姓氏，首字母大写；对应 Mrs.「太太」、Miss「小姐」、Ms.「女士」。"
+   "words": {
+    "thank": {
+     "zh": "感谢、道谢（表达谢意的动词）",
+     "pos": "v.",
+     "ipa": "/θæŋk/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词，作 thank 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "thank you": {
+     "zh": "谢谢你（英语中最常用的固定致谢用语）",
+     "pos": "phr.",
+     "ipa": "/ˈθæŋk juː/"
+    },
+    "mr. jackson": {
+     "zh": "杰克逊先生（人名专有名词，公司职员）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstə ˈdʒæksn/"
+    }
+   },
+   "explanation": "**重点单词**：thank：感谢；Mr. Jackson：杰克逊先生。\n**短语**：Thank you = 谢谢你，日常交往中使用频率最高的礼貌致谢语。\n**语法**：Thank you 实际是 I thank you 的省略，口语中习惯省去主语；句末 Mr. Jackson 是称呼语，与句子用逗号隔开。\n**课文背景**：Richards 先生受到 Jackson 先生的接待介绍，出于礼貌向对方道谢。\n**整句意思**：谢谢您啦，杰克逊先生。"
   },
   {
    "en": "This is Nicola Grey, and this is Claire Taylor.",
    "zh": "这位是尼克拉·格雷，这位是克莱尔·泰勒。",
-   "words": {},
-   "explanation": "**句型**：This is... 是把某人介绍给他人的固定句型；and 连接两个并列分句。\n**词组**：介绍他人用 This is + 姓名，对方回应 How do you do? / Nice to meet you.；介绍自己用 I'm... / My name is...；英文姓名的顺序是「名 + 姓」。"
+   "words": {
+    "this": {
+     "zh": "这位、这个（介绍他人时使用的指示代词）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，介绍句型中的系动词）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "and": {
+     "zh": "而、接着（连接两个并列的介绍分句）",
+     "pos": "conj.",
+     "ipa": "/ænd/"
+    },
+    "nicola grey": {
+     "zh": "尼克拉·格雷（英文人名，Nicola 是名，Grey 是姓，公司女雇员）",
+     "pos": "n.",
+     "ipa": "/ˈnɪkələ ɡreɪ/"
+    },
+    "claire taylor": {
+     "zh": "克莱尔·泰勒（英文人名，Claire 是名，Taylor 是姓，公司女雇员）",
+     "pos": "n.",
+     "ipa": "/kleə ˈteɪlə/"
+    }
+   },
+   "explanation": "**重点单词**：this：这位；is：是。\n**短语**：This is... = 这位是……，英语中向他人介绍某人时的固定句型。\n**语法**：介绍人时习惯说 This is...（这位是……），即使对方是男性也不说 He is...；两个分句由 and 并列连接，第二个 this is 不能省略。\n**课文背景**：Jackson 先生正在向 Richards 先生介绍公司的两位女员工。\n**整句意思**：我来介绍一下：这位是尼克拉·格雷，这位是克莱尔·泰勒。"
   },
   {
    "en": "How do you do?",
    "zh": "你们好！",
-   "words": {},
-   "explanation": "**语法**：形式上是特殊疑问句，实际是初次见面时的固定问候语「您好」，回答也说 How do you do?；第一个 do 是助动词，帮助构成疑问；第二个 do 是实义动词（原义「过得怎样」），如今整体只作问候语。\n**词组**：用于经人正式介绍、初次见面的场合；朋友之间常用 Hello! / Hi! 代替。"
+   "words": {
+    "how": {
+     "zh": "怎样、如何（此处是问候语的固定组成部分，不真正表疑问）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "do": {
+     "zh": "（助动词，问候语固定用法的一部分，不表\"做\"）",
+     "pos": "v.",
+     "ipa": "/dʊ/"
+    },
+    "you": {
+     "zh": "你们、您（此处可指在场的两位女员工）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "how do you do": {
+     "zh": "你好！（初次见面时最正式的问候语，回答也用 How do you do?）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ də juː ˈduː/"
+    }
+   },
+   "explanation": "**重点单词**：how do you do：您好，初次见面的正式问候语。\n**短语**：How do you do? 是固定的问候句型，回答仍用 How do you do?，不能答 I'm fine, thank you。\n**语法**：形式上是疑问句，句末用问号，但实际是问候语，并不要求回答；you 在此指「你们」两位姑娘。\n**课文背景**：Richards 先生初次见到两位女员工，按英语礼节使用最正式的问候语打招呼，两位姑娘也以同样的话回应。\n**整句意思**：初次见面时说的客气话，相当于「幸会，你们好」。"
   },
   {
    "en": "Those women are very hard-working.",
    "zh": "那些姑娘很勤快。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，指示代词 those「那些」作主语，指复数，be 动词用 are。\n**词组**：woman 的复数是不规则的 women；hard-working「勤奋的」，复合形容词作表语，受 very 修饰。"
+   "words": {
+    "those": {
+     "zh": "那些（that 的复数形式，指距离较远的多个人或物）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
+    "women": {
+     "zh": "女人们、妇女（woman 的不规则复数形式）",
+     "pos": "n.",
+     "ipa": "/ˈwɪmɪn/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，与复数主语连用）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "very": {
+     "zh": "非常、很（程度副词，修饰后面的形容词）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "hard-working": {
+     "zh": "勤劳的、勤奋的（工作努力的复合形容词，中间有连字符）",
+     "pos": "adj.",
+     "ipa": "/ˌhɑːd ˈwɜːkɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：those：那些；women：女人们；hard-working：勤劳的。\n**短语**：very hard-working = 非常勤快，very 修饰形容词 hard-working，加强程度。\n**语法**：主系表结构：Those women（复数主语）+ are（系动词）+ hard-working（表语）；因主语是复数，系动词用 are；woman 的复数 women 是不规则变化，单复数发音完全不同。\n**课文背景**：这是 Richards 先生参观办公室后对女员工们作出的评价。\n**整句意思**：那几位女员工干活都非常勤快。"
   },
   {
    "en": "What are their jobs?",
    "zh": "她们是做什么工作的？",
-   "words": {},
-   "explanation": "**句型**：what 引导的特殊疑问句，结构为 What + be + 主语？，询问职业，读降调。\n**词组**：their 是形容词性物主代词，修饰复数名词 jobs；询问职业也可以说 What do they do?"
+   "words": {
+    "what": {
+     "zh": "什么（疑问词，用来询问职业、身份等）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 的复数形式，因主语 jobs 为复数）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "their": {
+     "zh": "她们的（they 的复数所有格，指那两位女员工）",
+     "pos": "pron.",
+     "ipa": "/ðeə/"
+    },
+    "jobs": {
+     "zh": "工作、职业（job 的复数，指谋生的职业岗位）",
+     "pos": "n.",
+     "ipa": "/dʒɒbz/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；their：她们的；jobs：工作。\n**短语**：What are their jobs? 是询问他人职业的常用句型。\n**语法**：特殊疑问句结构：疑问词 what + 系动词 are + 主语 their jobs；主语 jobs 是复数，所以 be 动词用 are；若询问一个人的职业则说 What's his job?\n**课文背景**：Richards 先生接着向 Jackson 先生打听刚才认识的那两位女员工的职业。\n**整句意思**：她们俩分别干的是什么工作呢？"
   },
   {
    "en": "They're keyboard operators.",
    "zh": "她们是电脑录入员。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，They're = They are；主语是复数，表语名词也用复数 operators。\n**词组**：keyboard operator「键盘录入员」，名词 keyboard 作定语修饰 operator；同类结构有 office assistant「办公室助理」。"
+   "words": {
+    "they're": {
+     "zh": "她们是（they are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə(r)/"
+    },
+    "keyboard": {
+     "zh": "键盘（电脑输入设备，此处作定语修饰 operators）",
+     "pos": "n.",
+     "ipa": "/ˈkiːbɔːd/"
+    },
+    "operators": {
+     "zh": "操作员、录入员（operator 的复数，指操作机器或电脑的人）",
+     "pos": "n.",
+     "ipa": "/ˈɒpəreɪtəz/"
+    }
+   },
+   "explanation": "**重点单词**：keyboard：键盘；operators：操作员（指操作电脑、录入数据的人）。\n**语法**：They're = They are 的缩写。「主语 + be 动词 + 职业名词」是介绍职业身份的句型，职业名词前不加冠词表示类别；keyboard 在此作定语修饰 operators，意思是“操作键盘的”。\n**整句意思**：她们的工作是在电脑上敲键盘、录入资料。"
   },
   {
    "en": "This is Michael Baker, and this is Jeremy Short.",
    "zh": "这位是迈克尔·贝克，这位是杰里米·肖特。",
-   "words": {},
-   "explanation": "**句型**：This is... 介绍句型；and 连接两个并列分句，结构与介绍 Nicola 和 Claire 的句子相同。\n**词组**：介绍之后双方互相说 How do you do?；英文姓名「名 + 姓」：Michael、Jeremy 是名，Baker、Short 是姓。"
+   "words": {
+    "this": {
+     "zh": "这、这位（介绍某人时使用的指代词）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "and": {
+     "zh": "而、然后（连接前后两个介绍句）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "michael baker": {
+     "zh": "迈克尔·贝克（男子的姓名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmaɪkl ˈbeɪkə/"
+    },
+    "jeremy short": {
+     "zh": "杰里米·肖特（男子的姓名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈdʒerəmi ʃɔːt/"
+    }
+   },
+   "explanation": "**重点单词**：this：这位（介绍别人时的用语）；and：而、然后（连接两个介绍句）。\n**语法**：This is + 姓名 是向别人介绍某人的固定句式；本句用 and 把两个介绍句并列起来，前后结构完全对称。\n**课文背景**：英语中正式介绍他人时习惯说 This is...，即使被介绍的人就在场，也不说 He is...。\n**整句意思**：我来介绍一下：这位是迈克尔·贝克，这位是杰里米·肖特。"
   },
   {
    "en": "How do you do?",
    "zh": "你们好！",
-   "words": {},
-   "explanation": "**语法**：形式上是特殊疑问句，实际是初次见面时的固定问候语「您好」，回答也说 How do you do?；第一个 do 是助动词，帮助构成疑问；第二个 do 是实义动词（原义「过得怎样」），如今整体只作问候语。\n**词组**：用于经人正式介绍、初次见面的场合；朋友之间常用 Hello! / Hi! 代替。"
+   "words": {
+    "how do you do": {
+     "zh": "你好！（初次见面时的正式问候语）",
+     "pos": "phr.",
+     "ipa": "/ˌhaʊ də juː ˈduː/"
+    },
+    "how": {
+     "zh": "怎样、如何（此处不表示疑问，用于寒暄问候）",
+     "pos": "adv.",
+     "ipa": "/haʊ/"
+    },
+    "do": {
+     "zh": "（助动词，此处无实义，构成固定问候句型）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "you": {
+     "zh": "你、你们（此指向被介绍的双方问好）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：how：怎样（此处不表疑问）；do：助动词，本身无实义；you：你们。\n**语法**：How do you do? 是初次见面的固定问候语，字面看似提问，实际只表示“你好”；回答时也要说 How do you do?，不能答 I'm fine。\n**课文背景**：这是正式场合经人介绍认识时用的问候语，熟人之间或非正式场合则用 How are you? 或 Hello。\n**整句意思**：初次见面问好：你们好！"
   },
   {
    "en": "They aren't very busy!",
    "zh": "他们不很忙吧！",
-   "words": {},
-   "explanation": "**语法**：否定句，在 be 动词后加 not 构成，aren't = are not；very 修饰形容词 busy。\n**词组**：busy「忙的」，反义词 free；they 指上文的 Michael 和 Jeremy；句末感叹号带有调侃、惊讶的语气。"
+   "words": {
+    "they": {
+     "zh": "他们（第三人称复数主格代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "aren't": {
+     "zh": "不是（are not 的缩写形式，be 动词的否定式）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
+    },
+    "very": {
+     "zh": "很、非常（程度副词，修饰形容词 busy）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "busy": {
+     "zh": "忙的、忙碌的（指没有空闲时间）",
+     "pos": "adj.",
+     "ipa": "/ˈbɪzi/"
+    }
+   },
+   "explanation": "**重点单词**：aren't = are not（be 动词的否定缩写）；busy：忙的；very：很。\n**语法**：be 动词后直接加 not 构成否定句：are not 缩写为 aren't；very 是程度副词，修饰形容词 busy。句末感叹号表示说话人惊讶或调侃的语气。\n**整句意思**：他们看起来不太忙嘛！"
   },
   {
    "en": "What are their jobs?",
    "zh": "他们是做什么工作的？",
-   "words": {},
-   "explanation": "**句型**：what 引导的特殊疑问句，结构为 What + be + 主语？，询问职业，读降调。\n**词组**：their 是形容词性物主代词，修饰复数名词 jobs；询问职业也可以说 What do they do?"
+   "words": {
+    "what": {
+     "zh": "什么（疑问代词，此处询问职业内容）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，与 their jobs 一致）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "their": {
+     "zh": "他们的（they 的所有格，修饰 jobs）",
+     "pos": "pron.",
+     "ipa": "/ðeə(r)/"
+    },
+    "jobs": {
+     "zh": "工作、职业（job 的复数，指谋生的职业）",
+     "pos": "n.",
+     "ipa": "/dʒɒbz/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么（疑问词）；their：他们的；jobs：工作、职业。\n**语法**：特殊疑问句结构：疑问词 What + be 动词 are + 主语 their jobs？用于询问职业，are 与复数主语保持一致；询问单个人时则说 What's her job?\n**整句意思**：他们干的是什么工作？"
   },
   {
    "en": "They're sales reps.",
    "zh": "他们是推销员。",
    "words": {
-    "sales reps": {
-     "zh": "推销员",
-     "pos": "",
-     "ipa": "/ˈseɪlz ˈɹɛps/"
+    "they're": {
+     "zh": "他们是（they are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə(r)/"
+    },
+    "sales": {
+     "zh": "销售、推销（sale 的复数，此处作定语修饰 reps）",
+     "pos": "n.",
+     "ipa": "/seɪlz/"
+    },
+    "reps": {
+     "zh": "代表（representative 的口语缩写，sales reps 即推销员）",
+     "pos": "n.",
+     "ipa": "/reps/"
     }
    },
-   "explanation": "**句型**：主系表结构，They're = They are，复数主语搭配复数表语 sales reps。\n**词组**：sales rep 是 sales representative「销售代表、推销员」的缩略形式，rep 的复数加 -s。"
+   "explanation": "**重点单词**：sales：销售、推销（作定语）；reps：代表（representative 的口语缩写）。\n**短语**：sales reps = sales representatives 推销员、销售代表；与上文的 keyboard operators 一样，都是「名词 + 名词」构成的复合职业词。\n**语法**：They're = They are。「主语 + be 动词 + 职业名词」用于回答 What are their jobs? 这一问句，sales 作定语修饰 reps。\n**整句意思**：他们是跑销售、推销产品的人员。"
   },
   {
    "en": "They're very lazy.",
    "zh": "他们非常懒。",
-   "words": {},
-   "explanation": "**句型**：主系表结构，very 修饰形容词 lazy 作表语，与前面 They aren't very busy! 结构相同。\n**词组**：lazy「懒惰的」，与 hard-working「勤奋的」意思相对。"
+   "words": {
+    "they're": {
+     "zh": "他们是（they are 的缩写形式，口语中常用）",
+     "pos": "phr.",
+     "ipa": "/ðeə/"
+    },
+    "they": {
+     "zh": "他们、她们、它们（指两人以上的第三人称复数代词）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词，用于第二人称及复数主语）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "very": {
+     "zh": "非常、很（表示程度很高）",
+     "pos": "adv.",
+     "ipa": "/ˈveri/"
+    },
+    "lazy": {
+     "zh": "懒惰的、懒散的（不爱干活、不勤快）",
+     "pos": "adj.",
+     "ipa": "/ˈleɪzi/"
+    }
+   },
+   "explanation": "**重点单词**：they're：他们是；very：非常；lazy：懒惰的。\n**语法**：they're 是 they are 的缩写，be 动词 are 后接形容词 lazy 作表语，构成“主语 + 系动词 + 表语”结构；very 是程度副词，修饰 lazy，说明懒的程度很深。\n**整句意思**：他们呀，懒得很，一点儿不爱干活。"
   },
   {
    "en": "Who is this young man?",
    "zh": "这个年轻人是谁？",
    "words": {
+    "who": {
+     "zh": "谁（用于询问人的身份的疑问代词）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，用于询问身份）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "this": {
+     "zh": "这、这个（指近处的人或物）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "young": {
+     "zh": "年轻的、年幼的（年纪不大的）",
+     "pos": "adj.",
+     "ipa": "/jʌŋ/"
+    },
     "man": {
-     "zh": "男人",
+     "zh": "男人、男子（成年男性，复数为 men）",
      "pos": "n.",
-     "ipa": "/ˈmæn/"
+     "ipa": "/mæn/"
     }
    },
-   "explanation": "**句型**：who 引导的特殊疑问句，Who + is + 人？询问某人是谁；回答用 This is... / He's...。\n**词组**：young man「年轻男子」，形容词 young 作定语修饰名词 man；this 指身边的人。"
+   "explanation": "**重点单词**：who：谁；young：年轻的；man：男人。\n**短语**：young man = 年轻人、小伙子。\n**语法**：这是 who 引导的特殊疑问句，疑问代词 who 作主语放在句首，后接 be 动词 is；this young man 作表语，this 限定眼前这位年轻男子，朗读时句尾用降调。\n**整句意思**：这个年轻小伙子是谁呀？"
   },
   {
    "en": "This is Jim.",
    "zh": "他是吉姆。",
-   "words": {},
-   "explanation": "**句型**：This is + 人名，用于介绍或指认某人，是 Who is this? 的回答。\n**语法**：this 指离说话人较近的人，较远的用 that。"
+   "words": {
+    "this": {
+     "zh": "这、这位（介绍人时指眼前的人）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "is": {
+     "zh": "是（be 动词，用于介绍、说明身份）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "Jim": {
+     "zh": "吉姆（男子名，James 的昵称）",
+     "pos": "n.",
+     "ipa": "/dʒɪm/"
+    },
+    "this is": {
+     "zh": "这是、这位是（介绍人或事物的常用句型）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：this：这位；Jim：吉姆。\n**短语**：This is + 人名 = 介绍某人时的固定句型，意为“这位是……”。\n**语法**：this 作主语，is 是系动词，人名 Jim 作表语；这是英语中介绍他人的典型说法，中文习惯直接说“他是吉姆”。\n**整句意思**：这位就是吉姆，我来给大家介绍一下。"
   },
   {
    "en": "He's our office assistant.",
    "zh": "是我们办公室的勤杂人员。",
    "words": {
+    "he's": {
+     "zh": "他是（he is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/hiːz/"
+    },
+    "our": {
+     "zh": "我们的（we 的形容词性物主代词，表示属于我们）",
+     "pos": "pron.",
+     "ipa": "/aʊə/"
+    },
     "office": {
-     "zh": "办公室",
+     "zh": "办公室（办公的房间或工作场所）",
      "pos": "n.",
-     "ipa": "/ˈɔfɪs/"
+     "ipa": "/ˈɒfɪs/"
     },
     "assistant": {
-     "zh": "助手",
+     "zh": "助手、助理（协助他人做事的人员）",
      "pos": "n.",
-     "ipa": "/əsˈɪstənt/"
+     "ipa": "/əˈsɪstənt/"
+    },
+    "office assistant": {
+     "zh": "办公室勤杂人员（在办公室做杂务的职员）",
+     "pos": "phr.",
+     "ipa": "/ˈɒfɪs əˈsɪstənt/"
     }
    },
-   "explanation": "**句型**：主系表结构，He's = He is；表语 our office assistant 说明职业。\n**词组**：office assistant「办公室助理、勤杂人员」，名词 office 作定语修饰 assistant；our 是形容词性物主代词。"
+   "explanation": "**重点单词**：he's：他是；our：我们的；assistant：助手、勤杂人员。\n**短语**：office assistant = 办公室勤杂人员（做打杂事务的员工）。\n**语法**：he's 是 he is 的缩写，our office assistant 是名词短语作表语；our 为形容词性物主代词，放在名词前表示归属。\n**课文背景**：office assistant 指办公室里做杂务的勤杂员，如送信、跑腿、整理文件等，属于职位不高的辅助性岗位。\n**整句意思**：他就是在咱们办公室干杂活的勤杂员。"
   }
  ]
 }

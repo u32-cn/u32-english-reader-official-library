@@ -5,132 +5,404 @@
    "en": "Firemen had been fighting the forest for nearly three weeks before they could get it under control.",
    "zh": "消防队员们同那场森林大火搏斗了将近3个星期才最后把火势控制住。",
    "words": {
-    "control": {
-     "zh": "控制",
+    "firemen": {
+     "zh": "消防队员们（fireman 的复数，指专职灭火的人员）",
      "pos": "n.",
-     "ipa": "/kəntɹˈoʊl/"
+     "ipa": "/ˈfaɪəmən/"
+    },
+    "fighting": {
+     "zh": "搏斗、奋战（fight 的现在分词，此处指与大火持续作战）",
+     "pos": "v.",
+     "ipa": "/ˈfaɪtɪŋ/"
+    },
+    "forest": {
+     "zh": "森林（此指着火的森林，即森林大火）",
+     "pos": "n.",
+     "ipa": "/ˈfɒrɪst/"
+    },
+    "nearly": {
+     "zh": "几乎、将近（表示接近某个数量或时间）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː/"
+    },
+    "under control": {
+     "zh": "处于控制之下、得到控制（固定搭配，常与 get/bring 连用）",
+     "pos": "phr.",
+     "ipa": "/ˌʌndə kənˈtrəʊl/"
     }
    },
-   "explanation": "**语法**：过去完成进行时 had been fighting，与 for nearly three weeks 连用，表示过去某时之前一直持续的动作。\n**句型**：before 引导时间状语从句，表示「……之后才……」。\n**词组**：get sth under control「控制住……」；the forest 这里借指 forest fire「森林大火」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **grass-seed** (n.) 草籽"
+   "explanation": "**重点单词**：firemen：消防队员；fighting：搏斗、奋战；nearly：将近；under control：得到控制。\n**短语**：get sth. under control = 把某事控制住；for nearly three weeks = 长达近三个星期（for + 时间段，表示持续多久）。\n**语法**：had been fighting 是过去完成进行时，表示救火这一动作从过去某时开始，一直持续到过去的另一时刻（火势被控制之前），强调动作持续近三周之久；before 引导时间状语从句，说明先后顺序。\n**整句意思**：消防队员们奋战了差不多三个星期，最后才终于把这场森林大火控制住。"
   },
   {
    "en": "A short time before, great trees had covered the countryside for miles around.",
    "zh": "就在不久之前，参天大树还覆盖着方圆数英里的土地。",
-   "words": {},
-   "explanation": "**语法**：过去完成时 had covered，表示在过去某时之前早已存在的状态，与 a short time before「不久之前」呼应。\n**词组**：for miles around「方圆数英里」，作后置定语修饰 the countryside。"
+   "words": {
+    "a short time before": {
+     "zh": "不久之前（指在此之前很短的一段时间，before 作副词）",
+     "pos": "phr.",
+     "ipa": "/ə ʃɔːt taɪm bɪˈfɔː/"
+    },
+    "great": {
+     "zh": "巨大的、高大的（形容树木参天高大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "trees": {
+     "zh": "树（tree 的复数）",
+     "pos": "n.",
+     "ipa": "/triːz/"
+    },
+    "covered": {
+     "zh": "覆盖、铺满（cover 的过去分词，指树木遮盖着土地）",
+     "pos": "v.",
+     "ipa": "/ˈkʌvəd/"
+    },
+    "countryside": {
+     "zh": "乡村、田野（指城镇以外的农村地带）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntrisaɪd/"
+    },
+    "for miles around": {
+     "zh": "方圆数英里之内（表示周围范围之广）",
+     "pos": "phr.",
+     "ipa": "/fɔː maɪlz əˈraʊnd/"
+    }
+   },
+   "explanation": "**重点单词**：great trees：参天大树；covered：覆盖；countryside：乡间、田野。\n**短语**：a short time before = 不久之前；for miles around = 方圆数英里之内。\n**语法**：had covered 是过去完成时，表示大火发生之前树木早已覆盖着这片土地，即“过去的过去”；句首的 before 是副词，意为“以前、此前”，修饰 a short time。\n**课文背景**：本句描写大火烧毁之前草木繁茂的景象，与下文被烧成焦土的荒凉山丘形成鲜明对比。\n**整句意思**：就在不久以前，高大的树木还把周围好几英里的乡村全都覆盖着。"
   },
   {
    "en": "Now, smoke still rose up from the warm ground over the desolate hills.",
    "zh": "而现在，发热的地面上仍然升腾着烟雾，弥漫在荒凉的山丘上。",
    "words": {
     "smoke": {
-     "zh": "烟",
+     "zh": "烟、烟雾（燃烧后产生的气体）",
      "pos": "n.",
-     "ipa": "/ˈsmoʊk/"
+     "ipa": "/sməʊk/"
+    },
+    "still": {
+     "zh": "仍然、还（表示状态持续未变）",
+     "pos": "adv.",
+     "ipa": "/stɪl/"
+    },
+    "rose up": {
+     "zh": "升起、冒出（rise up 的过去式，指烟自己向上升腾）",
+     "pos": "v.",
+     "ipa": "/rəʊz ʌp/"
+    },
+    "warm": {
+     "zh": "温热的、发烫的（指大火过后地面仍有余温）",
+     "pos": "adj.",
+     "ipa": "/wɔːm/"
+    },
+    "ground": {
+     "zh": "地面、土地",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "over": {
+     "zh": "在……上方、弥漫于（表示烟笼罩在山丘上空）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
     },
     "desolate": {
-     "zh": "荒凉的",
+     "zh": "荒凉的、荒芜的（指被大火毁坏后毫无生机的景象）",
      "pos": "adj.",
-     "ipa": "/ˈdɛsələt/"
+     "ipa": "/ˈdesələt/"
+    },
+    "hills": {
+     "zh": "山丘（hill 的复数）",
+     "pos": "n.",
+     "ipa": "/hɪlz/"
     }
    },
-   "explanation": "**句型**：一般过去时 rose up，描述当时的景象。\n**词组**：rise up from...「从……升腾起来」（rise - rose - risen，不及物动词）；over...「在……上方、笼罩着……」。"
+   "explanation": "**重点单词**：rose up：升起；warm：温热的；desolate：荒凉的。\n**短语**：rise up from... = 从……升起；over the hills = 弥漫在山丘上空。\n**语法**：rose 是 rise（升起）的过去式，属不规则动词（rise-rose-risen），指烟自行升起，注意不要与及物动词 raise（举起、使升高）混淆；Now 与 still 连用，强调大火过后烟气仍未散尽。\n**整句意思**：而现在，发烫的地面上还在冒烟，荒凉的山丘上烟雾弥漫。"
   },
   {
    "en": "Winter was coming on and the hills threatened the surrounding villages with destruction, for heavy rain would not only wash away the soil but would cause serious floods as well.",
    "zh": "冬季即将来临，这些山丘对周围的村庄具有毁灭性的威胁，因为大雨不仅会冲走土壤，而且还会引起严重的水灾。",
    "words": {
+    "was coming on": {
+     "zh": "即将来临、临近（come on 指季节、夜晚等逐渐到来）",
+     "pos": "phr.",
+     "ipa": "/kʌm ɒn/"
+    },
     "threatened": {
-     "zh": "威胁",
+     "zh": "威胁、给……带来危险（threaten 的过去式）",
      "pos": "v.",
-     "ipa": "/θɹˈɛtən/"
+     "ipa": "/ˈθretnd/"
     },
     "surrounding": {
-     "zh": "周围的",
+     "zh": "周围的、附近的（surround 的现在分词作定语）",
      "pos": "adj.",
-     "ipa": "/sɚˈaʊndɪŋ/"
+     "ipa": "/səˈraʊndɪŋ/"
     },
     "destruction": {
-     "zh": "破坏，毁灭",
+     "zh": "毁灭、破坏（指彻底毁掉的重大损害）",
      "pos": "n.",
-     "ipa": "/dɪstɹˈʌkʃən/"
+     "ipa": "/dɪˈstrʌkʃn/"
+    },
+    "for": {
+     "zh": "因为（此处作并列连词，补充说明原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "wash away": {
+     "zh": "冲走、冲掉（雨水把泥土冲刷带走）",
+     "pos": "phr.",
+     "ipa": "/wɒʃ əˈweɪ/"
+    },
+    "soil": {
+     "zh": "土壤、泥土（种植植物用的土层）",
+     "pos": "n.",
+     "ipa": "/sɔɪl/"
     },
     "floods": {
-     "zh": "洪水，水灾",
+     "zh": "洪水、水灾（flood 的复数）",
      "pos": "n.",
-     "ipa": "/ˈflʌd/"
+     "ipa": "/flʌdz/"
     }
    },
-   "explanation": "**句型**：and 与 for 分别连接分句，for 为并列连词，表原因（补充理由）。\n**语法**：过去进行时 was coming on 表示逐渐临近；would 表示过去将来的动作。\n**词组**：come on「来临」；threaten... with...「以……威胁……」；not only... but... as well「不仅……而且……」。"
+   "explanation": "**重点单词**：threatened：威胁；surrounding：周围的；destruction：毁灭；floods：洪水。\n**短语**：threaten... with... = 用……威胁……；wash away = 冲走、冲毁；not only... but... as well = 不但……而且……。\n**语法**：for 是并列连词，表示原因，语气比 because 弱，用以补充说明前面的判断；would 表示过去将来，即“（在当时看来）将会”；not only... but... as well 连接两个并列谓语 would wash away 和 would cause，构成递进。\n**课文背景**：大火烧光了山上的植被，土壤失去保护，冬季大雨一来就会造成水土流失和洪水，所以光秃的山丘成了周围村庄的威胁。\n**整句意思**：冬天眼看就要到了，这些山丘简直要给周围的村子带来灭顶之灾，因为大雨不光会把泥土冲走，还会引发严重的水灾。"
   },
   {
    "en": "When the fire had at last been put out, the forest authorities ordered several tons of a special type of grass-seed which would grow quickly.",
    "zh": "在大火最后被扑灭后，森林管理当局订购了好几吨一种生长迅速的特殊类型的草籽。",
    "words": {
+    "at last": {
+     "zh": "终于、最后（经过长时间等待后达成）",
+     "pos": "phr.",
+     "ipa": "/ət lɑːst/"
+    },
+    "put out": {
+     "zh": "扑灭（火）（put 的过去分词，此处为被动语态的一部分）",
+     "pos": "phr.",
+     "ipa": "/pʊt aʊt/"
+    },
     "authorities": {
-     "zh": "（常用复数）当局",
+     "zh": "当局、管理方（authority 的复数，指官方管理机构）",
      "pos": "n.",
-     "ipa": "/əθˈɔɹəti/"
+     "ipa": "/ɔːˈθɒrətiz/"
+    },
+    "ordered": {
+     "zh": "订购、下单（order 的过去式，指向供货方订货）",
+     "pos": "v.",
+     "ipa": "/ˈɔːdəd/"
+    },
+    "tons": {
+     "zh": "吨（ton 的复数，重量单位）",
+     "pos": "n.",
+     "ipa": "/tʌnz/"
+    },
+    "special": {
+     "zh": "特殊的、特别的（与一般不同的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
+    "type": {
+     "zh": "类型、种类（a type of = 一种……）",
+     "pos": "n.",
+     "ipa": "/taɪp/"
+    },
+    "grass-seed": {
+     "zh": "草籽、草种（compound noun，复合名词）",
+     "pos": "n.",
+     "ipa": "/ˈɡrɑːs siːd/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句，用过去完成时被动语态 had been put out，表示动作先于主句 ordered 发生；which 引导定语从句修饰 grass-seed。\n**词组**：put out「扑灭」；at last「终于」；a special type of「一种特殊类型的」。"
+   "explanation": "**重点单词**：put out：扑灭；authorities：当局；ordered：订购；grass-seed：草籽。\n**短语**：put out the fire = 扑灭火；at last = 终于；several tons of = 好几吨的；a type of = 一种。\n**语法**：had been put out 是过去完成时的被动语态：大火“被扑灭”发生在“订购”之前，属于“过去的过去”；火是被（消防队员）扑灭的，故用被动。which would grow quickly 是定语从句，修饰 grass-seed；would 表示从过去角度看的行为。\n**整句意思**：大火终于被扑灭之后，森林管理部门订购了好几吨生长速度特别快的草籽。"
   },
   {
    "en": "The seed was sprayed over the ground in huge quantities by aeroplanes.",
    "zh": "飞机把这种草籽大量地撒播在地上。",
    "words": {
-    "sprayed": {
-     "zh": "喷撒",
-     "pos": "v.",
-     "ipa": "/ˈspɹeɪ/"
-    },
-    "quantities": {
-     "zh": "量",
+    "seed": {
+     "zh": "种子（此处指草籽）",
      "pos": "n.",
-     "ipa": "/ˈkwɑntəti/"
+     "ipa": "/siːd/"
+    },
+    "sprayed": {
+     "zh": "喷撒、喷洒（spray 的过去式，此处为被动语态）",
+     "pos": "v.",
+     "ipa": "/spreɪd/"
+    },
+    "over": {
+     "zh": "撒在……上面、覆盖于（表示撒播的范围）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "ground": {
+     "zh": "地面、地表",
+     "pos": "n.",
+     "ipa": "/ɡraʊnd/"
+    },
+    "in huge quantities": {
+     "zh": "大量地、大批地（quantity 的复数表示数量之多）",
+     "pos": "phr.",
+     "ipa": "/ɪn hjuːdʒ ˈkwɒntətiz/"
+    },
+    "by": {
+     "zh": "由、被（引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "aeroplanes": {
+     "zh": "飞机（aeroplane 的复数，英式拼写，美式为 airplane）",
+     "pos": "n.",
+     "ipa": "/ˈeərəpleɪnz/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 was sprayed by...。\n**词组**：spray... over...「把……喷撒在……上」；in huge quantities「大量地」。"
+   "explanation": "**重点单词**：sprayed：喷撒；in huge quantities：大量地；aeroplanes：飞机。\n**短语**：spray... over... = 把……撒在……上；in huge quantities = 大量地；by aeroplanes = 由飞机（完成动作）。\n**语法**：was sprayed 是一般过去时的被动语态：本句强调“种子被撒播”这一结果，真正的动作执行者飞机用 by 引出放在句末。英语中当动作对象比执行者更重要时常用被动语态。\n**整句意思**：这些草籽是用飞机大批大批地撒到地面上的。"
   },
   {
    "en": "The planes had been planting seed for nearly a month when it began to rain.",
    "zh": "飞机撒播近一个月后，开始下起雨来。",
-   "words": {},
-   "explanation": "**句型**：had been doing... when... 句型，表示「一直在做某事，这时……」。\n**语法**：过去完成进行时 had been planting，强调动作持续近一个月后，when 从句的动作才发生。"
+   "words": {
+    "planes": {
+     "zh": "飞机（plane 的复数，此指撒种用的飞机）",
+     "pos": "n.",
+     "ipa": "/pleɪnz/"
+    },
+    "planting": {
+     "zh": "播种、撒播（plant 的现在分词，此指从空中撒草籽）",
+     "pos": "v.",
+     "ipa": "/ˈplɑːntɪŋ/"
+    },
+    "seed": {
+     "zh": "种子（此指用于长草保土的草籽）",
+     "pos": "n.",
+     "ipa": "/siːd/"
+    },
+    "nearly": {
+     "zh": "几乎、将近（表示时间或数量上差不多达到）",
+     "pos": "adv.",
+     "ipa": "/ˈnɪəli/"
+    },
+    "month": {
+     "zh": "月、一个月的时间",
+     "pos": "n.",
+     "ipa": "/mʌnθ/"
+    },
+    "when": {
+     "zh": "当……的时候（此含\"就在这时\"的意味）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "rain": {
+     "zh": "下雨（作动词用）",
+     "pos": "v.",
+     "ipa": "/reɪn/"
+    }
+   },
+   "explanation": "**重点单词**：planting：撒播；seed：种子；nearly：将近；began：开始。\n**短语**：had been planting seed = 一直在撒种；for nearly a month = 持续将近一个月；begin to rain = 开始下雨。\n**语法**：主句用过去完成进行时 had been planting，表示到\"下雨\"这个过去时刻为止，撒种动作已持续进行近一个月，for nearly a month 点明持续时间；when 引导时间状语从句，用一般过去时 began to rain，可译作\"这时开始下雨\"。\n**课文背景**：本句出自《新概念英语》第二册课文 After the fire《大火之后》：森林大火被扑灭后，人们用飞机撒播草籽，盼着雨水帮助青草生长、保护土壤。\n**整句意思**：飞机连续撒了快一个月的种子，这时天开始下雨了。"
   },
   {
    "en": "By then, however, in many places the grass had already taken root.",
    "zh": "然而到那时，很多地方的草已经生了根。",
    "words": {
-    "root": {
-     "zh": "根",
+    "by": {
+     "zh": "到、不迟于（表示\"在那之前已完成\"，常与完成时连用）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "then": {
+     "zh": "那时、当时（指前文提到的下雨之时）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "however": {
+     "zh": "然而、可是（表示转折，常用逗号隔开）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "places": {
+     "zh": "地方、处所（place 的复数）",
      "pos": "n.",
-     "ipa": "/ˈɹut/"
+     "ipa": "/ˈpleɪsɪz/"
+    },
+    "grass": {
+     "zh": "草、青草（此处为不可数名词）",
+     "pos": "n.",
+     "ipa": "/ɡrɑːs/"
+    },
+    "already": {
+     "zh": "已经、早已（强调动作早已完成）",
+     "pos": "adv.",
+     "ipa": "/ɔːlˈredi/"
+    },
+    "taken": {
+     "zh": "生（根）（take 的过去分词，taken root 即\"生根\"）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "root": {
+     "zh": "根（植物的根部）",
+     "pos": "n.",
+     "ipa": "/ruːt/"
     }
    },
-   "explanation": "**语法**：过去完成时 had taken root，与 by then「到那时」连用，表示在过去某时之前已完成。\n**词组**：take root「生根」。"
+   "explanation": "**重点单词**：however：然而；grass：草；already：早已；root：根。\n**短语**：by then = 到那时（常与完成时连用）；take root = 生根、扎根；in many places = 在许多地方。\n**语法**：had taken root 是过去完成时（take 的过去分词为 taken），表示到\"那时\"为止动作已经完成；already 插在句中加强\"早已完成\"的语气；however 表转折，呼应上文\"下雨了\"——但草并没有被冲走。\n**整句意思**：不过等到下雨的时候，好多地方的草其实早就扎下根了。"
   },
   {
    "en": "In place of the great trees which had been growing there for centuries patches of green had begun to appear in the blackened soil.",
    "zh": "一片片的绿草开始出现在这片烧焦的土地上，代替了多少世纪以来一直生长在那里的参天大树。",
    "words": {
+    "in place of": {
+     "zh": "代替、取代（介词短语，指后者取代前者的位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈpleɪs əv/"
+    },
+    "great": {
+     "zh": "巨大的、参天的（形容树又高又大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "which": {
+     "zh": "那……的（关系代词，引导定语从句修饰 trees）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
     "centuries": {
-     "zh": "世纪",
+     "zh": "世纪、数百年（century 的复数）",
      "pos": "n.",
-     "ipa": "/ˈsɛntʃɚi/"
+     "ipa": "/ˈsentʃəriz/"
     },
     "patches": {
-     "zh": "小片",
+     "zh": "小块、片（patch 的复数，指一片片的绿地）",
      "pos": "n.",
-     "ipa": "/ˈpætʃ/"
+     "ipa": "/ˈpætʃɪz/"
+    },
+    "green": {
+     "zh": "绿色、青草（作名词，指长出的绿色植被）",
+     "pos": "n.",
+     "ipa": "/ɡriːn/"
+    },
+    "appear": {
+     "zh": "出现、显现（指原本没有的东西显露出来）",
+     "pos": "v.",
+     "ipa": "/əˈpɪə/"
     },
     "blackened": {
-     "zh": "变黑，发暗",
-     "pos": "v.",
-     "ipa": "/ˈblækən/"
+     "zh": "烧黑的、烧焦的（blacken 的过去分词作形容词）",
+     "pos": "adj.",
+     "ipa": "/ˈblækənd/"
+    },
+    "soil": {
+     "zh": "土壤、土地（此指被大火烧过的地面）",
+     "pos": "n.",
+     "ipa": "/sɔɪl/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 the great trees，从句用过去完成进行时 had been growing，与 for centuries 连用，表示一直持续到过去的动作。\n**语法**：过去分词 blackened 作定语修饰 soil，「烧焦的」。\n**词组**：in place of「代替」；patches of「一片片的」。"
+   "explanation": "**重点单词**：in place of：代替；patches：一片片；blackened：烧焦的；soil：土壤。\n**短语**：in place of... = 代替……；patches of green = 一片片绿色（绿地）。\n**语法**：which had been growing there for centuries 是定语从句，修饰 the great trees，用过去完成进行时表示\"数百年来一直在那里生长\"；主句 patches of green had begun to appear 中的 in place of the great trees 是介词短语作状语，本课把它提到句首以突出对比，正常语序为 patches of green had begun to appear in the blackened soil in place of the great trees。\n**课文背景**：本课出自《新概念英语》第二册 After the fire《大火之后》：森林大火烧毁树木后，人们用飞机撒草籽、靠雨水让青草重新扎根，以固定土壤，绿色渐渐覆盖了焦土。\n**整句意思**：参天大树不见了，取而代之的是焦土上一片片冒出来的新绿。"
   }
  ]
 }

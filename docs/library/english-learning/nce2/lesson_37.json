@@ -6,135 +6,363 @@
    "zh": "4年以后，奥林匹克运动会将在我们国家举行。",
    "words": {
     "olympic": {
-     "zh": "奥林匹克",
+     "zh": "奥林匹克运动会的（源自古希腊奥林匹亚，专有形容词）",
      "pos": "adj.",
-     "ipa": "/oʊlˈɪmpɪk/"
+     "ipa": "/əˈlɪmpɪk/"
+    },
+    "games": {
+     "zh": "运动会、赛事（game 的复数，the Olympic Games 特指奥运会）",
+     "pos": "n.",
+     "ipa": "/ɡeɪmz/"
     },
     "held": {
-     "zh": "召开",
+     "zh": "举行、举办（hold 的过去分词，此指举办大型活动）",
      "pos": "v.",
-     "ipa": "/ˈhoʊld/"
+     "ipa": "/held/"
+    },
+    "country": {
+     "zh": "国家（此指说话人自己的国家）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "four": {
+     "zh": "四（数词，修饰 years 表时间段）",
+     "pos": "num.",
+     "ipa": "/fɔː/"
+    },
+    "time": {
+     "zh": "时间（in four years' time 即“4年后”）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
     }
    },
-   "explanation": "**语法**：will be held 为一般将来时的被动语态「将被举行」，hold 的过去分词为 held。\n**词组**：in four years' time「四年之后」，in + 时间段表示将来，数词大于一时用复数所有格；the Olympic Games「奥运会」。"
+   "explanation": "**重点单词**：held：举行（hold 的过去分词）；Olympic Games：奥运会；country：国家。\n**短语**：in four years' time = 4年以后（in + 时间段表示“多久之后”）。\n**语法**：will be held 是一般将来时的被动语态「将被举办」，因为奥运会是被人们举办的，主语是动作的承受者。\n**整句意思**：再过4年，奥运会就要在我们国家举办了。"
   },
   {
    "en": "As a great many people will be visiting the country, the government will be building new hotels, an immense stadium, and a new Olympic-standard swimming pool.",
    "zh": "由于将有大批的人到我们国家来，所以政府准备建造一些新的饭店、一个大型体育场和一个新的奥运会标准游泳池。",
    "words": {
+    "as": {
+     "zh": "由于、因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "a great many": {
+     "zh": "大量的、许许多多（修饰可数名词复数，比 many 语气更强）",
+     "pos": "phr.",
+     "ipa": "/ə ɡreɪt ˈmeni/"
+    },
+    "visiting": {
+     "zh": "到访、前来（visit 的现在分词，此指将来到这个国家来）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪŋ/"
+    },
     "government": {
-     "zh": "政府",
+     "zh": "政府（指国家的行政管理机构）",
      "pos": "n.",
-     "ipa": "/ɡˈʌvɚmənt/"
+     "ipa": "/ˈɡʌvənmənt/"
+    },
+    "building": {
+     "zh": "建造、修建（build 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈbɪldɪŋ/"
     },
     "immense": {
-     "zh": "巨大的",
+     "zh": "巨大的、极大的（规模大得惊人）",
      "pos": "adj.",
-     "ipa": "/ˌɪmˈɛns/"
+     "ipa": "/ɪˈmens/"
     },
     "stadium": {
-     "zh": "露天体育场",
+     "zh": "体育场（有看台的大型露天运动场地）",
      "pos": "n.",
      "ipa": "/ˈsteɪdiəm/"
     },
-    "olympic": {
-     "zh": "奥林匹克",
-     "pos": "adj.",
-     "ipa": "/oʊlˈɪmpɪk/"
-    },
-    "standard": {
-     "zh": "标准",
-     "pos": "n.",
-     "ipa": "/ˈstændɚd/"
+    "swimming pool": {
+     "zh": "游泳池（swimming 游泳 + pool 池）",
+     "pos": "phr.",
+     "ipa": "/ˈswɪmɪŋ puːl/"
     }
    },
-   "explanation": "**句型**：as 引导原因状语从句「因为」；主句中 new hotels、an immense stadium、a new Olympic-standard swimming pool 三个名词短语并列，共同作 building 的宾语。\n**语法**：will be visiting / will be building 为将来进行时，表示按计划将要进行的动作。\n**词组**：a great many + 复数名词「许多」；Olympic-standard「奥运会标准的」，作 swimming pool 的定语。"
+   "explanation": "**重点单词**：as：由于；immense：巨大的；stadium：体育场；government：政府。\n**短语**：a great many + 可数名词复数 = 许多、大量；Olympic-standard swimming pool = 奥运会标准游泳池（名词作定语修饰 swimming pool）。\n**语法**：as 引导原因状语从句「由于、因为」；will be visiting / will be building 是将来进行时，表示将来将要进行的动作，带有“计划早已安排妥当”的语气。\n**整句意思**：因为到时会有大批的人来我们国家，政府准备建一批新饭店、一座超大体育场，还有一个达到奥运标准的游泳池。"
   },
   {
    "en": "They will also be building new roads and a special railway line.",
    "zh": "他们还将修筑一些新的道路和一条铁路专线。",
-   "words": {},
-   "explanation": "**语法**：will be building 为将来进行时，承接上文，表示按计划将要进行的动作。\n**词组**：a special railway line「铁路专线」。"
+   "words": {
+    "they": {
+     "zh": "他们（第三人称复数代词，此指政府）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "also": {
+     "zh": "还、也（表示补充、追加内容）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "building": {
+     "zh": "修建、建造（build 的现在分词）",
+     "pos": "v.",
+     "ipa": "/ˈbɪldɪŋ/"
+    },
+    "roads": {
+     "zh": "道路、公路（road 的复数，指多条路）",
+     "pos": "n.",
+     "ipa": "/rəʊdz/"
+    },
+    "special": {
+     "zh": "特别的、专用的（此指专门用途的）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃl/"
+    },
+    "railway": {
+     "zh": "铁路（rail 轨道 + way 路线）",
+     "pos": "n.",
+     "ipa": "/ˈreɪlweɪ/"
+    },
+    "line": {
+     "zh": "线路、路线（此指一条铁路线）",
+     "pos": "n.",
+     "ipa": "/laɪn/"
+    }
+   },
+   "explanation": "**重点单词**：also：还、也；special：专用的；railway line：铁路线。\n**短语**：a special railway line = 一条铁路专用线。\n**语法**：will also be building 仍是将来进行时，also 插在 will 与 be 之间，表示“还将”继续做某事，承接上句政府的一系列基建计划。\n**整句意思**：他们还会再修一些新路，另外修一条专用铁路线。"
   },
   {
    "en": "The Games will be held just outside the capital and the whole area will be called 'Olympic City'.",
    "zh": "奥运会就在首都市郊举办，整个地区将被称作「奥林匹克城」。",
    "words": {
     "held": {
-     "zh": "召开",
+     "zh": "举办、举行（hold 的过去分词）",
      "pos": "v.",
-     "ipa": "/ˈhoʊld/"
+     "ipa": "/held/"
+    },
+    "just": {
+     "zh": "正好、就在（强调位置离得不远、就在那里）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
+    },
+    "outside": {
+     "zh": "在……外面、在……郊外（表示方位）",
+     "pos": "prep.",
+     "ipa": "/ˌaʊtˈsaɪd/"
     },
     "capital": {
-     "zh": "首都",
+     "zh": "首都、首府（一个国家的政治中心）",
      "pos": "n.",
-     "ipa": "/ˈkæpətəl/"
+     "ipa": "/ˈkæpɪtl/"
     },
-    "olympic": {
-     "zh": "奥林匹克",
+    "whole": {
+     "zh": "整个的、全部的（强调没有遗漏）",
      "pos": "adj.",
-     "ipa": "/oʊlˈɪmpɪk/"
+     "ipa": "/həʊl/"
+    },
+    "area": {
+     "zh": "地区、区域（指一片范围）",
+     "pos": "n.",
+     "ipa": "/ˈeəriə/"
+    },
+    "called": {
+     "zh": "称为、命名为（call 的过去分词，指被赋予名称）",
+     "pos": "v.",
+     "ipa": "/kɔːld/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句，谓语均为一般将来时的被动语态 will be held / will be called。\n**词组**：be called + 名称「被称作……」；just outside...「就在……之外」，just 加强语气。"
+   "explanation": "**重点单词**：held：举办；capital：首都；area：地区；called：被称作。\n**短语**：just outside the capital = 就在首都市郊；the whole area = 整个地区。\n**语法**：and 连接两个并列分句，都用一般将来时被动语态：will be held「将被举办」、will be called「将被命名为」，主语 Games 和 area 都是动作的承受者。\n**整句意思**：奥运会就在首都近郊举行，那整片区域会被命名为「奥林匹克城」。"
   },
   {
    "en": "Workers will have completed the new roads by the end of this year.",
    "zh": "工人们将在今年年底前把新路铺好。",
-   "words": {},
-   "explanation": "**语法**：will have completed 为将来完成时「到那时将已完成」，表示在将来某一时点之前完成的动作。\n**词组**：by the end of...「到……底为止」，常与完成时连用。"
+   "words": {
+    "workers": {
+     "zh": "工人、劳动者（worker 的复数，此指筑路工人）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːkəz/"
+    },
+    "completed": {
+     "zh": "完成、建成（complete 的过去分词，指工程全部完工）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːtɪd/"
+    },
+    "roads": {
+     "zh": "道路（road 的复数，指前文提到的新路）",
+     "pos": "n.",
+     "ipa": "/rəʊdz/"
+    },
+    "by": {
+     "zh": "到……之前、不迟于（表示时间期限）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "end": {
+     "zh": "结尾、末端（the end of this year 即“今年年底”）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "year": {
+     "zh": "年（by the end of this year 到今年年底前）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    }
+   },
+   "explanation": "**重点单词**：workers：工人；completed：完成；by：到……为止。\n**短语**：by the end of this year = 到今年年底之前。\n**语法**：will have completed 是将来完成时，表示“到将来某一时刻为止动作已经完成”；by + 时间点常与将来完成时搭配，点明完成的期限。\n**整句意思**：到今年年底，工人们就会把新路全部修好了。"
   },
   {
    "en": "By the end of next year, they will have finished work on the new stadium.",
    "zh": "到明年年底，他们将把新体育场建成。",
    "words": {
+    "by": {
+     "zh": "到……之前、不迟于（表示时间期限）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "end": {
+     "zh": "结尾、末端（the end of next year 即“明年年底”）",
+     "pos": "n.",
+     "ipa": "/end/"
+    },
+    "next": {
+     "zh": "下一个的（next year 即“明年”）",
+     "pos": "adj.",
+     "ipa": "/nekst/"
+    },
+    "year": {
+     "zh": "年（by the end of next year 到明年年底前）",
+     "pos": "n.",
+     "ipa": "/jɪə/"
+    },
+    "finished": {
+     "zh": "完成、结束（finish 的过去分词，指工程干完）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃt/"
+    },
+    "work": {
+     "zh": "工作、工程（此为名词，指修建工程）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
+    },
     "stadium": {
-     "zh": "露天体育场",
+     "zh": "体育场（呼应上文提到的大型体育场）",
      "pos": "n.",
      "ipa": "/ˈsteɪdiəm/"
     }
    },
-   "explanation": "**语法**：will have finished 为将来完成时，与 by the end of next year 呼应。\n**词组**：finish work on...「完成……的工程」；by the end of next year「到明年年底」。"
+   "explanation": "**重点单词**：finished：完成；work：工程、活儿；stadium：体育场。\n**短语**：by the end of next year = 到明年年底；work on... = ……方面的工程。\n**语法**：will have finished 同样是将来完成时，强调“到明年年底这个期限之前工程将已竣工”；work 在此是名词，「工作」，work on the new stadium 即“新体育场的修建工程”。\n**整句意思**：等到来年年底，新体育场的修建工程就全部竣工了。"
   },
   {
    "en": "The fantastic modern buildings have been designed by Kurt Gunter.",
    "zh": "这些巨大的现代化建筑是由库尔特·冈特设计的。",
    "words": {
     "fantastic": {
-     "zh": "巨大的",
+     "zh": "极好的、了不起的（形容建筑宏伟出色）",
      "pos": "adj.",
-     "ipa": "/fæntˈæstɪk/"
+     "ipa": "/fænˈtæstɪk/"
+    },
+    "modern": {
+     "zh": "现代的、新式的（指具有当代风格的）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "buildings": {
+     "zh": "建筑物、大楼（building 的复数，指多座建筑）",
+     "pos": "n.",
+     "ipa": "/ˈbɪldɪŋz/"
     },
     "designed": {
-     "zh": "设计",
+     "zh": "设计（design 的过去分词，指建筑被设计出来）",
      "pos": "v.",
-     "ipa": "/dɪzˈaɪn/"
+     "ipa": "/dɪˈzaɪnd/"
+    },
+    "kurt gunter": {
+     "zh": "库尔特·冈特（人名，即该建筑的设计者，专有名词）",
+     "pos": "n.",
+     "ipa": "/kɜːt ˈɡʌntə/"
+    },
+    "by": {
+     "zh": "由、被（在被动句中引出动作的执行者）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
     }
    },
-   "explanation": "**语法**：have been designed 为现在完成时的被动语态「已由……设计」；by 引出动作的执行者。\n**词组**：be designed by...「由……设计」；fantastic「巨大的，了不起的」，与 modern 并列作 buildings 的定语。"
+   "explanation": "**重点单词**：fantastic：极好的、了不起的；modern：现代的；designed：设计。\n**短语**：have been designed by = 由……设计出来；modern buildings = 现代化建筑。\n**语法**：have been designed 是现在完成时被动语态，强调设计工作已完成并对现在造成影响；by Kurt Gunter 中的 by 引出动作执行者（设计者）。\n**整句意思**：这些令人惊叹的现代化大楼都是由库尔特·冈特一手设计的。"
   },
   {
    "en": "Everybody will be watching anxiously as the new buildings go up.",
    "zh": "大家都将急切地注视着新建筑的建成。",
-   "words": {},
-   "explanation": "**语法**：will be watching 为将来进行时；as 引导时间状语从句，主句表将来，从句用一般现在时 go up。\n**词组**：go up「（建筑物）被盖起来」；anxiously「急切地」，修饰 watch。"
+   "words": {
+    "everybody": {
+     "zh": "每个人、大家（泛指所有人，谓语用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈevribɒdi/"
+    },
+    "watching": {
+     "zh": "注视、关注（watch 的现在分词，指持续地观察）",
+     "pos": "v.",
+     "ipa": "/ˈwɒtʃɪŋ/"
+    },
+    "anxiously": {
+     "zh": "焦急地、急切地（形容心情急切、热切盼望）",
+     "pos": "adv.",
+     "ipa": "/ˈæŋkʃəsli/"
+    },
+    "as": {
+     "zh": "当……时、随着（引导时间状语从句，两事同步发生）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "new": {
+     "zh": "新的、新建的（修饰 buildings 指尚未完工的新楼）",
+     "pos": "adj.",
+     "ipa": "/njuː/"
+    },
+    "go up": {
+     "zh": "建起来、拔地而起（指建筑物被逐层修建、升高）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ ʌp/"
+    }
+   },
+   "explanation": "**重点单词**：everybody：大家；anxiously：急切地；go up：建起来。\n**短语**：go up = （建筑）建起来、拔地而起；watch anxiously = 急切地关注。\n**语法**：will be watching 是将来进行时，表示将来某段时间内持续进行的动作，突出大家会一直注视着施工进展；as 引导时间状语从句，表示“在……的过程中”，主句与从句动作同步。\n**整句意思**：新建筑一点点往上盖的时候，大家都会一直紧张又期待地盯着施工进度。"
   },
   {
    "en": "We are all very excited and are looking forward to the Olympic Games because they have never been held before in this country.",
    "zh": "我们都非常激动，盼望着奥运会的到来，因为在这个国家里还从未举办过奥运会。",
    "words": {
-    "olympic": {
-     "zh": "奥林匹克",
+    "excited": {
+     "zh": "激动的、兴奋的（形容人心情高涨、充满期待）",
      "pos": "adj.",
-     "ipa": "/oʊlˈɪmpɪk/"
+     "ipa": "/ɪkˈsaɪtɪd/"
+    },
+    "looking forward to": {
+     "zh": "盼望、期待（to 是介词，后面接名词或动名词）",
+     "pos": "phr.",
+     "ipa": "/ˈlʊkɪŋ ˈfɔːwəd tuː/"
+    },
+    "olympic games": {
+     "zh": "奥运会（国际顶级综合性体育赛事）",
+     "pos": "n.",
+     "ipa": "/əˈlɪmpɪk ɡeɪmz/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句，说明理由）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "never": {
+     "zh": "从未、从来没有（否定副词，强调以前任何一次都没有）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
     },
     "held": {
-     "zh": "召开",
+     "zh": "举办、举行（hold 的过去分词，指举办奥运会）",
      "pos": "v.",
-     "ipa": "/ˈhoʊld/"
+     "ipa": "/held/"
+    },
+    "before": {
+     "zh": "以前、此前（指过去的时间，常与完成时连用）",
+     "pos": "adv.",
+     "ipa": "/bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：and 连接 are excited 与 are looking forward to 两个并列谓语；because 引导原因状语从句，从句为现在完成时的被动语态 have never been held。\n**词组**：look forward to + 名词/动名词「盼望……」，to 是介词；be excited「感到激动」。"
+   "explanation": "**重点单词**：excited：激动的；never：从未；held：举办（hold 的过去分词）。\n**短语**：look forward to + 名词 = 盼望……；the Olympic Games = 奥运会。\n**语法**：because 引导原因状语从句；have never been held 是现在完成时被动语态的否定形式（never 插在 have 和 been 之间），表示“到目前为止从未被举办过”；look forward to 中 to 是介词，后接名词。\n**课文背景**：本句出自谈论奥运会的课文，点明这个国家是首次承办奥运会，所以全国上下格外兴奋期待。\n**整句意思**：我们全都兴奋坏了，眼巴巴地盼着奥运会快点开幕，因为咱们这个国家以前还从来没办过奥运会呢。"
   }
  ]
 }

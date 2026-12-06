@@ -5,185 +5,446 @@
    "en": "In 1963 a Lancaster bomber crashed on Wallis Island, a remote place in the South Pacific, a long way west of Samoa.",
    "zh": "1963年，一架兰开斯特轰炸机在瓦立斯岛坠毁。",
    "words": {
-    "lancaster": {
-     "zh": "兰开斯特（轰炸机型号）",
+    "in": {
+     "zh": "在（用于年份前，in 1963 即1963年）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "Lancaster": {
+     "zh": "兰开斯特（二战时期英国主力轰炸机型号，专有名词）",
      "pos": "n.",
-     "ipa": "/ˈlænkˌæstɚ/"
+     "ipa": "/ˈlæŋkəstə/"
     },
     "bomber": {
-     "zh": "轰炸机",
+     "zh": "轰炸机（由 bomb 轰炸 + -er 构成，指执行轰炸任务的军用飞机）",
      "pos": "n.",
-     "ipa": "/ˈbɑmɚ/"
+     "ipa": "/ˈbɒmə/"
+    },
+    "crashed": {
+     "zh": "坠毁、失事（crash 的过去式，指飞机猛烈坠地撞毁）",
+     "pos": "v.",
+     "ipa": "/kræʃt/"
     },
     "remote": {
-     "zh": "偏僻的",
+     "zh": "偏僻的、遥远的（指远离人烟、交通不便的地方）",
      "pos": "adj.",
-     "ipa": "/ɹɪmˈoʊt/"
+     "ipa": "/rɪˈməʊt/"
     },
-    "pacific": {
-     "zh": "太平洋",
+    "South Pacific": {
+     "zh": "南太平洋（太平洋南部海域，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˌsaʊθ pəˈsɪfɪk/"
+    },
+    "west": {
+     "zh": "以西、在……的西面（表示方位，west of Samoa 即在萨摩亚以西）",
+     "pos": "adv.",
+     "ipa": "/west/"
+    },
+    "Samoa": {
+     "zh": "萨摩亚（南太平洋岛国，专有名词）",
      "pos": "n.",
-     "ipa": "/pəsˈɪfɪk/"
+     "ipa": "/səˈməʊə/"
     }
    },
-   "explanation": "**句型**：a remote place in the South Pacific 为 Wallis Island 的同位语；a long way west of Samoa 作地点补充说明。\n**词组**：crash on...「在……坠毁」；west of...「在……以西」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **damage** (v.) 毁坏\n- **packing case** () 包装箱\n- **preserve** (v.) 保护"
+   "explanation": "**重点单词**：crashed：坠毁；bomber：轰炸机；remote：偏僻的；Samoa：萨摩亚。\n**短语**：a long way west of Samoa「在萨摩亚以西很远的地方」；Wallis Island 后面的 a remote place... 和 a long way... 都是同位语，补充说明这个岛的位置。\n**语法**：句首 In 1963 表时间；crashed 是不及物动词的过去式作谓语；同位语层层补充，先说它偏僻、在南太平洋，再说具体在萨摩亚以西多远。\n**课文背景**：兰开斯特轰炸机是二战时期英国的主力重型轰炸机，战后存世极少，十分珍贵。\n**整句意思**：1963年，一架兰开斯特轰炸机坠毁在南太平洋上萨摩亚以西很远的一座偏僻小岛上。"
   },
   {
    "en": "That was a remote place in the South Pacific, a long way west of Samoa.",
    "zh": "那是南太平洋中一个很偏僻的小岛，位于萨摩亚群岛以西，距离群岛还有很长一段距离。",
    "words": {
-    "remote": {
-     "zh": "偏僻的",
-     "pos": "adj.",
-     "ipa": "/ɹɪmˈoʊt/"
+    "that": {
+     "zh": "那、那个（指代上文的瓦立斯岛）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
     },
-    "pacific": {
-     "zh": "太平洋",
+    "remote": {
+     "zh": "偏僻的、人迹罕至的（形容小岛远离大陆、很少有人去）",
+     "pos": "adj.",
+     "ipa": "/rɪˈməʊt/"
+    },
+    "place": {
+     "zh": "地方、地点",
      "pos": "n.",
-     "ipa": "/pəsˈɪfɪk/"
+     "ipa": "/pleɪs/"
+    },
+    "South Pacific": {
+     "zh": "南太平洋（太平洋南部海域，专有名词）",
+     "pos": "phr.",
+     "ipa": "/ˌsaʊθ pəˈsɪfɪk/"
+    },
+    "a long way": {
+     "zh": "很远的一段路、很长的距离（way 此处指路程）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɒŋ weɪ/"
+    },
+    "west": {
+     "zh": "以西、在……的西面（west of Samoa 即在萨摩亚的西边）",
+     "pos": "adv.",
+     "ipa": "/west/"
+    },
+    "Samoa": {
+     "zh": "萨摩亚（南太平洋岛国，专有名词）",
+     "pos": "n.",
+     "ipa": "/səˈməʊə/"
     }
    },
-   "explanation": "**句型**：that 指代上文提到的 Wallis Island；a long way west of Samoa 为同位语，补充说明位置。\n**词组**：a long way west of...「在……以西很远的地方」。"
+   "explanation": "**重点单词**：remote：偏僻的；place：地方；west：以西；Samoa：萨摩亚。\n**短语**：in the South Pacific「在南太平洋」；a long way west of Samoa「在萨摩亚以西很远的地方」。\n**语法**：That was a remote place 是主系表结构，that 指代前一句的瓦立斯岛；in the South Pacific 和 a long way west of Samoa 都是地点补充，层层交代小岛有多偏僻。\n**整句意思**：那是南太平洋上很偏僻的一个小岛，坐落在萨摩亚群岛以西很远的地方。"
   },
   {
    "en": "The plane wasn't too badly damaged, but over the years, the crash was forgotten and the wreck remained undisturbed.",
    "zh": "飞机损坏的程度并不严重，但是，多年来这起飞机失事已被遗忘，飞机残骸也没受到破坏。",
    "words": {
+    "plane": {
+     "zh": "飞机（aeroplane 的简写形式）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
+    },
+    "badly": {
+     "zh": "严重地、厉害地（badly damaged 即损坏严重，常与 not 连用表示损坏不重）",
+     "pos": "adv.",
+     "ipa": "/ˈbædli/"
+    },
     "damaged": {
-     "zh": "被毁坏的",
-     "pos": "adj.",
-     "ipa": "/ˈdæmədʒd/"
+     "zh": "损坏、毁坏（damage 的过去分词，此处表被动，即被损坏）",
+     "pos": "v.",
+     "ipa": "/ˈdæmɪdʒd/"
+    },
+    "over the years": {
+     "zh": "多年来、这些年来（over 表示在一段时间之内）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊvə ðə ˈjɪəz/"
+    },
+    "crash": {
+     "zh": "失事、坠毁（此处作名词，指那次飞机坠毁事件）",
+     "pos": "n.",
+     "ipa": "/kræʃ/"
+    },
+    "forgotten": {
+     "zh": "被遗忘（forget 的过去分词，was forgotten 为被动语态）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
     },
     "wreck": {
-     "zh": "残骸",
+     "zh": "残骸（指飞机坠毁后剩下的残体）",
      "pos": "n.",
-     "ipa": "/ˈɹɛk/"
+     "ipa": "/rek/"
+    },
+    "remained": {
+     "zh": "保持、依然是（remain 的过去式，指状态一直未变）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
+    },
+    "undisturbed": {
+     "zh": "未受打扰的、保持原样的（un- 否定前缀 + disturb 打扰）",
+     "pos": "adj.",
+     "ipa": "/ˌʌndɪˈstɜːbd/"
     }
    },
-   "explanation": "**句型**：but 连接表转折的并列分句；was damaged 与 was forgotten 为一般过去时被动语态；remained 为系动词，后接过去分词 undisturbed 作表语，表示状态。\n**词组**：over the years「多年来」。"
+   "explanation": "**重点单词**：damaged：损坏；crash：失事；wreck：残骸；undisturbed：未受破坏的。\n**短语**：not too badly damaged「损坏得不算太严重」（badly 修饰 damaged 表程度）；over the years「多年来」。\n**语法**：wasn't too badly damaged 和 was forgotten 都是一般过去时的被动语态，说明飞机是「被损坏」、坠机事件「被遗忘」；remained undisturbed 是 remain + 过去分词作表语，表示残骸一直保持原样、没人动过。\n**整句意思**：飞机坏得并不算厉害，可这么多年过去，那次坠机事件渐渐被人忘掉，残骸也一直原样躺在那里没被碰过。"
   },
   {
    "en": "Then in 1989, twenty-six years after the crash, the plane was accidentally rediscovered in an aerial survey of the island.",
    "zh": "于是，到了1989年，飞机失事26年后，在对小岛的一次航空勘查中那架飞机被意外地发现了。",
    "words": {
+    "then": {
+     "zh": "然后、接着、于是（表示时间上的顺承）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
+    },
+    "twenty-six": {
+     "zh": "二十六（数字，此处表示相隔的年数）",
+     "pos": "num.",
+     "ipa": "/ˌtwenti ˈsɪks/"
+    },
+    "crash": {
+     "zh": "失事、坠毁（此处作名词，指1963年的那次坠机事件）",
+     "pos": "n.",
+     "ipa": "/kræʃ/"
+    },
+    "accidentally": {
+     "zh": "意外地、偶然地（指并非有意寻找而发现）",
+     "pos": "adv.",
+     "ipa": "/ˌæksɪˈdentəli/"
+    },
     "rediscovered": {
-     "zh": "重新发现",
+     "zh": "重新发现（re- 再次 + discover 发现的过去分词，was rediscovered 表被动）",
      "pos": "v.",
-     "ipa": "/ɹidɪskˈʌvɚ/"
+     "ipa": "/ˌriːdɪˈskʌvəd/"
     },
     "aerial": {
-     "zh": "航空的",
+     "zh": "航空的、空中的（指在飞机上进行的）",
      "pos": "adj.",
-     "ipa": "/ˈɛɹiəl/"
+     "ipa": "/ˈeəriəl/"
     },
     "survey": {
-     "zh": "调查",
+     "zh": "勘查、勘测（aerial survey 即航空勘查）",
      "pos": "n.",
-     "ipa": "/sɚvˈeɪ/"
+     "ipa": "/ˈsɜːveɪ/"
+    },
+    "island": {
+     "zh": "岛、岛屿（注意 s 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaɪlənd/"
     }
    },
-   "explanation": "**句型**：一般过去时被动语态 was rediscovered；twenty-six years after the crash 为插入的时间状语，补充说明 in 1989。\n**词组**：an aerial survey「航空勘察」。"
+   "explanation": "**重点单词**：rediscovered：被重新发现；accidentally：意外地；aerial：航空的；survey：勘查。\n**短语**：twenty-six years after the crash「坠机26年后」；in an aerial survey of the island「在对该岛的航空勘查中」。\n**语法**：was rediscovered 是一般过去时被动语态，前缀 re- 表示「再次」，说明这架飞机是在26年后被人意外找到的；twenty-six years after the crash 是插入的时间状语，补充发现的具体时间。\n**整句意思**：于是到了1989年，也就是坠机26年后，人们在一次对岛上空的航空勘查中偶然发现了这架飞机。"
   },
   {
    "en": "By this time, a Lancaster bomber in reasonable condition was rare and worth rescuing.",
    "zh": "到了那个时候，状况良好的兰开斯特轰炸机实属罕见，值得抢救。",
    "words": {
-    "lancaster": {
-     "zh": "兰开斯特（轰炸机型号）",
-     "pos": "n.",
-     "ipa": "/ˈlænkˌæstɚ/"
+    "by this time": {
+     "zh": "到这个时候、到了那时（by 表示到某时为止）",
+     "pos": "phr.",
+     "ipa": "/baɪ ðɪs ˈtaɪm/"
     },
-    "bomber": {
-     "zh": "轰炸机",
+    "reasonable": {
+     "zh": "尚好的、还不错的（reasonable condition 指状况还算良好）",
+     "pos": "adj.",
+     "ipa": "/ˈriːznəbl/"
+    },
+    "condition": {
+     "zh": "状况、状态（此处指飞机的保存状况）",
      "pos": "n.",
-     "ipa": "/ˈbɑmɚ/"
+     "ipa": "/kənˈdɪʃn/"
+    },
+    "rare": {
+     "zh": "稀有的、罕见的",
+     "pos": "adj.",
+     "ipa": "/reə/"
+    },
+    "worth": {
+     "zh": "值得……的（后面要接名词或动名词，如 worth rescuing）",
+     "pos": "prep.",
+     "ipa": "/wɜːθ/"
     },
     "rescuing": {
-     "zh": "营救",
+     "zh": "抢救、挽救（rescue 的动名词，此处指抢救修复飞机）",
      "pos": "v.",
-     "ipa": "/ˈɹɛskju/"
+     "ipa": "/ˈreskjuːɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列表语 rare 与 worth rescuing。\n**词组**：by this time「到这时」；in... condition「处于……的状况」；be worth doing「值得做」。"
+   "explanation": "**重点单词**：reasonable：还不错的；condition：状况；rare：罕见的；worth：值得。\n**短语**：in reasonable condition「状况良好」；by this time「到了那个时候」；worth rescuing「值得抢救」。\n**语法**：worth 后面必须接名词或动名词（worth rescuing = 值得抢救），不能说 worth to rescue；rare 和 worth rescuing 由 and 并列连接，共同作句子的表语。\n**整句意思**：到了那个时候，保存状况还算不错的兰开斯特轰炸机已经非常少见，很值得抢救修复。"
   },
   {
    "en": "The French authorities had the plane packaged and moved in parts back to France.",
    "zh": "法国政府让人把飞机包装起来，一部分一部分地搬回法国。",
    "words": {
-    "packaged": {
-     "zh": "把...打包",
+    "French": {
+     "zh": "法国的（France 法国的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/frentʃ/"
+    },
+    "authorities": {
+     "zh": "当局、官方（authority 的复数，指政府有关部门）",
+     "pos": "n.",
+     "ipa": "/ɔːˈθɒrətiz/"
+    },
+    "had": {
+     "zh": "让、使（have 的过去式，have sth done 表示让别人把某事办好）",
      "pos": "v.",
-     "ipa": "/ˈpækədʒ/"
+     "ipa": "/hæd/"
+    },
+    "packaged": {
+     "zh": "包装（package 的过去分词，此处表被动，即被包装好）",
+     "pos": "v.",
+     "ipa": "/ˈpækɪdʒd/"
+    },
+    "moved": {
+     "zh": "搬运、运送（move 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
+    },
+    "in parts": {
+     "zh": "分部分地、一部分一部分地（parts 用复数，指把整机拆成若干部分）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈpɑːts/"
+    },
+    "back": {
+     "zh": "回、返回（back to France 即运回法国）",
+     "pos": "adv.",
+     "ipa": "/bæk/"
     }
    },
-   "explanation": "**句型**：have sth done「让、安排别人做某事」，宾语 the plane 与 packaged、moved 为被动关系。\n**词组**：in parts「分成部分、拆散成部件」。"
+   "explanation": "**重点单词**：authorities：当局；had：让、使；packaged：包装；moved：搬运。\n**短语**：in parts「分部分地、一部分一部分地」；back to France「运回法国」。\n**语法**：had the plane packaged and moved 是 have + 宾语 + 过去分词 的使役结构（have sth done），表示「安排别人把飞机包装、搬运」；packaged 和 moved 都是过去分词表被动，因为飞机自己是「被包装」「被搬运」的对象。\n**整句意思**：法国当局安排人手把飞机包装起来，拆成零部件一部分一部分地运回了法国。"
   },
   {
    "en": "Now a group of enthusiasts are going to have the plane restored.",
    "zh": "一群热心人计划修复这架飞机。",
    "words": {
+    "now": {
+     "zh": "现在、如今（指目前这个时候）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "a group of": {
+     "zh": "一群、一组（后接复数名词，表示聚集在一起的人或物）",
+     "pos": "phr.",
+     "ipa": "/ə ɡruːp əv/"
+    },
     "enthusiasts": {
-     "zh": "热心人",
+     "zh": "热心人、爱好者（enthusiasm 的名词，指对某事充满热情的人）",
      "pos": "n.",
-     "ipa": "/ɛnθˈuziˌæst/"
+     "ipa": "/ɪnˈθjuːziæsts/"
+    },
+    "are going to": {
+     "zh": "打算、将要（be going to 结构，表示计划好的将来动作）",
+     "pos": "phr.",
+     "ipa": "/ɑː ˈɡəʊɪŋ tu/"
+    },
+    "have": {
+     "zh": "让、使（have sth done 结构中表示请别人做某事）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "plane": {
+     "zh": "飞机（airplane/aeroplane 的简称）",
+     "pos": "n.",
+     "ipa": "/pleɪn/"
     },
     "restored": {
-     "zh": "修复",
+     "zh": "修复、恢复原状（restore 的过去分词，指把旧物修好）",
      "pos": "v.",
-     "ipa": "/ɹɪstˈɔɹ/"
+     "ipa": "/rɪˈstɔːd/"
     }
    },
-   "explanation": "**句型**：be going to do 表示计划；have the plane restored 为 have sth done 结构「请人修复飞机」。\n**词组**：a group of「一群」。"
+   "explanation": "**重点单词**：enthusiasts：热心人；restored：修复；plane：飞机。\n**短语**：a group of = 一群；are going to = 打算、即将；have the plane restored = 请人修复飞机。\n**语法**：are going to + 动词原形表示已计划好的将来动作；have sth done 是使役结构，restored 为过去分词作宾补，暗示修复工作由专业人员完成，而非热心人自己动手。\n**整句意思**：现在有一群热心人正打算请人把这架飞机修复好。"
   },
   {
    "en": "It has four Rolls-Royce Merlin engines, but the group will need to have only three of them rebuilt.",
    "zh": "该飞机装配有4台罗尔斯-罗伊斯的默林发动机，但是他们只需要修复其中的3台。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句表转折；have three of them rebuilt 为 have sth done 结构。\n**词组**：need to do sth「需要做某事」。"
+   "words": {
+    "Rolls-Royce": {
+     "zh": "罗尔斯-罗伊斯（英国著名发动机制造公司，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌrəʊlzˈrɔɪs/"
+    },
+    "Merlin": {
+     "zh": "默林（罗尔斯-罗伊斯公司生产的发动机型号名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmɜːlɪn/"
+    },
+    "engines": {
+     "zh": "发动机、引擎（engine 的复数，为飞机提供动力的机器）",
+     "pos": "n.",
+     "ipa": "/ˈendʒɪnz/"
+    },
+    "but": {
+     "zh": "但是（连接两个分句，表示转折）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "only": {
+     "zh": "只、仅仅（强调数量少）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "will need to": {
+     "zh": "将需要（will 表将来，need to do 表示有必要做某事）",
+     "pos": "phr.",
+     "ipa": "/wɪl niːd tu/"
+    },
+    "rebuilt": {
+     "zh": "重建、修复（rebuild 的过去分词，re- 前缀表示\"重新\"）",
+     "pos": "v.",
+     "ipa": "/ˌriːˈbɪlt/"
+    }
+   },
+   "explanation": "**重点单词**：engines：发动机；only：仅仅；rebuilt：修复、重建。\n**短语**：will need to do = 将需要做；three of them = 其中的三台；have them rebuilt = 请人修复它们。\n**语法**：but 连接两个转折分句；only 修饰 three of them，强调只需修三台；have sth done 结构再现，rebuilt 为过去分词作宾补，表明修复工作将交由他人完成。\n**课文背景**：罗尔斯-罗伊斯\"默林\"发动机是二战时期的传奇航空发动机，曾装备喷火式战斗机等著名机型。\n**整句意思**：这架飞机装有四台罗尔斯-罗伊斯默林发动机，不过他们只需要请人修好其中三台就行。"
   },
   {
    "en": "Imagine their surprise and delight when they broke open the packing cases and found that the fourth engine was sweet as honey -- still in perfect condition.",
    "zh": "想一想他们所感受到的惊奇和兴奋 —— 当他们拆开包装箱时，他们发现第4台发动机就像蜂蜜一样甜 —— 发动机完好无损。",
    "words": {
     "imagine": {
-     "zh": "想像",
+     "zh": "想象、设想（在脑海中构想某种情景）",
      "pos": "v.",
-     "ipa": "/ˌɪmˈædʒən/"
+     "ipa": "/ɪˈmædʒɪn/"
+    },
+    "surprise": {
+     "zh": "惊奇、惊讶（对意料之外之事的感受）",
+     "pos": "n.",
+     "ipa": "/səˈpraɪz/"
+    },
+    "delight": {
+     "zh": "高兴、喜悦（强烈的快乐和欣喜）",
+     "pos": "n.",
+     "ipa": "/dɪˈlaɪt/"
+    },
+    "broke open": {
+     "zh": "撬开、砸开（break open，指用力打开封闭的箱子）",
+     "pos": "phr.",
+     "ipa": "/brəʊk ˈəʊpən/"
+    },
+    "packing cases": {
+     "zh": "包装箱、板条箱（packing case 的复数，运货用的木箱）",
+     "pos": "n.",
+     "ipa": "/ˈpækɪŋ ˌkeɪsɪz/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
+    },
+    "sweet as honey": {
+     "zh": "像蜂蜜一样甜（as...as 同级比较，此处幽默地暗指蜂蜡）",
+     "pos": "phr.",
+     "ipa": "/ˌswiːt əz ˈhʌni/"
+    },
+    "in perfect condition": {
+     "zh": "完好无损、状态极佳（condition 指物品的状况、成色）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˌpɜːfekt kənˈdɪʃən/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句，作 found 的宾语。\n**词组**：break... open「把……拆开」；sweet as honey「甜如蜂蜜」，为 as... as 同级比较的省略形式，相当于 as sweet as honey（省去第一个 as）；in perfect condition「完好无损」。"
+   "explanation": "**重点单词**：imagine：想象；surprise：惊奇；delight：喜悦；condition：状况。\n**短语**：break open = 琵开；sweet as honey = 甜如蜂蜜；in perfect condition = 完好无损。\n**语法**：本句是祈使句，Imagine 后接名词短语 their surprise and delight 作宾语；when 引导时间状语从句；found 后接 that 引导的宾语从句；was sweet as honey 中 as...as 表同级比较；still in perfect condition 为介词短语作补充说明。\n**课文背景**：这架喷火式战斗机在沙滩上埋藏多年，第四台发动机被蜂蜡包裹，于是有了\"甜如蜜\"的巧妙说法，既幽默又暗示了发动机保存完好的原因。\n**整句意思**：想想看，当他们撬开包装箱、发现第四台发动机甜得像蜂蜜一样却完好无损时，心里该有多么惊讶和欣喜！"
   },
   {
    "en": "A colony of bees had turned the engine into a hive and it was totally preserved in beeswax!",
    "zh": "一群蜜蜂把发动机当作了蜂房，发动机在蜂蜡中被完整地保存了下来。",
    "words": {
     "colony": {
-     "zh": "群",
+     "zh": "群、群体（指聚居在一起的动物群体，如蜂群、蚁群）",
      "pos": "n.",
-     "ipa": "/ˈkɑləni/"
+     "ipa": "/ˈkɒləni/"
     },
     "bees": {
-     "zh": "蜂",
+     "zh": "蜜蜂（bee 的复数）",
      "pos": "n.",
-     "ipa": "/ˈbi/"
+     "ipa": "/biːz/"
+    },
+    "turned": {
+     "zh": "把……变成（turn 的过去完成式，turn A into B 指把 A 改变成 B）",
+     "pos": "v.",
+     "ipa": "/tɜːnd/"
+    },
+    "into": {
+     "zh": "进入、变成（表示转变后的结果）",
+     "pos": "prep.",
+     "ipa": "/ˈɪntuː/"
     },
     "hive": {
-     "zh": "蜂房",
+     "zh": "蜂房、蜂箱（蜜蜂居住和储存蜂蜜的巢）",
      "pos": "n.",
-     "ipa": "/ˈhaɪv/"
+     "ipa": "/haɪv/"
+    },
+    "totally": {
+     "zh": "完全地、彻底地（强调程度之深）",
+     "pos": "adv.",
+     "ipa": "/ˈtəʊtəli/"
     },
     "preserved": {
-     "zh": "被保存的",
-     "pos": "adj.",
-     "ipa": "/pɹəzˈɝvd/"
+     "zh": "保存、保护（preserve 的过去分词，指使某物不受损坏）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːvd/"
     },
     "beeswax": {
-     "zh": "蜂蜡",
+     "zh": "蜂蜡（蜜蜂分泌用来筑巢的蜡，bees + wax 合成词）",
      "pos": "n.",
      "ipa": "/ˈbiːzwæks/"
     }
    },
-   "explanation": "**语法**：过去完成时 had turned，表示在发现之前已发生；was preserved 为一般过去时被动语态。\n**词组**：a colony of bees「一群蜜蜂」；turn... into...「把……变成……」。"
+   "explanation": "**重点单词**：colony：一群（蜂群）；hive：蜂房；preserved：保存完好；beeswax：蜂蜡。\n**短语**：a colony of bees = 一群蜜蜂；turn ... into = 把……变成。\n**语法**：had turned 是过去完成时，表示\"变成蜂房\"发生在发现之前；and 并列两个分句；was preserved 为一般过去时被动语态，强调发动机是\"被\"蜂蜡保存下来的；totally 修饰 preserved，表示保存得完好彻底。\n**课文背景**：蜜蜂用蜂蜡筑巢，蜂蜡密封防潮防腐，裹住发动机的蜂蜡恰好起到了防锈防蚀的保护作用，堪称意外的奇迹。\n**整句意思**：一群蜜蜂竟把这台发动机当成了蜂房，而它就在蜂蜡里被完完整整地保存了下来！"
   }
  ]
 }

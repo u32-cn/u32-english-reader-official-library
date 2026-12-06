@@ -5,159 +5,476 @@
    "en": "Some old people are oppressed by the fear of death.",
    "zh": "有些老年人因为怕死而感到烦恼。",
    "words": {
+    "some": {
+     "zh": "一些、有些（修饰可数名词，表示不确定的数量）",
+     "pos": "adj.",
+     "ipa": "/sʌm/"
+    },
+    "old": {
+     "zh": "老的、年老的（指上了年纪的人）",
+     "pos": "adj.",
+     "ipa": "/əʊld/"
+    },
+    "people": {
+     "zh": "人们、人（本身即为复数概念）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
     "oppressed": {
-     "zh": "忧郁,压抑",
+     "zh": "压迫、使苦恼（oppress 的过去分词，此指精神上被压抑困扰）",
      "pos": "v.",
-     "ipa": "/əpɹˈɛs/"
+     "ipa": "/əˈprest/"
+    },
+    "by": {
+     "zh": "被、由（引出被动动作的来源）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "fear": {
+     "zh": "恐惧、害怕（对某事的担心）",
+     "pos": "n.",
+     "ipa": "/fɪə/"
+    },
+    "death": {
+     "zh": "死亡、死（生命结束）",
+     "pos": "n.",
+     "ipa": "/deθ/"
     }
    },
-   "explanation": "**语法**：are oppressed by... 为被动语态。\n**词组**：the fear of death「对死亡的恐惧」。"
+   "explanation": "**重点单词**：oppressed：被压得喘不过气、深受困扰；fear：恐惧；death：死亡。\n**短语**：be oppressed by = 被……压迫/折磨；the fear of death = 对死亡的恐惧。\n**语法**：一般现在时被动语态 are oppressed by，老人是承受者，by 引出压力的来源 the fear of death。\n**整句意思**：有些老人心里被怕死的念头压得沉甸甸的，为此闷闷不乐。"
   },
   {
    "en": "In the young there is a justification for this feeling.",
    "zh": "青年人有这种感觉是情有可原的。",
    "words": {
-    "justification": {
-     "zh": "正当理由",
+    "in": {
+     "zh": "在……之中（此处指「在年轻人身上存在」）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "加在形容词前泛指一类人",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "young": {
+     "zh": "年轻人（the young = 年轻人这个群体）",
      "pos": "n.",
-     "ipa": "/ˌdʒʌstəfəkˈeɪʃən/"
+     "ipa": "/jʌŋ/"
+    },
+    "there is": {
+     "zh": "有、存在着（there be 句型的单数形式）",
+     "pos": "phr.",
+     "ipa": "/ðeə ɪz/"
+    },
+    "justification": {
+     "zh": "正当理由、可原谅之处（指这样做说得过去）",
+     "pos": "n.",
+     "ipa": "/ˌdʒʌstɪfɪˈkeɪʃn/"
+    },
+    "for": {
+     "zh": "对于（引出理由所针对的对象）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "this": {
+     "zh": "这种（回指上句提到的怕死感）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "feeling": {
+     "zh": "感觉、感受（内心的情绪）",
+     "pos": "n.",
+     "ipa": "/ˈfiːlɪŋ/"
     }
    },
-   "explanation": "**句型**：in the young 介词短语前置，作状语；there be 句型。\n**语法**：「the + 形容词」表示一类人，the young = young people。\n**词组**：justification for「……的正当理由」。"
+   "explanation": "**重点单词**：the young：年轻人；justification：正当理由；feeling：感受。\n**短语**：there is a justification for... = ……是情有可原的；in the young = 在年轻人身上。\n**语法**：there be 句型表示「存在有」；this feeling 回指上一句的 the fear of death；介词 in 引出这种感觉所属的人群。\n**整句意思**：年轻人有这种怕死的心理，还算说得过去，可以体谅。"
   },
   {
    "en": "Young men who have reason to fear that they will be killed in battle may justifiably feel bitter in the thought that they have been cheated of the best things that life has to offer.",
    "zh": "有理由害怕自己会死在战场上的年轻人,想到自己被剥夺了生活所能给予的最美好的东西时,感到痛苦,这是可以理解的。",
    "words": {
+    "reason": {
+     "zh": "理由、原因（做某事的依据）",
+     "pos": "n.",
+     "ipa": "/ˈriːzn/"
+    },
+    "killed": {
+     "zh": "杀死、夺去生命（kill 的过去分词，be killed 表被动）",
+     "pos": "v.",
+     "ipa": "/kɪld/"
+    },
+    "battle": {
+     "zh": "战斗、战役（指战争中的交锋）",
+     "pos": "n.",
+     "ipa": "/ˈbætl/"
+    },
     "justifiably": {
-     "zh": "无可非议地,情有可原地",
+     "zh": "有理由地、无可指责地（指这种情绪情有可原）",
      "pos": "adv.",
-     "ipa": "/ˈdʒʌstəfˌaɪəbli/"
+     "ipa": "/ˈdʒʌstɪfaɪəbli/"
     },
     "bitter": {
-     "zh": "痛苦的",
+     "zh": "痛苦的、愤懑的（像苦味一样难受的心情）",
      "pos": "adj.",
-     "ipa": "/ˈbɪtɚ/"
+     "ipa": "/ˈbɪtə/"
+    },
+    "thought": {
+     "zh": "想法、念头（想到某事时的那种心思）",
+     "pos": "n.",
+     "ipa": "/θɔːt/"
     },
     "cheated": {
-     "zh": "欺骗,剥夺",
+     "zh": "骗走、剥夺（cheat 的过去分词，be cheated of 被夺去）",
      "pos": "v.",
-     "ipa": "/ˈtʃit/"
+     "ipa": "/ˈtʃiːtɪd/"
+    },
+    "offer": {
+     "zh": "提供、给予（主动奉献出来）",
+     "pos": "v.",
+     "ipa": "/ˈɒfə/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 young men；fear 后接 that 引导的宾语从句；that they have been cheated of... 为 thought 的同位语从句；that life has to offer 为定语从句，修饰 the best things。\n**语法**：will be killed 与 have been cheated 均为被动语态，后者为现在完成时。\n**词组**：have reason to do「有理由做某事」；cheat sb of sth「剥夺某人的某物」。"
+   "explanation": "**重点单词**：justifiably：情有可原地；bitter：痛苦愤懑的；cheated：被剥夺。\n**短语**：have reason to do = 有理由做某事；in battle = 在战场上；be cheated of = 被骗走、被夺去；the best things life has to offer = 生活所能给予的最好的东西。\n**语法**：主干为 Young men may justifiably feel bitter；who have reason... 是定语从句修饰 young men；fear 后的 that 从句是宾语从句（will be killed 被动语态）；the thought 后的 that 从句是同位语从句（have been cheated 现在完成时被动）；the best things 后又接 that 引导的定语从句。\n**整句意思**：要是年轻人担心自己会战死沙场，一想到人生最好的东西被骗走了，心里又苦又恨，那也是人之常情。"
   },
   {
    "en": "But in an old man who has known human joys and sorrows, and has achieved whatever work it was in him to do, the fear of death is somewhat abject and ignoble.",
    "zh": "可是老年人已经饱尝了人间的甘苦,一切能做的都做了,如果怕死,就有点儿可怜又可鄙。",
    "words": {
-    "abject": {
-     "zh": "可怜的",
+    "human": {
+     "zh": "人的、人间的（属于人类的）",
      "pos": "adj.",
-     "ipa": "/ˈæbdʒɛkt/"
+     "ipa": "/ˈhjuːmən/"
+    },
+    "joys": {
+     "zh": "欢乐、乐事（joy 的复数，指种种快乐）",
+     "pos": "n.",
+     "ipa": "/dʒɔɪz/"
+    },
+    "sorrows": {
+     "zh": "悲伤、伤心事（sorrow 的复数，指种种痛苦）",
+     "pos": "n.",
+     "ipa": "/ˈsɒrəʊz/"
+    },
+    "achieved": {
+     "zh": "完成、实现（achieve 的过去分词，指把该做的事做成）",
+     "pos": "v.",
+     "ipa": "/əˈtʃiːvd/"
+    },
+    "whatever": {
+     "zh": "凡是……的、无论什么（引出「力所能及的一切」）",
+     "pos": "pron.",
+     "ipa": "/wɒtˈevə/"
+    },
+    "somewhat": {
+     "zh": "有点儿、颇为（程度较轻的语气）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌmwɒt/"
+    },
+    "abject": {
+     "zh": "可怜的、卑怯的（指低声下气、没有尊严）",
+     "pos": "adj.",
+     "ipa": "/ˈæbdʒekt/"
     },
     "ignoble": {
-     "zh": "不体面的,可耻的",
+     "zh": "不体面的、可鄙的（指有失身份、不够高尚）",
      "pos": "adj.",
-     "ipa": "/ˌɪɡnˈoʊbəl/"
+     "ipa": "/ɪˈɡnəʊbl/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，从句内 has known 与 has achieved 为并列谓语；whatever 引导 achieved 的宾语从句；it was in him to do 为「it + be + in sb + to do」结构。\n**语法**：in an old man... 介词短语提前，主句为 the fear of death is somewhat abject and ignoble。\n**词组**：be in sb to do「是某人力所能及的」。"
+   "explanation": "**重点单词**：joys and sorrows：甘苦、悲欢；achieved：完成了；abject：可怜卑怯的；ignoble：不体面的。\n**短语**：human joys and sorrows = 人间的甘苦；whatever work it was in him to do = 他力所能及的一切工作。\n**语法**：主干是 the fear of death is somewhat abject and ignoble；who 引导定语从句修饰 an old man，其中 has known 与 has achieved 用现在完成时，概括一生的阅历与成就；whatever 引导的从句作 achieved 的宾语，it was in him to do 是「他有能力去做」的插入性结构。\n**整句意思**：可老年人把人生酸甜苦辣都尝遍了、能干的也都干成了，这时候还怕死，就显得有点儿可怜又有点儿可鄙了。"
   },
   {
    "en": "The best way to overcome it -- so at least it seems to me -- is to make your interests gradually wider and more impersonal, until bit by bit the walls of the ego recede, and your life becomes increasingly merged in the universal life.",
    "zh": "克服怕死的最好办法 -- 至少在我看来是这样 -- 就是逐渐使自己的兴趣更加广泛,逐渐摆脱个人狭小的圈子,直到自我的围墙一点一点地倒塌下来,自己的生活慢慢地和整个宇宙的生活融合在一起。",
    "words": {
+    "overcome": {
+     "zh": "克服、战胜（把不好的情绪压下去）",
+     "pos": "v.",
+     "ipa": "/ˌəʊvəˈkʌm/"
+    },
+    "interests": {
+     "zh": "兴趣、关注的事物（interest 的复数，指各种爱好）",
+     "pos": "n.",
+     "ipa": "/ˈɪntrəsts/"
+    },
+    "gradually": {
+     "zh": "逐渐地、慢慢地（一步步变化）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
     "impersonal": {
-     "zh": "超脱个人感情影响的",
+     "zh": "不带个人色彩的、超脱自身的（不再只围着个人利害转）",
      "pos": "adj.",
-     "ipa": "/ˌɪmpˈɝsənəl/"
+     "ipa": "/ɪmˈpɜːsənl/"
     },
     "ego": {
-     "zh": "自我",
+     "zh": "自我、自我意识（对「我」的执念）",
      "pos": "n.",
-     "ipa": "/ˈiɡoʊ/"
+     "ipa": "/ˈiːɡəʊ/"
     },
     "recede": {
-     "zh": "退去",
+     "zh": "后退、渐渐消退（像潮水一样退去）",
      "pos": "v.",
-     "ipa": "/ɹɪsˈid/"
+     "ipa": "/rɪˈsiːd/"
     },
     "increasingly": {
-     "zh": "日益,不断",
+     "zh": "越来越、日益（程度不断加深）",
      "pos": "adv.",
-     "ipa": "/ɪnkɹˈisɪŋli/"
+     "ipa": "/ɪnˈkriːsɪŋli/"
     },
-    "universal life": {
-     "zh": "宇宙的生命",
-     "pos": "n.",
-     "ipa": "/ˌjunəvˈɝsəl ˈlaɪf/"
+    "merged": {
+     "zh": "融合、交融（merge 的过去分词，be merged in 融入其中）",
+     "pos": "v.",
+     "ipa": "/mɜːdʒd/"
+    },
+    "universal": {
+     "zh": "普遍的、宇宙万物的（指超越个人的整个世界）",
+     "pos": "adj.",
+     "ipa": "/ˌjuːnɪˈvɜːsl/"
     }
    },
-   "explanation": "**句型**：破折号之间 so at least it seems to me 为插入语；主句为「主系表」结构，表语为不定式 to make...，其中 make + 宾语 + 形容词；until 引导时间状语从句，内含 and 连接的两个并列分句。\n**词组**：bit by bit「一点一点地」；become merged in「融入……」。"
+   "explanation": "**重点单词**：overcome：克服；ego：自我；recede：退去；merged：融入。\n**短语**：the best way to do = 做某事的最好办法；bit by bit = 一点一点地；be merged in = 融入、与……合而为一；at least = 至少。\n**语法**：主干是 The best way is to make...，不定式短语作表语；make + interests + wider and more impersonal 是「使宾语变得……」的结构；until 引导时间状语从句；两个破折号之间 so at least it seems to me 是插入语，缓和语气。\n**课文背景**：本文出自英国哲学家罗素的散文《如何安度晚年》，他主张通过拓宽兴趣、超越小我来化解对死亡的恐惧。\n**整句意思**：想不再怕死，最好的法子就是让兴趣越来越广、越来越不围着个人打转，直到「自我」的围墙一点点往后退，你的生命也就渐渐融进了整个宇宙的生命里。"
   },
   {
    "en": "An individual human existence should be like a river -- small at first, narrowly contained within its banks, and rushing passionately past boulders and over waterfalls.",
    "zh": "个人的存在应该像一条河流,开始很小,被紧紧地夹在两岸中间,接着热情奔放地冲过巨石,飞下瀑布。",
    "words": {
+    "individual": {
+     "zh": "个人的、单个的（指一个个具体的人）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈvɪdʒuəl/"
+    },
+    "existence": {
+     "zh": "存在、生存（一个人活在世上这件事）",
+     "pos": "n.",
+     "ipa": "/ɪɡˈzɪstəns/"
+    },
+    "contained": {
+     "zh": "容纳、限制（contain 的过去分词，指被夹在固定范围内）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "narrowly": {
+     "zh": "狭窄地、紧紧地（范围受到严格的局限）",
+     "pos": "adv.",
+     "ipa": "/ˈnærəʊli/"
+    },
+    "banks": {
+     "zh": "河岸、堤岸（river banks，约束河水的两岸）",
+     "pos": "n.",
+     "ipa": "/bæŋks/"
+    },
+    "rushing": {
+     "zh": "奔涌、飞快地冲（rush 的现在分词，形容水流湍急）",
+     "pos": "v.",
+     "ipa": "/ˈrʌʃɪŋ/"
+    },
     "passionately": {
-     "zh": "激昂地",
+     "zh": "激情澎湃地、热烈地（充满强烈情感地）",
      "pos": "adv.",
      "ipa": "/ˈpæʃənətli/"
+    },
+    "boulders": {
+     "zh": "巨石、大块圆石（boulder 的复数，河道中的大石头）",
+     "pos": "n.",
+     "ipa": "/ˈbəʊldəz/"
+    },
+    "waterfalls": {
+     "zh": "瀑布（waterfall 的复数，水流跌落之处）",
+     "pos": "n.",
+     "ipa": "/ˈwɔːtəfɔːlz/"
     }
    },
-   "explanation": "**句型**：破折号后 small at first、narrowly contained within its banks 与 rushing passionately past... 三个短语并列，作 a river 的后置定语，其中 contained 为过去分词，rushing 为现在分词。\n**词组**：at first「起初」；rush past / over「冲过 / 飞下」。"
+   "explanation": "**重点单词**：existence：存在；contained：被夹住；banks：河岸；boulders：巨石。\n**短语**：be like = 像……一样；at first = 起初、最初；rush past = 从……旁奔流而过；over waterfalls = 越过瀑布飞泻而下。\n**语法**：should be like 表示「应该像……」；破折号后 small、narrowly contained、rushing 三个成分并列，补充描绘河流各阶段的形态：small 是形容词，contained 带被动意味，rushing 是现在分词表持续的动作。\n**课文背景**：罗素以河流比喻人生历程：少年时狭小受束缚，青春时奔腾激越，为下文写晚年应宽广平静作铺垫。\n**整句意思**：一个人的一生就该像一条河：起初水浅流细、被两岸紧紧夹住，接着便激情澎湃地撞开巨石、冲下瀑布。"
   },
   {
    "en": "Gradually the river grows wider, the banks recede, the waters flow more quietly, and in the end, without any visible break, they become merged in the sea, and painlessly lose their individual being.",
    "zh": "然后河面渐渐地变宽,两岸后撤,河水流得平缓起来,最后连绵不断地汇入大海,毫无痛苦地失去了自我的存在。",
    "words": {
+    "gradually": {
+     "zh": "逐渐地、渐渐地（变化缓慢而连续地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrædʒuəli/"
+    },
+    "banks": {
+     "zh": "河岸、堤岸（bank 在此指河流两边的水陆交界处）",
+     "pos": "n.",
+     "ipa": "/bæŋks/"
+    },
     "recede": {
-     "zh": "退去",
+     "zh": "后退、退去（逐渐向远处退开）",
      "pos": "v.",
-     "ipa": "/ɹɪsˈid/"
+     "ipa": "/rɪˈsiːd/"
+    },
+    "visible": {
+     "zh": "看得见的、可见的（肉眼能察觉到的）",
+     "pos": "adj.",
+     "ipa": "/ˈvɪzəbl/"
+    },
+    "break": {
+     "zh": "中断、间断（连续过程中的停顿或断口）",
+     "pos": "n.",
+     "ipa": "/breɪk/"
+    },
+    "merged": {
+     "zh": "融入、汇合（merge 的过去分词，指与大海合为一体）",
+     "pos": "v.",
+     "ipa": "/mɜːdʒd/"
     },
     "painlessly": {
-     "zh": "毫无痛苦地",
+     "zh": "毫无痛苦地、不知不觉地（不带任何苦痛）",
      "pos": "adv.",
      "ipa": "/ˈpeɪnləsli/"
     },
-    "individual being": {
-     "zh": "个体的存在",
+    "individual": {
+     "zh": "单个的、个体的（强调各自独立分开）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈvɪdʒuəl/"
+    },
+    "being": {
+     "zh": "存在、生存（指事物作为一个独立体存在）",
      "pos": "n.",
-     "ipa": "/ˌɪndəvˈɪdʒəwəl ˈbiɪŋ/"
+     "ipa": "/ˈbiːɪŋ/"
     }
    },
-   "explanation": "**句型**：and 连接的多个并列分句，按时间顺序展开；grow 与 become 为系动词，后接形容词或分词作表语。\n**词组**：in the end「最后」；become merged in「汇入，融入」。"
+   "explanation": "**重点单词**：recede：后退、退去；merged：融入、汇合；painlessly：毫无痛苦地；being：存在。\n**短语**：in the end = 最终、最后；without any visible break = 毫无可见的间断、连绵不断；become merged in = 逐渐融入。\n**语法**：全句由逗号和 and 连接多个并列分句，层层推进地描绘河流渐变的过程；grows wider 中 grow 作系动词，表「变得」；flow more quietly 用比较级，表「流得更平缓」。\n**课文背景**：出自罗素散文《如何变老》，作者把人的一生比作一条河流：青年如源头湍急，老年则宽阔平缓，最终汇入大海。\n**整句意思**：河流慢慢变宽，两岸向后退去，水流越来越平缓，最后不知不觉地和大海融为一体，毫无痛苦地失去了自己单独的存在。"
   },
   {
    "en": "The man who, in old age, can see his life in this way, will not suffer from the fear of death, since the things he cares for will continue.",
    "zh": "上了年纪的人这样看待生命,就不会有惧怕死亡的心情了,因为自己关心的一切事物都会继续下去。",
-   "words": {},
-   "explanation": "**句型**：who 引导定语从句，修饰 the man，in old age 为从句中插入的时间状语；since 引导原因状语从句；the things he cares for 省略了关系代词 that。\n**词组**：suffer from「受……之苦」；care for「关心」。"
+   "words": {
+    "in old age": {
+     "zh": "在老年时期（old age 指上了年纪的人生阶段）",
+     "pos": "phr.",
+     "ipa": "/ɪn əʊld eɪdʒ/"
+    },
+    "in this way": {
+     "zh": "以这种方式、这样（指上文把生命比作河流的看法）",
+     "pos": "phr.",
+     "ipa": "/ɪn ðɪs weɪ/"
+    },
+    "suffer from": {
+     "zh": "受……之苦、被……困扰（常与疾病、恐惧等搭配）",
+     "pos": "phr.",
+     "ipa": "/ˈsʌfə frəm/"
+    },
+    "fear": {
+     "zh": "恐惧、惧怕（the fear of death 即对死亡的害怕）",
+     "pos": "n.",
+     "ipa": "/fɪə/"
+    },
+    "death": {
+     "zh": "死亡（die 的名词形式）",
+     "pos": "n.",
+     "ipa": "/deθ/"
+    },
+    "since": {
+     "zh": "因为、既然（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "care for": {
+     "zh": "关心、在意（指心里牵挂重视的事物）",
+     "pos": "phr.",
+     "ipa": "/keə fə/"
+    },
+    "continue": {
+     "zh": "继续、延续（继续存在下去）",
+     "pos": "v.",
+     "ipa": "/kənˈtɪnjuː/"
+    }
+   },
+   "explanation": "**重点单词**：suffer from：受……之苦；care for：关心、在意；continue：继续、延续。\n**短语**：the fear of death = 对死亡的恐惧；in this way = 这样、以这种方式。\n**语法**：who 引导定语从句修饰 the man，说明是什么样的老人；主句用 will not suffer 一般将来时表结果；since 引导原因状语从句，解释「不怕死」的理由；he cares for 是省略了关系代词的定语从句，修饰 the things。\n**整句意思**：一个人上了年纪若能这样看待自己的一生，就不会怕死了，因为他牵挂的事物都会延续下去。"
   },
   {
    "en": "And if, with the decay of vitality, weariness increases, the thought of rest will be not unwelcome.",
    "zh": "再者,随着精力的衰退,老年人的疲惫会增长,有长眠的愿望未尝不是一件好事情。",
    "words": {
-    "vitality": {
-     "zh": "精力",
+    "decay": {
+     "zh": "衰退、衰减（逐渐减弱变差的过程）",
      "pos": "n.",
-     "ipa": "/vaɪtˈæləti/"
+     "ipa": "/dɪˈkeɪ/"
+    },
+    "vitality": {
+     "zh": "活力、精力（生命力、精神头）",
+     "pos": "n.",
+     "ipa": "/vaɪˈtæləti/"
     },
     "weariness": {
-     "zh": "疲惫感",
+     "zh": "疲惫、倦意（累了乏了的状态）",
      "pos": "n.",
-     "ipa": "/ˈwɪɹinəs/"
+     "ipa": "/ˈwɪərɪnəs/"
+    },
+    "increases": {
+     "zh": "增加、增长（increase 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪnˈkriːsɪz/"
+    },
+    "thought": {
+     "zh": "念头、想法（心里的考虑）",
+     "pos": "n.",
+     "ipa": "/θɔːt/"
+    },
+    "rest": {
+     "zh": "休息（此处婉指长眠、安息）",
+     "pos": "n.",
+     "ipa": "/rest/"
+    },
+    "unwelcome": {
+     "zh": "不受欢迎的、令人不快的（un- 否定前缀 + welcome）",
+     "pos": "adj.",
+     "ipa": "/ʌnˈwelkəm/"
     }
    },
-   "explanation": "**句型**：if 引导条件状语从句，with the decay of vitality 为从句中插入的状语。\n**语法**：not unwelcome 为双重否定，表示委婉的肯定。\n**词组**：the thought of「……的念头」。"
+   "explanation": "**重点单词**：decay：衰退；vitality：活力、精力；weariness：疲惫；unwelcome：不受欢迎的。\n**短语**：the decay of vitality = 精力的衰退；the thought of rest = 休息（长眠）的念头；not unwelcome = 未尝不是好事。\n**语法**：if 引导条件状语从句；with the decay of vitality 是介词短语作状语，表「随着……」；not unwelcome 是双重否定，语气委婉，实际是委婉的肯定——「并非不可取、反而可喜」。\n**整句意思**：而且，如果精力衰退时倦意也不断增加，那么想到能长眠安息，倒也不是件让人反感的事。"
   },
   {
    "en": "I should wish to die while still at work, knowing that others will carry on what I can no longer do, and content in the thought that what was possible has been done.",
    "zh": "我希望工作到死为止,明白了有人会继续我的未竟事业,想到能做的事都做了,也就坦然了。",
-   "words": {},
-   "explanation": "**句型**：while still at work 为 while 引导的时间状语从句，省略主语和系动词（= while I am still at work）；knowing that... 为现在分词短语，作伴随状语；and content in the thought that... 为形容词短语，与 knowing 并列；what 引导 carry on 的宾语从句；thought 后 that 引导同位语从句，其中 what was possible 为主语从句。\n**语法**：should wish 中 should 表委婉语气；has been done 为现在完成时的被动语态。\n**词组**：carry on「继续」；no longer「不再」。"
+   "words": {
+    "wish": {
+     "zh": "希望、但愿（表达自己的心愿）",
+     "pos": "v.",
+     "ipa": "/wɪʃ/"
+    },
+    "while": {
+     "zh": "当……的时候（引导时间状语）",
+     "pos": "conj.",
+     "ipa": "/waɪl/"
+    },
+    "at work": {
+     "zh": "在工作中、还在干活（指仍处于工作状态）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwɜːk/"
+    },
+    "carry on": {
+     "zh": "继续、接着进行（把事业延续下去）",
+     "pos": "phr.",
+     "ipa": "/ˌkæri ˈɒn/"
+    },
+    "no longer": {
+     "zh": "不再（表示以前能、现在不能了）",
+     "pos": "phr.",
+     "ipa": "/ˌnəʊ ˈlɒŋɡə/"
+    },
+    "content": {
+     "zh": "满足的、心安的（内心踏实、没有遗憾）",
+     "pos": "adj.",
+     "ipa": "/kənˈtent/"
+    },
+    "thought": {
+     "zh": "想法、念头（in the thought that 即「想到……」）",
+     "pos": "n.",
+     "ipa": "/θɔːt/"
+    },
+    "possible": {
+     "zh": "可能的、做得到的",
+     "pos": "adj.",
+     "ipa": "/ˈpɒsəbl/"
+    }
+   },
+   "explanation": "**重点单词**：carry on：继续、接着做；content：满足的、心安的；possible：做得到的。\n**短语**：while still at work = 还在工作的时候；carry on = 把……继续下去；no longer = 不再；in the thought that = 想到……\n**语法**：while still at work 是省略句，完整为 while I am still at work；knowing that... 和 content in the thought that... 是两个并列的伴随状语，说明「我希望」时的心情；that 后接宾语从句；what I can no longer do 和 what was possible 都是 what 引导的名词性从句，分别作 carry on 的宾语和从句主语；has been done 是现在完成时被动语态，表「已经完成」。\n**课文背景**：罗素在文末表明自己的人生态度：工作到生命最后一刻，并相信自己的事业会后继有人。\n**整句意思**：我情愿一直干到死，知道有人会接着做我做不了的事，一想到凡是能做的都已经做完了，心里也就踏实满足了。"
   }
  ]
 }

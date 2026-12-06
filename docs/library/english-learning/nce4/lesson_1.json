@@ -4,151 +4,464 @@
   {
    "en": "We can read of things that happened 5,000 years ago in the Near East, where people first learned to write.",
    "zh": "我们从书籍中可读到5,000年前近东发生的事情，那里的人最早学会了写字。",
-   "words": {},
-   "explanation": "**句型**：that 引导定语从句修饰 things（that = things，作从句主语）；where 引导非限制性定语从句，修饰 the Near East，where 在从句中作地点状语。\n**词组**：read of「读到关于……的内容」，of 表示「关于」；learn to do「学会做某事」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **fossil man** () 化石人"
+   "words": {
+    "read of": {
+     "zh": "读到、读到有关（= read about，指在书籍中读到……的事情）",
+     "pos": "phr.",
+     "ipa": "/ˌriːd ɒv/"
+    },
+    "happened": {
+     "zh": "发生（happen 的过去式，指事情曾经出现过）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "ago": {
+     "zh": "……以前（放在时间词之后，如 5,000 years ago 五千年前）",
+     "pos": "adv.",
+     "ipa": "/əˈɡəʊ/"
+    },
+    "near east": {
+     "zh": "近东（地中海东部地区的旧称，是文字最早诞生的地区之一）",
+     "pos": "n.",
+     "ipa": "/ˌnɪə ˈiːst/"
+    },
+    "where": {
+     "zh": "在那里（关系副词，引导定语从句修饰地点）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "first": {
+     "zh": "最早、首次（表示在时间上最先）",
+     "pos": "adv.",
+     "ipa": "/fɜːst/"
+    },
+    "learned": {
+     "zh": "学会（learn 的过去式，learned to write 即学会写字）",
+     "pos": "v.",
+     "ipa": "/lɜːnd/"
+    }
+   },
+   "explanation": "**重点单词**：read of：读到（= read about）；happened：发生；the Near East：近东；first：最早。\n**短语**：5,000 years ago = 五千年前；learn to write = 学会写字。\n**语法**：that happened 5,000 years ago 是定语从句，修饰 things；where 引导定语从句，修饰 the Near East，在从句中作地点状语，相当于 in which。\n**课文背景**：近东指地中海东岸一带，是文字最早的诞生地，所以那里五千年前的事才有可能被文字记录下来供后人阅读。\n**整句意思**：我们能从书上读到五千年前近东发生的事，那儿的人最早学会了写字。"
   },
   {
    "en": "But there are some parts of the world where even now people cannot write.",
    "zh": "但直到现在，世界上有些地方，人们还不会书写。",
-   "words": {},
-   "explanation": "**句型**：there be 句型；where 引导定语从句修饰 parts of the world，where 在从句中作状语。\n**词组**：even now「直到现在，即使在今天」，作时间状语。"
+   "words": {
+    "but": {
+     "zh": "但是、可是（表示转折，与前句形成对比）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "parts": {
+     "zh": "地方、地区（part 的复数，指世界的某些区域）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
+    },
+    "world": {
+     "zh": "世界（the world 指整个人类居住的地球）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
+    },
+    "where": {
+     "zh": "在那里（关系副词，引导定语从句修饰地点）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "even now": {
+     "zh": "直到现在、甚至如今（强调时至今日仍然如此）",
+     "pos": "phr.",
+     "ipa": "/ˌiːvn ˈnaʊ/"
+    },
+    "cannot": {
+     "zh": "不会、不能（can 的否定式，表示没有能力做某事）",
+     "pos": "v.",
+     "ipa": "/ˈkænɒt/"
+    }
+   },
+   "explanation": "**重点单词**：parts：地区、地方；even now：直到现在；cannot：不会、不能。\n**短语**：there are... = 有……（there be 句型表存在）；parts of the world = 世界上的一些地方。\n**语法**：there be 句型表示「存在有」；where 引导定语从句，修饰 some parts of the world；even now 插在从句中起强调作用，暗示文字早已发明，可这些地方至今仍没有书写。\n**整句意思**：可是直到今天，世界上仍有一些地方的人不会写字。"
   },
   {
    "en": "The only way that they can preserve their history is to recount it as sagas -- legends handed down from one generation to another.",
    "zh": "他们保存历史的唯一办法是将历史当作传说讲述，由讲述人一代接一代地将史实描述为传奇故事口传下来。",
    "words": {
-    "recount": {
-     "zh": "叙述",
+    "only": {
+     "zh": "唯一的（强调没有其他办法）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "preserve": {
+     "zh": "保存、保留（使历史不致失传）",
      "pos": "v.",
-     "ipa": "/ɹɪkˈaʊnt/"
+     "ipa": "/prɪˈzɜːv/"
+    },
+    "recount": {
+     "zh": "讲述、叙述（re- 表示反复，指一遍遍详细地讲）",
+     "pos": "v.",
+     "ipa": "/rɪˈkaʊnt/"
     },
     "sagas": {
-     "zh": "英雄故事",
+     "zh": "长篇传说、英雄故事（saga 的复数，指世代口传的叙事故事）",
      "pos": "n.",
-     "ipa": "/ˈsɑɡə/"
+     "ipa": "/ˈsɑːɡəz/"
     },
     "legends": {
-     "zh": "传说，传奇",
+     "zh": "传说、传奇故事（legend 的复数，与 sagas 同位，进一步解释说明）",
      "pos": "n.",
-     "ipa": "/ˈlɛdʒənd/"
+     "ipa": "/ˈledʒəndz/"
+    },
+    "handed down": {
+     "zh": "传下去、流传（hand down 的过去分词，指口口相传留给后人）",
+     "pos": "phr.",
+     "ipa": "/ˌhændɪd ˈdaʊn/"
+    },
+    "generation": {
+     "zh": "一代人、世代（from one generation to another 指一代接一代）",
+     "pos": "n.",
+     "ipa": "/ˌdʒenəˈreɪʃn/"
     }
    },
-   "explanation": "**句型**：that 引导定语从句修饰 the only way（that 相当于 in which，作方式状语）；主句为「主语 + is + 不定式」结构，不定式 to recount it as sagas 作表语；破折号后的 legends 是 sagas 的同位语。\n**词组**：hand down「流传下来」，handed down from one generation to another 为过去分词短语作 legends 的后置定语。"
+   "explanation": "**重点单词**：preserve：保存；recount：讲述；sagas：长篇传说；hand down：传下去。\n**短语**：recount... as... = 把……当作……来讲述；from one generation to another = 一代又一代。\n**语法**：that they can preserve their history 是定语从句，修饰 way；to recount it as sagas 是不定式短语作表语；破折号后的 legends 是 sagas 的同位语，起补充解释作用；handed down from one generation to another 是过去分词短语作后置定语，修饰 legends，含被动意味「被一代代传下来的」。\n**整句意思**：他们想保存历史的唯一办法，就是把历史当传说来讲，一辈一辈往下口传。"
   },
   {
    "en": "These legends are useful because they can tell us something about migrations of people who lived long ago, but who could write down what they did.",
    "zh": "这些传说是有用的，因为它们能告诉我们关于很久以前生活过的人们的迁徙情况，尽管那些人无法把他们所做的事记录下来。",
    "words": {
-    "legends": {
-     "zh": "传说，传奇",
-     "pos": "n.",
-     "ipa": "/ˈlɛdʒənd/"
+    "useful": {
+     "zh": "有用的（能提供帮助或信息）",
+     "pos": "adj.",
+     "ipa": "/ˈjuːsfl/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
     },
     "migrations": {
-     "zh": "迁移，移居",
+     "zh": "迁徙、迁移（migration 的复数，指人群成批移居他处）",
      "pos": "n.",
-     "ipa": "/maɪɡɹˈeɪʃən/"
+     "ipa": "/maɪˈɡreɪʃnz/"
+    },
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰 people）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "lived": {
+     "zh": "生活、居住（live 的过去式）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "long ago": {
+     "zh": "很久以前（指遥远的过去）",
+     "pos": "phr.",
+     "ipa": "/ˌlɒŋ əˈɡəʊ/"
+    },
+    "write down": {
+     "zh": "写下、记录下来（用文字把事情记下来）",
+     "pos": "phr.",
+     "ipa": "/ˌraɪt ˈdaʊn/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句；who lived long ago 和 who could write down... 为 but 连接的两个并列定语从句，共同修饰 people；what they did 是 write down 的宾语从句，what 在从句中作 did 的宾语。\n**词组**：tell sb about sth「告诉某人关于某事的情况」；write down「写下，记录下」。"
+   "explanation": "**重点单词**：useful：有用的；migrations：迁徙；long ago：很久以前；write down：记录下来。\n**短语**：tell us something about... = 告诉我们一些有关……的情况；lived long ago = 生活在很久以前。\n**语法**：because 引导原因状语从句，说明传说有用的原因；who lived long ago 与 but who could write down what they did 是并列定语从句，共同修饰 people，形成前后对照；what they did 是宾语从句，作 write down 的宾语。\n**课文背景**：远古人类尚未发明文字，他们的事迹只能靠口头传说流传，因此这些传说成了后人了解古代迁徙史的宝贵材料。\n**整句意思**：这些传说很有用，因为它们能让我们了解远古人类的迁徙情况，尽管那时的人还无法把做过的事一一记录下来。"
   },
   {
    "en": "Anthropologists wondered where the remote ancestors of the Polynesian peoples now living in the Pacific Islands came from.",
    "zh": "人类学家过去不清楚如今生活在太平洋诸岛上的波利尼西亚人的祖先来自何方。",
    "words": {
     "anthropologists": {
-     "zh": "人类学家",
+     "zh": "人类学家（anthropologist 的复数，研究人类起源与文化的学者）",
      "pos": "n.",
-     "ipa": "/ˌænθɹəpˈɑlədʒəst/"
+     "ipa": "/ˌænθrəˈpɒlədʒɪsts/"
+    },
+    "wondered": {
+     "zh": "想知道、感到疑惑（wonder 的过去式，后常接 where/what 等从句）",
+     "pos": "v.",
+     "ipa": "/ˈwʌndəd/"
+    },
+    "remote": {
+     "zh": "遥远的、久远的（remote ancestors 指年代久远的祖先）",
+     "pos": "adj.",
+     "ipa": "/rɪˈməʊt/"
     },
     "ancestors": {
-     "zh": "祖先",
+     "zh": "祖先、先人（ancestor 的复数）",
      "pos": "n.",
-     "ipa": "/ˈænsˌɛstɚ/"
+     "ipa": "/ˈænsestəz/"
     },
     "polynesian": {
-     "zh": "波利尼西亚（中太平洋之一群岛）的",
+     "zh": "波利尼西亚的；波利尼西亚人（太平洋中部诸岛的原住民）",
      "pos": "adj.",
-     "ipa": "/ˌpɑlˌɪnˈiʒən/"
+     "ipa": "/ˌpɒliˈniːziən/"
+    },
+    "pacific islands": {
+     "zh": "太平洋诸岛（散布在太平洋上的岛屿群）",
+     "pos": "n.",
+     "ipa": "/pəˈsɪfɪk ˈaɪləndz/"
+    },
+    "living": {
+     "zh": "居住（live 的现在分词，作后置定语，相当于 who are now living）",
+     "pos": "v.",
+     "ipa": "/ˈlɪvɪŋ/"
+    },
+    "came from": {
+     "zh": "来自（come from 的过去式，指来源于某地）",
+     "pos": "phr.",
+     "ipa": "/keɪm frɒm/"
     }
    },
-   "explanation": "**句型**：where 引导 wondered 的宾语从句，从句用陈述语序（...came from）；now living in the Pacific Islands 为现在分词短语作 the Polynesian peoples 的后置定语。\n**词组**：come from「来自」；the remote ancestors of「……的远祖」。"
+   "explanation": "**重点单词**：anthropologists：人类学家；wondered：想知道；remote：久远的；ancestors：祖先。\n**短语**：come from = 来自某地（过去式 came from）；the Pacific Islands = 太平洋诸岛。\n**语法**：where 引导宾语从句，作 wondered 的宾语，表示「来自何方」，从句用陈述语序；now living in the Pacific Islands 是现在分词短语作后置定语，修饰 the Polynesian peoples，相当于 who are now living in...\n**课文背景**：波利尼西亚人散居在太平洋中东部众多岛屿上，由于当地没有文字记载，其祖先的来源长期是人类学上的未解之谜。\n**整句意思**：人类学家一直想知道：如今住在太平洋岛屿上的波利尼西亚人，他们的老祖宗到底是从哪儿来的。"
   },
   {
    "en": "The sagas of these people explain that some of them came from Indonesia about 2,000 years ago.",
    "zh": "当地人的传说却告诉人们：其中一部分是约在2,000年前从印度尼西亚迁来的。",
    "words": {
     "sagas": {
-     "zh": "英雄故事",
+     "zh": "传说、英雄故事（saga 的复数，指世代口传的长篇故事）",
      "pos": "n.",
-     "ipa": "/ˈsɑɡə/"
+     "ipa": "/ˈsɑːɡəz/"
+    },
+    "explain": {
+     "zh": "解释、说明（此处指传说交代了……的来龙去脉）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/"
+    },
+    "some": {
+     "zh": "一些、部分（some of them 指他们当中的一部分人）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
     },
     "indonesia": {
-     "zh": "印度尼西亚",
+     "zh": "印度尼西亚（东南亚的群岛国家）",
      "pos": "n.",
-     "ipa": "/ˌɪndoʊnˈiʒə/"
+     "ipa": "/ˌɪndəˈniːʒə/"
+    },
+    "came from": {
+     "zh": "来自（come from 的过去式，指从某地迁来）",
+     "pos": "phr.",
+     "ipa": "/keɪm frɒm/"
+    },
+    "about": {
+     "zh": "大约（放在数字或时间前，表示约数）",
+     "pos": "adv.",
+     "ipa": "/əˈbaʊt/"
     }
    },
-   "explanation": "**句型**：that 引导 explain 的宾语从句；从句为「主语 some of them + 不及物动词 came + 介词短语」结构。\n**词组**：some of them「他们当中的一些人」；about + 数量/时间「大约……」。"
+   "explanation": "**重点单词**：sagas：传说；explain：说明、交代；came from：来自；about：大约。\n**短语**：some of them = 他们当中的一部分人；about 2,000 years ago = 大约两千年前。\n**语法**：that some of them came from Indonesia 是宾语从句，作 explain 的宾语，交代传说的具体内容；叙述两千年前发生的事，用一般过去时 came。\n**课文背景**：据波利尼西亚人的口传故事，部分族人约在两千年前从印度尼西亚群岛迁徙到太平洋岛屿，这一说法与现代人类学和考古研究相互印证。\n**整句意思**：这些人的传说说明了：其中一部分人大约两千年前是从印度尼西亚迁过来的。"
   },
   {
    "en": "But the first people who were like ourselves lived so long ago that even their sagas, if they had any, are forgotten.",
    "zh": "但是，和我们相似的原始人生活的年代太久远了，因此，有关他们的传说即使有如今也失传了。",
    "words": {
+    "but": {
+     "zh": "但是、然而（引出与前面相反的内容）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "like": {
+     "zh": "像、和……相似（表示类似关系）",
+     "pos": "prep.",
+     "ipa": "/laɪk/"
+    },
+    "lived": {
+     "zh": "生活、居住（live 的过去式，指曾经存在过）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "long ago": {
+     "zh": "很久以前（指遥远的过去年代）",
+     "pos": "phr.",
+     "ipa": "/ˌlɒŋ əˈɡəʊ/"
+    },
     "sagas": {
-     "zh": "英雄故事",
+     "zh": "传说、英雄故事（saga 的复数，指古代口口相传的英雄传奇）",
      "pos": "n.",
-     "ipa": "/ˈsɑɡə/"
+     "ipa": "/ˈsɑːɡəz/"
+    },
+    "so...that": {
+     "zh": "如此……以至于（表程度引发的结果）",
+     "pos": "phr.",
+     "ipa": "/səʊ ðæt/"
+    },
+    "forgotten": {
+     "zh": "被遗忘（forget 的过去分词，此处表被动）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句修饰 the first people；so long ago that... 为 so... that... 结构，that 引导结果状语从句；if they had any 是插入的条件状语从句，作补充说明。\n**语法**：主句用一般过去时 lived，that 从句用一般现在时 are forgotten，表示现在的情况。\n**词组**：be like「像，与……相似」，like 为介词，were like ourselves 即「和我们相似」。"
+   "explanation": "**重点单词**：like ourselves：像我们一样；sagas：传说、英雄故事（古代口头流传的英雄传奇）；forgotten：被遗忘。\n**短语**：so...that = 如此……以至于（结果结构）；long ago = 很久以前；if they had any = 如果他们有过的话（any 后省略 sagas）。\n**语法**：who were like ourselves 是定语从句，修饰 the first people；so...that 引导结果状语从句，说明年代久远导致的后果；if they had any 是插入的条件从句；are forgotten 是一般现在时被动语态，强调如今被遗忘的状态。\n**整句意思**：不过最早那些跟我们长得差不多的原始人，离现在实在太遥远了，就算真有过传说，如今也早被忘得一干二净。"
   },
   {
    "en": "So archaeologists have neither history nor legends to help them to find out where the first 'modern men' came from.",
    "zh": "于是，考古学家们既缺乏历史记载，又无口头传说来帮助他们弄清最早的「现代人」是从哪里来的。",
    "words": {
     "archaeologists": {
-     "zh": "考古学家",
+     "zh": "考古学家（archaeologist 的复数，研究古代人类遗存以重建历史的学者）",
      "pos": "n.",
-     "ipa": "/ˌɑɹkiˈɑlədʒɪst/"
+     "ipa": "/ˌɑːkiˈɒlədʒɪsts/"
+    },
+    "neither...nor": {
+     "zh": "既不……也不（连接两个并列否定成分）",
+     "pos": "phr.",
+     "ipa": "/ˈniːðə nɔː/"
+    },
+    "history": {
+     "zh": "历史、历史记载（此处指有文字留存的史料）",
+     "pos": "n.",
+     "ipa": "/ˈhɪstri/"
     },
     "legends": {
-     "zh": "传说，传奇",
+     "zh": "传说、传奇故事（legend 的复数，指口头流传的故事）",
      "pos": "n.",
-     "ipa": "/ˈlɛdʒənd/"
+     "ipa": "/ˈledʒəndz/"
+    },
+    "find out": {
+     "zh": "查明、弄清楚（通过努力获知事实）",
+     "pos": "phr.",
+     "ipa": "/ˌfaɪnd ˈaʊt/"
+    },
+    "modern": {
+     "zh": "现代的、近代的（指与我们现在人类相同的类型）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "came from": {
+     "zh": "来自、起源于（come from 的过去式，指来源出处）",
+     "pos": "phr.",
+     "ipa": "/keɪm frɒm/"
     }
    },
-   "explanation": "**句型**：neither... nor... 连接两个并列宾语 history 和 legends；to help them to find out... 为不定式短语作后置定语；where 引导 find out 的宾语从句。\n**词组**：neither... nor...「既不……也不……」；find out「弄清，查明」。"
+   "explanation": "**重点单词**：archaeologists：考古学家（靠古代遗物研究历史的学者）；legends：口头流传的传说；find out：查明、弄清。\n**短语**：neither...nor = 既不……也不；help sb. to do sth. = 帮助某人做某事；come from = 来自、起源于。\n**语法**：neither history nor legends 连接两个并列宾语，全部否定；to help them to find out 是不定式短语表目的；where the first 'modern men' came from 是 where 引导的宾语从句，作 find out 的宾语，从句须用陈述语序；came from 用一般过去时叙述远古之事。\n**整句意思**：所以考古学家手头既没有文字史料，也没有神话传说，根本查不出最早的\"现代人\"究竟是从哪儿来的。"
   },
   {
    "en": "Fortunately, however, ancient men made tools of stone, especially flint, because this is easier to shape than other kinds.",
    "zh": "然而，幸运的是，远古人用石头制作了工具，特别是用燧石，因为燧石较之其他石头更容易成形。",
    "words": {
-    "flint": {
-     "zh": "燧石",
+    "fortunately": {
+     "zh": "幸运地、好在（表示值得庆幸）",
+     "pos": "adv.",
+     "ipa": "/ˈfɔːtʃənətli/"
+    },
+    "however": {
+     "zh": "然而、不过（表转折的连接副词，常作插入语）",
+     "pos": "adv.",
+     "ipa": "/haʊˈevə/"
+    },
+    "ancient": {
+     "zh": "古代的、远古的（指非常遥远的过去时代）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪnʃənt/"
+    },
+    "made": {
+     "zh": "制作、打造（make 的过去式，指加工制成物品）",
+     "pos": "v.",
+     "ipa": "/meɪd/"
+    },
+    "tools": {
+     "zh": "工具（tool 的复数，此处指劳动用具）",
      "pos": "n.",
-     "ipa": "/ˈflɪnt/"
+     "ipa": "/tuːlz/"
+    },
+    "flint": {
+     "zh": "燧石（一种坚硬的石头，敲击能出火星、易打成锋利边缘，史前人类用它做工具和取火）",
+     "pos": "n.",
+     "ipa": "/flɪnt/"
+    },
+    "shape": {
+     "zh": "塑形、加工成形（把材料做成想要的形状）",
+     "pos": "v.",
+     "ipa": "/ʃeɪp/"
+    },
+    "easier": {
+     "zh": "更容易的（easy 的比较级，与 than 连用）",
+     "pos": "adj.",
+     "ipa": "/ˈiːziə/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句，从句含比较结构 easier... than other kinds；especially flint 为插入语，补充说明 tools of stone。\n**语法**：主句用过去时 made，从句用一般现在时 is easier，表示不随时间改变的客观性质。\n**词组**：tools of stone「石制工具」，of 表示质料；be easier to shape「更容易成形」，不定式主动形式表被动含义。"
+   "explanation": "**重点单词**：flint：燧石（史前人类制作工具和取火的关键石料）；shape：塑形、加工成形；ancient：远古的；easier：更容易的。\n**短语**：tools of stone = 石制工具；be easier to shape than... = 比……更容易成形；other kinds = 其他种类（此处指其他种类的石头）。\n**语法**：made 用一般过去时叙述远古发生的动作；easier 是 easy 的比较级，由 than other kinds 引出比较对象；because 引导原因状语从句；Fortunately 和 however 均为插入语，前者表示庆幸，后者表转折；this is easier to shape 中 this 指代 flint，不定式 to shape 以主动形式表被动含义（燧石\"被\"塑形）。\n**整句意思**：好在古人会用石头打造工具，尤其是燧石，因为燧石比别的石头更容易加工成型。"
   },
   {
    "en": "They may also have used wood and skins, but these have rotted away.",
    "zh": "他们也可能用过木头和兽皮，但这类东西早已腐烂殆尽。",
    "words": {
-    "rotted": {
-     "zh": "烂掉",
+    "may": {
+     "zh": "可能、也许（情态动词，表不确定的推测）",
      "pos": "v.",
-     "ipa": "/ˈɹɑt/"
+     "ipa": "/meɪ/"
+    },
+    "also": {
+     "zh": "也、还（表示补充说明）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "used": {
+     "zh": "使用、利用（use 的过去分词）",
+     "pos": "v.",
+     "ipa": "/juːzd/"
+    },
+    "wood": {
+     "zh": "木头、木材（作工具材料的木料）",
+     "pos": "n.",
+     "ipa": "/wʊd/"
+    },
+    "skins": {
+     "zh": "兽皮、皮革（skin 的复数，此处指动物的皮）",
+     "pos": "n.",
+     "ipa": "/skɪnz/"
+    },
+    "rotted": {
+     "zh": "腐烂、朽坏（rot 的过去分词，指有机物逐渐分解）",
+     "pos": "v.",
+     "ipa": "/ˈrɒtɪd/"
+    },
+    "away": {
+     "zh": "掉、光（与动词连用，表示逐渐消失殆尽）",
+     "pos": "adv.",
+     "ipa": "/əˈweɪ/"
     }
    },
-   "explanation": "**句型**：but 连接两个并列分句。\n**语法**：may have used 为「情态动词 + 完成式」，表示对过去的推测「可能用过」；have rotted away 为现在完成时，表示结果延续至今。\n**词组**：rot away「烂掉，腐烂殆尽」。"
+   "explanation": "**重点单词**：skins：兽皮（远古人类用来遮体或作器物的动物皮）；rotted：腐烂了；used：使用。\n**短语**：rot away = 逐渐烂掉、腐朽殆尽；may have done = 可能做过某事（对过去情况的推测）。\n**语法**：may also have used 是\"情态动词 + 完成式\"结构，表示对过去可能发生过的事情作不确定的推测；but 前后形成对比：木头兽皮也许用过，但已烂光；these have rotted away 用现在完成时，强调\"如今已经不存在\"的结果。\n**整句意思**：他们没准儿还用过木头和兽皮呢，可惜这些东西早就烂得一点儿不剩了。"
   },
   {
    "en": "Stone does not decay, and so the tools of long ago have remained when even the bones of the men who made them have disappeared without trace.",
    "zh": "石头是不会腐烂的，因此，尽管制造这些工具的人的骨头早已荡然无存，但远古时代的石头工具却保存了下来。",
-   "words": {},
-   "explanation": "**句型**：and so 连接表结果的并列分句；when 引导时间状语从句，含让步意味「尽管」；who made them 为定语从句，修饰 the men。\n**语法**：have remained 和 have disappeared 均为现在完成时，强调对现在的影响。\n**词组**：without trace「无影无踪，荡然无存」。"
+   "words": {
+    "decay": {
+     "zh": "腐烂、朽坏（指有机物自然分解消失）",
+     "pos": "v.",
+     "ipa": "/dɪˈkeɪ/"
+    },
+    "long ago": {
+     "zh": "很久以前、远古（指遥远的过去时代）",
+     "pos": "phr.",
+     "ipa": "/ˌlɒŋ əˈɡəʊ/"
+    },
+    "remained": {
+     "zh": "留存、保留下来（remain 的过去分词，指历经岁月仍存在）",
+     "pos": "v.",
+     "ipa": "/rɪˈmeɪnd/"
+    },
+    "bones": {
+     "zh": "骨头（bone 的复数，指人体骨骼遗骸）",
+     "pos": "n.",
+     "ipa": "/bəʊnz/"
+    },
+    "even": {
+     "zh": "甚至、连（加强语气，强调极端情况）",
+     "pos": "adv.",
+     "ipa": "/ˈiːvn/"
+    },
+    "disappeared": {
+     "zh": "消失（disappear 的过去分词，指彻底不见了）",
+     "pos": "v.",
+     "ipa": "/ˌdɪsəˈpɪəd/"
+    },
+    "without trace": {
+     "zh": "无影无踪、不留一丝痕迹（表示消失得干干净净）",
+     "pos": "phr.",
+     "ipa": "/wɪˈðaʊt treɪs/"
+    }
+   },
+   "explanation": "**重点单词**：decay：腐烂、朽坏；remained：保存下来；disappeared：消失；without trace：无影无踪。\n**短语**：without trace = 毫无痕迹、无影无踪；the tools of long ago = 远古时代的工具。\n**语法**：Stone does not decay 用一般现在时陈述普遍真理；have remained 与 have disappeared 均为现在完成时，强调过去的变化对现在造成的结果；who made them 是定语从句，修饰 the men；when 引导的从句与主句形成对比，even 加强语气\"连……都\"。\n**整句意思**：石头是不会烂的，所以哪怕当年打造工具的人连骨头都没留下，那些远古的石制工具却一直保存到了今天。"
   }
  ]
 }

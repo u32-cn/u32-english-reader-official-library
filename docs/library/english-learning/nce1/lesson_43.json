@@ -4,156 +4,491 @@
   {
    "en": "Can you make the tea, Sam?",
    "zh": "你会沏茶吗，萨姆？",
-   "words": {},
-   "explanation": "**句型**：情态动词 can 引导的一般疑问句：Can + 主语 + 动词原形，表示请求或询问能力。\n**词组**：make the tea「沏茶」，固定搭配；tea 作物质名词时不可数。"
+   "words": {
+    "can": {
+     "zh": "会、能（情态动词，表示能力，也可用于客气地请求）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "make": {
+     "zh": "做、沏（此指冲泡茶、咖啡等饮品）",
+     "pos": "v.",
+     "ipa": "/meɪk/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的那份茶）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tea": {
+     "zh": "茶（此指要沏的茶）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    },
+    "Sam": {
+     "zh": "萨姆（男子名，课文中帮忙沏茶的男孩）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    }
+   },
+   "explanation": "**重点单词**：make：做、沏（英语中说「沏茶/冲咖啡」都用 make，不说 boil 或 cook）；can：会、能；tea：茶。\n**短语**：make the tea = 沏茶。\n**语法**：can 是情态动词，后接动词原形，没有人称和数的变化；变疑问句时把 can 提到主语 you 之前，句尾用问号，这里用来客气地请人做事。\n**课文背景**：本课出自《新概念英语》第一册「Hurry up!」，彭妮请萨姆帮忙沏茶，于是萨姆开始找水壶和茶叶。\n**整句意思**：萨姆，你来沏一下茶好吗？"
   },
   {
    "en": "Yes, of course I can, Penny.",
    "zh": "会的，我当然会，彭妮。",
    "words": {
+    "yes": {
+     "zh": "是的、会的（对问题的肯定回答）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
     "of course": {
-     "zh": "当然",
-     "pos": "",
-     "ipa": "/ˈʌv ˈkɔɹs/"
+     "zh": "当然、自然（表示十分肯定、毫无疑问）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词，任何时候都大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "can": {
+     "zh": "会、能（此处单独使用，代替前面说过的 make the tea）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "Penny": {
+     "zh": "彭妮（女子名，课文中请萨姆沏茶的人）",
+     "pos": "n.",
+     "ipa": "/ˈpeni/"
     }
    },
-   "explanation": "**语法**：I can 为省略回答，情态动词 can 重复上句；of course 为插入语，用逗号隔开。\n**词组**：of course「当然、自然」。"
+   "explanation": "**重点单词**：of course：当然（语气非常肯定）；can：会。\n**语法**：Can you...? 的肯定回答是 Yes, I can；句末的 can 单独使用，代替 make the tea 以避免重复，完整说法是 Yes, of course I can make the tea。\n**整句意思**：会呀，我当然会沏茶，彭妮。"
   },
   {
    "en": "Is there any water in this kettle?",
    "zh": "这水壶里有水吗？",
    "words": {
-    "kettle": {
-     "zh": "水壶",
+    "there": {
+     "zh": "（与 be 连用表示「有」，本身无实义，引出存在的人或物）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "is": {
+     "zh": "是（be 的第三人称单数形式，在 there is 结构中译作「有」）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "any": {
+     "zh": "一些、任何（多用于疑问句和否定句，代替 some）",
+     "pos": "adj.",
+     "ipa": "/ˈeni/"
+    },
+    "water": {
+     "zh": "水（不可数名词，没有复数形式）",
      "pos": "n.",
-     "ipa": "/ˈkɛtəl/"
+     "ipa": "/ˈwɔːtə/"
+    },
+    "in": {
+     "zh": "在……里面（表示位置）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "this": {
+     "zh": "这个（指离说话人近的人或物）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "kettle": {
+     "zh": "水壶（烧水用的壶）",
+     "pos": "n.",
+     "ipa": "/ˈketl/"
     }
    },
-   "explanation": "**句型**：there be 句型的一般疑问句：Is there + 不可数名词/单数名词？\n**语法**：any「一些」用于疑问句和否定句，肯定句用 some；water 为不可数名词。\n**词组**：in this kettle「在这只水壶里」，this 指近处的这只。"
+   "explanation": "**重点单词**：any：一些（疑问句、否定句中代替 some）；kettle：水壶（烧水用的壶）。\n**短语**：there is = 有（存在）；any water = 一些水。\n**语法**：there be 句型表示「某处有某物」，变疑问句时把 is 提到 there 前构成 Is there...；water 是不可数名词，谓语用单数 is，且疑问句中要用 any 而不用 some。\n**整句意思**：这个水壶里装没装水？"
   },
   {
    "en": "Yes, there is.",
    "zh": "有水。",
-   "words": {},
-   "explanation": "**句型**：there be 句型的肯定简答：Yes, there + be；there is 在简答中不缩写。"
+   "words": {
+    "yes": {
+     "zh": "是的、有的（肯定回答用语）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "there": {
+     "zh": "（与 be 连用表示「有」，简答中的固定说法）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "is": {
+     "zh": "是（be 的单数形式，此处与 there 连用表示「有」）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：there is：有（表示某处存在某物）。\n**短语**：Yes, there is. = there be 疑问句的标准肯定简答。\n**语法**：这是对 Is there any water in this kettle? 的简略肯定回答，省略了 water 只保留 there is，避免重复；注意 there be 句型要用 there is/there are 回答，不能说 Yes, it is。\n**整句意思**：有，壶里有水。"
   },
   {
    "en": "Where's the tea?",
    "zh": "茶叶在哪儿？",
-   "words": {},
-   "explanation": "**句型**：where 引导的特殊疑问句，询问地点：Where's + 主语？\n**词组**：the tea 特指家里那份茶叶；不可数名词加 the 表特指。"
+   "words": {
+    "where": {
+     "zh": "在哪里、在哪儿（询问地点的疑问词）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指要用来沏茶的那份茶叶）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "tea": {
+     "zh": "茶叶、茶（此指沏茶用的茶叶）",
+     "pos": "n.",
+     "ipa": "/tiː/"
+    }
+   },
+   "explanation": "**重点单词**：where：在哪儿（询问地点）；tea：茶叶。\n**语法**：where 是疑问副词，引导特殊疑问句，放在句首；Where's 是 Where is 的缩写，问某物在哪儿时常用 Where is/are + 名词？\n**整句意思**：沏茶用的那份茶叶放在哪儿了？"
   },
   {
    "en": "It's over there, behind the teapot.",
    "zh": "就在那儿，茶壶后面。",
    "words": {
+    "it": {
+     "zh": "它（指前文提到的茶叶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "over there": {
+     "zh": "在那边（指离说话人较远的地方）",
+     "pos": "phr.",
+     "ipa": "/ˌəʊvə ˈðeə/"
+    },
     "behind": {
-     "zh": "在……后面",
+     "zh": "在……后面（表示位置的介词）",
      "pos": "prep.",
-     "ipa": "/bɪhˈaɪnd/"
+     "ipa": "/bɪˈhaɪnd/"
     },
     "teapot": {
-     "zh": "茶壶",
+     "zh": "茶壶（带壶嘴和把手、专门泡茶用的壶）",
      "pos": "n.",
-     "ipa": "/ˈtipˌɑt/"
+     "ipa": "/ˈtiːpɒt/"
     }
    },
-   "explanation": "**语法**：it 代替 the tea；over there 为地点副词短语作表语，behind the teapot 作其同位语，进一步说明位置。\n**词组**：over there「在那边」，与 here 相对；behind + 物「在……后面」。"
+   "explanation": "**重点单词**：behind：在……后面；teapot：茶壶；over there：在那边。\n**短语**：over there = 在那边（较远处）；behind the teapot = 在茶壶后面。\n**语法**：It's 是 It is 的缩写，用来回答 Where 引导的问句；behind the teapot 是介词短语作地点状语，补充说明具体位置，注意 teapot（泡茶的茶壶）与 kettle（烧水的水壶）所指不同。\n**整句意思**：就在那边，茶壶的后面。"
   },
   {
    "en": "Can you see it?",
    "zh": "你看见了吗？",
-   "words": {},
-   "explanation": "**句型**：Can + 主语 + 动词原形，询问对方能否做某事。\n**词组**：see + 宾语「看见」，强调结果；it 代替 the tea。"
+   "words": {
+    "can": {
+     "zh": "能、会（情态动词，表示有能力做某事）",
+     "pos": "v.",
+     "ipa": "/kæn/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，单复数同形）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "see": {
+     "zh": "看见、看到（强调“看到”这一结果，而不是“看”的动作）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "it": {
+     "zh": "它（指代前文提到的单数事物，此处指茶叶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：can：能、会（情态动词，表示能力）；see：看见（强调“看到”的结果）。\n**语法**：这是由情态动词 can 构成的一般疑问句：Can + 主语 + 动词原形？用来询问对方是否有能力做到，回答用 Yes, I can. / No, I can't.。\n**课文背景**：本句出自《新概念英语》第一册第 43 课 Hurry up!（快点！），Penny 让 John 泡茶，John 正在四处找茶叶。\n**整句意思**：你能看见它吗？"
   },
   {
    "en": "I can see the teapot, but I can't see the tea.",
    "zh": "茶壶我看见了，但茶叶没看到。",
    "words": {
+    "can't": {
+     "zh": "不能（can not 的缩写，表示否定能力）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "see": {
+     "zh": "看见、看到（指“看到”的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
+    },
+    "the": {
+     "zh": "这（些）、那（些）（定冠词，特指谈话双方都知道的事物）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "teapot": {
-     "zh": "茶壶",
+     "zh": "茶壶（tea 茶 + pot 壶 构成的合成词）",
      "pos": "n.",
-     "ipa": "/ˈtipˌɑt/"
+     "ipa": "/ˈtiːpɒt/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折的连词）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "tea": {
+     "zh": "茶叶（此处指泡茶用的干茶叶，不是泡好的茶水）",
+     "pos": "n.",
+     "ipa": "/tiː/"
     }
    },
-   "explanation": "**语法**：but 为并列连词，连接两个分句，表示转折；前半句用 can，后半句用 can't，形成对比。\n**词组**：can't = cannot，后接动词原形。"
+   "explanation": "**重点单词**：teapot：茶壶；tea：茶叶（此处指干茶叶而非茶水）；can't：不能（can not 的缩写）。\n**语法**：but 连接两个并列分句，前后形成转折对比：能看见茶壶 ↔ 看不见茶叶；can't 是 can 的否定式，后接动词原形 see。\n**整句意思**：茶壶我倒是瞧见了，可茶叶我就找不着了。"
   },
   {
    "en": "There it is!",
    "zh": "那不是么！",
-   "words": {},
-   "explanation": "**句型**：there 置于句首，主语是人称代词 it，语序不倒装（不说 There is it）。\n**词组**：There it is! 找到某物时说，与 Here it is! 相对。"
+   "words": {
+    "there": {
+     "zh": "那里、那儿（此处用于提醒对方注意位置，可译作“喏、瞧”）",
+     "pos": "adv.",
+     "ipa": "/ðeə/"
+    },
+    "it": {
+     "zh": "它（指茶叶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数现在式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    }
+   },
+   "explanation": "**重点单词**：there：那里（本句中起提醒、指示的作用）。\n**短语**：There it is! = 它在那儿！/ 你瞧，找到了！常用于把某物指给对方看。\n**语法**：正常语序是 It is there.，此处把 there 提到句首加以强调，带有“可不是嘛，就在这儿”的语气。\n**整句意思**：喏，它不就在那儿嘛！"
   },
   {
    "en": "It's in front of you!",
    "zh": "就在你眼前。",
-   "words": {},
-   "explanation": "**语法**：主系表结构，it 代替 the tea；介词短语 in front of you 作表语。\n**词组**：in front of + 人/物「在……前面」，与 behind 相对。"
+   "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "in front of": {
+     "zh": "在……前面（指位置在某人或某物的正前方）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt əv/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**短语**：in front of = 在……前面，指某人或某物靠前的位置（注意与 in the front of“在……内部的前部”相区分）。\n**语法**：It's 是 It is 的缩写；in front of you 是介词短语作表语，说明 it 所处的位置。\n**整句意思**：它就在你面前放着呢！"
   },
   {
    "en": "Ah yes, I can see it now.",
    "zh": "噢，是啊，我现在看到了。",
    "words": {
-    "now": {
-     "zh": "现在，此刻",
+    "ah": {
+     "zh": "啊、噢（表示恍然大悟或惊讶的感叹词）",
+     "pos": "interj.",
+     "ipa": "/ɑː/"
+    },
+    "yes": {
+     "zh": "是的、是啊（表示同意或确认）",
      "pos": "adv.",
-     "ipa": "/ˈnaʊ/"
+     "ipa": "/jes/"
+    },
+    "now": {
+     "zh": "现在、此刻（此处强调“这下终于……”）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "see": {
+     "zh": "看见、看到（强调看到的结果）",
+     "pos": "v.",
+     "ipa": "/siː/"
     }
    },
-   "explanation": "**语法**：ah 为感叹词，表示恍然大悟；now 为时间副词，置于句末。\n**词组**：can see「能看见」，can 表示能力。"
+   "explanation": "**重点单词**：ah：噢、啊（恍然大悟时的感叹词）；now：现在（这里强调“这下终于”看见了）。\n**语法**：Ah yes 表示说话人恍然大悟；now 放在句尾，突出从“看不见”到“看见”的转变——此刻终于瞧见了。\n**整句意思**：啊，对对，这下我可看见了。"
   },
   {
    "en": "Where are the cups?",
    "zh": "茶杯在哪儿呢？",
-   "words": {},
-   "explanation": "**句型**：where 引导的特殊疑问句；主语 the cups 为复数，be 用 are。\n**词组**：cup 为可数名词，复数 cups。"
+   "words": {
+    "where": {
+     "zh": "在哪里、在哪儿（疑问副词，专门用来提问地点）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    },
+    "are": {
+     "zh": "是、在（be 动词的复数及第二人称形式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "cups": {
+     "zh": "茶杯、杯子（cup 的复数形式）",
+     "pos": "n.",
+     "ipa": "/kʌps/"
+    }
+   },
+   "explanation": "**重点单词**：where：哪儿（疑问副词，专门提问地点）。\n**语法**：特殊疑问句结构：疑问词 where + be 动词 are + 主语 the cups。cups 是 cup 的复数，因为茶杯不止一个，be 动词随之用 are。\n**整句意思**：那些茶杯都放到哪儿去了？"
   },
   {
    "en": "There are some in the cupboard.",
    "zh": "碗橱里有几只。",
-   "words": {},
-   "explanation": "**句型**：there be 句型，some 代替 some cups，视为复数，be 用 are。\n**语法**：some 在此为代词，代替上文的复数名词，避免重复。\n**词组**：in the cupboard「在碗橱里」。"
+   "words": {
+    "there": {
+     "zh": "那里；与 be 连用构成 there be 句型，表示「有、存在」",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "are": {
+     "zh": "是（be 动词的复数形式，主语为复数时使用）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "some": {
+     "zh": "一些、几只（此处作代词，代替上文提到的若干只东西）",
+     "pos": "pron.",
+     "ipa": "/sʌm/"
+    },
+    "in": {
+     "zh": "在……里（表示位置在容器或空间内部）",
+     "pos": "prep.",
+     "ipa": "/ɪn/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的那个碗橱）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "cupboard": {
+     "zh": "碗橱、橱柜（存放碗碟的柜子，注意 p 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈkʌbəd/"
+    }
+   },
+   "explanation": "**重点单词**：some：一些、几只，此处作代词，代替上文提到的那些东西；cupboard：碗橱，注意字母 p 不发音。\n**短语**：there are = 有（存在句型）；in the cupboard = 在碗橱里。\n**语法**：there be 句型表示「某处有某物」，there 放句首引出存在的事物；主语 some 指代复数的东西，所以用 are；in the cupboard 是地点状语，说明东西在哪里。\n**整句意思**：碗橱里就放着几只呢。"
   },
   {
    "en": "Can you find them?",
    "zh": "你找得到吗？",
    "words": {
-    "find": {
-     "zh": "找到",
+    "can": {
+     "zh": "能、可以（情态动词，表示能力，后面接动词原形）",
      "pos": "v.",
-     "ipa": "/ˈfaɪnd/"
+     "ipa": "/kən/"
+    },
+    "you": {
+     "zh": "你、你们（第二人称代词，此处作主语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "find": {
+     "zh": "找到、发现（强调找到的结果，「寻找的过程」用 look for）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
+    "them": {
+     "zh": "它们（they 的宾格，此处指那几只杯子一类的东西）",
+     "pos": "pron.",
+     "ipa": "/ðem/"
+    },
+    "can you find...?": {
+     "zh": "你能找到……吗？（can 开头的一般疑问句，可表能力或请求）",
+     "pos": "phr.",
+     "ipa": "/kən ju faɪnd/"
     }
    },
-   "explanation": "**语法**：them 为宾格代词，代替 the cups，作 find 的宾语。\n**词组**：find + 宾语「找到」，强调寻找的结果；look for 强调寻找的过程。"
+   "explanation": "**重点单词**：find：找到（强调「找到」这一结果）；them：它们，是 they 的宾格，作 find 的宾语。\n**短语**：find them = 找到它们。\n**语法**：情态动词 can 提到句首构成一般疑问句，后面必须接动词原形 find；can 表示能力「能够」，肯定回答用 Yes, I can，否定回答用 No, I can't。\n**整句意思**：你能把它们找出来吗？"
   },
   {
    "en": "Yes. Here they are.",
    "zh": "找得到。就在这儿呢。",
-   "words": {},
-   "explanation": "**句型**：here 置于句首，主语是人称代词 they，语序不倒装。\n**语法**：they 代替 the cups，为复数，故 be 用 are。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答，此处回答「找得到」）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "here": {
+     "zh": "这里、在这里（表示位置离说话人很近）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "they": {
+     "zh": "他们、它们（第三人称复数主格代词，指那几只东西）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "are": {
+     "zh": "是（be 动词，主语 they 为复数）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "here they are": {
+     "zh": "就在这儿呢（把找到的东西拿给别人看时的常用口语）",
+     "pos": "phr.",
+     "ipa": "/hɪə(r) ðeɪ ɑː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的，表示肯定回答；here：这里，指东西所在的位置。\n**短语**：Here they are. = 就在这儿呢，是向别人展示、指明东西位置的常用口语。\n**语法**：here 放句首起强调作用；当主语是代词 they 时不倒装，用自然语序 Here they are；若主语是名词则要倒装，如 Here are the cups（杯子在这儿）。\n**整句意思**：找得到。你看，就在这儿呢。"
   },
   {
    "en": "Hurry up, Sam!",
    "zh": "快，萨姆。",
-   "words": {},
-   "explanation": "**句型**：祈使句，动词原形开头。\n**词组**：hurry up「赶快、快点」，up 为副词。"
+   "words": {
+    "hurry up": {
+     "zh": "赶快、快点（催促别人加快动作的固定短语）",
+     "pos": "phr.",
+     "ipa": "/ˌhʌri ˈʌp/"
+    },
+    "hurry": {
+     "zh": "匆忙、赶紧（指动作加快、不耽误时间）",
+     "pos": "v.",
+     "ipa": "/ˈhʌri/"
+    },
+    "up": {
+     "zh": "向上；在 hurry up 中与 hurry 搭配，加强「加快」的意味",
+     "pos": "adv.",
+     "ipa": "/ʌp/"
+    },
+    "Sam": {
+     "zh": "萨姆（男子名，此处作呼语，指被催促的人）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    }
+   },
+   "explanation": "**短语**：hurry up = 赶快、快点，是催促别人加快动作的常用口语。\n**语法**：祈使句，省略主语 you，直接以动词原形开头，表示催促；Sam 是呼语（叫对方的名字），用逗号与句子隔开，语气急切又亲切。\n**课文背景**：说话人正在催萨姆——水壶已经烧开，要赶紧拿杯子沏茶，所以话里透着急迫。\n**整句意思**：快点啊，萨姆！"
   },
   {
    "en": "The kettle's boiling!",
    "zh": "水开了！",
    "words": {
-    "kettle's": {
-     "zh": "水壶",
+    "the": {
+     "zh": "这、那（定冠词，特指正在烧水的那个壶）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "kettle": {
+     "zh": "水壶（烧水用的壶，尤指烧水沏茶时用的）",
      "pos": "n.",
-     "ipa": "/ˈkɛtəl/"
+     "ipa": "/ˈketl/"
+    },
+    "'s": {
+     "zh": "是（is 的缩写形式，kettle's = kettle is，「水壶开了」）",
+     "pos": "v.",
+     "ipa": "/z/"
     },
     "boiling": {
-     "zh": "沸腾，开",
+     "zh": "沸腾、烧开（boil 的现在分词，指水烧到滚开冒泡）",
      "pos": "v.",
-     "ipa": "/ˈbɔɪl/"
+     "ipa": "/ˈbɔɪlɪŋ/"
     }
    },
-   "explanation": "**语法**：现在进行时 is boiling，kettle's 是 kettle is 的缩写。\n**词组**：boil「沸腾、烧开」，在此为不及物动词。"
+   "explanation": "**重点单词**：kettle：水壶；boiling：烧开、沸腾，是 boil 的现在分词，指水烧到滚开冒泡。\n**语法**：kettle's 是 kettle is 的缩写；is boiling 是现在进行时（be + 动词-ing），表示水此刻正在沸腾，马上可以用来沏茶。\n**课文背景**：英国人爱喝茶，泡茶前要先把壶里的水烧开；水一开就得赶紧沏茶，所以说话人着急地喊「水开了」。\n**整句意思**：水壶里的水已经滚开了！"
   }
  ]
 }

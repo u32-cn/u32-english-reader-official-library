@@ -5,120 +5,422 @@
    "en": "What are you going to do with that vase, Penny?",
    "zh": "你打算如何处理那个花瓶，彭妮？",
    "words": {
+    "what": {
+     "zh": "什么（疑问词，询问打算做什么事）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词，与 you 搭配构成 be going to 结构）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "going to": {
+     "zh": "打算、将要（be going to 表示计划或打算做的事）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "do with": {
+     "zh": "处理、安置（do with 表示如何安排或处置某物）",
+     "pos": "phr.",
+     "ipa": "/duː wɪð/"
+    },
+    "that": {
+     "zh": "那个（指双方都知道的那个花瓶）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
     "vase": {
-     "zh": "花瓶",
+     "zh": "花瓶（插放花草的容器）",
      "pos": "n.",
-     "ipa": "/ˈveɪs/"
+     "ipa": "/vɑːz/"
+    },
+    "penny": {
+     "zh": "彭妮（女子名，句末作呼语称呼对方）",
+     "pos": "n.",
+     "ipa": "/ˈpeni/"
     }
    },
-   "explanation": "**句型**：be going to 的特殊疑问句：疑问词 + be + 主语 + going to + 动词原形。\n**词组**：do with + 物「处理、处置某物」，常与 what 连用；that vase「那个花瓶」，that 指较远的。"
+   "explanation": "**重点单词**：vase：花瓶；do with：处理、安置；going to：打算。\n**短语**：be going to do sth = 打算做某事；do with = 处理、处置。\n**语法**：What are you going to do with...? 是询问对方打算如何处置某物的常用句型；be going to 借用现在进行时的形式表达将来的打算；句末的 Penny 是呼语（称呼对方的名字），用逗号与句子隔开。\n**整句意思**：彭妮，你打算拿那个花瓶怎么安置呀？"
   },
   {
    "en": "I'm going to put it on this table, Sam.",
    "zh": "我打算把它放在这张桌子上，萨姆。",
-   "words": {},
-   "explanation": "**语法**：be going to + 动词原形 put，表示打算；it 代替 that vase，作宾语。\n**词组**：put + 物 + on + 地点「把……放在……上」。"
+   "words": {
+    "i'm": {
+     "zh": "我是（I am 的缩写形式，引出主语的打算）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "going to": {
+     "zh": "打算、准备（be going to 表示已想好的计划）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "put": {
+     "zh": "放、放置（把东西摆到某个位置）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "it": {
+     "zh": "它（代指前文提到的花瓶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "on": {
+     "zh": "在……上面（表示物体接触某个平面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "this": {
+     "zh": "这张（指离说话人较近的桌子）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "table": {
+     "zh": "桌子（有桌面和桌腿的家具）",
+     "pos": "n.",
+     "ipa": "/ˈteɪbl/"
+    },
+    "sam": {
+     "zh": "萨姆（男子名，句末作呼语）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    }
+   },
+   "explanation": "**重点单词**：put：放；table：桌子；it：指花瓶。\n**短语**：put sth on... = 把某物放在……上；be going to = 打算、将要。\n**语法**：it 是动词 put 的宾语，代指花瓶以免重复；on this table 是介词短语作地点状语，说明放置的位置；句末的 Sam 同样是呼语。\n**整句意思**：萨姆，我打算把它搁到这张桌子上。"
   },
   {
    "en": "Don't do that.",
    "zh": "不要放在那儿。",
-   "words": {},
-   "explanation": "**句型**：否定祈使句：Don't + 动词原形，表示劝阻。\n**词组**：do that 中的 that 代替上文提到的整个动作（put it on this table）。"
+   "words": {
+    "don't": {
+     "zh": "不要（do not 的缩写，用于构成否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "do": {
+     "zh": "做、干（此句中代替上文提到的'放花瓶'这个动作）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "do that": {
+     "zh": "那样做（指'把花瓶放在桌上'这件事）",
+     "pos": "phr.",
+     "ipa": "/duː ðæt/"
+    },
+    "that": {
+     "zh": "那、那个（指刚才萨姆不同意的做法）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    }
+   },
+   "explanation": "**重点单词**：do that：那样做；that：指'把花瓶放在桌上'这件事。\n**短语**：Don't do that. = 别那样做，是劝阻别人时常用的口语。\n**语法**：否定祈使句由 Don't + 动词原形构成，用来阻止别人做某事；这里的 do 是代动词，代替上文萨姆不赞成的 put it on this table，避免重复。\n**整句意思**：别那么放，别那么干。"
   },
   {
    "en": "Give it to me.",
    "zh": "把它给我。",
-   "words": {},
-   "explanation": "**句型**：祈使句，动词原形 give 开头；give sth to sb「把某物给某人」，it 代替 vase，me 为介词 to 的宾语。\n**语法**：直接宾语是代词时，只能说 give it to me，不能说 give me it。"
+   "words": {
+    "give": {
+     "zh": "给、递给（把东西交到别人手里）",
+     "pos": "v.",
+     "ipa": "/ɡɪv/"
+    },
+    "it": {
+     "zh": "它（指那个花瓶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "to": {
+     "zh": "给、向（引出东西的接受者）",
+     "pos": "prep.",
+     "ipa": "/tuː/"
+    },
+    "me": {
+     "zh": "我（I 的宾格形式，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "give it to me": {
+     "zh": "把它给我（give sth to sb 句型，东西在前、接受者用 to 引出）",
+     "pos": "phr.",
+     "ipa": "/ɡɪv ɪt tə miː/"
+    }
+   },
+   "explanation": "**重点单词**：give：给、递给；me：我（宾格）。\n**短语**：give sth to sb = 把某物给某人。\n**语法**：祈使句以动词原形 give 开头，表示请求或指示；it 是直接宾语（给的东西），to me 中的 me 是 I 的宾格，作介词 to 的宾语，指接受的人。\n**整句意思**：来，把花瓶递给我。"
   },
   {
    "en": "What are you going to do with it?",
    "zh": "你打算怎么办？",
-   "words": {},
-   "explanation": "**句型**：be going to 的特殊疑问句，结构与本课第 1 句相同。\n**词组**：do with it「处理它」，it 代替 that vase。"
+   "words": {
+    "what": {
+     "zh": "什么（疑问词，询问打算做什么）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "are": {
+     "zh": "是（be 动词，与 you 搭配构成 be going to 结构）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "going to": {
+     "zh": "打算、将要（表示计划好要做的动作）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "do with": {
+     "zh": "处理、安排（对某物做如何的处置）",
+     "pos": "phr.",
+     "ipa": "/duː wɪð/"
+    },
+    "it": {
+     "zh": "它（指那个花瓶，代替重复说 that vase）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：do with：处理、安排；it：指花瓶。\n**短语**：What are you going to do with...? = 你打算拿……怎么办；be going to = 打算。\n**语法**：句型与萨姆的第一个问题完全相同，只是把 that vase 换成了代词 it，指代双方都已知道的花瓶；疑问词 what 位于句首，提问将要做的动作。\n**整句意思**：那你打算拿它怎么办呀？"
   },
   {
    "en": "I'm going to put it here, in front of the window.",
    "zh": "我准备把它放在这儿，放在窗前。",
    "words": {
-    "front": {
-     "zh": "前面",
-     "pos": "n.",
-     "ipa": "/ˈfɹʌnt/"
+    "i'm": {
+     "zh": "我是（I am 的缩写形式，引出主语的打算）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "going to": {
+     "zh": "准备、打算（be going to 表示已经决定的做法）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "put": {
+     "zh": "放、摆放（把东西安置在某处）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "it": {
+     "zh": "它（指那个花瓶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "here": {
+     "zh": "这里、这儿（指近处的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
     },
     "in front of": {
-     "zh": "在……之前",
-     "pos": "",
-     "ipa": "/ɪn ˈfɹʌnt ˈʌv/"
+     "zh": "在……前面（指某物正前方的位置）",
+     "pos": "phr.",
+     "ipa": "/ɪn frʌnt ɒv/"
+    },
+    "window": {
+     "zh": "窗户（墙上透光、通风的开口）",
+     "pos": "n.",
+     "ipa": "/ˈwɪndəʊ/"
     }
    },
-   "explanation": "**语法**：here 为地点副词，作地点状语；in front of the window 作 here 的同位语，进一步说明位置。\n**词组**：in front of + 地点「在……前面」，指在物体外部的前方（in the front of 则指在物体内部的前部）。"
+   "explanation": "**重点单词**：here：这里；in front of：在……前面；window：窗户。\n**短语**：in front of the window = 在窗前；put it here = 把它放在这儿。\n**语法**：here 和 in front of the window 都是地点状语；逗号后的 in front of the window 是对'这儿'的补充说明，进一步指出具体位置；be going to 强调这是萨姆已经决定好的安排。\n**课文背景**：萨姆觉得把花瓶放在桌上不合适，主动接过花瓶，要把它摆到窗前更显眼的位置。\n**整句意思**：我准备把它放在这儿，就搁在窗户前面。"
   },
   {
    "en": "Be careful!",
    "zh": "小心点！",
    "words": {
+    "be": {
+     "zh": "是、处于（祈使句中必须用原形 be，提醒对方保持某种状态）",
+     "pos": "v.",
+     "ipa": "/biː/"
+    },
     "careful": {
-     "zh": "小心的，仔细的",
+     "zh": "小心的、当心的（做事留神，避免出错或摔坏东西）",
      "pos": "adj.",
-     "ipa": "/ˈkɛɹfəl/"
+     "ipa": "/ˈkeəfl/"
+    },
+    "be careful": {
+     "zh": "小心、当心（提醒人留神的常用叮嘱语）",
+     "pos": "phr.",
+     "ipa": "/bi ˈkeəfl/"
     }
    },
-   "explanation": "**句型**：be 动词的祈使句：Be + 形容词，用于提醒、告诫对方。\n**词组**：be careful「小心、当心」，常接 with + 名词或 not to do。"
+   "explanation": "**重点单词**：careful：小心的、当心的；be careful 是固定叮嘱语，相当于汉语“当心点儿”。\n**语法**：祈使句省略主语 you，直接以动词原形开头；be 在祈使句中必须用原形，不能说成 is careful 或 are careful。\n**整句意思**：当心点儿、留神啊！"
   },
   {
    "en": "Don't drop it!",
    "zh": "别摔了！",
    "words": {
+    "don't": {
+     "zh": "别、不要（do not 的缩写，构成否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
     "drop": {
-     "zh": "掉下",
+     "zh": "掉落、使落下（此处指失手把东西摔下去、摔坏）",
      "pos": "v.",
-     "ipa": "/ˈdɹɑp/"
+     "ipa": "/drɒp/"
+    },
+    "it": {
+     "zh": "它（指上文的那只花瓶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "drop it": {
+     "zh": "把它摔了（drop + it，指失手让花瓶落地摔坏）",
+     "pos": "phr.",
+     "ipa": "/drɒp ɪt/"
     }
    },
-   "explanation": "**句型**：否定祈使句 Don't + 动词原形，表示警告。\n**词组**：drop + 物「失手掉落某物」，drop 在此为及物动词；it 代替 vase。"
+   "explanation": "**重点单词**：drop：本义“掉落”，此处作及物动词“使落下”，即失手把东西摔了。\n**短语**：Don't drop it! = 别把它摔了；drop + 宾语表示“使某物落下”。\n**语法**：否定祈使句用 Don't + 动词原形，表示制止或劝阻；it 指花瓶，作 drop 的宾语。\n**整句意思**：小心，可别把它给摔了！"
   },
   {
    "en": "Don't put it there, Sam.",
    "zh": "别放在那儿，萨姆。",
-   "words": {},
-   "explanation": "**句型**：否定祈使句 Don't + 动词原形。\n**词组**：put + 物 + 地点副词「把……放在某处」，there 指较远处，与 here 相对。"
+   "words": {
+    "don't": {
+     "zh": "别、不要（do not 的缩写，构成否定祈使句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "put": {
+     "zh": "放、放置（把东西移到某个位置上）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "it": {
+     "zh": "它（指那只花瓶）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "there": {
+     "zh": "那里、那儿（指离说话人稍远、刚才要放的位置）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "Sam": {
+     "zh": "萨姆（男子名，本课对话中的角色）",
+     "pos": "n.",
+     "ipa": "/sæm/"
+    }
+   },
+   "explanation": "**重点单词**：put：放、搁；there：那儿，指刚才要放的位置。\n**短语**：put it there = 把它放那儿；put + 宾语 + 地点表示“把某物放到某处”。\n**语法**：Don't put it there 是否定祈使句；句末的 Sam 是呼语，用逗号与句子隔开，点明在叫谁。\n**课文背景**：花瓶本要放在窗前桌上，潘妮觉得不合适，连忙拦住萨姆，让他换个地方。\n**整句意思**：萨姆，别把它放那儿。"
   },
   {
    "en": "Put it here, on this shelf.",
    "zh": "放在这儿，这个架子上。",
-   "words": {},
-   "explanation": "**语法**：here 为地点副词，作地点状语；on this shelf 作 here 的同位语，具体说明位置。\n**词组**：on this shelf「在这个架子上」；shelf 的复数为 shelves（f 变 v 加 -es）。"
+   "words": {
+    "put": {
+     "zh": "放、放置（把东西移到某个位置上）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "here": {
+     "zh": "这里、这儿（指说话人身边或近处的位置）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "on": {
+     "zh": "在……上面（表示接触并位于某物表面）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "this": {
+     "zh": "这个（指近处的，修饰后面的名词 shelf）",
+     "pos": "adj.",
+     "ipa": "/ðɪs/"
+    },
+    "shelf": {
+     "zh": "架子、搁板（墙上或柜中用来放东西的平板，复数 shelves）",
+     "pos": "n.",
+     "ipa": "/ʃelf/"
+    }
+   },
+   "explanation": "**重点单词**：shelf：架子、搁板；on：在……上面；here：这儿。\n**短语**：put it here = 把它放这儿；on this shelf = 在这个架子上，介词短语说明具体位置。\n**语法**：肯定祈使句以动词原形 put 开头；here 后用逗号，再接 on this shelf 补充说明更确切的位置。\n**课文背景**：本课练习 be going to 句型，潘妮不想让花瓶放在窗前，便指使萨姆改放到这个架子上。\n**整句意思**：把它放这儿吧，就搁这个架子上。"
   },
   {
    "en": "There we are!",
    "zh": "放在那儿了。",
-   "words": {},
-   "explanation": "**句型**：there 置于句首，主语是人称代词 we，语序不倒装。\n**词组**：There we are! 把东西放妥、事情办完时说的固定用语，表示「好了，行了」。"
+   "words": {
+    "there": {
+     "zh": "那里（此处不表地点，只起引起注意的语气作用）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    },
+    "we": {
+     "zh": "我们（说话人和同伴的总称）",
+     "pos": "pron.",
+     "ipa": "/wiː/"
+    },
+    "are": {
+     "zh": "是（be 动词与 we 搭配的形式）",
+     "pos": "v.",
+     "ipa": "/ɑː(r)/"
+    },
+    "there we are": {
+     "zh": "好了、成了（事情办妥时的口语感叹，此处指花瓶放好了）",
+     "pos": "phr.",
+     "ipa": "/ðeə wi ɑː(r)/"
+    }
+   },
+   "explanation": "**重点单词**：There we are! 是习惯用语，不能照字面理解为“我们在那儿”。\n**短语**：There we are! = 好了、成了、搞定，常在做完一件事（放好东西、装好物品等）时说。\n**语法**：这是固定口语表达，用陈述语序表感叹，类似汉语的“这不就放好了嘛”；there 在此不是“那里”的意思，只起语气作用。\n**课文背景**：花瓶放到了架子上，说这句话表示“大功告成”。\n**整句意思**：好了，放好啦！"
   },
   {
    "en": "It's a lovely vase.",
    "zh": "这是一只漂亮的花瓶。",
    "words": {
+    "it's": {
+     "zh": "它是（it is 的缩写形式，it 指那只花瓶）",
+     "pos": "phr.",
+     "ipa": "/ɪts/"
+    },
+    "a": {
+     "zh": "一（个）（不定冠词，泛指数量“一只”）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "lovely": {
+     "zh": "漂亮的、可爱的（讨人喜爱、好看，比 beautiful 更口语化）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
     "vase": {
-     "zh": "花瓶",
+     "zh": "花瓶（插花用的瓶子，英音读 /vɑːz/，美音常读 /veɪs/）",
      "pos": "n.",
-     "ipa": "/ˈveɪs/"
+     "ipa": "/vɑːz/"
     }
    },
-   "explanation": "**语法**：主系表结构，it 代替 that vase；lovely 为形容词作定语，修饰 vase。\n**词组**：lovely「可爱的、好看的」，以 -ly 结尾但是形容词。"
+   "explanation": "**重点单词**：lovely：可爱的、漂亮的；vase：花瓶。\n**短语**：a lovely vase = 一只漂亮的花瓶；形容词 lovely 直接放在名词前修饰。\n**语法**：It's 是 It is 的缩写；不定冠词 a 表示泛指“一只”，说明这是说话人初次提及的花瓶。\n**课文背景**：花瓶安放妥当后，说话人满意地端详，夸赞这只花瓶漂亮。\n**整句意思**：这花瓶真好看！"
   },
   {
    "en": "Those flowers are lovely, too.",
    "zh": "这些花也很漂亮啊。",
    "words": {
+    "those": {
+     "zh": "那些（指示词，指距离稍远的复数人或物）",
+     "pos": "pron.",
+     "ipa": "/ðəʊz/"
+    },
     "flowers": {
-     "zh": "花",
+     "zh": "花、花朵（flower 的复数，指多朵花）",
      "pos": "n.",
-     "ipa": "/ˈflaʊɚ/"
+     "ipa": "/ˈflaʊəz/"
+    },
+    "are": {
+     "zh": "是（be 动词，用于复数主语的一般现在时）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "lovely": {
+     "zh": "漂亮的、可爱的、令人愉快的（夸赞事物好看）",
+     "pos": "adj.",
+     "ipa": "/ˈlʌvli/"
+    },
+    "too": {
+     "zh": "也、还（用于句末，前面常加逗号，表示同样如此）",
+     "pos": "adv.",
+     "ipa": "/tuː/"
     }
    },
-   "explanation": "**语法**：those 为指示代词，those flowers 指较远的那几朵花；主语为复数，be 用 are。\n**词组**：too「也」，用于肯定句句末，前面常用逗号隔开；否定句中改用 either。"
+   "explanation": "**重点单词**：those：那些；flowers：花；lovely：漂亮的、可爱的；too：也。\n**短语**：Those flowers = 那些花；too 在句末前加逗号，表示“也、同样”。\n**语法**：主系表结构：Those flowers 是主语（复数），are 是系动词（与复数主语搭配），lovely 是形容词作表语。指示词 those（那些）用于指代距离较远的多个事物。\n**整句意思**：这些花儿也真好看呀。"
   }
  ]
 }

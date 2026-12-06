@@ -5,158 +5,399 @@
    "en": "One of that most famous monuments in that world, that Statue of Liberty, was presented to that United States of America in that nineteenth century by that people of France.",
    "zh": "世界上最著名的纪念碑之一的自由女神雕像是在19世纪时由法国人民赠送给美国的。",
    "words": {
+    "one of": {
+     "zh": "……之一（表示某群体/范围中的一个）",
+     "pos": "phr.",
+     "ipa": "/wʌn əv/"
+    },
+    "famous": {
+     "zh": "著名的、出名的（为众人所熟知）",
+     "pos": "adj.",
+     "ipa": "/ˈfeɪməs/"
+    },
     "monuments": {
-     "zh": "纪念碑",
+     "zh": "纪念碑、纪念物（monument 的复数，为纪念人或事而建）",
      "pos": "n.",
-     "ipa": "/ˈmɑnjumənt/"
+     "ipa": "/ˈmɒnjumənts/"
     },
     "statue": {
-     "zh": "雕像",
+     "zh": "雕像、塑像（人形雕刻作品）",
      "pos": "n.",
-     "ipa": "/ˈstætʃˌu/"
+     "ipa": "/ˈstætʃuː/"
     },
     "liberty": {
-     "zh": "自由",
+     "zh": "自由（指不受压迫的权利）",
      "pos": "n.",
-     "ipa": "/ˈlɪbɚtˌi/"
+     "ipa": "/ˈlɪbəti/"
     },
     "presented": {
-     "zh": "赠送",
+     "zh": "赠送、呈献（present 的过去分词，指郑重地把礼物送出）",
      "pos": "v.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "nineteenth": {
+     "zh": "第十九（序数词，nineteenth century 即19世纪）",
+     "pos": "num.",
+     "ipa": "/ˌnaɪnˈtiːnθ/"
+    },
+    "people": {
+     "zh": "人民、民族（此处指全体法国人民）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
     }
    },
-   "explanation": "**句型**：主语为 one of the + 最高级 + 复数名词 结构（「最……的之一」），Statue of Liberty 是它的同位语；was presented... to... by... 为被动语态，by 短语说明动作执行者。\n**语法**：一般过去时被动语态 was presented「被赠送给」。\n**词组**：present sth. to sb.「把某物赠送给某人」；in the nineteenth century「在 19 世纪」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **noble** (adj.) 高尚的，壮丽的"
+   "explanation": "**重点单词**：monuments：纪念碑；statue：雕像；presented：赠送；liberty：自由。\n**短语**：one of + 复数名词 = ……之一；present sth. to sb. = 把某物赠送给某人；the Statue of Liberty = 自由女神像。\n**语法**：主语是 One of that most famous monuments in that world「世界上最著名的纪念碑之一」，that Statue of Liberty 是它的同位语，两者指同一事物；谓语 was presented 是一般过去时被动语态，雕像是被赠送的；by that people of France 用 by 引出动作执行者「法国人民」。\n**课文背景**：自由女神像是法国人民为纪念美国独立战争胜利和法美友谊而送的礼物。\n**整句意思**：自由女神像是世界上最著名的纪念碑之一，它在19世纪由法国人民作为礼物送给了美国。"
   },
   {
    "en": "The great statue, which was designed by that sculptor Auguste Bartholdi, took ten years to complete.",
    "zh": "这座由雕塑家奥古斯特.巴托尔迪设计的巨大雕像是用10年时间完成的。",
    "words": {
-    "statue": {
-     "zh": "雕像",
-     "pos": "n.",
-     "ipa": "/ˈstætʃˌu/"
+    "great": {
+     "zh": "巨大的、了不起的（此处指雕像体积庞大）",
+     "pos": "adj.",
+     "ipa": "/ɡreɪt/"
+    },
+    "which": {
+     "zh": "它、这个（引导定语从句的关系代词，指代 statue）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "designed": {
+     "zh": "设计（design 的过去分词，指画出方案造型）",
+     "pos": "v.",
+     "ipa": "/dɪˈzaɪnd/"
     },
     "sculptor": {
-     "zh": "雕刻家",
+     "zh": "雕塑家（专门从事雕刻创作的艺术家）",
      "pos": "n.",
-     "ipa": "/ˈskʌlptɚ/"
+     "ipa": "/ˈskʌlptə(r)/"
+    },
+    "auguste bartholdi": {
+     "zh": "奥古斯特·巴托尔迪（法国雕塑家，专有名词）",
+     "pos": "n.",
+     "ipa": "/əʊˈɡuːst bɑːˈtəʊldi/"
+    },
+    "took": {
+     "zh": "花费、耗时（take 的过去式，指占用一段时间）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "complete": {
+     "zh": "完成、做成（指把整个工程做完）",
+     "pos": "v.",
+     "ipa": "/kəmˈpliːt/"
     }
    },
-   "explanation": "**句型**：which 引导非限制性定语从句，修饰 The great statue，用逗号隔开作补充说明；the sculptor 与 Auguste Bartholdi 为同位关系。\n**语法**：主句谓语 took 为一般过去时；was designed 为被动语态。\n**词组**：take + 时间 + to do sth.「做某事花费……时间」，物作主语。"
+   "explanation": "**重点单词**：designed：设计；sculptor：雕塑家；took：花费（take 的过去式）；complete：完成。\n**短语**：take + 时间 + to do sth. = 花多长时间做某事，took ten years to complete 即「花了十年才完成」。\n**语法**：which was designed by... 是非限定性定语从句，前后有逗号隔开，补充修饰 statue；从句用一般过去时被动语态 was designed，雕像「被设计」；主句谓语 took 用一般过去时叙述当年耗时。\n**课文背景**：奥古斯特·巴托尔迪（Auguste Bartholdi）是法国著名雕塑家，自由女神像是他最负盛名的作品。\n**整句意思**：这座巨大的雕像是雕塑家奥古斯特·巴托尔迪设计的，前前后后整整花了十年功夫才造好。"
   },
   {
    "en": "The actual figure was made of copper supported by a metal framework which had been especially constructed by Eiffel.",
    "zh": "这座雕像的主体是用铜制成的，由埃菲尔制的金属框架支撑着。",
    "words": {
     "actual": {
-     "zh": "实际的，真实的",
+     "zh": "实际的、真正的（此处指雕像的本体部分）",
      "pos": "adj.",
-     "ipa": "/ˈæktʃəwəl/"
+     "ipa": "/ˈæktʃuəl/"
+    },
+    "figure": {
+     "zh": "人形、身体轮廓（此处指雕像的主体身形）",
+     "pos": "n.",
+     "ipa": "/ˈfɪɡə(r)/"
     },
     "copper": {
-     "zh": "铜",
+     "zh": "铜（一种红棕色金属，雕像表层材料）",
      "pos": "n.",
-     "ipa": "/ˈkɑpɚ/"
+     "ipa": "/ˈkɒpə(r)/"
     },
     "supported": {
-     "zh": "支持，支撑",
+     "zh": "支撑、承托（support 的过去分词，指托住重量）",
      "pos": "v.",
-     "ipa": "/səpˈɔɹt/"
+     "ipa": "/səˈpɔːtɪd/"
+    },
+    "metal": {
+     "zh": "金属（此处指做骨架的钢铁材料）",
+     "pos": "n.",
+     "ipa": "/ˈmetl/"
     },
     "framework": {
-     "zh": "构架，框架",
+     "zh": "框架、骨架（起支撑作用的内部结构）",
      "pos": "n.",
-     "ipa": "/ˈfɹeɪmwˌɝk/"
+     "ipa": "/ˈfreɪmwɜːk/"
+    },
+    "especially": {
+     "zh": "特意地、尤其（强调专门为此而做）",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
+    },
+    "constructed": {
+     "zh": "建造、构筑（construct 的过去分词，指按设计搭建起来）",
+     "pos": "v.",
+     "ipa": "/kənˈstrʌktɪd/"
+    },
+    "eiffel": {
+     "zh": "埃菲尔（法国工程师，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈaɪfəl/"
     }
    },
-   "explanation": "**句型**：supported by... 为过去分词短语作后置定语，修饰 copper；which 引导定语从句，修饰 a metal framework。\n**语法**：was made of 为被动语态；had been constructed 为过去完成时被动语态，表示先于 was made 完成的动作。\n**词组**：be made of...「由……制成」，能看出原材料（看不出原材料用 be made from）。"
+   "explanation": "**重点单词**：actual：真正的；copper：铜；framework：框架；constructed：建造。\n**短语**：be made of + 材料 = 由某材料制成；be supported by = 由……支撑。\n**语法**：was made of copper 是一般过去时被动语态，说明雕像主体的材质；supported by... 是过去分词短语作后置定语修饰 copper，相当于 which was supported by...；which had been especially constructed by Eiffel 是定语从句修饰 framework，用过去完成时被动语态 had been constructed，表示骨架在铜像成形之前就已造好。\n**课文背景**：埃菲尔就是后来设计巴黎埃菲尔铁塔的古斯塔夫·埃菲尔，雕像内部的钢铁骨架正是他负责的。\n**整句意思**：雕像真正的身体部分是铜做的，靠一副埃菲尔特地造的金属架子撑着。"
   },
   {
    "en": "Before it could be transported to that United States, a site had to be found for it and a pedestal had to be built.",
    "zh": "在雕像被运往美国之前，必须为它选好一块场地，同时必须建造一个基座。",
    "words": {
-    "transported": {
-     "zh": "运送",
+    "before": {
+     "zh": "在……之前（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈfɔː(r)/"
+    },
+    "could": {
+     "zh": "能、可以（can 的过去式，表可能性）",
      "pos": "v.",
-     "ipa": "/tɹænspˈɔɹt/"
+     "ipa": "/kəd/"
+    },
+    "transported": {
+     "zh": "运输、运送（transport 的过去分词，指长途运送货物）",
+     "pos": "v.",
+     "ipa": "/trænˈspɔːtɪd/"
     },
     "site": {
-     "zh": "场地",
+     "zh": "场地、地点（指安放雕像的位置）",
      "pos": "n.",
-     "ipa": "/ˈsaɪt/"
+     "ipa": "/saɪt/"
+    },
+    "had to": {
+     "zh": "必须、不得不（have to 的过去式，表示客观上必要）",
+     "pos": "phr.",
+     "ipa": "/ˈhæd tə/"
+    },
+    "found": {
+     "zh": "找到、选定（find 的过去分词）",
+     "pos": "v.",
+     "ipa": "/faʊnd/"
     },
     "pedestal": {
-     "zh": "底座",
+     "zh": "基座、底座（托住雕像的座子）",
      "pos": "n.",
-     "ipa": "/ˈpɛdəstəl/"
+     "ipa": "/ˈpedɪstl/"
+    },
+    "built": {
+     "zh": "建造（build 的过去分词）",
+     "pos": "v.",
+     "ipa": "/bɪlt/"
     }
    },
-   "explanation": "**句型**：Before 引导时间状语从句；and 连接两个并列分句；it 指代 statue。\n**语法**：could be transported、had to be found、had to be built 均为被动语态。\n**词组**：transport... to...「把……运往……」；have to be done「必须被……」。"
+   "explanation": "**重点单词**：transported：运送；site：场地；pedestal：基座；built：建造。\n**短语**：be transported to = 被运送到；had to be done = 必须被……（have to 的被动形式）。\n**语法**：before 引导时间状语从句，从句中 could be transported 是「情态动词 + 被动语态」；主句里 a site had to be found 和 a pedestal had to be built 由 and 并列，都是「had to + 被动语态」，说明场地和基座都是必须提前完成的任务，主语皆为动作承受者。\n**整句意思**：在雕像被运去美国之前，得先为它找好安放的地方，还得把基座建起来。"
   },
   {
    "en": "The site chosen was an island at that entrance of New York Harbour.",
    "zh": "场地选在了纽约港入口处的一个岛上。",
    "words": {
     "site": {
-     "zh": "场地",
+     "zh": "场地、地点（此处指安放雕像之处）",
      "pos": "n.",
-     "ipa": "/ˈsaɪt/"
+     "ipa": "/saɪt/"
+    },
+    "chosen": {
+     "zh": "选定的（choose 的过去分词，指经过挑选）",
+     "pos": "v.",
+     "ipa": "/ˈtʃəʊzn/"
+    },
+    "island": {
+     "zh": "岛、岛屿（被水环绕的陆地，s 不发音）",
+     "pos": "n.",
+     "ipa": "/ˈaɪlənd/"
+    },
+    "entrance": {
+     "zh": "入口、进入口（进入某处的通道口）",
+     "pos": "n.",
+     "ipa": "/ˈentrəns/"
+    },
+    "harbour": {
+     "zh": "海港、港口（船只停泊之处）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbə(r)/"
+    },
+    "new york harbour": {
+     "zh": "纽约港（美国大港口，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˌnjuː jɔːk ˈhɑːbə/"
     }
    },
-   "explanation": "**句型**：chosen 为过去分词作后置定语，修饰 The site（= which was chosen）；at the entrance of... 作后置定语，修饰 island。\n**语法**：主句为「系动词 was + 表语」结构。\n**词组**：at the entrance of...「在……的入口处」。"
+   "explanation": "**重点单词**：chosen：选定的；island：岛；entrance：入口；harbour：海港。\n**短语**：at the entrance of... = 在……的入口处。\n**语法**：chosen 是过去分词作后置定语修饰 site，相当于 the site which was chosen「被选中的场地」；全句为主系表结构 The site was an island，表语 an island 后接介词短语 at that entrance of New York Harbour 说明小岛的具体位置。\n**课文背景**：这座岛即纽约港的贝德罗岛，后改名为自由岛，自由女神像至今矗立其上。\n**整句意思**：最后选中的这块场地，就在纽约港入口处的一座小岛上。"
   },
   {
    "en": "By 1884, a statue which was 151 feet tall had been erected in Paris.",
    "zh": "到1884年，一座高度达151英尺的雕像在巴黎竖立起来了。",
    "words": {
-    "statue": {
-     "zh": "雕像",
+    "by": {
+     "zh": "到……之前、不迟于（用于时间点，常与完成时连用）",
+     "pos": "prep.",
+     "ipa": "/baɪ/"
+    },
+    "which": {
+     "zh": "它、这座（引导定语从句的关系代词，指代 statue）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "feet": {
+     "zh": "英尺（foot 的复数，英制长度单位，1英尺约30.48厘米）",
      "pos": "n.",
-     "ipa": "/ˈstætʃˌu/"
+     "ipa": "/fiːt/"
+    },
+    "tall": {
+     "zh": "高的（描述高度，151 feet tall 即高151英尺）",
+     "pos": "adj.",
+     "ipa": "/tɔːl/"
+    },
+    "erected": {
+     "zh": "竖立、树立（erect 的过去分词，指把物体立起来安装好）",
+     "pos": "v.",
+     "ipa": "/ɪˈrektɪd/"
+    },
+    "paris": {
+     "zh": "巴黎（法国首都，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpærɪs/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句，修饰 a statue；By 1884 为时间状语。\n**语法**：had been erected 为过去完成时被动语态，与 by + 过去时间连用，表示「到……时已经……」。\n**词组**：数词 + 单位 + tall 表高度：151 feet tall「高 151 英尺」。"
+   "explanation": "**重点单词**：by：到……为止；feet：英尺（foot 的复数）；erected：竖立、建起。\n**短语**：by + 年份 = 到某年（不迟于该时间点）；数字 + feet tall = 高……英尺。\n**语法**：which was 151 feet tall 是定语从句修饰 statue，说明雕像的高度；主句谓语 had been erected 是过去完成时被动语态，雕像「被竖起」，表示在 By 1884 这个过去时间点之前动作已完成，即「过去的过去」。\n**课文背景**：雕像先在巴黎整体拼装试竖，确认各部分严丝合缝后才拆开装箱运往美国。\n**整句意思**：到1884年的时候，一座高达151英尺的雕像就已经在巴黎竖起来了。"
   },
   {
    "en": "The following year, it was taken to pieces and sent to America.",
    "zh": "第二年，它被拆成若干小块，运到美国。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列的被动谓语 was taken to pieces 与 (was) sent，第二个助动词 was 承前省略；it 指代 statue。\n**语法**：一般过去时被动语态。\n**词组**：take... to pieces「把……拆开」；the following year「第二年」。"
+   "words": {
+    "following": {
+     "zh": "接下来的、其次的（the following year 指紧随其后的一年，即第二年）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "year": {
+     "zh": "年、年份（此指雕像建成后的下一年）",
+     "pos": "n.",
+     "ipa": "/jɪə(r)/"
+    },
+    "it": {
+     "zh": "它（代指上文提到的那座雕像）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    },
+    "taken": {
+     "zh": "拿、拆解（take 的过去分词，be taken to pieces 指雕像被拆开）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkən/"
+    },
+    "pieces": {
+     "zh": "碎片、部件（piece 的复数，指拆开后的各个部分）",
+     "pos": "n.",
+     "ipa": "/ˈpiːsɪz/"
+    },
+    "sent": {
+     "zh": "寄送、运送（send 的过去分词，指被运往他处）",
+     "pos": "v.",
+     "ipa": "/sent/"
+    },
+    "America": {
+     "zh": "美国（此指美国这个国家，专有名词）",
+     "pos": "n.",
+     "ipa": "/əˈmerɪkə/"
+    }
+   },
+   "explanation": "**重点单词**：following：接下来的；taken：被拆开；pieces：小块部件；sent：被运走。\n**短语**：the following year = 第二年；take ... to pieces = 把……拆散成部件；be sent to = 被送到。\n**语法**：本句用两个并列的被动结构 was taken ... and (was) sent ...，雕像 it 是被「拆」和被「运」的对象，故用一般过去时被动语态；第二个分句中 was 被省略，属并列谓语省略现象。\n**整句意思**：过了一年，雕像被拆成一块块部件，装船运往美国。"
   },
   {
    "en": "By that end of October 1886, that statue had been put together again and it was officially presented to that American people by Bartholdi.",
    "zh": "到1886年10月底，这座雕像被重新组装起来，由巴托尔迪正式赠赠送给美国人民。",
    "words": {
     "statue": {
-     "zh": "雕像",
+     "zh": "雕像、塑像（此指自由女神像）",
      "pos": "n.",
-     "ipa": "/ˈstætʃˌu/"
+     "ipa": "/ˈstætʃuː/"
+    },
+    "October": {
+     "zh": "十月（一年中的第十个月）",
+     "pos": "n.",
+     "ipa": "/ɒkˈtəʊbə(r)/"
+    },
+    "put": {
+     "zh": "放置、安放（put 的过去分词，put together 指把各部分拼装起来）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "together": {
+     "zh": "一起、合在一起（指把拆散的部件重新拼合起来）",
+     "pos": "adv.",
+     "ipa": "/təˈɡeðə(r)/"
+    },
+    "officially": {
+     "zh": "正式地、官方地（指通过正式仪式进行）",
+     "pos": "adv.",
+     "ipa": "/əˈfɪʃəli/"
     },
     "presented": {
-     "zh": "赠送",
+     "zh": "赠送、呈献（present 的过去分词，指郑重地把礼物送给别人）",
      "pos": "v.",
-     "ipa": "/ˈpɹɛzənt/"
+     "ipa": "/prɪˈzentɪd/"
+    },
+    "people": {
+     "zh": "人民、人们（集合名词，此指全体美国人）",
+     "pos": "n.",
+     "ipa": "/ˈpiːpl/"
+    },
+    "Bartholdi": {
+     "zh": "巴托尔迪（法国雕塑家，自由女神像的设计者，专有名词）",
+     "pos": "n.",
+     "ipa": "/bɑːˈtəʊldi/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；by Bartholdi 说明动作执行者。\n**语法**：had been put together 为过去完成时被动语态，与 by the end of... 连用；was presented 为一般过去时被动语态。\n**词组**：put... together「把……组装起来」，与 take to pieces 相对；by the end of...「到……底为止」。"
+   "explanation": "**重点单词**：statue：雕像；put together：组装；officially：正式地；presented：赠送。\n**短语**：by the end of October = 到十月底；put together again = 重新组装起来；present ... to ... = 把……赠送给……。\n**语法**：had been put together 是过去完成时被动语态，表示到 1886 年 10 月底这一时间点之前，「组装」动作已经完成；后一分句 was presented 是一般过去时被动语态，by Bartholdi 点明赠送这个动作的执行者。\n**课文背景**：巴托尔迪是法国雕塑家，自由女神像由他设计制作，是法国人民为纪念美国独立战争和美法友谊而赠送给美国的礼物。\n**整句意思**：到了 1886 年 10 月底，雕像已经重新拼装完毕，巴托尔迪代表法国把它正式交到美国人民手中。"
   },
   {
    "en": "Ever since then, that great monument has been a symbol of liberty for millions of people who have passed through New York Harbour to make their homes in America.",
    "zh": "从那时起，这座伟大的纪念碑对通过纽约港进入美国定居的千百万人来说就一直是自由的象征。",
    "words": {
+    "since": {
+     "zh": "自从（ever since then 表示从那时起一直持续到现在）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
     "monument": {
-     "zh": "纪念碑",
+     "zh": "纪念碑、纪念性建筑物（此指自由女神像这样的纪念建筑）",
      "pos": "n.",
-     "ipa": "/ˈmɑnjumənt/"
+     "ipa": "/ˈmɒnjumənt/"
+    },
+    "symbol": {
+     "zh": "象征、标志（symbol of liberty 即自由的象征）",
+     "pos": "n.",
+     "ipa": "/ˈsɪmbl/"
     },
     "liberty": {
-     "zh": "自由",
+     "zh": "自由（指人身与政治上的自由权利）",
      "pos": "n.",
-     "ipa": "/ˈlɪbɚtˌi/"
+     "ipa": "/ˈlɪbəti/"
+    },
+    "millions": {
+     "zh": "数百万、千百万（million 的复数，millions of 泛指极多的人）",
+     "pos": "num.",
+     "ipa": "/ˈmɪljənz/"
+    },
+    "passed": {
+     "zh": "经过、通过（pass 的过去分词，指移民乘船驶过纽约港）",
+     "pos": "v.",
+     "ipa": "/pɑːst/"
+    },
+    "harbour": {
+     "zh": "海港、港口（指船只进出的水域，英式拼写，美式为 harbor）",
+     "pos": "n.",
+     "ipa": "/ˈhɑːbə(r)/"
+    },
+    "homes": {
+     "zh": "家、家园（home 的复数，make their homes 指安家落户）",
+     "pos": "n.",
+     "ipa": "/həʊmz/"
     }
    },
-   "explanation": "**句型**：who 引导定语从句，修饰 millions of people；to make their homes... 为不定式表目的。\n**语法**：Ever since then「从那以后」，与现在完成时 has been、have passed 连用，表示从过去持续至今。\n**词组**：a symbol of...「……的象征」；millions of...「数以百万计的……」；make one's home in...「在……安家」。"
+   "explanation": "**重点单词**：monument：纪念碑；symbol：象征；liberty：自由；harbour：海港。\n**短语**：ever since then = 从那时起一直到现在；pass through = 经过、穿过；make their homes = 安家、定居；millions of = 数以百万计的。\n**语法**：has been 是现在完成时，表示「自由的象征」这一状态从 1886 年一直延续至今；who have passed through New York Harbour 是定语从句修饰 people，从句同样用现在完成时；句末 to make their homes 是不定式作目的状语，说明移民经由纽约港的目的是移居美国。\n**课文背景**：这座 monument 指自由女神像，矗立在纽约港入口的自由岛上。当年乘船横渡大西洋的欧洲移民一进港，第一眼看到的便是她，因此她成了无数移民心中美国与新生活的象征。\n**整句意思**：打那以后，所有取道纽约港来美国安家落户的千百万移民，都把这座宏伟的建筑当作自由的象征。"
   }
  ]
 }

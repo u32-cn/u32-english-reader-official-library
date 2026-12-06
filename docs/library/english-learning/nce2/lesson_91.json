@@ -5,113 +5,456 @@
    "en": "A pilot noticed a balloon which seemed to be making for a Royal Air Force Station nearby.",
    "zh": "一个飞行员发现了一只气球，它像是正飞往附近的一个皇家空军基地。",
    "words": {
-    "balloon": {
-     "zh": "气球",
+    "pilot": {
+     "zh": "飞行员、飞机驾驶员（驾驶飞机的人）",
      "pos": "n.",
-     "ipa": "/bəlˈun/"
+     "ipa": "/ˈpaɪlət/"
     },
-    "royal": {
-     "zh": "皇家",
+    "noticed": {
+     "zh": "注意到、发现（notice 的过去式，指无意间看到引起注意的事物）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "balloon": {
+     "zh": "气球（此指升上天空的热气球/气球）",
+     "pos": "n.",
+     "ipa": "/bəˈluːn/"
+    },
+    "which": {
+     "zh": "那个、它（关系代词，引导定语从句修饰 balloon）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "seemed": {
+     "zh": "似乎、好像（seem 的过去式，表示外观给人的印象）",
+     "pos": "v.",
+     "ipa": "/siːmd/"
+    },
+    "making for": {
+     "zh": "朝……前进、前往（make for 的现在分词，指朝某方向移动）",
+     "pos": "phr.",
+     "ipa": "/ˈmeɪkɪŋ fɔː(r)/"
+    },
+    "royal air force": {
+     "zh": "皇家空军（英国空军，专有名词，缩写 RAF）",
+     "pos": "n.",
+     "ipa": "/ˌrɔɪəl ˈeə fɔːs/"
+    },
+    "station": {
+     "zh": "基地、站（此指空军基地）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "nearby": {
+     "zh": "附近的、在附近（作形容词时通常后置于名词）",
      "pos": "adj.",
-     "ipa": "/ˈɹɔɪəl/"
+     "ipa": "/ˈnɪəbaɪ/"
     }
    },
-   "explanation": "**句型**：which 引导定语从句修饰 balloon（which = balloon，作从句主语）。\n**语法**：seem to be doing「似乎正在做……」，不定式进行式表示动作正在进行。\n**词组**：make for + 地点「朝……前进」；nearby「附近的」，作后置定语修饰 Station。"
+   "explanation": "**重点单词**：pilot：飞行员；noticed：注意到；balloon：气球；seemed：似乎、好像。\n**短语**：make for = 朝……前进、飞往；Royal Air Force Station = 皇家空军基地；nearby 作形容词时常后置修饰名词。\n**语法**：which seemed to be making for... 是定语从句，修饰先行词 balloon；seemed to be doing 为不定式的进行式，表示\"看起来正在做某事\"，强调飞行动作当时正在进行。\n**整句意思**：一位飞行员发现了一只气球，看起来它正朝着附近的皇家空军基地飞去。"
   },
   {
    "en": "He informed that station at once, but no one there was able to explain that mystery.",
    "zh": "他马上把情况报告了该基地，但那里的人没有一个能解释这到底是怎么回事。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个转折分句；there 作后置定语修饰 no one（no one there「那里的人」）。\n**语法**：was able to + 动词原形，表示过去的能力「能够……」。\n**词组**：inform + 人/单位「通知……」，及物动词，直接接宾语；at once「立刻，马上」。"
+   "words": {
+    "informed": {
+     "zh": "通知、报告（inform 的过去式，指把情况告知对方）",
+     "pos": "v.",
+     "ipa": "/ɪnˈfɔːmd/"
+    },
+    "at once": {
+     "zh": "立刻、马上（固定短语，强调毫不耽搁）",
+     "pos": "phr.",
+     "ipa": "/ət ˈwʌns/"
+    },
+    "no one": {
+     "zh": "没有人（作主语时谓语动词用单数）",
+     "pos": "pron.",
+     "ipa": "/ˈnəʊ wʌn/"
+    },
+    "was able to": {
+     "zh": "能够（be able to 的过去式，表示过去有能力做某事）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈeɪbl tə/"
+    },
+    "explain": {
+     "zh": "解释、说明（讲清原因或道理）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪn/"
+    },
+    "mystery": {
+     "zh": "谜、神秘的事物（难以理解解释的事情）",
+     "pos": "n.",
+     "ipa": "/ˈmɪstri/"
+    },
+    "there": {
+     "zh": "在那里（指代那个基地处，修饰 no one）",
+     "pos": "adv.",
+     "ipa": "/ðeə(r)/"
+    }
+   },
+   "explanation": "**重点单词**：informed：报告、通知；mystery：谜团；explain：解释。\n**短语**：at once = 立刻、马上；no one = 没有一个人；be able to do = 能够做某事。\n**语法**：but 连接前后两个并列分句，表转折；因为叙述过去的事且 can 无过去式，故用 was able to 表达过去\"能够\"；no one 作主语视为单数，所以用 was。\n**整句意思**：他立刻把情况报告给了那个基地，可是那里没有一个人能解开这个谜。"
   },
   {
    "en": "The officer in that control tower was very angry when he heard that news, because balloons can be a great danger to aircraft.",
    "zh": "控制塔上的官员得知这一消息后，非常气愤，因为气球有可能给飞机造成极大的危险。",
    "words": {
-    "balloons": {
-     "zh": "气球",
+    "officer": {
+     "zh": "官员、军官（此指控制塔里的空军军官）",
      "pos": "n.",
-     "ipa": "/bəlˈun/"
+     "ipa": "/ˈɒfɪsə(r)/"
+    },
+    "control tower": {
+     "zh": "控制塔、指挥塔台（机场调度指挥飞机的建筑）",
+     "pos": "phr.",
+     "ipa": "/kənˌtrəʊl ˈtaʊə(r)/"
+    },
+    "angry": {
+     "zh": "生气的、愤怒的（常与 be 搭配：be angry）",
+     "pos": "adj.",
+     "ipa": "/ˈæŋɡri/"
+    },
+    "heard": {
+     "zh": "听到、得知（hear 的过去式）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "because": {
+     "zh": "因为（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/bɪˈkɒz/"
+    },
+    "balloons": {
+     "zh": "气球（复数形式，泛指气球这类东西）",
+     "pos": "n.",
+     "ipa": "/bəˈluːnz/"
+    },
+    "danger": {
+     "zh": "危险（a great danger to... 对……的一大危险）",
+     "pos": "n.",
+     "ipa": "/ˈdeɪndʒə(r)/"
+    },
+    "aircraft": {
+     "zh": "飞机、航空器（单复数同形的集合名词）",
+     "pos": "n.",
+     "ipa": "/ˈeəkrɑːft/"
     }
    },
-   "explanation": "**句型**：The officer 为主语，其后介词短语作后置定语，说明这位官员所在的位置；when 引导时间状语从句；because 引导原因状语从句。\n**语法**：can be 表示可能性「可能会」。\n**词组**：a great danger to...「对……是极大的危险」；aircraft「飞机」，单复数同形。"
+   "explanation": "**重点单词**：officer：军官、官员；angry：愤怒的；danger：危险；aircraft：飞机。\n**短语**：control tower = 控制塔；be a danger to... = 对……构成危险。\n**语法**：主句后接 when 引导的时间状语从句（heard that news）和 because 引导的原因状语从句；can be 表示\"有时可能会\"，主语 balloons 为复数泛指，强调气球这类东西的潜在危险。\n**整句意思**：控制塔上的军官一听到这个消息就非常恼火，因为气球有时会给飞机带来很大的危险。"
   },
   {
    "en": "He said that someone might be spying on that station and that pilot was ordered to keep track of that strange object.",
    "zh": "他说可能有人正对基地进行侦察，因此命令那个飞行员跟踪那个奇怪的飞行物。",
    "words": {
-    "spying": {
-     "zh": "侦察",
-     "pos": "v.",
-     "ipa": "/ˈspaɪ/"
+    "might": {
+     "zh": "可能、也许（may 的过去式，语气较委婉的推测）",
+     "pos": "aux.",
+     "ipa": "/maɪt/"
     },
-    "track": {
-     "zh": "轨迹，踪迹",
+    "someone": {
+     "zh": "某人、有人（不确定指谁）",
+     "pos": "pron.",
+     "ipa": "/ˈsʌmwʌn/"
+    },
+    "spying on": {
+     "zh": "侦察、窥探（spy on 的现在分词，指暗中监视打探）",
+     "pos": "phr.",
+     "ipa": "/ˈspaɪɪŋ ɒn/"
+    },
+    "ordered": {
+     "zh": "命令、下令（order 的过去式，上级要求下级做事）",
+     "pos": "v.",
+     "ipa": "/ˈɔːdəd/"
+    },
+    "pilot": {
+     "zh": "飞行员（与前文提到的飞行员同指一人）",
      "pos": "n.",
-     "ipa": "/ˈtɹæk/"
+     "ipa": "/ˈpaɪlət/"
+    },
+    "keep track of": {
+     "zh": "跟踪、掌握……的动向（固定短语）",
+     "pos": "phr.",
+     "ipa": "/ˌkiːp ˈtræk əv/"
+    },
+    "strange": {
+     "zh": "奇怪的、异常的（指看不透、不寻常的）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "object": {
+     "zh": "物体、目标物（此指空中那个不明飞行物）",
+     "pos": "n.",
+     "ipa": "/ˈɒbdʒɪkt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，作 said 的宾语；and 连接两个并列分句。\n**语法**：might be doing 对正在进行的动作作推测「可能正在……」；was ordered to do 为一般过去时被动语态「被命令做……」。\n**词组**：spy on...「侦察，监视……」；keep track of...「跟踪，密切注视……」。"
+   "explanation": "**重点单词**：might：可能；spying on：侦察；ordered：命令；strange：奇怪的。\n**短语**：spy on... = 暗中侦察、窥探……；keep track of... = 跟踪、追踪……；be ordered to do = 受命做某事。\n**语法**：said 后接两个并列的 that 宾语从句，第二个分句中的 that 不能省略；might be spying 为\"情态动词 + 进行式\"，推测某人此刻正在侦察；was ordered to keep track of... 是被动语态，表明飞行员是\"被命令\"去跟踪的。\n**整句意思**：他说也许有人正在暗中侦察那个基地，于是飞行员奉命去跟踪那个奇怪的飞行物。"
   },
   {
    "en": "The pilot managed to circle that balloon for some time.",
    "zh": "飞行员设法绕着气球飞了一阵。",
    "words": {
+    "pilot": {
+     "zh": "飞行员",
+     "pos": "n.",
+     "ipa": "/ˈpaɪlət/"
+    },
+    "managed to": {
+     "zh": "设法做到、成功办成（manage to do sth 的过去式）",
+     "pos": "phr.",
+     "ipa": "/ˈmænɪdʒd tə/"
+    },
+    "circle": {
+     "zh": "环绕、盘旋（此作动词，指绕圈飞行）",
+     "pos": "v.",
+     "ipa": "/ˈsɜːkl/"
+    },
     "balloon": {
      "zh": "气球",
      "pos": "n.",
-     "ipa": "/bəlˈun/"
+     "ipa": "/bəˈluːn/"
+    },
+    "for some time": {
+     "zh": "有一段时间、一阵（for + 时间段，表示持续）",
+     "pos": "phr.",
+     "ipa": "/fə(r) sʌm ˈtaɪm/"
     }
    },
-   "explanation": "**句型**：不定式 to circle... 作 managed 的宾语。\n**语法**：manage to do sth.「设法成功做成某事」，强调结果成功，区别于 try to do「努力去做」。\n**词组**：circle 在此为动词「绕……盘旋」；for some time「有一阵子」，for + 时间段。"
+   "explanation": "**重点单词**：managed to：设法做到；circle：环绕、盘旋（此处由名词\"圆圈\"转作动词用）。\n**短语**：manage to do sth = 设法成功做成某事；for some time = 一段时间。\n**语法**：circle 作及物动词，直接接宾语 that balloon，意为\"绕……飞行\"；for some time 是持续时间状语，说明盘旋动作延续了一段时长；一般过去时叙述已发生的事。\n**整句意思**：飞行员想办法围着那只气球盘旋了好一阵子。"
   },
   {
    "en": "He could make out three men in a basket under it and one of them was holding a pair of binoculars.",
    "zh": "他看清了气球下面有3个人呆在一只筐里，其中一个举着望远镜。",
    "words": {
-    "binoculars": {
-     "zh": "望远镜",
+    "make out": {
+     "zh": "辨认出、看清（固定短语，指费力分辨清楚）",
+     "pos": "phr.",
+     "ipa": "/ˌmeɪk ˈaʊt/"
+    },
+    "men": {
+     "zh": "男人（man 的复数形式）",
      "pos": "n.",
-     "ipa": "/bənˈɑkjəlɚz/"
+     "ipa": "/men/"
+    },
+    "basket": {
+     "zh": "筐、吊篮（热气球下方载人用的吊筐）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪt/"
+    },
+    "under": {
+     "zh": "在……下面（表示位置在下方）",
+     "pos": "prep.",
+     "ipa": "/ˈʌndə(r)/"
+    },
+    "holding": {
+     "zh": "拿着、举着（hold 的现在分词，表示持续持有）",
+     "pos": "v.",
+     "ipa": "/ˈhəʊldɪŋ/"
+    },
+    "a pair of": {
+     "zh": "一副、一双（用于成对或由两部分组成的东西）",
+     "pos": "phr.",
+     "ipa": "/ə ˈpeə(r) əv/"
+    },
+    "binoculars": {
+     "zh": "双筒望远镜（由两个镜筒组成，习惯用复数形式）",
+     "pos": "n.",
+     "ipa": "/bɪˈnɒkjələz/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句；in a basket 与 under it 为介词短语作后置定语（under it 修饰 basket）；it 指代 balloon。\n**语法**：was holding 为过去进行时，表示当时正在进行的动作。\n**词组**：make out「（勉强）辨认出，看清」；a pair of binoculars「一副双筒望远镜」。"
+   "explanation": "**重点单词**：make out：辨认出、看清；basket：吊筐；holding：举着；binoculars：望远镜。\n**短语**：make out = 看清、辨认出；a pair of binoculars = 一副双筒望远镜（binoculars 因由两片镜筒构成，总以复数出现，须搭配 a pair of 计数）。\n**语法**：could make out 表示过去\"能够看清\"的能力；under it 中 it 指代 balloon；and 连接两个并列分句，后一分句用过去进行时 was holding，生动描绘当时正举着望远镜的画面；one of them + 单数动词，\"其中一人\"。\n**整句意思**：他能看清气球下面的吊筐里坐着三个人，其中一个手里还举着一副双筒望远镜。"
   },
   {
    "en": "When that balloon was over that station, that pilot saw one of that men taking photographs.",
    "zh": "当气球飞临基地上空时，飞行员看见有一个人在拍照。",
    "words": {
+    "when": {
+     "zh": "当……时（引导时间状语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "balloon": {
-     "zh": "气球",
+     "zh": "气球（此处指能载人的热气球）",
      "pos": "n.",
-     "ipa": "/bəlˈun/"
+     "ipa": "/bəˈluːn/"
+    },
+    "over": {
+     "zh": "在……上方（表示悬在正上方的位置）",
+     "pos": "prep.",
+     "ipa": "/ˈəʊvə/"
+    },
+    "station": {
+     "zh": "基地、站点（此指军事基地）",
+     "pos": "n.",
+     "ipa": "/ˈsteɪʃn/"
+    },
+    "pilot": {
+     "zh": "飞行员、驾驶员（此指驾驶气球的人）",
+     "pos": "n.",
+     "ipa": "/ˈpaɪlət/"
+    },
+    "saw": {
+     "zh": "看见（see 的过去式，强调看到了这个结果）",
+     "pos": "v.",
+     "ipa": "/sɔː/"
+    },
+    "men": {
+     "zh": "男人（man 的复数，指气球上的那几个人）",
+     "pos": "n.",
+     "ipa": "/men/"
+    },
+    "taking": {
+     "zh": "拍摄、进行（take 的现在分词，与 photographs 连用表拍照）",
+     "pos": "v.",
+     "ipa": "/ˈteɪkɪŋ/"
+    },
+    "photographs": {
+     "zh": "照片（photograph 的复数，较正式，口语常说 photos）",
+     "pos": "n.",
+     "ipa": "/ˈfəʊtəɡrɑːfs/"
     }
    },
-   "explanation": "**句型**：When 引导时间状语从句；see + 宾语 + 现在分词「看见某人正在做某事」，taking photographs 作宾语补足语。\n**语法**：one of + 复数名词「……之一」。\n**词组**：be over...「在……上空」；take photographs「拍照」。"
+   "explanation": "**重点单词**：balloon：气球；pilot：飞行员；saw：看见；photographs：照片。\n**短语**：over that station = 在基地上空；one of that men = 那几个人当中的一人；take photographs = 拍照。\n**语法**：when 引导时间状语从句「当……时」；主句用 see sb doing sth「看见某人正在做某事」结构，taking 是现在分词，表示拍照这个动作当时正在进行。\n**整句意思**：气球飞到基地上空的时候，飞行员看到那几个人里有一个正在拍照。"
   },
   {
    "en": "Soon afterwards, that balloon began to descend and it landed near an airfield.",
    "zh": "不久，气球开始降落，在一个停机坪附近着了陆。",
    "words": {
-    "balloon": {
-     "zh": "气球",
+    "afterwards": {
+     "zh": "之后、后来（指某事发生以后的一段时间）",
+     "pos": "adv.",
+     "ipa": "/ˈɑːftəwədz/"
+    },
+    "began": {
+     "zh": "开始（begin 的过去式，后接 to do 表开始做某事）",
+     "pos": "v.",
+     "ipa": "/bɪˈɡæn/"
+    },
+    "descend": {
+     "zh": "下降、降落（指从高处往低处移动）",
+     "pos": "v.",
+     "ipa": "/dɪˈsend/"
+    },
+    "landed": {
+     "zh": "着陆、落地（land 的过去式，指气球落到地面）",
+     "pos": "v.",
+     "ipa": "/ˈlændɪd/"
+    },
+    "near": {
+     "zh": "在……附近（表示距离很近）",
+     "pos": "prep.",
+     "ipa": "/nɪə/"
+    },
+    "airfield": {
+     "zh": "飞机场、停机坪（供飞机起降的场地）",
      "pos": "n.",
-     "ipa": "/bəlˈun/"
+     "ipa": "/ˈeəfiːld/"
+    },
+    "it": {
+     "zh": "它（指代前文提到的气球，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句（后半句有自己的主语 it），动作先后发生；it 指代 balloon。\n**语法**：begin to do sth.「开始做某事」；一般过去时叙述过去的事件。\n**词组**：soon afterwards「不久之后」；descend「下降」；land「着陆」。"
+   "explanation": "**重点单词**：descend：下降；landed：着陆；airfield：机场。\n**短语**：soon afterwards = 不久之后；begin to do = 开始做某事；land near an airfield = 在机场附近着陆。\n**语法**：began 和 landed 由 and 连接，是两个并列谓语，都用一般过去时叙述过去发生的事；it 指代前面的 balloon。\n**整句意思**：没过多久，气球就开始往下落，最后在机场附近落了地。"
   },
   {
    "en": "The police were called in, but they could not arrest anyone, for that basket contained two Members of Parliament and that Commanding Officer of that station!",
    "zh": "警察被召来了，但他们却不能逮捕任何人，因为筐里是两名国会议员和一名基地的指挥官！",
-   "words": {},
-   "explanation": "**句型**：but 连接转折分句；for 为并列连词，后接并列分句补充原因「因为」。\n**语法**：were called in 为一般过去时被动语态；police 为集合名词，视为复数，谓语用 were。\n**词组**：call in「召来，请来」；Member of Parliament「（英国）下院议员」。"
+   "words": {
+    "police": {
+     "zh": "警察（集合名词，本身作复数用，故说 the police were）",
+     "pos": "n.",
+     "ipa": "/pəˈliːs/"
+    },
+    "called in": {
+     "zh": "召来、请来（call in 的被动形式，指把警察叫来处理）",
+     "pos": "phr.",
+     "ipa": "/kɔːld ɪn/"
+    },
+    "arrest": {
+     "zh": "逮捕、拘捕（警方抓人的正式说法）",
+     "pos": "v.",
+     "ipa": "/əˈrest/"
+    },
+    "anyone": {
+     "zh": "任何人（用于否定句，not…anyone = 谁也不）",
+     "pos": "pron.",
+     "ipa": "/ˈeniwʌn/"
+    },
+    "for": {
+     "zh": "因为（并列连词，补充说明不能抓人的原因）",
+     "pos": "conj.",
+     "ipa": "/fɔː/"
+    },
+    "basket": {
+     "zh": "篮子、吊筐（热气球下悬挂的载人吊篮）",
+     "pos": "n.",
+     "ipa": "/ˈbɑːskɪt/"
+    },
+    "contained": {
+     "zh": "装有、里面是（contain 的过去式，指筐里装着什么）",
+     "pos": "v.",
+     "ipa": "/kənˈteɪnd/"
+    },
+    "Members of Parliament": {
+     "zh": "国会议员（英国下议院议员，常缩写为 MP）",
+     "pos": "phr.",
+     "ipa": "/ˈmembəz əv ˈpɑːləmənt/"
+    },
+    "Commanding Officer": {
+     "zh": "指挥官（军事基地的最高长官，缩写 CO）",
+     "pos": "phr.",
+     "ipa": "/kəˈmɑːndɪŋ ˈɒfɪsə/"
+    }
+   },
+   "explanation": "**重点单词**：arrest：逮捕；contained：装有；Members of Parliament：国会议员；Commanding Officer：指挥官。\n**短语**：call in = 召来、请来；could not = 不能（can 的过去式 + not）；Members of Parliament 常缩写为 MPs。\n**语法**：were called in 是一般过去时被动语态「警察被召来」，重点是警察来了而不是谁叫的；for 是并列连词表原因，比 because 语气弱，用来补充解释前面不能抓人的理由。\n**课文背景**：这是《新概念英语》第二册「气球奇遇」的故事：有人乘气球飞越军事基地被当成间谍，警察赶到后却发现筐里坐的是议员和指挥官，谁也不敢抓。\n**整句意思**：警察被叫来了，可是谁也不能抓，因为吊筐里坐着的竟然是两位国会议员和基地的指挥官！"
   },
   {
    "en": "As that Commanding Officer explained later, one half of that station did not know what that other half was doing!",
    "zh": "正如指挥官后来解释的那样，基地的这半边不知道那半边正在干什么！",
-   "words": {},
-   "explanation": "**句型**：As 引导非限制性定语从句（as 指代整个主句内容，「正如……」）；what 引导宾语从句，作 know 的宾语。\n**语法**：was doing 为过去进行时，表示当时正在做的事。\n**词组**：one half... that other half...「一半……另一半……」。"
+   "words": {
+    "as": {
+     "zh": "正如、如同（引出后面所说的事实作比较）",
+     "pos": "conj.",
+     "ipa": "/əz/"
+    },
+    "explained": {
+     "zh": "解释、说明（explain 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɪkˈspleɪnd/"
+    },
+    "later": {
+     "zh": "后来、事后（指事情发生之后的时间）",
+     "pos": "adv.",
+     "ipa": "/ˈleɪtə/"
+    },
+    "half": {
+     "zh": "一半（此指基地里的一部分人员/部门）",
+     "pos": "n.",
+     "ipa": "/hɑːf/"
+    },
+    "know": {
+     "zh": "知道、了解",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "what": {
+     "zh": "什么（引导宾语从句，指正在做的事）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "other": {
+     "zh": "另一边的、剩下的（the other half = 另一半）",
+     "pos": "adj.",
+     "ipa": "/ˈʌðə/"
+    },
+    "was doing": {
+     "zh": "正在做（过去进行时，指当时正在进行的事）",
+     "pos": "phr.",
+     "ipa": "/wəz ˈduːɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：as：正如；explained：解释；half：一半；the other half：另一半。\n**短语**：one half… the other half = 一半……另一半；explain later = 事后解释。\n**语法**：as 引导方式状语从句，意为「正如……那样」；what that other half was doing 是宾语从句，作 know 的宾语，从句用过去进行时 was doing，表示「当时正在干什么」。\n**课文背景**：指挥官的这句话后来成了名言，常被用来调侃组织内部沟通不畅、各干各的、互不知情。\n**整句意思**：就像指挥官事后解释的那样：基地这边的人根本不知道另一边的人正在忙活什么！"
   }
  ]
 }

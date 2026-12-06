@@ -4,359 +4,1344 @@
   {
    "en": "Economy is one powerful motive for camping, since after the initial outlay upon equipment, or through hiring it, the total expense can be far less than the cost of hotels.",
    "zh": "图省钱是露营的一个主要动机，因为除了开始时购置或是租借一套露营装备外，总费用算起来要比住旅馆开支少得多。",
-   "words": {},
-   "explanation": "**句型**：since 引导原因状语从句；从句中 after the initial outlay upon equipment 与 through hiring it 为并列的介词短语，作状语。\n**词组**：a motive for「……的动机」；outlay upon「在……上的支出」；far less than「远少于」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **manoeuvre** (v.) （驱车）移动"
+   "words": {
+    "economy": {
+     "zh": "节约、省钱（此处指省钱这个动机，而非“经济”）",
+     "pos": "n.",
+     "ipa": "/ɪˈkɒnəmi/"
+    },
+    "motive": {
+     "zh": "动机、缘由（促使人做某事的内在原因）",
+     "pos": "n.",
+     "ipa": "/ˈməʊtɪv/"
+    },
+    "since": {
+     "zh": "因为、既然（引导原因状语从句）",
+     "pos": "conj.",
+     "ipa": "/sɪns/"
+    },
+    "initial": {
+     "zh": "最初的、开始的（指最开始的投入）",
+     "pos": "adj.",
+     "ipa": "/ɪˈnɪʃl/"
+    },
+    "outlay": {
+     "zh": "支出、花费（指一次性的投入开销）",
+     "pos": "n.",
+     "ipa": "/ˈaʊtleɪ/"
+    },
+    "equipment": {
+     "zh": "装备、设备（露营用具的总称，不可数名词）",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪpmənt/"
+    },
+    "hiring": {
+     "zh": "租用、租借（hire 的动名词，指付费使用装备）",
+     "pos": "v.",
+     "ipa": "/ˈhaɪərɪŋ/"
+    },
+    "expense": {
+     "zh": "费用、开销（指持续花费的总和）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspens/"
+    }
+   },
+   "explanation": "**重点单词**：economy：省钱、节约（此处不是“经济”而是“节省”之意）；motive：动机；outlay：开支、投入；expense：费用。\n**短语**：one powerful motive for camping = 露营的一大动机；initial outlay upon equipment = 初期购置装备的开销；far less than = 远少于。\n**语法**：since 引导原因状语从句，说明省钱为何成为动机；after the initial outlay upon equipment 与 through hiring it 由 or 连接，是并列的两个介词短语，表示花钱的两种方式；主句中 can be far less than the cost of hotels 用比较级说明露营总费用更低。\n**整句意思**：省钱是驱使人们去露营的一大动机，因为只要一开始花钱买了（或者租了）装备，之后总共的开销会比住酒店便宜得多。"
   },
   {
    "en": "But, contrary to a popular assumption, it is far from being the only one, or even the greatest.",
    "zh": "但是，和一般的看法相反，这决非是仅有的，甚至不是最主要的动机。",
    "words": {
+    "contrary": {
+     "zh": "相反的、相对的（contrary to... 表示“与……相反”）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒntrəri/"
+    },
+    "popular": {
+     "zh": "普遍的、大众的（指人们普遍持有的看法）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒpjələ/"
+    },
     "assumption": {
-     "zh": "假定",
+     "zh": "假定、想当然的看法（未经证实就认定的观点）",
      "pos": "n.",
-     "ipa": "/əsˈʌmpʃən/"
+     "ipa": "/əˈsʌmpʃn/"
+    },
+    "far from": {
+     "zh": "远非、决不是（后接名词或动名词，表强烈否定）",
+     "pos": "phr.",
+     "ipa": "/fɑː frɒm/"
+    },
+    "only": {
+     "zh": "唯一的（仅有的那一个）",
+     "pos": "adj.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "greatest": {
+     "zh": "最大的、最主要的（great 的最高级）",
+     "pos": "adj.",
+     "ipa": "/ˈɡreɪtɪst/"
     }
    },
-   "explanation": "**句型**：contrary to a popular assumption 为形容词短语，作插入语；it 代指 economy；or even the greatest 后省略 one。\n**词组**：contrary to「与……相反」；far from being「远非」；popular assumption「普遍的看法」。"
+   "explanation": "**重点单词**：assumption：假定、想当然的看法；contrary：相反的；greatest：最主要的。\n**短语**：contrary to... = 与……相反；far from being = 远非、决不是。\n**语法**：contrary to a popular assumption 是插入语，起转折对比作用；it 指代上文提到的 economy（省钱这一动机）；far from being the only one 用 far from + 动名词构成强烈否定，or even the greatest 进一步递进补充。\n**整句意思**：不过，和大家通常想的不一样，省钱远远不是唯一的动机，甚至算不上最主要的一个。"
   },
   {
    "en": "The man who manoeuvres carelessly into his twenty pounds' worth of space at one of Europe's myriad permanent sites may find himself bumping a Bentley.",
    "zh": "如果一位游客漫不经心地驾车驶入欧洲无数常年营地之一，花20镑租用一个空位，那么他可能会碰见一辆本特利汽车。",
    "words": {
     "manoeuvres": {
-     "zh": "（驱车）移动",
+     "zh": "（驾车）移动、驶入（manoeuvre 的第三人称单数，指把车挪进车位）",
      "pos": "v.",
-     "ipa": "/məˈnuːvərz/"
+     "ipa": "/məˈnuːvəz/"
+    },
+    "carelessly": {
+     "zh": "粗心地、漫不经心地（careless 的副词形式）",
+     "pos": "adv.",
+     "ipa": "/ˈkeələsli/"
+    },
+    "worth": {
+     "zh": "价值（twenty pounds' worth of 表示“价值二十英镑的”）",
+     "pos": "n.",
+     "ipa": "/wɜːθ/"
+    },
+    "space": {
+     "zh": "空位、场地（营地里供搭帐篷或停车的一块地）",
+     "pos": "n.",
+     "ipa": "/speɪs/"
     },
     "myriad": {
-     "zh": "无数的",
+     "zh": "无数的、繁多的（书面语，修饰可数名词）",
      "pos": "adj.",
-     "ipa": "/ˈmɪɹiəd/"
+     "ipa": "/ˈmɪriəd/"
+    },
+    "permanent": {
+     "zh": "永久的、固定的（指常年开放的营地）",
+     "pos": "adj.",
+     "ipa": "/ˈpɜːmənənt/"
+    },
+    "sites": {
+     "zh": "场地、营地（专设的露营场所，site 的复数）",
+     "pos": "n.",
+     "ipa": "/saɪts/"
+    },
+    "bumping": {
+     "zh": "碰撞、紧挨着（bump 的动名词，指车撞上或紧贴着别的东西）",
+     "pos": "v.",
+     "ipa": "/ˈbʌmpɪŋ/"
+    },
+    "Bentley": {
+     "zh": "本特利（宾利，英国顶级豪华汽车品牌）",
+     "pos": "n.",
+     "ipa": "/ˈbentli/"
     }
    },
-   "explanation": "**句型**：who manoeuvres carelessly into... 为定语从句，修饰 The man；find himself bumping a Bentley 为「find + 宾语 + 现在分词」结构。\n**语法**：twenty pounds' worth of space 为「名词所有格 + worth of」结构，表示「价值 20 英镑的空位」。\n**词组**：manoeuvre (carelessly) into「（驾车）驶入」（此处 manoeuvre 为不及物动词，不带宾语）；bump「碰撞」。"
+   "explanation": "**重点单词**：manoeuvre：（驾车）挪动、驶入；myriad：无数的；permanent site：常年开放的固定营地；bump：碰撞。\n**短语**：twenty pounds' worth of space = 花二十英镑租下的车位；find oneself doing sth. = 发现自己不知不觉处于某种境地。\n**语法**：who manoeuvres carelessly into... 是定语从句，修饰 the man；find himself bumping a Bentley 为 find + 宾语 + 现在分词结构，表示“发现自己正紧挨着/撞着”；情态动词 may 表示可能性。\n**课文背景**：Bentley（宾利）是英国顶级豪华轿车品牌，作者借此暗示欧洲营地中不乏开豪车的有钱人，可见露营并非只有节俭之人的选择。\n**整句意思**：要是哪位老兄随随便便把车开进欧洲某个常年营地、花二十镑占了个车位，他很可能会发现自己旁边紧挨着一辆宾利豪车。"
   },
   {
    "en": "More likely, Ford Escort will be hub to hub with Renault or Mercedes, but rarely with bicycles made for two.",
    "zh": "更可能会看见一辆福特·康索尔或一辆雷诺或一辆梅塞迪斯并排停放着，不过双人自行车则不容易看到。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个并列分句，后一分句省略谓语（= but rarely will be hub to hub with bicycles made for two）；made for two 为过去分词短语，作 bicycles 的后置定语。\n**词组**：hub to hub with「与……并排紧挨」；more likely「更可能的是」。"
+   "words": {
+    "likely": {
+     "zh": "很可能的（more likely 表示“更有可能的情况是”）",
+     "pos": "adj.",
+     "ipa": "/ˈlaɪkli/"
+    },
+    "Escort": {
+     "zh": "福特·康索尔（福特汽车的一款车型，Escort 原意“护卫”）",
+     "pos": "n.",
+     "ipa": "/ˈeskɔːt/"
+    },
+    "hub": {
+     "zh": "轮毂、轮轴（车轮的中心部分，hub to hub 指车轮挨着车轮停放）",
+     "pos": "n.",
+     "ipa": "/hʌb/"
+    },
+    "rarely": {
+     "zh": "很少、难得（频率极低，带否定意味）",
+     "pos": "adv.",
+     "ipa": "/ˈreəli/"
+    },
+    "bicycles": {
+     "zh": "自行车（bicycle 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈbaɪsɪklz/"
+    },
+    "made for two": {
+     "zh": "双人用的（过去分词短语作后置定语，修饰 bicycles）",
+     "pos": "phr.",
+     "ipa": "/meɪd fɔː tuː/"
+    },
+    "Renault": {
+     "zh": "雷诺（法国汽车品牌）",
+     "pos": "n.",
+     "ipa": "/ˈrenəʊ/"
+    },
+    "Mercedes": {
+     "zh": "梅塞迪斯（德国奔驰汽车品牌）",
+     "pos": "n.",
+     "ipa": "/ˈmɜːsediz/"
+    }
+   },
+   "explanation": "**重点单词**：hub：轮毂、轮轴；rarely：很少、难得；more likely：更有可能的情况。\n**短语**：hub to hub = 车轮挨着车轮（形容车与车并排停得很近）；bicycles made for two = 双人自行车。\n**语法**：made for two 是过去分词短语作后置定语，修饰 bicycles，相当于 which are made for two；but rarely 与前文形成对比；will be 表示对营地常见情景的推测；Ford Escort、Renault、Mercedes 为三个汽车品牌并列作主语。\n**整句意思**：更常见的情况是，一辆福特翼虎跟雷诺或奔驰车轮挨着车轮并排停着，而双人自行车就难得一见了。"
   },
   {
    "en": "That the equipment of modern camping becomes yearly more sophisticated is an entertaining paradox for the cynic, a brighter promise for the hopeful traveler who has sworn to get away from it all.",
    "zh": "现代露营装备一年比一年讲究，这对那些愤世嫉俗者来说是一件有趣的自相矛盾的事情，而对于发誓用露营来摆脱烦恼的人来说，却带来了更光明的前景。",
    "words": {
-    "paradox": {
-     "zh": "自相矛盾的事",
+    "equipment": {
+     "zh": "装备、设备（露营用具的总称）",
      "pos": "n.",
-     "ipa": "/ˈpɛɹədˌɑks/"
+     "ipa": "/ɪˈkwɪpmənt/"
+    },
+    "yearly": {
+     "zh": "每年地、一年一年地（此处表示逐年递增）",
+     "pos": "adv.",
+     "ipa": "/ˈjɪəli/"
+    },
+    "sophisticated": {
+     "zh": "精密的、先进的（指装备越来越高科技、越来越讲究）",
+     "pos": "adj.",
+     "ipa": "/səˈfɪstɪkeɪtɪd/"
+    },
+    "entertaining": {
+     "zh": "有趣的、令人发笑的（entertain 的形容词形式）",
+     "pos": "adj.",
+     "ipa": "/ˌentəˈteɪnɪŋ/"
+    },
+    "paradox": {
+     "zh": "悖论、自相矛盾的事物（看似矛盾却真实存在的情况）",
+     "pos": "n.",
+     "ipa": "/ˈpærədɒks/"
     },
     "cynic": {
-     "zh": "愤世嫉俗者",
+     "zh": "愤世嫉俗者（对世事持讥讽怀疑态度的人）",
      "pos": "n.",
      "ipa": "/ˈsɪnɪk/"
+    },
+    "promise": {
+     "zh": "希望、前景（此指好的兆头，而非“承诺”）",
+     "pos": "n.",
+     "ipa": "/ˈprɒmɪs/"
+    },
+    "sworn": {
+     "zh": "发誓、立誓（swear 的过去分词，has sworn 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/swɔːn/"
+    },
+    "get away from it all": {
+     "zh": "逃离一切、躲开尘嚣（指摆脱日常烦恼外出散心）",
+     "pos": "phr.",
+     "ipa": "/ɡet əˈweɪ frɒm ɪt ɔːl/"
     }
    },
-   "explanation": "**句型**：That the equipment of modern camping becomes yearly more sophisticated 为 that 引导的主语从句；an entertaining paradox 与 a brighter promise 为并列表语；who has sworn to get away from it all 为定语从句，修饰 the hopeful traveler。\n**词组**：swear to do「发誓做……」；get away from it all「摆脱这一切（烦恼）」。"
+   "explanation": "**重点单词**：sophisticated：精密讲究的；paradox：自相矛盾的事；cynic：愤世嫉俗者；promise：希望、前景。\n**短语**：get away from it all = 逃离一切、躲开尘嚣；swear to do sth. = 发誓要做某事。\n**语法**：句首 That 引导主语从句 That the equipment... becomes yearly more sophisticated，整个从句作全句主语；is 后接两个并列表语：an entertaining paradox for the cynic 与 a brighter promise for the hopeful traveler；who has sworn to... 是定语从句修饰 traveler，sworn 为 swear 的过去分词，构成现在完成时。\n**课文背景**：露营本意为回归简朴、摆脱现代生活，装备却一年比一年高科技，愤世嫉俗者视之为有趣的矛盾；对真心想躲清静的旅行者而言，装备升级反而意味着更舒适的前景。\n**整句意思**：现代露营装备一年比一年高级，愤世嫉俗的人觉得这真是个好笑的矛盾——但对发誓要“逃离一切”的旅行者来说，这前景反而更诱人了。"
   },
   {
    "en": "It also provides-and some student sociologist might care to base his thesis upon the phenomenon -- an escape of another kind.",
    "zh": "学社会学的大学生来露营是另一种形式的摆脱现实，他们的目的很可能是根据观察到的露营现象去写论文。",
    "words": {
+    "provides": {
+     "zh": "提供、带来（provide 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/prəˈvaɪdz/"
+    },
     "sociologist": {
-     "zh": "社会学家",
+     "zh": "社会学家（研究社会现象的学者）",
      "pos": "n.",
-     "ipa": "/ˌsoʊsiˈɑlədʒɪst/"
+     "ipa": "/ˌsəʊsiˈɒlədʒɪst/"
+    },
+    "care": {
+     "zh": "愿意、乐意（care to do sth. 表示“乐意做某事”）",
+     "pos": "v.",
+     "ipa": "/keə/"
+    },
+    "base": {
+     "zh": "把……建立在（base... upon... 是固定搭配）",
+     "pos": "v.",
+     "ipa": "/beɪs/"
+    },
+    "thesis": {
+     "zh": "论文、学位论文（毕业时撰写的研究文章）",
+     "pos": "n.",
+     "ipa": "/ˈθiːsɪs/"
+    },
+    "phenomenon": {
+     "zh": "现象（值得注意的事实或情况，复数为 phenomena）",
+     "pos": "n.",
+     "ipa": "/fəˈnɒmɪnən/"
+    },
+    "escape": {
+     "zh": "解脱、逃避（此指暂时摆脱现实的一种方式）",
+     "pos": "n.",
+     "ipa": "/ɪˈskeɪp/"
     }
    },
-   "explanation": "**句型**：and some student sociologist might care to base his thesis upon the phenomenon 为插入语，以破折号隔开；provides 的宾语为 an escape of another kind。\n**词组**：care to do「愿意做……」；base... upon...「把……建立在……基础上」；an escape of another kind「另一种形式的逃避」。"
+   "explanation": "**重点单词**：thesis：论文；phenomenon：现象；escape：解脱、逃避；sociologist：社会学家。\n**短语**：base... upon the phenomenon = 把……建立在某一现象之上；care to do sth. = 愿意做某事；an escape of another kind = 另一种形式的解脱。\n**语法**：主干为 It also provides an escape of another kind，It 指露营这件事；两个破折号之间 and some student sociologist might care to base his thesis upon the phenomenon 是插入语，补充说明；might care to 表示委婉的推测语气。\n**整句意思**：露营还提供了另一种“解脱”——有些学社会学的大学生恐怕正乐意拿露营这种现象来写自己的论文呢。"
   },
   {
    "en": "The modern traveller is often a man who dislikes the Splendide and the Bellavista, not because he cannot afford, or shuns their material comforts, but because he is afraid of them.",
    "zh": "现代露营旅游的人往往讨厌在「斯普兰迪德」和「贝拉维斯塔」这样的大酒店，这并不是因为他们付不起钱，也不是为了躲避物质享受，而是因为他们害怕酒店。",
    "words": {
-    "shuns": {
-     "zh": "避开",
+    "modern": {
+     "zh": "现代的、当代的（与过去时代相对）",
+     "pos": "adj.",
+     "ipa": "/ˈmɒdn/"
+    },
+    "traveller": {
+     "zh": "旅行者、游客（此指去露营旅游的人）",
+     "pos": "n.",
+     "ipa": "/ˈtrævələ/"
+    },
+    "dislikes": {
+     "zh": "不喜欢、厌恶（dislike 的第三人称单数）",
      "pos": "v.",
-     "ipa": "/ˈʃʌn/"
+     "ipa": "/dɪsˈlaɪks/"
+    },
+    "afford": {
+     "zh": "负担得起、付得起钱（常与 can/cannot 连用）",
+     "pos": "v.",
+     "ipa": "/əˈfɔːd/"
+    },
+    "shuns": {
+     "zh": "避开、躲避（shun 的第三人称单数，指有意回避）",
+     "pos": "v.",
+     "ipa": "/ʃʌnz/"
+    },
+    "material": {
+     "zh": "物质的（与精神相对）",
+     "pos": "adj.",
+     "ipa": "/məˈtɪəriəl/"
+    },
+    "comforts": {
+     "zh": "舒适、享受（comfort 的复数，指物质上的舒适条件）",
+     "pos": "n.",
+     "ipa": "/ˈkʌmfəts/"
+    },
+    "afraid": {
+     "zh": "害怕的、畏惧的（常作表语，后接 of）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
     }
    },
-   "explanation": "**句型**：who dislikes... 为定语从句，修饰 a man；not because... but because... 为「not... but...」并列结构，连接两个原因状语从句。\n**词组**：afford「付得起」；shun「躲避」；be afraid of「害怕」。"
+   "explanation": "**重点单词**：dislikes：讨厌；afford：付得起；shuns：避开；material comforts：物质享受。\n**短语**：not because..., but because... = 不是因为……而是因为……；cannot afford = 付不起钱；be afraid of = 害怕……。\n**语法**：who dislikes... 是定语从句，修饰 a man；not because he cannot afford, or shuns..., but because... 三层原因并列，用 not...but... 结构点明真正的原因是「害怕」。\n**课文背景**：Splendide（斯普兰迪德）和 Bellavista（贝拉维斯塔）是作者虚构的两家豪华大酒店的名字，泛指设备高档、规矩繁多的大旅馆。\n**整句意思**：如今的露营客往往瞧不上那些豪华大饭店，倒不是住不起，也不是不稀罕那份物质享受，而是心里对饭店发怵。"
   },
   {
    "en": "Affluent he may be, but he is by no means sure what to tip the doorman or the chambermaid.",
    "zh": "他们可能很富有，但给看门人和房间女服务员多少小费，心中却根本没有数。",
    "words": {
     "affluent": {
-     "zh": "富有的",
+     "zh": "富有的、富裕的（指有钱，多作表语或定语）",
      "pos": "adj.",
      "ipa": "/ˈæfluənt/"
     },
-    "chambermaid": {
-     "zh": "女招待员",
+    "by no means": {
+     "zh": "绝不、根本没有（强调否定的固定短语）",
+     "pos": "phr.",
+     "ipa": "/baɪ nəʊ miːnz/"
+    },
+    "sure": {
+     "zh": "确信的、有把握的（常用 be sure + wh-词/从句）",
+     "pos": "adj.",
+     "ipa": "/ʃʊə/"
+    },
+    "tip": {
+     "zh": "给……小费（指付额外酬金给服务人员）",
+     "pos": "v.",
+     "ipa": "/tɪp/"
+    },
+    "doorman": {
+     "zh": "门童、看门人（酒店门口开门迎客的员人）",
      "pos": "n.",
-     "ipa": "/ˈtʃeɪmbərmeɪd/"
+     "ipa": "/ˈdɔːmən/"
+    },
+    "chambermaid": {
+     "zh": "客房女服务员（负责打扫客房的女侍）",
+     "pos": "n.",
+     "ipa": "/ˈtʃeɪmbəmeɪd/"
     }
    },
-   "explanation": "**句型**：Affluent he may be 为倒装结构，表让步（= Though he may be affluent）；but 连接转折分句；what to tip... 为「疑问词 + 不定式」结构，作 sure 的宾语。\n**词组**：affluent「富有的」；by no means「决不」；tip「给小费」。"
+   "explanation": "**重点单词**：affluent：富有；tip：给小费；doorman：门童；chambermaid：客房女服务员。\n**短语**：by no means = 绝不、根本没有。\n**语法**：Affluent he may be 是让步倒装，正常语序为 He may be affluent，把表语提前以强调「他也许有钱」；what to tip the doorman 是「疑问词 + 不定式」结构，作 sure 的内容，相当于 what he should tip the doorman。\n**整句意思**：他也许腰缠万贯，可到底该给门童和客房女服务员多少小费，心里一点谱都没有。"
   },
   {
    "en": "Master in his own house, he has little idea of when to say boo to a maitre d'hotel.",
    "zh": "他们在家可能是主人，但不知道什么时候才能对酒店的经理表示不满。",
    "words": {
+    "master": {
+     "zh": "主人、当家作主的人（指在家中说了算）",
+     "pos": "n.",
+     "ipa": "/ˈmɑːstə/"
+    },
+    "own": {
+     "zh": "自己的（用于所有格后加强语气，如 his own house）",
+     "pos": "adj.",
+     "ipa": "/əʊn/"
+    },
+    "little": {
+     "zh": "很少的、几乎没有的（含否定意味）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "idea": {
+     "zh": "想法、了解（have little idea of = 几乎不知道）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
     "boo": {
-     "zh": "呸的一声",
-     "pos": "interj.",
-     "ipa": "/ˈbu/"
+     "zh": "「呸」的一声（表示不满的嘘声，say boo to 指表达不满）",
+     "pos": "n.",
+     "ipa": "/buː/"
     },
     "maitre d'hotel": {
-     "zh": "[法语]总管",
+     "zh": "酒店经理、餐厅领班（借自法语，指酒店里管事的头儿）",
      "pos": "n.",
-     "ipa": "/ˈmeɪtɹə/"
+     "ipa": "/ˌmeɪtrə dəʊˈtel/"
     }
    },
-   "explanation": "**句型**：Master in his own house 为名词短语，作状语（省略 being），表让步；when to say boo to... 为「疑问词 + 不定式」结构，作 of 的宾语。\n**词组**：have little idea of「不太知道」；say boo to sb「对某人表示不满」。"
+   "explanation": "**重点单词**：master：主人、当家的人；boo：不满的嘘声；maitre d'hotel：酒店经理。\n**短语**：say boo to = 对……表示不满、对……吭声；have little idea of = 对……几乎一无所知。\n**语法**：Master in his own house 是同位结构前置，补充说明 he 的身份；little 含否定意味，相当于 almost no；when to say boo 是「疑问词 + 不定式」结构，作介词 of 的宾语。\n**课文背景**：maitre d'hotel 借自法语，指酒店经理或领班，是作者眼中「管客人的那类人」的代表。\n**整句意思**：他在自己家里说一不二，可到了酒店，却不知道什么时候、怎么对经理表达不满。"
   },
   {
    "en": "From all such fears camping releases him.",
    "zh": "露营使人们免除了这些忧虑。",
-   "words": {},
-   "explanation": "**句型**：介词短语 From all such fears 前置句首，承接上文并加强语气（正常语序为 camping releases him from all such fears）；camping 为主语，releases 为谓语，him 为宾语，仍在谓语之后的正常位置。\n**词组**：release sb from sth「使某人从……中解脱出来」。"
+   "words": {
+    "fears": {
+     "zh": "忧虑、担心（fear 的复数，指上文那些不安）",
+     "pos": "n.",
+     "ipa": "/fɪəz/"
+    },
+    "such": {
+     "zh": "这样的、如此的（指前文提到的那类）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "camping": {
+     "zh": "露营、野营（动名词作主语，指露营这种活动）",
+     "pos": "n.",
+     "ipa": "/ˈkæmpɪŋ/"
+    },
+    "releases": {
+     "zh": "解除、使摆脱（release 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/rɪˈliːsɪz/"
+    },
+    "from": {
+     "zh": "从……中、脱离（与 release 搭配表「摆脱」）",
+     "pos": "prep.",
+     "ipa": "/frʌm/"
+    }
+   },
+   "explanation": "**重点单词**：fears：忧虑；camping：露营；releases：解除、使摆脱。\n**短语**：release sb. from sth. = 使某人摆脱某事。\n**语法**：介词短语 From all such fears 提到句首以示强调，正常语序为 Camping releases him from all such fears；such fears 回指上文提到的小费、经理等种种不安。\n**整句意思**：露营把这些烦恼一股脑儿全给他解除了。"
   },
   {
    "en": "Granted, a snobbery of camping itself, based upon equipment and techniques, already exists; but it is of a kind that, if he meets it, he can readily understand and deal with.",
    "zh": "诚然，露营地本身也存在以露营装备和方式取人的势利现象，但如果有这种情况，露营者也容易理解，知道如何对付。",
    "words": {
+    "granted": {
+     "zh": "诚然、固然（用于句首承认事实，再转入转折）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrɑːntɪd/"
+    },
     "snobbery": {
-     "zh": "势利",
+     "zh": "势利、摆架子（指凭出身、条件看不起人的风气）",
      "pos": "n.",
-     "ipa": "/ˈsnɑbɚi/"
+     "ipa": "/ˈsnɒbəri/"
+    },
+    "based upon": {
+     "zh": "基于、以……为依据（过去分词短语作定语）",
+     "pos": "phr.",
+     "ipa": "/beɪst əˈpɒn/"
+    },
+    "equipment": {
+     "zh": "装备、设备（不可数名词，指露营器具）",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪpmənt/"
+    },
+    "techniques": {
+     "zh": "技术、技巧（technique 的复数，指露营方法）",
+     "pos": "n.",
+     "ipa": "/tekˈniːks/"
+    },
+    "readily": {
+     "zh": "轻易地、毫不费力地（指很快就能做到）",
+     "pos": "adv.",
+     "ipa": "/ˈredɪli/"
+    },
+    "deal with": {
+     "zh": "对付、处理（指应付某种局面或人）",
+     "pos": "phr.",
+     "ipa": "/diːl wɪð/"
     }
    },
-   "explanation": "**句型**：Granted 为插入语「诚然」；based upon equipment and techniques 为过去分词短语，作 snobbery 的后置定语；but 连接转折分句；that 引导定语从句，修饰 a kind，其中 if he meets it 为插入的条件状语从句。\n**词组**：granted「诚然」；snobbery「势利」；deal with「应付，处理」。"
+   "explanation": "**重点单词**：granted：诚然；snobbery：势利；readily：轻而易举地。\n**短语**：based upon = 基于、以……为准；deal with = 对付、处理。\n**语法**：Granted 单独用于句首表让步「诚然如此」；based upon equipment and techniques 是过去分词短语作后置定语，修饰 snobbery；that 引导定语从句修饰 a kind，从句中插入条件句 if he meets it；从句末 deal with 的宾语就是关系代词 that 所指代的 kind（这种势利）。\n**整句意思**：诚然，露营这圈子里也有凭装备、凭技术论高下的势利眼，但这种势利他碰上了也看得懂、应付得了。"
   },
   {
    "en": "There is no superior 'they' in the shape of managements and hotel hierarchies to darken his holiday days.",
    "zh": "但在露营地里根本不会有管人的「人上人」和酒店里的等级制度来使露营者的假日过得阴郁低沉。",
    "words": {
-    "hierarchies": {
-     "zh": "等级制度",
+    "superior": {
+     "zh": "高人一等的、上级的（指摆出居高临下架子的）",
+     "pos": "adj.",
+     "ipa": "/suːˈpɪəriə/"
+    },
+    "they": {
+     "zh": "他们（加引号，借指酒店里发号施令的那帮「上头的人」）",
+     "pos": "pron.",
+     "ipa": "/ðeɪ/"
+    },
+    "in the shape of": {
+     "zh": "以……的形式、以……的面貌出现",
+     "pos": "phr.",
+     "ipa": "/ɪn ðə ʃeɪp əv/"
+    },
+    "managements": {
+     "zh": "管理层、资方（management 的复数，指酒店主管人员）",
      "pos": "n.",
-     "ipa": "/ˈhaɪɚˌɑɹki/"
+     "ipa": "/ˈmænɪdʒmənts/"
+    },
+    "hierarchies": {
+     "zh": "等级制度（hierarchy 的复数，指层层管人的体制）",
+     "pos": "n.",
+     "ipa": "/ˈhaɪərɑːkiz/"
+    },
+    "darken": {
+     "zh": "使阴沉、使黯淡（dark + -en 构成的使役动词）",
+     "pos": "v.",
+     "ipa": "/ˈdɑːkən/"
+    },
+    "holiday": {
+     "zh": "假日、假期（英式用法，指度假的日子）",
+     "pos": "n.",
+     "ipa": "/ˈhɒlədeɪ/"
     }
    },
-   "explanation": "**句型**：there be 句型的否定形式；in the shape of 作 superior 'they' 的后置定语；to darken his holiday days 为不定式，作定语。\n**词组**：in the shape of「以……的形式」；hotel hierarchies「酒店等级制度」。"
+   "explanation": "**重点单词**：superior：高人一等的；hierarchies：等级制度；darken：使阴沉。\n**短语**：in the shape of = 以……的形式出现；holiday days = 假日时光。\n**语法**：There is no... 句型表示「根本没有……」；带引号的 they 是借代用法，指酒店里那些管人的「他们」；不定式 to darken his holiday days 作定语，说明这帮「他们」会带来的后果；darken 由 dark 加 -en 构成，意为「使变暗」。\n**整句意思**：露营时不会有一帮架子十足的管理层和等级森严的「上头的人」，来搅和他的假期、让日子过得灰暗。"
   },
   {
    "en": "To such motives, yet another must be added.",
    "zh": "除以上动机外，还应加上一个。",
-   "words": {},
-   "explanation": "**句型**：To such motives 置于句首；yet another must be added 为被动语态，another 代指 motive。\n**词组**：yet another「还有一个」；add... to...「把……加到……上」。"
+   "words": {
+    "such": {
+     "zh": "这样的（such motives 指上文提到的那几种动机）",
+     "pos": "adj.",
+     "ipa": "/sʌtʃ/"
+    },
+    "motives": {
+     "zh": "动机、缘由（促使人做某事的内在原因，motive 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈməʊtɪvz/"
+    },
+    "yet": {
+     "zh": "还、再（置于 another 前强调'又有一个'）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "another": {
+     "zh": "另一个、又一个（此处作主语）",
+     "pos": "pron.",
+     "ipa": "/əˈnʌðə/"
+    },
+    "must": {
+     "zh": "必须（情态动词，表示必要性）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    },
+    "added": {
+     "zh": "加上、增加（add 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/ˈædɪd/"
+    }
+   },
+   "explanation": "**重点单词**：motives：动机；yet another：还有一个；added：加上。\n**语法**：To such motives 是状语提前，正常语序为 Yet another must be added to such motives；must be added 是'情态动词+被动语态'结构，表示'还必须被加上'，呼应上文的列举。\n**整句意思**：除了上面列出的这些动机之外，还得再补充一条。"
   },
   {
    "en": "The contemporary phenomenon of car worship is to be explained not least by the sense of independence and freedom that ownership entails.",
    "zh": "当前崇拜汽车现象可以用与所有权相伴的独立和自由意识来解释。",
    "words": {
+    "contemporary": {
+     "zh": "当代的、当前的（指现在这个时代的）",
+     "pos": "adj.",
+     "ipa": "/kənˈtempərəri/"
+    },
+    "phenomenon": {
+     "zh": "现象（值得注意的社会现象，复数为 phenomena）",
+     "pos": "n.",
+     "ipa": "/fəˈnɒmɪnən/"
+    },
+    "worship": {
+     "zh": "崇拜、尊崇（把某物当作偶像般看待）",
+     "pos": "n.",
+     "ipa": "/ˈwɜːʃɪp/"
+    },
+    "not least": {
+     "zh": "尤其是、相当程度上（表示这是重要原因之一）",
+     "pos": "phr.",
+     "ipa": "/nɒt liːst/"
+    },
+    "independence": {
+     "zh": "独立、自主（不依赖他人的状态）",
+     "pos": "n.",
+     "ipa": "/ˌɪndɪˈpendəns/"
+    },
+    "freedom": {
+     "zh": "自由（不受束缚、随心所欲）",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəm/"
+    },
+    "ownership": {
+     "zh": "所有权、拥有（拥有某物这一事实）",
+     "pos": "n.",
+     "ipa": "/ˈəʊnəʃɪp/"
+    },
     "entails": {
-     "zh": "使成为必要",
+     "zh": "必然带来、使成为必然（entail 的第三人称单数，指拥有汽车随之带来的东西）",
      "pos": "v.",
-     "ipa": "/ɛntˈeɪl/"
+     "ipa": "/ɪnˈteɪlz/"
     }
    },
-   "explanation": "**句型**：is to be explained 为「be to + 被动不定式」，表示「应当被解释」；that ownership entails 为定语从句，修饰 the sense of independence and freedom。\n**语法**：not least「尤其，特别是」。\n**词组**：car worship「对汽车的崇拜」；not least by「尤其可以通过……」。"
+   "explanation": "**重点单词**：phenomenon：现象；worship：崇拜；entails：必然带来。\n**短语**：car worship = 汽车崇拜；not least = 尤其、在相当程度上；the sense of independence and freedom = 独立与自由感。\n**语法**：is to be explained 是'be + to do'结构表'应当/可以被'，此处用被动式，即'可以用……来解释'；not least by the sense... 说明主要解释原因；that ownership entails 是定语从句，修饰 the sense of independence and freedom，that 在从句中作 entails 的宾语。\n**整句意思**：如今人们如此迷恋汽车，很大程度上可以用这一点来解释：拥有汽车会带来独立和自由的感觉。"
   },
   {
    "en": "To this pleasure camping gives an exquisite refinement.",
    "zh": "因此开车去露营会给这种快乐意识增加一种优雅意境。",
-   "words": {},
-   "explanation": "**句型**：介词短语 To this pleasure 前置句首，承接上文并加强语气（正常语序为 camping gives an exquisite refinement to this pleasure）；camping 为主语，gives 为谓语，an exquisite refinement 为宾语，仍在谓语之后的正常位置。\n**词组**：give an exquisite refinement to「给……增加一种优雅意境」。"
+   "words": {
+    "pleasure": {
+     "zh": "快乐、乐趣（此指开车出游的愉快感受）",
+     "pos": "n.",
+     "ipa": "/ˈpleʒə/"
+    },
+    "camping": {
+     "zh": "露营、野营（camp 的动名词形式，在句中作主语）",
+     "pos": "n.",
+     "ipa": "/ˈkæmpɪŋ/"
+    },
+    "exquisite": {
+     "zh": "精致的、高雅的（非常精美细腻的）",
+     "pos": "adj.",
+     "ipa": "/ɪkˈskwɪzɪt/"
+    },
+    "refinement": {
+     "zh": "优雅、精致的韵味（使事物更完美优雅的点缀）",
+     "pos": "n.",
+     "ipa": "/rɪˈfaɪnmənt/"
+    },
+    "gives": {
+     "zh": "给予、增添（give 的第三人称单数，因主语 camping 为单数）",
+     "pos": "v.",
+     "ipa": "/ɡɪvz/"
+    }
+   },
+   "explanation": "**重点单词**：pleasure：快乐；exquisite：精致的；refinement：优雅的韵味。\n**短语**：an exquisite refinement = 一种精致的雅趣。\n**语法**：正常语序为 Camping gives an exquisite refinement to this pleasure，give sth to sth 结构中把 to this pleasure 提到句首加以强调；camping 是动名词作主语。\n**整句意思**：露营则给这种出游的快乐又平添了一份精致雅致的味道。"
   },
   {
    "en": "From one's own front door to home or foreign hills or sands and back again, everything is to hand.",
    "zh": "从自己的家门出发到国内国外的山区或沙滩上露营然后返回，一切都很便利。",
-   "words": {},
-   "explanation": "**句型**：From one's own front door to... and back again 为介词短语，作状语；everything 为主语。\n**词组**：to hand「在手边，便利」；front door「家门」。"
+   "words": {
+    "front door": {
+     "zh": "前门、家门（房子临街的正门）",
+     "pos": "phr.",
+     "ipa": "/frʌnt dɔː/"
+    },
+    "foreign": {
+     "zh": "外国的（此指国外的山野沙滩）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒrən/"
+    },
+    "hills": {
+     "zh": "山丘、山地（hill 的复数，泛指山区地带）",
+     "pos": "n.",
+     "ipa": "/hɪlz/"
+    },
+    "sands": {
+     "zh": "沙滩、沙地（sand 常用复数表示大片沙滩）",
+     "pos": "n.",
+     "ipa": "/sændz/"
+    },
+    "back again": {
+     "zh": "返回原地（back 表示回原处，again 强调再度回到起点）",
+     "pos": "phr.",
+     "ipa": "/bæk əˈɡen/"
+    },
+    "everything": {
+     "zh": "一切、所有东西（指露营所需的全部装备）",
+     "pos": "pron.",
+     "ipa": "/ˈevriθɪŋ/"
+    },
+    "to hand": {
+     "zh": "近在手边、随手可得（形容词短语作表语）",
+     "pos": "phr.",
+     "ipa": "/tə hænd/"
+    }
+   },
+   "explanation": "**重点单词**：foreign：外国的；sands：沙滩；everything：一切。\n**短语**：from ... to ... = 从……到……；back again = 再返回原地；to hand = 近在手边、随时可用。\n**语法**：From one's own front door to ... and back again 是介词短语作状语，勾勒出行程的起点、去处和返程；everything is to hand 是主系表结构，to hand 作表语，说明'一切都随身携带、伸手可得'。\n**整句意思**：从自家门口出发，到国内或国外的山里、海边沙滩，玩完再原路回家，所有东西都带在身边，要什么伸手就有。"
   },
   {
    "en": "Not only are the means of arriving at the holiday paradise entirely within one's own command and keeping, but the means of escape from holiday hell (if the beach proves too crowded, the local weather too inclement) are there, outside -- or, as likely, part of -- the tent.",
    "zh": "完全在自己掌握之中的私人汽车不仅是到达假日天堂的工具，而且也是逃离假日地狱（如海滩太挤，当地天气恶劣）方便工具，因为汽车就停在帐篷外面，或者汽车本身可能就是露营帐篷的一个组成部分。",
    "words": {
+    "means": {
+     "zh": "手段、工具（单复数同形，此指交通与逃离的工具）",
+     "pos": "n.",
+     "ipa": "/miːnz/"
+    },
+    "paradise": {
+     "zh": "天堂、乐土（此指理想的度假胜地）",
+     "pos": "n.",
+     "ipa": "/ˈpærədaɪs/"
+    },
+    "command": {
+     "zh": "掌控、支配（within one's command 在自己掌控之中）",
+     "pos": "n.",
+     "ipa": "/kəˈmɑːnd/"
+    },
+    "escape": {
+     "zh": "逃脱、逃离（escape from ... 从……脱身）",
+     "pos": "n.",
+     "ipa": "/ɪˈskeɪp/"
+    },
+    "hell": {
+     "zh": "地狱（与 paradise 相对照，指糟糕透顶的度假处境）",
+     "pos": "n.",
+     "ipa": "/hel/"
+    },
+    "proves": {
+     "zh": "证明是、结果是（prove 的第三人称单数，后接形容词）",
+     "pos": "v.",
+     "ipa": "/pruːvz/"
+    },
     "inclement": {
-     "zh": "险恶的",
+     "zh": "（天气）恶劣的、严酷的（正式用语，多用来形容坏天气）",
      "pos": "adj.",
-     "ipa": "/ˌɪnklˈɛmənt/"
+     "ipa": "/ɪnˈklemənt/"
+    },
+    "tent": {
+     "zh": "帐篷（露营时供住宿的篷布设施）",
+     "pos": "n.",
+     "ipa": "/tent/"
     }
    },
-   "explanation": "**句型**：Not only 置于句首，引起部分倒装（are the means）；but 连接的第二个分句为正常语序；括号内为省略谓语的条件从句（= if the beach proves too crowded, if the local weather proves too inclement）。\n**语法**：not only... but (also)...「不仅……而且……」；outside -- or, as likely, part of -- the tent 为地点状语，as likely 为插入语。\n**词组**：the means of「……的手段」；within one's own command and keeping「在自己的掌控之中」；prove「结果证明是」。"
+   "explanation": "**重点单词**：paradise：天堂；hell：地狱；inclement：（天气）恶劣的；means：工具。\n**短语**：within one's own command and keeping = 完全由自己掌控和保管；the means of escape from = 逃离……的工具；as likely = 很可能。\n**语法**：Not only 置于句首引起部分倒装，正常语序为 The means ... are not only within ..., but ...；not only ... but (also) ... 连接两个并列成分；括号内 if 从句中 the local weather too inclement 承前省略了 proves，补全为 the local weather proves too inclement。\n**整句意思**：不光是去度假天堂的交通工具完全由自己做主，就连逃离度假地狱的工具——比如海滩挤得下不去脚、当地天气糟得受不了的时候——也近在眼前，就停在帐篷外面，或者干脆帐篷本身就装在汽车上。"
   },
   {
    "en": "Idealists have objected to the package tour, that the traveller abroad thereby denies himself the opportunity of getting to know the people of the country visited.",
    "zh": "理想主义者像反对旅行社安排一切的一揽子旅游一样反对露营的做法，说这种封闭的做法使到国外旅游者失去了了解所去国家人民的机会。",
    "words": {
+    "idealists": {
+     "zh": "理想主义者、空想家（idealism 理想主义者的复数）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪəlɪsts/"
+    },
+    "objected": {
+     "zh": "反对、不赞成（object to 为固定搭配，此处为现在完成时）",
+     "pos": "v.",
+     "ipa": "/əbˈdʒektɪd/"
+    },
     "package tour": {
-     "zh": "由旅行社安排一切的一揽子旅游",
-     "pos": "",
-     "ipa": "/ˈpækədʒ ˈtʊɹ/"
+     "zh": "一揽子旅游、跟团游（由旅行社包办交通食宿行程的旅行方式）",
+     "pos": "phr.",
+     "ipa": "/ˈpækɪdʒ tʊə/"
+    },
+    "traveller": {
+     "zh": "旅行者、游客",
+     "pos": "n.",
+     "ipa": "/ˈtrævələ/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（副词，常与 travel 等动词连用）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    },
+    "thereby": {
+     "zh": "由此、因此（表示以此方式而产生某种结果）",
+     "pos": "adv.",
+     "ipa": "/ˌðeəˈbaɪ/"
+    },
+    "denies": {
+     "zh": "使失去、拒绝给予（deny sb sth 使某人得不到某物）",
+     "pos": "v.",
+     "ipa": "/dɪˈnaɪz/"
+    },
+    "opportunity": {
+     "zh": "机会（做某事的时机）",
+     "pos": "n.",
+     "ipa": "/ˌɒpəˈtjuːnəti/"
+    },
+    "visited": {
+     "zh": "所到访的（visit 的过去分词作后置定语，修饰 the country）",
+     "pos": "v.",
+     "ipa": "/ˈvɪzɪtɪd/"
     }
    },
-   "explanation": "**句型**：have objected to 为现在完成时；that 引导的从句说明反对的理由；of getting to know... 作 opportunity 的后置定语；visited 为过去分词，作 the country 的后置定语。\n**词组**：object to「反对」；package tour「包价旅游」；deny oneself sth「使自己失去某物」；get to know「了解」。"
+   "explanation": "**重点单词**：idealists：理想主义者；objected：反对；package tour：一揽子旅游；denies：使失去。\n**短语**：object to = 反对、不赞成；deny oneself sth = 使自己失去某物；get to know = 逐渐了解、结识。\n**语法**：have objected 是现在完成时，表示'一直持有反对态度'；that 引导的从句补充说明反对的理由，相当于 saying that；deny oneself the opportunity of doing 是'deny sb sth'双宾语结构；the country visited 中 visited 是过去分词作后置定语，意为'所访问的国家'。\n**整句意思**：理想主义者一直反对这种一切由旅行社包办的一揽子旅游，认为这样一来，出国的游客就等于亲手放弃了结识当地人的机会。"
   },
   {
    "en": "Insularity and self-containment, it is argued, go hand in hand.",
    "zh": "他们争论说，心胸狭窄和自我封闭是并存的。",
    "words": {
     "insularity": {
-     "zh": "偏狭",
+     "zh": "狭隘、心胸狭窄（指与外界隔绝、目光短浅的状态）",
      "pos": "n.",
-     "ipa": "/ˌɪnsəlˈɛɹɪti/"
+     "ipa": "/ˌɪnsjuˈlærəti/"
+    },
+    "self-containment": {
+     "zh": "自我封闭、自足（不与外界交往的心理状态）",
+     "pos": "n.",
+     "ipa": "/ˌselfkənˈteɪnmənt/"
+    },
+    "it is argued": {
+     "zh": "有人认为、人们争辩说（插入语，引出一种普遍持有的观点）",
+     "pos": "phr.",
+     "ipa": "/ɪt ɪz ˈɑːɡjuːd/"
+    },
+    "hand": {
+     "zh": "手（hand in hand 字面是“手牵手”，引申为“密不可分”）",
+     "pos": "n.",
+     "ipa": "/hænd/"
+    },
+    "go hand in hand": {
+     "zh": "并存、相伴而生（两事物总是同时出现、密不可分）",
+     "pos": "phr.",
+     "ipa": "/ˌɡəʊ hænd ɪn ˈhænd/"
     }
    },
-   "explanation": "**句型**：it is argued 为插入语「有人争论说」；主语为 Insularity and self-containment，谓语为 go hand in hand。\n**词组**：go hand in hand「并存，相伴而生」；insularity「狭隘，孤立」；self-containment「自我封闭」。"
+   "explanation": "**重点单词**：insularity：心胸狭窄；self-containment：自我封闭；argued：争辩、主张。\n**短语**：it is argued = 有人认为/人们争辩说，作插入语；go hand in hand = 并存、形影不离。\n**语法**：句子主干是 Insularity and self-containment go hand in hand（一般现在时）；it 是虚指主语，不指任何具体事物，这是英语表达大众观点的常用句式，相当于 people argue that...\n**整句意思**：有人说，心胸狭窄和自我封闭这两种毛病总是相伴而生的。"
   },
   {
    "en": "The opinion does not survive experience of a popular Continental camping place.",
    "zh": "但这种说法在受人欢迎的欧洲露营地是站不住脚的。",
-   "words": {},
-   "explanation": "**句型**：简单句；experience of a popular Continental camping place 作 survive 的宾语。\n**词组**：survive「经受住」；Continental「欧洲大陆的」。"
+   "words": {
+    "opinion": {
+     "zh": "看法、观点（指上句提到的那种说法）",
+     "pos": "n.",
+     "ipa": "/əˈpɪnjən/"
+    },
+    "survive": {
+     "zh": "幸存、存活（此处指观点经得起考验、站得住脚）",
+     "pos": "v.",
+     "ipa": "/səˈvaɪv/"
+    },
+    "experience": {
+     "zh": "体验、经历（亲身接触某事物的过程）",
+     "pos": "n.",
+     "ipa": "/ɪkˈspɪəriəns/"
+    },
+    "popular": {
+     "zh": "受欢迎的、人气旺的（指很多人光顾的地方）",
+     "pos": "adj.",
+     "ipa": "/ˈpɒpjələ/"
+    },
+    "Continental": {
+     "zh": "欧洲大陆的（英国人习惯把欧洲大陆称为 the Continent）",
+     "pos": "adj.",
+     "ipa": "/ˌkɒntɪˈnentl/"
+    },
+    "camping place": {
+     "zh": "露营地、野营地（搭帐篷度假的场所）",
+     "pos": "phr.",
+     "ipa": "/ˈkæmpɪŋ pleɪs/"
+    }
+   },
+   "explanation": "**重点单词**：survive：本义“幸存”，这里把观点拟人化，指“经不起考验”；opinion：说法、观点；Continental：欧洲大陆的。\n**短语**：experience of... = 对……的亲身体验；camping place = 露营地。\n**语法**：主语 The opinion，谓语 does not survive 是一般现在时否定式；宾语 experience of a popular Continental camping place 表示“一旦亲身接触”的说法就不成立。\n**课文背景**：英国人常把英吉利海峡对岸的欧洲大陆称作 the Continent，Continental 即“欧洲大陆的”，体现英国视角。\n**整句意思**：可只要去热闹的欧洲大陆露营地体验一下，这种说法就不攻自破了。"
   },
   {
    "en": "Holiday hotels tend to cater for one nationality of visitors especially, sometimes exclusively.",
    "zh": "假日旅馆有只接待来自一个国家的旅游者的倾向，有时会达到排他的程度。",
    "words": {
-    "cater": {
-     "zh": "迎合",
-     "pos": "v.",
-     "ipa": "/ˈkeɪtɚ/"
+    "holiday hotel": {
+     "zh": "假日旅馆（专为度假者开设的旅馆）",
+     "pos": "phr.",
+     "ipa": "/ˈhɒlədeɪ həʊˈtel/"
+    },
+    "tend to": {
+     "zh": "往往、倾向于（表示习惯性的趋势）",
+     "pos": "phr.",
+     "ipa": "/tend tə/"
+    },
+    "cater for": {
+     "zh": "迎合、专门满足（为特定对象提供所需服务）",
+     "pos": "phr.",
+     "ipa": "/ˈkeɪtə fɔː/"
+    },
+    "nationality": {
+     "zh": "国籍、民族（指游客来自哪个国家）",
+     "pos": "n.",
+     "ipa": "/ˌnæʃəˈnæləti/"
+    },
+    "visitors": {
+     "zh": "游客、来访者（visitor 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈvɪzɪtəz/"
+    },
+    "especially": {
+     "zh": "尤其、格外（表示程度突出）",
+     "pos": "adv.",
+     "ipa": "/ɪˈspeʃəli/"
     },
     "exclusively": {
-     "zh": "排他地",
+     "zh": "排他地、仅仅（只限于，不含其他）",
      "pos": "adv.",
-     "ipa": "/ɪksklˈusɪvli/"
+     "ipa": "/ɪkˈskluːsɪvli/"
     }
    },
-   "explanation": "**句型**：tend to do「倾向于」；sometimes exclusively 为补充说明。\n**词组**：tend to do「往往」；cater for「接待，为……提供服务」；exclusively「排他地」。"
+   "explanation": "**重点单词**：cater for：迎合、专门接待；nationality：国籍；exclusively：排他地、仅仅。\n**短语**：tend to do sth. = 往往、倾向于做某事；cater for = 为……提供服务/迎合。\n**语法**：tend to 后接动词原形表习惯性倾向；especially 与 sometimes exclusively 是层层递进的状语——先是“偏重”某一国游客，进而“只接待”某一国游客。\n**整句意思**：假日旅馆往往专门招揽某一个国家的游客，有时甚至只做一国人的生意。"
   },
   {
    "en": "Camping sites, by contrast, are highly cosmopolitan.",
    "zh": "而露营驻地则相反，是高度世界性的。",
    "words": {
+    "camping": {
+     "zh": "露营、野营（搭帐篷在营地度假）",
+     "pos": "n.",
+     "ipa": "/ˈkæmpɪŋ/"
+    },
+    "sites": {
+     "zh": "场所、场地（site 的复数，指露营的场地）",
+     "pos": "n.",
+     "ipa": "/saɪts/"
+    },
+    "by contrast": {
+     "zh": "相比之下、截然相反（用于对比两种不同情况）",
+     "pos": "phr.",
+     "ipa": "/baɪ ˈkɒntrɑːst/"
+    },
+    "highly": {
+     "zh": "高度地、非常（强调程度之深）",
+     "pos": "adv.",
+     "ipa": "/ˈhaɪli/"
+    },
     "cosmopolitan": {
-     "zh": "世界的",
+     "zh": "世界性的、国际化的（各国人齐聚一处）",
      "pos": "adj.",
-     "ipa": "/ˌkɑzməpˈɑlətən/"
+     "ipa": "/ˌkɒzməˈpɒlɪtən/"
     }
    },
-   "explanation": "**句型**：简单句；by contrast 为插入语「相比之下」。\n**词组**：by contrast「相比之下」；cosmopolitan「世界性的，国际化的」。"
+   "explanation": "**重点单词**：cosmopolitan：世界性的、各国人汇聚的；highly：高度地；sites：场所、场地。\n**短语**：by contrast = 相比之下、恰恰相反。\n**语法**：are highly cosmopolitan 是“系动词+表语”结构，highly 修饰形容词表程度；by contrast 是插入的对比状语，前后用逗号隔开，与上句假日旅馆的单一国籍形成鲜明反差。\n**整句意思**：露营营地就完全不同了，那里各国人混在一起，非常国际化。"
   },
   {
    "en": "Granted, a preponderance of Germans is a characteristic that seems common to most Mediterranean sites; but as yet there is no overwhelmingly specialized patronage.",
    "zh": "在大多数地中海露营地里，德国人占优势似乎是个普遍现象，确实如此，但并没有特别的优待。",
    "words": {
+    "granted": {
+     "zh": "诚然、的确（先承认某事实，后面再用 but 转折）",
+     "pos": "adv.",
+     "ipa": "/ˈɡrɑːntɪd/"
+    },
     "preponderance": {
-     "zh": "优势",
+     "zh": "优势、多数（数量上占上风）",
      "pos": "n.",
-     "ipa": "/pɹipˈɑndɹəns/"
+     "ipa": "/prɪˈpɒndərəns/"
+    },
+    "characteristic": {
+     "zh": "特征、特点（某地常见的情况）",
+     "pos": "n.",
+     "ipa": "/ˌkærəktəˈrɪstɪk/"
+    },
+    "common": {
+     "zh": "常见的、普遍的（到处都能见到）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmən/"
+    },
+    "Mediterranean": {
+     "zh": "地中海的（欧洲南部的度假海域）",
+     "pos": "adj.",
+     "ipa": "/ˌmedɪtəˈreɪniən/"
+    },
+    "as yet": {
+     "zh": "迄今、到目前为止（常与否定词连用）",
+     "pos": "phr.",
+     "ipa": "/əz jet/"
     },
     "overwhelmingly": {
-     "zh": "以压倒优势地，清一色地",
+     "zh": "压倒性地、极其（程度深到无法忽视）",
      "pos": "adv.",
-     "ipa": "/ˌoʊvɚwˈɛlmɪŋli/"
+     "ipa": "/ˌəʊvəˈwelmɪŋli/"
+    },
+    "specialized": {
+     "zh": "专门化的、特殊化的（只针对某一类）",
+     "pos": "adj.",
+     "ipa": "/ˈspeʃəlaɪzd/"
     },
     "patronage": {
-     "zh": "恩惠，惠顾",
+     "zh": "光顾、惠顾（此处指由某类顾客构成的客源）",
      "pos": "n.",
-     "ipa": "/ˈpætɹənɪdʒ/"
+     "ipa": "/ˈpætrənɪdʒ/"
     }
    },
-   "explanation": "**句型**：Granted 为插入语；that seems common to most Mediterranean sites 为定语从句，修饰 a characteristic；but 连接转折分句。\n**词组**：a preponderance of「……占优势」；as yet「至今」；specialized patronage「专门的惠顾」。"
+   "explanation": "**重点单词**：granted：诚然；preponderance：优势、多数；patronage：光顾、客源；as yet：迄今。\n**短语**：a preponderance of... = ……占多数/占优势；common to... = 对……来说是常见的；as yet = 到目前为止还（没有）。\n**语法**：分号连接两个并列分句，构成“让步—转折”关系；that seems common to most Mediterranean sites 是定语从句，修饰 characteristic；主语 a preponderance of Germans 中心词是 preponderance，故谓语用单数 is；后半句是 there be 否定句型 there is no...。\n**课文背景**：地中海沿岸是欧洲人传统的度假胜地，德国游客众多在这里是出了名的现象。\n**整句意思**：诚然，大多数地中海营地里德国人确实最多，但到目前为止，还没有哪国游客多到形成压倒性的专门客源。"
   },
   {
    "en": "Notices forbidding the open-air drying of clothes, or the use of water points for car washing, or those inviting 'our camping friends' to a dance or a boat trip are printed not only in French or Italian or Spanish, but also in English, German and Dutch.",
    "zh": "禁止露天晒衣服、禁止用水龙头冲洗汽车的布告和邀请露营朋友参加舞会、乘船观光的招贴不仅印成法语、意大利语、西班牙语，而且也印成英语、德语、荷兰语。",
-   "words": {},
-   "explanation": "**句型**：主语为 Notices forbidding... 与 those inviting... 两个由 or 并列的名词短语（those 代指 notices）；forbidding the open-air drying of clothes, or the use of water points for car washing 为现在分词短语，作 Notices 的后置定语；inviting 'our camping friends' to a dance or a boat trip 为现在分词短语，作 those 的后置定语；谓语为 are printed；not only... but also... 连接并列的介词短语（in French or Italian or Spanish 与 in English, German and Dutch）。\n**词组**：forbid「禁止」；open-air drying「露天晾晒」；water points「供水点」；invite... to「邀请……参加」。"
+   "words": {
+    "notices": {
+     "zh": "布告、告示（notice 的复数，指张贴的通知）",
+     "pos": "n.",
+     "ipa": "/ˈnəʊtɪsɪz/"
+    },
+    "forbidding": {
+     "zh": "禁止（forbid 的现在分词，作后置定语修饰 notices）",
+     "pos": "v.",
+     "ipa": "/fəˈbɪdɪŋ/"
+    },
+    "open-air": {
+     "zh": "露天的、户外的（指在露天处晾晒）",
+     "pos": "adj.",
+     "ipa": "/ˌəʊpənˈeə/"
+    },
+    "water points": {
+     "zh": "供水点、水龙头（营地里集中供水的地方）",
+     "pos": "phr.",
+     "ipa": "/ˈwɔːtə pɔɪnts/"
+    },
+    "inviting": {
+     "zh": "邀请（invite 的现在分词，作后置定语修饰 those）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪtɪŋ/"
+    },
+    "boat trip": {
+     "zh": "乘船游览、坐船出游（短程水上观光）",
+     "pos": "phr.",
+     "ipa": "/ˈbəʊt trɪp/"
+    },
+    "printed": {
+     "zh": "印刷、印制（print 的过去分词，表被动）",
+     "pos": "v.",
+     "ipa": "/ˈprɪntɪd/"
+    },
+    "not only... but also": {
+     "zh": "不仅……而且……（连接两个并列强调的部分）",
+     "pos": "phr.",
+     "ipa": "/nɒt ˈəʊnli bʌt ˈɔːlsəʊ/"
+    },
+    "Dutch": {
+     "zh": "荷兰语（荷兰人使用的语言）",
+     "pos": "n.",
+     "ipa": "/dʌtʃ/"
+    }
+   },
+   "explanation": "**重点单词**：forbidding：禁止；inviting：邀请；printed：印刷；Dutch：荷兰语。\n**短语**：open-air drying of clothes = 露天晾晒衣物；water points = 供水点、水龙头；boat trip = 乘船游览；not only... but also... = 不仅……而且……。\n**语法**：主语很长——notices forbidding...（禁止……的布告）和 those inviting...（邀请……的招贴），forbidding 和 inviting 都是现在分词短语作后置定语；those 是指示代词，指代那些招贴；多个 or 连接并列内容；谓语 are printed 是一般现在时被动语态，强调布告“被印成”多种文字。\n**整句意思**：不管是禁止露天晾衣、禁止用供水点洗车的告示，还是邀“露营朋友们”去跳舞、坐船观光的招贴，除了法语、意大利语和西班牙语之外，还印有英语、德语和荷兰语。"
   },
   {
    "en": "At meal times the odour of sauerkraut vies with that of garlic.",
    "zh": "用餐的时候，德国泡菜味和大蒜味争相散发。",
    "words": {
-    "sauerkraut": {
-     "zh": "泡菜",
+    "at": {
+     "zh": "在（用于表示时间点或时段，如 at meal times）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "meal times": {
+     "zh": "用餐时间、吃饭的时候（meal 指一顿饭）",
+     "pos": "phr.",
+     "ipa": "/miːl taɪmz/"
+    },
+    "odour": {
+     "zh": "气味、味道（指明显可闻的强烈气味，英式拼写，美式为 odor）",
      "pos": "n.",
-     "ipa": "/ˈsaʊɚkɹˌaʊt/"
+     "ipa": "/ˈəʊdə/"
+    },
+    "sauerkraut": {
+     "zh": "德国泡菜、酸菜（发酵卷心菜，德国传统食物）",
+     "pos": "n.",
+     "ipa": "/ˈsaʊərkraʊt/"
     },
     "vies": {
-     "zh": "竞争",
+     "zh": "竞争、争胜（vie 的第三人称单数，指互不相让地比拼）",
      "pos": "v.",
-     "ipa": "/ˈvaɪ/"
+     "ipa": "/vaɪz/"
+    },
+    "that": {
+     "zh": "那个（此处是代词，代替前面出现过的 odour，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "of": {
+     "zh": "……的（表示所属关系）",
+     "pos": "prep.",
+     "ipa": "/əv/"
+    },
+    "garlic": {
+     "zh": "大蒜、蒜味（法国菜的标志性调味）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːlɪk/"
     }
    },
-   "explanation": "**句型**：At meal times 为时间状语；that 代指 the odour，避免重复。\n**词组**：vie with「与……竞争、争相」；sauerkraut「德国泡菜」。"
+   "explanation": "**重点单词**：odour 气味；sauerkraut 德国泡菜；vies 争胜；garlic 大蒜。\n**短语**：at meal times = 用餐时间；vie with... = 与……争高下；that of garlic = 大蒜的气味。\n**语法**：that 是代词，代替前文出现过的 odour，避免重复，即 the odour of garlic；主语 the odour of sauerkraut 是第三人称单数，故动词 vie 加 -es 变为 vies。\n**课文背景**：sauerkraut（酸菜）是德国的标志性食物，garlic（大蒜）常与法国菜联系在一起，作者让两国「气味代表」互相打擂台，幽默地写出各国露营者聚在一起的场景。\n**整句意思**：一到吃饭时间，泡菜味儿和大蒜味儿就互不相让地「较起劲」来。"
   },
   {
    "en": "The Frenchman's breakfast coffee competes with the Englishman's bacon and eggs.",
    "zh": "法国人的早点咖啡和英国人的咸肉煎蛋竞相比美。",
-   "words": {},
-   "explanation": "**句型**：简单句；competes with 为谓语。\n**词组**：compete with「与……竞相」；bacon and eggs「咸肉煎蛋」。"
+   "words": {
+    "frenchman's": {
+     "zh": "法国人的（Frenchman 的名词所有格）",
+     "pos": "n.",
+     "ipa": "/ˈfrentʃmənz/"
+    },
+    "breakfast": {
+     "zh": "早餐（此处作定语，指早点时喝的）",
+     "pos": "n.",
+     "ipa": "/ˈbrekfəst/"
+    },
+    "coffee": {
+     "zh": "咖啡",
+     "pos": "n.",
+     "ipa": "/ˈkɒfi/"
+    },
+    "competes": {
+     "zh": "竞争、比拼（compete 的第三人称单数，此指争相媲美）",
+     "pos": "v.",
+     "ipa": "/kəmˈpiːts/"
+    },
+    "englishman's": {
+     "zh": "英国人的（Englishman 的名词所有格）",
+     "pos": "n.",
+     "ipa": "/ˈɪŋɡlɪʃmənz/"
+    },
+    "bacon": {
+     "zh": "咸肉、熏猪肉（英式早餐的代表食物）",
+     "pos": "n.",
+     "ipa": "/ˈbeɪkən/"
+    },
+    "eggs": {
+     "zh": "鸡蛋（egg 的复数，此指煎蛋）",
+     "pos": "n.",
+     "ipa": "/eɡz/"
+    }
+   },
+   "explanation": "**重点单词**：competes 竞争、媲美；bacon 咸肉；eggs 鸡蛋。\n**短语**：compete with = 与……竞争、与……比美；bacon and eggs = 咸肉煎蛋，英式早餐的经典搭配。\n**语法**：Frenchman's 和 Englishman's 是名词所有格，表示「某国人的」；本句延续上句的拟人手法，把两国的早餐食物写成赛场上较量的选手，主语是单数所以用 competes。\n**整句意思**：法国人早点喝的咖啡，和英国人早点吃的咸肉煎蛋，正在「打擂台」一比高低。"
   },
   {
    "en": "Whether the remarkable growth of organized camping means the eventual death of the more independent kind is hard to say.",
    "zh": "有组织的露营活动的明显发展是否意味着较独立的自我封闭式露营的最终消失，还很难说。",
-   "words": {},
-   "explanation": "**句型**：Whether 引导主语从句；is hard to say 为谓语。\n**语法**：whether 引导主语从句时不能用 if 替换。\n**词组**：organized camping「有组织的露营」；the eventual death of「……的最终消亡」。"
+   "words": {
+    "whether": {
+     "zh": "是否（引导从句，表示「是不是」）",
+     "pos": "conj.",
+     "ipa": "/ˈweðə/"
+    },
+    "remarkable": {
+     "zh": "显著的、非凡的（引人注目、值得注意的）",
+     "pos": "adj.",
+     "ipa": "/rɪˈmɑːkəbl/"
+    },
+    "growth": {
+     "zh": "增长、发展（指规模不断扩大）",
+     "pos": "n.",
+     "ipa": "/ɡrəʊθ/"
+    },
+    "organized": {
+     "zh": "有组织的、有统一安排的（与自由随意相对）",
+     "pos": "adj.",
+     "ipa": "/ˈɔːɡənaɪzd/"
+    },
+    "camping": {
+     "zh": "露营、野营（在营地搭帐篷度假的活动）",
+     "pos": "n.",
+     "ipa": "/ˈkæmpɪŋ/"
+    },
+    "means": {
+     "zh": "意味着、表明（mean 的第三人称单数）",
+     "pos": "v.",
+     "ipa": "/miːnz/"
+    },
+    "eventual": {
+     "zh": "最终的、最后的（经过一段时间后才发生的）",
+     "pos": "adj.",
+     "ipa": "/ɪˈventʃuəl/"
+    },
+    "independent": {
+     "zh": "独立的、自便的（不受组织约束的）",
+     "pos": "adj.",
+     "ipa": "/ˌɪndɪˈpendənt/"
+    },
+    "kind": {
+     "zh": "种类、类型（此指「独立自由式露营」这一类）",
+     "pos": "n.",
+     "ipa": "/kaɪnd/"
+    }
+   },
+   "explanation": "**重点单词**：remarkable 显著的；growth 增长；eventual 最终的；independent 独立的。\n**短语**：be hard to say = 很难说；the more independent kind = 较为独立的那一类（露营）。\n**语法**：whether 引导主语从句（whether...kind），整个从句作全句主语，谓语是 is hard to say；kind 后省略了 of camping，指「独立自便式的露营」。\n**课文背景**：课文讨论欧洲露营方式的转变——早期自由随意的露营正被设施齐全、有统一管理的营地露营所取代。\n**整句意思**：有组织的露营越来越红火，这是不是意味着那些独来独往的自由露营终将消亡，谁也说不准。"
   },
   {
    "en": "Municipalities naturally want to secure the campers' site fees and other custom.",
    "zh": "市政当局当然希望获得露营者的场地费和其他光临的好处。",
    "words": {
     "municipalities": {
-     "zh": "市政当局",
+     "zh": "市政当局、市政府（municipality 的复数，指管理城市事务的机构）",
      "pos": "n.",
-     "ipa": "/ˌmjunɪsəpˈæləti/"
+     "ipa": "/mjuːˌnɪsɪˈpælətiz/"
+    },
+    "naturally": {
+     "zh": "自然地、理所当然地（表示事情本来就会如此）",
+     "pos": "adv.",
+     "ipa": "/ˈnætʃrəli/"
+    },
+    "secure": {
+     "zh": "获得、弄到（经过努力得到想要的东西）",
+     "pos": "v.",
+     "ipa": "/sɪˈkjʊə/"
+    },
+    "campers": {
+     "zh": "露营者（camper 的复数，指外出露营的人）",
+     "pos": "n.",
+     "ipa": "/ˈkæmpəz/"
+    },
+    "site fees": {
+     "zh": "场地费（在营地上扎营需付的费用）",
+     "pos": "phr.",
+     "ipa": "/saɪt fiːz/"
+    },
+    "custom": {
+     "zh": "光顾、惠顾（此指顾客带来的生意，不是「风俗」）",
+     "pos": "n.",
+     "ipa": "/ˈkʌstəm/"
     }
    },
-   "explanation": "**句型**：want to do「想要做……」，want 为谓语动词，to secure... 为不定式作 want 的宾语；secure 的宾语为 the campers' site fees 与 other custom 两个并列名词。\n**词组**：secure「获得」；site fees「场地费」；custom「惠顾，光顾」。"
+   "explanation": "**重点单词**：municipalities 市政当局；secure（设法）获得；custom 光顾、生意。\n**短语**：site fees = 场地费；other custom = 其他生意、别的惠顾。\n**语法**：want to secure 中不定式 to secure 作宾语，表示「想要获得」；campers' 是复数名词所有格；注意 custom 在此指「惠顾、买卖」，与「风俗」义不同。\n**整句意思**：市政当局当然想从露营者身上获益——既收场地费，还能沾他们光顾带来的其他好处。"
   },
   {
    "en": "Police are wary of itinerants who cannot be traced to a recognized camp boundary or to four walls.",
    "zh": "警察则对那些查不出有固定营地或住处的游荡者保持警惕。",
    "words": {
-    "itinerants": {
-     "zh": "巡回者",
+    "police": {
+     "zh": "警察、警方（集合名词，作复数用）",
      "pos": "n.",
-     "ipa": "/aɪtˈɪnɚənt/"
+     "ipa": "/pəˈliːs/"
+    },
+    "wary": {
+     "zh": "警惕的、提防的（小心戒备的）",
+     "pos": "adj.",
+     "ipa": "/ˈweəri/"
+    },
+    "itinerants": {
+     "zh": "四处流浪的人、流动人员（itinerant 的复数，指居无定所者）",
+     "pos": "n.",
+     "ipa": "/ɪˈtɪnərənts/"
+    },
+    "traced": {
+     "zh": "追踪到、查到（trace 的过去分词，指查明来源和去向）",
+     "pos": "v.",
+     "ipa": "/treɪst/"
+    },
+    "recognized": {
+     "zh": "公认的、正式认可的（得到官方承认的）",
+     "pos": "adj.",
+     "ipa": "/ˈrekəɡnaɪzd/"
+    },
+    "camp boundary": {
+     "zh": "营地边界（正规营地的界限范围）",
+     "pos": "phr.",
+     "ipa": "/kæmp ˈbaʊndri/"
+    },
+    "four walls": {
+     "zh": "四面墙（借指固定的房子、住所）",
+     "pos": "phr.",
+     "ipa": "/fɔː wɔːlz/"
     }
    },
-   "explanation": "**句型**：be wary of「对……警惕」；who cannot be traced to... 为定语从句，修饰 itinerants；cannot be traced 为被动语态。\n**词组**：be wary of「警惕」；itinerant「游荡者」；trace... to「追查到」；four walls「四壁，固定住所」。"
+   "explanation": "**重点单词**：wary 警惕的；itinerants 流浪者；traced 追查到。\n**短语**：be wary of = 对……保持警惕；be traced to = 被追查到；four walls = 四面墙，借代固定住房。\n**语法**：who cannot be traced to... 是定语从句修饰 itinerants，从句用情态动词加被动语态（cannot be traced），表示「无法被追查到」；or 并列 to a recognized camp boundary 和 to four walls 两个介词短语。\n**课文背景**：课文提到官方对露营的态度：警方担心没有固定落脚点的流浪者难以管理，所以格外提防。\n**整句意思**：警察对那些流浪汉多了个心眼——这帮人在正规营地或有四面墙的房子里都查不到落脚的地方。"
   },
   {
    "en": "But most probably it will all depend upon campers themselves: how many heath fires they cause; how much litter they leave; in short, whether or not they wholly alienate landowners and those who live in the countryside.",
    "zh": "但最重要的或许是露营者自己，即他们引起了多少场野火，留下了多少垃圾，总之，他们是否弄得土地的主人和乡间的居民同他们反目。",
    "words": {
+    "most probably": {
+     "zh": "很可能、多半（表示最大的可能性）",
+     "pos": "phr.",
+     "ipa": "/məʊst ˈprɒbəbli/"
+    },
+    "depend upon": {
+     "zh": "取决于、由……决定（upon 相当于 on）",
+     "pos": "phr.",
+     "ipa": "/dɪˈpend əˈpɒn/"
+    },
     "heath": {
-     "zh": "荒地",
+     "zh": "荒野、石楠荒地（长满石楠灌木的开旷荒地）",
      "pos": "n.",
-     "ipa": "/ˈhiθ/"
+     "ipa": "/hiːθ/"
+    },
+    "litter": {
+     "zh": "垃圾、废弃物（乱丢的纸屑杂物）",
+     "pos": "n.",
+     "ipa": "/ˈlɪtə/"
+    },
+    "in short": {
+     "zh": "总之、简而言之（用来概括前面所说的话）",
+     "pos": "phr.",
+     "ipa": "/ɪn ˈʃɔːt/"
+    },
+    "wholly": {
+     "zh": "完全地、彻底地",
+     "pos": "adv.",
+     "ipa": "/ˈhəʊlli/"
     },
     "alienate": {
-     "zh": "使疏远",
+     "zh": "使疏远、使反目（让别人不再友好、转而敌对）",
      "pos": "v.",
-     "ipa": "/ˈeɪljənˌeɪt/"
+     "ipa": "/ˈeɪliəneɪt/"
+    },
+    "landowners": {
+     "zh": "土地所有者、地主（landowner 的复数）",
+     "pos": "n.",
+     "ipa": "/ˈlændˌəʊnəz/"
+    },
+    "countryside": {
+     "zh": "乡下、农村地区",
+     "pos": "n.",
+     "ipa": "/ˈkʌntrisaɪd/"
     }
    },
-   "explanation": "**句型**：冒号后三个并列成分（how many...; how much...; whether or not...）解释 depend upon 的内容；in short 为插入语；who live in the countryside 为定语从句，修饰 those。\n**词组**：depend upon「取决于」；in short「总之」；alienate「使……疏远」。"
+   "explanation": "**重点单词**：depend upon 取决于；litter 垃圾；alienate 使疏远、使反目。\n**短语**：most probably = 很可能；heath fires = 荒野火灾；in short = 总之；whether or not = 是否。\n**语法**：冒号后 how many heath fires they cause、how much litter they leave、whether or not they wholly alienate... 三个并列成分，具体说明「取决于」的内容；those who live in the countryside 中 who 引导定语从句修饰 those，指「住在乡下的那些人」。\n**整句意思**：但最要紧的恐怕还是露营者自己：他们惹出几场荒火、丢下多少垃圾——一句话，有没有把地主和乡下居民彻底得罪得翻了脸。"
   },
   {
    "en": "Only good scouting is likely to preserve the freedoms so dear to the heart of the eternal Boy Scout.",
    "zh": "只有优良的童子军活动才能保持不朽的童子军所衷心热爱的各项自由。",
    "words": {
-    "eternal": {
-     "zh": "永久的",
+    "only": {
+     "zh": "只有、仅仅（置于句首强调唯一条件）",
+     "pos": "adv.",
+     "ipa": "/ˈəʊnli/"
+    },
+    "scouting": {
+     "zh": "童子军活动（scout 的动名词形式，指童子军的训练与户外活动）",
+     "pos": "n.",
+     "ipa": "/ˈskəʊtɪŋ/"
+    },
+    "likely": {
+     "zh": "很可能的、有希望的（be likely to do 表推测）",
      "pos": "adj.",
-     "ipa": "/ɪtˈɝnəl/"
+     "ipa": "/ˈlaɪkli/"
+    },
+    "preserve": {
+     "zh": "保持、维护（使自由等不丧失、不受破坏）",
+     "pos": "v.",
+     "ipa": "/prɪˈzɜːv/"
+    },
+    "freedoms": {
+     "zh": "自由、各项自由权利（freedom 的复数，指多方面的自由）",
+     "pos": "n.",
+     "ipa": "/ˈfriːdəmz/"
+    },
+    "dear": {
+     "zh": "珍爱的、宝贵的（be dear to sb 为某人所深爱）",
+     "pos": "adj.",
+     "ipa": "/dɪə/"
+    },
+    "heart": {
+     "zh": "心、内心（the heart of... 指某人内心的情感深处）",
+     "pos": "n.",
+     "ipa": "/hɑːt/"
+    },
+    "eternal": {
+     "zh": "永恒的、不朽的（形容童子军精神长久不衰）",
+     "pos": "adj.",
+     "ipa": "/ɪˈtɜːnl/"
+    },
+    "Boy Scout": {
+     "zh": "童子军（青少年户外训练组织及其成员）",
+     "pos": "phr.",
+     "ipa": "/ˌbɔɪ ˈskaʊt/"
     }
    },
-   "explanation": "**句型**：Only good scouting 为主语；so dear to the heart of the eternal Boy Scout 为形容词短语，作 the freedoms 的后置定语。\n**词组**：be likely to do「可能……」；be dear to the heart of「为……所衷心热爱」；Boy Scout「童子军」。"
+   "explanation": "**重点单词**：preserve：保持、维护；freedoms：各项自由；eternal：永恒的、不朽的；dear：珍爱的。\n**短语**：be likely to do = 很可能、有希望做某事；be dear to one's heart = 为某人衷心热爱；so dear to... = 对……如此珍爱。\n**语法**：only 位于句首强调主语，意为「唯有……才」；is likely to preserve 是「be likely to do」结构，表可能性；so dear to the heart... 是形容词短语作后置定语修饰 the freedoms，相当于 which are so dear to...；of the eternal Boy Scout 又进一步修饰 heart。\n**课文背景**：童子军是1907年由英国人贝登堡创立的青少年运动，倡导户外活动、自律与服务精神，本句点明其价值在于守护孩子们真心珍视的自由。\n**整句意思**：只有把童子军活动真正办好，才能守住那份不朽的童子军打心底里珍爱的种种自由。"
   }
  ]
 }

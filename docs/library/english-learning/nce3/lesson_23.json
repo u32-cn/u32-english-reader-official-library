@@ -5,277 +5,821 @@
    "en": "People become quite illogical when they try to decide what can be eaten and what cannot be eaten.",
    "zh": "在决定什么能吃而什么不能吃的时候，人们往往变得不合情理。",
    "words": {
+    "become": {
+     "zh": "变得、变成（表示状态发生转变，become + 形容词）",
+     "pos": "v.",
+     "ipa": "/bɪˈkʌm/"
+    },
+    "quite": {
+     "zh": "相当、颇为（程度副词，起强调作用）",
+     "pos": "adv.",
+     "ipa": "/kwaɪt/"
+    },
     "illogical": {
-     "zh": "不合逻辑的，无章法的",
+     "zh": "不合逻辑的、不合情理的（logical 加否定前缀 il- 构成）",
      "pos": "adj.",
-     "ipa": "/ˌɪlˈɑdʒɪkəl/"
+     "ipa": "/ɪˈlɒdʒɪkl/"
+    },
+    "decide": {
+     "zh": "决定、判定（此处指判断食物能不能吃）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/"
+    },
+    "eaten": {
+     "zh": "吃（eat 的过去分词，用于被动语态 be eaten 中）",
+     "pos": "v.",
+     "ipa": "/ˈiːtn/"
+    },
+    "what": {
+     "zh": "什么（引导从句并在从句中作主语）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "try to": {
+     "zh": "试图、设法做某事（后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/traɪ tuː/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；从句内 what 引导 decide 的宾语从句，and 连接两个并列的 what 从句。\n**词组**：try to do sth「设法做某事」；what can be eaten 为被动语态「什么能吃」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **poison** (n.) 毒药"
+   "explanation": "**重点单词**：illogical：不合逻辑的（logical 加否定前缀 il- 构成）；decide：决定、判定；eaten：吃（eat 的过去分词）。\n**短语**：try to do sth. = 试图做某事；what can be eaten = 什么东西能吃。\n**语法**：when 引导时间状语从句；decide 后接两个 what 引导的宾语从句，what 在从句中作主语；can be eaten 是带情态动词的被动语态，强调食物'被吃'。\n**整句意思**：人们一琢磨什么东西能吃、什么东西不能吃，往往就变得不讲道理了。"
   },
   {
    "en": "If you lived in the Mediterranean, for instance, you would consider octopus a great delicacy.",
    "zh": "比如，如果你住在地中海地区，你会把章鱼视作是美味佳肴。",
    "words": {
-    "octopus": {
-     "zh": "章鱼",
+    "lived": {
+     "zh": "居住、住在（live 的过去式，用于虚拟语气）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "Mediterranean": {
+     "zh": "地中海（欧洲与非洲之间的海域，此处指地中海地区）",
      "pos": "n.",
-     "ipa": "/ˈɑktəpˌʊs/"
+     "ipa": "/ˌmedɪtəˈreɪniən/"
+    },
+    "for instance": {
+     "zh": "例如、比如（举例用语，相当于 for example）",
+     "pos": "phr.",
+     "ipa": "/fɔː ˈɪnstəns/"
+    },
+    "would": {
+     "zh": "会、就会（情态动词，用于虚拟语气主句）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "consider": {
+     "zh": "认为、把……看作（consider A B 结构）",
+     "pos": "v.",
+     "ipa": "/kənˈsɪdə/"
+    },
+    "octopus": {
+     "zh": "章鱼（一种海洋软体动物）",
+     "pos": "n.",
+     "ipa": "/ˈɒktəpəs/"
     },
     "delicacy": {
-     "zh": "美味，佳肴",
+     "zh": "美味佳肴（指稀有、珍贵、受人喜爱的食物）",
      "pos": "n.",
-     "ipa": "/ˈdɛləkəsi/"
+     "ipa": "/ˈdelɪkəsi/"
     }
    },
-   "explanation": "**语法**：虚拟语气：if 从句用过去式 lived，主句用 would + 动词原形，表示与现在事实相反的假设。\n**词组**：for instance「例如」，作插入语；consider sth (to be) + 名词「把……视作……」；delicacy「美味佳肴」。"
+   "explanation": "**重点单词**：delicacy：美味佳肴（指珍贵稀罕的食物）；consider：把……看作；octopus：章鱼。\n**短语**：for instance = 例如、比如；consider A B = 把 A 视作 B，octopus 是宾语，a great delicacy 是宾语补足语。\n**语法**：虚拟语气：If you lived..., you would consider...，对现在情况的假设，if 从句用一般过去式，主句用 would + 动词原形，表示与眼前事实相反的假想。\n**课文背景**：地中海沿岸国家如意大利、西班牙等有食用章鱼的传统，章鱼在那里被视为珍馐美馔。\n**整句意思**：比如说，你要是住在地中海一带，就会觉得章鱼是难得的美味。"
   },
   {
    "en": "You would not be able to understand why some people find it repulsive.",
    "zh": "同时不能理解为什么有人一见章鱼就恶心。",
    "words": {
+    "would": {
+     "zh": "就会（情态动词，承接上句的虚拟语气）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "be able to": {
+     "zh": "能够、有能力做某事（后接动词原形）",
+     "pos": "phr.",
+     "ipa": "/biː ˈeɪbl tuː/"
+    },
+    "understand": {
+     "zh": "理解、明白（此处指想不通某种心态）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    },
+    "why": {
+     "zh": "为什么（引导宾语从句）",
+     "pos": "conj.",
+     "ipa": "/waɪ/"
+    },
+    "find": {
+     "zh": "发现、觉得（find + 宾语 + 形容词，表示'觉得某人/某物怎么样'）",
+     "pos": "v.",
+     "ipa": "/faɪnd/"
+    },
     "repulsive": {
-     "zh": "令人反感的，令人生厌的",
+     "zh": "令人反感的、使人恶心的（形容让人极不舒服的事物）",
      "pos": "adj.",
-     "ipa": "/ɹipˈʌlsɪv/"
+     "ipa": "/rɪˈpʌlsɪv/"
     }
    },
-   "explanation": "**句型**：why 引导 understand 的宾语从句；find it repulsive 为「find + 宾语 + 形容词」的复合宾语结构。\n**词组**：be able to do sth「能够做某事」；repulsive「令人厌恶的」。"
+   "explanation": "**重点单词**：understand：理解、明白；find：觉得、认为；repulsive：令人恶心的。\n**短语**：be able to do sth. = 能够做某事；find it repulsive = 觉得它恶心（find + 宾语 + 形容词作宾语补足语）。\n**语法**：would not be able to 延续上句的虚拟语气；why 引导宾语从句作 understand 的宾语；从句中 it 指代上文的章鱼，repulsive 作宾补说明 it 的性质。\n**整句意思**：你也就没法想通，为什么有些人一看到章鱼就觉得恶心。"
   },
   {
    "en": "On the other hand, your stomach would turn at the idea of frying potatoes in animal fat -- the normally accepted practice in many northern countries.",
    "zh": "另一方面，你一想到动物油炸土豆就会反胃，但这在北方许多国家却是一种普通的烹任方法。",
    "words": {
+    "on the other hand": {
+     "zh": "另一方面、反过来说（用于对比引出事情的另一面）",
+     "pos": "phr.",
+     "ipa": "/ˌɒn ði ˈʌðə hænd/"
+    },
     "stomach": {
-     "zh": "胃",
+     "zh": "胃（stomach turn 指胃里翻腾、恶心反胃的感觉）",
      "pos": "n.",
      "ipa": "/ˈstʌmək/"
     },
     "turn": {
-     "zh": "感到恶心，翻胃",
+     "zh": "翻腾、翻搅（此处指胃因恶心而'翻倒'）",
      "pos": "v.",
-     "ipa": "/ˈtɝn/"
+     "ipa": "/tɜːn/"
     },
     "frying": {
-     "zh": "油炸",
+     "zh": "油煎、油炸（fry 的动名词形式，作介词 of 的宾语）",
      "pos": "v.",
-     "ipa": "/ˈfɹaɪ/"
+     "ipa": "/ˈfraɪɪŋ/"
     },
-    "fat": {
-     "zh": "（动物，植物）油",
+    "animal fat": {
+     "zh": "动物油脂（用动物脂肪炼成的油）",
+     "pos": "phr.",
+     "ipa": "/ˈænɪml fæt/"
+    },
+    "accepted": {
+     "zh": "被普遍接受的、公认的（过去分词作定语修饰 practice）",
+     "pos": "adj.",
+     "ipa": "/əkˈseptɪd/"
+    },
+    "practice": {
+     "zh": "做法、惯例（指人们习以为常的行为方式）",
      "pos": "n.",
-     "ipa": "/ˈfæt/"
+     "ipa": "/ˈpræktɪs/"
+    },
+    "northern": {
+     "zh": "北方的、北部的（此处指欧洲北方国家）",
+     "pos": "adj.",
+     "ipa": "/ˈnɔːðən/"
     }
    },
-   "explanation": "**句型**：破折号后为同位语，具体说明 frying potatoes in animal fat 这一做法；would turn 延续上文的虚拟语气。\n**词组**：on the other hand「另一方面」；one's stomach turns「反胃，恶心」；at the idea of...「一想到……」；animal fat「动物油」。"
+   "explanation": "**重点单词**：stomach：胃；turn：翻腾、反胃（stomach turn 即恶心欲呕的感觉）；practice：做法、惯例。\n**短语**：on the other hand = 另一方面；at the idea of = 一想到……（就）；frying potatoes in animal fat = 用动物油炸土豆。\n**语法**：would turn 仍是虚拟语气，与前文假设相连；frying 是动名词作介词 of 的宾语；破折号后的 the normally accepted practice 是前面做法的同位语，normally（通常）修饰 accepted，过去分词 accepted 作定语表示'被普遍接受的'。\n**整句意思**：可反过来，一想到用动物油炸土豆，你准会倒胃口——而这在北方许多国家正是人人习以为常的做法。"
   },
   {
    "en": "The sad truth is that most of us have been brought up to eat certain foods and we stick to them all our lives.",
    "zh": "不无遗憾的是，我们中的大部分人，生来就只吃某几种食品，而且一辈子都这样。",
-   "words": {},
-   "explanation": "**句型**：that 引导表语从句；从句内 and 连接两个并列分句。\n**语法**：have been brought up 为现在完成时的被动语态。\n**词组**：bring up「抚养，养育」；stick to「坚持，不改变」；all our lives「一辈子」。"
+   "words": {
+    "sad": {
+     "zh": "令人遗憾的、悲哀的（此处指'不无遗憾的是'）",
+     "pos": "adj.",
+     "ipa": "/sæd/"
+    },
+    "truth": {
+     "zh": "事实、真相（the sad truth 是本句主语）",
+     "pos": "n.",
+     "ipa": "/truːθ/"
+    },
+    "most": {
+     "zh": "大部分、大多数（most of us = 我们中的大多数人）",
+     "pos": "pron.",
+     "ipa": "/məʊst/"
+    },
+    "brought up": {
+     "zh": "抚养大、教养成人（bring up 的过去分词，用于被动语态）",
+     "pos": "v.",
+     "ipa": "/brɔːt ʌp/"
+    },
+    "certain": {
+     "zh": "特定的、某几种（不明确指明是哪些）",
+     "pos": "adj.",
+     "ipa": "/ˈsɜːtn/"
+    },
+    "stick to": {
+     "zh": "坚持、固守（指一辈子不改变饮食习惯）",
+     "pos": "phr.",
+     "ipa": "/stɪk tuː/"
+    }
+   },
+   "explanation": "**重点单词**：truth：真相、事实；brought up：抚养大、教养（bring up 的过去分词）；certain：某几种；stick to：坚持、固守。\n**短语**：be brought up to do sth. = 从小被教养得习惯做某事；stick to = 坚守、不改变；all our lives = 一辈子。\n**语法**：that 引导表语从句，说明 truth 的具体内容；have been brought up 是现在完成时的被动语态，表示'从小就被养成（某种习惯）'；and 并列两个分句，主语分别为 most of us 和 we。\n**整句意思**：令人遗憾的是，咱们大多数人打小就吃惯了那几样东西，而且一辈子都不肯换。"
   },
   {
    "en": "No creature has received more praise and abuse than the common garden snail.",
    "zh": "没有一种生物所受到的赞美和厌恶会超过花园里常见的蜗牛了。",
    "words": {
-    "abuse": {
-     "zh": "辱骂，责骂",
+    "creature": {
+     "zh": "生物、动物（泛指一切有生命的东西）",
      "pos": "n.",
-     "ipa": "/əbjˈus/"
+     "ipa": "/ˈkriːtʃə/"
     },
-    "snail": {
-     "zh": "蜗牛",
+    "received": {
+     "zh": "受到、得到（receive praise/abuse 搭配，指受到赞誉或贬斥）",
+     "pos": "v.",
+     "ipa": "/rɪˈsiːvd/"
+    },
+    "praise": {
+     "zh": "赞美、称赞（此处作不可数名词）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/preɪz/"
+    },
+    "abuse": {
+     "zh": "辱骂、非议（作名词时读 /əˈbjuːs/，此处与 praise 相对，指人们对蜗牛的贬斥）",
+     "pos": "n.",
+     "ipa": "/əˈbjuːs/"
+    },
+    "common": {
+     "zh": "常见的、普通的（garden snail 是花园里随处可见的）",
+     "pos": "adj.",
+     "ipa": "/ˈkɒmən/"
+    },
+    "garden snail": {
+     "zh": "花园蜗牛（常见于菜园花园的陆生蜗牛）",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn sneɪl/"
     }
    },
-   "explanation": "**句型**：No... more... than...「没有比……更……的」，用比较级表达最高级含义。\n**语法**：has received 为现在完成时。\n**词组**：praise and abuse「赞美和辱骂」；the common garden snail「花园里常见的蜗牛」。"
+   "explanation": "**重点单词**：creature：生物、动物；praise：赞美；abuse：辱骂、非议；snail：蜗牛。\n**短语**：No...has received more...than... = 没有谁比……更……（否定词 + 比较级的固定强调结构）。\n**语法**：'否定词 no + 比较级 more...than' 构成'否定加比较级表最高级'的强调句式，意为蜗牛受到的毁与誉都最多；has received 是现在完成时，强调从过去持续到现在的累积结果。\n**课文背景**：本文后面会讲到法国人把蜗牛视为美味佳肴，专门养殖食用；因此世人对蜗牛或赞或骂、毁誉参半，态度截然相反。\n**整句意思**：论受夸和挨骂的程度，谁也比不过花园里那种常见的蜗牛。"
   },
   {
    "en": "Cooked in wine, snails are a great luxury in various parts of the world.",
    "zh": "蜗牛加酒烧煮后，便成了世界上许多地方的一道珍奇的名菜。",
    "words": {
-    "snails": {
-     "zh": "蜗牛",
+    "cooked": {
+     "zh": "烹调、烧煮（cook 的过去分词，此处表被动「被酒煮过」）",
+     "pos": "v.",
+     "ipa": "/kʊkt/"
+    },
+    "wine": {
+     "zh": "葡萄酒、酒（此指用酒作调料来煮蜗牛）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/waɪn/"
+    },
+    "snails": {
+     "zh": "蜗牛（snail 的复数，此处指可做成菜的食用蜗牛）",
+     "pos": "n.",
+     "ipa": "/sneɪlz/"
     },
     "luxury": {
-     "zh": "奢侈品，珍品",
+     "zh": "奢侈品、珍馐佳肴（指难得享用、价格昂贵的好东西）",
      "pos": "n.",
-     "ipa": "/ˈlʌɡʒɚi/"
+     "ipa": "/ˈlʌkʃəri/"
+    },
+    "various": {
+     "zh": "各种各样的、不同的（强调地方多而各不相同）",
+     "pos": "adj.",
+     "ipa": "/ˈveəriəs/"
+    },
+    "parts": {
+     "zh": "地区、地方（part 的复数，指世界各个区域）",
+     "pos": "n.",
+     "ipa": "/pɑːts/"
+    },
+    "world": {
+     "zh": "世界（the world 指全球范围）",
+     "pos": "n.",
+     "ipa": "/wɜːld/"
     }
    },
-   "explanation": "**语法**：Cooked in wine 为过去分词短语，作条件状语（＝ If they are cooked in wine），逻辑主语为 snails。\n**词组**：cook in wine「用酒烹调」；luxury「珍馐，奢侈品」；in various parts of the world「在世界各地」。"
+   "explanation": "**语法**：Cooked in wine 是过去分词短语作状语，相当于 When they are cooked in wine，逻辑主语是 snails，与 cook 之间是被动关系；主句 snails are a great luxury 是主系表结构。\n**短语**：cooked in wine = 用酒烧煮；a great luxury = 一道名贵的美味；various parts of the world = 世界许多地方。\n**重点单词**：luxury：奢侈品、珍馐；various：各种各样的；snail：蜗牛。\n**课文背景**：在欧洲尤其是法国，蜗牛是传统名菜，法式焗蜗牛举世闻名；但在英国等地它却被当作恶心之物，本文正是围绕这种反差展开的。\n**整句意思**：用酒一烧煮，蜗牛在世界许多地方就成了餐桌上的高档美味。"
   },
   {
    "en": "There are countless people who, ever since their early years, have learned to associate snails with food.",
    "zh": "有不计其数的人们从小就知道蜗牛可做菜。",
    "words": {
-    "associate": {
-     "zh": "联想到",
-     "pos": "v.",
-     "ipa": "/əsˈoʊsiət/"
+    "countless": {
+     "zh": "无数的、不计其数的（强调数量多得数不过来）",
+     "pos": "adj.",
+     "ipa": "/ˈkaʊntləs/"
     },
-    "snails": {
-     "zh": "蜗牛",
+    "who": {
+     "zh": "……的人（关系代词，引导定语从句修饰 people）",
+     "pos": "pron.",
+     "ipa": "/huː/"
+    },
+    "ever since": {
+     "zh": "自从、从……以来（强调从过去某时一直延续到现在）",
+     "pos": "phr.",
+     "ipa": "/ˈevə sɪns/"
+    },
+    "early": {
+     "zh": "早年的、幼年的（early years 指小时候）",
+     "pos": "adj.",
+     "ipa": "/ˈɜːli/"
+    },
+    "learned": {
+     "zh": "学会、得知（learn 的过去分词，与 have 构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/lɜːnd/"
+    },
+    "associate": {
+     "zh": "把……联系起来、联想（常与 with 搭配使用）",
+     "pos": "v.",
+     "ipa": "/əˈsəʊʃieɪt/"
+    },
+    "food": {
+     "zh": "食物、吃的东西",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/fuːd/"
     }
    },
-   "explanation": "**句型**：there be 句型；who 引导定语从句，修饰 people；ever since their early years 为从句中插入的时间状语。\n**语法**：have learned 为现在完成时，与 ever since「从……起一直」连用。\n**词组**：associate... with...「把……与……联系起来」；countless「无数的」。"
+   "explanation": "**语法**：There are ... who ... 是 there be 句型加定语从句，who 引导的从句修饰 people；ever since their early years 是插入的时间状语；have learned 用现在完成时，表示从童年一直延续到现在的情况。\n**短语**：associate ... with ... = 把……和……联系在一起；ever since = 自从……以来一直。\n**重点单词**：countless：不计其数的；associate：联系、联想。\n**整句意思**：打小就把蜗牛和吃的东西联系在一起的人，多得数都数不清。"
   },
   {
    "en": "My friend, Robert, lives in a country where snails are despised.",
    "zh": "但我的朋友罗伯特却住在一个厌恶蜗牛的国家中。",
    "words": {
-    "snails": {
-     "zh": "蜗牛",
+    "friend": {
+     "zh": "朋友（My friend 作 Robert 的同位语，引出人物）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/frend/"
+    },
+    "Robert": {
+     "zh": "罗伯特（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈrɒbət/"
+    },
+    "lives": {
+     "zh": "居住（live 的第三人称单数形式，一般现在时）",
+     "pos": "v.",
+     "ipa": "/lɪvz/"
+    },
+    "country": {
+     "zh": "国家（此指某个国度，不是「乡下」的意思）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
+    },
+    "where": {
+     "zh": "在那里（关系副词，引导定语从句修饰 country）",
+     "pos": "adv.",
+     "ipa": "/weə(r)/"
+    },
+    "snails": {
+     "zh": "蜗牛（snail 的复数）",
+     "pos": "n.",
+     "ipa": "/sneɪlz/"
     },
     "despised": {
-     "zh": "鄙视",
+     "zh": "被鄙视、遭厌恶（despise 的过去分词，表被动「被人瞧不起」）",
      "pos": "v.",
-     "ipa": "/dɪspˈaɪz/"
+     "ipa": "/dɪˈspaɪzd/"
     }
    },
-   "explanation": "**句型**：Robert 作 My friend 的同位语；where 引导定语从句，修饰 a country。\n**语法**：are despised 为被动语态。\n**词组**：despise「鄙视，厌恶」。"
+   "explanation": "**语法**：where 引导定语从句修饰 country，在从句中作地点状语，相当于 in which；snails are despised 是一般现在时被动语态，说明蜗牛「被人们厌恶」是那里的普遍情况。\n**短语**：live in a country where ... = 住在一个……的国家。\n**重点单词**：despise：鄙视、厌恶；where：关系副词「在那里」。\n**课文背景**：在英美等国，蜗牛一般不被当作食材，还常被视为园中害虫，这与下文作者园子里蜗牛成灾的情节相呼应。\n**整句意思**：我的朋友罗伯特住在一个人人都嫌弃蜗牛的国家。"
   },
   {
    "en": "As his flat is in a large town, he has no garden of his own.",
    "zh": "他住在大城市里的一所公寓里，没有自己的花园。",
-   "words": {},
-   "explanation": "**句型**：as 引导原因状语从句「由于」。\n**词组**：of one's own「属于自己的」，作后置定语。"
+   "words": {
+    "as": {
+     "zh": "因为、由于（引导原因状语从句，语气比 because 弱）",
+     "pos": "conj.",
+     "ipa": "/æz/"
+    },
+    "flat": {
+     "zh": "公寓、单元房（英式说法，美式英语称 apartment）",
+     "pos": "n.",
+     "ipa": "/flæt/"
+    },
+    "large": {
+     "zh": "大的、规模大的（a large town 即大城市）",
+     "pos": "adj.",
+     "ipa": "/lɑːdʒ/"
+    },
+    "town": {
+     "zh": "城镇、市区",
+     "pos": "n.",
+     "ipa": "/taʊn/"
+    },
+    "garden": {
+     "zh": "花园、园子",
+     "pos": "n.",
+     "ipa": "/ˈɡɑːdn/"
+    },
+    "of his own": {
+     "zh": "属于他自己的（of one's own 强调「自己拥有的」）",
+     "pos": "phr.",
+     "ipa": "/əv hɪz ˈəʊn/"
+    }
+   },
+   "explanation": "**语法**：as 引导原因状语从句，表示「由于」；主句 he has no garden 用 no 直接否定名词，比 doesn't have a garden 语气更强。\n**短语**：of his own = 他自己的；a large town = 一座大城市。\n**重点单词**：flat：英式英语的「公寓」；as：此处作「因为」讲，不是「当……时候」。\n**整句意思**：因为他的公寓在大城市里，他自己并没有花园。"
   },
   {
    "en": "For years he has been asking me to collect snails from my garden and take them to him.",
    "zh": "多年来，他一直让我把我园子里的蜗牛收集起来给他捎去。",
    "words": {
+    "for years": {
+     "zh": "多年来（for + 时间段，表示持续很长时间）",
+     "pos": "phr.",
+     "ipa": "/fə jɪəz/"
+    },
+    "has been asking": {
+     "zh": "一直在请求（ask 的现在完成进行时，表示反复请求且延续至今）",
+     "pos": "phr.",
+     "ipa": "/hæz biːn ˈɑːskɪŋ/"
+    },
+    "collect": {
+     "zh": "收集、采集（此处指把园子里的蜗牛一个个捡起来）",
+     "pos": "v.",
+     "ipa": "/kəˈlekt/"
+    },
     "snails": {
-     "zh": "蜗牛",
+     "zh": "蜗牛（snail 的复数）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/sneɪlz/"
+    },
+    "from": {
+     "zh": "从、由（表示蜗牛的来源地）",
+     "pos": "prep.",
+     "ipa": "/frɒm/"
+    },
+    "take": {
+     "zh": "拿去、捎给（指把东西带到别处交给某人）",
+     "pos": "v.",
+     "ipa": "/teɪk/"
+    },
+    "him": {
+     "zh": "他（宾格，作介词 to 的宾语）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
     }
    },
-   "explanation": "**语法**：has been asking 为现在完成进行时，与 for years 连用，表示持续至今的动作。\n**句型**：and 连接两个并列的不定式 to collect... 与 (to) take...。\n**词组**：ask sb to do sth「请求某人做某事」；collect... from...「从……收集……」。"
+   "explanation": "**语法**：has been asking 是现在完成进行时，表示「多年来一直反复请求」的动作延续至今，与 for years 呼应；ask sb. to do sth. 后接两个并列不定式 to collect ... and (to) take ...，第二个 to 省略了。\n**短语**：ask sb. to do sth. = 请某人做某事；collect ... from ... = 从……收集……；take ... to sb. = 把……带给某人。\n**重点单词**：collect：收集；take：拿去、捎去（方向离开说话人）。\n**整句意思**：这么多年他一直缠着我，要我把园子里的蜗牛收集起来给他捎去。"
   },
   {
    "en": "The idea never appealed to me very much, but one day, after heavy shower, I happened to be walking in my garden when I noticed a huge number of snails taking a stroll on some of my prize plants.",
    "zh": "一开始，他的这一想法没有引起我多大兴趣。后来有一天，一场大雨后，我在花园里漫无目的散步，突然注意到许许多多蜗牛在我的一些心爱的花木上慢悠悠的蠕动着。",
    "words": {
+    "never": {
+     "zh": "从来不、根本没有（加强否定的语气）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
     "appealed": {
-     "zh": "引起兴致",
+     "zh": "有吸引力、使感兴趣（appeal 的过去式，须与 to 连用）",
      "pos": "v.",
-     "ipa": "/əpˈil/"
+     "ipa": "/əˈpiːld/"
     },
     "shower": {
-     "zh": "阵雨",
+     "zh": "阵雨（heavy shower 即一场大雨）",
      "pos": "n.",
-     "ipa": "/ˈʃaʊɚ/"
+     "ipa": "/ˈʃaʊə/"
     },
-    "snails": {
-     "zh": "蜗牛",
-     "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+    "happened": {
+     "zh": "碰巧（happen 的过去式，happen to do sth. 表「碰巧做某事」）",
+     "pos": "v.",
+     "ipa": "/ˈhæpənd/"
+    },
+    "noticed": {
+     "zh": "注意到、察觉（notice 的过去式，指突然看见）",
+     "pos": "v.",
+     "ipa": "/ˈnəʊtɪst/"
+    },
+    "a huge number of": {
+     "zh": "大量的、许许多多的（后接复数可数名词）",
+     "pos": "phr.",
+     "ipa": "/ə ˌhjuːdʒ ˈnʌmbər əv/"
     },
     "stroll": {
-     "zh": "溜达，散步",
+     "zh": "漫步、溜达（此处幽默地把蜗牛爬行说成「散步」）",
      "pos": "n.",
-     "ipa": "/ˈstɹoʊl/"
+     "ipa": "/strəʊl/"
+    },
+    "prize": {
+     "zh": "珍贵的、心爱的（prize plants 指作者引以为豪的花木）",
+     "pos": "adj.",
+     "ipa": "/praɪz/"
+    },
+    "when": {
+     "zh": "就在这时（并列连词，表「正在……忽然……」）",
+     "pos": "conj.",
+     "ipa": "/wen/"
     }
    },
-   "explanation": "**句型**：but 连接转折分句；when「这时突然」（＝ and then），主句用 happened to be doing 表示当时正在进行的动作。\n**语法**：noticed 后接复合宾语 snails taking a stroll，现在分词表示正在进行的动作。\n**词组**：appeal to sb「吸引某人」；happen to do sth「碰巧做某事」；take a stroll「散步，慢悠悠地爬动」；a huge number of「大量的」；prize plants「心爱的花木」。"
+   "explanation": "**语法**：but 连接前后两个并列分句；when 在此是并列连词，意为「正在这时（突然）」，而不是「当……时候」；noticed a huge number of snails taking a stroll 中，现在分词短语 taking a stroll 作宾语补足语，表示蜗牛当时正在进行这一动作。\n**短语**：appeal to sb. = 对某人有吸引力；happen to be doing = 碰巧正在做；a huge number of = 大量的；take a stroll = 溜达、散步。\n**重点单词**：appeal：吸引、投合（兴趣）；stroll：漫步（拟人手法写蜗牛慢爬）；prize：珍贵的。\n**课文背景**：作者用 taking a stroll 把蜗牛爬行说成「散步」，语气幽默；蜗牛专啃花木嫩叶，在园丁眼里是害虫，所以它们爬上心爱的花木让作者又气又觉好笑。\n**整句意思**：起初我对这个主意没什么兴趣；可有一天大雨过后，我碰巧在园子里溜达，忽然发现一大群蜗牛正慢悠悠地在我那些宝贝花木上爬着。"
   },
   {
    "en": "Acting on a sudden impulse, I collected several dozen, put them in a paper bag, and took them to Robert.",
    "zh": "我一时冲动，逮了几十只，装进一只纸袋里，带着去找罗伯特。",
    "words": {
+    "acting on": {
+     "zh": "凭……行事、依照……行动（act on 的现在分词，指依据某种冲动或念头做事）",
+     "pos": "phr.",
+     "ipa": "/ˈæktɪŋ ɒn/"
+    },
     "impulse": {
-     "zh": "冲动",
+     "zh": "冲动、一时兴起的念头（突然想做某事的强烈愿望）",
      "pos": "n.",
-     "ipa": "/ˈɪmpəls/"
+     "ipa": "/ˈɪmpʌls/"
+    },
+    "collected": {
+     "zh": "收集、捡拾（collect 的过去式，此指把蜗牛一只只捡起来）",
+     "pos": "v.",
+     "ipa": "/kəˈlektɪd/"
+    },
+    "several": {
+     "zh": "几个、若干（修饰数量词，不指明确切数目）",
+     "pos": "adj.",
+     "ipa": "/ˈsevrəl/"
     },
     "dozen": {
-     "zh": "12个，一打",
+     "zh": "一打、十二个（several dozen 即几十个）",
      "pos": "n.",
-     "ipa": "/ˈdʌzən/"
+     "ipa": "/ˈdʌzn/"
+    },
+    "put": {
+     "zh": "放、装进（put 的过去式，指把蜗牛装入袋子）",
+     "pos": "v.",
+     "ipa": "/pʊt/"
+    },
+    "paper bag": {
+     "zh": "纸袋（用纸做成的袋子）",
+     "pos": "n.",
+     "ipa": "/ˈpeɪpə bæɡ/"
+    },
+    "took": {
+     "zh": "带、拿去（take 的过去式，指把东西带给人）",
+     "pos": "v.",
+     "ipa": "/tʊk/"
+    },
+    "Robert": {
+     "zh": "罗伯特（英国人名，作者的朋友）",
+     "pos": "n.",
+     "ipa": "/ˈrɒbət/"
     }
    },
-   "explanation": "**句型**：Acting on a sudden impulse 为现在分词短语，作状语；主句三个并列谓语 collected...，put...，and took...。\n**词组**：act on an impulse「一时冲动去做」；several dozen「几十只」，dozen 前有数词时不加 s；a paper bag「纸袋」。"
+   "explanation": "**短语**：act on a sudden impulse「凭一时冲动行事」，sudden impulse 即\"突然的冲动\"；several dozen「几十只」，dozen 是\"一打\"，several dozen 就是好几打；paper bag「纸袋」。\n**语法**：句首的 Acting on... 是现在分词短语作状语，表示原因，其逻辑主语就是主句的 I；主句由 and 连接 collected、put、took 三个并列谓语，描绘一连串先后发生的动作。\n**课文背景**：本文讲作者在乡间散步时看见蜗牛，想起朋友罗伯特爱吃蜗牛，便顺手收集了一袋子带去送他。\n**整句意思**：我一时心血来潮，抓了几十只蜗牛装进纸袋，带去找罗伯特。"
   },
   {
    "en": "Robert was delighted to see me and equally pleased with my little gift.",
    "zh": "罗伯特见到我很高兴，对我的薄礼也感到满意。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列的表语 delighted to see me 与 pleased with...。\n**词组**：be delighted to do sth「高兴做某事」；be pleased with...「对……满意」；equally「同样地」。"
+   "words": {
+    "delighted": {
+     "zh": "高兴的、欣喜的（语气比 glad 更强）",
+     "pos": "adj.",
+     "ipa": "/dɪˈlaɪtɪd/"
+    },
+    "equally": {
+     "zh": "同样地、程度相同地（两件事高兴的程度一样）",
+     "pos": "adv.",
+     "ipa": "/ˈiːkwəli/"
+    },
+    "pleased": {
+     "zh": "满意的、高兴的（对某事感到称心）",
+     "pos": "adj.",
+     "ipa": "/pliːzd/"
+    },
+    "little": {
+     "zh": "小小的（此处含客套、自谦的口吻）",
+     "pos": "adj.",
+     "ipa": "/ˈlɪtl/"
+    },
+    "gift": {
+     "zh": "礼物、赠品（此指作者送的那袋蜗牛这份\"薄礼\"）",
+     "pos": "n.",
+     "ipa": "/ɡɪft/"
+    }
+   },
+   "explanation": "**重点单词**：delighted 高兴的；equally 同样地；pleased 满意的；gift 礼物。\n**短语**：be delighted to do sth「很高兴做某事」；be pleased with...「对……感到满意」；little gift 是自谦的说法，即\"薄礼、小礼物\"。\n**语法**：and 连接两个并列表语 was delighted... and (was) equally pleased...，第二个 was 被省略；注意搭配差异：delighted 后接不定式 to see me，pleased 后接介词 with。\n**整句意思**：罗伯特见我来了特别高兴，收到我这份小礼物也一样乐开了花。"
   },
   {
    "en": "I left the bag in the hall and Robert and I went into the living room where we talked for a couple of hours.",
    "zh": "我把纸袋放在门厅里，与罗伯特一起进了起居室，在那里聊了好几个钟头。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列分句；where 引导定语从句，修饰 the living room。\n**词组**：a couple of「两三个，几个」；talk for + 时间段「聊了……」。"
+   "words": {
+    "left": {
+     "zh": "留下、搁在（leave 的过去式，指把袋子留在某处）",
+     "pos": "v.",
+     "ipa": "/left/"
+    },
+    "hall": {
+     "zh": "门厅、玄关（进门后通往各房间的过道处）",
+     "pos": "n.",
+     "ipa": "/hɔːl/"
+    },
+    "living room": {
+     "zh": "起居室、客厅（家里人日常聊天休息的房间）",
+     "pos": "n.",
+     "ipa": "/ˈlɪvɪŋ ruːm/"
+    },
+    "talked": {
+     "zh": "聊天、交谈（talk 的过去式，指闲聊）",
+     "pos": "v.",
+     "ipa": "/tɔːkt/"
+    },
+    "a couple of": {
+     "zh": "两三个、几个（couple 本义\"一对\"，口语中泛指不多的数量）",
+     "pos": "phr.",
+     "ipa": "/ə ˈkʌpl əv/"
+    },
+    "where": {
+     "zh": "在那里（关系副词，引导定语从句修饰 living room）",
+     "pos": "adv.",
+     "ipa": "/weə/"
+    }
+   },
+   "explanation": "**重点单词**：left 留下/搁在；hall 门厅；living room 起居室；talked 聊天。\n**短语**：a couple of hours「两三个小时」，couple 本义\"一对\"，此处泛指\"几个\"；leave... in...「把……留在某处」。\n**语法**：where 引导定语从句，修饰 the living room，在从句中作地点状语；主句由 and 连接两个并列动作：I left... and Robert and I went into...\n**整句意思**：我把纸袋往门厅一放，就和罗伯特进了客厅，这一聊就是好几个钟头。"
   },
   {
    "en": "I had forgotten all about the snails when Robert suddenly said that I must stay to dinner.",
    "zh": "我把蜗牛的事已忘得一干二净，罗伯特突然提出一定要我留下来吃晚饭，这才提醒了我。",
    "words": {
+    "forgotten": {
+     "zh": "忘记（forget 的过去分词，指把事情完全忘了）",
+     "pos": "v.",
+     "ipa": "/fəˈɡɒtn/"
+    },
+    "all about": {
+     "zh": "……的全部情况、关于……的一切（强调忘得干干净净）",
+     "pos": "phr.",
+     "ipa": "/ɔːl əˈbaʊt/"
+    },
     "snails": {
-     "zh": "蜗牛",
+     "zh": "蜗牛（snail 的复数，本文的关键角色）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/sneɪlz/"
+    },
+    "that": {
+     "zh": "（引导宾语从句的连词，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðət/"
+    },
+    "suddenly": {
+     "zh": "突然、猛地（事情出乎意料地发生）",
+     "pos": "adv.",
+     "ipa": "/ˈsʌdənli/"
+    },
+    "stay": {
+     "zh": "留下、逗留（不离开，待在某处）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "dinner": {
+     "zh": "正餐、晚餐（一天中的主餐）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnə/"
     }
    },
-   "explanation": "**句型**：had done... when...「刚……就……／这时……」，when 表「这时突然」；that 引导 said 的宾语从句。\n**语法**：had forgotten 为过去完成时，表示在 said 之前的状态。\n**词组**：forget all about...「把……忘得一干二净」；stay to dinner「留下来吃饭」。"
+   "explanation": "**重点单词**：forgotten 忘了；snails 蜗牛；stay 留下；dinner 正餐/晚餐。\n**短语**：forget all about...「把……忘得一干二净」；stay to dinner「留下来吃晚饭」。\n**语法**：had forgotten 是过去完成时，表示\"忘记\"发生在罗伯特开口之前，即\"早已忘了\"；when 引导时间状语从句；said 后的 that I must stay to dinner 是宾语从句，引述罗伯特的话，must 在此表示\"一定要、务必\"。\n**整句意思**：蜗牛的事我早忘到九霄云外了，直到罗伯特突然要我一定留下吃晚饭，这才又想了起来。"
   },
   {
    "en": "Snails would, of course, be the main dish.",
    "zh": "蜗牛当然是道主菜。",
    "words": {
     "snails": {
-     "zh": "蜗牛",
+     "zh": "蜗牛（snail 的复数，此处指要端上餐桌的那袋蜗牛）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/sneɪlz/"
+    },
+    "would": {
+     "zh": "会、将是（情态动词 will 的过去式，表示站在过去看将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "of course": {
+     "zh": "当然、不用说（表示事情理所当然）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "main": {
+     "zh": "主要的、最重要的（main dish 即一餐的主菜）",
+     "pos": "adj.",
+     "ipa": "/meɪn/"
+    },
+    "dish": {
+     "zh": "一道菜、菜肴（也指盘子，此处指菜品）",
+     "pos": "n.",
+     "ipa": "/dɪʃ/"
     }
    },
-   "explanation": "**语法**：would be 为过去将来时，表示从过去看将要发生的事。\n**词组**：of course「当然」，作插入语，前后用逗号隔开；main dish「主菜」。"
+   "explanation": "**重点单词**：would 将会；main 主要的；dish 菜肴。\n**短语**：of course「当然、不用说」；main dish「主菜」，指一餐中最主要的那道菜。\n**语法**：would 是 will 的过去式，表示站在过去的时间点看将来——\"蜗牛将会是主菜\"；of course 是插入语，前后用逗号隔开，表示理所当然。\n**整句意思**：晚餐的主菜嘛，自然就是蜗牛啦。"
   },
   {
    "en": "I did not fancy the idea and I reluctantly followed Robert out of the room.",
    "zh": "我并不喜欢这个主意，所以我勉强跟着罗伯特走进了起居室。",
    "words": {
     "fancy": {
-     "zh": "喜爱，喜欢",
+     "zh": "喜欢、中意（英式口语，fancy the idea 表示\"看不看得上这个主意\"）",
      "pos": "v.",
      "ipa": "/ˈfænsi/"
+    },
+    "idea": {
+     "zh": "主意、想法（此指拿蜗牛当主菜招待的提议）",
+     "pos": "n.",
+     "ipa": "/aɪˈdɪə/"
+    },
+    "reluctantly": {
+     "zh": "不情愿地、勉强地（心里不乐意但还是照做了）",
+     "pos": "adv.",
+     "ipa": "/rɪˈlʌktəntli/"
+    },
+    "followed": {
+     "zh": "跟随、跟着（follow 的过去式，指跟在某人身后来到某处）",
+     "pos": "v.",
+     "ipa": "/ˈfɒləʊd/"
+    },
+    "out of": {
+     "zh": "从……出来（表示由里向外的方向）",
+     "pos": "prep.",
+     "ipa": "/aʊt əv/"
+    },
+    "room": {
+     "zh": "房间、屋子（此处指两人刚才聊天的起居室）",
+     "pos": "n.",
+     "ipa": "/ruːm/"
     }
    },
-   "explanation": "**句型**：and 连接两个并列分句。\n**词组**：fancy the idea「喜欢这个主意」，fancy 此处为动词「喜欢」；follow sb out of...「跟着某人走出……」；reluctantly「不情愿地」。"
+   "explanation": "**重点单词**：fancy 中意/喜欢；idea 主意；reluctantly 勉强地；followed 跟随。\n**短语**：fancy the idea「中意这个主意」，fancy 是英式口语；follow sb out of...「跟着某人走出……」。\n**语法**：did not fancy 是一般过去时的否定式，did not 后接动词原形；out of the room 表示方向\"由屋内到屋外\"；两个分句由 and 连接，前后暗含因果关系。\n**整句意思**：我可不乐意吃蜗牛，只好满心不情愿地跟着罗伯特走出了房间。"
   },
   {
    "en": "To our dismay, we saw that there were snails everywhere: they had escaped from the paper bag and had taken complete possession of the hall!",
    "zh": "使我们惊愕的是门厅里到处爬满了蜗牛：它们从纸袋里逃了出来，爬得满厅都是！",
    "words": {
-    "snails": {
-     "zh": "蜗牛",
+    "dismay": {
+     "zh": "惊愕、沮丧（又惊又失望的心情）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/dɪsˈmeɪ/"
+    },
+    "snails": {
+     "zh": "蜗牛（snail 的复数，爬行很慢的软体动物）",
+     "pos": "n.",
+     "ipa": "/sneɪlz/"
+    },
+    "everywhere": {
+     "zh": "到处、处处（所有地方都有）",
+     "pos": "adv.",
+     "ipa": "/ˈevriweə/"
+    },
+    "escaped": {
+     "zh": "逃脱、逃走（escape 的过去式，指从纸袋里跑出来）",
+     "pos": "v.",
+     "ipa": "/ɪˈskeɪpt/"
+    },
+    "paper bag": {
+     "zh": "纸袋（用纸做的袋子，蜗牛原本装在里面）",
+     "pos": "phr.",
+     "ipa": "/ˈpeɪpə bæɡ/"
+    },
+    "complete": {
+     "zh": "完全的、彻底的（强调把整个门厅都占了）",
+     "pos": "adj.",
+     "ipa": "/kəmˈpliːt/"
+    },
+    "possession": {
+     "zh": "占有、占领（拥有或控制某处的状态）",
+     "pos": "n.",
+     "ipa": "/pəˈzeʃn/"
+    },
+    "hall": {
+     "zh": "门厅、大厅（进屋后的过道或前厅）",
+     "pos": "n.",
+     "ipa": "/hɔːl/"
     }
    },
-   "explanation": "**句型**：To our dismay「令我们惊愕的是」，置于句首作状语；that 引导 saw 的宾语从句；冒号后为补充说明。\n**语法**：had escaped 与 had taken 为过去完成时，表示在 saw 之前已发生。\n**词组**：escape from...「从……逃出」；take possession of...「占据……」。"
+   "explanation": "**重点单词**：dismay：惊愕、沮丧；snails：蜗牛；possession：占领、占有；hall：门厅。\n**短语**：to our dismay = 令我们惊愕的是；escape from = 从……中逃出；take complete possession of = 彻底占领、爬满。\n**语法**：saw 后接 that 引导的宾语从句，从句用 there be 句型描述“到处都是蜗牛”；had escaped 和 had taken 均为过去完成时，表示发生在 saw（看见）之前：蜗牛先逃出纸袋，随后占领了门厅；冒号后的内容是对前面情况的补充说明。\n**整句意思**：真没想到，门厅里到处都是蜗牛——它们早就从纸袋里逃了出来，把整个门厅都“占领”了！"
   },
   {
    "en": "I have never been able to look at a snail since then.",
    "zh": "从那以后，我再也不能看一眼蜗牛了。",
    "words": {
+    "never": {
+     "zh": "从不、决不（语气比 not 更强的否定词）",
+     "pos": "adv.",
+     "ipa": "/ˈnevə/"
+    },
+    "been": {
+     "zh": "曾经是（be 的过去分词，与 have 构成完成时）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "able": {
+     "zh": "能够的、有能力的（常用于 be able to do 结构）",
+     "pos": "adj.",
+     "ipa": "/ˈeɪbl/"
+    },
+    "look at": {
+     "zh": "看、注视（把目光投向某物）",
+     "pos": "phr.",
+     "ipa": "/lʊk æt/"
+    },
     "snail": {
-     "zh": "蜗牛",
+     "zh": "蜗牛（单数形式，泛指这类动物）",
      "pos": "n.",
-     "ipa": "/ˈsneɪl/"
+     "ipa": "/sneɪl/"
+    },
+    "since": {
+     "zh": "自从（表示从过去某时起一直到现在）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "then": {
+     "zh": "那时、那次（指上文蜗牛逃出门厅的那件事）",
+     "pos": "adv.",
+     "ipa": "/ðen/"
     }
    },
-   "explanation": "**语法**：have never been able to 为现在完成时，与 since then「从那以后」连用。\n**词组**：be able to do sth「能够做某事」；look at...「看……」。"
+   "explanation": "**重点单词**：never：从不、绝不；able：能够的；since：自从；then：那时（指蜗牛逃出来的那次经历）。\n**短语**：be able to do sth = 能够做某事；look at = 看、注视；since then = 从那以后。\n**语法**：现在完成时 have never been able，never 紧跟在助动词 have 之后加强否定语气，表示“从来没能”；since then 是完成时的标志性时间状语，表示从过去某个时点一直持续到说话的此刻。\n**整句意思**：打那以后，我一看到蜗牛心里就发毛，再也不敢正眼看它了。"
   }
  ]
 }

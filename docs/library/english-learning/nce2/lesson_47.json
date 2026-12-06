@@ -4,95 +4,298 @@
   {
    "en": "A public house which was recently bought by Mr. Ian Thompson is up for sale.",
    "zh": "伊恩·汤普森先生最近才买的一个小酒店现在又要卖出去。",
-   "words": {},
-   "explanation": "**句型**：which 引导定语从句，修饰 a public house；was bought 为被动语态。\n**词组**：public house「小酒店」（英式，简称 pub）；be up for sale「待售、正在出售」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **thirsty** (adj.) 贪杯的"
+   "words": {
+    "which": {
+     "zh": "那个、……的（关系代词，引导定语从句修饰前面的名词）",
+     "pos": "pron.",
+     "ipa": "/wɪtʃ/"
+    },
+    "public": {
+     "zh": "公共的、公众的（public house 合称指酒店、酒馆）",
+     "pos": "adj.",
+     "ipa": "/ˈpʌblɪk/"
+    },
+    "recently": {
+     "zh": "最近、前不久（指离现在不远的一段时间）",
+     "pos": "adv.",
+     "ipa": "/ˈriːsntli/"
+    },
+    "bought": {
+     "zh": "买（buy 的过去式/过去分词）",
+     "pos": "v.",
+     "ipa": "/bɔːt/"
+    },
+    "sale": {
+     "zh": "出售、销售（for sale 表示待售状态）",
+     "pos": "n.",
+     "ipa": "/seɪl/"
+    },
+    "up for sale": {
+     "zh": "待售、挂牌出售（up 表示处于某种状态）",
+     "pos": "phr.",
+     "ipa": "/ʌp fə seɪl/"
+    }
+   },
+   "explanation": "**重点单词**：recently：最近；bought：买；sale：出售。\n**短语**：public house = 酒馆、小酒店；up for sale = 待售、要卖掉。\n**语法**：which was recently bought by Mr. Ian Thompson 是定语从句，修饰 public house；从句用被动语态 was bought by，by 引出买主。主句谓语 is up for sale 表示现在的状态。\n**整句意思**：伊恩·汤普森先生前不久刚买下的一个小酒店，现在又挂牌出售了。"
   },
   {
    "en": "Mr. Thompson is going to sell it because it is haunted.",
    "zh": "汤普森先生之所以想卖它，是因为那里常闹鬼。",
    "words": {
-    "haunted": {
-     "zh": "（鬼）来访，闹鬼",
+    "going to": {
+     "zh": "打算、将要（be going to do 表示计划好的将来动作）",
+     "pos": "phr.",
+     "ipa": "/ˈɡəʊɪŋ tə/"
+    },
+    "sell": {
+     "zh": "卖、出售（把东西转让给别人以换取钱）",
      "pos": "v.",
-     "ipa": "/ˈhɔnt/"
+     "ipa": "/sel/"
+    },
+    "haunted": {
+     "zh": "闹鬼的、闹鬼魂出没的（haunt 的形容词形式，常作表语）",
+     "pos": "adj.",
+     "ipa": "/ˈhɔːntɪd/"
     }
    },
-   "explanation": "**句型**：because 引导原因状语从句。\n**语法**：be going to do「打算做某事」；is haunted 为被动语态。\n**词组**：be haunted「闹鬼」。"
+   "explanation": "**重点单词**：sell：卖；haunted：闹鬼的。\n**短语**：be going to do = 打算做某事、将要做某事。\n**语法**：because 引导原因状语从句，说明卖房的原因；is haunted 是\"be + 过去分词\"结构，表示房子\"闹鬼\"的状态，也可理解为\"被鬼魂缠上\"的被动含义。\n**课文背景**：本句点出全文悬念——房子闹鬼，为下文夜里发生的怪事做铺垫。\n**整句意思**：汤普森先生打算把这房子卖掉，因为那里老是闹鬼。"
   },
   {
    "en": "He told me that he could not go to sleep one night because he heard a strange noise coming from the bar.",
    "zh": "他告诉我有天夜里他怎么也睡不着，因为他听到酒吧里传来一阵奇怪的响声。",
-   "words": {},
-   "explanation": "**句型**：that 引导宾语从句；because 引导原因状语从句。\n**语法**：hear + 宾语 + 现在分词 coming，现在分词作宾语补足语，「听到……正在传来」。\n**词组**：go to sleep「入睡」；come from「从……传来」。"
+   "words": {
+    "told": {
+     "zh": "告诉（tell 的过去式，told me that... 即\"他告诉我说……\"）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "go to sleep": {
+     "zh": "入睡、睡着（强调睡着这一动作，区别于 go to bed 上床）",
+     "pos": "phr.",
+     "ipa": "/ɡəʊ tə sliːp/"
+    },
+    "strange": {
+     "zh": "奇怪的、怪异的（指不合常理、让人莫名的东西）",
+     "pos": "adj.",
+     "ipa": "/streɪndʒ/"
+    },
+    "noise": {
+     "zh": "响声、噪音（指听到的声音，此处是怪异声响）",
+     "pos": "n.",
+     "ipa": "/nɔɪz/"
+    },
+    "heard": {
+     "zh": "听到（hear 的过去式，强调听见的结果）",
+     "pos": "v.",
+     "ipa": "/hɜːd/"
+    },
+    "coming from": {
+     "zh": "从……传来（现在分词作宾语补足语，表示声音正在传来）",
+     "pos": "phr.",
+     "ipa": "/ˈkʌmɪŋ frəm/"
+    },
+    "bar": {
+     "zh": "酒吧、售酒的柜台（public house 里卖酒的地方）",
+     "pos": "n.",
+     "ipa": "/bɑː/"
+    }
+   },
+   "explanation": "**重点单词**：strange：奇怪的；noise：响声；bar：酒吧。\n**短语**：go to sleep = 入睡、睡着；coming from = 从……传来。\n**语法**：told me that he could not... 中 that 引导宾语从句；couldn't go to sleep 用过去时态转述。heard a strange noise coming from the bar 用\"hear + 宾语 + 现在分词\"结构，表示听到响声正在持续传来。\n**整句意思**：他告诉我，有天夜里他怎么也睡不着，因为他听见酒吧那边传来一阵奇怪的响声。"
   },
   {
    "en": "The next morning, he found that the doors had been blocked by chairs and the furniture had been moved.",
    "zh": "第二天早上，他发现酒吧间的门被椅子堵上了，家具也被挪动过。",
    "words": {
-    "blocked": {
-     "zh": "堵",
+    "the next morning": {
+     "zh": "第二天早上（叙述过去某事之后的那天早晨）",
+     "pos": "phr.",
+     "ipa": "/ðə nekst ˈmɔːnɪŋ/"
+    },
+    "found": {
+     "zh": "发现、发觉（find 的过去式，that 引导宾语从句表示发现的内容）",
      "pos": "v.",
-     "ipa": "/ˈblɑk/"
+     "ipa": "/faʊnd/"
+    },
+    "blocked": {
+     "zh": "堵住、阻塞（block 的过去分词，指被挡住、过不去）",
+     "pos": "v.",
+     "ipa": "/blɒkt/"
     },
     "furniture": {
-     "zh": "家具",
+     "zh": "家具（不可数名词，如桌椅、柜子等）",
      "pos": "n.",
-     "ipa": "/ˈfɝnɪtʃɚ/"
+     "ipa": "/ˈfɜːnɪtʃə/"
+    },
+    "moved": {
+     "zh": "被移动、挪动（move 的过去分词，指位置被改动）",
+     "pos": "v.",
+     "ipa": "/muːvd/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句，从句内 and 连接两个并列分句。\n**语法**：had been blocked / had been moved 均为过去完成时被动语态，发生在 found 之前。\n**词组**：be blocked by「被……堵住」。"
+   "explanation": "**重点单词**：found：发现；blocked：堵住；furniture：家具。\n**短语**：the next morning = 第二天早上（讲过去的故事时用它代替 tomorrow morning）。\n**语法**：had been blocked 与 had been moved 都是过去完成时被动语态，表示\"他发现\"之前已经发生的动作，而且门和家具都是被别人动过的；两个 that 从句并列作 found 的宾语。\n**整句意思**：第二天早上，他发现门都被椅子堵住了，家具也被人挪动过。"
   },
   {
    "en": "Though Mr. Thompson had turned the lights off before he went to bed, they were on in the morning.",
    "zh": "虽然汤普森临睡觉时把灯关了，但早晨灯却都亮着。",
-   "words": {},
-   "explanation": "**句型**：though 引导让步状语从句；before 引导时间状语从句。\n**语法**：had turned off 为过去完成时，发生在 went to bed 之前。\n**词组**：turn off「关掉」，代词作宾语时放中间；be on「亮着、开着」。"
+   "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步状语从句，不能与 but 连用）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "turned off": {
+     "zh": "关掉（turn off 的过去式，指关灯、关电器）",
+     "pos": "phr.",
+     "ipa": "/tɜːnd ɒf/"
+    },
+    "lights": {
+     "zh": "灯（light 的复数，指屋里各处的电灯）",
+     "pos": "n.",
+     "ipa": "/laɪts/"
+    },
+    "went to bed": {
+     "zh": "上床睡觉（go to bed 的过去式，指就寝的动作）",
+     "pos": "phr.",
+     "ipa": "/went tə bed/"
+    },
+    "on": {
+     "zh": "亮着、开着（副词，表示灯处于点亮的工作状态）",
+     "pos": "adv.",
+     "ipa": "/ɒn/"
+    }
+   },
+   "explanation": "**重点单词**：though：虽然；on：亮着。\n**短语**：turn off = 关掉（灯、电器）；go to bed = 上床睡觉；be on = （灯）开着、亮着（反义：be off 关着）。\n**语法**：Though 引导让步状语从句，与主句形成\"关了灯却还亮着\"的转折；had turned off 用过去完成时，强调\"关灯\"发生在\"早上灯亮\"这一过去时刻之前。\n**整句意思**：虽然汤普森先生睡觉前明明把灯都关了，可到早上灯却全都亮着。"
   },
   {
    "en": "He also said that he had found five empty whisky bottles which the ghost must have drunk the night before.",
    "zh": "他还说他发现了5只空的威士忌瓶子，肯定是鬼魂昨天晚上喝的。",
    "words": {
+    "also": {
+     "zh": "也、还（补充说明他又讲了别的事情）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlsəʊ/"
+    },
+    "empty": {
+     "zh": "空的（指里面的酒已被喝光）",
+     "pos": "adj.",
+     "ipa": "/ˈempti/"
+    },
     "whisky": {
-     "zh": "威士忌酒",
+     "zh": "威士忌酒（一种烈性洋酒）",
      "pos": "n.",
      "ipa": "/ˈwɪski/"
     },
-    "ghost": {
-     "zh": "鬼魂",
+    "bottles": {
+     "zh": "瓶子（bottle 的复数，指5只酒瓶）",
      "pos": "n.",
-     "ipa": "/ɡˈoʊst/"
+     "ipa": "/ˈbɒtlz/"
+    },
+    "ghost": {
+     "zh": "鬼魂、幽灵（传说中人死后出现的魂灵）",
+     "pos": "n.",
+     "ipa": "/ɡəʊst/"
+    },
+    "must have drunk": {
+     "zh": "肯定喝了（must have done 表示对过去事情的肯定推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv drʌŋk/"
+    },
+    "the night before": {
+     "zh": "前一天晚上（间接引语中代替 last night）",
+     "pos": "phr.",
+     "ipa": "/ðə naɪt bɪˈfɔː/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；which 引导定语从句，修饰 bottles（which 作 drunk 的宾语）。\n**语法**：must have drunk 为 must + 完成式，表示对过去的肯定推测。\n**词组**：the night before「前一天晚上」。"
+   "explanation": "**重点单词**：empty：空的；ghost：鬼魂；must have drunk：肯定是喝了。\n**短语**：must have done = 肯定做过某事（对过去情况的推测）；the night before = 前一天晚上。\n**语法**：had found 是过去完成时，表示\"发现酒瓶\"发生在\"他说\"之前；which 引导定语从句修饰 bottles；must have drunk 用情态动词 must 加完成式，表示推测——瓶子空了，\"一定是鬼喝掉的\"。\n**课文背景**：这是全文最幽默的一笔：连喝空的威士忌酒瓶也记在鬼魂头上，暗示酒店里的\"怪事\"可能另有蹊跷。\n**整句意思**：他还说发现了5只空威士忌酒瓶——准是鬼魂头天晚上给喝空的。"
   },
   {
    "en": "When I suggested that some villagers must have come in for a free drink, Mr. Thompson shook his head.",
    "zh": "当我暗示说一定是村里有些人来喝不花钱的酒时，汤普森先生摇了摇头。",
    "words": {
+    "when": {
+     "zh": "当……的时候（引导时间状语从句的连词）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
     "suggested": {
-     "zh": "暗示",
+     "zh": "建议、暗示（suggest 的过去式，指委婉地提出自己的猜测）",
      "pos": "v.",
-     "ipa": "/sədʒˈɛst/"
+     "ipa": "/səˈdʒestɪd/"
+    },
+    "villagers": {
+     "zh": "村民、村里人（villager 的复数，指住在村子里的人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒəz/"
+    },
+    "must have come": {
+     "zh": "一定是来过了（must have done 结构，表示对过去发生的事作有把握的推测）",
+     "pos": "phr.",
+     "ipa": "/mʌst həv kʌm/"
+    },
+    "free": {
+     "zh": "免费的、不花钱的（不需要付钱的）",
+     "pos": "adj.",
+     "ipa": "/friː/"
+    },
+    "drink": {
+     "zh": "一杯酒、饮料（此处指酒店里卖的酒水）",
+     "pos": "n.",
+     "ipa": "/drɪŋk/"
     },
     "shook": {
-     "zh": "摇动",
+     "zh": "摇、摇动（shake 的过去式，摇头表示不同意或否认）",
      "pos": "v.",
-     "ipa": "/ˈʃeɪk/"
+     "ipa": "/ʃʊk/"
+    },
+    "head": {
+     "zh": "头（shake one's head 即摇头）",
+     "pos": "n.",
+     "ipa": "/hed/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；that 引导宾语从句，作 suggested 的宾语。\n**语法**：must have come in 为 must + 完成式，表示对过去的肯定推测。\n**词组**：for「为了」，表目的；free drink「不花钱的酒」；shake one's head「摇头」。"
+   "explanation": "**重点单词**：suggested：建议、暗示；villagers：村民；free：免费的；shook：摇（摇头）。\n**短语**：must have done = 一定（做过某事），表对过去的肯定推测；come in for a free drink = 进来喝免费的酒；shake one's head = 摇头（表示不同意）。\n**语法**：When 引导时间状语从句「当我……时」；suggested 后接 that 引导的宾语从句，这里 suggest 意为「暗示、提出看法」，从句用陈述语气；must have come 是 must have done 结构，表示对过去动作的有把握推测（一定是来喝过了）。主句谓语 shook 是 shake 的过去式。\n**课文背景**：汤普森先生买下的乡村酒店据说闹鬼，酒瓶总是神秘变空，村民因此不敢再来喝酒，作者便猜测是有人溜进来白喝了一杯。\n**整句意思**：我猜准是有村民溜进来蹭了免费的酒喝，可汤普森先生摇了摇头，表示不是这么回事。"
   },
   {
    "en": "The villagers have told him that they will not accept the pub even if he gives it away.",
    "zh": "村里的人已经告诉他，即使他把小酒店白送人，他们也不要。",
    "words": {
-    "accept": {
-     "zh": "接受",
+    "villagers": {
+     "zh": "村民、村里人（villager 的复数，指住在村子里的人）",
+     "pos": "n.",
+     "ipa": "/ˈvɪlɪdʒəz/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去分词，have told 表示「已经告诉过」）",
      "pos": "v.",
-     "ipa": "/æksˈɛpt/"
+     "ipa": "/təʊld/"
+    },
+    "accept": {
+     "zh": "接受、收下（表示愿意要某样东西）",
+     "pos": "v.",
+     "ipa": "/əkˈsept/"
+    },
+    "pub": {
+     "zh": "小酒店、酒馆（public house 的缩略，英国常见的喝酒场所）",
+     "pos": "n.",
+     "ipa": "/pʌb/"
+    },
+    "even if": {
+     "zh": "即使、哪怕（引导让步状语从句，表示退一步的假设）",
+     "pos": "phr.",
+     "ipa": "/ˈiːvn ɪf/"
+    },
+    "gives away": {
+     "zh": "白送、免费送掉（give away 的第三人称单数，指不要钱把东西送人）",
+     "pos": "phr.",
+     "ipa": "/ɡɪvz əˈweɪ/"
+    },
+    "it": {
+     "zh": "它（代指上文提到的 the pub 小酒店）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：that 引导宾语从句；even if 引导让步状语从句，「即使」。\n**词组**：give away「白送、赠送」。"
+   "explanation": "**重点单词**：villagers：村民；accept：接受；pub：小酒店；even if：即使。\n**短语**：even if = 即使、就算（引导让步状语从句）；give away = 白送、免费赠送；have told = 已经告诉（现在完成时）。\n**语法**：主句 have told 用现在完成时，表示村民「早已」把话告诉过他；that 引导宾语从句，说明告诉的内容；从句中 even if 引导让步状语从句，主句 will not accept 用 will 表将来的意愿；gives 加 s 是第三人称单数形式，指 he（汤普森先生）。\n**课文背景**：酒店闹鬼的传闻把村民全吓跑了，他们宁可没有这家酒店也不要，可见「鬼魂喝酒」的故事在村里传得有多厉害。\n**整句意思**：村民们早就放话了：就算老板把酒店白送，他们也不会要。"
   }
  ]
 }

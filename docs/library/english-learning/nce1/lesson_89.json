@@ -5,137 +5,434 @@
    "en": "Good afternoon. I believe that this house is for sale.",
    "zh": "下午好。我想这房子是要出售的吧？",
    "words": {
+    "good": {
+     "zh": "好的（问候语中的客气开头）",
+     "pos": "adj.",
+     "ipa": "/ɡʊd/"
+    },
+    "afternoon": {
+     "zh": "下午（午后时段，Good afternoon 是下午见面时的问候语）",
+     "pos": "n.",
+     "ipa": "/ˌɑːftəˈnuːn/"
+    },
     "believe": {
-     "zh": "相信，认为",
+     "zh": "相信、认为（表达自己的看法，语气比 think 更肯定）",
      "pos": "v.",
-     "ipa": "/bɪlˈiv/"
+     "ipa": "/bɪˈliːv/"
+    },
+    "that": {
+     "zh": "（连接词，引导 believe 后面的宾语从句，本身无实义）",
+     "pos": "conj.",
+     "ipa": "/ðæt/"
+    },
+    "house": {
+     "zh": "房子、住宅（此指正在出售的这栋房子）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "for sale": {
+     "zh": "待售、出售（指东西正在卖、可供购买）",
+     "pos": "phr.",
+     "ipa": "/fə(r) ˈseɪl/"
     }
    },
-   "explanation": "**句型**：I believe + that 从句，that 引导宾语从句（口语中可省略）。\n**词组**：for sale「供出售、待售」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **sold** (v.) 卖，出售(动词的过去式)\n- **pound** (n.) 英镑\n- **worth** (prep.) 值……钱\n- **penny** (n.) 便士"
+   "explanation": "**重点单词**：believe：相信、认为；house：房子；for sale：出售。\n**短语**：Good afternoon = 下午好（午后见面问候语）；be for sale = 待售、正在出售。\n**语法**：that 引导宾语从句，作 believe 的宾语，说明相信的内容；I believe that... 是委婉探询的句式，陈述句形却用问号，表达向对方确认的语气。\n**整句意思**：下午好，我猜这房子是不是正要出手卖掉呀？"
   },
   {
    "en": "That's right.",
    "zh": "是的。",
-   "words": {},
-   "explanation": "**句型**：固定应答语，确认对方说得对。"
+   "words": {
+    "that's right": {
+     "zh": "是的、没错（用来肯定对方刚才说的话）",
+     "pos": "phr.",
+     "ipa": "/ðæts ˈraɪt/"
+    },
+    "right": {
+     "zh": "正确的、对的",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：right：正确的、没错的。\n**短语**：That's right = 是的、没错，口语中常用来肯定或证实对方说的内容。\n**语法**：That's 是 That is 的缩写；that 指代对方上一句提到的「房子要出售」这件事，right 作表语说明「是对的」。\n**整句意思**：没错，这房子确实是在卖的。"
   },
   {
    "en": "May I have a look at it, please?",
    "zh": "我可以看一看吗？",
    "words": {
     "may": {
-     "zh": "（用于请求许可）可以",
+     "zh": "可以、能否（情态动词，表示请求许可，语气客气正式）",
      "pos": "v.",
-     "ipa": "/ˈmeɪ/"
+     "ipa": "/meɪ/"
+    },
+    "have a look at": {
+     "zh": "看一看（固定搭配，看一眼某物）",
+     "pos": "phr.",
+     "ipa": "/hæv ə ˈlʊk ət/"
+    },
+    "please": {
+     "zh": "请（礼貌用语，使请求更加客气）",
+     "pos": "interj.",
+     "ipa": "/pliːz/"
+    },
+    "it": {
+     "zh": "它（指代刚才谈到的这栋房子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：May I + 动词原形？表示请求许可，语气委婉。\n**词组**：have a look at + 物「看一看」。"
+   "explanation": "**重点单词**：may：可以（请求许可）；please：请。\n**短语**：May I...? = 我可以……吗？礼貌地征求对方同意；have a look at = 看一看、瞧瞧。\n**语法**：May I have... 是情态动词 may 开头的疑问句型，表示请求许可，比 Can I... 更正式客气；句尾再加 please 进一步加强礼貌语气。\n**整句意思**：请问我能进屋看一看这房子吗？"
   },
   {
    "en": "Yes, of course. Come in.",
    "zh": "可以，当然可以。请进。",
-   "words": {},
-   "explanation": "**句型**：Come in 为祈使句，以动词原形开头。\n**词组**：of course「当然」。"
+   "words": {
+    "of course": {
+     "zh": "当然（爽快地答应或肯定对方时用）",
+     "pos": "phr.",
+     "ipa": "/əv ˈkɔːs/"
+    },
+    "come": {
+     "zh": "来（朝说话人所在的方向移动）",
+     "pos": "v.",
+     "ipa": "/kʌm/"
+    },
+    "in": {
+     "zh": "进入、往里面（表示朝说话人方向的动作）",
+     "pos": "adv.",
+     "ipa": "/ɪn/"
+    }
+   },
+   "explanation": "**重点单词**：of course：当然；come：来；in：往里。\n**短语**：of course = 当然可以，爽快同意对方的请求；come in = 进来，请客人进门的常用语。\n**语法**：Come in 是祈使句，省略了主语 you，直接用动词原形开头表示邀请或指令。\n**整句意思**：当然行啦，快请进来吧。"
   },
   {
    "en": "How long have you lived here?",
    "zh": "您在这里住了多长时间？",
    "words": {
     "how long": {
-     "zh": "多长",
-     "pos": "",
-     "ipa": "/ˈhaʊ ˈlɔŋ/"
+     "zh": "多长时间（询问某事持续了多久的疑问词组）",
+     "pos": "phr.",
+     "ipa": "/haʊ ˈlɒŋ/"
+    },
+    "have": {
+     "zh": "（助动词，构成现在完成时）",
+     "pos": "v.",
+     "ipa": "/həv/"
+    },
+    "lived": {
+     "zh": "居住、住（live 的过去分词）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指说话人所在的地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
     }
    },
-   "explanation": "**语法**：How long + 现在完成时，询问动作持续了多长时间。\n**词组**：how long「多长时间」。"
+   "explanation": "**重点单词**：lived：居住；here：这里；how long：多长时间。\n**短语**：how long = 多久、多长时间，专门询问持续的时间。\n**语法**：have you lived 是现在完成时（have + 过去分词），表示动作从过去开始一直延续到现在；与 how long 连用，正是问这段经历持续了多久。\n**整句意思**：您在这地方住了多久啦？"
   },
   {
    "en": "I've lived here for twenty years.",
    "zh": "我在这里住了20年了。",
-   "words": {},
-   "explanation": "**语法**：现在完成时 + for + 时间段，表示动作从过去持续到现在。\n**词组**：for twenty years「二十年」。"
+   "words": {
+    "lived": {
+     "zh": "居住、住（live 的过去分词，表示一直住到现在）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "here": {
+     "zh": "这里、在此处",
+     "pos": "adv.",
+     "ipa": "/hɪə(r)/"
+    },
+    "for": {
+     "zh": "达、有（后接时间段，表示某事持续了多久）",
+     "pos": "prep.",
+     "ipa": "/fɔː(r)/"
+    },
+    "twenty": {
+     "zh": "二十（数字）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "years": {
+     "zh": "年（year 的复数，时间单位）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    }
+   },
+   "explanation": "**重点单词**：lived：居住；twenty：二十；years：年。\n**短语**：for + 时间段 = 长达……之久，如 for twenty years 长达二十年。\n**语法**：I've 是 I have 的缩写，have lived 为现在完成时；for twenty years 给出动作持续的时间段，强调从二十年前一直住到今天。\n**整句意思**：我在这儿已经住了整整二十年啦。"
   },
   {
    "en": "Twenty years! That's a long time.",
    "zh": "20年！这个时间可不短。",
-   "words": {},
-   "explanation": "**句型**：先重复对方的话以示感叹，再作评论；that 指代 twenty years 这段时间。"
+   "words": {
+    "twenty": {
+     "zh": "二十（基数词，表示数量）",
+     "pos": "num.",
+     "ipa": "/ˈtwenti/"
+    },
+    "years": {
+     "zh": "年（year 的复数，指二十个年头）",
+     "pos": "n.",
+     "ipa": "/jɪəz/"
+    },
+    "that's": {
+     "zh": "那是（That is 的缩写，指代前文提到的这段时间）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "a": {
+     "zh": "一（不定冠词，用在以辅音音素开头的词前）",
+     "pos": "art.",
+     "ipa": "/ə/"
+    },
+    "long": {
+     "zh": "长的、漫长的（形容时间跨度大）",
+     "pos": "adj.",
+     "ipa": "/lɒŋ/"
+    },
+    "time": {
+     "zh": "时间（此指一段时期）",
+     "pos": "n.",
+     "ipa": "/taɪm/"
+    }
+   },
+   "explanation": "**重点单词**：twenty：二十；long：长的；time：时间。\n**语法**：That's 是 That is 的缩写；a long time 表示「一段时间」，冠词 a 放前、形容词 long 放中间修饰名词 time。\n**整句意思**：整整二十年啊，这时间可不短。"
   },
   {
    "en": "Yes, I've been here since 1976.",
    "zh": "是啊，从1976年起我就住在这里。",
    "words": {
+    "yes": {
+     "zh": "是的、是啊（表示肯定的应答词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i've": {
+     "zh": "我已经（I have 的缩写，have 是构成完成时的助动词）",
+     "pos": "phr.",
+     "ipa": "/aɪv/"
+    },
+    "been": {
+     "zh": "处于、待在（be 的过去分词，have been 表示一直处于某状态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
+    "here": {
+     "zh": "这里、在这儿（指说话人居住的这个地方）",
+     "pos": "adv.",
+     "ipa": "/hɪə/"
+    },
     "since": {
-     "zh": "自从",
+     "zh": "自从、从……起（后接时间点，表示起点）",
      "pos": "prep.",
-     "ipa": "/ˈsɪns/"
+     "ipa": "/sɪns/"
     }
    },
-   "explanation": "**语法**：现在完成时 + since + 时间点，表示「自……以来一直」。\n**词组**：since 1976「自 1976 年起」；since 后接时间点，for 后接时间段。"
+   "explanation": "**重点单词**：since：自从；been：be 的过去分词；here：这里。\n**短语**：since 1976 = 从1976年起，since 后面要接一个时间点。\n**语法**：I've been = I have been，现在完成时，表示从过去某一时刻一直延续到现在的状态；since + 年份常与完成时连用。\n**整句意思**：是啊，从1976年到现在，我一直住在这儿。"
   },
   {
    "en": "Then why do you want to sell it?",
    "zh": "那么，您为什么要卖掉它呢？",
    "words": {
-    "why": {
-     "zh": "为什么",
+    "then": {
+     "zh": "那么、既然这样（承接上文，顺势引出问题）",
      "pos": "adv.",
-     "ipa": "/ˈwaɪ/"
+     "ipa": "/ðen/"
+    },
+    "why": {
+     "zh": "为什么（询问原因的疑问词）",
+     "pos": "adv.",
+     "ipa": "/waɪ/"
+    },
+    "want": {
+     "zh": "想要（want to do sth. 想做某事）",
+     "pos": "v.",
+     "ipa": "/wɒnt/"
     },
     "sell": {
-     "zh": "卖，出售",
+     "zh": "卖、出售（sell sth. 把某物卖掉）",
      "pos": "v.",
-     "ipa": "/ˈsɛl/"
+     "ipa": "/sel/"
+    },
+    "it": {
+     "zh": "它（代指前文谈到的这座房子）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
     }
    },
-   "explanation": "**句型**：why 引导的特殊疑问句，主语 you 非第三人称单数，借助 do 构成疑问。\n**词组**：want to do sth「想做某事」；then「那么」，承接上文。"
+   "explanation": "**重点单词**：then：那么；why：为什么；sell：卖掉。\n**短语**：want to sell it = 想把它卖掉；want to do sth. = 想要做某事。\n**语法**：why 引导的特殊疑问句，疑问词 why 后面用一般疑问句语序，即助动词 do 提到主语 you 之前，用来询问原因。\n**整句意思**：那您为什么想把这房子卖掉呢？"
   },
   {
    "en": "Because I've just retired. I want to buy a small house in the country.",
    "zh": "因为我刚退休。我想在乡下买幢小房子。",
    "words": {
     "because": {
-     "zh": "因为",
+     "zh": "因为（引导原因，回答 why 的提问）",
      "pos": "conj.",
-     "ipa": "/bɪkˈɔz/"
+     "ipa": "/bɪˈkɒz/"
+    },
+    "just": {
+     "zh": "刚刚、刚才（表示动作刚刚完成）",
+     "pos": "adv.",
+     "ipa": "/dʒʌst/"
     },
     "retired": {
-     "zh": "退休",
+     "zh": "退休（retire 的过去分词，指不再工作、离开工作岗位）",
      "pos": "v.",
-     "ipa": "/ɹɪtˈaɪɹ/"
+     "ipa": "/rɪˈtaɪəd/"
+    },
+    "buy": {
+     "zh": "买、购买（buy sth. 买下某物）",
+     "pos": "v.",
+     "ipa": "/baɪ/"
+    },
+    "small": {
+     "zh": "小的（形容房子面积不大）",
+     "pos": "adj.",
+     "ipa": "/smɔːl/"
+    },
+    "house": {
+     "zh": "房子、住宅（供人居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "country": {
+     "zh": "乡下、农村（the country 指乡村地区，不是「国家」）",
+     "pos": "n.",
+     "ipa": "/ˈkʌntri/"
     }
    },
-   "explanation": "**语法**：用 Because 回答 why 引出的问题；现在完成时 + just「刚刚」，表示动作刚完成（刚退休）。\n**词组**：in the country「在乡下」。"
+   "explanation": "**重点单词**：because：因为；just：刚刚；retired：退休了；country：乡下（此处不指「国家」）。\n**短语**：in the country = 在乡下；want to buy = 想买。\n**语法**：because 引导原因从句，回答上文的 why；have just retired 是现在完成时，just 放在 have 与过去分词之间，强调「刚刚发生」。\n**整句意思**：因为我刚办了退休，所以想搬到乡下去买一栋小房子。"
   },
   {
    "en": "How much does this house cost?",
    "zh": "这座房子卖多少钱？",
    "words": {
-    "cost": {
-     "zh": "花费",
+    "how much": {
+     "zh": "多少钱（询问价格或数量的疑问词组）",
+     "pos": "phr.",
+     "ipa": "/haʊ ˈmʌtʃ/"
+    },
+    "does": {
+     "zh": "（助动词，本身无实义，协助构成疑问句；因主语 this house 是第三人称单数而用 does）",
      "pos": "v.",
-     "ipa": "/ˈkɑst/"
+     "ipa": "/dʌz/"
+    },
+    "this": {
+     "zh": "这、这座（指眼前正在谈的这座房子）",
+     "pos": "pron.",
+     "ipa": "/ðɪs/"
+    },
+    "house": {
+     "zh": "房子、房屋（此处指待售的这座房子）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "cost": {
+     "zh": "售价为、花费（主语是物，指某物值多少钱）",
+     "pos": "v.",
+     "ipa": "/kɒst/"
     }
    },
-   "explanation": "**句型**：How much 引导的特殊疑问句，询问价格：疑问词 + does + 主语 + 动词原形。\n**词组**：cost「值多少钱」，主语是物而不是人。"
+   "explanation": "**重点单词**：cost：值……钱、花费；how much：多少钱。\n**短语**：How much...? = 问价钱；does this house cost = 这座房子要……钱。\n**语法**：一般现在时特殊疑问句；主语 this house 是第三人称单数，所以借助动词 does 提问，后面的动词 cost 用原形。\n**整句意思**：这房子的价钱是多少？"
   },
   {
    "en": "$68,500.",
    "zh": "68,500英镑。",
-   "words": {},
-   "explanation": "**句型**：省略回答，只说出价格，完整句子为 It costs $68,500."
+   "words": {
+    "$68,500": {
+     "zh": "68,500（读作 sixty-eight thousand five hundred dollars，英文数字每三位用逗号分组，便于读数）",
+     "pos": "num.",
+     "ipa": "/ˌsɪksti eɪt ˈθaʊznd ˌfaɪv ˈhʌndrəd ˈdɒləz/"
+    }
+   },
+   "explanation": "**重点单词**：$68,500：六万八千五百，读作 sixty-eight thousand five hundred。\n**语法**：英文数字每三位用逗号分隔，从右往左依次读出 hundred、thousand 等单位；货币符号 $ 读作 dollars。\n**课文背景**：原文价格符号为美元 $，中文译文写作「英镑」，跟读原文时按 dollars 发音即可。\n**整句意思**：这套房子的开价是六万八千五百。"
   },
   {
    "en": "Well, I like the house, but I can't decide yet. My wife must see it first.",
    "zh": "啊，我喜欢这房子，但我还不能决定。我妻子必须先来看一看。",
-   "words": {},
-   "explanation": "**句型**：but 连接两个分句，表示转折。\n**语法**：must + 动词原形，表示「必须」，没有人称变化。\n**词组**：yet 用于否定句，意为「还（没有）」；first「先、首先」，表示动作的先后顺序。"
+   "words": {
+    "well": {
+     "zh": "嗯、哎呀（表示思考、犹豫或转折的语气词）",
+     "pos": "interj.",
+     "ipa": "/wel/"
+    },
+    "like": {
+     "zh": "喜欢、中意（表示对某事物的喜爱）",
+     "pos": "v.",
+     "ipa": "/laɪk/"
+    },
+    "house": {
+     "zh": "房子、住宅（供人居住的建筑物）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "decide": {
+     "zh": "决定、下决心（经过考虑后做出选择）",
+     "pos": "v.",
+     "ipa": "/dɪˈsaɪd/"
+    },
+    "can't": {
+     "zh": "不能（cannot 的缩写，情态动词 can 的否定式）",
+     "pos": "v.",
+     "ipa": "/kɑːnt/"
+    },
+    "yet": {
+     "zh": "还、尚（常用于否定句句末，表示还没到某种程度）",
+     "pos": "adv.",
+     "ipa": "/jet/"
+    },
+    "wife": {
+     "zh": "妻子（已婚女性，与 husband 相对）",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "must": {
+     "zh": "必须、一定（情态动词，表示必要性或义务）",
+     "pos": "v.",
+     "ipa": "/mʌst/"
+    }
+   },
+   "explanation": "**重点单词**：decide：决定；yet：还（没）；must：必须；wife：妻子。\n**短语**：can't decide = 不能决定；see it first = 先看一看它。\n**语法**：must 是情态动词，后接动词原形 see，表示“必须先看”；yet 用于否定句末尾，can't decide yet 即“还不能决定”，强调决定暂时做不了。can't 是 cannot 的缩写形式。\n**整句意思**：嗯，这房子我挺喜欢的，不过暂时还拿不定主意，得先让我妻子来看看再说。"
   },
   {
    "en": "Women always have the last word.",
    "zh": "女人总是最后说了算的。",
-   "words": {},
-   "explanation": "**语法**：主语 Women 泛指所有女性，谓语用一般现在时；always「总是」置于实义动词之前。\n**词组**：have the last word「最后说了算」。"
+   "words": {
+    "women": {
+     "zh": "女人们（woman 的不规则复数，泛指女性）",
+     "pos": "n.",
+     "ipa": "/ˈwɪmɪn/"
+    },
+    "always": {
+     "zh": "总是、一向（表示频率最高的副词）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "have": {
+     "zh": "有、拥有（此处与 the last word 构成固定习语）",
+     "pos": "v.",
+     "ipa": "/hæv/"
+    },
+    "last": {
+     "zh": "最后的（指顺序上排在最末的）",
+     "pos": "adj.",
+     "ipa": "/lɑːst/"
+    },
+    "word": {
+     "zh": "话语、发言（此处指说话的机会、决定权）",
+     "pos": "n.",
+     "ipa": "/wɜːd/"
+    },
+    "have the last word": {
+     "zh": "最后说了算、一锤定音（习语，指争论或商量中由某人做最终决定）",
+     "pos": "phr.",
+     "ipa": "/hæv ðə lɑːst wɜːd/"
+    }
+   },
+   "explanation": "**重点单词**：women：女人（woman 的复数）；always：总是；last：最后的。\n**短语**：have the last word = 最后说了算、做最终决定，指商量或争执中最后拍板的人。\n**语法**：一般现在时搭配 always，表示经常性的习惯情况；women 是 woman 的不规则复数变化，同类变化如 man→men。\n**课文背景**：这是对话中带幽默色彩的一句：先生说要先让妻子看过才能定，正说明家里大事最终由妻子拍板，此句点出了这个笑点。\n**整句意思**：到头来还是女人说了算（家里面的大主意最终都是女人拿的）。"
   }
  ]
 }

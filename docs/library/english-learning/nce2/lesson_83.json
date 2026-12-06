@@ -6,149 +6,506 @@
    "zh": "前首相温特沃兹.莱恩先生在最近的大选中被击败。",
    "words": {
     "former": {
-     "zh": "从前的",
+     "zh": "前任的、以前的（指已卸任的前首相）",
      "pos": "adj.",
-     "ipa": "/ˈfɔɹmɚ/"
+     "ipa": "/ˈfɔːmə(r)/"
+    },
+    "Prime Minister": {
+     "zh": "首相、总理（政府首脑的职务名称）",
+     "pos": "n.",
+     "ipa": "/ˌpraɪm ˈmɪnɪstə(r)/"
     },
     "defeated": {
-     "zh": "打败",
+     "zh": "击败、打败（defeat 的过去分词，此指竞选失败）",
      "pos": "v.",
-     "ipa": "/dɪfˈit/"
+     "ipa": "/dɪˈfiːtɪd/"
+    },
+    "recent": {
+     "zh": "最近的、近来的（指刚刚发生的）",
+     "pos": "adj.",
+     "ipa": "/ˈriːsnt/"
     },
     "elections": {
-     "zh": "选举",
+     "zh": "选举、大选（election 的复数，指投票选出领导人）",
      "pos": "n.",
-     "ipa": "/ɪlˈɛkʃən/"
+     "ipa": "/ɪˈlekʃnz/"
     }
    },
-   "explanation": "**句型**：Mr. Wentworth Lane 作 The former Prime Minister 的同位语。\n**语法**：一般过去时的被动语态 was defeated；elections 用复数，指「大选」。\n**词组**：be defeated in...「在……中被击败」；former「前任的，以前的」。\n\n**本课词汇表**（词表中未在课文出现的词）：\n- **ex-** (prefix) （前缀，用于名词前）前......"
+   "explanation": "**重点单词**：former：前任的；defeated：被击败；recent：最近的；elections：大选。\n**短语**：Prime Minister = 首相；be defeated in the elections = 在选举中被击败。\n**语法**：一般过去时被动语态 was defeated，主语“前首相”是被选民击败的对象；Mr. Wentworth Lane 是主语的同位语，补充说明人名；in the recent elections 是时间状语。\n**整句意思**：前首相温特沃兹·莱恩先生在最近举行的大选中落选了。"
   },
   {
    "en": "He is now retiring from political life and has gone abroad.",
    "zh": "他现在退出了政界，到国外去了。",
-   "words": {},
-   "explanation": "**语法**：and 连接两个并列谓语：is retiring 为现在进行时，与 now 呼应，表示说话时正在进行的动作；has gone 为现在完成时，表示已完成的情况。\n**词组**：retire from...「退出……，从……退休」；go abroad「出国」。"
+   "words": {
+    "now": {
+     "zh": "现在、目前（指当下的状态）",
+     "pos": "adv.",
+     "ipa": "/naʊ/"
+    },
+    "retiring": {
+     "zh": "退出、引退（retire 的现在分词，此指退出政界）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪərɪŋ/"
+    },
+    "political": {
+     "zh": "政治的、政界的（与政治活动相关）",
+     "pos": "adj.",
+     "ipa": "/pəˈlɪtɪkl/"
+    },
+    "life": {
+     "zh": "生活、生涯（此指政治生涯）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "gone": {
+     "zh": "去、离开（go 的过去分词，表示已经离开）",
+     "pos": "v.",
+     "ipa": "/ɡɒn/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（副词，前不加介词）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    }
+   },
+   "explanation": "**重点单词**：retiring：退出、引退；political：政治的；abroad：在国外、到国外。\n**短语**：retire from = 从……退出/引退；political life = 政治生涯；go abroad = 出国。\n**语法**：and 连接两个并列谓语：is now retiring 是现在进行时，表示正在进行的转变；has gone abroad 是现在完成时，强调人已经离开、现在不在国内。\n**整句意思**：他眼下正在淡出政坛，而且人已经出国了。"
   },
   {
    "en": "My friend, Patrick, has always been a fanatical opponent of Mr. Lane's Radical Progressive Party.",
    "zh": "我的朋友帕特里克一直是莱恩先生的激进党的强烈反对者。",
    "words": {
+    "always": {
+     "zh": "一直、总是（强调从未改变）",
+     "pos": "adv.",
+     "ipa": "/ˈɔːlweɪz/"
+    },
+    "been": {
+     "zh": "是、成为（be 的过去分词，用于完成时态）",
+     "pos": "v.",
+     "ipa": "/biːn/"
+    },
     "fanatical": {
-     "zh": "狂热的",
+     "zh": "狂热的、极度的（指反对态度非常坚决强烈）",
      "pos": "adj.",
-     "ipa": "/fənˈætɪkəl/"
+     "ipa": "/fəˈnætɪkl/"
     },
     "opponent": {
-     "zh": "反对者，对手",
+     "zh": "反对者、对手（反对某主张或某方的人）",
      "pos": "n.",
-     "ipa": "/əpˈoʊnənt/"
+     "ipa": "/əˈpəʊnənt/"
     },
-    "radical": {
-     "zh": "激进的",
+    "Radical": {
+     "zh": "激进的（党派名称用词，指主张大刀阔斧变革）",
      "pos": "adj.",
-     "ipa": "/ˈɹædəkəl/"
+     "ipa": "/ˈrædɪkl/"
     },
-    "progressive": {
-     "zh": "进步的",
+    "Progressive": {
+     "zh": "进步的、前卫的（党派名称用词）",
      "pos": "adj.",
-     "ipa": "/pɹəɡɹˈɛsɪv/"
+     "ipa": "/prəˈɡresɪv/"
+    },
+    "Party": {
+     "zh": "政党、党派（Political party 的简称）",
+     "pos": "n.",
+     "ipa": "/ˈpɑːti/"
     }
    },
-   "explanation": "**句型**：Patrick 作 My friend 的同位语；of Mr. Lane's Radical Progressive Party 作 opponent 的后置定语。\n**语法**：has always been 为现在完成时，always 表示一贯如此。\n**词组**：an opponent of...「……的反对者」。"
+   "explanation": "**重点单词**：fanatical：狂热的；opponent：反对者；Radical Progressive Party：激进进步党（课文中译为“激进党”）。\n**短语**：a fanatical opponent of... = ……的强烈/死硬反对者；Mr. Lane's = 莱恩先生的（名词所有格）。\n**语法**：现在完成时 has always been，always 与完成时连用强调“自始至终都是”这一持续状态；Patrick 是主语 My friend 的同位语。\n**整句意思**：我的朋友帕特里克向来就是莱恩先生那个激进党的死对头，反对得特别坚决。"
   },
   {
    "en": "After the elections, Patrick went to the former Prime Minister's house.",
    "zh": "大选结束后，帕特里克来到了前首相的住处。",
    "words": {
+    "After": {
+     "zh": "在……之后（表示时间先后）",
+     "pos": "prep.",
+     "ipa": "/ˈɑːftə(r)/"
+    },
     "elections": {
-     "zh": "选举",
+     "zh": "选举、大选（election 的复数）",
      "pos": "n.",
-     "ipa": "/ɪlˈɛkʃən/"
+     "ipa": "/ɪˈlekʃnz/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
     },
     "former": {
-     "zh": "从前的",
+     "zh": "前任的、以前的（指已卸任的）",
      "pos": "adj.",
-     "ipa": "/ˈfɔɹmɚ/"
+     "ipa": "/ˈfɔːmə(r)/"
+    },
+    "house": {
+     "zh": "房子、住宅（此指前首相的住处）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
     }
    },
-   "explanation": "**语法**：the former Prime Minister's 为名词所有格「前首相的」。\n**词组**：go to...「去……」。"
+   "explanation": "**重点单词**：after：在……之后；went：去；former：前任的；house：住宅。\n**短语**：the former Prime Minister's house = 前首相的住处（名词所有格's 表所属）；after the elections = 大选之后。\n**语法**：一般过去时 went，叙述过去发生的一次动作；After the elections 是介词短语作时间状语，置于句首起强调作用。\n**整句意思**：大选过去之后，帕特里克跑到前首相的家去了一趟。"
   },
   {
    "en": "When he asked if Mr. Lane lived there, the policeman on duty told him that since his defeat, the ex-Prime Minister had gone abroad.",
    "zh": "当他询问莱恩先生是否住在那里时，值班的警察告诉他这位前首相落选后出国去了。",
    "words": {
-    "defeat": {
-     "zh": "打败",
+    "asked": {
+     "zh": "问、询问（ask 的过去式）",
      "pos": "v.",
-     "ipa": "/dɪfˈit/"
+     "ipa": "/ɑːskt/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "lived": {
+     "zh": "居住、住在（live 的过去式）",
+     "pos": "v.",
+     "ipa": "/lɪvd/"
+    },
+    "policeman": {
+     "zh": "警察（police + man，指男警察）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "on duty": {
+     "zh": "值班、值勤（指正在当班执行任务）",
+     "pos": "phr.",
+     "ipa": "/ɒn ˈdjuːti/"
+    },
+    "told": {
+     "zh": "告诉、告知（tell 的过去式）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "since": {
+     "zh": "自从、自……以后（引导时间）",
+     "pos": "prep.",
+     "ipa": "/sɪns/"
+    },
+    "defeat": {
+     "zh": "失败、落选（此处为名词，指竞选失利）",
+     "pos": "n.",
+     "ipa": "/dɪˈfiːt/"
+    },
+    "ex-Prime Minister": {
+     "zh": "前首相（前缀 ex- 表示“前任的、已卸任的”）",
+     "pos": "n.",
+     "ipa": "/ˌeks ˌpraɪm ˈmɪnɪstə(r)/"
     }
    },
-   "explanation": "**句型**：when 引导时间状语从句；if 引导宾语从句「是否」，作 asked 的宾语；that 引导宾语从句，作 told 的直接宾语（tell sb. that...）。\n**语法**：that 从句中用过去完成时 had gone，表示动作早于 told。\n**词组**：on duty「值班的」，作 policeman 的后置定语；since his defeat「自他落选以来」。"
+   "explanation": "**重点单词**：policeman：警察；on duty：值班；defeat：失败、落选；ex-Prime Minister：前首相（前缀 ex- 表“前任”）。\n**短语**：on duty = 值班中；since his defeat = 自从他落选后；ask if... = 询问是否……。\n**语法**：When 引导时间状语从句；从句中 if 引导宾语从句表“是否”，用过去式 lived 叙述过去的情况；主句中 that 引导宾语从句作 told 的直接宾语；had gone 是过去完成时，表示“出国”发生在“落选”（过去的过去）之后、说话之前。\n**整句意思**：他问莱恩先生是不是住在这儿，值班警察告诉他，那位前首相早在落选之后就出国了。"
   },
   {
    "en": "On the following day, Patrick went to the house again.",
    "zh": "第二天，帕特里克再次来到首相的住处。",
-   "words": {},
-   "explanation": "**词组**：on the following day「第二天」（= the next day），具体某一天用介词 on。"
+   "words": {
+    "On": {
+     "zh": "在（具体某一天前用介词 on）",
+     "pos": "prep.",
+     "ipa": "/ɒn/"
+    },
+    "following": {
+     "zh": "接着的、其次的（指接下来到来的那一天）",
+     "pos": "adj.",
+     "ipa": "/ˈfɒləʊɪŋ/"
+    },
+    "went": {
+     "zh": "去、前往（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "house": {
+     "zh": "房子、住处（此指前首相的住宅）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "again": {
+     "zh": "又、再（表示重复做同一件事）",
+     "pos": "adv.",
+     "ipa": "/əˈɡen/"
+    }
+   },
+   "explanation": "**重点单词**：following：接着的；went：去；again：又、再次。\n**短语**：on the following day = 第二天（具体某一天前用介词 on）；go to the house = 去那所房子。\n**语法**：一般过去时 went，继续叙述过去发生的事；On the following day 是时间状语置于句首，again 置于句尾表示“再一次”。\n**整句意思**：到了第二天，帕特里克又跑了一趟那所房子。"
   },
   {
    "en": "The same policeman was just walking slowly past the entrance, when Patrick asked the same question.",
    "zh": "昨天的那位警察正从门口慢慢走过，帕特里克上前问了和昨天同样的问题。",
-   "words": {},
-   "explanation": "**句型**：was walking 为过去进行时，提供背景；when 在此表示「正在这时……」，连接并列分句。\n**词组**：walk past...「从……旁边走过」；the same...「同一个……」。"
+   "words": {
+    "same": {
+     "zh": "同样的、同一个（与之前完全一致）",
+     "pos": "adj.",
+     "ipa": "/seɪm/"
+    },
+    "policeman": {
+     "zh": "警察、警员（负责看守巡逻的男性警察）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "slowly": {
+     "zh": "缓慢地、慢悠悠地（动作速度很慢）",
+     "pos": "adv.",
+     "ipa": "/ˈsləʊli/"
+    },
+    "past": {
+     "zh": "从……旁边经过（介词，表示经过某处）",
+     "pos": "prep.",
+     "ipa": "/pɑːst/"
+    },
+    "entrance": {
+     "zh": "入口、门口（建筑物的进入处）",
+     "pos": "n.",
+     "ipa": "/ˈentrəns/"
+    },
+    "asked": {
+     "zh": "问、询问（ask 的过去式，提出问题）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    },
+    "question": {
+     "zh": "问题（向别人提出、希望得到回答的话）",
+     "pos": "n.",
+     "ipa": "/ˈkwestʃən/"
+    }
+   },
+   "explanation": "**重点单词**：same：同样的；entrance：门口、入口；past：经过；question：问题。\n**短语**：the same + 名词 = 同一个/同样的；walk past the entrance = 走过门口；ask a question = 提问题。\n**语法**：was walking 是过去进行时，表示过去某一时刻正在进行的动作；when 在此意为「就在这时」，引出后续发生的事。\n**整句意思**：昨天那位警察刚好又慢悠悠地路过门口，这时帕特里克又问了他那个老问题。"
   },
   {
    "en": "Though a little suspicious this time, the policeman gave him the same answer.",
    "zh": "虽然那位警察这次有点疑心，但还是对他作了同样的回答。",
    "words": {
+    "though": {
+     "zh": "虽然、尽管（引导让步含义，此处直接引出形容词）",
+     "pos": "conj.",
+     "ipa": "/ðəʊ/"
+    },
+    "a little": {
+     "zh": "有点儿、稍许（修饰形容词，程度不大）",
+     "pos": "phr.",
+     "ipa": "/ə ˈlɪtl/"
+    },
     "suspicious": {
-     "zh": "怀疑的",
+     "zh": "起疑心的、觉得可疑的（心里犯嘀咕、不太相信）",
      "pos": "adj.",
-     "ipa": "/səspˈɪʃəs/"
+     "ipa": "/səˈspɪʃəs/"
+    },
+    "this time": {
+     "zh": "这一次（与前几次对比）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
+    },
+    "gave": {
+     "zh": "给（give 的过去式，此处指作出回答）",
+     "pos": "v.",
+     "ipa": "/ɡeɪv/"
+    },
+    "him": {
+     "zh": "他（宾格代词，指帕特里克）",
+     "pos": "pron.",
+     "ipa": "/hɪm/"
+    },
+    "answer": {
+     "zh": "回答、答复（对问题的回应）",
+     "pos": "n.",
+     "ipa": "/ˈɑːnsə/"
     }
    },
-   "explanation": "**句型**：Though (he was) a little suspicious this time 为让步状语从句，主从句主语一致时省略了主语和 be 动词。\n**词组**：a little + 形容词「有点……」；give sb. an answer「给某人答复」。"
+   "explanation": "**重点单词**：though：虽然；suspicious：起疑心的；answer：回答。\n**短语**：a little + 形容词 = 有点儿……；give sb. an answer = 给某人一个回答；this time = 这一次。\n**语法**：Though a little suspicious this time 是省略结构，补全为 Though he was a little suspicious this time；主句中 gave him the same answer 是双宾语结构，him 是间接宾语，the same answer 是直接宾语。\n**整句意思**：虽然警察这回心里已经有点犯嘀咕了，可还是给了他同样的回答。"
   },
   {
    "en": "The day after, Patrick went to the house once more and asked exactly the same question.",
    "zh": "第三天，帕特里克又去了，提出了同前两天完全一样的问题。",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列谓语 went 和 asked。\n**词组**：the day after「次日，第二天」（此处指第二次来访的次日，即第三天）；once more「再一次」；exactly the same「完全一样的」。"
+   "words": {
+    "the day after": {
+     "zh": "第二天（指前面提到的日子之后的那天）",
+     "pos": "phr.",
+     "ipa": "/ðə deɪ ˈɑːftə/"
+    },
+    "house": {
+     "zh": "房子、住宅（此处指莱恩先生的家）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "once more": {
+     "zh": "再一次、又一次（重复做某事）",
+     "pos": "phr.",
+     "ipa": "/wʌns mɔː/"
+    },
+    "exactly": {
+     "zh": "恰恰、完全地（强调一模一样、分毫不差）",
+     "pos": "adv.",
+     "ipa": "/ɪɡˈzæktli/"
+    },
+    "went": {
+     "zh": "去（go 的过去式）",
+     "pos": "v.",
+     "ipa": "/went/"
+    },
+    "asked": {
+     "zh": "问（ask 的过去式）",
+     "pos": "v.",
+     "ipa": "/ɑːskt/"
+    }
+   },
+   "explanation": "**重点单词**：exactly：完全地、恰恰；once more：再一次。\n**短语**：the day after = 第二天；once more = 又一次；exactly the same = 完全一样。\n**语法**：went ... and asked 是并列谓语，两个过去式动词共用一个主语，按先后顺序叙述动作。\n**课文背景**：帕特里克连续几天到落选的前首相家门口问同一个问题，像在故意试探，所以警察的耐心逐渐耗尽。\n**整句意思**：第三天，帕特里克又跑到那所房子去，把那个问题原封不动地又问了一遍。"
   },
   {
    "en": "This time, the policeman lost his temper.",
    "zh": "这一次警察火了。",
-   "words": {},
-   "explanation": "**词组**：lose one's temper「发脾气，发火」；this time「这次」。"
+   "words": {
+    "this time": {
+     "zh": "这一次（这次终于……）",
+     "pos": "phr.",
+     "ipa": "/ðɪs taɪm/"
+    },
+    "policeman": {
+     "zh": "警察（还是那位看门的警察）",
+     "pos": "n.",
+     "ipa": "/pəˈliːsmən/"
+    },
+    "lost": {
+     "zh": "失去、丧失（lose 的过去式，此处指控制不住脾气）",
+     "pos": "v.",
+     "ipa": "/lɒst/"
+    },
+    "temper": {
+     "zh": "脾气（temper 指人的火气、怒气）",
+     "pos": "n.",
+     "ipa": "/ˈtempə/"
+    },
+    "his": {
+     "zh": "他的（第三人称男性所有格）",
+     "pos": "pron.",
+     "ipa": "/hɪz/"
+    }
+   },
+   "explanation": "**重点单词**：lost：失去；temper：脾气。\n**短语**：lose one's temper = 发脾气、忍不住发火，是英语中表达动怒的固定说法；this time = 这一次。\n**语法**：一般过去时叙述过去发生的事；lose 是不规则动词，过去式为 lost；his temper 中 his 是所有格，说明脾气是警察自己的。\n**整句意思**：这回警察终于按捺不住、火气上来了。"
   },
   {
    "en": "\"I told you yesterday and the day before yesterday,\" he shouted, \"Mr. Lane was defeated in the elections.",
    "zh": "「我昨天和前天都告诉过您了，」他大叫着，「莱恩先生在大选中被击败了。",
    "words": {
-    "defeated": {
-     "zh": "打败",
+    "told": {
+     "zh": "告诉（tell 的过去式，把话说给别人听）",
      "pos": "v.",
-     "ipa": "/dɪfˈit/"
+     "ipa": "/təʊld/"
+    },
+    "yesterday": {
+     "zh": "昨天（说话前一天）",
+     "pos": "adv.",
+     "ipa": "/ˈjestədeɪ/"
+    },
+    "the day before yesterday": {
+     "zh": "前天（昨天的前一天）",
+     "pos": "phr.",
+     "ipa": "/ðə deɪ bɪˈfɔː ˈjestədeɪ/"
+    },
+    "shouted": {
+     "zh": "大声喊叫（shout 的过去式，因恼火而提高嗓门）",
+     "pos": "v.",
+     "ipa": "/ˈʃaʊtɪd/"
+    },
+    "defeated": {
+     "zh": "击败、打败（defeat 的过去分词，用于被动语态，指竞选落败）",
+     "pos": "v.",
+     "ipa": "/dɪˈfiːtɪd/"
     },
     "elections": {
-     "zh": "选举",
+     "zh": "选举（election 的复数，指大选投票活动）",
      "pos": "n.",
-     "ipa": "/ɪlˈɛkʃən/"
+     "ipa": "/ɪˈlekʃənz/"
+    },
+    "Mr. Lane": {
+     "zh": "莱恩先生（课文中的前首相，专有名词）",
+     "pos": "n.",
+     "ipa": "/mɪstə leɪn/"
     }
    },
-   "explanation": "**句型**：直接引语被 he shouted 隔开，分成前后两段；he shouted 为「主语 + 谓语」的陈述语序。\n**语法**：引语中 was defeated 为被动语态。\n**词组**：the day before yesterday「前天」。"
+   "explanation": "**重点单词**：told：告诉；shouted：喊叫；defeated：被打败。\n**短语**：the day before yesterday = 前天；be defeated in the elections = 在选举中落败。\n**语法**：引号内是直接引语，he shouted 是插入语，说明说话人及方式；was defeated 是一般过去时的被动语态，莱恩先生是「被打败」的一方，所以用被动。\n**课文背景**：莱恩先生是课文中的前首相，在最近的大选中落选，警察每天都要向访客重复这个答案。\n**整句意思**：「我昨天和前天都跟您说过了，」他扯着嗓子喊，「莱恩先生在大选中输掉了。"
   },
   {
    "en": "He has retired from political life and gone to live abroad!\"",
    "zh": "他已经退出了政界去国外了！」",
-   "words": {},
-   "explanation": "**句型**：and 连接两个并列的谓语，助动词 has 共用（has retired 和 (has) gone）。\n**词组**：retire from political life「退出政界」；live abroad「旅居国外」。"
+   "words": {
+    "retired": {
+     "zh": "退休、退出（retire 的过去分词，指不再从事某种职业）",
+     "pos": "v.",
+     "ipa": "/rɪˈtaɪəd/"
+    },
+    "political": {
+     "zh": "政治的、政界的（与政治活动相关）",
+     "pos": "adj.",
+     "ipa": "/pəˈlɪtɪkl/"
+    },
+    "life": {
+     "zh": "生涯、生活（此处指政治生涯）",
+     "pos": "n.",
+     "ipa": "/laɪf/"
+    },
+    "gone": {
+     "zh": "去了（go 的过去分词，指已经动身前往）",
+     "pos": "v.",
+     "ipa": "/ɡɒn/"
+    },
+    "live": {
+     "zh": "居住、生活（在某地长期住下）",
+     "pos": "v.",
+     "ipa": "/lɪv/"
+    },
+    "abroad": {
+     "zh": "在国外、到国外（本国家以外的外国）",
+     "pos": "adv.",
+     "ipa": "/əˈbrɔːd/"
+    }
+   },
+   "explanation": "**重点单词**：retired：退出；political life：政治生涯；abroad：国外。\n**短语**：retire from ... = 从……中退出；go to live abroad = 去国外定居。\n**语法**：has retired ... and (has) gone ... 是现在完成时的并列谓语，第二个 has 被省略；完成时强调动作已完成并对现在造成影响——人现在不在政坛、也不在国内了。\n**课文背景**：政客在大选中落选后退出政坛、移居国外，是课文中交代莱恩先生现状的收尾之语。\n**整句意思**：他已经告别政坛，搬到国外去住了！"
   },
   {
    "en": "\"I know,\" answered Patrick, \"but I love to hear you say it!\"",
    "zh": "「这我都知道，」帕特里克说，「可我就是喜欢听你说出这些！」",
-   "words": {},
-   "explanation": "**句型**：answered Patrick 为倒装语序（引述部分的主语为名词时，放在引语中间可倒装）；but 连接两个并列分句，表转折。\n**词组**：love to do sth.「喜爱做某事」；hear sb. do sth.「听见某人做某事」，hear 后接不带 to 的不定式作宾语补足语。"
+   "words": {
+    "know": {
+     "zh": "知道、明白（表示对所说内容已完全了解）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "answered": {
+     "zh": "回答、答道（answer 的过去式，引出所说的话）",
+     "pos": "v.",
+     "ipa": "/ˈɑːnsəd/"
+    },
+    "Patrick": {
+     "zh": "帕特里克（男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈpætrɪk/"
+    },
+    "but": {
+     "zh": "但是、可是（表转折，引出与前面不同的内容）",
+     "pos": "conj.",
+     "ipa": "/bʌt/"
+    },
+    "love": {
+     "zh": "喜爱、热爱（love to do sth 表示非常喜欢做某事）",
+     "pos": "v.",
+     "ipa": "/lʌv/"
+    },
+    "hear": {
+     "zh": "听见、听到（强调听到的结果）",
+     "pos": "v.",
+     "ipa": "/hɪə/"
+    },
+    "say": {
+     "zh": "说、讲（此处 say 前省略 to，表听到的动作）",
+     "pos": "v.",
+     "ipa": "/seɪ/"
+    },
+    "it": {
+     "zh": "它（指代对方刚才说的那番话）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：know：知道；answered：回答；love：喜欢；hear：听见。\n**短语**：love to do sth = 喜爱做某事；hear you say it = 听你亲口说出来。\n**语法**：answered 是引述动词，用一般过去时引出直接引语；but 表转折；hear 是感官动词，后接「宾语+省略 to 的不定式」，即 hear you say（完整听到你说这件事），it 指代对方刚说的那番内容。\n**整句意思**：这些道理我全都明白，可我偏偏就爱听你亲口说出来！"
   }
  ]
 }

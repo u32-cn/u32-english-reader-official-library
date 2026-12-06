@@ -4,150 +4,692 @@
   {
    "en": "Is that you, John?",
    "zh": "是你吗，约翰？",
-   "words": {},
-   "explanation": "**语法**：that 指代电话另一端的人。\n**词组**：Is that you?「是你吗？」，电话用语；John 为呼语。"
+   "words": {
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式，此句疑问句中提前到句首）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that": {
+     "zh": "那、那个（电话用语中用来指电话线另一端的“你”）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "you": {
+     "zh": "你、您（第二人称代词）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "John": {
+     "zh": "约翰（常见男子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/dʒɒn/"
+    },
+    "is that you": {
+     "zh": "是你吗（英语打电话时确认对方身份的固定问法）",
+     "pos": "phr.",
+     "ipa": "/ɪz ðæt juː/"
+    }
+   },
+   "explanation": "**重点单词**：that：这里不是“那个”的意思，打电话时习惯用它指对方；John：约翰，男子名。\n**短语**：Is that you? = 是你吗，电话里辨认对方身份的固定说法。\n**语法**：一般疑问句把 be 动词 is 提到句首。英语打电话的惯例是：this 指自己，that 指对方，所以问“你是约翰吗”要说 Is that you?，而不说 Are you John?\n**课文背景**：这是一段电话对话的开场，说话人拿起电话后先确认对方是不是约翰。\n**整句意思**：喂，听声音那边是约翰吗？"
   },
   {
    "en": "Yes, speaking.",
    "zh": "是我，请讲。",
-   "words": {},
-   "explanation": "**词组**：speaking「是我（本人在讲）」，电话用语，是 This is John speaking「我是约翰」的省略。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答）",
+     "pos": "adv.",
+     "ipa": "/jes/"
+    },
+    "speaking": {
+     "zh": "说、讲话（speak 的现在分词；电话用语中相当于“我就是本人”）",
+     "pos": "v.",
+     "ipa": "/ˈspiːkɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：speaking：这里是电话固定用语，意思相当于“我就是（约翰）”，不是“正在讲话”。\n**语法**：省略句，完整形式是 Yes, (this is John) speaking.，口语中能省略的部分都省掉了。\n**课文背景**：英语电话礼仪：对方问 Is that you? 时，本人回答 Yes, speaking.，意思是“我就是，请讲”，而不说 I am John。\n**整句意思**：对，我就是约翰，你请说。"
   },
   {
    "en": "Tell Mary we'll be late for dinner this evening.",
    "zh": "你告诉玛丽，今晚吃饭将晚到一会儿。",
-   "words": {},
-   "explanation": "**句型**：祈使句 Tell + 宾语 Mary + 省略 that 的宾语从句。\n**词组**：be late for「……迟到」；tell sb. + 从句「告诉某人……」。"
+   "words": {
+    "tell": {
+     "zh": "告诉、转告（把消息传达给某人）",
+     "pos": "v.",
+     "ipa": "/tel/"
+    },
+    "we'll": {
+     "zh": "我们将（we will 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/wiːl/"
+    },
+    "late": {
+     "zh": "迟的、晚到的（比约定时间晚）",
+     "pos": "adj.",
+     "ipa": "/leɪt/"
+    },
+    "for": {
+     "zh": "对于（表示“对某件事而言”）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "dinner": {
+     "zh": "正餐、晚饭（一天中的主餐）",
+     "pos": "n.",
+     "ipa": "/ˈdɪnə/"
+    },
+    "evening": {
+     "zh": "傍晚、晚上（this evening 即“今天晚上”）",
+     "pos": "n.",
+     "ipa": "/ˈiːvnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：tell：告诉、转告；late：晚的；dinner：这里指晚饭。\n**短语**：be late for + 事情 = 做……要迟到；this evening = 今天晚上。\n**语法**：we'll 是 we will 的缩写，用一般将来时表示“将会晚到”；tell 后面的宾语从句省略了连接词 that，构成 tell sb. (that)... “告诉某人某事”的句型。\n**整句意思**：麻烦你转告玛丽一声，我们今天晚上吃饭要迟一点才能到。"
   },
   {
    "en": "I'm afraid I don't understand.",
    "zh": "恐怕我还不明白您的意思。",
-   "words": {},
-   "explanation": "**句型**：I'm afraid (that)...「恐怕……」，委婉表达。\n**词组**：be afraid + that 从句。"
+   "words": {
+    "I'm": {
+     "zh": "我是（I am 的缩写；I'm afraid 已成为固定客套话）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "afraid": {
+     "zh": "害怕的、恐怕（本义“害怕”，I'm afraid 中是委婉的客气说法）",
+     "pos": "adj.",
+     "ipa": "/əˈfreɪd/"
+    },
+    "I": {
+     "zh": "我（第一人称单数主格代词，永远大写）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，构成一般现在时否定式）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "understand": {
+     "zh": "明白、理解（懂得对方的意思）",
+     "pos": "v.",
+     "ipa": "/ˌʌndəˈstænd/"
+    }
+   },
+   "explanation": "**重点单词**：afraid：本义“害怕的”，但 I'm afraid 是客气的委婉用语，意为“恐怕、很抱歉”；understand：明白、理解。\n**语法**：I'm afraid 后面省略了 that，直接接从句 I don't understand；don't 是 do not 的缩写，主语 I 后用 do 构成否定。\n**整句意思**：不好意思，我还没听明白你说的是什么意思。"
   },
   {
    "en": "Hasn't Mary told you?",
    "zh": "玛丽没有告诉你吗？",
-   "words": {},
-   "explanation": "**语法**：现在完成时的否定疑问句，表示惊讶「难道没……吗？」。"
+   "words": {
+    "hasn't": {
+     "zh": "没有（has not 的缩写，构成现在完成时的否定或否定疑问）",
+     "pos": "phr.",
+     "ipa": "/ˈhæznt/"
+    },
+    "Mary": {
+     "zh": "玛丽（常见女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈmeəri/"
+    },
+    "told": {
+     "zh": "告诉（tell 的过去分词，与 hasn't 搭配表示“还没告诉过”）",
+     "pos": "v.",
+     "ipa": "/təʊld/"
+    },
+    "you": {
+     "zh": "你（此处作 told 的宾语）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    }
+   },
+   "explanation": "**重点单词**：told：tell 的过去分词，和 hasn't 搭配构成现在完成时“（到现在为止）没有告诉过”。\n**语法**：Hasn't Mary told you? 是现在完成时的否定疑问句，相当于 Has Mary not told you?。否定疑问带有惊讶或责备的口气，言外之意是“这件事她早就该告诉你了”。\n**整句意思**：玛丽难道没跟你说过这件事吗？"
   },
   {
    "en": "She invited Charlotte and me to dinner this evening.",
    "zh": "她邀请我和夏洛特今晚去吃饭。",
-   "words": {},
-   "explanation": "**语法**：一般过去时 invited；Charlotte and me 作宾语，用宾格 me。\n**词组**：invite sb. to dinner「邀请某人吃饭」；this evening「今天晚上」。"
+   "words": {
+    "she": {
+     "zh": "她（第三人称单数女性主格代词）",
+     "pos": "pron.",
+     "ipa": "/ʃiː/"
+    },
+    "invited": {
+     "zh": "邀请（invite 的过去式，说明邀请已经发生）",
+     "pos": "v.",
+     "ipa": "/ɪnˈvaɪtɪd/"
+    },
+    "Charlotte": {
+     "zh": "夏洛特（常见女子名，专有名词）",
+     "pos": "n.",
+     "ipa": "/ˈʃɑːlət/"
+    },
+    "me": {
+     "zh": "我（第一人称单数宾格，作动词宾语时用 me 不用 I）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "to dinner": {
+     "zh": "去吃饭、赴宴（invite sb. to dinner 固定搭配）",
+     "pos": "phr.",
+     "ipa": "/tə ˈdɪnə/"
+    },
+    "this evening": {
+     "zh": "今天晚上（指说话当天晚上）",
+     "pos": "phr.",
+     "ipa": "/ðɪs ˈiːvnɪŋ/"
+    }
+   },
+   "explanation": "**重点单词**：invited：邀请，过去式说明这是已经发出的邀请；me：我，宾格形式。\n**短语**：invite sb. to dinner = 邀请某人吃饭；this evening = 今晚。\n**语法**：invited 用一般过去时叙述已发生的动作；Charlotte and me 并列作 invite 的宾语，所以用宾格 me 而不是 I；to dinner 中的 to 表示“去参加”。\n**整句意思**：她请了我和夏洛特今晚过去吃晚饭。"
   },
   {
    "en": "I said I would be at your house at six o'clock.",
    "zh": "我说过我6点到你家。",
-   "words": {},
-   "explanation": "**语法**：said 引导宾语从句，will 后移为 would（间接引语）。\n**词组**：at one's house「在某人家里」；at + 时刻「在……点」。"
+   "words": {
+    "said": {
+     "zh": "说、讲过（say 的过去式，指此前说过的话）",
+     "pos": "v.",
+     "ipa": "/sed/"
+    },
+    "would": {
+     "zh": "将、会（will 的过去式，表示从过去看的将来）",
+     "pos": "v.",
+     "ipa": "/wʊd/"
+    },
+    "at": {
+     "zh": "在（at your house 表地点，at six o'clock 表时刻）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称所有格）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "house": {
+     "zh": "房子、家（此指对方的住处）",
+     "pos": "n.",
+     "ipa": "/haʊs/"
+    },
+    "six": {
+     "zh": "六（数词）",
+     "pos": "num.",
+     "ipa": "/sɪks/"
+    },
+    "o'clock": {
+     "zh": "……点钟（用于整点时间，如 six o'clock 六点钟）",
+     "pos": "adv.",
+     "ipa": "/əˈklɒk/"
+    }
+   },
+   "explanation": "**重点单词**：said：说（say 的过去式）；would：将、会（will 的过去式）；house：房子、家；o'clock：……点钟。\n**短语**：at your house = 在你家；at six o'clock = 在六点钟。\n**语法**：I said 后接宾语从句 I would be...。主句是过去时，从句里的「将来」也要跟着用过去形式 would（will 的过去式），这叫「时态一致」。具体时刻前用介词 at：at six o'clock。\n**整句意思**：我之前说过，六点钟我会到你家。"
   },
   {
    "en": "But my boss wants me to do some extra work.",
    "zh": "但老板要我加班。",
    "words": {
+    "boss": {
+     "zh": "老板、上司（指发号施令的人）",
+     "pos": "n.",
+     "ipa": "/bɒs/"
+    },
+    "wants": {
+     "zh": "想要、要求（want 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/wɒnts/"
+    },
+    "me": {
+     "zh": "我（I 的宾格，作 wants 的宾语）",
+     "pos": "pron.",
+     "ipa": "/miː/"
+    },
+    "do": {
+     "zh": "做、干（这里是不定式 to do 的一部分）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "some": {
+     "zh": "一些（用于肯定句，此处不必译出）",
+     "pos": "det.",
+     "ipa": "/sʌm/"
+    },
     "extra": {
-     "zh": "额外的",
+     "zh": "额外的、附加的（正常工作之外多出来的）",
      "pos": "adj.",
-     "ipa": "/ˈɛkstɹə/"
+     "ipa": "/ˈekstrə/"
+    },
+    "work": {
+     "zh": "工作、活儿（不可数名词）",
+     "pos": "n.",
+     "ipa": "/wɜːk/"
     }
    },
-   "explanation": "**句型**：want sb. to do sth.「要某人做某事」。\n**词组**：extra work「额外工作」，即加班。"
+   "explanation": "**重点单词**：boss：老板；extra：额外的；work：工作；wants：想要。\n**短语**：want sb. to do sth. = 想要某人做某事；do some extra work = 做额外的工作（即「加班」）。\n**语法**：wants me to do 是「want + 宾语 + to do 不定式」结构，me 是宾语，to do some extra work 是宾语补足语，说明要「我」去做的事。一般现在时 wants 表示老板目前的要求。\n**整句意思**：可是老板要我再干点额外的活儿。"
   },
   {
    "en": "I'll have to stay at the office.",
    "zh": "我不得不留在办公室。",
-   "words": {},
-   "explanation": "**语法**：I'll have to = I will have to「将不得不」。\n**词组**：stay at the office「留在办公室」。"
+   "words": {
+    "I'll": {
+     "zh": "我将、我会（I will 的缩写，will 表将来）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "have to": {
+     "zh": "必须、不得不（后接动词原形，强调客观原因所迫）",
+     "pos": "phr.",
+     "ipa": "/ˈhæv tə/"
+    },
+    "stay": {
+     "zh": "留下、待在（不离开某地）",
+     "pos": "v.",
+     "ipa": "/steɪ/"
+    },
+    "at": {
+     "zh": "在（表示所在的地点）",
+     "pos": "prep.",
+     "ipa": "/æt/"
+    },
+    "office": {
+     "zh": "办公室、办公场所",
+     "pos": "n.",
+     "ipa": "/ˈɒfɪs/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指双方都知道的办公室）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    }
+   },
+   "explanation": "**重点单词**：have to：不得不、必须；stay：留下、待在；office：办公室。\n**短语**：have to + 动词原形 = 不得不做某事；stay at the office = 待在办公室。\n**语法**：I'll = I will，一般将来时，表示「将会」。have to 后面必须跟动词原形 stay。have to 强调客观情况所迫，比 must 更突出「没办法、不得不」的语气。\n**整句意思**：看来我只好留在办公室里了。"
   },
   {
    "en": "I don't know when I'll finish.",
    "zh": "不知道什么时候才能结束。",
-   "words": {},
-   "explanation": "**语法**：when 引导宾语从句，用陈述语序；主句现在时，从句可用将来时。\n**词组**：I don't know + 疑问词从句「我不知道……」。"
+   "words": {
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "know": {
+     "zh": "知道、了解",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "when": {
+     "zh": "什么时候（引导宾语从句）",
+     "pos": "conj.",
+     "ipa": "/wen/"
+    },
+    "I'll": {
+     "zh": "我将、我会（I will 的缩写）",
+     "pos": "phr.",
+     "ipa": "/aɪl/"
+    },
+    "finish": {
+     "zh": "完成、结束（指把工作干完）",
+     "pos": "v.",
+     "ipa": "/ˈfɪnɪʃ/"
+    }
+   },
+   "explanation": "**重点单词**：know：知道；when：什么时候；finish：完成、结束。\n**短语**：don't know = 不知道。\n**语法**：when I'll finish 是宾语从句，作 know 的宾语。注意从句要用陈述语序（when + 主语 + will finish），不能写成疑问语序 when will I finish。will finish 用一般将来时，因为结束的时间还不确定。\n**整句意思**：我也说不准什么时候能干完。"
   },
   {
    "en": "Oh, and by the way, my wife wants to know if Mary needs any help.",
    "zh": "喔，顺便问一问，我妻子想知道玛丽是否需要帮忙。",
-   "words": {},
-   "explanation": "**语法**：if 引导宾语从句「是否」，用陈述语序。\n**词组**：by the way「顺便问一下」；want to know「想知道」；need help「需要帮忙」。"
+   "words": {
+    "Oh": {
+     "zh": "哦、喔（感叹词，表示想起某事）",
+     "pos": "interj.",
+     "ipa": "/əʊ/"
+    },
+    "by the way": {
+     "zh": "顺便说一下、顺便问一句（转换话题时的口头语）",
+     "pos": "phr.",
+     "ipa": "/baɪ ðə ˈweɪ/"
+    },
+    "wife": {
+     "zh": "妻子、太太",
+     "pos": "n.",
+     "ipa": "/waɪf/"
+    },
+    "know": {
+     "zh": "知道、了解（want to know 想知道）",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "if": {
+     "zh": "是否（引导宾语从句，相当于 whether）",
+     "pos": "conj.",
+     "ipa": "/ɪf/"
+    },
+    "needs": {
+     "zh": "需要（need 的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/niːdz/"
+    },
+    "any": {
+     "zh": "任何、一些（多用于疑问句和否定句）",
+     "pos": "det.",
+     "ipa": "/ˈeni/"
+    },
+    "help": {
+     "zh": "帮助、帮忙（此句中为名词）",
+     "pos": "n.",
+     "ipa": "/help/"
+    }
+   },
+   "explanation": "**重点单词**：by the way：顺便说一下（插入新话题时用）；if：是否；needs：需要。\n**短语**：by the way = 顺便问一下；want to know = 想知道；needs any help = 需要帮忙。\n**语法**：if Mary needs any help 是宾语从句，作 know 的宾语；这里的 if 意思是「是否」（相当于 whether），从句用陈述语序。any 多用于疑问句和否定句中。\n**整句意思**：哦对了，顺便替我太太问一句——玛丽那边要不要帮忙？"
   },
   {
    "en": "I don't know what you're talking about.",
    "zh": "我不知道您在说些什么。",
-   "words": {},
-   "explanation": "**语法**：what 引导宾语从句，作 talking about 的介词宾语，介词 about 留在句末。\n**词组**：talk about「谈论」。"
+   "words": {
+    "don't": {
+     "zh": "不（do not 的缩写，构成否定句）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    },
+    "know": {
+     "zh": "知道、明白",
+     "pos": "v.",
+     "ipa": "/nəʊ/"
+    },
+    "what": {
+     "zh": "什么（引导宾语从句，同时在从句中作 about 的宾语）",
+     "pos": "pron.",
+     "ipa": "/wɒt/"
+    },
+    "you're": {
+     "zh": "你正在（you are 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/jʊə(r)/"
+    },
+    "talking": {
+     "zh": "说、谈论（talk 的现在分词，构成进行时）",
+     "pos": "v.",
+     "ipa": "/ˈtɔːkɪŋ/"
+    },
+    "about": {
+     "zh": "关于（介词，与 what 搭配表谈论的内容）",
+     "pos": "prep.",
+     "ipa": "/əˈbaʊt/"
+    }
+   },
+   "explanation": "**重点单词**：what：什么；talking：说、谈（talk 的现在分词）；about：关于。\n**短语**：talk about = 谈论、说某事。\n**语法**：what you're talking about 是宾语从句，作 know 的宾语，从句用陈述语序。you're talking 是现在进行时（be + talking），指「此刻正在说」。what 实际上是介词 about 的宾语，正常语序相当于 talking about what。\n**整句意思**：我完全不明白您说的是什么意思。"
   },
   {
    "en": "That is John Smith, isn't it?",
    "zh": "你是约翰·史密斯，对吗？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，遵循「前肯后否」：That is 为肯定，简短问句用否定 isn't it，用 it 代替 that。"
+   "words": {
+    "that": {
+     "zh": "那、那个（此指认对方就是某人）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "john": {
+     "zh": "约翰（常见英文男子名）",
+     "pos": "n.",
+     "ipa": "/dʒɒn/"
+    },
+    "smith": {
+     "zh": "史密斯（常见英文姓氏）",
+     "pos": "n.",
+     "ipa": "/smɪθ/"
+    },
+    "isn't": {
+     "zh": "不是（is not 的缩写，置于句尾构成反问）",
+     "pos": "phr.",
+     "ipa": "/ˈɪznt/"
+    },
+    "it": {
+     "zh": "它（此处回指前文的 that，避免重复）",
+     "pos": "pron.",
+     "ipa": "/ɪt/"
+    }
+   },
+   "explanation": "**重点单词**：that：那个（此指认对方身份）；isn't：is not 的缩写「不是」。\n**短语**：isn't it = 附在句尾的「是吧/对吗」。\n**语法**：这是一个反意疑问句（附加疑问句）：前半句 That is John Smith 用肯定，句尾 isn't it 用否定，一正一反，用来向对方求证身份；句尾的 it 回指前面的 that。\n**整句意思**：您就是约翰·史密斯先生，没错吧？"
   },
   {
    "en": "Yes, I'm John Smith.",
    "zh": "是的，我是约翰·史密斯。",
-   "words": {},
-   "explanation": "**语法**：肯定简答，I'm = I am。"
+   "words": {
+    "yes": {
+     "zh": "是的、对（表示肯定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/jes/"
+    },
+    "i'm": {
+     "zh": "我是（I am 的缩写，自我介绍姓名的常用形式）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "am": {
+     "zh": "是（be 动词的第一人称单数形式）",
+     "pos": "v.",
+     "ipa": "/əm/"
+    },
+    "john": {
+     "zh": "约翰（常见英文男子名）",
+     "pos": "n.",
+     "ipa": "/dʒɒn/"
+    },
+    "smith": {
+     "zh": "史密斯（常见英文姓氏）",
+     "pos": "n.",
+     "ipa": "/smɪθ/"
+    }
+   },
+   "explanation": "**重点单词**：yes：是的（肯定回答）；I'm：我是。\n**语法**：I'm 是 I am 的缩写，am 与主语 I 搭配使用；介绍自己姓名用「I'm + 姓名」这一最简句型，无需加动词 do。\n**整句意思**：对，我就是约翰·史密斯。"
   },
   {
    "en": "You are John Smith, the engineer, aren't you?",
    "zh": "你是工程师约翰·史密斯，对吗？",
-   "words": {},
-   "explanation": "**句型**：反意疑问句，are 肯定 → aren't 否定。\n**词组**：the engineer 为同位语，补充说明 John Smith 的身份。"
+   "words": {
+    "you": {
+     "zh": "你、您（第二人称代词主格）",
+     "pos": "pron.",
+     "ipa": "/juː/"
+    },
+    "are": {
+     "zh": "是（be 动词的第二人称形式）",
+     "pos": "v.",
+     "ipa": "/ɑː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这个人）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "engineer": {
+     "zh": "工程师（从事工程技术工作的专业人员）",
+     "pos": "n.",
+     "ipa": "/ˌendʒɪˈnɪə/"
+    },
+    "aren't": {
+     "zh": "不是吗（are not 的缩写，置于句尾构成反问）",
+     "pos": "phr.",
+     "ipa": "/ɑːnt/"
+    }
+   },
+   "explanation": "**重点单词**：engineer：工程师；aren't：are not 的缩写。\n**短语**：John Smith, the engineer 中 the engineer 是同位语，紧跟人名补充说明其职业身份。\n**语法**：又一个反意疑问句：前半句 You are... 用肯定，句尾 aren't you 用否定提问；注意附加问句的动词与主句保持一致（are → aren't you）。\n**整句意思**：您就是那位当工程师的约翰·史密斯先生，对吧？"
   },
   {
    "en": "That's right.",
    "zh": "对。",
-   "words": {},
-   "explanation": "**词组**：That's right.「对了」，肯定对方说法。"
+   "words": {
+    "that": {
+     "zh": "那（指代对方刚才说的内容）",
+     "pos": "pron.",
+     "ipa": "/ðæt/"
+    },
+    "is": {
+     "zh": "是（be 动词的第三人称单数形式）",
+     "pos": "v.",
+     "ipa": "/ɪz/"
+    },
+    "that's": {
+     "zh": "那是……（That is 的缩写形式）",
+     "pos": "phr.",
+     "ipa": "/ðæts/"
+    },
+    "right": {
+     "zh": "对的、正确的（口语中确认对方说得没错）",
+     "pos": "adj.",
+     "ipa": "/raɪt/"
+    },
+    "that's right": {
+     "zh": "没错、说得对（确认对方所说属实的常用应答语）",
+     "pos": "phr.",
+     "ipa": "/ðæts raɪt/"
+    }
+   },
+   "explanation": "**重点单词**：right：对的、没错。\n**短语**：That's right = 口语中「说得对/正是这样」的应答语，用来确认对方的话完全正确。\n**语法**：That's 是 That is 的缩写；这是口语省略说法，用 that 指代对方刚说的整件事，说「那（件事）是对的」。\n**整句意思**：没错，正是这样。"
   },
   {
    "en": "You work for the Overseas Engineering Company, don't you?",
    "zh": "你在海外工程公司上班，是吗？",
    "words": {
+    "work": {
+     "zh": "工作、上班（指从事某种职业）",
+     "pos": "v.",
+     "ipa": "/wɜːk/"
+    },
+    "for": {
+     "zh": "为、在（work for 表示受雇于某单位）",
+     "pos": "prep.",
+     "ipa": "/fɔː/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，用于专有公司名前）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
     "overseas": {
-     "zh": "海外的，国外的",
+     "zh": "海外的、跨国的（在国境以外的）",
      "pos": "adj.",
-     "ipa": "/ˈoʊvɚsˈiz/"
+     "ipa": "/ˌəʊvəˈsiːz/"
     },
     "engineering": {
-     "zh": "工程",
+     "zh": "工程、工程学（工程技术领域）",
      "pos": "n.",
-     "ipa": "/ˈɛndʒənˈɪɹɪŋ/"
+     "ipa": "/ˌendʒɪˈnɪərɪŋ/"
     },
     "company": {
-     "zh": "公司",
+     "zh": "公司（企业单位）",
      "pos": "n.",
-     "ipa": "/ˈkʌmpənˌi/"
+     "ipa": "/ˈkʌmpəni/"
+    },
+    "don't": {
+     "zh": "不（do not 的缩写，置于句尾构成否定反问）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
     }
    },
-   "explanation": "**句型**：反意疑问句，实义动词 work 为肯定，简短问句借 don't 构成否定。\n**词组**：work for「在……工作、效力于……」。"
+   "explanation": "**重点单词**：work：上班；overseas：海外的；engineering：工程；company：公司。\n**短语**：work for + 单位 = 受雇于某公司、在某公司上班；Overseas Engineering Company 海外工程公司（专有名词，各词首字母大写）。\n**语法**：work 是一般现在时动词，主语 you 后接动词原形，表示长期的职业状态；句尾 don't you 是反意疑问句，前半句肯定、后半句否定提问。\n**整句意思**：您是在海外工程公司上班的吧？"
   },
   {
    "en": "No, I don't",
    "zh": "不，不是。",
-   "words": {},
-   "explanation": "**语法**：否定简答，用助动词 don't（= do not）回应前面的反意疑问句。"
+   "words": {
+    "no": {
+     "zh": "不（表示否定回答的感叹词）",
+     "pos": "interj.",
+     "ipa": "/nəʊ/"
+    },
+    "i": {
+     "zh": "我（第一人称单数主格代词）",
+     "pos": "pron.",
+     "ipa": "/aɪ/"
+    },
+    "do": {
+     "zh": "（助动词，本身无实义，用来构成否定句和疑问句）",
+     "pos": "v.",
+     "ipa": "/duː/"
+    },
+    "not": {
+     "zh": "不（否定词，与 do 连用构成否定）",
+     "pos": "adv.",
+     "ipa": "/nɒt/"
+    },
+    "don't": {
+     "zh": "不……（do not 的缩写，用于否定回答，补全即 don't work for...）",
+     "pos": "phr.",
+     "ipa": "/dəʊnt/"
+    }
+   },
+   "explanation": "**重点单词**：no：不（否定回答）；don't：do not 的缩写「不……」。\n**语法**：don't = do not，是助动词 do 的否定形式；回答反意疑问句时只需重复助动词即可，本句补全为 No, I don't work for the Overseas Engineering Company.\n**课文背景**：英语回答反意疑问句时按「事实」选 yes 或 no：事实是不在这家公司上班，就用 No, I don't，这与中文习惯（如「是的，我不在……」）不同，翻译时要注意别被问题的形式带偏。\n**整句意思**：不，我不在那家公司上班。"
   },
   {
    "en": "I'm John Smith the telephone engineer",
    "zh": "我是电话工程师约翰·史密斯。",
-   "words": {},
-   "explanation": "**语法**：主系表结构；the telephone engineer 作 John Smith 的同位语。"
+   "words": {
+    "i'm": {
+     "zh": "我是（I am 的缩略形式，口语自我介绍常用）",
+     "pos": "phr.",
+     "ipa": "/aɪm/"
+    },
+    "john smith": {
+     "zh": "约翰·史密斯（英语中常见的男子姓名，人名）",
+     "pos": "n.",
+     "ipa": "/dʒɒn smɪθ/"
+    },
+    "the": {
+     "zh": "这、那（定冠词，特指这位工程师）",
+     "pos": "art.",
+     "ipa": "/ðə/"
+    },
+    "telephone": {
+     "zh": "电话（此处在名词前作定语，修饰 engineer）",
+     "pos": "n.",
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "engineer": {
+     "zh": "工程师、技师（从事技术工作的专业人员）",
+     "pos": "n.",
+     "ipa": "/ˌendʒɪˈnɪə/"
+    }
+   },
+   "explanation": "**重点单词**：i'm：我是；john smith：约翰·史密斯；telephone：电话；engineer：工程师。\n**语法**：I'm 是 I am 的缩写，用于自我介绍；the telephone engineer 作 John Smith 的同位语，进一步说明其身份职业。\n**课文背景**：电话工程师上门检修线路时，先自报姓名和职业，这是英语中礼貌的见面自我介绍方式。\n**整句意思**：我叫约翰·史密斯，是来给你修电话的工程师。"
   },
   {
    "en": "and I'm repairing your telephone line.",
    "zh": "我正在修理您的电话线。",
    "words": {
-    "line": {
-     "zh": "线路",
+    "and": {
+     "zh": "而且、并且（连词，连接前后两个句子）",
+     "pos": "conj.",
+     "ipa": "/ənd/"
+    },
+    "repairing": {
+     "zh": "修理、检修（repair 的现在分词，指正在进行的修理工作）",
+     "pos": "v.",
+     "ipa": "/rɪˈpeərɪŋ/"
+    },
+    "your": {
+     "zh": "你的、您的（第二人称所有格，表示所属）",
+     "pos": "pron.",
+     "ipa": "/jɔː/"
+    },
+    "telephone": {
+     "zh": "电话（作定语修饰 line，指电话线路）",
      "pos": "n.",
-     "ipa": "/ˈlaɪn/"
+     "ipa": "/ˈtelɪfəʊn/"
+    },
+    "line": {
+     "zh": "线、线路（此指连接电话机的线路）",
+     "pos": "n.",
+     "ipa": "/laɪn/"
     }
    },
-   "explanation": "**语法**：现在进行时 am repairing，表示此刻正在进行的动作。"
+   "explanation": "**重点单词**：repairing：修理；your：您的；line：线路。\n**短语**：telephone line = 电话线；repair the line = 检修线路。\n**语法**：现在进行时 am repairing，表示说话此刻正在发生的动作；and 承接上句，补充说明工程师正在做的事。\n**整句意思**：我现在正在检修你家的电话线路。"
   }
  ]
 }
